@@ -3,24 +3,24 @@ title: "Section 2819 - Strategy and assessment with respect to non-operational, 
 usc_title: 10
 usc_section: "2819"
 chapter: 169
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2819"
-generated_at: "2026-11-23T21:25:32.681Z"
+generated_at: "2026-11-29T16:07:31.237Z"
 status: "active"
 ---
 
 # § 2819. Strategy and assessment with respect to non-operational, underutilized, and other Department of Defense facilities: assessments of historical significance
 
-- **(a)** Each Secretary concerned shall develop a strategy to demolish facilities under the respective jurisdiction of each such Secretary that—
-  - **(1)** are in poor or failing condition under the uniform index developed under section 2838 of the National Defense Authorization Act for Fiscal Year 2024 ( Public Law 118–31 );
+- **(a)** Strategy for Demolition.— Each Secretary concerned shall develop a strategy to demolish facilities under the respective jurisdiction of each such Secretary that—
+  - **(1)** are in poor or failing condition under the uniform index developed under section 2838 of the National Defense Authorization Act for Fiscal Year 2024 (Public Law 118–31);
   - **(2)** are not in operational use; or
   - **(3)** such Secretary determines are underutilized.
-- **(b)** Each Secretary concerned shall conduct an assessment to determine the total cost to the United States to maintain facilities that—
+- **(b)** Assessment of Certain Maintenance Costs.— Each Secretary concerned shall conduct an assessment to determine the total cost to the United States to maintain facilities that—
   - **(1)** are not in operational use; and
   - **(2)** such Secretary determines are underutilized.
-- **(c)** In determining whether a facility is underutilized pursuant to subsections (a) or (b), each Secretary concerned shall compare the occupancy of such facility to the total square footage of such facility.
-- **(d)**
-  - **(1)** Not later than December 1, 2025 , and on an annual basis thereafter, each Secretary concerned shall conduct an assessment of each facility under the jurisdiction of the Secretary concerned that was constructed at least 25 years prior to the year covered by the assessment to determine whether the facility—
+- **(c)** Required Consideration.— In determining whether a facility is underutilized pursuant to subsections (a) or (b), each Secretary concerned shall compare the occupancy of such facility to the total square footage of such facility.
+- **(d)** Assessments of Historic Significance.—
+  - **(1)** Not later than December 1, 2025, and on an annual basis thereafter, each Secretary concerned shall conduct an assessment of each facility under the jurisdiction of the Secretary concerned that was constructed at least 25 years prior to the year covered by the assessment to determine whether the facility—
     - **(A)** is historically significant; or
     - **(B)** will be historically significant at the end of the 25-year period beginning on the date of the completion of such assessment.
   - **(2)** For each facility described in paragraph (1) that a Secretary concerned determines is not, or will not be, historically significant pursuant to an assessment under such paragraph, the Secretary concerned shall—
@@ -30,27 +30,23 @@ status: "active"
       - **(i)** the results of the assessment under subparagraph (A); and
       - **(ii)** the initial determination required by subparagraph (B).
   - **(3)** If, during the course of any assessment of a facility described in paragraph (1), the Secretary concerned changes a determination with respect to the historic significance of the facility or plans of such Secretary to modernize or demolish the facility, such Secretary shall revise the information submitted to the applicable digital facilities management system pursuant to subparagraph (C) of paragraph (2).
-- **(e)**
-  - **(1)** Along with the budget for fiscal year 2027 submitted by the President pursuant to section 1105(a) of title 31 , United States Code, and on an annual basis thereafter, each Secretary concerned shall provide to the congressional defense committees a briefing on—
+- **(e)** Annual Briefing.—
+  - **(1)** Along with the budget for fiscal year 2027 submitted by the President pursuant to section 1105(a) of title 31, United States Code, and on an annual basis thereafter, each Secretary concerned shall provide to the congressional defense committees a briefing on—
     - **(A)** the strategy required by subsection (a); and
     - **(B)** the results of the assessments required by subsections (b) and (d).
   - **(2)** Each such briefing shall include—
     - **(A)** a summary of the existing authorities of each Secretary concerned to demolish the facilities covered by such strategy;
     - **(B)** a plan to implement such strategy; and
     - **(C)** recommendations of each such Secretary with respect to reducing—
-      - **(i)** the inventory of facilities in poor or failing condition under the uniform index developed under section 2838 of the National Defense Authorization Act for Fiscal Year 2024 ( Public Law 118–31 ); and
+      - **(i)** the inventory of facilities in poor or failing condition under the uniform index developed under section 2838 of the National Defense Authorization Act for Fiscal Year 2024 (Public Law 118–31); and
       - **(ii)** the total cost to the United States to maintain the facilities covered by the assessment required by subsection (b) of such section.
-
-Strategy for Demolition
-
-Assessment of Certain Maintenance Costs
-
-Required Consideration
-
-Assessments of Historic Significance
-
-Annual Briefing
 
 ## Source Credit
 
 *(Added [Pub. L. 118–159, div. B, title XXVIII, § 2822(a)](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 2254](https://www.govinfo.gov/link/statute/138/2254); amended [Pub. L. 119–60, div. A, title XVII, § 1701(a)(19)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1209](https://www.govinfo.gov/link/statute/139/1209).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 2838 of the National Defense Authorization Act for Fiscal Year 2024, referred to in subsecs. (a)(1) and (e)(2)(C)(i), is section 2838 of Pub. L. 118–31, which is set out as a note preceding section 2851 of this title.
+Amendments 2025—Subsec. (e). Pub. L. 119–60 inserted “the” before “congressional defense committees”.

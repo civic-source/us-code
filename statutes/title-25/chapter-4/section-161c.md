@@ -3,9 +3,9 @@ title: "Section 161c - Surplus above requirements of fund; transfer to surplus f
 usc_title: 25
 usc_section: "161c"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 161c"
-generated_at: "2026-11-23T21:25:54.546Z"
+generated_at: "2026-11-29T16:07:50.094Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The amount held in any tribal fund account which, in the judgment of the Secreta
 ## Source Credit
 
 *(Feb. 12, 1929, ch. 178, § 3, as added June 13, 1930, ch. 483, [46 Stat. 584](https://www.govinfo.gov/link/statute/46/584).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out in the Appendix to Title 5, Government Organization and Employees.

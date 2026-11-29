@@ -3,9 +3,9 @@ title: "Section 205 - Forest development roads and trails"
 usc_title: 23
 usc_section: "205"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "23 U.S.C. § 205"
-generated_at: "2026-11-23T21:25:53.914Z"
+generated_at: "2026-11-29T16:07:49.423Z"
 status: "active"
 ---
 
@@ -19,3 +19,12 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 85–767](https://www.govinfo.gov/link/plaw/85/public/767), Aug. 27, 1958, [72 Stat. 907](https://www.govinfo.gov/link/statute/72/907); [Pub. L. 86–657, § 8(c)](https://www.govinfo.gov/link/plaw/86/public/657), July 14, 1960, [74 Stat. 524](https://www.govinfo.gov/link/statute/74/524); [Pub. L. 88–423, § 4(d)](https://www.govinfo.gov/link/plaw/88/public/423), Aug. 13, 1964, [78 Stat. 398](https://www.govinfo.gov/link/statute/78/398); [Pub. L. 90–495, § 9](https://www.govinfo.gov/link/plaw/90/public/495), Aug. 23, 1968, [82 Stat. 820](https://www.govinfo.gov/link/statute/82/820); [Pub. L. 102–240, title I, § 1032(c)](https://www.govinfo.gov/link/plaw/102/public/240), Dec. 18, 1991, [105 Stat. 1975](https://www.govinfo.gov/link/statute/105/1975); [Pub. L. 112–141, div. A, title I, § 1513(c)](https://www.govinfo.gov/link/plaw/112/public/141), July 6, 2012, [126 Stat. 572](https://www.govinfo.gov/link/statute/126/572).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2012—Subsec. (d). Pub. L. 112–141 inserted “, which may include electric vehicle charging stations or natural gas vehicle refueling stations,” after “parking areas”. 1991—Subsec. (c). Pub. L. 102–240 substituted “$50,000” for “$15,000” wherever appearing. 1968—Subsec. (c). Pub L. 90–495 increased from $10,000 to $15,000 the cost limitation on construction per mile, or per project for projects of less than a mile, which the Forest Service may construct on its own account and struck out provisions spelling out the functions which the Secretary of Agriculture is authorized to perform in carrying out such construction. 1964—Subsec. (a). Pub. L. 88–423 inserted “and other” after “experimental”. 1960—Subsec. (a). Pub. L. 86–657 substituted “may enter into contracts” for “may enter into construction contracts”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2012 Amendment Amendment by Pub. L. 112–141 effective Oct. 1, 2012, see section 3(a) of Pub. L. 112–141, set out as an Effective and Termination Dates of 2012 Amendment note under section 101 of this title.
+Effective Date of 1991 Amendment Amendment by Pub. L. 102–240 effective Dec. 18, 1991, and applicable to funds authorized to be appropriated or made available after Sept. 30, 1991, and, with certain exceptions, not applicable to funds appropriated or made available on or before Sept. 30, 1991, see section 1100 of Pub. L. 102–240, set out as a note under section 104 of this title.
+Effective Date of 1968 Amendment Amendment by Pub. L. 90–495 effective Aug. 23, 1968, see section 37 of Pub. L. 90–495, set out as a note under section 101 of this title.

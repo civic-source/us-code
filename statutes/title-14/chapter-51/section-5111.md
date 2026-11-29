@@ -3,16 +3,16 @@ title: "Section 5111 - Report on diversity at Coast Guard Academy"
 usc_title: 14
 usc_section: "5111"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 5111"
-generated_at: "2026-11-23T21:25:35.464Z"
+generated_at: "2026-11-29T16:07:33.966Z"
 status: "active"
 ---
 
 # § 5111. Report on diversity at Coast Guard Academy
 
-- **(a)** Not later than January 15, 2021 , and annually thereafter, the Commandant shall submit a report on diversity at the Coast Guard Academy to the Committee on Transportation and Infrastructure of the House of Representatives and the Committee on Commerce, Science, and Transportation of the Senate.
-- **(b)** The report required under subsection (a) shall include—
+- **(a)** In General.— Not later than January 15, 2021, and annually thereafter, the Commandant shall submit a report on diversity at the Coast Guard Academy to the Committee on Transportation and Infrastructure of the House of Representatives and the Committee on Commerce, Science, and Transportation of the Senate.
+- **(b)** Contents.— The report required under subsection (a) shall include—
   - **(1)** the status of the implementation of the plan required under section 8272 of the Elijah E. Cummings Coast Guard Authorization Act of 2020;
   - **(2)** specific information on outreach and recruitment activities for the preceding year, including the effectiveness of the Coast Guard Academy minority outreach team program described under section 1905 and of outreach and recruitment activities in the territories and other possessions of the United States;
   - **(3)** enrollment information about the incoming class, including the gender, race, ethnicity, religion, socioeconomic background, and State of residence of Coast Guard Academy cadets;
@@ -20,10 +20,11 @@ status: "active"
   - **(5)** information on efforts to retain diverse cadets, including through professional development and professional advancement programs for staff and faculty; and
   - **(6)** a summary of reported allegations of discrimination on the basis of race, color, national origin, sex, gender, or religion for the preceding 5 years.
 
-In General
-
-Contents
-
 ## Source Credit
 
 *(Added [Pub. L. 116–283, div. G, title LVXXXII](https://www.govinfo.gov/link/plaw/116/public/283) [LXXXII], § 8273, Jan. 1, 2021, [134 Stat. 4683](https://www.govinfo.gov/link/statute/134/4683).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 8272 of the Elijah E. Cummings Coast Guard Authorization Act of 2020, referred to in subsec. (b)(1), is section 8272 of Pub. L. 116–283, div. G, title LVXXXII [LXXXII], Jan. 1, 2021, 134 Stat. 4681, which is set out as a note under section 1901 of this title.

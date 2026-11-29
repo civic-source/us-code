@@ -3,23 +3,28 @@ title: "Section 9564 - Progress reports"
 usc_title: 22
 usc_section: "9564"
 chapter: 102
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 9564"
-generated_at: "2026-11-23T21:25:58.779Z"
+generated_at: "2026-11-29T16:07:54.005Z"
 status: "active"
 ---
 
 # § 9564. Progress reports
 
-Not later than one year after December 20, 2019 , and annually thereafter, the President shall submit to the Committee on Foreign Relations of the Senate and the Committee on Foreign Affairs of the House of Representatives a report on progress made in providing assistance for projects under section 9563 of this title that includes—
+Not later than one year after December 20, 2019, and annually thereafter, the President shall submit to the Committee on Foreign Relations of the Senate and the Committee on Foreign Affairs of the House of Representatives a report on progress made in providing assistance for projects under section 9563 of this title that includes—
 
-  - **(1)** a description of the energy infrastructure projects the United States has identified for such assistance; and
-  - **(2)** for each such project—
-    - **(A)** a description of the role of the United States in the project, including in early-stage project support and late-stage project support;
-    - **(B)** the amount and form of any debt financing and insurance provided by the United States Government for the project;
-    - **(C)** the amount and form of any early-stage project support; and
-    - **(D)** an update on the progress made on the project as of the date of the report.
+- **(1)** a description of the energy infrastructure projects the United States has identified for such assistance; and
+- **(2)** for each such project—
+  - **(A)** a description of the role of the United States in the project, including in early-stage project support and late-stage project support;
+  - **(B)** the amount and form of any debt financing and insurance provided by the United States Government for the project;
+  - **(C)** the amount and form of any early-stage project support; and
+  - **(D)** an update on the progress made on the project as of the date of the report.
 
 ## Source Credit
 
 *([Pub. L. 116–94, div. P, title XX, § 2005](https://www.govinfo.gov/link/plaw/116/public/94), Dec. 20, 2019, [133 Stat. 3226](https://www.govinfo.gov/link/statute/133/3226).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the European Energy Security and Diversification Act of 2019, and also as part of the Further Consolidated Appropriations Act, 2020, and not as part of the Countering Russian Influence in Europe and Eurasia Act of 2017 which comprises this chapter.

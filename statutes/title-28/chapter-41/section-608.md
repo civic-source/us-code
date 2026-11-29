@@ -3,9 +3,9 @@ title: "Section 608 - Seal"
 usc_title: 28
 usc_section: "608"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 608"
-generated_at: "2026-11-23T21:26:01.065Z"
+generated_at: "2026-11-29T16:07:57.662Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ The Director shall use a seal approved by the Supreme Court. Judicial notice sha
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 915](https://www.govinfo.gov/link/statute/62/915).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 444 (Mar. 3, 1911, ch. 231, § 302, as added Aug. 7, 1939, ch. 501, § 1, 53 Stat. 1223). This section contains a part of section 444 of title 28, U.S.C., 1940 ed. The remainder of said section 444 is incorporated in sections 601, 603 and 606 of this title. Changes were made in phraseology.

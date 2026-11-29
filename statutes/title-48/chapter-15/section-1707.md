@@ -3,9 +3,9 @@ title: "Section 1707 - Payment of rents, royalties, and fees to local government
 usc_title: 48
 usc_section: "1707"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1707"
-generated_at: "2026-11-23T21:26:38.022Z"
+generated_at: "2026-11-29T16:08:26.231Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ On and after the date of enactment of this Act, all rents, royalties, or fees fr
 ## Source Credit
 
 *([Pub. L. 93–435, § 4](https://www.govinfo.gov/link/plaw/93/public/435), Oct. 5, 1974, [88 Stat. 1212](https://www.govinfo.gov/link/statute/88/1212).)*
+
+## Notes
+
+Editorial Notes
+References in Text Date of enactment, referred to in text, is the date of enactment of Pub. L. 93–435, which was approved Oct. 5, 1974. This Act, referred to in text, is Pub. L. 93–435, Oct. 5, 1974, 88 Stat. 1210, which enacted sections 1705 to 1708 of this title, amended section 1545 of this title, and repealed sections 1701 to 1703 of this title. For complete classification of this Act to the Code, see Tables. The amendment made by this Act, referred to in text, means the amendment made by section 3 of Pub. L. 93–435 to section 1545(b) of this title.
+Statutory Notes and Related Subsidiaries
+References to “Date of Enactment” For the purposes of the amendment made by subsection (a) of section 1 of Pub. L. 113–34, amending sections 1705 and 1706 of this title, the references to “date of enactment” in text shall be considered to be references to Sept. 18, 2013, see section 1(b) of Pub. L. 113–34, set out as a note under section 1705 of this title.

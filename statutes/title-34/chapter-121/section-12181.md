@@ -3,9 +3,9 @@ title: "Section 12181 - Purpose"
 usc_title: 34
 usc_section: "12181"
 chapter: 121
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 12181"
-generated_at: "2026-11-23T21:26:09.730Z"
+generated_at: "2026-11-29T16:08:05.683Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ It is the purpose of this subpart to increase private investment in distressed l
 ## Source Credit
 
 *([Pub. L. 103–322, title III, § 31111](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 1882](https://www.govinfo.gov/link/statute/108/1882).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 13821 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Statutory Notes and Related Subsidiaries
+Short Title For short title of subtitle K of title III of Pub. L. 103–322, which is classified to this part, as the “National Community Economic Partnership Act of 1994”, see section 31101 of Pub. L. 103–322, set out as a Short Title of 1994 Act note under section 10101 of this title.

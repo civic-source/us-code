@@ -3,9 +3,9 @@ title: "Section 176 - Sale of guayule shrub to Reconstruction Finance Corporatio
 usc_title: 7
 usc_section: "176"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 176"
-generated_at: "2026-11-23T21:25:27.922Z"
+generated_at: "2026-11-29T16:07:26.009Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Guayule shrub may be sold to the Reconstruction Finance Corporation at a price r
 ## Source Credit
 
 *(June 30, 1945, ch. 215, § 1, [59 Stat. 310](https://www.govinfo.gov/link/statute/59/310); July 5, 1945, ch. 271, title I, [59 Stat. 423](https://www.govinfo.gov/link/statute/59/423).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Rubber Reserve Company dissolved and functions transferred to Reconstruction Finance Corporation by Joint Res. June 30, 1945, eff. July 1, 1945.
+Executive Documents
+Abolition of Reconstruction Finance Corporation Section 6(a) of 1957 Reorg. Plan No. 1, eff. June 30, 1957, 22 F.R. 4633, 71 Stat. 649, set out as a note under section 601 of Title 15, Commerce and Trade, abolished Reconstruction Finance Corporation.

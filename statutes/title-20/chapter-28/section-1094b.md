@@ -3,9 +3,9 @@ title: "Section 1094b - Assignment of identification numbers"
 usc_title: 20
 usc_section: "1094b"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1094b"
-generated_at: "2026-11-23T21:25:47.215Z"
+generated_at: "2026-11-29T16:07:44.402Z"
 status: "active"
 ---
 

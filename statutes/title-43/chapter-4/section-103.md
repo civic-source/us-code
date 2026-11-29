@@ -3,9 +3,9 @@ title: "Section 103 - Witnesses’ fees"
 usc_title: 43
 usc_section: "103"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 103"
-generated_at: "2026-11-23T21:26:19.745Z"
+generated_at: "2026-11-29T16:08:13.644Z"
 status: "active"
 ---
 

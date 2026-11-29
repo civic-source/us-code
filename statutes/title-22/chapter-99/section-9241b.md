@@ -3,27 +3,32 @@ title: "Section 9241b - Sanctions on foreign persons employing North Korean labo
 usc_title: 22
 usc_section: "9241b"
 chapter: 99
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 9241b"
-generated_at: "2026-11-23T21:25:58.768Z"
+generated_at: "2026-11-29T16:07:53.987Z"
 status: "active"
 ---
 
 # § 9241b. Sanctions on foreign persons employing North Korean labor
 
-- **(a)** Except as provided in subsection (c), the President shall designate any person identified under section 9241(b)(3) of this title for the imposition of sanctions under subsection (b).
-- **(b)**
-  - **(1)** The President shall impose the sanctions described in paragraph (2) with respect to any person designated under subsection (a).
-  - **(2)** The sanctions described in this paragraph are sanctions pursuant to the International Emergency Economic Powers Act ( 50 U.S.C. 1701 et seq.) to block and prohibit all transactions in property and interests in property of a person designated under subsection (a), if such property and interests in property are in the United States, come within the United States, or are or come within the possession or control of a United States person.
-- **(c)**
-  - **(1)** A person may not be designated under subsection (a) if the President certifies to the appropriate congressional committees that the President has received reliable assurances from such person that—
+- **(a)** In general Except as provided in subsection (c), the President shall designate any person identified under section 9241(b)(3) of this title for the imposition of sanctions under subsection (b).
+- **(b)** Imposition of sanctions
+  - **(1)** In general The President shall impose the sanctions described in paragraph (2) with respect to any person designated under subsection (a).
+  - **(2)** Sanctions described The sanctions described in this paragraph are sanctions pursuant to the International Emergency Economic Powers Act (50 U.S.C. 1701 et seq.) to block and prohibit all transactions in property and interests in property of a person designated under subsection (a), if such property and interests in property are in the United States, come within the United States, or are or come within the possession or control of a United States person.
+- **(c)** Exception
+  - **(1)** In general A person may not be designated under subsection (a) if the President certifies to the appropriate congressional committees that the President has received reliable assurances from such person that—
     - **(A)** the employment of North Korean laborers does not result in the direct or indirect transfer of convertible currency, luxury goods, or other stores of value to the Government of North Korea;
     - **(B)** all wages and benefits are provided directly to the laborers, and are held, as applicable, in accounts within the jurisdiction in which they reside in locally denominated currency; and
     - **(C)** the laborers are subject to working conditions consistent with international standards.
-  - **(2)** Not later than 180 days after the date on which the President transmits to the appropriate congressional committees an initial certification under paragraph (1), and every 180 days thereafter, the President shall—
+  - **(2)** Recertification Not later than 180 days after the date on which the President transmits to the appropriate congressional committees an initial certification under paragraph (1), and every 180 days thereafter, the President shall—
     - **(A)** transmit a recertification stating that the conditions described in such paragraph continue to be met; or
     - **(B)** if such recertification cannot be transmitted, impose the sanctions described in subsection (b) beginning on the date on which the President determines that such recertification cannot be transmitted.
 
 ## Source Credit
 
 *([Pub. L. 114–122, title III, § 302B](https://www.govinfo.gov/link/plaw/114/public/122), as added [Pub. L. 115–44, title III, § 321(b)(1)](https://www.govinfo.gov/link/plaw/115/public/44), Aug. 2, 2017, [131 Stat. 952](https://www.govinfo.gov/link/statute/131/952).)*
+
+## Notes
+
+Editorial Notes
+References in Text The International Emergency Economic Powers Act, referred to in subsec. (b)(2), is title II of Pub. L. 95–223, Dec. 28, 1977, 91 Stat. 1626, which is classified generally to chapter 35 (§ 1701 et seq.) of Title 50, War and National Defense. For complete classification of this Act to the Code, see Short Title note set out under section 1701 of Title 50 and Tables.

@@ -3,15 +3,15 @@ title: "Section 6154 - Reporting requirements"
 usc_title: 15
 usc_section: "6154"
 chapter: 87
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 6154"
-generated_at: "2026-11-23T21:25:40.019Z"
+generated_at: "2026-11-29T16:07:38.486Z"
 status: "active"
 ---
 
 # § 6154. Reporting requirements
 
-- **(a)** Not later than December 31, 2009 , and biennially thereafter, the Federal Trade Commission, in consultation with the Federal Communications Commission, shall transmit a report to the Senate Committee on Commerce, Science, and Transportation and the House of Representatives Committee on Energy and Commerce that includes—
+- **(a)** Biennial reports Not later than December 31, 2009, and biennially thereafter, the Federal Trade Commission, in consultation with the Federal Communications Commission, shall transmit a report to the Senate Committee on Commerce, Science, and Transportation and the House of Representatives Committee on Energy and Commerce that includes—
   - **(1)** the number of consumers who have placed their telephone numbers on the registry;
   - **(2)** the number of persons paying fees for access to the registry and the amount of such fees;
   - **(3)** the impact on the “do-not-call” registry of—
@@ -19,7 +19,7 @@ status: "active"
     - **(B)** new telecommunications technology; and
     - **(C)** number portability and abandoned telephone numbers; and
   - **(4)** the impact of the established business relationship exception on businesses and consumers.
-- **(b)** Not later than December 31, 2009 , the Federal Trade Commission, in consultation with the Federal Communications Commission, shall transmit a report to the Senate Committee on Commerce, Science, and Transportation and the House of Representatives Committee on Energy and Commerce that includes—
+- **(b)** Additional report Not later than December 31, 2009, the Federal Trade Commission, in consultation with the Federal Communications Commission, shall transmit a report to the Senate Committee on Commerce, Science, and Transportation and the House of Representatives Committee on Energy and Commerce that includes—
   - **(1)** the effectiveness of do-not-call outreach and enforcement efforts with regard to senior citizens and immigrant communities;
   - **(2)** the impact of the exceptions to the do-not-call registry on businesses and consumers, including an analysis of the effectiveness of the registry and consumer perceptions of the registry’s effectiveness; and
   - **(3)** the impact of abandoned calls made by predictive dialing devices on do-not-call enforcement.
@@ -27,3 +27,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 108–10, § 4](https://www.govinfo.gov/link/plaw/108/public/10), Mar. 11, 2003, [117 Stat. 557](https://www.govinfo.gov/link/statute/117/557); [Pub. L. 110–188, § 3](https://www.govinfo.gov/link/plaw/110/public/188), Feb. 15, 2008, [122 Stat. 637](https://www.govinfo.gov/link/statute/122/637).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2008—Pub. L. 110–188 amended section generally. Prior to amendment, section related to reports on regulatory coordination between Federal Trade Commission and Federal Communications Commission and reports on “do-not-call” registry for fiscal years 2003 through 2007.

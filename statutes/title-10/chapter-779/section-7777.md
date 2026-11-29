@@ -3,9 +3,9 @@ title: "Section 7777 - Permits: military reservations; landing ferries, erecting
 usc_title: 10
 usc_section: "7777"
 chapter: 779
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 7777"
-generated_at: "2026-11-23T21:25:32.878Z"
+generated_at: "2026-11-29T16:07:31.589Z"
 status: "active"
 ---
 
@@ -13,13 +13,13 @@ status: "active"
 
 Whenever the Secretary of the Army considers that it can be done without injury to the reservation or inconvenience to the military forces stationed there, he may permit—
 
-  - **(1)** the landing of ferries at a military reservation;
-  - **(2)** the erection of bridges on a military reservation; and
-  - **(3)** the driving of livestock across a military reservation.
+- **(1)** the landing of ferries at a military reservation;
+- **(2)** the erection of bridges on a military reservation; and
+- **(3)** the driving of livestock across a military reservation.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 4777 | 10:1348. | July 5, 1884, ch. 214, § 6 , 23 Stat. 104 . |
+| 4777 | 10:1348. | July 5, 1884, ch. 214, § 6, 23 Stat. 104. |
 
 
 Historical and Revision Notes
@@ -33,3 +33,12 @@ July 5, 1884, ch. 214, § 6
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 270, § 4777; [Pub. L. 96–513, title V, § 512(23)](https://www.govinfo.gov/link/plaw/96/public/513), Dec. 12, 1980, [94 Stat. 2930](https://www.govinfo.gov/link/statute/94/2930); renumbered § 7777, [Pub. L. 115–232, div. A, title VIII, § 808(d)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1839](https://www.govinfo.gov/link/statute/132/1839).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 4777 10:1348. July 5, 1884, ch. 214, § 6, 23 Stat. 104. The words “may permit” are substituted for the words “shall have authority, in his discretion, to permit”. The words “to permit the extension of State, county, and Territorial roads across military reservations” are omitted as superseded by section 2668 of this title. In clause (3), the word “livestock” is substituted for the words “cattle, sheep or other stock animals”.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 4777 of this title as this section. 1980—Pub. L. 96–513 substituted “reservations” for “reservation” in section catchline.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–513 effective Dec. 12, 1980, see section 701(b)(3) of Pub. L. 96–513, set out as a note under section 101 of this title.

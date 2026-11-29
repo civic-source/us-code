@@ -3,9 +3,9 @@ title: "Section 559 - Effect on other laws; effect of subsequent statute"
 usc_title: 5
 usc_section: "559"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 559"
-generated_at: "2026-11-23T21:25:23.069Z"
+generated_at: "2026-11-29T16:07:21.125Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ This subchapter, chapter 7, and sections 1305, 3105, 3344, 4301(2)(E), 5372, and
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 1011 . | June 11, 1946, ch. 324, § 12 , 60 Stat. 244 . |
+|  | 5 U.S.C. 1011. | June 11, 1946, ch. 324, § 12, 60 Stat. 244. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,12 @@ June 11, 1946, ch. 324, § 12
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 388](https://www.govinfo.gov/link/statute/80/388); [Pub. L. 90–623, § 1(1)](https://www.govinfo.gov/link/plaw/90/public/623), Oct. 22, 1968, [82 Stat. 1312](https://www.govinfo.gov/link/statute/82/1312); [Pub. L. 95–251, § 2(a)(1)](https://www.govinfo.gov/link/plaw/95/public/251), Mar. 27, 1978, [92 Stat. 183](https://www.govinfo.gov/link/statute/92/183); [Pub. L. 95–454, title VIII, § 801(a)(3)(B)(iii)](https://www.govinfo.gov/link/plaw/95/public/454), Oct. 13, 1978, [92 Stat. 1221](https://www.govinfo.gov/link/statute/92/1221).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 1011. June 11, 1946, ch. 324, § 12, 60 Stat. 244. In the first and last sentences, the words “This subchapter, chapter 7, and sections 1305, 3105, 3344, 4301(2)(E), 5362, and 7521, and the provisions of section 5335(a)(B) of this title that relate to hearing examiners” are substituted for “this Act” to reflect the codification of the Act in this title. The words “to diminish the constitutional rights of any person or” are omitted as surplusage as there is nothing in the Act that can reasonably be construed to diminish those rights and because a statute may not operate in derogation of the Constitution. The third sentence of former section 1011 is omitted as covered by technical section 7. The sixth sentence of former section 1011 is omitted as executed. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+Amendments 1978—Pub. L. 95–454 substituted “5372” for “5362” wherever appearing. Pub. L. 95–251 substituted “administrative law judges” for “hearing examiners” wherever appearing. 1968—Pub. L. 90–623 inserted “of this title” after “7521” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1978 Amendment Amendment by Pub. L. 95–454 effective on first day of first applicable pay period beginning on or after the 90th day after Oct. 13, 1978, see section 801(a)(4) of Pub. L. 95–454, set out as an Effective Date note under section 5361 of this title.
+Effective Date of 1968 Amendment Amendment by Pub. L. 90–623 intended to restate without substantive change the law in effect on Oct. 22, 1968, see section 6 of Pub. L. 90–623, set out as a note under section 5334 of this title.

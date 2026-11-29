@@ -3,27 +3,21 @@ title: "Section 433a - Allowance for participation in Ready Reserve screening"
 usc_title: 37
 usc_section: "433a"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "37 U.S.C. § 433a"
-generated_at: "2026-11-23T21:26:14.240Z"
+generated_at: "2026-11-29T16:08:11.489Z"
 status: "active"
 ---
 
 # § 433a. Allowance for participation in Ready Reserve screening
 
-- **(a)**
-  - **(1)** Under regulations prescribed by the Secretaries concerned, a member of the Individual Ready Reserve may be paid a stipend for participation in the screening performed pursuant to section 10149 of title 10 , in lieu of muster duty performed under section 12319 of title 10 , if such participation is conducted through electronic means.
+- **(a)** Allowance Authorized.—
+  - **(1)** Under regulations prescribed by the Secretaries concerned, a member of the Individual Ready Reserve may be paid a stipend for participation in the screening performed pursuant to section 10149 of title 10, in lieu of muster duty performed under section 12319 of title 10, if such participation is conducted through electronic means.
   - **(2)** The stipend paid a member under this section shall constitute the sole monetary allowance authorized for participation in the screening described in paragraph (1), and shall constitute payment in full to the member for participation in such screening, regardless of the grade or rank in which the member is serving.
-- **(b)** The aggregate amount of the stipend paid a member of the Individual Ready Reserve under this section in any calendar year may not exceed $50.
-- **(c)**
+- **(b)** Maximum Payment.— The aggregate amount of the stipend paid a member of the Individual Ready Reserve under this section in any calendar year may not exceed $50.
+- **(c)** Payment Requirements.—
   - **(1)** The stipend authorized by this section may not be disbursed in kind.
   - **(2)** Payment of a stipend to a member of the Individual Ready Reserve under this section for participation in screening shall be made on or after the date of participation in such screening, but not later than 30 days after such date.
-
-Allowance Authorized
-
-Maximum Payment
-
-Payment Requirements
 
 ## Source Credit
 

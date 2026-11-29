@@ -3,9 +3,9 @@ title: "Section 44 - Foreign cotton statistics"
 usc_title: 13
 usc_section: "44"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "13 U.S.C. § 44"
-generated_at: "2026-11-23T21:25:34.405Z"
+generated_at: "2026-11-29T16:07:33.228Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ In addition to the information regarding cotton in the United States provided fo
 ## Source Credit
 
 *(Aug. 31, 1954, ch. 1158, [68 Stat. 1016](https://www.govinfo.gov/link/statute/68/1016).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 13, U.S.C., 1952 ed., § 75 (Apr. 2, 1924, ch. 80, § 5, 43 Stat. 32; June 18, 1929, ch. 28, § 21, 46 Stat. 26). References to the Director of the Census were changed to references to the Secretary (of Commerce), and words “Department of Commerce or agency or bureau thereof” were substituted for “Bureau of the Census”, to conform with 1950 Reorganization Plan No. 5, §§ 1, 2, effective May 24, 1950, 15 F.R. 3174, 64 Stat. 1263. See Revision Note to section 4 of this title. Changes were made in phraseology.

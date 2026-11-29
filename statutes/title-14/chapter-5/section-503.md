@@ -3,11 +3,17 @@ title: "Section 503 - Transferred]"
 usc_title: 14
 usc_section: "503"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 503"
-generated_at: "2026-11-23T21:25:35.363Z"
+generated_at: "2026-11-29T16:07:33.872Z"
 status: "transferred"
 ---
 
 # [§ 503. Transferred]
 
+
+## Notes
+
+Editorial Notes
+Codification This section was transferred to section 502(b) of this title by Pub. L. 119–60, div. G, title LXXII, § 7201(d), Dec. 18, 2025, 139 Stat. 1677.
+Prior Provisions A prior section 503 was renumbered section 2747 of this title.

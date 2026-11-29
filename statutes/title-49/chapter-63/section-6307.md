@@ -3,49 +3,39 @@ title: "Section 6307 - Furnishing of information, data, or reports by Federal ag
 usc_title: 49
 usc_section: "6307"
 chapter: 63
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 6307"
-generated_at: "2026-11-23T21:26:40.669Z"
+generated_at: "2026-11-29T16:08:30.877Z"
 status: "active"
 ---
 
 # § 6307. Furnishing of information, data, or reports by Federal agencies
 
-- **(a)** Except as provided in subsection (b), a Federal agency requested to furnish information, data, or reports by the Director under section 6302(b)(3)(B) shall provide the information to the Director.
-- **(b)**
-  - **(1)** An officer, employee, or contractor of the Bureau may not—
+- **(a)** In General.— Except as provided in subsection (b), a Federal agency requested to furnish information, data, or reports by the Director under section 6302(b)(3)(B) shall provide the information to the Director.
+- **(b)** Prohibition on Certain Disclosures.—
+  - **(1)** In general.— An officer, employee, or contractor of the Bureau may not—
     - **(A)** make any disclosure in which the data provided by an individual or organization under section 6302(b)(3)(B) or section 6314(b) can be identified;
     - **(B)** use the information provided under section 6302(b)(3)(B) or section 6314(b) for a nonstatistical purpose; or
     - **(C)** permit anyone other than an individual authorized by the Director to examine any individual report provided under section 6302(b)(3)(B) or section 6314(b).
-  - **(2)**
-    - **(A)** No department, bureau, agency, officer, or employee of the United States (except the Director in carrying out this chapter) may require, for any reason, a copy of any report that has been filed under section 6302(b)(3)(B) or section 6314(b) with the Bureau or retained by an individual respondent.
-    - **(B)** A copy of a report described in subparagraph (A) that has been retained by an individual respondent or filed with the Bureau or any of the employees, contractors, or agents of the Bureau—
+  - **(2)** Copies of reports.—
+    - **(A)** In general.— No department, bureau, agency, officer, or employee of the United States (except the Director in carrying out this chapter) may require, for any reason, a copy of any report that has been filed under section 6302(b)(3)(B) or section 6314(b) with the Bureau or retained by an individual respondent.
+    - **(B)** Limitation on judicial proceedings.— A copy of a report described in subparagraph (A) that has been retained by an individual respondent or filed with the Bureau or any of the employees, contractors, or agents of the Bureau—
       - **(i)** shall be immune from legal process; and
       - **(ii)** shall not, without the consent of the individual concerned, be admitted as evidence or used for any purpose in any action, suit, or other judicial or administrative proceedings.
-    - **(C)** This paragraph shall apply only to reports that permit information concerning an individual or organization to be reasonably determined by direct or indirect means.
-  - **(3)** If the Bureau is authorized by statute to collect data or information for a nonstatistical purpose, the Director shall clearly distinguish the collection of the data or information, by rule and on the collection instrument, in a manner that informs the respondent who is requested or required to supply the data or information of the nonstatistical purpose.
-- **(c)** The Director shall be provided access to any transportation and transportation-related information in the possession of any Federal agency, except—
+    - **(C)** Applicability.— This paragraph shall apply only to reports that permit information concerning an individual or organization to be reasonably determined by direct or indirect means.
+  - **(3)** Informing respondent of use of data.— If the Bureau is authorized by statute to collect data or information for a nonstatistical purpose, the Director shall clearly distinguish the collection of the data or information, by rule and on the collection instrument, in a manner that informs the respondent who is requested or required to supply the data or information of the nonstatistical purpose.
+- **(c)** Transportation and Transportation-related Data Access.— The Director shall be provided access to any transportation and transportation-related information in the possession of any Federal agency, except—
   - **(1)** information that is expressly prohibited by law from being disclosed to another Federal agency; or
   - **(2)** information that the agency possessing the information determines could not be disclosed without significantly impairing the discharge of authorities and responsibilities which have been delegated to, or vested by law, in such agency.
-
-In General
-
-Prohibition on Certain Disclosures.—
-
-In general
-
-Copies of reports.—
-
-In general
-
-Limitation on judicial proceedings
-
-Applicability
-
-Informing respondent of use of data
-
-Transportation and Transportation-related Data Access
 
 ## Source Credit
 
 *(Added [Pub. L. 112–141, div. E, title II, § 52011(a)](https://www.govinfo.gov/link/plaw/112/public/141), July 6, 2012, [126 Stat. 892](https://www.govinfo.gov/link/statute/126/892); amended [Pub. L. 114–94, div. A, title VI, § 6018(b)](https://www.govinfo.gov/link/plaw/114/public/94), Dec. 4, 2015, [129 Stat. 1577](https://www.govinfo.gov/link/statute/129/1577).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2015—Subsec. (b). Pub. L. 114–94 inserted “or section 6314(b)” after “section 6302(b)(3)(B)” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2015 Amendment Amendment by Pub. L. 114–94 effective Oct. 1, 2015, see section 1003 of Pub. L. 114–94, set out as a note under section 5313 of Title 5, Government Organization and Employees.
+Effective Date Section effective Oct. 1, 2012, see section 3(a) of Pub. L. 112–141, set out as an Effective and Termination Dates of 2012 Amendment note under section 101 of Title 23, Highways.

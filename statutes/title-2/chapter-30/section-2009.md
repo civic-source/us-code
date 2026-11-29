@@ -3,9 +3,9 @@ title: "Section 2009 - Assignment of rooms to Commissioner from Puerto Rico"
 usc_title: 2
 usc_section: "2009"
 chapter: 30
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 2009"
-generated_at: "2026-11-23T21:25:21.270Z"
+generated_at: "2026-11-29T16:07:19.868Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ In the matter of the assignment of rooms under sections 2004 to 2011 of this tit
 ## Source Credit
 
 *(May 28, 1908, No. 30, [35 Stat. 579](https://www.govinfo.gov/link/statute/35/579); May 17, 1932, ch. 190, [47 Stat. 158](https://www.govinfo.gov/link/statute/47/158); Proc. No. 2695, eff. July 4, 1946, 11 F.R. 7517, [60 Stat. 1352](https://www.govinfo.gov/link/statute/60/1352).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was classified to section 182 of former Title 40, prior to the enactment of Title 40, Public Buildings, Property, and Works, by Pub. L. 107–217, § 1, Aug. 21, 2002, 116 Stat. 1062. Words “and the Philippine Islands” after “Puerto Rico” were omitted pursuant to 1946 Proc. No. 2695, eff. July 4, 1946, 11 F.R. 7517, 60 Stat. 1352, which granted independence to the Philippine Islands on July 4, 1946, under the authority of act Mar. 24, 1934, ch. 84, § 10, 48 Stat. 463, as amended, which is classified to section 1394 of Title 22, Foreign Relations and Intercourse.
+Statutory Notes and Related Subsidiaries
+Change of Name “Puerto Rico” substituted in text for “Porto Rico” pursuant to act May 17, 1932, which is classified to section 731a of Title 48, Territories and Insular Possessions.
+Commissioner From Puerto Rico as Resident Commissioner Section 2106 of Title 5, Government Organization and Employees, provides that the term “Members of Congress” shall include the “Resident Commissioner from Puerto Rico.”

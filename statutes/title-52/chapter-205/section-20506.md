@@ -3,15 +3,15 @@ title: "Section 20506 - Voter registration agencies"
 usc_title: 52
 usc_section: "20506"
 chapter: 205
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "52 U.S.C. § 20506"
-generated_at: "2026-11-23T21:26:42.328Z"
+generated_at: "2026-11-29T16:08:32.812Z"
 status: "active"
 ---
 
 # § 20506. Voter registration agencies
 
-- **(a)**
+- **(a)** Designation
   - **(1)** Each State shall designate agencies for the registration of voters in elections for Federal office.
   - **(2)** Each State shall designate as voter registration agencies—
     - **(A)** all offices in the State that provide public assistance; and
@@ -34,11 +34,14 @@ status: "active"
     - **(D)** make any statement to an applicant or take any action the purpose or effect of which is to lead the applicant to believe that a decision to register or not to register has any bearing on the availability of services or benefits.
   - **(6)** A voter registration agency that is an office that provides service or assistance in addition to conducting voter registration shall—
     - **(A)** distribute with each application for such service or assistance, and with each recertification, renewal, or change of address form relating to such service or assistance—
-      - **(i)** the mail voter registration application form described in section 20508(a)(2) of this title , including a statement that—
+      - **(i)** the mail voter registration application form described in section 20508(a)(2) of this title, including a statement that—
         - **(I)** specifies each eligibility requirement (including citizenship);
         - **(II)** contains an attestation that the applicant meets each such requirement; and
         - **(III)** requires the signature of the applicant, under penalty of perjury; or
-      - **(ii)** the office’s own form if it is equivalent to the form described in section 20508(a)(2) of this title ,
+      - **(ii)** the office’s own form if it is equivalent to the form described in section 20508(a)(2) of this title,
+
+      unless the applicant, in writing, declines to register to vote;
+
     - **(B)** provide a form that includes—
       - **(i)** the question, “If you are not registered to vote where you live now, would you like to apply to register to vote here today?”;
       - **(ii)** if the agency provides public assistance, the statement, “Applying to register or declining to register to vote will not affect the amount of assistance that you will be provided by this agency.”;
@@ -47,20 +50,21 @@ status: "active"
       - **(v)** the statement, “If you believe that someone has interfered with your right to register or to decline to register to vote, your right to privacy in deciding whether to register or in applying to register to vote, or your right to choose your own political party or other political preference, you may file a complaint with _____.”, the blank being filled by the name, address, and telephone number of the appropriate official to whom such a complaint should be addressed; and
     - **(C)** provide to each applicant who does not decline to register to vote the same degree of assistance with regard to the completion of the registration application form as is provided by the office with regard to the completion of its own forms, unless the applicant refuses such assistance.
   - **(7)** No information relating to a declination to register to vote in connection with an application made at an office described in paragraph (6) may be used for any purpose other than voter registration.
-- **(b)** All departments, agencies, and other entities of the executive branch of the Federal Government shall, to the greatest extent practicable, cooperate with the States in carrying out subsection (a), and all nongovernmental entities are encouraged to do so.
-- **(c)**
+- **(b)** Federal Government and private sector cooperation All departments, agencies, and other entities of the executive branch of the Federal Government shall, to the greatest extent practicable, cooperate with the States in carrying out subsection (a), and all nongovernmental entities are encouraged to do so.
+- **(c)** Armed Forces recruitment offices
   - **(1)** Each State and the Secretary of Defense shall jointly develop and implement procedures for persons to apply to register to vote at recruitment offices of the Armed Forces of the United States.
   - **(2)** A recruitment office of the Armed Forces of the United States shall be considered to be a voter registration agency designated under subsection (a)(2) for all purposes of this chapter.
-- **(d)**
+- **(d)** Transmittal deadline
   - **(1)** Subject to paragraph (2), a completed registration application accepted at a voter registration agency shall be transmitted to the appropriate State election official not later than 10 days after the date of acceptance.
   - **(2)** If a registration application is accepted within 5 days before the last day for registration to vote in an election, the application shall be transmitted to the appropriate State election official not later than 5 days after the date of acceptance.
-
-Section
-
-Sec
-
-Sec
 
 ## Source Credit
 
 *([Pub. L. 103–31, § 7](https://www.govinfo.gov/link/plaw/103/public/31), May 20, 1993, [107 Stat. 80](https://www.govinfo.gov/link/statute/107/80).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 1973gg–5 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Executive Documents
+Ex. Ord. No. 12926. Implementation of National Voter Registration Act of 1993 Ex. Ord. No. 12926, Sept. 12, 1994, 59 F.R. 47227, as amended by Ex. Ord. No. 14019, § 4(a), Mar. 7, 2021, 86 F.R. 13624, provided: By the authority vested in me as President by the Constitution and the laws of the United States of America, including section 301 of title 3, United States Code, and in order to ensure, as required by section 7(b) of the National Voter Registration Act of 1993 (42 U.S.C. 1973gg [sic]) [52 U.S.C. 20506(b)] (“the Act”), that departments, agencies, and other entities of the executive branch of the Federal Government cooperate with the States in carrying out the Act’s requirements, it is hereby ordered as follows: Section 1. Assistance to States. To the greatest extent practicable, departments, agencies, and other entities of the executive branch of the Federal Government that provide, in whole or in part, funding, grants, or assistance for, or with respect to the administration of, any program of public assistance or services to persons with disabilities within the meaning of section 7(a) of the Act shall: (a) provide, to State agencies administering any such program, guidance for the implementation of the requirements of section 7 of the Act, including guidance for use and distribution of voter registration forms in connection with applications for service; (b) assist each such State agency administering any such program with the costs of implementation of the Act [52 U.S.C. 20501 et seq.], consistent with legal authority and the availability of funds, and promptly indicate to each State agency the extent to which such assistance will be made available; and (c) designate an office or staff to be available to provide technical assistance to such State agencies. Sec. 2. Armed Forces Recruitment Offices. The Secretary of Defense is directed to work with the appropriate State elections authorities in each State to develop procedures for persons to apply to register to vote at Armed Forces recruitment offices as required by section 7(c) of the Act. Sec. 3. Acceptance of Designation. [Superseded by Ex. Ord. No. 14019, Mar. 7, 2021, 86 F.R. 13623, set out as a note preceding section 20101 of this title, see section 4(a) of Ex. Ord. No. 14019.]

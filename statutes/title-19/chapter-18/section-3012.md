@@ -3,9 +3,9 @@ title: "Section 3012 - Reference to Harmonized Tariff Schedule"
 usc_title: 19
 usc_section: "3012"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 3012"
-generated_at: "2026-11-23T21:25:42.834Z"
+generated_at: "2026-11-29T16:07:42.596Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Any reference in any law to the “Tariff Schedules of the United States”, “
 ## Source Credit
 
 *([Pub. L. 100–418, title I, § 1212](https://www.govinfo.gov/link/plaw/100/public/418), Aug. 23, 1988, [102 Stat. 1155](https://www.govinfo.gov/link/statute/102/1155).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Harmonized Tariff Schedule, referred to in text, is not set out in the Code. See Publication of Harmonized Tariff Schedule note set out under section 1202 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1989, see section 1217(b)(2) of Pub. L. 100–418, set out as a note under section 3001 of this title.

@@ -3,9 +3,9 @@ title: "Section 562 - Timing of damage measurement in connection with swap agree
 usc_title: 11
 usc_section: "562"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 562"
-generated_at: "2026-11-23T21:25:34.933Z"
+generated_at: "2026-11-29T16:07:33.561Z"
 status: "active"
 ---
 
@@ -19,6 +19,14 @@ status: "active"
   - **(1)** the trustee, in the case of an objection by a forward contract merchant, stockbroker, financial institution, securities clearing agency, repo participant, financial participant, master netting agreement participant, or swap participant; or
   - **(2)** the forward contract merchant, stockbroker, financial institution, securities clearing agency, repo participant, financial participant, master netting agreement participant, or swap participant, in the case of an objection by the trustee,
 
+  has the burden of proving that there were no commercially reasonable determinants of value as of such date or dates.
+
+
 ## Source Credit
 
 *(Added [Pub. L. 109–8, title IX, § 910(a)(1)](https://www.govinfo.gov/link/plaw/109/public/8), Apr. 20, 2005, [119 Stat. 184](https://www.govinfo.gov/link/statute/119/184).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 180 days after Apr. 20, 2005, and not applicable with respect to cases commenced under this title before such effective date, except as otherwise provided, see section 1501 of Pub. L. 109–8, set out as an Effective Date of 2005 Amendment note under section 101 of this title.

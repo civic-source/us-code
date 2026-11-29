@@ -3,16 +3,16 @@ title: "Section 8518 - Reports on investments in the energy sector of Iran"
 usc_title: 22
 usc_section: "8518"
 chapter: 92
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 8518"
-generated_at: "2026-11-23T21:25:58.743Z"
+generated_at: "2026-11-29T16:07:53.948Z"
 status: "active"
 ---
 
 # § 8518. Reports on investments in the energy sector of Iran
 
-- **(a)**
-  - **(1)** Not later than 90 days after July 1, 2010 , the President shall submit to the appropriate congressional committees a report—
+- **(a)** Initial report
+  - **(1)** In general Not later than 90 days after July 1, 2010, the President shall submit to the appropriate congressional committees a report—
     - **(A)** on investments in the energy sector of Iran that were made during the period described in paragraph (2); and
     - **(B)** that contains—
       - **(i)** an estimate of the volume of energy-related resources (other than refined petroleum), including ethanol, that Iran imported during the period described in paragraph (2); and
@@ -20,8 +20,8 @@ status: "active"
       - **(iii)** an estimate of—
         - **(I)** the total value of each such joint venture, investment, and partnership; and
         - **(II)** the percentage of each such joint venture, investment, and partnership owned by an Iranian entity.
-  - **(2)** The period described in this paragraph is the period beginning on January 1, 2006 , and ending on the date that is 60 days after July 1, 2010 .
-- **(b)** Not later than 180 days after submitting the report required by subsection (a), and every 180 days thereafter, the President shall submit to the appropriate congressional committees a report, covering the 180-day period beginning on the date that is 30 days before the date on which the preceding report was required to be submitted by this section, that—
+  - **(2)** Period described The period described in this paragraph is the period beginning on January 1, 2006, and ending on the date that is 60 days after July 1, 2010.
+- **(b)** Updated reports Not later than 180 days after submitting the report required by subsection (a), and every 180 days thereafter, the President shall submit to the appropriate congressional committees a report, covering the 180-day period beginning on the date that is 30 days before the date on which the preceding report was required to be submitted by this section, that—
   - **(1)** contains the matters required in the report under subsection (a)(1); and
   - **(2)** identifies—
     - **(A)** the volume of crude oil and refined petroleum products imported to and exported from Iran (including through swaps and similar arrangements);
@@ -36,3 +36,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 111–195, title I, § 110](https://www.govinfo.gov/link/plaw/111/public/195), July 1, 2010, [124 Stat. 1338](https://www.govinfo.gov/link/statute/124/1338); [Pub. L. 112–158, title II, § 224](https://www.govinfo.gov/link/plaw/112/public/158), Aug. 10, 2012, [126 Stat. 1240](https://www.govinfo.gov/link/statute/126/1240).)*
+
+## Notes
+
+Termination of Section For termination of section, see section 8551(a) of this title.
+Editorial Notes
+Amendments 2012—Subsec. (b). Pub. L. 112–158 substituted “a report, covering the 180-day period beginning on the date that is 30 days before the date on which the preceding report was required to be submitted by this section, that—” for “a report containing the matters required in the report under subsection (a)(1) for the 180-day period beginning on the date that is 30 days before the date on which the preceding report was required to be submitted by this section.” and added pars. (1) and (2).
+Executive Documents
+Delegation of Functions Functions of President under this section delegated to Secretary of State, see Memorandum of President of the United States, Sept. 23, 2010, 75 F.R. 67025, set out as a note under section 8501 of this title.

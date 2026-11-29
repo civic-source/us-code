@@ -3,9 +3,9 @@ title: "Section 3550 - Audit of Department financial statements"
 usc_title: 42
 usc_section: "3550"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3550"
-generated_at: "2026-11-23T21:26:32.581Z"
+generated_at: "2026-11-29T16:08:23.055Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ For this fiscal year and each fiscal year thereafter, subject to appropriations 
 ## Source Credit
 
 *([Pub. L. 116–260, div. L, title II](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 1891](https://www.govinfo.gov/link/statute/134/1891).)*
+
+## Notes
+
+Editorial Notes
+References in Text This fiscal year, referred to in text, is fiscal year 2021.
+Codification Section was enacted as part of the Department of Housing and Urban Development Appropriations Act, 2021, and also as part of the Transportation, Housing and Urban Development, and Related Agencies Appropriations Act, 2021, and not as part of the Department of Housing and Urban Development Act which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Similar Provisions Provisions similar to this section were contained in the following prior appropriation act: Pub. L. 116–94, div. H, title II, Dec. 20, 2019, 133 Stat. 2999.

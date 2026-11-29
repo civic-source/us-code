@@ -3,9 +3,9 @@ title: "Section 76ee - Authorization of appropriations"
 usc_title: 20
 usc_section: "76ee"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 76ee"
-generated_at: "2026-11-23T21:25:46.926Z"
+generated_at: "2026-11-29T16:07:44.160Z"
 status: "active"
 ---
 

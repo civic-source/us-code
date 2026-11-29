@@ -3,11 +3,16 @@ title: "Section 10421 - Omitted"
 usc_title: 42
 usc_section: "10421"
 chapter: 110
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 10421"
-generated_at: "2026-11-23T21:26:33.375Z"
+generated_at: "2026-11-29T16:08:23.740Z"
 status: "omitted"
 ---
 
 # § 10421. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 98–457, title III, § 320, formerly § 309, Oct. 9, 1984, 98 Stat. 1762; Pub. L. 102–295, title III, § 311(b), May 28, 1992, 106 Stat. 203; Pub. L. 103–322, title IV, § 40272(a), Sept. 13, 1994, 108 Stat. 1937; renumbered § 320 and amended Pub. L. 108–36, title IV, §§ 405, 415(5), June 25, 2003, 117 Stat. 826, 830, which defined terms as used in this chapter, was omitted in the general amendment of this chapter by Pub. L. 111–320, title II, § 201, Dec. 20, 2010, 124 Stat. 3484. See section 10402 of this title.

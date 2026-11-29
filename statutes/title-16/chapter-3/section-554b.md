@@ -3,9 +3,9 @@ title: "Section 554b - Medical care for employees engaged in hazardous work; not
 usc_title: 16
 usc_section: "554b"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 554b"
-generated_at: "2026-11-23T21:25:51.674Z"
+generated_at: "2026-11-29T16:07:46.902Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Appropriations for the Forest Service shall be available for medical supplies an
 ## Source Credit
 
 *(Sept. 21, 1944, ch. 412, title II, § 202, [58 Stat. 736](https://www.govinfo.gov/link/statute/58/736); [Pub. L. 85–464, § 4](https://www.govinfo.gov/link/plaw/85/public/464), June 20, 1958, [72 Stat. 217](https://www.govinfo.gov/link/statute/72/217).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as a part of the Department of Agriculture Organic Act of 1944.
+Amendments 1958—Pub. L. 85–464 made appropriations available for expenses of notifying employees of the death or serious illness of close relatives, and for transportation of employees.

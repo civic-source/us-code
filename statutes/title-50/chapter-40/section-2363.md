@@ -3,9 +3,9 @@ title: "Section 2363 - Sense of Congress concerning assistance to states of form
 usc_title: 50
 usc_section: "2363"
 chapter: 40
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 2363"
-generated_at: "2026-11-23T21:26:38.966Z"
+generated_at: "2026-11-29T16:08:28.863Z"
 status: "active"
 ---
 
@@ -13,9 +13,15 @@ status: "active"
 
 It is the sense of Congress that—
 
-  - **(1)** the Cooperative Threat Reduction programs and other United States programs authorized in title XIV of the National Defense Authorization Act for Fiscal Year 1993 ( Public Law 102–484 ; 22 U.S.C. 5901 et seq.) should be expanded by offering assistance under those programs to other independent states of the former Soviet Union in addition to Russia, Ukraine, Kazakstan, and Belarus; and
-  - **(2)** the President should offer assistance to additional independent states of the former Soviet Union in each case in which the participation of such states would benefit national security interests of the United States by improving border controls and safeguards over materials and technology associated with weapons of mass destruction.
+- **(1)** the Cooperative Threat Reduction programs and other United States programs authorized in title XIV of the National Defense Authorization Act for Fiscal Year 1993 (Public Law 102–484; 22 U.S.C. 5901 et seq.) should be expanded by offering assistance under those programs to other independent states of the former Soviet Union in addition to Russia, Ukraine, Kazakstan, and Belarus; and
+- **(2)** the President should offer assistance to additional independent states of the former Soviet Union in each case in which the participation of such states would benefit national security interests of the United States by improving border controls and safeguards over materials and technology associated with weapons of mass destruction.
 
 ## Source Credit
 
 *([Pub. L. 104–201, div. A, title XIV, § 1453](https://www.govinfo.gov/link/plaw/104/public/201), Sept. 23, 1996, [110 Stat. 2730](https://www.govinfo.gov/link/statute/110/2730); [Pub. L. 105–261, div. A, title X, § 1069(c)(4)](https://www.govinfo.gov/link/plaw/105/public/261), Oct. 17, 1998, [112 Stat. 2136](https://www.govinfo.gov/link/statute/112/2136).)*
+
+## Notes
+
+Editorial Notes
+References in Text Title XIV of the National Defense Authorization Act for Fiscal Year 1993, referred to in par. (1), is title XIV of div. A of Pub. L. 102–484, Oct. 23, 1992, 106 Stat. 2563, known as the Former Soviet Union Demilitarization Act of 1992, which is classified generally to chapter 68 (§ 5901 et seq.) of Title 22, Foreign Relations and Intercourse.
+Amendments 1998—Par. (1). Pub. L. 105–261 substituted “title XIV of the National Defense Authorization Act for Fiscal Year 1993 (Public Law 102–484; 22 U.S.C. 5901 et seq.)” for “the National Defense Authorization Act for Fiscal Years 1993 and 1994”.

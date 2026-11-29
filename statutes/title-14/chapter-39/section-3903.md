@@ -3,21 +3,27 @@ title: "Section 3903 - Eligibility; enrollments"
 usc_title: 14
 usc_section: "3903"
 chapter: 39
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 3903"
-generated_at: "2026-11-23T21:25:35.460Z"
+generated_at: "2026-11-29T16:07:33.959Z"
 status: "active"
 ---
 
 # § 3903. Eligibility; enrollments
 
-The Auxiliary shall be composed of nationals of the United States, as defined in section 101(a)(22) of the Immigration and Nationality Act ( 8 U.S.C. 1101(a)(22) ), and aliens lawfully admitted for permanent residence, as defined in section 101(a)(20) of the Immigration and Nationality Act ( 8 U.S.C. 1101(a)(20) )—
+The Auxiliary shall be composed of nationals of the United States, as defined in section 101(a)(22) of the Immigration and Nationality Act (8 U.S.C. 1101(a)(22)), and aliens lawfully admitted for permanent residence, as defined in section 101(a)(20) of the Immigration and Nationality Act (8 U.S.C. 1101(a)(20))—
 
-  - **(1)** who—
-    - **(A)** are owners, sole or part, of motorboats, yachts, aircraft, or radio stations; or
-    - **(B)** by reason of their special training or experience are deemed by the Commandant to be qualified for duty in the Auxiliary; and
-  - **(2)** who may be enrolled therein pursuant to applicable regulations.
+- **(1)** who—
+  - **(A)** are owners, sole or part, of motorboats, yachts, aircraft, or radio stations; or
+  - **(B)** by reason of their special training or experience are deemed by the Commandant to be qualified for duty in the Auxiliary; and
+- **(2)** who may be enrolled therein pursuant to applicable regulations.
 
 ## Source Credit
 
 *(Aug. 4, 1949, ch. 393, [63 Stat. 555](https://www.govinfo.gov/link/statute/63/555), § 823; [Pub. L. 112–213, title II, § 215(a)](https://www.govinfo.gov/link/plaw/112/public/213), Dec. 20, 2012, [126 Stat. 1555](https://www.govinfo.gov/link/statute/126/1555); renumbered § 3903, [Pub. L. 115–282, title I, § 119(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4236](https://www.govinfo.gov/link/statute/132/4236).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 14, U.S.C., 1946 ed., §§ 262, 351 (Feb. 19, 1941, ch. 8, title I, § 3, title III, § 301, 55 Stat. 9, 13; Oct. 26, 1942, ch. 628, 56 Stat. 990; Sept. 30, 1944, ch. 453, § 2, 58 Stat. 760). All reference to the Philippine Islands is eliminated. Changes were made in phraseology. 81st Congress, House Report No. 557.
+Editorial Notes
+Amendments 2018—Pub. L. 115–282 renumbered section 823 of this title as this section. 2012—Pub. L. 112–213 amended section generally. Prior to amendment, text read as follows: “The Auxiliary shall be composed of citizens of the United States and its territories and possessions, who are owners, sole or part, of motorboats, yachts, aircraft, or radio stations or who by reason of their special training or experience are deemed by the Commandant to be qualified for duty in the Auxiliary, and who may be enrolled therein pursuant to applicable regulations.”

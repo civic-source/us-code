@@ -3,9 +3,9 @@ title: "Section 2661 - Statement of purposes and goals"
 usc_title: 7
 usc_section: "2661"
 chapter: 59
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2661"
-generated_at: "2026-11-23T21:25:28.303Z"
+generated_at: "2026-11-29T16:07:26.435Z"
 status: "active"
 ---
 
@@ -33,3 +33,14 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 92–419, title V, § 501](https://www.govinfo.gov/link/plaw/92/public/419), as added [Pub. L. 97–98, title XIV, § 1444(a)](https://www.govinfo.gov/link/plaw/97/public/98), Dec. 22, 1981, [95 Stat. 1322](https://www.govinfo.gov/link/statute/95/1322).)*
+
+## Notes
+
+1 So in original. Should be capitalized.
+Editorial Notes
+Prior Provisions A prior section 2661, Pub. L. 92–419, title V, § 501, Aug. 30, 1972, 86 Stat. 671, stated Congressional statement of purposes, prior to repeal by Pub. L. 97–98, title XIV, § 1444(a), Dec. 22, 1981, 95 Stat. 1326.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Dec. 22, 1981, see section 1801 of Pub. L. 97–98, set out as a note under section 4301 of this title.
+Short Title of 1990 Amendment Pub. L. 101–624, title XXIII, § 2390(a), Nov. 28, 1990, 104 Stat. 4055, provided that: “This section [amending sections 2662 and 2663 of this title] may be cited as the ‘Rural Health and Safety Education Act of 1990’.”
+Short Title of 1987 Amendment Pub. L. 100–219, § 1, Dec. 29, 1987, 101 Stat. 1456, provided that: “This Act [amending section 2662 of this title] may be cited as the ‘Rural Crisis Recovery Program Act of 1987’.”
+Northern Great Plains Rural Development Pub. L. 103–318, Aug. 26, 1994, 108 Stat. 1781, as amended by Pub. L. 104–327, § 2, Oct. 19, 1996, 110 Stat. 4003, established Northern Great Plains Rural Development Commission to study and make recommendations regarding economic needs and economic development of rural Northern Great Plains by seeking and encouraging participation of interested citizens, public officials, groups, agencies, businesses, and other entities in developing 10-year rural economic development plan for Northern Great Plains, defined terms, provided for membership and organization of Commission, duties and powers of Commission, compensation of members, administrative provisions, interim and final reports to Congress, appropriations, and for termination of Commission on Sept. 30, 1997.

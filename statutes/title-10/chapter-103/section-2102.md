@@ -3,9 +3,9 @@ title: "Section 2102 - Establishment"
 usc_title: 10
 usc_section: "2102"
 chapter: 103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2102"
-generated_at: "2026-11-23T21:25:32.551Z"
+generated_at: "2026-11-29T16:07:30.949Z"
 status: "active"
 ---
 
@@ -25,3 +25,12 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 88–647, title II, § 201(1)](https://www.govinfo.gov/link/plaw/88/public/647), Oct. 13, 1964, [78 Stat. 1065](https://www.govinfo.gov/link/statute/78/1065); amended [Pub. L. 95–79, title VI, § 602](https://www.govinfo.gov/link/plaw/95/public/79), July 30, 1977, [91 Stat. 332](https://www.govinfo.gov/link/statute/91/332); [Pub. L. 116–283, div. A, title IX, § 924(b)(3)(BB)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3822](https://www.govinfo.gov/link/statute/134/3822).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Subsec. (a). Pub. L. 116–283 substituted “Marine Corps, or Space Force” for “or Marine Corps”. 1977—Subsec. (d). Pub. L. 95–79 added subsec. (d).
+Statutory Notes and Related Subsidiaries
+Military Training for Female Undergraduates at Military Colleges; Regulations Pub. L. 95–485, title VIII, § 809, Oct. 20, 1978, 92 Stat. 1623, directed the Secretary of Defense to require that any college or university designated as a military college provide that qualified female undergraduate students be eligible to participate in military training at such college or university, and prohibited the Secretary from requiring such college or university to require female undergraduate students enrolled in such college or university to participate in military training, prior to repeal by Pub. L. 98–525, title XIV, §§ 1403(b), 1404, Oct. 19, 1984, 98 Stat. 2621, eff. Oct. 1, 1985. See section 2009 of this title.
+Executive Documents
+Delegation of Functions Functions of President under subsec. (a) of this section delegated to Secretary of Defense, see section 1(10) of Ex. Ord. No. 11390, Jan. 22, 1968, 33 F.R. 841, set out as a note under section 301 of Title 3, The President.

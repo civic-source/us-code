@@ -3,16 +3,16 @@ title: "Section 9562 - Statement of policy"
 usc_title: 22
 usc_section: "9562"
 chapter: 102
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 9562"
-generated_at: "2026-11-23T21:25:58.779Z"
+generated_at: "2026-11-29T16:07:54.005Z"
 status: "active"
 ---
 
 # § 9562. Statement of policy
 
-- **(a)** It is the sense of Congress that the United States has economic and national security interests in assisting European and Eurasian countries achieve energy security through diversification of their energy sources and supply routes.
-- **(b)** It is the policy of the United States—
+- **(a)** Sense of Congress It is the sense of Congress that the United States has economic and national security interests in assisting European and Eurasian countries achieve energy security through diversification of their energy sources and supply routes.
+- **(b)** Statement of policy It is the policy of the United States—
   - **(1)** to advance United States foreign policy and development goals by assisting European and Eurasian countries to reduce their dependence on energy resources from countries that use energy dependence for undue political influence, such as the Russian Federation, which has used natural gas to coerce, intimidate, and influence other countries;
   - **(2)** to promote the energy security of allies and partners of the United States by encouraging the development of accessible, transparent, and competitive energy markets that provide diversified sources, types, and routes of energy;
   - **(3)** to encourage United States public and private sector investment in European energy infrastructure projects to bridge the gap between energy security requirements and commercial demand in a way that is consistent with the region’s absorptive capacity; and
@@ -21,3 +21,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 116–94, div. P, title XX, § 2003](https://www.govinfo.gov/link/plaw/116/public/94), Dec. 20, 2019, [133 Stat. 3223](https://www.govinfo.gov/link/statute/133/3223).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the European Energy Security and Diversification Act of 2019, and also as part of the Further Consolidated Appropriations Act, 2020, and not as part of the Countering Russian Influence in Europe and Eurasia Act of 2017 which comprises this chapter.

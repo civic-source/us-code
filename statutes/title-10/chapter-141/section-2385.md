@@ -3,9 +3,9 @@ title: "Section 2385 - Arms and ammunition: immunity from taxation"
 usc_title: 10
 usc_section: "2385"
 chapter: 141
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2385"
-generated_at: "2026-11-23T21:25:32.606Z"
+generated_at: "2026-11-29T16:07:31.071Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ No tax on the sale or transfer of firearms, pistols, revolvers, shells, or cartr
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 2385 | 5:171w. | Jan. 6, 1951, ch. 1213 , subch. VII, § 706, 64 Stat. 1236 . |
+| 2385 | 5:171w. | Jan. 6, 1951, ch. 1213, subch. VII, § 706, 64 Stat. 1236. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ Jan. 6, 1951, ch. 1213
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 137.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 2385 5:171w. Jan. 6, 1951, ch. 1213, subch. VII, § 706, 64 Stat. 1236. The words “No * * * may be” are substituted for the words “None * * * shall be subject to any”. The words “by any Act” are omitted as surplusage.

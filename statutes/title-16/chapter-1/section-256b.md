@@ -3,9 +3,9 @@ title: "Section 256b - Hunting and fishing; general rules and regulations; prote
 usc_title: 16
 usc_section: "256b"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 256b"
-generated_at: "2026-11-23T21:25:51.401Z"
+generated_at: "2026-11-29T16:07:46.596Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ All hunting or the killing, wounding, or capturing at any time of any wild bird 
 ## Source Credit
 
 *(Mar. 6, 1942, ch. 151, § 3, [56 Stat. 136](https://www.govinfo.gov/link/statute/56/136); [Pub. L. 100–668, title I, § 104(a)](https://www.govinfo.gov/link/plaw/100/public/668), Nov. 16, 1988, [102 Stat. 3962](https://www.govinfo.gov/link/statute/102/3962).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is act Mar. 6, 1942, which is classified to sections 256 to 256i of this title. For complete classification of this Act to the Code, see Tables.
+Amendments 1988—Pub. L. 100–668 substituted “a class B misdemeanor in accordance with provisions of title 18” for “a misdemeanor and shall be subject to a fine of not more than $500 or imprisonment not exceeding six months, or both, and be adjudged to pay all the costs of the proceedings”.

@@ -3,9 +3,9 @@ title: "Section 2301 - Congressional findings and declaration of policy"
 usc_title: 7
 usc_section: "2301"
 chapter: 56
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2301"
-generated_at: "2026-11-23T21:25:28.295Z"
+generated_at: "2026-11-29T16:07:26.425Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Agricultural products are produced in the United States by many individual farme
 ## Source Credit
 
 *([Pub. L. 90–288, § 2](https://www.govinfo.gov/link/plaw/90/public/288), Apr. 16, 1968, [82 Stat. 93](https://www.govinfo.gov/link/statute/82/93).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 90–288, § 1, Apr. 16, 1968, 82 Stat. 93, provided: “That this Act [enacting this chapter] shall be known as the Agricultural Fair Practices Act of 1967.”

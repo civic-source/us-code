@@ -3,23 +3,29 @@ title: "Section 9573 - Duties"
 usc_title: 15
 usc_section: "9573"
 chapter: 120
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 9573"
-generated_at: "2026-11-23T21:25:40.151Z"
+generated_at: "2026-11-29T16:07:38.597Z"
 status: "active"
 ---
 
 # § 9573. Duties
 
-- **(a)** The Council shall provide advice to the Under Secretary by—
+- **(a)** In general The Council shall provide advice to the Under Secretary by—
   - **(1)** serving as a source of knowledge and information on developments in areas of the economic and social life of the United States that affect socially or economically disadvantaged business concerns;
   - **(2)** providing the Under Secretary with information regarding plans, programs, and activities in the public and private sectors that relate to socially or economically disadvantaged business concerns; and
   - **(3)** advising the Under Secretary regarding—
     - **(A)** any measures to better achieve the objectives of this chapter; and
     - **(B)** problems and matters the Under Secretary refers to the Council.
-- **(b)** Members of the Council shall not be compensated for service on the Council but may be allowed travel expenses, including per diem in lieu of subsistence, in accordance with subchapter I of chapter 57 of title 5.
-- **(c)** Notwithstanding section 14 of the Federal Advisory Committee Act (5 U.S.C. App.), 1 1 See References in Text note below. the Council shall terminate on the date that is 5 years after November 15, 2021 .
+- **(b)** Capacity Members of the Council shall not be compensated for service on the Council but may be allowed travel expenses, including per diem in lieu of subsistence, in accordance with subchapter I of chapter 57 of title 5.
+- **(c)** Termination Notwithstanding section 14 of the Federal Advisory Committee Act (5 U.S.C. App.),1 1 See References in Text note below. the Council shall terminate on the date that is 5 years after November 15, 2021.
 
 ## Source Credit
 
 *([Pub. L. 117–58, div. K, title V, § 100503](https://www.govinfo.gov/link/plaw/117/public/58), Nov. 15, 2021, [135 Stat. 1463](https://www.govinfo.gov/link/statute/135/1463).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text This chapter, referred to in subsec. (a)(3)(A), was in the original “this division”, meaning div. K of Pub. L. 117–58, Nov. 15, 2021, 135 Stat. 1445, which is classified prinicpally to this chapter. For complete classification of division K to the Code, see Short Title note set out under section 9501 of this title and Tables. Section 14 of the Federal Advisory Committee Act, referred to in subsec. (c), is section 14 of Pub. L. 92–463, which was set out in the Appendix to Title 5, Government Organization and Employees, and was repealed and restated as section 1013 of Title 5 by Pub. L. 117–286, §§ 3(a), 7, Dec. 27, 2022, 136 Stat. 4204, 4361.

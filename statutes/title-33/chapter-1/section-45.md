@@ -3,9 +3,9 @@ title: "Section 45 - Swan Creek, Toledo, Ohio"
 usc_title: 33
 usc_section: "45"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 45"
-generated_at: "2026-11-23T21:26:11.282Z"
+generated_at: "2026-11-29T16:08:06.493Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Swan Creek, a stream lying within the limits of the city of Toledo, State of Ohi
 ## Source Credit
 
 *(Mar. 4, 1915, ch. 142, § 13, [38 Stat. 1055](https://www.govinfo.gov/link/statute/38/1055).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is from act Mar. 4, 1915, popularly known as the “Rivers and Harbors Appropriation Act of 1915”.

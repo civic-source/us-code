@@ -3,9 +3,9 @@ title: "Section 3047 - Multiple warrants unnecessary"
 usc_title: 18
 usc_section: "3047"
 chapter: 203
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3047"
-generated_at: "2026-11-23T21:25:44.174Z"
+generated_at: "2026-11-29T16:07:41.303Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ When two or more charges are made, or two or more indictments are found against 
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 816](https://www.govinfo.gov/link/statute/62/816).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 602 (R.S. § 1027). Minor changes were made in phraseology.

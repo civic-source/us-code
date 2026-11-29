@@ -3,20 +3,20 @@ title: "Section 12401 - Finding, purposes, and definitions"
 usc_title: 42
 usc_section: "12401"
 chapter: 128
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 12401"
-generated_at: "2026-11-23T21:26:33.475Z"
+generated_at: "2026-11-29T16:08:23.813Z"
 status: "active"
 ---
 
 # § 12401. Finding, purposes, and definitions
 
-- **(a)** Congress finds that it is in the national interest to accelerate efforts to develop a domestic capability to economically produce hydrogen in quantities that will make a significant contribution toward reducing the Nation’s dependence on conventional fuels.
-- **(b)** The purposes of this chapter are—
+- **(a)** Finding Congress finds that it is in the national interest to accelerate efforts to develop a domestic capability to economically produce hydrogen in quantities that will make a significant contribution toward reducing the Nation’s dependence on conventional fuels.
+- **(b)** Purposes The purposes of this chapter are—
   - **(1)** to direct the Secretary of Energy to conduct a research, development, and demonstration program leading to the production, storage, transport, and use of hydrogen for industrial, residential, transportation, and utility applications;
   - **(2)** to direct the Secretary to develop a technology assessment and information transfer program among the Federal agencies and aerospace, transportation, energy, and other entities; and
   - **(3)** to develop renewable energy resources as a primary source of energy for the production of hydrogen.
-- **(c)** As used in this chapter, the term:
+- **(c)** Definitions As used in this chapter, the term:
   - **(1)** “critical technology” (or “critical technical issue”) means a technology (or issue) that, in the opinion of the Secretary, requires understanding and development in order to take the next needed step in the development of hydrogen as an economic fuel or storage medium;
   - **(2)** “Department” means the Department of Energy; and
   - **(3)** “Secretary” means the Secretary of Energy.
@@ -24,3 +24,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 101–566, § 102](https://www.govinfo.gov/link/plaw/101/public/566), Nov. 15, 1990, [104 Stat. 2797](https://www.govinfo.gov/link/statute/104/2797); [Pub. L. 104–271, title I, § 101](https://www.govinfo.gov/link/plaw/104/public/271), Oct. 9, 1996, [110 Stat. 3304](https://www.govinfo.gov/link/statute/110/3304).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1996—Subsec. (b)(1). Pub. L. 104–271, § 101(a), amended par. (1) generally. Prior to amendment, par. (1) read as follows: “to direct the Secretary to prepare a comprehensive 5-year comprehensive program management plan that will identify and resolve critical technical issues necessary for the realization of a domestic capability to produce, distribute, and use hydrogen economically within the shortest time practicable;”. Subsec. (c). Pub. L. 104–271, § 101(b), added par. (2) and redesignated former par. (2) as (3).
+Statutory Notes and Related Subsidiaries
+Short Title of 1996 Amendment Pub. L. 104–271, § 1, Oct. 9, 1996, 110 Stat. 3304, provided that: “This Act [enacting section 7238 of this title, amending this section and sections 12402 to 12405, 12407, 12408, and 13436 of this title, and enacting provisions set out as notes under sections 7238, 12403, and 13436 of this title] may be cited as the ‘Hydrogen Future Act of 1996’.”
+Short Title Pub. L. 101–566, title I, § 101, Nov. 15, 1990, 104 Stat. 2797, provided that: “This Act [enacting this chapter] may be referred to as the ‘Spark M. Matsunaga Hydrogen Research, Development, and Demonstration Act of 1990’.”

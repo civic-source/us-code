@@ -3,9 +3,9 @@ title: "Section 411 - Penalty for wrongful deposit of refuse; use of or injury t
 usc_title: 33
 usc_section: "411"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 411"
-generated_at: "2026-11-23T21:26:11.298Z"
+generated_at: "2026-11-29T16:08:06.508Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Every person and every corporation that shall violate, or that shall knowingly a
 ## Source Credit
 
 *(Mar. 3, 1899, ch. 425, § 16, [30 Stat. 1153](https://www.govinfo.gov/link/statute/30/1153); [Pub. L. 104–303, title II, § 218(a)](https://www.govinfo.gov/link/plaw/104/public/303), Oct. 12, 1996, [110 Stat. 3696](https://www.govinfo.gov/link/statute/110/3696).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is from part of section 16 of act Mar. 3, 1899, popularly known as the “Rivers and Harbors Appropriation Act of 1899”. The balance of such section, relating to liability of masters, pilots, and so forth and of vessels engaged in violations, is classified to section 412 of this title.
+Amendments 1996—Pub. L. 104–303 substituted “407, 408, 409, 414, and 415” for “407, 408, and 409” and “of up to $25,000 per day” for “not exceeding twenty-five hundred dollars nor less than five hundred dollars”.

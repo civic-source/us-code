@@ -3,9 +3,9 @@ title: "Section 1987 - Debt adjustment and credit counseling; “summary period�
 usc_title: 7
 usc_section: "1987"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1987"
-generated_at: "2026-11-23T21:25:28.217Z"
+generated_at: "2026-11-29T16:07:26.303Z"
 status: "active"
 ---
 
@@ -14,7 +14,7 @@ status: "active"
 - **(a)** The Secretary may provide voluntary debt adjustment assistance between farmers and their creditors and may cooperate with State, territorial, and local agencies and committees engaged in such debt adjustment, and may give credit counseling.
 - **(b)**
   - **(1)** As used in this subsection, the term “summary period” means—
-    - **(A)** the period beginning on December 23, 1985 , and ending on the date on which the first loan summary statement is issued after December 23, 1985 ; or
+    - **(A)** the period beginning on December 23, 1985, and ending on the date on which the first loan summary statement is issued after December 23, 1985; or
     - **(B)** the period beginning on the date of issuance of the preceding loan summary statement and ending on the date of issuance of the current loan summary statement.
   - **(2)** On the request of a borrower of a loan made or insured (but not guaranteed) under this chapter, the Secretary shall issue to such borrower a loan summary statement that reflects the account activity during the summary period for each loan made or insured under this chapter to such borrower, including—
     - **(A)** the outstanding amount of principal due on each such loan at the beginning of the summary period;
@@ -29,3 +29,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 87–128, title III, § 337](https://www.govinfo.gov/link/plaw/87/public/128), Aug. 8, 1961, [75 Stat. 316](https://www.govinfo.gov/link/statute/75/316); [Pub. L. 99–198, title XIII, § 1316](https://www.govinfo.gov/link/plaw/99/public/198), Dec. 23, 1985, [99 Stat. 1528](https://www.govinfo.gov/link/statute/99/1528).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsec. (b)(2), was in the original “this title”, meaning title III of Pub. L. 87–128, Aug. 8, 1961, 75 Stat. 307, known as the Consolidated Farm and Rural Development Act, which is classified principally to this chapter. For complete classification of title III to the Code, see Short Title note set out under section 1921 of this title and Tables.
+Amendments 1985—Pub. L. 99–198 designated existing provisions as subsec. (a) and added subsec. (b).

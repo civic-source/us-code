@@ -3,17 +3,23 @@ title: "Section 9032 - Implementation"
 usc_title: 15
 usc_section: "9032"
 chapter: 116
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 9032"
-generated_at: "2026-11-23T21:25:40.118Z"
+generated_at: "2026-11-29T16:07:38.573Z"
 status: "active"
 ---
 
 # § 9032. Implementation
 
-- **(a)** Chapter 35 of title 44 (commonly referred to as the “Paperwork Reduction Act of 1995”), 1 1 So in original. shall not apply to the provisions of, and the amendments made by, this subtitle.
-- **(b)** Notwithstanding any other provision of law, the Secretary of Labor may issue any operating instructions or other guidance necessary to carry out the provisions of, or the amendments made by, this subtitle.
+- **(a)** Non-application of the Paperwork Reduction Act Chapter 35 of title 44 (commonly referred to as the “Paperwork Reduction Act of 1995”),1 1 So in original. shall not apply to the provisions of, and the amendments made by, this subtitle.
+- **(b)** Operating instructions or other guidance Notwithstanding any other provision of law, the Secretary of Labor may issue any operating instructions or other guidance necessary to carry out the provisions of, or the amendments made by, this subtitle.
 
 ## Source Credit
 
 *([Pub. L. 116–136, div. A, title II, § 2116](https://www.govinfo.gov/link/plaw/116/public/136), Mar. 27, 2020, [134 Stat. 335](https://www.govinfo.gov/link/statute/134/335).)*
+
+## Notes
+
+1 So in original.
+Editorial Notes
+References in Text This subtitle, referred to in text, is subtitle A (§ 2101 et seq.) of title II of div. A of Pub. L. 116–136, Mar. 27, 2020, 134 Stat. 313, known as the Relief for Workers Affected by Coronavirus Act. For complete classification of subtitle A to the Code, see Short Title note set out under section 9001 of this title and Tables.

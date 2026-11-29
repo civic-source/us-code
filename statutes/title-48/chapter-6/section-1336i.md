@@ -1,13 +1,17 @@
 ---
-title: "Section 1336i - Repealed. June 24, 1936, ch. 754, § 10 , 49 Stat. 1906"
+title: "Section 1336i - Repealed. June 24, 1936, ch. 754, § 10, 49 Stat. 1906"
 usc_title: 48
 usc_section: "1336i"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1336i"
-generated_at: "2026-11-23T21:26:37.980Z"
+generated_at: "2026-11-29T16:08:26.191Z"
 status: "repealed"
 ---
 
-# § 1336i. Repealed. June 24, 1936, ch. 754, § 10 , 49 Stat. 1906
+# § 1336i. Repealed. June 24, 1936, ch. 754, § 10, 49 Stat. 1906
 
+
+## Notes
+
+Section, act Feb. 16, 1933, ch. 88, § 9, 47 Stat. 812, related to small vessels carrying passengers.

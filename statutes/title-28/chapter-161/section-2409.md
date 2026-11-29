@@ -3,9 +3,9 @@ title: "Section 2409 - Partition actions involving United States"
 usc_title: 28
 usc_section: "2409"
 chapter: 161
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 2409"
-generated_at: "2026-11-23T21:26:01.130Z"
+generated_at: "2026-11-29T16:07:57.771Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Any civil action by any tenant in common or joint tenant owning an undivided int
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 972](https://www.govinfo.gov/link/statute/62/972).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 766 (May 17, 1898, ch. 339, §§ 1, 2, 30 Stat. 416). Provisions relating to service or commencement of the action and duty of United States attorneys to appear, defend, and file answer were omitted as surplusage and covered by Rules 2, 3, and 4 of the Federal Rules of Civil Procedure and section 507 of this title. Words “shall proceed, and be determined, in the same manner as would a similar action between private persons” were substituted for “shall proceed as other cases for partition by courts of equity, and in making such partition the court shall be governed by the same principles of equity that control courts of equity, in partition proceedings between private persons,” in view of Rule 2 of the Federal Rules of Civil Procedure. Changes were made in phraseology.

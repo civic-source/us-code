@@ -3,26 +3,22 @@ title: "Section 70912 - Service of process"
 usc_title: 36
 usc_section: "70912"
 chapter: 709
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 70912"
-generated_at: "2026-11-23T21:26:13.598Z"
+generated_at: "2026-11-29T16:08:09.375Z"
 status: "active"
 ---
 
 # § 70912. Service of process
 
-- **(a)** The FFA shall have a designated agent to receive service of process for the FFA.. 1 1 So in original. Notice to or service on the agent, or mailed to the business address of the agent, is notice to or service on the FFA.
-- **(b)** As a condition to the exercise of any power or privilege granted by this chapter, the FFA shall file, with the Secretary of State or other designated official of each State, territory, or possession of the United States in which a subordinate association or chapter of the FFA is organized, the name and address of an agent in that State, territory, or possession on whom legal process or demands against the FFA may be served.
+- **(a)** In General.— The FFA shall have a designated agent to receive service of process for the FFA..1 1 So in original. Notice to or service on the agent, or mailed to the business address of the agent, is notice to or service on the FFA.
+- **(b)** States, Territories, and Possessions.— As a condition to the exercise of any power or privilege granted by this chapter, the FFA shall file, with the Secretary of State or other designated official of each State, territory, or possession of the United States in which a subordinate association or chapter of the FFA is organized, the name and address of an agent in that State, territory, or possession on whom legal process or demands against the FFA may be served.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 70912(a) | 36:275 (2d, last sentences). | Aug. 30, 1950, ch. 823 , §§ 5 (2d, last sentences), 17, 64 Stat. 565 , 567. |
+| 70912(a) | 36:275 (2d, last sentences). | Aug. 30, 1950, ch. 823, §§ 5 (2d, last sentences), 17, 64 Stat. 565, 567. |
 | 70912(b) | 36:287. |  |
 
-
-In General
-
-States, Territories, and Possessions
 
 Historical and Revision Notes
 
@@ -37,3 +33,10 @@ Aug. 30, 1950, ch. 823
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1359](https://www.govinfo.gov/link/statute/112/1359); [Pub. L. 109–284, § 5(7)](https://www.govinfo.gov/link/plaw/109/public/284), Sept. 27, 2006, [120 Stat. 1212](https://www.govinfo.gov/link/statute/120/1212); [Pub. L. 116–7, § 13](https://www.govinfo.gov/link/plaw/116/public/7), Feb. 21, 2019, [133 Stat. 482](https://www.govinfo.gov/link/statute/133/482).)*
+
+## Notes
+
+1 So in original.
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 70912(a) 36:275 (2d, last sentences). Aug. 30, 1950, ch. 823, §§ 5 (2d, last sentences), 17, 64 Stat. 565, 567. 70912(b) 36:287. In subsection (a), the word “have” is substituted for “maintain” for consistency in the revised title. The words “at all times”, “authorized”, and “deemed sufficient” are omitted as unnecessary. In subsection (b), the word “precedent” is omitted as unnecessary. The words “with the secretary of state or other designated official” are substituted for “in the Office of the Secretary of State, or similar officer” for consistency in the revised title. The words “post office” and “authorized” are omitted as unnecessary.
+Editorial Notes
+Amendments 2019—Subsec. (a). Pub. L. 116–7, § 13(1), in heading, substituted “In General” for “District of Columbia”, and in text, substituted “FFA” for “corporation” wherever appearing and struck out “in the District of Columbia” before “to receive” and “Designation of the agent shall be filed in the office of the clerk of the United States District Court for the District of Columbia” before “. Notice”. Subsec. (b). Pub. L. 116–7, § 13(2), substituted “FFA” for “corporation” in two places and inserted “of the FFA” after “association or chapter”. 2006—Subsec. (b). Pub. L. 109–284 substituted “corporation shall” for “Corporation shall”.

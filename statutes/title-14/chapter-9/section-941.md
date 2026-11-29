@@ -3,9 +3,9 @@ title: "Section 941 - Coast Guard Supply Fund"
 usc_title: 14
 usc_section: "941"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 941"
-generated_at: "2026-11-23T21:25:35.390Z"
+generated_at: "2026-11-29T16:07:33.898Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ status: "active"
 ## Source Credit
 
 *(Aug. 4, 1949, ch. 393, [63 Stat. 550](https://www.govinfo.gov/link/statute/63/550), § 650; Aug. 7, 1956, ch. 1023, § 1(a), [70 Stat. 1077](https://www.govinfo.gov/link/statute/70/1077); [Pub. L. 91–278, § 1(13)](https://www.govinfo.gov/link/plaw/91/public/278), June 12, 1970, [84 Stat. 306](https://www.govinfo.gov/link/statute/84/306); [Pub. L. 94–546, § 1(35)](https://www.govinfo.gov/link/plaw/94/public/546), Oct. 18, 1976, [90 Stat. 2521](https://www.govinfo.gov/link/statute/90/2521); [Pub. L. 96–376, § 5](https://www.govinfo.gov/link/plaw/96/public/376), Oct. 3, 1980, [94 Stat. 1509](https://www.govinfo.gov/link/statute/94/1509); renumbered § 941, [Pub. L. 115–282, title I, § 107(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4205](https://www.govinfo.gov/link/statute/132/4205).)*
+
+## Notes
+
+Historical and Revision Notes A Coast Guard supply fund was established by the Naval Appropriation Act for fiscal year 1943 approved February 7, 1942, 56 Stat. 73. Experience has clearly shown that it is advantageous to the Government to have permanent authorization for such a fund. 81st Congress, House Report No. 557.
+Editorial Notes
+Amendments 2018—Pub. L. 115–282 renumbered section 650 of this title as this section. 1980—Subsec. (a). Pub. L. 96–376 substituted “these regulations” for “such regulations” and authorized an increase in the capital of the fund when the fund is extended to include spare parts obtained as part of a procurement under a different account of major items such as vessels or aircraft, whether or not such parts were previously stocked. 1976—Subsec. (b). Pub. L. 94–546 substituted “Office of Management and Budget” for “Bureau of the Budget”. 1970—Pub. L. 91–278 designated existing provisions as subsec. (a) and added subsec. (b). 1956—Act Aug. 7, 1956, substituted “Coast Guard Supply Fund” for “Coast Guard supply fund and supply account” in section catchline, struck out provisions calling for mandatory increase of the Fund by the value of commissary provisions and uniform clothing on hand on July 1, 1949, and inserted provisions permitting the Secretary to prescribe regulations for designating the classification of materials to be stocked and for increasing the existing capital of the Fund.

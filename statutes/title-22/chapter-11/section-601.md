@@ -1,13 +1,17 @@
 ---
-title: "Section 601 - Repealed. June 25, 1948, ch. 645, § 21 , 62 Stat. 862 , eff. Sept. 1, 1948"
+title: "Section 601 - Repealed. June 25, 1948, ch. 645, § 21, 62 Stat. 862, eff. Sept. 1, 1948"
 usc_title: 22
 usc_section: "601"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 601"
-generated_at: "2026-11-23T21:25:58.388Z"
+generated_at: "2026-11-29T16:07:53.295Z"
 status: "repealed"
 ---
 
-# § 601. Repealed. June 25, 1948, ch. 645, § 21 , 62 Stat. 862 , eff. Sept. 1, 1948
+# § 601. Repealed. June 25, 1948, ch. 645, § 21, 62 Stat. 862, eff. Sept. 1, 1948
 
+
+## Notes
+
+Section, acts June 15, 1917, ch. 30, title VIII, § 3, 40 Stat. 226; Mar. 28, 1940, ch. 72, § 6, 54 Stat. 80, related to acting as a foreign agent without notice to Secretary of State. See section 951 of Title 18, Crimes and Criminal Procedure.

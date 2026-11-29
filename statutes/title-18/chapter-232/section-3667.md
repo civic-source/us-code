@@ -3,9 +3,9 @@ title: "Section 3667 - Liquors and related property; definitions"
 usc_title: 18
 usc_section: "3667"
 chapter: 232
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3667"
-generated_at: "2026-11-23T21:25:44.225Z"
+generated_at: "2026-11-29T16:07:41.371Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ All liquor involved in any violation of sections 1261–1265 of this title, the 
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 840](https://www.govinfo.gov/link/statute/62/840), § 3615; renumbered § 3667, [Pub. L. 98–473, title II, § 212(a)(1)](https://www.govinfo.gov/link/plaw/98/public/473), Oct. 12, 1984, [98 Stat. 1987](https://www.govinfo.gov/link/statute/98/1987).)*
+
+## Notes
+
+Historical and Revision Notes Based on sections 222 and 224 of title 27, U.S.C., 1940 ed., Intoxicating Liquors (June 25, 1936, ch. 815, §§ 2, 4, 49 Stat. 1928). Section consolidates sections 222 and 224 of title 27, U.S.C., 1940 ed., with changes in phraseology and arrangement necessary to effect the consolidation. Said section 222 is also incorporated in section 1262 of this title. Definition of “State” in section 222 of title 27 U.S.C., 1940 ed., as meaning and including “every State, Territory, and Possession of the United States,” was omitted because the words “Territory, District,” and so forth, appear after “State” in sections 1262, 1265, of this title, which are the only sections in chapter 59, constituting sections 1261–1265 of this title, to which such definition would have been applicable. Changes made in phraseology.

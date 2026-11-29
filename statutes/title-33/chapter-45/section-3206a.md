@@ -3,25 +3,30 @@ title: "Section 3206a - Tsunami Science and Technology Advisory Panel"
 usc_title: 33
 usc_section: "3206a"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 3206a"
-generated_at: "2026-11-23T21:26:11.481Z"
+generated_at: "2026-11-29T16:08:06.810Z"
 status: "active"
 ---
 
 # § 3206a. Tsunami Science and Technology Advisory Panel
 
-- **(a)** The Administrator shall designate an existing working group within the Science Advisory Board of the Administration to serve as the Tsunami Science and Technology Advisory Panel to provide advice to the Administrator on matters regarding tsunami science, technology, and regional preparedness.
-- **(b)**
-  - **(1)** The Panel shall be composed of no fewer than 7 members selected by the Administrator from among individuals from academia or State agencies who have academic or practical expertise in physical sciences, social sciences, information technology, coastal resilience, emergency management, or such other disciplines as the Administrator considers appropriate.
-  - **(2)** No member of the Panel may be a Federal employee.
-- **(c)** Not less frequently than once every 4 years, the Panel shall—
+- **(a)** Designation The Administrator shall designate an existing working group within the Science Advisory Board of the Administration to serve as the Tsunami Science and Technology Advisory Panel to provide advice to the Administrator on matters regarding tsunami science, technology, and regional preparedness.
+- **(b)** Membership
+  - **(1)** Composition The Panel shall be composed of no fewer than 7 members selected by the Administrator from among individuals from academia or State agencies who have academic or practical expertise in physical sciences, social sciences, information technology, coastal resilience, emergency management, or such other disciplines as the Administrator considers appropriate.
+  - **(2)** Federal employment No member of the Panel may be a Federal employee.
+- **(c)** Responsibilities Not less frequently than once every 4 years, the Panel shall—
   - **(1)** review the activities of the Administration, and other Federal activities as appropriate, relating to tsunami research, detection, forecasting, warning, mitigation, resiliency, and preparation; and
   - **(2)** submit to the Administrator and such others as the Administrator considers appropriate—
     - **(A)** the findings of the working group with respect to the most recent review conducted under paragraph (1); and
     - **(B)** such recommendations for legislative or administrative action as the working group considers appropriate to improve Federal tsunami research, detection, forecasting, warning, mitigation, resiliency, and preparation.
-- **(d)** Not less frequently than once every 4 years, the Administrator shall submit to the Committee on Commerce, Science, and Transportation of the Senate, and the Committee on Science, Space, and Technology of the House of Representatives a report on the findings and recommendations received by the Administrator under subsection (c)(2).
+- **(d)** Reports to Congress Not less frequently than once every 4 years, the Administrator shall submit to the Committee on Commerce, Science, and Transportation of the Senate, and the Committee on Science, Space, and Technology of the House of Representatives a report on the findings and recommendations received by the Administrator under subsection (c)(2).
 
 ## Source Credit
 
 *([Pub. L. 109–479, title VIII, § 808](https://www.govinfo.gov/link/plaw/109/public/479), as added [Pub. L. 115–25, title V, § 508(a)(2)](https://www.govinfo.gov/link/plaw/115/public/25), Apr. 18, 2017, [131 Stat. 125](https://www.govinfo.gov/link/statute/131/125).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 808 of Pub. L. 109–479 was renumbered section 809 and is classified to section 3207 of this title.

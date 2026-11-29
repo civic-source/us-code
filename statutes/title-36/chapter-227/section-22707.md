@@ -3,38 +3,28 @@ title: "Section 22707 - Restrictions"
 usc_title: 36
 usc_section: "22707"
 chapter: 227
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 22707"
-generated_at: "2026-11-23T21:26:13.539Z"
+generated_at: "2026-11-29T16:08:09.328Z"
 status: "active"
 ---
 
 # § 22707. Restrictions
 
-- **(a)** The corporation shall operate as a not-for-profit corporation, exclusively for charitable, educational, patriotic, and civic improvement purposes.
-- **(b)** The corporation may not issue stock or declare or pay a dividend.
-- **(c)** The corporation or an officer of the corporation or member of its executive committee as such may not contribute to, support, or assist a political party or candidate for elective public office. The corporation may not carry on propaganda.
-- **(d)** The income or assets of the corporation may not inure to the benefit of, or be distributed to, a director, officer, or member of the corporation, except on dissolution or final liquidation of the corporation.
-- **(e)** The corporation may not make a loan or advance to a director or officer. Directors who vote for or assent to making a loan or advance to a director or officer, and officers who participate in making the loan or advance, are jointly and severally liable to the corporation for the amount of the loan or advance until it is repaid.
+- **(a)** Profit.— The corporation shall operate as a not-for-profit corporation, exclusively for charitable, educational, patriotic, and civic improvement purposes.
+- **(b)** Stock and Dividends.— The corporation may not issue stock or declare or pay a dividend.
+- **(c)** Political Activities.— The corporation or an officer of the corporation or member of its executive committee as such may not contribute to, support, or assist a political party or candidate for elective public office. The corporation may not carry on propaganda.
+- **(d)** Distribution of Income or Assets.— The income or assets of the corporation may not inure to the benefit of, or be distributed to, a director, officer, or member of the corporation, except on dissolution or final liquidation of the corporation.
+- **(e)** Loans.— The corporation may not make a loan or advance to a director or officer. Directors who vote for or assent to making a loan or advance to a director or officer, and officers who participate in making the loan or advance, are jointly and severally liable to the corporation for the amount of the loan or advance until it is repaid.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 22707(a) | 36:67b(11) (1st–8th words and words after semicolon). | July 23, 1947, ch. 298 , §§ 3(11), 5(1), (2), 15, 16, 61 Stat. 405 , 406, 408. |
+| 22707(a) | 36:67b(11) (1st–8th words and words after semicolon). | July 23, 1947, ch. 298, §§ 3(11), 5(1), (2), 15, 16, 61 Stat. 405, 406, 408. |
 | 22707(b) | 36:67n. |  |
 | 22707(c) | 36:67d(1), (2). |  |
 | 22707(d) | 36:67b(11) (9th word through semicolon). |  |
-| 22707(e) | 36:67 o . |  |
+| 22707(e) | 36:67o. |  |
 
-
-Profit
-
-Stock and Dividends
-
-Political Activities
-
-Distribution of Income or Assets
-
-Loans
 
 Historical and Revision Notes
 
@@ -55,3 +45,7 @@ July 23, 1947, ch. 298
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1308](https://www.govinfo.gov/link/statute/112/1308).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 22707(a) 36:67b(11) (1st–8th words and words after semicolon). July 23, 1947, ch. 298, §§ 3(11), 5(1), (2), 15, 16, 61 Stat. 405, 406, 408. 22707(b) 36:67n. 22707(c) 36:67d(1), (2). 22707(d) 36:67b(11) (9th word through semicolon). 22707(e) 36:67o. In subsection (b), the words “shares of” are omitted as unnecessary. In subsection (e), the words “or advance” are added in 2 places for consistency in the subsection.

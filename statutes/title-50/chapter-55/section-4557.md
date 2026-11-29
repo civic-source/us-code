@@ -3,9 +3,9 @@ title: "Section 4557 - Liability for compliance with invalid regulations; discri
 usc_title: 50
 usc_section: "4557"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 4557"
-generated_at: "2026-11-23T21:26:39.105Z"
+generated_at: "2026-11-29T16:08:29.090Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ No person shall be held liable for damages or penalties for any act or failure t
 ## Source Credit
 
 *(Sept. 8, 1950, ch. 932, title VII, § 707, [64 Stat. 818](https://www.govinfo.gov/link/statute/64/818); June 30, 1952, ch. 530, title I, § 118, [66 Stat. 306](https://www.govinfo.gov/link/statute/66/306).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning act Sept. 8, 1950, ch. 932, 64 Stat. 798, known as the Defense Production Act of 1950, which is classified principally to this chapter. For complete classification of this Act to the Code, see section 4501 of this title and Tables.
+Codification Section was formerly classified to section 2157 of the former Appendix to this title prior to editorial reclassification and renumbering as this section.
+Amendments 1952—Act June 30, 1952, in first sentence struck out “his” before “compliance with”.

@@ -3,9 +3,9 @@ title: "Section 656 - Agents; administering oaths and taking testimony"
 usc_title: 16
 usc_section: "656"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 656"
-generated_at: "2026-11-23T21:25:51.703Z"
+generated_at: "2026-11-29T16:07:46.937Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The agents are empowered to administer oaths in all cases relating to the servic
 ## Source Credit
 
 *(R.S. § 1976.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 1976 derived from act Mar. 5, 1872, ch. 31, § 3, 17 Stat. 35.

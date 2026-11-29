@@ -3,9 +3,9 @@ title: "Section 1110 - Exculpatory provisions; insurance"
 usc_title: 29
 usc_section: "1110"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 1110"
-generated_at: "2026-11-23T21:26:02.261Z"
+generated_at: "2026-11-29T16:07:56.782Z"
 status: "active"
 ---
 
@@ -20,3 +20,7 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 93–406, title I, § 410](https://www.govinfo.gov/link/plaw/93/public/406), Sept. 2, 1974, [88 Stat. 886](https://www.govinfo.gov/link/statute/88/886).)*
+
+## Notes
+
+1 So in original. This part does not contain subparts.

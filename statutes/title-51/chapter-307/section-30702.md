@@ -3,9 +3,9 @@ title: "Section 30702 - Foreign contract limitation"
 usc_title: 51
 usc_section: "30702"
 chapter: 307
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "51 U.S.C. § 30702"
-generated_at: "2026-11-23T21:26:42.537Z"
+generated_at: "2026-11-29T16:08:33.342Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Administration shall not enter into any agreement or contract with a foreign
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 30702 | 42 U.S.C. 2475b . | Pub. L. 106–391, title III, § 305 , Oct. 30, 2000 , 114 Stat. 1592 . |
+| 30702 | 42 U.S.C. 2475b. | Pub. L. 106–391, title III, § 305, Oct. 30, 2000, 114 Stat. 1592. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,7 @@ Oct. 30, 2000
 ## Source Credit
 
 *([Pub. L. 111–314, § 3](https://www.govinfo.gov/link/plaw/111/public/314), Dec. 18, 2010, [124 Stat. 3371](https://www.govinfo.gov/link/statute/124/3371).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 30702 42 U.S.C. 2475b. Pub. L. 106–391, title III, § 305, Oct. 30, 2000, 114 Stat. 1592.

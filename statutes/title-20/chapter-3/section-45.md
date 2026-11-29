@@ -3,9 +3,9 @@ title: "Section 45 - Special meetings of members"
 usc_title: 20
 usc_section: "45"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 45"
-generated_at: "2026-11-23T21:25:46.913Z"
+generated_at: "2026-11-29T16:07:44.149Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The members of the institution may hold stated and special meetings, for the sup
 ## Source Credit
 
 *(R.S. § 5585.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 5585 derived from act Aug. 10, 1846, ch. 178, § 8, 9 Stat. 103.

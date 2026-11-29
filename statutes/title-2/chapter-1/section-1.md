@@ -3,9 +3,9 @@ title: "Section 1 - Time for election of Senators"
 usc_title: 2
 usc_section: "1"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 1"
-generated_at: "2026-11-23T21:25:21.106Z"
+generated_at: "2026-11-29T16:07:19.668Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ At the regular election held in any State next preceding the expiration of the t
 ## Source Credit
 
 *(June 4, 1914, ch. 103, § 1, [38 Stat. 384](https://www.govinfo.gov/link/statute/38/384); June 5, 1934, ch. 390, § 3, [48 Stat. 879](https://www.govinfo.gov/link/statute/48/879).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1934—Act June 5, 1934, substituted “3d day of January” for “fourth day of March”.
+Constitutional Provisions The first section of Amendment XX to the Constitution provides in part: “* * * the terms of Senators and Representatives [shall end] at noon on the 3d day of January, of the years in which such terms would have ended if this article had not been ratified; and the terms of their successors shall then begin.” Time for election of Senators, see Const. Art. I, § 4, cl. 1. Vacancies in the Senate, see Const. Amend. XVII.

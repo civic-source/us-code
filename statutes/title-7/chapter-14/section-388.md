@@ -3,9 +3,9 @@ title: "Section 388 - Station for southern Great Plains area; establishment"
 usc_title: 7
 usc_section: "388"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 388"
-generated_at: "2026-11-23T21:25:27.953Z"
+generated_at: "2026-11-29T16:07:26.036Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of Agriculture is authorized and directed to cause such shade, orn
 ## Source Credit
 
 *(Apr. 16, 1928, ch. 377, § 1, [45 Stat. 430](https://www.govinfo.gov/link/statute/45/430).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions Functions of all officers, agencies, and employees of Department of Agriculture transferred, with certain exceptions, to Secretary of Agriculture by 1953 Reorg. Plan No. 2, § 1, eff. June 4, 1953, 18 F.R. 3219, 67 Stat. 633, set out as a note under section 2201 of this title.

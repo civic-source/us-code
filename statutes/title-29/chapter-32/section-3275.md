@@ -3,9 +3,9 @@ title: "Section 3275 - Authorization of appropriations"
 usc_title: 29
 usc_section: "3275"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 3275"
-generated_at: "2026-11-23T21:26:02.353Z"
+generated_at: "2026-11-29T16:07:56.913Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ There are authorized to be appropriated to carry out this subchapter $577,667,00
 ## Source Credit
 
 *([Pub. L. 113–128, title II, § 206](https://www.govinfo.gov/link/plaw/113/public/128), July 22, 2014, [128 Stat. 1612](https://www.govinfo.gov/link/statute/128/1612).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the first day of the first full program year after July 22, 2014 (July 1, 2015), see section 506 of Pub. L. 113–128, set out as a note under section 3101 of this title.

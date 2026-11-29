@@ -3,9 +3,9 @@ title: "Section 7456 - Nurses: special rules for weekend duty"
 usc_title: 38
 usc_section: "7456"
 chapter: 74
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7456"
-generated_at: "2026-11-23T21:26:16.879Z"
+generated_at: "2026-11-29T16:08:11.100Z"
 status: "active"
 ---
 
@@ -16,11 +16,17 @@ status: "active"
   - **(1)** Basic and additional pay for a nurse who is considered under subsection (a) to have worked a full 40-hour basic workweek shall be subject to paragraphs (2) and (3).
   - **(2)** The hourly rate of basic pay for such a nurse for service performed as part of a regularly scheduled 12-hour tour of duty within the period commencing at midnight Friday and ending at midnight the following Sunday shall be derived by dividing the nurse’s annual rate of basic pay by 1,248.
   - **(3)**
-    - **(A)** Such a nurse who performs a period of service in excess of such nurse’s regularly scheduled two 12-hour tours of duty is entitled to overtime pay under section 7453(e) of this title , or other applicable law, for officially ordered or approved service performed in excess of eight hours on a day other than a Saturday or Sunday or in excess of 24 hours within the period commencing at midnight Friday and ending at midnight the following Sunday.
-    - **(B)** Except as provided in subparagraph (C), a nurse to whom this subsection is applicable is not entitled to additional pay under section 7453 of this title , or other applicable law, for any period included in a regularly scheduled 12-hour tour of duty.
-    - **(C)** If the Secretary determines it to be further necessary in order to obtain or retain the services of nurses at a particular facility, a nurse to whom this paragraph is applicable who performs service in excess of such nurse’s regularly scheduled two 12-hour tours of duty may be paid overtime pay under section 7453(e) of this title , or other applicable law, for all or part of the hours of officially ordered or approved service performed by such nurse in excess of 40 hours during an administrative workweek.
+    - **(A)** Such a nurse who performs a period of service in excess of such nurse’s regularly scheduled two 12-hour tours of duty is entitled to overtime pay under section 7453(e) of this title, or other applicable law, for officially ordered or approved service performed in excess of eight hours on a day other than a Saturday or Sunday or in excess of 24 hours within the period commencing at midnight Friday and ending at midnight the following Sunday.
+    - **(B)** Except as provided in subparagraph (C), a nurse to whom this subsection is applicable is not entitled to additional pay under section 7453 of this title, or other applicable law, for any period included in a regularly scheduled 12-hour tour of duty.
+    - **(C)** If the Secretary determines it to be further necessary in order to obtain or retain the services of nurses at a particular facility, a nurse to whom this paragraph is applicable who performs service in excess of such nurse’s regularly scheduled two 12-hour tours of duty may be paid overtime pay under section 7453(e) of this title, or other applicable law, for all or part of the hours of officially ordered or approved service performed by such nurse in excess of 40 hours during an administrative workweek.
 - **(c)** The Secretary shall prescribe regulations for the implementation of this section.
 
 ## Source Credit
 
 *(Added [Pub. L. 102–40, title IV, § 401(b)(4)](https://www.govinfo.gov/link/plaw/102/public/40), May 7, 1991, [105 Stat. 235](https://www.govinfo.gov/link/statute/105/235); amended [Pub. L. 111–163, title VI, § 602(b)](https://www.govinfo.gov/link/plaw/111/public/163), May 5, 2010, [124 Stat. 1173](https://www.govinfo.gov/link/statute/124/1173).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 4107(h) of this title prior to the repeal of that section as part of the complete revision of chapter 73 of this title by Pub. L. 102–40.
+Amendments 2010—Subsecs. (c), (d). Pub. L. 111–163 redesignated subsec. (d) as (c) and struck out former subsec. (c) which read as follows: “A nurse described in subsection (b)(1) who is absent on approved sick leave or annual leave during a regularly scheduled 12-hour tour of duty shall be charged for such leave at a rate of five hours of leave for three hours of absence.”

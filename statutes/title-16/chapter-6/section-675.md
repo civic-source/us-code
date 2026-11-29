@@ -3,9 +3,9 @@ title: "Section 675 - Norbeck Wildlife Preserve; establishment"
 usc_title: 16
 usc_section: "675"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 675"
-generated_at: "2026-11-23T21:25:51.721Z"
+generated_at: "2026-11-29T16:07:46.963Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ There is designated as the Norbeck Wildlife Preserve such areas, not exceeding f
 ## Source Credit
 
 *(June 5, 1920, ch. 247, § 1, [41 Stat. 986](https://www.govinfo.gov/link/statute/41/986); June 7, 1924, ch. 324, [43 Stat. 632](https://www.govinfo.gov/link/statute/43/632); Oct. 6, 1949, ch. 620, § 1, [63 Stat. 708](https://www.govinfo.gov/link/statute/63/708).)*
+
+## Notes
+
+Editorial Notes
+Codification As enacted by act June 5, 1920, this section authorized the President to designate areas not exceeding 30,000 acres, but by amendment by act June 7, 1924, the President was authorized, upon recommendation of the Secretary of Agriculture, to enlarge the area by proclamation to embrace a total of not to exceed 46,000 acres and the provisions of sections 676 to 678 of this title, apply with equal force to the additional area.
+Statutory Notes and Related Subsidiaries
+Change of Name “Custer State Park Game Sanctuary” changed to “Norbeck Wildlife Preserve” by act Oct. 6, 1949.
+Executive Documents
+Change of Name Harney National Forest abolished and its lands transferred to and consolidated with those of Black Hills National Forest by Public Land Order No. 1016 of Oct. 4, 1954, 19 F.R. 6500.
+Presidential Designation Areas comprising the Norbeck Wildlife Preserve, formerly known as the Custer State Park Game Sanctuary, were designated by Proclamations of Oct. 9, 1920 (41 Stat. 1805), Jan. 8, 1925 (43 Stat. 1981), and Jan. 14, 1929 (45 Stat. 2985).

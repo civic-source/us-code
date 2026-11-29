@@ -3,15 +3,15 @@ title: "Section 170104 - Powers"
 usc_title: 36
 usc_section: "170104"
 chapter: 1701
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 170104"
-generated_at: "2026-11-23T21:26:13.711Z"
+generated_at: "2026-11-29T16:08:09.449Z"
 status: "active"
 ---
 
 # § 170104. Powers
 
-- **(a)** The corporation may—
+- **(a)** Specific Powers.— The corporation may—
   - **(1)** adopt and amend a constitution and bylaws;
   - **(2)** adopt and alter a corporate seal, emblems, and badges;
   - **(3)** choose officers, representatives, and agents as necessary to carry out the purposes of the corporation;
@@ -24,17 +24,13 @@ status: "active"
   - **(10)** publish a magazine, newspaper, and other publications;
   - **(11)** sue and be sued; and
   - **(12)** do any other act necessary and proper to carry out the purposes of the corporation.
-- **(b)** Privileges granted to other national veterans’ organizations as a result of their being incorporated by Congress are also granted to the corporation.
+- **(b)** Privileges of Other National Veterans’ Organizations.— Privileges granted to other national veterans’ organizations as a result of their being incorporated by Congress are also granted to the corporation.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 170104(a) | 36:1154 (less perpetual succession). | Aug. 11, 1971 , Pub. L. 92–93 , §§ 4 (less perpetual succession), 13, 85 Stat. 317 , 319. |
+| 170104(a) | 36:1154 (less perpetual succession). | Aug. 11, 1971, Pub. L. 92–93, §§ 4 (less perpetual succession), 13, 85 Stat. 317, 319. |
 | 170104(b) | 36:1163. |  |
 
-
-Specific Powers
-
-Privileges of Other National Veterans’ Organizations
 
 Historical and Revision Notes
 
@@ -51,3 +47,7 @@ Pub. L. 92–93
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1440](https://www.govinfo.gov/link/statute/112/1440).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 170104(a) 36:1154 (less perpetual succession). Aug. 11, 1971, Pub. L. 92–93, §§ 4 (less perpetual succession), 13, 85 Stat. 317, 319. 170104(b) 36:1163. In subsection (a)(1), the word “amend” is substituted for “alter” for consistency in the revised title. The words “not inconsistent with law” are omitted as unnecessary. In subsection (a)(6), the words “acquire, own, lease, encumber, and transfer” are substituted for “acquire, hold, and dispose of” for consistency in the revised title. The words “such real and personal” and “as may be” are omitted as unnecessary. In subsection (a)(7), the words “for the purposes of the corporation” are omitted as unnecessary. The words “issue instruments of indebtedness, and secure its obligations by granting security interests in its property” are substituted for “issue bonds therefor, and secure the same by mortgage” for consistency in the revised title. The words “subject in every case to all applicable provisions of Federal and State law” are omitted as unnecessary. In subsection (a)(12), the words “any other act” are substituted for “any and all acts and things” for consistency in the revised title and to eliminate unnecessary words. The words “objects and” are omitted as unnecessary. In subsection (b), the words “Such provisions”, “and prerogatives”, “heretofore”, and “hereby” are omitted as unnecessary.

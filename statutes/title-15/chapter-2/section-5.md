@@ -3,9 +3,9 @@ title: "Section 5 - Agricultural cooperatives"
 usc_title: 15
 usc_section: "5"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 5"
-generated_at: "2026-11-23T21:25:39.489Z"
+generated_at: "2026-11-29T16:07:37.814Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *(Sept. 26, 1914, ch. 311, § 24, as added [Pub. L. 103–312, § 2](https://www.govinfo.gov/link/plaw/103/public/312), Aug. 26, 1994, [108 Stat. 1691](https://www.govinfo.gov/link/statute/108/1691).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 24 of act Sept. 26, 1914, was renumbered section 25 and is classified to section 57c of this title.

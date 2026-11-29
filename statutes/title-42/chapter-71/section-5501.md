@@ -3,9 +3,9 @@ title: "Section 5501 - Congressional findings and declaration of policy"
 usc_title: 42
 usc_section: "5501"
 chapter: 71
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5501"
-generated_at: "2026-11-23T21:26:32.812Z"
+generated_at: "2026-11-29T16:08:23.283Z"
 status: "active"
 ---
 
@@ -28,3 +28,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 93–409, § 2](https://www.govinfo.gov/link/plaw/93/public/409), Sept. 3, 1974, [88 Stat. 1069](https://www.govinfo.gov/link/statute/88/1069).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title of 1978 Amendment Pub. L. 95–590, § 1, Nov. 4, 1978, 92 Stat. 2513, provided that Pub. L. 95–590 (enacting subchapter III of this chapter) could be cited as the “Solar Photovoltaic Energy Research, Development, and Demonstration Act of 1978”, prior to repeal by Pub. L. 116–260, div. Z, title III, § 3006(f), Dec. 27, 2020, 134 Stat. 2513.
+Short Title Pub. L. 93–473, § 1, Oct. 26, 1974, 88 Stat. 1431, provided that Pub. L. 93–473 (enacting subchapter II of this chapter) could be cited as the “Solar Energy Research, Development, and Demonstration Act of 1974”, prior to repeal by Pub. L. 116–260, div. Z, title III, § 3006(e)(1), Dec. 27, 2020, 134 Stat. 2513. Pub. L. 93–409, § 1, Sept. 3, 1974, 88 Stat. 1069, provided: “That this Act [enacting this subchapter and amending section 2473 of this title] may be cited as the ‘Solar Heating and Cooling Demonstration Act of 1974’.”

@@ -3,9 +3,9 @@ title: "Section 1910 - Concurrent jurisdiction at Coast Guard Academy"
 usc_title: 14
 usc_section: "1910"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 1910"
-generated_at: "2026-11-23T21:25:35.407Z"
+generated_at: "2026-11-29T16:07:33.911Z"
 status: "active"
 ---
 

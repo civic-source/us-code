@@ -3,9 +3,9 @@ title: "Section 14302 - Measurement"
 usc_title: 46
 usc_section: "14302"
 chapter: 143
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 14302"
-generated_at: "2026-11-23T21:26:37.148Z"
+generated_at: "2026-11-29T16:08:27.042Z"
 status: "active"
 ---
 
@@ -14,9 +14,15 @@ status: "active"
 - **(a)** The Secretary shall measure a vessel to which this chapter applies in the way provided by this chapter and the Convention.
 - **(b)** A vessel measured under this chapter may not be required to be measured under another law.
 - **(c)** Unless otherwise provided by law, the measurement of a vessel under this chapter applies to a law of the United States whose applicability depends on a vessel’s tonnage, if that law—
-  - **(1)** becomes effective after July 18, 1994 ; or
-  - **(2)** is in effect before July 19, 1994 , is not enumerated in section 14305 of this title , and is identified by the Secretary by regulation as a law to which this chapter applies.
+  - **(1)** becomes effective after July 18, 1994; or
+  - **(2)** is in effect before July 19, 1994, is not enumerated in section 14305 of this title, and is identified by the Secretary by regulation as a law to which this chapter applies.
 
 ## Source Credit
 
 *([Pub. L. 99–509, title V, § 5101(3)](https://www.govinfo.gov/link/plaw/99/public/509), Oct. 21, 1986, [100 Stat. 1921](https://www.govinfo.gov/link/statute/100/1921); [Pub. L. 111–281, title III, § 303(d)](https://www.govinfo.gov/link/plaw/111/public/281), Oct. 15, 2010, [124 Stat. 2924](https://www.govinfo.gov/link/statute/124/2924).)*
+
+## Notes
+
+Historical and Revision Notes Revised section 14302 Source: International Convention on Tonnage Measurement of Ships. Section 14302(a) requires the Secretary to measure a vessel to which this chapter applies, in the way provided by this chapter and by the Convention. Section 14302(b) provides that a vessel that is required to be measured under this chapter can not also be required to be measured under another law. The exception allows the Panama Canal Commission to continue to use the Canal measurement system for calculation of tolls. Section 14302(c) provides that the applicability of tonnage-based laws that become effective after July 18, 1994, will be based on Convention tonnage measurements. The applicability of tonnage-based laws in effect before July 19, 1994, which are listed by the Secretary, will also be based on Convention tonnage. Therefore, the laws that will be based on regulatory tonnage are those not listed by the Secretary by regulation and those listed in section 14305 of this legislation.
+Editorial Notes
+Amendments 2010—Subsec. (b). Pub. L. 111–281 amended subsec. (b) generally. Prior to amendment, subsec. (b) read as follows: “Except as provided in section 1602(a) of the Panama Canal Act of 1979 (22 U.S.C. 3792(a)), a vessel measured under this chapter may not be required to be measured under another law.”

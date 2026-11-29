@@ -3,9 +3,9 @@ title: "Section 2 - Separability"
 usc_title: 33
 usc_section: "2"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 2"
-generated_at: "2026-11-23T21:26:11.335Z"
+generated_at: "2026-11-29T16:08:06.573Z"
 status: "active"
 ---
 

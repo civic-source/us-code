@@ -1,13 +1,19 @@
 ---
-title: "Section 81 - Repealed. Pub. L. 105–244, title IV, § 405 , Oct. 7, 1998 , 112 Stat. 1664"
+title: "Section 81 - Repealed. Pub. L. 105–244, title IV, § 405, Oct. 7, 1998, 112 Stat. 1664"
 usc_title: 20
 usc_section: "81"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 81"
-generated_at: "2026-11-23T21:25:47.068Z"
+generated_at: "2026-11-29T16:07:44.287Z"
 status: "repealed"
 ---
 
-# § 1070a–81. Repealed. Pub. L. 105–244, title IV, § 405 , Oct. 7, 1998 , 112 Stat. 1664
+# § 1070a–81. Repealed. Pub. L. 105–244, title IV, § 405, Oct. 7, 1998, 112 Stat. 1664
 
+
+## Notes
+
+Section, Pub. L. 89–329, title IV, § 410C, as added Pub. L. 102–325, title IV, § 402(a)(4), July 23, 1992, 106 Stat. 504, related to technical assistance grants.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Oct. 1, 1998, except as otherwise provided in Pub. L. 105–244, see section 3 of Pub. L. 105–244, set out as an Effective Date of 1998 Amendment note under section 1001 of this title.

@@ -3,9 +3,9 @@ title: "Section 3536 - Increased transparency"
 usc_title: 19
 usc_section: "3536"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 3536"
-generated_at: "2026-11-23T21:25:42.845Z"
+generated_at: "2026-11-29T16:07:42.612Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Trade Representative shall seek the adoption by the Ministerial Conference a
 ## Source Credit
 
 *([Pub. L. 103–465, title I, § 126](https://www.govinfo.gov/link/plaw/103/public/465), Dec. 8, 1994, [108 Stat. 4834](https://www.govinfo.gov/link/statute/108/4834).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the date on which the WTO Agreement enters into force with respect to the United States (Jan. 1, 1995), see section 130 of Pub. L. 103–465, set out as a note under section 3531 of this title.

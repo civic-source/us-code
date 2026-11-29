@@ -3,9 +3,9 @@ title: "Section 703 - Treasury Department"
 usc_title: 14
 usc_section: "703"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 703"
-generated_at: "2026-11-23T21:25:35.380Z"
+generated_at: "2026-11-29T16:07:33.889Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Commissioned, warrant, and petty officers of the Coast Guard are deemed to be of
 ## Source Credit
 
 *(Aug. 4, 1949, ch. 393, [63 Stat. 506](https://www.govinfo.gov/link/statute/63/506), § 143; renumbered § 703, [Pub. L. 115–282, title I, § 106(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4203](https://www.govinfo.gov/link/statute/132/4203).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 19, U.S.C., 1946 ed., §§ 1401(l), 1709(b) (Aug. 5, 1935, ch. 435, title II, § 201, 49 Stat. 521; Aug. 5, 1935, ch. 438, title IV, § 401, 49 Stat. 529). This section will not repeal the sections cited above, but makes further provision that Coast Guard personnel when acting as officers of the customs shall, insofar as enforcing customs laws are concerned, be subject to regulations governing regular officers of the customs. 81st Congress, House Report No. 557.
+Editorial Notes
+Prior Provisions A prior section 703 was renumbered section 3703 of this title.
+Amendments 2018—Pub. L. 115–282 renumbered sction 143 of this title as this section.

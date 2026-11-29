@@ -3,15 +3,15 @@ title: "Section 3772 - Rights in technical data: provisions required in contract
 usc_title: 10
 usc_section: "3772"
 chapter: 275
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 3772"
-generated_at: "2026-11-23T21:25:32.740Z"
+generated_at: "2026-11-29T16:07:31.338Z"
 status: "active"
 ---
 
 # § 3772. Rights in technical data: provisions required in contracts
 
-- **(a)** Regulations prescribed under section 3771 of this title shall require that, whenever practicable, a contract for supplies or services entered into by an agency named in section 3063 of this title contain appropriate provisions relating to technical data, including provisions—
+- **(a)** Contract Provisions Relating to Technical Data.— Regulations prescribed under section 3771 of this title shall require that, whenever practicable, a contract for supplies or services entered into by an agency named in section 3063 of this title contain appropriate provisions relating to technical data, including provisions—
   - **(1)** defining the respective rights of the United States and the contractor or subcontractor (at any tier) regarding any technical data to be delivered under the contract and providing that, in the case of a contract for a commercial product, the product shall be presumed to be developed at private expense unless shown otherwise in accordance with section 3784;
   - **(2)** specifying the technical data, if any, to be delivered under the contract and delivery schedules for such delivery;
   - **(3)** establishing or referencing procedures for determining the acceptability of technical data to be delivered under the contract;
@@ -28,15 +28,21 @@ status: "active"
     - **(A)** the technical data is needed for the purpose of reprocurement, sustainment, modification, or upgrade (including through competitive means) of a major system or subsystem thereof, a weapon system or subsystem thereof, or any noncommercial product or process; and
     - **(B)** the technical data—
       - **(i)** pertains to an item or process developed in whole or in part with Federal funds; or
-      - **(ii)** is described in paragraphs (4)(A)(ii), (6), and (7) of section 3771(b) of this title ; and
-  - **(10)** providing that the United States is not foreclosed from requiring the delivery of the technical data by a failure to challenge, in accordance with the requirements of section 3782 of this title , the contractor’s assertion of a use or release restriction on the technical data.
+      - **(ii)** is described in paragraphs (4)(A)(ii), (6), and (7) of section 3771(b) of this title; and
+  - **(10)** providing that the United States is not foreclosed from requiring the delivery of the technical data by a failure to challenge, in accordance with the requirements of section 3782 of this title, the contractor’s assertion of a use or release restriction on the technical data.
 - **(b)** Nothing in this subchapter or in section 3208 of this title prohibits the Secretary of Defense from—
   - **(1)** prescribing standards for determining whether a contract entered into by the Department of Defense shall provide for a time to be specified in the contract after which the United States shall have the right to use (or have used) for any purpose of the United States all technical data required to be delivered to the United States under the contract or providing for such a period of time (not to exceed 7 years) as a negotiation objective;
-  - **(2)** notwithstanding any limitation upon the license rights conveyed under section 3771 of this title , allowing a covered Government support contractor access to and use of any technical data delivered under a contract for the sole purpose of furnishing independent and impartial advice or technical assistance directly to the Government in support of the Government’s management and oversight of the program or effort to which such technical data relates; or
+  - **(2)** notwithstanding any limitation upon the license rights conveyed under section 3771 of this title, allowing a covered Government support contractor access to and use of any technical data delivered under a contract for the sole purpose of furnishing independent and impartial advice or technical assistance directly to the Government in support of the Government’s management and oversight of the program or effort to which such technical data relates; or
   - **(3)** prescribing reasonable and flexible guidelines, including negotiation objectives, for the conduct of negotiations regarding the respective rights in technical data of the United States and the contractor.
-
-Contract Provisions Relating to Technical Data
 
 ## Source Credit
 
 *(Added and amended [Pub. L. 116–283, div. A, title XVIII, § 1833(a)(1)](https://www.govinfo.gov/link/plaw/116/public/283), (c), Jan. 1, 2021, [134 Stat. 4226](https://www.govinfo.gov/link/statute/134/4226), 4228.)*
+
+## Notes
+
+Editorial Notes
+Codification The text of subsec. (b) of section 2320 of this title, which was transferred to this section, redesignated as subsec. (a), and amended by Pub. L. 116–283, § 1833(c)(1), (2), was based on Pub. L. 98–525, title XII, § 1216(a), Oct. 19, 1984, 98 Stat. 2596; Pub. L. 103–355, title VIII, § 8106(a), Oct. 13, 1994, 108 Stat. 3393; Pub. L. 108–136, div. A, title VIII, § 844, Nov. 24, 2003, 117 Stat. 1553; Pub. L. 112–81, div. A, title VIII, 815(a), Dec. 31, 2011, 125 Stat. 1492; Pub. L. 114–328, div. A, title VIII, § 809(c), Dec. 23, 2016, 130 Stat. 2267; Pub. L. 115–232, div. A, title VIII, § 836(c)(7), Aug. 13, 2018, 132 Stat. 1866. The text of subsec. (c) of section 2320 of this title, which was transferred to this section, redesignated as subsec. (b), and amended by Pub. L. 116–283, § 1833(c)(1), (3), was based on Pub. L. 98–525, title XII, § 1216(a), Oct. 19, 1984, 98 Stat. 2596; Pub. L. 100–180, div. A, title VIII, § 808(b), Dec. 4, 1987, 101 Stat. 1130; Pub. L. 111–84, div. A, title VIII, § 821(a), Oct. 28, 2009, 123 Stat. 2411; Pub. L. 111–383, div. A, title VIII, § 801(a)(1), Jan. 7, 2011, 124 Stat. 4253; Pub. L. 112–81, div. A, title VIII, § 802(b)(1), Dec. 31, 2011, 125 Stat. 1485.
+Amendments 2021—Subsec. (a). Pub. L. 116–283, § 1833(c)(1), (2)(A)–(C), redesignated subsec. (b) of section 2320 of this title as subsec. (a) of this section, inserted heading, and substituted “section 3771 of this title” for “subsection (a)” and “section 3063” for “section 2303” in introductory provisions. Subsec. (a)(1). Pub. L. 116–283, § 1833(c)(2)(D), substituted “section 3784” for “section 2321(f)”. Subsec. (a)(6). Pub. L. 116–283, § 1833(c)(2)(E), inserted dash after “the contractor” and reorganized remainder of text into designated subpars. (A) and (B). Subsec. (a)(7). Pub. L. 116–283, § 1833(c)(2)(F), inserted dash after “is found” and reorganized remainder of text into designated subpars. (A) and (B). Subsec. (a)(9)(B)(ii). Pub. L. 116–283, § 1833(c)(2)(G), substituted “paragraphs (4)(A)(ii), (6), and (7) of section 3771(b) of this title” for “subparagraphs (D)(i)(II), (F), and (G) of subsection (a)(2)”. Subsec. (a)(10). Pub. L. 116–283, § 1833(c)(2)(H), substituted “section 3782” for “section 2321(d)”. Subsec. (b). Pub. L. 116–283, § 1833(c)(3)(A), which directed substitution of “in this subchapter or in section 3208” for “in this section or in section 2305(a)”, was executed by making the substitution for “in this section or in section 2305(d)” in introductory provisions to reflect the probable intent of Congress. Pub. L. 116–283, § 1833(c)(1) redesignated subsec. (c) of section 2320 of this title as subsec. (b) of this section. Subsec. (b)(2). Pub. L. 116–283, § 1833(c)(3)(B), substituted “section 3771 of this title” for “subsection (a)”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section and amendment by Pub. L. 116–283 effective Jan. 1, 2022, with additional provisions for delayed implementation and applicability of existing law, see section 1801(d) of Pub. L. 116–283, set out as an Effective Date of 2021 Amendment note preceding section 3001 of this title.

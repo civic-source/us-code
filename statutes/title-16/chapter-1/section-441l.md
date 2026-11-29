@@ -3,9 +3,9 @@ title: "Section 441l - Exchange of lands; transfer from Federal agency to admini
 usc_title: 16
 usc_section: "441l"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 441l"
-generated_at: "2026-11-23T21:25:51.529Z"
+generated_at: "2026-11-29T16:07:46.732Z"
 status: "active"
 ---
 
@@ -26,3 +26,10 @@ Inasmuch as (A) most of the lands added to the Badlands National Park by section
 ## Source Credit
 
 *([Pub. L. 90–468, § 3](https://www.govinfo.gov/link/plaw/90/public/468), Aug. 8, 1968, [82 Stat. 663](https://www.govinfo.gov/link/statute/82/663); [Pub. L. 95–625, title VI, § 611](https://www.govinfo.gov/link/plaw/95/public/625), Nov. 10, 1978, [92 Stat. 3521](https://www.govinfo.gov/link/statute/92/3521).)*
+
+## Notes
+
+Editorial Notes
+Codification In subpar. (D) of introductory provisions, “chapters 1 to 11 of title 40 and division C (except sections 3302, 3307(e), 3501(b), 3509, 3906, 4710, and 4711) of subtitle I of title 41” substituted for “the Federal Property and Administrative Services Act of 1949” on authority of Pub. L. 107–217, § 5(c), Aug. 21, 2002, 116 Stat. 1303, which Act enacted Title 40, Public Buildings, Property, and Works, and Pub. L. 111–350, § 6(c), Jan. 4, 2011, 124 Stat. 3854, which Act enacted Title 41, Public Contracts.
+Statutory Notes and Related Subsidiaries
+Change of Name In provision preceding subsec. (a) and in subsec. (a), “Park” and “park” substituted for “Monument” and “monument”, respectively, pursuant to Pub. L. 95–625, § 611, which is classified to section 441e–1 of this title and which redesignated Badlands National Monument as Badlands National Park.

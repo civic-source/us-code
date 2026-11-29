@@ -3,9 +3,9 @@ title: "Section 22 - Organization certificate"
 usc_title: 12
 usc_section: "22"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 22"
-generated_at: "2026-11-23T21:25:36.760Z"
+generated_at: "2026-11-29T16:07:35.392Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The persons uniting to form such an association shall, under their hands, make a
 ## Source Credit
 
 *(R.S. § 5134; [Pub. L. 86–230, § 25](https://www.govinfo.gov/link/plaw/86/public/230), Sept. 8, 1959, [73 Stat. 466](https://www.govinfo.gov/link/statute/73/466); [Pub. L. 97–320, title IV, § 405(b)](https://www.govinfo.gov/link/plaw/97/public/320), Oct. 15, 1982, [96 Stat. 1512](https://www.govinfo.gov/link/statute/96/1512).)*
+
+## Notes
+
+Editorial Notes
+References in Text Title 62 of the Revised Statutes, referred to in par. Fifth, was in the original “this Title” meaning title LXII of the Revised Statutes, consisting of R.S. §§ 5133 to 5244, which are classified to this section and sections 16, 21, 23 to 24a, 25a, 25b, 26, 27, 29, 35 to 37, 39, 43, 52, 53, 55 to 57, 59 to 62, 66, 71, 72 to 76, 81, 83 to 86, 90, 91, 93, 93a, 94, 141 to 144, 161, 164, 181, 182, 192 to 194, 196, 215c, 481 to 485, 501, 541, 548, and 582 of this title. See, also, sections 8, 333, 334, 475, 656, 709, 1004, and 1005 of Title 18, Crimes and Criminal Procedure. For complete classification of R.S. §§ 5133 to 5244 to the Code, see Tables.
+Codification R.S. § 5134 derived from act June 3, 1864, ch. 106, § 6, 13 Stat. 101, which was the National Bank Act. See section 38 of this title.
+Amendments 1982—Par. First. Pub. L. 97–320 struck out “and be subject to the approval of the Comptroller of the Currency” after “national”. 1959—Par. First. Pub. L. 86–230 substituted “which named shall include the word ‘national’ and be” for “which name shall be”.

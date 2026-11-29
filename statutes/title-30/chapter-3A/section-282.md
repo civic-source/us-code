@@ -3,9 +3,9 @@ title: "Section 282 - Leases to permittees of lands showing valuable deposits; r
 usc_title: 30
 usc_section: "282"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 282"
-generated_at: "2026-11-23T21:26:00.379Z"
+generated_at: "2026-11-29T16:07:55.808Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Upon showing to the satisfaction of the Secretary of the Interior that valuable 
 ## Source Credit
 
 *(Feb. 7, 1927, ch. 66, § 2, [44 Stat. 1057](https://www.govinfo.gov/link/statute/44/1057).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of act Feb. 25, 1920, ch. 85, 41 Stat. 437, known as the Mineral Leasing Act, which comprises this chapter.

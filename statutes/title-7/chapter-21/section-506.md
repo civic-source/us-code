@@ -3,9 +3,9 @@ title: "Section 506 - Returns under oath; administration"
 usc_title: 7
 usc_section: "506"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 506"
-generated_at: "2026-11-23T21:25:27.969Z"
+generated_at: "2026-11-29T16:07:26.052Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The returns provided for in this chapter shall be made under oath before a colle
 ## Source Credit
 
 *(Jan. 14, 1929, ch. 69, § 6, [45 Stat. 1080](https://www.govinfo.gov/link/statute/45/1080).)*
+
+## Notes
+
+Executive Documents
+Abolition of Offices and Transfer of Functions See note under section 505 of this title.

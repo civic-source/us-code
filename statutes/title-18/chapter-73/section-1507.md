@@ -3,9 +3,9 @@ title: "Section 1507 - Picketing or parading"
 usc_title: 18
 usc_section: "1507"
 chapter: 73
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1507"
-generated_at: "2026-11-23T21:25:44.070Z"
+generated_at: "2026-11-29T16:07:41.189Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Whoever, with the intent of interfering with, obstructing, or impeding the admin
 ## Source Credit
 
 *(Added Sept. 23, 1950, ch. 1024, title I, § 31(a), [64 Stat. 1018](https://www.govinfo.gov/link/statute/64/1018); amended [Pub. L. 103–322, title XXXIII, § 330016(1)(K)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $5,000” in first par.

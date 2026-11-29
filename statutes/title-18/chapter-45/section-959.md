@@ -3,9 +3,9 @@ title: "Section 959 - Enlistment in foreign service"
 usc_title: 18
 usc_section: "959"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 959"
-generated_at: "2026-11-23T21:25:44.020Z"
+generated_at: "2026-11-29T16:07:41.146Z"
 status: "active"
 ---
 
@@ -18,3 +18,9 @@ status: "active"
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 745](https://www.govinfo.gov/link/statute/62/745); [Pub. L. 103–322, title XXXIII, § 330016(1)(H)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., §§ 22, 30 (Mar. 4, 1909, ch. 321, §§ 10, 18, 35 Stat. 1089, 1091; May 7, 1917, ch. 11, 40 Stat. 39). Section consolidates said sections of title 18, U.S.C., 1940 ed. Last sentence of section 30 of title 18, U.S.C., 1940 ed., relating to piracy and treason, was omitted as unnecessary. Words “within the United States” were substituted for “within the jurisdiction” etc., in view of the definition of United States in section 5 of this title. References in subsection (c) to sections 960 and 961 of this title are to the only other sections to which the subsection can apply. Mandatory punishment provision was rephrased in the alternative. Minor changes were made in phraseology.
+Editorial Notes
+Amendments 1994—Subsec. (a). Pub. L. 103–322 substituted “fined under this title” for “fined not more than $1,000”.

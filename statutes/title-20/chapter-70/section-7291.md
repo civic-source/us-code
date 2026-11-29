@@ -3,20 +3,25 @@ title: "Section 7291 - Awards for academic enrichment"
 usc_title: 20
 usc_section: "7291"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 7291"
-generated_at: "2026-11-23T21:25:47.571Z"
+generated_at: "2026-11-29T16:07:44.667Z"
 status: "active"
 ---
 
 # § 7291. Awards for academic enrichment
 
-- **(a)** From funds reserved under section 7251(b)(2)(C) of this title , the Secretary shall award grants, contracts, or cooperative agreements, on a competitive basis, to eligible entities for the purposes of enriching the academic experience of students by promoting—
-  - **(1)** arts education for disadvantaged students and students who are children with disabilities, as described in section 7292 of this title ;
-  - **(2)** school readiness through the development and dissemination of accessible instructional programming for preschool and elementary school children and their families, as described in section 7293 of this title ; and
-  - **(3)** support for high-ability learners and high-ability learning, as described in section 7294 of this title .
-- **(b)** The Secretary shall annually make awards to fulfill each of the purposes described in paragraphs (1) through (3) of subsection (a).
+- **(a)** Program authorized From funds reserved under section 7251(b)(2)(C) of this title, the Secretary shall award grants, contracts, or cooperative agreements, on a competitive basis, to eligible entities for the purposes of enriching the academic experience of students by promoting—
+  - **(1)** arts education for disadvantaged students and students who are children with disabilities, as described in section 7292 of this title;
+  - **(2)** school readiness through the development and dissemination of accessible instructional programming for preschool and elementary school children and their families, as described in section 7293 of this title; and
+  - **(3)** support for high-ability learners and high-ability learning, as described in section 7294 of this title.
+- **(b)** Annual awards The Secretary shall annually make awards to fulfill each of the purposes described in paragraphs (1) through (3) of subsection (a).
 
 ## Source Credit
 
 *([Pub. L. 89–10, title IV, § 4641](https://www.govinfo.gov/link/plaw/89/public/10), as added [Pub. L. 114–95, title IV, § 4601](https://www.govinfo.gov/link/plaw/114/public/95), Dec. 10, 2015, [129 Stat. 2033](https://www.govinfo.gov/link/statute/129/2033).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Dec. 10, 2015, except with respect to certain noncompetitive programs and competitive programs, see section 5 of Pub. L. 114–95, set out as an Effective Date of 2015 Amendment note under section 6301 of this title.

@@ -3,9 +3,9 @@ title: "Section 903 - Retired members recalled to active duty; former members"
 usc_title: 37
 usc_section: "903"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "37 U.S.C. § 903"
-generated_at: "2026-11-23T21:26:14.263Z"
+generated_at: "2026-11-29T16:08:11.511Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ A retired member or former member of a uniformed service, or a member of the Fle
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 903 | 37:314. | Oct. 12, 1949, ch. 681, § 514 , 63 Stat. 831 . |
+| 903 | 37:314. | Oct. 12, 1949, ch. 681, § 514, 63 Stat. 831. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ Oct. 12, 1949, ch. 681, § 514
 ## Source Credit
 
 *([Pub. L. 87–649](https://www.govinfo.gov/link/plaw/87/public/649), Sept. 7, 1962, [76 Stat. 487](https://www.govinfo.gov/link/statute/76/487).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 903 37:314. Oct. 12, 1949, ch. 681, § 514, 63 Stat. 831. The word “rating” is inserted for clarity. The words “is entitled to” are substituted for the words “shall . . . be entitled to receive and have the same . . . rights”. The last 41 words of section 314 of existing title 37 are omitted, since the sections mentioned therein were repealed by section 53(b) of the Act of August 10, 1956, ch. 1041 (70A Stat. 646). The subject of death benefits and entitlement thereto is now covered by chapter 75 of title 10.

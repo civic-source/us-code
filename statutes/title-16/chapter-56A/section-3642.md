@@ -3,9 +3,9 @@ title: "Section 3642 - Disposition of property of International Pacific Salmon F
 usc_title: 16
 usc_section: "3642"
 chapter: 56
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 3642"
-generated_at: "2026-11-23T21:25:51.980Z"
+generated_at: "2026-11-29T16:07:47.369Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of State shall dispose of any United States property held by the I
 ## Source Credit
 
 *([Pub. L. 99–5, § 13](https://www.govinfo.gov/link/plaw/99/public/5) (part), Mar. 15, 1985, [99 Stat. 15](https://www.govinfo.gov/link/statute/99/15).)*
+
+## Notes
+
+Editorial Notes
+Codification Section consists of a part of section 13 of Pub. L. 99–5. The remainder of section 13 of Pub. L. 99–5 provided for the repeal, effective Dec. 31, 1985, of the Sockeye Salmon or Pink Salmon Fishing Act of 1947, act July 29, 1947, ch. 345, 61 Stat. 511, as amended, which was classified to chapter 10A (§ 776 et seq.) of this title.

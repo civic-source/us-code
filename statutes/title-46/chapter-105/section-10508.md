@@ -3,9 +3,9 @@ title: "Section 10508 - General penalties"
 usc_title: 46
 usc_section: "10508"
 chapter: 105
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 10508"
-generated_at: "2026-11-23T21:26:37.115Z"
+generated_at: "2026-11-29T16:08:27.013Z"
 status: "active"
 ---
 
@@ -26,3 +26,9 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 572](https://www.govinfo.gov/link/statute/97/572); [Pub. L. 103–206, title IV, § 416](https://www.govinfo.gov/link/plaw/103/public/206), Dec. 20, 1993, [107 Stat. 2438](https://www.govinfo.gov/link/statute/107/2438).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 10508 46:575 Section 10508 provides for a fair wage to be paid to a seaman who was engaged without a shipping agreement, and also exempts the seaman under certain conditions from applicable regulations, penalties or forfeitures. It also provides a penalty for violation of its provisions.
+Editorial Notes
+Amendments 1993—Subsec. (b). Pub. L. 103–206 substituted “not more than $5,000” for “$20”.

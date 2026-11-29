@@ -3,9 +3,9 @@ title: "Section 11124 - War emergencies; embargoes imposed by carriers"
 usc_title: 49
 usc_section: "11124"
 chapter: 111
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 11124"
-generated_at: "2026-11-23T21:26:40.678Z"
+generated_at: "2026-11-29T16:08:30.891Z"
 status: "active"
 ---
 
@@ -19,3 +19,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 104–88, title I, § 102(a)](https://www.govinfo.gov/link/plaw/104/public/88), Dec. 29, 1995, [109 Stat. 834](https://www.govinfo.gov/link/statute/109/834).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 11128 of this title prior to the general amendment of this subtitle by Pub. L. 104–88, § 102(a). Prior sections 11124 to 11128 were omitted in the general amendment of this subtitle by Pub. L. 104–88, § 102(a). Section 11124, Pub. L. 95–473, Oct. 17, 1978, 92 Stat. 1422, related to rerouting traffic on failure of rail carrier to serve the public. Section 11125, Pub. L. 95–473, Oct. 17, 1978, 92 Stat. 1423; Pub. L. 98–216, § 2(15), Feb. 14, 1984, 98 Stat. 5; Pub. L. 103–272, § 5(m)(28), July 5, 1994, 108 Stat. 1378, related to directed rail transportation. Section 11126, Pub. L. 95–473, Oct. 17, 1978, 92 Stat. 1424; Pub. L. 103–272, § 5(m)(29), July 5, 1994, 108 Stat. 1378, related to distribution of coal cars. Section 11127, Pub. L. 95–473, Oct. 17, 1978, 92 Stat. 1424; Pub. L. 99–521, § 9(b)(1), (2), Oct. 22, 1986, 100 Stat. 2997, related to service of household goods freight forwarders. Section 11128, Pub. L. 95–473, Oct. 17, 1978, 92 Stat. 1425, related to war emergencies and embargoes imposed by carriers. See section 11124 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1996, except as otherwise provided in Pub. L. 104–88, see section 2 of Pub. L. 104–88, set out as a note under section 1301 of this title.

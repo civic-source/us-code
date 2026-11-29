@@ -3,9 +3,9 @@ title: "Section 9812 - Annual leave enhancements"
 usc_title: 5
 usc_section: "9812"
 chapter: 98
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 9812"
-generated_at: "2026-11-23T21:25:23.464Z"
+generated_at: "2026-11-29T16:07:21.634Z"
 status: "active"
 ---
 
@@ -34,3 +34,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 108–201, § 3(a)](https://www.govinfo.gov/link/plaw/108/public/201), Feb. 24, 2004, [118 Stat. 472](https://www.govinfo.gov/link/statute/118/472).)*
+
+## Notes
+
+Editorial Notes
+References in Text GS–15, referred to in subsec. (c)(1), is contained in the General Schedule, which is set out under section 5332 of this title.

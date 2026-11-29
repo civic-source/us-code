@@ -3,9 +3,9 @@ title: "Section 352 - Limitation on amount of obligations of certain maturities 
 usc_title: 12
 usc_section: "352"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 352"
-generated_at: "2026-11-23T21:25:36.787Z"
+generated_at: "2026-11-29T16:07:35.437Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Board of Governors of the Federal Reserve System may, by regulation, limit t
 ## Source Credit
 
 *(Dec. 23, 1913, ch. 6, § 13A (par.), formerly § 13a, as added Mar. 4, 1923, ch. 252, title IV, § 404, [42 Stat. 1480](https://www.govinfo.gov/link/statute/42/1480); amended Aug. 23, 1935, ch. 614, title II, § 203(a), [49 Stat. 704](https://www.govinfo.gov/link/statute/49/704); renumbered § 13A, [Pub. L. 102–242, title I, § 142(e)(1)](https://www.govinfo.gov/link/plaw/102/public/242), Dec. 19, 1991, [105 Stat. 2281](https://www.govinfo.gov/link/statute/105/2281).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of fifth par. of section 13A, formerly section 13a, as added Mar. 4, 1923. Pars. 1 to 4 of section 13A are set out as sections 348, 349 to 351 of this title, respectively.
+Statutory Notes and Related Subsidiaries
+Change of Name Section 203(a) of act Aug. 23, 1935, changed name of Federal Reserve Board to Board of Governors of the Federal Reserve System.

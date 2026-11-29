@@ -3,9 +3,9 @@ title: "Section 2208 - Claims of constitutionally based privilege against disclo
 usc_title: 44
 usc_section: "2208"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 2208"
-generated_at: "2026-11-23T21:26:18.412Z"
+generated_at: "2026-11-29T16:08:14.143Z"
 status: "active"
 ---
 
@@ -43,3 +43,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 113–187, § 2(a)(1)](https://www.govinfo.gov/link/plaw/113/public/187), Nov. 26, 2014, [128 Stat. 2003](https://www.govinfo.gov/link/statute/128/2003).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Oversight and Government Reform of House of Representatives changed to Committee on Oversight and Reform of House of Representatives by House Resolution No. 6, One Hundred Sixteenth Congress, Jan. 9, 2019. Committee on Oversight and Reform of House of Representatives changed to Committee on Oversight and Accountability of House of Representatives by House Resolution No. 5, One Hundred Eighteenth Congress, Jan. 9, 2023.

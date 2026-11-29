@@ -3,9 +3,9 @@ title: "Section 4304 - Award of costs, including attorney’s fees, to substanti
 usc_title: 15
 usc_section: "4304"
 chapter: 69
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 4304"
-generated_at: "2026-11-23T21:25:39.990Z"
+generated_at: "2026-11-29T16:07:38.450Z"
 status: "active"
 ---
 
@@ -23,3 +23,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 98–462, § 5](https://www.govinfo.gov/link/plaw/98/public/462), Oct. 11, 1984, [98 Stat. 1817](https://www.govinfo.gov/link/statute/98/1817); [Pub. L. 103–42, § 3(e)(2)](https://www.govinfo.gov/link/plaw/103/public/42), June 10, 1993, [107 Stat. 119](https://www.govinfo.gov/link/statute/107/119); [Pub. L. 108–237, title I, § 106](https://www.govinfo.gov/link/plaw/108/public/237), June 22, 2004, [118 Stat. 664](https://www.govinfo.gov/link/statute/118/664).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2004—Subsec. (a). Pub. L. 108–237, § 106(1), inserted “, or of a standards development activity engaged in by a standards development organization” after “joint venture” in introductory provisions. Subsec. (c). Pub. L. 108–237, § 106(2), added subsec. (c). 1993—Subsec. (a). Pub. L. 103–42 substituted “joint venture” for “joint research and development venture” in introductory provisions.

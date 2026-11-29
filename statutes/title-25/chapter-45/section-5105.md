@@ -3,9 +3,9 @@ title: "Section 5105 - Title to lands"
 usc_title: 25
 usc_section: "5105"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 5105"
-generated_at: "2026-11-23T21:25:54.717Z"
+generated_at: "2026-11-29T16:07:50.340Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Title to lands or any interest therein acquired pursuant to this Act for Indian 
 ## Source Credit
 
 *(Aug. 10, 1939, ch. 662, § 3, [53 Stat. 1351](https://www.govinfo.gov/link/statute/53/1351).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is act Aug. 10, 1939, ch. 662, 53 Stat. 1351, which is classified principally to sections 5104 to 5106 of this title. For complete classification of this Act to the Code, see Tables.
+Codification Section was formerly classified to section 463f of this title prior to editorial reclassification and renumbering as this section.

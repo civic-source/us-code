@@ -3,9 +3,9 @@ title: "Section 41906 - Duty to oppose unreasonable prices under the Universal P
 usc_title: 49
 usc_section: "41906"
 chapter: 419
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 41906"
-generated_at: "2026-11-23T21:26:40.873Z"
+generated_at: "2026-11-29T16:08:31.224Z"
 status: "active"
 ---
 
@@ -13,12 +13,12 @@ status: "active"
 
 The Secretary of State and the United States Postal Service shall—
 
-  - **(1)** take appropriate action to ensure that the prices paid for transporting mail under the Universal Postal Union Convention are not higher than reasonable prices for transporting mail; and
-  - **(2)** oppose any existing or proposed Universal Postal Union price that is higher than a reasonable price for transporting mail.
+- **(1)** take appropriate action to ensure that the prices paid for transporting mail under the Universal Postal Union Convention are not higher than reasonable prices for transporting mail; and
+- **(2)** oppose any existing or proposed Universal Postal Union price that is higher than a reasonable price for transporting mail.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 41909 | 49 App.:1376(h)(2). | Aug. 23, 1958 , Pub. L. 85–726 , 72 Stat. 731 , § 406(h)(2); added Jan. 3, 1975 , Pub. L. 93–623, § 4 , 88 Stat. 2103 . |
+| 41909 | 49 App.:1376(h)(2). | Aug. 23, 1958, Pub. L. 85–726, 72 Stat. 731, § 406(h)(2); added Jan. 3, 1975, Pub. L. 93–623, § 4, 88 Stat. 2103. |
 
 
 Historical and Revision Notes
@@ -40,3 +40,11 @@ Pub. L. 93–623, § 4
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(e)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1156](https://www.govinfo.gov/link/statute/108/1156), § 41909; renumbered § 41906, [Pub. L. 110–405, § 2(b)(7)(B)](https://www.govinfo.gov/link/plaw/110/public/405), Oct. 13, 2008, [122 Stat. 4289](https://www.govinfo.gov/link/statute/122/4289).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 41909 49 App.:1376(h)(2). Aug. 23, 1958, Pub. L. 85–726, 72 Stat. 731, § 406(h)(2); added Jan. 3, 1975, Pub. L. 93–623, § 4, 88 Stat. 2103. The words “necessary and” are omitted as being included in the word “appropriate”. The words “each” and “all” are omitted as surplus. The words “transporting mail” are substituted for “such services” for consistency in this section. The word “reasonable” is substituted for “fair and reasonable” for consistency in the revised title and to eliminate an unnecessary word. See revision notes following 49:10101.
+Editorial Notes
+Prior Provisions A prior section 41906 was renumbered section 41905 of this title.
+Statutory Notes and Related Subsidiaries
+Amendments 2008—Pub. L. 110–405 renumbered section 41909 of this title as this section.

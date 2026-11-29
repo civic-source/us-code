@@ -3,9 +3,9 @@ title: "Section 3530 - Adjusting accounts"
 usc_title: 31
 usc_section: "3530"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 3530"
-generated_at: "2026-11-23T21:26:10.581Z"
+generated_at: "2026-11-29T16:08:04.968Z"
 status: "active"
 ---
 
@@ -20,10 +20,10 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 3530(a) | 31:1202(a)(1st sentence). | June 6, 1972 , Pub. L. 92–310, § 102 , 86 Stat. 201 . |
+| 3530(a) | 31:1202(a)(1st sentence). | June 6, 1972, Pub. L. 92–310, § 102, 86 Stat. 201. |
 | 3530(b) | 31:1202(a)(last sentence). |  |
 | 3530(c) | 31:1202(b). |  |
-| 3530(d) | 31:581d. | July 15, 1954, ch. 509, § 3(a) , 68 Stat. 483 . |
+| 3530(d) | 31:581d. | July 15, 1954, ch. 509, § 3(a), 68 Stat. 483. |
 
 
 Historical and Revision Notes
@@ -49,3 +49,7 @@ July 15, 1954, ch. 509, § 3(a)
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 967](https://www.govinfo.gov/link/statute/96/967).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 3530(a) 31:1202(a)(1st sentence). June 6, 1972, Pub. L. 92–310, § 102, 86 Stat. 201. 3530(b) 31:1202(a)(last sentence). 3530(c) 31:1202(b). 3530(d) 31:581d. July 15, 1954, ch. 509, § 3(a), 68 Stat. 483. In subsection (a), before clause (1), the words “restore or otherwise” are omitted as surplus. The word “currently” is substituted for “at the time the restoration or adjustment is made” to eliminate unnecessary words. The word “official” is substituted for “officer” for consistency in the revised title and with other titles of the United States Code. In clause (2), the words “concerned” and “the amount of” are omitted as surplus. In subsection (b), the words “restoration or” are omitted as surplus and because of the restatement. In subsections (c) and (d), the words “of the United States” are omitted as surplus. In subsection (c), the words “and issue” are omitted as surplus. The words “to carry out subsection (a) of this section” are substituted for “The restorations and adjustments provided for by subsection (a) of this section shall be made in accordance with” to eliminate unnecessary words. In subsection (d), the word “settlement” is omitted as surplus. The words “the Secretary of the department concerned or . . . or independent establishment concerned” are omitted as unnecessary because of the restatement. The word “occurring” is omitted as surplus. The word “accounts” is substituted for “amount” before “was payable” for clarity. The word “succeeding” is omitted as surplus.

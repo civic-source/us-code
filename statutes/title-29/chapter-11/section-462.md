@@ -3,9 +3,9 @@ title: "Section 462 - Purposes for establishment of trusteeship"
 usc_title: 29
 usc_section: "462"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 462"
-generated_at: "2026-11-23T21:26:02.182Z"
+generated_at: "2026-11-29T16:07:56.609Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4108 - Employee agreements; service after training"
 usc_title: 5
 usc_section: "4108"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 4108"
-generated_at: "2026-11-23T21:25:23.181Z"
+generated_at: "2026-11-29T16:07:21.273Z"
 status: "active"
 ---
 
@@ -15,13 +15,16 @@ status: "active"
   - **(1)** continue in the service of his agency after the end of the training period for a period at least equal to three times the length of the training period unless he is involuntarily separated from the service of his agency; and
   - **(2)** pay to the Government the amount of the additional expenses incurred by the Government in connection with his training if he is voluntarily separated from the service of his agency before the end of the period for which he has agreed to continue in the service of his agency.
 - **(b)** The payment agreed to under subsection (a)(2) of this section may not be required of an employee who leaves the service of his agency to enter into the service of another agency in any branch of the Government unless the head of the agency that authorized the training notifies the employee before the effective date of his entrance into the service of the other agency that payment will be required under this section.
-- **(c)** If an employee, except an employee relieved of liability under subsection (b) of this section or section 4102(b) of this title , fails to fulfill his agreement to pay to the Government the additional expenses incurred by the Government in connection with his training, a sum equal to the amount of the additional expenses of training is recoverable by the Government from the employee or his estate by—
+- **(c)** If an employee, except an employee relieved of liability under subsection (b) of this section or section 4102(b) of this title, fails to fulfill his agreement to pay to the Government the additional expenses incurred by the Government in connection with his training, a sum equal to the amount of the additional expenses of training is recoverable by the Government from the employee or his estate by—
   - **(1)** setoff against accrued pay, compensation, amount of retirement credit, or other amount due the employee from the Government; and
   - **(2)** such other method as is provided by law for the recovery of amounts owing to the Government.
 
+  The head of the agency concerned, under the regulations prescribed under section 4118 of this title, may waive in whole or in part a right of recovery under this subsection, if it is shown that the recovery would be against equity and good conscience or against the public interest.
+
+
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 2310 . | July 7, 1958 , Pub. L. 85–507, § 11 , 72 Stat. 332 . |
+|  | 5 U.S.C. 2310. | July 7, 1958, Pub. L. 85–507, § 11, 72 Stat. 332. |
 
 
 Historical and Revision Notes
@@ -37,3 +40,13 @@ Pub. L. 85–507, § 11
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 435](https://www.govinfo.gov/link/statute/80/435); [Pub. L. 98–224, § 5(a)](https://www.govinfo.gov/link/plaw/98/public/224), Mar. 2, 1984, [98 Stat. 48](https://www.govinfo.gov/link/statute/98/48); [Pub. L. 103–226, § 2(a)(6)](https://www.govinfo.gov/link/plaw/103/public/226), Mar. 30, 1994, [108 Stat. 112](https://www.govinfo.gov/link/statute/108/112); [Pub. L. 107–347, title II, § 209(g)(1)(B)](https://www.govinfo.gov/link/plaw/107/public/347), Dec. 17, 2002, [116 Stat. 2932](https://www.govinfo.gov/link/statute/116/2932).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 2310. July 7, 1958, Pub. L. 85–507, § 11, 72 Stat. 332. In subsection (a), the last sentence of former section 2310(a) is omitted as included in the first sentence of the revised subsection. In subsection (b), the words, “another agency in any branch of the Government” are coextensive with and substituted for “another department or of any other agency in any branch of the Government”. This is so because “agency in any branch of the Government” is broader than “agency” as defined for the purpose of this chapter in section 4101(1). Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+Amendments 2002—Subsec. (d). Pub. L. 107–347 struck out subsec. (d) which read as follows: “For purposes of this section, ‘training’ includes a private sector assignment of an employee participating in the Executive Exchange Program of the President’s Commission on Executive Exchange.” 1994—Subsec. (a). Pub. L. 103–226 substituted “for more than a minimum period prescribed by the head of the agency” for “by, in, or through a non-Government facility under this chapter”. 1984—Subsec. (d). Pub. L. 98–224 added subsec. (d).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2002 Amendment Amendment by Pub. L. 107–347 effective 120 days after Dec. 17, 2002, see section 402(a) of Pub. L. 107–347, set out as an Effective Date note under section 3601 of Title 44, Public Printing and Documents.
+Department of Homeland Security Exception from provisions of this section of those elements of the Department of Homeland Security that are supervised by the Under Secretary of Homeland Security for Information Analysis and Infrastructure Protection through the Department’s Assistant Secretary for Information Analysis, see Ex. Ord. No. 13286, § 86, Feb. 28, 2003, 68 F.R. 10632, set out as a note under section 111 of Title 6, Domestic Security.
+Central Intelligence Agency Exception of Central Intelligence Agency from provisions of this section, see Ex. Ord. No. 10805, Feb. 18, 1959, 24 F.R. 1301, set out as a note under section 4102 of this title.

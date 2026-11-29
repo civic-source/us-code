@@ -3,9 +3,9 @@ title: "Section 5105 - Standards for classification of positions"
 usc_title: 5
 usc_section: "5105"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 5105"
-generated_at: "2026-11-23T21:25:23.201Z"
+generated_at: "2026-11-29T16:07:21.291Z"
 status: "active"
 ---
 
@@ -20,7 +20,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 1094 . | Oct. 28, 1949, ch. 782, § 401 , 63 Stat. 957 . |
+|  | 5 U.S.C. 1094. | Oct. 28, 1949, ch. 782, § 401, 63 Stat. 957. |
 
 
 Historical and Revision Notes
@@ -31,12 +31,15 @@ Oct. 28, 1949, ch. 782, § 401
 
 63 Stat. 957
 
-Performance Management Skills and Competencies
-
-Position Classifications
-
-Incorporation Into Existing Agency Training
-
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 452](https://www.govinfo.gov/link/statute/80/452); [Pub. L. 95–454, title IX, § 906(a)(2)](https://www.govinfo.gov/link/plaw/95/public/454), (3), Oct. 13, 1978, [92 Stat. 1224](https://www.govinfo.gov/link/statute/92/1224).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 1094. Oct. 28, 1949, ch. 782, § 401, 63 Stat. 957. The section is restated for clarity. In subsection (b), the requirement that the Commission keep the standards up to date is omitted as included in the requirement that the Commission revise, supplement, or abolish existing standards, or prepare new standards so as to keep them current as nearly as practicable. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+Amendments 1978—Subsecs. (a), (b). Pub. L. 95–454 substituted “Office of Personnel Management” and “Office” for “Civil Service Commission” and “Commission”, respectively, wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1978 Amendment Amendment by Pub. L. 95–454 effective 90 days after Oct. 13, 1978, see section 907 of Pub. L. 95–454, set out as a note under section 1101 of this title.
+Performance Management Skills and Competencies Pub. L. 111–352, § 12, Jan. 4, 2011, 124 Stat. 3882, provided that: “(a) Performance Management Skills and Competencies.— Not later than 1 year after the date of enactment of this Act [Jan. 4, 2011], the Director of the Office of Personnel Management, in consultation with the Performance Improvement Council, shall identify the key skills and competencies needed by Federal Government personnel for developing goals, evaluating programs, and analyzing and using performance information for the purpose of improving Government efficiency and effectiveness. “(b) Position Classifications.— Not later than 2 years after the date of enactment of this Act, based on the identifications under subsection (a), the Director of the Office of Personnel Management shall incorporate, as appropriate, such key skills and competencies into relevant position classifications. “(c) Incorporation Into Existing Agency Training.— Not later than 2 years after the enactment of this Act, the Director of the Office of Personnel Management shall work with each agency, as defined under section 306(f) of title 5, United States Code, to incorporate the key skills identified under subsection (a) into training for relevant employees at each agency.”

@@ -3,9 +3,9 @@ title: "Section 556d - Advances of public moneys to Forest Service for fighting 
 usc_title: 16
 usc_section: "556d"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 556d"
-generated_at: "2026-11-23T21:25:51.674Z"
+generated_at: "2026-11-29T16:07:46.902Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Advances of money under any appropriation for the Forest Service may be made to 
 ## Source Credit
 
 *(May 23, 1908, ch. 192, [35 Stat. 259](https://www.govinfo.gov/link/statute/35/259); June 10, 1921, ch. 18, title III, § 304, [42 Stat. 24](https://www.govinfo.gov/link/statute/42/24); [Pub. L. 92–310, title II, § 231(v)](https://www.govinfo.gov/link/plaw/92/public/310), June 6, 1972, [86 Stat. 211](https://www.govinfo.gov/link/statute/86/211); [Pub. L. 108–271, § 8(b)](https://www.govinfo.gov/link/plaw/108/public/271), July 7, 2004, [118 Stat. 814](https://www.govinfo.gov/link/statute/118/814).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as a part of the Agricultural Appropriation Act for the fiscal year 1909, act May 23, 1908. Section was formerly classified to section 534 of Title 31 prior to the general revision and enactment of Title 31, Money and Finance, by Pub. L. 97–258, § 1, Sept. 13, 1982, 96 Stat. 877.
+Amendments 1972—Pub. L. 92–310 struck out provisions which required chiefs of field parties to give bonds.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions “Government Accountability Office” substituted in text for “General Accounting Office” pursuant to section 8(b) of Pub. L. 108–271, set out as a note under section 702 of Title 31, Money and Finance, which redesignated the General Accounting Office and any references thereto as the Government Accountability Office. Previously, “General Accounting Office” substituted in text for “Treasury Department” pursuant to act June 10, 1921, which transferred all powers and duties conferred upon Comptroller, six auditors, and certain other officers of the Treasury to General Accounting Office. See section 701 et seq. of Title 31.

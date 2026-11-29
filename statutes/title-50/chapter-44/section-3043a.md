@@ -3,18 +3,18 @@ title: "Section 3043a - National intelligence strategy"
 usc_title: 50
 usc_section: "3043a"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3043a"
-generated_at: "2026-11-23T21:26:39.001Z"
+generated_at: "2026-11-29T16:08:28.919Z"
 status: "active"
 ---
 
 # § 3043a. National intelligence strategy
 
-- **(a)** Beginning in 2017, and once every 4 years thereafter, the Director of National Intelligence shall develop a comprehensive national intelligence strategy to meet national security objectives for the following 4-year period, or a longer period, if appropriate.
-- **(b)** Each national intelligence strategy required by subsection (a) shall—
+- **(a)** In general Beginning in 2017, and once every 4 years thereafter, the Director of National Intelligence shall develop a comprehensive national intelligence strategy to meet national security objectives for the following 4-year period, or a longer period, if appropriate.
+- **(b)** Requirements Each national intelligence strategy required by subsection (a) shall—
   - **(1)** delineate a national intelligence strategy consistent with—
-    - **(A)** the most recent national security strategy report submitted pursuant to section 3043 of this title ;
+    - **(A)** the most recent national security strategy report submitted pursuant to section 3043 of this title;
     - **(B)** the strategic plans of other relevant departments and agencies of the United States; and
     - **(C)** other relevant national-level plans;
   - **(2)** address matters related to national and military intelligence, including counterintelligence;
@@ -24,7 +24,7 @@ status: "active"
   - **(6)** outline the organizational roles and missions of the elements of the intelligence community as part of an integrated enterprise to meet customer demands for intelligence products, services, and support;
   - **(7)** identify sources of strategic, institutional, programmatic, fiscal, and technological risk; and
   - **(8)** analyze factors that may affect the intelligence community’s performance in pursuing the major national security missions identified in paragraph (3) during the following 10-year period.
-- **(c)** The Director of National Intelligence shall submit to the congressional intelligence committees a report on each national intelligence strategy required by subsection (a) not later than 45 days after the date of the completion of such strategy.
+- **(c)** Submission to Congress The Director of National Intelligence shall submit to the congressional intelligence committees a report on each national intelligence strategy required by subsection (a) not later than 45 days after the date of the completion of such strategy.
 
 ## Source Credit
 

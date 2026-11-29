@@ -3,9 +3,9 @@ title: "Section 1454 - Documents and copies issued by Attorney General"
 usc_title: 8
 usc_section: "1454"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 1454"
-generated_at: "2026-11-23T21:25:25.198Z"
+generated_at: "2026-11-29T16:07:23.474Z"
 status: "active"
 ---
 
@@ -19,3 +19,10 @@ status: "active"
 ## Source Credit
 
 *(June 27, 1952, ch. 477, title III, ch. 2, § 343, [66 Stat. 263](https://www.govinfo.gov/link/statute/66/263); [Pub. L. 100–525, § 9(ee)](https://www.govinfo.gov/link/plaw/100/public/525), Oct. 24, 1988, [102 Stat. 2621](https://www.govinfo.gov/link/statute/102/2621).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1988—Pub. L. 100–525 redesignated subsecs. (b) to (e) as (a) to (d), respectively, and struck out former subsec. (a) which read as follows: “A person who claims to have been naturalized in the United States under section 323 of the Nationality Act of 1940 may make application to the Attorney General for a certificate of naturalization. Upon proof to the satisfaction of the Attorney General that the applicant is a citizen and that he has been naturalized as claimed in the application, such individual shall be furnished a certificate of naturalization by the Attorney General, but only if the applicant is at the time within the United States.”
+Statutory Notes and Related Subsidiaries
+Abolition of Immigration and Naturalization Service and Transfer of Functions For abolition of Immigration and Naturalization Service, transfer of functions, and treatment of related references, see note set out under section 1551 of this title.

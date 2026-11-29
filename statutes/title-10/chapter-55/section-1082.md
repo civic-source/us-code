@@ -3,9 +3,9 @@ title: "Section 1082 - Contracts for health care: advisory committees"
 usc_title: 10
 usc_section: "1082"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1082"
-generated_at: "2026-11-23T21:25:32.411Z"
+generated_at: "2026-11-29T16:07:30.684Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ To carry out sections 1079–1081 and 1086 of this title, the Secretary of Defen
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1082 | 37:413. | June 7, 1956, ch. 374, § 203 , 70 Stat. 253 . |
+| 1082 | 37:413. | June 7, 1956, ch. 374, § 203, 70 Stat. 253. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,13 @@ June 7, 1956, ch. 374, § 203
 ## Source Credit
 
 *(Added [Pub. L. 85–861, § 1(25)(B)](https://www.govinfo.gov/link/plaw/85/public/861), Sept. 2, 1958, [72 Stat. 1449](https://www.govinfo.gov/link/statute/72/1449); amended [Pub. L. 89–614, § 2(8)](https://www.govinfo.gov/link/plaw/89/public/614), Sept. 30, 1966, [80 Stat. 866](https://www.govinfo.gov/link/statute/80/866).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 1082 37:413. June 7, 1956, ch. 374, § 203, 70 Stat. 253. The word “organizations” is inserted for clarity. The words “consult” and “or plans” are omitted as surplusage.
+Editorial Notes
+Prior Provisions A prior section 1082, act Aug. 10, 1956, ch. 1041, 70A Stat. 87, related to extension of time limit for making ballots available, prior to repeal by Pub. L. 85–861, § 36B(5), Sept. 2, 1958, 72 Stat. 1570, as superseded by the Federal Voting Assistance Act of 1955 which is classified to subchapter I–D (§ 1973cc et seq.) of chapter 20 of Title 42, The Public Health and Welfare.
+Amendments 1966—Pub. L. 89–614 substituted “Contracts for health care” for “Contracts for medical care for spouses and children” in section catchline and included reference to section 1086 in text.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1966 Amendment For effective date of amendment by Pub. L. 89–614, see section 3 of Pub. L. 89–614, set out as a note under section 1071 of this title.
+Termination of Advisory Committees Advisory committees in existence on Jan. 5, 1973, to terminate not later than the expiration of the 2-year period following Jan. 5, 1973, unless, in the case of a committee established by the President or an officer of the Federal Government, such committee is renewed by appropriate action prior to the expiration of such 2-year period, or in the case of a committee established by the Congress, its duration is otherwise provided for by law. See sections 1001(2) and 1013 of Title 5, Government Organization and Employees.

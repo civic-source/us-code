@@ -1,13 +1,17 @@
 ---
-title: "Section 2689q - Repealed. Pub. L. 96–398, title VI, § 601(f) , Oct. 7, 1980 , 94 Stat. 1603"
+title: "Section 2689q - Repealed. Pub. L. 96–398, title VI, § 601(f), Oct. 7, 1980, 94 Stat. 1603"
 usc_title: 42
 usc_section: "2689q"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2689q"
-generated_at: "2026-11-23T21:26:32.430Z"
+generated_at: "2026-11-29T16:08:22.939Z"
 status: "repealed"
 ---
 
-# § 2689q. Repealed. Pub. L. 96–398, title VI, § 601(f) , Oct. 7, 1980 , 94 Stat. 1603
+# § 2689q. Repealed. Pub. L. 96–398, title VI, § 601(f), Oct. 7, 1980, 94 Stat. 1603
 
+
+## Notes
+
+Section, Pub. L. 88–164, title II, § 231, as added Pub. L. 94–63, title III, § 303, July 29, 1975, 89 Stat. 328; amended Pub. L. 95–83, title III, § 308(g), Aug. 1, 1977, 91 Stat. 396; Pub. L. 95–622, title I, §§ 102(g), 108, Nov. 9, 1978, 92 Stat. 3412, 3417, set forth establishment, functions, etc., of the National Center for the Prevention and Control of Rape. See section 9511 et seq. of this title.

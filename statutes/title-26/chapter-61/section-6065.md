@@ -3,9 +3,9 @@ title: "Section 6065 - Verification of returns"
 usc_title: 26
 usc_section: "6065"
 chapter: 61
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 6065"
-generated_at: "2026-11-23T21:26:06.794Z"
+generated_at: "2026-11-29T16:08:02.362Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Except as otherwise provided by the Secretary, any return, declaration, statemen
 ## Source Credit
 
 *(Aug. 16, 1954, ch. 736, 68A Stat. 749; [Pub. L. 94–455, title XIX, § 1906(a)(6)](https://www.govinfo.gov/link/plaw/94/public/455), (b)(13)(A), Oct. 4, 1976, [90 Stat. 1824](https://www.govinfo.gov/link/statute/90/1824), 1834.)*
+
+## Notes
+
+Editorial Notes
+Amendments 1976—Pub. L. 94–455, § 1906(a)(6), struck out provisions relating to the authority of the Secretary or his delegate to require that any return, statement, or other document to be made under provision of the internal revenue laws or regulations shall be verified by an oath. Pub. L. 94–455, § 1906(b)(13)(A), struck out “or his delegate” after “Secretary”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1976 Amendment Amendment by Pub. L. 94–455 effective on first day of first month which begins more than ninety days after Oct. 4, 1976, see section 1906(d)(1) of Pub. L. 94–455, set out as a note under section 6013 of this title.

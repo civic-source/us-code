@@ -3,9 +3,9 @@ title: "Section 117 - Death or incapacity of inventor"
 usc_title: 35
 usc_section: "117"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "35 U.S.C. § 117"
-generated_at: "2026-11-23T21:26:08.606Z"
+generated_at: "2026-11-29T16:08:04.296Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Legal representatives of deceased inventors and of those under legal incapacity 
 ## Source Credit
 
 *(July 19, 1952, ch. 950, [66 Stat. 799](https://www.govinfo.gov/link/statute/66/799).)*
+
+## Notes
+
+Historical and Revision Notes Based on Title 35, U.S.C., 1946 ed., § 46 (R.S. 4896, amended (1) Feb. 28, 1899, ch. 227, 30 Stat. 915, (2) Mar. 3, 1903, ch. 1019, § 3, 32 Stat. 1225, 1226, (3) May 23, 1908, ch. 188, 35 Stat. 245). The language has been considerably simplified.

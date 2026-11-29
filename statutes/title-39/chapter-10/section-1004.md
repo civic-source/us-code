@@ -3,9 +3,9 @@ title: "Section 1004 - Supervisory and other managerial organizations"
 usc_title: 39
 usc_section: "1004"
 chapter: 10
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "39 U.S.C. § 1004"
-generated_at: "2026-11-23T21:26:12.772Z"
+generated_at: "2026-11-29T16:08:08.118Z"
 status: "active"
 ---
 
@@ -45,7 +45,7 @@ status: "active"
     - **(B)** The panel shall, consistent with such standards, make appropriate recommendations concerning the differences between the parties on such policies, schedules, and programs.
   - **(4)** The panel shall make its recommendation no more than 30 days after its appointment, unless the Postal Service and the supervisors’ organization agree to a longer period. The panel shall hear from the Postal Service and the supervisors’ organization in such a manner as it shall direct. The cost of the panel shall be borne equally by the Postal Service and the supervisors’ organization.
   - **(5)** Not more than 15 days after the panel has made its recommendation, the Postal Service shall provide the supervisors’ organization its final decision on the matters covered by factfinding under this subsection. The Postal Service shall give full and fair consideration to the panel’s recommendation and shall explain in writing any differences between its final decision and the panel’s recommendation.
-- **(g)** Not earlier than 3 years after the date of the enactment of this subsection, and from time to time thereafter, the Postal Service or the supervisors’ organization may request, by written notice to the Federal Mediation and Conciliation Service and to the other party, the creation of a panel to review the effectiveness of the procedures and the other provisions of this section and the provisions of section 1003 of this title . The panel shall be designated in accordance with the procedure established in subsection (f)(2) of this section. The panel shall make recommendations to the Congress for changes in this title as it finds appropriate.
+- **(g)** Not earlier than 3 years after the date of the enactment of this subsection, and from time to time thereafter, the Postal Service or the supervisors’ organization may request, by written notice to the Federal Mediation and Conciliation Service and to the other party, the creation of a panel to review the effectiveness of the procedures and the other provisions of this section and the provisions of section 1003 of this title. The panel shall be designated in accordance with the procedure established in subsection (f)(2) of this section. The panel shall make recommendations to the Congress for changes in this title as it finds appropriate.
 - **(h)**
   - **(1)** In order to ensure that postmasters and postmasters’ organizations are afforded the same rights under this section as are afforded to supervisors and the supervisors’ organization, subsections (c) through (g) shall be applied with respect to postmasters and postmasters’ organizations—
     - **(A)** by substituting “postmasters’ organization” for “supervisors’ organization” each place it appears; and
@@ -60,8 +60,16 @@ status: "active"
     - **(A)** between the Postal Service and the postmasters’ organization as represented by the organization; or
     - **(B)** in the circumstance described in subsection (h)(1)(B), between the Postal Service and the postmasters’ organizations (acting in concert) as represented by either or any of the postmasters’ organizations involved.
 
-“For purposes of section 8473(b)(4) of title 5 , United States Code—
-
 ## Source Credit
 
-*([Pub. L. 91–375](https://www.govinfo.gov/link/plaw/91/public/375), Aug. 12, 1970, [84 Stat. 731](https://www.govinfo.gov/link/statute/84/731); [Pub. L. 96–326](https://www.govinfo.gov/link/plaw/96/public/326), Aug. 8, 1980, [94 Stat. 1023](https://www.govinfo.gov/link/statute/94/1023); [Pub. L. 108–86, § 2(a)](https://www.govinfo.gov/link/plaw/108/public/86) –(c), Sept. 30, 2003, [117 Stat. 1052](https://www.govinfo.gov/link/statute/117/1052).)*
+*([Pub. L. 91–375](https://www.govinfo.gov/link/plaw/91/public/375), Aug. 12, 1970, [84 Stat. 731](https://www.govinfo.gov/link/statute/84/731); [Pub. L. 96–326](https://www.govinfo.gov/link/plaw/96/public/326), Aug. 8, 1980, [94 Stat. 1023](https://www.govinfo.gov/link/statute/94/1023); [Pub. L. 108–86, § 2(a)](https://www.govinfo.gov/link/plaw/108/public/86)–(c), Sept. 30, 2003, [117 Stat. 1052](https://www.govinfo.gov/link/statute/117/1052).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of the enactment of this subsection, referred to in subsec. (g), is the date of enactment of Pub. L. 96–326, which was approved Aug. 8, 1980.
+Amendments 2003—Subsec. (b). Pub. L. 108–86, § 2(a)(2), which directed substitution of “supervisors or postmasters)” for “supervisors)” in second sentence, was executed by making the substitution the second time “supervisors)” appears in the sentence to reflect the probable intent of Congress. Pub. L. 108–86, § 2(a)(1), inserted “that an organization (other than an organization representing supervisors) represents at least 20 percent of postmasters,” after “majority of supervisors,”. Subsec. (h). Pub. L. 108–86, § 2(b)(2), added subsec. (h). Former subsec. (h) redesignated (i). Subsec. (i). Pub. L. 108–86, § 2(b)(1), (c), redesignated subsec. (h) as (i) and added pars. (3) to (5). 1980—Subsecs. (c) to (h). Pub. L. 96–326 added subsecs. (c) to (h).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2003 Amendment Pub. L. 108–86, § 3, Sept. 30, 2003, 117 Stat. 1053, provided that: “The amendments made by this section [probably should be “this Act”, amending this section and enacting provisions set out as notes under this section and section 101 of this title] shall take effect 60 days after the date of the enactment of this Act [Sept. 30, 2003].”
+Effective Date Section effective July 1, 1971, pursuant to Resolution No. 71–9 of the Board of Governors. See section 15(a) of Pub. L. 91–375, set out as a note preceding section 101 of this title.
+Thrift Advisory Council Not To Be Affected Pub. L. 108–86, § 2(d), Sept. 30, 2003, 117 Stat. 1053, provided that: “For purposes of section 8473(b)(4) of title 5, United States Code— “(1) each of the 2 or more organizations referred to in section 1004(h)(1)(B) of title 39, United States Code (as amended by subsection (b)) shall be treated as a separate organization; and “(2) any determination of the number of individuals represented by each of those respective organizations shall be made in a manner consistent with the purposes of this subsection.”

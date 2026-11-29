@@ -3,9 +3,9 @@ title: "Section 2044 - Special deposit account"
 usc_title: 2
 usc_section: "2044"
 chapter: 30
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 2044"
-generated_at: "2026-11-23T21:25:21.273Z"
+generated_at: "2026-11-29T16:07:19.871Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ There is established with the Treasurer of the United States a special deposit a
 ## Source Credit
 
 *([Pub. L. 87–82, § 4](https://www.govinfo.gov/link/plaw/87/public/82), July 6, 1961, [75 Stat. 199](https://www.govinfo.gov/link/statute/75/199); [Pub. L. 92–51](https://www.govinfo.gov/link/plaw/92/public/51), July 9, 1971, [85 Stat. 129](https://www.govinfo.gov/link/statute/85/129); [Pub. L. 92–342, § 101](https://www.govinfo.gov/link/plaw/92/public/342), July 10, 1972, [86 Stat. 435](https://www.govinfo.gov/link/statute/86/435).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was classified to section 174j–4 of former Title 40, prior to the enactment of Title 40, Public Buildings, Property, and Works, by Pub. L. 107–217, § 1, Aug. 21, 2002, 116 Stat. 1062.
+Amendments 1972—Pub. L. 92–342 substituted provision that amounts appropriated for 1973 and thereafter which shall be part of “Contingent Expenses of the Senate” be paid to the Architect of the Capitol, for provision that amounts appropriated for 1972 and thereafter specifically for Senate Restaurants as “Contingent Expenses of the Senate” be paid to Architect of the Capitol. 1971—Pub. L. 92–51 substituted “amounts appropriated for fiscal year 1972 and thereafter” for Senate Restaurants for “amounts hereafter appropriated” for such Restaurants, provision that amounts appropriated specifically for such Restaurants as a Contingent Expense of the Senate item for fiscal year involved shall be paid to Architect of the Capitol, for prior provision declaring amounts appropriated for such Restaurants shall be a part of such Restaurants as a Contingent Expense of Senate for fiscal year involved and for payment of such part to Architect of the Capitol, and provision for approval of payments by Senate Committee on Rules and Administration, including times for payments, for prior provision for payments as appropriations shall specify.

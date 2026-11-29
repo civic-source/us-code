@@ -3,9 +3,9 @@ title: "Section 3330 - Payment of Department of Veterans Affairs checks for the 
 usc_title: 31
 usc_section: "3330"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 3330"
-generated_at: "2026-11-23T21:26:10.570Z"
+generated_at: "2026-11-29T16:08:04.949Z"
 status: "active"
 ---
 
@@ -32,8 +32,8 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 3330(a) | 31:123(provisos). | Oct. 9, 1940, ch. 796 , 54 Stat. 1086 , § 1(provisos); added Dec. 2, 1942, ch. 659 , 56 Stat. 1028 . |
-| 3330(b) | 31:124(last par.). | Oct. 9, 1940, ch. 796 , §§ 2(last par.), 3(last par.), 54 Stat. 1086 , 1087. |
+| 3330(a) | 31:123(provisos). | Oct. 9, 1940, ch. 796, 54 Stat. 1086, § 1(provisos); added Dec. 2, 1942, ch. 659, 56 Stat. 1028. |
+| 3330(b) | 31:124(last par.). | Oct. 9, 1940, ch. 796, §§ 2(last par.), 3(last par.), 54 Stat. 1086, 1087. |
 | 3330(c), (d) | 31:125(last par.). |  |
 
 
@@ -59,4 +59,10 @@ Oct. 9, 1940, ch. 796
 
 ## Source Credit
 
-*([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 954](https://www.govinfo.gov/link/statute/96/954); [Pub. L. 102–54, § 13](https://www.govinfo.gov/link/plaw/102/public/54) (l)(3), (4)(A), June 13, 1991, [105 Stat. 277](https://www.govinfo.gov/link/statute/105/277); [Pub. L. 103–272, § 4(f)(1)(I)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1362](https://www.govinfo.gov/link/statute/108/1362).)*
+*([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 954](https://www.govinfo.gov/link/statute/96/954); [Pub. L. 102–54, § 13](https://www.govinfo.gov/link/plaw/102/public/54)(l)(3), (4)(A), June 13, 1991, [105 Stat. 277](https://www.govinfo.gov/link/statute/105/277); [Pub. L. 103–272, § 4(f)(1)(I)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1362](https://www.govinfo.gov/link/statute/108/1362).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 3330(a) 31:123(provisos). Oct. 9, 1940, ch. 796, 54 Stat. 1086, § 1(provisos); added Dec. 2, 1942, ch. 659, 56 Stat. 1028. 3330(b) 31:124(last par.). Oct. 9, 1940, ch. 796, §§ 2(last par.), 3(last par.), 54 Stat. 1086, 1087. 3330(c), (d) 31:125(last par.). In the section, the words “laws carried out” are substituted for “laws administered”, and the words “Administrator of Veterans’ Affairs” and “Administrator” are substituted for “Veterans’ Administration”, for consistency. In subsection (a)(1), before clause (A), the word “issued” is substituted for “drawn” for clarity and consistency. Clause (A) is substituted for “drawn against funds of the United States” for consistency in the chapter. In clause (C), the words “guardian, curator, conservator, or other” are omitted as surplus. The words “legally responsible for” are substituted for “vested with” for clarity. In subsection (b), the words “under section 3329(b)(4) of this title” are substituted for “to the special deposit account” for clarity and because of the restatement. The words “deposited in” are substituted for “covered into” for clarity and consistency in the revised title. In subsection (c), before clause (1), the word “accruing” is omitted as surplus. In clauses (1) and (2), the words “surviving spouse” and “spouse” are substituted for “widow”, and the word “spouse’s” is substituted for “widow’s”, to conform to amendments made generally to title 38 by the Veterans Disability Compensation and Survivor Benefits Act of 1976 (Pub. L. 94–433, 90 Stat. 1374). In clause (1), the words “first to” are omitted as surplus. In clause (4), the word “only” is substituted for “no disbursement whatsoever of such pension, compensation, or emergency officers’ retirement pay shall be made or allowed except so much” to eliminate unnecessary words. In subsection (d)(1)(B), the word “completed” is substituted for “perfected” for clarity. In subsection (d)(2), the words “and unpaid” are omitted as surplus.
+Editorial Notes
+Amendments 1994—Subsec. (d)(1)(B). Pub. L. 103–272 substituted “Secretary of Veterans Affairs” for “Administrator”. 1991—Pub. L. 102–54, § 13(l)(4)(A), substituted “Department of Veterans Affairs” for “Veterans’ Administration” in section catchline. Subsec. (a)(1)(B). Pub. L. 102–54, § 13(l)(3)(A), substituted “Secretary of Veterans Affairs” for “Administrator of Veterans’ Affairs”. Subsec. (a)(2), (3). Pub. L. 102–54, § 13(l)(3)(B), substituted “Secretary of Veterans Affairs” for “Administrator”. Subsecs. (b), (c). Pub. L. 102–54, § 13(l)(3)(C), substituted “laws administered by the Secretary of Veterans Affairs” for “laws carried out by the Administrator”. Subsec. (d)(1)(A). Pub. L. 102–54, § 13(l)(3)(B), substituted “Secretary of Veterans Affairs” for “Administrator”.

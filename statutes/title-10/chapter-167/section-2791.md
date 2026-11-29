@@ -1,13 +1,19 @@
 ---
-title: "Section 2791 - Repealed. Pub. L. 104–201, div. A, title XI, § 1121(b) , Sept. 23, 1996 , 110 Stat. 2687 ]"
+title: "Section 2791 - Repealed. Pub. L. 104–201, div. A, title XI, § 1121(b), Sept. 23, 1996, 110 Stat. 2687]"
 usc_title: 10
 usc_section: "2791"
 chapter: 167
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2791"
-generated_at: "2026-11-23T21:25:32.671Z"
+generated_at: "2026-11-29T16:07:31.224Z"
 status: "repealed"
 ---
 
-# [§ 2791. Repealed. Pub. L. 104–201, div. A, title XI, § 1121(b) , Sept. 23, 1996 , 110 Stat. 2687 ]
+# [§ 2791. Repealed. Pub. L. 104–201, div. A, title XI, § 1121(b), Sept. 23, 1996, 110 Stat. 2687]
 
+
+## Notes
+
+Section, added Pub. L. 97–295, § 1(50)(C), Oct. 12, 1982, 96 Stat. 1299, related to establishment and duties of Defense Mapping Agency.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Oct. 1, 1996, see section 1124 of Pub. L. 104–201, set out as an Effective Date of 1996 Amendment note under section 193 of this title.

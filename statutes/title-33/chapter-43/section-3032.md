@@ -3,9 +3,9 @@ title: "Section 3032 - Service credit as deck officer or junior engineer for pro
 usc_title: 33
 usc_section: "3032"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 3032"
-generated_at: "2026-11-23T21:26:11.476Z"
+generated_at: "2026-11-29T16:08:06.804Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ For purposes of promotion, there shall be counted in addition to active commissi
 ## Source Credit
 
 *([Pub. L. 107–372, title II, § 232](https://www.govinfo.gov/link/plaw/107/public/372), Dec. 19, 2002, [116 Stat. 3088](https://www.govinfo.gov/link/statute/116/3088).)*
+
+## Notes
+
+Editorial Notes
+Codification Provisions similar to this section are contained in section 854a of this title.

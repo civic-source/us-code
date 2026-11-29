@@ -3,9 +3,9 @@ title: "Section 8508 - Relinquishment of Federal jurisdiction"
 usc_title: 38
 usc_section: "8508"
 chapter: 85
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 8508"
-generated_at: "2026-11-23T21:26:16.916Z"
+generated_at: "2026-11-29T16:08:11.151Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Subject to the provisions of this subchapter and to the extent necessary to effe
 ## Source Credit
 
 *([Pub. L. 85–857](https://www.govinfo.gov/link/plaw/85/public/857), Sept. 2, 1958, [72 Stat. 1259](https://www.govinfo.gov/link/statute/72/1259), § 5208; renumbered § 8508, [Pub. L. 102–40, title IV, § 402(b)(1)](https://www.govinfo.gov/link/plaw/102/public/40), May 7, 1991, [105 Stat. 238](https://www.govinfo.gov/link/statute/105/238); [Pub. L. 102–83, § 4(a)(3)](https://www.govinfo.gov/link/plaw/102/public/83), (4), Aug. 6, 1991, [105 Stat. 404](https://www.govinfo.gov/link/statute/105/404).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1991—Pub. L. 102–40 renumbered section 5208 of this title as this section. Pub. L. 102–83 substituted “Department” for “Veterans’ Administration” in two places.

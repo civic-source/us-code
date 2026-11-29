@@ -3,9 +3,9 @@ title: "Section 269f - International Bureau for the Protection of Industrial Pro
 usc_title: 22
 usc_section: "269f"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 269f"
-generated_at: "2026-11-23T21:25:58.336Z"
+generated_at: "2026-11-29T16:07:53.218Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Funds appropriated to the Secretary of State for “International Organizations 
 ## Source Credit
 
 *([Pub. L. 86–614](https://www.govinfo.gov/link/plaw/86/public/614), July 12, 1960, [74 Stat. 381](https://www.govinfo.gov/link/statute/74/381); [Pub. L. 88–69](https://www.govinfo.gov/link/plaw/88/public/69), July 19, 1963, [77 Stat. 82](https://www.govinfo.gov/link/statute/77/82); [Pub. L. 92–511](https://www.govinfo.gov/link/plaw/92/public/511), Oct. 20, 1972, [86 Stat. 918](https://www.govinfo.gov/link/statute/86/918); [Pub. L. 98–164, title I, § 112](https://www.govinfo.gov/link/plaw/98/public/164), Nov. 22, 1983, [97 Stat. 1019](https://www.govinfo.gov/link/statute/97/1019).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1983—Pub. L. 98–164 substituted provisions making appropriations available for the payment of expenses of the International Bureau for the Protection of Industrial Property for any year after 1981, for provisions authorizing appropriations for contributions for the support of the International Bureau of Intellectual Property for the period from July 1, 1950, through June 30, 1959, and for the payment by the United States of its share of the expenses of the Bureau. 1972—Subsec. (a). Pub. L. 92–511, § 1(1), substituted “International Bureau of Intellectual Property” for “International Bureau for the Protection of Industrial Property”. Subsec. (b). Pub. L. 92–511, § 1(2), substituted provisions authorizing appropriation of sums as determined under article 16(4) of the Paris Convention for the Protection of Industrial Property up to a maximum of 4.5 percent of the total expenses apportioned among member countries, for provisions authorizing appropriation of sums for payment by the United States of its proportionate share not exceeding $15,000 annually. 1963—Pub. L. 88–69 increased the limitation on the annual appropriation authorization from $7,250 to $15,000.
+Statutory Notes and Related Subsidiaries
+Annual Appropriations Annual appropriations to meet the obligations of membership in various international organizations were contained in acts listed in a note set out under section 269a of this title.

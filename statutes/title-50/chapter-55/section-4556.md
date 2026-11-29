@@ -3,9 +3,9 @@ title: "Section 4556 - Jurisdiction of courts; injunctions; venue; process; effe
 usc_title: 50
 usc_section: "4556"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 4556"
-generated_at: "2026-11-23T21:26:39.105Z"
+generated_at: "2026-11-29T16:08:29.090Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ status: "active"
 ## Source Credit
 
 *(Sept. 8, 1950, ch. 932, title VII, § 706, [64 Stat. 817](https://www.govinfo.gov/link/statute/64/817); July 31, 1951, ch. 275, title I, § 109(e), [65 Stat. 139](https://www.govinfo.gov/link/statute/65/139).)*
+
+## Notes
+
+Termination of Section For termination of section, see section 4564(a) of this title.
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning act Sept. 8, 1950, ch. 932, 64 Stat. 798, known as the Defense Production Act of 1950, which is classified principally to this chapter. For complete classification of this Act to the Code, see section 4501 of this title and Tables.
+Amendments 1951—Subsec. (a). Act July 31, 1951, broadened relief a court may grant when Government seeks to enjoin violations.
+Executive Documents
+Delegation of Functions Authority of President to implement the Defense Production Act of 1950 (this chapter) in this subchapter— (1) with respect to hoarding of health and medical resources necessary to respond to the spread of COVID–19 within the United States delegated to Secretary of Health and Human Services, see section 2(a)(ii) of Ex. Ord. 13910, Mar. 23, 2020, 85 F.R. 17001, set out as a note under section 4512 of this title; (2) with respect to responding to the spread of COVID–19 within the United States delegated to Secretary of Health and Human Services and Secretary of Homeland Security, see section 2(a) of Ex. Ord. No. 13911, Mar. 27, 2020, 85 F.R. 18403, set out as a note under section 4511 of this title; (3) in addition to the delegation of authority in Ex. Ord. No. 13911, delegated to Chief Executive Officer of the United States International Development Finance Corporation, see section 2 of Ex. Ord. No. 13922, May 14, 2020, 85 F.R. 30583, set out as a note under section 4532 of this title; and (4) with respect to addressing the national energy emergency declared under Ex. Ord. No. 14156, Jan. 20, 2025, 90 F.R. 8433, set out as a note under section 1621 of this title, delegated to the Chief Executive Officer of the United States International Development Finance Corporation, see section 6(d) of Ex. Ord. No. 14241, Mar. 20, 2025, 90 F.R. 13673, set out as a note under section 1601 of Title 30, Mineral Lands and Mining. Functions of President under this chapter relating to production, conservation, use, control, distribution, and allocation of energy, delegated to Secretary of Energy, see section 4 of Ex. Ord. No. 11790, June 25, 1974, 39 F.R. 23185, set out as a note under section 761 of Title 15, Commerce and Trade.

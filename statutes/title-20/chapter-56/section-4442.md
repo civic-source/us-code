@@ -3,16 +3,16 @@ title: "Section 4442 - Administrative provisions"
 usc_title: 20
 usc_section: "4442"
 chapter: 56
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 4442"
-generated_at: "2026-11-23T21:25:47.449Z"
+generated_at: "2026-11-29T16:07:44.582Z"
 status: "active"
 ---
 
 # § 4442. Administrative provisions
 
-- **(a)** The Secretary may award grants under this subchapter in installments, in advance, or by way of reimbursement and may make necessary adjustments in payments of grants on account of overpayments or underpayments.
-- **(b)**
+- **(a)** Payments The Secretary may award grants under this subchapter in installments, in advance, or by way of reimbursement and may make necessary adjustments in payments of grants on account of overpayments or underpayments.
+- **(b)** Recovery of overpayments
   - **(1)** If the Secretary or a court of competent jurisdiction finds that—
     - **(A)** any person—
       - **(i)** has—
@@ -20,10 +20,16 @@ status: "active"
         - **(II)** knowingly failed, or caused another to fail, to disclose a material fact; and
       - **(ii)** as a result of such action, has received any funds under this subchapter which such person would not have otherwise received, or
     - **(B)** any person misappropriates any funds paid by the Secretary under this subchapter,
+
+    such person shall be liable to repay the amount of such funds to the United States. Any such finding by the Secretary may be made only after an opportunity for a fair hearing.
+
   - **(2)** Any amount repaid under this subsection shall be returned to the general fund of the Treasury of the United States.
-- **(c)** Whoever—
+- **(c)** Penalties Whoever—
   - **(1)** makes a false statement of a material fact knowing it to be false, or knowingly fails to disclose a material fact, for the purpose of obtaining or increasing for such person or for any other person any payment of funds provided under this subchapter, or
   - **(2)** misappropriates any funds provided under this subchapter,
+
+  shall be fined not more than $1,000 or imprisoned for not more than one year, or both.
+
 
 ## Source Credit
 

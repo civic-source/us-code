@@ -3,15 +3,15 @@ title: "Section 1553 - Availability of appropriation accounts to pay obligations
 usc_title: 31
 usc_section: "1553"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 1553"
-generated_at: "2026-11-23T21:26:10.559Z"
+generated_at: "2026-11-29T16:08:04.929Z"
 status: "active"
 ---
 
 # § 1553. Availability of appropriation accounts to pay obligations
 
-- **(a)** After the end of the period of availability for obligation of a fixed appropriation account and before the closing of that account under section 1552(a) of this title , the account shall retain its fiscal-year identity and remain available for recording, adjusting, and liquidating obligations properly chargeable to that account.
+- **(a)** After the end of the period of availability for obligation of a fixed appropriation account and before the closing of that account under section 1552(a) of this title, the account shall retain its fiscal-year identity and remain available for recording, adjusting, and liquidating obligations properly chargeable to that account.
 - **(b)**
   - **(1)** Subject to the provisions of paragraph (2), after the closing of an account under section 1552(a) or 1555 of this title, obligations and adjustments to obligations that would have been properly chargeable to that account, both as to purpose and in amount, before closing and that are not otherwise chargeable to any current appropriation account of the agency may be charged to any current appropriation account of the agency available for the same purpose.
   - **(2)** The total amount of charges to an account under paragraph (1) may not exceed an amount equal to 1 percent of the total appropriations for that account.
@@ -29,7 +29,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1553(a) | 31:702(1st sentence). | July 25, 1956, ch. 727, § 2 , 70 Stat. 648 . |
+| 1553(a) | 31:702(1st sentence). | July 25, 1956, ch. 727, § 2, 70 Stat. 648. |
 | 1553(b) | 31:702(last sentence). |  |
 
 
@@ -46,3 +46,11 @@ July 25, 1956, ch. 727, § 2
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 936](https://www.govinfo.gov/link/statute/96/936); [Pub. L. 101–510, div. A, title XIV, § 1405(a)(1)](https://www.govinfo.gov/link/plaw/101/public/510), Nov. 5, 1990, [104 Stat. 1676](https://www.govinfo.gov/link/statute/104/1676).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 1553(a) 31:702(1st sentence). July 25, 1956, ch. 727, § 2, 70 Stat. 648. 1553(b) 31:702(last sentence). In subsection (a), the word “separately” is substituted for “as one fund” for clarity. The words “remains available until expended” are substituted for “shall be available without fiscal year limitation” for consistency in the revised title. In subsection (b), the words “Comptroller General” are substituted for “Comptroller General of the United States” and “General Accounting Office” for consistency. The words “affect the authority” are substituted for “abridge the existing authority” to eliminate unnecessary words. The words “settle claims and accounts” are substituted for “settle and adjust claims, demands, and accounts” for consistency with chapter 35 of the revised title.
+Editorial Notes
+Amendments 1990—Pub. L. 101–510 amended text generally. Prior to amendment, text read as follows: “(a) Each appropriation account established under section 1552 of this title is accounted for separately and remains available until expended to pay obligations chargeable against any appropriation from which the account is derived. “(b) Under regulations prescribed by the Comptroller General, obligations under subsection (a) of this section may be paid without prior action of the Comptroller General. However, this subchapter does not— “(1) relieve the Comptroller General of the duty to make decisions requested under law; or “(2) affect the authority of the Comptroller General to settle claims and accounts.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 1990 Amendment Amendment by Pub. L. 101–510 applicable to any appropriation account the obligated balance of which, on Nov. 5, 1990, has not been transferred under section 1552(a)(1) of this title, as in effect Nov. 4, 1990, with transitional provisions, see section 1405(b) of Pub. L. 101–510, set out as a note under section 1551 of this title.

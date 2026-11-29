@@ -3,16 +3,16 @@ title: "Section 6622 - Coordination of advanced manufacturing research and devel
 usc_title: 42
 usc_section: "6622"
 chapter: 79
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6622"
-generated_at: "2026-11-23T21:26:32.968Z"
+generated_at: "2026-11-29T16:08:23.383Z"
 status: "active"
 ---
 
 # § 6622. Coordination of advanced manufacturing research and development
 
-- **(a)** The Director shall establish or designate a Committee on Technology under the National Science and Technology Council. The Committee shall be responsible for planning and coordinating Federal programs and activities in advanced manufacturing research and development. In furtherance of the Committee’s work, the Committee shall consult with the National Economic Council.
-- **(b)** The Committee shall—
+- **(a)** Interagency Committee The Director shall establish or designate a Committee on Technology under the National Science and Technology Council. The Committee shall be responsible for planning and coordinating Federal programs and activities in advanced manufacturing research and development. In furtherance of the Committee’s work, the Committee shall consult with the National Economic Council.
+- **(b)** Responsibilities of Committee The Committee shall—
   - **(1)** coordinate the advanced manufacturing research and development programs and activities of the Federal agencies;
   - **(2)** establish goals and priorities for advanced manufacturing research and development that will strengthen United States manufacturing;
   - **(3)** work with industry organizations, Federal agencies, and Federally Funded Research and Development Centers not represented on the Committee, to identify and reduce regulatory, logistical, and fiscal barriers within the Federal government and State governments that inhibit United States manufacturing;
@@ -20,10 +20,10 @@ status: "active"
   - **(5)** identify technological, market, or business challenges that may best be addressed by public-private partnerships, and are likely to attract both participation and primary funding from industry;
   - **(6)** encourage the formation of public-private partnerships to respond to those challenges for transition to United States manufacturing; and
   - **(7)** develop and update a national strategic plan for advanced manufacturing in accordance with subsection (c).
-- **(c)**
-  - **(1)** The President shall submit to Congress, and publish on an Internet website that is accessible to the public, the strategic plan developed under paragraph (2).
-  - **(2)** The Committee shall develop, and update as required under paragraph (4), in coordination with the National Economic Council, a strategic plan to improve Government coordination and provide long-term guidance for Federal programs and activities in support of United States manufacturing competitiveness, including advanced manufacturing research and development.
-  - **(3)** The strategic plan described in paragraph (2) shall—
+- **(c)** National strategic plan for advanced manufacturing
+  - **(1)** In general The President shall submit to Congress, and publish on an Internet website that is accessible to the public, the strategic plan developed under paragraph (2).
+  - **(2)** Development The Committee shall develop, and update as required under paragraph (4), in coordination with the National Economic Council, a strategic plan to improve Government coordination and provide long-term guidance for Federal programs and activities in support of United States manufacturing competitiveness, including advanced manufacturing research and development.
+  - **(3)** Contents The strategic plan described in paragraph (2) shall—
     - **(A)** specify and prioritize near-term and long-term objectives, including research and development objectives, the anticipated time frame for achieving the objectives, and the metrics for use in assessing progress toward the objectives;
     - **(B)** describe the progress made in achieving the objectives from prior strategic plans, including a discussion of why specific objectives were not met;
     - **(C)** specify the role, including the programs and activities, of each relevant Federal agency in meeting the objectives of the strategic plan;
@@ -40,10 +40,19 @@ status: "active"
       - **(vii)** advanced manufacturing research and development undertaken by competing nations; and
       - **(viii)** the capabilities of the manufacturing workforce of competing nations; and
     - **(H)** elicit and consider the recommendations of a wide range of stakeholders, including representatives from diverse manufacturing companies, academia, and other relevant organizations and institutions.
-  - **(4)** Not later than May 1, 2018 , and not less frequently than once every 4 years thereafter, the President shall submit to Congress, and publish on an Internet website that is accessible to the public, an update of the strategic plan submitted under paragraph (1). Such updates shall be developed in accordance with the procedures set forth under this subsection.
-  - **(5)** In preparing the budget for a fiscal year under section 1105(a) of title 31 , the President shall include information regarding the consistency of the budget with the goals and recommendations included in the strategic plan developed under this subsection applying to that fiscal year.
-  - **(6)** The Advanced Manufacturing Partnership Steering Committee of the President’s Council of Advisors on Science and Technology shall provide input, perspective, and recommendations to assist in the development and updates of the strategic plan under this subsection.
+  - **(4)** Updates Not later than May 1, 2018, and not less frequently than once every 4 years thereafter, the President shall submit to Congress, and publish on an Internet website that is accessible to the public, an update of the strategic plan submitted under paragraph (1). Such updates shall be developed in accordance with the procedures set forth under this subsection.
+  - **(5)** Requirement to consider strategy in the budget In preparing the budget for a fiscal year under section 1105(a) of title 31, the President shall include information regarding the consistency of the budget with the goals and recommendations included in the strategic plan developed under this subsection applying to that fiscal year.
+  - **(6)** AMP steering committee input The Advanced Manufacturing Partnership Steering Committee of the President’s Council of Advisors on Science and Technology shall provide input, perspective, and recommendations to assist in the development and updates of the strategic plan under this subsection.
 
 ## Source Credit
 
 *([Pub. L. 111–358, title I, § 102](https://www.govinfo.gov/link/plaw/111/public/358), Jan. 4, 2011, [124 Stat. 3985](https://www.govinfo.gov/link/statute/124/3985); [Pub. L. 113–235, div. B, title VII, § 704](https://www.govinfo.gov/link/plaw/113/public/235), Dec. 16, 2014, [128 Stat. 2229](https://www.govinfo.gov/link/statute/128/2229).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the America COMPETES Reauthorization Act of 2010, also known as the America Creating Opportunities to Meaningfully Promote Excellence in Technology, Education, and Science Reauthorization Act of 2010, and not as part of the National Science and Technology Policy, Organization, and Priorities Act of 1976 which comprises this chapter.
+Amendments 2014—Subsec. (a). Pub. L. 113–235, § 704(1), inserted at end “In furtherance of the Committee’s work, the Committee shall consult with the National Economic Council.” Subsec. (b)(7). Pub. L. 113–235, § 704(2), added par. (7) and struck out former par. (7), which related to development and updating strategic plan to guide Federal programs and activities in support of advanced manufacturing research and development. Subsec. (c). Pub. L. 113–235, § 704(3), added subsec. (c) and struck out former subsec. (c). Prior to amendment, text read as follows: “Not later than 1 year after January 4, 2011, the Director shall transmit the strategic plan developed under subsection (b)(7) to the Senate Committee on Commerce, Science, and Transportation, and the House of Representatives Committee on Science and Technology, and shall transmit subsequent updates to those committees as appropriate.”
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Science and Technology of House of Representatives changed to Committee on Science, Space, and Technology of House of Representatives by House Resolution No. 5, One Hundred Twelfth Congress, Jan. 5, 2011.
+Definition For definition of “Director” as used in this section, see section 2 of Pub. L. 111–358, set out as a note under section 6621 of this title.

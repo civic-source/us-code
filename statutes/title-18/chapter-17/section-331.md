@@ -3,9 +3,9 @@ title: "Section 331 - Mutilation, diminution, and falsification of coins"
 usc_title: 18
 usc_section: "331"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 331"
-generated_at: "2026-11-23T21:25:43.959Z"
+generated_at: "2026-11-29T16:07:41.084Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever fraudulently alters, defaces, mutilates, impairs, diminishes, falsifies,
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 700](https://www.govinfo.gov/link/statute/62/700); July 16, 1951, ch. 226, § 1, [65 Stat. 121](https://www.govinfo.gov/link/statute/65/121); [Pub. L. 103–322, title XXXIII, § 330016(1)(I)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 279 (Mar. 4, 1909, ch. 321, § 165, 35 Stat. 1119). Mandatory punishment provision was rephrased in the alternative. Reference to persons causing or procuring was omitted as unnecessary in view of definition of “principal” in section 2 of this title. Changes were also made in phraseology.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $2,000”. 1951—Act July 16, 1951, made section applicable to minor coins (5-cent and 1-cent pieces), and to fraudulent alteration of coins.

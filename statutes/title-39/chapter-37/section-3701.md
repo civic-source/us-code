@@ -3,9 +3,9 @@ title: "Section 3701 - Purpose"
 usc_title: 39
 usc_section: "3701"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "39 U.S.C. § 3701"
-generated_at: "2026-11-23T21:26:12.798Z"
+generated_at: "2026-11-29T16:08:08.144Z"
 status: "active"
 ---
 

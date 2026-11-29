@@ -3,19 +3,25 @@ title: "Section 3005 - Number of authorized commissioned officers"
 usc_title: 33
 usc_section: "3005"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 3005"
-generated_at: "2026-11-23T21:26:11.474Z"
+generated_at: "2026-11-29T16:08:06.801Z"
 status: "active"
 ---
 
 # § 3005. Number of authorized commissioned officers
 
-- **(a)** The total number of authorized commissioned officers on the lineal list of the commissioned officer corps of the Administration shall not exceed 500.
-- **(b)** Officers serving in positions designated under section 3028 of this title and officers recalled from retired status or detailed to an agency other than the Administration—
+- **(a)** In general The total number of authorized commissioned officers on the lineal list of the commissioned officer corps of the Administration shall not exceed 500.
+- **(b)** Positions of importance and responsibility Officers serving in positions designated under section 3028 of this title and officers recalled from retired status or detailed to an agency other than the Administration—
   - **(1)** may not be counted in determining the total number of authorized officers on the lineal list under this section; and
   - **(2)** may not count against such number.
 
 ## Source Credit
 
 *([Pub. L. 107–372, title II, § 215](https://www.govinfo.gov/link/plaw/107/public/372), Dec. 19, 2002, [116 Stat. 3084](https://www.govinfo.gov/link/statute/116/3084); [Pub. L. 110–386, § 6](https://www.govinfo.gov/link/plaw/110/public/386), Oct. 10, 2008, [122 Stat. 4108](https://www.govinfo.gov/link/statute/122/4108); [Pub. L. 116–259, title I, § 102(a)](https://www.govinfo.gov/link/plaw/116/public/259), Dec. 23, 2020, [134 Stat. 1155](https://www.govinfo.gov/link/statute/134/1155).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 853a of this title prior to repeal by Pub. L. 107–372.
+Amendments 2020—Pub. L. 116–259 amended section generally. Prior to amendment, section related to number of authorized commissioned officers effective Oct. 1, 2009. 2008—Pub. L. 110–386 amended section generally. Prior to amendment, section read as follows: “There are authorized to be on the lineal list of the commissioned corps of the National Oceanic and Atmospheric Administration— “(1) 270 officers for fiscal year 2003; “(2) 285 officers for fiscal year 2004; and “(3) 299 officers for fiscal year 2005.”

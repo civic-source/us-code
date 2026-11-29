@@ -1,13 +1,17 @@
 ---
-title: "Section 1399 - Repealed. Pub. L. 97–357, title III, § 308(b) , Oct. 19, 1982 , 96 Stat. 1710"
+title: "Section 1399 - Repealed. Pub. L. 97–357, title III, § 308(b), Oct. 19, 1982, 96 Stat. 1710"
 usc_title: 48
 usc_section: "1399"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1399"
-generated_at: "2026-11-23T21:26:37.987Z"
+generated_at: "2026-11-29T16:08:26.193Z"
 status: "repealed"
 ---
 
-# § 1399. Repealed. Pub. L. 97–357, title III, § 308(b) , Oct. 19, 1982 , 96 Stat. 1710
+# § 1399. Repealed. Pub. L. 97–357, title III, § 308(b), Oct. 19, 1982, 96 Stat. 1710
 
+
+## Notes
+
+Section, acts July 3, 1930, ch. 847, § 8, 46 Stat. 948; July 1, 1932, ch. 370, § 1, 47 Stat. 565, made applicable to the Virgin Islands and the navigable waters thereof, certain provisions of Title 33, Navigation and Navigable Waters, relating to obstruction of navigable waters.

@@ -3,9 +3,9 @@ title: "Section 2092 - Investment of moneys in fund"
 usc_title: 50
 usc_section: "2092"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 2092"
-generated_at: "2026-11-23T21:26:38.958Z"
+generated_at: "2026-11-29T16:08:28.850Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Director may, with the approval of the Secretary of the Treasury, invest fro
 ## Source Credit
 
 *([Pub. L. 88–643, title II, § 262](https://www.govinfo.gov/link/plaw/88/public/643), as added [Pub. L. 102–496, title VIII, § 802](https://www.govinfo.gov/link/plaw/102/public/496), Oct. 24, 1992, [106 Stat. 3235](https://www.govinfo.gov/link/statute/106/3235).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 262 of Pub. L. 88–643, title II, Oct. 13, 1964, 78 Stat. 1052, related to investment of moneys in the fund and was set out as a note under section 403 of this title prior to the general amendment of Pub. L. 88–643 by section 802 of Pub. L. 102–496.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on first day of fourth month beginning after Oct. 24, 1992, see section 805 of Pub. L. 102–496, set out as a note under section 2001 of this title.

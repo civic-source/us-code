@@ -3,9 +3,9 @@ title: "Section 206 - Carriers’ liability for damages"
 usc_title: 47
 usc_section: "206"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 206"
-generated_at: "2026-11-23T21:26:35.938Z"
+generated_at: "2026-11-29T16:08:27.596Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In case any common carrier shall do, or cause or permit to be done, any act, mat
 ## Source Credit
 
 *(June 19, 1934, ch. 652, title II, § 206, [48 Stat. 1072](https://www.govinfo.gov/link/statute/48/1072).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning act June 19, 1934, ch. 652, 48 Stat. 1064, known as the Communications Act of 1934, which is classified principally to this chapter. For complete classification of this Act to the Code, see section 609 of this title and Tables.

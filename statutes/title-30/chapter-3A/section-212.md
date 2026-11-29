@@ -3,9 +3,9 @@ title: "Section 212 - Surveys; royalties; time payable; annual rentals; term of 
 usc_title: 30
 usc_section: "212"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 212"
-generated_at: "2026-11-23T21:26:00.374Z"
+generated_at: "2026-11-29T16:07:55.801Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Each lease shall describe the leased lands by the legal subdivisions of the publ
 ## Source Credit
 
 *(Feb. 25, 1920, ch. 85, § 10, [41 Stat. 440](https://www.govinfo.gov/link/statute/41/440); June 3, 1948, ch. 379, § 3, [62 Stat. 290](https://www.govinfo.gov/link/statute/62/290).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1948—Act June 3, 1948, amended section generally, omitting provisions relating to amount of lands in lease, and inserting provisions regarding royalties.

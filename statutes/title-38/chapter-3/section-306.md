@@ -3,9 +3,9 @@ title: "Section 306 - Under Secretary for Benefits"
 usc_title: 38
 usc_section: "306"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 306"
-generated_at: "2026-11-23T21:26:16.551Z"
+generated_at: "2026-11-29T16:08:10.649Z"
 status: "active"
 ---
 
@@ -22,7 +22,7 @@ status: "active"
     - **(B)** Two persons representing veterans served by the Veterans Benefits Administration.
     - **(C)** Two persons who have experience in the management of veterans benefits programs or programs of similar content and scope.
     - **(D)** The Deputy Secretary of Veterans Affairs.
-    - **(E)** The chairman of the Veterans’ Advisory Committee on Education formed under section 3692 of this title .
+    - **(E)** The chairman of the Veterans’ Advisory Committee on Education formed under section 3692 of this title.
     - **(F)** One person who has held the position of Under Secretary for Benefits (including service as Chief Benefits Director of the Veterans’ Administration), if the Secretary determines that it is desirable for such person to be a member of the commission.
   - **(3)** A commission established under this subsection shall recommend at least three individuals for appointment to the position of Under Secretary for Benefits. The commission shall submit all recommendations to the Secretary. The Secretary shall forward the recommendations to the President with any comments the Secretary considers appropriate. Thereafter, the President may request the commission to recommend additional individuals for appointment.
   - **(4)** The Assistant Secretary or Deputy Assistant Secretary of Veterans Affairs who performs personnel management and labor relations functions shall serve as the executive secretary of a commission established under this subsection.
@@ -30,3 +30,11 @@ status: "active"
 ## Source Credit
 
 *(Added and amended [Pub. L. 102–83](https://www.govinfo.gov/link/plaw/102/public/83), §§ 2(a), 4(a)(3), (4), Aug. 6, 1991, [105 Stat. 380](https://www.govinfo.gov/link/statute/105/380), 404; [Pub. L. 102–405, title III, § 302(c)(1)](https://www.govinfo.gov/link/plaw/102/public/405), Oct. 9, 1992, [106 Stat. 1984](https://www.govinfo.gov/link/statute/106/1984); [Pub. L. 103–446, title XII, § 1201(c)(2)](https://www.govinfo.gov/link/plaw/103/public/446), (e)(2), Nov. 2, 1994, [108 Stat. 4683](https://www.govinfo.gov/link/statute/108/4683), 4685; [Pub. L. 109–461, title II, § 210(b)](https://www.govinfo.gov/link/plaw/109/public/461), Dec. 22, 2006, [120 Stat. 3418](https://www.govinfo.gov/link/statute/120/3418).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 3(c) of Pub. L. 100–527, known as the Department of Veterans Affairs Act, prior to repeal by Pub. L. 102–83, § 3(3).
+Amendments 2006—Subsecs. (c), (d). Pub. L. 109–461 redesignated subsec. (d) as (c) and struck out former subsec. (c) which read as follows: “The Under Secretary for Benefits shall be appointed for a period of four years, with reappointment permissible for successive like periods. If the President removes the Under Secretary for Benefits before the completion of the term for which the Under Secretary for Benefits was appointed, the President shall communicate the reasons for the removal to Congress.” 1994—Subsec. (a). Pub. L. 103–446, § 1201(c)(2)(A), substituted “an Under Secretary” for “a Under Secretary”. Subsec. (d)(2)(F). Pub. L. 103–446, § 1201(c)(2)(B), (e)(2), substituted “Chief Benefits Director of the Veterans’ Administration)” for “Under Secretary for Benefits of the Department)” and “commission” for “Commission”. 1992—Pub. L. 102–405 substituted “Under Secretary for Benefits” for “Chief Benefits Director” wherever appearing. 1991—Subsec. (d)(2)(F). Pub. L. 102–83, § 4(a)(3), (4), substituted “Department” for “Veterans’ Administration”.
+Statutory Notes and Related Subsidiaries
+Change of Name Pub. L. 102–405, title III, § 302(b), Oct. 9, 1992, 106 Stat. 1984, provided that: “The position of Chief Benefits Director of the Department of Veterans Affairs is hereby redesignated as Under Secretary for Benefits of the Department of Veterans Affairs.”

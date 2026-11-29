@@ -3,9 +3,9 @@ title: "Section 12120 - Liquified gas tankers"
 usc_title: 46
 usc_section: "12120"
 chapter: 121
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 12120"
-generated_at: "2026-11-23T21:26:37.135Z"
+generated_at: "2026-11-29T16:08:27.030Z"
 status: "active"
 ---
 
@@ -13,12 +13,12 @@ status: "active"
 
 Notwithstanding any agreement with the United States Government, the Secretary may issue a certificate of documentation with a coastwise endorsement for a vessel to transport liquified natural gas or liquified petroleum gas to Puerto Rico from other ports in the United States, if the vessel—
 
-  - **(1)** is a foreign built vessel that was built before October 19, 1996 ; or
-  - **(2)** was documented under this chapter before that date, even if the vessel is placed under a foreign registry and subsequently redocumented under this chapter for operation under this section.
+- **(1)** is a foreign built vessel that was built before October 19, 1996; or
+- **(2)** was documented under this chapter before that date, even if the vessel is placed under a foreign registry and subsequently redocumented under this chapter for operation under this section.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 12120 | 46 App.:883 note. | Pub. L. 104–324, title VII, § 1120(f) , Oct. 19, 1996 , 110 Stat. 3978 . |
+| 12120 | 46 App.:883 note. | Pub. L. 104–324, title VII, § 1120(f), Oct. 19, 1996, 110 Stat. 3978. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,9 @@ Oct. 19, 1996
 ## Source Credit
 
 *([Pub. L. 109–304, § 5](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1504](https://www.govinfo.gov/link/statute/120/1504).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 12120 46 App.:883 note. Pub. L. 104–324, title VII, § 1120(f), Oct. 19, 1996, 110 Stat. 3978. The words “Notwithstanding section 27 of the Merchant Marine Act, 1920 (46 App. U.S.C. 883), section 12106 of title 46, United States Code, section 506 of the Merchant Marine Act, 1936 (46 App. U.S.C. 1156)” are omitted as unnecessary. The words “the Commonwealth of” are omitted as unnecessary and for consistency in the revised title.
+Editorial Notes
+Prior Provisions A prior section 12120, Pub. L. 98–89, Aug. 26, 1983, 97 Stat. 589; Pub. L. 100–710, title I, § 104(a)(4), Nov. 23, 1988, 102 Stat. 4750; Pub. L. 108–293, title IV, § 401, Aug. 9, 2004, 118 Stat. 1042; Pub. L. 109–241, title III, § 308, July 11, 2006, 120 Stat. 528, originally derived from section 65t of former Title 46, Shipping, related to reports, prior to the general amendment of this chapter by Pub. L. 109–304. See section 12139 of this title.

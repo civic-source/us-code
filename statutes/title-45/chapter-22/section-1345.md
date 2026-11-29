@@ -3,9 +3,9 @@ title: "Section 1345 - Effect on contracts"
 usc_title: 45
 usc_section: "1345"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "45 U.S.C. § 1345"
-generated_at: "2026-11-23T21:26:19.243Z"
+generated_at: "2026-11-29T16:08:14.444Z"
 status: "active"
 ---
 

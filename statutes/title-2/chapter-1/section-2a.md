@@ -3,9 +3,9 @@ title: "Section 2a - Reapportionment of Representatives; time and manner; existi
 usc_title: 2
 usc_section: "2a"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 2a"
-generated_at: "2026-11-23T21:25:21.106Z"
+generated_at: "2026-11-29T16:07:19.668Z"
 status: "active"
 ---
 
@@ -18,3 +18,12 @@ status: "active"
 ## Source Credit
 
 *(June 18, 1929, ch. 28, § 22, [46 Stat. 26](https://www.govinfo.gov/link/statute/46/26); Apr. 25, 1940, ch. 152, [54 Stat. 162](https://www.govinfo.gov/link/statute/54/162); Nov. 15, 1941, ch. 470, § 1, [55 Stat. 761](https://www.govinfo.gov/link/statute/55/761); [Pub. L. 104–186, title II, § 201](https://www.govinfo.gov/link/plaw/104/public/186), Aug. 20, 1996, [110 Stat. 1724](https://www.govinfo.gov/link/statute/110/1724).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1996—Subsec. (b). Pub. L. 104–186 struck out at end “; and in case of vacancies in the offices of both the Clerk and the Sergeant at Arms, or the absence or inability of both to act, such duty shall devolve upon the Doorkeeper of the House of Representatives”. 1941—Act Nov. 15, 1941, provided for reapportionment based on seventeenth and subsequent decennial censuses. 1940—Act Apr. 25, 1940, provided for reapportionment based on sixteenth decennial census.
+Statutory Notes and Related Subsidiaries
+Termination of Reporting Requirements For termination, effective May 15, 2000, of provisions of law requiring submittal to Congress of any annual, semiannual, or other regular periodic report listed in House Document No. 103–7 (in which the report required by subsec. (a) of this section is listed on page 17), see section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance.
+Constitutional Provisions Apportionment of Representatives among the several States, see Const. Art. I, § 2, cl. 3, and Amend. XIV, § 2.
+Temporary Increase in Membership Representation of States of Alaska and Hawaii in House of Representatives as not affecting basis of apportionment established by this section, see section 9 of Pub. L. 85–508, July 7, 1958, 72 Stat. 339, set out as a note preceding section 21 of Title 48, Territories and Insular Possessions, and section 8 of Pub. L. 86–3, Mar. 18, 1959, 73 Stat. 4, set out as a note preceding section 491 of Title 48.

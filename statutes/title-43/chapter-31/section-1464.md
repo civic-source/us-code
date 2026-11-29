@@ -3,9 +3,9 @@ title: "Section 1464 - Agents or attorneys representing claimants before departm
 usc_title: 43
 usc_section: "1464"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 1464"
-generated_at: "2026-11-23T21:26:19.839Z"
+generated_at: "2026-11-29T16:08:13.775Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary of the Interior may prescribe rules and regulations governing the 
 ## Source Credit
 
 *(July 4, 1884, ch. 181, § 5, [23 Stat. 101](https://www.govinfo.gov/link/statute/23/101).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 493 of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 6, 1966, 80 Stat. 378.
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out under section 1451 of this title.

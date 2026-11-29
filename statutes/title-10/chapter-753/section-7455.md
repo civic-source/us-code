@@ -3,9 +3,9 @@ title: "Section 7455 - Board of Visitors"
 usc_title: 10
 usc_section: "7455"
 chapter: 753
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 7455"
-generated_at: "2026-11-23T21:25:32.864Z"
+generated_at: "2026-11-29T16:07:31.566Z"
 status: "active"
 ---
 
@@ -36,7 +36,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 4355(a) 4355(b) | 10:1055. 10:1056 (1st sentence). 10:1056 (less 1st sentence). | June 29, 1948, ch. 714 , §§ 1–6, 62 Stat. 1094 ; June 30, 1954, ch. 432, § 732 , 68 Stat. 356 . |
+| 4355(a) 4355(b) | 10:1055. 10:1056 (1st sentence). 10:1056 (less 1st sentence). | June 29, 1948, ch. 714, §§ 1–6, 62 Stat. 1094; June 30, 1954, ch. 432, § 732, 68 Stat. 356. |
 | 4355(c) | 10:1057. |  |
 | 4355(d) | 10:1058. |  |
 | 4355(e) | 10:1059(a). |  |
@@ -74,3 +74,11 @@ June 30, 1954, ch. 432, § 732
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 245, § 4355; [Pub. L. 96–579, § 13(a)](https://www.govinfo.gov/link/plaw/96/public/579), Dec. 23, 1980, [94 Stat. 3369](https://www.govinfo.gov/link/statute/94/3369); [Pub. L. 104–106, div. A, title X, § 1061(e)(2)](https://www.govinfo.gov/link/plaw/104/public/106), title XV, § 1502(a)(12), Feb. 10, 1996, [110 Stat. 443](https://www.govinfo.gov/link/statute/110/443), 503; [Pub. L. 106–65, div. A, title X, § 1067(1)](https://www.govinfo.gov/link/plaw/106/public/65), Oct. 5, 1999, [113 Stat. 774](https://www.govinfo.gov/link/statute/113/774); renumbered § 7455, [Pub. L. 115–232, div. A, title VIII, § 808(c)(1)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1839](https://www.govinfo.gov/link/statute/132/1839); [Pub. L. 117–81, div. A, title V](https://www.govinfo.gov/link/plaw/117/public/81), §§ 554(a), 555(a), Dec. 27, 2021, [135 Stat. 1738](https://www.govinfo.gov/link/statute/135/1738); [Pub. L. 118–159, div. A, title V, § 558(a)](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 1898](https://www.govinfo.gov/link/statute/138/1898); [Pub. L. 119–60, div. A, title V, § 557(a)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 879](https://www.govinfo.gov/link/statute/139/879).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 4355(a) 4355(b) 10:1055. 10:1056 (1st sentence). 10:1056 (less 1st sentence). June 29, 1948, ch. 714, §§ 1–6, 62 Stat. 1094; June 30, 1954, ch. 432, § 732, 68 Stat. 356. 4355(c) 10:1057. 4355(d) 10:1058. 4355(e) 10:1059(a). 4355(f) 10:1059(b). 4355(g) 10:1059(c). 4355(h) 10:1060. In subsections (a) and (b), the word “designated” is substituted for the word “appointed” to make it clear that the positions described are not constitutional offices. Subsection (b) is substituted for 10:1056(e) (2d sentence). In subsection (c), the words “during the term for which such member was appointed” and “Such successor shall be appointed * * * who died or resigned” are omitted as surplusage. In subsection (g), the words “as it may deem necessary or advisable effectuate the duties imposed upon it by the provisions of sections 1055–1060 of this title” are omitted as surplusage. In subsection (h), the words “called for consultation by the Board in connection with the business of the Board” are omitted as surplusage.
+Editorial Notes
+Amendments 2025—Subsec. (a)(8). Pub. L. 119–60 substituted “two other members” for “one other member”. 2024—Subsec. (a). Pub. L. 118–159, § 558(a)(1), added subsec. (a) and struck out former subsec. (a) which related to membership of Board of Visitors. Subsec. (f). Pub. L. 118–159, § 558(a)(2), inserted “and the Committees on Armed Services of the Senate and House of Representatives” after “the President” in two places. 2021—Subsec. (b). Pub. L. 117–81, § 554(a), substituted “is appointed by the President” for “is appointed”. Subsec. (i). Pub. L. 117–81, § 555(a), added subsec. (i). 2018—Pub. L. 115–232 renumbered section 4355 of this title as this section. 1999—Subsec. (a)(3). Pub. L. 106–65, substituted “Committee on Armed Services” for “Committee on National Security”. 1996—Subsec. (a)(3). Pub. L. 104–106, § 1502(a)(12), substituted “National Security” for “Armed Services”. Subsec. (h). Pub. L. 104–106, § 1061(e)(2), struck out “is entitled to not more than $5 a day and” after “each adviser”. 1980—Subsec. (b). Pub. L. 96–579 required member whose term of office had expired to continue service until appointment of a successor.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

@@ -3,9 +3,9 @@ title: "Section 60 - Hunting or fishing prohibited"
 usc_title: 16
 usc_section: "60"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 60"
-generated_at: "2026-11-23T21:25:51.371Z"
+generated_at: "2026-11-29T16:07:46.565Z"
 status: "active"
 ---
 

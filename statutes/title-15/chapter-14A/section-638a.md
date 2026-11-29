@@ -1,13 +1,17 @@
 ---
-title: "Section 638a - Repealed. Pub. L. 119–83, § 10 ( l ), Apr. 13, 2026 , 140 Stat. 769"
+title: "Section 638a - Repealed. Pub. L. 119–83, § 10(l), Apr. 13, 2026, 140 Stat. 769"
 usc_title: 15
 usc_section: "638a"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 638a"
-generated_at: "2026-11-23T21:25:39.677Z"
+generated_at: "2026-11-29T16:07:38.095Z"
 status: "repealed"
 ---
 
-# § 638a. Repealed. Pub. L. 119–83, § 10 ( l ), Apr. 13, 2026 , 140 Stat. 769
+# § 638a. Repealed. Pub. L. 119–83, § 10(l), Apr. 13, 2026, 140 Stat. 769
 
+
+## Notes
+
+Section, Pub. L. 112–81, div. E, title LI, § 5142, Dec. 31, 2011, 125 Stat. 1854, related to GAO study of the impact of requirements relating to venture capital operating company, hedge fund, and private equity firm involvement conducted by the Comptroller General of the United States.

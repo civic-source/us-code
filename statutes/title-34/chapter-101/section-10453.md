@@ -3,17 +3,17 @@ title: "Section 10453 - Tribal Deputy"
 usc_title: 34
 usc_section: "10453"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 10453"
-generated_at: "2026-11-23T21:26:09.664Z"
+generated_at: "2026-11-29T16:08:05.624Z"
 status: "active"
 ---
 
 # § 10453. Tribal Deputy
 
-- **(a)** There is established in the Office on Violence Against Women a Deputy Director for Tribal Affairs.
-- **(b)**
-  - **(1)** The Deputy Director shall under the guidance and authority of the Director of the Office on Violence Against Women—
+- **(a)** Establishment There is established in the Office on Violence Against Women a Deputy Director for Tribal Affairs.
+- **(b)** Duties
+  - **(1)** 1 1 So in original. No par. (2) has been enacted. In general The Deputy Director shall under the guidance and authority of the Director of the Office on Violence Against Women—
     - **(A)** oversee and manage the administration of grants to and contracts with Indian tribes, tribal courts, tribal organizations, or tribal nonprofit organizations;
     - **(B)** ensure that, if a grant under this Act or a contract pursuant to such a grant is made to an organization to perform services that benefit more than 1 Indian tribe, the approval of each Indian tribe to be benefitted shall be a prerequisite to the making of the grant or letting of the contract;
     - **(C)** coordinate development of Federal policy, protocols, and guidelines on matters relating to violence against Indian women;
@@ -23,9 +23,9 @@ status: "active"
     - **(G)** maintain a liaison with the judicial branches of Federal, State, and tribal governments on matters relating to violence against Indian women;
     - **(H)** support enforcement of tribal protection orders and implementation of full faith and credit educational projects and comity agreements between Indian tribes and States; and
     - **(I)** ensure that adequate tribal technical assistance that is developed and provided by entities having expertise in tribal law, customary practices, and Federal Indian law is made available to Indian tribes, tribal courts, tribal organizations, and tribal nonprofit organizations for all programs relating to violence against Indian women.
-- **(c)**
-  - **(1)** The Deputy Director shall ensure that a portion of the tribal set-aside funds from any grant awarded under this Act, the Violence Against Women Act of 1994 (title IV of Public Law 103–322 ; 108 Stat. 1902 ), or the Violence Against Women Act of 2000 (division B of Public Law 106–386 ; 114 Stat. 1491 ) is used to enhance the capacity of Indian tribes to address the safety of Indian women.
-  - **(2)** The Deputy Director shall ensure that some portion of the tribal set-aside funds from any grant made under this subchapter is used to hold offenders accountable through—
+- **(c)** Authority
+  - **(1)** In general The Deputy Director shall ensure that a portion of the tribal set-aside funds from any grant awarded under this Act, the Violence Against Women Act of 1994 (title IV of Public Law 103–322; 108 Stat. 1902), or the Violence Against Women Act of 2000 (division B of Public Law 106–386; 114 Stat. 1491) is used to enhance the capacity of Indian tribes to address the safety of Indian women.
+  - **(2)** Accountability The Deputy Director shall ensure that some portion of the tribal set-aside funds from any grant made under this subchapter is used to hold offenders accountable through—
     - **(A)** enhancement of the response of Indian tribes to crimes of domestic violence, dating violence, sexual assault, and stalking against Indian women, including legal services for victims and Indian-specific offender programs;
     - **(B)** development and maintenance of tribal domestic violence shelters or programs for battered Indian women, including sexual assault services, that are based upon the unique circumstances of the Indian women to be served;
     - **(C)** development of tribal educational awareness programs and materials;
@@ -35,3 +35,14 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 90–351, title I, § 2016](https://www.govinfo.gov/link/plaw/90/public/351), formerly § 2008, as added [Pub. L. 109–162, title IX, § 907](https://www.govinfo.gov/link/plaw/109/public/162), Jan. 5, 2006, [119 Stat. 3082](https://www.govinfo.gov/link/statute/119/3082); renumbered § 2016 and amended [Pub. L. 109–271, § 7(a)(1)(B)](https://www.govinfo.gov/link/plaw/109/public/271), (C), (4), Aug. 12, 2006, [120 Stat. 763](https://www.govinfo.gov/link/statute/120/763), 764.)*
+
+## Notes
+
+1 So in original. No par. (2) has been enacted.
+2 See References in Text note below.
+Editorial Notes
+References in Text This Act, referred to in subsecs. (b)(1)(B) and (c)(1), is Pub. L. 90–351, June 19, 1968, 82 Stat. 197, known as the Omnibus Crime Control and Safe Streets Act of 1968. For complete classification of this Act to the Code, see Short Title of 1968 Act note set out under section 10101 of this title and Tables. Section 20126 of this title, referred to in subsec. (b)(1)(E), was in the original “section 903” and was translated as meaning section 903 of Pub. L. 109–162, to reflect the probable intent of Congress, because there is no section 903 of Pub. L. 90–351. The Violence Against Women Act of 1994, referred to in subsec. (c)(1), is title IV of Pub. L. 103–322, Sept. 13, 1994, 108 Stat. 1902. For complete classification of this Act to the Code, see Short Title of 1994 Act note set out under section 10101 of this title and Tables. The Violence Against Women Act of 2000, referred to in subsec. (c)(1), is div. B of Pub. L. 106–386, Oct. 28, 2000, 114 Stat. 1491. For complete classification of this Act to the Code, see Short Title of 2000 Act note set out under section 10101 of this title and Tables.
+Codification Section was formerly classified to section 3796gg–11 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Amendments 2006—Subsec. (b)(1)(I). Pub. L. 109–271, § 7(a)(4), inserted “that is developed and provided by entities having expertise in tribal law, customary practices, and Federal Indian law” after “technical assistance”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section not effective until the beginning of fiscal year 2007, see section 4 of Pub. L. 109–162, set out as an Effective Date of 2006 Amendment note under section 10261 of this title.

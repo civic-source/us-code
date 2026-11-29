@@ -3,19 +3,19 @@ title: "Section 3115 - Youth employment policies and programs"
 usc_title: 15
 usc_section: "3115"
 chapter: 58
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 3115"
-generated_at: "2026-11-23T21:25:39.964Z"
+generated_at: "2026-11-29T16:07:38.410Z"
 status: "active"
 ---
 
 # § 3115. Youth employment policies and programs
 
-- **(a)** The Congress finds and declares—
+- **(a)** Congressional findings The Congress finds and declares—
   - **(1)** That 1 1 So in original. Probably should not be capitalized. serious unemployment and economic disadvantage of a unique nature exist among youths even under generally favorable economic conditions;
   - **(2)** that this group constitutes a substantial portion of the Nation’s unemployment, and that this significantly contributes to crime, alcoholism and drug abuse, and other social and economic problems; and
   - **(3)** that many youths have special employment needs and problems which, if not promptly addressed, will substantially contribute to more severe unemployment problems in the long run.
-- **(b)** To the extent deemed necessary in fulfillment of the purposes of this chapter, the President shall improve and expand existing youth employment programs, recommending legislation where required. In formulating any such program, the President shall—
+- **(b)** Improvement and expansion To the extent deemed necessary in fulfillment of the purposes of this chapter, the President shall improve and expand existing youth employment programs, recommending legislation where required. In formulating any such program, the President shall—
   - **(1)** include provisions designed to fully coordinate youth employment activities with other employment and training programs;
   - **(2)** develop a smoother transition from school to work;
   - **(3)** prepare disadvantaged and other youths with employability handicaps for regular self-sustaining employment;
@@ -25,3 +25,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 95–523, title II, § 205](https://www.govinfo.gov/link/plaw/95/public/523), Oct. 27, 1978, [92 Stat. 1901](https://www.govinfo.gov/link/statute/92/1901).)*
+
+## Notes
+
+1 So in original. Probably should not be capitalized.
+2 So in original. The semicolon probably should be a period.
+Editorial Notes
+References in Text For definition of “this chapter”, referred to in subsec. (b), see References in Text note set out under section 3102 of this title.

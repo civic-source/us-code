@@ -3,9 +3,9 @@ title: "Section 214 - Use of surface of other public lands; acreage; forest land
 usc_title: 30
 usc_section: "214"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 214"
-generated_at: "2026-11-23T21:26:00.374Z"
+generated_at: "2026-11-29T16:07:55.801Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The holder of any lease or permit issued under the provisions of sections 211 to
 ## Source Credit
 
 *(Feb. 25, 1920, ch. 85, § 12, [41 Stat. 441](https://www.govinfo.gov/link/statute/41/441); June 3, 1948, ch. 379, § 5, [62 Stat. 291](https://www.govinfo.gov/link/statute/62/291); [Pub. L. 86–391, § 1(b)](https://www.govinfo.gov/link/plaw/86/public/391), Mar. 18, 1960, [74 Stat. 8](https://www.govinfo.gov/link/statute/74/8).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1960—Pub. L. 86–391 substituted “lease or permit” for “lease” in two places. 1948—Act June 3, 1948, increased lands to be used from 40 to 80 acres, excepted national forest lands from its provisions, and substituted “The holder of any lease issued under the provisions of sections 211 to 214 of this title”, “public lands not a part of his lease”, and “or convenient for the extraction” for “Any qualified applicant to whom the Secretary of the Interior may grant a lease to develop and extract phosphates, or phosphate rock, under the provisions of this chapter”, “lands”, and “for the proper prospecting for or development, extraction”, respectively.

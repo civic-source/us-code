@@ -3,26 +3,26 @@ title: "Section 3292 - Partnerships to build capacity in international agricultu
 usc_title: 7
 usc_section: "3292"
 chapter: 64
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 3292"
-generated_at: "2026-11-23T21:25:28.328Z"
+generated_at: "2026-11-29T16:07:26.472Z"
 status: "active"
 ---
 
 # § 3292. Partnerships to build capacity in international agricultural research, extension, and teaching
 
-- **(a)** In this section:
-  - **(1)** The terms “1862 Institution”, “1890 Institution”, and “1994 Institution” have the meanings given the terms in section 7601 of this title .
-  - **(2)** The term “covered Institution” means—
+- **(a)** Definitions In this section:
+  - **(1)** 1862 Institution; 1890 Institution; 1994 Institution The terms “1862 Institution”, “1890 Institution”, and “1994 Institution” have the meanings given the terms in section 7601 of this title.
+  - **(2)** Covered Institution The term “covered Institution” means—
     - **(A)** an 1862 Institution;
     - **(B)** an 1890 Institution;
     - **(C)** a 1994 Institution;
     - **(D)** an NLGCA Institution;
     - **(E)** a Hispanic-serving agricultural college or university; and
     - **(F)** a cooperating forestry school.
-  - **(3)** The term “developing country” means a country, as determined by the Secretary using a gross national income per capita test selected by the Secretary.
-  - **(4)** The term “international partner institution” means an agricultural higher education institution in a developing country that is performing, or desiring to perform, activities similar to agricultural research, extension, and teaching activities carried out through covered Institutions in the United States.
-- **(b)** The Secretary may promote cooperation and coordination between covered Institutions and international partner institutions through—
+  - **(3)** Developing country The term “developing country” means a country, as determined by the Secretary using a gross national income per capita test selected by the Secretary.
+  - **(4)** International partner institution The term “international partner institution” means an agricultural higher education institution in a developing country that is performing, or desiring to perform, activities similar to agricultural research, extension, and teaching activities carried out through covered Institutions in the United States.
+- **(b)** Authority of the Secretary The Secretary may promote cooperation and coordination between covered Institutions and international partner institutions through—
   - **(1)** improving extension by—
     - **(A)** encouraging the exchange of research materials and results between covered Institutions and international partner institutions;
     - **(B)** facilitating the broad dissemination of agricultural research through extension; and
@@ -38,11 +38,16 @@ status: "active"
   - **(6)** providing support for the internationalization of resident instruction programs of covered Institutions;
   - **(7)** establishing a program, to be coordinated by the Director of the National Institute of Food and Agriculture and the Administrator of the Foreign Agricultural Service, to place interns from covered Institutions in, or in service to benefit, developing countries; and
   - **(8)** establishing a program to provide fellowships to students at covered Institutions to study at foreign agricultural colleges and universities.
-- **(c)** The Secretary shall enhance the linkages among covered Institutions, the Federal Government, international research centers, counterpart research, extension, and teaching agencies and institutions in developed countries and developing countries—
+- **(c)** Enhancing linkages The Secretary shall enhance the linkages among covered Institutions, the Federal Government, international research centers, counterpart research, extension, and teaching agencies and institutions in developed countries and developing countries—
   - **(1)** to carry out the activities described in subsection (b); and
   - **(2)** to make a substantial contribution to the cause of improved food and agricultural progress throughout the world.
-- **(d)** There is authorized to be appropriated to carry out this section $10,000,000 for each of fiscal years 2019 through 2023.
+- **(d)** Authorization of appropriations There is authorized to be appropriated to carry out this section $10,000,000 for each of fiscal years 2019 through 2023.
 
 ## Source Credit
 
 *([Pub. L. 95–113, title XIV, § 1458A](https://www.govinfo.gov/link/plaw/95/public/113), as added [Pub. L. 115–334, title VII, § 7123](https://www.govinfo.gov/link/plaw/115/public/334), Dec. 20, 2018, [132 Stat. 4792](https://www.govinfo.gov/link/statute/132/4792).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3292, Pub. L. 95–113, title XIV, § 1458A, as added Pub. L. 99–198, title XIV, § 1419(a), Dec. 23, 1985, 99 Stat. 1550; amended Pub. L. 101–624, title XVI, § 1613(c), (d)(2), Nov. 28, 1990, 104 Stat. 3726, related to grants to States for international trade development centers, prior to repeal by Pub. L. 104–127, title VIII, § 856, Apr. 4, 1996, 110 Stat. 1172.

@@ -3,9 +3,9 @@ title: "Section 5329 - Staff commentaries"
 usc_title: 31
 usc_section: "5329"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 5329"
-generated_at: "2026-11-23T21:26:10.626Z"
+generated_at: "2026-11-29T16:08:05.041Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 The Secretary shall—
 
-  - **(1)** publish all written rulings interpreting this subchapter; and
-  - **(2)** annually issue a staff commentary on the regulations issued under this subchapter.
+- **(1)** publish all written rulings interpreting this subchapter; and
+- **(2)** annually issue a staff commentary on the regulations issued under this subchapter.
 
 ## Source Credit
 

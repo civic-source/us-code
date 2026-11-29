@@ -3,9 +3,9 @@ title: "Section 739 - Senate and House document rooms; superintendents"
 usc_title: 44
 usc_section: "739"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 739"
-generated_at: "2026-11-23T21:26:18.382Z"
+generated_at: "2026-11-29T16:08:14.108Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ There shall be one document room of the Senate and one of the House of Represent
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1254](https://www.govinfo.gov/link/statute/82/1254); [Pub. L. 104–186, title II, § 223(5)](https://www.govinfo.gov/link/plaw/104/public/186), Aug. 20, 1996, [110 Stat. 1751](https://www.govinfo.gov/link/statute/110/1751).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 165 (Jan. 12, 1895, ch. 23, § 60, 28 Stat. 610; Mar. 3, 1901, ch. 830, § 1, 31 Stat. 962).
+Editorial Notes
+Amendments 1996—Pub. L. 104–186 substituted “Clerk” for “Doorkeeper”.

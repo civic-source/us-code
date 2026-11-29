@@ -3,25 +3,25 @@ title: "Section 50902 - Best practices and support"
 usc_title: 34
 usc_section: "50902"
 chapter: 509
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 50902"
-generated_at: "2026-11-23T21:26:09.855Z"
+generated_at: "2026-11-29T16:08:05.793Z"
 status: "active"
 ---
 
 # § 50902. Best practices and support
 
-- **(a)** In this section:
-  - **(1)** The term “first responder” has the meaning given the term “public safety officer” in section 10284 of this title .
-  - **(2)** The term “first responder agency” means a Federal, State, local, or Tribal agency that employs or otherwise engages the services of a first responder.
-  - **(3)** The term “peer support counseling program” means a program provided by a first responder agency that provides counseling services from a peer support specialist to a first responder of the first responder agency.
-  - **(4)** The term “peer support participant” means a first responder who receives counseling services from a peer support specialist.
-  - **(5)** The term “peer support specialist” means a first responder who—
+- **(a)** Definitions In this section:
+  - **(1)** First responder The term “first responder” has the meaning given the term “public safety officer” in section 10284 of this title.
+  - **(2)** First responder agency The term “first responder agency” means a Federal, State, local, or Tribal agency that employs or otherwise engages the services of a first responder.
+  - **(3)** Peer support counseling program The term “peer support counseling program” means a program provided by a first responder agency that provides counseling services from a peer support specialist to a first responder of the first responder agency.
+  - **(4)** Peer support participant The term “peer support participant” means a first responder who receives counseling services from a peer support specialist.
+  - **(5)** Peer support specialist The term “peer support specialist” means a first responder who—
     - **(A)** has received training in—
       - **(i)** peer support counseling; and
       - **(ii)** providing emotional and moral support to first responders who have been involved in or exposed to an emotionally traumatic experience in the course of the duties of those first responders; and
     - **(B)** is designated by a first responder agency to provide the services described in subparagraph (A).
-- **(b)** Not later than 2 years after November 18, 2021 , the Attorney General, in coordination with the Secretary of Health and Human Services, shall develop a report on best practices and professional standards for peer support counseling programs for first responder agencies that includes—
+- **(b)** Report on best practices Not later than 2 years after November 18, 2021, the Attorney General, in coordination with the Secretary of Health and Human Services, shall develop a report on best practices and professional standards for peer support counseling programs for first responder agencies that includes—
   - **(1)** advice on—
     - **(A)** establishing and operating peer support counseling programs; and
     - **(B)** training and certifying peer support specialists;
@@ -32,7 +32,7 @@ status: "active"
     - **(A)** the different types of peer support counseling programs in use by first responder agencies;
     - **(B)** any differences in peer support counseling programs offered across categories of first responders; and
     - **(C)** the important role senior first responders play in supporting access to mental health resources.
-- **(c)** The Attorney General shall support and encourage the implementation of peer support counseling programs in first responder agencies by—
+- **(c)** Implementation The Attorney General shall support and encourage the implementation of peer support counseling programs in first responder agencies by—
   - **(1)** making the report developed under subsection (b) publicly available on the website of the Department of Justice; and
   - **(2)** providing a list of peer support specialist training programs on the website of the Department of Justice.
 

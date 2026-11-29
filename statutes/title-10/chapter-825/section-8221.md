@@ -3,9 +3,9 @@ title: "Section 8221 - Chaplains: divine services"
 usc_title: 10
 usc_section: "8221"
 chapter: 825
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8221"
-generated_at: "2026-11-23T21:25:32.897Z"
+generated_at: "2026-11-29T16:07:31.625Z"
 status: "active"
 ---
 
@@ -17,10 +17,10 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 6031(a) | 34 U.S.C. 95 . | R.S. 1397. |
-| 6031(b) | 34 U.S.C. 266 (1st sentence). | May 5, 1950, ch. 169, § 7(d) , 64 Stat. 146 . |
-| 6031(c) | 34 U.S.C. 266 (2d sentence). | May 5, 1950, ch. 169, § 7(e) , 64 Stat. 146 . |
-| 6031(d) | 34 U.S.C. 96 . | R.S. 1398. |
+| 6031(a) | 34 U.S.C. 95. | R.S. 1397. |
+| 6031(b) | 34 U.S.C. 266 (1st sentence). | May 5, 1950, ch. 169, § 7(d), 64 Stat. 146. |
+| 6031(c) | 34 U.S.C. 266 (2d sentence). | May 5, 1950, ch. 169, § 7(e), 64 Stat. 146. |
+| 6031(d) | 34 U.S.C. 96. | R.S. 1398. |
 
 
 Historical and Revision Notes
@@ -52,3 +52,12 @@ May 5, 1950, ch. 169, § 7(e)
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 378, § 6031; [Pub. L. 86–140](https://www.govinfo.gov/link/plaw/86/public/140), Aug. 7, 1959, [73 Stat. 288](https://www.govinfo.gov/link/statute/73/288); renumbered § 8221, [Pub. L. 115–232, div. A, title VIII, § 807(b)(7)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1834](https://www.govinfo.gov/link/statute/132/1834).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 6031(a) 34 U.S.C. 95. R.S. 1397. 6031(b) 34 U.S.C. 266 (1st sentence). May 5, 1950, ch. 169, § 7(d), 64 Stat. 146. 6031(c) 34 U.S.C. 266 (2d sentence). May 5, 1950, ch. 169, § 7(e), 64 Stat. 146. 6031(d) 34 U.S.C. 96. R.S. 1398. In subsection (c) the words “and in the Marine Corps” are added to execute the definition of “Navy” in section 1, article 1, of the Act of May 5, 1950, ch. 169, 64 Stat. 146.
+Editorial Notes
+Prior Provisions A prior section 8221, ct Aug. 10, 1956, ch. 1041, 70A Stat. 502, related to authorized strength of Air Force Reserve, prior to repeal by Pub. L. 103–337, div. A, title XVI, § 1662(a)(3), Oct. 5, 1994, 108 Stat. 2988. See section 12001 of this title.
+Amendments 2018—Pub. L. 115–232 renumbered section 6031 of this title as this section. 1959—Subsec. (d). Pub. L. 86–140 repealed subsec. (d) which required each chaplain to report annually to the Secretary of the Navy the official services performed by him.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

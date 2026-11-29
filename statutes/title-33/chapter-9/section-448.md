@@ -3,9 +3,9 @@ title: "Section 448 - Return of permit; penalty for failure to return"
 usc_title: 33
 usc_section: "448"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 448"
-generated_at: "2026-11-23T21:26:11.304Z"
+generated_at: "2026-11-29T16:08:06.520Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Every permit issued in accordance with the provisions of sections 443 to 448 of 
 ## Source Credit
 
 *(June 29, 1888, ch. 496, § 3, [25 Stat. 209](https://www.govinfo.gov/link/statute/25/209); Aug. 18, 1894, ch. 299, § 3, [28 Stat. 360](https://www.govinfo.gov/link/statute/28/360); May 28, 1908, ch. 212, § 8, [35 Stat. 428](https://www.govinfo.gov/link/statute/35/428).)*
+
+## Notes
+
+Editorial Notes
+References in Text Sections 443 to 448 of this title, referred to in text, were in the original “this section of this Act”, meaning section 3 of act June 29, 1888, which enacted sections 443 to 448 of this title. The provision of section 3 relating to issuance of permits is classified to section 443 of this title.
+Codification Section was enacted as part of section 3 of act June 29, 1888. Said section 3 of act June 29, 1888 enacted sections 443 to 448 of this title. See Codification note set out under section 443 of this title.

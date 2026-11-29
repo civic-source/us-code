@@ -3,19 +3,19 @@ title: "Section 3105 - Elements of the defense acquisition system: performance a
 usc_title: 10
 usc_section: "3105"
 chapter: 205
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 3105"
-generated_at: "2026-11-23T21:25:32.714Z"
+generated_at: "2026-11-29T16:07:31.291Z"
 status: "active"
 ---
 
 # § 3105. Elements of the defense acquisition system: performance assessments
 
-- **(a)** The Secretary of Defense, acting through the Under Secretary of Defense for Acquisition and Sustainment, the Director of Procurement and Acquisition Policy, and the Director of the Office of Performance Assessment and Root Cause Analysis, shall issue guidance, with detailed implementation instructions, for the Department of Defense to provide for periodic independent performance assessments of elements of the defense acquisition system for the purpose of—
+- **(a)** Performance Assessments Required.— The Secretary of Defense, acting through the Under Secretary of Defense for Acquisition and Sustainment, the Director of Procurement and Acquisition Policy, and the Director of the Office of Performance Assessment and Root Cause Analysis, shall issue guidance, with detailed implementation instructions, for the Department of Defense to provide for periodic independent performance assessments of elements of the defense acquisition system for the purpose of—
   - **(1)** determining the extent to which such elements of the defense acquisition system deliver value to the Department of Defense, taking into consideration the performance elements identified in subsection (b);
   - **(2)** assisting senior officials of the Department of Defense in identifying and developing lessons learned from best practices and shortcomings in the performance of such elements of the defense acquisition system; and
-  - **(3)** assisting senior officials of the Department of Defense in developing acquisition workforce excellence under section 1701a of this title .
-- **(b)**
+  - **(3)** assisting senior officials of the Department of Defense in developing acquisition workforce excellence under section 1701a of this title.
+- **(b)** Areas Considered in Performance Assessments.—
   - **(1)** Each performance assessment conducted pursuant to subsection (a) shall consider, at a minimum—
     - **(A)** the extent to which acquisitions conducted by the element of the defense acquisition system under review meet applicable cost, schedule, and performance objectives; and
     - **(B)** the staffing and quality of the acquisition workforce and the effectiveness of the management of the acquisition workforce, including workforce incentives and career paths.
@@ -37,7 +37,7 @@ status: "active"
       - **(ii)** the extent of contract disputes, the reasons for such disputes, and the extent to which they have been successfully addressed;
       - **(iii)** the appropriate consideration of long-term sustainment and energy efficiency objectives; and
       - **(iv)** the appropriate use of integrated testing.
-- **(c)** The guidance issued pursuant to subsection (a) shall ensure that each element of the defense acquisition system is subject to a performance assessment under this section not less often than once every four years, and shall address, at a minimum—
+- **(c)** Contents of Guidance.— The guidance issued pursuant to subsection (a) shall ensure that each element of the defense acquisition system is subject to a performance assessment under this section not less often than once every four years, and shall address, at a minimum—
   - **(1)** the designation of elements of the defense acquisition system that are subject to performance assessment at an organizational level that ensures such assessments can be performed in an efficient and integrated manner;
   - **(2)** the frequency with which such performance assessments should be conducted;
   - **(3)** goals, standards, tools, and metrics for use in conducting performance assessments;
@@ -47,12 +47,13 @@ status: "active"
   - **(7)** procedures for developing and disseminating lessons learned from performance assessments; and
   - **(8)** procedures for ensuring that information from performance assessments are retained electronically and are provided in a timely manner to the Under Secretary of Defense for Acquisition and Sustainment and the Director of the Office of Performance Assessment and Root Cause Analysis as needed to assist them in performing their responsibilities under this section.
 
-Performance Assessments Required
-
-Areas Considered in Performance Assessments
-
-Contents of Guidance
-
 ## Source Credit
 
 *(Added [Pub. L. 111–383, div. A, title VIII, § 861(a)](https://www.govinfo.gov/link/plaw/111/public/383), Jan. 7, 2011, [124 Stat. 4289](https://www.govinfo.gov/link/statute/124/4289), § 2548; amended [Pub. L. 112–239, div. A, title X, § 1076(d)(5)](https://www.govinfo.gov/link/plaw/112/public/239), (f)(30), Jan. 2, 2013, [126 Stat. 1951](https://www.govinfo.gov/link/statute/126/1951), 1953; [Pub. L. 115–91, div. A, title X, § 1081(a)(41)](https://www.govinfo.gov/link/plaw/115/public/91), Dec. 12, 2017, [131 Stat. 1596](https://www.govinfo.gov/link/statute/131/1596); [Pub. L. 116–92, div. A, title IX, § 902(79)](https://www.govinfo.gov/link/plaw/116/public/92), Dec. 20, 2019, [133 Stat. 1553](https://www.govinfo.gov/link/statute/133/1553); renumbered § 3105 and amended [Pub. L. 116–283, div. A, title XVIII, § 1808(a)(2)](https://www.govinfo.gov/link/plaw/116/public/283), (b)(3), (c)(1)(A), (2), Jan. 1, 2021, [134 Stat. 4159](https://www.govinfo.gov/link/statute/134/4159), 4160.)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Pub. L. 116–283, § 1808(a)(2), (c)(2), renumbered section 2548 of this title as this section and substituted “Elements of the defense acquisition system: performance assessments” for “Performance assessments of the defense acquisition system” in section catchline. Subsec. (b)(2)(B)(i). Pub. L. 116–283, § 1808(b)(3), substituted “sections 3701 through 3708” for “section 2306a”. Subsecs. (d), (e). Pub. L. 116–283, § 1808(c)(1)(A), transferred subsecs. (d) and (e) of this section to section 3106 of this title. 2019—Subsecs. (a), (c)(8). Pub. L. 116–92 substituted “Under Secretary of Defense for Acquisition and Sustainment” for “Under Secretary of Defense for Acquisition, Technology, and Logistics”. 2017—Subsec. (e). Pub. L. 115–91 substituted “Requirement” for “Requirements” in heading, struck out introductory provisions “Beginning with fiscal year 2012—”, substituted “The annual report prepared by the Secretary” for “(1) the annual report prepared by the Secretary”, and struck out par. (2) which read as follows: “the annual report prepared by the Director of the Office of Performance Assessment and Root Cause Analysis pursuant to section 2438(f) of this title shall include information on the activities undertaken by the Department pursuant to such section, including a summary of significant findings or recommendations arising out of performance assessments.” 2013—Subsec. (a). Pub. L. 112–239, § 1076(f)(30)(A)(i), substituted “The Secretary” for “Not later than 180 days after the date of the enactment of the Ike Skelton National Defense Authorization Act for Fiscal Year 2011, the Secretary” in introductory provisions. Subsec. (a)(3). Pub. L. 112–239, § 1076(f)(30)(A)(ii), inserted period at end. Subsec. (d). Pub. L. 112–239, § 1076(f)(30)(B), inserted “and” after “Government Performance” in heading and substituted “The” for “Beginning with fiscal year 2012, the” in text. Subsec. (e)(1). Pub. L. 112–239, § 1076(f)(30)(C), struck out “, United States Code,” after “title 31”. Subsec. (e)(2). Pub. L. 112–239, § 1076(d)(5), substituted “section 2438(f) of this title” for “section 103(f) of the Weapon Systems Acquisition Reform Act of 2009 (10 U.S.C. 2430 note),”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2021 Amendment Amendment by Pub. L. 116–283 effective Jan. 1, 2022, with additional provisions for delayed implementation and applicability of existing law, see section 1801(d) of Pub. L. 116–283, set out as a note preceding section 3001 of this title.

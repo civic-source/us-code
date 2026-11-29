@@ -3,15 +3,15 @@ title: "Section 1704A - Independent assessments of health care delivery systems 
 usc_title: 38
 usc_section: "1704A"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 1704A"
-generated_at: "2026-11-23T21:26:16.621Z"
+generated_at: "2026-11-29T16:08:10.756Z"
 status: "active"
 ---
 
 # § 1704A. Independent assessments of health care delivery systems and management processes
 
-- **(a)**
+- **(a)** Independent Assessments.—
   - **(1)** Not less frequently than once every 10 years, the Secretary shall enter into one or more contracts with a private sector entity or entities described in subsection (d) to conduct an independent assessment of the hospital care, medical services, and other health care furnished by the Department.
   - **(2)** Each assessment required under paragraph (1) shall address each of the following:
     - **(A)** Current and projected demographics and unique health care needs of the patient population served by the Department.
@@ -42,50 +42,41 @@ status: "active"
       - **(ii)** The use by the Department of group purchasing arrangements to purchase pharmaceuticals, medical and surgical supplies, medical devices, and health care-related services.
       - **(iii)** The strategy and systems used by the Department to distribute pharmaceuticals, medical and surgical supplies, medical devices, and health care-related services to Veterans Integrated Service Networks and medical facilities of the Department.
     - **(K)** The competency of Department leadership with respect to culture, accountability, reform readiness, leadership development, physician alignment, employee engagement, succession planning, and performance management.
-    - **(L)** The effectiveness of the authorities and programs of the Department to educate and train health personnel pursuant to section 7302 of this title .
+    - **(L)** The effectiveness of the authorities and programs of the Department to educate and train health personnel pursuant to section 7302 of this title.
     - **(M)** The conduct of medical and prosthetic research of the Department.
     - **(N)** The provision of assistance by the Department to Federal agencies and personnel involved in responding to a disaster or emergency.
     - **(O)** Such additional matters as may be determined relevant by the Secretary.
-- **(b)** The private sector entity or entities carrying out an assessment pursuant to subsection (a) shall complete such assessment not later than 18 months after entering into the contract described in such paragraph.
-- **(c)** To the extent practicable, the private sector entity or entities carrying out an assessment pursuant to subsection (a) shall—
+- **(b)** Timing.— The private sector entity or entities carrying out an assessment pursuant to subsection (a) shall complete such assessment not later than 18 months after entering into the contract described in such paragraph.
+- **(c)** Leveraging of Existing Data and Contracts.— To the extent practicable, the private sector entity or entities carrying out an assessment pursuant to subsection (a) shall—
   - **(1)** make maximum use of existing data that has been compiled by the Department, compiled for the Department, or purchased by the Department, including data that has been collected for—
-    - **(A)** the performance of quadrennial market assessments under section 7330C of this title ;
-    - **(B)** the quarterly publication of information on staffing and vacancies with respect to the Veterans Health Administration pursuant to section 505 of the VA MISSION Act of 2018 ( Public Law 115–182 ; 38 U.S.C. 301 note); and
-    - **(C)** the conduct of annual audits pursuant to section 3102 of the Johnny Isakson and David P. Roe, M.D. Veterans Health Care and Benefits Improvement Act of 2020 ( Public Law 116–315 ; 38 U.S.C. 1701 note).
+    - **(A)** the performance of quadrennial market assessments under section 7330C of this title;
+    - **(B)** the quarterly publication of information on staffing and vacancies with respect to the Veterans Health Administration pursuant to section 505 of the VA MISSION Act of 2018 (Public Law 115–182; 38 U.S.C. 301 note); and
+    - **(C)** the conduct of annual audits pursuant to section 3102 of the Johnny Isakson and David P. Roe, M.D. Veterans Health Care and Benefits Improvement Act of 2020 (Public Law 116–315; 38 U.S.C. 1701 note).
   - **(2)** maximize the use of existing contracts and other agreements of the Department for studies, analysis, data collection, or research in order to efficiently fulfill the requirements of this section.
-- **(d)** A private sector entity described in this subsection is a private entity that—
+- **(d)** Private Sector Entities Described.— A private sector entity described in this subsection is a private entity that—
   - **(1)** has experience and proven outcomes in optimizing the performance of national health care delivery systems, including the Veterans Health Administration, other federal health care systems, and systems in the private, non-profit, or public health care sector;
   - **(2)** specializes in implementing large-scale organizational and cultural transformations, especially with respect to health care delivery systems; and
   - **(3)** is not currently under contract with the Department to provide direct or indirect patient care or related clinical care services or supplies under the laws administered by the Secretary.
-- **(e)**
+- **(e)** Program Integrator.—
   - **(1)** If the Secretary enters into contracts with more than one private sector entity under subsection (a) with respect to a single assessment under such subsection, the Secretary shall designate one such entity as the program integrator.
   - **(2)** The program integrator designated pursuant to paragraph (1) shall be responsible for coordinating the outcomes of the assessments conducted by the private sector entities pursuant to such contracts.
-- **(f)**
+- **(f)** Reports.—
   - **(1)**
     - **(A)** Not later than 60 days after completing an assessment pursuant to subsection (a), the private sector entity or entities carrying out such assessment shall submit to the Secretary and the Committee on Veterans’ Affairs of the Senate and the Committee on Veterans’ Affairs of the House of Representatives a report on the findings and recommendations of the private sector entity or entities with respect to such assessment.
     - **(B)** Each report under subparagraph (A) with respect to an assessment shall include an identification of the following:
       - **(i)** Any changes with respect to the matters included in such assessment since the date that is the later of the following:
-        - **(I)** The date on which the independent assessment under section 201 of the Veterans Access, Choice, and Accountability Act of 2014 ( Public Law 113–146 ; 38 U.S.C. 1701 note) was completed.
+        - **(I)** The date on which the independent assessment under section 201 of the Veterans Access, Choice, and Accountability Act of 2014 (Public Law 113–146; 38 U.S.C. 1701 note) was completed.
         - **(II)** The date on which the last assessment under subsection (a) was completed.
       - **(ii)** Any recommendations regarding matters to be covered by subsequent assessments under subsection (a), including any additional matters to include for assessment or previously assessed matters to exclude.
   - **(2)** Not later than 30 days after receiving a report under paragraph (1), the Secretary shall publish such report in the Federal Register and on a publicly accessible internet website of the Department.
   - **(3)** Not later than 90 days after receiving a report under paragraph (1), the Secretary shall submit to the Committee on Veterans’ Affairs of the Senate and the Committee on Veterans’ Affairs of the House of Representatives a report outlining the feasibility and advisability of implementing the recommendations made by the private sector entity or entities in such report received, including an identification of the timeline, cost, and any legislative authorities necessary for such implementation.
-- **(g)** The requirement to enter into contracts under subsection (a) shall terminate on December 31, 2055 .
-
-Independent Assessments
-
-Timing
-
-Leveraging of Existing Data and Contracts
-
-Private Sector Entities Described
-
-Program Integrator
-
-Reports
-
-Sunset
+- **(g)** Sunset.— The requirement to enter into contracts under subsection (a) shall terminate on December 31, 2055.
 
 ## Source Credit
 
 *(Added [Pub. L. 117–328, div. U, title I, § 194(a)](https://www.govinfo.gov/link/plaw/117/public/328), Dec. 29, 2022, [136 Stat. 5440](https://www.govinfo.gov/link/statute/136/5440).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Deadline for Initial Assessment Pub. L. 117–328, div. U, title I, § 194(c), Dec. 29, 2022, 136 Stat. 5444, provided that: “The initial assessment under section 1704A of title 38, United States Code, as added by subsection (a), shall be completed by not later than December 31, 2025.”

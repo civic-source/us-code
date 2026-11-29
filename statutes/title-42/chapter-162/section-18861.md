@@ -3,26 +3,26 @@ title: "Section 18861 - Office of Clean Energy Demonstrations"
 usc_title: 42
 usc_section: "18861"
 chapter: 162
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 18861"
-generated_at: "2026-11-23T21:26:33.854Z"
+generated_at: "2026-11-29T16:08:24.121Z"
 status: "active"
 ---
 
 # § 18861. Office of Clean Energy Demonstrations
 
-- **(a)** In this section:
-  - **(1)** The term “covered project” means a demonstration project of the Department that—
+- **(a)** Definitions In this section:
+  - **(1)** Covered project The term “covered project” means a demonstration project of the Department that—
     - **(A)** receives or is eligible to receive funding from the Secretary; and
     - **(B)** is authorized under—
       - **(i)** this division; or
-      - **(ii)** the Energy Act of 2020 ( Public Law 116–260 ; 134 Stat. 1182 ). 1 1 See References in Text note below.
-  - **(2)** The term “program” means the program established under subsection (b).
-- **(b)** The Secretary, in coordination with the heads of relevant program offices of the Department, including the Office of Technology Transitions, the Loan Program Office, and all applied program offices, shall establish a program to conduct project management and oversight of covered projects, including by—
+      - **(ii)** the Energy Act of 2020 (Public Law 116–260; 134 Stat. 1182).1 1 See References in Text note below.
+  - **(2)** Program The term “program” means the program established under subsection (b).
+- **(b)** Establishment The Secretary, in coordination with the heads of relevant program offices of the Department, including the Office of Technology Transitions, the Loan Program Office, and all applied program offices, shall establish a program to conduct project management and oversight of covered projects, including by—
   - **(1)** conducting evaluations of proposals for covered projects before the selection of a covered project for funding;
   - **(2)** conducting independent oversight of the execution of a covered project after funding has been awarded for that covered project; and
   - **(3)** ensuring a balanced portfolio of investments in covered projects.
-- **(c)** The Secretary shall appoint a head of the program who shall, in coordination with the heads of relevant program offices of the Department—
+- **(c)** Duties The Secretary shall appoint a head of the program who shall, in coordination with the heads of relevant program offices of the Department—
   - **(1)** evaluate proposals for covered projects, including scope, technical specifications, maturity of design, funding profile, estimated costs, proposed schedule, proposed technical and financial milestones, and potential for commercial success based on economic and policy projections;
   - **(2)** develop independent cost estimates for a proposal for a covered project, if appropriate;
   - **(3)** recommend to the head of a program office of the Department, as appropriate, whether to fund a proposal for a covered project;
@@ -31,23 +31,33 @@ status: "active"
     - **(A)** evaluating the progress of a covered project based on the proposed schedule and technical and financial milestones; and
     - **(B)** providing the evaluations under subparagraph (A) to the Secretary; and
   - **(6)** assess the lessons learned in overseeing covered projects and implement improvements in the process of evaluating and overseeing covered projects.
-- **(d)** To carry out the program, the Secretary may hire appropriate personnel, including by using the authorities in section 19321 of this title , to perform the duties of the program.
-- **(e)** The Secretary may solicit, select, and manage covered projects directly through the program.
-- **(f)** Should an ongoing covered project receive an unfavorable review under subsection (c)(5), the Secretary or their designee may cease funding the covered project and reallocate the remaining funds to new or existing covered projects carried out by that program office.
-- **(g)** In carrying out the program, the head of the program shall coordinate with—
+- **(d)** Employees To carry out the program, the Secretary may hire appropriate personnel, including by using the authorities in section 19321 of this title, to perform the duties of the program.
+- **(e)** Additional authority The Secretary may solicit, select, and manage covered projects directly through the program.
+- **(f)** Project termination Should an ongoing covered project receive an unfavorable review under subsection (c)(5), the Secretary or their designee may cease funding the covered project and reallocate the remaining funds to new or existing covered projects carried out by that program office.
+- **(g)** Coordination In carrying out the program, the head of the program shall coordinate with—
   - **(1)** project management and acquisition management entities with the Department, including the Office of Project Management; and
   - **(2)** professional organizations in project management, construction, cost estimation, and other relevant fields.
-- **(h)**
-  - **(1)** In accordance with section 16391a of this title , the Secretary shall include in each updated technology transfer execution plan submitted under subsection (h)(2) of section 16391 of this title information on the implementation of and progress made under the program, including, for the year covered by the report—
+- **(h)** Reports
+  - **(1)** Report by Secretary In accordance with section 16391a of this title, the Secretary shall include in each updated technology transfer execution plan submitted under subsection (h)(2) of section 16391 of this title information on the implementation of and progress made under the program, including, for the year covered by the report—
     - **(A)** the covered projects under the purview of the program; and
     - **(B)** the review of each covered project carried out under subsection (c)(5).
-  - **(2)** Not later than 3 years after November 15, 2021 , the Comptroller General of the United States shall submit to the Committee on Energy and Natural Resources of the Senate and the Committee on Science, Space, and Technology of the House of Representatives a report evaluating the operation of the program, including—
+  - **(2)** Report by Comptroller General Not later than 3 years after November 15, 2021, the Comptroller General of the United States shall submit to the Committee on Energy and Natural Resources of the Senate and the Committee on Science, Space, and Technology of the House of Representatives a report evaluating the operation of the program, including—
     - **(A)** a description of the processes and procedures used by the program to evaluate proposals of covered projects and the oversight of covered projects; and
     - **(B)** any recommended changes in the program, including changes to—
       - **(i)** the processes and procedures described in subparagraph (A); and
       - **(ii)** the structure of the program, for the purpose of better carrying out the program.
-- **(i)**
+- **(i)** Omitted
 
 ## Source Credit
 
 *([Pub. L. 117–58, div. D, title XII, § 41201](https://www.govinfo.gov/link/plaw/117/public/58), Nov. 15, 2021, [135 Stat. 1130](https://www.govinfo.gov/link/statute/135/1130); [Pub. L. 117–167, div. B, title VI, § 10723](https://www.govinfo.gov/link/plaw/117/public/167), Aug. 9, 2022, [136 Stat. 1709](https://www.govinfo.gov/link/statute/136/1709).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text This division, referred to in subsec. (a)(1)(B)(i), is div. D of Pub. L. 117–58, Nov. 15, 2021, 135 Stat. 923, which enacted this chapter and enacted and amended numerous other sections and notes in the Code. For complete classification of div. D to the Code, see Tables. The Energy Act of 2020, referred to in subsec. (a)(1)(B)(ii), is div. Z of Pub. L. 116–260, Dec. 27, 2020, 134 Stat. 2418. For complete classification of div. Z to the Code, see Short Title of 2020 Amendment note under section 17001 of this title and Tables.
+Codification Section is comprised of section 41201 of div. D of Pub. L. 117–58. Subsec. (g) (now subsec. (i)) of section 41201 of div. D of Pub. L. 117–58 amended section 16391 of this title.
+Amendments 2022—Subsec. (b). Pub. L. 117–167, § 10723(1), inserted “including the Office of Technology Transitions, the Loan Program Office, and all applied program offices,” after “Department,” in introductory provisions. Subsec. (d). Pub. L. 117–167, § 10723(2), inserted “, including by using the authorities in section 19321 of this title,” after “personnel”. Subsecs. (e) to (i). Pub. L. 117–167, § 10723(3)–(5), added subsecs. (e) and (f), redesignated former subsecs. (e) to (g) as (g) to (i), respectively, and in introductory provisions of subsec. (h)(1), as redesignated, substituted “In accordance with section 16391a of this title, the Secretary” for “The Secretary”.
+Statutory Notes and Related Subsidiaries
+Wage Rate Requirements For provisions relating to rates of wages to be paid to laborers and mechanics on projects for construction, alteration, or repair work funded under div. D or an amendment by div. D of Pub. L. 117–58, including authority of Secretary of Labor, see section 18851 of this title.

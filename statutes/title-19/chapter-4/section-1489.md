@@ -1,13 +1,19 @@
 ---
-title: "Section 1489 - Repealed. Pub. L. 87–456, title III, § 301(a) , May 24, 1962 , 76 Stat. 75"
+title: "Section 1489 - Repealed. Pub. L. 87–456, title III, § 301(a), May 24, 1962, 76 Stat. 75"
 usc_title: 19
 usc_section: "1489"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1489"
-generated_at: "2026-11-23T21:25:42.714Z"
+generated_at: "2026-11-29T16:07:42.376Z"
 status: "repealed"
 ---
 
-# § 1489. Repealed. Pub. L. 87–456, title III, § 301(a) , May 24, 1962 , 76 Stat. 75
+# § 1489. Repealed. Pub. L. 87–456, title III, § 301(a), May 24, 1962, 76 Stat. 75
 
+
+## Notes
+
+Section, acts June 17, 1930, ch. 497, title IV, § 489, 46 Stat. 725; Aug. 8, 1953, ch. 397, § 18(b), 67 Stat. 517, related to entry of antique furniture at designated ports.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal For effective date of repeal, see section 501(a) of Pub. L. 87–456, set out as an Effective Date of Tariff Classification Act of 1962 note preceding section 1202 of this title.

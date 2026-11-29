@@ -3,9 +3,9 @@ title: "Section 9635 - Coordination with other development agencies"
 usc_title: 22
 usc_section: "9635"
 chapter: 103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 9635"
-generated_at: "2026-11-23T21:25:58.783Z"
+generated_at: "2026-11-29T16:07:54.010Z"
 status: "active"
 ---
 

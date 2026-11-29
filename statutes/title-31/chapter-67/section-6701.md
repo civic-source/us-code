@@ -3,86 +3,58 @@ title: "Section 6701 - Payments to local governments"
 usc_title: 31
 usc_section: "6701"
 chapter: 67
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 6701"
-generated_at: "2026-11-23T21:26:10.645Z"
+generated_at: "2026-11-29T16:08:05.064Z"
 status: "active"
 ---
 
 # § 6701. Payments to local governments
 
-- **(a)**
-  - **(1)** The Secretary shall pay to each unit of general local government which qualifies for a payment under this chapter an amount equal to the sum of any amounts allocated to the government under this chapter for each payment period. The Secretary shall pay such amount out of the Local Government Fiscal Assistance Fund under section 6702.
-  - **(2)** Amounts paid to a unit of general local government under this section shall be used by that unit for carrying out one or more programs of the unit related to—
+- **(a)** Payment and Use.—
+  - **(1)** Payment.— The Secretary shall pay to each unit of general local government which qualifies for a payment under this chapter an amount equal to the sum of any amounts allocated to the government under this chapter for each payment period. The Secretary shall pay such amount out of the Local Government Fiscal Assistance Fund under section 6702.
+  - **(2)** Use.— Amounts paid to a unit of general local government under this section shall be used by that unit for carrying out one or more programs of the unit related to—
     - **(A)** education to prevent crime;
     - **(B)** substance abuse treatment to prevent crime; or
     - **(C)** job programs to prevent crime.
-  - **(3)** Programs funded under this title shall be coordinated with other existing Federal programs to meet the overall needs of communities that benefit from funds received under this section.
-- **(b)** The Secretary shall pay each amount allocated under this chapter to a unit of general local government for a payment period by the later of 90 days after the date the amount is available or the first day of the payment period provided that the unit of general local government has provided the Secretary with the assurances required by section 6703(d).
-- **(c)**
-  - **(1)** Subject to paragraph (2), the Secretary shall adjust a payment under this chapter to a unit of general local government to the extent that a prior payment to the government was more or less than the amount required to be paid.
-  - **(2)** The Secretary may increase or decrease under this subsection a payment to a unit of local government only if the Secretary determines the need for the increase or decrease, or the unit requests the increase or decrease, within one year after the end of the payment period for which the payment was made.
-- **(d)** The Secretary may reserve a percentage of not more than 2 percent of the amount under this section for a payment period for all units of general local government in a State if the Secretary considers the reserve is necessary to ensure the availability of sufficient amounts to pay adjustments after the final allocation of amounts among the units of general local government in the State.
-- **(e)**
-  - **(1)** A unit of general local government shall repay to the Secretary, by not later than 15 months after receipt from the Secretary, any amount that is—
+  - **(3)** Coordination.— Programs funded under this title shall be coordinated with other existing Federal programs to meet the overall needs of communities that benefit from funds received under this section.
+- **(b)** Timing of Payments.— The Secretary shall pay each amount allocated under this chapter to a unit of general local government for a payment period by the later of 90 days after the date the amount is available or the first day of the payment period provided that the unit of general local government has provided the Secretary with the assurances required by section 6703(d).
+- **(c)** Adjustments.—
+  - **(1)** In general.— Subject to paragraph (2), the Secretary shall adjust a payment under this chapter to a unit of general local government to the extent that a prior payment to the government was more or less than the amount required to be paid.
+  - **(2)** Considerations.— The Secretary may increase or decrease under this subsection a payment to a unit of local government only if the Secretary determines the need for the increase or decrease, or the unit requests the increase or decrease, within one year after the end of the payment period for which the payment was made.
+- **(d)** Reservation for Adjustments.— The Secretary may reserve a percentage of not more than 2 percent of the amount under this section for a payment period for all units of general local government in a State if the Secretary considers the reserve is necessary to ensure the availability of sufficient amounts to pay adjustments after the final allocation of amounts among the units of general local government in the State.
+- **(e)** Repayment of Unexpended Amounts.—
+  - **(1)** Repayment required.— A unit of general local government shall repay to the Secretary, by not later than 15 months after receipt from the Secretary, any amount that is—
     - **(A)** paid to the unit from amounts appropriated under the authority of this section; and
     - **(B)** not expended by the unit within one year after receipt from the Secretary.
-  - **(2)** If the amount required to be repaid is not repaid, the Secretary shall reduce payments in future payment periods accordingly.
-  - **(3)** Amounts received by the Secretary as repayments under this subsection shall be deposited in the Local Government Fiscal Assistance Fund for future payments to units of general local government.
-- **(f)**
-  - **(1)** Of amounts paid to a unit of general local government under this chapter for a payment period, not less than 10 percent of the total combined amounts obligated by the unit for contracts and subcontracts shall be expended with—
+  - **(2)** Penalty for failure to repay.— If the amount required to be repaid is not repaid, the Secretary shall reduce payments in future payment periods accordingly.
+  - **(3)** Deposit of amounts repaid.— Amounts received by the Secretary as repayments under this subsection shall be deposited in the Local Government Fiscal Assistance Fund for future payments to units of general local government.
+- **(f)** Expenditure With Disadvantaged Business Enterprises.—
+  - **(1)** General rule.— Of amounts paid to a unit of general local government under this chapter for a payment period, not less than 10 percent of the total combined amounts obligated by the unit for contracts and subcontracts shall be expended with—
     - **(A)** small business concerns controlled by socially and economically disadvantaged individuals and women;
     - **(B)** historically Black colleges and universities and colleges and universities having a student body in which more than 20 percent of the students are Hispanic Americans or Native Americans; and
     - **(C)** qualified HUBZone small business concerns.
-  - **(2)** Paragraph (1) shall not apply to amounts paid to a unit of general local government to the extent the unit determines that the paragraph does not apply through a process that provides for public participation.
-  - **(3)** For purposes of this subsection—
+  - **(2)** Exception.— Paragraph (1) shall not apply to amounts paid to a unit of general local government to the extent the unit determines that the paragraph does not apply through a process that provides for public participation.
+  - **(3)** Definitions.— For purposes of this subsection—
     - **(A)** the term “small business concern” has the meaning such term has under section 3 of the Small Business Act;
     - **(B)** the term “socially and economically disadvantaged individuals” has the meaning such term has under section 8(d) of the Small Business Act and relevant subcontracting regulations promulgated pursuant to that section; and
-    - **(C)** the term “qualified HUBZone small business concern” has the meaning given that term in section 3(p) 1 1 See References in Text note below. of the Small Business Act ( 15 U.S.C. 632 ( o ) 2 2 So in original. Probably should be “632(p)”. ).
-- **(g)**
-  - **(1)** Funds made available under this chapter to units of local government shall not be used to supplant State or local funds, but will be used to increase the amount of funds that would, in the absence of funds under this chapter, be made available from State or local sources.
-  - **(2)** The total level of funding available to a unit of local government for accounts serving eligible purposes under this chapter in the fiscal year immediately preceding receipt of a grant under this chapter shall be designated the “base level account” for the fiscal year in which a grant is received. Grants under this chapter in a given fiscal year shall be reduced on a dollar for dollar basis to the extent that a unit of local government reduces its base level account in that fiscal year.
-
-Payment and Use.—
-
-Payment
-
-Use
-
-Coordination
-
-Timing of Payments
-
-Adjustments.—
-
-In general
-
-Considerations
-
-Reservation for Adjustments
-
-Repayment of Unexpended Amounts.—
-
-Repayment required
-
-Penalty for failure to repay
-
-Deposit of amounts repaid
-
-Expenditure With Disadvantaged Business Enterprises.—
-
-General rule
-
-Exception
-
-Definitions
-
-Nonsupplanting Requirement.—
-
-In general
-
-Base level amount
+    - **(C)** the term “qualified HUBZone small business concern” has the meaning given that term in section 3(p) 1 1 See References in Text note below. of the Small Business Act (15 U.S.C. 632(o) 2 2 So in original. Probably should be “632(p)”. ).
+- **(g)** Nonsupplanting Requirement.—
+  - **(1)** In general.— Funds made available under this chapter to units of local government shall not be used to supplant State or local funds, but will be used to increase the amount of funds that would, in the absence of funds under this chapter, be made available from State or local sources.
+  - **(2)** Base level amount.— The total level of funding available to a unit of local government for accounts serving eligible purposes under this chapter in the fiscal year immediately preceding receipt of a grant under this chapter shall be designated the “base level account” for the fiscal year in which a grant is received. Grants under this chapter in a given fiscal year shall be reduced on a dollar for dollar basis to the extent that a unit of local government reduces its base level account in that fiscal year.
 
 ## Source Credit
 
 *(Added [Pub. L. 103–322, title III, § 31001(a)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 1859](https://www.govinfo.gov/link/statute/108/1859); amended [Pub. L. 105–135, title VI, § 604(e)(2)](https://www.govinfo.gov/link/plaw/105/public/135), Dec. 2, 1997, [111 Stat. 2633](https://www.govinfo.gov/link/statute/111/2633).)*
+
+## Notes
+
+1 See References in Text note below.
+2 So in original. Probably should be “632(p)”.
+Editorial Notes
+References in Text Sections 3 and 8(d) of the Small Business Act, referred to in subsec. (f)(3), are classified to sections 632 and 637(d), respectively, of Title 15, Commerce and Trade. Section 3(p) of the Act was redesignated as section 31(b) by Pub. L. 115–91, div. A, title XVII, § 1701(a)(2), Dec. 12, 2017, 131 Stat. 1795, and is now classified to section 657a(b) of Title 15.
+Prior Provisions A prior section 6701, Pub. L. 97–258, Sept. 13, 1982, 96 Stat. 1010; Pub. L. 98–185, §§ 2, 9(a), Nov. 30, 1983, 97 Stat. 1309, 1311, related to definitions and application of chapter, prior to repeal by Pub. L. 99–272, title XIV, § 14001(a)(1), (e), Apr. 7, 1986, 100 Stat. 327, 329, eff. Oct. 18, 1986.
+Amendments 1997—Subsec. (f)(1)(C). Pub. L. 105–135, § 604(e)(2)(A), added subpar. (C). Subsec. (f)(3)(C). Pub. L. 105–135, § 604(e)(2)(B), added subpar. (C).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1997 Amendment Amendment by Pub. L. 105–135 effective Oct. 1, 1997, see section 3 of Pub. L. 105–135, set out as a note under section 631 of Title 15, Commerce and Trade.
+Regulations Pub. L. 103–322, title III, § 31001(b), Sept. 13, 1994, 108 Stat. 1881, provided that: “Within 90 days of the date of enactment of this Act [Sept. 13, 1994] the Secretary shall issue regulations, which may be interim regulations, to implement subsection (a) [enacting this chapter], modifying the regulations for carrying into effect the Revenue Sharing Act [former chapter 67 of this title] that were in effect as of July 1, 1987, and that were published in 31 C.F.R. part 51. The Secretary need not hold a public hearing before issuing these regulations.”

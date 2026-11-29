@@ -3,9 +3,9 @@ title: "Section 507 - Violation of Great Lakes Agreement"
 usc_title: 47
 usc_section: "507"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 507"
-generated_at: "2026-11-23T21:26:36.027Z"
+generated_at: "2026-11-29T16:08:27.668Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *(June 19, 1934, ch. 652, title V, § 506, formerly § 507, as added Aug. 13, 1954, ch. 735, § 3, [68 Stat. 729](https://www.govinfo.gov/link/statute/68/729); renumbered § 506, [Pub. L. 96–507, § 1](https://www.govinfo.gov/link/plaw/96/public/507), Dec. 8, 1980, [94 Stat. 2747](https://www.govinfo.gov/link/statute/94/2747).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 506 of act June 19, 1934, ch. 652, was classified to section 506 of this title prior to repeal by Pub. L. 96–507.
+Statutory Notes and Related Subsidiaries
+Effective Date Section 6 of act Aug. 13, 1954, provided that: “This Act [enacting this section and amending sections 153, 154, and 504 of this title] shall take effect on November 13, 1954.”

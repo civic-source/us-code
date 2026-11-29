@@ -3,9 +3,9 @@ title: "Section 208 - Unreasonable or discriminatory practices generally; rights
 usc_title: 7
 usc_section: "208"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 208"
-generated_at: "2026-11-23T21:25:27.931Z"
+generated_at: "2026-11-29T16:07:26.016Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *(Aug. 15, 1921, ch. 64, title III, § 307, [42 Stat. 165](https://www.govinfo.gov/link/statute/42/165); [Pub. L. 90–446, § 1(d)](https://www.govinfo.gov/link/plaw/90/public/446), July 31, 1968, [82 Stat. 475](https://www.govinfo.gov/link/statute/82/475).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1968—Pub. L. 90–446 designated existing provisions as subsec. (a) and added subsec. (b).

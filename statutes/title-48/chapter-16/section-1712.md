@@ -3,9 +3,9 @@ title: "Section 1712 - Election of delegates; majority; runoff election; vacancy
 usc_title: 48
 usc_section: "1712"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1712"
-generated_at: "2026-11-23T21:26:38.022Z"
+generated_at: "2026-11-29T16:08:26.231Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 92–271, § 2](https://www.govinfo.gov/link/plaw/92/public/271), Apr. 10, 1972, [86 Stat. 119](https://www.govinfo.gov/link/statute/86/119); [Pub. L. 105–209, § 1](https://www.govinfo.gov/link/plaw/105/public/209), July 29, 1998, [112 Stat. 880](https://www.govinfo.gov/link/statute/112/880).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1998—Subsec. (a). Pub. L. 105–209 inserted “from the Virgin Islands” before “shall be elected at large” and inserted “The Delegate from Guam shall be elected at large and by a majority of the votes cast for the office of Delegate.” before “If no candidate receives such majority”.

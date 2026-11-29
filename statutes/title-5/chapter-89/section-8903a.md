@@ -3,19 +3,19 @@ title: "Section 8903a - Additional health benefits plans"
 usc_title: 5
 usc_section: "8903a"
 chapter: 89
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8903a"
-generated_at: "2026-11-23T21:25:23.450Z"
+generated_at: "2026-11-29T16:07:21.613Z"
 status: "active"
 ---
 
 # § 8903a. Additional health benefits plans
 
-- **(a)** In addition to any plan under section 8903 of this title , the Office of Personnel Management may contract for or approve one or more health benefits plans under this section.
+- **(a)** In addition to any plan under section 8903 of this title, the Office of Personnel Management may contract for or approve one or more health benefits plans under this section.
 - **(b)** A plan under this section may not be contracted for or approved unless it—
-  - **(1)** is sponsored or underwritten, and administered, in whole or substantial part, by an employee organization described in section 8901(8)(B) of this title ;
+  - **(1)** is sponsored or underwritten, and administered, in whole or substantial part, by an employee organization described in section 8901(8)(B) of this title;
   - **(2)** offers benefits of the types named by paragraph (1) or (2) of section 8904 of this title or both;
-  - **(3)** provides for benefits only by paying for, or providing reimbursement for, the cost of such benefits (as provided for under paragraph (1) or (2) of section 8903 of this title ) or a combination thereof; and
+  - **(3)** provides for benefits only by paying for, or providing reimbursement for, the cost of such benefits (as provided for under paragraph (1) or (2) of section 8903 of this title) or a combination thereof; and
   - **(4)** is available only to individuals who, at the time of enrollment, are full members of the organization and to members of their families.
 - **(c)** A contract for a plan approved under this section shall require the carrier—
   - **(1)** to enter into an agreement approved by the Office with an underwriting subcontractor licensed to issue group health insurance in all the States and the District of Columbia; or

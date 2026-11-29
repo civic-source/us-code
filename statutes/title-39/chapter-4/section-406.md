@@ -3,9 +3,9 @@ title: "Section 406 - Postal services at Armed Forces installations"
 usc_title: 39
 usc_section: "406"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "39 U.S.C. § 406"
-generated_at: "2026-11-23T21:26:12.768Z"
+generated_at: "2026-11-29T16:08:08.110Z"
 status: "active"
 ---
 
@@ -26,3 +26,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 91–375](https://www.govinfo.gov/link/plaw/91/public/375), Aug. 12, 1970, [84 Stat. 724](https://www.govinfo.gov/link/statute/84/724); [Pub. L. 116–92, div. A, title X, § 1056](https://www.govinfo.gov/link/plaw/116/public/92), Dec. 20, 2019, [133 Stat. 1593](https://www.govinfo.gov/link/statute/133/1593); [Pub. L. 118–31, div. A, title XVIII, § 1806(a)](https://www.govinfo.gov/link/plaw/118/public/31), Dec. 22, 2023, [137 Stat. 688](https://www.govinfo.gov/link/statute/137/688).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2023—Subsec. (c)(1). Pub. L. 118–31 substituted “shall authorize the use” for “may authorize the use” in introductory provisions. 2019—Subsec. (c). Pub. L. 116–92 added subsec. (c).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective July 1, 1971, pursuant to Resolution No. 71–9 of the Board of Governors. See section 15(a) of Pub. L. 91–375, set out as a note preceding section 101 of this title.

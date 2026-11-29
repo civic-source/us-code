@@ -3,9 +3,9 @@ title: "Section 4824 - Contracting authority"
 usc_title: 22
 usc_section: "4824"
 chapter: 58
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4824"
-generated_at: "2026-11-23T21:25:58.651Z"
+generated_at: "2026-11-29T16:07:53.795Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of State is authorized to employ individuals or organizations by c
 ## Source Credit
 
 *([Pub. L. 99–399, title II, § 206](https://www.govinfo.gov/link/plaw/99/public/399), as added [Pub. L. 105–277, div. C, title I, § 104](https://www.govinfo.gov/link/plaw/105/public/277), Oct. 21, 1998, [112 Stat. 2681–586](https://www.govinfo.gov/link/statute/112/2681).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is Pub. L. 99–399, Aug. 27, 1986, 100 Stat. 853, known as the Omnibus Diplomatic Security and Antiterrorism Act of 1986. For complete classification of this Act to the Code, see Short Title note set out under section 4801 of this title and Tables.

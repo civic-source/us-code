@@ -3,9 +3,9 @@ title: "Section 26 - Duties of commanders of warships"
 usc_title: 47
 usc_section: "26"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 26"
-generated_at: "2026-11-23T21:26:35.925Z"
+generated_at: "2026-11-29T16:08:27.582Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ For the purpose of carrying into effect the convention described in section 30 o
 ## Source Credit
 
 *(Feb. 29, 1888, ch. 17, § 6, [25 Stat. 42](https://www.govinfo.gov/link/statute/25/42).)*
+
+## Notes
+
+Editorial Notes
+Codification The original enactment of this section did not contain the words, “with respect to requiring exhibition of documents evidencing the nationality of offending vessels and making reports of infractions,” which are inserted in view of the powers conferred on commanders of vessels of war contained in article 10 of the Convention, 24 Stat. 996, set out as a note under section 27 of this title.

@@ -3,9 +3,9 @@ title: "Section 205 - Commission authorized to prescribe just and reasonable cha
 usc_title: 47
 usc_section: "205"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 205"
-generated_at: "2026-11-23T21:26:35.938Z"
+generated_at: "2026-11-29T16:08:27.596Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ status: "active"
 ## Source Credit
 
 *(June 19, 1934, ch. 652, title II, § 205, [48 Stat. 1072](https://www.govinfo.gov/link/statute/48/1072); [Pub. L. 101–239, title III, § 3002(c)](https://www.govinfo.gov/link/plaw/101/public/239), Dec. 19, 1989, [103 Stat. 2131](https://www.govinfo.gov/link/statute/103/2131).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsec. (a), was in the original “this Act”, meaning act June 19, 1934, ch. 652, 48 Stat. 1064, known as the Communications Act of 1934, which is classified principally to this chapter. For complete classification of this Act to the Code, see section 609 of this title and Tables.
+Amendments 1989—Subsec. (b). Pub. L. 101–239 substituted “$12,000” for “$1,000”.

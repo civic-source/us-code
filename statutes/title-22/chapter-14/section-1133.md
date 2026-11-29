@@ -1,13 +1,18 @@
 ---
-title: "Section 1133 - Repealed. Pub. L. 86–707, title V, § 511(a)(1) , Sept. 6, 1960 , 74 Stat. 800"
+title: "Section 1133 - Repealed. Pub. L. 86–707, title V, § 511(a)(1), Sept. 6, 1960, 74 Stat. 800"
 usc_title: 22
 usc_section: "1133"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1133"
-generated_at: "2026-11-23T21:25:58.393Z"
+generated_at: "2026-11-29T16:07:53.307Z"
 status: "repealed"
 ---
 
-# §§ 1132, 1133. Repealed. Pub. L. 86–707, title V, § 511(a)(1) , Sept. 6, 1960 , 74 Stat. 800
+# §§ 1132, 1133. Repealed. Pub. L. 86–707, title V, § 511(a)(1), Sept. 6, 1960, 74 Stat. 800
 
+
+## Notes
+
+Section 1132, acts Aug. 13, 1946, ch. 957, title IX, § 902, 60 Stat. 1026; July 28, 1956, ch. 770, § 11, 70 Stat. 705, authorized the Secretary of State to allot funds to defray the unusual expenses incident to the operation and maintenance of official residences suitable for principal representatives of the United States. See section 5913 of Title 5, Government Organization and Employees.
+Section 1133, act Aug. 13, 1946, ch. 957, title IX, § 903, 60 Stat. 1026, required the Secretary of State to account for all allowances and allotments.

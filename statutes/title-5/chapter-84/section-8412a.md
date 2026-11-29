@@ -3,9 +3,9 @@ title: "Section 8412a - Phased retirement"
 usc_title: 5
 usc_section: "8412a"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8412a"
-generated_at: "2026-11-23T21:25:23.412Z"
+generated_at: "2026-11-29T16:07:21.564Z"
 status: "active"
 ---
 
@@ -89,3 +89,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 112–141, div. F, title I, § 100121(b)(1)](https://www.govinfo.gov/link/plaw/112/public/141), July 6, 2012, [126 Stat. 910](https://www.govinfo.gov/link/statute/126/910).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on Nov. 6, 2014, see section 100121(d) of Pub. L. 112–141, set out as an Effective Date of 2012 Amendment note under section 8331 of this title.

@@ -3,9 +3,9 @@ title: "Section 9 - Vessel of the United States defined"
 usc_title: 18
 usc_section: "9"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 9"
-generated_at: "2026-11-23T21:25:43.933Z"
+generated_at: "2026-11-29T16:07:41.048Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ The term “vessel of the United States”, as used in this title, means a vesse
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 685](https://www.govinfo.gov/link/statute/62/685).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 501 (Mar. 4, 1909, ch. 321, § 310, 35 Stat. 1148). Section is made applicable to the entire title rather than to sections 481 et seq. of title 18, U.S.C., 1940 ed. Minor changes in phraseology were made.

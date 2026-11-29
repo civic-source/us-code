@@ -3,16 +3,16 @@ title: "Section 3111a - Annual report on Federal Bureau of Investigation case da
 usc_title: 50
 usc_section: "3111a"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3111a"
-generated_at: "2026-11-23T21:26:39.014Z"
+generated_at: "2026-11-29T16:08:28.938Z"
 status: "active"
 ---
 
 # § 3111a. Annual report on Federal Bureau of Investigation case data
 
-- **(a)** Not later than 30 days after December 18, 2025 , and annually thereafter, the Director of the Federal Bureau of Investigation shall submit to the congressional intelligence committees, the Committee on the Judiciary of the Senate, and the Committee on the Judiciary of the House of Representatives a report containing data on cases of the Federal Bureau of Investigation for the fiscal year preceding the fiscal year in which the report is submitted.
-- **(b)** Each report required by subsection (a) shall include, for the fiscal year covered by the report, the number of active cases, the number of unique cases, and the number of cases opened, for each of the following:
+- **(a)** Annual report Not later than 30 days after December 18, 2025, and annually thereafter, the Director of the Federal Bureau of Investigation shall submit to the congressional intelligence committees, the Committee on the Judiciary of the Senate, and the Committee on the Judiciary of the House of Representatives a report containing data on cases of the Federal Bureau of Investigation for the fiscal year preceding the fiscal year in which the report is submitted.
+- **(b)** Elements Each report required by subsection (a) shall include, for the fiscal year covered by the report, the number of active cases, the number of unique cases, and the number of cases opened, for each of the following:
   - **(1)** Russia counterintelligence cases.
   - **(2)** China counterintelligence cases.
   - **(3)** Espionage or leak cases.
@@ -22,7 +22,7 @@ status: "active"
   - **(7)** Russia cyber national security cases.
   - **(8)** China cyber national security cases.
   - **(9)** All other cyber national security cases, disaggregated by country affiliation.
-- **(c)** Each report required by subsection (a) shall be submitted in unclassified form, but may include a classified annex.
+- **(c)** Form Each report required by subsection (a) shall be submitted in unclassified form, but may include a classified annex.
 
 ## Source Credit
 

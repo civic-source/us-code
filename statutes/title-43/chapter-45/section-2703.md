@@ -3,9 +3,9 @@ title: "Section 2703 - Authorization of appropriations"
 usc_title: 43
 usc_section: "2703"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 2703"
-generated_at: "2026-11-23T21:26:19.899Z"
+generated_at: "2026-11-29T16:08:13.858Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ There are hereby authorized to be appropriated to departments or agencies of the
 ## Source Credit
 
 *([Pub. L. 90–583, § 3](https://www.govinfo.gov/link/plaw/90/public/583), Oct. 17, 1968, [82 Stat. 1146](https://www.govinfo.gov/link/statute/82/1146).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 1243 of this title prior to editorial reclassification and renumbering as this section.

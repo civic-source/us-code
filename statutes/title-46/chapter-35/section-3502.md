@@ -3,9 +3,9 @@ title: "Section 3502 - List or count of passengers"
 usc_title: 46
 usc_section: "3502"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 3502"
-generated_at: "2026-11-23T21:26:37.049Z"
+generated_at: "2026-11-29T16:08:26.956Z"
 status: "active"
 ---
 
@@ -32,3 +32,9 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 519](https://www.govinfo.gov/link/statute/97/519).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 3502 46:460 46:460a 46:461 46:462 Section 3502 is related to section 3501 and requires the listing or counting of passengers on certain vessels. This requirement applies to large as well as small passenger vessels when operating on the types of voyages enumerated. This section also applies to a foreign vessel arriving at a port or place in the United States.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of authorities, functions, personnel, and assets of the Coast Guard, including the authorities and functions of the Secretary of Transportation relating thereto, to the Department of Homeland Security, and for treatment of related references, see sections 468(b), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6. For transfer of functions, personnel, assets, and liabilities of the United States Customs Service of the Department of the Treasury, including functions of the Secretary of the Treasury relating thereto, to the Secretary of Homeland Security, and for treatment of related references, see sections 203(1), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6. For establishment of U.S. Customs and Border Protection in the Department of Homeland Security, treated as if included in Pub. L. 107–296 as of Nov. 25, 2002, see section 211 of Title 6, as amended generally by Pub. L. 114–125, and section 802(b) of Pub. L. 114–125, set out as a note under section 211 of Title 6.

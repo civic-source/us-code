@@ -3,9 +3,9 @@ title: "Section 3820 - Procedural rights"
 usc_title: 50
 usc_section: "3820"
 chapter: 49
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3820"
-generated_at: "2026-11-23T21:26:39.076Z"
+generated_at: "2026-11-29T16:08:29.040Z"
 status: "active"
 ---
 
@@ -21,3 +21,8 @@ status: "active"
 ## Source Credit
 
 *(June 24, 1948, ch. 625, title I, § 22, as added [Pub. L. 92–129, title I, § 101(a)(36)](https://www.govinfo.gov/link/plaw/92/public/129), Sept. 28, 1971, [85 Stat. 353](https://www.govinfo.gov/link/statute/85/353).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 471a of the former Appendix to this title prior to editorial reclassification and renumbering as this section.

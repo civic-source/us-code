@@ -3,18 +3,23 @@ title: "Section 1128 - Equitable distribution of certain funds"
 usc_title: 20
 usc_section: "1128"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1128"
-generated_at: "2026-11-23T21:25:47.238Z"
+generated_at: "2026-11-29T16:07:44.421Z"
 status: "active"
 ---
 
 # § 1128. Equitable distribution of certain funds
 
-- **(a)** The Secretary shall make excellence the criterion for selection of grants awarded under section 1122 of this title .
-- **(b)** To the extent practicable and consistent with the criterion of excellence, the Secretary shall award grants under this part (other than section 1122 of this title ) in such a manner as will achieve an equitable distribution of funds throughout the United States.
-- **(c)** The Secretary shall also award grants under this part in such manner as to ensure that an appropriate portion of the funds appropriated for this part (as determined by the Secretary) are used to support undergraduate education.
+- **(a)** Selection criteria The Secretary shall make excellence the criterion for selection of grants awarded under section 1122 of this title.
+- **(b)** Equitable distribution To the extent practicable and consistent with the criterion of excellence, the Secretary shall award grants under this part (other than section 1122 of this title) in such a manner as will achieve an equitable distribution of funds throughout the United States.
+- **(c)** Support for undergraduate education The Secretary shall also award grants under this part in such manner as to ensure that an appropriate portion of the funds appropriated for this part (as determined by the Secretary) are used to support undergraduate education.
 
 ## Source Credit
 
 *([Pub. L. 89–329, title VI, § 608](https://www.govinfo.gov/link/plaw/89/public/329), as added [Pub. L. 105–244, title VI, § 601](https://www.govinfo.gov/link/plaw/105/public/244), Oct. 7, 1998, [112 Stat. 1782](https://www.govinfo.gov/link/statute/112/1782).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 1128, Pub. L. 89–329, title VI, § 610A, as added Pub. L. 102–325, title VI, § 601, July 23, 1992, 106 Stat. 728, authorized appropriations for this part, prior to the general amendment of this part by Pub. L. 105–244. Another prior section 1128, Pub. L. 89–329, title VI, § 608, Nov. 8, 1965, 79 Stat. 1265, provided the process of judicial review in event of State dissatisfaction in equipment grant program, prior to the general amendment of this subchapter by Pub. L. 96–374. A prior section 608 of Pub. L. 89–329 was classified to section 1125b of this title, prior to the general amendment of this part by Pub. L. 105–244.

@@ -3,9 +3,9 @@ title: "Section 1804 - Vocational training and rehabilitation"
 usc_title: 38
 usc_section: "1804"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 1804"
-generated_at: "2026-11-23T21:26:16.668Z"
+generated_at: "2026-11-29T16:08:10.817Z"
 status: "active"
 ---
 
@@ -32,3 +32,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 104–204, title IV, § 421(b)(1)](https://www.govinfo.gov/link/plaw/104/public/204), Sept. 26, 1996, [110 Stat. 2924](https://www.govinfo.gov/link/statute/110/2924); amended [Pub. L. 105–114, title IV, § 404(c)](https://www.govinfo.gov/link/plaw/105/public/114), Nov. 21, 1997, [111 Stat. 2295](https://www.govinfo.gov/link/statute/111/2295); [Pub. L. 108–183, title VII, § 708(a)(3)](https://www.govinfo.gov/link/plaw/108/public/183), Dec. 16, 2003, [117 Stat. 2673](https://www.govinfo.gov/link/statute/117/2673).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 1804 was renumbered section 3704 of this title.
+Amendments 2003—Subsec. (c)(2). Pub. L. 108–183 substituted “section” for “subsection”. 1997—Subsec. (b). Pub. L. 105–114, § 404(c)(1), substituted “shall—” for “shall be designed in consultation with the child in order to meet the child’s individual needs and shall be set forth in an individualized written plan of vocational rehabilitation.” and added pars. (1) to (3). Subsec. (c)(1)(B). Pub. L. 105–114, § 404(c)(2), substituted “higher learning” for “higher education”. Subsec. (d)(3). Pub. L. 105–114, § 404(c)(3), added par. (3).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1997 Amendment Pub. L. 105–114, title IV, § 404(d), Nov. 21, 1997, 111 Stat. 2295, provided that: “The amendments made by this section [amending this section and sections 1801 and 1806 of this title] shall take effect as of October 1, 1997.”

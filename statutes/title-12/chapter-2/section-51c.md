@@ -3,9 +3,9 @@ title: "Section 51c - “Common stock”, “capital”, and “capital stock”
 usc_title: 12
 usc_section: "51c"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 51c"
-generated_at: "2026-11-23T21:25:36.766Z"
+generated_at: "2026-11-29T16:07:35.400Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The term “common stock” as used in sections 51a, 51b, 51c, and 51d 1 1 See R
 ## Source Credit
 
 *(Mar. 9, 1933, ch. 1, title III, § 303, [48 Stat. 5](https://www.govinfo.gov/link/statute/48/5).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 51d of this title, referred to in text, was repealed by act June 30, 1947, ch. 166, title II, § 206(b), (o), 61 Stat. 208. For effect of the repeal on outstanding debentures held by banks, see note under section 51b–1 of this title. Sections 101, 177, and 178 of this title, referred to in text, were repealed by Pub. L. 103–325, title VI, § 602(f)(2), (5), Sept. 23, 1994, 108 Stat. 2292, 2293.

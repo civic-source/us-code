@@ -3,17 +3,17 @@ title: "Section 165 - Evaluation and audit of Mediation Board"
 usc_title: 45
 usc_section: "165"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "45 U.S.C. § 165"
-generated_at: "2026-11-23T21:26:19.187Z"
+generated_at: "2026-11-29T16:08:14.362Z"
 status: "active"
 ---
 
 # § 165. Evaluation and audit of Mediation Board
 
-- **(a)**
-  - **(1)** In order to promote economy, efficiency, and effectiveness in the administration of the programs, operations, and activities of the Mediation Board, the Comptroller General of the United States shall evaluate and audit the programs and expenditures of the Mediation Board. Such an evaluation and audit shall be conducted not less frequently than every 2 years, but may be conducted as determined necessary by the Comptroller General or the appropriate congressional committees.
-  - **(2)** In carrying out the evaluation and audit required under paragraph (1), the Comptroller General shall evaluate and audit the programs, operations, and activities of the Mediation Board, including, at a minimum—
+- **(a)** Evaluation and audit of Mediation Board
+  - **(1)** In general In order to promote economy, efficiency, and effectiveness in the administration of the programs, operations, and activities of the Mediation Board, the Comptroller General of the United States shall evaluate and audit the programs and expenditures of the Mediation Board. Such an evaluation and audit shall be conducted not less frequently than every 2 years, but may be conducted as determined necessary by the Comptroller General or the appropriate congressional committees.
+  - **(2)** Responsibility of Comptroller General In carrying out the evaluation and audit required under paragraph (1), the Comptroller General shall evaluate and audit the programs, operations, and activities of the Mediation Board, including, at a minimum—
     - **(A)** information management and security, including privacy protection of personally identifiable information;
     - **(B)** resource management;
     - **(C)** workforce development;
@@ -23,11 +23,16 @@ status: "active"
       - **(i)** initial investigations of applications requesting that an organization or individual be certified as the representative of any craft or class of employees;
       - **(ii)** determining and certifying representatives of employees; and
       - **(iii)** ensuring that the process occurs without interference, influence, or coercion.
-- **(b)** Not later than 180 days after February 14, 2012 , the Comptroller General shall review the processes applied by the Mediation Board to certify or decertify representation of employees by a labor organization and make recommendations to the Board and appropriate congressional committees regarding actions that may be taken by the Board or Congress to ensure that the processes are fair and reasonable for all parties. Such review shall be conducted separately from any evaluation and audit under subsection (a) and shall include, at a minimum—
+- **(b)** Immediate review of certification procedures Not later than 180 days after February 14, 2012, the Comptroller General shall review the processes applied by the Mediation Board to certify or decertify representation of employees by a labor organization and make recommendations to the Board and appropriate congressional committees regarding actions that may be taken by the Board or Congress to ensure that the processes are fair and reasonable for all parties. Such review shall be conducted separately from any evaluation and audit under subsection (a) and shall include, at a minimum—
   - **(1)** an evaluation of the existing processes and changes to such processes that have occurred since the establishment of the Mediation Board and whether those changes are consistent with congressional intent; and
   - **(2)** a description of the extent to which such processes are consistent with similar processes applied to other Federal or State agencies with jurisdiction over labor relations, and an evaluation of any justifications for any discrepancies between the processes of the Mediation Board and such similar Federal or State processes.
-- **(c)** In this section, the term “appropriate congressional committees” means the Committee on Transportation and Infrastructure of the House of Representatives, the Committee on Commerce, Science, and Transportation of the Senate, and the Committee on Health, Education, Labor, and Pensions of the Senate.
+- **(c)** Appropriate congressional committee defined In this section, the term “appropriate congressional committees” means the Committee on Transportation and Infrastructure of the House of Representatives, the Committee on Commerce, Science, and Transportation of the Senate, and the Committee on Health, Education, Labor, and Pensions of the Senate.
 
 ## Source Credit
 
 *(May 20, 1926, ch. 347, § 15, as added [Pub. L. 112–95, title X, § 1004](https://www.govinfo.gov/link/plaw/112/public/95), Feb. 14, 2012, [126 Stat. 147](https://www.govinfo.gov/link/statute/126/147).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Biannual GAO Audit Pub. L. 118–63, title II, § 218(o), May 16, 2024, 138 Stat. 1057, provided that: “Any provision of the FAA Modernization and Reform Act of 2012 (Public Law 112–95) [see Short Title of 2012 Amendment note set out under section 40101 of Title 49, Transportation], including any amendment made by such Act, that requires the Comptroller General [of the United States] to conduct an audit (including a recurring audit) shall have no force or effect.”

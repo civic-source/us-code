@@ -3,9 +3,9 @@ title: "Section 9602 - Competitive service; time-limited appointments"
 usc_title: 5
 usc_section: "9602"
 chapter: 96
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 9602"
-generated_at: "2026-11-23T21:25:23.462Z"
+generated_at: "2026-11-29T16:07:21.632Z"
 status: "active"
 ---
 
@@ -27,3 +27,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 114–47, § 2(a)](https://www.govinfo.gov/link/plaw/114/public/47), Aug. 7, 2015, [129 Stat. 485](https://www.govinfo.gov/link/statute/129/485); amended [Pub. L. 114–328, div. A, title XI, § 1135](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2459](https://www.govinfo.gov/link/statute/130/2459).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2016—Subsec. (a). Pub. L. 114–328, § 1135(1), substituted in introductory provisions “such land management agency when such agency is accepting applications from individuals within the agency’s workforce under merit promotion procedures, or any agency, including a land management agency, when the agency is accepting applications from individuals outside its own workforce under the merit promotion procedures of the applicable agency” for “any land management agency or any other agency (as defined in section 101 of title 31) under the internal merit promotion procedures of the applicable agency”. Subsec. (d). Pub. L. 114–328, § 1135(2), inserted “of the agency from which the former employee was most recently separated” after “deemed a time-limited employee” in introductory provisions.

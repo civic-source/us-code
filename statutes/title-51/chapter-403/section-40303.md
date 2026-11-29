@@ -3,16 +3,16 @@ title: "Section 40303 - National space grant college and fellowship program"
 usc_title: 51
 usc_section: "40303"
 chapter: 403
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "51 U.S.C. § 40303"
-generated_at: "2026-11-23T21:26:42.542Z"
+generated_at: "2026-11-29T16:08:33.350Z"
 status: "active"
 ---
 
 # § 40303. National space grant college and fellowship program
 
-- **(a)** The Administrator shall establish and maintain, within the Administration, a program to be known as the national space grant college and fellowship program. The national space grant college and fellowship program shall consist of the financial assistance and other activities provided for in this chapter. The Administrator shall establish long-range planning guidelines and priorities, and adequately evaluate the program.
-- **(b)** Within the Administration, the program shall—
+- **(a)** Establishment.— The Administrator shall establish and maintain, within the Administration, a program to be known as the national space grant college and fellowship program. The national space grant college and fellowship program shall consist of the financial assistance and other activities provided for in this chapter. The Administrator shall establish long-range planning guidelines and priorities, and adequately evaluate the program.
+- **(b)** Functions.— Within the Administration, the program shall—
   - **(1)** apply the long-range planning guidelines and the priorities established by the Administrator under subsection (a);
   - **(2)** advise the Administrator with respect to the expertise and capabilities which are available through the national space grant college and fellowship program, and make such expertise available to the Administration as directed by the Administrator;
   - **(3)** evaluate activities conducted under grants and contracts awarded pursuant to sections 40304 and 40305 of this title to ensure that the purposes set forth in section 40301 of this title are implemented;
@@ -20,31 +20,21 @@ status: "active"
   - **(5)** encourage cooperation and coordination with other Federal programs concerned with the development of space resources and fields related to space;
   - **(6)** advise the Administrator on the designation of recipients supported by the national space grant college and fellowship program and, in appropriate cases, on the termination or suspension of any such designation; and
   - **(7)** encourage the formation and growth of space grant and fellowship programs.
-- **(c)** To carry out the provisions of this chapter, the Administrator may—
+- **(c)** General Authorities.— To carry out the provisions of this chapter, the Administrator may—
   - **(1)** accept conditional or unconditional gifts or donations of services, money, or property, real, personal or mixed, tangible or intangible;
   - **(2)** accept and use funds from other Federal departments, agencies, and instrumentalities to pay for fellowships, grants, contracts, and other transactions; and
   - **(3)** issue such rules and regulations as may be necessary and appropriate.
-- **(d)** In carrying out the provisions of this chapter, the Administrator—
+- **(d)** Program Administration Costs.— In carrying out the provisions of this chapter, the Administrator—
   - **(1)** shall maximize appropriated funds for grants and contracts made under section 40304 in each fiscal year; and
   - **(2)** in each fiscal year, the Administrator shall limit its program administration costs to no more than 5 percent of funds appropriated for this program for that fiscal year.
-- **(e)** For any fiscal year in which the Administrator cannot meet the administration cost target under subsection (d)(2), if the Administration is unable to limit program costs under subsection (b), the Administrator shall submit to the appropriate committees of Congress a report, including—
+- **(e)** Reports.— For any fiscal year in which the Administrator cannot meet the administration cost target under subsection (d)(2), if the Administration is unable to limit program costs under subsection (b), the Administrator shall submit to the appropriate committees of Congress a report, including—
   - **(1)** a description of why the Administrator did not meet the cost target under subsection (d); and
   - **(2)** the measures the Administrator will take in the next fiscal year to meet the cost target under subsection (d) without drawing upon other Federal funding.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 40303 | 42 U.S.C. 2486c . | Pub. L. 100–147, title II, § 205 , Oct. 30, 1987 , 101 Stat. 871 . |
+| 40303 | 42 U.S.C. 2486c. | Pub. L. 100–147, title II, § 205, Oct. 30, 1987, 101 Stat. 871. |
 
-
-Establishment
-
-Functions
-
-General Authorities
-
-Program Administration Costs
-
-Reports
 
 Historical and Revision Notes
 
@@ -61,3 +51,9 @@ Oct. 30, 1987
 ## Source Credit
 
 *([Pub. L. 111–314, § 3](https://www.govinfo.gov/link/plaw/111/public/314), Dec. 18, 2010, [124 Stat. 3383](https://www.govinfo.gov/link/statute/124/3383); [Pub. L. 114–329, title III, § 302(b)](https://www.govinfo.gov/link/plaw/114/public/329), Jan. 6, 2017, [130 Stat. 3003](https://www.govinfo.gov/link/statute/130/3003).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 40303 42 U.S.C. 2486c. Pub. L. 100–147, title II, § 205, Oct. 30, 1987, 101 Stat. 871.
+Editorial Notes
+Amendments 2017—Subsecs. (d), (e). Pub. L. 114–329 added subsecs. (d) and (e).

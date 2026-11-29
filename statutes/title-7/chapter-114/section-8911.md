@@ -1,13 +1,17 @@
 ---
-title: "Section 8911 - Repealed. Pub. L. 115–334, title XII, § 12201 , Dec. 20, 2018 , 132 Stat. 4944"
+title: "Section 8911 - Repealed. Pub. L. 115–334, title XII, § 12201, Dec. 20, 2018, 132 Stat. 4944"
 usc_title: 7
 usc_section: "8911"
 chapter: 114
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 8911"
-generated_at: "2026-11-23T21:25:28.486Z"
+generated_at: "2026-11-29T16:07:26.682Z"
 status: "repealed"
 ---
 
-# § 8911. Repealed. Pub. L. 115–334, title XII, § 12201 , Dec. 20, 2018 , 132 Stat. 4944
+# § 8911. Repealed. Pub. L. 115–334, title XII, § 12201, Dec. 20, 2018, 132 Stat. 4944
 
+
+## Notes
+
+Section, Pub. L. 110–234, title XIV, § 14111, May 22, 2008, 122 Stat. 1454; Pub. L. 110–246, § 4(a), title XIV, § 14111, June 18, 2008, 122 Stat. 1664, 2216, related to Office of Homeland Security. See section 6922 of this title.

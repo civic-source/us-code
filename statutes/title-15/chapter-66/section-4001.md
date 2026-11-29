@@ -3,9 +3,9 @@ title: "Section 4001 - Congressional findings and declaration of purpose"
 usc_title: 15
 usc_section: "4001"
 chapter: 66
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 4001"
-generated_at: "2026-11-23T21:25:39.986Z"
+generated_at: "2026-11-29T16:07:38.442Z"
 status: "active"
 ---
 
@@ -28,3 +28,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 97–290, title I, § 102](https://www.govinfo.gov/link/plaw/97/public/290), Oct. 8, 1982, [96 Stat. 1233](https://www.govinfo.gov/link/statute/96/1233).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsec. (b), was in original “this Act”, meaning Pub. L. 97–290, Oct. 8, 1982, 96 Stat. 1233, which enacted this chapter and section 6a of this title and section 635a–4 of Title 12, Banks and Banking, amended section 45 of this title and sections 372 and 1843 of Title 12, and enacted provisions set out as notes under sections 1, 4001, and 4011 of this title and sections 1841 and 1843 of Title 12. For complete classification of this Act to the Code, see Tables. Edge Act corporation, referred to in subsec. (b), is a corporation organized under section 25A of the Federal Reserve Act, as added by act Dec. 24, 1919, ch. 18, 41 Stat. 378, and amended, popularly known as the Edge Act, which is classified to subchapter II (§ 611 et seq.) of chapter 6 of Title 12. For complete classification of this Act to the Code, see Short Title note set out under section 611 of Title 12 and Tables.
+Statutory Notes and Related Subsidiaries
+Short Title of 1985 Amendment Pub. L. 99–64, § 1, July 12, 1985, 99 Stat. 120, provided that: “Titles I and II of this Act [enacting sections 4051 to 4053 of this title, section 1864 of Title 19, Customs Duties, and section 466c of Title 46, Appendix, Shipping, amending sections 5314 and 5315 of Title 5, Government Organization and Employees, sections 2304 and 2778 of Title 22, Foreign Relations and Intercourse, section 185 of Title 30, Mineral Lands and Mining, and former sections 4601 to 4606, 4609, 4610, 4614, 4615 to 4620, and 4622 of Title 50, War and National Defense, and enacting provisions set out as notes under section 5314 of Title 5 and former sections 4604, 4605, and 4617 of Title 50] may be cited as the ‘Export Administration Amendments Act of 1985’.”
+Short Title Pub. L. 97–290, title I, § 101, Oct. 8, 1982, 96 Stat. 1233, provided that: “This title [enacting this subchapter] may be cited as the ‘Export Trading Company Act of 1982’.”

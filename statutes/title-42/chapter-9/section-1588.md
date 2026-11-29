@@ -3,9 +3,9 @@ title: "Section 1588 - Sale of vacant land to local housing authorities; sale of
 usc_title: 42
 usc_section: "1588"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1588"
-generated_at: "2026-11-23T21:26:32.098Z"
+generated_at: "2026-11-29T16:08:22.683Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ status: "active"
 ## Source Credit
 
 *(Oct. 14, 1940, ch. 862, title VI, § 608, as added June 28, 1948, ch. 688, § 7, as added Apr. 20, 1950, ch. 94, title II, § 201, [64 Stat. 59](https://www.govinfo.gov/link/statute/64/59); amended Aug. 11, 1955, ch. 787, [69 Stat. 668](https://www.govinfo.gov/link/statute/69/668); [Pub. L. 89–174, § 5(a)](https://www.govinfo.gov/link/plaw/89/public/174), Sept. 9, 1965, [79 Stat. 669](https://www.govinfo.gov/link/statute/79/669).)*
+
+## Notes
+
+Editorial Notes
+References in Text Subchapters III and VI of this chapter, referred to in text, were comprised of sections 1531 to 1536 and 1571 to 1576, respectively, of this title and have been omitted from the Code. For further details, see note set out under section 1522 of this title.
+Amendments 1955—Act Aug. 11, 1955, designated existing provisions as subsec. (a) and added subsec. (b).
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of functions to Secretary of Housing and Urban Development, see note set out under section 1581 of this title.

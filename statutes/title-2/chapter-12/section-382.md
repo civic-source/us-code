@@ -3,17 +3,17 @@ title: "Section 382 - Notice of contest"
 usc_title: 2
 usc_section: "382"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 382"
-generated_at: "2026-11-23T21:25:21.160Z"
+generated_at: "2026-11-29T16:07:19.747Z"
 status: "active"
 ---
 
 # § 382. Notice of contest
 
-- **(a)** Whoever, having been a candidate for election in the last preceding election and claiming a right to such office, intends to contest the election of a Member of the House of Representatives, shall, within thirty days after the result of such election shall have been declared by the officer or Board of Canvassers authorized by law to declare such result, file with the Clerk and serve upon the contestee written notice of his intention to contest such election.
-- **(b)** Such notice shall state with particularity the grounds upon which contestant contests the election and shall state that an answer thereto must be served upon contestant under section 383 of this title within thirty days after service of such notice. Such notice shall be signed by contestant and verified by his oath or affirmation.
-- **(c)** Service of the notice of contest upon contestee shall be made as follows:
+- **(a)** Filing of notice Whoever, having been a candidate for election in the last preceding election and claiming a right to such office, intends to contest the election of a Member of the House of Representatives, shall, within thirty days after the result of such election shall have been declared by the officer or Board of Canvassers authorized by law to declare such result, file with the Clerk and serve upon the contestee written notice of his intention to contest such election.
+- **(b)** Contents and form of notice Such notice shall state with particularity the grounds upon which contestant contests the election and shall state that an answer thereto must be served upon contestant under section 383 of this title within thirty days after service of such notice. Such notice shall be signed by contestant and verified by his oath or affirmation.
+- **(c)** Service of notice; proof of service Service of the notice of contest upon contestee shall be made as follows:
   - **(1)** by delivering a copy to him personally;
   - **(2)** by leaving a copy at his dwelling house or usual place of abode with a person of discretion not less than sixteen years of age then residing therein;
   - **(3)** by leaving a copy at his principal office or place of business with some person then in charge thereof;
@@ -24,3 +24,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 91–138, § 3](https://www.govinfo.gov/link/plaw/91/public/138), Dec. 5, 1969, [83 Stat. 284](https://www.govinfo.gov/link/statute/83/284); [Pub. L. 104–186, title II, § 211(3)](https://www.govinfo.gov/link/plaw/104/public/186), Aug. 20, 1996, [110 Stat. 1744](https://www.govinfo.gov/link/statute/110/1744).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1996—Subsec. (a). Pub. L. 104–186, § 211(3)(A), struck out “to the House of Representatives” after “for election”. Subsec. (c)(4), (5). Pub. L. 104–186, § 211(3)(B), struck out “or” at end of par. (4) and inserted “or” at end of par. (5).
+Statutory Notes and Related Subsidiaries
+Effective Date Section applicable with respect to any general or special election for Representative in, or Resident Commissioner to, the Congress of the United States occurring after Dec. 5, 1969, see section 19 of Pub. L. 91–138, set out as a note under section 381 of this title.

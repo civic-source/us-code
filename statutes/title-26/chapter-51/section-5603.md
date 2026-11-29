@@ -3,27 +3,39 @@ title: "Section 5603 - Penalty relating to records, returns, and reports"
 usc_title: 26
 usc_section: "5603"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 5603"
-generated_at: "2026-11-23T21:26:06.730Z"
+generated_at: "2026-11-29T16:08:02.298Z"
 status: "active"
 ---
 
 # § 5603. Penalty relating to records, returns, and reports
 
-- **(a)** Any person required by this chapter (other than subchapters F and G) or regulations issued pursuant thereto to keep or file any record, return, report, summary, transcript, or other document, who, with intent to defraud the United States, shall—
+- **(a)** Fraudulent noncompliance Any person required by this chapter (other than subchapters F and G) or regulations issued pursuant thereto to keep or file any record, return, report, summary, transcript, or other document, who, with intent to defraud the United States, shall—
   - **(1)** fail to keep any such document or to make required entries therein; or
   - **(2)** make any false entry in such document; or
   - **(3)** cancel, alter, or obliterate any part of such document or any entry therein, or destroy any part of such document or any entry therein; or
   - **(4)** hinder or obstruct any internal revenue officer from inspecting any such document or taking any abstracts therefrom; or
   - **(5)** fail or refuse to preserve or produce any such document, as required by this chapter or regulations issued pursuant thereto;
-- **(b)** Any person required by this chapter (other than subchapters F and G) or regulations issued pursuant thereto to keep or file any record, return, report, summary, transcript, or other document, who, otherwise than with intent to defraud the United States, shall—
+
+  or who shall, with intent to defraud the United States, cause or procure the same to be done, shall be fined not more than $10,000, or imprisoned not more than 5 years, or both, for each such offense.
+
+- **(b)** Failure to comply Any person required by this chapter (other than subchapters F and G) or regulations issued pursuant thereto to keep or file any record, return, report, summary, transcript, or other document, who, otherwise than with intent to defraud the United States, shall—
   - **(1)** fail to keep any such document or to make required entries therein; or
   - **(2)** make any false entry in such document; or
   - **(3)** cancel, alter, or obliterate any part of such document or any entry therein, or destroy any part of such document, or any entry therein, except as provided by this title or regulations issued pursuant thereto; or
   - **(4)** hinder or obstruct any internal revenue officer from inspecting any such document or taking any abstracts therefrom; or
   - **(5)** fail to refuse to preserve or produce any such document, as required by this chapter or regulations issued pursuant thereto;
 
+  or who shall, otherwise than with intent to defraud the United States, cause or procure the same to be done, shall be fined not more than $1,000, or imprisoned not more than 1 year, or both, for each such offense.
+
+
 ## Source Credit
 
 *(Added [Pub. L. 85–859, title II, § 201](https://www.govinfo.gov/link/plaw/85/public/859), Sept. 2, 1958, [72 Stat. 1400](https://www.govinfo.gov/link/statute/72/1400); amended [Pub. L. 115–141, div. U, title IV, § 401(a)(249)](https://www.govinfo.gov/link/plaw/115/public/141), Mar. 23, 2018, [132 Stat. 1196](https://www.govinfo.gov/link/statute/132/1196).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 5603, act Aug. 16, 1954, ch. 736, 68A Stat. 684, related to penalty for failure or refusal of distiller or rectifier to give notice of intention to engage in such business, prior to the general revision of this chapter by Pub. L. 85–859. See section 5601(a)(2), (3) of this title. Provisions similar to those comprising this section were contained in prior sections 5610, 5611, 5620, 5621, 5692, act Aug. 16, 1954, ch. 736, 68A Stat. 685 to 687, 703, prior to the general revision of this chapter by Pub. L. 85–859.
+Amendments 2018—Pub. L. 115–141 inserted comma after “returns” in section catchline.

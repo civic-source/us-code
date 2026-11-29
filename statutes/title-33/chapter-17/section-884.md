@@ -3,9 +3,9 @@ title: "Section 884 - Power to use books, maps, etc., and to employ persons"
 usc_title: 33
 usc_section: "884"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 884"
-generated_at: "2026-11-23T21:26:11.344Z"
+generated_at: "2026-11-29T16:08:06.589Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The President is authorized, in executing the provisions of title 56 of the Revi
 ## Source Credit
 
 *(R.S. § 4685.)*
+
+## Notes
+
+Editorial Notes
+References in Text Title 56 of the Revised Statutes, referred to in text, was in the original “this Title”, meaning title 56 of the Revised Statutes, consisting of R.S. §§ 4681 to 4691 of the Revised Statutes, which are classified to sections 881 to 883 and 884 to 888 of this title. For complete classification of R.S. §§ 4681 to 4691 to the Code, see Tables.
+Codification Section was not enacted as part of act Aug. 6, 1947, ch. 504, 61 Stat. 787, which comprises this subchapter. R.S. § 4685 derived from act July 10, 1832, ch. 191, § 2, 4 Stat. 571.

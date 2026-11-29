@@ -3,9 +3,9 @@ title: "Section 7470 - Congressional declaration of purpose"
 usc_title: 42
 usc_section: "7470"
 chapter: 85
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 7470"
-generated_at: "2026-11-23T21:26:33.099Z"
+generated_at: "2026-11-29T16:08:23.503Z"
 status: "active"
 ---
 
@@ -13,12 +13,21 @@ status: "active"
 
 The purposes of this part are as follows:
 
-  - **(1)** to protect public health and welfare from any actual or potential adverse effect which in the Administrator’s judgment may reasonably be anticipate 1 1 So in original. Probably should be “anticipated”. to occur from air pollution or from exposures to pollutants in other media, which pollutants originate as emissions to the ambient air) 2 2 So in original. Section was enacted without an opening parenthesis. , notwithstanding attainment and maintenance of all national ambient air quality standards;
-  - **(2)** to preserve, protect, and enhance the air quality in national parks, national wilderness areas, national monuments, national seashores, and other areas of special national or regional natural, recreational, scenic, or historic value;
-  - **(3)** to insure that economic growth will occur in a manner consistent with the preservation of existing clean air resources;
-  - **(4)** to assure that emissions from any source in any State will not interfere with any portion of the applicable implementation plan to prevent significant deterioration of air quality for any other State; and
-  - **(5)** to assure that any decision to permit increased air pollution in any area to which this section applies is made only after careful evaluation of all the consequences of such a decision and after adequate procedural opportunities for informed public participation in the decisionmaking process.
+- **(1)** to protect public health and welfare from any actual or potential adverse effect which in the Administrator’s judgment may reasonably be anticipate 1 1 So in original. Probably should be “anticipated”. to occur from air pollution or from exposures to pollutants in other media, which pollutants originate as emissions to the ambient air) 2 2 So in original. Section was enacted without an opening parenthesis. , notwithstanding attainment and maintenance of all national ambient air quality standards;
+- **(2)** to preserve, protect, and enhance the air quality in national parks, national wilderness areas, national monuments, national seashores, and other areas of special national or regional natural, recreational, scenic, or historic value;
+- **(3)** to insure that economic growth will occur in a manner consistent with the preservation of existing clean air resources;
+- **(4)** to assure that emissions from any source in any State will not interfere with any portion of the applicable implementation plan to prevent significant deterioration of air quality for any other State; and
+- **(5)** to assure that any decision to permit increased air pollution in any area to which this section applies is made only after careful evaluation of all the consequences of such a decision and after adequate procedural opportunities for informed public participation in the decisionmaking process.
 
 ## Source Credit
 
 *(July 14, 1955, ch. 360, title I, § 160, as added [Pub. L. 95–95, title I, § 127(a)](https://www.govinfo.gov/link/plaw/95/public/95), Aug. 7, 1977, [91 Stat. 731](https://www.govinfo.gov/link/statute/91/731).)*
+
+## Notes
+
+1 So in original. Probably should be “anticipated”.
+2 So in original. Section was enacted without an opening parenthesis.
+Statutory Notes and Related Subsidiaries
+Effective Date Subpart effective Aug. 7, 1977, except as otherwise expressly provided, see section 406(d) of Pub. L. 95–95, set out as an Effective Date of 1977 Amendment note under section 7401 of this title.
+Guidance Document Pub. L. 95–95, title I, § 127(c), Aug. 7, 1977, 91 Stat. 741, required Administrator, not later than 1 year after Aug. 7, 1977, to publish a guidance document to assist States in carrying out their functions under part C of title I of the Clean Air Act (this part) with respect to pollutants for which national ambient air quality standards are promulgated.
+Study and Report on Progress Made in Program Relating to Significant Deterioration of Air Quality Pub. L. 95–95, title I, § 127(d), Aug. 7, 1977, 91 Stat. 742, directed Administrator, not later than 2 years after Aug. 7, 1977, to complete a study and report to Congress on progress made in carrying out part C of title I of the Clean Air Act (this part) and the problems associated in carrying out such section.

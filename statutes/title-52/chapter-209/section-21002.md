@@ -3,26 +3,32 @@ title: "Section 21002 - Allocation of funds"
 usc_title: 52
 usc_section: "21002"
 chapter: 209
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "52 U.S.C. § 21002"
-generated_at: "2026-11-23T21:26:42.334Z"
+generated_at: "2026-11-29T16:08:32.826Z"
 status: "active"
 ---
 
 # § 21002. Allocation of funds
 
-- **(a)** Subject to subsection (c), the amount of a requirements payment made to a State for a year shall be equal to the product of—
-  - **(1)** the total amount appropriated for requirements payments for the year pursuant to the authorization under section 21007 of this title ; and
+- **(a)** In general Subject to subsection (c), the amount of a requirements payment made to a State for a year shall be equal to the product of—
+  - **(1)** the total amount appropriated for requirements payments for the year pursuant to the authorization under section 21007 of this title; and
   - **(2)** the State allocation percentage for the State (as determined under subsection (b)).
-- **(b)** The “State allocation percentage” for a State is the amount (expressed as a percentage) equal to the quotient of—
+- **(b)** State allocation percentage defined The “State allocation percentage” for a State is the amount (expressed as a percentage) equal to the quotient of—
   - **(1)** the voting age population of the State (as reported in the most recent decennial census); and
   - **(2)** the total voting age population of all States (as reported in the most recent decennial census).
-- **(c)** The amount of a requirements payment made to a State for a year may not be less than—
-  - **(1)** in the case of any of the several States or the District of Columbia, one-half of 1 percent of the total amount appropriated for requirements payments for the year under section 21007 of this title ; or
+- **(c)** Minimum amount of payment The amount of a requirements payment made to a State for a year may not be less than—
+  - **(1)** in the case of any of the several States or the District of Columbia, one-half of 1 percent of the total amount appropriated for requirements payments for the year under section 21007 of this title; or
   - **(2)** in the case of the Commonwealth of Puerto Rico, Guam, American Samoa, or the United States Virgin Islands, one-tenth of 1 percent of such total amount.
-- **(d)** The Administrator 1 1 So in original. Probably should be “Commission”. shall make such pro rata reductions to the allocations determined under subsection (a) as are necessary to comply with the requirements of subsection (c).
-- **(e)** A requirements payment made to a State under this subpart shall be available to the State without fiscal year limitation.
+- **(d)** Pro rata reductions The Administrator 1 1 So in original. Probably should be “Commission”. shall make such pro rata reductions to the allocations determined under subsection (a) as are necessary to comply with the requirements of subsection (c).
+- **(e)** Continuing availability of funds after appropriation A requirements payment made to a State under this subpart shall be available to the State without fiscal year limitation.
 
 ## Source Credit
 
 *([Pub. L. 107–252, title II, § 252](https://www.govinfo.gov/link/plaw/107/public/252), Oct. 29, 2002, [116 Stat. 1693](https://www.govinfo.gov/link/statute/116/1693).)*
+
+## Notes
+
+1 So in original. Probably should be “Commission”.
+Editorial Notes
+Codification Section was formerly classified to section 15402 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

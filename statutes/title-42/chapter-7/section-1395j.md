@@ -3,9 +3,9 @@ title: "Section 1395j - Establishment of supplementary medical insurance program
 usc_title: 42
 usc_section: "1395j"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1395j"
-generated_at: "2026-11-23T21:26:31.400Z"
+generated_at: "2026-11-29T16:08:22.089Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ There is hereby established a voluntary insurance program to provide medical ins
 ## Source Credit
 
 *(Aug. 14, 1935, ch. 531, title XVIII, § 1831, as added [Pub. L. 89–97, title I, § 102(a)](https://www.govinfo.gov/link/plaw/89/public/97), July 30, 1965, [79 Stat. 301](https://www.govinfo.gov/link/statute/79/301); amended [Pub. L. 92–603, title II, § 201(a)(3)](https://www.govinfo.gov/link/plaw/92/public/603), Oct. 30, 1972, [86 Stat. 1371](https://www.govinfo.gov/link/statute/86/1371).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1972—Pub. L. 92–603 substituted “aged and disabled individuals” for “individuals 65 years of age or over”.
+Statutory Notes and Related Subsidiaries
+Study Regarding Coverage Under Part B of Medicare for Nonreimbursable Services Provided by Optometrists for Prosthetic Lenses for Patients With Aphakia Pub. L. 94–182, title I, § 109, Dec. 31, 1975, 89 Stat. 1053, provided that the Secretary of Health, Education, and Welfare conduct a study on the appropriateness of reimbursement under the insurance program established by this part for services performed by optometrists with respect to the provision of prosthetic lenses for patients with aphakia and submit such study to Congress not later than 4 months after Dec. 31, 1975.
+Study To Determine Feasibility of Inclusion of Certain Additional Services Under Part B Pub. L. 90–248, title I, § 141, Jan. 2, 1968, 81 Stat. 855, directed Secretary to conduct a study relating to inclusion under the supplementary medical insurance program under this part of services of additional types of licensed practitioners performing health services in independent practice and submit such study to Congress prior to Jan. 1, 1969.

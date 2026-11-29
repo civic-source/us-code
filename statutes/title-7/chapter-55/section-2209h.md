@@ -3,17 +3,22 @@ title: "Section 2209h - Reimbursement of Office of the General Counsel"
 usc_title: 7
 usc_section: "2209h"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2209h"
-generated_at: "2026-11-23T21:25:28.284Z"
+generated_at: "2026-11-29T16:07:26.408Z"
 status: "active"
 ---
 
 # § 2209h. Reimbursement of Office of the General Counsel
 
-On and after November 10, 2005 , agencies and offices of the Department of Agriculture may utilize any unobligated salaries and expenses funds to reimburse the Office of the General Counsel for salaries and expenses of personnel, and for other related expenses, incurred in representing such agencies and offices in the resolution of complaints by employees or applicants for employment, and in cases and other matters pending before the Equal Employment Opportunity Commission, the Federal Labor Relations Authority, or the Merit Systems Protection Board with the prior approval of the Committees on Appropriations of both Houses of Congress.
+On and after November 10, 2005, agencies and offices of the Department of Agriculture may utilize any unobligated salaries and expenses funds to reimburse the Office of the General Counsel for salaries and expenses of personnel, and for other related expenses, incurred in representing such agencies and offices in the resolution of complaints by employees or applicants for employment, and in cases and other matters pending before the Equal Employment Opportunity Commission, the Federal Labor Relations Authority, or the Merit Systems Protection Board with the prior approval of the Committees on Appropriations of both Houses of Congress.
 
 
 ## Source Credit
 
 *([Pub. L. 109–97, title VII, § 732](https://www.govinfo.gov/link/plaw/109/public/97), Nov. 10, 2005, [119 Stat. 2154](https://www.govinfo.gov/link/statute/119/2154).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in the following prior appropriation acts: Pub. L. 108–447, div. A, title VII, § 736, Dec. 8, 2004, 118 Stat. 2844. Pub. L. 108–199, div. A, title VII, § 732, Jan. 23, 2004, 118 Stat. 35. Pub. L. 108–7, div. A, title VII, § 739, Feb. 20, 2003, 117 Stat. 43.

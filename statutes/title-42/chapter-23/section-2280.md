@@ -3,9 +3,9 @@ title: "Section 2280 - Injunction proceedings"
 usc_title: 42
 usc_section: "2280"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2280"
-generated_at: "2026-11-23T21:26:32.388Z"
+generated_at: "2026-11-29T16:08:22.910Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whenever in the judgment of the Commission any person has engaged or is about to
 ## Source Credit
 
 *(Aug. 1, 1946, ch. 724, title I, § 232, formerly § 230, as added Aug. 30, 1954, ch. 1073, § 1, [68 Stat. 959](https://www.govinfo.gov/link/statute/68/959); renumbered § 232, Aug. 6, 1956, ch. 1015, § 6, [70 Stat. 1070](https://www.govinfo.gov/link/statute/70/1070); renumbered title I, [Pub. L. 102–486, title IX, § 902(a)(8)](https://www.govinfo.gov/link/plaw/102/public/486), Oct. 24, 1992, [106 Stat. 2944](https://www.govinfo.gov/link/statute/106/2944).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning act Aug. 1, 1946, ch. 724, as added by act Aug. 30, 1954, ch. 1073, § 1, 68 Stat. 919, known as the Atomic Energy Act of 1954, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 2011 of this title and Tables.
+Prior Provisions Provisions similar to this section were contained in section 1816(c) of this title, prior to the general amendment and renumbering of act Aug. 1, 1946, by act Aug. 30, 1954.

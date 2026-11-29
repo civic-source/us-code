@@ -3,11 +3,16 @@ title: "Section 16935d - Transferred"
 usc_title: 42
 usc_section: "16935d"
 chapter: 151
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 16935d"
-generated_at: "2026-11-23T21:26:33.754Z"
+generated_at: "2026-11-29T16:08:24.028Z"
 status: "transferred"
 ---
 
 # § 16935d. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 16935d was editorially reclassified as section 21505 of Title 34, Crime Control and Law Enforcement.

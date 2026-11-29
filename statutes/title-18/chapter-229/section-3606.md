@@ -3,9 +3,9 @@ title: "Section 3606 - Arrest and return of a probationer"
 usc_title: 18
 usc_section: "3606"
 chapter: 229
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3606"
-generated_at: "2026-11-23T21:25:44.216Z"
+generated_at: "2026-11-29T16:07:41.360Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ If there is probable cause to believe that a probationer or a person on supervis
 ## Source Credit
 
 *(Added [Pub. L. 98–473, title II, § 212(a)(2)](https://www.govinfo.gov/link/plaw/98/public/473), Oct. 12, 1984, [98 Stat. 2003](https://www.govinfo.gov/link/statute/98/2003).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Nov. 1, 1987, and applicable only to offenses committed after the taking effect of this section, see section 235(a)(1) of Pub. L. 98–473, set out as a note under section 3551 of this title.

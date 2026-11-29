@@ -3,9 +3,9 @@ title: "Section 9 - Information from Federal agencies for Delmarva Peninsula stu
 usc_title: 42
 usc_section: "9"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 9"
-generated_at: "2026-11-23T21:26:32.261Z"
+generated_at: "2026-11-29T16:08:22.806Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary is authorized to secure directly from any executive department, bu
 ## Source Credit
 
 *([Pub. L. 89–618, § 3](https://www.govinfo.gov/link/plaw/89/public/618), Oct. 4, 1966, [80 Stat. 870](https://www.govinfo.gov/link/statute/80/870).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of the Water Resources Planning Act which comprises this chapter.

@@ -3,9 +3,9 @@ title: "Section 4302 - Adjustment of threshold amount of covered contract"
 usc_title: 41
 usc_section: "4302"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "41 U.S.C. § 4302"
-generated_at: "2026-11-23T21:26:18.814Z"
+generated_at: "2026-11-29T16:08:13.110Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Effective on October 1 of each year that is divisible by 5, the amount set forth
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 4302 | 41:256( l )(2). | June 30, 1949, ch. 288 , title III, § 306( l )(2), as added Pub. L. 100–700, § 8(a)(1) , Nov. 19, 1988 , 102 Stat. 4634 ; Pub. L. 103–355, title II, § 2151 , Oct. 13, 1994 , 108 Stat. 3315 . |
+| 4302 | 41:256(l)(2). | June 30, 1949, ch. 288, title III, § 306(l)(2), as added Pub. L. 100–700, § 8(a)(1), Nov. 19, 1988, 102 Stat. 4634; Pub. L. 103–355, title II, § 2151, Oct. 13, 1994, 108 Stat. 3315. |
 
 
 Historical and Revision Notes
@@ -40,3 +40,7 @@ Oct. 13, 1994
 ## Source Credit
 
 *([Pub. L. 111–350, § 3](https://www.govinfo.gov/link/plaw/111/public/350), Jan. 4, 2011, [124 Stat. 3784](https://www.govinfo.gov/link/statute/124/3784).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 4302 41:256(l)(2). June 30, 1949, ch. 288, title III, § 306(l)(2), as added Pub. L. 100–700, § 8(a)(1), Nov. 19, 1988, 102 Stat. 4634; Pub. L. 103–355, title II, § 2151, Oct. 13, 1994, 108 Stat. 3315.

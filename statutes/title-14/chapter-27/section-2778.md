@@ -3,9 +3,9 @@ title: "Section 2778 - Advancement of public funds to personnel"
 usc_title: 14
 usc_section: "2778"
 chapter: 27
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 2778"
-generated_at: "2026-11-23T21:25:35.446Z"
+generated_at: "2026-11-29T16:07:33.947Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Commandant, under regulations prescribed by the Secretary, may advance publi
 ## Source Credit
 
 *(Aug. 4, 1949, ch. 393, [63 Stat. 534](https://www.govinfo.gov/link/statute/63/534), § 488; [Pub. L. 98–557, § 15(a)(3)(I)](https://www.govinfo.gov/link/plaw/98/public/557), Oct. 30, 1984, [98 Stat. 2865](https://www.govinfo.gov/link/statute/98/2865); renumbered § 2778, [Pub. L. 115–282, title I, § 116(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4226](https://www.govinfo.gov/link/statute/132/4226).)*
+
+## Notes
+
+Historical and Revision Notes Derived from title 34, U.S.C., 1946 ed., § 885, and title 14, U.S.C., 1946 ed., § 3a (May 22, 1928, ch. 688, 45 Stat. 712; Oct. 26, 1942, ch. 623, 56 Stat. 987). Said section 885 was made applicable to the Coast Guard by title 14, U.S.C., 1946 ed., § 3a whenever the Coast Guard is operating with the Navy. Experience has shown the advantage of having such a provision applicable to the Coast Guard at all times. Said section would in no way be affected. 81st Congress, House Report No. 557.
+Editorial Notes
+Amendments 2018—Pub. L. 115–282 renumbered section 488 of this title as this section. 1984—Pub. L. 98–557 substituted reference to members for reference to officers and men.

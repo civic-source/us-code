@@ -3,16 +3,16 @@ title: "Section 7456A - Nurses: alternate work schedules"
 usc_title: 38
 usc_section: "7456A"
 chapter: 74
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7456A"
-generated_at: "2026-11-23T21:26:16.879Z"
+generated_at: "2026-11-29T16:08:11.101Z"
 status: "active"
 ---
 
 # § 7456A. Nurses: alternate work schedules
 
-- **(a)** This section applies to registered nurses appointed under this chapter.
-- **(b)**
+- **(a)** Applicability.— This section applies to registered nurses appointed under this chapter.
+- **(b)** 72/80 Work Schedule.—
   - **(1)**
     - **(A)** Subject to paragraph (2), if the Secretary determines it to be necessary in order to obtain or retain the services of registered nurses at any Department health-care facility, the Secretary may provide, in the case of nurses employed at such facility, that such nurses who work six regularly scheduled 12-hour tours of duty within a 14-day period shall be considered for all purposes to have worked a full 80-hour pay period.
     - **(B)** A nurse who works under the authority in subparagraph (A) shall be considered a 0.90 full-time equivalent employee in computing full-time equivalent employees for the purposes of determining compliance with personnel ceilings.
@@ -26,27 +26,20 @@ status: "active"
       - **(iv)** performs a period of service in excess of 40 hours during an administrative work week.
     - **(D)** The Secretary may provide a nurse to whom this subsection applies with additional pay under section 7453 of this title for any period included in a regularly scheduled 12-hour tour of duty.
   - **(3)** A nurse who works a work schedule described in this subsection who is absent on approved sick leave or annual leave during a scheduled 12-hour tour of duty shall be charged for such leave at a rate of ten hours of leave for every nine hours of absence.
-- **(c)** A nurse working a work schedule under subsection (b) that includes a holiday designated by law or Executive order shall be eligible for holiday pay under section 7453(d) of this title for any service performed by the nurse on such holiday under such section.
-- **(d)**
-  - **(1)** The Secretary may authorize a registered nurse appointed under section 7405 of this title , with the nurse’s written consent, to work full time for nine months with 3 months off duty, within a fiscal year, and be paid at 75 percent of the full-time rate for such nurse’s grade for each pay period of such fiscal year.
+- **(c)** Holiday Pay.— A nurse working a work schedule under subsection (b) that includes a holiday designated by law or Executive order shall be eligible for holiday pay under section 7453(d) of this title for any service performed by the nurse on such holiday under such section.
+- **(d)** 9-Month Work Schedule for Certain Nurses.—
+  - **(1)** The Secretary may authorize a registered nurse appointed under section 7405 of this title, with the nurse’s written consent, to work full time for nine months with 3 months off duty, within a fiscal year, and be paid at 75 percent of the full-time rate for such nurse’s grade for each pay period of such fiscal year.
   - **(2)** A nurse who works under the authority in paragraph (1) shall be considered a 0.75 full-time equivalent employee in computing full-time equivalent employees for the purposes of determining compliance with personnel ceilings.
   - **(3)** Work under this subsection shall be considered part-time service for purposes of computing benefits under chapters 83 and 84 of title 5.
   - **(4)** A nurse who works under the authority in paragraph (1) shall be considered a full-time employee for purposes of chapter 89 of title 5.
-- **(e)** The Secretary shall provide each employee with respect to whom an alternate work schedule under this section may apply written notice of the effect, if any, that the alternate work schedule will have on the employee’s health care premium, retirement, life insurance premium, probationary status, or other benefit or condition of employment. The notice shall be provided not later than 14 days before the employee consents to the alternate work schedule.
-- **(f)** The Secretary shall prescribe regulations to carry out this section.
-
-Applicability
-
-Work Schedule
-
-Holiday Pay
-
-Month Work Schedule for Certain Nurses
-
-Notification of Modification of Benefits
-
-Regulations
+- **(e)** Notification of Modification of Benefits.— The Secretary shall provide each employee with respect to whom an alternate work schedule under this section may apply written notice of the effect, if any, that the alternate work schedule will have on the employee’s health care premium, retirement, life insurance premium, probationary status, or other benefit or condition of employment. The notice shall be provided not later than 14 days before the employee consents to the alternate work schedule.
+- **(f)** Regulations.— The Secretary shall prescribe regulations to carry out this section.
 
 ## Source Credit
 
 *(Added [Pub. L. 108–445, § 4(a)(1)](https://www.govinfo.gov/link/plaw/108/public/445), Dec. 3, 2004, [118 Stat. 2643](https://www.govinfo.gov/link/statute/118/2643); amended [Pub. L. 111–163, title VI, § 602(c)](https://www.govinfo.gov/link/plaw/111/public/163), May 5, 2010, [124 Stat. 1173](https://www.govinfo.gov/link/statute/124/1173).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2010—Subsec. (b). Pub. L. 111–163, § 602(c)(2)(A), substituted “72/80” for “36/40” in heading. Subsec. (b)(1)(A). Pub. L. 111–163, § 602(c)(1), substituted “six regularly scheduled 12-hour tours of duty within a 14-day period shall be considered for all purposes to have worked a full 80-hour pay period.” for “three regularly scheduled 12-hour tours of duty within a work week shall be considered for all purposes to have worked a full 40-hour basic work week.” Subsec. (b)(2)(A). Pub. L. 111–163, § 602(c)(2)(B), substituted “80-hour pay period” for “40-hour basic work week”. Subsec. (b)(3). Pub. L. 111–163, § 602(c)(2)(C), struck out “regularly” before “scheduled 12-hour tour”.

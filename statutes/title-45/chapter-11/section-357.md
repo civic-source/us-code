@@ -3,9 +3,9 @@ title: "Section 357 - Free transportation"
 usc_title: 45
 usc_section: "357"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "45 U.S.C. § 357"
-generated_at: "2026-11-23T21:26:19.207Z"
+generated_at: "2026-11-29T16:08:14.395Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ It shall not be unlawful for carriers to furnish free transportation to employee
 ## Source Credit
 
 *(June 25, 1938, ch. 680, § 7, [52 Stat. 1102](https://www.govinfo.gov/link/statute/52/1102).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning act June 25, 1938, ch. 680, 52 Stat. 1094, which enacted this chapter and amended sections 503 and 1104 and former section 1107 of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see section 367 of this title and Tables.

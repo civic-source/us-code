@@ -1,13 +1,19 @@
 ---
-title: "Section 5117 - Repealed. Pub. L. 103–149, § 4(c)(2)(A) , Nov. 23, 1993 , 107 Stat. 1506"
+title: "Section 5117 - Repealed. Pub. L. 103–149, § 4(c)(2)(A), Nov. 23, 1993, 107 Stat. 1506"
 usc_title: 22
 usc_section: "5117"
 chapter: 60
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 5117"
-generated_at: "2026-11-23T21:25:58.656Z"
+generated_at: "2026-11-29T16:07:53.806Z"
 status: "repealed"
 ---
 
-# § 5117. Repealed. Pub. L. 103–149, § 4(c)(2)(A) , Nov. 23, 1993 , 107 Stat. 1506
+# § 5117. Repealed. Pub. L. 103–149, § 4(c)(2)(A), Nov. 23, 1993, 107 Stat. 1506
 
+
+## Notes
+
+Section, Pub. L. 101–45, title I, June 30, 1989, 103 Stat. 110, related to State and local anti-apartheid policies.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Oct. 1, 1995, see section § 4(c)(2)(A) of Pub. L. 103–149, set out in a Repeal of Chapter; South African Democratic Transition Support note under section 5001 of this title.

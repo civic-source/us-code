@@ -3,23 +3,28 @@ title: "Section 471 - Safe Meat and Poultry Inspection Panel"
 usc_title: 21
 usc_section: "471"
 chapter: 10
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 471"
-generated_at: "2026-11-23T21:25:56.205Z"
+generated_at: "2026-11-29T16:07:51.331Z"
 status: "active"
 ---
 
 # § 471. Safe Meat and Poultry Inspection Panel
 
-- **(a)** The advisory panel known as the “Safe Meat and Poultry Inspection Panel” established by section 679a of this title shall review and evaluate, as the panel considers necessary, the adequacy, necessity, safety, cost-effectiveness, and scientific merit of—
+- **(a)** Review and evaluation The advisory panel known as the “Safe Meat and Poultry Inspection Panel” established by section 679a of this title shall review and evaluate, as the panel considers necessary, the adequacy, necessity, safety, cost-effectiveness, and scientific merit of—
   - **(1)** inspection procedures of, and work rules and worker relations involving Federal employees employed in, plants inspected under this chapter;
   - **(2)** informal petitions or proposals for changes in inspection procedures, processes, and techniques of plants inspected under this chapter;
   - **(3)** formal changes in poultry inspection regulations promulgated under this chapter, whether in notice, proposed, or final form; and
   - **(4)** such other matters as may be referred to the panel by the Secretary regarding the quality or effectiveness of a safe and cost-effective poultry inspection system under this chapter.
-- **(b)**
-  - **(1)** The Safe Meat and Poultry Inspection Panel shall submit to the Secretary a report on the results of each review and evaluation carried out under paragraph (1), including such recommendations as the panel considers appropriate.
-  - **(2)** In the case of a report concerning a formal change in poultry inspection regulations, the report shall be made within the time limits prescribed for formal comments on such changes.
+- **(b)** Reports
+  - **(1)** In general The Safe Meat and Poultry Inspection Panel shall submit to the Secretary a report on the results of each review and evaluation carried out under paragraph (1), including such recommendations as the panel considers appropriate.
+  - **(2)** Reports on formal changes In the case of a report concerning a formal change in poultry inspection regulations, the report shall be made within the time limits prescribed for formal comments on such changes.
 
 ## Source Credit
 
 *([Pub. L. 85–172, § 30](https://www.govinfo.gov/link/plaw/85/public/172), as added [Pub. L. 104–127, title IX, § 918(a)(2)](https://www.govinfo.gov/link/plaw/104/public/127), Apr. 4, 1996, [110 Stat. 1190](https://www.govinfo.gov/link/statute/110/1190).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Use of Appropriated Funds Pub. L. 113–235, div. A, title VII, § 741, Dec. 16, 2014, 128 Stat. 2170, provided that: “Hereafter, none of the funds appropriated by this or any other Act may be used to carry out section 410 of the Federal Meat Inspection Act (21 U.S.C. 679a) or section 30 of the Poultry Products Inspection Act (21 U.S.C. 471).”

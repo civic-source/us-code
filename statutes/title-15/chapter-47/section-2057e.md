@@ -3,16 +3,16 @@ title: "Section 2057e - Banning of crib bumpers"
 usc_title: 15
 usc_section: "2057e"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 2057e"
-generated_at: "2026-11-23T21:25:39.905Z"
+generated_at: "2026-11-29T16:07:38.338Z"
 status: "active"
 ---
 
 # § 2057e. Banning of crib bumpers
 
-- **(a)** Not later than 180 days after May 16, 2022 , crib bumpers, regardless of the date of manufacture, shall be considered a banned hazardous product under section 2057 of this title .
-- **(b)** In this section, the term “crib bumper”—
+- **(a)** In general Not later than 180 days after May 16, 2022, crib bumpers, regardless of the date of manufacture, shall be considered a banned hazardous product under section 2057 of this title.
+- **(b)** Crib bumper defined In this section, the term “crib bumper”—
   - **(1)** means any material that is intended to cover the sides of a crib to prevent injury to any crib occupant from impacts against the side of a crib or to prevent partial or complete access to any openings in the sides of a crib to prevent a crib occupant from getting any part of the body entrapped in any opening;
   - **(2)** includes a padded crib bumper, a supported and unsupported vinyl bumper guard, and vertical crib slat covers; and
   - **(3)** does not include a non-padded mesh crib liner.
@@ -20,3 +20,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 117–126, § 3](https://www.govinfo.gov/link/plaw/117/public/126), May 16, 2022, [136 Stat. 1208](https://www.govinfo.gov/link/statute/136/1208).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Safe Sleep for Babies Act of 2021, and not as part of the Consumer Product Safety Act which comprises this chapter.

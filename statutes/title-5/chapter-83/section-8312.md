@@ -3,26 +3,29 @@ title: "Section 8312 - Conviction of certain offenses"
 usc_title: 5
 usc_section: "8312"
 chapter: 83
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8312"
-generated_at: "2026-11-23T21:25:23.362Z"
+generated_at: "2026-11-29T16:07:21.499Z"
 status: "active"
 ---
 
 # § 8312. Conviction of certain offenses
 
 - **(a)** An individual, or his survivor or beneficiary, may not be paid annuity or retired pay on the basis of the service of the individual which is creditable toward the annuity or retired pay, subject to the exceptions in section 8311(2) and (3) of this title, if the individual—
-  - **(1)** was convicted, before, on, or after September 1, 1954 , of an offense named by subsection (b) of this section, to the extent provided by that subsection; or
-  - **(2)** was convicted, before, on, or after September 26, 1961 , of an offense named by subsection (c) of this section, to the extent provided by that subsection.
-    - **(A)** with respect to the offenses named by subsection (b) of this section, to the period after the date of the conviction or after September 1, 1954 , whichever is later; and
-    - **(B)** with respect to the offenses named by subsection (c) of this section, to the period after the date of conviction or after September 26, 1961 , whichever is later.
-- **(b)** The following are the offenses to which subsection (a) of this section applies if the individual was convicted before, on, or after September 1, 1954 :
+  - **(1)** was convicted, before, on, or after September 1, 1954, of an offense named by subsection (b) of this section, to the extent provided by that subsection; or
+  - **(2)** was convicted, before, on, or after September 26, 1961, of an offense named by subsection (c) of this section, to the extent provided by that subsection.
+
+  The prohibition on payment of annuity or retired pay applies—
+
+  - **(A)** with respect to the offenses named by subsection (b) of this section, to the period after the date of the conviction or after September 1, 1954, whichever is later; and
+  - **(B)** with respect to the offenses named by subsection (c) of this section, to the period after the date of conviction or after September 26, 1961, whichever is later.
+- **(b)** The following are the offenses to which subsection (a) of this section applies if the individual was convicted before, on, or after September 1, 1954:
   - **(1)** An offense within the purview of—
     - **(A)** section 792 (harboring or concealing persons), 793 (gathering, transmitting, or losing defense information), 794 (gathering or delivering defense information to aid foreign government), or 798 (disclosure of classified information), of chapter 37 (relating to espionage and censorship) of title 18;
     - **(B)** chapter 105 (relating to sabotage) of title 18;
     - **(C)** section 2381 (treason), 2382 (misprision of treason), 2383 (rebellion or insurrection), 2384 (seditious conspiracy), 2385 (advocating overthrow of government), 2387 (activities affecting armed forces generally), 2388 (activities affecting armed forces during war), 2389 (recruiting for service against United States), or 2390 (enlistment to serve against United States), of chapter 115 (relating to treason, sedition, and subversive activities) of title 18;
-    - **(D)** section 10(b)(2), (3), or (4) of the Atomic Energy Act of 1946 ( 60 Stat. 766 , 767), as in effect before August 30, 1954 ;
-    - **(E)** section 16(a) or (b) of the Atomic Energy Act of 1946 ( 60 Stat. 773 ), as in effect before August 30, 1954 , insofar as the offense is committed with intent to injure the United States or with intent to secure an advantage to a foreign nation; or
+    - **(D)** section 10(b)(2), (3), or (4) of the Atomic Energy Act of 1946 (60 Stat. 766, 767), as in effect before August 30, 1954;
+    - **(E)** section 16(a) or (b) of the Atomic Energy Act of 1946 (60 Stat. 773), as in effect before August 30, 1954, insofar as the offense is committed with intent to injure the United States or with intent to secure an advantage to a foreign nation; or
     - **(F)** an earlier statute on which a statute named by subparagraph (A), (B), or (C) of this paragraph (1) is based.
   - **(2)** An offense within the purview of—
     - **(A)** article 104 (aiding the enemy), article 103a (espionage), or article 106 (spies) of the Uniform Code of Military Justice (chapter 47 of title 10) or an earlier article on which article 104 or article 106, as the case may be, is based; or
@@ -34,11 +37,11 @@ status: "active"
     - **(B)** in falsely testifying before a Federal grand jury, court of the United States, or court-martial with respect to his service as an employee in connection with a matter involving or relating to an interference with or endangerment of, or involving or relating to a plan or attempt to interfere with or endanger, the national security or defense of the United States; or
     - **(C)** in falsely testifying before a congressional committee in connection with a matter under inquiry before the congressional committee involving or relating to an interference with or endangerment of, or involving or relating to a plan or attempt to interfere with or endanger, the national security or defense of the United States.
   - **(4)** Subornation of perjury committed in connection with the false denial or false testimony of another individual as specified by paragraph (3) of this subsection.
-- **(c)** The following are the offenses to which subsection (a) of this section applies if the individual was convicted before, on, or after September 26, 1961 :
+- **(c)** The following are the offenses to which subsection (a) of this section applies if the individual was convicted before, on, or after September 26, 1961:
   - **(1)** An offense within the purview of—
     - **(A)** section 2272 (violation of specific sections) or 2273 (violation of sections generally of chapter 23 of title 42) of title 42 insofar as the offense is committed with intent to injure the United States or with intent to secure an advantage to a foreign nation;
     - **(B)** section 2274 (communication of restricted data), 2275 (receipt of restricted data), or 2276 (tampering with restricted data) of title 42; or
-    - **(C)** section 783 (conspiracy and communication or receipt of classified information) of title 50 or section 601 of the National Security Act of 1947 ( 50 U.S.C. 421 ) 1 1 See References in Text note below. (relating to intelligence identities).
+    - **(C)** section 783 (conspiracy and communication or receipt of classified information) of title 50 or section 601 of the National Security Act of 1947 (50 U.S.C. 421) 1 1 See References in Text note below. (relating to intelligence identities).
   - **(2)** An offense within the purview of a current article of the Uniform Code of Military Justice (chapter 47 of title 10) or an earlier article on which the current article is based, as the case may be, on the basis of charges and specifications describing a violation of a statute named by paragraph (1), (3), or (4) of this subsection, if the executed sentence includes death, dishonorable discharge, or dismissal from the service, or if the defendant dies before execution of that sentence as finally approved.
   - **(3)** Perjury committed under the statutes of the United States or the District of Columbia in falsely denying the commission of an act which constitutes an offense within the purview of a statute named by paragraph (1) of this subsection.
   - **(4)** Subornation of perjury committed in connection with the false denial of another individual as specified by paragraph (3) of this subsection.
@@ -51,7 +54,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 2282 . | Sept. 26, 1961 , Pub. L. 87–299, § 1 “Sec. 1”, 75 Stat. 640 . |
+|  | 5 U.S.C. 2282. | Sept. 26, 1961, Pub. L. 87–299, § 1 “Sec. 1”, 75 Stat. 640. |
 
 
 Historical and Revision Notes
@@ -67,3 +70,15 @@ Pub. L. 87–299, § 1
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 559](https://www.govinfo.gov/link/statute/80/559); [Pub. L. 92–128, § 2(b)](https://www.govinfo.gov/link/plaw/92/public/128), Sept. 25, 1971, [85 Stat. 348](https://www.govinfo.gov/link/statute/85/348); [Pub. L. 99–569, title VI, § 603](https://www.govinfo.gov/link/plaw/99/public/569), Oct. 27, 1986, [100 Stat. 3204](https://www.govinfo.gov/link/statute/100/3204); [Pub. L. 103–337, div. A, title VI, § 639(a)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2791](https://www.govinfo.gov/link/statute/108/2791); [Pub. L. 103–359, title VIII, § 805](https://www.govinfo.gov/link/plaw/103/public/359), Oct. 14, 1994, [108 Stat. 3441](https://www.govinfo.gov/link/statute/108/3441); [Pub. L. 115–91, div. A, title X, § 1081(c)(3)](https://www.govinfo.gov/link/plaw/115/public/91), Dec. 12, 2017, [131 Stat. 1599](https://www.govinfo.gov/link/statute/131/1599).)*
+
+## Notes
+
+1 See References in Text note below.
+2 So in original. Probably should be “subparagraph”.
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 2282. Sept. 26, 1961, Pub. L. 87–299, § 1 “Sec. 1”, 75 Stat. 640. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+References in Text Pars. (2), (3) and (4) of subsec. (b) of section 10 of the Atomic Energy Act of 1946 (60 Stat. 766, 767), as in effect before August 30, 1954, referred to in subsec. (b)(1)(D), are covered by sections 2274, 2275 and 2276, respectively, of Title 42, The Public Health and Welfare. Subsecs. (a) and (b) of section 16 of the Atomic Energy Act of 1946 (60 Stat. 773), as in effect before August 30, 1954, referred to in subsec. (b)(1)(E), are covered by sections 2272 and 2273, respectively, of Title 42. Articles 104, 106, and 106a of the Uniform Code of Military Justice, referred to in subsec. (b)(2)(A), are sections 904, 906, and 906a, respectively, of Title 10, Armed Forces. The Uniform Code of Military Justice, in its entirety, is set out in section 801 et seq. of Title 10. The National Security Act of 1947, referred to in subsec. (c)(1)(C), is act July 26, 1947, ch. 343, 61 Stat. 495, which was formerly classified principally to chapter 15 (§ 401 et seq.) of Title 50, War and National Defense, prior to editorial reclassification in chapter 44 (§ 3001 et seq.) of Title 50. Section 601 of the Act is now classified to section 3121 of Title 50. For complete classification of this Act to the Code, see Tables. The date of enactment of this subsection, referred to in subsec. (d)(1)(C), is the date of enactment of Pub. L. 103–359, which was approved Oct. 14, 1994.
+Amendments 2017—Subsec. (b)(2)(A). Pub. L. 115–91 substituted “article 103a (espionage), or article 106 (spies)” for “article 106 (spies), or article 106a (espionage)”. 1994—Subsec. (b)(2)(A). Pub. L. 103–337 substituted “, article 106 (spies), or article 106a (espionage)” for “or article 106 (spies)”. Subsec. (d). Pub. L. 103–359 added subsec. (d). 1986—Subsec. (c)(1)(C). Pub. L. 99–569 inserted provisions relating to section 601 of the National Security Act of 1947. 1971—Subsec. (c)(1)(C). Pub. L. 92–128 struck out “, 822 (conspiracy or evasion of apprehension during internal security emergency), or 823 (aiding evasion or apprehension during internal security emergency)” after “classified information)”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2017 Amendment Amendment by Pub. L. 115–91 effective immediately after the amendments made by div. E (§§ 5001–5542) of Pub. L. 114–328 take effect as provided for in section 5542 of that Act (10 U.S.C. 801 note) [amendments effective Jan. 1, 2019], see section 1081(c)(4) of Pub. L. 115–91, set out as a note under section 801 of Title 10, Armed Forces.
+Effective Date of 1994 Amendment Section 639(b) of Pub. L. 103–337 provided that: “The amendment made by subsection (a) [amending this section] shall take effect on the date of the enactment of this Act [Oct. 5, 1994] and shall apply to persons convicted of espionage under section 906a of title 10, United States Code (article 106a of the Uniform Code of Military Justice), on or after the date of the enactment of this Act.”

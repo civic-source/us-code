@@ -3,9 +3,9 @@ title: "Section 37 - Associations governed by chapter"
 usc_title: 12
 usc_section: "37"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 37"
-generated_at: "2026-11-23T21:25:36.765Z"
+generated_at: "2026-11-29T16:07:35.399Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The provisions of chapters 2, 3, and 4 of title 62 of the Revised Statutes, whic
 ## Source Credit
 
 *(R.S. § 5157.)*
+
+## Notes
+
+Editorial Notes
+References in Text Chapters 2, 3, and 4 of title 62 of the Revised Statutes, referred to in text, was in the original “chapters two, three, and four of this Title,” meaning chapters 2, 3, and 4 of title 62 of the Revised Statutes, consisting of R.S. §§ 5157 to 5244, which are classified to this section and sections 16, 26, 27, 43, 55, 56, 60, 62, 81, 83 to 86, 91, 93, 93a, 94, 141 to 144, 161, 164, 181, 182, 192 to 194, 196, 481 to 485, 501, 541, and 582 of this title. See, also, sections 8, 333, 334, 475, 656, 709, 1004, and 1005 of Title 18, Crimes and Criminal Procedure. For complete classification of R.S. §§ 5157 to 5244 to the Code, see Tables.

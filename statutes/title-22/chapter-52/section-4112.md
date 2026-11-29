@@ -3,9 +3,9 @@ title: "Section 4112 - Employees represented"
 usc_title: 22
 usc_section: "4112"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4112"
-generated_at: "2026-11-23T21:25:58.627Z"
+generated_at: "2026-11-29T16:07:53.771Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 The employees of the Department shall constitute a single and separate worldwide bargaining unit, from which there shall be excluded—
 
-  - **(1)** employees engaged in personnel work in other than a purely clerical capacity; and
-  - **(2)** employees engaged in criminal or national security investigations or who audit the work of individuals to insure that their functions are discharged honestly and with integrity.
+- **(1)** employees engaged in personnel work in other than a purely clerical capacity; and
+- **(2)** employees engaged in criminal or national security investigations or who audit the work of individuals to insure that their functions are discharged honestly and with integrity.
 
 ## Source Credit
 

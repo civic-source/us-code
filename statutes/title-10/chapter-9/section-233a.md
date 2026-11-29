@@ -3,16 +3,16 @@ title: "Section 233a - Annual report on force structure changes exhibit for the 
 usc_title: 10
 usc_section: "233a"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 233a"
-generated_at: "2026-11-23T21:25:32.244Z"
+generated_at: "2026-11-29T16:07:30.278Z"
 status: "active"
 ---
 
 # § 233a. Annual report on force structure changes exhibit for the defense budget
 
-- **(a)** Not later than 10 days after the date on which the budget of the President for a fiscal year is submitted to Congress pursuant to section 1105 of title 31 , the Secretary of Defense shall submit to the congressional defense committees a report on any major weapon systems proposed to be divested, re-prioritized, or retired in such budget.
-- **(b)** Each report under subsection (a) shall include the following:
+- **(a)** Annual Report.— Not later than 10 days after the date on which the budget of the President for a fiscal year is submitted to Congress pursuant to section 1105 of title 31, the Secretary of Defense shall submit to the congressional defense committees a report on any major weapon systems proposed to be divested, re-prioritized, or retired in such budget.
+- **(b)** Contents.— Each report under subsection (a) shall include the following:
   - **(1)** Identification of each major weapon system the Secretary of Defense proposes to divest, re-prioritize, or retire in the period of five fiscal years following the date of the report.
   - **(2)** Budget line-item details related to each major weapon system identified under paragraph (1).
   - **(3)** For each proposed divestment, re-prioritization, or retirement, an explanation of—
@@ -22,17 +22,14 @@ status: "active"
     - **(D)** any critical dependencies with other program efforts that might affect the timeline for such divestment, reprioritization, or retirement;
     - **(E)** the expected disposition of the weapon system after divestment, re-prioritization or retirement; and
     - **(F)** identification of the system or systems that are expected to satisfy the military requirements that were fulfilled by the weapon system once the divestment, re-prioritization, or retirement of that weapon system is completed.
-- **(c)** The Secretary of Defense shall ensure that the report required under subsection (a) is deconflicted with the report required under section 222e of this title .
-- **(d)** In this section, the term “major weapon system” has the meaning given that term in section 101(a) of this title .
-
-Annual Report
-
-Contents
-
-Relationship to Other Reports
-
-Major Weapon System Defined
+- **(c)** Relationship to Other Reports.— The Secretary of Defense shall ensure that the report required under subsection (a) is deconflicted with the report required under section 222e of this title.
+- **(d)** Major Weapon System Defined.— In this section, the term “major weapon system” has the meaning given that term in section 101(a) of this title.
 
 ## Source Credit
 
 *(Added [Pub. L. 118–31, div. A, title I, § 151](https://www.govinfo.gov/link/plaw/118/public/31), Dec. 22, 2023, [137 Stat. 179](https://www.govinfo.gov/link/statute/137/179); amended [Pub. L. 119–60, div. A, title VIII, § 811(c)(2)(B)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 950](https://www.govinfo.gov/link/statute/139/950).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2025—Subsec. (d). Pub. L. 119–60 substituted “section 101(a)” for “section 3455(f)”.

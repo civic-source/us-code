@@ -3,9 +3,9 @@ title: "Section 2353 - Testimony in Plant Variety Protection Office cases"
 usc_title: 7
 usc_section: "2353"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2353"
-generated_at: "2026-11-23T21:25:28.297Z"
+generated_at: "2026-11-29T16:07:26.426Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary may establish regulations for taking affidavits, depositions, and 
 ## Source Credit
 
 *([Pub. L. 91–577, title I, § 23](https://www.govinfo.gov/link/plaw/91/public/577), Dec. 24, 1970, [84 Stat. 1544](https://www.govinfo.gov/link/statute/84/1544); [Pub. L. 103–349, § 13(c)](https://www.govinfo.gov/link/plaw/103/public/349), Oct. 6, 1994, [108 Stat. 3143](https://www.govinfo.gov/link/statute/108/3143).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Pub. L. 103–349 substituted “the officer” for “he” in second sentence and “the person” for “he” in third sentence.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–349 effective 180 days after Oct. 6, 1994, see section 15 of Pub. L. 103–349, set out as a note under section 2401 of this title.

@@ -1,13 +1,17 @@
 ---
-title: "Section 320 - Repealed. Oct. 31, 1951, ch. 654, § 1(34) , 65 Stat. 702"
+title: "Section 320 - Repealed. Oct. 31, 1951, ch. 654, § 1(34), 65 Stat. 702"
 usc_title: 15
 usc_section: "320"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 320"
-generated_at: "2026-11-23T21:25:39.630Z"
+generated_at: "2026-11-29T16:07:38.017Z"
 status: "repealed"
 ---
 
-# § 320. Repealed. Oct. 31, 1951, ch. 654, § 1(34) , 65 Stat. 702
+# § 320. Repealed. Oct. 31, 1951, ch. 654, § 1(34), 65 Stat. 702
 
+
+## Notes
+
+Section, act Mar. 4, 1907, ch. 2907, 34 Stat. 1258, related to sale of maps or publications.

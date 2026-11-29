@@ -3,9 +3,9 @@ title: "Section 218 - Returns as to passports issued, etc."
 usc_title: 22
 usc_section: "218"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 218"
-generated_at: "2026-11-23T21:25:58.317Z"
+generated_at: "2026-11-29T16:07:53.190Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ All persons who shall be authorized to grant, issue, or verify passports, shall 
 ## Source Credit
 
 *(R.S. § 4077.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 4077 derived from act May 30, 1866, ch. 102, 14 Stat. 54.

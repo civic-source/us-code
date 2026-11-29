@@ -3,9 +3,9 @@ title: "Section 622 - Meetings; conduct of business"
 usc_title: 28
 usc_section: "622"
 chapter: 42
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 622"
-generated_at: "2026-11-23T21:26:01.067Z"
+generated_at: "2026-11-29T16:07:57.667Z"
 status: "active"
 ---
 

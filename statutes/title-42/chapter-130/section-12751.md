@@ -3,9 +3,9 @@ title: "Section 12751 - Private-public partnership"
 usc_title: 42
 usc_section: "12751"
 chapter: 130
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 12751"
-generated_at: "2026-11-23T21:26:33.551Z"
+generated_at: "2026-11-29T16:08:23.870Z"
 status: "active"
 ---
 

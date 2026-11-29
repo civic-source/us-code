@@ -3,9 +3,9 @@ title: "Section 47525 - Decision about airport noise and access restrictions on 
 usc_title: 49
 usc_section: "47525"
 chapter: 475
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 47525"
-generated_at: "2026-11-23T21:26:40.997Z"
+generated_at: "2026-11-29T16:08:31.434Z"
 status: "active"
 ---
 
@@ -13,15 +13,15 @@ status: "active"
 
 The Secretary of Transportation shall conduct a study and decide on the application of section 47524(a)–(d) of this title to airport noise and access restrictions on the operation of stage 2 aircraft with a maximum weight of not more than 75,000 pounds. In making the decision, the Secretary shall consider—
 
-  - **(1)** noise levels produced by those aircraft relative to other aircraft;
-  - **(2)** the benefits to general aviation and the need for efficiency in the national air transportation system;
-  - **(3)** the differences in the nature of operations at airports and the areas immediately surrounding the airports;
-  - **(4)** international standards and agreements on aircraft noise; and
-  - **(5)** other factors the Secretary considers necessary.
+- **(1)** noise levels produced by those aircraft relative to other aircraft;
+- **(2)** the benefits to general aviation and the need for efficiency in the national air transportation system;
+- **(3)** the differences in the nature of operations at airports and the areas immediately surrounding the airports;
+- **(4)** international standards and agreements on aircraft noise; and
+- **(5)** other factors the Secretary considers necessary.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 47525 | 49 App.:2154. | Nov. 5, 1990 , Pub. L. 101–508, § 9305 , 104 Stat. 1388–382 . |
+| 47525 | 49 App.:2154. | Nov. 5, 1990, Pub. L. 101–508, § 9305, 104 Stat. 1388–382. |
 
 
 Historical and Revision Notes
@@ -37,3 +37,7 @@ Pub. L. 101–508, § 9305
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(e)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1291](https://www.govinfo.gov/link/statute/108/1291).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 47525 49 App.:2154. Nov. 5, 1990, Pub. L. 101–508, § 9305, 104 Stat. 1388–382. In this section, before clause (1), the words “conduct a study and decide on” are substituted for “determine by a study” for clarity. The words “with a maximum weight of not more than” are substituted for “weighing less than” for consistency with sections 47528 and 47529 of the revised title.

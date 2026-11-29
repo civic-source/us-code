@@ -3,9 +3,9 @@ title: "Section 9162 - International negotiations"
 usc_title: 42
 usc_section: "9162"
 chapter: 99
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 9162"
-generated_at: "2026-11-23T21:26:33.232Z"
+generated_at: "2026-11-29T16:08:23.632Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary of State, in cooperation with the Administrator and the Secretary 
 ## Source Credit
 
 *([Pub. L. 96–320, title IV, § 402](https://www.govinfo.gov/link/plaw/96/public/320), Aug. 3, 1980, [94 Stat. 998](https://www.govinfo.gov/link/statute/94/998).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 96–320, Aug. 3, 1980, 94 Stat. 974, known as the Ocean Thermal Energy Conversion Act of 1980, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 9101 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of authorities, functions, personnel, and assets of the Coast Guard, including the authorities and functions of the Secretary of Transportation relating thereto, to the Department of Homeland Security, and for treatment of related references, see sections 468(b), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.

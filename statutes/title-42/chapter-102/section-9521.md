@@ -1,13 +1,19 @@
 ---
-title: "Section 9521 - Repealed. Pub. L. 97–35, title IX, § 902(e)(1) , Aug. 13, 1981 , 95 Stat. 560"
+title: "Section 9521 - Repealed. Pub. L. 97–35, title IX, § 902(e)(1), Aug. 13, 1981, 95 Stat. 560"
 usc_title: 42
 usc_section: "9521"
 chapter: 102
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 9521"
-generated_at: "2026-11-23T21:26:33.239Z"
+generated_at: "2026-11-29T16:08:23.637Z"
 status: "repealed"
 ---
 
-# § 9521. Repealed. Pub. L. 97–35, title IX, § 902(e)(1) , Aug. 13, 1981 , 95 Stat. 560
+# § 9521. Repealed. Pub. L. 97–35, title IX, § 902(e)(1), Aug. 13, 1981, 95 Stat. 560
 
+
+## Notes
+
+Section, Pub. L. 96–398, title VIII, § 801, Oct. 7, 1980, 94 Stat. 1605, related to employee protection arrangements.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Oct. 1, 1981, see section 902(h) of Pub. L. 97–35, set out as an Effective Date of 1981 Amendment note under section 238l of this title.

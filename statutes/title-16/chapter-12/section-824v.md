@@ -3,16 +3,16 @@ title: "Section 824v - Prohibition of energy market manipulation"
 usc_title: 16
 usc_section: "824v"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 824v"
-generated_at: "2026-11-23T21:25:51.768Z"
+generated_at: "2026-11-29T16:07:47.035Z"
 status: "active"
 ---
 
 # § 824v. Prohibition of energy market manipulation
 
-- **(a)** It shall be unlawful for any entity (including an entity described in section 824(f) of this title ), directly or indirectly, to use or employ, in connection with the purchase or sale of electric energy or the purchase or sale of transmission services subject to the jurisdiction of the Commission, any manipulative or deceptive device or contrivance (as those terms are used in section 78j(b) of title 15 ), in contravention of such rules and regulations as the Commission may prescribe as necessary or appropriate in the public interest or for the protection of electric ratepayers.
-- **(b)** Nothing in this section shall be construed to create a private right of action.
+- **(a)** In general It shall be unlawful for any entity (including an entity described in section 824(f) of this title), directly or indirectly, to use or employ, in connection with the purchase or sale of electric energy or the purchase or sale of transmission services subject to the jurisdiction of the Commission, any manipulative or deceptive device or contrivance (as those terms are used in section 78j(b) of title 15), in contravention of such rules and regulations as the Commission may prescribe as necessary or appropriate in the public interest or for the protection of electric ratepayers.
+- **(b)** No private right of action Nothing in this section shall be construed to create a private right of action.
 
 ## Source Credit
 

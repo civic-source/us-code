@@ -3,9 +3,9 @@ title: "Section 7062 - Policy; composition; organized peace establishment"
 usc_title: 10
 usc_section: "7062"
 chapter: 707
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 7062"
-generated_at: "2026-11-23T21:25:32.837Z"
+generated_at: "2026-11-29T16:07:31.521Z"
 status: "active"
 ---
 
@@ -24,11 +24,14 @@ status: "active"
   - **(1)** military organizations of the Army with their installations and supporting and auxiliary elements, including combat, training, administrative, and logistic elements; and
   - **(2)** members of the Army, including those not assigned to units;
 
+  necessary to form the basis for a complete and immediate mobilization for the national defense in the event of a national emergency.
+
+
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 3062(a) 3062(b) 3062(c) 3062(d) | 10:20. 5:181–1(e). 10:1b. 10:20i. | July 10, 1950, ch. 454, § 2 , § 101, 64 Stat. 321 . July 26, 1947, ch. 343, § 205(e) , 61 Stat. 501 . |
-|  | 50:1021. | June 28, 1950, ch. 383, § 301 , 64 Stat. 268 ; July 9, 1952, ch. 608, § 807(b) , 66 Stat. 508 . |
-|  |  | July 9, 1952, ch. 608, § 301 , 66 Stat. 498 . |
+| 3062(a) 3062(b) 3062(c) 3062(d) | 10:20. 5:181–1(e). 10:1b. 10:20i. | July 10, 1950, ch. 454, § 2, § 101, 64 Stat. 321. July 26, 1947, ch. 343, § 205(e), 61 Stat. 501. |
+|  | 50:1021. | June 28, 1950, ch. 383, § 301, 64 Stat. 268; July 9, 1952, ch. 608, § 807(b), 66 Stat. 508. |
+|  |  | July 9, 1952, ch. 608, § 301, 66 Stat. 498. |
 
 
 Historical and Revision Notes
@@ -64,3 +67,11 @@ July 9, 1952, ch. 608, § 301
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 166, § 3062; [Pub. L. 109–163, div. A, title X, § 1057(a)(6)](https://www.govinfo.gov/link/plaw/109/public/163), Jan. 6, 2006, [119 Stat. 3441](https://www.govinfo.gov/link/statute/119/3441); renumbered § 7062, [Pub. L. 115–232, div. A, title VIII, § 808(a)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1838](https://www.govinfo.gov/link/statute/132/1838).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 3062(a) 3062(b) 3062(c) 3062(d) 10:20. 5:181–1(e). 10:1b. 10:20i. July 10, 1950, ch. 454, § 2, § 101, 64 Stat. 321. July 26, 1947, ch. 343, § 205(e), 61 Stat. 501. 50:1021. June 28, 1950, ch. 383, § 301, 64 Stat. 268; July 9, 1952, ch. 608, § 807(b), 66 Stat. 508. July 9, 1952, ch. 608, § 301, 66 Stat. 498. In subsection (a), 10:20 (1st 19 words) is omitted as surplusage. The word “Commonwealth” is inserted to reflect the present status of Puerto Rico. The words “any areas occupied by the United States” are substituted for the words “occupied areas wherever located”. In subsection (c), the words “consists of” are substituted for the word “includes”. In subsection (c)(1), the words “the Army National Guard while in the service of the United States” are substituted for the words “all persons serving in the Army under call * * * under any provision of law, including members of the National Guard of the several States, Territories, and the District of Columbia when in the service of the United States pursuant to call as provided by law”. 10:1b (words between 1st and 3d semicolons) and 50:1021 (last sentence) are omitted, since the components listed include their members. In subsection (c)(2), the words “or inducted” are omitted as covered by the word “conscripted”. In subsection (d), 10:20i (8th through 38th words) is omitted as surplusage. The words “consists of all” are substituted for the words “shall include all of”. The words “members of the Army” are substituted for the word “personnel”.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 3062 of this title as this section. 2006—Subsec. (a)(1). Pub. L. 109–163 substituted “Commonwealths and possessions” for “Territories, Commonwealths, and possessions”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

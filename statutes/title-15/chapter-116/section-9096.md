@@ -3,23 +3,29 @@ title: "Section 9096 - Limitation on certain employee compensation"
 usc_title: 15
 usc_section: "9096"
 chapter: 116
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 9096"
-generated_at: "2026-11-23T21:25:40.135Z"
+generated_at: "2026-11-29T16:07:38.583Z"
 status: "active"
 ---
 
 # § 9096. Limitation on certain employee compensation
 
-- **(a)** The Secretary may only provide financial assistance under this part to a passenger air carrier or contractor after such carrier or contractor enters into an agreement with the Secretary that provides that, during the 2-year period beginning October 1, 2020 , and ending October 1, 2022 —
-  - **(1)** no officer or employee of the passenger air carrier or contractor whose total compensation exceeded $425,000 in calendar year 2019 (other than an employee whose compensation is determined through an existing collective bargaining agreement entered into prior to December 27, 2020 ) will receive from the passenger air carrier or contractor—
+- **(a)** In general The Secretary may only provide financial assistance under this part to a passenger air carrier or contractor after such carrier or contractor enters into an agreement with the Secretary that provides that, during the 2-year period beginning October 1, 2020, and ending October 1, 2022—
+  - **(1)** no officer or employee of the passenger air carrier or contractor whose total compensation exceeded $425,000 in calendar year 2019 (other than an employee whose compensation is determined through an existing collective bargaining agreement entered into prior to December 27, 2020) will receive from the passenger air carrier or contractor—
     - **(A)** total compensation that exceeds, during any 12 consecutive months of such 2-year period, the total compensation received by the officer or employee from the passenger air carrier or contractor in calendar year 2019; or
     - **(B)** severance pay or other benefits upon termination of employment with the passenger air carrier or contractor which exceeds twice the maximum total compensation received by the officer or employee from the passenger air carrier or contractor in calendar year 2019; and
   - **(2)** no officer or employee of the passenger air carrier or contractor whose total compensation exceeded $3,000,000 in calendar year 2019 may receive during any 12 consecutive months of such period total compensation in excess of the sum of—
     - **(A)** $3,000,000; and
     - **(B)** 50 percent of the excess over $3,000,000 of the total compensation received by the officer or employee from the passenger air carrier or contractor in calendar year 2019.
-- **(b)** In this section, the term “total compensation” includes salary, bonuses, awards of stock, and other financial benefits provided by a passenger air carrier or contractor to an officer or employee of the passenger air carrier or contractor.
+- **(b)** Total compensation defined In this section, the term “total compensation” includes salary, bonuses, awards of stock, and other financial benefits provided by a passenger air carrier or contractor to an officer or employee of the passenger air carrier or contractor.
 
 ## Source Credit
 
 *([Pub. L. 116–260, div. N, title IV, § 406](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 2057](https://www.govinfo.gov/link/statute/134/2057).)*
+
+## Notes
+
+Editorial Notes
+References in Text This part, referred to in subsec. (a), was in the original “this subtitle”, meaning subtitle A (§§ 401–412) of title IV of div. N of Pub. L. 116–260, Dec. 27, 2020, 134 Stat. 2052, which enacted this part and amended sections 9041, 9071, and 9074 of this title. For complete classification of subtitle A to the Code, see Tables.
+Codification Section was enacted as part of the Economic Aid to Hard-Hit Small Businesses, Nonprofits, and Venues Act, and also as part of the Consolidated Appropriations Act, 2021, and not as part of the CARES Act which in part comprises this chapter.

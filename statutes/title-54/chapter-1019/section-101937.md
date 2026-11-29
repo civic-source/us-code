@@ -3,17 +3,22 @@ title: "Section 101937 - Savings provision"
 usc_title: 54
 usc_section: "101937"
 chapter: 1019
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "54 U.S.C. § 101937"
-generated_at: "2026-11-23T21:26:42.771Z"
+generated_at: "2026-11-29T16:08:33.083Z"
 status: "active"
 ---
 
 # § 101937. Savings provision
 
-Nothing in this subchapter shall modify the terms or conditions of any concessions contracts awarded under subchapter II or the ability of the National Park Service to enter into concessions contracts under the National Park Service Concessions Management Improvement Act of 1998 (title IV of Public Law 105–391 ) including the use of leaseholder surrender interest.
+Nothing in this subchapter shall modify the terms or conditions of any concessions contracts awarded under subchapter II or the ability of the National Park Service to enter into concessions contracts under the National Park Service Concessions Management Improvement Act of 1998 (title IV of Public Law 105–391) including the use of leaseholder surrender interest.
 
 
 ## Source Credit
 
 *(Added [Pub. L. 114–289, title VII, § 701](https://www.govinfo.gov/link/plaw/114/public/289), Dec. 16, 2016, [130 Stat. 1493](https://www.govinfo.gov/link/statute/130/1493).)*
+
+## Notes
+
+Editorial Notes
+References in Text The National Park Service Concessions Management Improvement Act of 1998, referred to in text, is title IV of Pub. L. 105–391, Nov. 13, 1998, 112 Stat. 3503. For complete classification of this Act to the Code, see Short Title of 1998 Act note set out under section 100101 of this title and Tables.

@@ -3,15 +3,15 @@ title: "Section 2146 - Oversight Board duties related to restructuring"
 usc_title: 48
 usc_section: "2146"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 2146"
-generated_at: "2026-11-23T21:26:38.140Z"
+generated_at: "2026-11-29T16:08:26.306Z"
 status: "active"
 ---
 
 # § 2146. Oversight Board duties related to restructuring
 
-- **(a)** The Oversight Board, prior to issuing a restructuring certification regarding an entity (as such term is defined in section 101 of title 11 ), shall determine, in its sole discretion, that—
+- **(a)** Requirements for restructuring certification The Oversight Board, prior to issuing a restructuring certification regarding an entity (as such term is defined in section 101 of title 11), shall determine, in its sole discretion, that—
   - **(1)** the entity has made good-faith efforts to reach a consensual restructuring with creditors;
   - **(2)** the entity has—
     - **(A)** adopted procedures necessary to deliver timely audited financial statements; and
@@ -20,7 +20,7 @@ status: "active"
   - **(4)**
     - **(A)** no order approving a Qualifying Modification under section 2231 of this title has been entered with respect to such entity; or
     - **(B)** if an order approving a Qualifying Modification has been entered with respect to such entity, the entity is unable to make its debt payments notwithstanding the approved Qualifying Modification, in which case, all claims affected by the Qualifying Modification shall be subject to a subchapter III case.
-- **(b)** The issuance of a restructuring certification under this section requires a vote of no fewer than 5 members of the Oversight Board in the affirmative, which shall satisfy the requirement set forth in section 2162(2) of this title .
+- **(b)** Issuance of restructuring certification The issuance of a restructuring certification under this section requires a vote of no fewer than 5 members of the Oversight Board in the affirmative, which shall satisfy the requirement set forth in section 2162(2) of this title.
 
 ## Source Credit
 

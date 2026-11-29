@@ -3,9 +3,9 @@ title: "Section 113 - Prevailing rate of wage"
 usc_title: 23
 usc_section: "113"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "23 U.S.C. § 113"
-generated_at: "2026-11-23T21:25:53.863Z"
+generated_at: "2026-11-29T16:07:49.311Z"
 status: "active"
 ---
 
@@ -18,3 +18,12 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 85–767](https://www.govinfo.gov/link/plaw/85/public/767), Aug. 27, 1958, [72 Stat. 895](https://www.govinfo.gov/link/statute/72/895); [Pub. L. 90–495, § 12(a)](https://www.govinfo.gov/link/plaw/90/public/495), Aug. 23, 1968, [82 Stat. 821](https://www.govinfo.gov/link/statute/82/821); [Pub. L. 97–424, title I, § 149](https://www.govinfo.gov/link/plaw/97/public/424), Jan. 6, 1983, [96 Stat. 2131](https://www.govinfo.gov/link/statute/96/2131); [Pub. L. 100–17, title I, § 133(b)(5)](https://www.govinfo.gov/link/plaw/100/public/17), Apr. 2, 1987, [101 Stat. 171](https://www.govinfo.gov/link/statute/101/171); [Pub. L. 102–240, title I, § 1006(g)(2)](https://www.govinfo.gov/link/plaw/102/public/240), Dec. 18, 1991, [105 Stat. 1927](https://www.govinfo.gov/link/statute/105/1927); [Pub. L. 107–217, § 3(e)(2)](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1299](https://www.govinfo.gov/link/statute/116/1299); [Pub. L. 112–141, div. A, title I, § 1104(c)(2)](https://www.govinfo.gov/link/plaw/112/public/141), July 6, 2012, [126 Stat. 427](https://www.govinfo.gov/link/statute/126/427).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2012—Subsec. (a). Pub. L. 112–141, § 1104(c)(2)(A), substituted “Federal-aid highways” for “the Federal-aid systems”. Subsec. (b). Pub. L. 112–141, § 1104(c)(2)(B), substituted “Federal-aid highway” for “of the Federal-aid systems”. 2002—Subsec. (a). Pub. L. 107–217 substituted “sections 3141–3144, 3146, and 3147 of title 40” for “the Act of March 3, 1931, known as the Davis-Bacon Act (40 U.S.C. 276a)”. 1991—Subsec. (a). Pub. L. 102–240, which directed substitution of “highways” for “systems, the primary and secondary, as well as their extension in urban areas, and the Interstate system,” was executed by making the substitution for the quoted words which in the original contained the word “extensions” rather than “extension”, to reflect the probable intent of Congress. 1987—Subsec. (a). Pub. L. 100–17 substituted “March 3, 1931” for “August 30, 1935” and “276a” for “267a”. 1983—Subsec. (a). Pub. L. 97–424 struck out “initial” after “subcontractors on the”. 1968—Subsec. (a). Pub. L. 90–495 extended wage rate provisions to the construction of all Federal-aid highway projects by amending provisions limiting them only to the Interstate System. Subsec. (b). Pub. L. 90–495 substituted “any of the Federal-aid systems” for “the Interstate System”. Subsec. (c). Pub. L. 90–495 added subsec. (c).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2012 Amendment Amendment by Pub. L. 112–141 effective Oct. 1, 2012, see section 3(a) of Pub. L. 112–141, set out as an Effective and Termination Dates of 2012 Amendment note under section 101 of this title.
+Effective Date of 1991 Amendment Amendment by Pub. L. 102–240 effective Dec. 18, 1991, and applicable to funds authorized to be appropriated or made available after Sept. 30, 1991, and, with certain exceptions, not applicable to funds appropriated or made available on or before Sept. 30, 1991, see section 1100 of Pub. L. 102–240, set out as a note under section 104 of this title.
+Effective Date of 1968 Amendment Amendment by Pub. L. 90–495 effective Aug. 23, 1968, see section 37 of Pub. L. 90–495, set out as a note under section 101 of this title.

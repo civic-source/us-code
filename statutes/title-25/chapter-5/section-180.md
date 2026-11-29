@@ -3,9 +3,9 @@ title: "Section 180 - Settling on or surveying lands belonging to Indians by tre
 usc_title: 25
 usc_section: "180"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 180"
-generated_at: "2026-11-23T21:25:54.548Z"
+generated_at: "2026-11-29T16:07:50.095Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Every person who makes a settlement on any lands belonging, secured, or granted 
 ## Source Credit
 
 *(R.S. § 2118.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 2118 derived from act June 30, 1834, ch. 161, § 11, 4 Stat. 730.

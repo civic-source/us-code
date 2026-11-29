@@ -3,9 +3,9 @@ title: "Section 3979 - Review of findings of fact and conclusions of law"
 usc_title: 50
 usc_section: "3979"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3979"
-generated_at: "2026-11-23T21:26:39.082Z"
+generated_at: "2026-11-29T16:08:29.049Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The findings of fact and conclusions of law made by the Secretary of Veterans Af
 ## Source Credit
 
 *(Oct. 17, 1940, ch. 888, title IV, § 409, as added [Pub. L. 108–189, § 1](https://www.govinfo.gov/link/plaw/108/public/189), Dec. 19, 2003, [117 Stat. 2854](https://www.govinfo.gov/link/statute/117/2854).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 549 of the former Appendix to this title prior to editorial reclassification and renumbering as this section.
+Prior Provisions Prior sections 409 to 414 of article IV of act Oct. 17, 1940, ch. 888, 54 Stat. 1185, 1186, were omitted in the general amendment of article IV by act Oct. 6, 1942, ch. 581, § 13, 56 Stat. 773. Section 409 related to deduction of unpaid premiums from proceeds of policies. Section 410 related to lapsing of policy for failure to pay past due premiums upon termination of service. Section 411 related to accounts stated between insurers and United States. Section 412 related to payment of balances due insurers by Secretary of the Treasury. Section 413 related to policies excepted from application of article. Section 414 related to insurers within application of article.
+Statutory Notes and Related Subsidiaries
+Effective Date Section applicable to any case not final before Dec. 19, 2003, see section 3 of Pub. L. 108–189, set out as a note under section 3901 of this title.

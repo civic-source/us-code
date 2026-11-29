@@ -3,9 +3,9 @@ title: "Section 8879 - Powers of district court over prize property notwithstand
 usc_title: 10
 usc_section: "8879"
 chapter: 883
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8879"
-generated_at: "2026-11-23T21:25:32.965Z"
+generated_at: "2026-11-29T16:07:31.741Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Notwithstanding an appeal, the district court may make and execute all necessary
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 7679 | 34 U.S.C. 1147 . | R.S. 565; R.S. 4637. |
+| 7679 | 34 U.S.C. 1147. | R.S. 565; R.S. 4637. |
 
 
 Historical and Revision Notes
@@ -28,3 +28,11 @@ Historical and Revision Notes
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 483, § 7679; renumbered § 8879, [Pub. L. 115–232, div. A, title VIII, § 807(d)(9)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1837](https://www.govinfo.gov/link/statute/132/1837).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 7679 34 U.S.C. 1147. R.S. 565; R.S. 4637. 34 U.S.C. 1147 and this section reflect— (1) Act of March 3, 1899, ch. 413, § 13, 30 Stat. 1007, which repealed all laws authorizing distribution of prize proceeds to captors; (2) Acts of March 3, 1911, ch. 231, § 128, 36 Stat. 1133, and February 13, 1925, ch. 229, § 1, 43 Stat. 938, which defined the appellate jurisdiction of the United States circuit courts, and provided that the Supreme Court should not directly review district court decisions except in specified cases, not including prize cases; and (3) Act of June 25, 1948, ch. 646, 62 Stat. 869, which repealed the Acts of February 13, 1925, and March 3, 1911, supra, but enacted similar provisions and changed the name of United States Circuit Courts of Appeals to United States Courts of Appeals for the several circuits. Reference to the court is omitted from 34 U.S.C. 1147 and from the revised section in view of the 1948 Act.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 7679 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

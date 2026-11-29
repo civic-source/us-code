@@ -3,17 +3,23 @@ title: "Section 5197f - Relation to Atomic Energy Act of 1954"
 usc_title: 42
 usc_section: "5197f"
 chapter: 68
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5197f"
-generated_at: "2026-11-23T21:26:32.776Z"
+generated_at: "2026-11-29T16:08:23.246Z"
 status: "active"
 ---
 
 # § 5197f. Relation to Atomic Energy Act of 1954
 
-Nothing in this subchapter shall be construed to alter or modify the provisions of the Atomic Energy Act of 1954 ( 42 U.S.C. 2011 et seq.).
+Nothing in this subchapter shall be construed to alter or modify the provisions of the Atomic Energy Act of 1954 (42 U.S.C. 2011 et seq.).
 
 
 ## Source Credit
 
 *([Pub. L. 93–288, title VI, § 627](https://www.govinfo.gov/link/plaw/93/public/288), as added [Pub. L. 103–337, div. C, title XXXIV, § 3411(a)(3)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 3110](https://www.govinfo.gov/link/statute/108/3110).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Atomic Energy Act of 1954, referred to in text, is act Aug. 1, 1946, ch. 724, as added by act Aug. 30, 1954, ch. 1073, § 1, 68 Stat. 919, which is classified principally to chapter 23 (§ 2011 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 2011 of this title and Tables.
+Prior Provisions Provisions similar to those in this section were contained in section 2262 of the former Appendix to Title 50, War and National Defense, prior to repeal by Pub. L. 103–337, § 3412(a).

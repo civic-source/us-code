@@ -3,9 +3,9 @@ title: "Section 907 - Applicability of other laws"
 usc_title: 20
 usc_section: "907"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 907"
-generated_at: "2026-11-23T21:25:46.971Z"
+generated_at: "2026-11-29T16:07:44.206Z"
 status: "active"
 ---
 
@@ -13,10 +13,19 @@ status: "active"
 
 In the case of any teacher who—
 
-  - **(1)** is performing services as a teacher at the close of a school year,
-  - **(2)** agrees in writing to serve as a teacher for the next school year, and
-  - **(3)** is employed in another position in the recess period immediately preceding such next school year, or, during such recess period, receives quarters, allowances, or additional compensation referred to in sections 905 and 906 of this title, or both, as the case may be,
+- **(1)** is performing services as a teacher at the close of a school year,
+- **(2)** agrees in writing to serve as a teacher for the next school year, and
+- **(3)** is employed in another position in the recess period immediately preceding such next school year, or, during such recess period, receives quarters, allowances, or additional compensation referred to in sections 905 and 906 of this title, or both, as the case may be,
+
+section 5533 of title 5 shall not apply to such teacher by reason of any such employment during a recess period or any such receipt of quarters, allowances, or additional compensation, or both, as the case may be.
+
 
 ## Source Credit
 
 *([Pub. L. 86–91, § 10(b)](https://www.govinfo.gov/link/plaw/86/public/91), July 17, 1959, [73 Stat. 217](https://www.govinfo.gov/link/statute/73/217); [Pub. L. 88–448, title IV, § 401(n)](https://www.govinfo.gov/link/plaw/88/public/448), Aug. 19, 1964, [78 Stat. 492](https://www.govinfo.gov/link/statute/78/492).)*
+
+## Notes
+
+Editorial Notes
+Codification “Section 5533 of title 5” substituted in text for “section 301 of the Dual Compensation Act” on authority of Pub. L. 89–554, § 7(b), Sept. 6, 1966, 80 Stat. 631, the first section of which enacted Title 5, Government Organization and Employees. Section was formerly classified to section 2358(b) of Title 5 period to the general revision and enactment of Title 5 by Pub. L. 89–554, § 1, Sept. 6, 1966, 80 Stat. 378.
+Amendments 1964—Subsec. (b). Pub. L. 88–448 made section 301 of the Dual Compensation Act inapplicable and struck out provisions which referred to former section 62 of title 5 and section 6 of the act of May 10, 1916.

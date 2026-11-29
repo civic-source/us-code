@@ -3,18 +3,18 @@ title: "Section 8561 - Study on precipitation estimation"
 usc_title: 15
 usc_section: "8561"
 chapter: 111
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 8561"
-generated_at: "2026-11-23T21:25:40.090Z"
+generated_at: "2026-11-29T16:07:38.550Z"
 status: "active"
 ---
 
 # § 8561. Study on precipitation estimation
 
-- **(a)** Not later than 90 days after December 16, 2022 , the Administrator, in consultation with other Federal agencies as appropriate, shall seek to enter an agreement with the National Academies—
+- **(a)** In general Not later than 90 days after December 16, 2022, the Administrator, in consultation with other Federal agencies as appropriate, shall seek to enter an agreement with the National Academies—
   - **(1)** to conduct a study on the state of practice and research needs for precipitation estimation, including probable maximum precipitation estimation; and
   - **(2)** to submit, not later than 24 months after the date on which such agreement is finalized, to the Committee on Science, Space, and Technology of the House of Representatives and the Committee on Commerce, Science, and Transportation of the Senate, and make publicly available on a website, a report on the results of the study under paragraph (1).
-- **(b)** The report under subsection (a) shall include the following:
+- **(b)** Study The report under subsection (a) shall include the following:
   - **(1)** An examination of the current state of practice for precipitation estimation at scales appropriate for decisionmaker needs, and rationale for further evolution of this field.
   - **(2)** An evaluation of best practices for precipitation estimation that are based on the best-available science, include considerations of non-stationarity, and can be utilized by the user community.
   - **(3)** A framework for—
@@ -27,7 +27,7 @@ status: "active"
   - **(8)** Recommendations for data management to promote long-term needs such as enabling retrospective analyses and data discoverability, interoperability, and reuse.
   - **(9)** Recommendations for how data and services from the entire enterprise can be best leveraged by the Federal Government.
   - **(10)** A description of non-Federal precipitation data, its accessibility by the Federal Government, and ways for National Oceanic and Atmospheric Administration to improve or expand such datasets.
-- **(c)** There is authorized $1,500,000 to the National Oceanic and Atmospheric Administration to carry out this study.
+- **(c)** Authorization of appropriations There is authorized $1,500,000 to the National Oceanic and Atmospheric Administration to carry out this study.
 
 ## Source Credit
 

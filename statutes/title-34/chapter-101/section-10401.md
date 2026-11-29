@@ -3,16 +3,16 @@ title: "Section 10401 - Program authorized"
 usc_title: 34
 usc_section: "10401"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 10401"
-generated_at: "2026-11-23T21:26:09.654Z"
+generated_at: "2026-11-29T16:08:05.614Z"
 status: "active"
 ---
 
 # § 10401. Program authorized
 
-- **(a)** The Attorney General is authorized to provide grants to States, for use by States and units of local government, and in certain cases directly to specially qualified units.
-- **(b)** Amounts paid to a State or a unit of local government under this subchapter shall be used by the State or unit of local government for the purpose of strengthening the juvenile justice system, which includes—
+- **(a)** In general The Attorney General is authorized to provide grants to States, for use by States and units of local government, and in certain cases directly to specially qualified units.
+- **(b)** Authorized activities Amounts paid to a State or a unit of local government under this subchapter shall be used by the State or unit of local government for the purpose of strengthening the juvenile justice system, which includes—
   - **(1)** developing, implementing, and administering graduated sanctions for juvenile offenders;
   - **(2)** building, expanding, renovating, or operating temporary or permanent juvenile correction, detention, or community corrections facilities;
   - **(3)** hiring juvenile court judges, probation officers, and court-appointed defenders and special advocates, and funding pretrial services (including mental health screening and assessment) for juvenile offenders, to promote the effective and expeditious administration of the juvenile justice system;
@@ -30,8 +30,17 @@ status: "active"
   - **(15)** establishing and maintaining programs to enable juvenile courts and juvenile probation officers to be more effective and efficient in holding juvenile offenders accountable and reducing recidivism;
   - **(16)** hiring detention and corrections personnel, and establishing and maintaining training programs for such personnel to improve facility practices and programming; or
   - **(17)** establishing, improving, and coordinating pre-release and post-release systems and programs to facilitate the successful reentry of juvenile offenders from State or local custody in the community.
-- **(c)** In this section the term “restorative justice program” means a program that emphasizes the moral accountability of an offender toward the victim and the affected community and may include community reparations boards, restitution (in the form of monetary payment or service to the victim or, where no victim can be identified, service to the affected community), and mediation between victim and offender.
+- **(c)** Definition In this section the term “restorative justice program” means a program that emphasizes the moral accountability of an offender toward the victim and the affected community and may include community reparations boards, restitution (in the form of monetary payment or service to the victim or, where no victim can be identified, service to the affected community), and mediation between victim and offender.
 
 ## Source Credit
 
 *([Pub. L. 90–351, title I, § 1801](https://www.govinfo.gov/link/plaw/90/public/351), as added [Pub. L. 107–273, div. C, title II, § 12102(a)](https://www.govinfo.gov/link/plaw/107/public/273), Nov. 2, 2002, [116 Stat. 1859](https://www.govinfo.gov/link/statute/116/1859); amended [Pub. L. 109–162, title XI](https://www.govinfo.gov/link/plaw/109/public/162), §§ 1165, 1186, Jan. 5, 2006, [119 Stat. 3121](https://www.govinfo.gov/link/statute/119/3121), 3127.)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 3796ee of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Prior Provisions A prior section 1801 of title I of Pub. L. 90–351, as added Pub. L. 103–322, title II, § 20201(a)(3), Sept. 13, 1994, 108 Stat. 1819; amended Pub. L. 105–277, div. A, § 101(f) [title VIII, § 405(d)(34), (f)(26)], Oct. 21, 1998, 112 Stat. 2681–337, 2681–426, 2681–433, authorized grants for the purpose of developing alternative methods of punishment for young offenders, prior to the general amendment of part R of title I of Pub. L. 90–351 by Pub. L. 107–273. Another prior section 1801 of Pub. L. 90–351 was renumbered section 2601 and is classified to section 10541 of this title.
+Amendments 2006—Subsec. (b)(13). Pub. L. 109–162, § 1186, amended par. (13) generally. Prior to amendment, par. (13) read as follows: “establishing and maintaining accountability-based programs that are designed to enhance school safety;”. Subsec. (b)(17). Pub. L. 109–162, § 1165, added par. (17).
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 107–273, div. C, title II, § 12102(b), Nov. 2, 2002, 116 Stat. 1869, provided that: “The amendments made by subsection (a) [enacting this subchapter] shall take effect on the first day of the first fiscal year that begins after the date of enactment of this Act [Nov. 2, 2002].”

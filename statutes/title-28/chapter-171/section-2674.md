@@ -3,9 +3,9 @@ title: "Section 2674 - Liability of United States"
 usc_title: 28
 usc_section: "2674"
 chapter: 171
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 2674"
-generated_at: "2026-11-23T21:26:01.139Z"
+generated_at: "2026-11-29T16:07:57.793Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ The United States shall be liable, respecting the provisions of this title relat
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 983](https://www.govinfo.gov/link/statute/62/983); [Pub. L. 100–694](https://www.govinfo.gov/link/plaw/100/public/694), §§ 4, 9(c), Nov. 18, 1988, [102 Stat. 4564](https://www.govinfo.gov/link/statute/102/4564), 4567.)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 931(a) (Aug. 2, 1946, ch. 753, § 410(a), 60 Stat. 843). Section constitutes the liability provisions in the second sentence of section 931(a) of title 28, U.S.C., 1940 ed. Other provisions of section 931(a) of title 28, U.S.C., 1940 ed., are incorporated in sections 1346(b), 1402, 2402, 2411, and 2412 of this title, but the provision of such section 931(a) that the United States shall not be liable for interest prior to judgment was omitted as unnecessary in view of section 2411 of this title, which provides that interest on judgments against the United States shall be computed from the date of judgment. Such section 2411 is made applicable to tort-claim actions by section 932 of title 28, U.S.C., 1940 ed. Changes were made in phraseology.
+Senate Revision Amendment For Senate amendment to this section, see 80th Congress Senate Report No. 1559, amendment No. 60.
+Editorial Notes
+Amendments 1988—Pub. L. 100–694 inserted two pars. at end entitling the United States and the Tennessee Valley Authority to assert any defense based upon judicial or legislative immunity.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1988 Amendment Amendment by Pub. L. 100–694 effective Nov. 18, 1988, and applicable to all claims, civil actions, and proceedings pending on, or filed on or after, Nov. 18, 1988, see section 8 of Pub. L. 100–694 set out as a note under section 2679 of this title.

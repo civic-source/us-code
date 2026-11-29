@@ -3,9 +3,9 @@ title: "Section 4 - Misprision of felony"
 usc_title: 18
 usc_section: "4"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 4"
-generated_at: "2026-11-23T21:25:43.932Z"
+generated_at: "2026-11-29T16:07:41.047Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, having knowledge of the actual commission of a felony cognizable by a c
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 684](https://www.govinfo.gov/link/statute/62/684); [Pub. L. 103–322, title XXXIII, § 330016(1)(G)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C. 1940 ed., § 251 (Mar. 4, 1909, ch. 321, § 146, 35 Stat. 1114). Changes in phraseology only.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $500”.

@@ -3,9 +3,9 @@ title: "Section 284r - Eighth replenishment; authorization of appropriations"
 usc_title: 22
 usc_section: "284r"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 284r"
-generated_at: "2026-11-23T21:25:58.357Z"
+generated_at: "2026-11-29T16:07:53.240Z"
 status: "active"
 ---
 
@@ -16,4 +16,9 @@ status: "active"
 
 ## Source Credit
 
-*([Pub. L. 86–565, § 20](https://www.govinfo.gov/link/plaw/86/public/565), as added [Pub. L. 100–202, § 101(e) [title I]](https://www.govinfo.gov/link/plaw/100/public/202), Dec. 22, 1987, [101 Stat. 1329–131](https://www.govinfo.gov/link/statute/101/1329), 1329–134.)*
+*([Pub. L. 86–565, § 20](https://www.govinfo.gov/link/plaw/86/public/565), as added [Pub. L. 100–202, § 101(e) \[title I\]](https://www.govinfo.gov/link/plaw/100/public/202), Dec. 22, 1987, [101 Stat. 1329–131](https://www.govinfo.gov/link/statute/101/1329), 1329–134.)*
+
+## Notes
+
+Editorial Notes
+Codification Section 20 of Pub. L. 86–565 is based on section 101 of title I of H.R. 3750, One Hundredth Congress, as introduced Dec. 11, 1987, and enacted into law by Pub. L. 100–202.

@@ -3,9 +3,9 @@ title: "Section 262e - Comparability of salaries and benefits of employees of in
 usc_title: 22
 usc_section: "262e"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 262e"
-generated_at: "2026-11-23T21:25:58.319Z"
+generated_at: "2026-11-29T16:07:53.195Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The President shall direct the United States Executive Directors of such interna
 ## Source Credit
 
 *([Pub. L. 95–118, title VII, § 704](https://www.govinfo.gov/link/plaw/95/public/118), Oct. 3, 1977, [91 Stat. 1071](https://www.govinfo.gov/link/statute/91/1071).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 3, 1977, see section 1001 of Pub. L. 95–118, set out as a note under section 282i of this title.

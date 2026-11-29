@@ -3,9 +3,9 @@ title: "Section 8301 - Delegation of power to award"
 usc_title: 10
 usc_section: "8301"
 chapter: 837
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8301"
-generated_at: "2026-11-23T21:25:32.904Z"
+generated_at: "2026-11-29T16:07:31.650Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The President may delegate, under such conditions as he prescribes, to flag and 
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 6251 | 34 U.S.C. 364 (less 10th, and last 47 words). | Feb. 4, 1919, ch. 14, § 9 (less applicability to regulations), 40 Stat. 1057 ; renumbered § 11 and amended Aug. 7, 1942, ch. 551, § 1 , 56 Stat. 745 . |
+| 6251 | 34 U.S.C. 364 (less 10th, and last 47 words). | Feb. 4, 1919, ch. 14, § 9 (less applicability to regulations), 40 Stat. 1057; renumbered § 11 and amended Aug. 7, 1942, ch. 551, § 1, 56 Stat. 745. |
 
 
 Historical and Revision Notes
@@ -36,3 +36,12 @@ Aug. 7, 1942, ch. 551, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 391, § 6251; renumbered § 8301, [Pub. L. 115–232, div. A, title VIII, § 807(b)(13)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1836](https://www.govinfo.gov/link/statute/132/1836).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 6251 34 U.S.C. 364 (less 10th, and last 47 words). Feb. 4, 1919, ch. 14, § 9 (less applicability to regulations), 40 Stat. 1057; renumbered § 11 and amended Aug. 7, 1942, ch. 551, § 1, 56 Stat. 745. The term “flag officers” is used generically in 34 U.S.C. 364. Officers of the Marine Corps who meet the duty requirements, if in the equivalent grades, are, therefore, within its terms and the authority to make the awards has been delegated to such officers.
+Editorial Notes
+Prior Provisions A prior section 8301, acts Aug. 10, 1956, ch. 1041, 70A Stat. 513; Aug. 21, 1957, Pub. L. 85–155, title III, § 301(12), 71 Stat. 388; Nov. 8, 1967, Pub. L. 90–130, § 1(27)(C), 81 Stat. 382, provided for, in addition to method prescribed in section 8300 of this title, promotion to captain, major, or lieutenant colonel of officers with special qualifications, whenever there are vacancies on Air Force promotion list in regular grade of captain, major, or lieutenant colonel and Secretary of Air Force considers that there are or will be too few officers in any of those grades with special qualifications, prior to repeal by Pub. L. 96–513, title II, § 204, Dec. 12, 1980, 94 Stat. 2880, effective Sept. 15, 1981.
+Amendments 2018—Pub. L. 115–232 renumbered section 6251 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

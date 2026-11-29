@@ -3,9 +3,9 @@ title: "Section 903a - Art. 103a. Espionage"
 usc_title: 10
 usc_section: "903a"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 903a"
-generated_at: "2026-11-23T21:25:32.348Z"
+generated_at: "2026-11-29T16:07:30.513Z"
 status: "active"
 ---
 
@@ -36,3 +36,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 99–145, title V, § 534(a)](https://www.govinfo.gov/link/plaw/99/public/145), Nov. 8, 1985, [99 Stat. 634](https://www.govinfo.gov/link/statute/99/634), § 906a; renumbered § 903a, [Pub. L. 114–328, div. E, title LX, § 5401(7)](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2938](https://www.govinfo.gov/link/statute/130/2938).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2016—Pub. L. 114–328 renumbered section 906a of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2016 Amendment Amendment by Pub. L. 114–328 effective on Jan. 1, 2019, as designated by the President, with implementing regulations and provisions relating to applicability to various situations, see section 5542 of Pub. L. 114–328 and Ex. Ord. No. 13825, set out as notes under section 801 of this title.

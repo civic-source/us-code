@@ -3,9 +3,9 @@ title: "Section 16 - Compensation and travel expenses"
 usc_title: 33
 usc_section: "16"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 16"
-generated_at: "2026-11-23T21:26:11.342Z"
+generated_at: "2026-11-29T16:08:06.583Z"
 status: "active"
 ---
 
@@ -17,3 +17,14 @@ Members of the Committee shall each be entitled to receive compensation not to e
 ## Source Credit
 
 *([Pub. L. 95–63, § 5](https://www.govinfo.gov/link/plaw/95/public/63), July 5, 1977, [91 Stat. 266](https://www.govinfo.gov/link/statute/91/266); [Pub. L. 97–87, § 1(2)](https://www.govinfo.gov/link/plaw/97/public/87), Dec. 1, 1981, [95 Stat. 1134](https://www.govinfo.gov/link/statute/95/1134).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 5703 of title 5, referred to in text, was amended generally by Pub. L. 94–22, § 4, May 19, 1975, 89 Stat. 85, and, as so amended, does not contain a subsec. (b).
+Prior Provisions A provision similar to that contained in this section, which authorized compensation and travel expenses for members of the National Advisory Committee on Oceans and Atmosphere as originally established on Aug. 16, 1971, was contained in section 857–10 of this title prior to repeal by section 7(a) of Pub. L. 95–63.
+Amendments 1981—Pub. L. 97–87 substituted “not to exceed the daily rate for a GS–18” for “of $100 per day”.
+Statutory Notes and Related Subsidiaries
+Termination of Advisory Committees Advisory committees established after Jan. 5, 1973, to terminate not later than the expiration of the 2-year period beginning on the date of their establishment, unless, in the case of a committee established by the President or an officer of the Federal Government, such committee is renewed by appropriate action prior to the expiration of such 2-year period, or in the case of a committee established by the Congress, its duration is otherwise provided for by law. See section 1013 of Title 5, Government Organization and Employees.
+References in Other Laws to GS–16, 17, or 18 Pay Rates References in laws to the rates of pay for GS–16, 17, or 18, or to maximum rates of pay under the General Schedule, to be considered references to rates payable under specified sections of Title 5, Government Organization and Employees, see section 529 [title I, § 101(c)(1)] of Pub. L. 101–509, set out in a note under section 5376 of Title 5.

@@ -3,28 +3,24 @@ title: "Section 30906 - Venue"
 usc_title: 46
 usc_section: "30906"
 chapter: 309
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 30906"
-generated_at: "2026-11-23T21:26:37.164Z"
+generated_at: "2026-11-29T16:08:27.055Z"
 status: "active"
 ---
 
 # § 30906. Venue
 
-- **(a)** A civil action under this chapter shall be brought in the district court of the United States for the district in which—
+- **(a)** In General.— A civil action under this chapter shall be brought in the district court of the United States for the district in which—
   - **(1)** any plaintiff resides or has its principal place of business; or
   - **(2)** the vessel or cargo is found.
-- **(b)** On a motion by a party, the court may transfer the action to any other district court of the United States.
+- **(b)** Transfer.— On a motion by a party, the court may transfer the action to any other district court of the United States.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 30906(a) | 46 App.:742 (2d sentence). | Mar. 9, 1920, ch. 95, § 2 (2d, last sentences), 41 Stat. 526 . |
+| 30906(a) | 46 App.:742 (2d sentence). | Mar. 9, 1920, ch. 95, § 2 (2d, last sentences), 41 Stat. 526. |
 | 30906(b) | 46 App.:742 (last sentence). |  |
 
-
-In General
-
-Transfer
 
 Historical and Revision Notes
 
@@ -39,3 +35,7 @@ Mar. 9, 1920, ch. 95, § 2
 ## Source Credit
 
 *([Pub. L. 109–304, § 6(c)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1518](https://www.govinfo.gov/link/statute/120/1518).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 30906(a) 46 App.:742 (2d sentence). Mar. 9, 1920, ch. 95, § 2 (2d, last sentences), 41 Stat. 526. 30906(b) 46 App.:742 (last sentence). In subsection (a)(1), the words “in the United States” are omitted as unnecessary. In subsection (a)(2), the words “charged with liability” are omitted as unnecessary. In subsection (b), the words “in the discretion of the court” are omitted as unnecessary. For general change of venue provision, see 28 U.S.C. 1404.

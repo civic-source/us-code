@@ -3,9 +3,9 @@ title: "Section 4b - Deputy Comptroller for the supervision and examination of F
 usc_title: 12
 usc_section: "4b"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 4b"
-generated_at: "2026-11-23T21:25:36.759Z"
+generated_at: "2026-11-29T16:07:35.390Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Comptroller of the Currency shall designate a Deputy Comptroller, who shall 
 ## Source Credit
 
 *(R.S. § 327B, as added [Pub. L. 111–203, title III, § 314(b)](https://www.govinfo.gov/link/plaw/111/public/203), July 21, 2010, [124 Stat. 1524](https://www.govinfo.gov/link/statute/124/1524).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the transfer date, see section 314(d) of Pub. L. 111–203, set out as an Effective Date of 2010 Amendment note under section 1 of this title.

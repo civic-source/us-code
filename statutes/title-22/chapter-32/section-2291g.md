@@ -3,21 +3,28 @@ title: "Section 2291g - Limitations on acquisition of real property and construc
 usc_title: 22
 usc_section: "2291g"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2291g"
-generated_at: "2026-11-23T21:25:58.455Z"
+generated_at: "2026-11-29T16:07:53.452Z"
 status: "active"
 ---
 
 # § 2291g. Limitations on acquisition of real property and construction of facilities
 
-- **(a)**
-  - **(1)** Funds made available to carry out this part may not be used to acquire (by purchase or other means) any land or other real property for use by foreign military, paramilitary, or law enforcement forces.
-  - **(2)** Paragraph (1) shall not apply to the acquisition of real property by lease of a duration not to exceed 2 years.
-- **(b)**
-  - **(1)** Funds made available to carry out this part may not be used for construction of facilities for use by foreign military, paramilitary, or law enforcement forces unless, at least 15 days before obligating funds for such construction, the President notifies the appropriate congressional committees in accordance with procedures applicable to reprogramming notifications under section 2394–1 of this title .
-  - **(2)** Paragraph (1) shall not apply to the construction of facilities which would require the obligation of less than $750,000 under this part.
+- **(a)** Acquisition of real property
+  - **(1)** Prohibition Funds made available to carry out this part may not be used to acquire (by purchase or other means) any land or other real property for use by foreign military, paramilitary, or law enforcement forces.
+  - **(2)** Exception for certain leases Paragraph (1) shall not apply to the acquisition of real property by lease of a duration not to exceed 2 years.
+- **(b)** Construction of facilities
+  - **(1)** Limitation Funds made available to carry out this part may not be used for construction of facilities for use by foreign military, paramilitary, or law enforcement forces unless, at least 15 days before obligating funds for such construction, the President notifies the appropriate congressional committees in accordance with procedures applicable to reprogramming notifications under section 2394–1 of this title.
+  - **(2)** Exception Paragraph (1) shall not apply to the construction of facilities which would require the obligation of less than $750,000 under this part.
 
 ## Source Credit
 
 *([Pub. L. 87–195](https://www.govinfo.gov/link/plaw/87/public/195), pt. I, § 488, as added [Pub. L. 100–690, title IV, § 4505](https://www.govinfo.gov/link/plaw/100/public/690), Nov. 18, 1988, [102 Stat. 4285](https://www.govinfo.gov/link/statute/102/4285); amended [Pub. L. 102–583, § 4(g)](https://www.govinfo.gov/link/plaw/102/public/583), Nov. 2, 1992, [106 Stat. 4917](https://www.govinfo.gov/link/statute/106/4917); [Pub. L. 107–228, div. A, title VI, § 671(3)](https://www.govinfo.gov/link/plaw/107/public/228), Sept. 30, 2002, [116 Stat. 1407](https://www.govinfo.gov/link/statute/116/1407).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2002—Subsec.(a)(3). Pub. L. 107–228 struck out heading and text of par. (3). Text read as follows: “The Secretary of State shall provide to the Committee on Foreign Affairs of the House of Representatives and the Committee on Foreign Relations of the Senate within 30 days after the end of each quarter of the fiscal year a detailed report on all leases entered into pursuant to paragraph (2), including the cost and duration of such lease, a description of the property leased, and the purpose for which such lease was entered into.” 1992—Pub. L. 102–583 amended section generally. Prior to amendment, section read as follows: “Funds made available to carry out this part may not be used to acquire (by purchase, lease, or other means) any real property for use by foreign military, paramilitary, or law enforcement forces”.
+Executive Documents
+Delegation of Functions For delegation of functions of President under this section, see Ex. Ord. No. 12163, Sept. 29, 1979, 44 F.R. 56673, as amended, set out as a note under section 2381 of this title.

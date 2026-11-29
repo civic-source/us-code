@@ -3,11 +3,16 @@ title: "Section 1830 - Omitted"
 usc_title: 15
 usc_section: "1830"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1830"
-generated_at: "2026-11-23T21:25:39.896Z"
+generated_at: "2026-11-29T16:07:38.323Z"
 status: "omitted"
 ---
 
 # § 1830. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 91–540, § 11, Dec. 9, 1970, 84 Stat. 1406; Pub. L. 94–360, § 9, July 13, 1976, 90 Stat. 920; Pub. L. 104–66, title I, § 1012(b), Dec. 21, 1995, 109 Stat. 711, which required the Secretary of Agriculture to include information on matters covered by this chapter, together with recommendations for legislative and other action, as part of the annual report submitted to Congress under section 2155 of title 7, terminated, effective May 15, 2000, pursuant to section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance. See, also, page 44 of House Document No. 103–7.

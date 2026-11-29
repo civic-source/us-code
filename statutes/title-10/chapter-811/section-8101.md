@@ -3,9 +3,9 @@ title: "Section 8101 - Prescribed number; vacancies"
 usc_title: 10
 usc_section: "8101"
 chapter: 811
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8101"
-generated_at: "2026-11-23T21:25:32.891Z"
+generated_at: "2026-11-29T16:07:31.613Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ In this chapter, the term “prescribed number” or “number . . . prescribed�
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 299, § 5441; [Pub. L. 96–513, title III, § 313(a)](https://www.govinfo.gov/link/plaw/96/public/513), Dec. 12, 1980, [94 Stat. 2889](https://www.govinfo.gov/link/statute/94/2889); [Pub. L. 101–189, div. A, title XVI, § 1622(e)(8)](https://www.govinfo.gov/link/plaw/101/public/189), Nov. 29, 1989, [103 Stat. 1605](https://www.govinfo.gov/link/statute/103/1605); renumbered § 8101, [Pub. L. 115–232, div. A, title VIII, § 807(b)(1)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1834](https://www.govinfo.gov/link/statute/132/1834).)*
+
+## Notes
+
+Historical and Revision Notes This section is derived from the distribution-in-grade provisions of the Officers Personnel Act of 1947. It is inserted here to show clearly what is meant by the “authorized number” of officers in a grade as used in the distribution-in-grade sections of the Officer Personnel Act. “Prescribed number” is substituted for “authorized number” because the latter, as used in other provisions of law, means simply the maximum number of persons authorized to be in a designated category. As used in the distribution-in-grade provisions of the Officer Personnel Act the term means not only the maximum number of officers that may be in a particular grade, but also the number of officers that should be maintained in that grade. It places not only a ceiling but a floor on the number of officers for the grade concerned. This is accomplished by establishing vacancies when the actual number of officers in the grade concerned falls below the “authorized” or, as used here, the “prescribed” number. Where there is a prescribed number for a grade, an officer should, in the absence of other controlling provisions of law, be promoted to that grade to fill an existing vacancy, as of the date on which the vacancy occurred. In this manner, at least constructively, the prescribed number is maintained. There is no source for the section because the Officer Personnel Act did not attempt specifically to define “authorized number” in this context. The meaning of the term is derived only from understanding the effect given it throughout the Officer Personnel Act and from the imperative requirements of sections 103, 203, and 303 of the act.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 5441 of this title as this section. 1989—Pub. L. 101–189 inserted “, the term” after “In this chapter”. 1980—Pub. L. 96–513 struck out “or combination of grades” after “to a grade”, after “in the grade”, and after “in a grade”.
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–513 effective Sept. 15, 1981, but the authority to prescribe regulations under the amendment by Pub. L. 96–513 effective on Dec. 12, 1980, see section 701 of Pub. L. 96–513, set out as a note under section 101 of this title.

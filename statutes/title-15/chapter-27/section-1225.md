@@ -3,9 +3,9 @@ title: "Section 1225 - State laws as affected"
 usc_title: 15
 usc_section: "1225"
 chapter: 27
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1225"
-generated_at: "2026-11-23T21:25:39.803Z"
+generated_at: "2026-11-29T16:07:38.220Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ This chapter shall not invalidate any provision of the laws of any State except 
 ## Source Credit
 
 *(Aug. 8, 1956, ch. 1038, § 5, [70 Stat. 1126](https://www.govinfo.gov/link/statute/70/1126).)*
+
+## Notes
+
+1 So in original. Probably should be “cannot”.

@@ -1,13 +1,19 @@
 ---
-title: "Section 1707 - Repealed. Pub. L. 104–295, § 3(a)(2) , Oct. 11, 1996 , 110 Stat. 3515"
+title: "Section 1707 - Repealed. Pub. L. 104–295, § 3(a)(2), Oct. 11, 1996, 110 Stat. 3515"
 usc_title: 19
 usc_section: "1707"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1707"
-generated_at: "2026-11-23T21:25:42.761Z"
+generated_at: "2026-11-29T16:07:42.454Z"
 status: "repealed"
 ---
 
-# § 1707. Repealed. Pub. L. 104–295, § 3(a)(2) , Oct. 11, 1996 , 110 Stat. 3515
+# § 1707. Repealed. Pub. L. 104–295, § 3(a)(2), Oct. 11, 1996, 110 Stat. 3515
 
+
+## Notes
+
+Section, act Aug. 5, 1935, ch. 438, title I, § 7, 49 Stat. 520, required certificate for importation of alcoholic liquors in small vessels, provided for issuance of bond where liquor was destined for foreign port, and authorized penalties for failure to carry certificate unless lost, mislaid without fraud, defaced by accident, or incorrect by reason of clerical error or other mistake.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal of section applicable as of Dec. 8, 1993, see section 3(b) of Pub. L. 104–295, set out as an Effective Date of 1996 Amendment note under section 1321 of this title.

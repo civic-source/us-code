@@ -3,17 +3,26 @@ title: "Section 6911a - Assistant Administrator of Environmental Protection Agen
 usc_title: 42
 usc_section: "6911a"
 chapter: 82
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6911a"
-generated_at: "2026-11-23T21:26:32.994Z"
+generated_at: "2026-11-29T16:08:23.405Z"
 status: "active"
 ---
 
 # § 6911a. Assistant Administrator of Environmental Protection Agency; appointment, etc.
 
-The Assistant Administrator of the Environmental Protection Agency appointed to head the Office of Solid Waste shall be in addition to the five Assistant Administrators of the Environmental Protection Agency provided for in section 1(d) of Reorganization Plan Numbered 3 of 1970 and the additional Assistant Administrator provided by the Toxic Substances Control Act [ 15 U.S.C. 2601 et seq.], shall be appointed by the President by and with the advice and consent of the Senate.
+The Assistant Administrator of the Environmental Protection Agency appointed to head the Office of Solid Waste shall be in addition to the five Assistant Administrators of the Environmental Protection Agency provided for in section 1(d) of Reorganization Plan Numbered 3 of 1970 and the additional Assistant Administrator provided by the Toxic Substances Control Act [15 U.S.C. 2601 et seq.], shall be appointed by the President by and with the advice and consent of the Senate.
 
 
 ## Source Credit
 
 *([Pub. L. 96–510, title III, § 307(b)](https://www.govinfo.gov/link/plaw/96/public/510), Dec. 11, 1980, [94 Stat. 2810](https://www.govinfo.gov/link/statute/94/2810); [Pub. L. 98–80, § 2(c)(2)(B)](https://www.govinfo.gov/link/plaw/98/public/80), Aug. 23, 1983, [97 Stat. 485](https://www.govinfo.gov/link/statute/97/485).)*
+
+## Notes
+
+Editorial Notes
+References in Text Reorganization Plan Numbered 3 of 1970, referred to in text, is set out in the Appendix to Title 5, Government Organization and Employees. The Toxic Substances Control Act, referred to in text, is Pub. L. 94–469, Oct. 11, 1976, 90 Stat. 2003, which is classified generally to chapter 53 (§ 2601 et seq.) of Title 15, Commerce and Trade. For complete classification of this Act to the Code, see Short Title note set out under section 2601 of Title 15 and Tables.
+Codification Section was enacted as part of the Comprehensive Environmental Response, Compensation, and Liability Act of 1980, and not as part of the Solid Waste Disposal Act which comprises this chapter.
+Amendments 1983—Pub. L. 98–80 struck out “, and shall be compensated at the rate provided for Level IV of the Executive Schedule pay rates under section 5315 of title 5” after “advice and consent of the Senate”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Dec. 11, 1980, see section 9652 of this title.

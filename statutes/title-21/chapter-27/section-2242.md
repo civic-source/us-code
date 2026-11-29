@@ -3,18 +3,23 @@ title: "Section 2242 - Foreign offices of the Food and Drug Administration"
 usc_title: 21
 usc_section: "2242"
 chapter: 27
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 2242"
-generated_at: "2026-11-23T21:25:56.303Z"
+generated_at: "2026-11-29T16:07:51.425Z"
 status: "active"
 ---
 
 # § 2242. Foreign offices of the Food and Drug Administration
 
-- **(a)** The Secretary shall establish offices of the Food and Drug Administration in foreign countries selected by the Secretary, to provide assistance to the appropriate governmental entities of such countries with respect to measures to provide for the safety of articles of food and other products regulated by the Food and Drug Administration exported by such country to the United States, including by directly conducting risk-based inspections of such articles and supporting such inspections by such governmental entity.
-- **(b)** In establishing the foreign offices described in subsection (a), the Secretary shall consult with the Secretary of State, the Secretary of Homeland Security, and the United States Trade Representative.
-- **(c)** Not later than October 1, 2011 , the Secretary shall submit to Congress a report on the basis for the selection by the Secretary of the foreign countries in which the Secretary established offices, the progress which such offices have made with respect to assisting the governments of such countries in providing for the safety of articles of food and other products regulated by the Food and Drug Administration exported to the United States, and the plans of the Secretary for establishing additional foreign offices of the Food and Drug Administration, as appropriate.
+- **(a)** In general The Secretary shall establish offices of the Food and Drug Administration in foreign countries selected by the Secretary, to provide assistance to the appropriate governmental entities of such countries with respect to measures to provide for the safety of articles of food and other products regulated by the Food and Drug Administration exported by such country to the United States, including by directly conducting risk-based inspections of such articles and supporting such inspections by such governmental entity.
+- **(b)** Consultation In establishing the foreign offices described in subsection (a), the Secretary shall consult with the Secretary of State, the Secretary of Homeland Security, and the United States Trade Representative.
+- **(c)** Report Not later than October 1, 2011, the Secretary shall submit to Congress a report on the basis for the selection by the Secretary of the foreign countries in which the Secretary established offices, the progress which such offices have made with respect to assisting the governments of such countries in providing for the safety of articles of food and other products regulated by the Food and Drug Administration exported to the United States, and the plans of the Secretary for establishing additional foreign offices of the Food and Drug Administration, as appropriate.
 
 ## Source Credit
 
 *([Pub. L. 111–353, title III, § 308](https://www.govinfo.gov/link/plaw/111/public/353), Jan. 4, 2011, [124 Stat. 3966](https://www.govinfo.gov/link/statute/124/3966).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Secretary, referred to in text, probably means the Secretary of Health and Human Services.

@@ -3,11 +3,16 @@ title: "Section 1099 - Transferred"
 usc_title: 20
 usc_section: "1099"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1099"
-generated_at: "2026-11-23T21:25:47.223Z"
+generated_at: "2026-11-29T16:07:44.408Z"
 status: "transferred"
 ---
 
 # § 1099. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 97–320, title VII, § 701(b), Oct. 15, 1982, 96 Stat. 1538, which related to exemption from State disclosure requirements, was transferred to section 1098g of this title.

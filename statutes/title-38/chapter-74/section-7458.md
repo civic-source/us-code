@@ -3,9 +3,9 @@ title: "Section 7458 - Recruitment and retention bonus pay"
 usc_title: 38
 usc_section: "7458"
 chapter: 74
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7458"
-generated_at: "2026-11-23T21:26:16.879Z"
+generated_at: "2026-11-29T16:08:11.101Z"
 status: "active"
 ---
 
@@ -39,4 +39,9 @@ status: "active"
 
 ## Source Credit
 
-*(Added [Pub. L. 100–322, title II, § 212(a)[(1)]](https://www.govinfo.gov/link/plaw/100/public/322), May 20, 1988, [102 Stat. 514](https://www.govinfo.gov/link/statute/102/514), § 4120; renumbered § 7458 and amended [Pub. L. 102–40, title IV, § 401(c)(4)](https://www.govinfo.gov/link/plaw/102/public/40), May 7, 1991, [105 Stat. 238](https://www.govinfo.gov/link/statute/105/238); [Pub. L. 102–83, § 4(a)(3)](https://www.govinfo.gov/link/plaw/102/public/83), (4), (b)(1), (2)(E), Aug. 6, 1991, [105 Stat. 404](https://www.govinfo.gov/link/statute/105/404), 405; [Pub. L. 102–405, title III, § 302(c)(1)](https://www.govinfo.gov/link/plaw/102/public/405), Oct. 9, 1992, [106 Stat. 1984](https://www.govinfo.gov/link/statute/106/1984); [Pub. L. 103–446, title XII, § 1201(h)(4)](https://www.govinfo.gov/link/plaw/103/public/446), Nov. 2, 1994, [108 Stat. 4688](https://www.govinfo.gov/link/statute/108/4688); [Pub. L. 110–387, title IX, § 901(a)(6)](https://www.govinfo.gov/link/plaw/110/public/387), Oct. 10, 2008, [122 Stat. 4142](https://www.govinfo.gov/link/statute/122/4142).)*
+*(Added [Pub. L. 100–322, title II, § 212(a)\[(1)\]](https://www.govinfo.gov/link/plaw/100/public/322), May 20, 1988, [102 Stat. 514](https://www.govinfo.gov/link/statute/102/514), § 4120; renumbered § 7458 and amended [Pub. L. 102–40, title IV, § 401(c)(4)](https://www.govinfo.gov/link/plaw/102/public/40), May 7, 1991, [105 Stat. 238](https://www.govinfo.gov/link/statute/105/238); [Pub. L. 102–83, § 4(a)(3)](https://www.govinfo.gov/link/plaw/102/public/83), (4), (b)(1), (2)(E), Aug. 6, 1991, [105 Stat. 404](https://www.govinfo.gov/link/statute/105/404), 405; [Pub. L. 102–405, title III, § 302(c)(1)](https://www.govinfo.gov/link/plaw/102/public/405), Oct. 9, 1992, [106 Stat. 1984](https://www.govinfo.gov/link/statute/106/1984); [Pub. L. 103–446, title XII, § 1201(h)(4)](https://www.govinfo.gov/link/plaw/103/public/446), Nov. 2, 1994, [108 Stat. 4688](https://www.govinfo.gov/link/statute/108/4688); [Pub. L. 110–387, title IX, § 901(a)(6)](https://www.govinfo.gov/link/plaw/110/public/387), Oct. 10, 2008, [122 Stat. 4142](https://www.govinfo.gov/link/statute/122/4142).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2008—Subsec. (b)(2). Pub. L. 110–387 substituted “pro-rated” for “pro rated”. 1994—Pub. L. 103–446 substituted “Recruitment and retention bonus pay” for “Recruitment and retention bonus pay for nurses and certain other health-care personnel” as section catchline. 1992—Subsec. (e). Pub. L. 102–405 substituted “Under Secretary for Health” for “Chief Medical Director”. 1991—Pub. L. 102–40 renumbered section 4120 of this title as this section. Subsec. (a). Pub. L. 102–83, § 4(b)(1), (2)(E), substituted “Secretary” for “Administrator” wherever appearing. Pub. L. 102–83, § 4(a)(3), (4), substituted “Department” for “Veterans’ Administration” wherever appearing. Subsecs. (b)(1), (c)(2), (e). Pub. L. 102–83, § 4(b)(1), (2)(E), substituted “Secretary” for “Administrator” wherever appearing. Subsec. (f). Pub. L. 102–83, § 4(b)(1), (2)(E), substituted “Secretary” for “Administrator” in two places and “Secretary’s” for “Administrator’s”. Pub. L. 102–40 substituted “subchapter III” for “section 4118 of this title”. Subsecs. (g)(1), (2), (h). Pub. L. 102–83, § 4(b)(1), (2)(E), substituted “Secretary” for “Administrator”.

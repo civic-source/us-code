@@ -3,9 +3,9 @@ title: "Section 196 - Expenses"
 usc_title: 12
 usc_section: "196"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 196"
-generated_at: "2026-11-23T21:25:36.772Z"
+generated_at: "2026-11-29T16:07:35.412Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ All expenses of any preliminary or other examinations into the condition of any 
 ## Source Credit
 
 *(R.S. § 5238; [Pub. L. 103–325, title VI, § 602(g)(13)](https://www.govinfo.gov/link/plaw/103/public/325), Sept. 23, 1994, [108 Stat. 2294](https://www.govinfo.gov/link/statute/108/2294).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 5238 derived from act June 3, 1864, ch. 106, § 51, 13 Stat. 115, which was the National Bank Act. See section 38 of this title.
+Amendments 1994—Pub. L. 103–325 struck out at beginning “All fees for protesting the notes issued by any national banking association shall be paid by the person procuring the protest to be made, and such association shall be liable therefor; but no part of the bonds deposited by such association shall be applied to the payment of such fees.”

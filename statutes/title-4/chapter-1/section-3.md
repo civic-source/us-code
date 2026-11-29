@@ -3,9 +3,9 @@ title: "Section 3 - Use of flag for advertising purposes; mutilation of flag"
 usc_title: 4
 usc_section: "3"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "4 U.S.C. § 3"
-generated_at: "2026-11-23T21:25:19.968Z"
+generated_at: "2026-11-29T16:07:18.922Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any person who, within the District of Columbia, in any manner, for exhibition o
 ## Source Credit
 
 *(July 30, 1947, ch. 389, [61 Stat. 642](https://www.govinfo.gov/link/statute/61/642); [Pub. L. 90–381, § 3](https://www.govinfo.gov/link/plaw/90/public/381), July 5, 1968, [82 Stat. 291](https://www.govinfo.gov/link/statute/82/291).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1968—Pub. L. 90–381 struck out “; or who, within the District of Columbia, shall publicly mutilate, deface, defile or defy, trample upon, or cast contempt, either by word or act, upon any such flag, standard, colors, or ensign,” after “substance on which so placed”.

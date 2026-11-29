@@ -3,9 +3,9 @@ title: "Section 1473b - Awards for contributions to Department of the Interior p
 usc_title: 43
 usc_section: "1473b"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 1473b"
-generated_at: "2026-11-23T21:26:19.840Z"
+generated_at: "2026-11-29T16:08:13.777Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Notwithstanding any other provision of law, in fiscal year 1992 and thereafter, 
 ## Source Credit
 
 *([Pub. L. 102–154, title I, § 115](https://www.govinfo.gov/link/plaw/102/public/154), Nov. 13, 1991, [105 Stat. 1012](https://www.govinfo.gov/link/statute/105/1012).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is Pub. L. 102–154, Nov. 13, 1991, 105 Stat. 990, known as the Department of the Interior and Related Agencies Appropriations Act, 1992. For complete classification of this Act to the Code, see Tables.
+Statutory Notes and Related Subsidiaries
+Prior Similar Provisions Provisions similar to those in this section were contained in the following prior appropriation act: Pub. L. 101–512, title I, § 117, Nov. 5, 1990, 104 Stat. 1937.

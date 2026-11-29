@@ -3,19 +3,19 @@ title: "Section 7288 - Annual report"
 usc_title: 38
 usc_section: "7288"
 chapter: 72
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7288"
-generated_at: "2026-11-23T21:26:16.840Z"
+generated_at: "2026-11-29T16:08:11.064Z"
 status: "active"
 ---
 
 # § 7288. Annual report
 
-- **(a)** The chief judge of the Court shall submit to the appropriate committees of Congress each year a report summarizing the workload of the Court for the fiscal year ending during the preceding year.
-- **(b)** Each report under subsection (a) shall include, with respect to the fiscal year covered by such report, the following information:
+- **(a)** In General.— The chief judge of the Court shall submit to the appropriate committees of Congress each year a report summarizing the workload of the Court for the fiscal year ending during the preceding year.
+- **(b)** Elements.— Each report under subsection (a) shall include, with respect to the fiscal year covered by such report, the following information:
   - **(1)** The number of appeals filed with the Court.
   - **(2)** The number of petitions filed with the Court.
-  - **(3)** The number of applications filed with the Court under section 2412 of title 28 .
+  - **(3)** The number of applications filed with the Court under section 2412 of title 28.
   - **(4)** The total number of dispositions by each of the following:
     - **(A)** The Court as a whole.
     - **(B)** The Clerk of the Court.
@@ -40,15 +40,9 @@ status: "active"
     - **(A)** The time required of each judge for disposition of each type of case.
     - **(B)** The number of cases reviewed by the Court.
     - **(C)** The average workload of other Federal judges.
-- **(c)** In this section, the term “appropriate committees of Congress” means—
+- **(c)** Appropriate Committees of Congress Defined.— In this section, the term “appropriate committees of Congress” means—
   - **(1)** the Committee on Veterans’ Affairs of the Senate; and
   - **(2)** the Committee on Veterans’ Affairs of the House of Representatives.
-
-In General
-
-Elements
-
-Appropriate Committees of Congress Defined
 
 ## Source Credit
 

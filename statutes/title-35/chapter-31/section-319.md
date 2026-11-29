@@ -3,9 +3,9 @@ title: "Section 319 - Appeal"
 usc_title: 35
 usc_section: "319"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "35 U.S.C. § 319"
-generated_at: "2026-11-23T21:26:08.631Z"
+generated_at: "2026-11-29T16:08:04.322Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ A party dissatisfied with the final written decision of the Patent Trial and App
 ## Source Credit
 
 *(Added [Pub. L. 112–29, § 6(a)](https://www.govinfo.gov/link/plaw/112/public/29), Sept. 16, 2011, [125 Stat. 304](https://www.govinfo.gov/link/statute/125/304).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective upon the expiration of the 1-year period beginning on Sept. 16, 2011, and applicable to any patent issued before, on, or after that effective date, with provisions for graduated implementation, see section 6(c)(2) of Pub. L. 112–29, set out as an Effective Date of 2011 Amendment note under section 311 of this title.

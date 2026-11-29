@@ -3,9 +3,9 @@ title: "Section 51903 - Multiple awards"
 usc_title: 46
 usc_section: "51903"
 chapter: 519
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 51903"
-generated_at: "2026-11-23T21:26:37.245Z"
+generated_at: "2026-11-29T16:08:27.118Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ An individual may not be awarded more than one of any type of decoration or meda
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 51903 | 46 App.:2004(a). | Pub. L. 100–324, § 5(a) , May 30, 1988 , 102 Stat. 576 . |
+| 51903 | 46 App.:2004(a). | Pub. L. 100–324, § 5(a), May 30, 1988, 102 Stat. 576. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ May 30, 1988
 ## Source Credit
 
 *([Pub. L. 109–304, § 8(b)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1585](https://www.govinfo.gov/link/statute/120/1585).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 51903 46 App.:2004(a). Pub. L. 100–324, § 5(a), May 30, 1988, 102 Stat. 576.

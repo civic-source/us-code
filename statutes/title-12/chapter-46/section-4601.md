@@ -3,23 +3,28 @@ title: "Section 4601 - Review of underwriting guidelines"
 usc_title: 12
 usc_section: "4601"
 chapter: 46
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 4601"
-generated_at: "2026-11-23T21:25:37.195Z"
+generated_at: "2026-11-29T16:07:35.938Z"
 status: "active"
 ---
 
 # § 4601. Review of underwriting guidelines
 
-- **(a)** Each of the enterprises shall conduct a study to review the underwriting guidelines of the enterprise. The studies shall examine—
+- **(a)** Study Each of the enterprises shall conduct a study to review the underwriting guidelines of the enterprise. The studies shall examine—
   - **(1)** the extent to which the underwriting guidelines prevent or inhibit the purchase or securitization of mortgages for housing located in mixed-use, urban center, and predominantly minority neighborhoods and for housing for low- and moderate-income families;
   - **(2)** the standards employed by private mortgage insurers and the extent to which such standards inhibit the purchase and securitization by the enterprises of mortgages described in paragraph (1); and
   - **(3)** the implications of implementing underwriting standards that—
     - **(A)** establish a downpayment requirement for mortgagors of 5 percent or less;
     - **(B)** allow the use of cash on hand as a source for downpayments; and
     - **(C)** approve borrowers who have a credit history of delinquencies if the borrower can demonstrate a satisfactory credit history for at least the 12-month period ending on the date of the application for the mortgage.
-- **(b)** Not later than the expiration of the 1-year period beginning on October 28, 1992 , each enterprise shall submit to the Secretary, the Committee on Banking, Finance and Urban Affairs of the House of Representatives, and the Committee on Banking, Housing, and Urban Affairs of the Senate a report regarding the study conducted by the enterprise under subsection (a). Each report shall include any recommendations of the enterprise for better meeting the housing needs of low- and moderate-income families.
+- **(b)** Report Not later than the expiration of the 1-year period beginning on October 28, 1992, each enterprise shall submit to the Secretary, the Committee on Banking, Finance and Urban Affairs of the House of Representatives, and the Committee on Banking, Housing, and Urban Affairs of the Senate a report regarding the study conducted by the enterprise under subsection (a). Each report shall include any recommendations of the enterprise for better meeting the housing needs of low- and moderate-income families.
 
 ## Source Credit
 
 *([Pub. L. 102–550, title XIII, § 1354](https://www.govinfo.gov/link/plaw/102/public/550), Oct. 28, 1992, [106 Stat. 3970](https://www.govinfo.gov/link/statute/106/3970).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Banking, Finance and Urban Affairs of House of Representatives treated as referring to Committee on Banking and Financial Services of House of Representatives by section 1(a) of Pub. L. 104–14, set out as a note preceding section 21 of Title 2, The Congress. Committee on Banking and Financial Services of House of Representatives abolished and replaced by Committee on Financial Services of House of Representatives, and jurisdiction over matters relating to securities and exchanges and insurance generally transferred from Committee on Energy and Commerce of House of Representatives by House Resolution No. 5, One Hundred Seventh Congress, Jan. 3, 2001.

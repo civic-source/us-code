@@ -3,9 +3,9 @@ title: "Section 30705 - Powers"
 usc_title: 36
 usc_section: "30705"
 chapter: 307
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 30705"
-generated_at: "2026-11-23T21:26:13.556Z"
+generated_at: "2026-11-29T16:08:09.340Z"
 status: "active"
 ---
 
@@ -13,20 +13,20 @@ status: "active"
 
 The corporation may—
 
-  - **(1)** adopt and amend a constitution and bylaws for the management of its property and the regulation of its affairs;
-  - **(2)** adopt and alter a corporate seal;
-  - **(3)** choose officers, managers, agents, and employees as the activities of the corporation require;
-  - **(4)** make contracts;
-  - **(5)** acquire, own, lease, encumber, and transfer property as necessary to carry out the purposes of the corporation;
-  - **(6)** borrow money, issue instruments of indebtedness, and secure its obligations by granting security interests in its property;
-  - **(7)** use corporate funds to give prizes, awards, loans, scholarships, and grants to deserving students to carry out the purpose of the corporation;
-  - **(8)** publish a magazine and other publications;
-  - **(9)** sue and be sued; and
-  - **(10)** do any other act necessary and proper to carry out the purpose of the corporation.
+- **(1)** adopt and amend a constitution and bylaws for the management of its property and the regulation of its affairs;
+- **(2)** adopt and alter a corporate seal;
+- **(3)** choose officers, managers, agents, and employees as the activities of the corporation require;
+- **(4)** make contracts;
+- **(5)** acquire, own, lease, encumber, and transfer property as necessary to carry out the purposes of the corporation;
+- **(6)** borrow money, issue instruments of indebtedness, and secure its obligations by granting security interests in its property;
+- **(7)** use corporate funds to give prizes, awards, loans, scholarships, and grants to deserving students to carry out the purpose of the corporation;
+- **(8)** publish a magazine and other publications;
+- **(9)** sue and be sued; and
+- **(10)** do any other act necessary and proper to carry out the purpose of the corporation.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 30705 | 36:504. | July 19, 1954, ch. 536, § 4 , 68 Stat. 490 . |
+| 30705 | 36:504. | July 19, 1954, ch. 536, § 4, 68 Stat. 490. |
 
 
 Historical and Revision Notes
@@ -40,3 +40,7 @@ July 19, 1954, ch. 536, § 4
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1323](https://www.govinfo.gov/link/statute/112/1323).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 30705 36:504. July 19, 1954, ch. 536, § 4, 68 Stat. 490. In clause (1), the word “amend” is substituted for “alter” for consistency in the revised title. The words “not inconsistent with the laws of the United States or any State in which the corporation is to operate” are omitted as unnecessary. In clause (2), the word “use” is omitted as unnecessary. In clause (4), the words “make contracts” are substituted for “contract and be contracted with” to eliminate unnecessary words. Clause (5) is substituted for “take and hold by lease, gift, purchase, grant, devise, or bequest any property, real or personal, necessary for attaining the objects of accomplishing the purposes of the corporation” and “transfer and convey real or personal property” for consistency in the revised title and to eliminate unnecessary words. The words “subject to applicable provisions of law of any State (A) governing the amount or kind of real and personal property which may be held by, or (B) otherwise limiting or controlling the ownership of real and personal property by, a corporation operating in such State” are omitted as unnecessary. In clause (6), the words “for the purposes of the corporation” are omitted as unnecessary. The words “issue instruments of indebtedness and secure its obligations by granting security interests in its property” are substituted for “issue bonds therefor, and secure the same by mortgage” for consistency in the revised title. The words “subject to all applicable provisions of Federal or State law” are omitted as unnecessary. In clause (9), the words “complain and defend in any court of competent jurisdiction” are omitted as unnecessary. In clause (10), the words “any other act” are substituted for “any and all acts and things” for consistency in the revised title.

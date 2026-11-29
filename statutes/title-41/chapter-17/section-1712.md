@@ -3,16 +3,16 @@ title: "Section 1712 - Record requirements"
 usc_title: 41
 usc_section: "1712"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "41 U.S.C. § 1712"
-generated_at: "2026-11-23T21:26:18.792Z"
+generated_at: "2026-11-29T16:08:13.080Z"
 status: "active"
 ---
 
 # § 1712. Record requirements
 
-- **(a)** Each executive agency shall establish and maintain for 5 years a computer file, by fiscal year, containing unclassified records of all procurements greater than the simplified acquisition threshold in that fiscal year.
-- **(b)** The record established under subsection (a) shall include, with respect to each procurement carried out using—
+- **(a)** Maintaining Records on Computer.— Each executive agency shall establish and maintain for 5 years a computer file, by fiscal year, containing unclassified records of all procurements greater than the simplified acquisition threshold in that fiscal year.
+- **(b)** Contents.— The record established under subsection (a) shall include, with respect to each procurement carried out using—
   - **(1)** competitive procedures—
     - **(A)** the date of contract award;
     - **(B)** information identifying the source to whom the contract was awarded;
@@ -22,23 +22,15 @@ status: "active"
     - **(A)** the information described in paragraph (1);
     - **(B)** the reason under section 3304(a) of this title or section 3204(a) of title 10 for using the procedures; and
     - **(C)** the identity of the organization or activity that conducted the procurement.
-- **(c)** Information included in a record pursuant to subsection (b)(1) that relates to procurements resulting in the submission of a bid or proposal by only one responsible source shall be separately categorized from the information relating to other procurements included in the record. The record of that information shall be designated “noncompetitive procurements using competitive procedures”.
-- **(d)** The head of each executive agency shall—
+- **(c)** Separate Record Category for Procurements Resulting in One Bid or Proposal.— Information included in a record pursuant to subsection (b)(1) that relates to procurements resulting in the submission of a bid or proposal by only one responsible source shall be separately categorized from the information relating to other procurements included in the record. The record of that information shall be designated “noncompetitive procurements using competitive procedures”.
+- **(d)** Transmission and Data Entry of Information.— The head of each executive agency shall—
   - **(1)** ensure the accuracy of the information included in the record established and maintained by the agency under subsection (a); and
-  - **(2)** transmit in a timely manner such information to the General Services Administration for entry into the Federal Procurement Data System referred to in section 1122(a)(4) of this title , or any successor system.
+  - **(2)** transmit in a timely manner such information to the General Services Administration for entry into the Federal Procurement Data System referred to in section 1122(a)(4) of this title, or any successor system.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1712 | 41:417. | Pub. L. 93–400, § 19 , as added Pub. L. 98–369, title VII, § 2732(a) , July 18, 1984 , 98 Stat. 1197 ; Pub. L. 103–355, title IV, § 4403 , Oct. 13, 1994 , 108 Stat. 3349 ; Pub. L. 110–417, title VIII, § 874(b) , Oct. 14, 2008 , 122 Stat. 4558 . |
+| 1712 | 41:417. | Pub. L. 93–400, § 19, as added Pub. L. 98–369, title VII, § 2732(a), July 18, 1984, 98 Stat. 1197; Pub. L. 103–355, title IV, § 4403, Oct. 13, 1994, 108 Stat. 3349; Pub. L. 110–417, title VIII, § 874(b), Oct. 14, 2008, 122 Stat. 4558. |
 
-
-Maintaining Records on Computer
-
-Contents
-
-Separate Record Category for Procurements Resulting in One Bid or Proposal
-
-Transmission and Data Entry of Information
 
 Historical and Revision Notes
 
@@ -67,3 +59,9 @@ Oct. 14, 2008
 ## Source Credit
 
 *([Pub. L. 111–350, § 3](https://www.govinfo.gov/link/plaw/111/public/350), Jan. 4, 2011, [124 Stat. 3718](https://www.govinfo.gov/link/statute/124/3718); [Pub. L. 117–81, div. A, title XVII, § 1702(h)(5)](https://www.govinfo.gov/link/plaw/117/public/81), Dec. 27, 2021, [135 Stat. 2158](https://www.govinfo.gov/link/statute/135/2158).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 1712 41:417. Pub. L. 93–400, § 19, as added Pub. L. 98–369, title VII, § 2732(a), July 18, 1984, 98 Stat. 1197; Pub. L. 103–355, title IV, § 4403, Oct. 13, 1994, 108 Stat. 3349; Pub. L. 110–417, title VIII, § 874(b), Oct. 14, 2008, 122 Stat. 4558.
+Editorial Notes
+Amendments 2021—Subsec. (b)(2)(B). Pub. L. 117–81 substituted “section 3204(a)” for “section 2304(c)”.

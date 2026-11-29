@@ -3,21 +3,21 @@ title: "Section 1166 - Railroad carrier exercises"
 usc_title: 6
 usc_section: "1166"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 1166"
-generated_at: "2026-11-23T21:25:25.873Z"
+generated_at: "2026-11-29T16:07:24.119Z"
 status: "active"
 ---
 
 # § 1166. Railroad carrier exercises
 
-- **(a)** The Secretary shall establish a program for conducting security exercises for railroad carriers for the purpose of assessing and improving the capabilities of entities described in subsection (b) to prevent, prepare for, mitigate, respond to, and recover from acts of terrorism.
-- **(b)** Entities to be assessed under the program shall include—
+- **(a)** In general The Secretary shall establish a program for conducting security exercises for railroad carriers for the purpose of assessing and improving the capabilities of entities described in subsection (b) to prevent, prepare for, mitigate, respond to, and recover from acts of terrorism.
+- **(b)** Covered entities Entities to be assessed under the program shall include—
   - **(1)** Federal, State, and local agencies and tribal governments;
   - **(2)** railroad carriers;
   - **(3)** governmental and nongovernmental emergency response providers, law enforcement agencies, and railroad and transit police, as appropriate; and
   - **(4)** any other organization or entity that the Secretary determines appropriate.
-- **(c)** The Secretary shall ensure that the program—
+- **(c)** Requirements The Secretary shall ensure that the program—
   - **(1)** consolidates existing security exercises for railroad carriers administered by the Department and the Department of Transportation, as jointly determined by the Secretary and the Secretary of Transportation, unless the Secretary waives this consolidation requirement as appropriate;
   - **(2)** consists of exercises that are—
     - **(A)** scaled and tailored to the needs of the carrier, including addressing the needs of the elderly and individuals with disabilities;
@@ -32,8 +32,12 @@ status: "active"
     - **(C)** used to develop recommendations, as appropriate, from the Secretary to railroad carriers on remedial action to be taken in response to lessons learned;
   - **(4)** allows for proper advanced notification of communities and local governments in which exercises are held, as appropriate; and
   - **(5)** assists State, local, and tribal governments and railroad carriers in designing, implementing, and evaluating additional exercises that conform to the requirements of paragraph (1) 1 1 So in original. Probably should be “(2)”. .
-- **(d)** The Secretary shall ensure that the exercise program developed under subsection (c) is a component of the National Exercise Program established under section 748 of this title .
+- **(d)** National Exercise Program The Secretary shall ensure that the exercise program developed under subsection (c) is a component of the National Exercise Program established under section 748 of this title.
 
 ## Source Credit
 
 *([Pub. L. 110–53, title XV, § 1516](https://www.govinfo.gov/link/plaw/110/public/53), Aug. 3, 2007, [121 Stat. 438](https://www.govinfo.gov/link/statute/121/438).)*
+
+## Notes
+
+1 So in original. Probably should be “(2)”.

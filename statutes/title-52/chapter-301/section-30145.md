@@ -3,9 +3,9 @@ title: "Section 30145 - Period of limitations"
 usc_title: 52
 usc_section: "30145"
 chapter: 301
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "52 U.S.C. § 30145"
-generated_at: "2026-11-23T21:26:42.350Z"
+generated_at: "2026-11-29T16:08:32.847Z"
 status: "active"
 ---
 
@@ -14,8 +14,21 @@ status: "active"
 - **(a)** No person shall be prosecuted, tried, or punished for any violation of subchapter I of this chapter, unless the indictment is found or the information is instituted within 5 years after the date of the violation.
 - **(b)** Notwithstanding any other provision of law—
   - **(1)** the period of limitations referred to in subsection (a) shall apply with respect to violations referred to in such subsection committed before, on, or after the effective date of this section; and
-  - **(2)** no criminal proceeding shall be instituted against any person for any act or omission which was a violation of any provision of subchapter I of this chapter, as in effect on December 31, 1974 , if such act or omission does not constitute a violation of any such provision, as amended by the Federal Election Campaign Act Amendments of 1974.
+  - **(2)** no criminal proceeding shall be instituted against any person for any act or omission which was a violation of any provision of subchapter I of this chapter, as in effect on December 31, 1974, if such act or omission does not constitute a violation of any such provision, as amended by the Federal Election Campaign Act Amendments of 1974.
+
+  Nothing in this subsection shall affect any proceeding pending in any court of the United States on January 1, 1975.
+
 
 ## Source Credit
 
 *([Pub. L. 92–225, title IV, § 406](https://www.govinfo.gov/link/plaw/92/public/225), as added [Pub. L. 93–443, title III, § 302](https://www.govinfo.gov/link/plaw/93/public/443), Oct. 15, 1974, [88 Stat. 1289](https://www.govinfo.gov/link/statute/88/1289); amended [Pub. L. 94–283, title I, § 115(f)](https://www.govinfo.gov/link/plaw/94/public/283), May 11, 1976, [90 Stat. 496](https://www.govinfo.gov/link/statute/90/496); [Pub. L. 107–155, title III, § 313(a)](https://www.govinfo.gov/link/plaw/107/public/155), Mar. 27, 2002, [116 Stat. 106](https://www.govinfo.gov/link/statute/116/106).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Federal Election Campaign Act Amendments of 1974, referred to in subsec. (b)(2), is Pub. L. 93–433, Oct. 15, 1974, 88 Stat. 1263. For complete classification of this Act to the Code, see Tables.
+Codification Section was formerly classified to section 455 of Title 2, The Congress, prior to editorial reclassification and renumbering as this section.
+Amendments 2002—Subsec. (a). Pub. L. 107–155 substituted “5 years” for “3 years”. 1976—Subsec. (a). Pub. L. 94–283, § 115(f)(1), struck out references to sections 608, 610, 611, 613, 614, 615, 616, and 617 of title 18. Subsec. (b)(2). Pub. L. 94–283, § 115(f)(2), struck out references to sections 608, 610, 611, and 613 of title 18.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2002 Amendment Pub. L. 107–155, title III, § 313(b), Mar. 27, 2002, 116 Stat. 106, provided that: “The amendment made by this section [amending this section] shall apply to violations occurring on or after the effective date of this Act [for general effective date of Pub. L. 107–155, see section 402 of Pub. L. 107–155, set out as an Effective Date of 2002 Amendment; Regulations note under section 30101 of this title].”
+Effective Date Section effective Jan. 1, 1975, see section 410(a) of Pub. L. 93–443, set out as an Effective Date of 1974 Amendment note under section 30101 of this title.

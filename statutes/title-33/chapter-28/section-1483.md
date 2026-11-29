@@ -3,9 +3,9 @@ title: "Section 1483 - Foreign government ships; immunity"
 usc_title: 33
 usc_section: "1483"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 1483"
-generated_at: "2026-11-23T21:26:11.407Z"
+generated_at: "2026-11-29T16:08:06.701Z"
 status: "active"
 ---
 

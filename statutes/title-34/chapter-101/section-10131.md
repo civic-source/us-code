@@ -3,9 +3,9 @@ title: "Section 10131 - Statement of purpose"
 usc_title: 34
 usc_section: "10131"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 10131"
-generated_at: "2026-11-23T21:26:09.619Z"
+generated_at: "2026-11-29T16:08:05.583Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ It is the purpose of this subchapter to provide for and encourage the collection
 ## Source Credit
 
 *([Pub. L. 90–351, title I, § 301](https://www.govinfo.gov/link/plaw/90/public/351), as added [Pub. L. 96–157, § 2](https://www.govinfo.gov/link/plaw/96/public/157), Dec. 27, 1979, [93 Stat. 1176](https://www.govinfo.gov/link/statute/93/1176); amended [Pub. L. 98–473, title II, § 605(a)](https://www.govinfo.gov/link/plaw/98/public/473), Oct. 12, 1984, [98 Stat. 2079](https://www.govinfo.gov/link/statute/98/2079).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 3731 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Prior Provisions A prior section 301 of Pub. L. 90–351, title I, June 19, 1968, 82 Stat. 199; Pub. L. 91–644, title I, § 4(1)–(4), Jan. 2, 1971, 84 Stat. 1882; Pub. L. 93–83, § 2, Aug. 6, 1973, 87 Stat. 199; Pub. L. 94–503, title I, §§ 109, 128(b), Oct. 15, 1976, 90 Stat. 2411, 2424, related to purposes and categories of grants for law enforcement and criminal justice purposes, prior to the general amendment of this chapter by Pub. L. 96–157.
+Amendments 1984—Pub. L. 98–473 struck out “(including white-collar crime and public corruption)” after “information concerning crime” and “(including crimes against the elderly, white-collar crime, and public corruption)” after “levels of crime”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–473 effective Oct. 12, 1984, see section 609AA(a) of Pub. L. 98–473, set out as an Effective Date note under section 10101 of this title.

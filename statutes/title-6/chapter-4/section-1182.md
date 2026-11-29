@@ -3,16 +3,16 @@ title: "Section 1182 - Over-the-road bus security assistance"
 usc_title: 6
 usc_section: "1182"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 1182"
-generated_at: "2026-11-23T21:25:25.875Z"
+generated_at: "2026-11-29T16:07:24.121Z"
 status: "active"
 ---
 
 # § 1182. Over-the-road bus security assistance
 
-- **(a)** The Secretary shall establish a program for making grants to eligible private operators providing transportation by an over-the-road bus for security improvements described in subsection (b).
-- **(b)** A recipient of a grant received under subsection (a) shall use the grant funds for one or more of the following:
+- **(a)** In general The Secretary shall establish a program for making grants to eligible private operators providing transportation by an over-the-road bus for security improvements described in subsection (b).
+- **(b)** Uses of funds A recipient of a grant received under subsection (a) shall use the grant funds for one or more of the following:
   - **(1)** Constructing and modifying terminals, garages, and facilities, including terminals and other over-the-road bus facilities owned by State or local governments, to increase their security.
   - **(2)** Modifying over-the-road buses to increase their security.
   - **(3)** Protecting or isolating the driver of an over-the-road bus.
@@ -24,32 +24,38 @@ status: "active"
   - **(9)** Operating and capital costs associated with over-the-road bus security awareness, preparedness, and response training, including training under section 1184 of this title and training developed by institutions of higher education and by nonprofit employee labor organizations, for over-the-road bus employees, including frontline employees.
   - **(10)** Chemical, biological, radiological, or explosive detection, including canine patrols for such detection.
   - **(11)** Overtime reimbursement, including reimbursement of State, local, and tribal governments for costs, for enhanced security personnel assigned to duties related to over-the-road bus security during periods of high or severe threat levels, National Special Security Events, or other periods of heightened security as determined by the Secretary.
-  - **(12)** Live or simulated exercises, including those described in section 1183 of this title .
+  - **(12)** Live or simulated exercises, including those described in section 1183 of this title.
   - **(13)** Operational costs to hire, train, and employ police and security officers, including canine units, assigned to full-time security or counterterrorism duties related to over-the-road bus transportation, including reimbursement of State, local, and tribal government costs for such personnel.
-  - **(14)** Development of assessments or security plans under section 1181 of this title .
+  - **(14)** Development of assessments or security plans under section 1181 of this title.
   - **(15)** Such other improvements as the Secretary considers appropriate.
-- **(c)** In making grants under this section, the Secretary shall prioritize grant funding based on security risks to bus passengers and the ability of a project to reduce, or enhance response to, that risk, and shall not penalize private operators of over-the-road buses that have taken measures to enhance over-the-road bus transportation security prior to September 11, 2001 .
-- **(d)** In carrying out the responsibilities under subsection (a), the Secretary shall—
+- **(c)** Due consideration In making grants under this section, the Secretary shall prioritize grant funding based on security risks to bus passengers and the ability of a project to reduce, or enhance response to, that risk, and shall not penalize private operators of over-the-road buses that have taken measures to enhance over-the-road bus transportation security prior to September 11, 2001.
+- **(d)** Department of Homeland Security responsibilities In carrying out the responsibilities under subsection (a), the Secretary shall—
   - **(1)** determine the requirements for recipients of grants under this section, including application requirements;
   - **(2)** select grant recipients;
   - **(3)** award the funds authorized by this section based on risk, as identified by the plans required under section 1181 of this title or assessment or plan described in subsection (f)(2); and
   - **(4)** pursuant to subsection (c), establish priorities for the use of funds for grant recipients.
-- **(e)** Not later than 90 days after August 3, 2007 , the Secretary and the Secretary of Transportation shall determine the most effective and efficient way to distribute grant funds to the recipients of grants determined by the Secretary under subsection (a). Subject to the determination made by the Secretaries, the Secretary may transfer funds to the Secretary of Transportation for the purposes of disbursing funds to the grant recipient.
-- **(f)**
-  - **(1)** A private operator providing transportation by an over-the-road bus is eligible for a grant under this section if the operator has completed a vulnerability assessment and developed a security plan that the Secretary has approved under section 1181 of this title . Grant funds may only be used for permissible uses under subsection (b) to further an over-the-road bus security plan.
-  - **(2)** Notwithstanding the requirements for eligibility and uses in paragraph (1), prior to the earlier of 1 year after the date of issuance of final regulations requiring vulnerability assessments and security plans under section 1181 of this title or 3 years after August 3, 2007 , the Secretary may award grants under this section for over-the-road bus security improvements listed under subsection (b) based upon over-the-road bus vulnerability assessments and security plans that the Secretary deems are sufficient for the purposes of this section but have not been approved by the Secretary in accordance with section 1181 of this title .
-- **(g)** Except as otherwise specifically provided in this section, a grant made under this section shall be subject to the terms and conditions applicable to subrecipients who provide over-the-road bus transportation under section 5311(f) of title 49 and such other terms and conditions as are determined necessary by the Secretary.
-- **(h)** A grant made under this section may not be used to make any State or local government cost-sharing contribution under any other Federal law.
-- **(i)** Each recipient of a grant under this section shall report annually to the Secretary and on the use of such grant funds.
-- **(j)** In carrying out this section, the Secretary shall consult with over-the-road bus operators and nonprofit employee labor organizations representing over-the-road bus employees, public safety and law enforcement officials.
-- **(k)**
-  - **(1)** From the amounts appropriated pursuant to section 114(w) 1 1 See References in Text note below. of title 49, there shall be made available to the Secretary to make grants under this section—
+- **(e)** Distribution of grants Not later than 90 days after August 3, 2007, the Secretary and the Secretary of Transportation shall determine the most effective and efficient way to distribute grant funds to the recipients of grants determined by the Secretary under subsection (a). Subject to the determination made by the Secretaries, the Secretary may transfer funds to the Secretary of Transportation for the purposes of disbursing funds to the grant recipient.
+- **(f)** Eligibility
+  - **(1)** A private operator providing transportation by an over-the-road bus is eligible for a grant under this section if the operator has completed a vulnerability assessment and developed a security plan that the Secretary has approved under section 1181 of this title. Grant funds may only be used for permissible uses under subsection (b) to further an over-the-road bus security plan.
+  - **(2)** Notwithstanding the requirements for eligibility and uses in paragraph (1), prior to the earlier of 1 year after the date of issuance of final regulations requiring vulnerability assessments and security plans under section 1181 of this title or 3 years after August 3, 2007, the Secretary may award grants under this section for over-the-road bus security improvements listed under subsection (b) based upon over-the-road bus vulnerability assessments and security plans that the Secretary deems are sufficient for the purposes of this section but have not been approved by the Secretary in accordance with section 1181 of this title.
+- **(g)** Subject to certain terms and conditions Except as otherwise specifically provided in this section, a grant made under this section shall be subject to the terms and conditions applicable to subrecipients who provide over-the-road bus transportation under section 5311(f) of title 49 and such other terms and conditions as are determined necessary by the Secretary.
+- **(h)** Limitation on uses of funds A grant made under this section may not be used to make any State or local government cost-sharing contribution under any other Federal law.
+- **(i)** Annual reports Each recipient of a grant under this section shall report annually to the Secretary and on the use of such grant funds.
+- **(j)** Consultation In carrying out this section, the Secretary shall consult with over-the-road bus operators and nonprofit employee labor organizations representing over-the-road bus employees, public safety and law enforcement officials.
+- **(k)** Authorization
+  - **(1)** In general From the amounts appropriated pursuant to section 114(w) 1 1 See References in Text note below. of title 49, there shall be made available to the Secretary to make grants under this section—
     - **(A)** $12,000,000 for fiscal year 2008;
     - **(B)** $25,000,000 for fiscal year 2009;
     - **(C)** $25,000,000 for fiscal year 2010; and
     - **(D)** $25,000,000 for fiscal year 2011.
-  - **(2)** Sums appropriated to carry out this section shall remain available until expended.
+  - **(2)** Period of availability Sums appropriated to carry out this section shall remain available until expended.
 
 ## Source Credit
 
 *([Pub. L. 110–53, title XV, § 1532](https://www.govinfo.gov/link/plaw/110/public/53), Aug. 3, 2007, [121 Stat. 457](https://www.govinfo.gov/link/statute/121/457).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 114(w) of title 49, referred to in subsec. (k)(1), was redesignated section 114(v) of title 49 by Pub. L. 115–254, div. K, § 1904(b)(1)(I), Oct. 5, 2018, 132 Stat. 3545.

@@ -1,13 +1,19 @@
 ---
-title: "Section 916 - Repealed. Pub. L. 104–88, title III, § 328 , Dec. 29, 1995 , 109 Stat. 952"
+title: "Section 916 - Repealed. Pub. L. 104–88, title III, § 328, Dec. 29, 1995, 109 Stat. 952"
 usc_title: 45
 usc_section: "916"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "45 U.S.C. § 916"
-generated_at: "2026-11-23T21:26:19.235Z"
+generated_at: "2026-11-29T16:08:14.432Z"
 status: "repealed"
 ---
 
-# § 916. Repealed. Pub. L. 104–88, title III, § 328 , Dec. 29, 1995 , 109 Stat. 952
+# § 916. Repealed. Pub. L. 104–88, title III, § 328, Dec. 29, 1995, 109 Stat. 952
 
+
+## Notes
+
+Section, Pub. L. 96–101, § 18, Nov. 4, 1979, 93 Stat. 746; Pub. L. 96–254, title I, § 116, May 30, 1980, 94 Stat. 405, provided that this chapter be in lieu of directed service on any line of the Milwaukee Railroad with certain exceptions.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Jan. 1, 1996, see section 2 of Pub. L. 104–88, set out as an Effective Date note under section 1301 of Title 49, Transportation.

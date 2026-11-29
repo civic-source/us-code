@@ -3,9 +3,9 @@ title: "Section 9034 - Vice Chief of Staff"
 usc_title: 10
 usc_section: "9034"
 chapter: 905
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 9034"
-generated_at: "2026-11-23T21:25:32.973Z"
+generated_at: "2026-11-29T16:07:31.756Z"
 status: "active"
 ---
 
@@ -20,7 +20,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 8035(a) | 10:1813(a) (1st sentence). | Sept. 19, 1951, ch. 407, § 203 , 65 Stat. 328 . |
+| 8035(a) | 10:1813(a) (1st sentence). | Sept. 19, 1951, ch. 407, § 203, 65 Stat. 328. |
 | 8035(b) | 10:1813(a) (less 1st sentence). |  |
 | 8035(c) | 10:1813(b). |  |
 
@@ -40,3 +40,11 @@ Sept. 19, 1951, ch. 407, § 203
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 492, § 8035; [Pub. L. 85–599, § 6(d)](https://www.govinfo.gov/link/plaw/85/public/599), Aug. 6, 1958, [72 Stat. 519](https://www.govinfo.gov/link/statute/72/519); renumbered § 8034 and amended [Pub. L. 99–433, title V, § 522(d)](https://www.govinfo.gov/link/plaw/99/public/433), Oct. 1, 1986, [100 Stat. 1062](https://www.govinfo.gov/link/statute/100/1062); renumbered § 9034, [Pub. L. 115–232, div. A, title VIII, § 806(c)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1833](https://www.govinfo.gov/link/statute/132/1833).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 8035(a) 10:1813(a) (1st sentence). Sept. 19, 1951, ch. 407, § 203, 65 Stat. 328. 8035(b) 10:1813(a) (less 1st sentence). 8035(c) 10:1813(b). In subsection (a), the words “of the Air Force” are omitted as surplusage. In subsection (b), the words “if the Chief of Staff is absent or disabled or if that office is vacant” are substituted for 10:1813(a) (1st 18 words of last sentence). The words “the officer who is highest on the following list and” are inserted for clarity. The words “until his successor is appointed” are omitted as surplusage. In subsection (c), the words “If the Vice Chief of Staff is absent or disabled or if that office is vacant” are substituted for 10:1813(b) (1st 19 words).
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 8034 of this title as this section. 1986—Pub. L. 99–433, § 522(d), renumbered section 8035 of this title as this section. Pub. L. 99–433, § 522(d)(5), substituted “Vice Chief of Staff” for “Vice Chief of Staff; Deputy Chiefs of Staff: succession to duties of Chief of Staff and Vice Chief of Staff” in section catchline. Subsecs. (a), (b). Pub. L. 99–433, § 522(d)(1), substituted subsecs. (a) and (b) for former subsecs. (a) and (b) which read as follows: “(a) The Vice Chief of Staff and the Deputy Chiefs of Staff shall be general officers detailed to those positions. “(b) If the Chief of Staff is absent or disabled or if that office is vacant, the officer who is highest on the following list and who is not absent or disabled shall, unless otherwise directed by the President, perform the duties of the Chief of Staff until a successor is appointed or the absence or disability ceases: “(1) The Vice Chief of Staff. “(2) The Deputy Chiefs of Staff in order of seniority.” Subsec. (c). Pub. L. 99–433, § 522(d)(2), (3), redesignated subsec. (d) as (c) and struck out former subsec. (c) which read as follows: “If the Vice Chief of Staff is absent or disabled or if that office is vacant, the senior Deputy Chief of Staff who is not absent or disabled shall, unless otherwise directed by the Secretary of the Air Force, perform the duties of the Vice Chief of Staff until a successor is designated or the absence or disability ceases.” Subsec. (d). Pub. L. 99–433, § 522(d)(3), (4), added subsec. (d). Former subsec. (d) was redesignated (c). 1958—Subsec. (d). Pub. L. 85–599 added subsec. (d).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

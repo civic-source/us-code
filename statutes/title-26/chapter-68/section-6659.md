@@ -3,21 +3,28 @@ title: "Section 6659 - Improper claim for Trump account contribution pilot progr
 usc_title: 26
 usc_section: "6659"
 chapter: 68
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 6659"
-generated_at: "2026-11-23T21:26:06.911Z"
+generated_at: "2026-11-29T16:08:02.485Z"
 status: "active"
 ---
 
 # § 6659. Improper claim for Trump account contribution pilot program credit
 
-- **(a)** In the case of any individual who makes an election under section 6434 with respect to an individual who is not an eligible child of the taxpayer—
+- **(a)** In general In the case of any individual who makes an election under section 6434 with respect to an individual who is not an eligible child of the taxpayer—
   - **(1)** if such election was made due to negligence or disregard of the rules or regulations, there shall be imposed a penalty of $500, or
   - **(2)** if such election was made due to fraud, there shall be imposed a penalty of $1,000.
-- **(b)**
-  - **(1)** The term “eligible child” has the meaning given such term under section 6434.
-  - **(2)** The terms “negligence” and “disregard” have the same meaning as when such terms are used in section 6662.
+- **(b)** Definitions
+  - **(1)** Eligible child The term “eligible child” has the meaning given such term under section 6434.
+  - **(2)** Negligence; disregard The terms “negligence” and “disregard” have the same meaning as when such terms are used in section 6662.
 
 ## Source Credit
 
 *(Added [Pub. L. 119–21, title VII, § 70204(d)(2)](https://www.govinfo.gov/link/plaw/119/public/21), July 4, 2025, [139 Stat. 188](https://www.govinfo.gov/link/statute/139/188).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 6659, added Pub. L. 97–34, title VII, § 722(a)(1), Aug. 13, 1981, 95 Stat. 341; amended Pub. L. 97–448, title I, § 107(a)(1), (2), Jan. 12, 1983, 96 Stat. 2391; Pub. L. 98–369, div. A, title I, § 155(c)(1), title VII, § 721(x)(4), July 18, 1984, 98 Stat. 693, 971, related to additions to tax in case of valuation overstatements for purposes of the income tax, prior to repeal by Pub. L. 101–239, title VII, § 7721(c)(2), Dec. 19, 1989, 103 Stat. 2399. Another prior section 6659 was renumbered section 6662 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section applicable to taxable years beginning after Dec. 31, 2025, see section 70204(e) of Pub. L. 119–21, set out as a note under section 128 of this title.

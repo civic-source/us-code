@@ -3,9 +3,9 @@ title: "Section 215 - Institution of confiscation proceedings"
 usc_title: 50
 usc_section: "215"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 215"
-generated_at: "2026-11-23T21:26:38.901Z"
+generated_at: "2026-11-29T16:08:28.734Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Attorney General, or the United States attorney for any judicial district in
 ## Source Credit
 
 *(R.S. § 5311; June 25, 1948, ch. 646, § 1, [62 Stat. 909](https://www.govinfo.gov/link/statute/62/909).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 5311 derived from act Aug. 6, 1861, ch. 60, § 3, 12 Stat. 319.
+Statutory Notes and Related Subsidiaries
+Change of Name Act June 25, 1948, eff. Sept. 1, 1948, substituted “United States attorney” for “attorney of the United States”. See section 541 of Title 28, Judiciary and Judicial Procedure, and Historical and Revision Notes thereunder.

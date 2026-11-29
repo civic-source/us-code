@@ -3,9 +3,9 @@ title: "Section 6367 - Receipt and use of leave from a leave bank"
 usc_title: 5
 usc_section: "6367"
 chapter: 63
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 6367"
-generated_at: "2026-11-23T21:25:23.330Z"
+generated_at: "2026-11-29T16:07:21.444Z"
 status: "active"
 ---
 
@@ -18,6 +18,9 @@ status: "active"
     - **(B)** the reasons why leave is needed, including a brief description of the nature, severity, anticipated duration, and, if it is a recurring one, the approximate frequency of the medical emergency involved;
     - **(C)** if such Board so requires, certification from 1 or more physicians, or other appropriate experts, with respect to any matter under subparagraph (B); and
     - **(D)** any other information which such Board may reasonably require.
+
+    If a Board requires that an employee obtain certification under paragraph (2)(C) from 2 or more sources, the agency shall ensure, either by direct payment to the expert involved or by reimbursement, that the employee is not required to pay for the expenses associated with obtaining certification from more than 1 of such sources.
+
 - **(b)** The Leave Bank Board of an employing agency may approve an application submitted under subsection (a).
 - **(c)** A leave recipient may use annual leave received from the leave bank established by the employing agency of such employee under this subchapter in the same manner and for the same purposes as if such leave recipient had accrued such leave under section 6303, except that any annual leave and, if applicable, any sick leave accrued or accumulated to the leave recipient shall be used before any leave from the leave bank may be used.
 - **(d)** Transferred annual leave—

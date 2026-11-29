@@ -3,9 +3,9 @@ title: "Section 381 - Functions transferred"
 usc_title: 6
 usc_section: "381"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 381"
-generated_at: "2026-11-23T21:25:25.786Z"
+generated_at: "2026-11-29T16:07:24.031Z"
 status: "active"
 ---
 

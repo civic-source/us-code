@@ -3,15 +3,15 @@ title: "Section 2087 - Whistleblower protection"
 usc_title: 15
 usc_section: "2087"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 2087"
-generated_at: "2026-11-23T21:25:39.914Z"
+generated_at: "2026-11-29T16:07:38.350Z"
 status: "active"
 ---
 
 # § 2087. Whistleblower protection
 
-- **(a)** No manufacturer, private labeler, distributor, or retailer, 1 1 So in original. The comma probably should not appear. may discharge an employee or otherwise discriminate against an employee with respect to compensation, terms, conditions, or privileges of employment because the employee, whether at the employee’s initiative or in the ordinary course of the employee’s duties (or any person acting pursuant to a request of the employee)—
+- **(a)** No manufacturer, private labeler, distributor, or retailer,1 1 So in original. The comma probably should not appear. may discharge an employee or otherwise discriminate against an employee with respect to compensation, terms, conditions, or privileges of employment because the employee, whether at the employee’s initiative or in the ordinary course of the employee’s duties (or any person acting pursuant to a request of the employee)—
   - **(1)** provided, caused to be provided, or is about to provide or cause to be provided to the employer, the Federal Government, or the attorney general of a State information relating to any violation of, or any act or omission the employee reasonably believes to be a violation of any provision of this chapter or any other Act enforced by the Commission, or any order, rule, regulation, standard, or ban under any such Acts;
   - **(2)** testified or is about to testify in a proceeding concerning such violation;
   - **(3)** assisted or participated or is about to assist or participate in such a proceeding; or
@@ -31,6 +31,9 @@ status: "active"
       - **(i)** to take affirmative action to abate the violation;
       - **(ii)** to reinstate the complainant to his or her former position together with compensation (including back pay) and restore the terms, conditions, and privileges associated with his or her employment; and
       - **(iii)** to provide compensatory damages to the complainant.
+
+      If such an order is issued under this paragraph, the Secretary, at the request of the complainant, shall assess against the person against whom the order is issued a sum equal to the aggregate amount of all costs and expenses (including attorneys’ and expert witness fees) reasonably incurred, as determined by the Secretary, by the complainant for, or in connection with, the bringing of the complaint upon which the order was issued.
+
     - **(C)** If the Secretary finds that a complaint under paragraph (1) is frivolous or has been brought in bad faith, the Secretary may award to the prevailing employer a reasonable attorneys’ fee, not exceeding $1,000, to be paid by the complainant.
   - **(4)** If the Secretary has not issued a final decision within 210 days after the filing of the complaint, or within 90 days after receiving a written determination, the complainant may bring an action at law or equity for de novo review in the appropriate district court of the United States with jurisdiction, which shall have jurisdiction over such an action without regard to the amount in controversy, and which action shall, at the request of either party to such action, be tried by the court with a jury. The proceedings shall be governed by the same legal burdens of proof specified in paragraph (2)(B). The court shall have jurisdiction to grant all relief necessary to make the employee whole, including injunctive relief and compensatory damages, including—
     - **(A)** reinstatement with the same seniority status that the employee would have had, but for the discharge or discrimination;
@@ -43,9 +46,13 @@ status: "active"
   - **(7)**
     - **(A)** A person on whose behalf an order was issued under paragraph (3) may commence a civil action against the person to whom such order was issued to require compliance with such order. The appropriate United States district court shall have jurisdiction, without regard to the amount in controversy or the citizenship of the parties, to enforce such order.
     - **(B)** The court, in issuing any final order under this paragraph, may award costs of litigation (including reasonable attorneys’ and expert witness fees) to any party whenever the court determines such award is appropriate.
-- **(c)** Any nondiscretionary duty imposed by this section shall be enforceable in a mandamus proceeding brought under section 1361 of title 28 .
+- **(c)** Any nondiscretionary duty imposed by this section shall be enforceable in a mandamus proceeding brought under section 1361 of title 28.
 - **(d)** Subsection (a) shall not apply with respect to an employee of a manufacturer, private labeler, distributor, or retailer who, acting without direction from such manufacturer, private labeler, distributor, or retailer (or such person’s agent), deliberately causes a violation of any requirement relating to any violation or alleged violation of any order, regulation, or consumer product safety standard under this chapter or any other law enforced by the Commission.
 
 ## Source Credit
 
 *([Pub. L. 92–573, § 40](https://www.govinfo.gov/link/plaw/92/public/573), as added [Pub. L. 110–314, title II, § 219(a)](https://www.govinfo.gov/link/plaw/110/public/314), Aug. 14, 2008, [122 Stat. 3062](https://www.govinfo.gov/link/statute/122/3062).)*
+
+## Notes
+
+1 So in original. The comma probably should not appear.

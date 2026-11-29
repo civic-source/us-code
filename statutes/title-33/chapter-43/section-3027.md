@@ -3,9 +3,9 @@ title: "Section 3027 - General qualification of officers for promotion to higher
 usc_title: 33
 usc_section: "3027"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 3027"
-generated_at: "2026-11-23T21:26:11.475Z"
+generated_at: "2026-11-29T16:08:06.803Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ No officer may be promoted to a higher permanent grade on the active list until 
 ## Source Credit
 
 *([Pub. L. 107–372, title II, § 227](https://www.govinfo.gov/link/plaw/107/public/372), Dec. 19, 2002, [116 Stat. 3085](https://www.govinfo.gov/link/statute/116/3085).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 854 of this title prior to repeal by Pub. L. 107–372.

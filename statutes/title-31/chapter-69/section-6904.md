@@ -3,15 +3,15 @@ title: "Section 6904 - Additional payments"
 usc_title: 31
 usc_section: "6904"
 chapter: 69
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 6904"
-generated_at: "2026-11-23T21:26:10.651Z"
+generated_at: "2026-11-29T16:08:05.071Z"
 status: "active"
 ---
 
 # § 6904. Additional payments
 
-- **(a)** In addition to payments the Secretary of the Interior makes under section 6902 of this title , the Secretary shall make a payment for each fiscal year to a unit of general local government collecting and distributing real property taxes (including a unit in Alaska outside the boundaries of an organized borough) in which is located an interest in land that—
+- **(a)** In addition to payments the Secretary of the Interior makes under section 6902 of this title, the Secretary shall make a payment for each fiscal year to a unit of general local government collecting and distributing real property taxes (including a unit in Alaska outside the boundaries of an organized borough) in which is located an interest in land that—
   - **(1)** the United States Government acquires for—
     - **(A)** the National Park System; or
     - **(B)** the National Forest Wilderness Areas; and
@@ -22,8 +22,8 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 6904(a) | 31:1603(a)(1st, 3d sentences). | Oct. 20, 1976 , Pub. L. 94–565, § 3(a) –(d), 90 Stat. 2663 . |
-|  | 31:1603(e). | Oct. 20, 1976 , Pub. L. 94–565 , 90 Stat. 2662 , § 3(e); added Oct. 17, 1978 , Pub. L. 95–469, § 3(3) , 92 Stat. 1322 . |
+| 6904(a) | 31:1603(a)(1st, 3d sentences). | Oct. 20, 1976, Pub. L. 94–565, § 3(a)–(d), 90 Stat. 2663. |
+|  | 31:1603(e). | Oct. 20, 1976, Pub. L. 94–565, 90 Stat. 2662, § 3(e); added Oct. 17, 1978, Pub. L. 95–469, § 3(3), 92 Stat. 1322. |
 | 6904(b) | 31:1603(a)(2d sentence), (b), (d). |  |
 | 6904(c) | 31:1603(c). |  |
 | 6904(d) | 31:1603(a)(last sentence). |  |
@@ -60,3 +60,7 @@ Pub. L. 95–469, § 3(3)
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 1033](https://www.govinfo.gov/link/statute/96/1033).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 6904(a) 31:1603(a)(1st, 3d sentences). Oct. 20, 1976, Pub. L. 94–565, § 3(a)–(d), 90 Stat. 2663. 31:1603(e). Oct. 20, 1976, Pub. L. 94–565, 90 Stat. 2662, § 3(e); added Oct. 17, 1978, Pub. L. 95–469, § 3(3), 92 Stat. 1322. 6904(b) 31:1603(a)(2d sentence), (b), (d). 6904(c) 31:1603(c). 6904(d) 31:1603(a)(last sentence). In the section, the words “land or” are omitted as being included in “interest in land”. In subsection (a), before clause (1), the words “the Secretary of the Interior makes” are added for clarity. The words “unit of general local government collecting and distributing real property taxes (including a unit in Alaska outside the boundaries of an organized borough)” are substituted for “county” and 31:1603(a)(3d sentence) and (e) to eliminate unnecessary words. The words “the jurisdiction of” are omitted as surplus. In subclause (A), the words “for the Redwood National Park pursuant to subchapter VII of chapter 1 of title 16” are omitted as executed because the Redwood National Park is now part of the National Park System. In subsection (b), the words “The Secretary shall make payments only for the 5 fiscal years after the fiscal year in which the interest in land is acquired” are substituted for 31:1603(b)(1st sentence) and (d) to eliminate unnecessary words. The words “affected” and “for addition to either such systems” are omitted as surplus. The words “receiving a distribution” are added for clarity. In subsection (c), the words “The amount of . . . made . . . fiscal . . . to any unit of local government and affected school districts” are omitted as surplus. The words “by the Secretary” are added for clarity. The words “made for any fiscal year to a unit of local government under subsection (a) of this section”, “assessed and”, “full”, and “for addition to the National Park System or National Forest Wilderness Areas” are omitted as surplus.

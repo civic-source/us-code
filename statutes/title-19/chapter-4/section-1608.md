@@ -3,9 +3,9 @@ title: "Section 1608 - Seizure; claims; judicial condemnation"
 usc_title: 19
 usc_section: "1608"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1608"
-generated_at: "2026-11-23T21:25:42.732Z"
+generated_at: "2026-11-29T16:07:42.411Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Any person claiming such vessel, vehicle, aircraft, merchandise, or baggage may 
 ## Source Credit
 
 *(June 17, 1930, ch. 497, title IV, § 608, [46 Stat. 755](https://www.govinfo.gov/link/statute/46/755); [Pub. L. 91–271, title III, § 301(e)](https://www.govinfo.gov/link/plaw/91/public/271), June 2, 1970, [84 Stat. 288](https://www.govinfo.gov/link/statute/84/288); [Pub. L. 98–473, title II](https://www.govinfo.gov/link/plaw/98/public/473), §§ 312, 321, Oct. 12, 1984, [98 Stat. 2054](https://www.govinfo.gov/link/statute/98/2054), 2056; [Pub. L. 98–573, title II, § 213(a)(5)](https://www.govinfo.gov/link/plaw/98/public/573), Oct. 30, 1984, [98 Stat. 2985](https://www.govinfo.gov/link/statute/98/2985); [Pub. L. 99–570, title I, § 1862](https://www.govinfo.gov/link/plaw/99/public/570), Oct. 27, 1986, [100 Stat. 3207–54](https://www.govinfo.gov/link/statute/100/3207); [Pub. L. 100–690, title VII, § 7367(c)(2)](https://www.govinfo.gov/link/plaw/100/public/690), Nov. 18, 1988, [102 Stat. 4479](https://www.govinfo.gov/link/statute/102/4479).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in R.S. § 3076, which was superseded by act Sept. 21, 1922, ch. 356, title IV, § 608, 42 Stat. 985, and was repealed by section 642 thereof. Section 608 of the 1922 act was superseded by section 608 of act June 17, 1930, comprising this section, and repealed by section 651(a)(1) of the 1930 act.
+Amendments 1988—Pub. L. 100–690 reenacted section without change. See 1984 and 1986 Amendment notes below. 1986—Pub. L. 99–570, § 1862(a), substituted “$5,000” for “$2,500”. See 1984 Amendment notes below. Pub. L. 99–570, § 1862(b), which provided that “Section 608 of such Act [this section], as enacted by Public Law 98–473, is repealed”, was not executed to text because such section was amended (rather than enacted) by Pub. L. 98–473, and to reflect the probable intent of Congress to repeal the amendment made by Pub. L. 98–473 in view of later amendment by Pub. L. 98–573. See 1984 Amendment notes below. 1984—Pub. L. 98–573, § 213(a)(5)(B), which directed the insertion of “$2,500 or 10 percent of the value of the claimed property, whichever is lower, but not less than” after “penal sum of”, was executed to text as superseding the amendment made by Pub. L. 98–473 to reflect the probable intent of Congress. See 1986 Amendment note above. Pub. L. 98–473, § 312, inserted “$5,000 or 10 per centum of the value of the claimed property, whichever is lower, but not less than,” after “penal sum of”. See 1984 and 1986 Amendment notes above. Pub. L. 98–573, § 213(a)(5)(A), and Pub. L. 98–473, § 321, inserted reference to aircraft. 1970—Pub. L. 91–271 substituted references to appropriate customs officer or such customs officer for references to collector wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–573 effective Oct. 15, 1984, see section 214(e) of Pub. L. 98–573, set out as a note under section 1304 of this title.
+Effective Date of 1970 Amendment For effective date of amendment by Pub. L. 91–271, see section 203 of Pub. L. 91–271, set out as a note under section 1500 of this title.

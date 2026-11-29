@@ -1,13 +1,19 @@
 ---
-title: "Section 18101 - Repealed. Pub. L. 112–10, div. B, title VIII, § 1858(a) , Apr. 15, 2011 , 125 Stat. 168"
+title: "Section 18101 - Repealed. Pub. L. 112–10, div. B, title VIII, § 1858(a), Apr. 15, 2011, 125 Stat. 168"
 usc_title: 42
 usc_section: "18101"
 chapter: 157
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 18101"
-generated_at: "2026-11-23T21:26:33.816Z"
+generated_at: "2026-11-29T16:08:24.088Z"
 status: "repealed"
 ---
 
-# § 18101. Repealed. Pub. L. 112–10, div. B, title VIII, § 1858(a) , Apr. 15, 2011 , 125 Stat. 168
+# § 18101. Repealed. Pub. L. 112–10, div. B, title VIII, § 1858(a), Apr. 15, 2011, 125 Stat. 168
 
+
+## Notes
+
+Section, Pub. L. 111–148, title X, § 10108(a)–(e), Mar. 23, 2010, 124 Stat. 912, 913, related to free choice vouchers.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal by Pub. L. 112–10 effective as if included in the provisions of, and the amendments made by, the provisions of Pub. L. 111–148 to which it relates, see section 1858(d) of Pub. L. 112–10, set out as an Effective Date of 2011 Amendment note under section 36B of Title 26, Internal Revenue Code.

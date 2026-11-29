@@ -3,9 +3,9 @@ title: "Section 1772b - Apportionment"
 usc_title: 12
 usc_section: "1772b"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1772b"
-generated_at: "2026-11-23T21:25:36.939Z"
+generated_at: "2026-11-29T16:07:35.677Z"
 status: "active"
 ---
 

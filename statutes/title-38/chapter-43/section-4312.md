@@ -3,9 +3,9 @@ title: "Section 4312 - Reemployment rights of persons who serve in the uniformed
 usc_title: 38
 usc_section: "4312"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 4312"
-generated_at: "2026-11-23T21:26:16.801Z"
+generated_at: "2026-11-29T16:08:11.011Z"
 status: "active"
 ---
 
@@ -19,19 +19,19 @@ status: "active"
   - **(1)** No notice is required under subsection (a)(1) if the giving of such notice is precluded by military necessity or, under all of the relevant circumstances, the giving of such notice is otherwise impossible or unreasonable.
   - **(2)** A determination of military necessity for purposes of paragraph (1) shall be made—
     - **(A)** except as provided in subparagraphs (B) and (C), pursuant to regulations prescribed by the Secretary of Defense;
-    - **(B)** for persons performing service to the Federal Emergency Management Agency under section 327 of the Robert T. Stafford Disaster Relief and Emergency Assistance Act ( 42 U.S.C. 5165f ) and as intermittent personnel under section 306(b)(1) of such Act ( 42 U.S.C. 5149(b)(1) ), by the Administrator of the Federal Emergency Management Agency as described in sections 327(j)(2) and 306(d)(2) of such Act ( 42 U.S.C. 5165f(j)(2) and 5149(d)(2)), 1 1 So in original. The closing parenthesis probably should follow “respectively”. respectively; or
-    - **(C)** for intermittent disaster-response appointees of the National Disaster Medical System, by the Secretary of Health and Human Services as described in section 2812(d)(3)(B) of the Public Health Service Act ( 42 U.S.C. 300hh–11(d)(3)(B) ).
+    - **(B)** for persons performing service to the Federal Emergency Management Agency under section 327 of the Robert T. Stafford Disaster Relief and Emergency Assistance Act (42 U.S.C. 5165f) and as intermittent personnel under section 306(b)(1) of such Act (42 U.S.C. 5149(b)(1)), by the Administrator of the Federal Emergency Management Agency as described in sections 327(j)(2) and 306(d)(2) of such Act (42 U.S.C. 5165f(j)(2) and 5149(d)(2)),1 1 So in original. The closing parenthesis probably should follow “respectively”. respectively; or
+    - **(C)** for intermittent disaster-response appointees of the National Disaster Medical System, by the Secretary of Health and Human Services as described in section 2812(d)(3)(B) of the Public Health Service Act (42 U.S.C. 300hh–11(d)(3)(B)).
   - **(3)** A determination of military necessity under paragraph (1) shall not be subject to judicial review.
 - **(c)** Subsection (a) shall apply to a person who is absent from a position of employment by reason of service in the uniformed services if such person’s cumulative period of service in the uniformed services, with respect to the employer relationship for which a person seeks reemployment, does not exceed five years, except that any such period of service shall not include any service—
   - **(1)** that is required, beyond five years, to complete an initial period of obligated service;
   - **(2)** during which such person was unable to obtain orders releasing such person from a period of service in the uniformed services before the expiration of such five-year period and such inability was through no fault of such person;
-  - **(3)** performed as required pursuant to section 10147 of title 10 , under section 502(a) or 503 of title 32, or to fulfill additional training requirements determined and certified in writing by the Secretary concerned, to be necessary for professional development, or for completion of skill training or retraining; or
+  - **(3)** performed as required pursuant to section 10147 of title 10, under section 502(a) or 503 of title 32, or to fulfill additional training requirements determined and certified in writing by the Secretary concerned, to be necessary for professional development, or for completion of skill training or retraining; or
   - **(4)** performed by a member of a uniformed service who is—
     - **(A)** ordered to or retained on active duty under section 688, 12301(a), 12301(g), 12302, 12304, 12304a, 12304b, or 12305 of title 10 or under section 331, 332, 359, 360, 367, or 712 2 2 See References in Text note below. of title 14;
     - **(B)** ordered to or retained on active duty (other than for training) under any provision of law because of a war or national emergency declared by the President or the Congress, as determined by the Secretary concerned;
-    - **(C)** ordered to active duty (other than for training) in support, as determined by the Secretary concerned, of an operational mission for which personnel have been ordered to active duty under section 12304 of title 10 ;
+    - **(C)** ordered to active duty (other than for training) in support, as determined by the Secretary concerned, of an operational mission for which personnel have been ordered to active duty under section 12304 of title 10;
     - **(D)** ordered to active duty in support, as determined by the Secretary concerned, of a critical mission or requirement of the uniformed services;
-    - **(E)** called into Federal service as a member of the National Guard under chapter 15 2 of title 10 or under section 12406 of title 10 ; or
+    - **(E)** called into Federal service as a member of the National Guard under chapter 15 2 of title 10 or under section 12406 of title 10; or
     - **(F)** ordered to full-time National Guard duty (other than for training) under section 502(f)(2)(A) of title 32 when authorized by the President or the Secretary of Defense for the purpose of responding to a national emergency declared by the President and supported by Federal funds, as determined by the Secretary concerned.
 - **(d)**
   - **(1)** An employer is not required to reemploy a person under this chapter if—
@@ -42,6 +42,9 @@ status: "active"
     - **(A)** any reemployment referred to in paragraph (1) is impossible or unreasonable because of a change in an employer’s circumstances,
     - **(B)** any accommodation, training, or effort referred to in subsection (a)(3), (a)(4), or (b)(2)(B) of section 4313 would impose an undue hardship on the employer, or
     - **(C)** the employment referred to in paragraph (1)(C) is for a brief, nonrecurrent period and there is no reasonable expectation that such employment will continue indefinitely or for a significant period,
+
+    the employer shall have the burden of proving the impossibility or unreasonableness, undue hardship, or the brief or nonrecurrent nature of the employment without a reasonable expectation of continuing indefinitely or for a significant period.
+
 - **(e)**
   - **(1)** Subject to paragraph (2), a person referred to in subsection (a) shall, upon the completion of a period of service in the uniformed services, notify the employer referred to in such subsection of the person’s intent to return to a position of employment with such employer as follows:
     - **(A)** In the case of a person whose period of service in the uniformed services was less than 31 days, by reporting to the employer—
@@ -70,3 +73,15 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 103–353, § 2(a)](https://www.govinfo.gov/link/plaw/103/public/353), Oct. 13, 1994, [108 Stat. 3153](https://www.govinfo.gov/link/statute/108/3153); amended [Pub. L. 104–275, title III, § 311(4)](https://www.govinfo.gov/link/plaw/104/public/275), Oct. 9, 1996, [110 Stat. 3334](https://www.govinfo.gov/link/statute/110/3334); [Pub. L. 112–81, div. A, title V, § 575](https://www.govinfo.gov/link/plaw/112/public/81), Dec. 31, 2011, [125 Stat. 1428](https://www.govinfo.gov/link/statute/125/1428); [Pub. L. 114–92, div. A, title V, § 562](https://www.govinfo.gov/link/plaw/114/public/92), Nov. 25, 2015, [129 Stat. 829](https://www.govinfo.gov/link/statute/129/829); [Pub. L. 117–178, § 3(b)](https://www.govinfo.gov/link/plaw/117/public/178), Sept. 29, 2022, [136 Stat. 2111](https://www.govinfo.gov/link/statute/136/2111).)*
+
+## Notes
+
+1 So in original. The closing parenthesis probably should follow “respectively”.
+2 See References in Text note below.
+Editorial Notes
+References in Text Sections 331, 332, 359, 360, 367, and 712 of title 14, referred to in subsec. (c)(4)(A), were redesignated sections 2127, 2128, 2308, 2309, 2314, and 3713, respectively, of title 14 by Pub. L. 115–282, title I, §§ 112(b), 113(b), 118(b), Dec. 4, 2018, 132 Stat. 4216, 4221, 4233, and references to section 331, 332, 359, 360, 367, or 712 of title 14 deemed to refer to such redesignated sections, see section 123(b)(1) of Pub. L. 115–282, set out as a References to Redesignated Sections of Title 14 note preceding section 101 of Title 14, Coast Guard. Chapter 15 of title 10, referred to in subsec. (c)(4)(E), was redesignated chapter 13 of title 10 by Pub. L. 114–328, div. A, title XII, § 1241(a)(1), Dec. 23, 2016, 130 Stat. 2497.
+Prior Provisions A prior section 4312 was renumbered section 7612 of this title.
+Amendments 2022—Subsec. (b). Pub. L. 117–178 designated existing provisions as par. (1), struck out second sentence which read “A determination of military necessity for the purposes of this subsection shall be made pursuant to regulations prescribed by the Secretary of Defense and shall not be subject to judicial review.”, and added pars. (2) and (3). 2015—Subsec. (c)(4)(A). Pub. L. 114–92 inserted “12304a, 12304b,” after “12304,”. 2011—Subsec. (c)(4)(F). Pub. L. 112–81 added subpar. (F). 1996—Subsec. (a). Pub. L. 104–275, § 311(4)(A), substituted “whose absence from a position of employment is necessitated” for “who is absent from a position of employment”. Subsec. (c)(3). Pub. L. 104–275, § 311(4)(B)(i), substituted “section 10147” for “section 270”. Subsec. (c)(4)(A). Pub. L. 104–275, § 311(4)(B)(ii)(I), substituted “section 688, 12301(a), 12301(g), 12302, 12304, or 12305” for “section 672(a), 672(g), 673, 673b, 673c, or 688”. Subsec. (c)(4)(B). Pub. L. 104–275, § 311(4)(B)(ii)(II), amended subpar. (B) generally. Prior to amendment, subpar. (B) read as follows: “ordered to or retained on active duty (other than for training) under any provision of law during a war or during a national emergency declared by the President or the Congress;”. Subsec. (c)(4)(C). Pub. L. 104–275, § 311(4)(B)(ii)(III), substituted “section 12304” for “section 673b”. Subsec. (c)(4)(E). Pub. L. 104–275, § 311(4)(B)(ii)(IV), substituted “section 12406” for “section 3500 or 8500”. Subsec. (d)(2)(C). Pub. L. 104–275, § 311(4)(C), substituted “is for a brief, nonrecurrent period and there is no reasonable expectation” for “is brief or for a nonrecurrent period and without a reasonable expectation”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1996 Amendment Amendment by section 311(4)(A), (B)(ii)(II), (C) of Pub. L. 104–275 effective Oct. 13, 1994, and amendment by section 311(4)(B)(i), (ii)(I), (III), (IV) of Pub. L. 104–275 effective Dec. 1, 1994, see section 313 of Pub. L. 104–275, set out as a note under section 4301 of this title.
+Effective Date Section effective with respect to reemployments initiated on or after the first day after the 60-day period beginning Oct. 13, 1994, with transition rules, and with provisions relating to satisfaction of the notification requirement of subsec. (a)(1) of this section, see section 8 of Pub. L. 103–353, set out as a note under section 4301 of this title.

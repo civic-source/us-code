@@ -3,9 +3,9 @@ title: "Section 3432 - Indictment and list of jurors and witnesses for prisoner 
 usc_title: 18
 usc_section: "3432"
 chapter: 221
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3432"
-generated_at: "2026-11-23T21:25:44.200Z"
+generated_at: "2026-11-29T16:07:41.336Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ A person charged with treason or other capital offense shall at least three enti
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 831](https://www.govinfo.gov/link/statute/62/831); [Pub. L. 103–322, title VI, § 60025](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 1982](https://www.govinfo.gov/link/statute/108/1982); [Pub. L. 111–16, § 3(10)](https://www.govinfo.gov/link/plaw/111/public/16), May 7, 2009, [123 Stat. 1608](https://www.govinfo.gov/link/statute/123/1608).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 562 (R.S. § 1033). Words “or other capital offense” inserted after “treason” and “jurors” substituted for “jury”. The concluding sentence “When any person is indicted for any other capital offense, such copy of the indictment and list of the jurors and witnesses shall be delivered to him at least two entire days before the trial” was omitted. The change made by the revisers, permitting an additional day’s preparation for trial in homicide, kidnapping, rape, and other capital cases seemed not unreasonable. Words “shall be delivered to him”, at end of section, were omitted as unnecessary. Rule 10 of the Federal Rules of Criminal Procedure requires that the defendant in every case be given a copy of the indictment or information before he is called upon to plead. Thus there is no conflict between the rule and the revised section. Minor changes in phraseology were made.
+Editorial Notes
+Amendments 2009—Pub. L. 111–16 inserted “, excluding intermediate weekends and holidays,” after “commencement of trial”. 1994—Pub. L. 103–322 inserted before period at end “, except that such list of the veniremen and witnesses need not be furnished if the court finds by a preponderance of the evidence that providing the list may jeopardize the life or safety of any person”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2009 Amendment Amendment by Pub. L. 111–16 effective Dec. 1, 2009, see section 7 of Pub. L. 111–16, set out as a note under section 109 of Title 11, Bankruptcy.

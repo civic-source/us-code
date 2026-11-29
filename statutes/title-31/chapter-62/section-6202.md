@@ -3,9 +3,9 @@ title: "Section 6202 - Content, form, and data for report"
 usc_title: 31
 usc_section: "6202"
 chapter: 62
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 6202"
-generated_at: "2026-11-23T21:26:10.637Z"
+generated_at: "2026-11-29T16:08:05.057Z"
 status: "active"
 ---
 
@@ -16,8 +16,8 @@ status: "active"
   - **(1)** the total amount of Federal funds that were reported obligated for expenditure in each State, county or parish, congressional district, and municipality of the United States in appropriate general categories of Federal funds in the fiscal year preceding the fiscal year in which the report is made; or
   - **(2)** the total amount of Federal funds that were reported actually expended in each State, county or parish, congressional district, and municipality of the United States in appropriate categories in the fiscal year preceding the fiscal year in which the report is made.
 - **(c)** The report required by subsection (a) shall be based on the data included in—
-  - **(1)** the Federal assistance awards data system established pursuant to section 6102a of this title ;
-  - **(2)** the Federal procurement data system established pursuant to section 1122(a)(4) of title 41 ;
+  - **(1)** the Federal assistance awards data system established pursuant to section 6102a of this title;
+  - **(2)** the Federal procurement data system established pursuant to section 1122(a)(4) of title 41;
   - **(3)** the appropriate data files of the Office of Personnel Management;
   - **(4)** the payroll, pension, and grants files of the Office of the Secretary of Defense;
   - **(5)** the appropriate data files of the United States Postal Service and the Postal Regulatory Commission;
@@ -33,3 +33,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 99–547, § 2(a)](https://www.govinfo.gov/link/plaw/99/public/547), Oct. 27, 1986, [100 Stat. 3057](https://www.govinfo.gov/link/statute/100/3057); amended [Pub. L. 103–272, § 4(f)(1)(T)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1362](https://www.govinfo.gov/link/statute/108/1362); [Pub. L. 109–435, title VI, § 604(f)](https://www.govinfo.gov/link/plaw/109/public/435), Dec. 20, 2006, [120 Stat. 3242](https://www.govinfo.gov/link/statute/120/3242); [Pub. L. 111–350, § 5(h)(9)](https://www.govinfo.gov/link/plaw/111/public/350), Jan. 4, 2011, [124 Stat. 3849](https://www.govinfo.gov/link/statute/124/3849).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2011—Subsec. (c)(2). Pub. L. 111–350 substituted “section 1122(a)(4) of title 41” for “section 6(d)(5) of the Office of Federal Procurement Policy Act (41 U.S.C. 405(d)(5))”. 2006—Subsec. (c)(5). Pub. L. 109–435 substituted “Postal Regulatory Commission” for “Postal Rate Commission”. 1994—Pub. L. 103–272 substituted “form,” for “form” in section catchline.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of authorities, functions, personnel, and assets of the Coast Guard, including the authorities and functions of the Secretary of Transportation relating thereto, to the Department of Homeland Security, and for treatment of related references, see sections 468(b), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6. For transfer of all functions, personnel, assets, components, authorities, grant programs, and liabilities of the Federal Emergency Management Agency, including the functions of the Under Secretary for Federal Emergency Management relating thereto, to the Federal Emergency Management Agency, see section 315(a)(1) of Title 6, Domestic Security. For transfer of functions, personnel, assets, and liabilities of the Federal Emergency Management Agency, including the functions of the Director of the Federal Emergency Management Agency relating thereto, to the Secretary of Homeland Security, and for treatment of related references, see former section 313(1) and sections 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.

@@ -3,9 +3,9 @@ title: "Section 77xxx - Unlawful representations"
 usc_title: 15
 usc_section: "77xxx"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 77xxx"
-generated_at: "2026-11-23T21:25:39.516Z"
+generated_at: "2026-11-29T16:07:37.866Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ It shall be unlawful for any person in offering, selling or issuing any security
 ## Source Credit
 
 *(May 27, 1933, ch. 38, title III, § 324, as added Aug. 3, 1939, ch. 411, [53 Stat. 1176](https://www.govinfo.gov/link/statute/53/1176); amended Aug. 10, 1954, ch. 667, title III, § 305, [68 Stat. 688](https://www.govinfo.gov/link/statute/68/688).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1954—Act Aug. 10, 1954, substituted “offering, selling, or issuing” for “issuing or selling”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1954 Amendment Amendment by act Aug. 10, 1954, effective 60 days after Aug. 10, 1954, see note under section 77b of this title.
+Executive Documents
+Transfer of Functions For transfer of functions of Securities and Exchange Commission, with certain exceptions, to Chairman of such Commission, see Reorg. Plan No. 10 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3175, 64 Stat. 1265, set out under section 78d of this title.

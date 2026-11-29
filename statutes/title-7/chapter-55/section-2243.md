@@ -3,9 +3,9 @@ title: "Section 2243 - Sale of photographic prints and maps"
 usc_title: 7
 usc_section: "2243"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2243"
-generated_at: "2026-11-23T21:25:28.287Z"
+generated_at: "2026-11-29T16:07:26.413Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of Agriculture may dispose of photographic prints (including bromi
 ## Source Credit
 
 *(Mar. 4, 1907, ch. 2907, [34 Stat. 1270](https://www.govinfo.gov/link/statute/34/1270).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 552 of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 6, 1966, 80 Stat. 378.

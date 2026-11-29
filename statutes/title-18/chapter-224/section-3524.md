@@ -3,9 +3,9 @@ title: "Section 3524 - Child custody arrangements"
 usc_title: 18
 usc_section: "3524"
 chapter: 224
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3524"
-generated_at: "2026-11-23T21:25:44.205Z"
+generated_at: "2026-11-29T16:07:41.345Z"
 status: "active"
 ---
 
@@ -35,3 +35,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 98–473, title II, § 1208](https://www.govinfo.gov/link/plaw/98/public/473), Oct. 12, 1984, [98 Stat. 2159](https://www.govinfo.gov/link/statute/98/2159).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Federal Rules of Civil Procedure, referred to in subsec. (d)(3), are set out in the Appendix to Title 28, Judiciary and Judicial Procedure.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1984, see section 1210 of Pub. L. 98–473, set out as a note under section 3521 of this title.

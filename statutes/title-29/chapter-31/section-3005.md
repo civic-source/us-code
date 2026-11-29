@@ -3,51 +3,51 @@ title: "Section 3005 - Technical assistance and data collection support"
 usc_title: 29
 usc_section: "3005"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 3005"
-generated_at: "2026-11-23T21:26:02.321Z"
+generated_at: "2026-11-29T16:07:56.874Z"
 status: "active"
 ---
 
 # § 3005. Technical assistance and data collection support
 
-- **(a)** In this section:
-  - **(1)** The term “qualified data collection and reporting entity” means an entity with demonstrated expertise in data collection and reporting as described in section 3003(f)(2)(B) of this title , in order to—
+- **(a)** Definitions In this section:
+  - **(1)** Qualified data collection and reporting entity The term “qualified data collection and reporting entity” means an entity with demonstrated expertise in data collection and reporting as described in section 3003(f)(2)(B) of this title, in order to—
     - **(A)** provide recipients of grants under this chapter with instruction and technical assistance; and
     - **(B)** assist such recipients with data collection and data requirements.
-  - **(2)** The term “qualified protection and advocacy system technical assistance provider” means an entity that has experience in—
-    - **(A)** working with protection and advocacy systems established in accordance with section 15043 of title 42 ; and
+  - **(2)** Qualified protection and advocacy system technical assistance provider The term “qualified protection and advocacy system technical assistance provider” means an entity that has experience in—
+    - **(A)** working with protection and advocacy systems established in accordance with section 15043 of title 42; and
     - **(B)** providing technical assistance to protection and advocacy agencies.
-  - **(3)** The term “qualified technical assistance provider” means an entity with demonstrated expertise in assistive technology and that has (directly or through grant or contract)—
-    - **(A)** experience and expertise in administering programs, including developing, implementing, and administering all of the activities described in section 3003(e) of this title ; and
+  - **(3)** Qualified technical assistance provider The term “qualified technical assistance provider” means an entity with demonstrated expertise in assistive technology and that has (directly or through grant or contract)—
+    - **(A)** experience and expertise in administering programs, including developing, implementing, and administering all of the activities described in section 3003(e) of this title; and
     - **(B)** documented experience in and knowledge about—
       - **(i)** assistive technology device loan and demonstration;
       - **(ii)** assistive technology device reuse;
       - **(iii)** financial loans and microlending, including the activities of alternative financing programs for assistive technology; and
       - **(iv)** State leadership activities.
-- **(b)**
-  - **(1)** From amounts made available under section 3008(b)(1) of this title , the Secretary shall award, on a competitive basis, grants, contracts, or cooperative agreements—
-    - **(A)** to qualified technical assistance providers to support activities described in subsection (d)(1) for States receiving grants under section 3003 of this title ; and
-    - **(B)** to qualified protection and advocacy system technical assistance providers to support activities described in subsection (d)(1) for protection and advocacy systems receiving grants under section 3004 of this title .
-  - **(2)** From amounts made available under section 3008(b)(1) of this title , the Secretary shall award, on a competitive basis, grants, contracts, or cooperative agreements—
-    - **(A)** to qualified data collection and reporting entities, to enable the qualified data collection and reporting entities to carry out the activities described in subsection (d)(2) for States receiving grants under section 3003 of this title ; and
-    - **(B)** to qualified protection and advocacy system technical assistance providers, to enable the providers to carry out the activities described in subsection (d)(2) for protection and advocacy systems receiving grants under section 3004 of this title .
-- **(c)**
-  - **(1)** To be eligible to receive a grant, contract, or cooperative agreement under this section, an entity shall submit an application to the Secretary at such time, in such manner, and containing the following information:
+- **(b)** Technical assistance and data collection support authorized
+  - **(1)** Support for assistive technology educational activities and technical assistance From amounts made available under section 3008(b)(1) of this title, the Secretary shall award, on a competitive basis, grants, contracts, or cooperative agreements—
+    - **(A)** to qualified technical assistance providers to support activities described in subsection (d)(1) for States receiving grants under section 3003 of this title; and
+    - **(B)** to qualified protection and advocacy system technical assistance providers to support activities described in subsection (d)(1) for protection and advocacy systems receiving grants under section 3004 of this title.
+  - **(2)** Support for data collection and reporting assistance From amounts made available under section 3008(b)(1) of this title, the Secretary shall award, on a competitive basis, grants, contracts, or cooperative agreements—
+    - **(A)** to qualified data collection and reporting entities, to enable the qualified data collection and reporting entities to carry out the activities described in subsection (d)(2) for States receiving grants under section 3003 of this title; and
+    - **(B)** to qualified protection and advocacy system technical assistance providers, to enable the providers to carry out the activities described in subsection (d)(2) for protection and advocacy systems receiving grants under section 3004 of this title.
+- **(c)** Application
+  - **(1)** In general To be eligible to receive a grant, contract, or cooperative agreement under this section, an entity shall submit an application to the Secretary at such time, in such manner, and containing the following information:
     - **(A)** A description of the activities such entity will carry out with the grant, contract, or cooperative agreement under subsection (d).
     - **(B)** A description of the expertise such entity has to carry out such activities.
     - **(C)** In the case of an entity applying to receive a grant, contract, or cooperative agreement under subsection (b)(1), a description of such entity’s plan for complying with the requirements described in subsection (d)(1)(B).
     - **(D)** A description of such entity’s plan to comply with all relevant State and Federal laws, regulations, and policies with respect to data privacy and security.
     - **(E)** Such other information as the Secretary may require.
-  - **(2)** In developing grants, contracts, or cooperative agreements under this section, the Secretary shall consider the input of the recipients of grants under sections 3003 and 3004 of this title and other individuals the Secretary determines to be appropriate, especially—
+  - **(2)** Input In developing grants, contracts, or cooperative agreements under this section, the Secretary shall consider the input of the recipients of grants under sections 3003 and 3004 of this title and other individuals the Secretary determines to be appropriate, especially—
     - **(A)** individuals with disabilities who use assistive technology and understand the barriers to the acquisition of such technology and assistive technology services;
     - **(B)** family members, guardians, advocates, and authorized representatives of such individuals;
     - **(C)** relevant employees from Federal departments and agencies, other than the Department of Health and Human Services;
     - **(D)** representatives of businesses; and
     - **(E)** venders and public and private researchers and developers.
-- **(d)**
-  - **(1)**
-    - **(A)** A qualified technical assistance provider or qualified protection and advocacy system technical assistance provider receiving a grant, contract, or cooperative agreement under subsection (b)(1) shall support a technical assistance program for States or protection and advocacy systems receiving a grant under section 3003 or 3004 of this title, respectively, that—
+- **(d)** Authorized activities
+  - **(1)** Use of funds for assistive technology technical assistance
+    - **(A)** Technical assistance efforts A qualified technical assistance provider or qualified protection and advocacy system technical assistance provider receiving a grant, contract, or cooperative agreement under subsection (b)(1) shall support a technical assistance program for States or protection and advocacy systems receiving a grant under section 3003 or 3004 of this title, respectively, that—
       - **(i)** addresses State-specific information requests concerning assistive technology from entities funded under this chapter and public entities not funded under this chapter, including—
         - **(I)** effective approaches to Federal-State coordination of programs for individuals with disabilities related to improving funding for or access to assistive technology devices and assistive technology services for individuals with disabilities;
         - **(II)** model State and local laws, regulations, policies, practices, procedures, and organizational structures, that facilitate, and overcome barriers to, funding for, and access to, assistive technology devices and assistive technology services;
@@ -55,10 +55,10 @@ status: "active"
         - **(IV)** policies, practices, procedures, regulations, or judicial decisions related to access to and acquisition of assistive technology devices and assistive technology services for individuals with disabilities;
         - **(V)** effective approaches to the development of consumer-controlled systems that increase access to, funding for, and awareness of, assistive technology devices and assistive technology services; and
         - **(VI)** other requests for information and technical assistance from entities funded under this chapter; and
-      - **(ii)** in the case of a program that will serve States receiving grants under section 3003 of this title —
+      - **(ii)** in the case of a program that will serve States receiving grants under section 3003 of this title—
         - **(I)** assists targeted individuals and entities by disseminating information and responding to requests relating to assistive technology by providing referrals to recipients of grants under section 3003 of this title or other public or private resources; and
         - **(II)** provides State-specific, regional, and national technical assistance concerning assistive technology to entities funded under this chapter, and public and private entities not funded under this chapter, including—
-    - **(B)** In developing and providing technical assistance under this paragraph, a qualified technical assistance provider or qualified protection and advocacy system technical assistance provider receiving a grant, contract, or cooperative agreement under subsection (b)(1) shall—
+    - **(B)** Collaboration In developing and providing technical assistance under this paragraph, a qualified technical assistance provider or qualified protection and advocacy system technical assistance provider receiving a grant, contract, or cooperative agreement under subsection (b)(1) shall—
       - **(i)** collaborate with—
         - **(I)** organizations representing individuals with disabilities;
         - **(II)** national organizations representing State assistive technology programs;
@@ -67,13 +67,13 @@ status: "active"
         - **(V)** providers of State financing activities, including alternative financing programs for assistive technology;
         - **(VI)** providers of device loans, device demonstrations, and device reutilization; and
         - **(VII)** any other organizations determined appropriate by the provider or the Secretary; and
-      - **(ii)** in the case of a qualified technical assistance provider, include activities identified as priorities by State advisory councils and lead agencies and implementing entities for grants under section 3003 of this title .
-  - **(2)** A qualified data collection and reporting entity or a qualified protection and advocacy system technical assistance provider receiving a grant, contract, or cooperative agreement under subsection (b)(2) shall assist States or protection and advocacy systems receiving a grant under section 3003 or 3004 of this title, respectively, to develop and implement effective and accessible data collection and reporting systems that—
+      - **(ii)** in the case of a qualified technical assistance provider, include activities identified as priorities by State advisory councils and lead agencies and implementing entities for grants under section 3003 of this title.
+  - **(2)** Use of funds for assistive technology data collection and reporting assistance A qualified data collection and reporting entity or a qualified protection and advocacy system technical assistance provider receiving a grant, contract, or cooperative agreement under subsection (b)(2) shall assist States or protection and advocacy systems receiving a grant under section 3003 or 3004 of this title, respectively, to develop and implement effective and accessible data collection and reporting systems that—
     - **(A)** focus on quantitative and qualitative data elements;
     - **(B)** help measure the impact of the activities to individuals who need assistive technology;
-    - **(C)** in the case of systems that will serve States receiving grants under section 3003 of this title —
-      - **(i)** measure the outcomes of all activities described in section 3003(e) of this title and the progress of the States toward achieving the measurable goals described in section 3003(d)(3)(C) of this title ; and
-      - **(ii)** provide States with the necessary information required under this chapter or by the Secretary for reports described in section 3003(f)(2) of this title ; and
+    - **(C)** in the case of systems that will serve States receiving grants under section 3003 of this title—
+      - **(i)** measure the outcomes of all activities described in section 3003(e) of this title and the progress of the States toward achieving the measurable goals described in section 3003(d)(3)(C) of this title; and
+      - **(ii)** provide States with the necessary information required under this chapter or by the Secretary for reports described in section 3003(f)(2) of this title; and
     - **(D)** are in full compliance with all relevant State and Federal laws, regulations, and policies with respect to data privacy and security.
 
 (aa) annually providing a forum for exchanging information concerning, and promoting program and policy improvements in, required activities of the State assistive technology programs;
@@ -90,8 +90,15 @@ status: "active"
 
 (gg) providing access to experts in the State-level activities described in section 3003(e)(2) of this title through site visits, teleconferences, and other means, to ensure access to information for entities that are carrying out new programs or programs that are not making progress in achieving the objectives of the programs; and
 
-(hh) supporting and coordinating activities designed to reduce the financial costs of purchasing assistive technology for the activities described in section 3003(e) of this title , and reducing duplication of activities among State assistive technology programs.
+(hh) supporting and coordinating activities designed to reduce the financial costs of purchasing assistive technology for the activities described in section 3003(e) of this title, and reducing duplication of activities among State assistive technology programs.
 
 ## Source Credit
 
-*([Pub. L. 105–394, § 6](https://www.govinfo.gov/link/plaw/105/public/394), as added [Pub. L. 108–364, § 2](https://www.govinfo.gov/link/plaw/108/public/364), Oct. 25, 2004, [118 Stat. 1727](https://www.govinfo.gov/link/statute/118/1727); amended [Pub. L. 110–69, title III, § 3002(c)(7)](https://www.govinfo.gov/link/plaw/110/public/69), Aug. 9, 2007, [121 Stat. 587](https://www.govinfo.gov/link/statute/121/587); [Pub. L. 113–128, title IV, § 491](https://www.govinfo.gov/link/plaw/113/public/128) (o)(2), July 22, 2014, [128 Stat. 1698](https://www.govinfo.gov/link/statute/128/1698); [Pub. L. 117–263, div. E, title LIV, § 5402](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 3281](https://www.govinfo.gov/link/statute/136/3281).)*
+*([Pub. L. 105–394, § 6](https://www.govinfo.gov/link/plaw/105/public/394), as added [Pub. L. 108–364, § 2](https://www.govinfo.gov/link/plaw/108/public/364), Oct. 25, 2004, [118 Stat. 1727](https://www.govinfo.gov/link/statute/118/1727); amended [Pub. L. 110–69, title III, § 3002(c)(7)](https://www.govinfo.gov/link/plaw/110/public/69), Aug. 9, 2007, [121 Stat. 587](https://www.govinfo.gov/link/statute/121/587); [Pub. L. 113–128, title IV, § 491](https://www.govinfo.gov/link/plaw/113/public/128)(o)(2), July 22, 2014, [128 Stat. 1698](https://www.govinfo.gov/link/statute/128/1698); [Pub. L. 117–263, div. E, title LIV, § 5402](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 3281](https://www.govinfo.gov/link/statute/136/3281).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2022—Pub. L. 117–263 amended section generally. Prior to amendment, section related to awarding of grants, contracts, and cooperative agreements for various national activities designed to improve the administration of this chapter. 2014—Subsec. (d)(4). Pub. L. 113–128 substituted “Health and Human Services” for “Education”. 2007—Subsec. (b)(4)(B)(v). Pub. L. 110–69 substituted “the National Institute of Standards and Technology,” for “the Technology Administration of the Department of Commerce,”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2022 Amendment Amendment by Pub. L. 117–263 effective on the day that is 6 months after Dec. 23, 2022, see section 5403 of Pub. L. 117–263, set out as a note under section 3001 of this title.

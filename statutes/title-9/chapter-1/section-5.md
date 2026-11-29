@@ -3,9 +3,9 @@ title: "Section 5 - Appointment of arbitrators or umpire"
 usc_title: 9
 usc_section: "5"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "9 U.S.C. § 5"
-generated_at: "2026-11-23T21:25:24.635Z"
+generated_at: "2026-11-29T16:07:22.794Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ If in the agreement provision be made for a method of naming or appointing an ar
 ## Source Credit
 
 *(July 30, 1947, ch. 392, [61 Stat. 671](https://www.govinfo.gov/link/statute/61/671).)*
+
+## Notes
+
+Derivation Act Feb. 12, 1925, ch. 213, § 5, 43 Stat. 884.

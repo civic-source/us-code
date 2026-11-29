@@ -3,9 +3,9 @@ title: "Section 304 - Recognition and enforcement of foreign arbitral decisions 
 usc_title: 9
 usc_section: "304"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "9 U.S.C. § 304"
-generated_at: "2026-11-23T21:25:24.639Z"
+generated_at: "2026-11-29T16:07:22.797Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Arbitral decisions or awards made in the territory of a foreign State shall, on 
 ## Source Credit
 
 *(Added [Pub. L. 101–369, § 1](https://www.govinfo.gov/link/plaw/101/public/369), Aug. 15, 1990, [104 Stat. 449](https://www.govinfo.gov/link/statute/104/449).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective upon the entry into force of the Inter-American Convention on International Commercial Arbitration of January 30, 1975, with respect to the United States (Oct. 27, 1990), see section 3 of Pub. L. 101–369, set out as a note under section 301 of this title.

@@ -3,9 +3,9 @@ title: "Section 242 - Duty of United States attorney to enforce law"
 usc_title: 15
 usc_section: "242"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 242"
-generated_at: "2026-11-23T21:25:39.614Z"
+generated_at: "2026-11-29T16:07:37.992Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ It shall be the duty of each United States attorney, to whom satisfactory eviden
 ## Source Credit
 
 *(Aug. 23, 1916, ch. 396, § 6, [39 Stat. 531](https://www.govinfo.gov/link/statute/39/531); June 25, 1948, ch. 646, § 1, [62 Stat. 909](https://www.govinfo.gov/link/statute/62/909).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name Act June 25, 1948, eff. Sept. 1, 1948, substituted “United States attorney” for “district attorney”. See section 541 of Title 28, Judiciary and Judicial Procedure.

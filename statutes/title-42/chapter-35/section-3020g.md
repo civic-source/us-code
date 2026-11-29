@@ -3,16 +3,16 @@ title: "Section 3020g - National Technical Assistance Center on Grandfamilies an
 usc_title: 42
 usc_section: "3020g"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3020g"
-generated_at: "2026-11-23T21:26:32.477Z"
+generated_at: "2026-11-29T16:08:22.975Z"
 status: "active"
 ---
 
 # § 3020g. National Technical Assistance Center on Grandfamilies and Kinship Families
 
-- **(a)** In addition to amounts otherwise available, there is appropriated to the Secretary of Health and Human Services for fiscal year 2021, out of any money in the Treasury not otherwise appropriated, $10,000,000, to remain available through September 30, 2025 , for the Secretary, acting through the Administrator of the Administration for Community Living, to establish, directly or through grants or contracts, a National Technical Assistance Center on Grandfamilies and Kinship Families (in this section referred to as the “Center”) to provide training, technical assistance, and resources for government programs, nonprofit and other community-based organizations, and Indian Tribes, Tribal organizations, and urban Indian organizations, that serve grandfamilies and kinship families to support the health and well-being of members of grandfamilies and kinship families, including caregivers, children, and their parents. The Center shall focus primarily on serving grandfamilies and kinship families in which the primary caregiver is an adult age 55 or older, or the child has one or more disabilities.
-- **(b)** The Center shall—
+- **(a)** In general In addition to amounts otherwise available, there is appropriated to the Secretary of Health and Human Services for fiscal year 2021, out of any money in the Treasury not otherwise appropriated, $10,000,000, to remain available through September 30, 2025, for the Secretary, acting through the Administrator of the Administration for Community Living, to establish, directly or through grants or contracts, a National Technical Assistance Center on Grandfamilies and Kinship Families (in this section referred to as the “Center”) to provide training, technical assistance, and resources for government programs, nonprofit and other community-based organizations, and Indian Tribes, Tribal organizations, and urban Indian organizations, that serve grandfamilies and kinship families to support the health and well-being of members of grandfamilies and kinship families, including caregivers, children, and their parents. The Center shall focus primarily on serving grandfamilies and kinship families in which the primary caregiver is an adult age 55 or older, or the child has one or more disabilities.
+- **(b)** Activities of the Center The Center shall—
   - **(1)** engage experts to stimulate the development of new and identify existing evidence-based, evidence-informed, and exemplary practices or programs related to health promotion (including mental health and substance use disorder treatment), education, nutrition, housing, financial needs, legal issues, disability self-determination, caregiver support, and other issues to help serve caregivers, children, and their parents in grandfamilies and kinship families;
   - **(2)** encourage and support the implementation of the evidence-based, evidence-informed, and exemplary practices or programs identified under paragraph (1) to support grandfamilies and kinship families and to promote coordination of services for grandfamilies and kinship families across systems that support them;
   - **(3)** facilitate learning across States, territories, Indian Tribes, Tribal organizations, and urban Indian organizations for providing technical assistance, resources, and training related to issues described in paragraph (1) to individuals and entities across systems that directly work with grandfamilies and kinship families;
@@ -22,3 +22,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 117–2, title II, § 2922](https://www.govinfo.gov/link/plaw/117/public/2), Mar. 11, 2021, [135 Stat. 52](https://www.govinfo.gov/link/statute/135/52).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the American Rescue Plan Act of 2021, and not as part of the Older Americans Act of 1965 which comprises this chapter.

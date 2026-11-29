@@ -3,9 +3,9 @@ title: "Section 605 - Avoidance of duplicative or unnecessary analyses"
 usc_title: 5
 usc_section: "605"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 605"
-generated_at: "2026-11-23T21:25:23.082Z"
+generated_at: "2026-11-29T16:07:21.152Z"
 status: "active"
 ---
 
@@ -18,3 +18,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 96–354, § 3(a)](https://www.govinfo.gov/link/plaw/96/public/354), Sept. 19, 1980, [94 Stat. 1167](https://www.govinfo.gov/link/statute/94/1167); amended [Pub. L. 104–121, title II, § 243(a)](https://www.govinfo.gov/link/plaw/104/public/121), Mar. 29, 1996, [110 Stat. 866](https://www.govinfo.gov/link/statute/110/866).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1996—Subsec. (b). Pub. L. 104–121 amended subsec. (b) generally. Prior to amendment, subsec. (b) read as follows: “Sections 603 and 604 of this title shall not apply to any proposed or final rule if the head of the agency certifies that the rule will not, if promulgated, have a significant economic impact on a substantial number of small entities. If the head of the agency makes a certification under the preceding sentence, the agency shall publish such certification in the Federal Register, at the time of publication of general notice of proposed rulemaking for the rule or at the time of publication of the final rule, along with a succinct statement explaining the reasons for such certification, and provide such certification and statement to the Chief Counsel for Advocacy of the Small Business Administration.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–121 effective on expiration of 90 days after Mar. 29, 1996, but inapplicable to interpretative rules for which a notice of proposed rulemaking was published prior to Mar. 29, 1996, see section 245 of Pub. L. 104–121, set out as a note under section 601 of this title.
+Effective Date Section effective Jan. 1, 1981, see section 4 of Pub. L. 96–354, set out as a note under section 601 of this title.

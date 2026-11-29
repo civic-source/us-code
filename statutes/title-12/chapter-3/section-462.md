@@ -3,11 +3,16 @@ title: "Section 462 - Omitted"
 usc_title: 12
 usc_section: "462"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 462"
-generated_at: "2026-11-23T21:25:36.795Z"
+generated_at: "2026-11-29T16:07:35.451Z"
 status: "omitted"
 ---
 
 # § 462. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, acts Dec. 23, 1913, ch. 6, § 19 (par.), 38 Stat. 270; Aug. 15, 1914, ch. 252, 38 Stat. 691; June 21, 1917, ch. 32, § 10, 40 Stat. 239; Sept. 26, 1918, ch. 177, § 4, 40 Stat. 970; July 28, 1959, Pub. L. 86–114, §§ 1, 2(a), 3(b)(7)–(9), 73 Stat. 863, which related to balances member banks were required to keep in reserve banks, was omitted from the Code in view of the striking out of second through fifth pars. of section 19 of act Dec. 23, 1913 (formerly comprising this section), and incorporation of provisions of such paragraphs in subsecs. (a) to (c) of section 19 of act Dec. 23, 1913 by section 2(a) of Pub. L. 89–597, Sept. 21, 1966, 80 Stat. 823. See section 461 of this title.

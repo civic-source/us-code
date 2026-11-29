@@ -3,16 +3,16 @@ title: "Section 4834 - Security Review Committee findings and report"
 usc_title: 22
 usc_section: "4834"
 chapter: 58
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4834"
-generated_at: "2026-11-23T21:25:58.651Z"
+generated_at: "2026-11-29T16:07:53.797Z"
 status: "active"
 ---
 
 # § 4834. Security Review Committee findings and report
 
-- **(a)** The Security Review Committee shall—
-  - **(1)** review the Report of Investigation prepared pursuant to section 4833(b) of this title , and all other evidence, reporting, and relevant information relating to a Serious Security Incident at a United States mission abroad, including an examination of the facts and circumstances surrounding any serious injuries, loss of life, or significant destruction of property resulting from the incident; and
+- **(a)** Findings The Security Review Committee shall—
+  - **(1)** review the Report of Investigation prepared pursuant to section 4833(b) of this title, and all other evidence, reporting, and relevant information relating to a Serious Security Incident at a United States mission abroad, including an examination of the facts and circumstances surrounding any serious injuries, loss of life, or significant destruction of property resulting from the incident; and
   - **(2)** determine, in writing—
     - **(A)** whether the incident was security related and constituted a Serious Security Incident;
     - **(B)** if the incident involved a diplomatic compound, motorcade, residence, or other mission facility—
@@ -21,19 +21,26 @@ status: "active"
     - **(C)** if the incident involved an individual or group of officers conducting an approved operation outside the mission, whether a valid process was followed in evaluating the requested operation and weighing the risk of the operation, which determination shall not seek to assign accountability for the incident unless the Security Review Committee determines that an official breached his or her duty;
     - **(D)** the impact of intelligence and information availability, and whether the mission was aware of the general operating threat environment or any more specific threat intelligence or information and took that into account in ongoing and specific operations; and
     - **(E)** any other facts and circumstances that may be relevant to the appropriate security management of United States missions abroad.
-- **(b)**
-  - **(1)** Not later than 60 days after receiving the Report of Investigation prepared pursuant to section 4833(b) of this title , the Security Review Committee shall submit a report to the Secretary of State that includes—
+- **(b)** Report
+  - **(1)** Submission to Secretary of State Not later than 60 days after receiving the Report of Investigation prepared pursuant to section 4833(b) of this title, the Security Review Committee shall submit a report to the Secretary of State that includes—
     - **(A)** the findings described in subsection (a); and
     - **(B)** any related recommendations.
-  - **(2)** Not later than 90 days after receiving the report pursuant to paragraph (1), the Secretary of State shall submit a copy of the report to—
+  - **(2)** Submission to Congress Not later than 90 days after receiving the report pursuant to paragraph (1), the Secretary of State shall submit a copy of the report to—
     - **(A)** the Committee on Foreign Relations of the Senate;
     - **(B)** the Select Committee on Intelligence of the Senate;
     - **(C)** the Committee on Appropriations of the Senate;
     - **(D)** the Committee on Foreign Affairs of the House of Representatives;
     - **(E)** the Permanent Select Committee on Intelligence of the House of Representatives; and
     - **(F)** the Committee on Appropriations of the House of Representatives.
-- **(c)** If in the course of conducting an investigation under section 4833 of this title , the investigative team finds reasonable cause to believe any individual described in section 4833(a)(2)(D) of this title has breached the duty of that individual or finds lesser failures on the part of an individual in the performance of his or her duties related to the incident, it shall be reported to the Security Review Committee. If the Security Review Committee finds reasonable cause to support the determination, it shall be reported to the Secretary for appropriate action.
+- **(c)** Personnel recommendations If in the course of conducting an investigation under section 4833 of this title, the investigative team finds reasonable cause to believe any individual described in section 4833(a)(2)(D) of this title has breached the duty of that individual or finds lesser failures on the part of an individual in the performance of his or her duties related to the incident, it shall be reported to the Security Review Committee. If the Security Review Committee finds reasonable cause to support the determination, it shall be reported to the Secretary for appropriate action.
 
 ## Source Credit
 
 *([Pub. L. 99–399, title III, § 304](https://www.govinfo.gov/link/plaw/99/public/399), Aug. 27, 1986, [100 Stat. 861](https://www.govinfo.gov/link/statute/100/861); [Pub. L. 100–204, title I, § 156(b)](https://www.govinfo.gov/link/plaw/100/public/204), Dec. 22, 1987, [101 Stat. 1354](https://www.govinfo.gov/link/statute/101/1354); [Pub. L. 114–323, title I, § 104(a)](https://www.govinfo.gov/link/plaw/114/public/323), Dec. 16, 2016, [130 Stat. 1909](https://www.govinfo.gov/link/statute/130/1909); [Pub. L. 117–263, div. I, title XCIII, § 9302(g)](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 3887](https://www.govinfo.gov/link/statute/136/3887).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2022—Pub. L. 117–263 amended section generally. Prior to amendment, section related to findings and recommendations by an Accountability Review Board. 2016—Subsec. (c). Pub. L. 114–323, § 104(a)(3), in concluding provisions, substituted “has engaged in misconduct or unsatisfactorily performed the duties of employment of that individual as described in this subsection” for “has breached a duty of that individual” and struck out “to the performance of the duties of that individual” after “pertinent”. Pub. L. 114–323, § 104(a)(1), in introductory provisions, substituted “If” for “Whenever” and “has engaged in misconduct or unsatisfactorily performed the duties of employment of that individual, and such misconduct or unsatisfactory performance has significantly contributed to the serious injury, loss of life, or significant destruction of property, or the serious breach of security that is the subject of the Board’s examination as described in subsection (a)” for “has breached the duty of that individual”. Subsec. (c)(2). Pub. L. 114–323, § 104(a)(2), substituted “findings” for “finding” in two places. 1987—Subsec. (a). Pub. L. 100–204 inserted “or surrounding the serious breach of security involving intelligence activities of a foreign government directed at a United States Government mission abroad (as the case may be)” after first reference to “mission abroad”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2016 Amendment Pub. L. 114–323, title I, § 104(b), Dec. 16, 2016, 130 Stat. 1910, provided that: “The amendments made by subsection (a) [amending this section] shall apply with respect to any Accountability Review Board that is convened under section 301 of the Diplomatic Security Act (22 U.S.C. 4831) on or after the date of the enactment of this Act [Dec. 16, 2016].”

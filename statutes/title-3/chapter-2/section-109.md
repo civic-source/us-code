@@ -3,9 +3,9 @@ title: "Section 109 - Public property in and belonging to the Executive Residenc
 usc_title: 3
 usc_section: "109"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "3 U.S.C. § 109"
-generated_at: "2026-11-23T21:25:20.106Z"
+generated_at: "2026-11-29T16:07:19.055Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ The steward, housekeeper, or such other employee of the Executive Residence at t
 ## Source Credit
 
 *(June 25, 1948, ch. 644, [62 Stat. 679](https://www.govinfo.gov/link/statute/62/679); [Pub. L. 92–310, title II, § 201](https://www.govinfo.gov/link/plaw/92/public/310), June 6, 1972, [86 Stat. 202](https://www.govinfo.gov/link/statute/86/202); [Pub. L. 95–570, § 5(b)(1)](https://www.govinfo.gov/link/plaw/95/public/570), Nov. 2, 1978, [92 Stat. 2450](https://www.govinfo.gov/link/statute/92/2450).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1978—Pub. L. 95–570 substituted in section catchline “the Executive Residence at the White House” for “Executive Mansion” and in text “Executive Residence at the White House” for “Executive Mansion” in two places. 1972—Pub. L. 92–310 struck out provisions which required a bond in the sum of $10,000 from the person having charge and custody of the plate, furniture, and public property.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1978 Amendment Amendment by Pub. L. 95–570 applicable to any fiscal year beginning on or after Oct. 1, 1978, see section 6(a) of Pub. L. 95–570, set out as a note under section 102 of this title.
+Executive Documents
+Transfer of Functions Functions of all other officers of Department of the Interior and functions of all agencies and employees of such Department, with two exceptions, transferred to Secretary of the Interior, with power vested in him to authorize their performance or performance of any of his functions by any of such officers, agencies, and employees, by 1950 Reorg. Plan No. 3, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out in the Appendix to Title 5, Government Organization and Employees.

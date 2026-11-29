@@ -3,23 +3,23 @@ title: "Section 511 - Multistate corridor operations and management"
 usc_title: 23
 usc_section: "511"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "23 U.S.C. § 511"
-generated_at: "2026-11-23T21:25:53.938Z"
+generated_at: "2026-11-29T16:07:49.468Z"
 status: "active"
 ---
 
 # § 511. Multistate corridor operations and management
 
-- **(a)** The Secretary shall encourage multistate cooperative agreements, coalitions, or other arrangements to promote regional cooperation, planning, and shared project implementation for programs and projects to improve transportation system management and operations.
-- **(b)** The Secretary shall make grants under this subsection to States to continue intelligent transportation system management and operations in the Interstate Route 95 corridor coalition region initiated under the Intermodal Surface Transportation Efficiency Act of 1991 ( Public Law 102–240 ).
-
-In General
-
-Interstate Route
-
-Corridor Coalition Transportation Systems Management and Operations
+- **(a)** In General.— The Secretary shall encourage multistate cooperative agreements, coalitions, or other arrangements to promote regional cooperation, planning, and shared project implementation for programs and projects to improve transportation system management and operations.
+- **(b)** Interstate Route 95 Corridor Coalition Transportation Systems Management and Operations.— The Secretary shall make grants under this subsection to States to continue intelligent transportation system management and operations in the Interstate Route 95 corridor coalition region initiated under the Intermodal Surface Transportation Efficiency Act of 1991 (Public Law 102–240).
 
 ## Source Credit
 
 *(Added [Pub. L. 109–59, title V, § 5211(a)](https://www.govinfo.gov/link/plaw/109/public/59), Aug. 10, 2005, [119 Stat. 1804](https://www.govinfo.gov/link/statute/119/1804).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Intermodal Surface Transportation Efficiency Act of 1991, referred to in subsec. (b), is Pub. L. 102–240, Dec. 18, 1991, 105 Stat. 1914. For complete classification of this Act to the Code, see Short Title of 1991 Amendment note set out under section 101 of Title 49, Transportation, and Tables.
+Prior Provisions A prior section 511, formerly 510, added Pub. L. 90–495, § 30, Aug. 23, 1968, 82 Stat. 834; renumbered § 511, Pub. L. 91–605, title I, § 117(a), Dec. 31, 1970, 84 Stat. 1724, related to authority of Secretary, prior to repeal by Pub. L. 91–646, title II, § 220(a)(10), Jan. 2, 1971, 84 Stat. 1903. Another prior section 511 was renumbered section 512 of this title and subsequently repealed.

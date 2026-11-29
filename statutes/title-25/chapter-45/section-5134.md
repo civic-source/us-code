@@ -3,17 +3,23 @@ title: "Section 5134 - Sale of land by individual Indian owners"
 usc_title: 25
 usc_section: "5134"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 5134"
-generated_at: "2026-11-23T21:25:54.719Z"
+generated_at: "2026-11-29T16:07:50.344Z"
 status: "active"
 ---
 
 # § 5134. Sale of land by individual Indian owners
 
-The Secretary of the Interior, or his duly authorized representative, is authorized in his discretion, and upon application of the Indian owners, to issue patents in fee, to remove restrictions against alienation, and to approve conveyances, with respect to lands or interests in lands held by individual Indians under the provisions of the Act of June 18, 1934 ( 48 Stat. 984 ) [ 25 U.S.C. 5101 et seq.], or the Act of June 26, 1936 ( 49 Stat. 1967 ).
+The Secretary of the Interior, or his duly authorized representative, is authorized in his discretion, and upon application of the Indian owners, to issue patents in fee, to remove restrictions against alienation, and to approve conveyances, with respect to lands or interests in lands held by individual Indians under the provisions of the Act of June 18, 1934 (48 Stat. 984) [25 U.S.C. 5101 et seq.], or the Act of June 26, 1936 (49 Stat. 1967).
 
 
 ## Source Credit
 
 *(May 14, 1948, ch. 293, [62 Stat. 236](https://www.govinfo.gov/link/statute/62/236).)*
+
+## Notes
+
+Editorial Notes
+References in Text Act of June 18, 1934, referred to in text, is act June 18, 1934, ch. 576, 48 Stat. 984, popularly known as the Indian Reorganization Act, which is classified generally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 5101 of this title and Tables. Act of June 26, 1936, referred to in text, is act June 26, 1936, ch. 831, 49 Stat. 1967, popularly known as the Oklahoma Welfare Act, which was classified generally to subchapter VIII (§ 501 et seq.) of chapter 14 of this title prior to editorial reclassification as chapter 45A (§ 5201 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 5201 of this title and Tables.
+Codification Section was formerly classified to section 483 of this title prior to editorial reclassification and renumbering as this section.

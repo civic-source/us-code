@@ -3,9 +3,9 @@ title: "Section 451j - Rules and regulations"
 usc_title: 43
 usc_section: "451j"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 451j"
-generated_at: "2026-11-23T21:26:19.782Z"
+generated_at: "2026-11-29T16:08:13.693Z"
 status: "active"
 ---
 

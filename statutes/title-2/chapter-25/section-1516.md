@@ -3,9 +3,9 @@ title: "Section 1516 - Authorization of appropriations"
 usc_title: 2
 usc_section: "1516"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 1516"
-generated_at: "2026-11-23T21:25:21.233Z"
+generated_at: "2026-11-29T16:07:19.833Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ There are authorized to be appropriated to the Congressional Budget Office $4,50
 ## Source Credit
 
 *([Pub. L. 104–4, title I, § 109](https://www.govinfo.gov/link/plaw/104/public/4), Mar. 22, 1995, [109 Stat. 64](https://www.govinfo.gov/link/statute/109/64).)*
+
+## Notes
+
+Editorial Notes
+References in Text This subchapter, referred to in text, was in the original “this title”, meaning title I of Pub. L. 104–4, Mar. 22, 1995, 109 Stat. 50, which enacted this subchapter and sections 658 to 658g of this title, amended sections 602, 632, and 653 of this title, and enacted provisions set out as a note under section 1511 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1996, or on the date 90 days after appropriations are made available as authorized under this section, whichever is earlier, and applicable to legislation considered on and after such date, see section 110 of Pub. L. 104–4, set out as a note under section 1511 of this title.

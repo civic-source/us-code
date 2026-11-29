@@ -3,9 +3,9 @@ title: "Section 901 - Definitions"
 usc_title: 17
 usc_section: "901"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "17 U.S.C. § 901"
-generated_at: "2026-11-23T21:25:41.729Z"
+generated_at: "2026-11-29T16:07:40.263Z"
 status: "active"
 ---
 
@@ -30,3 +30,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 98–620, title III, § 302](https://www.govinfo.gov/link/plaw/98/public/620), Nov. 8, 1984, [98 Stat. 3347](https://www.govinfo.gov/link/statute/98/3347).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Authorization of Appropriations Pub. L. 98–620, title III, § 304, Nov. 8, 1984, 98 Stat. 3356, provided that: “There are authorized to be appropriated such sums as may be necessary to carry out the purposes of this title and the amendments made by this title [enacting this chapter].”

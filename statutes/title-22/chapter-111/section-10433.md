@@ -3,9 +3,9 @@ title: "Section 10433 - Appropriate congressional committees and leadership defi
 usc_title: 22
 usc_section: "10433"
 chapter: 111
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 10433"
-generated_at: "2026-11-23T21:25:58.799Z"
+generated_at: "2026-11-29T16:07:54.031Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 In this chapter, the term “appropriate congressional committees and leadership” means—
 
-  - **(1)** the Speaker of the House of Representatives and the Committee on Foreign Affairs, the Committee on Armed Services, and the Committee on Appropriations of the House of Representatives; and
-  - **(2)** the majority leader of the Senate and the Committee on Foreign Relations, the Committee on Armed Services, and the Committee on Appropriations of the Senate.
+- **(1)** the Speaker of the House of Representatives and the Committee on Foreign Affairs, the Committee on Armed Services, and the Committee on Appropriations of the House of Representatives; and
+- **(2)** the majority leader of the Senate and the Committee on Foreign Relations, the Committee on Armed Services, and the Committee on Appropriations of the Senate.
 
 ## Source Credit
 

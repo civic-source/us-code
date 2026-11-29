@@ -3,9 +3,9 @@ title: "Section 9218 - Duties: warrant officers; limitations"
 usc_title: 10
 usc_section: "9218"
 chapter: 923
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 9218"
-generated_at: "2026-11-23T21:25:32.981Z"
+generated_at: "2026-11-29T16:07:31.769Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Under regulations prescribed by the President, a warrant officer may be assigned
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 8548 | 10:593 (1st sentence). | Aug. 21, 1941, ch. 384, § 4 (1st sentence), 55 Stat. 653 . |
+| 8548 | 10:593 (1st sentence). | Aug. 21, 1941, ch. 384, § 4 (1st sentence), 55 Stat. 653. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,11 @@ Aug. 21, 1941, ch. 384, § 4
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 528, § 8548; renumbered § 9218, [Pub. L. 115–232, div. A, title VIII, § 806(b)(6)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1832](https://www.govinfo.gov/link/statute/132/1832).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 8548 10:593 (1st sentence). Aug. 21, 1941, ch. 384, § 4 (1st sentence), 55 Stat. 653. 10:593 (1st sentence, less provisos) is omitted as superseded by section 8012(e) of this title. 10:593 (last proviso) is omitted as covered by section 936(a)(4) of this title (article 136(a)(4) of the Uniform Code of Military Justice). The words “may be assigned” are substituted for the words “shall be vested with power to”.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 8548 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

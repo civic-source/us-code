@@ -3,9 +3,9 @@ title: "Section 1903 - Audit; monitoring and evaluation"
 usc_title: 29
 usc_section: "1903"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 1903"
-generated_at: "2026-11-23T21:26:02.311Z"
+generated_at: "2026-11-29T16:07:56.856Z"
 status: "active"
 ---
 
@@ -19,3 +19,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 98–221, title II, § 204](https://www.govinfo.gov/link/plaw/98/public/221), Feb. 22, 1984, [98 Stat. 33](https://www.govinfo.gov/link/statute/98/33); [Pub. L. 102–569, title IX, § 903](https://www.govinfo.gov/link/plaw/102/public/569), Oct. 29, 1992, [106 Stat. 4482](https://www.govinfo.gov/link/statute/106/4482).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1992—Subsec. (a). Pub. L. 102–569 substituted “within 15 days following the completion of the audit and acceptance of the audit by the Center” for “at such time as the Secretary shall prescribe”.
+Statutory Notes and Related Subsidiaries
+Termination of Reporting Requirements For termination, effective May 15, 2000, of provisions in subsec. (b)(2) of this section relating to submitting a written report to the Clerk of the House of Representatives and the Secretary of the Senate, see section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance, and page 81 of House Document No. 103–7.

@@ -3,9 +3,9 @@ title: "Section 5305 - Disposition of unpaid salary and other sums on death of R
 usc_title: 2
 usc_section: "5305"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 5305"
-generated_at: "2026-11-23T21:25:21.326Z"
+generated_at: "2026-11-29T16:07:19.922Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ When any individual who has been elected a Member of, or Resident Commissioner t
 ## Source Credit
 
 *(July 2, 1954, ch. 455, title I, § 105, [68 Stat. 409](https://www.govinfo.gov/link/statute/68/409); [Pub. L. 86–102](https://www.govinfo.gov/link/plaw/86/public/102), July 23, 1959, [73 Stat. 224](https://www.govinfo.gov/link/statute/73/224); [Pub. L. 104–186, title II, § 203(5)](https://www.govinfo.gov/link/plaw/104/public/186), Aug. 20, 1996, [110 Stat. 1725](https://www.govinfo.gov/link/statute/110/1725).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 38a of this title prior to editorial reclassification and renumbering as this section.
+Amendments 1996—Pub. L. 104–186 struck out “(including amounts held in the trust fund account in the office of the Sergeant at Arms)” after “due such individual” in first undesignated par. and substituted “Chief Administrative Officer of the House of Representatives and received by the Chief Administrative Officer” for “Sergeant at Arms, and received by the Sergeant at Arms” in second undesignated par. 1959—Pub. L. 86–102 inserted provisions including amounts held in trust fund account, authorizing an individual to designate a beneficiary or beneficiaries, and prescribing order of precedence in cases where no designation of beneficiary has been made.

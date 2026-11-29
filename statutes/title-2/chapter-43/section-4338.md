@@ -3,9 +3,9 @@ title: "Section 4338 - Designation by Senator who is Chairman or Vice Chairman o
 usc_title: 2
 usc_section: "4338"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 4338"
-generated_at: "2026-11-23T21:25:21.300Z"
+generated_at: "2026-11-29T16:07:19.892Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Notwithstanding any other provisions of law, a Senator who is the Chairman or Vi
 ## Source Credit
 
 *([Pub. L. 98–367, title I, § 10](https://www.govinfo.gov/link/plaw/98/public/367), July 17, 1984, [98 Stat. 476](https://www.govinfo.gov/link/statute/98/476).)*
+
+## Notes
+
+1 So in original. Probably should be “Assistance Allowance”.
+Editorial Notes
+Codification Section was formerly classified to section 72a–1f of this title prior to editorial reclassification and renumbering as this section. Section is from the Congressional Operations Appropriation Act, 1985, which is title I of the Legislative Branch Appropriations Act, 1985.

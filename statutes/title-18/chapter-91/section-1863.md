@@ -3,9 +3,9 @@ title: "Section 1863 - Trespass on national forest lands"
 usc_title: 18
 usc_section: "1863"
 chapter: 91
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1863"
-generated_at: "2026-11-23T21:25:44.100Z"
+generated_at: "2026-11-29T16:07:41.216Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, without lawful authority or permission, goes upon any national-forest l
 ## Source Credit
 
 *(Added May 24, 1949, ch. 139, § 43, [63 Stat. 95](https://www.govinfo.gov/link/statute/63/95); amended [Pub. L. 103–322, title XXXIII, § 330016(1)(G)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes This section [section 43] incorporates in revised title 18, U.S.C., as section 1863 thereof, and with changes in phraseology, the provisions of act of February 10, 1948 (ch. 51, 62 Stat. 19), which was not incorporated in title 18 when the revision was enacted. The phrase “without hard labor” is omitted from the punishment clause as unnecessary, in conformity with the uniform style of such title. (See reviser’s note to sec. 1 of such revised title, appearing in H. Rept. No. 304, April 24, 1947, to accompany H.R. 3190, 80th Cong. (pp. A2, A4 of such report).) The concluding proviso that “nothing herein shall be construed to limit the authority of the Secretary of Agriculture under other law to otherwise provide for regulating the occupancy and use of national-forest lands and lands administered by the Forest Service”, is omitted as surplusage.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $500”.

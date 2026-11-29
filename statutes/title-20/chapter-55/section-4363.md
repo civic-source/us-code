@@ -3,9 +3,9 @@ title: "Section 4363 - Financial and program audit by Secretary"
 usc_title: 20
 usc_section: "4363"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 4363"
-generated_at: "2026-11-23T21:25:47.443Z"
+generated_at: "2026-11-29T16:07:44.578Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Funds appropriated in this Act or subsequent Departments of Labor, Health and Hu
 ## Source Credit
 
 *([Pub. L. 102–394, title III, § 301](https://www.govinfo.gov/link/plaw/102/public/394), Oct. 6, 1992, [106 Stat. 1819](https://www.govinfo.gov/link/statute/106/1819).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is from the Departments of Labor, Health and Human Services, and Education, and Related Agencies Appropriations Act, 1993, and was not enacted as part of the Education of the Deaf Act of 1986 which comprises this chapter, and contained additional provisions relating to the American Printing House for the Blind and Howard University, which are set out as sections 106a and 130a of this title, respectively.

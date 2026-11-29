@@ -3,9 +3,9 @@ title: "Section 3202 - Purposes"
 usc_title: 33
 usc_section: "3202"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 3202"
-generated_at: "2026-11-23T21:26:11.479Z"
+generated_at: "2026-11-29T16:08:06.808Z"
 status: "active"
 ---
 
@@ -13,15 +13,21 @@ status: "active"
 
 The purposes of this chapter are—
 
-  - **(1)** to improve tsunami detection, forecasting, warnings, research, notification, outreach, and mitigation to protect life and property in the United States;
-  - **(2)** to enhance and modernize the existing United States Tsunami Warning System to increase the accuracy of forecasts and warnings, to ensure full coverage of tsunami threats to the United States with a network of detection assets, and to reduce false alarms;
-  - **(3)** to improve and develop standards and guidelines for mapping, modeling, and assessment efforts to improve tsunami detection, forecasting, warnings, notification, mitigation, resiliency, response, outreach, and recovery;
-  - **(4)** to improve research efforts related to improving tsunami detection, forecasting, warnings, notification, mitigation, resiliency, response, outreach, and recovery;
-  - **(5)** to improve, increase, and develop uniform standards and guidelines for education and outreach activities and ensure that those receiving tsunami warnings and the at-risk public know what to do when a tsunami is approaching, including the warning signs of locally generated tsunami;
-  - **(6)** to provide technical and other assistance to speed international efforts to establish regional tsunami warning systems in vulnerable areas worldwide;
-  - **(7)** to foster resilient communities in the face of tsunami and other similar coastal hazards; and
-  - **(8)** to improve Federal, State, and international coordination for detection, warnings, and outreach for tsunami and other coastal impacts.
+- **(1)** to improve tsunami detection, forecasting, warnings, research, notification, outreach, and mitigation to protect life and property in the United States;
+- **(2)** to enhance and modernize the existing United States Tsunami Warning System to increase the accuracy of forecasts and warnings, to ensure full coverage of tsunami threats to the United States with a network of detection assets, and to reduce false alarms;
+- **(3)** to improve and develop standards and guidelines for mapping, modeling, and assessment efforts to improve tsunami detection, forecasting, warnings, notification, mitigation, resiliency, response, outreach, and recovery;
+- **(4)** to improve research efforts related to improving tsunami detection, forecasting, warnings, notification, mitigation, resiliency, response, outreach, and recovery;
+- **(5)** to improve, increase, and develop uniform standards and guidelines for education and outreach activities and ensure that those receiving tsunami warnings and the at-risk public know what to do when a tsunami is approaching, including the warning signs of locally generated tsunami;
+- **(6)** to provide technical and other assistance to speed international efforts to establish regional tsunami warning systems in vulnerable areas worldwide;
+- **(7)** to foster resilient communities in the face of tsunami and other similar coastal hazards; and
+- **(8)** to improve Federal, State, and international coordination for detection, warnings, and outreach for tsunami and other coastal impacts.
 
 ## Source Credit
 
 *([Pub. L. 109–424, § 3](https://www.govinfo.gov/link/plaw/109/public/424), Dec. 20, 2006, [120 Stat. 2902](https://www.govinfo.gov/link/statute/120/2902); [Pub. L. 109–479, title VIII, § 803](https://www.govinfo.gov/link/plaw/109/public/479), Jan. 12, 2007, [120 Stat. 3653](https://www.govinfo.gov/link/statute/120/3653); [Pub. L. 115–25, title V](https://www.govinfo.gov/link/plaw/115/public/25), §§ 503, 512(a), Apr. 18, 2017, [131 Stat. 115](https://www.govinfo.gov/link/statute/131/115), 128.)*
+
+## Notes
+
+Editorial Notes
+Codification Pub. L. 109–424 and title VIII of Pub. L. 109–479 enacted substantially identical sections. Pub. L. 109–424 was repealed by section 512(a) of Pub. L. 115–25.
+Amendments 2017—Par. (1). Pub. L. 115–25, § 503(1), inserted “research,” after “warnings,”. Par. (2). Pub. L. 115–25, § 503(2), amended par. (2) generally. Prior to amendment, par. (2) read as follows: “to enhance and modernize the existing Pacific Tsunami Warning System to increase coverage, reduce false alarms, and increase the accuracy of forecasts and warnings, and to expand detection and warning systems to include other vulnerable States and United States territories, including the Atlantic Ocean, Caribbean Sea, and Gulf of Mexico areas;”. Par. (3). Pub. L. 115–25, § 503(3), amended par. (3) generally. Prior to amendment, par. (3) read as follows: “to improve mapping, modeling, research, and assessment efforts to improve tsunami detection, forecasting, warnings, notification, outreach, mitigation, response, and recovery;”. Par. (4). Pub. L. 115–25, § 503(5), added par. (4). Former par. (4) redesignated (5). Par. (5). Pub. L. 115–25, § 503(4), (6), redesignated par. (4) as (5), substituted “, increase, and develop uniform standards and guidelines for” for “and increase”, and inserted “, including the warning signs of locally generated tsunami” after “approaching”. Former par. (5) redesignated (6). Par. (6). Pub. L. 115–25, § 503(4), (7), redesignated par. (5) as (6) and substituted semicolon at end for “, including the Indian Ocean; and”. Former par. (6) redesignated (8). Par. (7). Pub. L. 115–25, § 503(8), added par. (7). Par. (8). Pub. L. 115–25, § 503(4), redesignated par. (6) as (8).

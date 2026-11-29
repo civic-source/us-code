@@ -3,15 +3,15 @@ title: "Section 1103 - Functions of the Director"
 usc_title: 5
 usc_section: "1103"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 1103"
-generated_at: "2026-11-23T21:25:23.103Z"
+generated_at: "2026-11-29T16:07:21.171Z"
 status: "active"
 ---
 
 # § 1103. Functions of the Director
 
-- **(a)** The following functions are vested in the Director of the Office of Personnel Management, and shall be performed by the Director, or subject to section 1104 of this title , by such employees of the Office as the Director designates:
+- **(a)** The following functions are vested in the Director of the Office of Personnel Management, and shall be performed by the Director, or subject to section 1104 of this title, by such employees of the Office as the Director designates:
   - **(1)** securing accuracy, uniformity, and justice in the functions of the Office;
   - **(2)** appointing individuals to be employed by the Office;
   - **(3)** directing and supervising employees of the Office, distributing business among employees and organizational units of the Office, and directing the internal management of the Office;
@@ -19,6 +19,9 @@ status: "active"
   - **(5)** executing, administering, and enforcing—
     - **(A)** the civil service rules and regulations of the President and the Office and the laws governing the civil service; and
     - **(B)** the other activities of the Office including retirement and classification activities;
+
+    except with respect to functions for which the Merit Systems Protection Board or the Special Counsel is primarily responsible;
+
   - **(6)** reviewing the operations under chapter 87 of this title;
   - **(7)** aiding the President, as the President may request, in preparing such civil service rules as the President prescribes, and otherwise advising the President on actions which may be taken to promote an efficient civil service and a systematic application of the merit system principles, including recommending policies relating to the selection, promotion, transfer, performance, pay, conditions of service, tenure, and separation of employees;
   - **(8)** conducting, or otherwise providing for the conduct of, studies and research under chapter 47 of this title into methods of assuring improvements in personnel management; and
@@ -44,8 +47,8 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | [Uncodified]. | 1949 Reorg. Plan No. 5, §§ 1, 2(a) (35th through 46th words), 3, eff. Aug. 20, 1949 , 63 Stat. 1067 , 1069. |
-|  | 5 U.S.C. 632 (5th par.). | July 31, 1956, ch. 804, § 201(b) , 70 Stat. 742 . |
+|  | [Uncodified]. | 1949 Reorg. Plan No. 5, §§ 1, 2(a) (35th through 46th words), 3, eff. Aug. 20, 1949, 63 Stat. 1067, 1069. |
+|  | 5 U.S.C. 632 (5th par.). | July 31, 1956, ch. 804, § 201(b), 70 Stat. 742. |
 
 
 Historical and Revision Notes
@@ -63,3 +66,12 @@ July 31, 1956, ch. 804, § 201(b)
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 399](https://www.govinfo.gov/link/statute/80/399); [Pub. L. 95–454, title II, § 201(a)](https://www.govinfo.gov/link/plaw/95/public/454), Oct. 13, 1978, [92 Stat. 1119](https://www.govinfo.gov/link/statute/92/1119); [Pub. L. 99–251, title III](https://www.govinfo.gov/link/plaw/99/public/251), §§ 301, 302, Feb. 27, 1986, [100 Stat. 26](https://www.govinfo.gov/link/statute/100/26); [Pub. L. 107–296, title XIII, § 1304](https://www.govinfo.gov/link/plaw/107/public/296), Nov. 25, 2002, [116 Stat. 2289](https://www.govinfo.gov/link/statute/116/2289).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large [Uncodified]. 1949 Reorg. Plan No. 5, §§ 1, 2(a) (35th through 46th words), 3, eff. Aug. 20, 1949, 63 Stat. 1067, 1069. 5 U.S.C. 632 (5th par.). July 31, 1956, ch. 804, § 201(b), 70 Stat. 742. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+Amendments 2002—Subsec. (c). Pub. L. 107–296 added subsec. (c). 1986—Subsec. (a)(9). Pub. L. 99–251, § 301, added par. (9). Subsec. (b)(4). Pub. L. 99–251, § 302, added par. (4). 1978—Pub. L. 95–454 substituted “Functions of the Director” for “Chairman; Vice Chairman; Executive Director” in section catchline, and in text provisions relating to the functions of the Director of the Office of Personnel Management for provisions relating to the Chairman, Vice Chairman, and Executive Director of the United States Civil Service Commission.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2002 Amendment Pub. L. 107–296, title XIII, § 1305, Nov. 25, 2002, 116 Stat. 2289, provided that: “This subtitle [subtitle A (§§ 1301–1305) of title XIII of Pub. L. 107–296, enacting chapter 14 of this title, amending this section, and enacting provisions set out as a note under section 1401 of this title] shall take effect 180 days after the date of enactment of this Act [Nov. 25, 2002].”
+Effective Date of 1978 Amendment Amendment by Pub. L. 95–454 effective 90 days after Oct. 13, 1978, see section 907 of Pub. L. 95–454, set out as a note under section 1101 of this title.

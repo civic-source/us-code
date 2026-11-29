@@ -3,27 +3,28 @@ title: "Section 1104 - Recognition of Coast Guard personnel for excellence in ac
 usc_title: 14
 usc_section: "1104"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 1104"
-generated_at: "2026-11-23T21:25:35.395Z"
+generated_at: "2026-11-29T16:07:33.901Z"
 status: "active"
 ---
 
 # § 1104. Recognition of Coast Guard personnel for excellence in acquisition
 
-- **(a)** The Commandant shall maintain a program to recognize excellent performance by individuals and teams comprised of officers, members, and employees of the Coast Guard that contributed to the long-term success of a Coast Guard acquisition project or program.
-- **(b)** The program shall include—
+- **(a)** In General.— The Commandant shall maintain a program to recognize excellent performance by individuals and teams comprised of officers, members, and employees of the Coast Guard that contributed to the long-term success of a Coast Guard acquisition project or program.
+- **(b)** Elements.— The program shall include—
   - **(1)** specific award categories, criteria, and eligibility and manners of recognition;
   - **(2)** procedures for the nomination by personnel of the Coast Guard of individuals and teams comprised of officers, members, and employees of the Coast Guard for recognition under the program; and
   - **(3)** procedures for the evaluation of nominations for recognition under the program by one or more panels of individuals from the Government, academia, and the private sector who have such expertise and are appointed in such manner as the Commandant shall establish for the purposes of this program.
-- **(c)** As part of the program required by subsection (a), the Commandant, subject to the availability of appropriations, may award to any civilian employee recognized pursuant to the program a cash bonus to the extent that the performance of such individual so recognized warrants the award of such bonus.
-
-In General
-
-Elements
-
-Award of Cash Bonuses
+- **(c)** Award of Cash Bonuses.— As part of the program required by subsection (a), the Commandant, subject to the availability of appropriations, may award to any civilian employee recognized pursuant to the program a cash bonus to the extent that the performance of such individual so recognized warrants the award of such bonus.
 
 ## Source Credit
 
 *(Added [Pub. L. 111–281, title IV, § 402(a)](https://www.govinfo.gov/link/plaw/111/public/281), Oct. 15, 2010, [124 Stat. 2934](https://www.govinfo.gov/link/statute/124/2934), § 563; amended [Pub. L. 111–330, § 1(4)](https://www.govinfo.gov/link/plaw/111/public/330), Dec. 22, 2010, [124 Stat. 3569](https://www.govinfo.gov/link/statute/124/3569); [Pub. L. 114–328, div. A, title VIII, § 899(b)(1)(C)](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2333](https://www.govinfo.gov/link/statute/130/2333); renumbered § 1104, [Pub. L. 115–282, title I, § 108(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4208](https://www.govinfo.gov/link/statute/132/4208).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Pub. L. 115–282 renumbered section 563 of this title as this section. 2016—Subsec. (a). Pub. L. 114–328 substituted “The Commandant shall maintain” for “Not later than 180 days after the date of enactment of the Coast Guard Authorization Act of 2010, the Commandant shall commence implementation of”. 2010—Pub. L. 111–330 amended Pub. L. 111–281, § 402(a), which enacted this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2010 Amendment Pub. L. 111–330, § 1, Dec. 22, 2010, 124 Stat. 3569, provided that the amendment made by section 1(4) is effective with the enactment of Pub. L. 111–281.

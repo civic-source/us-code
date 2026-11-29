@@ -1,13 +1,17 @@
 ---
-title: "Section 44510 - Repealed. Pub. L. 118–63, title IV, § 401(a) , May 16, 2024 , 138 Stat. 1148 ]"
+title: "Section 44510 - Repealed. Pub. L. 118–63, title IV, § 401(a), May 16, 2024, 138 Stat. 1148]"
 usc_title: 49
 usc_section: "44510"
 chapter: 445
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 44510"
-generated_at: "2026-11-23T21:26:40.887Z"
+generated_at: "2026-11-29T16:08:31.252Z"
 status: "repealed"
 ---
 
-# [§ 44510. Repealed. Pub. L. 118–63, title IV, § 401(a) , May 16, 2024 , 138 Stat. 1148 ]
+# [§ 44510. Repealed. Pub. L. 118–63, title IV, § 401(a), May 16, 2024, 138 Stat. 1148]
 
+
+## Notes
+
+Section, Pub. L. 103–272, § 1(e), July 5, 1994, 108 Stat. 1181, related to airway science curriculum grants.

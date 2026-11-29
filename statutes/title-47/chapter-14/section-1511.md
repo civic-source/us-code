@@ -3,17 +3,22 @@ title: "Section 1511 - Rules of construction"
 usc_title: 47
 usc_section: "1511"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 1511"
-generated_at: "2026-11-23T21:26:36.109Z"
+generated_at: "2026-11-29T16:08:27.726Z"
 status: "active"
 ---
 
 # § 1511. Rules of construction
 
-- **(a)** Each range of frequencies described in this chapter shall be construed to be inclusive of the upper and lower frequencies in the range.
-- **(b)** Nothing in this chapter shall be construed to affect any requirement under section 156 of the National Telecommunications and Information Administration Organization Act ( 47 U.S.C. 921 note), as added by section 1062(a) of the National Defense Authorization Act for Fiscal Year 2000.
+- **(a)** Ranges of frequencies Each range of frequencies described in this chapter shall be construed to be inclusive of the upper and lower frequencies in the range.
+- **(b)** Assessment of electromagnetic spectrum reallocation Nothing in this chapter shall be construed to affect any requirement under section 156 of the National Telecommunications and Information Administration Organization Act (47 U.S.C. 921 note), as added by section 1062(a) of the National Defense Authorization Act for Fiscal Year 2000.
 
 ## Source Credit
 
 *([Pub. L. 115–141, div. P, title VI, § 621](https://www.govinfo.gov/link/plaw/115/public/141), Mar. 23, 2018, [132 Stat. 1115](https://www.govinfo.gov/link/statute/132/1115).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this title”, meaning title VI of div. P of Pub. L. 115–141, Mar. 23, 2018, 132 Stat. 1097, which is classified principally to this chapter. For complete classification of title VI to the Code, see Short Title note set out under section 1501 of this title and Tables. Section 156 of the National Telecommunications and Information Administration Organization Act, as added by section 1062(a) of the National Defense Authorization Act for Fiscal Year 2000, referred to in subsec. (b), is section 156 of title I of Pub. L. 102–538, as added by Pub. L. 106–65, div. A, title X, § 1062(a), Oct. 5, 1999, 113 Stat. 767, formerly set out as a note under section 921 of this title.

@@ -3,16 +3,16 @@ title: "Section 3606 - Report to Congress"
 usc_title: 33
 usc_section: "3606"
 chapter: 49
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 3606"
-generated_at: "2026-11-23T21:26:11.487Z"
+generated_at: "2026-11-29T16:08:06.820Z"
 status: "active"
 ---
 
 # § 3606. Report to Congress
 
-- **(a)** Not later than March 30, 2022 , and every 5 years thereafter, the Administrator shall prepare, and the President acting through the Council shall approve and transmit to Congress, a report on progress made in implementing this chapter.
-- **(b)** Each report required under subsection (a) shall include—
+- **(a)** Requirement Not later than March 30, 2022, and every 5 years thereafter, the Administrator shall prepare, and the President acting through the Council shall approve and transmit to Congress, a report on progress made in implementing this chapter.
+- **(b)** Contents Each report required under subsection (a) shall include—
   - **(1)** a description of activities carried out under this chapter and the System Plan;
   - **(2)** an evaluation of the effectiveness of the System, including an evaluation of progress made by the Council to achieve the goals identified under the System Plan;
   - **(3)** the identification of Federal and non-Federal assets as determined by the Council that have been integrated into the System, including assets essential to the gathering of required observation data variables necessary to meet the respective missions of Council agencies;
@@ -34,3 +34,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 111–11, title XII, § 12307](https://www.govinfo.gov/link/plaw/111/public/11), Mar. 30, 2009, [123 Stat. 1435](https://www.govinfo.gov/link/statute/123/1435); [Pub. L. 116–271, title I, § 105](https://www.govinfo.gov/link/plaw/116/public/271), Dec. 31, 2020, [134 Stat. 3339](https://www.govinfo.gov/link/statute/134/3339).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2020—Pub. L. 116–271 amended section generally. Prior to amendment, section required that no later than 2 years after March 30, 2009, and every 2 years thereafter, the Administrator was to prepare and the President acting through the Council was to approve and transmit to Congress a report on progress made in implementing this chapter.

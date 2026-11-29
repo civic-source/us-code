@@ -3,9 +3,9 @@ title: "Section 194a - Request by Congressional committees to officers or employ
 usc_title: 2
 usc_section: "194a"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 194a"
-generated_at: "2026-11-23T21:25:21.150Z"
+generated_at: "2026-11-29T16:07:19.732Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Upon the request of a committee of either House of Congress, a joint committee o
 ## Source Credit
 
 *([Pub. L. 92–352, title V, § 502](https://www.govinfo.gov/link/plaw/92/public/352), July 13, 1972, [86 Stat. 496](https://www.govinfo.gov/link/statute/86/496); [Pub. L. 93–126, § 17](https://www.govinfo.gov/link/plaw/93/public/126), Oct. 18, 1973, [87 Stat. 455](https://www.govinfo.gov/link/statute/87/455); [Pub. L. 105–277, div. G](https://www.govinfo.gov/link/plaw/105/public/277), subdiv. A, title XII, § 1225(g), title XIII, § 1335(n), Oct. 21, 1998, [112 Stat. 2681–775](https://www.govinfo.gov/link/statute/112/2681), 2681–789.)*
+
+## Notes
+
+Editorial Notes
+Amendments 1998—Pub. L. 105–277, § 1335(n), struck out “the United States Information Agency,” after “Department of State,”. Pub. L. 105–277, § 1225(g), struck out “the United States Arms Control and Disarmament Agency,” after “International Development,”. 1973—Pub. L. 93–126 substituted “or employee of” for “appointed by the President, by and with the advice and consent of the Senate, to a position in”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1998 Amendment Amendment by section 1225(g) of Pub. L. 105–277 effective Apr. 1, 1999, see section 1201 of Pub. L. 105–277, set out as an Effective Date note under section 6511 of Title 22, Foreign Relations and Intercourse. Amendment by section 1335(n) of Pub. L. 105–277 effective Oct. 1, 1999, see section 1301 of Pub. L. 105–277, set out as an Effective Date note under section 6531 of Title 22, Foreign Relations and Intercourse.

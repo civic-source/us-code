@@ -3,9 +3,9 @@ title: "Section 3182 - Fugitives from State or Territory to State, District, or 
 usc_title: 18
 usc_section: "3182"
 chapter: 209
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3182"
-generated_at: "2026-11-23T21:25:44.190Z"
+generated_at: "2026-11-29T16:07:41.326Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whenever the executive authority of any State or Territory demands any person as
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 822](https://www.govinfo.gov/link/statute/62/822); [Pub. L. 104–294, title VI, § 601(f)(9)](https://www.govinfo.gov/link/plaw/104/public/294), Oct. 11, 1996, [110 Stat. 3500](https://www.govinfo.gov/link/statute/110/3500).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 662 (R.S. § 5278). Last sentence as to costs and expenses to be paid by the demanding authority was incorporated in section 3195 of this title. Word “District” was inserted twice to make section equally applicable to fugitives found in the District of Columbia. “Thirty days” was substituted for “six months” since, in view of modern conditions, the smaller time is ample for the demanding authority to act. Minor changes were made in phraseology.
+Editorial Notes
+Amendments 1996—Pub. L. 104–294 inserted comma after “District” in section catchline and in two places in text.

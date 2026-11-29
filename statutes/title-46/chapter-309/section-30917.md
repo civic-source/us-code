@@ -3,9 +3,9 @@ title: "Section 30917 - Disposition of amounts recovered by the United States"
 usc_title: 46
 usc_section: "30917"
 chapter: 309
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 30917"
-generated_at: "2026-11-23T21:26:37.167Z"
+generated_at: "2026-11-29T16:08:27.057Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Amounts recovered in a civil action brought by the United States on a claim aris
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 30917 | 46 App.:751. | Mar. 9, 1920, ch. 95, § 11 , 41 Stat. 528 ; Pub. L. 97–31, § 12(25)(D) , Aug. 6, 1981 , 95 Stat. 155 . |
+| 30917 | 46 App.:751. | Mar. 9, 1920, ch. 95, § 11, 41 Stat. 528; Pub. L. 97–31, § 12(25)(D), Aug. 6, 1981, 95 Stat. 155. |
 
 
 Historical and Revision Notes
@@ -36,3 +36,7 @@ Aug. 6, 1981
 ## Source Credit
 
 *([Pub. L. 109–304, § 6(c)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1520](https://www.govinfo.gov/link/statute/120/1520).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 30917 46 App.:751. Mar. 9, 1920, ch. 95, § 11, 41 Stat. 528; Pub. L. 97–31, § 12(25)(D), Aug. 6, 1981, 95 Stat. 155. The words “or in connection with” and “with respect to which such cause of action arises” are omitted as unnecessary.

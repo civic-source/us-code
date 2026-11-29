@@ -3,9 +3,9 @@ title: "Section 7502 - Audit requirements; exemptions"
 usc_title: 31
 usc_section: "7502"
 chapter: 75
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 7502"
-generated_at: "2026-11-23T21:26:10.654Z"
+generated_at: "2026-11-29T16:08:05.076Z"
 status: "active"
 ---
 
@@ -24,8 +24,8 @@ status: "active"
   - **(3)** Every 2 years, the Director shall review the amount for requiring audits prescribed under paragraph (1)(A) and may adjust such dollar amount consistent with the purposes of this chapter, provided the Director does not make such adjustments below $300,000.
 - **(b)**
   - **(1)** Except as provided in paragraphs (2) and (3), audits conducted pursuant to this chapter shall be conducted annually.
-  - **(2)** A State or local government that is required by constitution or statute, in effect on January 1, 1987 , to undergo its audits less frequently than annually, is permitted to undergo its audits pursuant to this chapter biennially. Audits conducted biennially under the provisions of this paragraph shall cover both years within the biennial period.
-  - **(3)** Any nonprofit organization that had biennial audits for all biennial periods ending between July 1, 1992 , and January 1, 1995 , is permitted to undergo its audits pursuant to this chapter biennially. Audits conducted biennially under the provisions of this paragraph shall cover both years within the biennial period.
+  - **(2)** A State or local government that is required by constitution or statute, in effect on January 1, 1987, to undergo its audits less frequently than annually, is permitted to undergo its audits pursuant to this chapter biennially. Audits conducted biennially under the provisions of this paragraph shall cover both years within the biennial period.
+  - **(3)** Any nonprofit organization that had biennial audits for all biennial periods ending between July 1, 1992, and January 1, 1995, is permitted to undergo its audits pursuant to this chapter biennially. Audits conducted biennially under the provisions of this paragraph shall cover both years within the biennial period.
 - **(c)** Each audit conducted pursuant to subsection (a) shall be conducted by an independent auditor in accordance with generally accepted government auditing standards, except that, for the purposes of this chapter, performance audits shall not be required except as authorized by the Director.
 - **(d)** Each single audit conducted pursuant to subsection (a) for any fiscal year shall—
   - **(1)** cover the operations of the entire non-Federal entity; or
@@ -61,3 +61,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 98–502, § 2(a)](https://www.govinfo.gov/link/plaw/98/public/502), Oct. 19, 1984, [98 Stat. 2329](https://www.govinfo.gov/link/statute/98/2329); amended [Pub. L. 103–272, § 4(f)(1)(W)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1363](https://www.govinfo.gov/link/statute/108/1363); [Pub. L. 104–156, § 2](https://www.govinfo.gov/link/plaw/104/public/156), July 5, 1996, [110 Stat. 1399](https://www.govinfo.gov/link/statute/110/1399); [Pub. L. 116–103, § 5(a)(1)](https://www.govinfo.gov/link/plaw/116/public/103), Dec. 30, 2019, [133 Stat. 3270](https://www.govinfo.gov/link/statute/133/3270).)*
+
+## Notes
+
+Editorial Notes
+References in Text The effective date of the Single Audit Act Amendments of 1996, referred to in subsec. (h)(2)(A), is the effective date of Pub. L. 104–156, which is classified generally to this chapter. See section 7506 of this title.
+Amendments 2019—Subsec. (h). Pub. L. 116–103 inserted “in an electronic form in accordance with the data standards established under chapter 64 and” after “the reporting package,” in introductory provisions. 1996—Pub. L. 104–156 reenacted section catchline without change and amended text generally, substituting present provisions for similar provisions relating to audit requirements and exemptions from such requirements for State and local governments receiving Federal financial assistance of $100,000 or more in any fiscal year and requiring audits to be conducted annually in most instances, to cover entirety of government operations, for reports to be made on audits in specified time period, and for appropriate corrective action plans to be submitted to Federal officials for any material State or local noncompliance with Federal laws and regulations. 1994—Subsec. (b)(2). Pub. L. 103–272, § 4(f)(1)(W), substituted “October 19, 1984” for “the date of enactment of this chapter” in subpar. (A) and for “such date” in subpar. (B). Subsec. (d)(5), (6). Pub. L. 103–272, § 4(f)(1)(W)(iii), redesignated par. (6) as (5) and struck out former par. (5) which read as follows: “Each State or local government which, in any fiscal year of such government, receives directly from the Department of the Treasury a total of $25,000 or more under chapter 67 of this title (relating to general revenue sharing) and which is required to conduct an audit pursuant to this chapter for such fiscal year shall not have the option provided by paragraph (1)(A) for such fiscal year.” Subsec. (g). Pub. L. 103–272, § 4(f)(1)(W)(iv), substituted “section 3512(c)” for “section 3512(b)”.
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Governmental Affairs of Senate changed to Committee on Homeland Security and Governmental Affairs of Senate, effective Jan. 4, 2005, by Senate Resolution No. 445, One Hundred Eighth Congress, Oct. 9, 2004. Committee on Government Reform and Oversight of House of Representatives changed to Committee on Government Reform of House of Representatives by House Resolution No. 5, One Hundred Sixth Congress, Jan. 6, 1999. Committee on Government Reform of House of Representatives changed to Committee on Oversight and Government Reform of House of Representatives by House Resolution No. 6, One Hundred Tenth Congress, Jan. 5, 2007. Committee on Oversight and Government Reform of House of Representatives changed to Committee on Oversight and Reform of House of Representatives by House Resolution No. 6, One Hundred Sixteenth Congress, Jan. 9, 2019. Committee on Oversight and Reform of House of Representatives changed to Committee on Oversight and Accountability of House of Representatives by House Resolution No. 5, One Hundred Eighteenth Congress, Jan. 9, 2023.

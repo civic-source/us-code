@@ -3,20 +3,20 @@ title: "Section 6942 - Federal guidelines for plans"
 usc_title: 42
 usc_section: "6942"
 chapter: 82
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6942"
-generated_at: "2026-11-23T21:26:33.012Z"
+generated_at: "2026-11-29T16:08:23.417Z"
 status: "active"
 ---
 
 # § 6942. Federal guidelines for plans
 
-- **(a)** For purposes of encouraging and facilitating the development of regional planning for solid waste management, the Administrator, within one hundred and eighty days after October 21, 1976 , and after consultation with appropriate Federal, State, and local authorities, shall by regulation publish guidelines for the identification of those areas which have common solid waste management problems and are appropriate units for planning regional solid waste management services. Such guidelines shall consider—
+- **(a)** Guidelines for identification of regions For purposes of encouraging and facilitating the development of regional planning for solid waste management, the Administrator, within one hundred and eighty days after October 21, 1976, and after consultation with appropriate Federal, State, and local authorities, shall by regulation publish guidelines for the identification of those areas which have common solid waste management problems and are appropriate units for planning regional solid waste management services. Such guidelines shall consider—
   - **(1)** the size and location of areas which should be included,
   - **(2)** the volume of solid waste which should be included, and
   - **(3)** the available means of coordinating regional planning with other related regional planning and for coordination of such regional planning into the State plan.
-- **(b)** Not later than eighteen months after October 21, 1976 , and after notice and hearing, the Administrator shall, after consultation with appropriate Federal, State, and local authorities, promulgate regulations containing guidelines to assist in the development and implementation of State solid waste management plans (hereinafter in this chapter referred to as “State plans”). The guidelines shall contain methods for achieving the objectives specified in section 6941 of this title . Such guidelines shall be reviewed from time to time, but not less frequently than every three years, and revised as may be appropriate.
-- **(c)** The guidelines promulgated under subsection (b) shall consider—
+- **(b)** Guidelines for State plans Not later than eighteen months after October 21, 1976, and after notice and hearing, the Administrator shall, after consultation with appropriate Federal, State, and local authorities, promulgate regulations containing guidelines to assist in the development and implementation of State solid waste management plans (hereinafter in this chapter referred to as “State plans”). The guidelines shall contain methods for achieving the objectives specified in section 6941 of this title. Such guidelines shall be reviewed from time to time, but not less frequently than every three years, and revised as may be appropriate.
+- **(c)** Considerations for State plan guidelines The guidelines promulgated under subsection (b) shall consider—
   - **(1)** the varying regional, geologic, hydrologic, climatic, and other circumstances under which different solid waste practices are required in order to insure the reasonable protection of the quality of the ground and surface waters from leachate contamination, the reasonable protection of the quality of the surface waters from surface runoff contamination, and the reasonable protection of ambient air quality;
   - **(2)** characteristics and conditions of collection, storage, processing, and disposal operating methods, techniques and practices, and location of facilities where such operating methods, techniques, and practices are conducted, taking into account the nature of the material to be disposed;
   - **(3)** methods for closing or upgrading open dumps for purposes of eliminating potential health hazards;
@@ -32,3 +32,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 89–272, title II, § 4002](https://www.govinfo.gov/link/plaw/89/public/272), as added [Pub. L. 94–580, § 2](https://www.govinfo.gov/link/plaw/94/public/580), Oct. 21, 1976, [90 Stat. 2813](https://www.govinfo.gov/link/statute/90/2813); amended [Pub. L. 96–482, § 32(c)](https://www.govinfo.gov/link/plaw/96/public/482), Oct. 21, 1980, [94 Stat. 2353](https://www.govinfo.gov/link/statute/94/2353).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1980—Subsec. (c)(11). Pub. L. 96–482 required State plan guidelines to consider energy and energy resources recovered from solid waste as well as methods for conserving such materials and energy.
+Executive Documents
+Transfer of Functions For transfer of certain enforcement functions of Administrator or other official of Environmental Protection Agency under this chapter to Federal Inspector, Office of Federal Inspector for the Alaska Natural Gas Transportation System, and subsequent transfer to Secretary of Energy, then to Federal Coordinator for Alaska Natural Gas Transportation Projects, see note set out under section 6903 of this title.

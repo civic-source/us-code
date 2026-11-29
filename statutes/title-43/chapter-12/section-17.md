@@ -3,17 +3,17 @@ title: "Section 17 - Lakehaven, Washington, Water Reclamation and Reuse Project"
 usc_title: 43
 usc_section: "17"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 17"
-generated_at: "2026-11-23T21:26:19.765Z"
+generated_at: "2026-11-29T16:08:13.677Z"
 status: "active"
 ---
 
 # § 390h–17. Lakehaven, Washington, Water Reclamation and Reuse Project
 
-- **(a)** The Secretary, in cooperation with the Lakehaven Utility District, Washington, is authorized to participate in the design, planning, and construction of, and land acquisition for, a project to reclaim and reuse wastewater, including degraded groundwaters, within and outside of the service area of the Lakehaven Utility District.
-- **(b)** The Federal share of the cost of the project authorized by this section shall not exceed 25 percent of the total cost of the project.
-- **(c)** The Secretary shall not provide funds for the operation and maintenance of the project authorized by this section.
+- **(a)** Authorization The Secretary, in cooperation with the Lakehaven Utility District, Washington, is authorized to participate in the design, planning, and construction of, and land acquisition for, a project to reclaim and reuse wastewater, including degraded groundwaters, within and outside of the service area of the Lakehaven Utility District.
+- **(b)** Cost share The Federal share of the cost of the project authorized by this section shall not exceed 25 percent of the total cost of the project.
+- **(c)** Limitation The Secretary shall not provide funds for the operation and maintenance of the project authorized by this section.
 
 ## Source Credit
 

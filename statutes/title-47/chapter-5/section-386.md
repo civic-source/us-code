@@ -3,9 +3,9 @@ title: "Section 386 - Forfeitures"
 usc_title: 47
 usc_section: "386"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 386"
-generated_at: "2026-11-23T21:26:36.013Z"
+generated_at: "2026-11-29T16:08:27.656Z"
 status: "active"
 ---
 
@@ -19,3 +19,10 @@ The following forfeitures shall apply to this part in addition to penalties and 
 ## Source Credit
 
 *(June 19, 1934, ch. 652, title III, § 386, as added Aug. 6, 1956, ch. 973, § 1, [70 Stat. 1048](https://www.govinfo.gov/link/statute/70/1048); amended [Pub. L. 101–239, title III, § 3002(h)](https://www.govinfo.gov/link/plaw/101/public/239), Dec. 19, 1989, [103 Stat. 2131](https://www.govinfo.gov/link/statute/103/2131); [Pub. L. 103–414, title III, § 303(a)(20)(F)](https://www.govinfo.gov/link/plaw/103/public/414), Oct. 25, 1994, [108 Stat. 4295](https://www.govinfo.gov/link/statute/108/4295).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Pub. L. 103–414 inserted section catchline. 1989—Subsec. (a). Pub. L. 101–239, § 3002(h)(1), substituted “$5,000” for “$500”. Subsec. (b). Pub. L. 101–239, § 3002(h)(2), substituted “$1,000” for “$100”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Mar. 1, 1957, see section 4 of act Aug. 6, 1956, set out as a note under section 381 of this title.

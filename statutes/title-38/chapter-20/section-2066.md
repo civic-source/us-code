@@ -3,15 +3,15 @@ title: "Section 2066 - Advisory Committee on Homeless Veterans"
 usc_title: 38
 usc_section: "2066"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 2066"
-generated_at: "2026-11-23T21:26:16.693Z"
+generated_at: "2026-11-29T16:08:10.855Z"
 status: "active"
 ---
 
 # § 2066. Advisory Committee on Homeless Veterans
 
-- **(a)**
+- **(a)** Establishment.—
   - **(1)** There is established in the Department the Advisory Committee on Homeless Veterans (hereinafter in this section referred to as the “Committee”).
   - **(2)** The Committee shall consist of not more than 15 members appointed by the Secretary from among the following:
     - **(A)** Veterans service organizations.
@@ -35,7 +35,7 @@ status: "active"
   - **(4)**
     - **(A)** The Secretary shall determine the terms of service and allowances of the members of the Committee, except that a term of service may not exceed three years. The Secretary may reappoint any member for additional terms of service.
     - **(B)** Members of the Committee shall serve without pay. Members may receive travel expenses, including per diem in lieu of subsistence for travel in connection with their duties as members of the Committee.
-- **(b)**
+- **(b)** Duties.—
   - **(1)** The Secretary shall consult with and seek the advice of the Committee on a regular basis with respect to the provision by the Department of benefits and services to homeless veterans.
   - **(2)** In providing advice to the Secretary under this subsection, the Committee shall—
     - **(A)** assemble and review information relating to the needs of homeless veterans;
@@ -47,11 +47,11 @@ status: "active"
     - **(C)** identify gaps in existing information systems on homeless veterans, both within and outside the Department, and provide recommendations about redressing problems in data collection;
     - **(D)** identify barriers under existing laws and policies to effective coordination by the Department with other Federal agencies and with State and local agencies addressing homeless populations;
     - **(E)** identify opportunities for increased liaison by the Department with nongovernmental organizations and individual groups providing services to homeless populations;
-    - **(F)** with appropriate officials of the Department designated by the Secretary, participate with the Interagency Council on the Homeless under title II of the McKinney-Vento Homeless Assistance Act ( 42 U.S.C. 11311 et seq.);
+    - **(F)** with appropriate officials of the Department designated by the Secretary, participate with the Interagency Council on the Homeless under title II of the McKinney-Vento Homeless Assistance Act (42 U.S.C. 11311 et seq.);
     - **(G)** recommend appropriate funding levels for specialized programs for homeless veterans provided or funded by the Department;
     - **(H)** recommend appropriate placement options for veterans who, because of advanced age, frailty, or severe mental illness, may not be appropriate candidates for vocational rehabilitation or independent living; and
     - **(I)** perform such other functions as the Secretary may direct.
-- **(c)**
+- **(c)** Reports.—
   - **(1)** Not later than March 31 of each year, the Committee shall submit to the Secretary a report on the programs and activities of the Department that relate to homeless veterans. Each such report shall include—
     - **(A)** an assessment of the needs of homeless veterans;
     - **(B)** a review of the programs and activities of the Department designed to meet such needs;
@@ -60,16 +60,16 @@ status: "active"
   - **(2)** Not later than 90 days after the receipt of a report under paragraph (1), the Secretary shall transmit to the Committees on Veterans’ Affairs of the Senate and House of Representatives a copy of the report, together with any comments and recommendations concerning the report that the Secretary considers appropriate.
   - **(3)** The Committee may also submit to the Secretary such other reports and recommendations as the Committee considers appropriate.
   - **(4)** The Secretary shall submit with each annual report submitted to the Congress pursuant to section 529 of this title a summary of all reports and recommendations of the Committee submitted to the Secretary since the previous annual report of the Secretary submitted pursuant to that section.
-- **(d)** The Committee shall cease to exist December 11, 2026 .
-
-Establishment
-
-Duties
-
-Reports
-
-Termination
+- **(d)** Termination.— The Committee shall cease to exist December 11, 2026.
 
 ## Source Credit
 
 *(Added [Pub. L. 107–95, § 5(a)(1)](https://www.govinfo.gov/link/plaw/107/public/95), Dec. 21, 2001, [115 Stat. 916](https://www.govinfo.gov/link/statute/115/916); amended [Pub. L. 109–444, § 2(e)](https://www.govinfo.gov/link/plaw/109/public/444), Dec. 21, 2006, [120 Stat. 3304](https://www.govinfo.gov/link/statute/120/3304); [Pub. L. 109–461, title VII, § 709](https://www.govinfo.gov/link/plaw/109/public/461), title X, § 1006(b), Dec. 22, 2006, [120 Stat. 3441](https://www.govinfo.gov/link/statute/120/3441), 3468; [Pub. L. 112–37, § 10(f)](https://www.govinfo.gov/link/plaw/112/public/37), Oct. 5, 2011, [125 Stat. 397](https://www.govinfo.gov/link/statute/125/397); [Pub. L. 112–191, title II, § 206](https://www.govinfo.gov/link/plaw/112/public/191), Oct. 5, 2012, [126 Stat. 1439](https://www.govinfo.gov/link/statute/126/1439); [Pub. L. 113–59, § 11](https://www.govinfo.gov/link/plaw/113/public/59), Dec. 20, 2013, [127 Stat. 663](https://www.govinfo.gov/link/statute/127/663); [Pub. L. 113–175, title II, § 208](https://www.govinfo.gov/link/plaw/113/public/175), Sept. 26, 2014, [128 Stat. 1904](https://www.govinfo.gov/link/statute/128/1904); [Pub. L. 114–58, title III, § 306](https://www.govinfo.gov/link/plaw/114/public/58), Sept. 30, 2015, [129 Stat. 534](https://www.govinfo.gov/link/statute/129/534); [Pub. L. 114–228, title III, § 307](https://www.govinfo.gov/link/plaw/114/public/228), Sept. 29, 2016, [130 Stat. 939](https://www.govinfo.gov/link/statute/130/939); [Pub. L. 115–62, title III, § 306](https://www.govinfo.gov/link/plaw/115/public/62), Sept. 29, 2017, [131 Stat. 1163](https://www.govinfo.gov/link/statute/131/1163); [Pub. L. 115–251, title I, § 147](https://www.govinfo.gov/link/plaw/115/public/251), Sept. 29, 2018, [132 Stat. 3170](https://www.govinfo.gov/link/statute/132/3170); [Pub. L. 117–180, div. E, title III, § 306](https://www.govinfo.gov/link/plaw/117/public/180), Sept. 30, 2022, [136 Stat. 2138](https://www.govinfo.gov/link/statute/136/2138); [Pub. L. 119–103, div. D, title III, § 4306](https://www.govinfo.gov/link/plaw/119/public/103), Sept. 2, 2026, [140 Stat. 1008](https://www.govinfo.gov/link/statute/140/1008).)*
+
+## Notes
+
+Editorial Notes
+References in Text The McKinney-Vento Homeless Assistance Act, referred to in subsec. (b)(3)(F), is Pub. L. 100–77, July 22, 1987, 101 Stat. 482. Title II of the Act is classified generally to subchapter II (§ 11311 et seq.) of chapter 119 of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see Short Title note set out under section 11301 of Title 42 and Tables.
+Amendments 2026—Subsec. (d). Pub. L. 119–103 substituted “December 11, 2026” for “September 30, 2026”. 2022—Subsec. (d). Pub. L. 117–180 substituted “September 30, 2026” for “September 30, 2022”. 2018—Subsec. (d). Pub. L. 115–251 substituted “September 30, 2022” for “September 30, 2018”. 2017—Subsec. (d). Pub. L. 115–62 substituted “September 30, 2018” for “December 31, 2017”. 2016—Subsec. (d). Pub. L. 114–228 substituted “December 31, 2017” for “December 31, 2016”. 2015—Subsec. (d). Pub. L. 114–58 substituted “December 31, 2016” for “December 31, 2015”. 2014—Subsec. (d). Pub. L. 113–175 substituted “December 31, 2015” for “December 31, 2014”. 2013—Subsec. (d). Pub. L. 113–59 substituted “December 31, 2014” for “December 31, 2013”. 2012—Subsec. (d). Pub. L. 112–191 substituted “December 31, 2013” for “December 31, 2012”. 2011—Subsec. (d). Pub. L. 112–37 substituted “December 31, 2012” for “December 30, 2011”. 2006—Subsec. (a)(3)(E) to (G). Pub. L. 109–461, § 709(a), added subpars. (E) to (G). Subsec. (d). Pub. L. 109–461, § 1006(b), provided that as of the enactment of Pub. L. 109–461, the amendments made by Pub. L. 109–444 were deemed for all purposes not to have taken effect and that Pub. L. 109–444 ceased to be in effect. See Amendment notes below and section 1006(b) of Pub. L. 109–461, set out as a Coordination of Provisions With Pub. L. 109–444 note under section 101 of this title. Pub. L. 109–461, § 709(b), substituted “December 30, 2011” for “December 31, 2006”. Pub. L. 109–444, which substituted “December 31, 2007” for “December 31, 2006”, was terminated by Pub. L. 109–461, § 1006(b). See Amendment notes above.
+Statutory Notes and Related Subsidiaries
+Change of Name Interagency Council on the Homeless changed to United States Interagency Council on Homelessness by Pub. L. 108–199, div. G, title II, § 216, Jan. 23, 2004, 118 Stat. 394.

@@ -3,9 +3,9 @@ title: "Section 9301 - Congressional findings and declaration of policy"
 usc_title: 42
 usc_section: "9301"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 9301"
-generated_at: "2026-11-23T21:26:33.235Z"
+generated_at: "2026-11-29T16:08:23.634Z"
 status: "active"
 ---
 
@@ -35,3 +35,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 96–386, § 2](https://www.govinfo.gov/link/plaw/96/public/386), Oct. 7, 1980, [94 Stat. 1539](https://www.govinfo.gov/link/statute/94/1539).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 96–386, § 1, Oct. 7, 1980, 94 Stat. 1539, provided: “That this Act [enacting this chapter] may be cited as the ‘Magnetic Fusion Energy Engineering Act of 1980’.”

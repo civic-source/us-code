@@ -3,16 +3,16 @@ title: "Section 3552 - Definitions"
 usc_title: 44
 usc_section: "3552"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 3552"
-generated_at: "2026-11-23T21:26:18.434Z"
+generated_at: "2026-11-29T16:08:14.173Z"
 status: "active"
 ---
 
 # § 3552. Definitions
 
-- **(a)** Except as provided under subsection (b), the definitions under section 3502 shall apply to this subchapter.
-- **(b)** As used in this subchapter:
+- **(a)** In General.— Except as provided under subsection (b), the definitions under section 3502 shall apply to this subchapter.
+- **(b)** Additional Definitions.— As used in this subchapter:
   - **(1)** The term “binding operational directive” means a compulsory direction to an agency that—
     - **(A)** is for purposes of safeguarding Federal information and information systems from a known or reasonably suspected information security threat, vulnerability, or risk;
     - **(B)** shall be in accordance with policies, principles, standards, and guidelines issued by the Director; and
@@ -24,8 +24,8 @@ status: "active"
     - **(A)** integrity, which means guarding against improper information modification or destruction, and includes ensuring information nonrepudiation and authenticity;
     - **(B)** confidentiality, which means preserving authorized restrictions on access and disclosure, including means for protecting personal privacy and proprietary information; and
     - **(C)** availability, which means ensuring timely and reliable access to and use of information.
-  - **(4)** The term “information technology” has the meaning given that term in section 11101 of title 40 .
-  - **(5)** The term “intelligence community” has the meaning given that term in section 3(4) of the National Security Act of 1947 ( 50 U.S.C. 3003(4) ).
+  - **(4)** The term “information technology” has the meaning given that term in section 11101 of title 40.
+  - **(5)** The term “intelligence community” has the meaning given that term in section 3(4) of the National Security Act of 1947 (50 U.S.C. 3003(4)).
   - **(6)**
     - **(A)** The term “national security system” means any information system (including any telecommunications system) used or operated by an agency or by a contractor of an agency, or other organization on behalf of an agency—
       - **(i)** the function, operation, or use of which—
@@ -38,10 +38,11 @@ status: "active"
     - **(B)** Subparagraph (A)(i)(V) does not include a system that is to be used for routine administrative and business applications (including payroll, finance, logistics, and personnel management applications).
   - **(7)** The term “Secretary” means the Secretary of Homeland Security.
 
-In General
-
-Additional Definitions
-
 ## Source Credit
 
 *(Added [Pub. L. 113–283, § 2(a)](https://www.govinfo.gov/link/plaw/113/public/283), Dec. 18, 2014, [128 Stat. 3074](https://www.govinfo.gov/link/statute/128/3074).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to this section were contained in sections 3532 and 3542 of this title prior to repeal by Pub. L. 113–283.

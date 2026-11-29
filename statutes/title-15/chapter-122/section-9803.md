@@ -3,16 +3,16 @@ title: "Section 9803 - Responsibilities of the Assistant Secretary of Commerce f
 usc_title: 15
 usc_section: "9803"
 chapter: 122
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 9803"
-generated_at: "2026-11-23T21:25:40.156Z"
+generated_at: "2026-11-29T16:07:38.601Z"
 status: "active"
 ---
 
 # § 9803. Responsibilities of the Assistant Secretary of Commerce for Travel and Tourism
 
-- **(a)** The Assistant Secretary of Commerce for Travel and Tourism (referred to in this section as the “Assistant Secretary”) shall—
-  - **(1)** after consultation with the travel and tourism industry, work with the Travel Promotion Committee and the United States Travel and Tourism Advisory Board to establish an annual goal, consistent with the goals of the travel and tourism strategy developed pursuant to section 9804(1) of this title , for—
+- **(a)** Visitation goals The Assistant Secretary of Commerce for Travel and Tourism (referred to in this section as the “Assistant Secretary”) shall—
+  - **(1)** after consultation with the travel and tourism industry, work with the Travel Promotion Committee and the United States Travel and Tourism Advisory Board to establish an annual goal, consistent with the goals of the travel and tourism strategy developed pursuant to section 9804(1) of this title, for—
     - **(A)** the number of international visitors to the United States; and
     - **(B)** the value of travel and tourism commerce;
   - **(2)** develop recommendations for achieving the annual goals established pursuant to paragraph (1);
@@ -29,40 +29,45 @@ status: "active"
     - **(A)** the Committee on Commerce, Science, and Transportation of the Senate;
     - **(B)** the Committee on Energy and Commerce of the House of Representatives; and
     - **(C)** the public through a publicly accessible website.
-- **(b)** The Assistant Secretary, to the extent feasible, shall—
+- **(b)** Domestic travel and tourism The Assistant Secretary, to the extent feasible, shall—
   - **(1)** evaluate, on an ongoing basis, domestic policy options for supporting competitiveness with respect to the strengths, weaknesses, and growth of the domestic travel industry;
   - **(2)** develop recommendations and goals to support and enhance domestic tourism, separated by business and leisure;
   - **(3)** engage public and private stakeholders to support domestic tourism; and
   - **(4)** identify locations and events in the United States that are important to music tourism and facilitate and promote domestic travel and tourism to those locations and events.
-- **(c)** The Assistant Secretary shall—
+- **(c)** Workforce The Assistant Secretary shall—
   - **(1)** consult with the Secretary of Labor to develop strategies and best practices for improving the timeliness and reliability of travel and tourism workforce data;
   - **(2)** work with the Secretary of Labor and the Bureau of Economic Analysis to improve travel and tourism industry data;
   - **(3)** provide recommendations for policy enhancements and efficiencies; and
   - **(4)** provide policy recommendations regarding the gig economy as it relates to travel and tourism.
-- **(d)** The Assistant Secretary, in coordination with relevant Federal agencies, shall strive to increase and facilitate international business and leisure travel to the United States and ensure competitiveness by—
+- **(d)** Facilitation of international business and leisure travel The Assistant Secretary, in coordination with relevant Federal agencies, shall strive to increase and facilitate international business and leisure travel to the United States and ensure competitiveness by—
   - **(1)** facilitating large meetings, incentives, conferences, and exhibitions in the United States;
   - **(2)** emphasizing rural and other destinations in the United States that are rich in cultural heritage or ecological tourism, among other uniquely American destinations, as locations for hosting international meetings, incentives, conferences, and exhibitions;
   - **(3)** facilitating and promoting international travel and tourism to sports and recreation events and activities in the United States; and
   - **(4)** identifying locations and events in the United States that are important to music tourism and facilitating and promoting international travel and tourism to those locations and events.
-- **(e)**
-  - **(1)** Not later than 1 year after amounts are appropriated to the Department of Commerce to accomplish the purposes of this section, the Assistant Secretary, in consultation with the entities referred to in subsection (a)(3), shall develop recovery strategies for the travel and tourism industry in response to the economic impacts of the COVID–19 pandemic and in anticipation of other unpredictable catastrophic events that would significantly affect the travel and tourism industry, such as hurricanes, floods, tsunamis, tornadoes, wildfires, terrorist attacks, and pandemics.
-  - **(2)** In developing the recovery strategies under paragraph (1), the Assistant Secretary shall conduct cost-benefit analyses that take into account the health and economic effects of public health mitigation measures on the travel and tourism industry.
-- **(f)**
-  - **(1)** The Assistant Secretary, subject to the availability of appropriations, shall produce an annual forecasting report on the travel and tourism industry, which shall include current and anticipated—
+- **(e)** Recovery strategies
+  - **(1)** In general Not later than 1 year after amounts are appropriated to the Department of Commerce to accomplish the purposes of this section, the Assistant Secretary, in consultation with the entities referred to in subsection (a)(3), shall develop recovery strategies for the travel and tourism industry in response to the economic impacts of the COVID–19 pandemic and in anticipation of other unpredictable catastrophic events that would significantly affect the travel and tourism industry, such as hurricanes, floods, tsunamis, tornadoes, wildfires, terrorist attacks, and pandemics.
+  - **(2)** Cost-benefit analysis In developing the recovery strategies under paragraph (1), the Assistant Secretary shall conduct cost-benefit analyses that take into account the health and economic effects of public health mitigation measures on the travel and tourism industry.
+- **(f)** Reporting requirements
+  - **(1)** Assistant Secretary The Assistant Secretary, subject to the availability of appropriations, shall produce an annual forecasting report on the travel and tourism industry, which shall include current and anticipated—
     - **(A)** domestic employment needs;
     - **(B)** international inbound volume and spending, taking into account the lasting effects of the COVID–19 public health emergency and the impact of the recovery strategy implemented pursuant to subsection (e)(1); and
     - **(C)** domestic volume and spending, including Federal and State public land travel and tourism data.
-  - **(2)** The Director of the Bureau of Economic Analysis, subject to the availability of appropriations and to the extent feasible, should make quarterly updates to the Travel and Tourism Satellite Accounts, including—
+  - **(2)** Bureau of Economic Analysis The Director of the Bureau of Economic Analysis, subject to the availability of appropriations and to the extent feasible, should make quarterly updates to the Travel and Tourism Satellite Accounts, including—
     - **(A)** State-level travel and tourism spending data;
     - **(B)** travel and tourism workforce data for full-time and part-time employment; and
     - **(C)** Federal and State public lands outdoor recreational activity and tourism spending data.
-  - **(3)** The Director of the National Travel and Tourism Office—
+  - **(3)** National Travel and Tourism Office The Director of the National Travel and Tourism Office—
     - **(A)** in partnership with the Bureau of Economic Analysis and other relevant Federal agencies, shall provide a monthly report on international arrival and spending data to—
       - **(i)** the Travel and Tourism Advisory Board; and
       - **(ii)** the public through a publicly accessible website; and
     - **(B)** shall include questions in the Survey of International Air Travelers regarding wait-times, visits to public lands, and State data, to the extent applicable.
-  - **(4)** Not later than 1 year after October 9, 2026 , and every 2 years thereafter, the Assistant Secretary shall submit to the Committee on Commerce, Science, and Transportation of the Senate and the Committee on Energy and Commerce of the House of Representatives a report of activities, findings, achievements, and vulnerabilities relating to the goals described in subsections (a) through (d).
+  - **(4)** Report on goals relating to domestic and international travel Not later than 1 year after October 9, 2026, and every 2 years thereafter, the Assistant Secretary shall submit to the Committee on Commerce, Science, and Transportation of the Senate and the Committee on Energy and Commerce of the House of Representatives a report of activities, findings, achievements, and vulnerabilities relating to the goals described in subsections (a) through (d).
 
 ## Source Credit
 
-*([Pub. L. 117–328, div. BB, title VI, § 605](https://www.govinfo.gov/link/plaw/117/public/328), Dec. 29, 2022, [136 Stat. 5567](https://www.govinfo.gov/link/statute/136/5567); [Pub. L. 119–121, § 2(a)](https://www.govinfo.gov/link/plaw/119/public/121) –(c), Oct. 9, 2026, [140 Stat. 1067](https://www.govinfo.gov/link/statute/140/1067), 1068.)*
+*([Pub. L. 117–328, div. BB, title VI, § 605](https://www.govinfo.gov/link/plaw/117/public/328), Dec. 29, 2022, [136 Stat. 5567](https://www.govinfo.gov/link/statute/136/5567); [Pub. L. 119–121, § 2(a)](https://www.govinfo.gov/link/plaw/119/public/121)–(c), Oct. 9, 2026, [140 Stat. 1067](https://www.govinfo.gov/link/statute/140/1067), 1068.)*
+
+## Notes
+
+Editorial Notes
+Amendments 2026—Subsec. (b)(4). Pub. L. 119–121, § 2(a), added par. (4). Subsec. (d). Pub. L. 119–121, § 2(b), added subsec. (d) and struck out former subsec. (d) which related to ways to increase and facilitate international business travel to the United States. Subsec. (f)(4). Pub. L. 119–121, § 2(c), added par. (4).

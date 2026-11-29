@@ -3,9 +3,9 @@ title: "Section 7321 - Committee on Care of Severely Chronically Mentally Ill Ve
 usc_title: 38
 usc_section: "7321"
 chapter: 73
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7321"
-generated_at: "2026-11-23T21:26:16.854Z"
+generated_at: "2026-11-29T16:08:11.076Z"
 status: "active"
 ---
 
@@ -25,7 +25,7 @@ status: "active"
     - **(C)** regarding research needs and priorities relevant to the care of such veterans; and
     - **(D)** regarding the appropriate allocation of resources for all such activities.
 - **(d)**
-  - **(1)** Not later than April 1, 1997 , the Secretary shall submit to the Committees on Veterans’ Affairs of the Senate and House of Representatives a report on the implementation of this section. The report shall include the following:
+  - **(1)** Not later than April 1, 1997, the Secretary shall submit to the Committees on Veterans’ Affairs of the Senate and House of Representatives a report on the implementation of this section. The report shall include the following:
     - **(A)** A list of the members of the committee.
     - **(B)** The assessment of the Under Secretary for Health, after review of the initial findings of the committee, regarding the capability of the Veterans Health Administration, on a systemwide and facility-by-facility basis, to meet effectively the treatment and rehabilitation needs of severely chronically mentally ill veterans who are eligible for Department care.
     - **(C)** The plans of the committee for further assessments.
@@ -36,3 +36,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 104–262, title III, § 335(a)](https://www.govinfo.gov/link/plaw/104/public/262), Oct. 9, 1996, [110 Stat. 3204](https://www.govinfo.gov/link/statute/110/3204); amended [Pub. L. 106–419, title IV, § 402(f)](https://www.govinfo.gov/link/plaw/106/public/419), Nov. 1, 2000, [114 Stat. 1863](https://www.govinfo.gov/link/statute/114/1863); [Pub. L. 108–170, title IV, § 405(c)](https://www.govinfo.gov/link/plaw/108/public/170), Dec. 6, 2003, [117 Stat. 2063](https://www.govinfo.gov/link/statute/117/2063); [Pub. L. 110–387, title VIII, § 807](https://www.govinfo.gov/link/plaw/110/public/387), Oct. 10, 2008, [122 Stat. 4141](https://www.govinfo.gov/link/statute/122/4141).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2008—Subsec. (d)(2). Pub. L. 110–387 substituted “through 2012” for “through 2008”. 2003—Subsec. (d)(2). Pub. L. 108–170 substituted “June 1 of each year through 2008” for “February 1, 1998, and February 1 of each of the six following years”. 2000—Subsec. (d)(2). Pub. L. 106–419, substituted “six following years” for “three following years”.

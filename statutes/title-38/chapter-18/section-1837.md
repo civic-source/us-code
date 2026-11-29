@@ -3,9 +3,9 @@ title: "Section 1837 - Duration of health care and benefits provided"
 usc_title: 38
 usc_section: "1837"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 1837"
-generated_at: "2026-11-23T21:26:16.669Z"
+generated_at: "2026-11-29T16:08:10.820Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 The Secretary shall provide a covered child with health care and benefits under this chapter—
 
-  - **(1)** for the duration of the life of the child; and
-  - **(2)** notwithstanding any death of a parent of the child that precedes the death of the child.
+- **(1)** for the duration of the life of the child; and
+- **(2)** notwithstanding any death of a parent of the child that precedes the death of the child.
 
 ## Source Credit
 

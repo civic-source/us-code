@@ -3,15 +3,15 @@ title: "Section 18938 - Sustainable chemistry research and education"
 usc_title: 42
 usc_section: "18938"
 chapter: 163
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 18938"
-generated_at: "2026-11-23T21:26:33.857Z"
+generated_at: "2026-11-29T16:08:24.124Z"
 status: "active"
 ---
 
 # § 18938. Sustainable chemistry research and education
 
-In accordance with section 9303 of title 15 , the Director shall carry out activities in support of sustainable chemistry, including coordinating and partnering with academia, industry, nonprofit organizations, and other entities in activities to support clean, safe, and economic alternatives, technologies, and methodologies to traditional chemical products and processes.
+In accordance with section 9303 of title 15, the Director shall carry out activities in support of sustainable chemistry, including coordinating and partnering with academia, industry, nonprofit organizations, and other entities in activities to support clean, safe, and economic alternatives, technologies, and methodologies to traditional chemical products and processes.
 
 
 ## Source Credit

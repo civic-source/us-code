@@ -3,15 +3,15 @@ title: "Section 7846 - Other general assurances"
 usc_title: 20
 usc_section: "7846"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 7846"
-generated_at: "2026-11-23T21:25:47.616Z"
+generated_at: "2026-11-29T16:07:44.702Z"
 status: "active"
 ---
 
 # § 7846. Other general assurances
 
-- **(a)** Any applicant, other than a State educational agency that submits a plan or application under this chapter, shall have on file with the State educational agency a single set of assurances, applicable to each program for which a plan or application is submitted, that provides that—
+- **(a)** Assurances Any applicant, other than a State educational agency that submits a plan or application under this chapter, shall have on file with the State educational agency a single set of assurances, applicable to each program for which a plan or application is submitted, that provides that—
   - **(1)** each such program will be administered in accordance with all applicable statutes, regulations, program plans, and applications;
   - **(2)**
     - **(A)** the control of funds provided under each such program and title to property acquired with program funds will be in a public agency or in a 1 1 So in original. Probably should be “an”. eligible private agency, institution, organization, or Indian tribe, if the law authorizing the program provides for assistance to those entities; and
@@ -25,8 +25,17 @@ status: "active"
     - **(A)** submit such reports to the State educational agency (which shall make the reports available to the Governor) and the Secretary as the State educational agency and Secretary may require to enable the State educational agency and the Secretary to perform their duties under each such program; and
     - **(B)** maintain such records, provide such information, and afford such access to the records as the State educational agency (after consultation with the Governor) or the Secretary may reasonably require to carry out the State educational agency’s or the Secretary’s duties; and
   - **(7)** before the application was submitted, the applicant afforded a reasonable opportunity for public comment on the application and considered such comment.
-- **(b)** Section 442 of the General Education Provisions Act [ 20 U.S.C. 1232e ] shall not apply to programs under this chapter.
+- **(b)** GEPA provision Section 442 of the General Education Provisions Act [20 U.S.C. 1232e] shall not apply to programs under this chapter.
 
 ## Source Credit
 
 *([Pub. L. 89–10, title VIII, § 8306](https://www.govinfo.gov/link/plaw/89/public/10), formerly title IX, § 9306, as added [Pub. L. 107–110, title IX, § 901](https://www.govinfo.gov/link/plaw/107/public/110), Jan. 8, 2002, [115 Stat. 1971](https://www.govinfo.gov/link/statute/115/1971); renumbered title VIII, § 8306, and amended [Pub. L. 114–95, title VIII](https://www.govinfo.gov/link/plaw/114/public/95), §§ 8001(a)(3), (b)(2), 8012, Dec. 10, 2015, [129 Stat. 2088](https://www.govinfo.gov/link/statute/129/2088), 2089, 2102.)*
+
+## Notes
+
+1 So in original. Probably should be “an”.
+Editorial Notes
+Prior Provisions A prior section 7851, Pub. L. 89–10, title IX, § 9131, as added Pub. L. 103–382, title I, § 101, Oct. 20, 1994, 108 Stat. 3790, which related to improvement of educational opportunities for adult Indians, was omitted in the general amendment of former subchapter IX of this chapter by Pub. L. 107–110.
+Amendments 2015—Subsec. (a). Pub. L. 114–95, § 8012(1), struck out “whether separately or pursuant to section 7845 of this title,” before “shall have on file” in introductory provisions. Pub. L. 114–95, § 8001(b)(2), made technical amendment to reference in original act which appears in introductory provisions as reference to section 7845 of this title. Subsec. (a)(2). Pub. L. 114–95, § 8012(2), substituted “eligible” for “nonprofit” in subpars. (A) and (B).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2015 Amendment Amendment by Pub. L. 114–95 effective Dec. 10, 2015, except with respect to certain noncompetitive programs and competitive programs, see section 5 of Pub. L. 114–95, set out as a note under section 6301 of this title.

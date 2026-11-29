@@ -3,27 +3,24 @@ title: "Section 6717 - Judicial review"
 usc_title: 31
 usc_section: "6717"
 chapter: 67
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 6717"
-generated_at: "2026-11-23T21:26:10.648Z"
+generated_at: "2026-11-29T16:08:05.068Z"
 status: "active"
 ---
 
 # § 6717. Judicial review
 
-- **(a)** A unit of general local government which receives notice from the Secretary about withholding payments under section 6703(f), suspending payments under section 6713(a)(1)(B), or terminating payments under section 6712(d)(2)(A), may apply for review of the action of the Secretary by filing a petition for review with the court of appeals of the United States for the circuit in which the government is located. The petition shall be filed by the 60th day after the date the notice is received. The clerk of the court shall immediately send a copy of the petition to the Secretary.
-- **(b)** The Secretary shall file with the court a record of the proceeding on which the Secretary based the action. The court may consider only objections to the action of the Secretary that were presented before the Secretary.
-- **(c)** The court may affirm, change, or set aside any part of the action of the Secretary. The findings of fact by the Secretary are conclusive if supported by substantial evidence in the record. If a finding is not supported by substantial evidence in the record, the court may remand the case to the Secretary to take additional evidence. Upon such a remand, the Secretary may make new or modified findings and shall certify additional proceedings to the court.
-- **(d)** A judgment of a court under this section may be reviewed only by the Supreme Court under section 1254 of title 28 , United States Code.
-
-Appeals in Federal Court of Appeals
-
-Filing of Record of Administrative Proceeding
-
-Court Action
-
-Review Only by Supreme Court
+- **(a)** Appeals in Federal Court of Appeals.— A unit of general local government which receives notice from the Secretary about withholding payments under section 6703(f), suspending payments under section 6713(a)(1)(B), or terminating payments under section 6712(d)(2)(A), may apply for review of the action of the Secretary by filing a petition for review with the court of appeals of the United States for the circuit in which the government is located. The petition shall be filed by the 60th day after the date the notice is received. The clerk of the court shall immediately send a copy of the petition to the Secretary.
+- **(b)** Filing of Record of Administrative Proceeding.— The Secretary shall file with the court a record of the proceeding on which the Secretary based the action. The court may consider only objections to the action of the Secretary that were presented before the Secretary.
+- **(c)** Court Action.— The court may affirm, change, or set aside any part of the action of the Secretary. The findings of fact by the Secretary are conclusive if supported by substantial evidence in the record. If a finding is not supported by substantial evidence in the record, the court may remand the case to the Secretary to take additional evidence. Upon such a remand, the Secretary may make new or modified findings and shall certify additional proceedings to the court.
+- **(d)** Review Only by Supreme Court.— A judgment of a court under this section may be reviewed only by the Supreme Court under section 1254 of title 28, United States Code.
 
 ## Source Credit
 
 *(Added [Pub. L. 103–322, title III, § 31001(a)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 1878](https://www.govinfo.gov/link/statute/108/1878).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 6717, Pub. L. 97–258, Sept. 13, 1982, 96 Stat. 1025; Pub. L. 98–185, §§ 7, 9(h), Nov. 30, 1983, 97 Stat. 1310, 1312, related to discrimination proceedings, prior to repeal by Pub. L. 99–272, title XIV, § 14001(a)(1), (e), Apr. 7, 1986, 100 Stat. 327, 329, eff. Oct. 18, 1986.

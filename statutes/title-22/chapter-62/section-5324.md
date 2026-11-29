@@ -3,9 +3,9 @@ title: "Section 5324 - Statement of policy"
 usc_title: 22
 usc_section: "5324"
 chapter: 62
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 5324"
-generated_at: "2026-11-23T21:25:58.657Z"
+generated_at: "2026-11-29T16:07:53.807Z"
 status: "active"
 ---
 
@@ -13,10 +13,10 @@ status: "active"
 
 It is the policy of the United States that—
 
-  - **(1)** increasing growth in the developing world is a major goal of international economic policy;
-  - **(2)** it is necessary to broaden the range of options in dealing with the debt problem to include improved mechanisms to restructure existing debt;
-  - **(3)** active consideration of a new multilateral authority to improve the management of the debt problem and to share the burdens of adjustment more equitably must be undertaken; and
-  - **(4)** countries with strong current account surpluses bear a major responsibility for providing the financial resources needed for growth in the developing world.
+- **(1)** increasing growth in the developing world is a major goal of international economic policy;
+- **(2)** it is necessary to broaden the range of options in dealing with the debt problem to include improved mechanisms to restructure existing debt;
+- **(3)** active consideration of a new multilateral authority to improve the management of the debt problem and to share the burdens of adjustment more equitably must be undertaken; and
+- **(4)** countries with strong current account surpluses bear a major responsibility for providing the financial resources needed for growth in the developing world.
 
 ## Source Credit
 

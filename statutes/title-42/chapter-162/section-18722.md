@@ -3,19 +3,19 @@ title: "Section 18722 - Energy cyber sense program"
 usc_title: 42
 usc_section: "18722"
 chapter: 162
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 18722"
-generated_at: "2026-11-23T21:26:33.838Z"
+generated_at: "2026-11-29T16:08:24.109Z"
 status: "active"
 ---
 
 # § 18722. Energy cyber sense program
 
-- **(a)** In this section:
-  - **(1)** The term “bulk-power system” has the meaning given the term in section 824 o (a) of title 16.
-  - **(2)** The term “program” means the voluntary Energy Cyber Sense program established under subsection (b).
-- **(b)** The Secretary, in coordination with the Secretary of Homeland Security and in consultation with the heads of other relevant Federal agencies, shall establish a voluntary Energy Cyber Sense program to test the cybersecurity of products and technologies intended for use in the energy sector, including in the bulk-power system.
-- **(c)** In carrying out subsection (b), the Secretary, in coordination with the Secretary of Homeland Security and in consultation with the heads of other relevant Federal agencies, shall—
+- **(a)** Definitions In this section:
+  - **(1)** Bulk-power system The term “bulk-power system” has the meaning given the term in section 824o(a) of title 16.
+  - **(2)** Program The term “program” means the voluntary Energy Cyber Sense program established under subsection (b).
+- **(b)** Establishment The Secretary, in coordination with the Secretary of Homeland Security and in consultation with the heads of other relevant Federal agencies, shall establish a voluntary Energy Cyber Sense program to test the cybersecurity of products and technologies intended for use in the energy sector, including in the bulk-power system.
+- **(c)** Program requirements In carrying out subsection (b), the Secretary, in coordination with the Secretary of Homeland Security and in consultation with the heads of other relevant Federal agencies, shall—
   - **(1)** establish a testing process under the program to test the cybersecurity of products and technologies intended for use in the energy sector, including products relating to industrial control systems and operational technologies, such as supervisory control and data acquisition systems;
   - **(2)** for products and technologies tested under the program, establish and maintain cybersecurity vulnerability reporting processes and a related database that are integrated with Federal vulnerability coordination processes;
   - **(3)** provide technical assistance to electric utilities, product manufacturers, and other energy sector stakeholders to develop solutions to mitigate identified cybersecurity vulnerabilities in products and technologies tested under the program;
@@ -24,11 +24,16 @@ status: "active"
   - **(6)** provide reasonable notice to, and solicit comments from, the public prior to establishing or revising the testing process under the program;
   - **(7)** oversee the testing of products and technologies under the program; and
   - **(8)** consider incentives to encourage the use of analysis and results of testing under the program in the design of products and technologies for use in the energy sector.
-- **(d)** Information provided to, or collected by, the Federal Government pursuant to this section the disclosure of which the Secretary reasonably foresees could be detrimental to the physical security or cybersecurity of any component of the energy sector, including any electric utility or the bulk-power system—
-  - **(1)** shall be exempt from disclosure under section 552(b)(3) of title 5 ; and
+- **(d)** Protection of information Information provided to, or collected by, the Federal Government pursuant to this section the disclosure of which the Secretary reasonably foresees could be detrimental to the physical security or cybersecurity of any component of the energy sector, including any electric utility or the bulk-power system—
+  - **(1)** shall be exempt from disclosure under section 552(b)(3) of title 5; and
   - **(2)** shall not be made available by any Federal agency, State, political subdivision of a State, or Tribal authority pursuant to any Federal, State, political subdivision of a State, or Tribal law, respectively, requiring public disclosure of information or records.
-- **(e)** Nothing in this section authorizes the commencement of an action against the United States with respect to the testing of a product or technology under the program.
+- **(e)** Federal Government liability Nothing in this section authorizes the commencement of an action against the United States with respect to the testing of a product or technology under the program.
 
 ## Source Credit
 
 *([Pub. L. 117–58, div. D, title I, § 40122](https://www.govinfo.gov/link/plaw/117/public/58), Nov. 15, 2021, [135 Stat. 950](https://www.govinfo.gov/link/statute/135/950).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Wage Rate Requirements For provisions relating to rates of wages to be paid to laborers and mechanics on projects for construction, alteration, or repair work funded under div. D or an amendment by div. D of Pub. L. 117–58, including authority of Secretary of Labor, see section 18851 of this title.

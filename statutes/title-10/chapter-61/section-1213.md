@@ -3,9 +3,9 @@ title: "Section 1213 - Effect of separation on benefits and claims"
 usc_title: 10
 usc_section: "1213"
 chapter: 61
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1213"
-generated_at: "2026-11-23T21:25:32.452Z"
+generated_at: "2026-11-29T16:07:30.757Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Unless a person who has received disability severance pay again becomes a member
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1213 | 37:280. | Oct. 12, 1949, ch. 681, § 410 , 63 Stat. 823 . |
+| 1213 | 37:280. | Oct. 12, 1949, ch. 681, § 410, 63 Stat. 823. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,14 @@ Oct. 12, 1949, ch. 681, § 410
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 99; [Pub. L. 89–718, § 8(a)](https://www.govinfo.gov/link/plaw/89/public/718), Nov. 2, 1966, [80 Stat. 1117](https://www.govinfo.gov/link/statute/80/1117); [Pub. L. 96–513, title V, § 511(44)](https://www.govinfo.gov/link/plaw/96/public/513), Dec. 12, 1980, [94 Stat. 2924](https://www.govinfo.gov/link/statute/94/2924).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 1213 37:280. Oct. 12, 1949, ch. 681, § 410, 63 Stat. 823. The words “a person who has received disability severance pay” are substituted for the words “Any former member who has been separated for physical disability from any of the uniformed services and paid disability severance pay”. The words “any payment * * * for” are substituted for the words “for any monetary obligation provided under any provision * * * on account of”. The words “this section does not prohibit” are substituted for the words “shall not operate to bar”. The words “the payment of money to * * * if the money was due him” are substituted for the words “from receiving or the service concerned from paying any moneys due and payable”. The words “valid”, “processed”, and “pursuant to any provisions of law” are omitted as surplusage.
+Editorial Notes
+Amendments 1980—Pub. L. 96–513 substituted “National Oceanic and Atmospheric Administration” for “Environmental Science Services Administration”. 1966—Pub. L. 89–718 substituted “Environmental Science Services Administration” for “Coast and Geodetic Survey”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–513 effective Dec. 12, 1980, see section 701(b)(3) of Pub. L. 96–513, set out as a note under section 101 of this title.
+Repeals The directory language of, but not the amendment made by, Pub. L. 89–718, § 8(a), Nov. 2, 1966, 80 Stat. 1117, cited as a credit to this section, was repealed by Pub. L. 97–295, § 6(b), Oct. 12, 1982, 96 Stat. 1314.
+Executive Documents
+Transfer of Functions For transfer of functions of Public Health Service, see note set out under section 802 of this title.

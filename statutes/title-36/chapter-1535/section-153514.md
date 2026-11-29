@@ -3,20 +3,16 @@ title: "Section 153514 - Authorization of appropriations"
 usc_title: 36
 usc_section: "153514"
 chapter: 1535
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 153514"
-generated_at: "2026-11-23T21:26:13.695Z"
+generated_at: "2026-11-29T16:08:09.439Z"
 status: "active"
 ---
 
 # § 153514. Authorization of appropriations
 
-- **(a)** Subject to subsection (b), there is authorized to be appropriated to the corporation for operation and maintenance expenses $500,000 for each of fiscal years 2008 through 2017.
-- **(b)** Any Federal funds made available under subsection (a) shall be matched on a 1-to-1 basis by non-Federal funds.
-
-In General
-
-Limitation
+- **(a)** In General.— Subject to subsection (b), there is authorized to be appropriated to the corporation for operation and maintenance expenses $500,000 for each of fiscal years 2008 through 2017.
+- **(b)** Limitation.— Any Federal funds made available under subsection (a) shall be matched on a 1-to-1 basis by non-Federal funds.
 
 ## Source Credit
 

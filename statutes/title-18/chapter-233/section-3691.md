@@ -3,9 +3,9 @@ title: "Section 3691 - Jury trial of criminal contempts"
 usc_title: 18
 usc_section: "3691"
 chapter: 233
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3691"
-generated_at: "2026-11-23T21:25:44.227Z"
+generated_at: "2026-11-29T16:07:41.373Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Whenever a contempt charged shall consist in willful disobedience of any lawful 
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 844](https://www.govinfo.gov/link/statute/62/844).)*
+
+## Notes
+
+Historical and Revision Notes Based on sections 386, 389 of title 28, U.S.C., 1940 ed., Judicial Code and Judiciary (Oct. 15, 1914, ch. 323, §§ 21, 24, 38 Stat. 738, 739). The first paragraph of this section is completely rewritten from section 386 of title 28, U.S.C., 1940 ed., Judicial Code and Judiciary, omitting everything covered and superseded by rules 23 and 42 of the Federal Rules of Criminal Procedure. The second paragraph of this section is derived from section 389 of title 28, U.S.C., 1940 ed., Judicial Code and Judiciary, omitting directions as to the trial of other contempts which are now covered by rule 42 of the Federal Rules of Criminal Procedure. Minor changes were made in phraseology.

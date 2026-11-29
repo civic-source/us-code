@@ -3,16 +3,16 @@ title: "Section 2704 - National Indian Gaming Commission"
 usc_title: 25
 usc_section: "2704"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 2704"
-generated_at: "2026-11-23T21:25:54.674Z"
+generated_at: "2026-11-29T16:07:50.275Z"
 status: "active"
 ---
 
 # § 2704. National Indian Gaming Commission
 
-- **(a)** There is established within the Department of the Interior a Commission to be known as the National Indian Gaming Commission.
-- **(b)**
+- **(a)** Establishment There is established within the Department of the Interior a Commission to be known as the National Indian Gaming Commission.
+- **(b)** Composition; investigation; term of office; re­moval
   - **(1)** The Commission shall be composed of three full-time members who shall be appointed as follows:
     - **(A)** a Chairman, who shall be appointed by the President with the advice and consent of the Senate; and
     - **(B)** two associate members who shall be appointed by the Secretary of the Interior.
@@ -28,15 +28,15 @@ status: "active"
   - **(5)** No individual shall be eligible for any appointment to, or to continue service on, the Commission, who—
     - **(A)** has been convicted of a felony or gaming offense;
     - **(B)** has any financial interest in, or management responsibility for, any gaming activity; or
-    - **(C)** has a financial interest in, or management responsibility for, any management contract approved pursuant to section 2711 of this title .
+    - **(C)** has a financial interest in, or management responsibility for, any management contract approved pursuant to section 2711 of this title.
   - **(6)** A Commissioner may only be removed from office before the expiration of the term of office of the member by the President (or, in the case of associate member, by the Secretary) for neglect of duty, or malfeasance in office, or for other good cause shown.
-- **(c)** Vacancies occurring on the Commission shall be filled in the same manner as the original appointment. A member may serve after the expiration of his term of office until his successor has been appointed, unless the member has been removed for cause under subsection (b)(6).
-- **(d)** Two members of the Commission, at least one of which is the Chairman or Vice Chairman, shall constitute a quorum.
-- **(e)** The Commission shall select, by majority vote, one of the members of the Commission to serve as Vice Chairman. The Vice Chairman shall serve as Chairman during meetings of the Commission in the absence of the Chairman.
-- **(f)** The Commission shall meet at the call of the Chairman or a majority of its members, but shall meet at least once every 4 months.
-- **(g)**
-  - **(1)** The Chairman of the Commission shall be paid at a rate equal to that of level IV of the Executive Schedule under section 5315 of title 5 .
-  - **(2)** The associate members of the Commission shall each be paid at a rate equal to that of level V of the Executive Schedule under section 5316 of title 5 .
+- **(c)** Vacancies Vacancies occurring on the Commission shall be filled in the same manner as the original appointment. A member may serve after the expiration of his term of office until his successor has been appointed, unless the member has been removed for cause under subsection (b)(6).
+- **(d)** Quorum Two members of the Commission, at least one of which is the Chairman or Vice Chairman, shall constitute a quorum.
+- **(e)** Vice Chairman The Commission shall select, by majority vote, one of the members of the Commission to serve as Vice Chairman. The Vice Chairman shall serve as Chairman during meetings of the Commission in the absence of the Chairman.
+- **(f)** Meetings The Commission shall meet at the call of the Chairman or a majority of its members, but shall meet at least once every 4 months.
+- **(g)** Compensation
+  - **(1)** The Chairman of the Commission shall be paid at a rate equal to that of level IV of the Executive Schedule under section 5315 of title 5.
+  - **(2)** The associate members of the Commission shall each be paid at a rate equal to that of level V of the Executive Schedule under section 5316 of title 5.
   - **(3)** All members of the Commission shall be reimbursed in accordance with title 5 for travel, subsistence, and other necessary expenses incurred by them in the performance of their duties.
 
 ## Source Credit

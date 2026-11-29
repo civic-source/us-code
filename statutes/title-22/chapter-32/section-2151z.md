@@ -3,17 +3,27 @@ title: "Section 2151z - Targeted assistance"
 usc_title: 22
 usc_section: "2151z"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2151z"
-generated_at: "2026-11-23T21:25:58.439Z"
+generated_at: "2026-11-29T16:07:53.416Z"
 status: "active"
 ---
 
 # § 2151z. Targeted assistance
 
-- **(a)** The President shall use poverty measurement standards, such as those developed by the International Bank for Reconstruction and Development, and other appropriate measurements in determining target populations for United States development assistance, and shall strengthen United States efforts to assure that a substantial percentage of development assistance under this part directly improves the lives of the poor majority, with special emphasis on those individuals living in absolute poverty.
-- **(b)** To the maximum extent possible, activities under this part that attempt to increase the institutional capabilities of private organizations or governments, or that attempt to stimulate scientific and technological research, shall be designed and monitored to ensure that the ultimate beneficiaries of these activities are the poor majority.
+- **(a)** Determination of target populations and strengthening United States assistance The President shall use poverty measurement standards, such as those developed by the International Bank for Reconstruction and Development, and other appropriate measurements in determining target populations for United States development assistance, and shall strengthen United States efforts to assure that a substantial percentage of development assistance under this part directly improves the lives of the poor majority, with special emphasis on those individuals living in absolute poverty.
+- **(b)** Ultimate beneficiaries of activities To the maximum extent possible, activities under this part that attempt to increase the institutional capabilities of private organizations or governments, or that attempt to stimulate scientific and technological research, shall be designed and monitored to ensure that the ultimate beneficiaries of these activities are the poor majority.
 
 ## Source Credit
 
 *([Pub. L. 87–195](https://www.govinfo.gov/link/plaw/87/public/195), pt. I, § 128, as added [Pub. L. 97–377, title I, § 101(b)(2)](https://www.govinfo.gov/link/plaw/97/public/377), Dec. 21, 1982, [96 Stat. 1832](https://www.govinfo.gov/link/statute/96/1832); amended [Pub. L. 99–83, title III, § 312(a)](https://www.govinfo.gov/link/plaw/99/public/83), Aug. 8, 1985, [99 Stat. 216](https://www.govinfo.gov/link/statute/99/216).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1985—Pub. L. 99–83, in amending section generally, designated existing provisions as subsec. (a), substituted provisions setting overall guidelines and principles for determination of target populations and strengthening United States assistance, for provisions relating to Presidential responsibility in carrying out this part in fiscal year 1983 for targeting assistance for those living in absolute poverty, and added subsec. (b).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1985 Amendment Amendment by Pub. L. 99–83 effective Oct. 1, 1985, see section 1301 of Pub. L. 99–83, set out as a note under section 2151–1 of this title.
+Report of Administrator of Agency for International Development to Congress by June 21, 1983, on Implementation of Section Pub. L. 97–377, title I, § 101(b)(2), Dec. 21, 1982, 96 Stat. 1832, provided in part that within six months after Dec. 21, 1982, the Administrator of the Agency for International Development would report to Congress on the implementation of this section, the types of projects determined to meet these requirements, and the effect on the overall United States foreign assistance program.
+Executive Documents
+Delegation of Functions For delegation of functions of President under this section, see Ex. Ord. No. 12163, Sept. 29, 1979, 44 F.R. 56673, as amended, set out as a note under section 2381 of this title.

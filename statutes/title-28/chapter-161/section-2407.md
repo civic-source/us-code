@@ -3,9 +3,9 @@ title: "Section 2407 - Delinquents for public money; judgment at return term; co
 usc_title: 28
 usc_section: "2407"
 chapter: 161
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 2407"
-generated_at: "2026-11-23T21:26:01.129Z"
+generated_at: "2026-11-29T16:07:57.771Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ In an action by the United States against any person accountable for public mone
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 972](https://www.govinfo.gov/link/statute/62/972); [Pub. L. 108–271, § 8(b)](https://www.govinfo.gov/link/plaw/108/public/271), July 7, 2004, [118 Stat. 814](https://www.govinfo.gov/link/statute/118/814).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 781 (R.S. § 957; June 10, 1921, ch. 18, § 304, 42 Stat. 24). Word “action” was substituted for “suit”, in view of Rule 2 of the Federal Rules of Civil Procedure. Words “court requires the original instrument to be produced” were substituted for “defendant pleads non est factum, verifying such plea or motion by his oath, and the court thereupon requires the production of the original bond, contract, or other paper certified in the affidavit”. The plea of non est factum is obsolete under Rule 7(c) of the Federal Rules of Civil Procedure. Furthermore, the words deleted are superfluous, since a court would not require the production of an original instrument unless the proper procedure were taken to require such production. Changes were made in phraseology.
+Editorial Notes
+Amendments 2004—Pub. L. 108–271 substituted “Government Accountability Office” for “General Accounting Office” in second par.

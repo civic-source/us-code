@@ -3,21 +3,21 @@ title: "Section 2891a - Requirements relating to management of housing units"
 usc_title: 10
 usc_section: "2891a"
 chapter: 169
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2891a"
-generated_at: "2026-11-23T21:25:32.700Z"
+generated_at: "2026-11-29T16:07:31.264Z"
 status: "active"
 ---
 
 # § 2891a. Requirements relating to management of housing units
 
-- **(a)** The Secretary of Defense shall ensure that each contract between the Secretary concerned and a landlord regarding the management of housing units for an installation of the Department of Defense includes the requirements set forth in this section.
-- **(b)**
+- **(a)** In General.— The Secretary of Defense shall ensure that each contract between the Secretary concerned and a landlord regarding the management of housing units for an installation of the Department of Defense includes the requirements set forth in this section.
+- **(b)** Requirements for Installation Commanders.—
   - **(1)** The installation commander shall be responsible for—
     - **(A)** reviewing, on an annual basis, the mold mitigation plan and pest control plan of each landlord managing housing units for the installation; and
     - **(B)** notifying the landlord and the major subordinate command of any deficiencies found in either plan.
   - **(2)** In response to a request by the head of the housing management office of an installation, the installation commander shall use the assigned bio-environmental personnel or contractor equivalent at the installation to test housing units for mold, unsafe water conditions, and other health and safety conditions.
-- **(c)**
+- **(c)** Requirements for Housing Management Office.—
   - **(1)** The head of the housing management office of an installation shall be responsible for—
     - **(A)** conducting a physical inspection of, and approving the habitability of, a vacant housing unit for the installation before the landlord managing the housing unit is authorized to offer the housing unit available for occupancy;
     - **(B)** conducting a physical inspection of the housing unit upon tenant move-out; and
@@ -26,7 +26,7 @@ status: "active"
   - **(3)** The head of the installation housing management office shall initiate contact with a tenant regarding the satisfaction of the tenant with the housing unit of the tenant not later than—
     - **(A)** 15 days after move-in; and
     - **(B)** 60 days after move-in.
-- **(d)**
+- **(d)** Requirements for Landlords.—
   - **(1)** The landlord providing a housing unit shall disclose to the Secretary of Defense any bonus structures offered for community managers and regional executives and any bonus structures relating to maintenance of housing units, in order to minimize the impact of those incentives on the operating budget of the installation for which the housing units are provided.
   - **(2)** With respect to test results relating to the health and safety condition of a housing unit, the landlord providing the housing unit shall—
     - **(A)** not later than three days after receiving the test results, share the results with the tenant of the housing unit and submit the results to the head of the installation housing management office; and
@@ -44,45 +44,39 @@ status: "active"
   - **(9)** A landlord providing a housing unit shall allow employees of the housing management office and other officers and employees of the Department to conduct—
     - **(A)** with the permission of the tenant of the housing unit as appropriate, physical inspections of the housing unit; and
     - **(B)** physical inspections of any common areas maintained by the landlord.
-  - **(10)** A landlord providing a housing unit shall agree to participate in the dispute resolution and payment-withholding processes established pursuant to section 2894 of this title .
+  - **(10)** A landlord providing a housing unit shall agree to participate in the dispute resolution and payment-withholding processes established pursuant to section 2894 of this title.
   - **(11)** Upon request by a prospective tenant, a landlord providing a housing unit shall ensure that the needs of enrollees in the Exceptional Family Member Program, or any successor program, are considered in assigning the prospective tenant to a housing unit provided by the landlord.
-  - **(12)** A landlord providing a housing unit shall maintain an electronic work order system that enables access by the tenant to view work order history, status, and other relevant information, as required by section 2892 of this title .
+  - **(12)** A landlord providing a housing unit shall maintain an electronic work order system that enables access by the tenant to view work order history, status, and other relevant information, as required by section 2892 of this title.
   - **(13)** A landlord providing a housing unit shall agree to have any agreements or forms to be used by the landlord approved by the Assistant Secretary of Defense for Sustainment, including the following:
     - **(A)** A common lease agreement.
     - **(B)** Any disclosure or nondisclosure forms that could be given to a tenant.
-- **(e)** The Secretary concerned shall be responsible for—
+- **(e)** Requirements for Secretary Concerned.— The Secretary concerned shall be responsible for—
   - **(1)** providing for a mold inspection of each vacant housing unit before any new tenant moves into the unit; and
   - **(2)** providing to the new tenant the results of the inspection.
-- **(f)**
+- **(f)** Prohibition Against Collection of Amounts in Addition to Rent.—
   - **(1)** A landlord providing a housing unit may not impose on a tenant of the housing unit a supplemental payment, such as an out-of-pocket fee, in addition to the amount of rent the landlord charges for a unit of similar size and composition to the housing unit, without regard to whether or not the amount of the basic allowance for housing under section 403 of title 37 the tenant may receive as a member of the armed forces is less than the amount of the rent.
   - **(2)** Nothing in paragraph (1) shall be construed—
     - **(A)** to prohibit a landlord from imposing an additional payment—
       - **(i)** for optional services provided to military tenants, such as access to a gym or a parking space;
       - **(ii)** for non-essential utility services, as determined in accordance with regulations promulgated by the Secretary concerned; or
       - **(iii)** to recover damages associated with tenant negligence, consistent with subsection (c)(2); or
-    - **(B)** to limit or otherwise affect the authority of the Secretary concerned to enter into rental guarantee agreements under section 2876 of this title or to make differential lease payments under section 2877 of this title , so long as such agreements or payments do not require a tenant to pay an out-of-pocket fee or payment in addition to the amount of any basic allowance for housing under section 403 of title 37 the tenant may receive as a member of the armed forces.
+    - **(B)** to limit or otherwise affect the authority of the Secretary concerned to enter into rental guarantee agreements under section 2876 of this title or to make differential lease payments under section 2877 of this title, so long as such agreements or payments do not require a tenant to pay an out-of-pocket fee or payment in addition to the amount of any basic allowance for housing under section 403 of title 37 the tenant may receive as a member of the armed forces.
   - **(3)**
-    - **(A)** Costs incurred to reasonably modify or upgrade a housing unit to comply with standards addressing discrimination against an individual with a disability established pursuant to the Americans with Disabilities Act of 1990 ( 42 U.S.C. 12101 et seq.), or to meet the reasonable modification and accommodation requirements of section 804 of the Fair Housing Act ( 42 U.S.C. 3604 ) and in order to facilitate occupancy of a housing unit by an individual with a disability, may not be considered optional services under paragraph (2)(A)(i) or another exception to the prohibition in paragraph (1) against collection from tenants of housing units of amounts in addition to rent.
-    - **(B)** In subparagraph (A), the term “disability” has the meaning given that term in section 3 of the Americans with Disabilities Act of 1990 ( 42 U.S.C. 12102 ).
-
-In General
-
-Requirements for Installation Commanders
-
-Requirements for Housing Management Office
-
-Requirements for Landlords
-
-Requirements for Secretary Concerned
-
-Prohibition Against Collection of Amounts in Addition to Rent
-
-In general
-
-Submittal of list to congress
-
-Consideration of lack of agreement in future contracts
+    - **(A)** Costs incurred to reasonably modify or upgrade a housing unit to comply with standards addressing discrimination against an individual with a disability established pursuant to the Americans with Disabilities Act of 1990 (42 U.S.C. 12101 et seq.), or to meet the reasonable modification and accommodation requirements of section 804 of the Fair Housing Act (42 U.S.C. 3604) and in order to facilitate occupancy of a housing unit by an individual with a disability, may not be considered optional services under paragraph (2)(A)(i) or another exception to the prohibition in paragraph (1) against collection from tenants of housing units of amounts in addition to rent.
+    - **(B)** In subparagraph (A), the term “disability” has the meaning given that term in section 3 of the Americans with Disabilities Act of 1990 (42 U.S.C. 12102).
 
 ## Source Credit
 
 *(Added [Pub. L. 116–92, div. B, title XXX, § 3014(a)](https://www.govinfo.gov/link/plaw/116/public/92), Dec. 20, 2019, [133 Stat. 1924](https://www.govinfo.gov/link/statute/133/1924); amended [Pub. L. 116–283, div. B, title XXVIII, § 2811(d)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 4324](https://www.govinfo.gov/link/statute/134/4324); [Pub. L. 117–81, div. A, title X, § 1081(a)(31)](https://www.govinfo.gov/link/plaw/117/public/81), div. B, title XXVIII, § 2813(b)(1), Dec. 27, 2021, [135 Stat. 1921](https://www.govinfo.gov/link/statute/135/1921), 2192; [Pub. L. 117–263, div. B, title XXVIII, § 2824](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 3001](https://www.govinfo.gov/link/statute/136/3001).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Americans with Disabilities Act of 1990, referred to in subsec. (e)(3)(A), is Pub. L. 101–336, July 26, 1990, 104 Stat. 327, which is classified principally to chapter 126 (§ 12101 et seq.) of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see Short Title note set out under section 12101 of Title 42 and Tables.
+Amendments 2022—Subsecs. (e), (f). Pub. L. 117–263 added subsec. (e) and redesignated former subsec. (e) as (f). 2021—Subsec. (b)(2). Pub. L. 116–283, § 2811(d)(1), inserted period at end. Subsec. (d)(11). Pub. L. 116–283, § 2811(d)(2), added par. (11) and struck out former par. (11) which read as follows: “A landlord providing a housing unit shall ensure that the needs of enrollees in the Exceptional Family Member Program, or any successor program, are considered in assigning prospective tenants to housing units provided by the landlord.” Subsec. (e)(1). Pub. L. 117–81, § 1081(a)(31), substituted “the basic allowance” for “the any basic allowance”. Subsec. (e)(2)(B). Pub. L. 116–283, § 2811(d)(3), substituted “any” for “the any”. Subsec. (e)(3). Pub. L. 117–81, § 2813(b)(1), added par. (3).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2021 Amendment Pub. L. 117–81, div. B, title XXVIII, § 2813(b)(2), Dec. 27, 2021, 135 Stat. 2192, provided that: “Subsection (e)(3) of section 2891a of title 10, United States Code [now 10 U.S.C. 2891e(f)(3)], as added by paragraph (1), shall apply to contracts described in subsection (a) of such section entered into on or after the date of the enactment of this Act [Dec. 27, 2021].”
+Effective Date of 2019 Amendment Pub. L. 116–92, div. B, title XXX, § 3014(c), Dec. 20, 2019, 133 Stat. 1926, provided that: “The requirements set forth in section 2891a of title 10, United States Code, as added by subsection (a), shall apply to appropriate legal documents entered into or renewed on or after the date of the enactment of this Act [Dec. 20, 2019] between the Secretary of a military department and a landlord regarding privatized military housing.” [For definitions of “landlord” and “privatized military housing” as used in section 3014(c) of Pub. L. 116–92, set out above, see section 3001(a) of Pub. L. 116–92, set out as a note under section 2821 of this title.]
+Implementation of Recommendations From Audit of Medical Conditions of Residents in Privatized Military Housing Pub. L. 117–263, div. B, title XXVIII, § 2825, Dec. 23, 2022, 136 Stat. 3001, provided that: “Not later than March 1, 2023, the Secretary of Defense shall implement the recommendations contained in the report of the Inspector General of the Department of Defense published on April 1, 2022, and titled ‘Audit of Medical Conditions of Residents in Privatized Military Housing’ (DODIG–2022–078).”
+Military Department Implementation Plans Pub. L. 116–92, div. B, title XXX, § 3014(b), Dec. 20, 2019, 133 Stat. 1926, provided that: “Not later than February 1, 2020, the Secretary of each military department shall submit to the congressional defense committees [Committees on Armed Services and Appropriations of the Senate and the House of Representatives] a plan for the implementation by that military department of section 2891a of title 10, United States Code, as added by subsection (a).”
+Retroactive Landlord Agreements Pub. L. 116–92, div. B, title XXX, § 3014(e), Dec. 20, 2019, 133 Stat. 1926, provided that: “(1) In general.— Not later than February 1, 2020, the Secretary of Defense shall seek agreement from all landlords to accept the application of the requirements set forth in section 2891a of title 10, United States Code, as added by subsection (a), to appropriate legal documents entered into or renewed before the date of the enactment of this Act [Dec. 20, 2019] between the Secretary of a military department and a landlord regarding privatized military housing [sic] “(2) Submittal of list to congress.— Not later than March 1, 2020, the Secretary of Defense shall submit to the congressional defense committees [Committees on Armed Services and Appropriations of the Senate and the House of Representatives] a list of any landlords that did not agree under paragraph (1) to accept the requirements set forth in section 2891a of title 10, United States Code, as added by subsection (a). “(3) Consideration of lack of agreement in future contracts.— The Secretary of Defense and the Secretaries of the military departments shall include any lack of agreement under paragraph (1) as past performance considered under section 2891b of title 10, United States Code, as added by section 3015, with respect to entering into or renewing any future contracts regarding privatized military housing.” [For definitions of “landlord” and “privatized military housing” as used in section 3014(e) of Pub. L. 116–92, set out above, see section 3001(a) of Pub. L. 116–92, set out as a note under section 2821 of this title.]

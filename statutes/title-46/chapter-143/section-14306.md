@@ -3,9 +3,9 @@ title: "Section 14306 - Reciprocity for foreign vessels"
 usc_title: 46
 usc_section: "14306"
 chapter: 143
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 14306"
-generated_at: "2026-11-23T21:26:37.149Z"
+generated_at: "2026-11-29T16:08:27.043Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 99–509, title V, § 5101(3)](https://www.govinfo.gov/link/plaw/99/public/509), Oct. 21, 1986, [100 Stat. 1922](https://www.govinfo.gov/link/statute/100/1922).)*
+
+## Notes
+
+Historical and Revision Notes Revised section 14306 Source: International Convention on Tonnage Measurement of Ships. Section (U.S. Code) 46 App. U.S.C. 81. Section 14306(a) requires that the Secretary accept the measurement and certificate of a vessel of a foreign country as evidence of compliance with this chapter when the Secretary finds that the laws and regulations of that foreign country that are related to measurement are similar to those of this chapter, or that that country is a party to the Convention. Section 14306(b) provides that the Secretary does not have to accept the measurement and certificate of a vessel of a country that does not recognize United States measurements. It also authorizes the Secretary to apply appropriate measurement standards to such foreign vessels, subject to international agreements to which the United States is a party.

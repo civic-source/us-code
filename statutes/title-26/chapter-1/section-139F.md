@@ -3,16 +3,16 @@ title: "Section 139F - Certain amounts received by wrongfully incarcerated indiv
 usc_title: 26
 usc_section: "139F"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 139F"
-generated_at: "2026-11-23T21:26:06.015Z"
+generated_at: "2026-11-29T16:08:01.381Z"
 status: "active"
 ---
 
 # § 139F. Certain amounts received by wrongfully incarcerated individuals
 
-- **(a)** In the case of any wrongfully incarcerated individual, gross income shall not include any civil damages, restitution, or other monetary award (including compensatory or statutory damages and restitution imposed in a criminal matter) relating to the incarceration of such individual for the covered offense for which such individual was convicted.
-- **(b)** For purposes of this section, the term “wrongfully incarcerated individual” means an individual—
+- **(a)** Exclusion from gross income In the case of any wrongfully incarcerated individual, gross income shall not include any civil damages, restitution, or other monetary award (including compensatory or statutory damages and restitution imposed in a criminal matter) relating to the incarceration of such individual for the covered offense for which such individual was convicted.
+- **(b)** Wrongfully incarcerated individual For purposes of this section, the term “wrongfully incarcerated individual” means an individual—
   - **(1)** who was convicted of a covered offense,
   - **(2)** who served all or part of a sentence of imprisonment relating to that covered offense, and
   - **(3)**
@@ -20,8 +20,14 @@ status: "active"
     - **(B)**
       - **(i)** for whom the judgment of conviction for that covered offense was reversed or vacated, and
       - **(ii)** for whom the indictment, information, or other accusatory instrument for that covered offense was dismissed or who was found not guilty at a new trial after the judgment of conviction for that covered offense was reversed or vacated.
-- **(c)** For purposes of this section, the term “covered offense” means any criminal offense under Federal or State law, and includes any criminal offense arising from the same course of conduct as that criminal offense.
+- **(c)** Covered offense For purposes of this section, the term “covered offense” means any criminal offense under Federal or State law, and includes any criminal offense arising from the same course of conduct as that criminal offense.
 
 ## Source Credit
 
 *(Added [Pub. L. 114–113, div. Q, title III, § 304(a)](https://www.govinfo.gov/link/plaw/114/public/113), Dec. 18, 2015, [129 Stat. 3087](https://www.govinfo.gov/link/statute/129/3087).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 114–113, div. Q, title III, § 304(c), Dec. 18, 2015, 129 Stat. 3088, provided that: “The amendments made by this section [enacting this section] shall apply to taxable years beginning before, on, or after the date of the enactment of this Act [Dec. 18, 2015].”
+Waiver of Limitations Pub. L. 114–113, div. Q, title III, § 304(d), Dec. 18, 2015, 129 Stat. 3088, as amended by Pub. L. 115–123, div. D, title II, § 41103(a), Feb. 9, 2018, 132 Stat. 155, provided that: “If the credit or refund of any overpayment of tax resulting from the application of this Act [probably means this section, enacting this section and provisions set out as a note above] to a period before the date of enactment of this Act [Dec. 18, 2015] is prevented as of such date by the operation of any law or rule of law (including res judicata), such credit or refund may nevertheless be allowed or made if the claim therefor is filed before the close of the 3-year period beginning on the date of the enactment of this Act.” [Pub. L. 115–123, div. D, title II, § 41103(b), Feb. 9, 2018, 132 Stat. 155, provided that: “The amendment made by this section [amending section 304(d) of Pub. L. 114–113, set out above] shall take effect on the date of the enactment of this Act [Feb. 9, 2018].” ]

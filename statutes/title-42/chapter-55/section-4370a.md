@@ -3,9 +3,9 @@ title: "Section 4370a - Assistant Administrators of Environmental Protection Age
 usc_title: 42
 usc_section: "4370a"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4370a"
-generated_at: "2026-11-23T21:26:32.662Z"
+generated_at: "2026-11-29T16:08:23.128Z"
 status: "active"
 ---
 
@@ -13,10 +13,16 @@ status: "active"
 
 - **(a)** The President, by and with the advice and consent of the Senate, may appoint three Assistant Administrators of the Environmental Protection Agency in addition to—
   - **(1)** the five Assistant Administrators provided for in section 1(d) of Reorganization Plan Numbered 3 of 1970 (5 U.S.C. Appendix);
-  - **(2)** the Assistant Administrator provided by section 2625(g) of title 15 ; and
-  - **(3)** the Assistant Administrator provided by section 6911a of this title .
+  - **(2)** the Assistant Administrator provided by section 2625(g) of title 15; and
+  - **(3)** the Assistant Administrator provided by section 6911a of this title.
 - **(b)** Each Assistant Administrator appointed under subsection (a) shall perform such duties as the Administrator of the Environmental Protection Agency may prescribe.
 
 ## Source Credit
 
 *([Pub. L. 98–80, § 1](https://www.govinfo.gov/link/plaw/98/public/80), Aug. 23, 1983, [97 Stat. 485](https://www.govinfo.gov/link/statute/97/485).)*
+
+## Notes
+
+Editorial Notes
+References in Text Reorganization Plan Numbered 3 of 1970, referred to in subsec. (a)(1), is set out under section 4321 of this title.
+Codification Section was not enacted as part of the National Environmental Policy Act of 1969 which comprises this chapter.

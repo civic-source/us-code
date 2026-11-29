@@ -3,9 +3,9 @@ title: "Section 12 - Failure of certificates of electors to reach President of t
 usc_title: 3
 usc_section: "12"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "3 U.S.C. § 12"
-generated_at: "2026-11-23T21:25:20.078Z"
+generated_at: "2026-11-29T16:07:19.037Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ When, after the meeting of the electors shall have been held, no certificate of 
 ## Source Credit
 
 *(June 25, 1948, ch. 644, [62 Stat. 674](https://www.govinfo.gov/link/statute/62/674); Oct. 31, 1951, ch. 655, § 8, [65 Stat. 712](https://www.govinfo.gov/link/statute/65/712); [Pub. L. 98–497, title I, § 107(e)(1)](https://www.govinfo.gov/link/plaw/98/public/497), (2)(B), Oct. 19, 1984, [98 Stat. 2291](https://www.govinfo.gov/link/statute/98/2291); [Pub. L. 117–328, div. P, title I, § 108(a)](https://www.govinfo.gov/link/plaw/117/public/328), Dec. 29, 2022, [136 Stat. 5237](https://www.govinfo.gov/link/statute/136/5237).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2022—Pub. L. 117–328, § 108(a)(1)–(4), (6)–(8), inserted “, after the meeting of the electors shall have been held,” after “When”, struck out “and list” after “certificate of vote” and after “send up the certificate”, and substituted “in December,” for “in December, after the meeting of the electors shall have been held,”, “or, if the President of the Senate be absent” for “or, if he be absent”, “lodged with such officer” for “lodged with him”, “the duty of such chief election officer of the State” for “his duty”, and “by the most expeditious method available” for “by registered mail”. Pub. L. 117–328, § 108(a)(5), which directed substitution of “chief election officer” for “secretary of State”, was executed by making the substitution for “secretary of state” to reflect the probable intent of Congress. 1984—Pub. L. 98–497 substituted “Archivist of the United States” for “Administrator of General Services” in section catchline and two places in text. 1951—Act Oct. 31, 1951, substituted “Administrator of General Services” for “Secretary of State” in section catchline and two places in text.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–497 effective Apr. 1, 1985, see section 301 of Pub. L. 98–497, set out as a note under section 2102 of Title 44, Public Printing and Documents.

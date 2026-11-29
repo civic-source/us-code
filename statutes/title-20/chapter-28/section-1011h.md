@@ -3,16 +3,16 @@ title: "Section 1011h - Binge drinking on college campuses"
 usc_title: 20
 usc_section: "1011h"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1011h"
-generated_at: "2026-11-23T21:25:47.002Z"
+generated_at: "2026-11-29T16:07:44.235Z"
 status: "active"
 ---
 
 # § 1011h. Binge drinking on college campuses
 
-- **(a)** This section may be cited as the “Collegiate Initiative To Reduce Binge Drinking and Illegal Alcohol Consumption”.
-- **(b)** It is the sense of Congress that, in an effort to change the culture of alcohol consumption on college campuses, all institutions of higher education should carry out the following:
+- **(a)** Short title This section may be cited as the “Collegiate Initiative To Reduce Binge Drinking and Illegal Alcohol Consumption”.
+- **(b)** Sense of Congress It is the sense of Congress that, in an effort to change the culture of alcohol consumption on college campuses, all institutions of higher education should carry out the following:
   - **(1)** The president of the institution should appoint a task force consisting of school administrators, faculty, students, Greek system representatives, and others to conduct a full examination of student and academic life at the institution. The task force should make recommendations for a broad range of policy and program changes that would serve to reduce alcohol and other drug-related problems. The institution should provide resources to assist the task force in promoting the campus policies and proposed environmental changes that have been identified.
   - **(2)** The institution should provide maximum opportunities for students to live in an alcohol-free environment and to engage in stimulating, alcohol-free recreational and leisure activities.
   - **(3)** The institution should enforce a “zero tolerance” policy on the illegal consumption of alcohol by students at the institution.
@@ -23,3 +23,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 89–329, title I, § 119](https://www.govinfo.gov/link/plaw/89/public/329), as added [Pub. L. 105–244, title I, § 101(a)](https://www.govinfo.gov/link/plaw/105/public/244), Oct. 7, 1998, [112 Stat. 1596](https://www.govinfo.gov/link/statute/112/1596).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 1011h, Pub. L. 89–329, title I, § 129, as added Pub. L. 102–325, title I, § 101, July 23, 1992, 106 Stat. 465, authorized appropriations to carry out the articulation agreements grant program, prior to the general amendment of this subchapter by Pub. L. 105–244.

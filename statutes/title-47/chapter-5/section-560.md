@@ -3,16 +3,16 @@ title: "Section 560 - Scrambling of cable channels for nonsubscribers"
 usc_title: 47
 usc_section: "560"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 560"
-generated_at: "2026-11-23T21:26:36.043Z"
+generated_at: "2026-11-29T16:08:27.680Z"
 status: "active"
 ---
 
 # § 560. Scrambling of cable channels for nonsubscribers
 
-- **(a)** Upon request by a cable service subscriber, a cable operator shall, without charge, fully scramble or otherwise fully block the audio and video programming of each channel carrying such programming so that one not a subscriber does not receive it.
-- **(b)** As used in this section, the term “scramble” means to rearrange the content of the signal of the programming so that the programming cannot be viewed or heard in an understandable manner.
+- **(a)** Subscriber request Upon request by a cable service subscriber, a cable operator shall, without charge, fully scramble or otherwise fully block the audio and video programming of each channel carrying such programming so that one not a subscriber does not receive it.
+- **(b)** “Scramble” defined As used in this section, the term “scramble” means to rearrange the content of the signal of the programming so that the programming cannot be viewed or heard in an understandable manner.
 
 ## Source Credit
 

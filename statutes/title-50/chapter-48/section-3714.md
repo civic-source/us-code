@@ -3,23 +3,23 @@ title: "Section 3714 - Use of funds for unspecified purposes or for increased am
 usc_title: 50
 usc_section: "3714"
 chapter: 48
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3714"
-generated_at: "2026-11-23T21:26:39.066Z"
+generated_at: "2026-11-29T16:08:29.024Z"
 status: "active"
 ---
 
 # § 3714. Use of funds for unspecified purposes or for increased amounts
 
-- **(a)**
-  - **(1)** For any fiscal year for which Cooperative Threat Reduction funds are specifically authorized in an Act other than an appropriations Act for specific purposes within the Program, the Secretary of Defense may obligate or expend such funds, or other funds otherwise made available for the Program for that fiscal year, for purposes other than such specified purposes if—
+- **(a)** Notice to Congress of intent to use funds for unspecified purposes
+  - **(1)** Report For any fiscal year for which Cooperative Threat Reduction funds are specifically authorized in an Act other than an appropriations Act for specific purposes within the Program, the Secretary of Defense may obligate or expend such funds, or other funds otherwise made available for the Program for that fiscal year, for purposes other than such specified purposes if—
     - **(A)** the Secretary determines that such obligation or expenditure is necessary in the national interests of the United States;
     - **(B)** the Secretary submits to the congressional defense committees—
       - **(i)** notification of the intent of the Secretary to make such an obligation or expenditure of funds; and
       - **(ii)** a complete discussion of the purpose and justification for such obligation or expenditure, including the amount of funds to be obligated or expended; and
     - **(C)** a period of 15 days has elapsed following the date on which the Secretary submits the notification and discussion under subparagraph (B).
-  - **(2)** Paragraph (1) may not be construed to authorize the obligation or expenditure of Cooperative Threat Reduction Program funds for a purpose for which the obligation or expenditure of such funds is specifically prohibited under section 3731 of this title or any other provision of law.
-- **(b)** For any fiscal year for which Cooperative Threat Reduction funds are specifically authorized in an Act other than an appropriations Act for specific purposes within the Program, the Secretary may obligate or expend such funds, or other funds otherwise made available for the Program for that fiscal year, in excess of the specific amount so authorized for that purpose if—
+  - **(2)** Construction with other laws Paragraph (1) may not be construed to authorize the obligation or expenditure of Cooperative Threat Reduction Program funds for a purpose for which the obligation or expenditure of such funds is specifically prohibited under section 3731 of this title or any other provision of law.
+- **(b)** Limited authority to vary individual amounts provided for any fiscal year for specified purposes For any fiscal year for which Cooperative Threat Reduction funds are specifically authorized in an Act other than an appropriations Act for specific purposes within the Program, the Secretary may obligate or expend such funds, or other funds otherwise made available for the Program for that fiscal year, in excess of the specific amount so authorized for that purpose if—
   - **(1)** the Secretary determines that such obligation or expenditure is necessary in the national interests of the United States;
   - **(2)** the Secretary submits to the congressional defense committees—
     - **(A)** notification of the intent of the Secretary to make such an obligation or expenditure of funds in excess of such authorized amount; and
@@ -29,3 +29,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 113–291, div. A, title XIII, § 1324](https://www.govinfo.gov/link/plaw/113/public/291), Dec. 19, 2014, [128 Stat. 3599](https://www.govinfo.gov/link/statute/128/3599); [Pub. L. 114–328, div. A, title XIII, § 1302(b)(4)](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2566](https://www.govinfo.gov/link/statute/130/2566); [Pub. L. 115–91, div. A, title XIII, § 1302(b)(2)](https://www.govinfo.gov/link/plaw/115/public/91), Dec. 12, 2017, [131 Stat. 1705](https://www.govinfo.gov/link/statute/131/1705).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2017—Subsecs. (a)(1)(C), (b)(3). Pub. L. 115–91 substituted “15 days” for “45 days”. 2016—Subsecs. (a)(1)(C), (b)(3). Pub. L. 114–328 substituted “45 days” for “15 days”.

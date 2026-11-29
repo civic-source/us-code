@@ -3,9 +3,9 @@ title: "Section 3236 - Murder or manslaughter"
 usc_title: 18
 usc_section: "3236"
 chapter: 211
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3236"
-generated_at: "2026-11-23T21:25:44.192Z"
+generated_at: "2026-11-29T16:07:41.328Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ In all cases of murder or manslaughter, the offense shall be deemed to have been
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 826](https://www.govinfo.gov/link/statute/62/826).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 553 (Mar. 4, 1909, ch. 321, § 336, 35 Stat. 1152).

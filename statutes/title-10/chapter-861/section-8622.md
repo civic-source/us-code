@@ -3,20 +3,20 @@ title: "Section 8622 - Naval Historical Center Fund: references to Fund"
 usc_title: 10
 usc_section: "8622"
 chapter: 861
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8622"
-generated_at: "2026-11-23T21:25:32.934Z"
+generated_at: "2026-11-29T16:07:31.694Z"
 status: "active"
 ---
 
 # § 8622. Naval Historical Center Fund: references to Fund
 
-Any reference in a law, regulation, document, paper, or other record of the United States to the Naval Historical Center Fund formerly maintained under this section shall be deemed to refer to the Department of the Navy General Gift Fund maintained under section 2601 of this title .
+Any reference in a law, regulation, document, paper, or other record of the United States to the Naval Historical Center Fund formerly maintained under this section shall be deemed to refer to the Department of the Navy General Gift Fund maintained under section 2601 of this title.
 
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 7222 | 5 U.S.C. 419b . | Mar. 4, 1937, ch. 26 , 50 Stat. 25 . |
+| 7222 | 5 U.S.C. 419b. | Mar. 4, 1937, ch. 26, 50 Stat. 25. |
 
 
 Historical and Revision Notes
@@ -31,4 +31,13 @@ Mar. 4, 1937, ch. 26
 
 ## Source Credit
 
-*(Aug. 10, 1956, ch. 1041, 70A Stat. 446, § 7222; [Pub. L. 104–201, div. A, title X, § 1073(b)(1)](https://www.govinfo.gov/link/plaw/104/public/201), (2)(A), Sept. 23, 1996, [110 Stat. 2657](https://www.govinfo.gov/link/statute/110/2657); [Pub. L. 106–398, § 1 [[div. A]](https://www.govinfo.gov/link/plaw/106/public/398), title IX, § 942(d)(2)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–242; renumbered § 8622, [Pub. L. 115–232, div. A, title VIII, § 807(d)(1)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1836](https://www.govinfo.gov/link/statute/132/1836).)*
+*(Aug. 10, 1956, ch. 1041, 70A Stat. 446, § 7222; [Pub. L. 104–201, div. A, title X, § 1073(b)(1)](https://www.govinfo.gov/link/plaw/104/public/201), (2)(A), Sept. 23, 1996, [110 Stat. 2657](https://www.govinfo.gov/link/statute/110/2657); [Pub. L. 106–398, § 1 \[\[div. A\]](https://www.govinfo.gov/link/plaw/106/public/398), title IX, § 942(d)(2)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–242; renumbered § 8622, [Pub. L. 115–232, div. A, title VIII, § 807(d)(1)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1836](https://www.govinfo.gov/link/statute/132/1836).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 7222 5 U.S.C. 419b. Mar. 4, 1937, ch. 26, 50 Stat. 25. In subsection (a) the word “receive” and the words “from individuals or others” and “of the United States” are omitted as surplusage. The title of the “Office of Naval Records and Library, Navy Department” is changed to “Office of Naval Records and History”, in accordance with a directive of the Secretary of the Navy dated March 10, 1949. Subsection (b) is rewritten for clarity and to conform to a similar statement appearing in 5 U.S.C. 150s.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 7222 of this title as this section. 2000—Pub. L. 106–398 amended section catchline and text generally. Prior to amendment, section related to acceptance and administration of gifts, bequests, and loans for the benefit of the Naval Historical Center. 1996—Pub. L. 104–201, § 1073(b)(2)(A), substituted “Naval Historical Center Fund” for “Office of Naval Records and History gift fund” in section catchline. Subsecs. (a), (c). Pub. L. 104–201, § 1073(b)(1), substituted “Naval Historical Center” for “Office of Naval Records and History” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Merger of Naval Historical Center Fund Into Department of the Navy General Gift Fund Pub. L. 106–398, § 1 [[div. A], title IX, § 942(a)], Oct. 30, 2000, 114 Stat. 1654, 1654A–241, provided that: “(1) The Secretary of the Navy shall transfer all amounts in the Naval Historical Center Fund maintained under section 7222 [now 8622] of title 10, United States Code, to the Department of the Navy General Gift Fund maintained under section 2601 of such title. Upon completing the transfer, the Secretary shall close the Naval Historical Center Fund. “(2) Amounts transferred to the Department of the Navy General Gift Fund under this subsection shall be merged with other amounts in that Fund and shall be available for the purposes for which amounts in that Fund are available.”

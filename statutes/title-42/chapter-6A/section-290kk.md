@@ -3,17 +3,17 @@ title: "Section 290kk - Applicability to designated programs"
 usc_title: 42
 usc_section: "290kk"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 290kk"
-generated_at: "2026-11-23T21:26:30.604Z"
+generated_at: "2026-11-29T16:08:21.396Z"
 status: "active"
 ---
 
 # § 290kk. Applicability to designated programs
 
-- **(a)** Subject to subsection (b), this part applies to discretionary and formula grant programs administered by the Substance Abuse and Mental Health Services Administration that make awards of financial assistance to public or private entities for the purpose of carrying out activities to prevent or treat substance abuse (in this part referred to as a “designated program”). Designated programs include the program under subpart II of part B of subchapter XVII (relating to formula grants to the States).
-- **(b)** This part does not apply to any award of financial assistance under a designated program for a purpose other than the purpose specified in subsection (a).
-- **(c)** For purposes of this part (and subject to subsection (b)):
+- **(a)** Designated programs Subject to subsection (b), this part applies to discretionary and formula grant programs administered by the Substance Abuse and Mental Health Services Administration that make awards of financial assistance to public or private entities for the purpose of carrying out activities to prevent or treat substance abuse (in this part referred to as a “designated program”). Designated programs include the program under subpart II of part B of subchapter XVII (relating to formula grants to the States).
+- **(b)** Limitation This part does not apply to any award of financial assistance under a designated program for a purpose other than the purpose specified in subsection (a).
+- **(c)** Definitions For purposes of this part (and subject to subsection (b)):
   - **(1)** The term “designated program” has the meaning given such term in subsection (a).
   - **(2)** The term “financial assistance” means a grant, cooperative agreement, or contract.
   - **(3)** The term “program beneficiary” means an individual who receives program services.
@@ -23,4 +23,4 @@ status: "active"
 
 ## Source Credit
 
-*(July 1, 1944, ch. 373, title V, § 596, formerly § 581, as added [Pub. L. 106–554, § 1(a)(7) [title I, § 144]](https://www.govinfo.gov/link/plaw/106/public/554), Dec. 21, 2000, [114 Stat. 2763](https://www.govinfo.gov/link/statute/114/2763), 2763A–619; renumbered § 596, [Pub. L. 119–44, title I, § 107(a)(2)](https://www.govinfo.gov/link/plaw/119/public/44), Dec. 1, 2025, [139 Stat. 674](https://www.govinfo.gov/link/statute/139/674).)*
+*(July 1, 1944, ch. 373, title V, § 596, formerly § 581, as added [Pub. L. 106–554, § 1(a)(7) \[title I, § 144\]](https://www.govinfo.gov/link/plaw/106/public/554), Dec. 21, 2000, [114 Stat. 2763](https://www.govinfo.gov/link/statute/114/2763), 2763A–619; renumbered § 596, [Pub. L. 119–44, title I, § 107(a)(2)](https://www.govinfo.gov/link/plaw/119/public/44), Dec. 1, 2025, [139 Stat. 674](https://www.govinfo.gov/link/statute/139/674).)*

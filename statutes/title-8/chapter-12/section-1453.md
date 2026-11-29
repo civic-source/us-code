@@ -3,9 +3,9 @@ title: "Section 1453 - Cancellation of certificates issued by Attorney General, 
 usc_title: 8
 usc_section: "1453"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 1453"
-generated_at: "2026-11-23T21:25:25.198Z"
+generated_at: "2026-11-29T16:07:23.474Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Attorney General is authorized to cancel any certificate of citizenship, cer
 ## Source Credit
 
 *(June 27, 1952, ch. 477, title III, ch. 2, § 342, [66 Stat. 263](https://www.govinfo.gov/link/statute/66/263).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 180 days after June 27, 1952, see section 407 of act June 27, 1952, set out as a note under section 1101 of this title.
+Abolition of Immigration and Naturalization Service and Transfer of Functions For abolition of Immigration and Naturalization Service, transfer of functions, and treatment of related references, see note set out under section 1551 of this title.

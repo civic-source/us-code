@@ -3,30 +3,30 @@ title: "Section 675a - Additional case plan and case review system requirements"
 usc_title: 42
 usc_section: "675a"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 675a"
-generated_at: "2026-11-23T21:26:31.168Z"
+generated_at: "2026-11-29T16:08:21.858Z"
 status: "active"
 ---
 
 # § 675a. Additional case plan and case review system requirements
 
-- **(a)** In the case of any child for whom another planned permanent living arrangement is the permanency plan determined for the child under section 675(5)(C) of this title , the following requirements shall apply for purposes of approving the case plan for the child and the case system review procedure for the child:
-  - **(1)** At each permanency hearing held with respect to the child, the State agency documents the intensive, ongoing, and, as of the date of the hearing, unsuccessful efforts made by the State agency to return the child home or secure a placement for the child with a fit and willing relative (including adult siblings), a legal guardian, or an adoptive parent, including through efforts that utilize search technology (including social media) to find biological family members for the children.
-  - **(2)** The State agency shall implement procedures to ensure that, at each permanency hearing held with respect to the child, the court or administrative body appointed or approved by the court conducting the hearing on the permanency plan for the child does the following:
+- **(a)** Requirements for another planned permanent living arrangement In the case of any child for whom another planned permanent living arrangement is the permanency plan determined for the child under section 675(5)(C) of this title, the following requirements shall apply for purposes of approving the case plan for the child and the case system review procedure for the child:
+  - **(1)** Documentation of intensive, ongoing, unsuccessful efforts for family placement At each permanency hearing held with respect to the child, the State agency documents the intensive, ongoing, and, as of the date of the hearing, unsuccessful efforts made by the State agency to return the child home or secure a placement for the child with a fit and willing relative (including adult siblings), a legal guardian, or an adoptive parent, including through efforts that utilize search technology (including social media) to find biological family members for the children.
+  - **(2)** Redetermination of appropriateness of placement at each permanency hearing The State agency shall implement procedures to ensure that, at each permanency hearing held with respect to the child, the court or administrative body appointed or approved by the court conducting the hearing on the permanency plan for the child does the following:
     - **(A)** Ask the child about the desired permanency outcome for the child.
     - **(B)** Make a judicial determination explaining why, as of the date of the hearing, another planned permanent living arrangement is the best permanency plan for the child and provide compelling reasons why it continues to not be in the best interests of the child to—
       - **(i)** return home;
       - **(ii)** be placed for adoption;
       - **(iii)** be placed with a legal guardian; or
       - **(iv)** be placed with a fit and willing relative.
-  - **(3)** At each permanency hearing held with respect to the child, the State agency shall document the steps the State agency is taking to ensure that—
+  - **(3)** Demonstration of support for engaging in age or developmentally-appropriate activities and social events At each permanency hearing held with respect to the child, the State agency shall document the steps the State agency is taking to ensure that—
     - **(A)** the child’s foster family home or child care institution is following the reasonable and prudent parent standard; and
     - **(B)** the child has regular, ongoing opportunities to engage in age or developmentally appropriate activities (including by consulting with the child in an age-appropriate manner about the opportunities of the child to participate in the activities).
-- **(b)** The case plan for any child in foster care under the responsibility of the State who has attained 14 years of age shall include—
+- **(b)** List of rights The case plan for any child in foster care under the responsibility of the State who has attained 14 years of age shall include—
   - **(1)** a document that describes the rights of the child with respect to education, health, visitation, and court participation, the right to be provided with the documents specified in section 675(5)(I) of this title in accordance with that section, and the right to stay safe and avoid exploitation; and
   - **(2)** a signed acknowledgment by the child that the child has been provided with a copy of the document and that the rights contained in the document have been explained to the child in an age-appropriate way.
-- **(c)** In the case of any child who is placed in a qualified residential treatment program (as defined in section 672(k)(4) of this title ), the following requirements shall apply for purposes of approving the case plan for the child and the case system review procedure for the child:
+- **(c)** Assessment, documentation, and judicial determination requirements for placement in a qualified residential treatment program In the case of any child who is placed in a qualified residential treatment program (as defined in section 672(k)(4) of this title), the following requirements shall apply for purposes of approving the case plan for the child and the case system review procedure for the child:
   - **(1)**
     - **(A)** Within 30 days of the start of each placement in such a setting, a qualified individual (as defined in subparagraph (D)) shall—
       - **(i)** assess the strengths and needs of the child using an age-appropriate, evidence-based, validated, functional assessment tool approved by the Secretary;
@@ -34,7 +34,7 @@ status: "active"
       - **(iii)** develop a list of child-specific short- and long-term mental and behavioral health goals.
     - **(B)**
       - **(i)** The State shall assemble a family and permanency team for the child in accordance with the requirements of clauses (ii) and (iii). The qualified individual conducting the assessment required under subparagraph (A) shall work in conjunction with the family of, and permanency team for, the child while conducting and making the assessment.
-      - **(ii)** The family and permanency team shall consist of all appropriate biological family members, relative, and fictive kin of the child, as well as, as appropriate, professionals who are a resource to the family of the child, such as teachers, medical or mental health providers who have treated the child, or clergy. In the case of a child who has attained age 14, the family and permanency team shall include the members of the permanency planning team for the child that are selected by the child in accordance with section 675(5)(C)(iv) of this title .
+      - **(ii)** The family and permanency team shall consist of all appropriate biological family members, relative, and fictive kin of the child, as well as, as appropriate, professionals who are a resource to the family of the child, such as teachers, medical or mental health providers who have treated the child, or clergy. In the case of a child who has attained age 14, the family and permanency team shall include the members of the permanency planning team for the child that are selected by the child in accordance with section 675(5)(C)(iv) of this title.
       - **(iii)** The State shall document in the child’s case plan—
         - **(I)** the reasonable and good faith effort of the State to identify and include all the individuals described in clause (ii) on the child’s family and permanency team;
         - **(II)** all contact information for members of the family and permanency team, as well as contact information for other family members and fictive kin who are not part of the family and permanency team;
@@ -63,3 +63,12 @@ status: "active"
 ## Source Credit
 
 *(Aug. 14, 1935, ch. 531, title IV, § 475A, as added and amended [Pub. L. 113–183, title I](https://www.govinfo.gov/link/plaw/113/public/183), §§ 112(b)(1), 113(d), Sept. 29, 2014, [128 Stat. 1926](https://www.govinfo.gov/link/statute/128/1926), 1929; [Pub. L. 115–123, div. E, title VII, § 50742](https://www.govinfo.gov/link/plaw/115/public/123), Feb. 9, 2018, [132 Stat. 257](https://www.govinfo.gov/link/statute/132/257).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Subsec. (c). Pub. L. 115–123 added subsec. (c). 2014—Subsec. (b). Pub. L. 113–183, § 113(d), added subsec. (b).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–123 effective Oct. 1, 2019, with State option to delay effective date for not more than 2 years and subject to State waiver provisions, see section 50746 of Pub. L. 115–123, set out as a note under section 622 of this title.
+Effective Date of 2014 Amendment Amendment by section 113(d) of Pub. L. 113–183 effective on the date that is 1 year after Sept. 29, 2014, with delay permitted if State legislation is required, see section 113(f) of Pub. L. 113–183, set out as a note under section 675 of this title.
+Effective Date Section effective on the date that is 1 year after Sept. 29, 2014, with delay permitted if State legislation is required, see section 112(c) of Pub. L. 113–183, set out as an Effective Date of 2014 Amendment note under section 622 of this title.

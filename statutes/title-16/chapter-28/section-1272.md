@@ -3,9 +3,9 @@ title: "Section 1272 - Congressional declaration of purpose"
 usc_title: 16
 usc_section: "1272"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1272"
-generated_at: "2026-11-23T21:25:51.845Z"
+generated_at: "2026-11-29T16:07:47.132Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The purpose of this chapter is to implement the policy set out in section 1271 o
 ## Source Credit
 
 *([Pub. L. 90–542, § 1(c)](https://www.govinfo.gov/link/plaw/90/public/542), Oct. 2, 1968, [82 Stat. 906](https://www.govinfo.gov/link/statute/82/906).)*
+
+## Notes
+
+Editorial Notes
+Codification Section consists of subsec. (c) of section 1 of Pub. L. 90–542. Subsecs. (a) and (b) of section 1 are classified to section 1271 and section 1271 note, respectively.

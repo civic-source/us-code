@@ -3,9 +3,9 @@ title: "Section 2274 - Communication of Restricted Data"
 usc_title: 42
 usc_section: "2274"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2274"
-generated_at: "2026-11-23T21:26:32.387Z"
+generated_at: "2026-11-29T16:08:22.909Z"
 status: "active"
 ---
 
@@ -18,4 +18,12 @@ Whoever, lawfully or unlawfully, having possession of, access to, control over, 
 
 ## Source Credit
 
-*(Aug. 1, 1946, ch. 724, title I, § 224, as added Aug. 30, 1954, ch. 1073, § 1, [68 Stat. 958](https://www.govinfo.gov/link/statute/68/958); amended [Pub. L. 91–161, § 3(b)](https://www.govinfo.gov/link/plaw/91/public/161), Dec. 24, 1969, [83 Stat. 444](https://www.govinfo.gov/link/statute/83/444); renumbered title I, [Pub. L. 102–486, title IX, § 902(a)(8)](https://www.govinfo.gov/link/plaw/102/public/486), Oct. 24, 1992, [106 Stat. 2944](https://www.govinfo.gov/link/statute/106/2944); [Pub. L. 106–65, div. C, title XXXI, § 3148(a)](https://www.govinfo.gov/link/plaw/106/public/65), Oct. 5, 1999, [113 Stat. 938](https://www.govinfo.gov/link/statute/113/938); [Pub. L. 106–398, § 1 [[div. A]](https://www.govinfo.gov/link/plaw/106/public/398), title X, § 1087(g)(9)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–294.)*
+*(Aug. 1, 1946, ch. 724, title I, § 224, as added Aug. 30, 1954, ch. 1073, § 1, [68 Stat. 958](https://www.govinfo.gov/link/statute/68/958); amended [Pub. L. 91–161, § 3(b)](https://www.govinfo.gov/link/plaw/91/public/161), Dec. 24, 1969, [83 Stat. 444](https://www.govinfo.gov/link/statute/83/444); renumbered title I, [Pub. L. 102–486, title IX, § 902(a)(8)](https://www.govinfo.gov/link/plaw/102/public/486), Oct. 24, 1992, [106 Stat. 2944](https://www.govinfo.gov/link/statute/106/2944); [Pub. L. 106–65, div. C, title XXXI, § 3148(a)](https://www.govinfo.gov/link/plaw/106/public/65), Oct. 5, 1999, [113 Stat. 938](https://www.govinfo.gov/link/statute/113/938); [Pub. L. 106–398, § 1 \[\[div. A\]](https://www.govinfo.gov/link/plaw/106/public/398), title X, § 1087(g)(9)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–294.)*
+
+## Notes
+
+Editorial Notes
+Amendments 2000—Cl. (b). Pub. L. 106–398 substituted “$50,000” for “$500,000”. 1999—Cl. (a). Pub. L. 106–65, § 3148(a)(1), substituted “$100,000” for “$20,000”. Cl. (b). Pub. L. 106–65, § 3148(a)(2), substituted “$500,000” for “$10,000”. 1969—Pub. L. 91–161 made death penalty inapplicable for willful violation, or attempted violation of this section with intent to injure the United States, or secure an advantage for any foreign nation.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2000 Amendment Pub. L. 106–398, § 1 [[div. A], title X, § 1087(g)(9)], Oct. 30, 2000, 114 Stat. 1654, 1654A–294, provided that the amendment made by that section is effective as of Oct. 5, 1999.
+Effective Date of 1969 Amendment Amendment by Pub. L. 91–161 applicable to offenses committed on or after Dec. 24, 1969, see section 7 of Pub. L. 91–161, set out as a note under section 2272 of this title.

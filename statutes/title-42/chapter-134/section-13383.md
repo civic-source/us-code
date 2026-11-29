@@ -3,20 +3,25 @@ title: "Section 13383 - Director of Climate Protection"
 usc_title: 42
 usc_section: "13383"
 chapter: 134
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 13383"
-generated_at: "2026-11-23T21:26:33.600Z"
+generated_at: "2026-11-29T16:08:23.904Z"
 status: "active"
 ---
 
 # § 13383. Director of Climate Protection
 
-Within 6 months after October 24, 1992 , the Secretary shall establish, within the Department of Energy, a Director of Climate Protection (in this section referred to as the “Director”). The Director shall—
+Within 6 months after October 24, 1992, the Secretary shall establish, within the Department of Energy, a Director of Climate Protection (in this section referred to as the “Director”). The Director shall—
 
-  - **(1)** in the absence of the Secretary, serve as the Secretary’s representative for interagency and multilateral policy discussions of global climate change, including the activities of the Committee on Earth and Environmental Sciences as established by the Global Change Research Act of 1990 ( Public Law 101–606 ) [ 15 U.S.C. 2921 et seq.] and the Policy Coordinating Committee Working Group on Climate Change;
-  - **(2)** monitor, in cooperation with other Federal agencies, domestic and international policies for their effects on the generation of greenhouse gases; and
-  - **(3)** have the authority to participate in the planning activities of relevant Department of Energy programs.
+- **(1)** in the absence of the Secretary, serve as the Secretary’s representative for interagency and multilateral policy discussions of global climate change, including the activities of the Committee on Earth and Environmental Sciences as established by the Global Change Research Act of 1990 (Public Law 101–606) [15 U.S.C. 2921 et seq.] and the Policy Coordinating Committee Working Group on Climate Change;
+- **(2)** monitor, in cooperation with other Federal agencies, domestic and international policies for their effects on the generation of greenhouse gases; and
+- **(3)** have the authority to participate in the planning activities of relevant Department of Energy programs.
 
 ## Source Credit
 
 *([Pub. L. 102–486, title XVI, § 1603](https://www.govinfo.gov/link/plaw/102/public/486), Oct. 24, 1992, [106 Stat. 3001](https://www.govinfo.gov/link/statute/106/3001).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Global Change Research Act of 1990, referred to in par. (1), is Pub. L. 101–606, Nov. 16, 1990, 104 Stat. 3096, which is classified generally to chapter 56A (§ 2921 et seq.) of Title 15, Commerce and Trade. For complete classification of this Act to the Code, see Short Title note set out under section 2921 of Title 15 and Tables.

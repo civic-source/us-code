@@ -3,9 +3,9 @@ title: "Section 152907 - Exclusive right to name, seals, emblems, and badges"
 usc_title: 36
 usc_section: "152907"
 chapter: 1529
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 152907"
-generated_at: "2026-11-23T21:26:13.688Z"
+generated_at: "2026-11-29T16:08:09.434Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The corporation has the exclusive right to use the name “National Society, Dau
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 152907 | 36:2909. | Oct. 30, 1984 , Pub. L. 98–561, § 9 , 98 Stat. 2911 . |
+| 152907 | 36:2909. | Oct. 30, 1984, Pub. L. 98–561, § 9, 98 Stat. 2911. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Pub. L. 98–561, § 9
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1421](https://www.govinfo.gov/link/statute/112/1421).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 152907 36:2909. Oct. 30, 1984, Pub. L. 98–561, § 9, 98 Stat. 2911. The words “established or”, “sole and”, “to have and”, “in carrying out its purposes”, and “or used” are omitted as unnecessary.

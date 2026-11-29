@@ -3,15 +3,15 @@ title: "Section 4537 - Lump sum payment for accrued annual leave of House employ
 usc_title: 2
 usc_section: "4537"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 4537"
-generated_at: "2026-11-23T21:25:21.306Z"
+generated_at: "2026-11-29T16:07:19.897Z"
 status: "active"
 ---
 
 # § 4537. Lump sum payment for accrued annual leave of House employees
 
-- **(a)** Upon the approval of the appropriate employing authority, an employee of the House of Representatives may be paid a lump sum for the accrued annual leave of the employee or for any other purpose. The lump sum—
+- **(a)** Approval; amount; source of payments Upon the approval of the appropriate employing authority, an employee of the House of Representatives may be paid a lump sum for the accrued annual leave of the employee or for any other purpose. The lump sum—
   - **(1)** shall be paid in an amount not more than the lesser of—
     - **(A)** the amount of the monthly pay of the employee, as determined by the Chief Administrative Officer of the House of Representatives; or
     - **(B)** in the case of a lump sum payment for the accrued annual leave of the employee, the amount equal to the monthly pay of the employee, as determined by the Chief Administrative Officer of the House of Representatives, divided by 30, and multiplied by the number of days of the accrued annual leave of the employee;
@@ -20,10 +20,19 @@ status: "active"
     - **(B)** for committee employees, from amounts appropriated for committees; and
     - **(C)** for other employees, from amounts appropriated to the employing authority; and
   - **(3)** shall be based on the rate of pay in effect with respect to the employee on the last day of employment of the employee.
-- **(b)** The Committee on House Oversight shall have authority to prescribe regulations to carry out this section.
-- **(c)** As used in this section, the term “employee of the House of Representatives” means an employee whose pay is disbursed by the Clerk of the House of Representatives or the Chief Administrative Officer of the House of Representatives, as applicable, except that such term does not include a uniformed or civilian support employee under the Capitol Police Board.
-- **(d)** Payments under this section may be made with respect to separations from employment taking place after June 30, 1995 .
+- **(b)** Regulations The Committee on House Oversight shall have authority to prescribe regulations to carry out this section.
+- **(c)** “Employee of the House of Representatives” defined As used in this section, the term “employee of the House of Representatives” means an employee whose pay is disbursed by the Clerk of the House of Representatives or the Chief Administrative Officer of the House of Representatives, as applicable, except that such term does not include a uniformed or civilian support employee under the Capitol Police Board.
+- **(d)** Separations after June 30, 1995 Payments under this section may be made with respect to separations from employment taking place after June 30, 1995.
 
 ## Source Credit
 
 *([Pub. L. 104–53, title I, § 109](https://www.govinfo.gov/link/plaw/104/public/53), Nov. 19, 1995, [109 Stat. 522](https://www.govinfo.gov/link/statute/109/522); [Pub. L. 105–55, title I, § 103(a)](https://www.govinfo.gov/link/plaw/105/public/55), Oct. 7, 1997, [111 Stat. 1183](https://www.govinfo.gov/link/statute/111/1183).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 60o of this title prior to editorial reclassification and renumbering as this section. Section is from the Congressional Operations Appropriations Act, 1996, which is title I of the Legislative Branch Appropriations Act, 1996.
+Amendments 1997—Subsec. (a). Pub. L. 105–55, § 103(a)(1), (2), in introductory provisions, struck out “who is separated from employment,” after “House of Representatives” and substituted “of the employee or for any other purpose” for “of the employee”. Subsec. (a)(1)(B). Pub. L. 105–55, § 103(a)(3), substituted “in the case of a lump sum payment for the accrued annual leave of the employee, the amount” for “the amount”.
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on House Oversight of House of Representatives changed to Committee on House Administration of House of Representatives by House Resolution No. 5, One Hundred Sixth Congress, Jan. 6, 1999.
+Effective Date of 1997 Amendment Pub. L. 105–55, title I, § 103(b), Oct. 7, 1997, 111 Stat. 1183, provided that: “The amendments made by subsection (a) [amending this section] shall apply to fiscal years beginning on or after October 1, 1997.”

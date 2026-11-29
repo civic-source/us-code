@@ -3,9 +3,9 @@ title: "Section 1461 - Inspection of merchandise and baggage 1 1 See Codificatio
 usc_title: 19
 usc_section: "1461"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1461"
-generated_at: "2026-11-23T21:25:42.710Z"
+generated_at: "2026-11-29T16:07:42.367Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ All merchandise and baggage imported or brought in from any contiguous country, 
 ## Source Credit
 
 *(June 17, 1930, ch. 497, title IV, § 461, [46 Stat. 717](https://www.govinfo.gov/link/statute/46/717).)*
+
+## Notes
+
+1 See Codification note below.
+Editorial Notes
+Codification As enacted by act June 17, 1930, the catchline for this section was “Same—inspection”, as this section was intended to be read as a continuation of the provisions introduced in section 1459 of this title. When first enacted, section 1459 of this title related to arrival in the United States from a contiguous country but has since been amended by Pub. L. 99–570 to relate to arrival more generally.
+Prior Provisions Provisions similar to those in this section were contained in R.S. § 3100, as amended by act Feb. 18, 1875, ch. 80, § 1, 18 Stat. 319, and act Feb. 27, 1877, ch. 69, § 1, 19 Stat. 248, which was superseded by act Sept. 21, 1922, ch. 356, title IV, § 461, 42 Stat. 956, and was repealed by section 642 thereof. Section 461 of the 1922 act was superseded by section 461 of act June 17, 1930, comprising this section, and repealed by section 651(a)(1) of the 1930 act.

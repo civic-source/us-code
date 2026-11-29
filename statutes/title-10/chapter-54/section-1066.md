@@ -3,24 +3,24 @@ title: "Section 1066 - Use of commissary stores and MWR facilities: certain civi
 usc_title: 10
 usc_section: "1066"
 chapter: 54
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1066"
-generated_at: "2026-11-23T21:25:32.384Z"
+generated_at: "2026-11-29T16:07:30.585Z"
 status: "active"
 ---
 
 # § 1066. Use of commissary stores and MWR facilities: certain civilian employees
 
-- **(a)**
+- **(a)** Eligibility of Certain Civilian Employees.—
   - **(1)** An individual employed as a protective services civilian employee at a military installation may be permitted to purchase food and hygiene items at a commissary store or MWR retail facility located on that military installation.
   - **(2)** A civil service mariner of the Military Sealift Command may be permitted to use commissary stores and MWR retail facilities on the same basis as members of the armed forces on active duty.
-- **(b)**
+- **(b)** User Fee Authority.—
   - **(1)** The Secretary of Defense shall prescribe regulations that impose a user fee on individuals who are eligible solely under this section to purchase merchandise at a commissary store or MWR retail facility.
   - **(2)** The Secretary shall set the user fee under this subsection at a rate that the Secretary determines will offset any increase in expenses arising from this section borne by the Department of the Treasury on behalf of commissary stores associated with the use of credit or debit cards for customer purchases, including expenses related to card network use and related transaction processing fees.
   - **(3)** The Secretary shall deposit funds collected pursuant to a user fee under this subsection in the General Fund of the Treasury.
-  - **(4)** Any fee under this subsection is in addition to the uniform surcharge under section 2484(d) of this title .
-- **(c)** In this section:
-  - **(1)** The term “MWR retail facility” has the meaning given that term in section 1063 of this title .
+  - **(4)** Any fee under this subsection is in addition to the uniform surcharge under section 2484(d) of this title.
+- **(c)** Definitions.— In this section:
+  - **(1)** The term “MWR retail facility” has the meaning given that term in section 1063 of this title.
   - **(2)** The term “protective services civilian employee” means a position in any of the following series (or successor classifications) of the General Schedule:
     - **(A)** Security Administration (GS–0080).
     - **(B)** Fire Protection and Prevention (GS–0081).
@@ -28,12 +28,11 @@ status: "active"
     - **(D)** Security Guard (GS–0085).
     - **(E)** Emergency Management (GS–0089).
 
-Eligibility of Certain Civilian Employees
-
-User Fee Authority
-
-Definitions
-
 ## Source Credit
 
 *(Added [Pub. L. 116–283, div. A, title VI, § 631(a)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3681](https://www.govinfo.gov/link/statute/134/3681); amended [Pub. L. 119–60, div. A, title VI, § 651](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 912](https://www.govinfo.gov/link/statute/139/912).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2025—Pub. L. 119–60, § 651(b)(1), substituted “certain” for “protective services” in section catchline. Subsec. (a). Pub. L. 119–60, § 651(b)(2), substituted “Certain” for “Protective Services” in heading. Pub. L. 119–60, § 651(a), designated existing provisions as par. (1) and added par. (2).

@@ -3,9 +3,9 @@ title: "Section 24 - Liability of directors and agents of corporation"
 usc_title: 15
 usc_section: "24"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 24"
-generated_at: "2026-11-23T21:25:39.472Z"
+generated_at: "2026-11-29T16:07:37.798Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Whenever a corporation shall violate any of the penal provisions of the antitrus
 ## Source Credit
 
 *(Oct. 15, 1914, ch. 323, § 14, [38 Stat. 736](https://www.govinfo.gov/link/statute/38/736).)*
+
+## Notes
+
+Editorial Notes
+References in Text The antitrust laws, referred to in text, are defined in section 12 of this title.

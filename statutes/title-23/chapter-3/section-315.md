@@ -3,9 +3,9 @@ title: "Section 315 - Rules, regulations, and recommendations"
 usc_title: 23
 usc_section: "315"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "23 U.S.C. § 315"
-generated_at: "2026-11-23T21:25:53.920Z"
+generated_at: "2026-11-29T16:07:49.431Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Except as provided in sections 202(a)(5), 203(a)(3), and 205(a) of this title, t
 ## Source Credit
 
 *([Pub. L. 85–767](https://www.govinfo.gov/link/plaw/85/public/767), Aug. 27, 1958, [72 Stat. 915](https://www.govinfo.gov/link/statute/72/915); [Pub. L. 100–17, title I, § 133(b)(18)](https://www.govinfo.gov/link/plaw/100/public/17), Apr. 2, 1987, [101 Stat. 172](https://www.govinfo.gov/link/statute/101/172); [Pub. L. 105–178, title I, § 1212(a)(2)(A)(ii)](https://www.govinfo.gov/link/plaw/105/public/178), June 9, 1998, [112 Stat. 193](https://www.govinfo.gov/link/statute/112/193); [Pub. L. 112–141, div. A, title I, § 1119(c)(3)](https://www.govinfo.gov/link/plaw/112/public/141), July 6, 2012, [126 Stat. 492](https://www.govinfo.gov/link/statute/126/492).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2012—Pub. L. 112–141 substituted “202(a)(5), 203(a)(3),” for “204(f)”. 1998—Pub. L. 105–178 substituted “State transportation departments” for “State highway departments”. 1987—Pub. L. 100–17 which directed that this section be amended by substituting “204(f) and 205(a)” for “204(d), 205(a), 207(b), and 208(c)” was executed by substituting “204(f) and 205(a)” for “204(d), 205(a), 206(b), 207(b), and 208(c)”, to reflect the probable intent of Congress.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2012 Amendment Amendment by Pub. L. 112–141 effective Oct. 1, 2012, see section 3(a) of Pub. L. 112–141, set out as an Effective and Termination Dates of 2012 Amendment note under section 101 of this title.

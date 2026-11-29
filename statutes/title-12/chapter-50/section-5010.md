@@ -3,20 +3,27 @@ title: "Section 5010 - Statute of limitations and notice of claim"
 usc_title: 12
 usc_section: "5010"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 5010"
-generated_at: "2026-11-23T21:25:37.226Z"
+generated_at: "2026-11-29T16:07:35.966Z"
 status: "active"
 ---
 
 # § 5010. Statute of limitations and notice of claim
 
-- **(a)**
-  - **(1)** An action to enforce a claim under this chapter may be brought in any United States district court, or in any other court of competent jurisdiction, before the end of the 1-year period beginning on the date the cause of action accrues.
-  - **(2)** A cause of action accrues as of the date the injured party first learns, or by which such person reasonably should have learned, of the facts and circumstances giving rise to the cause of action.
-- **(b)** Except as provided in subsection (c), unless a person gives notice of a claim to the indemnifying or warranting bank within 30 days after the person has reason to know of the claim and the identity of the indemnifying or warranting bank, the indemnifying or warranting bank is discharged from liability in an action to enforce a claim under this chapter to the extent of any loss caused by the delay in giving notice of the claim.
-- **(c)** A timely claim by a consumer under section 5006 of this title for expedited recredit constitutes timely notice of a claim by the consumer for purposes of subsection (b).
+- **(a)** Actions under this chapter
+  - **(1)** In general An action to enforce a claim under this chapter may be brought in any United States district court, or in any other court of competent jurisdiction, before the end of the 1-year period beginning on the date the cause of action accrues.
+  - **(2)** Accrual A cause of action accrues as of the date the injured party first learns, or by which such person reasonably should have learned, of the facts and circumstances giving rise to the cause of action.
+- **(b)** Discharge of claims Except as provided in subsection (c), unless a person gives notice of a claim to the indemnifying or warranting bank within 30 days after the person has reason to know of the claim and the identity of the indemnifying or warranting bank, the indemnifying or warranting bank is discharged from liability in an action to enforce a claim under this chapter to the extent of any loss caused by the delay in giving notice of the claim.
+- **(c)** Notice of claim by consumer A timely claim by a consumer under section 5006 of this title for expedited recredit constitutes timely notice of a claim by the consumer for purposes of subsection (b).
 
 ## Source Credit
 
 *([Pub. L. 108–100, § 11](https://www.govinfo.gov/link/plaw/108/public/100), Oct. 28, 2003, [117 Stat. 1188](https://www.govinfo.gov/link/statute/117/1188).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsecs. (a)(1), (b), was in the original “this Act”, meaning Pub. L. 108–100, Oct. 28, 2003, 117 Stat. 1177, which is classified generally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 5001 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective at the end of the 12-month period beginning on Oct. 28, 2003, see section 20 of Pub. L. 108–100, set out as a note under section 5001 of this title.

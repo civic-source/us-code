@@ -1,13 +1,17 @@
 ---
-title: "Section 933 - Repealed. Aug. 10, 1956, ch. 1041, § 53 , 70A Stat. 641"
+title: "Section 933 - Repealed. Aug. 10, 1956, ch. 1041, § 53, 70A Stat. 641"
 usc_title: 43
 usc_section: "933"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 933"
-generated_at: "2026-11-23T21:26:19.814Z"
+generated_at: "2026-11-29T16:08:13.740Z"
 status: "repealed"
 ---
 
-# § 933. Repealed. Aug. 10, 1956, ch. 1041, § 53 , 70A Stat. 641
+# § 933. Repealed. Aug. 10, 1956, ch. 1041, § 53, 70A Stat. 641
 
+
+## Notes
+
+Section, act July 5, 1884, ch. 214, § 6, 23 Stat. 104, related to powers of Secretary of War to permit extension of roads across military reservations, landing of ferries, erection of bridges, and driving of livestock. See sections 4777 and 9777 of Title 10, Armed Forces.

@@ -3,21 +3,21 @@ title: "Section 189 - Communications Security Review and Advisory Board"
 usc_title: 10
 usc_section: "189"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 189"
-generated_at: "2026-11-23T21:25:32.235Z"
+generated_at: "2026-11-29T16:07:30.258Z"
 status: "active"
 ---
 
 # § 189. Communications Security Review and Advisory Board
 
-- **(a)** There shall be in the Department of Defense a Communications Security Review and Advisory Board (in this section referred to as the “Board”) to review and assess the communications security, cryptographic modernization, and related key management activities of the Department and provide advice to the Secretary with respect to such activities.
-- **(b)**
+- **(a)** Establishment.— There shall be in the Department of Defense a Communications Security Review and Advisory Board (in this section referred to as the “Board”) to review and assess the communications security, cryptographic modernization, and related key management activities of the Department and provide advice to the Secretary with respect to such activities.
+- **(b)** Members.—
   - **(1)** The Secretary shall determine the number of members of the Board.
   - **(2)** The Chief Information Officer of the Department of Defense shall serve as chairman of the Board.
   - **(3)** The Secretary shall appoint officers in the grade of general or admiral and civilian employees of the Department of Defense in the Senior Executive Service to serve as members of the Board.
-- **(c)** The Board shall—
-  - **(1)** monitor the overall communications security, cryptographic modernization, and key management efforts of the Department, including activities under major defense acquisition programs (as defined in section 4201 of this title ), by—
+- **(c)** Responsibilities.— The Board shall—
+  - **(1)** monitor the overall communications security, cryptographic modernization, and key management efforts of the Department, including activities under major defense acquisition programs (as defined in section 4201 of this title), by—
     - **(A)** requiring each Chief Information Officer of each military department to report the communications security activities of the military department to the Board;
     - **(B)** tracking compliance of each military department with respect to communications security modernization efforts;
     - **(C)** validating lifecycle communications security modernization plans for major defense acquisition programs;
@@ -25,16 +25,15 @@ status: "active"
   - **(3)** convene in-depth program reviews for specific cryptographic modernization developments with respect to validating requirements and identifying programmatic risks;
   - **(4)** develop a long-term roadmap for communications security to identify potential issues and ensure synchronization with major planning documents; and
   - **(5)** advise the Secretary on the cryptographic posture of the Department, including budgetary recommendations.
-- **(d)** The Board shall not include the consideration of programs funded under the National Intelligence Program (as defined in section 3(6) of the National Security Act of 1947 ( 50 U.S.C. 3003(6) )) in carrying out this section.
-
-Establishment
-
-Members
-
-Responsibilities
-
-Exclusion of Certain Programs
+- **(d)** Exclusion of Certain Programs.— The Board shall not include the consideration of programs funded under the National Intelligence Program (as defined in section 3(6) of the National Security Act of 1947 (50 U.S.C. 3003(6))) in carrying out this section.
 
 ## Source Credit
 
 *(Added [Pub. L. 113–66, div. A, title II, § 261(a)](https://www.govinfo.gov/link/plaw/113/public/66), Dec. 26, 2013, [127 Stat. 724](https://www.govinfo.gov/link/statute/127/724); amended [Pub. L. 113–291, div. A, title X, § 1071(f)(4)](https://www.govinfo.gov/link/plaw/113/public/291), Dec. 19, 2014, [128 Stat. 3510](https://www.govinfo.gov/link/statute/128/3510); [Pub. L. 116–283, div. A, title XVIII, § 1846(i)(2)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 4252](https://www.govinfo.gov/link/statute/134/4252).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Subsec. (c)(1). Pub. L. 116–283 substituted “section 4201” for “section 2430(a)”. 2014—Subsec. (c)(1). Pub. L. 113–291 substituted “2430(a)” for “139c” in introductory provisions.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2021 Amendment Amendment by Pub. L. 116–283 effective Jan. 1, 2022, with additional provisions for delayed implementation and applicability of existing law, see section 1801(d) of Pub. L. 116–283, set out as a note preceding section 3001 of this title.

@@ -3,9 +3,9 @@ title: "Section 402b - Additions to park"
 usc_title: 16
 usc_section: "402b"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 402b"
-generated_at: "2026-11-23T21:25:51.422Z"
+generated_at: "2026-11-29T16:07:46.620Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The east half east half section 25, township 36 south, range 4 west; the east ha
 ## Source Credit
 
 *(Feb. 25, 1928, ch. 102, § 2, [45 Stat. 147](https://www.govinfo.gov/link/statute/45/147); May 12, 1928, ch. 533, § 2, [45 Stat. 502](https://www.govinfo.gov/link/statute/45/502).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1928—Act May 12, 1928, corrected description of land in section 20 by inserting “and” between “east half” and “southwest quarter”.

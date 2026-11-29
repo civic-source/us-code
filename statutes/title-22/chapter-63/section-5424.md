@@ -3,19 +3,24 @@ title: "Section 5424 - Peace Corps programs in Poland and Hungary"
 usc_title: 22
 usc_section: "5424"
 chapter: 63
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 5424"
-generated_at: "2026-11-23T21:25:58.661Z"
+generated_at: "2026-11-29T16:07:53.810Z"
 status: "active"
 ---
 
 # § 5424. Peace Corps programs in Poland and Hungary
 
-There are authorized to be appropriated to carry out programs in Poland and Hungary under the Peace Corps Act [ 22 U.S.C. 2501 et seq.], $6,000,000 for the 3-year period beginning October 1, 1989 , in addition to amounts otherwise available for such purposes. Such programs shall include the use of Peace Corps volunteers—
+There are authorized to be appropriated to carry out programs in Poland and Hungary under the Peace Corps Act [22 U.S.C. 2501 et seq.], $6,000,000 for the 3-year period beginning October 1, 1989, in addition to amounts otherwise available for such purposes. Such programs shall include the use of Peace Corps volunteers—
 
-  - **(1)** to provide English language training, and
-  - **(2)** to extend the technical skills described in section 5423(a) of this title to the people of Poland and Hungary, using the Associate Volunteer Program to the extent practicable.
+- **(1)** to provide English language training, and
+- **(2)** to extend the technical skills described in section 5423(a) of this title to the people of Poland and Hungary, using the Associate Volunteer Program to the extent practicable.
 
 ## Source Credit
 
 *([Pub. L. 101–179, title II, § 204](https://www.govinfo.gov/link/plaw/101/public/179), Nov. 28, 1989, [103 Stat. 1310](https://www.govinfo.gov/link/statute/103/1310).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Peace Corps Act, referred to in text, is Pub. L. 87–293, Sept. 22, 1961, 75 Stat. 612, which is classified principally to chapter 34 (§ 2501 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 2501 of this title and Tables.

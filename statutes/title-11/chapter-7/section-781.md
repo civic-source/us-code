@@ -3,9 +3,9 @@ title: "Section 781 - Definitions"
 usc_title: 11
 usc_section: "781"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 781"
-generated_at: "2026-11-23T21:25:34.943Z"
+generated_at: "2026-11-29T16:07:33.573Z"
 status: "active"
 ---
 
@@ -13,16 +13,16 @@ status: "active"
 
 For purposes of this subchapter, the following definitions shall apply:
 
-  - **(1)** The term “Board” means the Board of Governors of the Federal Reserve System.
-  - **(2)** The term “depository institution” has the same meaning as in section 3 of the Federal Deposit Insurance Act.
-  - **(3)** The term “clearing bank” means an uninsured State member bank, or a corporation organized under section 25A of the Federal Reserve Act, which operates, or operates as, a multilateral clearing organization pursuant to section 409 1 1 See References in Text note below. of the Federal Deposit Insurance Corporation Improvement Act of 1991.
-
-Board
-
-Depository institution
-
-Clearing bank
+- **(1)** Board.— The term “Board” means the Board of Governors of the Federal Reserve System.
+- **(2)** Depository institution.— The term “depository institution” has the same meaning as in section 3 of the Federal Deposit Insurance Act.
+- **(3)** Clearing bank.— The term “clearing bank” means an uninsured State member bank, or a corporation organized under section 25A of the Federal Reserve Act, which operates, or operates as, a multilateral clearing organization pursuant to section 409 1 1 See References in Text note below. of the Federal Deposit Insurance Corporation Improvement Act of 1991.
 
 ## Source Credit
 
-*(Added [Pub. L. 106–554, § 1(a)(5) [title I, § 112(c)(5)(B)]](https://www.govinfo.gov/link/plaw/106/public/554), Dec. 21, 2000, [114 Stat. 2763](https://www.govinfo.gov/link/statute/114/2763), 2763A–394.)*
+*(Added [Pub. L. 106–554, § 1(a)(5) \[title I, § 112(c)(5)(B)\]](https://www.govinfo.gov/link/plaw/106/public/554), Dec. 21, 2000, [114 Stat. 2763](https://www.govinfo.gov/link/statute/114/2763), 2763A–394.)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 3 of the Federal Deposit Insurance Act, referred to in par. (2), is classified to section 1813 of Title 12, Banks and Banking. Section 25A of the Federal Reserve Act, referred to in par. (3), popularly known as the Edge Act, is classified to subchapter II (§ 611 et seq.) of chapter 6 of Title 12, Banks and Banking. For complete classification of this Act to the Code, see Short Title note set out under section 611 of Title 12 and Tables. Section 409 of the Federal Deposit Insurance Corporation Improvement Act of 1991, referred to in par. (3), which was classified to section 4422 of Title 12, Banks and Banking, was repealed by Pub. L. 111–203, title VII, § 740, July 21, 2010, 124 Stat. 1729.

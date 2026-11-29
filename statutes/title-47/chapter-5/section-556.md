@@ -3,19 +3,27 @@ title: "Section 556 - Coordination of Federal, State, and local authority"
 usc_title: 47
 usc_section: "556"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 556"
-generated_at: "2026-11-23T21:26:36.042Z"
+generated_at: "2026-11-29T16:08:27.679Z"
 status: "active"
 ---
 
 # § 556. Coordination of Federal, State, and local authority
 
-- **(a)** Nothing in this subchapter shall be construed to affect any authority of any State, political subdivision, or agency thereof, or franchising authority, regarding matters of public health, safety, and welfare, to the extent consistent with the express provisions of this subchapter.
-- **(b)** Nothing in this subchapter shall be construed to restrict a State from exercising jurisdiction with regard to cable services consistent with this subchapter.
-- **(c)** Except as provided in section 557 of this title , any provision of law of any State, political subdivision, or agency thereof, or franchising authority, or any provision of any franchise granted by such authority, which is inconsistent with this chapter shall be deemed to be preempted and superseded.
-- **(d)** For purposes of this section, the term “State” has the meaning given such term in section 153 of this title .
+- **(a)** Regulation by States, political subdivisions, State and local agencies, and franchising authorities Nothing in this subchapter shall be construed to affect any authority of any State, political subdivision, or agency thereof, or franchising authority, regarding matters of public health, safety, and welfare, to the extent consistent with the express provisions of this subchapter.
+- **(b)** State jurisdiction with regard to cable services Nothing in this subchapter shall be construed to restrict a State from exercising jurisdiction with regard to cable services consistent with this subchapter.
+- **(c)** Preemption Except as provided in section 557 of this title, any provision of law of any State, political subdivision, or agency thereof, or franchising authority, or any provision of any franchise granted by such authority, which is inconsistent with this chapter shall be deemed to be preempted and superseded.
+- **(d)** “State” defined For purposes of this section, the term “State” has the meaning given such term in section 153 of this title.
 
 ## Source Credit
 
 *(June 19, 1934, ch. 652, title VI, § 636, as added [Pub. L. 98–549, § 2](https://www.govinfo.gov/link/plaw/98/public/549), Oct. 30, 1984, [98 Stat. 2800](https://www.govinfo.gov/link/statute/98/2800); amended [Pub. L. 104–104, § 3(d)(3)](https://www.govinfo.gov/link/plaw/104/public/104), Feb. 8, 1996, [110 Stat. 61](https://www.govinfo.gov/link/statute/110/61).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsec. (c), was in the original “this Act”, meaning act June 19, 1934, ch. 652, 48 Stat. 1064, known as the Communications Act of 1934, which is classified principally to this chapter. For complete classification of this Act to the Code, see section 609 of this title and Tables.
+Amendments 1996—Subsec. (d). Pub. L. 104–104 substituted “section 153” for “section 153(v)”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 60 days after Oct. 30, 1984, except where otherwise expressly provided, see section 9(a) of Pub. L. 98–549, set out as a note under section 521 of this title.

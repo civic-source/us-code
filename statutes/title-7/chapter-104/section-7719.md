@@ -3,21 +3,26 @@ title: "Section 7719 - Methyl bromide"
 usc_title: 7
 usc_section: "7719"
 chapter: 104
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 7719"
-generated_at: "2026-11-23T21:25:28.445Z"
+generated_at: "2026-11-29T16:07:26.628Z"
 status: "active"
 ---
 
 # § 7719. Methyl bromide
 
-- **(a)** The Secretary, upon request of State, local, or tribal authorities, shall determine whether methyl bromide treatments or applications required by State, local, or tribal authorities to prevent the introduction, establishment, or spread of plant pests (including diseases) or noxious weeds should be authorized as an official control or official requirement. The Secretary shall not authorize such treatments or applications unless the Secretary finds there is no other registered, effective, and economically feasible alternative available.
-- **(b)** The Secretary, in consultation with State, local and tribal authorities, shall establish a program to identify alternatives to methyl bromide for treatment and control of plant pests and weeds. For uses where no registered, effective, economically feasible alternatives available can currently be identified, the Secretary shall initiate research programs to develop alternative methods of control and treatment.
-- **(c)** Not later than 180 days after May 13, 2002 , the Secretary shall publish, and thereafter maintain, a registry of State, local, and tribal requirements authorized by the Secretary under this section.
-- **(d)**
-  - **(1)** Upon the promulgation of regulations to carry out this section, the Secretary shall make the determination required by subsection (a) not later than 90 days after receiving the request for such a determination.
-  - **(2)** Nothing in this section shall be construed to alter or modify the authority of the Administrator of the Environmental Protection Agency or to provide any authority to the Secretary of Agriculture under the Clean Air Act [ 42 U.S.C. 7401 et seq.] or regulations promulgated under the Clean Air Act.
+- **(a)** In general The Secretary, upon request of State, local, or tribal authorities, shall determine whether methyl bromide treatments or applications required by State, local, or tribal authorities to prevent the introduction, establishment, or spread of plant pests (including diseases) or noxious weeds should be authorized as an official control or official requirement. The Secretary shall not authorize such treatments or applications unless the Secretary finds there is no other registered, effective, and economically feasible alternative available.
+- **(b)** Methyl bromide alternative The Secretary, in consultation with State, local and tribal authorities, shall establish a program to identify alternatives to methyl bromide for treatment and control of plant pests and weeds. For uses where no registered, effective, economically feasible alternatives available can currently be identified, the Secretary shall initiate research programs to develop alternative methods of control and treatment.
+- **(c)** Registry Not later than 180 days after May 13, 2002, the Secretary shall publish, and thereafter maintain, a registry of State, local, and tribal requirements authorized by the Secretary under this section.
+- **(d)** Administration
+  - **(1)** Timeline for determination Upon the promulgation of regulations to carry out this section, the Secretary shall make the determination required by subsection (a) not later than 90 days after receiving the request for such a determination.
+  - **(2)** Construction Nothing in this section shall be construed to alter or modify the authority of the Administrator of the Environmental Protection Agency or to provide any authority to the Secretary of Agriculture under the Clean Air Act [42 U.S.C. 7401 et seq.] or regulations promulgated under the Clean Air Act.
 
 ## Source Credit
 
 *([Pub. L. 106–224, title IV, § 419](https://www.govinfo.gov/link/plaw/106/public/224), as added [Pub. L. 107–171, title VII, § 7504(c)](https://www.govinfo.gov/link/plaw/107/public/171), May 13, 2002, [116 Stat. 466](https://www.govinfo.gov/link/statute/116/466).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Clean Air Act, referred to in subsec. (d)(2), is act July 14, 1955, ch. 360, 69 Stat. 322, which is classified generally to chapter 85 (§ 7401 et seq.) of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see Short Title note set out under section 7401 of Title 42 and Tables.

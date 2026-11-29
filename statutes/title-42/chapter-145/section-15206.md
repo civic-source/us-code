@@ -3,9 +3,9 @@ title: "Section 15206 - National Medal of Valor Office"
 usc_title: 42
 usc_section: "15206"
 chapter: 145
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 15206"
-generated_at: "2026-11-23T21:26:33.667Z"
+generated_at: "2026-11-29T16:08:23.947Z"
 status: "active"
 ---
 

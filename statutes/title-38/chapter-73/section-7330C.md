@@ -3,20 +3,20 @@ title: "Section 7330C - Quadrennial Veterans Health Administration review"
 usc_title: 38
 usc_section: "7330C"
 chapter: 73
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7330C"
-generated_at: "2026-11-23T21:26:16.859Z"
+generated_at: "2026-11-29T16:08:11.082Z"
 status: "active"
 ---
 
 # § 7330C. Quadrennial Veterans Health Administration review
 
-- **(a)**
+- **(a)** Market Area Assessments.—
   - **(1)** Not less frequently than every 4 years, the Secretary shall perform market area assessments regarding the health care services furnished under the laws administered by the Secretary.
   - **(2)** Each market area assessment established under paragraph (1) shall include the following:
     - **(A)** An assessment of the demand for health care from the Department, disaggregated by geographic market areas as determined by the Secretary, including the number of requests for health care services under the laws administered by the Secretary.
     - **(B)** An inventory of the health care capacity of the Department across the Department’s system of facilities.
-    - **(C)** An assessment of the health care capacity to be provided through contracted community care providers and providers who entered into a provider agreement with the Department under section 1703A of this title , including the number of providers, the geographic location of the providers, and categories or types of health care services provided by the providers.
+    - **(C)** An assessment of the health care capacity to be provided through contracted community care providers and providers who entered into a provider agreement with the Department under section 1703A of this title, including the number of providers, the geographic location of the providers, and categories or types of health care services provided by the providers.
     - **(D)** An assessment obtained from other Federal direct delivery systems of their capacity to provide health care to veterans.
     - **(E)** An assessment of the health care capacity of non-contracted providers where there is insufficient network supply.
     - **(F)** An assessment of the health care capacity of academic affiliates and other collaborations of the Department as it relates to providing health care to veterans.
@@ -29,11 +29,11 @@ status: "active"
     - **(B)** The Secretary also shall submit to the appropriate committees of Congress the market area assessments completed by or being performed on the day before the date of the enactment of the Caring for Our Veterans Act of 2018.
   - **(4)**
     - **(A)** The Secretary shall use the market area assessments established under paragraph (1) to—
-      - **(i)** determine the capacity of the health care provider networks established under section 1703(h) of this title ;
+      - **(i)** determine the capacity of the health care provider networks established under section 1703(h) of this title;
       - **(ii)** inform the Department budget, in accordance with subparagraph (B); and
       - **(iii)** inform and assess the appropriateness of the access standards established under section 1703B of this title and standards for quality under section 1703C of this title and to make recommendations for any changes to such standards.
-    - **(B)** The Secretary shall ensure that the Department budget for any fiscal year (as submitted with the budget of the President under section 1105(a) of title 31 ) reflects the findings of the Secretary with respect to the most recent market area assessments under paragraph (1) and health care utilization data from the Department and non-Department entities or providers furnishing care and services to covered veterans as described in section 1703(b) of this title .
-- **(b)**
+    - **(B)** The Secretary shall ensure that the Department budget for any fiscal year (as submitted with the budget of the President under section 1105(a) of title 31) reflects the findings of the Secretary with respect to the most recent market area assessments under paragraph (1) and health care utilization data from the Department and non-Department entities or providers furnishing care and services to covered veterans as described in section 1703(b) of this title.
+- **(b)** Strategic Plan To Meet Health Care Demand.—
   - **(1)** Not later than 1 year after the date of the enactment of the Caring for Our Veterans Act of 2018 and not less frequently than once every 4 years thereafter, the Secretary shall submit to the appropriate committees of Congress a strategic plan that specifies a 4-year forecast of—
     - **(A)** the demand for health care from the Department, disaggregated by geographic area as determined by the Secretary;
     - **(B)** the health care capacity to be provided at each medical center of the Department; and
@@ -49,22 +49,20 @@ status: "active"
     - **(H)** conduct a comprehensive examination of programs and policies of the Department regarding the delivery of health care services and the demand of health care services for veterans in future years;
     - **(I)** assess the remediation of medical service lines of the Department as described in section 1706A of this title in conjunction with the utilization of non-Department entities or providers to offset remediation; and
     - **(J)** consider such other matters as the Secretary considers appropriate.
-- **(c)** The Secretary shall be responsible for—
+- **(c)** Responsibilities.— The Secretary shall be responsible for—
   - **(1)** overseeing the transformation and organizational change across the Department to achieve a high-performing integrated health care network;
   - **(2)** developing the capital infrastructure planning and procurement processes, whether minor or major construction projects or leases; and
   - **(3)** developing a multi-year budget process that is capable of forecasting future year budget requirements and projecting the cost of delivering health care services under such a high-performing integrated health care network.
-- **(d)** In this section, the term “appropriate committees of Congress” means—
+- **(d)** Appropriate Committees of Congress Defined.— In this section, the term “appropriate committees of Congress” means—
   - **(1)** the Committee on Veterans’ Affairs and the Committee on Appropriations of the Senate; and
   - **(2)** the Committee on Veterans’ Affairs and the Committee on Appropriations of the House of Representatives.
-
-Market Area Assessments
-
-Strategic Plan To Meet Health Care Demand
-
-Responsibilities
-
-Appropriate Committees of Congress Defined
 
 ## Source Credit
 
 *(Added [Pub. L. 115–182, title I, § 106(a)](https://www.govinfo.gov/link/plaw/115/public/182), June 6, 2018, [132 Stat. 1413](https://www.govinfo.gov/link/statute/132/1413); amended [Pub. L. 115–251, title II, § 211(a)(11)](https://www.govinfo.gov/link/plaw/115/public/251), Sept. 29, 2018, [132 Stat. 3175](https://www.govinfo.gov/link/statute/132/3175).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of the enactment of the Caring for Our Veterans Act of 2018, referred to in subsecs. (a)(3)(B) and (b), is the date of enactment of Pub. L. 115–182, which was approved June 6, 2018.
+Amendments 2018—Subsec. (a)(1). Pub. L. 115–251, § 211(a)(11)(A)(i), substituted “Secretary shall” for “Secretary of Veterans Affairs shall”. Subsec. (a)(2)(B). Pub. L. 115–251, § 211(a)(11)(A)(ii)(I), substituted “Department across” for “Department of Veterans Affairs across”. Subsec. (a)(2)(C). Pub. L. 115–251, § 211(a)(11)(A)(ii)(II), substituted “of this title” for “of title 38, as added by section 102”. Subsec. (a)(2)(H)(i). Pub. L. 115–251, § 211(a)(11)(A)(ii)(III), substituted “Department” for “Department of Veterans Affairs”. Subsec. (a)(4)(A)(iii). Pub. L. 115–251, § 211(a)(11)(A)(iii)(I), inserted “of this title” after “section 1703C”. Subsec. (a)(4)(B). Pub. L. 115–251, § 211(a)(11)(A)(iii)(II), inserted “of this title” after “section 1703(b)”. Subsec. (b)(2)(I). Pub. L. 115–251, § 211(a)(11)(B), inserted “of this title” after “section 1706A”. Subsec. (c)(1). Pub. L. 115–251, § 211(a)(11)(C)(i), substituted “a high-performing” for “such high performing”. Subsec. (c)(3). Pub. L. 115–251, § 211(a)(11)(C)(ii), inserted “such” before “a high-performing”.

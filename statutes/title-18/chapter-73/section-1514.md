@@ -3,16 +3,16 @@ title: "Section 1514 - Civil action to restrain harassment of a victim or witnes
 usc_title: 18
 usc_section: "1514"
 chapter: 73
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1514"
-generated_at: "2026-11-23T21:25:44.073Z"
+generated_at: "2026-11-29T16:07:41.191Z"
 status: "active"
 ---
 
 # § 1514. Civil action to restrain harassment of a victim or witness
 
 - **(a)**
-  - **(1)** A United States district court, upon application of the attorney for the Government, shall issue a temporary restraining order prohibiting harassment of a victim or witness in a Federal criminal case if the court finds, from specific facts shown by affidavit or by verified complaint, that there are reasonable grounds to believe that harassment of an identified victim or witness in a Federal criminal case exists or that such order is necessary to prevent and restrain an offense under section 1512 of this title , other than an offense consisting of misleading conduct, or under section 1513 of this title .
+  - **(1)** A United States district court, upon application of the attorney for the Government, shall issue a temporary restraining order prohibiting harassment of a victim or witness in a Federal criminal case if the court finds, from specific facts shown by affidavit or by verified complaint, that there are reasonable grounds to believe that harassment of an identified victim or witness in a Federal criminal case exists or that such order is necessary to prevent and restrain an offense under section 1512 of this title, other than an offense consisting of misleading conduct, or under section 1513 of this title.
   - **(2)**
     - **(A)** A temporary restraining order may be issued under this section without written or oral notice to the adverse party or such party’s attorney in a civil action under this section if the court finds, upon written certification of facts by the attorney for the Government, that such notice should not be required and that there is a reasonable probability that the Government will prevail on the merits.
     - **(B)** A temporary restraining order issued without notice under this section shall be endorsed with the date and hour of issuance and be filed forthwith in the office of the clerk of the court issuing the order.
@@ -21,7 +21,7 @@ status: "active"
     - **(E)** If on two days notice to the attorney for the Government, excluding intermediate weekends and holidays, or on such shorter notice as the court may prescribe, the adverse party appears and moves to dissolve or modify the temporary restraining order, the court shall proceed to hear and determine such motion as expeditiously as the ends of justice require.
     - **(F)** A temporary restraining order shall set forth the reasons for the issuance of such order, be specific in terms, and describe in reasonable detail (and not by reference to the complaint or other document) the act or acts being restrained.
 - **(b)**
-  - **(1)** A United States district court, upon motion of the attorney for the Government, or its own motion, shall issue a protective order prohibiting harassment of a victim or witness in a Federal criminal case or investigation if the court, after a hearing, finds by a preponderance of the evidence that harassment of an identified victim or witness in a Federal criminal case or investigation exists or that such order is necessary to prevent and restrain an offense under section 1512 of this title , other than an offense consisting of misleading conduct, or under section 1513 of this title .
+  - **(1)** A United States district court, upon motion of the attorney for the Government, or its own motion, shall issue a protective order prohibiting harassment of a victim or witness in a Federal criminal case or investigation if the court, after a hearing, finds by a preponderance of the evidence that harassment of an identified victim or witness in a Federal criminal case or investigation exists or that such order is necessary to prevent and restrain an offense under section 1512 of this title, other than an offense consisting of misleading conduct, or under section 1513 of this title.
   - **(2)** In the case of a minor witness or victim, the court shall issue a protective order prohibiting harassment or intimidation of the minor victim or witness if the court finds evidence that the conduct at issue is reasonably likely to adversely affect the willingness of the minor witness or victim to testify or otherwise participate in the Federal criminal case or investigation. Any hearing regarding a protective order under this paragraph shall be conducted in accordance with paragraphs (1) and (3), except that the court may issue an ex parte emergency protective order in advance of a hearing if exigent circumstances are present. If such an ex parte order is applied for or issued, the court shall hold a hearing not later than 14 days after the date such order was applied for or is issued.
   - **(3)** At the hearing referred to in paragraph (1) of this subsection, any adverse party named in the complaint shall have the right to present evidence and cross-examine witnesses.
   - **(4)** A protective order shall set forth the reasons for the issuance of such order, be specific in terms, describe in reasonable detail the act or acts being restrained.
@@ -45,3 +45,12 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 97–291, § 4(a)](https://www.govinfo.gov/link/plaw/97/public/291), Oct. 12, 1982, [96 Stat. 1250](https://www.govinfo.gov/link/statute/96/1250); amended [Pub. L. 111–16, § 3(2)](https://www.govinfo.gov/link/plaw/111/public/16), (3), May 7, 2009, [123 Stat. 1607](https://www.govinfo.gov/link/statute/123/1607); [Pub. L. 112–206, § 3(a)](https://www.govinfo.gov/link/plaw/112/public/206), Dec. 7, 2012, [126 Stat. 1490](https://www.govinfo.gov/link/statute/126/1490).)*
+
+## Notes
+
+1 So in original. Probably should be “given”.
+Editorial Notes
+Amendments 2012—Subsec. (b)(1). Pub. L. 112–206, § 3(a)(1)(A), inserted “or its own motion,” after “attorney for the Government,” and inserted “or investigation” after “Federal criminal case” in two places. Subsec. (b)(2), (3). Pub. L. 112–206, § 3(a)(1)(B), (C), added par. (2) and redesignated former par. (2) as (3). Former par. (3) redesignated (4). Subsec. (b)(4). Pub. L. 112–206, § 3(a)(1)(B), (D), redesignated par. (3) as (4) and struck out “(and not by reference to the complaint or other document)” after “describe in reasonable detail”. Former par. (4) redesignated (5). Subsec. (b)(5). Pub. L. 112–206, § 3(a)(1)(B), (E), redesignated par. (4) as (5) and inserted “, except that in the case of a minor victim or witness, the court may order that such protective order expires on the later of 3 years after the date of issuance or the date of the eighteenth birthday of that minor victim or witness” before period at end of second sentence. Subsecs. (c), (d). Pub. L. 112–206, § 3(a)(2), added subsecs. (c) and (d) and struck out former subsec. (c) which defined “harassment” and “course of conduct”. 2009—Subsec. (a)(2)(C). Pub. L. 111–16, § 3(2), substituted “14 days” for “10 days” in two places. Subsec. (a)(2)(E). Pub. L. 111–16, § 3(3), inserted “, excluding intermediate weekends and holidays,” after “the Government”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2009 Amendment Amendment by Pub. L. 111–16 effective Dec. 1, 2009, see section 7 of Pub. L. 111–16, set out as a note under section 109 of Title 11, Bankruptcy.
+Effective Date Section effective Oct. 12, 1982, see section 9(a) of Pub. L. 97–291, set out as a note under section 1512 of this title.

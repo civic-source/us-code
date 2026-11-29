@@ -3,13 +3,13 @@ title: "Section 5757 - Extended assignment incentive"
 usc_title: 5
 usc_section: "5757"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 5757"
-generated_at: "2026-11-23T21:25:23.301Z"
+generated_at: "2026-11-29T16:07:21.411Z"
 status: "active"
 ---
 
-# § 5757. 1 1 Another section 5757 is set out preceding this section. Extended assignment incentive
+# § 5757.1 1 Another section 5757 is set out preceding this section. Extended assignment incentive
 
 - **(a)** The head of an Executive agency may pay an extended assignment incentive to an employee if—
   - **(1)** the employee has completed at least 2 years of continuous service in 1 or more civil service positions located in a territory or possession of the United States, the Commonwealth of Puerto Rico, or the Commonwealth of the Northern Mariana Islands;
@@ -29,3 +29,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 107–273, div. A, title II, § 207(a)(1)](https://www.govinfo.gov/link/plaw/107/public/273), Nov. 2, 2002, [116 Stat. 1779](https://www.govinfo.gov/link/statute/116/1779).)*
+
+## Notes
+
+1 Another section 5757 is set out preceding this section.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the first day of the first applicable pay period beginning on or after 6 months after Nov. 2, 2002, see section 207(c) of Pub. L. 107–273, set out as an Effective Date of 2002 Amendment note under section 5307 of this title.
+Report Pub. L. 107–273, div. A, title II, § 207(d), Nov. 2, 2002, 116 Stat. 1780, required, no later than 3 years after the effective date of this section (see Effective Date note above), the Office of Personnel Management to submit a report to Congress related to effectiveness of the extended assignment incentive authority.

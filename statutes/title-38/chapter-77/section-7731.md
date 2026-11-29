@@ -3,9 +3,9 @@ title: "Section 7731 - Establishment"
 usc_title: 38
 usc_section: "7731"
 chapter: 77
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7731"
-generated_at: "2026-11-23T21:26:16.893Z"
+generated_at: "2026-11-29T16:08:11.113Z"
 status: "active"
 ---
 
@@ -18,7 +18,7 @@ status: "active"
   - **(2)** The assessment conducted under paragraph (1) shall evaluate the following:
     - **(A)** The quality and accuracy of the work of employees of the Veterans Benefits Administration, using a statistically valid sample of such employees and a statistically valid sample of such work.
     - **(B)** The performance of each regional office of the Veterans Benefits Administration.
-    - **(C)** The accuracy of the disability ratings assigned under the schedule for rating disabilities under section 1155 of this title .
+    - **(C)** The accuracy of the disability ratings assigned under the schedule for rating disabilities under section 1155 of this title.
     - **(D)** The consistency of disability ratings among regional offices of the Veterans Benefits Administration, based on a sample of specific disabilities.
     - **(E)** The performance of employees and managers of the Veterans Benefits Administration.
   - **(3)** The Secretary shall develop a mechanism for the automated gathering and producing of data that can be used to monitor and assess trends relating to the items described in paragraph (2).
@@ -38,3 +38,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 106–117, § 801(a)(1)](https://www.govinfo.gov/link/plaw/106/public/117), Nov. 30, 1999, [113 Stat. 1585](https://www.govinfo.gov/link/statute/113/1585); amended [Pub. L. 110–389, title II, § 224(a)](https://www.govinfo.gov/link/plaw/110/public/389), Oct. 10, 2008, [122 Stat. 4157](https://www.govinfo.gov/link/statute/122/4157).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of the enactment of the Veterans’ Benefits Improvement Act of 2008 and the date of the enactment of this subsection, referred to in subsec. (c)(1), (4)(A), (5), mean the date of enactment of Pub. L. 110–389, which was approved Oct. 10, 2008.
+Amendments 2008—Subsec. (c). Pub. L. 110–389 added subsec. (c).
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 106–117, title VIII, § 801(b), Nov. 30, 1999, 113 Stat. 1586, provided that: “Subchapter III [now Subchapter II] of chapter 77 of title 38, United States Code, as added by subsection (a), shall take effect at the end of the 60-day period beginning on the date of the enactment of this Act [Nov. 30, 1999].”

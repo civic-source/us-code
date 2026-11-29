@@ -3,9 +3,9 @@ title: "Section 69 - Anthropological researches; cooperation of Institution with
 usc_title: 20
 usc_section: "69"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 69"
-generated_at: "2026-11-23T21:25:46.916Z"
+generated_at: "2026-11-29T16:07:44.152Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of the Smithsonian Institution is hereby authorized to cooperate w
 ## Source Credit
 
 *(Apr. 10, 1928, ch. 335, § 1, [45 Stat. 413](https://www.govinfo.gov/link/statute/45/413); Aug. 22, 1949, ch. 494, § 1, [63 Stat. 623](https://www.govinfo.gov/link/statute/63/623).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1949—Act Aug. 22, 1949, substituted “to continue independently or in cooperation anthropological” for “for continuing ethnological” and inserted “and the natives of lands under the jurisdiction or protection of the United States”.

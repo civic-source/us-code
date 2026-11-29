@@ -3,22 +3,22 @@ title: "Section 332 - Pollinator-friendly practices on roadsides and highway rig
 usc_title: 23
 usc_section: "332"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "23 U.S.C. § 332"
-generated_at: "2026-11-23T21:25:53.924Z"
+generated_at: "2026-11-29T16:07:49.438Z"
 status: "active"
 ---
 
 # § 332. Pollinator-friendly practices on roadsides and highway rights-of-way
 
-- **(a)** The Secretary shall establish a program to provide grants to eligible entities to carry out activities to benefit pollinators on roadsides and highway rights-of-way, including the planting and seeding of native, locally-appropriate grasses and wildflowers, including milkweed.
-- **(b)** An entity eligible to receive a grant under this section is—
+- **(a)** In General.— The Secretary shall establish a program to provide grants to eligible entities to carry out activities to benefit pollinators on roadsides and highway rights-of-way, including the planting and seeding of native, locally-appropriate grasses and wildflowers, including milkweed.
+- **(b)** Eligible Entities.— An entity eligible to receive a grant under this section is—
   - **(1)** a State department of transportation;
   - **(2)** an Indian tribe; or
   - **(3)** a Federal land management agency.
-- **(c)** To be eligible to receive a grant under this section, an eligible entity shall submit to the Secretary an application at such time, in such manner, and containing such information as the Secretary may require, including a pollinator-friendly practices plan described in subsection (d).
-- **(d)**
-  - **(1)** An eligible entity shall include in the application under subsection (c) a plan that describes the pollinator-friendly practices that the eligible entity has implemented or plans to implement, including—
+- **(c)** Application.— To be eligible to receive a grant under this section, an eligible entity shall submit to the Secretary an application at such time, in such manner, and containing such information as the Secretary may require, including a pollinator-friendly practices plan described in subsection (d).
+- **(d)** Pollinator-friendly Practices Plan.—
+  - **(1)** In general.— An eligible entity shall include in the application under subsection (c) a plan that describes the pollinator-friendly practices that the eligible entity has implemented or plans to implement, including—
     - **(A)** practices relating to mowing strategies that promote early successional vegetation and limit disturbance during periods of highest use by target pollinator species on roadsides and highway rights-of-way, such as—
       - **(i)** reducing the mowing swath outside of the State-designated safety zone;
       - **(ii)** increasing the mowing height;
@@ -35,63 +35,30 @@ status: "active"
       - **(iii)** land management practices that benefit pollinators; and
       - **(iv)** pollinator-focused integrated vegetation management; or
     - **(F)** any other pollinator-friendly practices the Secretary determines to be appropriate.
-  - **(2)** In developing a plan under paragraph (1), an eligible entity that is a State department of transportation or a Federal land management agency shall coordinate with applicable State agencies, including State agencies with jurisdiction over agriculture and fish and wildlife.
-  - **(3)** In developing a plan under paragraph (1)—
+  - **(2)** Coordination.— In developing a plan under paragraph (1), an eligible entity that is a State department of transportation or a Federal land management agency shall coordinate with applicable State agencies, including State agencies with jurisdiction over agriculture and fish and wildlife.
+  - **(3)** Consultation.— In developing a plan under paragraph (1)—
     - **(A)** an eligible entity that is a State department of transportation or a Federal land management agency shall consult with affected or interested Indian tribes; and
     - **(B)** any eligible entity may consult with nonprofit organizations, institutions of higher education, metropolitan planning organizations, and any other relevant entities.
-- **(e)**
-  - **(1)** The Secretary shall provide a grant to each eligible entity that submits an application under subsection (c), including a plan under subsection (d), that the Secretary determines to be satisfactory.
-  - **(2)** The amount of a grant under this section—
+- **(e)** Award of Grants.—
+  - **(1)** In general.— The Secretary shall provide a grant to each eligible entity that submits an application under subsection (c), including a plan under subsection (d), that the Secretary determines to be satisfactory.
+  - **(2)** Amount of grants.— The amount of a grant under this section—
     - **(A)** shall be based on the number of pollinator-friendly practices the eligible entity has implemented or plans to implement; and
     - **(B)** shall not exceed $150,000.
-- **(f)** An eligible entity that receives a grant under this section shall use the funds for the implementation, improvement, or further development of the plan under subsection (d).
-- **(g)** The Federal share of the cost of an activity carried out with a grant under this section shall be 100 percent.
-- **(h)** The Secretary shall develop and make available to eligible entities best practices for, and a priority ranking of, pollinator-friendly practices on roadsides and highway rights-of-way.
-- **(i)** On request of an eligible entity that receives a grant under this section, the Secretary shall provide technical assistance with the implementation, improvement, or further development of a plan under subsection (d).
-- **(j)** For each fiscal year, the Secretary may use not more than 2 percent of the amounts made available to carry out this section for the administrative costs of carrying out this section.
-- **(k)** Not later than 1 year after the date on which the first grant is provided under this section, the Secretary shall submit to the Committee on Environment and Public Works of the Senate and the Committee on Transportation and Infrastructure of the House of Representatives a report on the implementation of the program under this section.
-- **(l)**
-  - **(1)** There is authorized to be appropriated to carry out this section $2,000,000 for each of fiscal years 2022 through 2026.
-  - **(2)** Amounts made available under this section shall remain available for a period of 3 years after the last day of the fiscal year for which the funds are authorized.
-
-In General
-
-Eligible Entities
-
-Application
-
-Pollinator-friendly Practices Plan.—
-
-In general
-
-Coordination
-
-Consultation
-
-Award of Grants.—
-
-In general
-
-Amount of grants
-
-Use of Funds
-
-Federal Share
-
-Best Practices
-
-Technical Assistance
-
-Administrative Costs
-
-Report
-
-Authorization of Appropriations.—
-
-In general
-
-Availability
+- **(f)** Use of Funds.— An eligible entity that receives a grant under this section shall use the funds for the implementation, improvement, or further development of the plan under subsection (d).
+- **(g)** Federal Share.— The Federal share of the cost of an activity carried out with a grant under this section shall be 100 percent.
+- **(h)** Best Practices.— The Secretary shall develop and make available to eligible entities best practices for, and a priority ranking of, pollinator-friendly practices on roadsides and highway rights-of-way.
+- **(i)** Technical Assistance.— On request of an eligible entity that receives a grant under this section, the Secretary shall provide technical assistance with the implementation, improvement, or further development of a plan under subsection (d).
+- **(j)** Administrative Costs.— For each fiscal year, the Secretary may use not more than 2 percent of the amounts made available to carry out this section for the administrative costs of carrying out this section.
+- **(k)** Report.— Not later than 1 year after the date on which the first grant is provided under this section, the Secretary shall submit to the Committee on Environment and Public Works of the Senate and the Committee on Transportation and Infrastructure of the House of Representatives a report on the implementation of the program under this section.
+- **(l)** Authorization of Appropriations.—
+  - **(1)** In general.— There is authorized to be appropriated to carry out this section $2,000,000 for each of fiscal years 2022 through 2026.
+  - **(2)** Availability.— Amounts made available under this section shall remain available for a period of 3 years after the last day of the fiscal year for which the funds are authorized.
 
 ## Source Credit
 
 *(Added [Pub. L. 117–58, div. A, title I, § 11528(a)](https://www.govinfo.gov/link/plaw/117/public/58), Nov. 15, 2021, [135 Stat. 610](https://www.govinfo.gov/link/statute/135/610).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 2021, see section 10003 of Pub. L. 117–58, set out as an Effective Date of 2021 Amendment note under section 101 of this title.

@@ -3,9 +3,9 @@ title: "Section 2668a - Disposition of trust funds received from foreign governm
 usc_title: 22
 usc_section: "2668a"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2668a"
-generated_at: "2026-11-23T21:25:58.523Z"
+generated_at: "2026-11-29T16:07:53.618Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ All moneys received by the Secretary of State from foreign governments and other
 ## Source Credit
 
 *(Feb. 27, 1896, ch. 34, [29 Stat. 32](https://www.govinfo.gov/link/statute/29/32).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 547 of Title 31 prior to the general revision and enactment of Title 31, Money and Finance, by Pub. L. 97–258, § 1, Sept. 13, 1982, 96 Stat. 877.

@@ -3,9 +3,9 @@ title: "Section 1994 - Peonage abolished"
 usc_title: 42
 usc_section: "1994"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1994"
-generated_at: "2026-11-23T21:26:32.275Z"
+generated_at: "2026-11-29T16:08:22.819Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The holding of any person to service or labor under the system known as peonage 
 ## Source Credit
 
 *(R.S. § 1990.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 1990 derived from act Mar. 2, 1867, ch. 187, § 1, 14 Stat. 546. Section was formerly classified to section 56 of Title 8, Aliens and Nationality.

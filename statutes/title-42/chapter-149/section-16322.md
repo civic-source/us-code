@@ -3,9 +3,9 @@ title: "Section 16322 - Office of Scientific and Technical Information"
 usc_title: 42
 usc_section: "16322"
 chapter: 149
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 16322"
-generated_at: "2026-11-23T21:26:33.734Z"
+generated_at: "2026-11-29T16:08:24.004Z"
 status: "active"
 ---
 

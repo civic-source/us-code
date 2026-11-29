@@ -3,9 +3,9 @@ title: "Section 51b - Dividends, voting, and retirement of preferred stock; indi
 usc_title: 12
 usc_section: "51b"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 51b"
-generated_at: "2026-11-23T21:25:36.765Z"
+generated_at: "2026-11-29T16:07:35.399Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *(Mar. 9, 1933, ch. 1, title III, § 302, [48 Stat. 5](https://www.govinfo.gov/link/statute/48/5); June 15, 1933, ch. 79, [48 Stat. 148](https://www.govinfo.gov/link/statute/48/148); [Pub. L. 96–221, title VII, § 702](https://www.govinfo.gov/link/plaw/96/public/221), Mar. 31, 1980, [94 Stat. 186](https://www.govinfo.gov/link/statute/94/186).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1980—Subsec. (a). Pub. L. 96–221 struck out limitation on payment of cumulative dividends at a rate not exceeding 6 per centum per annum. 1933—Subsec. (a). Act June 15, 1933, struck out former subsec. (a) and inserted a new subsec. (a) which incorporated all former provisions and inserted “Notwithstanding any other provision of law, whether relating to restriction upon the payment of dividends upon capital stock or otherwise” and “and conversion rights,” in first sentence.
+Executive Documents
+Exception as to Transfer of Functions Functions vested by any provision of law in Comptroller of the Currency, referred to in this section, not included in transfer of functions to Secretary of the Treasury, see note set out under section 1 of this title.

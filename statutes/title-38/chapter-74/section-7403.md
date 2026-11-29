@@ -3,9 +3,9 @@ title: "Section 7403 - Period of appointments; promotions"
 usc_title: 38
 usc_section: "7403"
 chapter: 74
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7403"
-generated_at: "2026-11-23T21:26:16.865Z"
+generated_at: "2026-11-29T16:08:11.089Z"
 status: "active"
 ---
 
@@ -32,7 +32,7 @@ status: "active"
 - **(e)** In accordance with regulations prescribed by the Secretary, the grade and annual rate of basic pay of a person to whom this section applies whose level of assignment is changed from a level of assignment in which the grade level is based on both the nature of the assignment and personal qualifications may be adjusted to the grade and annual rate of basic pay otherwise appropriate.
 - **(f)**
   - **(1)** Upon the recommendation of the Under Secretary for Health, the Secretary may—
-    - **(A)** use the authority in subsection (a) to establish the qualifications for and (subject to paragraph (2)) to appoint individuals to positions listed in section 7401(3) of this title ; and
+    - **(A)** use the authority in subsection (a) to establish the qualifications for and (subject to paragraph (2)) to appoint individuals to positions listed in section 7401(3) of this title; and
     - **(B)** use the authority provided in subsection (c) for the promotion and advancement of Department employees serving in such positions.
   - **(2)** In using such authority to appoint individuals to such positions, the Secretary shall apply the principles of preference for the hiring of veterans and other persons established in subchapter I of chapter 33 of title 5.
   - **(3)** Notwithstanding any other provision of this title or other law, all matters relating to adverse actions, reductions-in-force, the applicability of the principles of preference referred to in paragraph (2), rights of part-time employees, disciplinary actions, and grievance procedures involving individuals appointed to such positions, whether appointed under this section or section 7405(a)(1)(B) of this title (including similar actions and procedures involving an employee in a probationary status), shall be resolved under the provisions of title 5 as though such individuals had been appointed under that title.
@@ -42,7 +42,7 @@ status: "active"
     - **(B)** has successfully completed a clinical education program affiliated with the Department.
   - **(2)** In using the authority provided by this subsection, the Secretary shall apply the principles of preference for the hiring of veterans and other persons established in subchapter I of chapter 33 of title 5.
 - **(h)**
-  - **(1)** If the Secretary uses the authority provided in subsection (c) for the promotion and advancement of an occupational category of employees described in section 7401(3) of this title , as authorized by subsection (f)(1)(B), the Secretary shall do so through one or more systems prescribed by the Secretary. Each such system shall be planned, developed, and implemented in collaboration with, and with the participation of, exclusive employee representatives of such occupational category of employees.
+  - **(1)** If the Secretary uses the authority provided in subsection (c) for the promotion and advancement of an occupational category of employees described in section 7401(3) of this title, as authorized by subsection (f)(1)(B), the Secretary shall do so through one or more systems prescribed by the Secretary. Each such system shall be planned, developed, and implemented in collaboration with, and with the participation of, exclusive employee representatives of such occupational category of employees.
   - **(2)**
     - **(A)** Before prescribing a system of promotion and advancement of an occupational category of employees under paragraph (1), the Secretary shall provide to exclusive employee representatives of such occupational category of employees a written description of the proposed system.
     - **(B)** Not later than 30 days after receipt of the description of a proposed system under subparagraph (A), exclusive employee representatives may submit to the Secretary the recommendations, if any, of such exclusive employee representatives with respect to the proposed system.
@@ -72,3 +72,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 102–40, title IV, § 401(b)(2)](https://www.govinfo.gov/link/plaw/102/public/40), May 7, 1991, [105 Stat. 224](https://www.govinfo.gov/link/statute/105/224); amended [Pub. L. 102–405, title III, § 302(c)(1)](https://www.govinfo.gov/link/plaw/102/public/405), Oct. 9, 1992, [106 Stat. 1984](https://www.govinfo.gov/link/statute/106/1984); [Pub. L. 108–170, title III](https://www.govinfo.gov/link/plaw/108/public/170), §§ 301(b), 302(c), Dec. 6, 2003, [117 Stat. 2055](https://www.govinfo.gov/link/statute/117/2055), 2058; [Pub. L. 111–163, title VI, § 601(b)](https://www.govinfo.gov/link/plaw/111/public/163), May 5, 2010, [124 Stat. 1168](https://www.govinfo.gov/link/statute/124/1168).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 4106 of this title prior to the repeal of that section as part of the complete revision of chapter 73 of this title by Pub. L. 102–40.
+Amendments 2010—Subsec. (b)(1). Pub. L. 111–163, § 601(b)(1), substituted “Except as otherwise provided in this subsection, appointments” for “Appointments”. Subsec. (b)(2) to (4). Pub. L. 111–163, § 601(b)(2), (3), added pars. (2) and (3) and redesignated former par. (2) as (4). 2003—Subsec. (a)(2)(H). Pub. L. 108–170, § 302(c), added subpar. (H). Subsec. (f)(3). Pub. L. 108–170, § 301(b)(1), inserted “reductions-in-force, the applicability of the principles of preference referred to in paragraph (2), rights of part-time employees,” after “adverse actions,”, “, whether appointed under this section or section 7405(a)(1)(B) of this title” after “such positions”, and comma after “status)”. Subsec. (h). Pub. L. 108–170, § 301(b)(2), added subsec. (h). 1992—Subsec. (f)(1). Pub. L. 102–405 substituted “Under Secretary for Health” for “Chief Medical Director”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2003 Amendment Amendment by section 302(c) of Pub. L. 108–170 effective at end of 180-day period beginning on Dec. 6, 2003, see section 302(h) of Pub. L. 108–170, set out as a note under section 7316 of this title.

@@ -1,13 +1,17 @@
 ---
-title: "Section 855 - Repealed. Pub. L. 107–372, title II, § 271(4) , Dec. 19, 2002 , 116 Stat. 3094"
+title: "Section 855 - Repealed. Pub. L. 107–372, title II, § 271(4), Dec. 19, 2002, 116 Stat. 3094"
 usc_title: 33
 usc_section: "855"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 855"
-generated_at: "2026-11-23T21:26:11.342Z"
+generated_at: "2026-11-29T16:08:06.582Z"
 status: "repealed"
 ---
 
-# § 855. Repealed. Pub. L. 107–372, title II, § 271(4) , Dec. 19, 2002 , 116 Stat. 3094
+# § 855. Repealed. Pub. L. 107–372, title II, § 271(4), Dec. 19, 2002, 116 Stat. 3094
 
+
+## Notes
+
+Section, acts May 22, 1917, ch. 20, § 16, 40 Stat. 87; 1965 Reorg. Plan No. 2, eff. July 13, 1965, 30 F.R. 8819, 79 Stat. 1318; Pub. L. 89–657, § 1(1), Oct. 14, 1966, 80 Stat. 907; 1970 Reorg. Plan No. 4, eff. Oct. 3, 1970, 35 F.R. 15627, 84 Stat. 2090, related to cooperation with and transfer to military departments. See section 3061 of this title.

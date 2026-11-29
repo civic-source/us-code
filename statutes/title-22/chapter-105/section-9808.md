@@ -3,34 +3,34 @@ title: "Section 9808 - Authorization of appropriations"
 usc_title: 22
 usc_section: "9808"
 chapter: 105
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 9808"
-generated_at: "2026-11-23T21:25:58.788Z"
+generated_at: "2026-11-29T16:07:54.017Z"
 status: "active"
 ---
 
 # § 9808. Authorization of appropriations
 
-- **(a)**
-  - **(1)** There is established in the Treasury of the United States a fund, which shall be known as the “Prevention and Stabilization Fund” (in this subsection referred to as “The Fund”), to be administered by the Department of State and USAID, as appropriate, to support stabilization of conflict-affected areas and to mitigate fragility, including through the Global Fragility Strategy established pursuant to section 9803 of this title , which shall replace the Relief and Recovery Fund.
-  - **(2)** There is authorized to be appropriated to the Fund $200,000,000 for each of the fiscal years 2020 through 2024.
-  - **(3)**
-    - **(A)** Amounts authorized to be appropriated to the Fund shall be used—
-      - **(i)** to support stabilization of conflict-affected areas and prevent global fragility, including through the Global Fragility Strategy established pursuant to section 9803 of this title ; and
+- **(a)** Prevention and Stabilization Fund
+  - **(1)** Establishment There is established in the Treasury of the United States a fund, which shall be known as the “Prevention and Stabilization Fund” (in this subsection referred to as “The Fund”), to be administered by the Department of State and USAID, as appropriate, to support stabilization of conflict-affected areas and to mitigate fragility, including through the Global Fragility Strategy established pursuant to section 9803 of this title, which shall replace the Relief and Recovery Fund.
+  - **(2)** Authorization of appropriations There is authorized to be appropriated to the Fund $200,000,000 for each of the fiscal years 2020 through 2024.
+  - **(3)** Purposes of the Fund
+    - **(A)** In general Amounts authorized to be appropriated to the Fund shall be used—
+      - **(i)** to support stabilization of conflict-affected areas and prevent global fragility, including through the Global Fragility Strategy established pursuant to section 9803 of this title; and
       - **(ii)** to provide assistance to areas liberated or at risk from, or under the control of, the Islamic State of Iraq and Syria, other terrorist organizations, or violent extremist organizations, including for stabilization assistance for vulnerable ethnic and religious minority communities affected by conflict.
-    - **(B)** Amounts authorized to be appropriated to the Fund under this section are in addition to any funds otherwise made available for the purposes described in paragraph (1).
-  - **(4)** Funds may not be obligated under this section unless the congressional committees specified in section 634A of the Foreign Assistance Act of 1961 ( 22 U.S.C. 2394–1 ) are notified of the amount and nature of such proposed obligation at least 15 days in advance of such proposed obligation, in accordance with the procedures applicable to notifications regarding reprogrammings pursuant to such section.
-- **(b)**
-  - **(1)** There is established in the Treasury of the United States a fund, which shall be known as the “Complex Crises Fund” (in this subsection referred to as the “Fund”), to be administered by USAID, to support programs and activities to prevent or respond to emerging or unforeseen events overseas, including to support the Global Fragility Strategy established pursuant to section 9803 of this title .
-  - **(2)** There is authorized to be appropriated to the Fund $30,000,000 for each of the fiscal years 2020 through 2024, which shall remain available until expended.
-  - **(3)**
-    - **(A)** Notwithstanding any other provision of law, except section 620M of the Foreign Assistance Act of 1961 ( 22 U.S.C. 2378d ), amounts in the Fund may be used to carry out the provisions of the Foreign Assistance Act of 1961 ( 22 U.S.C. 2151 et seq.) to support programs and activities to prevent or respond to emerging or unforeseen foreign challenges and complex crises overseas, including through the Global Fragility Strategy established pursuant to section 9803 of this title .
-    - **(B)** Amounts authorized to be appropriated to the Fund are in addition to any amounts otherwise made available for the purposes described in subparagraph (A).
-  - **(4)**
-    - **(A)** Amounts in the Fund may not be expended for lethal assistance or to respond to natural disasters.
-    - **(B)** Not more than five percent of the amounts in the Fund may be used for administrative expenses.
-  - **(5)** The United States Agency for International Development shall notify the appropriate congressional committees not less than five days prior to the obligation of amounts in the Fund.
-  - **(6)** The notification requirement under paragraph (5) may be waived if—
+    - **(B)** Amounts in addition Amounts authorized to be appropriated to the Fund under this section are in addition to any funds otherwise made available for the purposes described in paragraph (1).
+  - **(4)** Congressional notification Funds may not be obligated under this section unless the congressional committees specified in section 634A of the Foreign Assistance Act of 1961 (22 U.S.C. 2394–1) are notified of the amount and nature of such proposed obligation at least 15 days in advance of such proposed obligation, in accordance with the procedures applicable to notifications regarding reprogrammings pursuant to such section.
+- **(b)** Complex Crisis Fund
+  - **(1)** Establishment There is established in the Treasury of the United States a fund, which shall be known as the “Complex Crises Fund” (in this subsection referred to as the “Fund”), to be administered by USAID, to support programs and activities to prevent or respond to emerging or unforeseen events overseas, including to support the Global Fragility Strategy established pursuant to section 9803 of this title.
+  - **(2)** Authorization of appropriations There is authorized to be appropriated to the Fund $30,000,000 for each of the fiscal years 2020 through 2024, which shall remain available until expended.
+  - **(3)** Purposes of the Fund
+    - **(A)** In general Notwithstanding any other provision of law, except section 620M of the Foreign Assistance Act of 1961 (22 U.S.C. 2378d), amounts in the Fund may be used to carry out the provisions of the Foreign Assistance Act of 1961 (22 U.S.C. 2151 et seq.) to support programs and activities to prevent or respond to emerging or unforeseen foreign challenges and complex crises overseas, including through the Global Fragility Strategy established pursuant to section 9803 of this title.
+    - **(B)** Amounts in addition Amounts authorized to be appropriated to the Fund are in addition to any amounts otherwise made available for the purposes described in subparagraph (A).
+  - **(4)** Limitations
+    - **(A)** In general Amounts in the Fund may not be expended for lethal assistance or to respond to natural disasters.
+    - **(B)** Administrative expenses Not more than five percent of the amounts in the Fund may be used for administrative expenses.
+  - **(5)** Congressional notification The United States Agency for International Development shall notify the appropriate congressional committees not less than five days prior to the obligation of amounts in the Fund.
+  - **(6)** Waiver The notification requirement under paragraph (5) may be waived if—
     - **(A)** notification by the deadline specified in such paragraph would pose a substantial risk to human health or welfare; and
     - **(B)** the appropriate congressional committees—
       - **(i)** are notified as early as practicable but in no event later than three days after an obligation of amounts from the Fund; and
@@ -39,3 +39,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 116–94, div. J, title V, § 509](https://www.govinfo.gov/link/plaw/116/public/94), Dec. 20, 2019, [133 Stat. 3066](https://www.govinfo.gov/link/statute/133/3066).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Foreign Assistance Act of 1961, referred to in subsec. (b)(3)(A), is Pub. L. 87–195, Sept. 4, 1961, 75 Stat. 424, which is classified principally to chapter 32 (§ 2151 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 2151 of this title and Tables.

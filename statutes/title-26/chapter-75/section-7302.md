@@ -3,9 +3,9 @@ title: "Section 7302 - Property used in violation of internal revenue laws"
 usc_title: 26
 usc_section: "7302"
 chapter: 75
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 7302"
-generated_at: "2026-11-23T21:26:06.949Z"
+generated_at: "2026-11-29T16:08:02.520Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ It shall be unlawful to have or possess any property intended for use in violati
 ## Source Credit
 
 *(Aug. 16, 1954, ch. 736, 68A Stat. 867.)*
+
+## Notes
+
+Editorial Notes
+References in Text The Federal Rules of Criminal Procedure, referred to in text, are set out in the Appendix to Title 18, Crimes and Criminal Procedure.
+Constitutionality For information regarding the constitutionality of this section, see the Table of Laws Held Unconstitutional in Whole or in Part by the Supreme Court on the Constitution Annotated website, constitution.congress.gov.

@@ -3,20 +3,25 @@ title: "Section 5513 - House of Representatives Modernization Initiatives Accoun
 usc_title: 2
 usc_section: "5513"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 5513"
-generated_at: "2026-11-23T21:25:21.332Z"
+generated_at: "2026-11-29T16:07:19.928Z"
 status: "active"
 ---
 
 # § 5513. House of Representatives Modernization Initiatives Account
 
-- **(a)** There is hereby established in the Treasury of the United States an account for the House of Representatives to be known as the “House of Representatives Modernization Initiatives Account” (hereafter in this section referred to as the “Account”).
-- **(b)** Funds in the Account shall be used by the House of Representatives to carry out initiatives to modernize the operations of the House, including initiatives to promote administrative efficiencies and expand the use of innovative technologies in offices of the House.
-- **(c)** Funds in the Account are available without fiscal year limitation.
-- **(d)**
-- **(e)** This section and the amendments made by this section shall apply with respect to fiscal year 2021 and each succeeding fiscal year.
+- **(a)** Establishment There is hereby established in the Treasury of the United States an account for the House of Representatives to be known as the “House of Representatives Modernization Initiatives Account” (hereafter in this section referred to as the “Account”).
+- **(b)** Use of funds Funds in the Account shall be used by the House of Representatives to carry out initiatives to modernize the operations of the House, including initiatives to promote administrative efficiencies and expand the use of innovative technologies in offices of the House.
+- **(c)** Continuing availability of funds Funds in the Account are available without fiscal year limitation.
+- **(d)** Omitted
+- **(e)** Effective date This section and the amendments made by this section shall apply with respect to fiscal year 2021 and each succeeding fiscal year.
 
 ## Source Credit
 
 *([Pub. L. 116–260, div. I, title I, § 115](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 1637](https://www.govinfo.gov/link/statute/134/1637).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of section 115 of div. I of Pub. L. 116–260. Subsec. (d) of section 115 amended section 5507 of this title.

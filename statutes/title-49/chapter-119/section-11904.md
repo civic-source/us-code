@@ -3,9 +3,9 @@ title: "Section 11904 - Unlawful disclosure of information"
 usc_title: 49
 usc_section: "11904"
 chapter: 119
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 11904"
-generated_at: "2026-11-23T21:26:40.681Z"
+generated_at: "2026-11-29T16:08:30.897Z"
 status: "active"
 ---
 
@@ -14,7 +14,10 @@ status: "active"
 - **(a)** A—
   - **(1)** rail carrier providing transportation subject to the jurisdiction of the Board under this part, or an officer, agent, or employee of that rail carrier, or another person authorized to receive information from that rail carrier, that knowingly discloses to another person, except the shipper or consignee; or
   - **(2)** person who solicits or knowingly receives,
-- **(b)** The information referred to in subsection (a) is information about the nature, kind, quantity, destination, consignee, or routing of property tendered or delivered to that rail carrier for transportation provided under this part, or information about the contents of a contract authorized under section 10709 of this title , that may be used to the detriment of the shipper or consignee or may disclose improperly, to a competitor, the business transactions of the shipper or consignee.
+
+  information described in subsection (b) without the consent of the shipper or consignee shall be fined not more than $1,000.
+
+- **(b)** The information referred to in subsection (a) is information about the nature, kind, quantity, destination, consignee, or routing of property tendered or delivered to that rail carrier for transportation provided under this part, or information about the contents of a contract authorized under section 10709 of this title, that may be used to the detriment of the shipper or consignee or may disclose improperly, to a competitor, the business transactions of the shipper or consignee.
 - **(c)** This part does not prevent a rail carrier providing transportation subject to the jurisdiction of the Board under this part from giving information—
   - **(1)** in response to legal process issued under authority of a court of the United States or a State;
   - **(2)** to an officer, employee, or agent of the United States Government, a State, or a territory or possession of the United States; or
@@ -25,3 +28,13 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 104–88, title I, § 102(a)](https://www.govinfo.gov/link/plaw/104/public/88), Dec. 29, 1995, [109 Stat. 851](https://www.govinfo.gov/link/statute/109/851); amended [Pub. L. 105–102, § 2(6)](https://www.govinfo.gov/link/plaw/105/public/102), Nov. 20, 1997, [111 Stat. 2204](https://www.govinfo.gov/link/statute/111/2204).)*
+
+## Notes
+
+Historical and Revision Notes
+Pub. L. 105–102 This amends 49:11904(a)(2) to correct a grammatical error.
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 11910 of this title prior to the general amendment of this subtitle by Pub. L. 104–88, § 102(a). A prior section 11904, Pub. L. 95–473, Oct. 17, 1978, 92 Stat. 1457; Pub. L. 99–521, § 13(a), Oct. 22, 1986, 100 Stat. 2998, related to additional rate and discrimination violations, prior to the general amendment of this subtitle by Pub. L. 104–88, § 102(a). See section 14904 of this title.
+Amendments 1997—Subsec. (a)(2). Pub. L. 105–102 struck out “a” before “person”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1996, except as otherwise provided in Pub. L. 104–88, see section 2 of Pub. L. 104–88, set out as a note under section 1301 of this title.

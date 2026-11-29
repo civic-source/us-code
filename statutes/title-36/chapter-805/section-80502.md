@@ -3,26 +3,22 @@ title: "Section 80502 - Organization"
 usc_title: 36
 usc_section: "80502"
 chapter: 805
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 80502"
-generated_at: "2026-11-23T21:26:13.602Z"
+generated_at: "2026-11-29T16:08:09.378Z"
 status: "active"
 ---
 
 # § 80502. Organization
 
-- **(a)** Gold Star Wives of America (in this chapter, the “corporation”), incorporated in New York, is a federally chartered corporation.
-- **(b)** If the corporation does not comply with any provision of this chapter, the charter granted by this chapter expires.
+- **(a)** Federal Charter.— Gold Star Wives of America (in this chapter, the “corporation”), incorporated in New York, is a federally chartered corporation.
+- **(b)** Expiration of Charter.— If the corporation does not comply with any provision of this chapter, the charter granted by this chapter expires.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 80502(a) | 36:1601. | Dec. 4, 1980 , Pub. L. 96–497 , §§ 1, 15 (last sentence), 94 Stat. 2595 , 2597. |
+| 80502(a) | 36:1601. | Dec. 4, 1980, Pub. L. 96–497, §§ 1, 15 (last sentence), 94 Stat. 2595, 2597. |
 | 80502(b) | 36:1614 (last sentence). |  |
 
-
-Federal Charter
-
-Expiration of Charter
 
 Historical and Revision Notes
 
@@ -39,3 +35,7 @@ Pub. L. 96–497
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1363](https://www.govinfo.gov/link/statute/112/1363).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 80502(a) 36:1601. Dec. 4, 1980, Pub. L. 96–497, §§ 1, 15 (last sentence), 94 Stat. 2595, 2597. 80502(b) 36:1614 (last sentence). This section is substituted for the source provisions for consistency in the revised title and to eliminate executed and unnecessary words.

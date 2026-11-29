@@ -3,9 +3,9 @@ title: "Section 10901 - Authorizing construction and operation of railroad lines
 usc_title: 49
 usc_section: "10901"
 chapter: 109
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 10901"
-generated_at: "2026-11-23T21:26:40.675Z"
+generated_at: "2026-11-29T16:08:30.887Z"
 status: "active"
 ---
 
@@ -16,6 +16,9 @@ status: "active"
   - **(2)** construct an additional railroad line;
   - **(3)** provide transportation over, or by means of, an extended or additional railroad line; or
   - **(4)** in the case of a person other than a rail carrier, acquire a railroad line or acquire or operate an extended or additional railroad line,
+
+  only if the Board issues a certificate authorizing such activity under subsection (c).
+
 - **(b)** A proceeding to grant authority under subsection (a) of this section begins when an application is filed. On receiving the application, the Board shall give reasonable public notice, including notice to the Governor of any affected State, of the beginning of such proceeding.
 - **(c)** The Board shall issue a certificate authorizing activities for which such authority is requested in an application filed under subsection (b) unless the Board finds that such activities are inconsistent with the public convenience and necessity. Such certificate may approve the application as filed, or with modifications, and may require compliance with conditions (other than labor protection conditions) the Board finds necessary in the public interest.
 - **(d)**
@@ -28,3 +31,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 104–88, title I, § 102(a)](https://www.govinfo.gov/link/plaw/104/public/88), Dec. 29, 1995, [109 Stat. 822](https://www.govinfo.gov/link/statute/109/822).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 10901, Pub. L. 95–473, Oct. 17, 1978, 92 Stat. 1402; Pub. L. 96–448, title II, § 221, Oct. 14, 1980, 94 Stat. 1928, related to authorizing construction and operation of railroad lines, prior to the general amendment of this subtitle by Pub. L. 104–88, § 102(a).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1996, except as otherwise provided in Pub. L. 104–88, see section 2 of Pub. L. 104–88, set out as a note under section 1301 of this title.

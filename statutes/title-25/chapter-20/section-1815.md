@@ -3,19 +3,24 @@ title: "Section 1815 - Rules and regulations"
 usc_title: 25
 usc_section: "1815"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 1815"
-generated_at: "2026-11-23T21:25:54.644Z"
+generated_at: "2026-11-29T16:07:50.239Z"
 status: "active"
 ---
 
 # § 1815. Rules and regulations
 
-- **(a)** Within four months from October 17, 1978 , the Secretary shall, to the extent practicable, consult with national Indian organizations to consider and formulate appropriate rules and regulations for the conduct of the grant program established by this subchapter.
-- **(b)** Within six months from October 17, 1978 , the Secretary shall publish proposed rules and regulations in the Federal Register for the purpose of receiving comments from interested parties.
-- **(c)** Within ten months from October 17, 1978 , the Secretary shall promulgate rules and regulations for the conduct of the grant program established by this subchapter.
-- **(d)** Funds to carry out the purposes of this section may be drawn from general administrative appropriations to the Secretary made after October 17, 1978 .
+- **(a)** Consultation with national Indian organizations Within four months from October 17, 1978, the Secretary shall, to the extent practicable, consult with national Indian organizations to consider and formulate appropriate rules and regulations for the conduct of the grant program established by this subchapter.
+- **(b)** Publication Within six months from October 17, 1978, the Secretary shall publish proposed rules and regulations in the Federal Register for the purpose of receiving comments from interested parties.
+- **(c)** Promulgation Within ten months from October 17, 1978, the Secretary shall promulgate rules and regulations for the conduct of the grant program established by this subchapter.
+- **(d)** Source of appropriations Funds to carry out the purposes of this section may be drawn from general administrative appropriations to the Secretary made after October 17, 1978.
 
 ## Source Credit
 
 *([Pub. L. 95–471, title I, § 115](https://www.govinfo.gov/link/plaw/95/public/471), formerly § 114, Oct. 17, 1978, [92 Stat. 1329](https://www.govinfo.gov/link/statute/92/1329); renumbered § 115, [Pub. L. 98–192, § 4(a)(1)](https://www.govinfo.gov/link/plaw/98/public/192), Dec. 1, 1983, [97 Stat. 1336](https://www.govinfo.gov/link/statute/97/1336).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Promulgation of Regulations; Consultation Pub. L. 98–192, § 15, Dec. 1, 1983, 97 Stat. 1343, provided that: “In promulgating any regulations to implement the amendments made by this Act [enacting sections 1804a and 1831 to 1836 of this title and amending former section 640c–1 and sections 1801 to 1803 and 1805 to 1813 of this title], the Secretary of the Interior shall consult with tribally controlled community colleges.”

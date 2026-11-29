@@ -3,23 +3,28 @@ title: "Section 11202 - Qualified service"
 usc_title: 46
 usc_section: "11202"
 chapter: 112
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 11202"
-generated_at: "2026-11-23T21:26:37.124Z"
+generated_at: "2026-11-29T16:08:27.019Z"
 status: "active"
 ---
 
 # § 11202. Qualified service
 
-For purposes of this chapter, an individual shall be considered to have engaged in qualified service if, between August 16, 1945 , and December 31, 1946 , the individual—
+For purposes of this chapter, an individual shall be considered to have engaged in qualified service if, between August 16, 1945, and December 31, 1946, the individual—
 
-  - **(1)** was a member of the United States merchant marine (including the Army Transport Service and the Naval Transport Service) serving as a crewmember of a vessel that was—
-    - **(A)** operated by the War Shipping Administration or the Office of Defense Transportation (or an agent of the Administration or Office);
-    - **(B)** operated in waters other than inland waters, the Great Lakes, and other lakes, bays, and harbors of the United States;
-    - **(C)** under contract or charter to, or property of, the Government of the United States; and
-    - **(D)** serving the Armed Forces; and
-  - **(2)** while so serving, was licensed or otherwise documented for service as a crewmember of such a vessel by an officer or employee of the United States authorized to license or document the individual for such service.
+- **(1)** was a member of the United States merchant marine (including the Army Transport Service and the Naval Transport Service) serving as a crewmember of a vessel that was—
+  - **(A)** operated by the War Shipping Administration or the Office of Defense Transportation (or an agent of the Administration or Office);
+  - **(B)** operated in waters other than inland waters, the Great Lakes, and other lakes, bays, and harbors of the United States;
+  - **(C)** under contract or charter to, or property of, the Government of the United States; and
+  - **(D)** serving the Armed Forces; and
+- **(2)** while so serving, was licensed or otherwise documented for service as a crewmember of such a vessel by an officer or employee of the United States authorized to license or document the individual for such service.
 
 ## Source Credit
 
 *(Added [Pub. L. 105–368, title IV, § 402(a)](https://www.govinfo.gov/link/plaw/105/public/368), Nov. 11, 1998, [112 Stat. 3336](https://www.govinfo.gov/link/statute/112/3336); amended [Pub. L. 116–283, div. G, title LVXXXV](https://www.govinfo.gov/link/plaw/116/public/283) [LXXXV], § 8505(b)(12), Jan. 1, 2021, [134 Stat. 4752](https://www.govinfo.gov/link/statute/134/4752).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Pub. L. 116–283 substituted “an individual” for “a person” in introductory provisions and “the individual” for “the person” in introductory provisions and in par. (2).

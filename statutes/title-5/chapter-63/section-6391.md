@@ -3,9 +3,9 @@ title: "Section 6391 - Authority for leave transfer program in disasters and eme
 usc_title: 5
 usc_section: "6391"
 chapter: 63
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 6391"
-generated_at: "2026-11-23T21:25:23.331Z"
+generated_at: "2026-11-29T16:07:21.446Z"
 status: "active"
 ---
 
@@ -21,12 +21,15 @@ status: "active"
 - **(f)** After consultation with the Administrative Office of the United States Courts, the Office of Personnel Management shall provide for the participation of employees in the judicial branch in any emergency leave transfer program under this section.
 - **(g)** The Office shall prescribe regulations necessary for the administration of this section.
 
-Section
-
-Sec
-
 Barack Obama.
 
 ## Source Credit
 
 *(Added [Pub. L. 105–18, title II, § 9004(a)](https://www.govinfo.gov/link/plaw/105/public/18), June 12, 1997, [111 Stat. 196](https://www.govinfo.gov/link/statute/111/196); amended [Pub. L. 109–229, § 1](https://www.govinfo.gov/link/plaw/109/public/229), May 31, 2006, [120 Stat. 390](https://www.govinfo.gov/link/statute/120/390).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2006—Subsecs. (f), (g). Pub. L. 109–229 added subsec. (f) and redesignated former subsec. (f) as (g).
+Executive Documents
+Ex. Ord. No. 13745. Delegation of Function to the Director of the Office of Personnel Management Ex. Ord. No. 13745, Oct. 31, 2016, 81 F.R. 76493, provided: By virtue of the authority vested in me as President by the Constitution and the laws of the United States, including section 301 of title 3, United States Code, it is hereby ordered as follows: Section 1. (a) The Director of the Office of Personnel Management (OPM) is hereby authorized to exercise the function vested in the President by section 6391 of title 5, United States Code, of directing OPM to establish an emergency leave transfer program. The Director of OPM shall exercise this authority in consultation with the Director of the Office of Management and Budget. (b) The Director of OPM shall notify the President of the establishment of any emergency leave transfer program pursuant to the authority in subsection (a). Sec. 2. This order is not intended to, and does not, create any right or benefit, substantive or procedural, enforceable at law or in equity by any party against the United States, its departments, agencies, or entities, its officers, employees, or agents, or any other person. Barack Obama.

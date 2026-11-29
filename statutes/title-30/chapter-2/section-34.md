@@ -3,9 +3,9 @@ title: "Section 34 - Description of vein claims on surveyed and unsurveyed lands
 usc_title: 30
 usc_section: "34"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 34"
-generated_at: "2026-11-23T21:26:00.362Z"
+generated_at: "2026-11-29T16:07:55.769Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The description of vein or lode claims upon surveyed lands shall designate the l
 ## Source Credit
 
 *(R.S. § 2327; Apr. 28, 1904, ch. 1796, [33 Stat. 545](https://www.govinfo.gov/link/statute/33/545); Mar. 3, 1925, ch. 462, [43 Stat. 1144](https://www.govinfo.gov/link/statute/43/1144); 1946 Reorg. Plan No. 3, § 403, eff. July 16, 1946, 11 F.R. 7876, [60 Stat. 1100](https://www.govinfo.gov/link/statute/60/1100).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 2327 derived from act May 10, 1872, ch. 152, § 8, 17 Stat. 94.
+Amendments 1925—Act Mar. 3, 1925, affected words now reading “United States supervisor of surveys” in first and second sentences of text. These words formerly read “the surveyor-general.” This act abolished the office of surveyor general, and transferred to and consolidated with the Field Surveying Service, under the jurisdiction of the U.S. Supervisor of Surveys, the administration, equipment, etc., of such office.
+Executive Documents
+Transfer of Functions Director of the Bureau of Land Management, substituted for United States Supervisor of Surveys wherever appearing. In the establishment of the Bureau of Land Management by Reorg. Plan No. 3 of 1946, § 403, eff. July 16, 1946, 11 F.R. 7876, 60 Stat. 1100, set out in the Appendix to Title 5, Government Organization and Employees, the office of Supervisor of Surveys was abolished and the functions and powers were transferred to the Secretary of the Interior, to be performed by such officers or agencies of the Department as might be designated by the Secretary. Under that authority, the functions and powers formerly exercised by the Supervisor of Surveys were delegated to the Chief Cadastral Engineer, subject to the supervision of the Director of the Bureau of Land Management. In the general reorganization and realignment of functions of the Bureau, the office of the Chief Cadastral Engineer was abolished, and the functions of that office have been delegated to the Director of the Bureau of Land Management. See 43 C.F.R. § 9180.0–3(a)(1). See also note set out under section 1 of this title.

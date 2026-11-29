@@ -3,9 +3,9 @@ title: "Section 1863 - Funds out of Contingent Expenses, Architect of the Capito
 usc_title: 2
 usc_section: "1863"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 1863"
-generated_at: "2026-11-23T21:25:21.249Z"
+generated_at: "2026-11-29T16:07:19.849Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any expenditures required to implement the provisions of section 1818 of this ti
 ## Source Credit
 
 *([Pub. L. 93–180, § 2](https://www.govinfo.gov/link/plaw/93/public/180), Dec. 13, 1973, [87 Stat. 705](https://www.govinfo.gov/link/statute/87/705).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was classified to section 166e of former Title 40, prior to the enactment of Title 40, Public Buildings, Property, and Works, by Pub. L. 107–217, § 1, Aug. 21, 2002, 116 Stat. 1062.

@@ -3,9 +3,9 @@ title: "Section 711 - Grade reductions"
 usc_title: 38
 usc_section: "711"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 711"
-generated_at: "2026-11-23T21:26:16.562Z"
+generated_at: "2026-11-29T16:08:10.674Z"
 status: "active"
 ---
 
@@ -15,7 +15,7 @@ status: "active"
 - **(b)** A grade reduction referred to in subsection (a) is a systematic reduction, for the purpose of reducing the average salary cost for Department employees described in subsection (c), in the number of such Department employees at a specific grade level.
 - **(c)** The employees referred to in subsection (b) are—
   - **(1)** health-care personnel who are determined by the Secretary to be providing either direct patient-care services or services incident to direct patient-care services;
-  - **(2)** individuals who meet the definition of professional employee as set forth in section 7103(a)(15) of title 5 ; and
+  - **(2)** individuals who meet the definition of professional employee as set forth in section 7103(a)(15) of title 5; and
   - **(3)** individuals who are employed as computer specialists.
 - **(d)** Not later than the 45th day after the Secretary submits a report under subsection (a), the Comptroller General shall, upon request of either of such Committees, submit to such committees a report on the Secretary’s compliance with such subsection. The Comptroller General shall include in the report the Comptroller General’s opinion as to the accuracy of the Secretary’s determination (and of the data supporting such determination) made under such subsection.
 - **(e)** In the case of Department employees not described in subsection (c), the Secretary may not in any fiscal year implement a systematic reduction for the purpose of reducing the average salary cost for such Department employees that will result in a reduction in the number of such Department employees at any specific grade level at a rate greater than the rate of the reductions systematically being made in the numbers of employees at such grade level in all other agencies and departments of the Federal Government combined.
@@ -23,3 +23,9 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 102–83, § 2(a)](https://www.govinfo.gov/link/plaw/102/public/83), Aug. 6, 1991, [105 Stat. 396](https://www.govinfo.gov/link/statute/105/396); amended [Pub. L. 103–446, title XII, § 1201(e)(5)](https://www.govinfo.gov/link/plaw/103/public/446), Nov. 2, 1994, [108 Stat. 4685](https://www.govinfo.gov/link/statute/108/4685); [Pub. L. 104–316, title I, § 119](https://www.govinfo.gov/link/plaw/104/public/316), Oct. 19, 1996, [110 Stat. 3836](https://www.govinfo.gov/link/statute/110/3836).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Prior section 711 was renumbered section 1911 of this title. Provisions similar to those in this section were contained in former section 210(b)(3) of this title prior to repeal by Pub. L. 102–83, § 2(a).
+Amendments 1996—Subsec. (d). Pub. L. 104–316 inserted “, upon request of either of such Committees,” after “the Comptroller General shall” in first sentence. 1994—Subsec. (d). Pub. L. 103–446 substituted “committees” for “Committees”.

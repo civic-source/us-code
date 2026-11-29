@@ -3,9 +3,9 @@ title: "Section 206 - Suspension of commercial intercourse with part of State in
 usc_title: 50
 usc_section: "206"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 206"
-generated_at: "2026-11-23T21:26:38.901Z"
+generated_at: "2026-11-29T16:08:28.733Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Whenever any part of a State not declared to be in insurrection is under the con
 ## Source Credit
 
 *(R.S. § 5302.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 5302 derived from act July 2, 1864, ch. 225, § 5, 13 Stat. 376.

@@ -3,15 +3,15 @@ title: "Section 7543 - Army industrial facilities: sales of manufactured article
 usc_title: 10
 usc_section: "7543"
 chapter: 763
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 7543"
-generated_at: "2026-11-23T21:25:32.868Z"
+generated_at: "2026-11-29T16:07:31.572Z"
 status: "active"
 ---
 
 # § 7543. Army industrial facilities: sales of manufactured articles or services outside Department of Defense
 
-- **(a)** Regulations under section 2208(h) of this title shall authorize a working-capital funded Army industrial facility (including a Department of the Army arsenal) that manufactures large caliber cannons, gun mounts, recoil mechanisms, ammunition, munitions, or components thereof to sell manufactured articles or services to a person outside the Department of Defense if—
+- **(a)** Authority To Sell Outside DOD.— Regulations under section 2208(h) of this title shall authorize a working-capital funded Army industrial facility (including a Department of the Army arsenal) that manufactures large caliber cannons, gun mounts, recoil mechanisms, ammunition, munitions, or components thereof to sell manufactured articles or services to a person outside the Department of Defense if—
   - **(1)** in the case of an article, the article is sold to a United States manufacturer, assembler, developer, or other concern—
     - **(A)** for use in developing new products;
     - **(B)** for incorporation into items to be sold to, or to be used in a contract with, an agency of the United States;
@@ -25,15 +25,15 @@ status: "active"
   - **(7)** the article to be sold can be manufactured, or the service to be sold can be substantially performed, by the industrial facility with only incidental subcontracting;
   - **(8)** it is in the public interest to manufacture such article or perform such service; and
   - **(9)** the sale will not interfere with performance of the military mission of the industrial facility.
-- **(b)** The regulations shall also—
+- **(b)** Additional Requirements.— The regulations shall also—
   - **(1)** require that the authority to sell articles or services under the regulations be exercised at the level of the commander of the major subordinate command of the Army with responsibility over the facility concerned;
   - **(2)** authorize a purchaser of articles or services to use advance incremental funding to pay for the articles or services; and
   - **(3)** in the case of a sale of commercial articles or commercial services in accordance with subsection (a) by a facility that manufactures large caliber cannons, gun mounts, or recoil mechanisms, or components thereof, authorize such facility—
     - **(A)** to charge the buyer, at a minimum, the variable costs that are associated with the commercial articles or commercial services sold;
     - **(B)** to enter into a firm, fixed-price contract or, if agreed by the buyer, a cost reimbursement contract for the sale; and
     - **(C)** to develop and maintain (from sources other than appropriated funds) working capital to be available for paying design costs, planning costs, procurement costs, and other costs associated with the commercial articles or commercial services sold.
-- **(c)** Nothing in this section shall be construed to affect the application of the export controls provided for in section 38 of the Arms Export Control Act ( 22 U.S.C. 2778 ) to items which incorporate or are produced through the use of an article sold under this section.
-- **(d)** In this section:
+- **(c)** Relationship to Arms Export Control Act.— Nothing in this section shall be construed to affect the application of the export controls provided for in section 38 of the Arms Export Control Act (22 U.S.C. 2778) to items which incorporate or are produced through the use of an article sold under this section.
+- **(d)** Definitions.— In this section:
   - **(1)** The term “commercial article” means an article that is usable for a nondefense purpose.
   - **(2)** The term “commercial service” means a service that is usable for a nondefense purpose.
   - **(3)** The term “advance incremental funding”, with respect to a sale of articles or services, means a series of partial payments for the articles or services that includes—
@@ -43,14 +43,16 @@ status: "active"
     - **(A)** in the case of articles, the volume of production necessary to satisfy the sales orders; or
     - **(B)** in the case of services, the extent of the services sold.
 
-Authority To Sell Outside DOD
-
-Additional Requirements
-
-Relationship to Arms Export Control Act
-
-Definitions
-
 ## Source Credit
 
 *(Added [Pub. L. 103–160, div. A, title I, § 158(a)(1)](https://www.govinfo.gov/link/plaw/103/public/160), Nov. 30, 1993, [107 Stat. 1581](https://www.govinfo.gov/link/statute/107/1581), § 4543; amended [Pub. L. 103–337, div. A, title I, § 141](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2688](https://www.govinfo.gov/link/statute/108/2688); renumbered § 7543, [Pub. L. 115–232, div. A, title VIII, § 808(d)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1839](https://www.govinfo.gov/link/statute/132/1839).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 7543 was renumbered section 8763 of this title.
+Amendments 2018—Pub. L. 115–232 renumbered section 4543 of this title as this section. 1994—Subsec. (a). Pub. L. 103–337 struck out “nondefense-related commercial” after “sell manufactured” in introductory provisions and added pars. (5) to (9).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Regulations Pub. L. 103–160, div. A, title I, § 158(c), Nov. 30, 1993, 107 Stat. 1582, provided that: “Regulations under subsection (b) of section 4543 [now 7543] of title 10, United States Code, as added by subsection (a), shall be prescribed not later than 30 days after the date of the enactment of this Act [Nov. 30, 1993].”
+Pilot Program on Sales of Manufactured Articles and Services of Certain Army Industrial Facilities Without Regard to Availability From Domestic Sources Pub. L. 107–314, div. A, title I, § 111(c), Dec. 2, 2002, 116 Stat. 2473, directed the Inspector General of the Department of Defense to review the experience under the pilot program carried out under section 141 of Pub. L. 105–85 (formerly set out below) and, not later than July 1, 2003, submit to Congress a report on the results of the review. Pub. L. 105–85, div. A, title I, § 141, Nov. 18, 1997, 111 Stat. 1652, as amended by Pub. L. 106–65, div. A, title I, § 115, Oct. 5, 1999, 113 Stat. 533; Pub. L. 107–107, div. A, title I, § 112, Dec. 28, 2001, 115 Stat. 1029; Pub. L. 107–314, div. A, title I, § 111(a), (b), Dec. 2, 2002, 116 Stat. 2473; Pub. L. 108–375, div. A, title VIII, § 844, Oct. 28, 2004, 118 Stat. 2019, provided that during fiscal years 1998 through 2009, the Secretary of the Army was to carry out a pilot program to test the efficacy and appropriateness of selling manufactured articles and services of Army industrial facilities under this section without regard to the availability of the articles and services from United States commercial sources, with a report due to Congress by the Inspector General by July 1, 1999.

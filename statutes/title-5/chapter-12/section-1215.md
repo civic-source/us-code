@@ -3,9 +3,9 @@ title: "Section 1215 - Disciplinary action"
 usc_title: 5
 usc_section: "1215"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 1215"
-generated_at: "2026-11-23T21:25:23.110Z"
+generated_at: "2026-11-29T16:07:21.178Z"
 status: "active"
 ---
 
@@ -16,6 +16,9 @@ status: "active"
     - **(A)** committed a prohibited personnel practice,
     - **(B)** violated the provisions of any law, rule, or regulation, or engaged in any other conduct within the jurisdiction of the Special Counsel as described in section 1216, or
     - **(C)** knowingly and willfully refused or failed to comply with an order of the Merit Systems Protection Board,
+
+    the Special Counsel shall prepare a written complaint against the employee containing the Special Counsel’s determination, together with a statement of supporting facts, and present the complaint and statement to the employee and the Board, in accordance with this subsection.
+
   - **(2)** Any employee against whom a complaint has been presented to the Merit Systems Protection Board under paragraph (1) is entitled to—
     - **(A)** a reasonable time to answer orally and in writing, and to furnish affidavits and other documentary evidence in support of the answer;
     - **(B)** be represented by an attorney or other representative;
@@ -38,3 +41,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 101–12, § 3(a)(13)](https://www.govinfo.gov/link/plaw/101/public/12), Apr. 10, 1989, [103 Stat. 27](https://www.govinfo.gov/link/statute/103/27); amended [Pub. L. 112–199, title I, § 106](https://www.govinfo.gov/link/plaw/112/public/199), Nov. 27, 2012, [126 Stat. 1468](https://www.govinfo.gov/link/statute/126/1468).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2012—Subsec. (a)(3). Pub. L. 112–199 amended par. (3) generally. Prior to amendment, par. (3) read as follows: “A final order of the Board may impose disciplinary action consisting of removal, reduction in grade, debarment from Federal employment for a period not to exceed 5 years, suspension, reprimand, or an assessment of a civil penalty not to exceed $1,000.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 2012 Amendment Amendment by Pub. L. 112–199 effective 30 days after Nov. 27, 2012, see section 202 of Pub. L. 112–199, set out as a note under section 1204 of this title.

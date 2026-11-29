@@ -3,9 +3,9 @@ title: "Section 12331 - Purpose"
 usc_title: 42
 usc_section: "12331"
 chapter: 127
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 12331"
-generated_at: "2026-11-23T21:26:33.465Z"
+generated_at: "2026-11-29T16:08:23.809Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ It is the purpose of this part to encourage and assist State and local agencies 
 ## Source Credit
 
 *([Pub. L. 101–501, title IX, § 925](https://www.govinfo.gov/link/plaw/101/public/501), Nov. 3, 1990, [104 Stat. 1268](https://www.govinfo.gov/link/statute/104/1268).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1990, see section 1001(a) of Pub. L. 101–501, set out as an Effective Date of 1990 Amendment note under section 8621 of this title.

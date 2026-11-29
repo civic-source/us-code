@@ -3,9 +3,9 @@ title: "Section 2249 - Amount and character of cooperation"
 usc_title: 7
 usc_section: "2249"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2249"
-generated_at: "2026-11-23T21:25:28.288Z"
+generated_at: "2026-11-29T16:07:26.414Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Unless otherwise provided by the Department of Agriculture Organic Act of 1944 o
 ## Source Credit
 
 *(Sept. 21, 1944, ch. 412, title VII, § 711, [58 Stat. 743](https://www.govinfo.gov/link/statute/58/743).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Department of Agriculture Organic Act of 1944, referred to in text, is act Sept. 21, 1944, ch. 412, 58 Stat. 734. For complete classification of this Act to the Code, see Tables.
+Codification This section was enacted as part of the Department of Agriculture Organic Act of 1944. Section was formerly classified to section 564a of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 6, 1966, 80 Stat. 378.
+Executive Documents
+Transfer of Functions Functions of all officers, agencies, and employees of Department of Agriculture transferred, with certain exceptions, to Secretary of Agriculture by 1953 Reorg. Plan No. 2, § 1, eff. June 4, 1953, 18 F.R. 3219, 67 Stat. 633, set out as a note under section 2201 of this title.

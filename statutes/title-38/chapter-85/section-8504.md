@@ -3,9 +3,9 @@ title: "Section 8504 - Disposition of other unclaimed property"
 usc_title: 38
 usc_section: "8504"
 chapter: 85
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 8504"
-generated_at: "2026-11-23T21:26:16.915Z"
+generated_at: "2026-11-29T16:08:11.150Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any other unclaimed property found on the premises under the control of the Depa
 ## Source Credit
 
 *([Pub. L. 85–857](https://www.govinfo.gov/link/plaw/85/public/857), Sept. 2, 1958, [72 Stat. 1258](https://www.govinfo.gov/link/statute/72/1258), § 5204; [Pub. L. 99–576, title VII, § 701(96)](https://www.govinfo.gov/link/plaw/99/public/576), Oct. 28, 1986, [100 Stat. 3300](https://www.govinfo.gov/link/statute/100/3300); renumbered § 8504, [Pub. L. 102–40, title IV, § 402(b)(1)](https://www.govinfo.gov/link/plaw/102/public/40), May 7, 1991, [105 Stat. 238](https://www.govinfo.gov/link/statute/105/238); [Pub. L. 102–83, § 4(a)(3)](https://www.govinfo.gov/link/plaw/102/public/83), (4), (b)(1), (2)(E), Aug. 6, 1991, [105 Stat. 404](https://www.govinfo.gov/link/statute/105/404), 405.)*
+
+## Notes
+
+Editorial Notes
+Amendments 1991—Pub. L. 102–40 renumbered section 5204 of this title as this section. Pub. L. 102–83 substituted “Secretary” for “Administrator” and “Department” for “Veterans’ Administration”. 1986—Pub. L. 99–576 substituted “such person’s” for “his” in three places.

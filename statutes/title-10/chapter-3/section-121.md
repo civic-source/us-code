@@ -3,9 +3,9 @@ title: "Section 121 - Regulations"
 usc_title: 10
 usc_section: "121"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 121"
-generated_at: "2026-11-23T21:25:32.208Z"
+generated_at: "2026-11-29T16:07:30.199Z"
 status: "active"
 ---
 
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 6.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 121 [No source]. [No source]. The revised section is inserted to make express the President’s general authority to issue regulations, which has been expressly reflected in many laws and left to inference in the remainder.

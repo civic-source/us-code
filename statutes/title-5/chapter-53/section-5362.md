@@ -3,9 +3,9 @@ title: "Section 5362 - Grade retention following a change of positions or reclas
 usc_title: 5
 usc_section: "5362"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 5362"
-generated_at: "2026-11-23T21:25:23.251Z"
+generated_at: "2026-11-29T16:07:21.346Z"
 status: "active"
 ---
 
@@ -14,6 +14,9 @@ status: "active"
 - **(a)** Any employee—
   - **(1)** who is placed as a result of reduction-in-force procedures from a position subject to this subchapter to another position which is subject to this subchapter and which is in a lower grade than the previous position, and
   - **(2)** who has served for 52 consecutive weeks or more in one or more positions subject to this subchapter at a grade or grades higher than that of the new position,
+
+  is entitled, to the extent provided in subsection (c) of this section, to have the grade of the position held immediately before such placement be considered to be the retained grade of the employee in any position he holds for the 2-year period beginning on the date of such placement.
+
 - **(b)**
   - **(1)** Any employee who is in a position subject to this subchapter and whose position has been reduced in grade is entitled, to the extent provided in subsection (c) of this section, to have the grade of such position before reduction be treated as the retained grade of such employee for the 2-year period beginning on the date of the reduction in grade.
   - **(2)** The provisions of paragraph (1) of this subsection shall not apply with respect to any reduction in the grade of a position which had not been classified at the higher grade for a continuous period of at least one year immediately before such reduction.
@@ -30,3 +33,13 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 95–454, title VIII, § 801(a)(1)](https://www.govinfo.gov/link/plaw/95/public/454), Oct. 13, 1978, [92 Stat. 1219](https://www.govinfo.gov/link/statute/92/1219); amended [Pub. L. 98–615, title II, § 204(a)(1)](https://www.govinfo.gov/link/plaw/98/public/615), Nov. 8, 1984, [98 Stat. 3216](https://www.govinfo.gov/link/statute/98/3216); [Pub. L. 103–89, § 3(b)(1)(K)](https://www.govinfo.gov/link/plaw/103/public/89), Sept. 30, 1993, [107 Stat. 982](https://www.govinfo.gov/link/statute/107/982).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 5362, Pub. L. 89–554, Sept. 6, 1966, 80 Stat. 473, Pub. L. 95–251, § 2(a)(1), (b)(1), Mar. 27, 1978, 92 Stat. 183, which related to hearing examiners, was renumbered section 5372 of this title by Pub. L. 95–454, title VIII, § 801(a)(3)(A)(ii), Oct. 13, 1978, 92 Stat. 1221.
+Amendments 1993—Subsec. (c). Pub. L. 103–89 substituted “chapter 55 of this title, retirement and life insurance under chapters 83, 84, and 87” for “chapters 54 and 55 of this title, retirement and life insurance under chapters 83 and 87” in introductory provisions, redesignated par. (4) as (3), and struck out former par. (3) which read as follows: “for purposes of determining whether the employee is covered by the performance management and recognition system established under chapter 54 of this title, or”. 1984—Subsec. (c)(3). Pub. L. 98–615 substituted “performance management and recognition system established under chapter 54” for “merit pay system established under section 5402”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1993 Amendment Amendment by Pub. L. 103–89 effective Nov. 1, 1993, see section 3(c) of Pub. L. 103–89, set out as a note under section 3372 of this title.
+Effective Date of 1984 Amendment Section 205 of Pub. L. 98–615 provided that amendment by Pub. L. 98–615 was effective Oct. 1, 1984, and applicable with respect to pay periods commencing on or after that date, with certain exceptions and qualifications.
+Additional Pay and Benefits for Employees Reduced in Grade On or After January 1, 1977, Etc. Pub. L. 95–454, title VIII, § 801(b), Oct. 13, 1978, 92 Stat. 1222, provided that: “(1) Under regulations prescribed by the Office of Personnel Management, any employee— “(A) whose grade was reduced on or after January 1, 1977, and before the effective date of the amendments made by subsection (a) of this section [see Effective Date note set out under section 5361 of this title] under circumstances which would have entitled the employee to coverage under the provisions of section 5362 of title 5, United States Code (as amended by subsection (a) of this section) if such amendments had been in effect at the time of the reduction; and “(B) who has remained employed by the Federal Government from the date of the reduction in grade to the effective date of the amendments made by subsection (a) of this section without a break in service of one workday or more; shall be entitled— “(i) to receive the additional pay and benefits which such employee would have been entitled to receive if the amendments made by subsection (a) of this section had been in effect during the period beginning on the effective date of such reduction in grade and ending on the day before the effective date of such amendments, and “(ii) to have the amendments made by subsection (a), of this section apply to such employee as if the reduction in grade had occurred on the effective date of such amendments. “(2) No employee covered by this subsection whose reduction in grade resulted in an increase in pay shall have such pay reduced by reason of the amendments made by subsection (a) of this section. “(3) (A) For purposes of this subsection, the requirements under paragraph (1)(B) of this subsection, relating to continuous employment following reduction in grade, shall be considered to be met in the case of any employee— “(i) who separated from service with a right to an immediate annuity under chapter 83 of title 5, United States Code, or under another retirement system for Federal employees; or “(ii) who died. “(B) Amounts payable by reason of subparagraph (A) of this paragraph in the case of the death of an employee shall be paid in accordance with the provisions of subchapter VIII of chapter 55 of title 5, United States Code, relating to settlement of accounts in the case of deceased employees. “(4) The Office of Personnel Management shall have the same authority to prescribe regulations under this subsection as it has under section 5365 of title 5, United States Code, with respect to subchapter VI of chapter 53 of such title, as added by subsection (a) of this section.”

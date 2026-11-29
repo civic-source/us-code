@@ -3,15 +3,15 @@ title: "Section 649i - Continuation on active duty: officers in certain military
 usc_title: 10
 usc_section: "649i"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 649i"
-generated_at: "2026-11-23T21:25:32.307Z"
+generated_at: "2026-11-29T16:07:30.425Z"
 status: "active"
 ---
 
 # § 649i. Continuation on active duty: officers in certain military specialties and career tracks
 
-In addition to continuation on active duty provided for in section 649h of this title , an officer to whom section 637a of this title applies may be continued on active duty in accordance with the provisions of such section 637a.
+In addition to continuation on active duty provided for in section 649h of this title, an officer to whom section 637a of this title applies may be continued on active duty in accordance with the provisions of such section 637a.
 
 
 ## Source Credit

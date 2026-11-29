@@ -3,9 +3,9 @@ title: "Section 9831 - Custody of departmental records and property"
 usc_title: 10
 usc_section: "9831"
 chapter: 983
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 9831"
-generated_at: "2026-11-23T21:25:33.018Z"
+generated_at: "2026-11-29T16:07:31.821Z"
 status: "active"
 ---
 
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 593.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 9831 5:191. R.S. 217. The words “under the lawful control of the executive part of the Department of the Air Force” are substituted for the words “appertaining to the Department”.

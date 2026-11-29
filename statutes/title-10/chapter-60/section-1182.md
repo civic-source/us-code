@@ -3,15 +3,15 @@ title: "Section 1182 - Boards of inquiry"
 usc_title: 10
 usc_section: "1182"
 chapter: 60
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1182"
-generated_at: "2026-11-23T21:25:32.445Z"
+generated_at: "2026-11-29T16:07:30.748Z"
 status: "active"
 ---
 
 # § 1182. Boards of inquiry
 
-- **(a)** The Secretary of the military department concerned shall convene boards of inquiry at such times and places as the Secretary may prescribe to receive evidence and make findings and recommendations as to whether an officer who is required under section 1181 of this title to show cause for retention on active duty should be retained on active duty. Each board of inquiry shall be composed of not less than three officers having the qualifications prescribed by section 1187 of this title .
+- **(a)** The Secretary of the military department concerned shall convene boards of inquiry at such times and places as the Secretary may prescribe to receive evidence and make findings and recommendations as to whether an officer who is required under section 1181 of this title to show cause for retention on active duty should be retained on active duty. Each board of inquiry shall be composed of not less than three officers having the qualifications prescribed by section 1187 of this title.
 - **(b)** A board of inquiry shall give a fair and impartial hearing to each officer required under section 1181 of this title to show cause for retention on active duty.
 - **(c)**
   - **(1)** If a board of inquiry determines that the officer has failed to establish that he should be retained on active duty, it shall recommend to the Secretary concerned that the officer not be retained on active duty.
@@ -29,4 +29,12 @@ status: "active"
 
 ## Source Credit
 
-*(Added [Pub. L. 96–513, title I, § 110](https://www.govinfo.gov/link/plaw/96/public/513), Dec. 12, 1980, [94 Stat. 2872](https://www.govinfo.gov/link/statute/94/2872); amended [Pub. L. 105–261, div. A, title V, § 503(b)(1)](https://www.govinfo.gov/link/plaw/105/public/261), Oct. 17, 1998, [112 Stat. 2003](https://www.govinfo.gov/link/statute/112/2003); [Pub. L. 106–398, § 1 [[div. A]](https://www.govinfo.gov/link/plaw/106/public/398), title X, § 1087(d)(2)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–292; [Pub. L. 107–314, div. A, title V, § 506(a)](https://www.govinfo.gov/link/plaw/107/public/314), Dec. 2, 2002, [116 Stat. 2534](https://www.govinfo.gov/link/statute/116/2534); [Pub. L. 118–159, div. A, title V, § 508](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 1871](https://www.govinfo.gov/link/statute/138/1871).)*
+*(Added [Pub. L. 96–513, title I, § 110](https://www.govinfo.gov/link/plaw/96/public/513), Dec. 12, 1980, [94 Stat. 2872](https://www.govinfo.gov/link/statute/94/2872); amended [Pub. L. 105–261, div. A, title V, § 503(b)(1)](https://www.govinfo.gov/link/plaw/105/public/261), Oct. 17, 1998, [112 Stat. 2003](https://www.govinfo.gov/link/statute/112/2003); [Pub. L. 106–398, § 1 \[\[div. A\]](https://www.govinfo.gov/link/plaw/106/public/398), title X, § 1087(d)(2)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–292; [Pub. L. 107–314, div. A, title V, § 506(a)](https://www.govinfo.gov/link/plaw/107/public/314), Dec. 2, 2002, [116 Stat. 2534](https://www.govinfo.gov/link/statute/116/2534); [Pub. L. 118–159, div. A, title V, § 508](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 1871](https://www.govinfo.gov/link/statute/138/1871).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2024—Subsec. (d)(1). Pub. L. 118–159, § 508(1), amended par. (1) generally. Prior to amendment, par. (1) read as follows: “If a board of inquiry determines that the officer has established that he should be retained on active duty, the officer’s case is closed.” Subsec. (d)(2) to (4). Pub. L. 118–159, § 508(2), (3), added par. (2) and redesignated former pars. (2) and (3) as (3) and (4), respectively. 2002—Subsec. (c). Pub. L. 107–314 designated existing provisions as par. (1) and added par. (2). 2000—Subsec. (c). Pub. L. 106–398 made technical correction to directory language of Pub. L. 105–261, § 503(b)(1). See 1998 Amendment note below. 1998—Subsec. (c). Pub. L. 105–261, § 503(b)(1), as amended by Pub. L. 106–398, substituted “recommend to the Secretary concerned that the officer not be retained on active duty” for “send the record of its proceedings to a board of review convened under section 1183 of this title”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2000 Amendment Pub. L. 106–398, § 1 [[div. A], title X, § 1087(d)], Oct. 30, 2000, 114 Stat. 1654, 1654A–292, provided that the amendment made by section 1 [[div. A], title X, § 1087(d)(2)] is effective Oct. 17, 1998, and as if included in the Strom Thurmond National Defense Authorization Act for Fiscal Year 1999, Pub. L. 105–261, as enacted.
+Effective Date Section effective Sept. 15, 1981, but the authority to prescribe regulations under this section effective on Dec. 12, 1980, see section 701 of Pub. L. 96–513, set out as an Effective Date of 1980 Amendment note under section 101 of this title.

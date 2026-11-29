@@ -3,9 +3,9 @@ title: "Section 4322 - Enforcement of employment or reemployment rights"
 usc_title: 38
 usc_section: "4322"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 4322"
-generated_at: "2026-11-23T21:26:16.804Z"
+generated_at: "2026-11-29T16:08:11.014Z"
 status: "active"
 ---
 
@@ -16,6 +16,9 @@ status: "active"
   - **(2)**
     - **(A)** such employer has failed or refused, or is about to fail or refuse, to comply with the provisions of this chapter; or
     - **(B)** in the case that the employer is a Federal executive agency, such employer or the Office of Personnel Management has failed or refused, or is about to fail or refuse, to comply with the provisions of this chapter,
+
+  may file a complaint with the Secretary in accordance with subsection (b), and the Secretary shall investigate such complaint.
+
 - **(b)** Such complaint shall be in writing, be in such form as the Secretary may prescribe, include the name and address of the employer against whom the complaint is filed, and contain a summary of the allegations that form the basis for the complaint.
 - **(c)**
   - **(1)** Not later than five days after the Secretary receives a complaint submitted by a person under subsection (a), the Secretary shall notify such person in writing of his or her rights with respect to such complaint under this section and section 4323 or 4324, as the case may be.
@@ -29,4 +32,13 @@ status: "active"
 
 ## Source Credit
 
-*(Added [Pub. L. 103–353, § 2(a)](https://www.govinfo.gov/link/plaw/103/public/353), Oct. 13, 1994, [108 Stat. 3164](https://www.govinfo.gov/link/statute/108/3164); amended [Pub. L. 104–275, title III, § 311(9)](https://www.govinfo.gov/link/plaw/104/public/275), Oct. 9, 1996, [110 Stat. 3335](https://www.govinfo.gov/link/statute/110/3335); [Pub. L. 110–389, title III, § 311(a)](https://www.govinfo.gov/link/plaw/110/public/389) –(c), Oct. 10, 2008, [122 Stat. 4162](https://www.govinfo.gov/link/statute/122/4162).)*
+*(Added [Pub. L. 103–353, § 2(a)](https://www.govinfo.gov/link/plaw/103/public/353), Oct. 13, 1994, [108 Stat. 3164](https://www.govinfo.gov/link/statute/108/3164); amended [Pub. L. 104–275, title III, § 311(9)](https://www.govinfo.gov/link/plaw/104/public/275), Oct. 9, 1996, [110 Stat. 3335](https://www.govinfo.gov/link/statute/110/3335); [Pub. L. 110–389, title III, § 311(a)](https://www.govinfo.gov/link/plaw/110/public/389)–(c), Oct. 10, 2008, [122 Stat. 4162](https://www.govinfo.gov/link/statute/122/4162).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 4322 was renumbered section 7622 of this title.
+Amendments 2008—Subsec. (c). Pub. L. 110–389, § 311(a), amended subsec. (c) generally. Prior to amendment, subsec. (c) read as follows: “The Secretary shall, upon request, provide technical assistance to a potential claimant with respect to a complaint under this subsection, and when appropriate, to such claimant’s employer.” Subsec. (e). Pub. L. 110–389, § 311(b), inserted “in writing” after “submitted the complaint” in introductory provisions. Subsecs. (f), (g). Pub. L. 110–389, § 311(c), added subsec. (f) and redesignated former subsec. (f) as (g). 1996—Subsec. (d). Pub. L. 104–275, § 311(9)(A), inserted “attempt to” before “resolve”. Subsec. (e). Pub. L. 104–275, § 311(9)(B)(i), substituted “with respect to any complaint filed under subsection (a) do not resolve the complaint,” for “with respect to a complaint under subsection (d) are unsuccessful,” in introductory provisions. Subsec. (e)(2). Pub. L. 104–275, § 311(9)(B)(ii), inserted “or the Office of Personnel Management” after “Federal executive agency”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–275 effective Oct. 13, 1994, see section 313 of Pub. L. 104–275, set out as a note under section 4301 of this title.
+Effective Date Section effective with respect to reemployments initiated on or after the first day after the 60-day period beginning Oct. 13, 1994, with transition rules, except that provisions necessary for implementation of section 4311 of this title are effective Oct. 13, 1994, see section 8 of Pub. L. 103–353, set out as a note under section 4301 of this title.

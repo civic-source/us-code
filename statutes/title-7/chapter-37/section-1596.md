@@ -3,9 +3,9 @@ title: "Section 1596 - Penalties"
 usc_title: 7
 usc_section: "1596"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1596"
-generated_at: "2026-11-23T21:25:28.124Z"
+generated_at: "2026-11-29T16:07:26.211Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ status: "active"
 ## Source Credit
 
 *(Aug. 9, 1939, ch. 615, title IV, § 406, [53 Stat. 1286](https://www.govinfo.gov/link/statute/53/1286); July 9, 1956, ch. 520, § 1, [70 Stat. 508](https://www.govinfo.gov/link/statute/70/508).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1956—Act July 9, 1956, designated existing provisions as subsec. (a), inserted “knowingly or as a result either of gross negligence or of a failure to make a reasonable effort to inform himself of the pertinent facts,” and added subsec. (b).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1956 Amendment Act July 9, 1956, ch. 520, § 4, 70 Stat. 508, provided that: “The amendments made by this Act [amending sections 1574, 1596, and 1602 of this title] shall be applicable only with respect to violations occurring after the enactment of this Act [July 9, 1956].”
+Effective Date See section 1610 of this title.

@@ -3,9 +3,9 @@ title: "Section 42109 - Consultation with other agencies"
 usc_title: 46
 usc_section: "42109"
 chapter: 421
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 42109"
-generated_at: "2026-11-23T21:26:37.202Z"
+generated_at: "2026-11-29T16:08:27.084Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Federal Maritime Commission may consult with, seek the cooperation of, or ma
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 42109 | 46 App.:876( l ). | June 5, 1920, ch. 250, § 19 ( l ); as added Pub. L. 101–595, title I, § 103(2) , Nov. 16, 1990 , 104 Stat. 2979 ; Pub. L. 105–258, title III, § 301 , Oct. 14, 1998 , 112 Stat. 1915 . |
+| 42109 | 46 App.:876(l). | June 5, 1920, ch. 250, § 19(l); as added Pub. L. 101–595, title I, § 103(2), Nov. 16, 1990, 104 Stat. 2979; Pub. L. 105–258, title III, § 301, Oct. 14, 1998, 112 Stat. 1915. |
 
 
 Historical and Revision Notes
@@ -40,3 +40,7 @@ Oct. 14, 1998
 ## Source Credit
 
 *([Pub. L. 109–304, § 7](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1551](https://www.govinfo.gov/link/statute/120/1551).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 42109 46 App.:876(l). June 5, 1920, ch. 250, § 19(l); as added Pub. L. 101–595, title I, § 103(2), Nov. 16, 1990, 104 Stat. 2979; Pub. L. 105–258, title III, § 301, Oct. 14, 1998, 112 Stat. 1915.

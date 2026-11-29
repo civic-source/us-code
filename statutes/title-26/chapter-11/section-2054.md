@@ -3,9 +3,9 @@ title: "Section 2054 - Losses"
 usc_title: 26
 usc_section: "2054"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 2054"
-generated_at: "2026-11-23T21:26:06.529Z"
+generated_at: "2026-11-29T16:08:02.065Z"
 status: "active"
 ---
 

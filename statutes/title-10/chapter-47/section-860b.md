@@ -3,15 +3,15 @@ title: "Section 860b - Art. 60b. Post-trial actions in summary courts-martial an
 usc_title: 10
 usc_section: "860b"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 860b"
-generated_at: "2026-11-23T21:25:32.340Z"
+generated_at: "2026-11-29T16:07:30.498Z"
 status: "active"
 ---
 
 # § 860b. Art. 60b. Post-trial actions in summary courts-martial and certain general and special courts-martial
 
-- **(a)**
+- **(a)** In General.—
   - **(1)** In a court-martial not specified in section 860a(a)(2) of this title (article 60a(a)(2)), the convening authority may—
     - **(A)** dismiss any charge or specification by setting aside the finding of guilty;
     - **(B)** change a finding of guilty to a charge or specification to a finding of guilty to a lesser included offense;
@@ -23,23 +23,20 @@ status: "active"
   - **(3)** Except as provided in paragraph (4), the convening authority may act under this section only before entry of judgment.
   - **(4)** The convening authority may act under this section after entry of judgment in a general or special court-martial in the same manner as the convening authority may act under section 860a(d)(2) of this title (article 60a(d)(2)). Such action shall be forwarded to the chief trial judge, who shall ensure appropriate modification to the entry of judgment and shall transmit the entry of judgment to the Judge Advocate General for appropriate action.
   - **(5)** Under regulations prescribed by the Secretary concerned, a commissioned officer commanding for the time being, a successor in command, or any person exercising general court-martial jurisdiction may act under this section in place of the convening authority.
-- **(b)** The convening authority may not order a rehearing under this section—
+- **(b)** Limitations on Rehearings.— The convening authority may not order a rehearing under this section—
   - **(1)** as to the findings, if there is insufficient evidence in the record to support the findings;
   - **(2)** to reconsider a finding of not guilty of any specification or a ruling which amounts to a finding of not guilty; or
   - **(3)** to reconsider a finding of not guilty of any charge, unless there has been a finding of guilty under a specification laid under that charge, which sufficiently alleges a violation of some article of this chapter.
-- **(c)** In accordance with rules prescribed by the President, in determining whether to act under this section, the convening authority shall consider matters submitted in writing by the accused or any victim of the offense. Such rules shall include the matter required by section 860a(e) of this title (article 60a(e)).
-- **(d)**
+- **(c)** Submissions by Accused and Victim.— In accordance with rules prescribed by the President, in determining whether to act under this section, the convening authority shall consider matters submitted in writing by the accused or any victim of the offense. Such rules shall include the matter required by section 860a(e) of this title (article 60a(e)).
+- **(d)** Decision of Convening Authority.—
   - **(1)** In a general or special court-martial, the decision of the convening authority under this section shall be forwarded to the military judge, with copies provided to the accused and to any victim of the offense.
   - **(2)** If the convening authority acts on the findings or the sentence under subsection (a)(1), the decision of the convening authority shall include a written explanation of the reasons for such action.
-
-In General
-
-Limitations on Rehearings
-
-Submissions by Accused and Victim
-
-Decision of Convening Authority
 
 ## Source Credit
 
 *(Added [Pub. L. 114–328, div. E, title LIX, § 5323](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2926](https://www.govinfo.gov/link/statute/130/2926).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on Jan. 1, 2019, as designated by the President, with implementing regulations and provisions relating to applicability to various situations, see section 5542 of Pub. L. 114–328 and Ex. Ord. 13825, set out as notes under section 801 of this title.

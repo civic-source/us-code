@@ -3,9 +3,9 @@ title: "Section 3445 - Transfers from Department of Justice"
 usc_title: 20
 usc_section: "3445"
 chapter: 48
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 3445"
-generated_at: "2026-11-23T21:25:47.411Z"
+generated_at: "2026-11-29T16:07:44.552Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ There are transferred to the Secretary all functions of the Attorney General and
 ## Source Credit
 
 *([Pub. L. 96–88, title III, § 304](https://www.govinfo.gov/link/plaw/96/public/88), formerly § 305, Oct. 17, 1979, [93 Stat. 680](https://www.govinfo.gov/link/statute/93/680); renumbered § 304, [Pub. L. 103–382, title II, § 271(a)(2)](https://www.govinfo.gov/link/plaw/103/public/382), Oct. 20, 1994, [108 Stat. 3929](https://www.govinfo.gov/link/statute/108/3929).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 406 of the Omnibus Crime Control and Safe Streets Act of 1968, referred to in text, is section 406 of title I of Pub. L. 90–351, June 19, 1968, 82 Stat. 204, which was classified to section 3746 of Title 42, The Public Health and Welfare. Title I of the Act was amended generally by Pub. L. 96–157, § 2, Dec. 27, 1979, 93 Stat. 1167, and provisions formerly contained in section 406 of the Act were contained in section 705 of part G of title I of the Act, which was classified to section 3775 of Title 42. Subsequently, part G of title I of the Act was amended generally by Pub. L. 98–473, title II, § 609A(a), Oct. 12, 1984, 98 Stat. 2090, and, as so amended, did not contain a section 705 or similar provisions.
+Prior Provisions A prior section 304 of Pub. L. 96–88 was renumbered section 303 and is classified to section 3444 of this title.

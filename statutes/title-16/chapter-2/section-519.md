@@ -3,9 +3,9 @@ title: "Section 519 - Agricultural lands included in tracts acquired; sale for h
 usc_title: 16
 usc_section: "519"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 519"
-generated_at: "2026-11-23T21:25:51.653Z"
+generated_at: "2026-11-29T16:07:46.871Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Inasmuch as small areas of land chiefly valuable for agriculture may of necessit
 ## Source Credit
 
 *(Mar. 1, 1911, ch. 186, § 10, [36 Stat. 962](https://www.govinfo.gov/link/statute/36/962); [Pub. L. 86–509, § 1(k)](https://www.govinfo.gov/link/plaw/86/public/509), June 11, 1960, [74 Stat. 205](https://www.govinfo.gov/link/statute/74/205).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, means act Mar. 1, 1911, ch. 186, 36 Stat. 961, popularly known as the Weeks Law, which enacted this section, former sections 513 and 514 of this title, and sections 515 to 518, 521, 552, and 563 of this title and amended sections 480 and 500 of this title. For complete classification of this Act to the Code, see Short Title note set out under section 552 of this title and Tables.
+Codification “Such rules and regulations as he may prescribe” was substituted for “such joint rules and regulations as the Secretary of Agriculture and the Secretary of the Interior may prescribe” in view of the transfer of functions under this section to the Secretary of Agriculture from the Secretary of the Interior by section 1(k) of Pub. L. 86–509, set out as a note under section 2201 of Title 7, Agriculture.

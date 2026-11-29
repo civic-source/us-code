@@ -3,9 +3,9 @@ title: "Section 458 - Relative of justice or judge ineligible to appointment"
 usc_title: 28
 usc_section: "458"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 458"
-generated_at: "2026-11-23T21:26:01.042Z"
+generated_at: "2026-11-29T16:07:57.610Z"
 status: "active"
 ---
 
@@ -27,3 +27,11 @@ status: "active"
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 908](https://www.govinfo.gov/link/statute/62/908); [Pub. L. 105–300, § 1(a)](https://www.govinfo.gov/link/plaw/105/public/300), Oct. 27, 1998, [112 Stat. 2836](https://www.govinfo.gov/link/statute/112/2836).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 126 (Mar. 3, 1887, ch. 373, § 7, 24 Stat. 555; Aug. 13, 1888, ch. 866, § 7, 25 Stat. 437; Mar. 3, 1911, ch. 231, § 67, 36 Stat. 1105; Dec. 21, 1911, ch. 4, 37 Stat. 46). A provision referring to circuit court employees as of December 21, 1911, was omitted as obsolete. Changes in phraseology were made.
+Editorial Notes
+Amendments 1998—Pub. L. 105–300 designated existing provisions as subsec. (a)(1) and added subsecs. (a)(2) and (b).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1998 Amendment Pub. L. 105–300, § 1(b), Oct. 27, 1998, 112 Stat. 2837, provided that: “This Act [amending this section] shall take effect on the date of enactment of this Act [Oct. 27, 1998] and shall apply only to any individual whose nomination is submitted to the Senate on or after such date.”

@@ -3,9 +3,9 @@ title: "Section 8317 - Minors enlisted upon false statement of age"
 usc_title: 10
 usc_section: "8317"
 chapter: 839
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8317"
-generated_at: "2026-11-23T21:25:32.905Z"
+generated_at: "2026-11-29T16:07:31.652Z"
 status: "active"
 ---
 
@@ -16,8 +16,8 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 6292(a) | 34 U.S.C. 900a . | Sept. 24, 1945, ch. 385, § 1 , 59 Stat. 536 . |
-| 6292(b) | 34 U.S.C. 900a (note). | Sept. 24, 1945, ch. 385, § 3 , 59 Stat. 537 . |
+| 6292(a) | 34 U.S.C. 900a. | Sept. 24, 1945, ch. 385, § 1, 59 Stat. 536. |
+| 6292(b) | 34 U.S.C. 900a (note). | Sept. 24, 1945, ch. 385, § 3, 59 Stat. 537. |
 
 
 Historical and Revision Notes
@@ -41,3 +41,11 @@ Sept. 24, 1945, ch. 385, § 3
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 391, § 6292; renumbered § 8317, [Pub. L. 115–232, div. A, title VIII, § 807(b)(14)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1836](https://www.govinfo.gov/link/statute/132/1836).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 6292(a) 34 U.S.C. 900a. Sept. 24, 1945, ch. 385, § 1, 59 Stat. 536. 6292(b) 34 U.S.C. 900a (note). Sept. 24, 1945, ch. 385, § 3, 59 Stat. 537. The word “member” is substituted for the word “person” and the words “naval service” are substituted for the words “Navy, Marine Corps, and the Reserve components thereof”. The words “form of” are added for clarity. Reference to the date “September 24, 1945” is omitted as unnecessary. The words “is entitled to” are substituted for the words “shall be furnished” for uniformity. The decision of the Comptroller General of December 23, 1949 (B–91297), has not been overlooked. That decision, without passing on a case in which the point was involved, indicated that the transportation entitlement in 34 U.S.C. 900a might be impliedly repealed by the Career Compensation Act of 1949. The editors of the United States Code Annotated, apparently on the basis of this decision, have omitted 34 U.S.C.A. 900a from the 1954 pocket part. A conclusion that the section is repealed, however, defeats the specific purpose of the provision, which, as indicated in the legislative hearings, was to insure that underage dischargees would be transported home and not simply released at the place of discharge.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 6292 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

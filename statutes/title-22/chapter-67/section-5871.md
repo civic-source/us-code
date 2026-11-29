@@ -3,19 +3,22 @@ title: "Section 5871 - Facilitating discussions regarding acquisition of space h
 usc_title: 22
 usc_section: "5871"
 chapter: 67
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 5871"
-generated_at: "2026-11-23T21:25:58.671Z"
+generated_at: "2026-11-29T16:07:53.834Z"
 status: "active"
 ---
 
 # § 5871. Facilitating discussions regarding acquisition of space hardware, technology, and services from former Soviet Union
 
-- **(a)** Any request for a license or other approval described in subsection (c) that is submitted to any United States Government agency by the National Aeronautics and Space Administration, any of its contractors, or any other person shall be considered on an expedited basis by that agency and any other agency involved in an applicable interagency review process.
-- **(b)** If any United States Government agency denies a request for a license or other approval described in subsection (c), that agency shall immediately notify the designated congressional committees. Each such notification shall include a statement of the reasons for the denial.
-- **(c)** This section applies to a request for any license or other approval that may be necessary to conduct discussions with an independent state of the former Soviet Union with respect to the possible acquisition of any space hardware, space technology, or space service for integration into—
+- **(a)** Expedited review Any request for a license or other approval described in subsection (c) that is submitted to any United States Government agency by the National Aeronautics and Space Administration, any of its contractors, or any other person shall be considered on an expedited basis by that agency and any other agency involved in an applicable interagency review process.
+- **(b)** Notice to Congress if license denied If any United States Government agency denies a request for a license or other approval described in subsection (c), that agency shall immediately notify the designated congressional committees. Each such notification shall include a statement of the reasons for the denial.
+- **(c)** Description of discussions This section applies to a request for any license or other approval that may be necessary to conduct discussions with an independent state of the former Soviet Union with respect to the possible acquisition of any space hardware, space technology, or space service for integration into—
   - **(1)** United States space projects that have been approved by the Congress, or
   - **(2)** commercial space ventures,
+
+  including discussions relating to technical evaluation of such hardware, technology, or service.
+
 
 ## Source Credit
 

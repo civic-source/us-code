@@ -3,16 +3,16 @@ title: "Section 2352 - National Security Council Committee on Nonproliferation"
 usc_title: 50
 usc_section: "2352"
 chapter: 40
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 2352"
-generated_at: "2026-11-23T21:26:38.964Z"
+generated_at: "2026-11-29T16:08:28.859Z"
 status: "active"
 ---
 
 # § 2352. National Security Council Committee on Nonproliferation
 
-- **(a)** The Committee on Nonproliferation (in this section referred to as the “Committee”) is established as a committee of the National Security Council.
-- **(b)**
+- **(a)** Establishment The Committee on Nonproliferation (in this section referred to as the “Committee”) is established as a committee of the National Security Council.
+- **(b)** Membership
   - **(1)** The Committee shall be composed of representatives of the following:
     - **(A)** The Secretary of State.
     - **(B)** The Secretary of Defense.
@@ -24,7 +24,7 @@ status: "active"
     - **(H)** The Secretary of Commerce.
     - **(I)** Such other members as the President may designate.
   - **(2)** The National Coordinator for Nonproliferation Matters shall chair the Committee on Nonproliferation.
-- **(c)** The Committee has the following responsibilities:
+- **(c)** Responsibilities The Committee has the following responsibilities:
   - **(1)** To review and coordinate Federal programs, policies, and directives relating to the proliferation of weapons of mass destruction and related materials and technologies, including matters relating to terrorism and international organized crime.
   - **(2)** To make recommendations through the National Security Council to the President regarding the following:
     - **(A)** Integrated national policies for countering the threats posed by weapons of mass destruction.
@@ -42,3 +42,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 104–201, div. A, title XIV, § 1442](https://www.govinfo.gov/link/plaw/104/public/201), Sept. 23, 1996, [110 Stat. 2727](https://www.govinfo.gov/link/statute/110/2727).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name Reference to the Director of Central Intelligence or the Director of the Central Intelligence Agency in the Director’s capacity as the head of the intelligence community deemed to be a reference to the Director of National Intelligence. Reference to the Director of Central Intelligence or the Director of the Central Intelligence Agency in the Director’s capacity as the head of the Central Intelligence Agency deemed to be a reference to the Director of the Central Intelligence Agency. See section 1081(a), (b) of Pub. L. 108–458, set out as a note under section 3001 of this title.
+Transfer of Functions For transfer of all functions, personnel, assets, components, authorities, grant programs, and liabilities of the Federal Emergency Management Agency, including the functions of the Under Secretary for Federal Emergency Management relating thereto, to the Federal Emergency Management Agency, see section 315(a)(1) of Title 6, Domestic Security. For transfer of functions, personnel, assets, and liabilities of the Federal Emergency Management Agency, including the functions of the Director of the Federal Emergency Management Agency relating thereto, to the Secretary of Homeland Security, and for treatment of related references, see former section 313(1) and sections 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.

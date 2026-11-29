@@ -3,9 +3,9 @@ title: "Section 1783 - Appropriations for administrative expense"
 usc_title: 42
 usc_section: "1783"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1783"
-generated_at: "2026-11-23T21:26:32.174Z"
+generated_at: "2026-11-29T16:08:22.743Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ There are hereby authorized to be appropriated for any fiscal year such sums as 
 ## Source Credit
 
 *([Pub. L. 89–642, § 14](https://www.govinfo.gov/link/plaw/89/public/642), Oct. 11, 1966, [80 Stat. 889](https://www.govinfo.gov/link/statute/80/889); [Pub. L. 101–147, title III, § 324](https://www.govinfo.gov/link/plaw/101/public/147), Nov. 10, 1989, [103 Stat. 917](https://www.govinfo.gov/link/statute/103/917).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1989—Pub. L. 101–147 inserted “Appropriations for administrative expense” as section catchline and substituted “are hereby” for “is hereby” and “the Secretary’s” for “his”.

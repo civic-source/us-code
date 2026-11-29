@@ -3,29 +3,29 @@ title: "Section 3504 - Leases, business agreements, and rights-of-way involving 
 usc_title: 25
 usc_section: "3504"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 3504"
-generated_at: "2026-11-23T21:25:54.693Z"
+generated_at: "2026-11-29T16:07:50.304Z"
 status: "active"
 ---
 
 # § 3504. Leases, business agreements, and rights-of-way involving energy development or transmission
 
-- **(a)** In accordance with this section—
+- **(a)** Leases and business agreements In accordance with this section—
   - **(1)** an Indian tribe may, at the discretion of the Indian tribe, enter into a lease or business agreement for the purpose of energy resource development on tribal land, including a lease or business agreement for—
     - **(A)** exploration for, extraction of, processing of, or other development of the energy mineral resources of the Indian tribe located on tribal land;
     - **(B)** construction or operation of—
       - **(i)** an electric production, generation, transmission, or distribution facility (including a facility that produces electricity from renewable energy resources) located on tribal land; or
       - **(ii)** a facility to process or refine energy resources, at least a portion of which have been developed on or produced from tribal land; or
     - **(C)** pooling, unitization, or communitization of the energy mineral resources of the Indian tribe located on tribal land with any other energy mineral resource (including energy mineral resources owned by the Indian tribe or an individual Indian in fee, trust, or restricted status or by any other persons or entities) if the owner, or, if appropriate, lessee, of the resources has consented or consents to the pooling, unitization, or communitization of the other resources under any lease or agreement; and
-  - **(2)** a lease or business agreement described in paragraph (1) shall not require review by, or the approval of, the Secretary under section 81 of this title , or any other provision of law (including regulations), if the lease or business agreement—
+  - **(2)** a lease or business agreement described in paragraph (1) shall not require review by, or the approval of, the Secretary under section 81 of this title, or any other provision of law (including regulations), if the lease or business agreement—
     - **(A)** was executed—
       - **(i)** in accordance with the requirements of a tribal energy resource agreement in effect under subsection (e) (including the periodic review and evaluation of the activities of the Indian tribe under the agreement, to be conducted pursuant to subparagraphs (D) and (E) of subsection (e)(2)); or
       - **(ii)** by the Indian tribe and a tribal energy development organization for which the Indian tribe has obtained a certification pursuant to subsection (h); and
     - **(B)** has a term that does not exceed—
       - **(i)** 30 years; or
       - **(ii)** in the case of a lease for the production of oil resources, gas resources, or both, 10 years and as long thereafter as oil or gas is produced in paying quantities.
-- **(b)** An Indian tribe may grant a right-of-way over tribal land without review or approval by the Secretary if the right-of-way—
+- **(b)** Rights-of-way An Indian tribe may grant a right-of-way over tribal land without review or approval by the Secretary if the right-of-way—
   - **(1)** serves—
     - **(A)** an electric production, generation, transmission, or distribution facility (including a facility that produces electricity from renewable energy resources) located on tribal land;
     - **(B)** a facility located on tribal land that extracts, produces, processes, or refines energy resources; or
@@ -34,21 +34,21 @@ status: "active"
     - **(A)** in accordance with the requirements of a tribal energy resource agreement in effect under subsection (e) (including the periodic review and evaluation of the activities of the Indian tribe under the agreement, to be conducted pursuant to subparagraphs (D) and (E) of subsection (e)(2)); or
     - **(B)** by the Indian tribe and a tribal energy development organization for which the Indian tribe has obtained a certification pursuant to subsection (h); and
   - **(3)** has a term that does not exceed 30 years.
-- **(c)** A lease or business agreement entered into, or a right-of-way granted, by an Indian tribe under this section may be renewed at the discretion of the Indian tribe in accordance with this section.
-- **(d)** No lease or business agreement entered into, or right-of-way granted, pursuant to this section shall be valid unless the lease, business agreement, or right-of-way is authorized by subsection (a) or (b).
-- **(e)**
-  - **(1)**
-    - **(A)** On or after December 18, 2018 , a qualified Indian tribe may submit to the Secretary a tribal energy resource agreement governing leases, business agreements, and rights-of-way under this section.
-    - **(B)** Not later than 60 days after the date on which the tribal energy resource agreement is submitted under subparagraph (A), the Secretary shall—
+- **(c)** Renewals A lease or business agreement entered into, or a right-of-way granted, by an Indian tribe under this section may be renewed at the discretion of the Indian tribe in accordance with this section.
+- **(d)** Validity No lease or business agreement entered into, or right-of-way granted, pursuant to this section shall be valid unless the lease, business agreement, or right-of-way is authorized by subsection (a) or (b).
+- **(e)** Tribal energy resource agreements
+  - **(1)** In general.—
+    - **(A)** Authorization.— On or after December 18, 2018, a qualified Indian tribe may submit to the Secretary a tribal energy resource agreement governing leases, business agreements, and rights-of-way under this section.
+    - **(B)** Notice of complete proposed agreement.— Not later than 60 days after the date on which the tribal energy resource agreement is submitted under subparagraph (A), the Secretary shall—
       - **(i)** notify the Indian tribe as to whether the agreement is complete or incomplete;
       - **(ii)** if the agreement is incomplete, notify the Indian tribe of what information or documentation is needed to complete the submission; and
       - **(iii)** identify and notify the Indian tribe of the financial assistance, if any, to be provided by the Secretary to the Indian tribe to assist in the implementation of the tribal energy resource agreement, including the environmental review of individual projects.
-    - **(C)** Nothing in this paragraph precludes the Secretary from providing any financial assistance at any time to the Indian tribe to assist in the implementation of the tribal energy resource agreement.
-  - **(2)**
-    - **(A)**
-      - **(i)** On the date that is 271 days after the date on which the Secretary receives a tribal energy resource agreement from a qualified Indian tribe under paragraph (1), the tribal energy resource agreement shall take effect, unless the Secretary disapproves the tribal energy resource agreement under subparagraph (B).
-      - **(ii)** On the date that is 91 days after the date on which the Secretary receives a revised tribal energy resource agreement from a qualified Indian tribe under paragraph (4)(B), the revised tribal energy resource agreement shall take effect, unless the Secretary disapproves the revised tribal energy resource agreement under subparagraph (B).
-    - **(B)** The Secretary shall disapprove a tribal energy resource agreement submitted pursuant to paragraph (1) or (4)(B) only if—
+    - **(C)** Effect.— Nothing in this paragraph precludes the Secretary from providing any financial assistance at any time to the Indian tribe to assist in the implementation of the tribal energy resource agreement.
+  - **(2)** Procedure.—
+    - **(A)** Effective date.—
+      - **(i)** In general.— On the date that is 271 days after the date on which the Secretary receives a tribal energy resource agreement from a qualified Indian tribe under paragraph (1), the tribal energy resource agreement shall take effect, unless the Secretary disapproves the tribal energy resource agreement under subparagraph (B).
+      - **(ii)** Revised tribal energy resource agreement.— On the date that is 91 days after the date on which the Secretary receives a revised tribal energy resource agreement from a qualified Indian tribe under paragraph (4)(B), the revised tribal energy resource agreement shall take effect, unless the Secretary disapproves the revised tribal energy resource agreement under subparagraph (B).
+    - **(B)** Disapproval.— The Secretary shall disapprove a tribal energy resource agreement submitted pursuant to paragraph (1) or (4)(B) only if—
       - **(i)** a provision of the tribal energy resource agreement violates applicable Federal law (including regulations) or a treaty applicable to the Indian tribe;
       - **(ii)** the tribal energy resource agreement does not include one or more provisions required under subparagraph (D); or
       - **(iii)** the tribal energy resource agreement does not include provisions that, with respect to any lease, business agreement, or right-of-way to which the tribal energy resource agreement applies—
@@ -76,21 +76,21 @@ status: "active"
       - **(iv)** oversight by the Indian tribe of energy development activities by any other party under any lease, business agreement, or right-of-way entered into pursuant to the tribal energy resource agreement, to determine whether the activities are in compliance with the tribal energy resource agreement and applicable Federal environmental laws.
     - **(D)** A tribal energy resource agreement between the Secretary and an Indian tribe under this subsection shall include—
       - **(i)** provisions requiring the Secretary to conduct a periodic review and evaluation to monitor the performance of the activities of the Indian tribe associated with the development of energy resources under the tribal energy resource agreement; and
-      - **(ii)** if a periodic review and evaluation, or an investigation, by the Secretary of any breach or violation described in a notice provided by the Indian tribe to the Secretary in accordance with subparagraph (B)(iv)(XI), 1 1 So in original. Probably should be “subparagraph (B)(iii)(XI)”. results in a finding by the Secretary of imminent jeopardy to a physical trust asset arising from a violation of the tribal energy resource agreement or applicable Federal laws, provisions authorizing the Secretary to take actions determined by the Secretary to be necessary to protect the asset, including reassumption of responsibility for activities associated with the development of energy resources on tribal land until the violation and any condition that caused the jeopardy are corrected.
+      - **(ii)** if a periodic review and evaluation, or an investigation, by the Secretary of any breach or violation described in a notice provided by the Indian tribe to the Secretary in accordance with subparagraph (B)(iv)(XI),1 1 So in original. Probably should be “subparagraph (B)(iii)(XI)”. results in a finding by the Secretary of imminent jeopardy to a physical trust asset arising from a violation of the tribal energy resource agreement or applicable Federal laws, provisions authorizing the Secretary to take actions determined by the Secretary to be necessary to protect the asset, including reassumption of responsibility for activities associated with the development of energy resources on tribal land until the violation and any condition that caused the jeopardy are corrected.
     - **(E)** Periodic review and evaluation under subparagraph (D) shall be conducted on an annual basis, except that, after the third annual review and evaluation, the Secretary and the Indian tribe may mutually agree to amend the tribal energy resource agreement to authorize the review and evaluation under subparagraph (D) to be conducted once every 2 years.
-    - **(F)** A tribal energy resource agreement that takes effect pursuant to this subsection shall remain in effect to the extent any provision of the tribal energy resource agreement is consistent with applicable Federal law (including regulations), unless the tribal energy resource agreement is—
+    - **(F)** Effective period.— A tribal energy resource agreement that takes effect pursuant to this subsection shall remain in effect to the extent any provision of the tribal energy resource agreement is consistent with applicable Federal law (including regulations), unless the tribal energy resource agreement is—
       - **(i)** rescinded by the Secretary pursuant to paragraph (7)(D)(iii)(II); or
       - **(ii)** voluntarily rescinded by the Indian tribe pursuant to the regulations promulgated under paragraph (8)(B) (or successor regulations).
-  - **(3)** The Secretary shall provide notice and opportunity for public comment on tribal energy resource agreements submitted under paragraph (1). The Secretary’s review of a tribal energy resource agreement shall be limited to activities specified by the provisions of the tribal energy resource agreement.
-  - **(4)** If the Secretary disapproves a tribal energy resource agreement submitted by an Indian tribe under paragraph (1), the Secretary shall, not later than 10 days after the date of disapproval, provide the Indian tribe with—
+  - **(3)** Notice and comment; secretarial review.— The Secretary shall provide notice and opportunity for public comment on tribal energy resource agreements submitted under paragraph (1). The Secretary’s review of a tribal energy resource agreement shall be limited to activities specified by the provisions of the tribal energy resource agreement.
+  - **(4)** Action in case of disapproval.— If the Secretary disapproves a tribal energy resource agreement submitted by an Indian tribe under paragraph (1), the Secretary shall, not later than 10 days after the date of disapproval, provide the Indian tribe with—
     - **(A)** a detailed, written explanation of—
       - **(i)** each reason for the disapproval; and
       - **(ii)** the revisions or changes to the tribal energy resource agreement necessary to address each reason; and
     - **(B)** an opportunity to revise and resubmit the tribal energy resource agreement.
-  - **(5)** If an Indian tribe executes a lease or business agreement, or grants a right-of-way, in accordance with a tribal energy resource agreement in effect under this subsection, the Indian tribe shall, in accordance with the process and requirements under regulations promulgated under paragraph (8), provide to the Secretary—
+  - **(5)** Provision of documents to secretary.— If an Indian tribe executes a lease or business agreement, or grants a right-of-way, in accordance with a tribal energy resource agreement in effect under this subsection, the Indian tribe shall, in accordance with the process and requirements under regulations promulgated under paragraph (8), provide to the Secretary—
     - **(A)** a copy of the lease, business agreement, or right-of-way document (including all amendments to and renewals of the document); and
     - **(B)** in the case of a tribal energy resource agreement or a lease, business agreement, or right-of-way that permits payments to be made directly to the Indian tribe, information and documentation of those payments sufficient to enable the Secretary to discharge the trust responsibility of the United States to enforce the terms of, and protect the rights of the Indian tribe under, the lease, business agreement, or right-of-way.
-  - **(6)**
+  - **(6)** Secretarial obligations and effect of section.—
     - **(A)** In carrying out this section, the Secretary shall—
       - **(i)** act in accordance with the trust responsibility of the United States relating to mineral and other trust resources; and
       - **(ii)** act in good faith and in the best interests of the Indian tribes.
@@ -104,7 +104,7 @@ status: "active"
       - **(iii)** Nothing in this section absolves, limits, or otherwise affects the liability, if any, of the United States for any—
         - **(I)** term of any lease, business agreement, or right-of-way under this section that is not a negotiated term; or
         - **(II)** losses that are not the result of a negotiated term, including losses resulting from the failure of the Secretary to perform an obligation of the Secretary under this section.
-  - **(7)**
+  - **(7)** Petitions by interested parties.—
     - **(A)** In this paragraph, the term “interested party” means any person (including an entity) that the Secretary determines has demonstrated with substantial evidence that an interest of the person has sustained, or will sustain, an adverse environmental impact as a result of the failure of an Indian tribe to comply with a tribal energy resource agreement of the Indian tribe in effect under paragraph (2).
     - **(B)** After exhaustion of all remedies (if any) provided under the laws of the Indian tribe, and in accordance with regulations promulgated by the Secretary under paragraph (8), an interested party may submit to the Secretary a petition to review the compliance by an Indian tribe with a tribal energy resource agreement of the Indian tribe in effect under paragraph (2).
     - **(C)**
@@ -129,35 +129,35 @@ status: "active"
       - **(iii)** before taking any action described in subparagraph (D)(iii) or seeking any other remedy, provide the Indian tribe with a hearing and a reasonable opportunity to attain compliance with the tribal energy resource agreement.
     - **(F)** An Indian tribe described in subparagraph (E) shall retain all rights to appeal under any regulation promulgated by the Secretary.
     - **(G)** Notwithstanding any other provision of this paragraph, the Secretary shall dismiss any petition from an interested party that has agreed with the Indian tribe to a resolution of the claims presented in the petition of that party.
-  - **(8)** Not later than 1 year after August 8, 2005 , the Secretary shall promulgate regulations that implement this subsection, including—
+  - **(8)** Not later than 1 year after August 8, 2005, the Secretary shall promulgate regulations that implement this subsection, including—
     - **(A)** a process and requirements in accordance with which an Indian tribe may—
       - **(i)** voluntarily rescind a tribal energy resource agreement approved by the Secretary under this subsection;
       - **(ii)** return to the Secretary the responsibility to approve any future lease, business agreement, or right-of-way under this subsection; and
       - **(iii)** amend an approved tribal energy resource agreement to assume authority for approving leases, business agreements, or rights-of-way for development of another energy resource that is not included in an approved tribal energy resource agreement without being required to apply for a new tribal energy resource agreement;
     - **(B)** provisions establishing the scope of, and procedures for, the periodic review and evaluation described in subparagraphs (D) and (E) of paragraph (2), including provisions for review of transactions, reports, site inspections, and any other review activities the Secretary determines to be appropriate; and
     - **(C)** provisions describing final agency actions after exhaustion of administrative appeals from determinations of the Secretary under paragraph (7).
-  - **(9)** Nothing in this section authorizes the Secretary to deny a tribal energy resource agreement or any amendment to a tribal energy resource agreement, or to limit the effect or implementation of this section, due to lack of promulgated regulations.
-- **(f)** Nothing in this section affects the application of—
+  - **(9)** Effect.— Nothing in this section authorizes the Secretary to deny a tribal energy resource agreement or any amendment to a tribal energy resource agreement, or to limit the effect or implementation of this section, due to lack of promulgated regulations.
+- **(f)** No effect on other law Nothing in this section affects the application of—
   - **(1)** any Federal environmental law;
-  - **(2)** the Surface Mining Control and Reclamation Act of 1977 ( 30 U.S.C. 1201 et seq.); or
-  - **(3)** except as otherwise provided in this chapter, the Indian Mineral Development Act of 1982 ( 25 U.S.C. 2101 et seq.).
-- **(g)**
-  - **(1)** Any amounts that the Secretary would otherwise expend to operate or carry out any program, function, service, or activity (or any portion of a program, function, service, or activity) of the Department that, as a result of an Indian tribe carrying out activities under a tribal energy resource agreement, the Secretary does not expend, the Secretary shall, at the request of the Indian tribe, make available to the Indian tribe in accordance with this subsection.
-  - **(2)** The Secretary shall make the amounts described in paragraph (1) available to an Indian tribe through an annual written funding agreement that is negotiated and entered into with the Indian tribe that is separate from the tribal energy resource agreement.
-  - **(3)** Notwithstanding paragraph (1)—
+  - **(2)** the Surface Mining Control and Reclamation Act of 1977 (30 U.S.C. 1201 et seq.); or
+  - **(3)** except as otherwise provided in this chapter, the Indian Mineral Development Act of 1982 (25 U.S.C. 2101 et seq.).
+- **(g)** Financial assistance in lieu of activities by the Secretary
+  - **(1)** In general Any amounts that the Secretary would otherwise expend to operate or carry out any program, function, service, or activity (or any portion of a program, function, service, or activity) of the Department that, as a result of an Indian tribe carrying out activities under a tribal energy resource agreement, the Secretary does not expend, the Secretary shall, at the request of the Indian tribe, make available to the Indian tribe in accordance with this subsection.
+  - **(2)** Annual funding agreements The Secretary shall make the amounts described in paragraph (1) available to an Indian tribe through an annual written funding agreement that is negotiated and entered into with the Indian tribe that is separate from the tribal energy resource agreement.
+  - **(3)** Effect of appropriations Notwithstanding paragraph (1)—
     - **(A)** the provision of amounts to an Indian tribe under this subsection is subject to the availability of appropriations; and
     - **(B)** the Secretary shall not be required to reduce amounts for programs, functions, services, or activities that serve any other Indian tribe to make amounts available to an Indian tribe under this subsection.
-  - **(4)**
-    - **(A)** The Secretary shall calculate the amounts under paragraph (1) in accordance with the regulations adopted under section 103(b) of the Indian Tribal Energy Development and Self-Determination Act Amendments of 2017.
-    - **(B)** The effective date or implementation of a tribal energy resource agreement under this section shall not be delayed or otherwise affected by—
+  - **(4)** Determination
+    - **(A)** In general The Secretary shall calculate the amounts under paragraph (1) in accordance with the regulations adopted under section 103(b) of the Indian Tribal Energy Development and Self-Determination Act Amendments of 2017.
+    - **(B)** Applicability The effective date or implementation of a tribal energy resource agreement under this section shall not be delayed or otherwise affected by—
       - **(i)** a delay in the promulgation of regulations under section 103(b) of the Indian Tribal Energy Development and Self-Determination Act Amendments of 2017;
       - **(ii)** the period of time needed by the Secretary to make the calculation required under paragraph (1); or
       - **(iii)** the adoption of a funding agreement under paragraph (2).
-- **(h)**
-  - **(1)** Not later than 90 days after the date on which an Indian tribe submits an application for certification of a tribal energy development organization in accordance with regulations promulgated under section 103(b) of the Indian Tribal Energy Development and Self-Determination Act Amendments of 2017, the Secretary shall approve or disapprove the application.
-  - **(2)** The Secretary shall approve an application for certification if—
+- **(h)** Certification of tribal energy development organization
+  - **(1)** In general Not later than 90 days after the date on which an Indian tribe submits an application for certification of a tribal energy development organization in accordance with regulations promulgated under section 103(b) of the Indian Tribal Energy Development and Self-Determination Act Amendments of 2017, the Secretary shall approve or disapprove the application.
+  - **(2)** Requirements The Secretary shall approve an application for certification if—
     - **(A)**
-      - **(i)** the Indian tribe has carried out a contract or compact under title I or IV of the Indian Self-Determination and Education Assistance Act ( 25 U.S.C. 5301 et seq.); and
+      - **(i)** the Indian tribe has carried out a contract or compact under title I or IV of the Indian Self-Determination and Education Assistance Act (25 U.S.C. 5301 et seq.); and
       - **(ii)** for a period of not less than 3 consecutive years ending on the date on which the Indian tribe submits the application, the contract or compact—
         - **(I)** has been carried out by the Indian tribe without material audit exceptions (or without any material audit exceptions that were not corrected within the 3-year period); and
         - **(II)** has included programs or activities relating to the management of tribal land; and
@@ -168,7 +168,7 @@ status: "active"
         - **(II)** the organizing document of the tribal energy development organization requires that the Indian tribe with jurisdiction over the land maintain at all times the controlling interest in the tribal energy development organization;
       - **(iii)** the organizing document of the tribal energy development organization requires that the Indian tribe (or the Indian tribe and one or more other Indian tribes) the tribal land of which is being developed own and control at all times a majority of the interest in the tribal energy development organization; and
       - **(iv)** the organizing document of the tribal energy development organization includes a statement that the organization shall be subject to the jurisdiction, laws, and authority of the Indian tribe.
-  - **(3)** If the Secretary approves an application for certification pursuant to paragraph (2), the Secretary shall, not more than 10 days after making the determination—
+  - **(3)** Action by Secretary If the Secretary approves an application for certification pursuant to paragraph (2), the Secretary shall, not more than 10 days after making the determination—
     - **(A)** issue a certification stating that—
       - **(i)** the tribal energy development organization is organized under the laws of the Indian tribe and subject to the jurisdiction, laws, and authority of the Indian tribe;
       - **(ii)** the majority of the interest in the tribal energy development organization is owned and controlled by the Indian tribe (or the Indian tribe and one or more other Indian tribes) the tribal land of which is being developed;
@@ -177,26 +177,8 @@ status: "active"
       - **(v)** the certification is issued pursuant this subsection;
     - **(B)** deliver a copy of the certification to the Indian tribe; and
     - **(C)** publish the certification in the Federal Register.
-- **(i)** Nothing in this section waives the sovereign immunity of an Indian tribe.
-- **(j)** There are authorized to be appropriated to the Secretary such sums as are necessary for each of fiscal years 2006 through 2016 to carry out this section and to make grants or provide other appropriate assistance to Indian tribes to assist the Indian tribes in developing and implementing tribal energy resource agreements in accordance with this section.
-
-In general.—
-
-Authorization
-
-Notice of complete proposed agreement
-
-Effect
-
-Procedure.—
-
-Effective date.—
-
-In general
-
-Revised tribal energy resource agreement
-
-Disapproval
+- **(i)** Sovereign immunity Nothing in this section waives the sovereign immunity of an Indian tribe.
+- **(j)** Authorization of appropriations There are authorized to be appropriated to the Secretary such sums as are necessary for each of fiscal years 2006 through 2016 to carry out this section and to make grants or provide other appropriate assistance to Indian tribes to assist the Indian tribes in developing and implementing tribal energy resource agreements in accordance with this section.
 
 (aa) the provision shall be null and void; and
 
@@ -206,26 +188,20 @@ Disapproval
 
 (bb) any activity or occurrence under a lease, business agreement, or right-of-way that constitutes a violation of Federal environmental laws;
 
-(aa) carried out a contract or compact under title I or IV of the Indian Self-Determination and Education Assistance Act ( 25 U.S.C. 5301 et seq.) for a period of not less than 3 consecutive years ending on the date on which the Indian tribe submits the application without material audit exception (or without any material audit exceptions that were not corrected within the 3-year period) relating to the management of tribal land or natural resources; or
+(aa) carried out a contract or compact under title I or IV of the Indian Self-Determination and Education Assistance Act (25 U.S.C. 5301 et seq.) for a period of not less than 3 consecutive years ending on the date on which the Indian tribe submits the application without material audit exception (or without any material audit exceptions that were not corrected within the 3-year period) relating to the management of tribal land or natural resources; or
 
 (bb) substantial experience in the administration, review, or evaluation of energy resource leases or agreements or has otherwise substantially participated in the administration, management, or development of energy resources located on the tribal land of the Indian tribe; and
-
-Effective period
-
-Notice and comment; secretarial review
-
-Action in case of disapproval
-
-Provision of documents to secretary
-
-Secretarial obligations and effect of section.—
-
-Petitions by interested parties.—
-
-Effect
-
-“Not later than 1 year after the date of enactment of the Indian Tribal Energy Development and Self-Determination Act Amendments of 2017 [ Dec. 18, 2018 ], the Secretary shall promulgate or update any regulations that are necessary to implement this section, including provisions to implement—
 
 ## Source Credit
 
 *([Pub. L. 102–486, title XXVI, § 2604](https://www.govinfo.gov/link/plaw/102/public/486), as added [Pub. L. 109–58, title V, § 503(a)](https://www.govinfo.gov/link/plaw/109/public/58), Aug. 8, 2005, [119 Stat. 769](https://www.govinfo.gov/link/statute/119/769); amended [Pub. L. 115–325, title I](https://www.govinfo.gov/link/plaw/115/public/325), §§ 103(a), 105(d), Dec. 18, 2018, [132 Stat. 4447](https://www.govinfo.gov/link/statute/132/4447), 4456.)*
+
+## Notes
+
+1 So in original. Probably should be “subparagraph (B)(iii)(XI)”.
+Editorial Notes
+References in Text The Indian Self-Determination and Education Assistance Act, referred to in subsecs. (e)(2)(B)(iii)(XII)(aa) and (h)(2)(A)(i), is Pub. L. 93–638, Jan. 4, 1975, 88 Stat. 2203. Titles I and IV of the Act are classified principally to subchapter I (§ 5321 et seq.) and generally to subchapter IV (§ 5361 et seq.), respectively, of chapter 46 of this title. For complete classification of this Act to the Code, see section 1 of Pub. L. 93–638, set out as a Short Title note under section 5301 of this title and Tables. The Surface Mining Control and Reclamation Act of 1977, referred to in subsec. (f)(2), is Pub. L. 95–87, Aug. 3, 1977, 91 Stat. 445, which is classified generally to chapter 25 (§ 1201 et seq.) of Title 30, Mineral Lands and Mining. For complete classification of this Act to the Code, see Short Title note set out under section 1201 of Title 30 and Tables. The Indian Mineral Development Act of 1982, referred to in subsec. (f)(3), is Pub. L. 97–382, Dec. 22, 1982, 96 Stat. 1938, which is classified generally to chapter 23 (§ 2101 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 2101 of this title and Tables. Section 103(b) of the Indian Tribal Energy Development and Self-Determination Act Amendments of 2017, referred to in subsecs. (g)(4) and (h)(1), is section 103(b) of Pub. L. 115–325, which is set out as a note under this section.
+Prior Provisions A prior section 3504, Pub. L. 102–486, title XXVI, § 2604, Oct. 24, 1992, 106 Stat. 3114, related to Indian energy resource regulation, prior to the general amendment of this chapter by Pub. L. 109–58.
+Amendments 2018—Subsec. (a)(1)(A). Pub. L. 115–325, § 103(a)(1)(A)(i), struck out “or” at end. Subsec. (a)(1)(B)(i). Pub. L. 115–325, § 103(a)(1)(A)(ii)(I), added cl. (i) and struck out former cl. (i) which read as follows: “an electric generation, transmission, or distribution facility located on tribal land; or”. Subsec. (a)(1)(B)(ii). Pub. L. 115–325, § 103(a)(1)(A)(ii)(II), substituted “energy resources, at least a portion of which have been developed on or produced from tribal land; or” for “energy resources developed on tribal land; and”. Subsec. (a)(1)(C). Pub. L. 115–325, § 103(a)(1)(A)(iii), added subpar. (C). Subsec. (a)(2). Pub. L. 115–325, § 103(a)(1)(B), added par. (2) and struck out former par. (2) which set out conditions under which a lease or business agreement described in par. (1) would not require review or approval. Subsec. (b). Pub. L. 115–325, § 103(a)(2), added subsec. (b) and struck out former subsec. (b) which related to rights-of-way for pipelines or electric transmission or distribution lines. Subsec. (d). Pub. L. 115–325, § 103(a)(3), added subsec. (d) and struck out former subsec. (d). Prior to amendment, text read as follows: “No lease, business agreement, or right-of-way relating to the development of tribal energy resources under this section shall be valid unless the lease, business agreement, or right-of-way is authorized by a tribal energy resource agreement approved by the Secretary under subsection (e)(2).” Subsec. (e)(1). Pub. L. 115–325, § 103(a)(4)(A), added par. (1) and struck out former par. (1) which read as follows: “On the date on which regulations are promulgated under paragraph (8), an Indian tribe may submit to the Secretary for approval a tribal energy resource agreement governing leases, business agreements, and rights-of-way under this section.” Subsec. (e)(2). Pub. L. 115–325, § 103(a)(4)(B)(i), inserted heading. Subsec. (e)(2)(A). Pub. L. 115–325, § 103(a)(4)(B)(i), added subpar. (A) and struck out former subpar. (A) which read as follows: “Not later than 270 days after the date on which the Secretary receives a tribal energy resource agreement from an Indian tribe under paragraph (1), or not later than 60 days after the Secretary receives a revised tribal energy resource agreement from an Indian tribe under paragraph (4)(C) (or a later date, as agreed to by the Secretary and the Indian tribe), the Secretary shall approve or disapprove the tribal energy resource agreement.” Subsec. (e)(2)(B). Pub. L. 115–325, § 103(a)(4)(B)(ii)(I), inserted heading and substituted “The Secretary shall disapprove a tribal energy resource agreement submitted pursuant to paragraph (1) or (4)(B) only if” for “The Secretary shall approve a tribal energy resource agreement submitted under paragraph (1) if” in introductory provisions. Subsec. (e)(2)(B)(i), (ii). Pub. L. 115–325, § 103(a)(4)(B)(ii)(I), added cls. (i) and (ii) and struck out former cls. (i) and (ii) which read as follows: “(i) the Secretary determines that the Indian tribe has demonstrated that the Indian tribe has sufficient capacity to regulate the development of energy resources of the Indian tribe; “(ii) the tribal energy resource agreement includes provisions required under subparagraph (D); and”. Subsec. (e)(2)(B)(iii). Pub. L. 115–325, § 103(a)(4)(B)(ii)(II)(bb), (cc), redesignated subcls. (III), (IV), (VI), (VII), (IX) to (XIV), and (XVI) as (I), (II), (III), (IV), (V) to (X), and (XI), respectively, and struck out former subcls. (I), (II), (V), (VIII), and (XV) which read as follows: “(I) ensure the acquisition of necessary information from the applicant for the lease, business agreement, or right-of-way; “(II) address the term of the lease or business agreement or the term of conveyance of the right-of-way; “(V) address technical or other relevant requirements; “(VIII) identify final approval authority; “(XV) specify the financial assistance, if any, to be provided by the Secretary to the Indian tribe to assist in implementation of the tribal energy resource agreement, including environmental review of individual projects; and”. Pub. L. 115–325, § 103(a)(4)(B)(ii)(II)(aa), substituted “does not include provisions that, with respect to any lease, business agreement, or right-of-way to which the tribal energy resource agreement applies” for “includes provisions that, with respect to a lease, business agreement, or right-of-way under this section” in introductory provisions. Subsec. (e)(2)(B)(iii)(XI)(bb). Pub. L. 115–325, § 103(a)(4)(B)(ii)(II)(dd), substituted “Federal environmental laws;” for “Federal or tribal environmental laws.” Subsec. (e)(2)(B)(iii)(XII), (XIII). Pub. L. 115–325, § 103(a)(4)(B)(ii)(II)(ee), added subcls. (XII) and (XIII). Former subcls. (XII) and (XIII) redesignated (VIII) and (IX), respectively. Subsec. (e)(2)(C). Pub. L. 115–325, § 103(a)(4)(B)(iii), added cl. (i), redesignated cls. (iii) to (v) as (ii) to (iv), respectively, and struck out former cls. (i) and (ii) which read as follows: “(i) the identification and evaluation of all significant environmental effects (as compared to a no-action alternative), including effects on cultural resources; “(ii) the identification of proposed mitigation measures, if any, and incorporation of appropriate mitigation measures into the lease, business agreement, or right-of-way;”. Subsec. (e)(2)(D)(ii). Pub. L. 115–325, § 103(a)(4)(B)(iv), substituted “subparagraph (B)(iv)(XI)” for “subparagraph (B)(iii)(XVI)”. Subsec. (e)(2)(F). Pub. L. 115–325, § 103(a)(4)(B)(v), added subpar. (F). Subsec. (e)(3). Pub. L. 115–325, § 105(d)(1), inserted heading and struck out “for approval” after “submitted”. Subsec. (e)(4). Pub. L. 115–325, § 105(d)(2), inserted heading. Pub. L. 115–325, § 103(a)(4)(C), substituted “date of disapproval, provide the Indian tribe with” for “date of disapproval” in introductory provisions, added subpars. (A) and (B), and struck out former subpars. (A) to (C) which read as follows: “(A) notify the Indian tribe in writing of the basis for the disapproval; “(B) identify what changes or other actions are required to address the concerns of the Secretary; and “(C) provide the Indian tribe with an opportunity to revise and resubmit the tribal energy resource agreement.” Subsec. (e)(5). Pub. L. 115–325, § 105(d)(3), inserted heading and substituted “in effect” for “approved” in introductory provisions. Subsec. (e)(6). Pub. L. 115–325, § 105(d)(4)(A), inserted heading. Subsec. (e)(6)(A)(i), (ii). Pub. L. 115–325, § 105(d)(4)(B), realigned margins. Subsec. (e)(6)(B). Pub. L. 115–325, §§ 103(a)(4)(D)(i), 105(d)(4)(C), substituted “Subject only to” for “Subject to”, “in effect” for “approved”, and “subparagraphs (C) and (D)” for “subparagraph (D)”. Subsec. (e)(6)(C). Pub. L. 115–325, § 103(a)(4)(D)(ii), inserted “to perform the obligations of the Secretary under this section and” before “to ensure” in introductory provisions. Subsec. (e)(6)(D)(i). Pub. L. 115–325, § 105(d)(4)(D)(i), substituted “a tribal energy resource agreement in effect under this section” for “an approved tribal energy resource agreement”. Subsec. (e)(6)(D)(ii). Pub. L. 115–325, § 105(d)(4)(D)(ii), substituted “in effect” for “approved by the Secretary”. Subsec. (e)(6)(D)(iii). Pub. L. 115–325, § 103(a)(4)(D)(iii), added cl. (iii). Subsec. (e)(7). Pub. L. 115–325, § 105(d)(5)(A), inserted heading. Subsec. (e)(7)(A). Pub. L. 115–325, §§ 103(a)(4)(E)(i), 105(d)(5)(B), substituted “the Secretary determines has demonstrated with substantial evidence” for “has demonstrated” and “in effect” for “approved by the Secretary”. Subsec. (e)(7)(B). Pub. L. 115–325, §§ 103(a)(4)(E)(ii), 105(d)(5)(C), substituted “all remedies (if any) provided under the laws of the Indian tribe” for “any tribal remedy” and “in effect” for “approved by the Secretary”. Subsec. (e)(7)(D)(i). Pub. L. 115–325, § 103(a)(4)(E)(iii)(I), substituted “determine—” for “determine whether the Indian tribe is not in compliance with the tribal energy resource agreement.” and added subcls. (I) and (II). Subsec. (e)(7)(D)(ii). Pub. L. 115–325, § 103(a)(4)(E)(iii)(II), substituted “determinations” for “determination”. Subsec. (e)(7)(D)(iii). Pub. L. 115–325, § 103(a)(4)(E)(iii)(III), in introductory provisions, substituted “agreement pursuant to clause (i), the Secretary shall only take such action as the Secretary determines necessary to address the claims of noncompliance made in the petition, including” for “agreement, the Secretary shall take such action as the Secretary determines to be necessary to ensure compliance with the tribal energy resource agreement, including”. Subsec. (e)(7)(D)(iii)(I). Pub. L. 115–325, § 105(d)(5)(D)(i), struck out “approved” before “tribal energy resource agreement”. Subsec. (e)(7)(D)(iii)(II). Pub. L. 115–325, § 105(d)(5)(D)(ii), struck out “approval of” before “all or part of” and substituted “subsection (a)(2)(A)(i) or (b)(2)(A)” for “subsection (a) or (b)”. Subsec. (e)(7)(E)(i). Pub. L. 115–325, § 103(a)(4)(E)(iv), substituted “, with respect to each claim made in the petition, how” for “the manner in which”. Subsec. (e)(7)(G). Pub. L. 115–325, § 103(a)(4)(E)(v), added subpar. (G). Subsec. (e)(8). Pub. L. 115–325, § 103(a)(4)(F)(i), (ii), redesignated subpars. (B) to (D) as (A) to (C), respectively, and struck out former subpar. (A) which read as follows: “criteria to be used in determining the capacity of an Indian tribe under paragraph (2)(B)(i), including the experience of the Indian tribe in managing natural resources and financial and administrative resources available for use by the Indian tribe in implementing the approved tribal energy resource agreement of the Indian tribe;”. Subsec. (e)(8)(A)(iii). Pub. L. 115–325, § 103(a)(4)(F)(iii), added cl. (iii). Subsec. (e)(9). Pub. L. 115–325, § 103(a)(4)(G), added par. (9). Subsecs. (g) to (j). Pub. L. 115–325, § 103(a)(5), (6), added subsecs. (g) to (i) and redesignated former subsec. (g) as (j).
+Statutory Notes and Related Subsidiaries
+Regulations Pub. L. 115–325, title I, § 103(b), Dec. 18, 2018, 132 Stat. 4454, provided that: “Not later than 1 year after the date of enactment of the Indian Tribal Energy Development and Self-Determination Act Amendments of 2017 [Dec. 18, 2018], the Secretary shall promulgate or update any regulations that are necessary to implement this section, including provisions to implement— “(1) section 2604(e)(8) of the Energy Policy Act of 1992 (25 U.S.C. 3504(e)(8)), including the process to be followed by an Indian tribe amending an existing tribal energy resource agreement to assume authority for approving leases, business agreements, or rights-of-way for development of an energy resource that is not included in the tribal energy resource agreement; “(2) section 2604(g) of the Energy Policy Act of 1992 (25 U.S.C. 3504(g)) including the manner in which the Secretary, at the request of an Indian tribe, shall— “(A) identify the programs, functions, services, and activities (or any portions of programs, functions, services, or activities) that the Secretary will not have to operate or carry out as a result of the Indian tribe carrying out activities under a tribal energy resource agreement; “(B) identify the amounts that the Secretary would have otherwise expended to operate or carry out each program, function, service, and activity (or any portion of a program, function, service, or activity) identified pursuant to subparagraph (A); and “(C) provide to the Indian tribe a list of the programs, functions, services, and activities (or any portions of programs, functions, services, or activities) identified pursuant [to] subparagraph (A) and the amounts associated with each program, function, service, and activity (or any portion of a program, function, service, or activity) identified pursuant to subparagraph (B); and “(3) section 2604(h) of the Energy Policy Act of 1992 (25 U.S.C. 3504(h)), including the process to be followed by, and any applicable criteria and documentation required for, an Indian tribe to request and obtain the certification described in that section.”

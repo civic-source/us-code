@@ -3,9 +3,9 @@ title: "Section 7453 - Rules of practice, procedure, and evidence"
 usc_title: 26
 usc_section: "7453"
 chapter: 76
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 7453"
-generated_at: "2026-11-23T21:26:06.967Z"
+generated_at: "2026-11-29T16:08:02.538Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ Except in the case of proceedings conducted under section 7436(c) or 7463, the p
 ## Source Credit
 
 *(Aug. 16, 1954, ch. 736, 68A Stat. 884; [Pub. L. 91–172, title IX, § 960(f)](https://www.govinfo.gov/link/plaw/91/public/172), Dec. 30, 1969, [83 Stat. 734](https://www.govinfo.gov/link/statute/83/734); [Pub. L. 105–34, title XIV, § 1454(b)(3)](https://www.govinfo.gov/link/plaw/105/public/34), Aug. 5, 1997, [111 Stat. 1057](https://www.govinfo.gov/link/statute/111/1057); [Pub. L. 114–113, div. Q, title IV, § 425(a)](https://www.govinfo.gov/link/plaw/114/public/113), Dec. 18, 2015, [129 Stat. 3125](https://www.govinfo.gov/link/statute/129/3125).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Federal Rules of Evidence, referred to in text, are set out in the Appendix to Title 28, Judiciary and Judicial Procedure.
+Amendments 2015—Pub. L. 114–113 substituted “the Federal Rules of Evidence” for “the rules of evidence applicable in trials without a jury in the United States District Court of the District of Columbia”. 1997—Pub. L. 105–34 substituted “section 7436(c) or 7463” for “section 7463”. 1969—Pub. L. 91–172 inserted reference to the exception in the case of proceedings conducted under section 7463 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2015 Amendment Pub. L. 114–113, div. Q, title IV, § 425(b), Dec. 18, 2015, 129 Stat. 3125, provided that: “The amendment made by this section [amending this section] shall apply to proceedings commenced after the date of the enactment of this Act [Dec. 18, 2015] and, to the extent that it is just and practicable, to all proceedings pending on such date.”
+Effective Date of 1969 Amendment Amendment by Pub. L. 91–172 effective one year after Dec. 30, 1969, see section 962(e) of Pub. L. 91–172, set out as an Effective Date note under section 7463 of this title.
+Tax Court Rule Making Not Affected Authority of Tax Court to prescribe rules under this section unaffected by amendments of title IV of Pub. L. 100–702, see section 405 of Pub. L. 100–702, set out as a note under section 2071 of Title 28, Judiciary and Judicial Procedure.

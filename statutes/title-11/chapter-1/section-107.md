@@ -3,9 +3,9 @@ title: "Section 107 - Public access to papers"
 usc_title: 11
 usc_section: "107"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 107"
-generated_at: "2026-11-23T21:25:34.887Z"
+generated_at: "2026-11-29T16:07:33.512Z"
 status: "active"
 ---
 
@@ -17,13 +17,22 @@ status: "active"
   - **(2)** protect a person with respect to scandalous or defamatory matter contained in a paper filed in a case under this title.
 - **(c)**
   - **(1)** The bankruptcy court, for cause, may protect an individual, with respect to the following types of information to the extent the court finds that disclosure of such information would create undue risk of identity theft or other unlawful injury to the individual or the individual’s property:
-    - **(A)** Any means of identification (as defined in section 1028(d) of title 18 ) contained in a paper filed, or to be filed, in a case under this title.
+    - **(A)** Any means of identification (as defined in section 1028(d) of title 18) contained in a paper filed, or to be filed, in a case under this title.
     - **(B)** Other information contained in a paper described in subparagraph (A).
   - **(2)** Upon ex parte application demonstrating cause, the court shall provide access to information protected pursuant to paragraph (1) to an entity acting pursuant to the police or regulatory power of a domestic governmental unit.
-  - **(3)** The United States trustee, bankruptcy administrator, trustee, and any auditor serving under section 586(f) of title 28 —
+  - **(3)** The United States trustee, bankruptcy administrator, trustee, and any auditor serving under section 586(f) of title 28—
     - **(A)** shall have full access to all information contained in any paper filed or submitted in a case under this title; and
     - **(B)** shall not disclose information specifically protected by the court under this title.
 
 ## Source Credit
 
 *([Pub. L. 95–598](https://www.govinfo.gov/link/plaw/95/public/598), Nov. 6, 1978, [92 Stat. 2556](https://www.govinfo.gov/link/statute/92/2556); [Pub. L. 109–8, title II](https://www.govinfo.gov/link/plaw/109/public/8), §§ 233(c), 234(a), (c), Apr. 20, 2005, [119 Stat. 74](https://www.govinfo.gov/link/statute/119/74), 75; [Pub. L. 111–327, § 2(a)(5)](https://www.govinfo.gov/link/plaw/111/public/327), Dec. 22, 2010, [124 Stat. 3557](https://www.govinfo.gov/link/statute/124/3557).)*
+
+## Notes
+
+Historical and Revision Notes
+senate report no. 95–989 Subsection (a) of this section makes all papers filed in a bankruptcy case and the dockets of the bankruptcy court public and open to examination at reasonable times without charge. “Docket” includes the claims docket, the proceedings docket, and all papers filed in a case. Subsection (b) permits the court, on its own motion, and requires the court, on the request of a party in interest, to protect trade secrets, confidential research, development, or commercial information, and to protect persons against scandalous or defamatory matter.
+Editorial Notes
+Amendments 2010—Subsec. (a). Pub. L. 111–327 substituted “subsections (b) and (c)” for “subsection (b) of this section”. 2005—Subsec. (a). Pub. L. 109–8, § 234(c), which directed the substitution of “subsections (b) and (c),” for “subsection (b),”, could not be executed because “subsection (b),” did not appear in text. Pub. L. 109–8, § 233(c), inserted “and subject to section 112” after “section”. Subsec. (c). Pub. L. 109–8, § 234(a), added subsec. (c).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2005 Amendment Amendment by Pub. L. 109–8 effective 180 days after Apr. 20, 2005, and not applicable with respect to cases commenced under this title before such effective date, except as otherwise provided, see section 1501 of Pub. L. 109–8, set out as a note under section 101 of this title.

@@ -3,9 +3,9 @@ title: "Section 1022 - Delivery of certificate, voucher, receipt for military or
 usc_title: 18
 usc_section: "1022"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1022"
-generated_at: "2026-11-23T21:25:44.032Z"
+generated_at: "2026-11-29T16:07:41.159Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, being authorized to make or deliver any certificate, voucher, receipt, 
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 754](https://www.govinfo.gov/link/statute/62/754); [Pub. L. 103–322, title XXXIII, § 330016(1)(L)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 84 (Mar. 4, 1909, ch. 321, § 35, 35 Stat. 1095; Oct. 23, 1918, ch. 194, 40 Stat. 1015; June 18, 1934, ch. 587, 48 Stat. 996; Apr. 4, 1938, ch. 69, 52 Stat. 197). Word “agency” was substituted for “department” so as to eliminate any possible ambiguity as to scope of section. (See definitions of “department” and “agency” in section 6 of this title.) Words “or any corporation in which the United States of America is a stockholder” were omitted as unnecessary in view of definition of “agency” in section 6 of this title. Minor changes were made in phraseology.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $10,000”.

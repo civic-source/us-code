@@ -3,9 +3,9 @@ title: "Section 1816a - Design-build contracts"
 usc_title: 2
 usc_section: "1816a"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 1816a"
-generated_at: "2026-11-23T21:25:21.244Z"
+generated_at: "2026-11-29T16:07:19.843Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 110–161, div. H, title I, § 1308](https://www.govinfo.gov/link/plaw/110/public/161), Dec. 26, 2007, [121 Stat. 2244](https://www.govinfo.gov/link/statute/121/2244).)*
+
+## Notes
+
+Editorial Notes
+Codification In subsec. (a), “section 3309 of title 41” substituted for “section 303M of the Federal Property and Administrative Services Act of 1949 (41 U.S.C. 253m)” on authority of Pub. L. 111–350, § 6(c), Jan. 4, 2011, 124 Stat. 3854, which Act enacted Title 41, Public Contracts. Section is from the Legislative Branch Appropriations Act, 2008, which is div. H of the Consolidated Appropriations Act, 2008.

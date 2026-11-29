@@ -3,16 +3,14 @@ title: "Section 3736 - Certiorari—(Rule)"
 usc_title: 18
 usc_section: "3736"
 chapter: 235
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3736"
-generated_at: "2026-11-23T21:25:44.228Z"
+generated_at: "2026-11-29T16:07:41.374Z"
 status: "active"
 ---
 
 # § 3736. Certiorari—(Rule)
 
-
-See Federal Rules of Criminal Procedure
 
 ## Source Credit
 
@@ -21,3 +19,5 @@ See Federal Rules of Criminal Procedure
 ## Notes
 
 See Federal Rules of Criminal Procedure Petition to Supreme Court, time, Rule 37(b).
+Editorial Notes
+References in Text Rule 37 of the Federal Rules of Criminal Procedure was abrogated Dec. 4, 1967, eff. July 1, 1968. Provisions of such former rule for certiorari are covered by rule 19 et seq. of the Rules of the United States Supreme Court.

@@ -3,9 +3,9 @@ title: "Section 8453 - Midshipmen: appointment"
 usc_title: 10
 usc_section: "8453"
 chapter: 853
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8453"
-generated_at: "2026-11-23T21:25:32.918Z"
+generated_at: "2026-11-29T16:07:31.668Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Midshipmen at the Naval Academy shall be appointed by the President alone. An ap
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 429, § 6953; [Pub. L. 97–60, title II, § 203(b)(1)](https://www.govinfo.gov/link/plaw/97/public/60), Oct. 14, 1981, [95 Stat. 1006](https://www.govinfo.gov/link/statute/95/1006); renumbered § 8453, [Pub. L. 115–232, div. A, title VIII, § 807(c)(1)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1836](https://www.govinfo.gov/link/statute/132/1836).)*
+
+## Notes
+
+Historical and Revision Notes This section is included in this chapter without specific reference to statutory source to resolve the ambiguities and conflicts existing in the statutes relating to the appointment of midshipmen at the Naval Academy. The word “appoint” has been used in various statutes when the intent of Congress was to provide authority in the persons named to “choose,” “select,” or “nominate” for the office of midshipman. These statutes have been collected and codified in § 6954 of this title, which reflects the various sources of nominees for “appointment” as midshipmen and the persons who may so “nominate” them. The actual appointing power resides in the President and this implied authority is herein expressed for clarity and for the purpose of uniformity of expression.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 6953 of this title as this section. 1981—Pub. L. 97–60 inserted provision that an appointment is conditional until the midshipman is admitted.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Effective Date of 1981 Amendment Amendment by Pub. L. 97–60 effective with respect to nominations for appointment to the first class admitted to each Academy after Oct. 14, 1981, see section 203(d) of Pub. L. 97–60, set out as an Effective Date note under section 7441a of this title.

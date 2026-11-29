@@ -3,9 +3,9 @@ title: "Section 831q - Eminent domain; contracts for relocation of railroads, hi
 usc_title: 16
 usc_section: "831q"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 831q"
-generated_at: "2026-11-23T21:25:51.776Z"
+generated_at: "2026-11-29T16:07:47.045Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ In order to enable and empower the Secretary of the Army, the Secretary of the I
 ## Source Credit
 
 *(May 18, 1933, ch. 32, § 18, [48 Stat. 67](https://www.govinfo.gov/link/statute/48/67); July 26, 1947, ch. 343, title II, § 205(a), [61 Stat. 501](https://www.govinfo.gov/link/statute/61/501); [Pub. L. 108–447, div. C, title VI, § 603(a)(2)](https://www.govinfo.gov/link/plaw/108/public/447), Dec. 8, 2004, [118 Stat. 2966](https://www.govinfo.gov/link/statute/118/2966).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2004—Pub. L. 108–447 substituted “Board” for “board” in first sentence.
+Statutory Notes and Related Subsidiaries
+Change of Name Department of War designated Department of the Army and title of Secretary of War changed to Secretary of the Army by section 205(a) of act July 26, 1947, ch. 343, title II, 61 Stat. 501. Section 205(a) of act July 26, 1947, was repealed by section 53 of act Aug. 10, 1956, ch. 1041, 70A Stat. 641. Section 1 of act Aug. 10, 1956, enacted “Title 10, Armed Forces” which in sections 3010 to 3013 continued military Department of the Army under administrative supervision of Secretary of the Army.
+Effective Date of 2004 Amendment Amendment by Pub. L. 108–447 effective on the later of the date on which at least three persons nominated under section 604(a) of Pub. L. 108–447 take office or May 18, 2005, see section 604(b) of Pub. L. 108–447, set out in an Appointments; Effective Date; Transition note under section 831a of this title.
+Completion of Dam The site for the Cove Creek Dam has been obtained and the dam completed.

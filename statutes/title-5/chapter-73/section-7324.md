@@ -3,9 +3,9 @@ title: "Section 7324 - Political activities on duty; prohibition"
 usc_title: 5
 usc_section: "7324"
 chapter: 73
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 7324"
-generated_at: "2026-11-23T21:25:23.339Z"
+generated_at: "2026-11-29T16:07:21.464Z"
 status: "active"
 ---
 
@@ -27,3 +27,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 103–94, § 2(a)](https://www.govinfo.gov/link/plaw/103/public/94), Oct. 6, 1993, [107 Stat. 1003](https://www.govinfo.gov/link/statute/107/1003).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 7324, Pub. L. 89–554, Sept. 6, 1966, 80 Stat. 525; Pub. L. 93–268, § 4(a), Apr. 17, 1974, 88 Stat. 87, prohibited Executive agency employees and employees of the District of Columbia from influencing elections or taking part in political campaigns, prior to the general revision of this subchapter by Pub. L. 103–94.

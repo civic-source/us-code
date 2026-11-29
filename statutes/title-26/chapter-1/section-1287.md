@@ -3,19 +3,27 @@ title: "Section 1287 - Denial of capital gain treatment for gains on certain obl
 usc_title: 26
 usc_section: "1287"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 1287"
-generated_at: "2026-11-23T21:26:06.487Z"
+generated_at: "2026-11-29T16:08:01.977Z"
 status: "active"
 ---
 
 # § 1287. Denial of capital gain treatment for gains on certain obligations not in registered form
 
-- **(a)** If any registration-required obligation is not in registered form, any gain on the sale or other disposition of such obligation shall be treated as ordinary income (unless the issuance of such obligation was subject to tax under section 4701).
-- **(b)** For purposes of subsection (a)—
-  - **(1)** The term “registration-required obligation” has the meaning given to such term by section 163(f)(2).
-  - **(2)** The term “registered form” has the same meaning as when used in section 163(f).
+- **(a)** In general If any registration-required obligation is not in registered form, any gain on the sale or other disposition of such obligation shall be treated as ordinary income (unless the issuance of such obligation was subject to tax under section 4701).
+- **(b)** Definitions For purposes of subsection (a)—
+  - **(1)** Registration-required obligation The term “registration-required obligation” has the meaning given to such term by section 163(f)(2).
+  - **(2)** Registered form The term “registered form” has the same meaning as when used in section 163(f).
 
 ## Source Credit
 
 *(Added [Pub. L. 98–369, div. A, title I, § 41(a)](https://www.govinfo.gov/link/plaw/98/public/369), July 18, 1984, [98 Stat. 552](https://www.govinfo.gov/link/statute/98/552); amended [Pub. L. 111–147, title V, § 502(a)(2)(D)](https://www.govinfo.gov/link/plaw/111/public/147), Mar. 18, 2010, [124 Stat. 107](https://www.govinfo.gov/link/statute/124/107).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2010—Subsec. (b)(1). Pub. L. 111–147 struck out “except that clause (iv) of subparagraph (A), and subparagraph (B), of such section shall not apply” before period.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2010 Amendment Amendment by Pub. L. 111–147 applicable to obligations issued after the date which is 2 years after Mar. 18, 2010, see section 502(f) of Pub. L. 111–147, set out as a note under section 149 of this title.
+Effective Date Section applicable to taxable years ending after July 18, 1984, except as otherwise provided, see section 44 of Pub. L. 98–369, set out as a note under section 1271 of this title.

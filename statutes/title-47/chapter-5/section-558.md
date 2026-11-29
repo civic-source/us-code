@@ -3,9 +3,9 @@ title: "Section 558 - Criminal and civil liability"
 usc_title: 47
 usc_section: "558"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 558"
-generated_at: "2026-11-23T21:26:36.042Z"
+generated_at: "2026-11-29T16:08:27.679Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Nothing in this subchapter shall be deemed to affect the criminal or civil liabi
 ## Source Credit
 
 *(June 19, 1934, ch. 652, title VI, § 638, as added [Pub. L. 98–549, § 2](https://www.govinfo.gov/link/plaw/98/public/549), Oct. 30, 1984, [98 Stat. 2801](https://www.govinfo.gov/link/statute/98/2801); amended [Pub. L. 102–385, § 10(d)](https://www.govinfo.gov/link/plaw/102/public/385), Oct. 5, 1992, [106 Stat. 1486](https://www.govinfo.gov/link/statute/106/1486).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1992—Pub. L. 102–385 inserted before period at end “unless the program involves obscene material”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1992 Amendment Amendment by Pub. L. 102–385 effective 60 days after Oct. 5, 1992, see section 28 of Pub. L. 102–385, set out as a note under section 325 of this title.
+Effective Date Section effective 60 days after Oct. 30, 1984, except where otherwise expressly provided, see section 9(a) of Pub. L. 98–549, set out as a note under section 521 of this title.

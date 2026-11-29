@@ -3,9 +3,9 @@ title: "Section 4317 - Fees of agents, attorneys, or representatives"
 usc_title: 50
 usc_section: "4317"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 4317"
-generated_at: "2026-11-23T21:26:39.096Z"
+generated_at: "2026-11-29T16:08:29.070Z"
 status: "active"
 ---
 
@@ -19,3 +19,13 @@ Harry S. Truman.
 ## Source Credit
 
 *(Oct. 6, 1917, ch. 106, § 20, as added Mar. 4, 1923, ch. 285, § 2, [42 Stat. 1515](https://www.govinfo.gov/link/statute/42/1515); amended Mar. 10, 1928, ch. 167, § 9(c), [45 Stat. 267](https://www.govinfo.gov/link/statute/45/267); Mar. 8, 1946, ch. 83, § 2, [60 Stat. 54](https://www.govinfo.gov/link/statute/60/54); June 25, 1956, ch. 436, [70 Stat. 331](https://www.govinfo.gov/link/statute/70/331).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning act Oct. 6, 1917, ch. 106, 40 Stat. 411, known as the Trading with the enemy Act, also known as the Trading with the Enemy Act, which is classified principally to this chapter. For complete classification of this Act to the Code, see section 4301 of this title and Tables.
+Codification Section was formerly classified to section 20 of the former Appendix to this title prior to editorial reclassification and renumbering as this section.
+Amendments 1956—Act June 25, 1956, struck out provisions which required a schedule of fees to be furnished to, and approved by, the President or such officer or agency as he designated, and which permitted approval of such schedule of fees only upon a determination that the individual fees did not exceed fair compensation for services rendered. 1946—Act Mar. 8, 1946, raised limitation of fees from 3 per centum of amount involved to 10 per centum. 1928—Act Mar. 10, 1928, inserted “at law or in fact” after “attorney” wherever appearing.
+Executive Documents
+Transfer of Functions Alien Property Custodian designated officer to administer powers and authority conferred upon the President by this section, see Ex. Ord. No. 9725, set out below. Office of World War II Alien Property Custodian terminated and powers, duties, and functions vested in or transferred or delegated to such Office or in the Alien Property Custodian transferred to Attorney General, see Ex. Ord. No. 9788, set out under section 4306 of this title.
+Ex. Ord. No. 9725. Administration of Powers and Authority of President by Alien Property Custodian Ex. Ord. No. 9725, May 16, 1946, 11 F.R. 5381, provided: The Alien Property Custodian is designated as the officer to administer the powers and authority conferred upon the President by section 20 of the Trading with the Enemy Act, as amended by Public Law 322, 79th Congress, approved March 8, 1946 [50 U.S.C. 4317], and by section 32 of the said act, as added by the said Public Law 322 [50 U.S.C. 4329]. The Alien Property Custodian may delegate to officers and employees of the Office of Alien Property Custodian such functions as he may deem necessary to carry out the provisions of this order. This order shall not be construed as revoking or limiting any power or authority heretofore delegated to the Alien Property Custodian. Harry S. Truman.

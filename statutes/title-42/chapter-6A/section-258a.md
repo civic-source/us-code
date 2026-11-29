@@ -3,11 +3,16 @@ title: "Section 258a - Transferred"
 usc_title: 42
 usc_section: "258a"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 258a"
-generated_at: "2026-11-23T21:26:30.375Z"
+generated_at: "2026-11-29T16:08:21.231Z"
 status: "transferred"
 ---
 
 # § 258a. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section, act July 8, 1947, ch. 210, title II, § 201, 61 Stat. 269, which related to transfer of balances in working capital fund, narcotic hospitals, to surplus fund, was transferred and is set out as a note under section 290aa of this title.

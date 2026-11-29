@@ -3,9 +3,9 @@ title: "Section 1529 - Relinquishment of legislative jurisdiction over certain l
 usc_title: 15
 usc_section: "1529"
 chapter: 40
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1529"
-generated_at: "2026-11-23T21:25:39.830Z"
+generated_at: "2026-11-29T16:07:38.247Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 Notwithstanding any other law, the Secretary of Commerce, whenever the Secretary considers it desirable, may relinquish to a State, or to a Commonwealth, territory, or possession of the United States, all or part of the legislative jurisdiction of the United States over lands or interests under the Secretary’s control in that State, Commonwealth, territory, or possession. Relinquishment of legislative jurisdiction under this section may be accomplished—
 
-  - **(1)** by filing with the Governor (or, if none exists, with the chief executive officer) of the State, Commonwealth, territory, or possession concerned a notice of relinquishment to take effect upon acceptance of the notice; or
-  - **(2)** as required by the laws of the State, Commonwealth, territory, or possession.
+- **(1)** by filing with the Governor (or, if none exists, with the chief executive officer) of the State, Commonwealth, territory, or possession concerned a notice of relinquishment to take effect upon acceptance of the notice; or
+- **(2)** as required by the laws of the State, Commonwealth, territory, or possession.
 
 ## Source Credit
 

@@ -3,9 +3,9 @@ title: "Section 2051 - Definition of taxable estate"
 usc_title: 26
 usc_section: "2051"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 2051"
-generated_at: "2026-11-23T21:26:06.529Z"
+generated_at: "2026-11-29T16:08:02.065Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ For purposes of the tax imposed by section 2001, the value of the taxable estate
 ## Source Credit
 
 *(Aug. 16, 1954, ch. 736, 68A Stat. 388; [Pub. L. 95–600, title VII, § 702(r)(2)](https://www.govinfo.gov/link/plaw/95/public/600), Nov. 6, 1978, [92 Stat. 2938](https://www.govinfo.gov/link/statute/92/2938).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1978—Pub. L. 95–600 struck out “exemption and” after “gross estate the”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1978 Amendment Pub. L. 95–600, title VII, § 702(r)(5), Nov. 6, 1978, 92 Stat. 2939, provided that: “The amendments made by this subsection [amending this section and sections 1016, 6324B, and 6698A of this title] shall apply to estates of decedents dying after December 31, 1976.”

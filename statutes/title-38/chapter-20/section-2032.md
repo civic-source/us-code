@@ -3,9 +3,9 @@ title: "Section 2032 - Therapeutic housing"
 usc_title: 38
 usc_section: "2032"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 2032"
-generated_at: "2026-11-23T21:26:16.690Z"
+generated_at: "2026-11-29T16:08:10.849Z"
 status: "active"
 ---
 
@@ -38,3 +38,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 105–114, title II, § 202(a)](https://www.govinfo.gov/link/plaw/105/public/114), Nov. 21, 1997, [111 Stat. 2284](https://www.govinfo.gov/link/statute/111/2284), § 1772; renumbered § 2032, [Pub. L. 107–95, § 5(b)(1)](https://www.govinfo.gov/link/plaw/107/public/95), Dec. 21, 2001, [115 Stat. 918](https://www.govinfo.gov/link/statute/115/918).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2001—Pub. L. 107–95 renumbered section 1772 of this title as this section.

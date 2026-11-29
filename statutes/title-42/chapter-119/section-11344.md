@@ -3,9 +3,9 @@ title: "Section 11344 - Limitation on certain costs"
 usc_title: 42
 usc_section: "11344"
 chapter: 119
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 11344"
-generated_at: "2026-11-23T21:26:33.411Z"
+generated_at: "2026-11-29T16:08:23.766Z"
 status: "active"
 ---
 

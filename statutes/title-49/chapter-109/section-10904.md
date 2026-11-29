@@ -3,9 +3,9 @@ title: "Section 10904 - Offers of financial assistance to avoid abandonment and 
 usc_title: 49
 usc_section: "10904"
 chapter: 109
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 10904"
-generated_at: "2026-11-23T21:26:40.676Z"
+generated_at: "2026-11-29T16:08:30.888Z"
 status: "active"
 ---
 
@@ -47,3 +47,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 104–88, title I, § 102(a)](https://www.govinfo.gov/link/plaw/104/public/88), Dec. 29, 1995, [109 Stat. 825](https://www.govinfo.gov/link/statute/109/825).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 10905 of this title prior to the general amendment of this subtitle by Pub. L. 104–88, § 102(a). A prior section 10904, Pub. L. 95–473, Oct. 17, 1978, 92 Stat. 1404; Pub. L. 96–448, title IV, § 402(b), Oct. 14, 1980, 94 Stat. 1941; Pub. L. 98–216, § 2(4), Feb. 14, 1984, 98 Stat. 5, related to filing and procedure for applications to abandon or discontinue railroad lines or rail transportation, prior to the general amendment of this subtitle by Pub. L. 104–88, § 102(a). See section 10903 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1996, except as otherwise provided in Pub. L. 104–88, see section 2 of Pub. L. 104–88, set out as a note under section 1301 of this title.

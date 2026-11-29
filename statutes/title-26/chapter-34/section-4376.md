@@ -3,18 +3,18 @@ title: "Section 4376 - Self-insured health plans"
 usc_title: 26
 usc_section: "4376"
 chapter: 34
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 4376"
-generated_at: "2026-11-23T21:26:06.620Z"
+generated_at: "2026-11-29T16:08:02.204Z"
 status: "active"
 ---
 
 # § 4376. Self-insured health plans
 
-- **(a)** In the case of any applicable self-insured health plan for each plan year ending after September 30, 2012 , there is hereby imposed a fee equal to $2 ($1 in the case of plan years ending during fiscal year 2013) multiplied by the average number of lives covered under the plan.
-- **(b)**
-  - **(1)** The fee imposed by subsection (a) shall be paid by the plan sponsor.
-  - **(2)** For purposes of paragraph (1) the term “plan sponsor” means—
+- **(a)** Imposition of fee In the case of any applicable self-insured health plan for each plan year ending after September 30, 2012, there is hereby imposed a fee equal to $2 ($1 in the case of plan years ending during fiscal year 2013) multiplied by the average number of lives covered under the plan.
+- **(b)** Liability for fee
+  - **(1)** In general The fee imposed by subsection (a) shall be paid by the plan sponsor.
+  - **(2)** Plan sponsor For purposes of paragraph (1) the term “plan sponsor” means—
     - **(A)** the employer in the case of a plan established or maintained by a single employer,
     - **(B)** the employee organization in the case of a plan established or maintained by an employee organization,
     - **(C)** in the case of—
@@ -22,7 +22,7 @@ status: "active"
       - **(ii)** a multiple employer welfare arrangement, or
       - **(iii)** a voluntary employees’ beneficiary association described in section 501(c)(9), the association, committee, joint board of trustees, or other similar group of representatives of the parties who establish or maintain the plan, or
     - **(D)** the cooperative or association described in subsection (c)(2)(F) in the case of a plan established or maintained by such a cooperative or association.
-- **(c)** For purposes of this section, the term “applicable self-insured health plan” means any plan for providing accident or health coverage if—
+- **(c)** Applicable self-insured health plan For purposes of this section, the term “applicable self-insured health plan” means any plan for providing accident or health coverage if—
   - **(1)** any portion of such coverage is provided other than through an insurance policy, and
   - **(2)** such plan is established or maintained—
     - **(A)** by 1 or more employers for the benefit of their employees or former employees,
@@ -31,11 +31,17 @@ status: "active"
     - **(D)** by a voluntary employees’ beneficiary association described in section 501(c)(9),
     - **(E)** by any organization described in section 501(c)(6), or
     - **(F)** in the case of a plan not described in the preceding subparagraphs, by a multiple employer welfare arrangement (as defined in section 3(40) of Employee Retirement Income Security Act of 1974), a rural electric cooperative (as defined in section 3(40)(B)(iv) of such Act), or a rural telephone cooperative association (as defined in section 3(40)(B)(v) of such Act).
-- **(d)** In the case of any plan year ending in any fiscal year beginning after September 30, 2014 , the dollar amount in effect under subsection (a) for such plan year shall be equal to the sum of such dollar amount for plan years ending in the previous fiscal year (determined after the application of this subsection), plus an amount equal to the product of—
+- **(d)** Adjustments for increases in health care spending In the case of any plan year ending in any fiscal year beginning after September 30, 2014, the dollar amount in effect under subsection (a) for such plan year shall be equal to the sum of such dollar amount for plan years ending in the previous fiscal year (determined after the application of this subsection), plus an amount equal to the product of—
   - **(1)** such dollar amount for plan years ending in the previous fiscal year, multiplied by
   - **(2)** the percentage increase in the projected per capita amount of National Health Expenditures, as most recently published by the Secretary before the beginning of the fiscal year.
-- **(e)** This section shall not apply to plan years ending after September 30, 2029 .
+- **(e)** Termination This section shall not apply to plan years ending after September 30, 2029.
 
 ## Source Credit
 
 *(Added [Pub. L. 111–148, title VI, § 6301(e)(2)(A)](https://www.govinfo.gov/link/plaw/111/public/148), Mar. 23, 2010, [124 Stat. 744](https://www.govinfo.gov/link/statute/124/744); amended [Pub. L. 116–94, div. N, title I, § 104(c)](https://www.govinfo.gov/link/plaw/116/public/94), Dec. 20, 2019, [133 Stat. 3098](https://www.govinfo.gov/link/statute/133/3098).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 3(40) of Employee Retirement Income Security Act of 1974, referred to in subsec. (c)(2)(F), is classified to section 1002(40) of Title 29, Labor.
+Amendments 2019—Subsec. (e). Pub. L. 116–94 substituted “2029” for “2019”.

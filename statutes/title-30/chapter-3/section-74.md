@@ -3,9 +3,9 @@ title: "Section 74 - Number of coal land entries; other entries upon noncomplian
 usc_title: 30
 usc_section: "74"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 74"
-generated_at: "2026-11-23T21:26:00.364Z"
+generated_at: "2026-11-29T16:07:55.779Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Sections 71 to 73 of this title shall be held to authorize only one entry by the
 ## Source Credit
 
 *(R.S. § 2350.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 2350 derived from act Mar. 3, 1873, ch. 279, § 4, 17 Stat. 607.
+Executive Documents
+Indian Lands Excepted See note set out under section 71 of this title.

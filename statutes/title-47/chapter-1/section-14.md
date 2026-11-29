@@ -3,9 +3,9 @@ title: "Section 14 - Contracts filed with Federal Communications Commission; rep
 usc_title: 47
 usc_section: "14"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 14"
-generated_at: "2026-11-23T21:26:35.923Z"
+generated_at: "2026-11-29T16:08:27.582Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ It shall be the duty of each and every one of the aforesaid railroad and telegra
 ## Source Credit
 
 *(Aug. 7, 1888, ch. 772, § 6, [25 Stat. 384](https://www.govinfo.gov/link/statute/25/384); June 19, 1934, ch. 652, § 601, [48 Stat. 1101](https://www.govinfo.gov/link/statute/48/1101).)*
+
+## Notes
+
+Editorial Notes
+Codification A provision in the original enactment of this section requiring filing of copies of contracts, agreements, etc., within 60 days from passage of act Aug. 7, 1888 was omitted.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Duties, powers, and functions under this section relating to operation of telegraph lines by railroad and telegraph lines granted Government aid in construction of their lines imposed on and vested in Federal Communications Commission by act June 19, 1934. See section 601 of this title.

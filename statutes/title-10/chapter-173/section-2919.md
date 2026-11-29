@@ -3,29 +3,23 @@ title: "Section 2919 - Department of Defense participation in programs for manag
 usc_title: 10
 usc_section: "2919"
 chapter: 173
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2919"
-generated_at: "2026-11-23T21:25:32.706Z"
+generated_at: "2026-11-29T16:07:31.276Z"
 status: "active"
 ---
 
 # § 2919. Department of Defense participation in programs for management of energy demand or reduction of energy usage during peak periods
 
-- **(a)** The Secretary of Defense, the Secretaries of the military departments, the heads of the Defense Agencies, and the heads of other instrumentalities of the Department of Defense are authorized to participate in demand response programs for the management of energy demand or the reduction of energy usage during peak periods conducted by any of the following parties:
+- **(a)** Participation in Demand Response or Load Management Programs.— The Secretary of Defense, the Secretaries of the military departments, the heads of the Defense Agencies, and the heads of other instrumentalities of the Department of Defense are authorized to participate in demand response programs for the management of energy demand or the reduction of energy usage during peak periods conducted by any of the following parties:
   - **(1)** An electric utility.
   - **(2)** An independent system operator.
   - **(3)** A State agency.
   - **(4)** A third party entity (such as a demand response aggregator or curtailment service provider) implementing demand response programs on behalf of an electric utility, independent system operator, or State agency.
-- **(b)** Financial incentives received from an entity specified in subsection (a) shall be—
+- **(b)** Treatment of Certain Financial Incentives.— Financial incentives received from an entity specified in subsection (a) shall be—
   - **(1)** received as a cost reduction in the utility bill for a facility; or
   - **(2)** deposited into the fund established under subsection (c) for use, to the extent provided for in an appropriations Act, by the military department, Defense Agency, or instrumentality receiving such financial incentive for energy management initiatives.
-- **(c)** There is established in the Treasury a fund to be known as the “Energy Savings Financial Incentives Fund”. The Fund shall consist of any amount deposited in the Fund pursuant to subsection (b)(2) and amounts appropriated or otherwise made available to the Fund by law.
-
-Participation in Demand Response or Load Management Programs
-
-Treatment of Certain Financial Incentives
-
-Energy Savings Financial Incentives Fund
+- **(c)** Energy Savings Financial Incentives Fund.— There is established in the Treasury a fund to be known as the “Energy Savings Financial Incentives Fund”. The Fund shall consist of any amount deposited in the Fund pursuant to subsection (b)(2) and amounts appropriated or otherwise made available to the Fund by law.
 
 ## Source Credit
 

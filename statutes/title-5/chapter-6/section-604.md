@@ -3,15 +3,15 @@ title: "Section 604 - Final regulatory flexibility analysis"
 usc_title: 5
 usc_section: "604"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 604"
-generated_at: "2026-11-23T21:25:23.082Z"
+generated_at: "2026-11-29T16:07:21.152Z"
 status: "active"
 ---
 
 # § 604. Final regulatory flexibility analysis
 
-- **(a)** When an agency promulgates a final rule under section 553 of this title , after being required by that section or any other law to publish a general notice of proposed rulemaking, or promulgates a final interpretative rule involving the internal revenue laws of the United States as described in section 603(a), the agency shall prepare a final regulatory flexibility analysis. Each final regulatory flexibility analysis shall contain—
+- **(a)** When an agency promulgates a final rule under section 553 of this title, after being required by that section or any other law to publish a general notice of proposed rulemaking, or promulgates a final interpretative rule involving the internal revenue laws of the United States as described in section 603(a), the agency shall prepare a final regulatory flexibility analysis. Each final regulatory flexibility analysis shall contain—
   - **(1)** a statement of the need for, and objectives of, the rule;
   - **(2)** a statement of the significant issues raised by the public comments in response to the initial regulatory flexibility analysis, a statement of the assessment of the agency of such issues, and a statement of any changes made in the proposed rule as a result of such comments;
   - **(3)** the response of the agency to any comments filed by the Chief Counsel for Advocacy of the Small Business Administration in response to the proposed rule, and a detailed statement of any change made to the proposed rule in the final rule as a result of the comments;
@@ -24,3 +24,13 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 96–354, § 3(a)](https://www.govinfo.gov/link/plaw/96/public/354), Sept. 19, 1980, [94 Stat. 1167](https://www.govinfo.gov/link/statute/94/1167); amended [Pub. L. 104–121, title II, § 241(b)](https://www.govinfo.gov/link/plaw/104/public/121), Mar. 29, 1996, [110 Stat. 864](https://www.govinfo.gov/link/statute/110/864); [Pub. L. 111–203, title X, § 1100G(c)](https://www.govinfo.gov/link/plaw/111/public/203), July 21, 2010, [124 Stat. 2113](https://www.govinfo.gov/link/statute/124/2113); [Pub. L. 111–240, title I, § 1601](https://www.govinfo.gov/link/plaw/111/public/240), Sept. 27, 2010, [124 Stat. 2551](https://www.govinfo.gov/link/statute/124/2551).)*
+
+## Notes
+
+1 So in original. Two pars. (6) have been enacted.
+Editorial Notes
+Amendments 2010—Subsec. (a)(1). Pub. L. 111–240, § 1601(1), struck out “succinct” before “statement”. Subsec. (a)(2). Pub. L. 111–240, § 1601(2), substituted “statement” for “summary” before “of the significant issues” and “of the assessment”. Subsec. (a)(3), (4). Pub. L. 111–240, § 1601(3), (4), added par. (3) and redesignated former par. (3) as (4). Former par. (4) redesignated (5). Subsec. (a)(5). Pub. L. 111–240, § 1601(3), redesignated par. (4) as (5). Former par. (5), relating to description of steps taken to minimize the significant economic impact on small entities, redesignated (6). Pub. L. 111–203, § 1100G(c)(1), which directed amendment of par. (4) by striking “and” at the end, was executed to par. (5) to reflect the probable intent of Congress and the intervening redesignation of par. (4) as (5) by Pub. L. 111–240, § 1601(3). See above. Subsec. (a)(6). Pub. L. 111–240, § 1601(3), redesignated par. (5), relating to description of steps taken to minimize the significant economic impact on small entities, as (6). Pub. L. 111–203, § 1100G(c)(3), added par. (6) relating to description of steps taken to minimize any additional cost of credit for small entities. Pub. L. 111–203, § 1100G(c)(2), which directed amendment of par. (5) by substituting “; and” for period at end, was executed to par. (6), relating to description of steps taken to minimize the significant economic impact on small entities, to reflect the probable intent of Congress and the intervening redesignation of par. (5) as (6) by Pub. L. 111–240, § 1601(3). See above. 1996—Subsec. (a). Pub. L. 104–121, § 241(b)(1), amended subsec. (a) generally. Prior to amendment, subsec. (a) read as follows: “When an agency promulgates a final rule under section 553 of this title, after being required by that section or any other law to publish a general notice of proposed rulemaking, the agency shall prepare a final regulatory flexibility analysis. Each final regulatory flexibility analysis shall contain— “(1) a succinct statement of the need for, and the objectives of, the rule; “(2) a summary of the issues raised by the public comments in response to the initial regulatory flexibility analysis, a summary of the assessment of the agency of such issues, and a statement of any changes made in the proposed rule as a result of such comments; and “(3) a description of each of the significant alternatives to the rule consistent with the stated objectives of applicable statutes and designed to minimize any significant economic impact of the rule on small entities which was considered by the agency, and a statement of the reasons why each one of such alternatives was rejected.” Subsec. (b). Pub. L. 104–121, § 241(b)(2), substituted “such analysis or a summary thereof.” for “at the time of publication of the final rule under section 553 of this title a statement describing how the public may obtain such copies.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 2010 Amendment Amendment by Pub. L. 111–203 effective on the designated transfer date, see section 1100H of Pub. L. 111–203, set out as a note under section 552a of this title.
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–121 effective on expiration of 90 days after Mar. 29, 1996, but inapplicable to interpretative rules for which a notice of proposed rulemaking was published prior to Mar. 29, 1996, see section 245 of Pub. L. 104–121, set out as a note under section 601 of this title.
+Effective Date Section effective Jan. 1, 1981, except that the requirements of this section applicable only to rules for which a notice of proposed rulemaking was issued on or after Jan. 1, 1981, see section 4 of Pub. L. 96–354, set out as a note under section 601 of this title.

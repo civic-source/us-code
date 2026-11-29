@@ -1,13 +1,19 @@
 ---
-title: "Section 3173 - Repealed. Pub. L. 108–373, title IV, § 401(a) , Oct. 27, 2004 , 118 Stat. 1767"
+title: "Section 3173 - Repealed. Pub. L. 108–373, title IV, § 401(a), Oct. 27, 2004, 118 Stat. 1767"
 usc_title: 42
 usc_section: "3173"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3173"
-generated_at: "2026-11-23T21:26:32.543Z"
+generated_at: "2026-11-29T16:08:23.027Z"
 status: "repealed"
 ---
 
-# § 3173. Repealed. Pub. L. 108–373, title IV, § 401(a) , Oct. 27, 2004 , 118 Stat. 1767
+# § 3173. Repealed. Pub. L. 108–373, title IV, § 401(a), Oct. 27, 2004, 118 Stat. 1767
 
+
+## Notes
+
+Section, Pub. L. 89–136, title IV, § 403, as added Pub. L. 105–393, title I, § 102(a), Nov. 13, 1998, 112 Stat. 3609, related to incentives for projects in economic development districts.
+A prior section 3173, Pub. L. 89–136, title IV, § 405, as added Pub. L. 94–487, title I, § 117, Oct. 12, 1976, 90 Stat. 2335, directed furnishing of unemployment rate information by either Federal Government or State, prior to repeal by Pub. L. 105–393, § 102(a).
+A prior section 403 of Pub. L. 89–136 was classified to section 3171 of this title prior to repeal by Pub. L. 105–393, § 102(a).

@@ -3,9 +3,9 @@ title: "Section 200507 - Conversion of recreation property"
 usc_title: 54
 usc_section: "200507"
 chapter: 2005
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "54 U.S.C. § 200507"
-generated_at: "2026-11-23T21:26:42.794Z"
+generated_at: "2026-11-29T16:08:33.110Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ No property improved or developed with assistance under this chapter shall, with
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 200507 | 16 U.S.C. 2509 . | Pub. L. 95–625, title X, § 1010 , Nov. 10, 1978 , 92 Stat. 3543 . |
+| 200507 | 16 U.S.C. 2509. | Pub. L. 95–625, title X, § 1010, Nov. 10, 1978, 92 Stat. 3543. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,7 @@ Nov. 10, 1978
 ## Source Credit
 
 *([Pub. L. 113–287, § 3](https://www.govinfo.gov/link/plaw/113/public/287), Dec. 19, 2014, [128 Stat. 3186](https://www.govinfo.gov/link/statute/128/3186).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 200507 16 U.S.C. 2509. Pub. L. 95–625, title X, § 1010, Nov. 10, 1978, 92 Stat. 3543. The words “then current” are substituted for “current” for clarity.

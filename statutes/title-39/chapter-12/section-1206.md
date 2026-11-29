@@ -3,9 +3,9 @@ title: "Section 1206 - Collective-bargaining agreements"
 usc_title: 39
 usc_section: "1206"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "39 U.S.C. § 1206"
-generated_at: "2026-11-23T21:26:12.774Z"
+generated_at: "2026-11-29T16:08:08.120Z"
 status: "active"
 ---
 
@@ -18,3 +18,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 91–375](https://www.govinfo.gov/link/plaw/91/public/375), Aug. 12, 1970, [84 Stat. 735](https://www.govinfo.gov/link/statute/84/735).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective July 1, 1971, pursuant to Resolution No. 71–9 of the Board of Governors. See section 15(a) of Pub. L. 91–375, set out as a note preceding section 101 of this title.
+Use of Funds for Restructuring of Employee Compensation Practices Pub. L. 98–396, title III, § 303, Aug. 22, 1984, 98 Stat. 1422, provided that: “None of the funds made available to the United States Postal Service under this Act [see Tables for classification] or any other Act may be used to restructure employee compensation practices as in effect under the most recently effective collective bargaining agreement under section 1206 of title 39, United States Code, except in accordance with the results of procedures set forth in section 1207 of such title.”

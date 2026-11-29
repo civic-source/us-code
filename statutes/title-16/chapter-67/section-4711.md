@@ -1,13 +1,19 @@
 ---
-title: "Section 4711 - Repealed. Pub. L. 115–282, title IX, § 903(a)(2)(A)(i) , Dec. 4, 2018 , 132 Stat. 4354"
+title: "Section 4711 - Repealed. Pub. L. 115–282, title IX, § 903(a)(2)(A)(i), Dec. 4, 2018, 132 Stat. 4354"
 usc_title: 16
 usc_section: "4711"
 chapter: 67
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 4711"
-generated_at: "2026-11-23T21:25:52.020Z"
+generated_at: "2026-11-29T16:07:47.427Z"
 status: "repealed"
 ---
 
-# § 4711. Repealed. Pub. L. 115–282, title IX, § 903(a)(2)(A)(i) , Dec. 4, 2018 , 132 Stat. 4354
+# § 4711. Repealed. Pub. L. 115–282, title IX, § 903(a)(2)(A)(i), Dec. 4, 2018, 132 Stat. 4354
 
+
+## Notes
+
+Section, Pub. L. 101–646, title I, § 1101, Nov. 29, 1990, 104 Stat. 4763; Pub. L. 102–580, title III, § 302(b)(1), Oct. 31, 1992, 106 Stat. 4839; Pub. L. 102–587, title IV, § 4002, Nov. 4, 1992, 106 Stat. 5068; Pub. L. 104–332, § 2(b)(2), Oct. 26, 1996, 110 Stat. 4075, related to aquatic nuisance species in waters of United States.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Pub. L. 115–282, title IX, § 903(a)(2)(A), Dec. 4, 2018, 132 Stat. 4354, provided that the repeal of this section by section 903(a)(2)(A) is effective beginning on Dec. 4, 2018.

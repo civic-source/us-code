@@ -3,9 +3,9 @@ title: "Section 121 - Divisional applications"
 usc_title: 35
 usc_section: "121"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "35 U.S.C. § 121"
-generated_at: "2026-11-23T21:26:08.607Z"
+generated_at: "2026-11-29T16:08:04.297Z"
 status: "active"
 ---
 
@@ -16,4 +16,14 @@ If two or more independent and distinct inventions are claimed in one applicatio
 
 ## Source Credit
 
-*(July 19, 1952, ch. 950, [66 Stat. 800](https://www.govinfo.gov/link/statute/66/800); [Pub. L. 93–596, § 1](https://www.govinfo.gov/link/plaw/93/public/596), Jan. 2, 1975, [88 Stat. 1949](https://www.govinfo.gov/link/statute/88/1949); [Pub. L. 106–113, div. B, § 1000(a)(9) [title IV, § 4732(a)(10)(A)]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1536](https://www.govinfo.gov/link/statute/113/1536), 1501A–582; [Pub. L. 107–273, div. C, title III, § 13206(b)(1)(B)](https://www.govinfo.gov/link/plaw/107/public/273), Nov. 2, 2002, [116 Stat. 1906](https://www.govinfo.gov/link/statute/116/1906); [Pub. L. 112–29](https://www.govinfo.gov/link/plaw/112/public/29), §§ 4(a)(2), 20(j), Sept. 16, 2011, [125 Stat. 295](https://www.govinfo.gov/link/statute/125/295), 335.)*
+*(July 19, 1952, ch. 950, [66 Stat. 800](https://www.govinfo.gov/link/statute/66/800); [Pub. L. 93–596, § 1](https://www.govinfo.gov/link/plaw/93/public/596), Jan. 2, 1975, [88 Stat. 1949](https://www.govinfo.gov/link/statute/88/1949); [Pub. L. 106–113, div. B, § 1000(a)(9) \[title IV, § 4732(a)(10)(A)\]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1536](https://www.govinfo.gov/link/statute/113/1536), 1501A–582; [Pub. L. 107–273, div. C, title III, § 13206(b)(1)(B)](https://www.govinfo.gov/link/plaw/107/public/273), Nov. 2, 2002, [116 Stat. 1906](https://www.govinfo.gov/link/statute/116/1906); [Pub. L. 112–29](https://www.govinfo.gov/link/plaw/112/public/29), §§ 4(a)(2), 20(j), Sept. 16, 2011, [125 Stat. 295](https://www.govinfo.gov/link/statute/125/295), 335.)*
+
+## Notes
+
+Historical and Revision Notes This section enacts as law existing practice with respect to division, at the same time introducing a number of changes. Division is made discretionary with the Commissioner. The requirements of section 120 are made applicable and neither of the resulting patents can be held invalid over the other merely because of their being divided in several patents. In some cases a divisional application may be filed by the assignee.
+Editorial Notes
+Amendments 2011—Pub. L. 112–29, § 20(j), struck out “of this title” after “120”. Pub. L. 112–29, § 4(a)(2), struck out “If a divisional application is directed solely to subject matter described and claimed in the original application as filed, the Director may dispense with signing and execution by the inventor.” before “The validity of a patent”. 2002—Pub. L. 107–273 made technical correction to directory language of Pub. L. 106–113. See 1999 Amendment note below. 1999—Pub. L. 106–113, as amended by Pub. L. 107–273, substituted “Director” for “Commissioner” wherever appearing. 1975—Pub. L. 93–596 substituted “Patent and Trademark Office” for “Patent Office”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2011 Amendment Amendment by section 4(a)(2) of Pub. L. 112–29 effective upon the expiration of the 1-year period beginning on Sept. 16, 2011, and applicable to any patent application that is filed on or after that effective date, see section 4(e) of Pub. L. 112–29, set out as a note under section 111 of this title. Amendment by section 20(j) of Pub. L. 112–29 effective upon the expiration of the 1-year period beginning on Sept. 16, 2011, and applicable to proceedings commenced on or after that effective date, see section 20(l) of Pub. L. 112–29, set out as a note under section 2 of this title.
+Effective Date of 1999 Amendment Amendment by Pub. L. 106–113 effective 4 months after Nov. 29, 1999, see section 1000(a)(9) [title IV, § 4731] of Pub. L. 106–113, set out as a note under section 1 of this title.
+Effective Date of 1975 Amendment Amendment by Pub. L. 93–596 effective Jan. 2, 1975, see section 4 of Pub. L. 93–596, set out as a note under section 1111 of Title 15, Commerce and Trade.

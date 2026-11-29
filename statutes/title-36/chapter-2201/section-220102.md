@@ -3,9 +3,9 @@ title: "Section 220102 - Purposes"
 usc_title: 36
 usc_section: "220102"
 chapter: 2201
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 220102"
-generated_at: "2026-11-23T21:26:13.737Z"
+generated_at: "2026-11-29T16:08:09.465Z"
 status: "active"
 ---
 
@@ -13,16 +13,16 @@ status: "active"
 
 The purposes of the corporation are—
 
-  - **(1)** to provide a voluntary civilian agency through which the people of this Nation may, in peace or war, serve the religious, spiritual, social, welfare, educational, and entertainment needs of men and women in the Armed Forces, within or without the territorial limits of the United States;
-  - **(2)** to contribute to the maintenance of morale of men and women in the Armed Forces;
-  - **(3)** to solicit funds to maintain the organization and accomplish its responsibility;
-  - **(4)** to accept the cooperation of, and provide an organization and means through which, the National Board of Young Men’s Christian Associations, the National Board of Young Women’s Christian Associations, the National Catholic Community Service, the Salvation Army, the National Jewish Welfare Board, the Travelers Aid-International Social Service of America, and other civilian agencies experienced in specialized types of related work, which may be needed adequately to meet the particular needs of the members of the Armed Forces, may carry on their historic work of serving the religious, spiritual, social, welfare, educational, and entertainment needs of men and women in the Armed Forces and be afforded an appropriate means of participation and financial assistance;
-  - **(5)** to coordinate their programs; and
-  - **(6)** other consonant purposes.
+- **(1)** to provide a voluntary civilian agency through which the people of this Nation may, in peace or war, serve the religious, spiritual, social, welfare, educational, and entertainment needs of men and women in the Armed Forces, within or without the territorial limits of the United States;
+- **(2)** to contribute to the maintenance of morale of men and women in the Armed Forces;
+- **(3)** to solicit funds to maintain the organization and accomplish its responsibility;
+- **(4)** to accept the cooperation of, and provide an organization and means through which, the National Board of Young Men’s Christian Associations, the National Board of Young Women’s Christian Associations, the National Catholic Community Service, the Salvation Army, the National Jewish Welfare Board, the Travelers Aid-International Social Service of America, and other civilian agencies experienced in specialized types of related work, which may be needed adequately to meet the particular needs of the members of the Armed Forces, may carry on their historic work of serving the religious, spiritual, social, welfare, educational, and entertainment needs of men and women in the Armed Forces and be afforded an appropriate means of participation and financial assistance;
+- **(5)** to coordinate their programs; and
+- **(6)** other consonant purposes.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 220102 | 36:1302. | Dec. 29, 1979 , Pub. L. 96–165, § 2 , 93 Stat. 1268 . |
+| 220102 | 36:1302. | Dec. 29, 1979, Pub. L. 96–165, § 2, 93 Stat. 1268. |
 
 
 Historical and Revision Notes
@@ -38,3 +38,7 @@ Pub. L. 96–165, § 2
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1459](https://www.govinfo.gov/link/statute/112/1459).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 220102 36:1302. Dec. 29, 1979, Pub. L. 96–165, § 2, 93 Stat. 1268. Before clause (1), the word “objects” is omitted as included in “purposes”. In clause (4), the words “and to accept the cooperation of individual citizens in accomplishing its purposes” are omitted as unnecessary because of clause (1) of this section.

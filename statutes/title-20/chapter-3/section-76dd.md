@@ -3,9 +3,9 @@ title: "Section 76dd - Director, administrator, curators, and other personnel; a
 usc_title: 20
 usc_section: "76dd"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 76dd"
-generated_at: "2026-11-23T21:25:46.926Z"
+generated_at: "2026-11-29T16:07:44.160Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Board of Regents of the Smithsonian Institution may appoint and fix the comp
 ## Source Credit
 
 *([Pub. L. 89–788, § 4](https://www.govinfo.gov/link/plaw/89/public/788), Nov. 7, 1966, [80 Stat. 1404](https://www.govinfo.gov/link/statute/80/1404).)*
+
+## Notes
+
+Editorial Notes
+Codification “Chapter 51 and subchapter III of chapter 53 of title 5” substituted in text for “the Classification Act of 1949, as amended” on authority of Pub. L. 89–554, § 7(b), Sept. 6, 1966, 80 Stat. 631, the first section of which enacted Title 5, Government Organization and Employees.

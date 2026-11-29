@@ -3,9 +3,9 @@ title: "Section 277a - Investigations of commission; construction of works or pr
 usc_title: 22
 usc_section: "277a"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 277a"
-generated_at: "2026-11-23T21:25:58.343Z"
+generated_at: "2026-11-29T16:07:53.224Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ The Secretary of State, acting through the American Commissioner, International 
 ## Source Credit
 
 *(May 13, 1924, ch. 153, § 2, [43 Stat. 118](https://www.govinfo.gov/link/statute/43/118); Mar. 3, 1927, ch. 381, § 2, [44 Stat. 1403](https://www.govinfo.gov/link/statute/44/1403); Aug. 19, 1935, ch. 561, [49 Stat. 660](https://www.govinfo.gov/link/statute/49/660); [Pub. L. 101–246, title IV, § 412(b)(2)](https://www.govinfo.gov/link/plaw/101/public/246), Feb. 16, 1990, [104 Stat. 70](https://www.govinfo.gov/link/statute/104/70).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1990—Pub. L. 101–246 inserted reference to drainage of transboundary storm waters. 1935—Act Aug. 19, 1935, amended section generally. 1927—Act Mar. 3, 1927, increased appropriation from $20,000 to $50,000.
+Statutory Notes and Related Subsidiaries
+Change of Name International Boundary Commission, United States and Mexico, American section, to which powers, duties, and functions of International Water Commission, United States and Mexico, American section, were transferred by act June 30, 1932, ch. 314, pt. II, title V, § 510, 47 Stat. 417, reconstituted as International Boundary and Water Commission by Water Treaty of 1944.
+Repeals Act Mar. 3, 1927, cited as a credit to this section, was repealed by Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 647.
+Water Resources Planning Jurisdiction, powers, or prerogatives of the International Boundary and Water Commission, United States and Mexico, unaffected by Water Resources Planning Act, see section 1962–1 of Title 42, The Public Health and Welfare.

@@ -3,24 +3,24 @@ title: "Section 6421 - Procedure for Congressional review of Presidential reques
 usc_title: 42
 usc_section: "6421"
 chapter: 77
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6421"
-generated_at: "2026-11-23T21:26:32.956Z"
+generated_at: "2026-11-29T16:08:23.371Z"
 status: "active"
 ---
 
 # § 6421. Procedure for Congressional review of Presidential requests to implement certain authorities
 
-- **(a)** For purposes of this section, the term “energy action” means any matter required to be transmitted, or submitted to the Congress in accordance with the procedures of this section.
-- **(b)** The President shall transmit any energy action (bearing an identification number) to both Houses of Congress on the same day. If both Houses are not in session on the day any energy action is received by the appropriate officers of each House, for purposes of this section such energy action shall be deemed to have been transmitted on the first succeeding day on which both Houses are in session.
-- **(c)**
+- **(a)** “Energy action” defined For purposes of this section, the term “energy action” means any matter required to be transmitted, or submitted to the Congress in accordance with the procedures of this section.
+- **(b)** Transmittal of energy action to Congress The President shall transmit any energy action (bearing an identification number) to both Houses of Congress on the same day. If both Houses are not in session on the day any energy action is received by the appropriate officers of each House, for purposes of this section such energy action shall be deemed to have been transmitted on the first succeeding day on which both Houses are in session.
+- **(c)** Effective date of energy action
   - **(1)** Except as provided in paragraph (2) of this subsection, if energy action is transmitted to the Houses of Congress, such action shall take effect at the end of the first period of 15 calendar days of continuous session of Congress after the date on which such action is transmitted to such Houses, unless between the date of transmittal and the end of such 15-day period, either House passes a resolution stating in substance that such House does not favor such action.
   - **(2)** An energy action described in paragraph (1) may take effect prior to the expiration of the 15-calendar-day period after the date on which such action is transmitted, if each House of Congress approves a resolution affirmatively stating in substance that such House does not object to such action.
-- **(d)** For the purpose of subsection (c) of this section—
+- **(d)** Computation of period For the purpose of subsection (c) of this section—
   - **(1)** continuity of session is broken only by an adjournment of Congress sine die; and
   - **(2)** the days on which either House is not in session because of an adjournment of more than 3 days to a day certain are excluded in the computation of the 15-calendar-day period.
-- **(e)** Under provisions contained in an energy action, a provision of such an action may take effect on a date later than the date on which such action otherwise takes effect pursuant to the provisions of this section.
-- **(f)**
+- **(e)** Provision in energy action for later effective date Under provisions contained in an energy action, a provision of such an action may take effect on a date later than the date on which such action otherwise takes effect pursuant to the provisions of this section.
+- **(f)** Resolutions with respect to energy action
   - **(1)** This subsection is enacted by Congress—
     - **(A)** as an exercise of the rulemaking power of the Senate and the House of Representatives, respectively, and as such it is deemed a part of the rules of each House, respectively, but applicable only with respect to the procedure to be followed in that House in the case of resolutions described by paragraph (2) of this subsection; and it supersedes other rules only to the extent that it is inconsistent therewith; and
     - **(B)** with full recognition of the constitutional right of either House to change the rules (so far as relating to the procedure of that House) at any time, in the same manner and to the same extent as in the case of any other rule of the House.
@@ -37,6 +37,9 @@ status: "active"
     - **(B)** Debate on the resolution referred to in subparagraph (A) of this paragraph shall be limited to not more than 10 hours, which shall be divided equally between those favoring and those opposing such resolution. A motion further to limit debate shall not be debatable. An amendment to, or motion to recommit, the resolution shall not be in order, and it shall not be in order to move to reconsider the vote by which such resolution was agreed to or disagreed to; except that it shall be in order—
       - **(i)** to offer an amendment in the nature of a substitute, consisting of the text of a resolution described in paragraph (2)(A) of this subsection with respect to an energy action, for a resolution described in paragraph (2)(B) of this subsection with respect to the same such action, or
       - **(ii)** to offer an amendment in the nature of a substitute, consisting of the text of a resolution described in paragraph (2)(B) of this subsection with respect to an energy action, for a resolution described in paragraph (2)(A) of this subsection with respect to the same such action.
+
+      The amendments described in clauses (i) and (ii) of this subparagraph shall not be amendable.
+
   - **(6)**
     - **(A)** Motions to postpone, made with respect to the discharge from committee, or the consideration of a resolution and motions to proceed to the consideration of other business, shall be decided without debate.
     - **(B)** Appeals from the decision of the Chair relating to the application of the rules of the Senate or the House of Representatives, as the case may be, to the procedure relating to a resolution shall be decided without debate.

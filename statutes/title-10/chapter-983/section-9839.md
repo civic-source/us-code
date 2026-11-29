@@ -3,9 +3,9 @@ title: "Section 9839 - Settlement of accounts: oaths"
 usc_title: 10
 usc_section: "9839"
 chapter: 983
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 9839"
-generated_at: "2026-11-23T21:25:33.019Z"
+generated_at: "2026-11-29T16:07:31.822Z"
 status: "active"
 ---
 
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 595.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 9839 10:1303. R.S. 225 (1st sentence). The words “and other military supplies” are substituted for the words “camp and garrison equipage, quartermaster’s stores, and ordnance” to conform to section 9838 of this title. The words “person to whom administered” are substituted for the words “parties taking them.” The words “for the purpose of” are omitted as surplusage.

@@ -3,26 +3,28 @@ title: "Section 10171 - United States Army Reserve Command"
 usc_title: 10
 usc_section: "10171"
 chapter: 1006
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 10171"
-generated_at: "2026-11-23T21:25:33.022Z"
+generated_at: "2026-11-29T16:07:31.829Z"
 status: "active"
 ---
 
 # § 10171. United States Army Reserve Command
 
-- **(a)** The United States Army Reserve Command is a separate command of the Army commanded by the Chief of Army Reserve.
-- **(b)** Except as otherwise prescribed by the Secretary of Defense, the Secretary of the Army shall prescribe the chain of command for the United States Army Reserve Command.
-- **(c)** The Secretary of the Army—
-  - **(1)** shall assign to the United States Army Reserve Command all forces of the Army Reserve in the continental United States other than forces assigned to the unified combatant command for special operations forces established pursuant to section 167 of this title ; and
-  - **(2)** except as otherwise directed by the Secretary of Defense in the case of forces assigned to carry out functions of the Secretary of the Army specified in section 7013 of this title , shall assign all such forces of the Army Reserve to the commander of the United States Atlantic Command.
-
-Command
-
-Chain of Command
-
-Assignment of Forces
+- **(a)** Command.— The United States Army Reserve Command is a separate command of the Army commanded by the Chief of Army Reserve.
+- **(b)** Chain of Command.— Except as otherwise prescribed by the Secretary of Defense, the Secretary of the Army shall prescribe the chain of command for the United States Army Reserve Command.
+- **(c)** Assignment of Forces.— The Secretary of the Army—
+  - **(1)** shall assign to the United States Army Reserve Command all forces of the Army Reserve in the continental United States other than forces assigned to the unified combatant command for special operations forces established pursuant to section 167 of this title; and
+  - **(2)** except as otherwise directed by the Secretary of Defense in the case of forces assigned to carry out functions of the Secretary of the Army specified in section 7013 of this title, shall assign all such forces of the Army Reserve to the commander of the United States Atlantic Command.
 
 ## Source Credit
 
 *(Added [Pub. L. 104–201, div. A, title XII, § 1211(a)(1)](https://www.govinfo.gov/link/plaw/104/public/201), Sept. 23, 1996, [110 Stat. 2689](https://www.govinfo.gov/link/statute/110/2689); amended [Pub. L. 115–232, div. A, title VIII, § 809(a)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1840](https://www.govinfo.gov/link/statute/132/1840).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Subsec. (c)(2). Pub. L. 115–232 substituted “section 7013” for “section 3013”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Implementation Schedule for Reserve Component Commands Pub. L. 104–201, div. A, title XII, § 1211(c), Sept. 23, 1996, 110 Stat. 2691, provided that: “Implementation of chapter 1006 of title 10, United States Code, as added by subsection (a), shall begin not later than 90 days after the date of the enactment of this Act [Sept. 23, 1996] and shall be completed not later than one year after such date.”

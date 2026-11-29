@@ -3,9 +3,9 @@ title: "Section 3825 - Scientific and technical research and monitoring; communi
 usc_title: 33
 usc_section: "3825"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 3825"
-generated_at: "2026-11-23T21:26:11.491Z"
+generated_at: "2026-11-29T16:08:06.827Z"
 status: "active"
 ---
 
@@ -13,9 +13,9 @@ status: "active"
 
 The Secretary, the Administrator, and the Administrator of the National Oceanic and Atmospheric Administration may each undertake scientific and technical research and monitoring pursuant to article 8 of the Convention and to promote the availability of relevant information concerning—
 
-  - **(1)** scientific and technical activities undertaken in accordance with the Convention;
-  - **(2)** marine scientific and technological programs and their objectives; and
-  - **(3)** the effects observed from any monitoring and assessment programs relating to antifouling systems.
+- **(1)** scientific and technical activities undertaken in accordance with the Convention;
+- **(2)** marine scientific and technological programs and their objectives; and
+- **(3)** the effects observed from any monitoring and assessment programs relating to antifouling systems.
 
 ## Source Credit
 

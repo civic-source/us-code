@@ -3,17 +3,25 @@ title: "Section 2152 - Advice from executive departments and other sources"
 usc_title: 19
 usc_section: "2152"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 2152"
-generated_at: "2026-11-23T21:25:42.774Z"
+generated_at: "2026-11-29T16:07:42.487Z"
 status: "active"
 ---
 
 # § 2152. Advice from executive departments and other sources
 
-Before any trade agreement is entered into under section 2133 of this title or section 4202 of this title , the President shall seek information and advice with respect to such agreement from the Departments of Agriculture, Commerce, Defense, Interior, Labor, State and the Treasury, from the United States Trade Representative, and from such other sources as he may deem appropriate. Such advice shall be prepared and presented consistent with the provisions of Reorganization Plan Number 3 of 1979, Executive Order Number 12188 and section 2171(c) of this title .
+Before any trade agreement is entered into under section 2133 of this title or section 4202 of this title, the President shall seek information and advice with respect to such agreement from the Departments of Agriculture, Commerce, Defense, Interior, Labor, State and the Treasury, from the United States Trade Representative, and from such other sources as he may deem appropriate. Such advice shall be prepared and presented consistent with the provisions of Reorganization Plan Number 3 of 1979, Executive Order Number 12188 and section 2171(c) of this title.
 
 
 ## Source Credit
 
 *([Pub. L. 93–618, title I, § 132](https://www.govinfo.gov/link/plaw/93/public/618), Jan. 3, 1975, [88 Stat. 1995](https://www.govinfo.gov/link/statute/88/1995); [Pub. L. 100–418, title I, § 1111(a)](https://www.govinfo.gov/link/plaw/100/public/418), Aug. 23, 1988, [102 Stat. 1137](https://www.govinfo.gov/link/statute/102/1137); [Pub. L. 107–210, div. B, title XXI, § 2110(a)(3)](https://www.govinfo.gov/link/plaw/107/public/210), Aug. 6, 2002, [116 Stat. 1020](https://www.govinfo.gov/link/statute/116/1020); [Pub. L. 114–26, title I, § 110(a)(2)](https://www.govinfo.gov/link/plaw/114/public/26), June 29, 2015, [129 Stat. 357](https://www.govinfo.gov/link/statute/129/357).)*
+
+## Notes
+
+Editorial Notes
+References in Text Reorganization Plan Number 3 of 1979, referred to in text, is set out as a note under section 2171 of this title. Executive Order Number 12188, referred to in text, is set out as a note under section 2171 of this title.
+Amendments 2015—Pub. L. 114–26 substituted “section 4202 of this title” for “section 3803 of this title”. 2002—Pub. L. 107–210 substituted “section 3803 of this title,” for “section 2902 of this title,”. 1988—Pub. L. 100–418 amended section generally. Prior to amendment, section read as follows: “Before any trade agreement is entered into under part 1 of this subchapter or section 2133 or 2134 of this title, the President shall seek information and advice with respect to such agreement from the Departments of Agriculture, Commerce, Defense, Interior, Labor, State and the Treasury, from the United States Trade Representative, and from such other sources as he may deem appropriate.”
+Executive Documents
+Delegation of Authority For delegation of functions of President under div. B of Pub. L. 107–210, amending this section, see section 1 of Ex. Ord. No. 13277, Nov. 19, 2002, 67 F.R. 70305, set out as a note under section 3801 of this title.

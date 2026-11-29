@@ -1,13 +1,21 @@
 ---
-title: "Section 16 - Repealed. Pub. L. 110–234, title VI, § 6027(e) , May 22, 2008 , 122 Stat. 1183 , and Pub. L. 110–246, § 4(a) , title VI, § 6027(e), June 18, 2008 , 122 Stat. 1664 , 1944"
+title: "Section 16 - Repealed. Pub. L. 110–234, title VI, § 6027(e), May 22, 2008, 122 Stat. 1183, and Pub. L. 110–246, § 4(a), title VI, § 6027(e), June 18, 2008, 122 Stat. 1664, 1944"
 usc_title: 7
 usc_section: "16"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 16"
-generated_at: "2026-11-23T21:25:28.242Z"
+generated_at: "2026-11-29T16:07:26.332Z"
 status: "repealed"
 ---
 
-# § 2009cc–16. Repealed. Pub. L. 110–234, title VI, § 6027(e) , May 22, 2008 , 122 Stat. 1183 , and Pub. L. 110–246, § 4(a) , title VI, § 6027(e), June 18, 2008 , 122 Stat. 1664 , 1944
+# § 2009cc–16. Repealed. Pub. L. 110–234, title VI, § 6027(e), May 22, 2008, 122 Stat. 1183, and Pub. L. 110–246, § 4(a), title VI, § 6027(e), June 18, 2008, 122 Stat. 1664, 1944
 
+
+## Notes
+
+Section, Pub. L. 87–128, title III, § 384Q, as added Pub. L. 107–171, title VI, § 6029, May 13, 2002, 116 Stat. 401, related to interagency agreement to carry out day-to-day management and operation of the program.
+Editorial Notes
+Codification Pub. L. 110–234 and Pub. L. 110–246 repealed this section. Pub. L. 110–234 was repealed by section 4(a) of Pub. L. 110–246.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal of this section and repeal of Pub. L. 110–234 by Pub. L. 110–246 effective May 22, 2008, the date of enactment of Pub. L. 110–234, see section 4 of Pub. L. 110–246, set out as an Effective Date note under section 8701 of this title.

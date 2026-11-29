@@ -3,9 +3,9 @@ title: "Section 1693r - Exemption for State regulation"
 usc_title: 15
 usc_section: "1693r"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1693r"
-generated_at: "2026-11-23T21:25:39.891Z"
+generated_at: "2026-11-29T16:07:38.317Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ The Bureau shall by regulation exempt from the requirements of this subchapter a
 ## Source Credit
 
 *([Pub. L. 90–321, title IX, § 922](https://www.govinfo.gov/link/plaw/90/public/321), formerly § 920, as added [Pub. L. 95–630, title XX, § 2001](https://www.govinfo.gov/link/plaw/95/public/630), Nov. 10, 1978, [92 Stat. 3741](https://www.govinfo.gov/link/statute/92/3741); renumbered § 921, [Pub. L. 111–24, title IV, § 401(1)](https://www.govinfo.gov/link/plaw/111/public/24), May 22, 2009, [123 Stat. 1751](https://www.govinfo.gov/link/statute/123/1751); renumbered § 922 and amended [Pub. L. 111–203, title X](https://www.govinfo.gov/link/plaw/111/public/203), §§ 1073(a)(3), 1084(1), July 21, 2010, [124 Stat. 2060](https://www.govinfo.gov/link/statute/124/2060), 2081.)*
+
+## Notes
+
+Editorial Notes
+Codification Another section 922 of Pub. L. 90–321 is classified to section 1693q of this title. Renumbering of section 920 of Pub. L. 90–321 as section 921 by section 401(1) of Pub. L. 111–24 was executed prior to the renumbering of section 921 of Pub. L. 90–321 as section 922 by section 1073(a)(3) of Pub. L. 111–203 as the probable intent of Congress, notwithstanding section 403 of Pub. L. 111–24, set out as an Effective Date note under section 1693l–1 of this title and section 4 of Pub. L. 111–203, set out as an Effective Date note under section 5301 of Title 12, Banks and Banking, which provided that the renumbering by Pub. L. 111–24 was effective 15 months after May 22, 2009, and the renumbering by Pub. L. 111–203 was effective 1 day after July 21, 2010.
+Prior Provisions A prior section 922 of Pub. L. 90–321 was renumbered section 923 and is classified as an Effective Date note under section 1693 of this title.
+Amendments 2010—Pub. L. 111–203, § 1084(1), substituted “Bureau” for “Board” in two places.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2010 Amendment Amendment by section 1084(1) of Pub. L. 111–203 effective on the designated transfer date, see section 1100H of Pub. L. 111–203, set out as a note under section 552a of Title 5, Government Organization and Employees.

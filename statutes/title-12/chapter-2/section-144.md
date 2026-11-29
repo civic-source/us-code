@@ -3,9 +3,9 @@ title: "Section 144 - Certain balances counted toward reserves in dependencies a
 usc_title: 12
 usc_section: "144"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 144"
-generated_at: "2026-11-23T21:25:36.771Z"
+generated_at: "2026-11-29T16:07:35.409Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ Four-fifths of the reserve of 15 per centum which a national bank located in a d
 ## Source Credit
 
 *(R.S. § 5192; July 1, 1952, ch. 536, [66 Stat. 314](https://www.govinfo.gov/link/statute/66/314); [Pub. L. 86–70, § 7](https://www.govinfo.gov/link/plaw/86/public/70), June 25, 1959, [73 Stat. 142](https://www.govinfo.gov/link/statute/73/142); [Pub. L. 86–114, § 3(b)(3)](https://www.govinfo.gov/link/plaw/86/public/114), July 28, 1959, [73 Stat. 263](https://www.govinfo.gov/link/statute/73/263).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 5192 derived from act June 3, 1864, ch. 106, § 31, 13 Stat. 108, which was the National Bank Act. See section 38 of this title.
+Amendments 1959—Pub. L. 86–114 struck out “central reserve or” before “reserve cities”. Pub. L. 86–70 struck out “in Alaska or” before “in a dependency”. 1952—Act July 1, 1952, reduced the required amount of cash on hand from two-fifths to one-fifth of the required reserve of 15 per centum.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1959 Amendment Amendment by Pub. L. 86–114 effective three years after July 28, 1959, see section 3(b) of Pub. L. 86–114, set out as a Central Reserve and Reserve Cities note under former section 141 of this title.
+Executive Documents
+Exception as to Transfer of Functions Functions vested by any provision of law in Comptroller of the Currency, referred to in this section, not included in transfer of functions to Secretary of the Treasury, see note set out under section 1 of this title.

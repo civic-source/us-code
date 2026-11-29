@@ -3,9 +3,9 @@ title: "Section 459d - Padre Island National Seashore; description of land and w
 usc_title: 16
 usc_section: "459d"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 459d"
-generated_at: "2026-11-23T21:25:51.548Z"
+generated_at: "2026-11-29T16:07:46.752Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In order to save and preserve, for purposes of public recreation, benefit, and i
 ## Source Credit
 
 *([Pub. L. 87–712, § 1](https://www.govinfo.gov/link/plaw/87/public/712), Sept. 28, 1962, [76 Stat. 650](https://www.govinfo.gov/link/statute/76/650).)*
+
+## Notes
+
+Executive Documents
+Change of Name Coast and Geodetic Survey consolidated with National Weather Bureau in 1965 to form Environmental Science Services Administration by Reorg. Plan No. 2 of 1965, eff. July 13, 1965, 30 F.R. 8819, 79 Stat. 1318. Environmental Science Services Administration abolished in 1970 and its personnel, property, records, etc., transferred to National Oceanic and Atmospheric Administration by Reorg. Plan No. 4 of 1970, eff. Oct. 3, 1970, 35 F.R. 15627, 84 Stat. 2090. By order of Acting Associate Administrator of National Oceanic and Atmospheric Administration, 35 F.R. 19249, Dec. 19, 1970, Coast and Geodetic Survey redesignated National Ocean Survey. See notes under section 311 of Title 15, Commerce and Trade.

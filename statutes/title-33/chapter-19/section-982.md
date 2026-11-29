@@ -3,9 +3,9 @@ title: "Section 982 - Management of Corporation; appointment of Administrator; t
 usc_title: 33
 usc_section: "982"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 982"
-generated_at: "2026-11-23T21:26:11.354Z"
+generated_at: "2026-11-29T16:08:06.609Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ status: "active"
 ## Source Credit
 
 *(May 13, 1954, ch. 201, § 2, [68 Stat. 93](https://www.govinfo.gov/link/statute/68/93); [Pub. L. 93–615, § 1](https://www.govinfo.gov/link/plaw/93/public/615), Jan. 2, 1975, [88 Stat. 1977](https://www.govinfo.gov/link/statute/88/1977); [Pub. L. 112–166, § 2(x)](https://www.govinfo.gov/link/plaw/112/public/166), Aug. 10, 2012, [126 Stat. 1289](https://www.govinfo.gov/link/statute/126/1289); [Pub. L. 116–260, div. AA, title V, § 512(a)(2)](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 2756](https://www.govinfo.gov/link/statute/134/2756).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2020—Subsec. (b). Pub. L. 116–260 substituted “Great Lakes St. Lawrence Seaway Development Corporation” for “Saint Lawrence Seaway Development Corporation”. 2012—Subsec. (a). Pub. L. 112–166 struck out “, by and with the advice and consent of the Senate, for a term of seven years” before period at end of first sentence. 1975—Subsec. (a). Pub. L. 93–615, § 1(a), amended subsec. (a) generally, inserting provisions relating to a term of seven years and the length of the term of any Administrator appointed to fill a vacancy in the position of the Administrator prior to the expiration of the term for which his predecessor was appointed. Subsecs. (b), (c). Pub. L. 93–615, § 1(b), redesignated subsec. (c) as (b). Former subsec. (b), relating to the appointment and duties of a Deputy Administrator, was repealed.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2012 Amendment Amendment by Pub. L. 112–166 effective 60 days after Aug. 10, 2012, and applicable to appointments made on and after that effective date, including any nomination pending in the Senate on that date, see section 6(a) of Pub. L. 112–166, set out as a note under section 113 of Title 6, Domestic Security.
+Effective Date of 1975 Amendment Pub. L. 93–615, § 2, Jan. 2, 1975, 88 Stat. 1977, provided that: “The amendments made to section 2 of the Act of May 13, 1954, by the first section of this Act [amending this section] shall (1) take effect upon the first appointment of an Administrator of the Saint Lawrence Seaway Development Corporation which is made after the date of enactment of this Act [Jan. 2, 1975], and (2) be applicable to such first appointment and to each subsequent appointment to such position.”
+Termination of Advisory Boards Advisory boards in existence on Jan. 5, 1973, to terminate not later than the expiration of the 2-year period following Jan. 5, 1973, unless, in the case of a board established by the President or an officer of the Federal Government, such board is renewed by appropriate action prior to the expiration of such 2-year period, or in the case of a board established by the Congress, its duration is otherwise provided by law. See sections 1001(2) and 1013 of Title 5, Government Organization and Employees.

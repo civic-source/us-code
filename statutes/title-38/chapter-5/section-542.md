@@ -3,9 +3,9 @@ title: "Section 542 - Advisory Committee on Women Veterans"
 usc_title: 38
 usc_section: "542"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 542"
-generated_at: "2026-11-23T21:26:16.558Z"
+generated_at: "2026-11-29T16:08:10.667Z"
 status: "active"
 ---
 
@@ -39,3 +39,13 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 102–83, § 2(a)](https://www.govinfo.gov/link/plaw/102/public/83), Aug. 6, 1991, [105 Stat. 393](https://www.govinfo.gov/link/statute/105/393); amended [Pub. L. 102–405, title III, § 302(c)(1)](https://www.govinfo.gov/link/plaw/102/public/405), Oct. 9, 1992, [106 Stat. 1984](https://www.govinfo.gov/link/statute/106/1984); [Pub. L. 104–275, title V, § 501(e)(1)](https://www.govinfo.gov/link/plaw/104/public/275), Oct. 9, 1996, [110 Stat. 3341](https://www.govinfo.gov/link/statute/110/3341); [Pub. L. 106–419, title IV, § 403(c)(3)](https://www.govinfo.gov/link/plaw/106/public/419), Nov. 1, 2000, [114 Stat. 1864](https://www.govinfo.gov/link/statute/114/1864); [Pub. L. 109–444, § 5](https://www.govinfo.gov/link/plaw/109/public/444), Dec. 21, 2006, [120 Stat. 3308](https://www.govinfo.gov/link/statute/120/3308); [Pub. L. 109–461, title II, § 208(b)](https://www.govinfo.gov/link/plaw/109/public/461), title X, § 1006(b), Dec. 22, 2006, [120 Stat. 3413](https://www.govinfo.gov/link/statute/120/3413), 3468; [Pub. L. 110–387, title VIII, § 808](https://www.govinfo.gov/link/plaw/110/public/387), Oct. 10, 2008, [122 Stat. 4141](https://www.govinfo.gov/link/statute/122/4141); [Pub. L. 111–163, title II, § 204(a)](https://www.govinfo.gov/link/plaw/111/public/163), May 5, 2010, [124 Stat. 1144](https://www.govinfo.gov/link/statute/124/1144); [Pub. L. 116–315, title V, § 5302](https://www.govinfo.gov/link/plaw/116/public/315), Jan. 5, 2021, [134 Stat. 5038](https://www.govinfo.gov/link/statute/134/5038); [Pub. L. 117–263, div. E, title LI, § 5101](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 3205](https://www.govinfo.gov/link/statute/136/3205).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Prior section 542 was renumbered section 1542 of this title. Provisions similar to those in this section were contained in section 222 of this title prior to repeal by Pub. L. 102–83, § 2(a).
+Amendments 2022—Subsec. (c)(1). Pub. L. 117–263 substituted “year” for “even-numbered year”. 2021—Subsec. (c)(1)(C), (D). Pub. L. 116–315 added subpar. (C) and redesignated former subpar. (C) as (D). 2010—Subsec. (a)(2)(A)(iv). Pub. L. 111–163 added cl. (iv). 2008—Subsec. (c)(1). Pub. L. 110–387 struck out “through 2008” after “year” in introductory provisions. 2006—Subsec. (c)(1). Pub. L. 109–461, § 1006(b), provided that as of the enactment of Pub. L. 109–461, the amendments made by Pub. L. 109–444 were deemed for all purposes not to have taken effect and that Pub. L. 109–444 ceased to be in effect. See Amendment notes below and section 1006(b) of Pub. L. 109–461, set out as a Coordination of Provisions With Pub. L. 109–444 note under section 101 of this title. Pub. L. 109–461, § 208(b), substituted “2008” for “2004” in introductory provisions. Pub. L. 109–444, which substituted “2008” for “2004” in introductory provisions, was terminated by Pub. L. 109–461, § 1006(b). See Amendment notes above. 2000—Subsec. (c)(1). Pub. L. 106–419 inserted “through 2004” after “each even-numbered year” in introductory provisions. 1996—Subsec. (b). Pub. L. 104–275 inserted “, including the Center for Women Veterans” before period at end. 1992—Subsec. (a)(2)(B)(iii). Pub. L. 102–405 substituted “Under Secretary for Health” for “Chief Medical Director” and “Under Secretary for Benefits” for “Chief Benefits Director”.
+Statutory Notes and Related Subsidiaries
+Change of Name Reference to Assistant Secretary of Labor for Veterans’ Employment in any law in force on Nov. 6, 1986, deemed to be a reference to Assistant Secretary of Labor for Veterans’ Employment and Training, see section 2(b)(3) of Pub. L. 99–619, set out as a References in Other Laws note under section 553 of Title 29, Labor.
+Effective Date of 2010 Amendment Pub. L. 111–163, title II, § 204(c), May 5, 2010, 124 Stat. 1144, provided that: “The amendments made by this section [amending this section and section 544 of this title] shall apply to appointments made on or after the date of the enactment of this Act [May 5, 2010].”
+Termination of Advisory Committees Advisory committees established after Jan. 5, 1973, to terminate not later than the expiration of the 2-year period beginning on the date of their establishment, unless, in the case of a committee established by the President or an officer of the Federal Government, such committee is renewed by appropriate action prior to the expiration of such 2-year period, or in the case of a committee established by the Congress, its duration is otherwise provided by law. See section 1013 of Title 5, Government Organization and Employees.

@@ -3,9 +3,9 @@ title: "Section 18235 - Administration; other use permitted by Secretary"
 usc_title: 10
 usc_section: "18235"
 chapter: 1803
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 18235"
-generated_at: "2026-11-23T21:25:33.079Z"
+generated_at: "2026-11-29T16:07:31.914Z"
 status: "active"
 ---
 
@@ -21,7 +21,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 2235(a) | 50:883(c) (less 1st sentence, and less last 70 words of last sentence). | Sept. 11, 1950, ch. 945, § 4(c) (less 1st sentence), 64 Stat. 830 . |
+| 2235(a) | 50:883(c) (less 1st sentence, and less last 70 words of last sentence). | Sept. 11, 1950, ch. 945, § 4(c) (less 1st sentence), 64 Stat. 830. |
 | 2235(b) | 50:883(c) (last 70 words of last sentence). |  |
 
 
@@ -38,3 +38,11 @@ Sept. 11, 1950, ch. 945, § 4(c)
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 122, § 2235; renumbered § 18235 and amended [Pub. L. 103–337, div. A, title XVI, § 1664(b)(2)](https://www.govinfo.gov/link/plaw/103/public/337), (7), Oct. 5, 1994, [108 Stat. 3010](https://www.govinfo.gov/link/statute/108/3010); [Pub. L. 104–106, div. A, title XV, § 1502(a)(2)](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 502](https://www.govinfo.gov/link/statute/110/502); [Pub. L. 106–65, div. A, title X, § 1067(1)](https://www.govinfo.gov/link/plaw/106/public/65), Oct. 5, 1999, [113 Stat. 774](https://www.govinfo.gov/link/statute/113/774).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 2235(a) 50:883(c) (less 1st sentence, and less last 70 words of last sentence). Sept. 11, 1950, ch. 945, § 4(c) (less 1st sentence), 64 Stat. 830. 2235(b) 50:883(c) (last 70 words of last sentence). In subsection (a), the words “from time to time” and “or appropriations” are omitted as surplusage. In subsection (b), the words “United States” are substituted for the words “Federal Government”. The words “units of” are omitted as surplusage. The words “may not” are substituted for the words “shall at no time”.
+Editorial Notes
+Amendments 1999—Subsec. (a). Pub. L. 106–65 substituted “and the Committee on Armed Services” for “and the Committee on National Security” in introductory provisions. 1996—Subsec. (a). Pub. L. 104–106 substituted “Committee on Armed Services of the Senate and the Committee on National Security of the House of Representatives” for “Committees on Armed Services of the Senate and the House of Representatives”. 1994—Pub. L. 103–337, § 1664(b)(2), renumbered section 2235 of this title as this section. Subsec. (a)(1). Pub. L. 103–337, § 1664(b)(7), substituted “18233” for “2233(a)(1)”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–337 effective Dec. 1, 1994, except as otherwise provided, see section 1691 of Pub. L. 103–337, set out as an Effective Date note under section 10001 of this title.

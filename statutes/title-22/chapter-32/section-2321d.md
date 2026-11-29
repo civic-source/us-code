@@ -3,9 +3,9 @@ title: "Section 2321d - Considerations in furnishing military assistance"
 usc_title: 22
 usc_section: "2321d"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2321d"
-generated_at: "2026-11-23T21:25:58.466Z"
+generated_at: "2026-11-29T16:07:53.469Z"
 status: "active"
 ---
 
@@ -13,10 +13,18 @@ status: "active"
 
 Decisions to furnish military assistance made under subchapter II of this chapter shall take into account whether such assistance will—
 
-  - **(1)** contribute to an arms race;
-  - **(2)** increase the possibility of outbreak or escalation of conflict; or
-  - **(3)** prejudice the development of bilateral or multilateral arms control arrangements.
+- **(1)** contribute to an arms race;
+- **(2)** increase the possibility of outbreak or escalation of conflict; or
+- **(3)** prejudice the development of bilateral or multilateral arms control arrangements.
 
 ## Source Credit
 
 *([Pub. L. 87–195](https://www.govinfo.gov/link/plaw/87/public/195), pt. II, § 511, as added [Pub. L. 92–226](https://www.govinfo.gov/link/plaw/92/public/226), pt. II, § 201(f), Feb. 7, 1972, [86 Stat. 25](https://www.govinfo.gov/link/statute/86/25); amended [Pub. L. 94–141, title I, § 150(c)](https://www.govinfo.gov/link/plaw/94/public/141), Nov. 29, 1975, [89 Stat. 760](https://www.govinfo.gov/link/statute/89/760); [Pub. L. 105–277, div. G](https://www.govinfo.gov/link/plaw/105/public/277), subdiv. A, title XII, § 1225(b), Oct. 21, 1998, [112 Stat. 2681–773](https://www.govinfo.gov/link/statute/112/2681).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1998—Pub. L. 105–277 substituted “take into account” for “be made in coordination with the Director of the United States Arms Control and Disarmament Agency and shall take into account his opinion as to” in introductory provisions. 1975—Pub. L. 94–141 substituted “be made in coordination with the Director of the United States Arms Control and Disarmament Agency and shall take into account his opinion as to” for “take into account”.
+Statutory Notes and Related Subsidiaries
+References to Subchapter II Deemed To Exclude Certain Parts of Subchapter II References to subchapter II of this chapter are deemed to exclude parts IV (§ 2346 et seq.), VI (§ 2348 et seq.), and VIII (§ 2349aa et seq.) of subchapter II, and references to subchapter I of this chapter are deemed to include such parts. See section 202(b) of Pub. L. 92–226, set out as a note under section 2346 of this title, and sections 2348c and 2349aa–5 of this title.
+Effective Date of 1998 Amendment Amendment by Pub. L. 105–277 effective Apr. 1, 1999, see section 1201 of Pub. L. 105–277, set out as an Effective Date note under section 6511 of this title.

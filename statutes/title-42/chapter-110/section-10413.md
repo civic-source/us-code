@@ -3,18 +3,18 @@ title: "Section 10413 - National domestic violence hotline grant"
 usc_title: 42
 usc_section: "10413"
 chapter: 110
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 10413"
-generated_at: "2026-11-23T21:26:33.373Z"
+generated_at: "2026-11-29T16:08:23.739Z"
 status: "active"
 ---
 
 # § 10413. National domestic violence hotline grant
 
-- **(a)** The Secretary shall award a grant to 1 or more private entities to provide for the ongoing operation of a 24-hour, national, toll-free telephone hotline to provide information and assistance to adult and youth victims of family violence, domestic violence, or dating violence, family and household members of such victims, and persons affected by the victimization. The Secretary shall give priority to applicants with experience in operating a hotline that provides assistance to adult and youth victims of family violence, domestic violence, or dating violence.
-- **(b)** The Secretary shall award a grant under this section for a period of not more than 5 years.
-- **(c)** The provision of payments under a grant awarded under this section shall be subject to annual approval by the Secretary and subject to the availability of appropriations for each fiscal year to make the payments.
-- **(d)** To be eligible to receive a grant under this section, an entity shall submit an application to the Secretary that shall—
+- **(a)** In general The Secretary shall award a grant to 1 or more private entities to provide for the ongoing operation of a 24-hour, national, toll-free telephone hotline to provide information and assistance to adult and youth victims of family violence, domestic violence, or dating violence, family and household members of such victims, and persons affected by the victimization. The Secretary shall give priority to applicants with experience in operating a hotline that provides assistance to adult and youth victims of family violence, domestic violence, or dating violence.
+- **(b)** Term The Secretary shall award a grant under this section for a period of not more than 5 years.
+- **(c)** Conditions on payment The provision of payments under a grant awarded under this section shall be subject to annual approval by the Secretary and subject to the availability of appropriations for each fiscal year to make the payments.
+- **(d)** Application To be eligible to receive a grant under this section, an entity shall submit an application to the Secretary that shall—
   - **(1)** contain such agreements, assurances, and information, be in such form, and be submitted in such manner, as the Secretary shall prescribe;
   - **(2)** include a complete description of the applicant’s plan for the operation of a national domestic violence hotline, including descriptions of—
     - **(A)** the training program for hotline personnel, including technology training to ensure that all persons affiliated with the hotline are able to effectively operate any technological systems used by the hotline;
@@ -30,9 +30,9 @@ status: "active"
   - **(6)** demonstrate that the applicant has a commitment to diversity and to the provision of services to underserved populations, including to ethnic, racial, and non-English speaking minorities, in addition to older individuals and individuals with disabilities;
   - **(7)** demonstrate that the applicant complies with nondisclosure requirements as described in section 10406(c)(5) of this title and follows comprehensive quality assurance practices; and
   - **(8)** contain such other information as the Secretary may require.
-- **(e)**
-  - **(1)** An entity that receives a grant under this section for activities described, in whole or in part, in subsection (a) shall use funds made available through the grant to establish and operate a 24-hour, national, toll-free telephone hotline to provide information and assistance to adult and youth victims of family violence, domestic violence, or dating violence, and other individuals described in subsection (a).
-  - **(2)** In establishing and operating the hotline, the entity—
+- **(e)** Hotline activities
+  - **(1)** In general An entity that receives a grant under this section for activities described, in whole or in part, in subsection (a) shall use funds made available through the grant to establish and operate a 24-hour, national, toll-free telephone hotline to provide information and assistance to adult and youth victims of family violence, domestic violence, or dating violence, and other individuals described in subsection (a).
+  - **(2)** Activities In establishing and operating the hotline, the entity—
     - **(A)** shall contract with a carrier for the use of a toll-free telephone line;
     - **(B)** shall employ, train (including providing technology training), and supervise personnel to answer incoming calls, provide counseling and referral services for callers on a 24-hour-a-day basis, and directly connect callers to service providers;
     - **(C)** shall assemble and maintain a database of information relating to services for adult and youth victims of family violence, domestic violence, or dating violence to which callers may be referred throughout the United States, including information on the availability of shelters and supportive services for victims of family violence, domestic violence, or dating violence;
@@ -41,8 +41,13 @@ status: "active"
     - **(F)** shall provide assistance and referrals for youth victims of domestic violence and for victims of dating violence who are minors, which may be carried out through a national teen dating violence hotline;
     - **(G)** may provide appropriate assistance and referrals for family and household members of victims of family violence, domestic violence, or dating violence, and persons affected by the victimization described in subsection (a); and
     - **(H)** at the discretion of the hotline operator, may provide assistance, or referrals for counseling or intervention, for identified adult and youth perpetrators, including self-identified perpetrators, of family violence, domestic violence, or dating violence, but shall not be required to provide such assistance or referrals in any circumstance in which the hotline operator fears the safety of a victim may be impacted by an abuser or suspected abuser.
-- **(f)** The entity receiving a grant under this section shall submit a performance report to the Secretary at such time as shall be reasonably required by the Secretary. Such performance report shall describe the activities that have been carried out with such grant funds, contain an evaluation of the effectiveness of such activities, and provide such additional information as the Secretary may reasonably require.
+- **(f)** Reports and evaluation The entity receiving a grant under this section shall submit a performance report to the Secretary at such time as shall be reasonably required by the Secretary. Such performance report shall describe the activities that have been carried out with such grant funds, contain an evaluation of the effectiveness of such activities, and provide such additional information as the Secretary may reasonably require.
 
 ## Source Credit
 
 *([Pub. L. 98–457, title III, § 313](https://www.govinfo.gov/link/plaw/98/public/457), as added [Pub. L. 111–320, title II, § 201](https://www.govinfo.gov/link/plaw/111/public/320), Dec. 20, 2010, [124 Stat. 3504](https://www.govinfo.gov/link/statute/124/3504).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 10413, Pub. L. 98–457, title III, § 313, as added Pub. L. 100–294, title III, § 303(c), Apr. 25, 1988, 102 Stat. 125; amended Pub. L. 102–295, title III, § 319, May 28, 1992, 106 Stat. 209, related to family member abuse information and documentation project, prior to repeal by Pub. L. 108–36, title IV, § 409, June 25, 2003, 117 Stat. 827.

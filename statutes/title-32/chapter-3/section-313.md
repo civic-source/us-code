@@ -3,9 +3,9 @@ title: "Section 313 - Appointments and enlistments: age limitations"
 usc_title: 32
 usc_section: "313"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "32 U.S.C. § 313"
-generated_at: "2026-11-23T21:26:08.287Z"
+generated_at: "2026-11-29T16:08:04.086Z"
 status: "active"
 ---
 
@@ -18,11 +18,11 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 313(a) 313(b) | 32:4 (less 22 words before proviso). 32:4 (22 words before proviso). | June 3, 1916, ch. 134, § 58 ; restated Feb. 28, 1925, ch. 371, § 1 (1st par.); restated June 15, 1933, ch. 87, § 5 (1st par.), 48 Stat. 155 ; June 19, 1935, ch. 277, § 2 , 49 Stat. 391 ; June 28, 1947, ch. 162, § 7 (less applicability to § 57 of the Act of June 3, 1916, ch. 134 ), 61 Stat. 192 ; July 9, 1952, ch. 608 , §§ 803 (8th par.), 806(j), 66 Stat. 505 , 508. |
+| 313(a) 313(b) | 32:4 (less 22 words before proviso). 32:4 (22 words before proviso). | June 3, 1916, ch. 134, § 58; restated Feb. 28, 1925, ch. 371, § 1 (1st par.); restated June 15, 1933, ch. 87, § 5 (1st par.), 48 Stat. 155; June 19, 1935, ch. 277, § 2, 49 Stat. 391; June 28, 1947, ch. 162, § 7 (less applicability to § 57 of the Act of June 3, 1916, ch. 134), 61 Stat. 192; July 9, 1952, ch. 608, §§ 803 (8th par.), 806(j), 66 Stat. 505, 508. |
 
 | 1958 Act | Col 2 | Col 3 |
 | --- | --- | --- |
-| 313(b) | 32 App.:4 (as applicable to age). | July 30, 1956, ch. 789, § 2 (as applicable to age), 70 Stat. 729 . |
+| 313(b) | 32 App.:4 (as applicable to age). | July 30, 1956, ch. 789, § 2 (as applicable to age), 70 Stat. 729. |
 
 
 Historical and Revision Notes
@@ -66,3 +66,10 @@ July 30, 1956, ch. 789, § 2
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 604; [Pub. L. 85–861, § 2(9)](https://www.govinfo.gov/link/plaw/85/public/861), Sept. 2, 1958, [72 Stat. 1544](https://www.govinfo.gov/link/statute/72/1544); [Pub. L. 90–130, § 2(2)](https://www.govinfo.gov/link/plaw/90/public/130), Nov. 8, 1967, [81 Stat. 383](https://www.govinfo.gov/link/statute/81/383).)*
+
+## Notes
+
+Historical and Revision Notes 1956 Act Revised section Source (U.S. Code) Source (Statutes at Large) 313(a) 313(b) 32:4 (less 22 words before proviso). 32:4 (22 words before proviso). June 3, 1916, ch. 134, § 58; restated Feb. 28, 1925, ch. 371, § 1 (1st par.); restated June 15, 1933, ch. 87, § 5 (1st par.), 48 Stat. 155; June 19, 1935, ch. 277, § 2, 49 Stat. 391; June 28, 1947, ch. 162, § 7 (less applicability to § 57 of the Act of June 3, 1916, ch. 134), 61 Stat. 192; July 9, 1952, ch. 608, §§ 803 (8th par.), 806(j), 66 Stat. 505, 508. In subsection (a), 32:4 (1st 19 words) is omitted as covered by section 101(3) and (5) of this title. 32:4 (54th through 62d words) is omitted as surplusage. The words “under 64” are substituted for the words “not more than sixty-four” to conform to an opinion of the Judge Advocate General of the Army (JAGA 1953/9033, 3 Dec. 1953). The word “Regular” is inserted before the words “Navy” and “Marine Corps”. The words “Regular Air Force” are inserted to complete the coverage of the revised section. The word “reenlistment” is substituted for the words “subsequent enlistment”.
+1958 Act Section of title 32 Source (U.S. Code) Source (Statutes at Large) 313(b) 32 App.:4 (as applicable to age). July 30, 1956, ch. 789, § 2 (as applicable to age), 70 Stat. 729.
+Editorial Notes
+Amendments 1967—Subsec. (b)(3). Pub. L. 90–130 struck out cl. (3) which inserted requirement that women appointed with a view to serving as a nurse or medical specialist be at least 21 years of age and under 64 years of age in order to be eligible for appointment as an officer of the National Guard. 1958—Subsec. (b). Pub. L. 85–861 inserted qualifications for appointment of women with a view to serving as nurses or medical specialists.

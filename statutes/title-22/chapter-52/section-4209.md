@@ -3,9 +3,9 @@ title: "Section 4209 - Exaction of excessive fees generally; penalty of treble a
 usc_title: 22
 usc_section: "4209"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4209"
-generated_at: "2026-11-23T21:25:58.636Z"
+generated_at: "2026-11-29T16:07:53.778Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Whenever any consular officer collects, or knowingly allows to be collected for 
 ## Source Credit
 
 *(R.S. § 1723.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 1723 derived from act Aug. 18, 1856, ch. 127, § 17, 11 Stat. 58. Section was not enacted as part of the Foreign Service Act of 1980 which comprises this chapter. Section was formerly classified to section 1189 of this title, and prior thereto to section 92 of this title.

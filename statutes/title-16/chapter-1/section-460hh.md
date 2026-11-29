@@ -3,9 +3,9 @@ title: "Section 460hh - Establishment; boundaries; publication in Federal Regist
 usc_title: 16
 usc_section: "460hh"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 460hh"
-generated_at: "2026-11-23T21:25:51.590Z"
+generated_at: "2026-11-29T16:07:46.798Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In order to provide for public outdoor recreation use and enjoyment of Arbuckle 
 ## Source Credit
 
 *([Pub. L. 94–235, § 1](https://www.govinfo.gov/link/plaw/94/public/235), Mar. 17, 1976, [90 Stat. 235](https://www.govinfo.gov/link/statute/90/235).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Chickasaw National Recreation Area Land Exchange Pub. L. 108–389, Oct. 30, 2004, 118 Stat. 2239, known as the Chickasaw National Recreation Area Land Exchange Act of 2004, provided for the facilitation of a land exchange among the National Park Service, the Chickasaw Nation, and the City of Sulphur, Oklahoma, for the construction of the Chickasaw Nation Cultural Center within the Chickasaw National Recreation Area.

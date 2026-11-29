@@ -3,22 +3,27 @@ title: "Section 3662 - Appeals to Board; procedures"
 usc_title: 22
 usc_section: "3662"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 3662"
-generated_at: "2026-11-23T21:25:58.592Z"
+generated_at: "2026-11-29T16:07:53.715Z"
 status: "active"
 ---
 
 # § 3662. Appeals to Board; procedures
 
-- **(a)** An employee may appeal to the Panama Canal Board of Appeals from an adverse determination made by an agency under section 3660 of this title . The appeal shall be made in writing within a reasonable time (as specified in regulations prescribed by, or under the authority of, the Commission) after the date of the transmittal by the agency to the employee of written notice of the adverse determination.
-- **(b)** The Board may authorize, in connection with an appeal pursuant to subsection (a) of this section, a personal appearance before the Board by the employee, or by a representative of the employee designated for that purpose.
-- **(c)** After investigation and consideration of the evidence submitted, the Board shall—
+- **(a)** Persons entitled to appeal; form; time An employee may appeal to the Panama Canal Board of Appeals from an adverse determination made by an agency under section 3660 of this title. The appeal shall be made in writing within a reasonable time (as specified in regulations prescribed by, or under the authority of, the Commission) after the date of the transmittal by the agency to the employee of written notice of the adverse determination.
+- **(b)** Personal appearance The Board may authorize, in connection with an appeal pursuant to subsection (a) of this section, a personal appearance before the Board by the employee, or by a representative of the employee designated for that purpose.
+- **(c)** Consideration of evidence; decision After investigation and consideration of the evidence submitted, the Board shall—
   - **(1)** prepare a written decision on the appeal;
   - **(2)** transmit its decision to the agency concerned; and
   - **(3)** transmit copies of the decision to the employee concerned or to the designated representative.
-- **(d)** The decision of the Board on any question or other matter relating to an appeal is final and conclusive. The agency concerned shall take action in accordance with the decision of the Board.
+- **(d)** Finality of decision The decision of the Board on any question or other matter relating to an appeal is final and conclusive. The agency concerned shall take action in accordance with the decision of the Board.
 
 ## Source Credit
 
 *([Pub. L. 96–70, title I, § 1222](https://www.govinfo.gov/link/plaw/96/public/70), Sept. 27, 1979, [93 Stat. 467](https://www.govinfo.gov/link/statute/93/467); [Pub. L. 105–85, div. C, title XXXV, § 3548](https://www.govinfo.gov/link/plaw/105/public/85), Nov. 18, 1997, [111 Stat. 2073](https://www.govinfo.gov/link/statute/111/2073).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1997—Subsec. (a). Pub. L. 105–85 substituted “Commission” for “President”.

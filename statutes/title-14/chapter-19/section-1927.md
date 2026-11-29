@@ -3,9 +3,9 @@ title: "Section 1927 - Cadets; initial clothing allowance"
 usc_title: 14
 usc_section: "1927"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 1927"
-generated_at: "2026-11-23T21:25:35.408Z"
+generated_at: "2026-11-29T16:07:33.911Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Secretary may prescribe a sum which shall be credited to each new cadet upon
 ## Source Credit
 
 *(Aug. 4, 1949, ch. 393, [63 Stat. 508](https://www.govinfo.gov/link/statute/63/508), § 183; Aug. 22, 1951, ch. 340, § 3, [65 Stat. 196](https://www.govinfo.gov/link/statute/65/196); renumbered § 1927, [Pub. L. 115–282, title I, § 110(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4212](https://www.govinfo.gov/link/statute/132/4212); [Pub. L. 116–283, div. G, title LVXXXV](https://www.govinfo.gov/link/plaw/116/public/283) [LXXXV], § 8506(a), Jan. 1, 2021, [134 Stat. 4752](https://www.govinfo.gov/link/statute/134/4752).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 14, U.S.C., 1946 ed., § 15 (June 23, 1906, ch. 3520, § 2, 34 Stat. 452; Jan. 28, 1915, ch. 20, § 1, 38 Stat. 800; July 3, 1926, ch. 742, § 6, 44 Stat. 816; July 30, 1937, ch. 545, § 5, 50 Stat. 549). Said section has been divided. That part dealing with clothing allowance for cadets is placed in this section and the other parts are incorporated in section 182 of this title. Changes were made in phraseology. 81st Congress, House Report No. 557.
+Editorial Notes
+Amendments 2021—Pub. L. 116–283 substituted “of an initial” for “of his initial” and “from the pay of such cadet” for “from his pay”. 2018—Pub. L. 115–282 renumbered section 183 of this title as this section. 1951—Act Aug. 22, 1951, substituted provision that the Secretary may prescribe the sum to be credited for the former prescribed sum of $250, and inserted second sentence.

@@ -3,9 +3,9 @@ title: "Section 424 - Band leaders"
 usc_title: 37
 usc_section: "424"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "37 U.S.C. § 424"
-generated_at: "2026-11-23T21:26:14.238Z"
+generated_at: "2026-11-29T16:08:11.486Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 - **(a)** The leader of the Army Band is entitled to the allowances of a captain in the Army.
 - **(b)** The leader of the United States Navy Band is entitled to the allowances of a lieutenant of the Navy.
-- **(c)** A member of the Marine Corps who is appointed as director or assistant director of the United States Marine Corps Band under section 8287 of title 10 , is entitled, while serving thereunder, only to the allowances of an officer in the grade in which he is serving. However, his allowances may not be less than those to which he was entitled at the time of his appointment under that section.
-- **(d)** The leader of the Naval Academy Band is entitled to the allowances of the pay grade prescribed for him by the Secretary of Navy under section 207(e) of this title . The second leader is entitled to the allowances of a warrant officer, W–1.
+- **(c)** A member of the Marine Corps who is appointed as director or assistant director of the United States Marine Corps Band under section 8287 of title 10, is entitled, while serving thereunder, only to the allowances of an officer in the grade in which he is serving. However, his allowances may not be less than those to which he was entitled at the time of his appointment under that section.
+- **(d)** The leader of the Naval Academy Band is entitled to the allowances of the pay grade prescribed for him by the Secretary of Navy under section 207(e) of this title. The second leader is entitled to the allowances of a warrant officer, W–1.
 - **(e)** The director of the Coast Guard Band is entitled to the allowances of an officer in the grade in which he is serving. However, his allowances may not be less than those to which he was entitled at the time of his appointment as director.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
@@ -41,3 +41,12 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 87–649](https://www.govinfo.gov/link/plaw/87/public/649), Sept. 7, 1962, [76 Stat. 480](https://www.govinfo.gov/link/statute/76/480); [Pub. L. 89–189, § 3](https://www.govinfo.gov/link/plaw/89/public/189), Sept. 17, 1965, [79 Stat. 820](https://www.govinfo.gov/link/statute/79/820); [Pub. L. 95–551, § 3(b)(2)](https://www.govinfo.gov/link/plaw/95/public/551), Oct. 30, 1978, [92 Stat. 2069](https://www.govinfo.gov/link/statute/92/2069); [Pub. L. 115–232, div. A, title VIII, § 809(m)(4)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1843](https://www.govinfo.gov/link/statute/132/1843).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 424(a) 10:3536(b) (less applicability to basic pay). [None.] 424(b) 10:4338(a) (as applicable to allowances). [None.] 424(c) 10:6221(b) (less applicability to basic pay). [None.] 424(d) 10:6222(e) (less applicability to basic pay). [None.] 424(e) 10:6969(b) (less last sentence, and less applicability to basic pay). [None.]
+Editorial Notes
+Amendments 2018—Subsec. (c). Pub. L. 115–232 substituted “section 8287 of title 10” for “section 6222 of title 10”. 1978—Subsecs. (b) to (f). Pub. L. 95–551 redesignated subsecs. (c) to (f) as (b) to (e), respectively. Former subsec. (b), which provided that the director of music at the United States Military Academy be entitled to allowances of a commissioned officer of the rank prescribed for the director by the Secretary of the Army, was struck out. 1965—Subsec. (f). Pub. L. 89–189 added subsec. (f).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of Title 10, Armed Forces.
+Transfer of Functions For transfer of authorities, functions, personnel, and assets of the Coast Guard, including the authorities and functions of the Secretary of Transportation relating thereto, to the Department of Homeland Security, and for treatment of related references, see sections 468(b), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.

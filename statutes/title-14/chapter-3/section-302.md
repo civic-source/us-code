@@ -3,27 +3,32 @@ title: "Section 302 - Commandant; appointment"
 usc_title: 14
 usc_section: "302"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 302"
-generated_at: "2026-11-23T21:25:35.353Z"
+generated_at: "2026-11-29T16:07:33.861Z"
 status: "active"
 ---
 
 # § 302. Commandant; appointment
 
-- **(a)** 1 1 So in original. Probably should be capitalized. The President may appoint, by and with the advice and consent of the Senate, one Commandant for a period of four years, who shall act as Chief of the Coast Guard.
-- **(b)** In time of war or during a national emergency declared by Congress, the Commandant may be reappointed for a term of not more than 4 years.
-- **(c)** The term of an appointment, and any reappointment, shall begin on June 1 of the appropriate year and end on May 31 of the appropriate year, except that, in the event of death, retirement, resignation, or reassignment, or when the needs of the Service demand, the Secretary may alter the date on which a term begins or ends if the alteration does not result in the term exceeding a period of 4 years. The Commandant shall be appointed from the officers on the active duty promotion list serving above the grade of captain who have completed at least ten years of active service as a commissioned officer in the Coast Guard.
-- **(d)** The Commandant while so serving shall have the grade of admiral.
-
-appointment
-
-Reappointment
-
-Term
-
-Grade
+- **(a)** appointment.— 1 1 So in original. Probably should be capitalized. The President may appoint, by and with the advice and consent of the Senate, one Commandant for a period of four years, who shall act as Chief of the Coast Guard.
+- **(b)** Reappointment.— In time of war or during a national emergency declared by Congress, the Commandant may be reappointed for a term of not more than 4 years.
+- **(c)** Term.— The term of an appointment, and any reappointment, shall begin on June 1 of the appropriate year and end on May 31 of the appropriate year, except that, in the event of death, retirement, resignation, or reassignment, or when the needs of the Service demand, the Secretary may alter the date on which a term begins or ends if the alteration does not result in the term exceeding a period of 4 years. The Commandant shall be appointed from the officers on the active duty promotion list serving above the grade of captain who have completed at least ten years of active service as a commissioned officer in the Coast Guard.
+- **(d)** Grade.— The Commandant while so serving shall have the grade of admiral.
 
 ## Source Credit
 
 *(Aug. 4, 1949, ch. 393, [63 Stat. 498](https://www.govinfo.gov/link/statute/63/498), § 44; [Pub. L. 86–474, § 1(3)](https://www.govinfo.gov/link/plaw/86/public/474), May 14, 1960, [74 Stat. 144](https://www.govinfo.gov/link/statute/74/144); [Pub. L. 88–130, § 1(3)](https://www.govinfo.gov/link/plaw/88/public/130), Sept. 24, 1963, [77 Stat. 175](https://www.govinfo.gov/link/statute/77/175); [Pub. L. 89–444, § 1(3)](https://www.govinfo.gov/link/plaw/89/public/444), June 9, 1966, [80 Stat. 195](https://www.govinfo.gov/link/statute/80/195); [Pub. L. 92–451, § 1(3)](https://www.govinfo.gov/link/plaw/92/public/451), Oct. 2, 1972, [86 Stat. 755](https://www.govinfo.gov/link/statute/86/755); [Pub. L. 113–281, title II, § 202](https://www.govinfo.gov/link/plaw/113/public/281), Dec. 18, 2014, [128 Stat. 3024](https://www.govinfo.gov/link/statute/128/3024); renumbered § 302, [Pub. L. 115–282, title I, § 104(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4196](https://www.govinfo.gov/link/statute/132/4196); [Pub. L. 119–60, div. G, title LXXII, § 7201(b)](https://www.govinfo.gov/link/plaw/119/public/60), (e)(2), Dec. 18, 2025, [139 Stat. 1675](https://www.govinfo.gov/link/statute/139/1675), 1678.)*
+
+## Notes
+
+1 So in original. Probably should be capitalized.
+Historical and Revision Notes Based on title 14, U.S.C., 1946 ed., § 11 (Apr. 16, 1908, ch. 145, §§ 1, 2, 35 Stat. 61; Jan. 28, 1915, ch. 20, § 1, 38 Stat. 800; Jan. 12, 1923, ch. 25, § 2, 42 Stat. 1130; Apr. 23, 1930, ch. 211, 46 Stat. 253; June 9, 1937, ch. 309, § 1, 50 Stat. 252; June 6, 1940, ch. 257, § 1(a), 54 Stat. 246). Said section has been divided. The provisions of the first proviso are placed in section 45 of this title, and the remainder is placed in this section. The grade of the Commandant is fixed as vice admiral rather than that prescribed for Bureau Chiefs of the Navy. The additional qualifications that an officer appointed Commandant must have at least 10 years commissioned service in the Coast Guard has been inserted. 81st Congress, House Report No. 557.
+Editorial Notes
+Codification Pub. L. 119–60, § 7201(e)(2), which directed amendment of section 303 of this title, was executed to this section to reflect the probable intent of Congress. See 2025 Amendment notes below.
+Prior Provisions A prior section 302, act Aug. 4, 1949, ch. 393, 63 Stat. 518, related to temporary appointments of warrant officers, prior to repeal by Pub. L. 88–130, § 1(10)(A), Sept. 24, 1963, 77 Stat. 177.
+Amendments 2025—Pub. L. 119–60, § 7201(b), renumbered section 302 of this title as this section, resulting in no change. Subsec. (a). Pub. L. 119–60, § 7201(e)(2)(A), (B), designated first sentence of existing provisions as subsec. (a), inserted heading, and struck out “ ,who may be reappointed for further periods of four years” after “period of four years”. See Codification note above. Subsec. (b). Pub. L. 119–60, § 7201(e)(2)(C), which directed adding subsec. (b) after “Chief of the Coast Guard”, was executed by adding subsec. (b) after the period following “Chief of the Coast Guard” to reflect the probable intent of Congress. See Codification note above. Subsec. (c). Pub. L. 119–60, § 7201(e)(2)(D), inserted subsec. (c) designation and heading before “The term of an appointment”. See Codification note above. Subsec. (d). Pub. L. 119–60, § 7201(e)(2)(E), inserted subsec. (d) designation and heading before “The Commandant while”. See Codification note above. 2018—Pub. L. 115–282 renumbered section 44 of this title as this section. 2014—Pub. L. 113–281 inserted after first sentence “The term of an appointment, and any reappointment, shall begin on June 1 of the appropriate year and end on May 31 of the appropriate year, except that, in the event of death, retirement, resignation, or reassignment, or when the needs of the Service demand, the Secretary may alter the date on which a term begins or ends if the alteration does not result in the term exceeding a period of 4 years.” 1972—Pub. L. 92–451 substituted “above the grade of captain” for “in the grade of captain or above” in second sentence. 1966—Pub. L. 89–444 struck out provision that the position of an officer appointed Commandant be filled by promotion according to law. 1963—Pub. L. 88–130 substituted “officers on the active duty promotion list serving in the grade of” for “active list of officers who hold a permanent commission as”, required qualifying period of 10 years commissioned service to be “active” service, and struck out “, pay, and allowances” before “of admiral”. 1960—Pub. L. 86–474 substituted “active list of officers” for “active list of line officers”, “captain or above” for “commander or above”, and “allowances of admiral” for “allowances of vice admiral”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1972 Amendment Amendment by Pub. L. 92–451 effective Oct. 2, 1972, except that continuation boards may not be held until one year thereafter, see section 3 of Pub. L. 92–451, set out as a note under section 2151 of this title.
+Effective Date of Higher Grade and Increased Pay and Allowances Pub. L. 86–474, § 2, May 14, 1960, 74 Stat. 146, provided that: “The increased grade of admiral for the Commandant and vice admiral for the Assistant Commandant [now Vice Commandant], including the pay and allowances applicable to such grades, shall be effective on the first day of the month following enactment of this Act [May 14, 1960].”
+Savings Provision Pub. L. 86–474, § 3, May 14, 1960, 74 Stat. 146, provided that: “Except as provided by section 2 [set out as a note under this section], the amendments by section 1 [amending sections 41, 42, 44, 46, 47, 186 to 191, 222, 247(c), 365, and 462 of this title, and repealing sections 45, 48, and 49 of this title] shall not operate to change or deprive the present incumbents serving as Commandant, Assistant Commandant [now Vice Commandant], and Engineer in Chief of any rights, benefits and privileges appertaining to such offices on the day preceding the date of enactment of this Act [May 14, 1960], nor to divest them of their offices for the terms appointed.”

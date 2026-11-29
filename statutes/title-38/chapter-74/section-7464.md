@@ -3,15 +3,15 @@ title: "Section 7464 - Disciplinary Appeals Boards"
 usc_title: 38
 usc_section: "7464"
 chapter: 74
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7464"
-generated_at: "2026-11-23T21:26:16.881Z"
+generated_at: "2026-11-29T16:08:11.102Z"
 status: "active"
 ---
 
 # § 7464. Disciplinary Appeals Boards
 
-- **(a)** The Secretary shall from time to time appoint boards to hear appeals of major adverse actions described in section 7462 of this title . Such boards shall be known as Disciplinary Appeals Boards. Each board shall consist of three employees of the Department, each of whom shall be of the same grade as, or be senior in grade to, the employee who is appealing an adverse action. At least two of the members of each board shall be employed in the same category of position as the employee who is appealing the adverse action. Members of a board shall be appointed from individuals on the panel established under subsection (d).
+- **(a)** The Secretary shall from time to time appoint boards to hear appeals of major adverse actions described in section 7462 of this title. Such boards shall be known as Disciplinary Appeals Boards. Each board shall consist of three employees of the Department, each of whom shall be of the same grade as, or be senior in grade to, the employee who is appealing an adverse action. At least two of the members of each board shall be employed in the same category of position as the employee who is appealing the adverse action. Members of a board shall be appointed from individuals on the panel established under subsection (d).
 - **(b)**
   - **(1)** In appointing a board for any case, the Secretary shall designate one of the members to be chairman and one of the members to be secretary of the board, each of whom shall have authority to administer oaths.
   - **(2)** Appointment of boards, and the proceedings of such boards, shall be carried out under regulations prescribed by the Secretary. A verbatim record shall be maintained of board hearings.
@@ -26,3 +26,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 102–40, title II, § 203(a)](https://www.govinfo.gov/link/plaw/102/public/40), May 7, 1991, [105 Stat. 206](https://www.govinfo.gov/link/statute/105/206).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this subchapter were contained in section 4110 of this title prior to the repeal of that section as part of the complete revision of chapter 73 of this title by Pub. L. 102–40.

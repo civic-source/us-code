@@ -3,15 +3,15 @@ title: "Section 2803 - Performance plans"
 usc_title: 39
 usc_section: "2803"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "39 U.S.C. § 2803"
-generated_at: "2026-11-23T21:26:12.777Z"
+generated_at: "2026-11-29T16:08:08.126Z"
 status: "active"
 ---
 
 # § 2803. Performance plans
 
-- **(a)** The Postal Service shall prepare an annual performance plan covering each program activity set forth in the Postal Service budget, which shall be included in the comprehensive statement presented under section 2401(e) of this title . Such plan shall—
+- **(a)** The Postal Service shall prepare an annual performance plan covering each program activity set forth in the Postal Service budget, which shall be included in the comprehensive statement presented under section 2401(e) of this title. Such plan shall—
   - **(1)** establish performance goals to define the level of performance to be achieved by a program activity;
   - **(2)** express such goals in an objective, quantifiable, and measurable form unless an alternative form is used under subsection (b);
   - **(3)** briefly describe the operational processes, skills and technology, and the human, capital, information, or other resources required to meet the performance goals;
@@ -22,12 +22,20 @@ status: "active"
   - **(1)** include separate descriptive statements of—
     - **(A)** a minimally effective program, and
     - **(B)** a successful program,
+
+    with sufficient precision and in such terms that would allow for an accurate, independent determination of whether the program activity’s performance meets the criteria of either description; or
+
   - **(2)** state why it is infeasible or impractical to express a performance goal in any form for the program activity.
 - **(c)** In preparing a comprehensive and informative plan under this section, the Postal Service may aggregate, disaggregate, or consolidate program activities, except that any aggregation or consolidation may not omit or minimize the significance of any program activity constituting a major function or operation.
 - **(d)** The Postal Service may prepare a non-public annex to its plan covering program activities or parts of program activities relating to—
   - **(1)** the avoidance of interference with criminal prosecution; or
-  - **(2)** matters otherwise exempt from public disclosure under section 410(c) of this title .
+  - **(2)** matters otherwise exempt from public disclosure under section 410(c) of this title.
 
 ## Source Credit
 
 *(Added [Pub. L. 103–62, § 7](https://www.govinfo.gov/link/plaw/103/public/62), Aug. 3, 1993, [107 Stat. 293](https://www.govinfo.gov/link/statute/107/293); amended [Pub. L. 109–435, title X, § 1010(d)(2)](https://www.govinfo.gov/link/plaw/109/public/435), Dec. 20, 2006, [120 Stat. 3261](https://www.govinfo.gov/link/statute/120/3261).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2006—Subsec. (a). Pub. L. 109–435 substituted “section 2401(e)” for “section 2401(g)” in introductory provisions.

@@ -3,17 +3,24 @@ title: "Section 1266 - Hudson River reclamation demonstration proj­ect"
 usc_title: 33
 usc_section: "1266"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 1266"
-generated_at: "2026-11-23T21:26:11.362Z"
+generated_at: "2026-11-29T16:08:06.627Z"
 status: "active"
 ---
 
 # § 1266. Hudson River reclamation demonstration proj­ect
 
 - **(a)** The Administrator is authorized to enter into contracts and other agreements with the State of New York to carry out a project to demonstrate methods for the selective removal of polychlorinated biphenyls contaminating bottom sediments of the Hudson River, treating such sediments as required, burying such sediments in secure landfills, and installing monitoring systems for such landfills. Such demonstration project shall be for the purpose of determining the feasibility of indefinite storage in secure landfills of toxic substances and of ascertaining the improvement of the rate of recovery of a toxic contaminated national waterway. No pollutants removed pursuant to this paragraph shall be placed in any landfill unless the Administrator first determines that disposal of the pollutants in such landfill would provide a higher standard of protection of the public health, safety, and welfare than disposal of such pollutants by any other method including, but not limited to, incineration or a chemical destruction process.
-- **(b)** The Administrator is authorized to make grants to the State of New York to carry out this section from funds allotted to such State under section 1285(a) of this title , except that the amount of any such grant shall be equal to 75 per centum of the cost of the project and such grant shall be made on condition that non-Federal sources provide the remainder of the cost of such project. The authority of this section shall be available until September 30, 1983 . Funds allotted to the State of New York under section 1285(a) of this title shall be available under this subsection only to the extent that funds are not available, as determined by the Administrator, to the State of New York for the work authorized by this section under section 1265 or 1321 of this title or a comprehensive hazardous substance response and clean up fund. Any funds used under the authority of this subsection shall be deducted from any estimate of the needs of the State of New York prepared under section 1375(b) of this title . The Administrator may not obligate or expend more than $20,000,000 to carry out this section.
+- **(b)** The Administrator is authorized to make grants to the State of New York to carry out this section from funds allotted to such State under section 1285(a) of this title, except that the amount of any such grant shall be equal to 75 per centum of the cost of the project and such grant shall be made on condition that non-Federal sources provide the remainder of the cost of such project. The authority of this section shall be available until September 30, 1983. Funds allotted to the State of New York under section 1285(a) of this title shall be available under this subsection only to the extent that funds are not available, as determined by the Administrator, to the State of New York for the work authorized by this section under section 1265 or 1321 of this title or a comprehensive hazardous substance response and clean up fund. Any funds used under the authority of this subsection shall be deducted from any estimate of the needs of the State of New York prepared under section 1375(b) of this title. The Administrator may not obligate or expend more than $20,000,000 to carry out this section.
 
 ## Source Credit
 
 *(June 30, 1948, ch. 758, title I, § 116, as added [Pub. L. 96–483, § 10](https://www.govinfo.gov/link/plaw/96/public/483), Oct. 21, 1980, [94 Stat. 2363](https://www.govinfo.gov/link/statute/94/2363); amended [Pub. L. 105–362, title V, § 501(d)(2)(B)](https://www.govinfo.gov/link/plaw/105/public/362), Nov. 10, 1998, [112 Stat. 3284](https://www.govinfo.gov/link/statute/112/3284); [Pub. L. 107–303, title III, § 302(b)(1)](https://www.govinfo.gov/link/plaw/107/public/303), Nov. 27, 2002, [116 Stat. 2361](https://www.govinfo.gov/link/statute/116/2361).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2002—Subsec. (b). Pub. L. 107–303 repealed Pub. L. 105–362, § 501(d)(2)(B). See 1998 Amendment note below. 1998—Subsec. (b). Pub. L. 105–362, § 501(d)(2)(B), which directed the substitution of “section 1375 of this title” for “section 1375(b) of this title” in penultimate sentence, was repealed by Pub. L. 107–303. See Effective Date of 2002 Amendment note below.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2002 Amendment Amendment by Pub. L. 107–303 effective Nov. 10, 1998, and Federal Water Pollution Act (33 U.S.C. 1251 et seq.) to be applied and administered on and after Nov. 27, 2002, as if amendments made by section 501(a)–(d) of Pub. L. 105–362 had not been enacted, see section 302(b) of Pub. L. 107–303, set out as a note under section 1254 of this title.

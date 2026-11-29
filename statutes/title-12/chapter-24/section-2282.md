@@ -3,9 +3,9 @@ title: "Section 2282 - Definitions"
 usc_title: 12
 usc_section: "2282"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 2282"
-generated_at: "2026-11-23T21:25:37.098Z"
+generated_at: "2026-11-29T16:07:35.857Z"
 status: "active"
 ---
 
@@ -13,10 +13,10 @@ status: "active"
 
 For the purposes of this chapter—
 
-  - **(1)** The term “Federal agency” means an executive department, an independent Federal establishment, or a corporation or other entity established by the Congress which is owned in whole or in part by the United States.
-  - **(2)** The term “obligation” means any note, bond, debenture, or other evidence of indebtedness, but does not include Federal Reserve notes or stock evidencing an ownership interest in the issuing Federal agency.
-  - **(3)** The term “guarantee” means any guarantee, insurance, or other pledge with respect to the payment of all or part of the principal or interest on any obligation, but does not include the insurance of deposits, shares, or other withdrawable accounts in financial institutions, or any guarantee or pledge arising out of a statutory obligation to insure such deposits, shares, or other withdrawable accounts.
-  - **(4)** The term “Bank” means the Federal Financing Bank established by section 2283 of this title .
+- **(1)** The term “Federal agency” means an executive department, an independent Federal establishment, or a corporation or other entity established by the Congress which is owned in whole or in part by the United States.
+- **(2)** The term “obligation” means any note, bond, debenture, or other evidence of indebtedness, but does not include Federal Reserve notes or stock evidencing an ownership interest in the issuing Federal agency.
+- **(3)** The term “guarantee” means any guarantee, insurance, or other pledge with respect to the payment of all or part of the principal or interest on any obligation, but does not include the insurance of deposits, shares, or other withdrawable accounts in financial institutions, or any guarantee or pledge arising out of a statutory obligation to insure such deposits, shares, or other withdrawable accounts.
+- **(4)** The term “Bank” means the Federal Financing Bank established by section 2283 of this title.
 
 ## Source Credit
 

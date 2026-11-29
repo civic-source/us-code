@@ -3,19 +3,22 @@ title: "Section 930 - Art. 130. Stalking"
 usc_title: 10
 usc_section: "930"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 930"
-generated_at: "2026-11-23T21:25:32.354Z"
+generated_at: "2026-11-29T16:07:30.530Z"
 status: "active"
 ---
 
 # § 930. Art. 130. Stalking
 
-- **(a)** Any person subject to this chapter—
+- **(a)** In General.— Any person subject to this chapter—
   - **(1)** who wrongfully engages in a course of conduct directed at a specific person that would cause a reasonable person to fear death or bodily harm, including sexual assault, to himself or herself, to a member of his or her immediate family, to his or her intimate partner, or to his or her dating partner;
   - **(2)** who has knowledge, or should have knowledge, that the specific person will be placed in reasonable fear of death or bodily harm, including sexual assault, to himself or herself, to a member of his or her immediate family, to his or her intimate partner, or to his or her dating partner; and
   - **(3)** whose conduct induces reasonable fear in the specific person of death or bodily harm, including sexual assault, to himself or herself, to a member of his or her immediate family, to his or her intimate partner, or to his or her dating partner;
-- **(b)** In this section:
+
+  is guilty of stalking and shall be punished as a court-martial may direct.
+
+- **(b)** Definitions.— In this section:
   - **(1)** The term “conduct” means conduct of any kind, including use of surveillance, the mails, an interactive computer service, an electronic communication service, or an electronic communication system.
   - **(2)** The term “course of conduct” means—
     - **(A)** a repeated maintenance of visual or physical proximity to a specific person;
@@ -34,10 +37,15 @@ status: "active"
     - **(A)** a former spouse of the specific person, a person who shares a child in common with the specific person, or a person who cohabits with or has cohabited as a spouse with the specific person; or
     - **(B)** a person who has been in a social relationship of a romantic or intimate nature with the specific person, as determined by the length of the relationship, the type of relationship, and the frequency of interaction between the persons involved in the relationship.
 
-In General
-
-Definitions
-
 ## Source Credit
 
 *(Added [Pub. L. 109–163, div. A, title V, § 551(a)(1)](https://www.govinfo.gov/link/plaw/109/public/163), Jan. 6, 2006, [119 Stat. 3256](https://www.govinfo.gov/link/statute/119/3256), § 920a; renumbered § 930 and amended [Pub. L. 114–328, div. E, title LX](https://www.govinfo.gov/link/plaw/114/public/328), §§ 5401(11), 5443, Dec. 23, 2016, [130 Stat. 2939](https://www.govinfo.gov/link/statute/130/2939), 2955; [Pub. L. 118–31, div. A, title V, § 531(d)(2)](https://www.govinfo.gov/link/plaw/118/public/31), Dec. 22, 2023, [137 Stat. 259](https://www.govinfo.gov/link/statute/137/259).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 930 was renumbered section 929a of this title and subsequently omitted from the Code.
+Amendments 2023—Subsec. (a). Pub. L. 118–31, § 531(d)(2)(A), substituted “to his or her intimate partner, or to his or her dating partner” for “or to his or her intimate partner” wherever appearing. Subsec. (b)(3) to (6). Pub. L. 118–31, § 531(d)(2)(B), added par. (3) and redesignated former pars. (3) to (5) as (4) to (6), respectively. 2016—Pub. L. 114–328 amended section generally. Prior to amendment, section set out elements of stalking and defined terms. Pub. L. 114–328, § 5401(11), renumbered section 920a of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2016 Amendment Amendment by Pub. L. 114–328 effective on Jan. 1, 2019, as designated by the President, with implementing regulations and provisions relating to applicability to various situations, see section 5542 of Pub. L. 114–328 and Ex. Ord. No. 13825, set out as notes under section 801 of this title.
+Effective Date Pub. L. 109–163, div. A, title V, § 551(b), Jan. 6, 2006, 119 Stat. 3256, provided that: “Section 920a of title 10, United States Code (article 120a of the Uniform Code of Military Justice), as added by subsection (a), applies to offenses committed after the date that is 180 days after the date of the enactment of this Act [Jan. 6, 2006].”

@@ -3,17 +3,24 @@ title: "Section 4245 - Authorization of appropriations"
 usc_title: 16
 usc_section: "4245"
 chapter: 62
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 4245"
-generated_at: "2026-11-23T21:25:52.012Z"
+generated_at: "2026-11-29T16:07:47.418Z"
 status: "active"
 ---
 
 # § 4245. Authorization of appropriations
 
-- **(a)** There is authorized to be appropriated to the Fund and to the Secretary a total of not to exceed $5,000,000 for each of fiscal years 2025 through 2029 to carry out this chapter, to remain available until expended.
-- **(b)** Of amounts available each fiscal year to carry out this chapter, the Secretary may expend not more than 3 percent or $100,000, whichever is greater, to pay the administrative expenses necessary to carry out this chapter.
+- **(a)** In general There is authorized to be appropriated to the Fund and to the Secretary a total of not to exceed $5,000,000 for each of fiscal years 2025 through 2029 to carry out this chapter, to remain available until expended.
+- **(b)** Administrative expenses Of amounts available each fiscal year to carry out this chapter, the Secretary may expend not more than 3 percent or $100,000, whichever is greater, to pay the administrative expenses necessary to carry out this chapter.
 
 ## Source Credit
 
 *([Pub. L. 100–478, title II, § 2306](https://www.govinfo.gov/link/plaw/100/public/478), Oct. 7, 1988, [102 Stat. 2323](https://www.govinfo.gov/link/statute/102/2323); [Pub. L. 102–440, title III, § 302](https://www.govinfo.gov/link/plaw/102/public/440), Oct. 23, 1992, [106 Stat. 2234](https://www.govinfo.gov/link/statute/106/2234); [Pub. L. 105–217, § 2](https://www.govinfo.gov/link/plaw/105/public/217), Aug. 5, 1998, [112 Stat. 911](https://www.govinfo.gov/link/statute/112/911); [Pub. L. 107–111](https://www.govinfo.gov/link/plaw/107/public/111), §§ 2, 3, Jan. 8, 2002, [115 Stat. 2095](https://www.govinfo.gov/link/statute/115/2095); [Pub. L. 107–141, § 5(b)(2)(B)](https://www.govinfo.gov/link/plaw/107/public/141), Feb. 12, 2002, [116 Stat. 14](https://www.govinfo.gov/link/statute/116/14); [Pub. L. 110–132, § 2(b)](https://www.govinfo.gov/link/plaw/110/public/132), (c), Dec. 6, 2007, [121 Stat. 1360](https://www.govinfo.gov/link/statute/121/1360); [Pub. L. 116–9, title VII, § 7001(c)(1)(A)](https://www.govinfo.gov/link/plaw/116/public/9), Mar. 12, 2019, [133 Stat. 784](https://www.govinfo.gov/link/statute/133/784); [Pub. L. 118–159, div. E, title LIII, § 5303(b)](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 2445](https://www.govinfo.gov/link/statute/138/2445).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2024—Subsec. (a). Pub. L. 118–159 substituted “2025 through 2029” for “2019 through 2023”. 2019—Subsec. (a). Pub. L. 116–9 substituted “2019 through 2023” for “2007 through 2012”. 2007—Subsec. (a). Pub. L. 110–132, § 2(c), substituted “2007 through 2012” for “2001, 2002, 2003, 2004, 2005, 2006, and 2007”. Subsec. (b). Pub. L. 110–132, § 2(b), substituted “$100,000” for “$80,000”. 2002—Subsec. (b). Pub. L. 107–141 made technical amendment to reference in original act which appears in two places in text as reference to this chapter. Pub. L. 107–111 designated existing provisions as subsec. (a), inserted heading, substituted “is authorized” for “are authorized” and “2001, 2002, 2003, 2004, 2005, 2006, and 2007” for “1997, 1998, 1999, 2000, 2001, and 2002”, and added subsec. (b). 1998—Pub. L. 105–217 substituted “fiscal years 1997, 1998, 1999, 2000, 2001, and 2002” for “fiscal years 1992, 1993, 1994, 1995, 1996, 1997, and 1998”. 1992—Pub. L. 102–440 substituted “fiscal years 1992, 1993, 1994, 1995, 1996, 1997, and 1998” for “fiscal years 1989, 1990, 1991, 1992, and 1993”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2002 Amendment Pub. L. 107–141, § 5(b)(2), Feb. 12, 2002, 116 Stat. 14, provided that the amendment by section 5(b)(2) of Pub. L. 107–141 is effective on the day after Jan. 8, 2002.

@@ -3,20 +3,27 @@ title: "Section 3456 - Resource Conservation and Development Policy Advisory Boa
 usc_title: 16
 usc_section: "3456"
 chapter: 54
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 3456"
-generated_at: "2026-11-23T21:25:51.975Z"
+generated_at: "2026-11-29T16:07:47.361Z"
 status: "active"
 ---
 
 # § 3456. Resource Conservation and Development Policy Advisory Board
 
-- **(a)** The Secretary shall establish within the Department of Agriculture a Resource Conservation and Development Policy Advisory Board.
-- **(b)**
-  - **(1)** The Board shall be composed of at least 7 employees of the Department of Agriculture selected by the Secretary.
-  - **(2)** A member of the Board shall be designated by the Secretary to serve as chairperson of the Board.
-- **(c)** The Board shall advise the Secretary regarding the administration of this subchapter, including the formulation of policies for carrying out this subchapter.
+- **(a)** Establishment The Secretary shall establish within the Department of Agriculture a Resource Conservation and Development Policy Advisory Board.
+- **(b)** Composition
+  - **(1)** In general The Board shall be composed of at least 7 employees of the Department of Agriculture selected by the Secretary.
+  - **(2)** Chairperson A member of the Board shall be designated by the Secretary to serve as chairperson of the Board.
+- **(c)** Duties The Board shall advise the Secretary regarding the administration of this subchapter, including the formulation of policies for carrying out this subchapter.
 
 ## Source Credit
 
 *([Pub. L. 97–98, title XV, § 1533](https://www.govinfo.gov/link/plaw/97/public/98), as added [Pub. L. 107–171, title II, § 2504](https://www.govinfo.gov/link/plaw/107/public/171), May 13, 2002, [116 Stat. 273](https://www.govinfo.gov/link/statute/116/273).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3456, Pub. L. 97–98, title XV, § 1533, Dec. 22, 1981, 95 Stat. 1339, related to technical and financial assistance to carry out specified works of improvement, prior to the general amendment of this subchapter by Pub. L. 107–171.
+Statutory Notes and Related Subsidiaries
+Termination of Advisory Boards Advisory boards established after Jan. 5, 1973, to terminate not later than the expiration of the 2-year period beginning on the date of their establishment, unless, in the case of a board established by the President or an officer of the Federal Government, such board is renewed by appropriate action prior to the expiration of such 2-year period, or in the case of a board established by the Congress, its duration is otherwise provided for by law. See sections 1001(2) and 1013 of Title 5, Government Organization and Employees.

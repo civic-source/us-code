@@ -3,9 +3,9 @@ title: "Section 8121 - Revolving supply fund"
 usc_title: 38
 usc_section: "8121"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 8121"
-generated_at: "2026-11-23T21:26:16.904Z"
+generated_at: "2026-11-29T16:08:11.130Z"
 status: "active"
 ---
 
@@ -20,26 +20,16 @@ status: "active"
 - **(d)** An adequate system of accounts for the fund shall be maintained on the accrual method, and financial reports prepared on the basis of such accounts. An annual business type budget shall be prepared for operations under the fund.
 - **(e)** The Secretary is authorized to capitalize, at fair and reasonable values as determined by the Secretary, all supplies and materials and depot stocks of equipment on hand or on order.
 
-Report on Critical Items and Requirements
-
-Participation in Warstopper Program.—
-
-In general
-
-Requirements
-
-Reimbursement
-
-Prohibition on Exclusive Reliance on Regional Inventories
-
-Report on Implementation.—
-
-In general
-
-Contents
-
-Updates to report
-
 ## Source Credit
 
 *([Pub. L. 85–857](https://www.govinfo.gov/link/plaw/85/public/857), Sept. 2, 1958, [72 Stat. 1253](https://www.govinfo.gov/link/statute/72/1253), § 5011; amended [Pub. L. 87–314](https://www.govinfo.gov/link/plaw/87/public/314), Sept. 26, 1961, [75 Stat. 675](https://www.govinfo.gov/link/statute/75/675); [Pub. L. 94–581, title II, § 210(e)(6)](https://www.govinfo.gov/link/plaw/94/public/581), Oct. 21, 1976, [90 Stat. 2865](https://www.govinfo.gov/link/statute/90/2865); renumbered § 5021, [Pub. L. 96–22, title III, § 301(b)(1)](https://www.govinfo.gov/link/plaw/96/public/22), June 13, 1979, [93 Stat. 61](https://www.govinfo.gov/link/statute/93/61); [Pub. L. 96–330, title IV, § 402(a)](https://www.govinfo.gov/link/plaw/96/public/330), Aug. 26, 1980, [94 Stat. 1051](https://www.govinfo.gov/link/statute/94/1051); renumbered § 8121, [Pub. L. 102–40, title IV, § 402(b)(1)](https://www.govinfo.gov/link/plaw/102/public/40), May 7, 1991, [105 Stat. 238](https://www.govinfo.gov/link/statute/105/238); [Pub. L. 102–83, § 4(a)(3)](https://www.govinfo.gov/link/plaw/102/public/83), (4), (b)(1), (2)(E), Aug. 6, 1991, [105 Stat. 404](https://www.govinfo.gov/link/statute/105/404), 405; [Pub. L. 108–170, title IV, § 403(a)](https://www.govinfo.gov/link/plaw/108/public/170), Dec. 6, 2003, [117 Stat. 2062](https://www.govinfo.gov/link/statute/117/2062).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2003—Pub. L. 108–170 redesignated last sentence of subsec. (a) as subsec. (c), added subsec. (b), and redesignated former subsecs. (b) and (c) as (d) and (e), respectively. 1991—Pub. L. 102–40 renumbered section 5021 of this title as this section. Subsec. (a). Pub. L. 102–83, § 4(b)(1), (2)(E), substituted “Secretary” for “Administrator” in par. (2) and in last sentence. Pub. L. 102–83, § 4(a)(3), (4), substituted “Department” for “Veterans’ Administration” in introductory provisions. Subsec. (c). Pub. L. 102–83, § 4(b)(1), (2)(E), substituted “Secretary” for “Administrator” in two places. 1980—Subsec. (a). Pub. L. 96–330 substituted “actual direct cost (which may be based on the cost of recent significant purchases of the equipment or supply item involved)” for “actual direct” in par. (2), and, in provisions following par. (3), substituted “At the end of each fiscal year, there shall be covered into the Treasury of the United States as miscellaneous receipts such amounts as the Administrator determines to be in excess of the requirements necessary for the maintenance of adequate inventory levels and for the effective financial management of the revolving supply fund” for “At the end of each fiscal year, any net income of the fund, after making provision for prior losses, shall be covered into the Treasury of the United States as miscellaneous receipts”. 1976—Subsec. (c). Pub. L. 94–581 substituted “the Administrator” for “him”. 1961—Subsec. (a). Pub. L. 87–314 included among the purposes for which the supply fund was established, the repair and reclamation of used, spent, or excess personal property, and authorized the crediting of the fund with property returned to the supply system when no longer required by activities to which it had been furnished.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2003 Amendment Pub. L. 108–170, title IV, § 403(b), Dec. 6, 2003, 117 Stat. 2062, provided that: “The amendments made by subsection (a) [amending this section] shall apply only with respect to funds appropriated for a fiscal year after fiscal year 2003.”
+Effective Date of 1980 Amendment Pub. L. 96–330, title IV, § 402(b), Aug. 26, 1980, 94 Stat. 1051, provided that: “The amendments made by subsection (a) [amending this section] shall take effect as of October 1, 1979.”
+Effective Date of 1976 Amendment Amendment by Pub. L. 94–581 effective Oct. 21, 1976, see section 211 of Pub. L. 94–581, set out as a note under section 111 of this title.
+Department of Veterans Affairs Supply Chain Resiliency Pub. L. 117–328, div. U, title IV, § 401, Dec. 29, 2022, 136 Stat. 5482, provided that: “(a) Report on Critical Items and Requirements.— Not later than 90 days after the date of the enactment of this Act [Dec. 29, 2022], the Secretary of Veterans Affairs shall submit to the Committee on Veterans’ Affairs of the Senate and the Committee on Veterans’ Affairs of the House of Representatives a report containing each of the following: “(1) A description of the items and types of items the Secretary considers critical with respect to— “(A) the ongoing response to the Coronavirus 2019 (COVID–19) pandemic; and “(B) future epidemic, pandemic, emergency, national emergency, or natural disaster scenarios. “(2) The quantities of the items described in paragraph (1) that are available, as of the date of the enactment of this Act, in inventories, emergency caches, or other emergency inventories of the Department of Veterans Affairs. “(3) The anticipated quantities of the items described in paragraph (1) that would be necessary under potential epidemic, pandemic, emergency, national emergency, or natural disaster scenarios the Secretary determines to be relevant for planning purposes. “(4) The assumptions and key planning factors used by the Secretary to identify the items, types of items, and necessary quantities of items for types of scenarios, as described in paragraphs (1) and (3). “(b) Participation in Warstopper Program.— “(1) In general.— Not later than one year after the date of the enactment of this Act [Dec. 29, 2022], the Secretary of Veterans Affairs and the Secretary of Defense shall enter into an agreement to provide for the participation of the Department of Veterans Affairs in the program known as the ‘Warstopper Program’ of the Defense Logistics Agency, or any successor program. “(2) Requirements.— Pursuant to the agreement under paragraph (1), the Defense Logistics Agency shall— “(A) ensure the maintenance and stability of the items that are identified as critical in the report required under subsection (a) and that the Secretary of Defense determines are appropriate for the Warstopper Program; “(B) establish guidance for the participation of the Department of Veterans Affairs in the Warstopper Program that includes an identification of the items and types of items that are critical to the needs of the Department of Veterans Affairs; and “(C) use existing contracts and agreements and enter into new contracts and agreements, as necessary, with manufacturers and distributors to reserve the supply of such critical items rather than rely on holding physical inventories of such items. “(c) Reimbursement.— The Secretary of Veterans Affairs shall reimburse the Secretary of Defense for any expenses or obligations incurred to facilitate the participation of the Department of Veterans Affairs in the Warstopper Program pursuant to subsection (b). “(d) Prohibition on Exclusive Reliance on Regional Inventories.— The Secretary of Veterans Affairs shall ensure that the Department does not exclusively rely on holding regional, physical inventories of critical items in order to respond to greater than expected needs for such items during epidemic, pandemic, emergency, national emergency, or natural disaster situations. “(e) Report on Implementation.— “(1) In general.— Not later than 450 days after the date of the enactment of this Act, the Secretary of Veterans Affairs shall submit to the Committee on Veterans’ Affairs of the Senate and the Committee on Veterans’ Affairs of the House of Representatives a report on the implementation of this section. “(2) Contents.— The report submitted under paragraph (1) shall contain each the following: “(A) An implementation plan for the participation of the Department of Veterans Affairs in the Warstopper Program, including milestones and timelines for related administrative, contracting, and readiness activities. “(B) For each of the items and associated quantities identified in paragraphs (1) and (3) of subsection (a)— “(i) the method by which the Secretary of Veterans Affairs plans to ensure the Department continues to have access to adequate quantities of such items and types of items, including in the Warstopper Program, in regional, physical inventories, or other methods; and “(ii) justifications for the method or methods identified under clause (i). “(3) Updates to report.— The Secretary shall update the report required under paragraph (1) on an annual basis for each of the two years following the submission of the report under such paragraph and submit such updates to the Committee on Veterans’ Affairs of the Senate and the Committee on Veterans’ Affairs of the House of Representatives.”

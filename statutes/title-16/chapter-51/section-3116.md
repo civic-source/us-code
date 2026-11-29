@@ -3,9 +3,9 @@ title: "Section 3116 - Federal monitoring; reports to State and Congressional co
 usc_title: 16
 usc_section: "3116"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 3116"
-generated_at: "2026-11-23T21:25:51.959Z"
+generated_at: "2026-11-29T16:07:47.341Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary shall monitor the provisions by the State of the subsistence prefe
 ## Source Credit
 
 *([Pub. L. 96–487, title VIII, § 806](https://www.govinfo.gov/link/plaw/96/public/487), Dec. 2, 1980, [94 Stat. 2425](https://www.govinfo.gov/link/statute/94/2425); [Pub. L. 103–437, § 6(y)](https://www.govinfo.gov/link/plaw/103/public/437), Nov. 2, 1994, [108 Stat. 4587](https://www.govinfo.gov/link/statute/108/4587).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Pub. L. 103–437 substituted “the Committees on Natural Resources” for “Committee on Interior and Insular Affairs”.
+Statutory Notes and Related Subsidiaries
+Abolition of House Committee on Merchant Marine and Fisheries Committee on Merchant Marine and Fisheries of House of Representatives abolished and its jurisdiction transferred by House Resolution No. 6, One Hundred Fourth Congress, Jan. 4, 1995. Committee on Merchant Marine and Fisheries of House of Representatives treated as referring to Committee on Resources of House of Representatives in case of provisions relating to fisheries, wildlife, international fishing agreements, marine affairs (including coastal zone management) except for measures relating to oil and other pollution of navigable waters, or oceanography by section 1(b)(3) of Pub. L. 104–14, set out as a note preceding section 21 of Title 2, The Congress. Committee on Resources of House of Representatives changed to Committee on Natural Resources of House of Representatives by House Resolution No. 6, One Hundred Tenth Congress, Jan. 5, 2007.

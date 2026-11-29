@@ -3,9 +3,9 @@ title: "Section 3153 - Prohibition on use of funds for attorney’s and consulta
 usc_title: 42
 usc_section: "3153"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3153"
-generated_at: "2026-11-23T21:26:32.539Z"
+generated_at: "2026-11-29T16:08:23.024Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Assistance made available under this subchapter shall not be used directly or in
 ## Source Credit
 
 *([Pub. L. 89–136, title II, § 213](https://www.govinfo.gov/link/plaw/89/public/136), as added [Pub. L. 105–393, title I, § 102(a)](https://www.govinfo.gov/link/plaw/105/public/393), Nov. 13, 1998, [112 Stat. 3607](https://www.govinfo.gov/link/statute/112/3607).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3153, Pub. L. 89–136, title III, § 304, as added Pub. L. 93–423, § 5(d), Sept. 27, 1974, 88 Stat. 1160; amended Pub. L. 94–487, title I, § 112, Oct. 12, 1976, 90 Stat. 2334; Pub. L. 96–506, § 1(6), Dec. 8, 1980, 94 Stat. 2745; Pub. L. 97–35, title XVIII, § 1821(a)(5), Aug. 13, 1981, 95 Stat. 766, authorized appropriations for supplemental and basic grants and loans, prior to repeal by Pub. L. 105–393, § 102(a).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Feb. 11, 1999, see section 105 of Pub. L. 105–393, set out as a note under section 3121 of this title.

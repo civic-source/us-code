@@ -3,32 +3,32 @@ title: "Section 3222 - Program on recruitment and training"
 usc_title: 50
 usc_section: "3222"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3222"
-generated_at: "2026-11-23T21:26:39.021Z"
+generated_at: "2026-11-29T16:08:28.962Z"
 status: "active"
 ---
 
 # § 3222. Program on recruitment and training
 
-- **(a)**
-  - **(1)** The Director of National Intelligence, in consultation with the heads of the elements of the intelligence community, shall carry out a program to ensure that selected individuals are provided funds for academic training (including with respect to both undergraduate and postgraduate education), or to reimburse for academic training previously obtained—
+- **(a)** Program
+  - **(1)** Requirement The Director of National Intelligence, in consultation with the heads of the elements of the intelligence community, shall carry out a program to ensure that selected individuals are provided funds for academic training (including with respect to both undergraduate and postgraduate education), or to reimburse for academic training previously obtained—
     - **(A)** in capabilities, missions, or skillsets, especially in the fields of science, technology, math, and engineering, to address workforce requirements in which the intelligence community is deficient or likely to be deficient in the future; or
     - **(B)** for such individuals who have backgrounds or experiences that the Director has identified as—
       - **(i)** contributing to capabilities, missions, or skillsets in which the intelligence community is deficient or likely to be deficient in future; and
       - **(ii)** being underrepresented in the intelligence community or likely to be underrepresented in the future.
-  - **(2)** An individual selected for participation in the program shall commit to employment with an element of the intelligence community for a period that the Director determines is commensurate with the amount of funding provided to the individual under the program and under such terms and conditions as the Director considers appropriate.
-  - **(3)** The program shall be known as the Pat Roberts Intelligence Scholars Program.
-  - **(4)** The Director, in consultation with the heads of the elements of the intelligence community, shall maintain a publicly available internet website on the program that describes—
+  - **(2)** Commitment An individual selected for participation in the program shall commit to employment with an element of the intelligence community for a period that the Director determines is commensurate with the amount of funding provided to the individual under the program and under such terms and conditions as the Director considers appropriate.
+  - **(3)** Designation The program shall be known as the Pat Roberts Intelligence Scholars Program.
+  - **(4)** Outreach The Director, in consultation with the heads of the elements of the intelligence community, shall maintain a publicly available internet website on the program that describes—
     - **(A)** the intent of the program;
     - **(B)** the conditions and requirements for selection and participation;
     - **(C)** application instructions;
     - **(D)** the areas covered by the program pursuant to the review conducted under subsection (b)(2); and
     - **(E)** any other details the Director determines appropriate.
-- **(b)** In carrying out the program under subsection (a), the Director shall—
+- **(b)** Elements In carrying out the program under subsection (a), the Director shall—
   - **(1)** establish such requirements relating to the academic training of participants as the Director considers appropriate to ensure that participants are prepared for employment as intelligence professionals; and
   - **(2)** on an annual basis, review the areas that will contribute to the capabilities, missions, and skillsets in which the intelligence community is deficient or is likely to be deficient in the future.
-- **(c)** Funds made available for the program under subsection (a) shall be used—
+- **(c)** Use of funds Funds made available for the program under subsection (a) shall be used—
   - **(1)** to provide a monthly stipend for each month that a participant is pursuing a course of study;
   - **(2)** to pay the partial or full tuition of a participant for the completion of such course of study;
   - **(3)** to reimburse a participant for tuition paid by the participant before becoming an employee of an element of the intelligence community, including with respect to providing payments for student loans used for such tuition;
@@ -39,3 +39,9 @@ status: "active"
 ## Source Credit
 
 *(July 26, 1947, ch. 343, title X, § 1022, as added [Pub. L. 111–259, title III, § 311(a)](https://www.govinfo.gov/link/plaw/111/public/259), Oct. 7, 2010, [124 Stat. 2662](https://www.govinfo.gov/link/statute/124/2662); amended [Pub. L. 117–263, div. F, title LXIII, § 6317](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 3513](https://www.govinfo.gov/link/statute/136/3513).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 441n of this title prior to editorial reclassification and renumbering as this section.
+Amendments 2022—Pub. L. 117–263 amended section generally. Prior to amendment, section related to a program on recruitment and training for areas of specialization in which current or future capabilities of the intelligence community are deficient or likely to be deficient.

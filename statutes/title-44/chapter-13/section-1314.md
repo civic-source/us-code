@@ -3,9 +3,9 @@ title: "Section 1314 - Ephemeris and Nautical Almanac"
 usc_title: 44
 usc_section: "1314"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 1314"
-generated_at: "2026-11-23T21:26:18.389Z"
+generated_at: "2026-11-29T16:08:14.114Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ The “usual number” of copies of the American Ephemeris and Nautical Almanac 
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1267](https://www.govinfo.gov/link/statute/82/1267).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 254 (Jan. 12, 1895, ch. 23, § 73, 28 Stat. 613; May 13, 1902, No. 20, 32 Stat. 740; July 1, 1902, ch. 1368, 32 Stat. 678).

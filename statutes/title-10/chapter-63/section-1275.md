@@ -3,9 +3,9 @@ title: "Section 1275 - Computation of retired pay: law applicable"
 usc_title: 10
 usc_section: "1275"
 chapter: 63
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1275"
-generated_at: "2026-11-23T21:25:32.456Z"
+generated_at: "2026-11-29T16:07:30.763Z"
 status: "active"
 ---
 
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 101.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 1275 [No source]. [No source]. The revised section is based on the various retirement provisions in this chapter and is inserted to make explicit the entitlement to retired pay upon retirement.

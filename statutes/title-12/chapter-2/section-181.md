@@ -3,9 +3,9 @@ title: "Section 181 - Voluntary dissolution; appointment and removal of liquidat
 usc_title: 12
 usc_section: "181"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 181"
-generated_at: "2026-11-23T21:25:36.772Z"
+generated_at: "2026-11-29T16:07:35.410Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Any association may go into liquidation and be closed by the vote of its shareho
 ## Source Credit
 
 *(R.S. § 5220; Aug. 23, 1935, ch. 614, title III, § 317, [49 Stat. 712](https://www.govinfo.gov/link/statute/49/712); [Pub. L. 86–230, § 15](https://www.govinfo.gov/link/plaw/86/public/230), Sept. 8, 1959, [73 Stat. 458](https://www.govinfo.gov/link/statute/73/458).)*
+
+## Notes
+
+Editorial Notes
+References in Text Subchapter XV [§ 481 et seq.] of chapter 3 of this title, referred to in second par., was in the original a reference to section 5240 of the Revised Statutes.
+Codification R.S. § 5220 derived from act June 3, 1864, ch. 106, § 42, 13 Stat. 112, which was the National Bank Act. See section 38 of this title.
+Amendments 1959—Pub. L. 86–230 required shareholder approval of purchase and sale agreement where there is liquidation of a bank effected through sale of its assets and assumption of deposit liabilities and authorized waiver of such requirement in an emergency. 1935—Act Aug. 23, 1935, added second par.
+Executive Documents
+Exception as to Transfer of Functions Functions vested by any provision of law in Comptroller of the Currency, referred to in this section, not included in transfer of functions to Secretary of the Treasury, see note set out under section 1 of this title.

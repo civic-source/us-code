@@ -3,9 +3,9 @@ title: "Section 50114 - Administration of commercial space centers"
 usc_title: 51
 usc_section: "50114"
 chapter: 501
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "51 U.S.C. § 50114"
-generated_at: "2026-11-23T21:26:42.546Z"
+generated_at: "2026-11-29T16:08:33.357Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Administrator shall administer the Commercial Space Center program in a coor
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 50114 | 42 U.S.C. 14714 . | Pub. L. 105–303, title I, § 106 , Oct. 28, 1998 , 112 Stat. 2853 . |
+| 50114 | 42 U.S.C. 14714. | Pub. L. 105–303, title I, § 106, Oct. 28, 1998, 112 Stat. 2853. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,7 @@ Oct. 28, 1998
 ## Source Credit
 
 *([Pub. L. 111–314, § 3](https://www.govinfo.gov/link/plaw/111/public/314), Dec. 18, 2010, [124 Stat. 3398](https://www.govinfo.gov/link/statute/124/3398).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 50114 42 U.S.C. 14714. Pub. L. 105–303, title I, § 106, Oct. 28, 1998, 112 Stat. 2853.

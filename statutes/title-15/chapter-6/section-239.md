@@ -3,9 +3,9 @@ title: "Section 239 - Sale in containers of less capacity than barrel"
 usc_title: 15
 usc_section: "239"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 239"
-generated_at: "2026-11-23T21:25:39.614Z"
+generated_at: "2026-11-29T16:07:37.992Z"
 status: "active"
 ---
 

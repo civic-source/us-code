@@ -3,9 +3,9 @@ title: "Section 984 - General powers of Corporation"
 usc_title: 33
 usc_section: "984"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 984"
-generated_at: "2026-11-23T21:26:11.354Z"
+generated_at: "2026-11-29T16:08:06.609Z"
 status: "active"
 ---
 
@@ -21,13 +21,24 @@ status: "active"
   - **(7)** may appoint and fix the compensation, in accordance with the provisions of chapter 51 and subchapter III of chapter 53 of title 5, of such officers, attorneys, and employees as may be necessary for the conduct of its business, define their authority and duties, and delegate to them such of the powers vested in the Corporation as the Administrator may determine;
   - **(8)** may acquire, by purchase, lease, condemnation, or donation such real and personal property and any interest therein, and may sell, lease, or otherwise dispose of such real and personal property, as the Administrator deems necessary for the conduct of its business;
   - **(9)** shall determine the character of and the necessity for its obligations and expenditures, and the manner in which they shall be incurred, allowed and paid, subject to provisions of law specifically applicable to Government corporations;
-  - **(10)** may retain toll revenues for purposes of eventual reinvestment in the Seaway. 1 1 So in original. The period probably should be a semicolon.
+  - **(10)** may retain toll revenues for purposes of eventual reinvestment in the Seaway.1 1 So in original. The period probably should be a semicolon.
   - **(11)** may provide services and facilities necessary in the maintenance and operation of the seaway, including but not limited to providing, at reasonable prices, services to vessels using the seaway and to visitors to the seaway, but not to include overnight housing accommodations for visitors;
-  - **(12)** may participate with the Saint Lawrence Seaway Authority of Canada, or its designee, in the ownership and operation of a toll bridge company: Provided , That the United States’ portion of the revenue from the tolls charged to the users of any toll bridge operated under this section shall be applied solely to the cost of the bridge and approaches, including maintenance and operation, amortization of principal and interest, as established by the Secretary of the Treasury; and
-  - **(13)** 2 2 So in original. There are two pars. designated (13). shall be credited with amounts received from any of the activities authorized by clauses (10) and (11) 3 3 Clauses (10), (11), and (12) redesignated (11), (12), and (13) by Pub. L. 97–369 . of this subsection.
-  - **(13)** 2 shall accept such amounts as may be transferred to the Corporation under section 9505(c)(1) of title 26 , except that such amounts shall be available only for the purpose of operating and maintaining those works which the Corporation is obligated to operate and maintain under subsection (a) of section 983 of this title .
-- **(b)** Amounts credited under subsection (a)(12) 3 are available to pay any obligation or expense of the Corporation under this chapter, except as specifically provided in subsection (a)(11). 3
+  - **(12)** may participate with the Saint Lawrence Seaway Authority of Canada, or its designee, in the ownership and operation of a toll bridge company: Provided, That the United States’ portion of the revenue from the tolls charged to the users of any toll bridge operated under this section shall be applied solely to the cost of the bridge and approaches, including maintenance and operation, amortization of principal and interest, as established by the Secretary of the Treasury; and
+  - **(13)** 2 2 So in original. There are two pars. designated (13). shall be credited with amounts received from any of the activities authorized by clauses (10) and (11) 3 3 Clauses (10), (11), and (12) redesignated (11), (12), and (13) by Pub. L. 97–369. of this subsection.
+  - **(13)** 2 shall accept such amounts as may be transferred to the Corporation under section 9505(c)(1) of title 26, except that such amounts shall be available only for the purpose of operating and maintaining those works which the Corporation is obligated to operate and maintain under subsection (a) of section 983 of this title.
+- **(b)** Amounts credited under subsection (a)(12) 3 are available to pay any obligation or expense of the Corporation under this chapter, except as specifically provided in subsection (a)(11).3
 
 ## Source Credit
 
-*(May 13, 1954, ch. 201, § 4, [68 Stat. 94](https://www.govinfo.gov/link/statute/68/94); [Pub. L. 85–108, § 1(1)](https://www.govinfo.gov/link/plaw/85/public/108) –(3), July 17, 1957, [71 Stat. 307](https://www.govinfo.gov/link/statute/71/307); [Pub. L. 92–310, title II, § 232](https://www.govinfo.gov/link/plaw/92/public/310), June 6, 1972, [86 Stat. 214](https://www.govinfo.gov/link/statute/86/214); [Pub. L. 97–369, title III, § 311](https://www.govinfo.gov/link/plaw/97/public/369), Dec. 18, 1982, [96 Stat. 1783](https://www.govinfo.gov/link/statute/96/1783); [Pub. L. 99–662, title XIV, § 805(a)(1)](https://www.govinfo.gov/link/plaw/99/public/662) –(3), Nov. 17, 1986, [100 Stat. 4272](https://www.govinfo.gov/link/statute/100/4272).)*
+*(May 13, 1954, ch. 201, § 4, [68 Stat. 94](https://www.govinfo.gov/link/statute/68/94); [Pub. L. 85–108, § 1(1)](https://www.govinfo.gov/link/plaw/85/public/108)–(3), July 17, 1957, [71 Stat. 307](https://www.govinfo.gov/link/statute/71/307); [Pub. L. 92–310, title II, § 232](https://www.govinfo.gov/link/plaw/92/public/310), June 6, 1972, [86 Stat. 214](https://www.govinfo.gov/link/statute/86/214); [Pub. L. 97–369, title III, § 311](https://www.govinfo.gov/link/plaw/97/public/369), Dec. 18, 1982, [96 Stat. 1783](https://www.govinfo.gov/link/statute/96/1783); [Pub. L. 99–662, title XIV, § 805(a)(1)](https://www.govinfo.gov/link/plaw/99/public/662)–(3), Nov. 17, 1986, [100 Stat. 4272](https://www.govinfo.gov/link/statute/100/4272).)*
+
+## Notes
+
+1 So in original. The period probably should be a semicolon.
+2 So in original. There are two pars. designated (13).
+3 Clauses (10), (11), and (12) redesignated (11), (12), and (13) by Pub. L. 97–369.
+Editorial Notes
+Codification In subsec. (a)(7), “chapter 51 and subchapter III of chapter 53 of title 5” substituted for “the Classification Act of 1949” on authority of Pub. L. 89–554, § 7(b), Sept. 6, 1966, 80 Stat. 631, the first section of which enacted Title 5, Government Organization and Employees.
+Amendments 1986—Subsec. (a)(13). Pub. L. 99–662 added par. (13) relating to acceptance of amounts transferred to the Corporation under section 9505(c) of title 26. 1982—Subsec. (a)(10) to (13). Pub. L. 97–369 added par. (10) and redesignated former pars. (10) to (12) as (11) to (13), respectively. 1972—Subsec. (a)(7). Pub. L. 92–310 struck out provisions which empowered the Corporation to require bonds from such officers, attorneys, and employees as the Administrator might designate. 1957—Subsecs. (a)(10) to (12), (b). Pub. L. 85–108 added pars. (10) to (12) and subsec. (b).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1986 Amendment Pub. L. 99–662, title XIV, § 805(b), Nov. 17, 1986, 100 Stat. 4272, provided that: “The amendments made by this section [enacting section 988a of this title and amending this section] shall take effect on April 1, 1987.”

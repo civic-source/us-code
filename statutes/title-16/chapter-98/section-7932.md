@@ -3,9 +3,9 @@ title: "Section 7932 - No priority"
 usc_title: 16
 usc_section: "7932"
 chapter: 98
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 7932"
-generated_at: "2026-11-23T21:25:52.072Z"
+generated_at: "2026-11-29T16:07:47.501Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Nothing in this title 1 1 See References in Text note below. or the amendments m
 ## Source Credit
 
 *([Pub. L. 116–9, title IV, § 4402](https://www.govinfo.gov/link/plaw/116/public/9), Mar. 12, 2019, [133 Stat. 766](https://www.govinfo.gov/link/statute/133/766).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text This title, referred to in text, means title IV of Pub. L. 116–9, Mar. 12, 2019, 133 Stat. 756, which enacted this chapter and amended section 704 of this title, section 504 of Title 5, Government Organization and Employees, section 2412 of Title 28, Judiciary and Judicial Procedure, and section 1304 of Title 31, Money and Finance. For complete classification of title IV to the Code, see Tables.

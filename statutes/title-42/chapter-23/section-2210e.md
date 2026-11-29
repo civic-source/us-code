@@ -3,19 +3,19 @@ title: "Section 2210e - Design basis threat rulemaking"
 usc_title: 42
 usc_section: "2210e"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2210e"
-generated_at: "2026-11-23T21:26:32.376Z"
+generated_at: "2026-11-29T16:08:22.899Z"
 status: "active"
 ---
 
 # § 2210e. Design basis threat rulemaking
 
-- **(a)** The Commission shall—
+- **(a)** Rulemaking The Commission shall—
   - **(1)** not later than 90 days after the date of enactment of this section, initiate a rulemaking proceeding, including notice and opportunity for public comment, to be completed not later than 18 months after that date, to revise the design basis threats of the Commission; or
   - **(2)** not later than 18 months after the date of enactment of this section, complete any ongoing rulemaking to revise the design basis threats.
-- **(b)** When conducting its rulemaking, the Commission shall consider the following, but not be limited to—
-  - **(1)** the events of September 11, 2001 ;
+- **(b)** Factors When conducting its rulemaking, the Commission shall consider the following, but not be limited to—
+  - **(1)** the events of September 11, 2001;
   - **(2)** an assessment of physical, cyber, biochemical, and other terrorist threats;
   - **(3)** the potential for attack on facilities by multiple coordinated teams of a large number of individuals;
   - **(4)** the potential for assistance in an attack from several persons employed at the facility;
@@ -31,3 +31,8 @@ status: "active"
 ## Source Credit
 
 *(Aug. 1, 1946, ch. 724, title I, § 170E, as added [Pub. L. 109–58, title VI, § 651(a)(1)](https://www.govinfo.gov/link/plaw/109/public/58), Aug. 8, 2005, [119 Stat. 799](https://www.govinfo.gov/link/statute/119/799).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of enactment of this section, referred to in subsec. (a), is the date of enactment of Pub. L. 109–58, which was approved August 8, 2005.

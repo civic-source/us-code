@@ -3,16 +3,15 @@ title: "Section 12711 - Protection of State and local authority"
 usc_title: 42
 usc_section: "12711"
 chapter: 130
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 12711"
-generated_at: "2026-11-23T21:26:33.543Z"
+generated_at: "2026-11-29T16:08:23.864Z"
 status: "active"
 ---
 
 # § 12711. Protection of State and local authority
 
-  - **(1)** adopted, continued, or discontinued in accordance with the jurisdiction’s duly established authority, and
-  - **(2)** not in violation of any Federal law.
+Notwithstanding any other provision of this subchapter or subchapter II, the Secretary shall not establish any criteria for allocating or denying funds made available under programs administered by the Secretary based on the adoption, continuation, or discontinuation by a jurisdiction of any public policy, regulation, or law that is (1) adopted, continued, or discontinued in accordance with the jurisdiction’s duly established authority, and (2) not in violation of any Federal law.
 
 
 ## Source Credit

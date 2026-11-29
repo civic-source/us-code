@@ -3,9 +3,9 @@ title: "Section 426a - Qualifications of members of commission"
 usc_title: 16
 usc_section: "426a"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 426a"
-generated_at: "2026-11-23T21:25:51.507Z"
+generated_at: "2026-11-29T16:07:46.712Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In appointing the members of the commission created by section 426 of this title
 ## Source Credit
 
 *(Mar. 3, 1927, ch. 374, § 2, [44 Stat. 1399](https://www.govinfo.gov/link/statute/44/1399); Ex. Ord. No. 6166, § 2, June 10, 1933; Ex. Ord. No. 6228, § 1, July 28, 1933.)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions Transfer of administrative functions of park, see note set out under section 426 of this title.

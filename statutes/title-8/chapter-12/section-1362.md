@@ -3,9 +3,9 @@ title: "Section 1362 - Right to counsel"
 usc_title: 8
 usc_section: "1362"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 1362"
-generated_at: "2026-11-23T21:25:25.181Z"
+generated_at: "2026-11-29T16:07:23.447Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ In any removal proceedings before an immigration judge and in any appeal proceed
 ## Source Credit
 
 *(June 27, 1952, ch. 477, title II, ch. 9, § 292, [66 Stat. 235](https://www.govinfo.gov/link/statute/66/235); [Pub. L. 104–208, div. C, title III](https://www.govinfo.gov/link/plaw/104/public/208), §§ 308(d)(4)(O), 371(b)(9), Sept. 30, 1996, [110 Stat. 3009–619](https://www.govinfo.gov/link/statute/110/3009), 3009–645.)*
+
+## Notes
+
+Editorial Notes
+Amendments 1996—Pub. L. 104–208, § 371(b)(9), substituted “an immigration judge” for “a special inquiry officer”. Pub. L. 104–208, § 308(d)(4)(O), substituted “removal” for “exclusion or deportation” in two places.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1996 Amendment Amendment by section 308(d)(4)(O) of Pub. L. 104–208 effective, with certain transitional provisions, on the first day of the first month beginning more than 180 days after Sept. 30, 1996, see section 309 of Pub. L. 104–208, set out as a note under section 1101 of this title. Amendment by section 371(b)(9) of Pub. L. 104–208 effective Sept. 30, 1996, see section 371(d)(1) of Pub. L. 104–208, set out as a note under section 1101 of this title.
+Abolition of Immigration and Naturalization Service and Transfer of Functions For abolition of Immigration and Naturalization Service, transfer of functions, and treatment of related references, see note set out under section 1551 of this title.

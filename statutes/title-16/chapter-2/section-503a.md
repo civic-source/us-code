@@ -3,11 +3,16 @@ title: "Section 503a - Omitted"
 usc_title: 16
 usc_section: "503a"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 503a"
-generated_at: "2026-11-23T21:25:51.652Z"
+generated_at: "2026-11-29T16:07:46.869Z"
 status: "omitted"
 ---
 
 # § 503a. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, acts May 16, 1928, ch. 572, 45 Stat. 569; Feb. 16, 1929, ch. 227, 45 Stat. 1220, which related to purpose for which appropriations for carrying out the provisions of section 503 of this title were available, was omitted in view of repeal of section 503 of this title.

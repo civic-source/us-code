@@ -3,9 +3,9 @@ title: "Section 3285 - Criminal contempt"
 usc_title: 18
 usc_section: "3285"
 chapter: 213
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3285"
-generated_at: "2026-11-23T21:25:44.194Z"
+generated_at: "2026-11-29T16:07:41.332Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ No proceeding for criminal contempt within section 402 of this title shall be in
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 828](https://www.govinfo.gov/link/statute/62/828).)*
+
+## Notes
+
+Historical and Revision Notes Based on section 390 of title 28, U.S.C., 1940 ed., Judicial Code and Judiciary (Oct. 15, 1914, ch. 323, § 25, 38 Stat. 740). Word “criminal” was inserted before “contempt” in first line. Words “within section 402 of this title” were inserted after “contempt”. The correct meaning and narrow application of title 28, U.S.C., 1940 ed., § 390, are preserved, as section 389 of that title is incorporated in sections 402 and 3691 of this title. Words “corporation or association” were inserted after “person”, thus embodying applicable definition of section 390a of title 28, U.S.C., 1940 ed. (See reviser’s note under section 402 of this title.)

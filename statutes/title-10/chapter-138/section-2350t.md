@@ -3,16 +3,16 @@ title: "Section 2350t - Military medical cooperation arrangements among Five Eye
 usc_title: 10
 usc_section: "2350t"
 chapter: 138
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2350t"
-generated_at: "2026-11-23T21:25:32.605Z"
+generated_at: "2026-11-29T16:07:31.068Z"
 status: "active"
 ---
 
 # § 2350t. Military medical cooperation arrangements among Five Eyes countries
 
-- **(a)** The Secretary of Defense may enter into a bilateral or multilateral memorandum of understanding or other formal agreement with one or more governments of the Five Eyes countries to support military medical cooperation or improve operational medical interoperability.
-- **(b)** In this section:
+- **(a)** Authority.— The Secretary of Defense may enter into a bilateral or multilateral memorandum of understanding or other formal agreement with one or more governments of the Five Eyes countries to support military medical cooperation or improve operational medical interoperability.
+- **(b)** Definitions.— In this section:
   - **(1)** The term “Five Eyes countries” means the following:
     - **(A)** Australia.
     - **(B)** Canada.
@@ -38,10 +38,6 @@ status: "active"
     - **(H)** Anomalous health incidents.
     - **(I)** Mass casualty management.
     - **(J)** Any other areas of military medicine designated by the Secretary of Defense.
-
-Authority
-
-Definitions
 
 ## Source Credit
 

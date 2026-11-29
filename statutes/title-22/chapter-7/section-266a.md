@@ -3,11 +3,16 @@ title: "Section 266a - Transferred"
 usc_title: 22
 usc_section: "266a"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 266a"
-generated_at: "2026-11-23T21:25:58.331Z"
+generated_at: "2026-11-29T16:07:53.216Z"
 status: "transferred"
 ---
 
 # § 266a. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section, act Feb. 14, 1931, ch. 189, 46 Stat. 1162, as amended, which related to appropriations for expenses of participation in the International Technical Committee of Aerial Legal Experts, was transferred to section 231 of former Title 49, Transportation, and subsequently repealed by Pub. L. 103–272, § 7(b), July 5, 1994, 108 Stat. 1379, the first section of which enacted subtitles II, III, and V to X of Title 49, Transportation.

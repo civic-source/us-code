@@ -3,17 +3,26 @@ title: "Section 7705b - Seismic standards"
 usc_title: 42
 usc_section: "7705b"
 chapter: 86
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 7705b"
-generated_at: "2026-11-23T21:26:33.170Z"
+generated_at: "2026-11-29T16:08:23.567Z"
 status: "active"
 ---
 
 # § 7705b. Seismic standards
 
-- **(a)** Not later than December 1, 2019 , the Director of the National Institute of Standards and Technology and the Administrator of the Federal Emergency Management Agency shall jointly convene a committee of experts from Federal agencies, nongovernmental organizations, private sector entities, disaster management professional associations, engineering professional associations, and professional construction and homebuilding industry associations, to assess and recommend options for improving the built environment and critical infrastructure to reflect performance goals stated in terms of post-earthquake reoccupancy and functional recovery time.
-- **(b)** Not later than June 30, 2020 , the committee convened under paragraph (1) shall submit to the Committee on Commerce, Science, and Transportation, the Committee on Energy and Natural Resources, and the Committee on Homeland Security and Governmental Affairs of the Senate and the Committee on Science, Space, and Technology, the Committee on Natural Resources, and the Committee on Homeland Security of the House of Representatives a report on recommended options for improving the built environment and critical infrastructure to reflect performance goals stated in terms of post-earthquake reoccupancy and functional recovery time.
+- **(a)** Assessment and recommendations Not later than December 1, 2019, the Director of the National Institute of Standards and Technology and the Administrator of the Federal Emergency Management Agency shall jointly convene a committee of experts from Federal agencies, nongovernmental organizations, private sector entities, disaster management professional associations, engineering professional associations, and professional construction and homebuilding industry associations, to assess and recommend options for improving the built environment and critical infrastructure to reflect performance goals stated in terms of post-earthquake reoccupancy and functional recovery time.
+- **(b)** Report to Congress Not later than June 30, 2020, the committee convened under paragraph (1) shall submit to the Committee on Commerce, Science, and Transportation, the Committee on Energy and Natural Resources, and the Committee on Homeland Security and Governmental Affairs of the Senate and the Committee on Science, Space, and Technology, the Committee on Natural Resources, and the Committee on Homeland Security of the House of Representatives a report on recommended options for improving the built environment and critical infrastructure to reflect performance goals stated in terms of post-earthquake reoccupancy and functional recovery time.
 
 ## Source Credit
 
 *([Pub. L. 95–124, § 8](https://www.govinfo.gov/link/plaw/95/public/124), as added [Pub. L. 101–614, § 8(a)](https://www.govinfo.gov/link/plaw/101/public/614), Nov. 16, 1990, [104 Stat. 3237](https://www.govinfo.gov/link/statute/104/3237); amended [Pub. L. 115–307, § 5](https://www.govinfo.gov/link/plaw/115/public/307), Dec. 11, 2018, [132 Stat. 4415](https://www.govinfo.gov/link/statute/132/4415).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Pub. L. 115–307 amended section generally. Prior to amendment, section related to adoption of seismic safety standards.
+Statutory Notes and Related Subsidiaries
+Report on Vulnerability of Buildings Owned and Leased by Government Pub. L. 101–614, § 8(b), Nov. 16, 1990, 104 Stat. 3238, directed Comptroller General, not later than 18 months after Nov. 16, 1990, to report to Congress on vulnerability of buildings owned and leased by the Federal Government and on efforts of Federal agencies to improve the seismic resistance of buildings they own or lease, and for each such agency, the Comptroller General to enumerate the number of buildings owned or leased by the agency, the seriousness of the seismic risk to such buildings, and the value of the buildings at risk, as well as tabulate the expenditures each such agency had devoted to reducing earthquake damage and estimate the total expenditure necessary to address the problem adequately.
+Executive Documents
+Executive Order No. 12941 Ex. Ord. No. 12941, Dec. 1, 1994, 59 F.R. 62545, which related to seismic safety of existing federally owned or leased buildings, was revoked by Ex. Ord. No. 13717, § 5, Feb. 2, 2016, 81 F.R. 6409, set out as a note under section 7704 of this title.

@@ -3,21 +3,27 @@ title: "Section 1544 - Annual cost analysis by Fish and Wildlife Service"
 usc_title: 16
 usc_section: "1544"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1544"
-generated_at: "2026-11-23T21:25:51.900Z"
+generated_at: "2026-11-29T16:07:47.209Z"
 status: "active"
 ---
 
 # § 1544. Annual cost analysis by Fish and Wildlife Service
 
-Notwithstanding section 3003 of Public Law 104–66 ( 31 U.S.C. 1113 note; 109 Stat. 734 ), on or before January 15, 1990 , and each January 15 thereafter, the Secretary of the Interior, acting through the Fish and Wildlife Service, shall submit to the Congress an annual report covering the preceding fiscal year which shall contain—
+Notwithstanding section 3003 of Public Law 104–66 (31 U.S.C. 1113 note; 109 Stat. 734), on or before January 15, 1990, and each January 15 thereafter, the Secretary of the Interior, acting through the Fish and Wildlife Service, shall submit to the Congress an annual report covering the preceding fiscal year which shall contain—
 
-  - **(1)** an accounting on a species by species basis of all reasonably identifiable Federal expenditures made primarily for the conservation of endangered or threatened species pursuant to this chapter; and
-  - **(2)** an accounting on a species by species basis of all reasonably identifiable expenditures made primarily for the conservation of endangered or threatened species pursuant to this chapter by States receiving grants under section 1535 of this title .
-
-“The amendment made by this section [amending this section] takes effect on the earlier of—
+- **(1)** an accounting on a species by species basis of all reasonably identifiable Federal expenditures made primarily for the conservation of endangered or threatened species pursuant to this chapter; and
+- **(2)** an accounting on a species by species basis of all reasonably identifiable expenditures made primarily for the conservation of endangered or threatened species pursuant to this chapter by States receiving grants under section 1535 of this title.
 
 ## Source Credit
 
 *([Pub. L. 93–205, § 18](https://www.govinfo.gov/link/plaw/93/public/205), as added [Pub. L. 100–478, title I, § 1012](https://www.govinfo.gov/link/plaw/100/public/478), Oct. 7, 1988, [102 Stat. 2314](https://www.govinfo.gov/link/statute/102/2314); amended [Pub. L. 106–201, § 1(a)](https://www.govinfo.gov/link/plaw/106/public/201), May 18, 2000, [114 Stat. 307](https://www.govinfo.gov/link/statute/114/307).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 93–205, Dec. 28, 1973, 81 Stat. 884, known as the Endangered Species Act of 1973, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 1531 of this title and Tables.
+Amendments 2000—Pub. L. 106–201, in introductory provisions, substituted “Notwithstanding section 3003 of Public Law 104–66 (31 U.S.C. 1113 note; 109 Stat. 734), on” for “On”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2000 Amendment Pub. L. 106–201, § 1(b), May 18, 2000, 114 Stat. 307, provided that: “The amendment made by this section [amending this section] takes effect on the earlier of— “(1) the date of enactment of this Act [May 18, 2000]; or “(2) December 19, 1999.”

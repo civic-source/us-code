@@ -3,9 +3,9 @@ title: "Section 5904 - Research, development, and demonstration program governin
 usc_title: 42
 usc_section: "5904"
 chapter: 74
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5904"
-generated_at: "2026-11-23T21:26:32.837Z"
+generated_at: "2026-11-29T16:08:23.302Z"
 status: "active"
 ---
 
@@ -14,7 +14,7 @@ status: "active"
 - **(a)** The Congress authorizes and directs that the comprehensive program in research, development, and demonstration required by this chapter shall be designed and executed according to the following principles:
   - **(1)** Energy conservation shall be a primary consideration in the design and implementation of the Federal nonnuclear energy program. For the purposes of this chapter, energy conservation means both improvement in efficiency of energy production and use, and reduction in energy waste.
   - **(2)** The environmental and social consequences of a proposed program shall be analyzed and considered in evaluating its potential.
-  - **(3)** Any program for the development of a technology which may require significant consumptive use of water after the technology has reached the stage of commercial application shall include thorough consideration of the impacts of such technology and use on water resources pursuant to the provisions of section 5912 of this title .
+  - **(3)** Any program for the development of a technology which may require significant consumptive use of water after the technology has reached the stage of commercial application shall include thorough consideration of the impacts of such technology and use on water resources pursuant to the provisions of section 5912 of this title.
   - **(4)** Heavy emphasis shall be given to those technologies which utilize renewable or essentially inexhaustible energy sources.
   - **(5)** The potential for production of net energy by the proposed technology at the stage of commercial application shall be analyzed and considered in evaluating proposals.
 - **(b)** The Congress further directs that the execution of the comprehensive research, development, and demonstration program shall conform to the following principles:
@@ -30,3 +30,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 93–577, § 5](https://www.govinfo.gov/link/plaw/93/public/577), Dec. 31, 1974, [88 Stat. 1880](https://www.govinfo.gov/link/statute/88/1880); [Pub. L. 95–91, title III, § 301(a)](https://www.govinfo.gov/link/plaw/95/public/91), title VII, §§ 703, 707, Aug. 4, 1977, [91 Stat. 577](https://www.govinfo.gov/link/statute/91/577), 606, 607.)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions “Secretary”, meaning Secretary of Energy, substituted in text for “Administrator”, meaning Administrator of Energy Research and Development Administration, pursuant to sections 301(a), 703, and 707 of Pub. L. 95–91, which are classified to sections 7151(a), 7293, and 7297 of this title and which terminated Energy Research and Development Administration and transferred its functions and functions of Administrator thereof (with certain exceptions) to Secretary of Energy.
+National Alcohol Fuels Commission Pub. L. 95–599, title I, § 170, Nov. 6, 1978, 92 Stat. 2724, as amended by Pub. L. 96–106, § 20, Nov. 9, 1979, 93 Stat. 799, established the National Alcohol Fuels Commission, directed the Commission to make a full and complete investigation and study of the long- and short-term potential for alcohol fuels, from biomass (including but not limited to, animal, crop and wood waste, municipal and industrial waste, sewage sludge, and ocean and terrestrial crops) and coal, to contribute to meeting the Nation’s energy needs, and provided that, not later than eighteen months after being established, the Commission submit to the President and the Congress its final report including its recommendations and findings, with the Commission to cease to exist six months after submission of such report.

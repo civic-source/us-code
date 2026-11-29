@@ -1,13 +1,17 @@
 ---
-title: "Section 334 - Repealed. Pub. L. 104–186, title II, § 210(3)(A) , Aug. 20, 1996 , 110 Stat. 1743"
+title: "Section 334 - Repealed. Pub. L. 104–186, title II, § 210(3)(A), Aug. 20, 1996, 110 Stat. 1743"
 usc_title: 2
 usc_section: "334"
 chapter: 10
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 334"
-generated_at: "2026-11-23T21:25:21.158Z"
+generated_at: "2026-11-29T16:07:19.742Z"
 status: "repealed"
 ---
 
-# § 334. Repealed. Pub. L. 104–186, title II, § 210(3)(A) , Aug. 20, 1996 , 110 Stat. 1743
+# § 334. Repealed. Pub. L. 104–186, title II, § 210(3)(A), Aug. 20, 1996, 110 Stat. 1743
 
+
+## Notes
+
+Section, Pub. L. 91–510, title IV, § 474, Oct. 26, 1970, 84 Stat. 1194, directed Clerk of House to convert existing basic pay rates to per annum gross pay rates.

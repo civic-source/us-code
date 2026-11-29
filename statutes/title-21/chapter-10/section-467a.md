@@ -3,9 +3,9 @@ title: "Section 467a - Administrative detention; duration; pending judicial proc
 usc_title: 21
 usc_section: "467a"
 chapter: 10
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 467a"
-generated_at: "2026-11-23T21:25:56.204Z"
+generated_at: "2026-11-29T16:07:51.330Z"
 status: "active"
 ---
 

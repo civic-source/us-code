@@ -3,25 +3,26 @@ title: "Section 5116 - Status of overdue reports"
 usc_title: 14
 usc_section: "5116"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 5116"
-generated_at: "2026-11-23T21:25:35.465Z"
+generated_at: "2026-11-29T16:07:33.967Z"
 status: "active"
 ---
 
 # § 5116. Status of overdue reports
 
-- **(a)** Not later than 60 days after the date of enactment of this section, and not later than March 1 of each year thereafter, the Commandant shall submit to the Committee on Transportation and Infrastructure of the House of Representatives and the Committee on Commerce, Science, and Transportation of the Senate a report on the status of reports or briefings required under this chapter that have not been delivered to Congress.
-- **(b)** The report required under section (a) shall contain the following:
+- **(a)** In General.— Not later than 60 days after the date of enactment of this section, and not later than March 1 of each year thereafter, the Commandant shall submit to the Committee on Transportation and Infrastructure of the House of Representatives and the Committee on Commerce, Science, and Transportation of the Senate a report on the status of reports or briefings required under this chapter that have not been delivered to Congress.
+- **(b)** Contents.— The report required under section (a) shall contain the following:
   - **(1)** The status of each required report or briefing that has not been delivered to Congress, including the date the report or briefing is due, and if applicable, the number of days the Coast Guard has exceeded the required completion date.
   - **(2)** A detailed written plan and timeline for the next steps to be taken to complete such outstanding reports or briefings.
   - **(3)** The name, position, and agency of each Federal official responsible for writing, reviewing, editing, and approving the report, as well as the responsibility of such official in regard to the report, and how long that report has been under the responsibility with such Federal official after being received from the previous Federal official responsible.
   - **(4)** The name of the flag officer responsible for the completion of each report or briefing.
 
-In General
-
-Contents
-
 ## Source Credit
 
 *(Added [Pub. L. 119–60, div. G, title LXXI, § 7114(a)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1668](https://www.govinfo.gov/link/statute/139/1668).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of enactment of this section, referred to in subsec. (a), is the date of enactment of Pub. L. 119–60, which was approved Dec. 18, 2025.

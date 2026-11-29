@@ -3,9 +3,9 @@ title: "Section 724 - Consent of States to acquisition; existing rights-of-way, 
 usc_title: 16
 usc_section: "724"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 724"
-generated_at: "2026-11-23T21:25:51.738Z"
+generated_at: "2026-11-29T16:07:46.988Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *(June 7, 1924, ch. 346, § 4, [43 Stat. 650](https://www.govinfo.gov/link/statute/43/650); 1939 Reorg. Plan No. II, § 4(f), eff. July 1, 1939, 4 F.R. 2731, [53 Stat. 1433](https://www.govinfo.gov/link/statute/53/1433).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions Transfer of functions of Secretary of Agriculture to Secretary of the Interior by Reorg. Plan No. II of 1939, see Transfer of Functions note set out under section 723 of this title.

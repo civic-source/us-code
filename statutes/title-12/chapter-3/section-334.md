@@ -3,9 +3,9 @@ title: "Section 334 - Reports from affiliates; penalty for failure to furnish"
 usc_title: 12
 usc_section: "334"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 334"
-generated_at: "2026-11-23T21:25:36.784Z"
+generated_at: "2026-11-29T16:07:35.432Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Each bank admitted to membership under this subchapter shall obtain from each of
 ## Source Credit
 
 *(Dec. 23, 1913, ch. 6, § 9 (pars.), as added June 16, 1933, ch. 89, § 5(c), [48 Stat. 165](https://www.govinfo.gov/link/statute/48/165); amended Aug. 23, 1935, ch. 614, title II, § 203(a), [49 Stat. 704](https://www.govinfo.gov/link/statute/49/704); [Pub. L. 89–485, § 13(f)](https://www.govinfo.gov/link/plaw/89/public/485), July 1, 1966, [80 Stat. 243](https://www.govinfo.gov/link/statute/80/243).)*
+
+## Notes
+
+Editorial Notes
+References in Text This subchapter, referred to in text, was in the original “this section”, meaning section 9 of act Dec. 23, 1913, which is classified generally to this subchapter (§ 321 et seq.).
+Codification Section is comprised of the seventeenth to nineteenth pars. of act Dec. 23, 1913, as amended. These pars. constituted pars. fifteen to seventeen of section 9 in 1933 (48 Stat. 165), became pars. sixteen to eighteen in 1935 (49 Stat. 704), and became pars. seventeen to nineteen in 1950 (64 Stat. 458). For further details, see Codification notes set out under sections 321 and 329a of this title.
+Amendments 1966—Pub. L. 89–485 struck out last sentence of third par. stating that term “affiliate” shall include holding company affiliates as well as other affiliates for the purposes of such par. and preceding two pars.
+Statutory Notes and Related Subsidiaries
+Change of Name Section 203(a) of act Aug. 23, 1935, changed name of Federal Reserve Board to Board of Governors of the Federal Reserve System.

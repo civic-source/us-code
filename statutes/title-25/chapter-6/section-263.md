@@ -3,9 +3,9 @@ title: "Section 263 - Prohibition of trade by President"
 usc_title: 25
 usc_section: "263"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 263"
-generated_at: "2026-11-23T21:25:54.551Z"
+generated_at: "2026-11-29T16:07:50.102Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The President is authorized, whenever in his opinion the public interest may req
 ## Source Credit
 
 *(R.S. § 2132.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 2132 derived from act June 30, 1834, ch. 161, § 3, 4 Stat. 729.

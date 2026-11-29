@@ -3,9 +3,9 @@ title: "Section 11388 - Reports to Congress"
 usc_title: 42
 usc_section: "11388"
 chapter: 119
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 11388"
-generated_at: "2026-11-23T21:26:33.423Z"
+generated_at: "2026-11-29T16:08:23.775Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary shall submit a report to the Congress annually, summarizing the ac
 ## Source Credit
 
 *([Pub. L. 100–77, title IV, § 434](https://www.govinfo.gov/link/plaw/100/public/77), formerly § 428, as added [Pub. L. 102–550, title XIV, § 1403(a)](https://www.govinfo.gov/link/plaw/102/public/550), Oct. 28, 1992, [106 Stat. 4021](https://www.govinfo.gov/link/statute/106/4021); renumbered § 433, [Pub. L. 111–22, div. B, title III, § 1305(2)](https://www.govinfo.gov/link/plaw/111/public/22), May 20, 2009, [123 Stat. 1690](https://www.govinfo.gov/link/statute/123/1690); renumbered § 434, [Pub. L. 114–201, title IV, § 401(a)(1)](https://www.govinfo.gov/link/plaw/114/public/201), July 29, 2016, [130 Stat. 807](https://www.govinfo.gov/link/statute/130/807).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 11388, Pub. L. 100–77, title IV, § 428, July 22, 1987, 101 Stat. 504; Pub. L. 100–628, title IV, §§ 454, 455, Nov. 7, 1988, 102 Stat. 3236; Pub. L. 101–625, title VIII, § 833(a), Nov. 28, 1990, 104 Stat. 4362, authorized appropriations for the supportive housing demonstration program, prior to repeal by Pub. L. 102–550, title XIV, § 1403(a), Oct. 28, 1992, 106 Stat. 4013. A prior section 434 of Pub. L. 100–77 was classified to section 11394 of this title, prior to repeal by Pub. L. 111–22, div. B, title V, § 1501, May 20, 2009, 123 Stat. 1701. Another prior section 434 of Pub. L. 100–77 authorized appropriations for supplemental assistance for facilities to assist the homeless and was classified to section 11394 of this title, prior to repeal by Pub. L. 102–550, title XIV, § 1403(a), Oct. 28, 1992, 106 Stat. 4013.

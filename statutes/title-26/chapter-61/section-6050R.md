@@ -3,30 +3,44 @@ title: "Section 6050R - Returns relating to certain purchases of fish"
 usc_title: 26
 usc_section: "6050R"
 chapter: 61
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 6050R"
-generated_at: "2026-11-23T21:26:06.783Z"
+generated_at: "2026-11-29T16:08:02.352Z"
 status: "active"
 ---
 
 # § 6050R. Returns relating to certain purchases of fish
 
-- **(a)** Every person—
+- **(a)** Requirement of reporting Every person—
   - **(1)** who is engaged in the trade or business of purchasing fish for resale from any person engaged in the trade or business of catching fish; and
   - **(2)** who makes payments in cash in the course of such trade or business to such a person of $600 or more during any calendar year for the purchase of fish,
-- **(b)** A return is described in this subsection if such return—
+
+  shall make a return (at such times as the Secretary may prescribe) described in subsection (b) with respect to each person to whom such a payment was made during such calendar year.
+
+- **(b)** Return A return is described in this subsection if such return—
   - **(1)** is in such form as the Secretary may prescribe, and
   - **(2)** contains—
     - **(A)** the name, address, and TIN of each person to whom a payment described in subsection (a)(2) was made during the calendar year,
     - **(B)** the aggregate amount of such payments made to such person during such calendar year and the date and amount of each such payment, and
     - **(C)** such other information as the Secretary may require.
-- **(c)** Every person required to make a return under subsection (a) shall furnish to each person whose name is required to be set forth in such return a written statement showing—
+- **(c)** Statement to be furnished with respect to whom information is required Every person required to make a return under subsection (a) shall furnish to each person whose name is required to be set forth in such return a written statement showing—
   - **(1)** the name, address, and phone number of the information contact of the person required to make such a return, and
   - **(2)** the aggregate amount of payments to the person required to be shown on the return.
-- **(d)** For purposes of this section:
-  - **(1)** The term “cash” has the meaning given such term by section 6050I(d).
-  - **(2)** The term “fish” includes other forms of aquatic life.
+
+  The written statement required under the preceding sentence shall be furnished to the person on or before January 31 of the year following the calendar year for which the return under subsection (a) is required to be made.
+
+- **(d)** Definitions For purposes of this section:
+  - **(1)** Cash The term “cash” has the meaning given such term by section 6050I(d).
+  - **(2)** Fish The term “fish” includes other forms of aquatic life.
 
 ## Source Credit
 
 *(Added [Pub. L. 104–188, title I, § 1116(b)(1)](https://www.govinfo.gov/link/plaw/104/public/188), Aug. 20, 1996, [110 Stat. 1763](https://www.govinfo.gov/link/statute/110/1763); amended [Pub. L. 105–34, title XVI, § 1601(a)](https://www.govinfo.gov/link/plaw/105/public/34), Aug. 5, 1997, [111 Stat. 1086](https://www.govinfo.gov/link/statute/111/1086); [Pub. L. 105–206, title VI, § 6023(21)](https://www.govinfo.gov/link/plaw/105/public/206), July 22, 1998, [112 Stat. 826](https://www.govinfo.gov/link/statute/112/826).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1998—Subsec. (b)(2)(A). Pub. L. 105–206 substituted a comma for the semicolon at end. 1997—Pub. L. 105–34, § 1601(a)(2), provided that amendment made by section 1116(b)(1) of Pub. L. 104–188, shall be applied as if reference to chapter 68 were a reference to chapter 61. Section 1116(b)(1) of Pub. L. 104–188 directed amendment of subpart B of part III of subchapter A of chapter 68 by adding this section. Subsec. (c)(1). Pub. L. 105–34, § 1601(a)(1), substituted “name, address, and phone number of the information contact” for “name and address”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1997 Amendment Amendment by Pub. L. 105–34 effective as if included in the provisions of the Small Business Job Protection Act of 1996, Pub. L. 104–188, to which it relates, see section 1601(j) of Pub. L. 105–34, set out as a note under section 23 of this title.
+Effective Date Pub. L. 104–188, title I, § 1116(b)(3), Aug. 20, 1996, 110 Stat. 1764, provided that: “The amendments made by this subsection [enacting this section and amending section 6724 of this title] shall apply to payments made after December 31, 1997.”

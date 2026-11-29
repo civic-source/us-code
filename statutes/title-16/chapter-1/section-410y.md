@@ -3,9 +3,9 @@ title: "Section 410y - Definitions"
 usc_title: 16
 usc_section: "410y"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 410y"
-generated_at: "2026-11-23T21:25:51.437Z"
+generated_at: "2026-11-29T16:07:46.637Z"
 status: "active"
 ---
 
@@ -21,8 +21,13 @@ As used in this subchapter—
 - **(f)** “Person” means any individual, partnership, corporation, private nonprofit organization, or club.
 - **(g)** “Landowner” means any person, local government, or State owning, or on reasonable grounds professing to own, lands or interests in lands adjacent to or in the vicinity of the park.
 
-“That the canal and towpath of the Chesapeake and Ohio Canal National Historical Park are hereby dedicated to Justice William O. Douglas in grateful recognition of his long outstanding service as a prominent American conservationist and for his efforts to preserve and protect the canal and towpath from development.
-
 ## Source Credit
 
 *([Pub. L. 91–664, § 2](https://www.govinfo.gov/link/plaw/91/public/664), Jan. 8, 1971, [84 Stat. 1978](https://www.govinfo.gov/link/statute/84/1978).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title of 2024 Amendment Pub. L. 118–163, § 1, Dec. 23, 2024, 138 Stat. 2578, provided that: “This Act [amending section 410y–4 of this title] may be cited as the ‘Chesapeake and Ohio Canal National Historical Park Commission Extension Act’.”
+Short Title Pub. L. 91–664, § 1, Jan. 8, 1971, 84 Stat. 1978, provided: “That this Act [enacting this subchapter] shall be known as the ‘Chesapeake and Ohio Canal Development Act’.”
+Dedication to Justice William O. Douglas Pub. L. 95–11, Mar. 15, 1977, 91 Stat. 21, provided: “That the canal and towpath of the Chesapeake and Ohio Canal National Historical Park are hereby dedicated to Justice William O. Douglas in grateful recognition of his long outstanding service as a prominent American conservationist and for his efforts to preserve and protect the canal and towpath from development. “Sec. 2. In order to carry out the provisions of this Act, the Secretary of the Interior is authorized and directed to provide such identification by signs, including, but not limited to changes in existing signs, materials, maps, markers, interpretive programs or other means as will appropriately inform the public of the contributions of Justice William O. Douglas. “Sec. 3. The Secretary of the Interior is further authorized and directed to cause to be erected and maintained, within the exterior boundaries of the Chesapeake and Ohio Canal National Historical Park, an appropriate memorial to Justice William O. Douglas. Such memorial shall be of such design and be located at such place within the park as the Secretary shall determine. “Sec. 4. There are authorized to be appropriated such sums as may be necessary to carry out the provisions of this Act.”

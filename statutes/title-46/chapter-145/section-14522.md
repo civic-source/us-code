@@ -3,9 +3,9 @@ title: "Section 14522 - Measurement"
 usc_title: 46
 usc_section: "14522"
 chapter: 145
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 14522"
-generated_at: "2026-11-23T21:26:37.150Z"
+generated_at: "2026-11-29T16:08:27.044Z"
 status: "active"
 ---
 
@@ -21,3 +21,7 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 99–509, title V, § 5101(3)](https://www.govinfo.gov/link/plaw/99/public/509), Oct. 21, 1986, [100 Stat. 1925](https://www.govinfo.gov/link/statute/100/1925).)*
+
+## Notes
+
+Historical and Revision Notes Revised section 14522 Source: Section (U.S. Code) 46 App. U.S.C. 71. Section 14522(a) defines the term “length” as it is used in the simplified measurement system. Section 14522(b) requires the Secretary to assign gross and net tonnages under the simplified system, based on a vessel’s length, breadth, depth, other dimensions and appropriate coefficients, as the Secretary deems appropriate. Section 14522(c) provides that the gross tonnages as measured under this section shall reflect the relative internal volumes of vessels. It provides further that the net tonnages measured under this section shall be in approximately the same ratio to corresponding gross tonnages as are the net and gross tonnages of comparable vessels measured under the standard regulatory measurement system.

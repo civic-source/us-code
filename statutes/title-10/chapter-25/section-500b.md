@@ -3,19 +3,19 @@ title: "Section 500b - Annual report on electromagnetic spectrum operations stra
 usc_title: 10
 usc_section: "500b"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 500b"
-generated_at: "2026-11-23T21:25:32.276Z"
+generated_at: "2026-11-29T16:07:30.355Z"
 status: "active"
 ---
 
 # § 500b. Annual report on electromagnetic spectrum operations strategy of the Department of Defense
 
-- **(a)** At the same time as the President submits to Congress the budget of the President under section 1105(a) of title 31 for each of fiscal years 2025 through 2029, the Secretary of Defense, in coordination with the Chief Information Officer of the Department of Defense, the Chairman of the Joint Chiefs of Staff, and the Secretary of each of the military departments, shall submit to the congressional defense committees an annual report on the Electromagnetic Spectrum Superiority Strategy of the Department of Defense.
-- **(b)** Each report required under subsection (a) shall include each of the following:
+- **(a)** In General.— At the same time as the President submits to Congress the budget of the President under section 1105(a) of title 31 for each of fiscal years 2025 through 2029, the Secretary of Defense, in coordination with the Chief Information Officer of the Department of Defense, the Chairman of the Joint Chiefs of Staff, and the Secretary of each of the military departments, shall submit to the congressional defense committees an annual report on the Electromagnetic Spectrum Superiority Strategy of the Department of Defense.
+- **(b)** Contents of Report.— Each report required under subsection (a) shall include each of the following:
   - **(1)** A description and overview of—
     - **(A)** the electromagnetic spectrum strategy of the Department of Defense;
-    - **(B)** how such strategy supports the national defense strategy under section 113(g) of this title ; and
+    - **(B)** how such strategy supports the national defense strategy under section 113(g) of this title; and
     - **(C)** the organizational structure assigned to oversee the development of the Department’s electromagnetic spectrum strategy, requirements, capabilities, programs, and projects.
   - **(2)** A list of all the electromagnetic spectrum operations acquisition programs and research and development projects of the Department of Defense and a description of how each program or project supports the Department’s electromagnetic spectrum strategy.
   - **(3)** For each unclassified program or project on the list required by paragraph (2)—
@@ -29,10 +29,11 @@ status: "active"
     - **(H)** the capability gap that the program or project is being developed or procured to fulfill.
   - **(4)** A classified annex that contains the items described in subparagraphs (A) through (H) of paragraph (3) for each classified program or project on the list required by paragraph (2).
 
-In General
-
-Contents of Report
-
 ## Source Credit
 
 *(Added [Pub. L. 118–31, div. A, title XVI, § 1682(a)](https://www.govinfo.gov/link/plaw/118/public/31), Dec. 22, 2023, [137 Stat. 614](https://www.govinfo.gov/link/statute/137/614), § 502; renumbered § 500b, [Pub. L. 118–159, div. A, title XVII, § 1701(a)(10)](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 2203](https://www.govinfo.gov/link/statute/138/2203).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2024—Pub. L. 118–159 renumbered section 502 of this title, relating to annual reports on the electromagnetic spectrum operations strategy of the Department of Defense, as this section.

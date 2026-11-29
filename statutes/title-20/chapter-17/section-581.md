@@ -3,11 +3,16 @@ title: "Section 581 - Omitted"
 usc_title: 20
 usc_section: "581"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 581"
-generated_at: "2026-11-23T21:25:46.962Z"
+generated_at: "2026-11-29T16:07:44.196Z"
 status: "omitted"
 ---
 
 # § 581. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification The programs provided for in this chapter have not been funded for a number of years. See Codification notes set out under section 421, 441, 451, 461, 481, 541, and 591 of this title. Section, Pub. L. 85–864, title X, § 1001, Sept. 2, 1958, 72 Stat. 1602; Pub. L. 87–835, § 3, Oct. 16, 1962, 76 Stat. 1070; Pub. L. 90–575, title I, § 176, Oct. 16, 1968, 82 Stat. 1035; Pub. L. 91–230, title IV, § 401(c)(4), Apr. 13, 1970, 84 Stat. 173; Pub. L. 96–88, title III, § 301, title V, § 507, Oct. 17, 1979, 93 Stat. 677, 692, contained the general administrative provisions for the National Defense Education Act of 1958 [this chapter] including provisions as to reports to Congress, development of policies and procedures, consultation with agencies, agency functions and authority under other laws, restriction on loans, fellowships and stipends, oath or affirmation, statement of conviction, registration of Communist organization, criminal penalties, and authority to refuse or revoke fellowship awards.

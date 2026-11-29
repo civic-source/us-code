@@ -3,15 +3,15 @@ title: "Section 3739 - Sense of the Congress relating to HIV/AIDS crisis in sub-
 usc_title: 19
 usc_section: "3739"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 3739"
-generated_at: "2026-11-23T21:25:42.851Z"
+generated_at: "2026-11-29T16:07:42.623Z"
 status: "active"
 ---
 
 # § 3739. Sense of the Congress relating to HIV/AIDS crisis in sub-Saharan Africa
 
-- **(a)** The Congress finds the following:
+- **(a)** Findings The Congress finds the following:
   - **(1)** Sustained economic development in sub-Saharan Africa depends in large measure upon successful trade with and foreign assistance to the countries of sub-Saharan Africa.
   - **(2)** The HIV/AIDS crisis has reached epidemic proportions in sub-Saharan Africa, where more than 21,000,000 men, women, and children are infected with HIV.
   - **(3)** Eighty-three percent of the estimated 11,700,000 deaths from HIV/AIDS worldwide have been in sub-Saharan Africa.
@@ -21,7 +21,7 @@ status: "active"
     - **(B)** Studies show that HIV/AIDS in sub-Saharan Africa most severely affects individuals between the ages of 15 and 49—the age group that provides the most support for the economies of sub-Saharan African countries.
   - **(6)** Clear evidence demonstrates that HIV/AIDS is destructive to the economies of sub-Saharan African countries.
   - **(7)** Sustained economic development is critical to creating the public and private sector resources in sub-Saharan Africa necessary to fight the HIV/AIDS epidemic.
-- **(b)** It is the sense of the Congress that—
+- **(b)** Sense of the Congress It is the sense of the Congress that—
   - **(1)** addressing the HIV/AIDS crisis in sub-Saharan Africa should be a central component of United States foreign policy with respect to sub-Saharan Africa;
   - **(2)** significant progress needs to be made in preventing and treating HIV/AIDS in sub-Saharan Africa in order to sustain a mutually beneficial trade relationship between the United States and sub-Saharan African countries; and
   - **(3)** the HIV/AIDS crisis in sub-Saharan Africa is a global threat that merits further attention through greatly expanded public, private, and joint public-private efforts, and through appropriate United States legislation.

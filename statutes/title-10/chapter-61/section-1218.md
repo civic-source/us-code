@@ -3,9 +3,9 @@ title: "Section 1218 - Discharge or release from active duty: claims for compens
 usc_title: 10
 usc_section: "1218"
 chapter: 61
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1218"
-generated_at: "2026-11-23T21:25:32.454Z"
+generated_at: "2026-11-29T16:07:30.759Z"
 status: "active"
 ---
 
@@ -24,10 +24,17 @@ status: "active"
     - **(A)** A member described in paragraph (1) may request termination of active duty under such paragraph at any time during the demobilization or disability evaluation process of such member.
     - **(B)** Upon a request under subparagraph (A), a member described in paragraph (1) shall only be released from active duty after the member receives counseling about the consequences of termination of active duty.
     - **(C)** Each release from active duty under subparagraph (B) shall be thoroughly documented.
-  - **(3)** The requirements in paragraph (1) shall expire on October 28, 2014 .
-
-Act
+  - **(3)** The requirements in paragraph (1) shall expire on October 28, 2014.
 
 ## Source Credit
 
 *(Added [Pub. L. 85–56, title XXII, § 2201(31)(A)](https://www.govinfo.gov/link/plaw/85/public/56), June 17, 1957, [71 Stat. 160](https://www.govinfo.gov/link/statute/71/160); amended [Pub. L. 87–651, title I, § 107(c)](https://www.govinfo.gov/link/plaw/87/public/651), Sept. 7, 1962, [76 Stat. 508](https://www.govinfo.gov/link/statute/76/508); [Pub. L. 101–189, div. A, title XVI, § 1621(a)(1)](https://www.govinfo.gov/link/plaw/101/public/189), (4), Nov. 29, 1989, [103 Stat. 1602](https://www.govinfo.gov/link/statute/103/1602), 1603; [Pub. L. 111–84, div. A, title V, § 511](https://www.govinfo.gov/link/plaw/111/public/84), Oct. 28, 2009, [123 Stat. 2280](https://www.govinfo.gov/link/statute/123/2280); [Pub. L. 113–291, div. A, title X, § 1071(e)(1)](https://www.govinfo.gov/link/plaw/113/public/291), Dec. 19, 2014, [128 Stat. 3509](https://www.govinfo.gov/link/statute/128/3509); [Pub. L. 114–328, div. A, title VI, § 618(c)](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2160](https://www.govinfo.gov/link/statute/130/2160).)*
+
+## Notes
+
+Historical and Revision Notes
+1962 Act Sections 1218 and 1219 are restated, without substantive change, to conform to the style adopted for title 10.
+Editorial Notes
+Amendments 2016—Subsec. (d)(1). Pub. L. 114–328 inserted “or 351” after “section 310” in introductory provisions. 2014—Subsec. (d)(3). Pub. L. 113–291 substituted “on October 28, 2014” for “on the date that is five years after the date of the enactment of the National Defense Authorization Act for Fiscal Year 2010”. 2009—Subsec. (d). Pub. L. 111–84 added subsec. (d). 1989—Subsec. (a)(1). Pub. L. 101–189, § 1621(a)(1), substituted “Department of Veterans Affairs” for “Veterans’ Administration”. Subsec. (c). Pub. L. 101–189, § 1621(a)(4), substituted “facility of the Department of Veterans Affairs” for “Veterans’ Administration facility”. 1962—Pub. L. 87–651 amended section generally, and among other changes, substituted “Discharge or release from active duty: claims for compensation, pension, or hospitalization” for “Explanation of rights before discharge” in section catchline, and struck out provisions which prohibited a person from being discharged or released from active duty until his certificate of discharge or release from active duty and his final pay (or a substantial portion of his final pay) are ready for delivery to him or to his next of kin or legal representative.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1958, see section 2301 of Pub. L. 85–56, 71 Stat. 172.

@@ -3,9 +3,9 @@ title: "Section 132 - Mode of distribution of goods"
 usc_title: 25
 usc_section: "132"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 132"
-generated_at: "2026-11-23T21:25:54.537Z"
+generated_at: "2026-11-29T16:07:50.091Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Whenever goods and merchandise are delivered to the chiefs of a tribe, for the t
 ## Source Credit
 
 *(R.S. § 2090.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 2090 derived from act Apr. 10, 1869, ch. 16, § 2, 16 Stat. 39.
+Statutory Notes and Related Subsidiaries
+Indian Agents The services of Indian agents have been dispensed with. See note set out under section 64 of this title.

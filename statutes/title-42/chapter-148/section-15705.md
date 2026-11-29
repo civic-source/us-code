@@ -3,17 +3,22 @@ title: "Section 15705 - Savings clause"
 usc_title: 42
 usc_section: "15705"
 chapter: 148
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 15705"
-generated_at: "2026-11-23T21:26:33.673Z"
+generated_at: "2026-11-29T16:08:23.951Z"
 status: "active"
 ---
 
 # § 15705. Savings clause
 
-Nothing in this chapter supersedes any provision of the National Manufactured Housing Construction and Safety Standards Act of 1974 [ 42 U.S.C. 5401 et seq.]. No design, construction method, practice, technology, material, mitigation methodology, or hazard reduction measure of any kind developed under this chapter shall be required for a home certified under section 616 of the National Manufactured Housing Construction and Safety Standards Act of 1974 ( 42 U.S.C. 5415 ), pursuant to standards issued under such Act, without being subject to the consensus development process and rulemaking procedures of that Act.
+Nothing in this chapter supersedes any provision of the National Manufactured Housing Construction and Safety Standards Act of 1974 [42 U.S.C. 5401 et seq.]. No design, construction method, practice, technology, material, mitigation methodology, or hazard reduction measure of any kind developed under this chapter shall be required for a home certified under section 616 of the National Manufactured Housing Construction and Safety Standards Act of 1974 (42 U.S.C. 5415), pursuant to standards issued under such Act, without being subject to the consensus development process and rulemaking procedures of that Act.
 
 
 ## Source Credit
 
 *([Pub. L. 108–360, title II, § 206](https://www.govinfo.gov/link/plaw/108/public/360), Oct. 25, 2004, [118 Stat. 1679](https://www.govinfo.gov/link/statute/118/1679).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this title”, meaning title II of Pub. L. 108–360, Oct. 25, 2004, 118 Stat. 1675, which is classified principally to this chapter. For complete classification of title II to the Code, see Short Title note set out under section 15701 of this title and Tables. The National Manufactured Housing Construction and Safety Standards Act of 1974, referred to in text, is title VI of Pub. L. 93–383, Aug. 22, 1974, 88 Stat. 700, which is classified generally to chapter 70 (§ 5401 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 5401 of this title and Tables.

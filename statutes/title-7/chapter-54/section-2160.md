@@ -3,28 +3,33 @@ title: "Section 2160 - Prohibition on slaughter of dogs and cats for human consu
 usc_title: 7
 usc_section: "2160"
 chapter: 54
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2160"
-generated_at: "2026-11-23T21:25:28.279Z"
+generated_at: "2026-11-29T16:07:26.397Z"
 status: "active"
 ---
 
 # § 2160. Prohibition on slaughter of dogs and cats for human consumption
 
-- **(a)** Except as provided in subsection (c), no person may—
+- **(a)** In general Except as provided in subsection (c), no person may—
   - **(1)** knowingly slaughter a dog or cat for human consumption; or
   - **(2)** knowingly ship, transport, move, deliver, receive, possess, purchase, sell, or donate—
     - **(A)** a dog or cat to be slaughtered for human consumption; or
     - **(B)** a dog or cat part for human consumption.
-- **(b)** Subsection (a) shall apply only with respect to conduct—
+- **(b)** Scope Subsection (a) shall apply only with respect to conduct—
   - **(1)** in or affecting interstate commerce or foreign commerce; or
   - **(2)** within the special maritime and territorial jurisdiction of the United States.
-- **(c)** The prohibition in subsection (a) shall not apply to an Indian (as defined in section 5304 of title 25 ) carrying out any activity described in subsection (a) for the purpose of a religious ceremony.
-- **(d)** Any person who violates subsection (a) shall be subject to a fine in an amount not greater than $5,000 for each violation.
-- **(e)** Nothing in this section—
+- **(c)** Exception for Indian tribes The prohibition in subsection (a) shall not apply to an Indian (as defined in section 5304 of title 25) carrying out any activity described in subsection (a) for the purpose of a religious ceremony.
+- **(d)** Penalty Any person who violates subsection (a) shall be subject to a fine in an amount not greater than $5,000 for each violation.
+- **(e)** Effect on State law Nothing in this section—
   - **(1)** limits any State or local law or regulation protecting the welfare of animals; or
   - **(2)** prevents a State or unit of local government from adopting and enforcing an animal welfare law or regulation that is more stringent than this section.
 
 ## Source Credit
 
 *([Pub. L. 115–334, title XII, § 12515](https://www.govinfo.gov/link/plaw/115/public/334), Dec. 20, 2018, [132 Stat. 5000](https://www.govinfo.gov/link/statute/132/5000).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Agriculture Improvement Act of 2018, and not as part of the Animal Welfare Act which comprises this chapter.

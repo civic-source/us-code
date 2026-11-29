@@ -3,15 +3,15 @@ title: "Section 308 - United States Customs Service"
 usc_title: 31
 usc_section: "308"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 308"
-generated_at: "2026-11-23T21:26:10.516Z"
+generated_at: "2026-11-29T16:08:04.845Z"
 status: "active"
 ---
 
 # § 308. United States Customs Service
 
-The United States Customs Service, established under section 1 of the Act of March 3, 1927 ( 19 U.S.C. 2071 ), is a service in the Department of the Treasury.
+The United States Customs Service, established under section 1 of the Act of March 3, 1927 (19 U.S.C. 2071), is a service in the Department of the Treasury.
 
 
 | Historical and Revision Notes | Col 2 | Col 3 |
@@ -26,3 +26,11 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 880](https://www.govinfo.gov/link/statute/96/880).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 308 (no source). The section is included to provide in subchapter I of chapter 3 of the revised title a complete list of the organizational units established by law that are in the Department of the Treasury or are subject to the direction and supervision of the Secretary of the Treasury.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of functions, personnel, assets, and liabilities of the United States Customs Service of the Department of the Treasury, including functions of the Secretary of the Treasury relating thereto, to the Secretary of Homeland Security, and for treatment of related references, see sections 203(1), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6. For establishment of U.S. Customs and Border Protection in the Department of Homeland Security, treated as if included in Pub. L. 107–296 as of Nov. 25, 2002, see section 211 of Title 6, as amended generally by Pub. L. 114–125, and section 802(b) of Pub. L. 114–125, set out as a note under section 211 of Title 6.
+Executive Documents
+Change of Name Bureau of Customs redesignated United States Customs Service by Treasury Department Order 165–23, Apr. 4, 1973, eff. Aug. 1, 1973, 38 F.R. 13037.

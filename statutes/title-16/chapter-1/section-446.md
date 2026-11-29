@@ -3,9 +3,9 @@ title: "Section 446 - Sites for tablets at Antietam; care and supervision"
 usc_title: 16
 usc_section: "446"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 446"
-generated_at: "2026-11-23T21:25:51.530Z"
+generated_at: "2026-11-29T16:07:46.734Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ All lands acquired by the United States, whether by purchase, gift, or otherwise
 ## Source Credit
 
 *(Aug. 30, 1890, ch. 837, § 1, [26 Stat. 401](https://www.govinfo.gov/link/statute/26/401); Ex. Ord. No. 6166, § 2, June 10, 1933; Ex. Ord. No. 6228, § 1, July 28, 1933.)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions Administrative functions of certain national military parks transferred to Department of the Interior by Ex. Ord. Nos. 6166 and 6228, set out in notes under section 901 of Title 5, Government Organization and Employees. National Park Service substituted for Office of National Parks, Buildings, and Reservations referred to in Ex. Ord. No. 6166, by act Mar. 2, 1934, ch. 38, § 1, 48 Stat. 389.

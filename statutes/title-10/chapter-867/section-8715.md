@@ -3,9 +3,9 @@ title: "Section 8715 - Naval Observatory: administration"
 usc_title: 10
 usc_section: "8715"
 chapter: 867
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8715"
-generated_at: "2026-11-23T21:25:32.944Z"
+generated_at: "2026-11-29T16:07:31.710Z"
 status: "active"
 ---
 
@@ -17,9 +17,9 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 7395 | 5 U.S.C. 133y–16 (note). | Reorganization Plan No. 3 of 1946, Part III, § 301, 60 Stat. 1099 . |
-|  | 5 U.S.C. 461 . | Mar. 3, 1901, ch. 852 , 31 Stat. 1122 (2d par., last sentence). |
-|  | 5 U.S.C. 463 . | R.S. 436; June 29, 1949, ch. 278 , 63 Stat. 300 (2d par.). |
+| 7395 | 5 U.S.C. 133y–16 (note). | Reorganization Plan No. 3 of 1946, Part III, § 301, 60 Stat. 1099. |
+|  | 5 U.S.C. 461. | Mar. 3, 1901, ch. 852, 31 Stat. 1122 (2d par., last sentence). |
+|  | 5 U.S.C. 463. | R.S. 436; June 29, 1949, ch. 278, 63 Stat. 300 (2d par.). |
 
 
 Historical and Revision Notes
@@ -45,3 +45,11 @@ June 29, 1949, ch. 278
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 457, § 7395; renumbered § 8715, [Pub. L. 115–232, div. A, title VIII, § 807(d)(4)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1836](https://www.govinfo.gov/link/statute/132/1836).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 7395 5 U.S.C. 133y–16 (note). Reorganization Plan No. 3 of 1946, Part III, § 301, 60 Stat. 1099. 5 U.S.C. 461. Mar. 3, 1901, ch. 852, 31 Stat. 1122 (2d par., last sentence). 5 U.S.C. 463. R.S. 436; June 29, 1949, ch. 278, 63 Stat. 300 (2d par.). In subsection (a) the words “together with their respective functions, are hereby transferred from the Bureau of Naval Personnel, Department of the Navy” are omitted as executed. The words “attached to” are substituted for the words “and shall be administered, subject to the direction and control of the Secretary of the Navy, under the Chief of Naval Operations” for brevity. All orders issued by the Chief of Naval Operations in performing the duties assigned to him are issued under the authority of the Secretary of the Navy. In subsection (b) the words “until further legislation by Congress” are omitted as surplusage. In subsection (c) the word “detail” is substituted for the word “place”. The words “in charge” are omitted as surplusage. The word “duty” is substituted for the word “service” for clarity.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 7395 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

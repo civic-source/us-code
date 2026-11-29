@@ -3,9 +3,9 @@ title: "Section 3749 - Revolving fund"
 usc_title: 38
 usc_section: "3749"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 3749"
-generated_at: "2026-11-23T21:26:16.783Z"
+generated_at: "2026-11-29T16:08:10.985Z"
 status: "active"
 ---
 
@@ -22,3 +22,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 97–72, title III, § 302(a)](https://www.govinfo.gov/link/plaw/97/public/72), Nov. 3, 1981, [95 Stat. 1058](https://www.govinfo.gov/link/statute/95/1058), § 1849; amended [Pub. L. 99–576, title VII, § 702(11)](https://www.govinfo.gov/link/plaw/99/public/576), Oct. 28, 1986, [100 Stat. 3302](https://www.govinfo.gov/link/statute/100/3302); [Pub. L. 101–237, title III, § 313(b)(1)](https://www.govinfo.gov/link/plaw/101/public/237), Dec. 18, 1989, [103 Stat. 2077](https://www.govinfo.gov/link/statute/103/2077); renumbered § 3749 and amended [Pub. L. 102–83](https://www.govinfo.gov/link/plaw/102/public/83), §§ 4(a)(2)(B)(v), 5(a), Aug. 6, 1991, [105 Stat. 403](https://www.govinfo.gov/link/statute/105/403), 406.)*
+
+## Notes
+
+Editorial Notes
+Amendments 1991—Pub. L. 102–83, § 5(a), renumbered section 1849 of this title as this section. Subsec. (a). Pub. L. 102–83, § 4(a)(2)(B)(v), substituted “Department of Veterans Affairs” for “Veterans’ Administration”. 1989—Subsecs. (b) to (e). Pub. L. 101–237 substituted “Secretary” and “Secretary’s” for “Administrator” and “Administrator’s”, respectively, wherever appearing. 1986—Subsec. (c)(1). Pub. L. 99–576 substituted “There” for “Effective for fiscal year 1982 and fiscal years thereafter, there”.

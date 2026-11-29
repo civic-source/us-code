@@ -3,9 +3,9 @@ title: "Section 12461 - Findings"
 usc_title: 34
 usc_section: "12461"
 chapter: 121
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 12461"
-generated_at: "2026-11-23T21:26:09.746Z"
+generated_at: "2026-11-29T16:08:05.696Z"
 status: "active"
 ---
 
@@ -13,15 +13,20 @@ status: "active"
 
 Congress finds that—
 
-  - **(1)** the former United States Advisory Board on Child Abuse suggests that domestic violence may be the single major precursor to child abuse and neglect fatalities in this country;
-  - **(2)** studies suggest that as many as 10,000,000 children witness domestic violence every year;
-  - **(3)** studies suggest that among children and teenagers, recent exposure to violence in the home was a significant factor in predicting a child’s violent behavior;
-  - **(4)** a study by the Nurse-Family Partnership found that children whose parents did not participate in home visitation programs that provided coaching in parenting skills, advice and support, were almost 5 times more likely to be abused in their first 2 years of life;
-  - **(5)** a child’s exposure to domestic violence seems to pose the greatest independent risk for being the victim of any act of partner violence as an adult;
-  - **(6)** children exposed to domestic violence are more likely to believe that using violence is an effective means of getting one’s needs met and managing conflict in close relationships;
-  - **(7)** children exposed to abusive parenting, harsh or erratic discipline, or domestic violence are at increased risk for juvenile crime; and
-  - **(8)** in a national survey of more than 6,000 American families, 50 percent of men who frequently assaulted their wives also frequently abused their children.
+- **(1)** the former United States Advisory Board on Child Abuse suggests that domestic violence may be the single major precursor to child abuse and neglect fatalities in this country;
+- **(2)** studies suggest that as many as 10,000,000 children witness domestic violence every year;
+- **(3)** studies suggest that among children and teenagers, recent exposure to violence in the home was a significant factor in predicting a child’s violent behavior;
+- **(4)** a study by the Nurse-Family Partnership found that children whose parents did not participate in home visitation programs that provided coaching in parenting skills, advice and support, were almost 5 times more likely to be abused in their first 2 years of life;
+- **(5)** a child’s exposure to domestic violence seems to pose the greatest independent risk for being the victim of any act of partner violence as an adult;
+- **(6)** children exposed to domestic violence are more likely to believe that using violence is an effective means of getting one’s needs met and managing conflict in close relationships;
+- **(7)** children exposed to abusive parenting, harsh or erratic discipline, or domestic violence are at increased risk for juvenile crime; and
+- **(8)** in a national survey of more than 6,000 American families, 50 percent of men who frequently assaulted their wives also frequently abused their children.
 
 ## Source Credit
 
 *([Pub. L. 103–322, title IV, § 41301](https://www.govinfo.gov/link/plaw/103/public/322), as added [Pub. L. 109–162, title IV, § 401](https://www.govinfo.gov/link/plaw/109/public/162), Jan. 5, 2006, [119 Stat. 3017](https://www.govinfo.gov/link/statute/119/3017).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 14043d of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

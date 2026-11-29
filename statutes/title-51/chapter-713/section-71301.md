@@ -3,9 +3,9 @@ title: "Section 71301 - Common docking system standard to enable rescue"
 usc_title: 51
 usc_section: "71301"
 chapter: 713
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "51 U.S.C. § 71301"
-generated_at: "2026-11-23T21:26:42.569Z"
+generated_at: "2026-11-29T16:08:33.395Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ In order to maximize the ability to rescue astronauts whose space vehicles have 
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 71301 | 42 U.S.C. 17734 . | Pub. L. 110–422, title IV, § 407 , Oct. 15, 2008 , 122 Stat. 4790 . |
+| 71301 | 42 U.S.C. 17734. | Pub. L. 110–422, title IV, § 407, Oct. 15, 2008, 122 Stat. 4790. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,7 @@ Oct. 15, 2008
 ## Source Credit
 
 *([Pub. L. 111–314, § 3](https://www.govinfo.gov/link/plaw/111/public/314), Dec. 18, 2010, [124 Stat. 3439](https://www.govinfo.gov/link/statute/124/3439).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 71301 42 U.S.C. 17734. Pub. L. 110–422, title IV, § 407, Oct. 15, 2008, 122 Stat. 4790.

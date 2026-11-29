@@ -1,13 +1,20 @@
 ---
-title: "Section 2032 - Repealed. Pub. L. 99–646, § 87(c)(1) , Nov. 10, 1986 , 100 Stat. 3623 ; Pub. L. 99–654, § 3(a)(1) , Nov. 14, 1986 , 100 Stat. 3663 ]"
+title: "Section 2032 - Repealed. Pub. L. 99–646, § 87(c)(1), Nov. 10, 1986, 100 Stat. 3623; Pub. L. 99–654, § 3(a)(1), Nov. 14, 1986, 100 Stat. 3663]"
 usc_title: 18
 usc_section: "2032"
 chapter: 99
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 2032"
-generated_at: "2026-11-23T21:25:44.112Z"
+generated_at: "2026-11-29T16:07:41.229Z"
 status: "repealed"
 ---
 
-# [§§ 2031, 2032. Repealed. Pub. L. 99–646, § 87(c)(1) , Nov. 10, 1986 , 100 Stat. 3623 ; Pub. L. 99–654, § 3(a)(1) , Nov. 14, 1986 , 100 Stat. 3663 ]
+# [§§ 2031, 2032. Repealed. Pub. L. 99–646, § 87(c)(1), Nov. 10, 1986, 100 Stat. 3623; Pub. L. 99–654, § 3(a)(1), Nov. 14, 1986, 100 Stat. 3663]
 
+
+## Notes
+
+Section 2031, act June 25, 1948, ch. 645, 62 Stat. 795, prescribed penalties for commission of rape within special maritime and territorial jurisdiction.
+Section 2032, act June 25, 1948, ch. 645, 62 Stat. 795, prescribed penalties for carnal knowledge of female under 16 within special maritime and territorial jurisdiction.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal by Pub. L. 99–646 and Pub. L. 99–654 effective, respectively, 30 days after Nov. 10, 1986, and 30 days after Nov. 14, 1986, see section 87 of Pub. L. 99–646 and section 4 of Pub. L. 99–654, set out as an Effective Date note under section 2241 of this title.

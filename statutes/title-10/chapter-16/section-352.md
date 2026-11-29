@@ -3,17 +3,17 @@ title: "Section 352 - Naval Small Craft Instruction and Technical Training Schoo
 usc_title: 10
 usc_section: "352"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 352"
-generated_at: "2026-11-23T21:25:32.257Z"
+generated_at: "2026-11-29T16:07:30.315Z"
 status: "active"
 ---
 
 # § 352. Naval Small Craft Instruction and Technical Training School
 
-- **(a)** The Secretary of Defense shall operate an education and training facility known as the “Naval Small Craft Instruction and Technical Training School” (in this section referred to as the “School”).
-- **(b)** The Secretary of Defense shall designate the Secretary of a military department as the Department of Defense executive agent for carrying out the responsibilities of the Secretary of Defense under this section.
-- **(c)** The purpose of the School shall be to provide to the military and other security forces of one or more friendly foreign countries education and training under any other provision of law related to naval small craft instruction and training and to increase professionalism, readiness, and respect for human rights through formal courses of instruction or mobile training teams for—
+- **(a)** In General.— The Secretary of Defense shall operate an education and training facility known as the “Naval Small Craft Instruction and Technical Training School” (in this section referred to as the “School”).
+- **(b)** Designation of Executive Agent.— The Secretary of Defense shall designate the Secretary of a military department as the Department of Defense executive agent for carrying out the responsibilities of the Secretary of Defense under this section.
+- **(c)** Purpose.— The purpose of the School shall be to provide to the military and other security forces of one or more friendly foreign countries education and training under any other provision of law related to naval small craft instruction and training and to increase professionalism, readiness, and respect for human rights through formal courses of instruction or mobile training teams for—
   - **(1)** the operation, employment, maintenance, and logistics of specialized equipment;
   - **(2)** participation in—
     - **(A)** joint exercises; or
@@ -21,8 +21,8 @@ status: "active"
   - **(3)** improved interoperability between—
     - **(A)** the armed forces; and
     - **(B)** the military and other security forces of the one or more friendly foreign countries.
-- **(d)** The Secretary of Defense may not provide education or training at the School to any personnel of a country that is prohibited from receiving such education or training under any other provision of law.
-- **(e)**
+- **(d)** Limitation on Personnel Eligible To Receive Education and Training.— The Secretary of Defense may not provide education or training at the School to any personnel of a country that is prohibited from receiving such education or training under any other provision of law.
+- **(e)** Costs.—
   - **(1)** The fixed costs of the School may be paid from amounts made available for the Navy as follows:
     - **(A)** The costs of operating and maintaining the School may be paid from amounts made available to the Navy for operation and maintenance.
     - **(B)** The costs of the equipment requirements of the School may be paid from amounts made available to the Navy for procurement.
@@ -31,24 +31,16 @@ status: "active"
     - **(A)** The costs of providing food services to personnel, visitors, and international students at the School.
     - **(B)** The costs of operating, maintaining, and sustaining a dining facility or contracted food services at the School.
   - **(3)** Tuition fees charged for personnel who attend the School may not include any amount for the fixed costs of operating and maintaining the School.
-- **(f)** Not later than March 15 each year, the Secretary of Defense, with the concurrence of the Secretary of State, shall submit to the appropriate congressional committees a detailed report on the activities and operating costs of the School during the preceding fiscal year.
-
-In General
-
-Designation of Executive Agent
-
-Purpose
-
-Limitation on Personnel Eligible To Receive Education and Training
-
-Costs
-
-Annual Report
-
-In general
-
-Purposes
+- **(f)** Annual Report.— Not later than March 15 each year, the Secretary of Defense, with the concurrence of the Secretary of State, shall submit to the appropriate congressional committees a detailed report on the activities and operating costs of the School during the preceding fiscal year.
 
 ## Source Credit
 
 *(Added [Pub. L. 115–232, div. A, title XII, § 1208(a)(1)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 2021](https://www.govinfo.gov/link/statute/132/2021); amended [Pub. L. 118–159, div. A, title XII, § 1202(a)](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 2093](https://www.govinfo.gov/link/statute/138/2093); [Pub. L. 119–60, div. A, title XII, § 1205](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1081](https://www.govinfo.gov/link/statute/139/1081).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2025—Subsec. (a). Pub. L. 119–60, § 1205(1), substituted “shall” for “may”. Subsec. (e)(3). Pub. L. 119–60, § 1205(2), added par. (3). 2024—Subsec. (e). Pub. L. 118–159 amended subsec. (e) generally. Prior to amendment, text read as follows: “The fixed costs of operation and maintenance of the School in a fiscal year may be paid from amounts made available for such fiscal year for operation and maintenance of the Department of Defense.”
+Statutory Notes and Related Subsidiaries
+Updates Required Pub. L. 118–159, div. A, title XII, § 1202(b), Dec. 23, 2024, 138 Stat. 2093, provided that: “Not later than 90 days after the date of the enactment of this Act [Dec. 23, 2024], the Secretary of Defense shall update the Security Assistance Management Manual (DSCA 5105.38–M) and volume 15 of the Department of Defense Financial Management Regulation (DoD 7000.14–R) in accordance with the amendment made by this section [amending this section].”
+Limitation on Use of Funds Pub. L. 115–232, div. A, title XII, § 1208(c), Aug. 13, 2018, 132 Stat. 2022, provided that: “(1) In general.— Nothing in section 352 of title 10, United States Code (as so added), may be construed as authorizing the use of funds appropriated for the Department of Defense for any purpose described in paragraph (2) unless specifically authorized by an Act of Congress other than that section or this Act [see Tables for classification]. “(2) Purposes.— The purposes described in this paragraph are the following: “(A) The operation of a facility other than the Naval Small Craft Instruction and Technical Training School that is in operation as of the date of the enactment of this Act [Aug. 13, 2018] for the provision of education and training authorized to be provided by the School. “(B) The construction or expansion of any facility of the School.”

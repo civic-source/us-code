@@ -3,9 +3,9 @@ title: "Section 5343 - Use of Government property by States and Territories"
 usc_title: 25
 usc_section: "5343"
 chapter: 46
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 5343"
-generated_at: "2026-11-23T21:25:54.726Z"
+generated_at: "2026-11-29T16:07:50.357Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Secretary of the Interior, in making any contract authorized by sections 534
 ## Source Credit
 
 *(Apr. 16, 1934, ch. 147, § 2, [48 Stat. 596](https://www.govinfo.gov/link/statute/48/596); June 4, 1936, ch. 490, § 2, [49 Stat. 1459](https://www.govinfo.gov/link/statute/49/1459).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 453 of this title prior to editorial reclassification and renumbering as this section.
+Amendments 1936—Act June 4, 1936, substituted “, may permit such contracting party” for “with any State or Territory, may permit such State or Territory”.

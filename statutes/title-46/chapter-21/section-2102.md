@@ -3,9 +3,9 @@ title: "Section 2102 - Limited definitions"
 usc_title: 46
 usc_section: "2102"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 2102"
-generated_at: "2026-11-23T21:26:37.029Z"
+generated_at: "2026-11-29T16:08:26.937Z"
 status: "active"
 ---
 
@@ -26,3 +26,11 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 505](https://www.govinfo.gov/link/statute/97/505); [Pub. L. 98–369, div. A, title X, § 1011(a)](https://www.govinfo.gov/link/plaw/98/public/369), July 18, 1984, [98 Stat. 1013](https://www.govinfo.gov/link/statute/98/1013); [Pub. L. 99–509, title V, § 5102(b)(2)](https://www.govinfo.gov/link/plaw/99/public/509), Oct. 21, 1986, [100 Stat. 1926](https://www.govinfo.gov/link/statute/100/1926); [Pub. L. 101–595, title VI, § 602(a)](https://www.govinfo.gov/link/plaw/101/public/595), Nov. 16, 1990, [104 Stat. 2990](https://www.govinfo.gov/link/statute/104/2990); [Pub. L. 109–304](https://www.govinfo.gov/link/plaw/109/public/304), §§ 15(3), 16(a), Oct. 6, 2006, [120 Stat. 1702](https://www.govinfo.gov/link/statute/120/1702), 1705.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 2102 46:1452(10)–(14) Section 2102 contains a number of definitions that are limited to recreational vessels in Chapter 43 of Part B and the numbering of these vessels in Chapter 123 of Part H.
+Editorial Notes
+Amendments 2006—Pub. L. 109–304 redesignated subsec. (b) as entire section, substituted “west” for “West” and “east” for “East”, and struck out subsec. (a) which defined “eligible State”, “State”, “United States”, and “State recreational boating safety program” in chapters 37, 43, 51, and 123 of this title and part I of this subtitle. 1990—Pub. L. 101–595 designated existing provisions as subsec. (a) and added subsec. (b). 1986—Pub. L. 99–509 inserted reference to chapters 37 and 51. 1984—Par. (1). Pub. L. 98–369, § 1011(a)(1), struck out “and facilities improvement” after “recreational boating safety”. Par. (3). Pub. L. 98–369, § 1011(a)(2), (3), redesignated par. (5) as (3) and struck out former par. (3) which defined a State recreational boating facilities improvement program. Par. (4). Pub. L. 98–369, § 1011(a)(2), struck out par. (4) which defined State recreational boating safety and facilities improvement program. Par. (5). Pub. L. 98–369, § 1011(a)(3), redesignated par. (5) as (3).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–369 effective Oct. 1, 1984, to apply with respect to fiscal years beginning after Sept. 30, 1984, see section 1013 of Pub. L. 98–369, set out as a note under section 13101 of this title.

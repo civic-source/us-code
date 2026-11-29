@@ -3,28 +3,20 @@ title: "Section 2015 - Training and technical assistance for entities regarding 
 usc_title: 38
 usc_section: "2015"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 2015"
-generated_at: "2026-11-23T21:26:16.687Z"
+generated_at: "2026-11-29T16:08:10.847Z"
 status: "active"
 ---
 
 # § 2015. Training and technical assistance for entities regarding services provided to veterans at risk of, experiencing, or transitioning out of homelessness
 
-- **(a)** The Secretary shall provide training and technical assistance to entities serving veterans at risk of, experiencing, or transitioning out of homelessness regarding—
+- **(a)** In General.— The Secretary shall provide training and technical assistance to entities serving veterans at risk of, experiencing, or transitioning out of homelessness regarding—
   - **(1)** the provision of such services to such veterans; and
   - **(2)** the planning and development of such services.
-- **(b)** The Secretary may coordinate the provision of training and technical assistance under subsection (a) with the Secretary of Housing and Urban Development and the Secretary of Labor.
-- **(c)** The training and technical assistance provided under subsection (a) shall include coordination and communication of best practices among all programs administered by the Veterans Health Administration directed at serving veterans at risk of, experiencing, or transitioning out of homelessness.
-- **(d)** The Secretary may provide the training and technical assistance under subsection (a) directly or through grants or contracts with such public or nonprofit private entities as the Secretary considers appropriate.
-
-In General
-
-Coordination
-
-Elements
-
-Provision of Training
+- **(b)** Coordination.— The Secretary may coordinate the provision of training and technical assistance under subsection (a) with the Secretary of Housing and Urban Development and the Secretary of Labor.
+- **(c)** Elements.— The training and technical assistance provided under subsection (a) shall include coordination and communication of best practices among all programs administered by the Veterans Health Administration directed at serving veterans at risk of, experiencing, or transitioning out of homelessness.
+- **(d)** Provision of Training.— The Secretary may provide the training and technical assistance under subsection (a) directly or through grants or contracts with such public or nonprofit private entities as the Secretary considers appropriate.
 
 ## Source Credit
 

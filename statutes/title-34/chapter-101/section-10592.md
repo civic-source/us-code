@@ -3,9 +3,9 @@ title: "Section 10592 - Use of grant funds"
 usc_title: 34
 usc_section: "10592"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 10592"
-generated_at: "2026-11-23T21:26:09.676Z"
+generated_at: "2026-11-29T16:08:05.635Z"
 status: "active"
 ---
 
@@ -13,12 +13,19 @@ status: "active"
 
 Grants made to an entity under section 10591 of this title for a program described in such section may be used for—
 
-  - **(1)** the development, implementation, and expansion of prison-based family treatment programs in correctional facilities for incarcerated parents with minor children (except for any such parent who there is reasonable evidence to believe engaged in domestic violence or child abuse);
-  - **(2)** the development, implementation, and expansion of residential substance abuse treatment;
-  - **(3)** coordination between appropriate correctional facility representatives and the appropriate governmental agencies;
-  - **(4)** payments to public and nonprofit private entities to provide substance abuse treatment to nonviolent parent drug offenders participating in that program; and
-  - **(5)** salaries, personnel costs, facility costs, and other costs directly related to the operation of that program.
+- **(1)** the development, implementation, and expansion of prison-based family treatment programs in correctional facilities for incarcerated parents with minor children (except for any such parent who there is reasonable evidence to believe engaged in domestic violence or child abuse);
+- **(2)** the development, implementation, and expansion of residential substance abuse treatment;
+- **(3)** coordination between appropriate correctional facility representatives and the appropriate governmental agencies;
+- **(4)** payments to public and nonprofit private entities to provide substance abuse treatment to nonviolent parent drug offenders participating in that program; and
+- **(5)** salaries, personnel costs, facility costs, and other costs directly related to the operation of that program.
 
 ## Source Credit
 
 *([Pub. L. 90–351, title I, § 2922](https://www.govinfo.gov/link/plaw/90/public/351), as added [Pub. L. 110–199, title I, § 113](https://www.govinfo.gov/link/plaw/110/public/199), Apr. 9, 2008, [122 Stat. 675](https://www.govinfo.gov/link/statute/122/675).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 3797s–1 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Statutory Notes and Related Subsidiaries
+Construction of 2008 Amendment For construction of amendments by Pub. L. 110–199 and requirements for grants made under such amendments, see section 60504 of this title.

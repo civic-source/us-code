@@ -1,13 +1,19 @@
 ---
-title: "Section 887 - Repealed. Pub. L. 86–723, § 52(1) , Sept. 8, 1960 , 74 Stat. 847"
+title: "Section 887 - Repealed. Pub. L. 86–723, § 52(1), Sept. 8, 1960, 74 Stat. 847"
 usc_title: 22
 usc_section: "887"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 887"
-generated_at: "2026-11-23T21:25:58.391Z"
+generated_at: "2026-11-29T16:07:53.301Z"
 status: "repealed"
 ---
 
-# § 887. Repealed. Pub. L. 86–723, § 52(1) , Sept. 8, 1960 , 74 Stat. 847
+# § 887. Repealed. Pub. L. 86–723, § 52(1), Sept. 8, 1960, 74 Stat. 847
 
+
+## Notes
+
+Section, act Aug. 13, 1946, ch. 957, title IV, § 442, 60 Stat. 1006, provided for establishment of new group of positions, known as subclasses, for officers and employees.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective the first day of first pay period which begins more than thirty days after Sept. 8, 1960, see Pub. L. 86–723, § 56(a), Sept. 8, 1960, 74 Stat. 848.

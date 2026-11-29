@@ -3,9 +3,9 @@ title: "Section 6327 - Absence in connection with serving as a bone-marrow or or
 usc_title: 5
 usc_section: "6327"
 chapter: 63
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 6327"
-generated_at: "2026-11-23T21:25:23.326Z"
+generated_at: "2026-11-29T16:07:21.439Z"
 status: "active"
 ---
 
@@ -20,3 +20,9 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 103–329, title VI, § 629(a)(1)](https://www.govinfo.gov/link/plaw/103/public/329), Sept. 30, 1994, [108 Stat. 2423](https://www.govinfo.gov/link/statute/108/2423); amended [Pub. L. 106–56, § 1(b)](https://www.govinfo.gov/link/plaw/106/public/56), Sept. 24, 1999, [113 Stat. 407](https://www.govinfo.gov/link/statute/113/407).)*
+
+## Notes
+
+Editorial Notes
+Codification Another section 6327 was renumbered section 6328 of this title.
+Amendments 1999—Subsec. (b). Pub. L. 106–56 amended subsec. (b) generally. Prior to amendment, subsec. (b) read as follows: “Not to exceed 7 days of leave may be used under this section by an employee in a calendar year.”

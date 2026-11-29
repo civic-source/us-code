@@ -3,9 +3,9 @@ title: "Section 3134 - Limitations on noncareer and limited appointments"
 usc_title: 5
 usc_section: "3134"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 3134"
-generated_at: "2026-11-23T21:25:23.139Z"
+generated_at: "2026-11-29T16:07:21.219Z"
 status: "active"
 ---
 
@@ -21,8 +21,18 @@ status: "active"
   - **(2)** the number of positions in the agency which were filled on the date of the enactment of the Civil Service Reform Act of 1978 by—
     - **(A)** noncareer executive assignments under subpart F of part 305 of title 5, Code of Federal Regulations, as in effect on such date, or
     - **(B)** appointments to level IV or V of the Executive Schedule which were not required on such date to be made by and with the advice and consent of the Senate.
+
+  This subsection shall not apply in the case of any agency having fewer than 4 Senior Executive Service positions.
+
 - **(e)** The total number of limited emergency appointees and limited term appointees in all agencies may not exceed 5 percent of the total number of Senior Executive Service positions in all agencies.
 
 ## Source Credit
 
 *(Added [Pub. L. 95–454, title IV, § 402(a)](https://www.govinfo.gov/link/plaw/95/public/454), Oct. 13, 1978, [92 Stat. 1159](https://www.govinfo.gov/link/statute/92/1159).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of enactment of the Civil Service Reform Act of 1978, referred to in subsec. (d)(2), is the date of enactment of Pub. L. 95–454, which was approved Oct. 13, 1978. Level IV or V of the Executive Schedule, referred to in subsec. (d)(2)(B), are set out in sections 5315 and 5316 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 9 months after Oct. 13, 1978, and congressional review of provisions of sections 401 through 412 of Pub. L. 95–454, see section 415(a)(1), (b), of Pub. L. 95–454, set out as a note under section 3131 of this title.

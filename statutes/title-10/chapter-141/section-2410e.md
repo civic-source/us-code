@@ -1,13 +1,19 @@
 ---
-title: "Section 2410e - Repealed. Pub. L. 103–355, title II, § 2301(b) , Oct. 13, 1994 , 108 Stat. 3321 ]"
+title: "Section 2410e - Repealed. Pub. L. 103–355, title II, § 2301(b), Oct. 13, 1994, 108 Stat. 3321]"
 usc_title: 10
 usc_section: "2410e"
 chapter: 141
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2410e"
-generated_at: "2026-11-23T21:25:32.610Z"
+generated_at: "2026-11-29T16:07:31.079Z"
 status: "repealed"
 ---
 
-# [§ 2410e. Repealed. Pub. L. 103–355, title II, § 2301(b) , Oct. 13, 1994 , 108 Stat. 3321 ]
+# [§ 2410e. Repealed. Pub. L. 103–355, title II, § 2301(b), Oct. 13, 1994, 108 Stat. 3321]
 
+
+## Notes
+
+Section, added Pub. L. 102–484, div. A, title VIII, § 813(a)(1), Oct. 23, 1992, 106 Stat. 2452, directed Secretary of Defense to propose, for inclusion in Federal Acquisition Regulation, regulations relating to certification of contract claims, requests for equitable adjustment to contract terms, and requests for relief under section 1431 et seq. of Title 50, War and National Defense, that exceeded $100,000.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal For effective date and applicability of repeal, see section 10001 of Pub. L. 103–355, set out as an Effective Date of 1994 Amendment note under section 8752 of this title.

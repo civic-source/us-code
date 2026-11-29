@@ -3,9 +3,9 @@ title: "Section 2611 - Congressional findings and declaration of policy"
 usc_title: 7
 usc_section: "2611"
 chapter: 58
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2611"
-generated_at: "2026-11-23T21:25:28.301Z"
+generated_at: "2026-11-29T16:07:26.432Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ Potatoes are a basic food in the United States and foreign countries. They are p
 ## Source Credit
 
 *([Pub. L. 91–670, title III, § 302](https://www.govinfo.gov/link/plaw/91/public/670), Jan. 11, 1971, [84 Stat. 2041](https://www.govinfo.gov/link/statute/84/2041); [Pub. L. 101–624, title XIX, § 1936](https://www.govinfo.gov/link/plaw/101/public/624), Nov. 28, 1990, [104 Stat. 3865](https://www.govinfo.gov/link/statute/104/3865).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1990—Pub. L. 101–624, in first par., inserted “and foreign countries” and “and imported into the United States from foreign countries” and struck out at end “Approximately two hundred and seventy-five million hundredweight of potatoes have been produced annually during the past five years with an estimated sales value to the potato producers of $561,000,000.”; in second par., struck out “, in a large part,” after “products move”, inserted “or foreign”, and struck out at end “All potatoes produced in the United States are in the current of interstate commerce or directly burden, obstruct, or affect interstate commerce in potatoes and potato products.” and, in third par., inserted “and imported into the United States from foreign countries” and substituted “and potato products” for “produced in the United States”.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 91–670, title III, § 319, Jan. 11, 1971, 84 Stat. 2047, provided that: “This title [see Short Title note below] shall take effect upon enactment [Jan. 11, 1971]”.
+Short Title of 1990 Amendment Pub. L. 101–624, title XIX, § 1935, Nov. 28, 1990, 104 Stat. 3865, provided that: “This subtitle [subtitle C (§§ 1935–1946) of title XIX of Pub. L. 101–624, amending this section and sections 2612 to 2614, 2617 to 2619, and 2622 to 2624 of this title, and enacting provisions set out as a note under section 2625 of this title] may be cited as the ‘Potato Research and Promotion Act Amendments of 1990’.”
+Short Title of 1982 Amendment Pub. L. 97–244, § 1, Aug. 26, 1982, 96 Stat. 310, provided: “That this Act [amending sections 2617, 2621, and 2623 of this title] may be cited as the ‘Potato Research and Promotion Act Amendments of 1982’.”
+Short Title Pub. L. 91–670, title III, § 301, Jan. 11, 1971, 84 Stat. 2041, provided that: “This title [enacting this chapter and provisions set out as a note under this section] may be cited as the ‘Potato Research and Promotion Act’.”

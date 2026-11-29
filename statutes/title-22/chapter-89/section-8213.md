@@ -3,16 +3,16 @@ title: "Section 8213 - Investigations of violations of international humanitaria
 usc_title: 22
 usc_section: "8213"
 chapter: 89
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 8213"
-generated_at: "2026-11-23T21:25:58.736Z"
+generated_at: "2026-11-29T16:07:53.935Z"
 status: "active"
 ---
 
 # § 8213. Investigations of violations of international humanitarian law
 
-- **(a)** The President, with the assistance of the Secretary, the Under Secretary of State for Democracy and Global Affairs, and the Ambassador-at-Large for War Crimes Issues, shall collect information regarding incidents that may constitute crimes against humanity, genocide, slavery, or other violations of international humanitarian law.
-- **(b)** The President shall consider what actions can be taken to ensure that any government of a country or the leaders or senior officials of such government who are responsible for crimes against humanity, genocide, slavery, or other violations of international humanitarian law identified under subsection (a) are brought to account for such crimes in an appropriately constituted tribunal.
+- **(a)** In general The President, with the assistance of the Secretary, the Under Secretary of State for Democracy and Global Affairs, and the Ambassador-at-Large for War Crimes Issues, shall collect information regarding incidents that may constitute crimes against humanity, genocide, slavery, or other violations of international humanitarian law.
+- **(b)** Accountability The President shall consider what actions can be taken to ensure that any government of a country or the leaders or senior officials of such government who are responsible for crimes against humanity, genocide, slavery, or other violations of international humanitarian law identified under subsection (a) are brought to account for such crimes in an appropriately constituted tribunal.
 
 ## Source Credit
 

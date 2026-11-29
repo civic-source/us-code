@@ -3,9 +3,9 @@ title: "Section 1045 - Voluntary withholding of State income tax from retired or
 usc_title: 10
 usc_section: "1045"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1045"
-generated_at: "2026-11-23T21:25:32.379Z"
+generated_at: "2026-11-29T16:07:30.574Z"
 status: "active"
 ---
 
@@ -25,3 +25,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 98–525, title VI, § 654(a)](https://www.govinfo.gov/link/plaw/98/public/525), Oct. 19, 1984, [98 Stat. 2551](https://www.govinfo.gov/link/statute/98/2551); amended [Pub. L. 100–26, § 7(k)(2)](https://www.govinfo.gov/link/plaw/100/public/26), Apr. 21, 1987, [101 Stat. 284](https://www.govinfo.gov/link/statute/101/284); [Pub. L. 109–163, div. A, title VI, § 661](https://www.govinfo.gov/link/plaw/109/public/163), Jan. 6, 2006, [119 Stat. 3314](https://www.govinfo.gov/link/statute/119/3314).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2006—Subsec. (a). Pub. L. 109–163, in third sentence, substituted “any calendar month” for “any calendar quarter” and “during the following calendar month” for “during the month following that calendar quarter”. 1987—Subsec. (e)(1), (2). Pub. L. 100–26 inserted “The term” after each par. designation.

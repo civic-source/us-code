@@ -3,18 +3,25 @@ title: "Section 1340 - Cigarettes for export"
 usc_title: 15
 usc_section: "1340"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1340"
-generated_at: "2026-11-23T21:25:39.817Z"
+generated_at: "2026-11-29T16:07:38.233Z"
 status: "active"
 ---
 
 # § 1340. Cigarettes for export
 
-  - **(1)** for export from the United States or
-  - **(2)** for delivery to a vessel or aircraft, as supplies, for consumption beyond the jurisdiction of the internal revenue laws of the United States shall be exempt from the requirements of this chapter, but such exemptions shall not apply to cigarettes manufactured, imported, or packaged for sale or distribution to members or units of the Armed Forces of the United States located outside of the United States.
+Packages of cigarettes manufactured, imported, or packaged (1) for export from the United States or (2) for delivery to a vessel or aircraft, as supplies, for consumption beyond the jurisdiction of the internal revenue laws of the United States shall be exempt from the requirements of this chapter, but such exemptions shall not apply to cigarettes manufactured, imported, or packaged for sale or distribution to members or units of the Armed Forces of the United States located outside of the United States.
 
 
 ## Source Credit
 
 *([Pub. L. 89–92, § 12](https://www.govinfo.gov/link/plaw/89/public/92), formerly § 11, as added [Pub. L. 91–222, § 2](https://www.govinfo.gov/link/plaw/91/public/222), Apr. 1, 1970, [84 Stat. 89](https://www.govinfo.gov/link/statute/84/89); renumbered § 12, [Pub. L. 98–474, § 5(a)](https://www.govinfo.gov/link/plaw/98/public/474), Oct. 12, 1984, [98 Stat. 2203](https://www.govinfo.gov/link/statute/98/2203).)*
+
+## Notes
+
+Editorial Notes
+Codification Another section 12 of Pub. L. 89–92, July 27, 1965, 79 Stat. 284, is set out as an Effective Date note under section 1331 of this title.
+Prior Provisions A prior section 12 of Pub. L. 89–92 was renumbered section 13 and is set out as a Separability note under section 1331 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1970, see section 3 of Pub. L. 91–222, set out in part as a note under section 1331 of this title.

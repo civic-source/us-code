@@ -3,15 +3,15 @@ title: "Section 8005 - Inoperability of determination and waivers"
 usc_title: 22
 usc_section: "8005"
 chapter: 87
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 8005"
-generated_at: "2026-11-23T21:25:58.733Z"
+generated_at: "2026-11-29T16:07:53.931Z"
 status: "active"
 ---
 
 # § 8005. Inoperability of determination and waivers
 
-A determination and any waiver under section 8003 of this title shall cease to be effective if the President determines that India has detonated a nuclear explosive device after December 18, 2006 .
+A determination and any waiver under section 8003 of this title shall cease to be effective if the President determines that India has detonated a nuclear explosive device after December 18, 2006.
 
 
 ## Source Credit

@@ -3,9 +3,9 @@ title: "Section 4751 - Environmental impact analyses"
 usc_title: 16
 usc_section: "4751"
 chapter: 67
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 4751"
-generated_at: "2026-11-23T21:25:52.023Z"
+generated_at: "2026-11-29T16:07:47.431Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of State, in consultation with the Council on Environmental Qualit
 ## Source Credit
 
 *([Pub. L. 101–646, title I, § 1401](https://www.govinfo.gov/link/plaw/101/public/646), Nov. 29, 1990, [104 Stat. 4773](https://www.govinfo.gov/link/statute/104/4773); [Pub. L. 104–332, § 2(h)(1)](https://www.govinfo.gov/link/plaw/104/public/332), Oct. 26, 1996, [110 Stat. 4091](https://www.govinfo.gov/link/statute/110/4091).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1996—Pub. L. 104–332 made technical amendment to Pub. L. 101–646, § 1401, which enacted this section.

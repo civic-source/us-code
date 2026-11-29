@@ -3,9 +3,9 @@ title: "Section 463 - Requirement to comply with laws protecting equal employmen
 usc_title: 6
 usc_section: "463"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 463"
-generated_at: "2026-11-23T21:25:25.795Z"
+generated_at: "2026-11-29T16:07:24.040Z"
 status: "active"
 ---
 
@@ -13,9 +13,14 @@ status: "active"
 
 Nothing in this chapter shall be construed as exempting the Department from requirements applicable with respect to executive agencies—
 
-  - **(1)** to provide equal employment protection for employees of the Department (including pursuant to the provisions in section 2302(b)(1) of title 5 and the Notification and Federal Employee Antidiscrimination and Retaliation Act of 2002 ( Public Law 107–174 )); or
-  - **(2)** to provide whistleblower protections for employees of the Department (including pursuant to the provisions in section 2302(b)(8) and (9) of such title and the Notification and Federal Employee Antidiscrimination and Retaliation Act of 2002).
+- **(1)** to provide equal employment protection for employees of the Department (including pursuant to the provisions in section 2302(b)(1) of title 5 and the Notification and Federal Employee Antidiscrimination and Retaliation Act of 2002 (Public Law 107–174)); or
+- **(2)** to provide whistleblower protections for employees of the Department (including pursuant to the provisions in section 2302(b)(8) and (9) of such title and the Notification and Federal Employee Antidiscrimination and Retaliation Act of 2002).
 
 ## Source Credit
 
 *([Pub. L. 107–296, title VIII, § 883](https://www.govinfo.gov/link/plaw/107/public/296), Nov. 25, 2002, [116 Stat. 2247](https://www.govinfo.gov/link/statute/116/2247).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in introductory provisions, was in the original “this Act”, meaning Pub. L. 107–296, Nov. 25, 2002, 116 Stat. 2135, known as the Homeland Security Act of 2002, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 101 of this title and Tables. The Notification and Federal Employee Antidiscrimination and Retaliation Act of 2002, referred to in pars. (1) and (2), is Pub. L. 107–174, May 15, 2002, 116 Stat. 566, which is set out as a note under section 2301 of Title 5, Government Organization and Employees. For complete classification of this Act to the Code, see Tables.

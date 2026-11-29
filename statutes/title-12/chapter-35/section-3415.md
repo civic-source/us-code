@@ -3,9 +3,9 @@ title: "Section 3415 - Cost reimbursement"
 usc_title: 12
 usc_section: "3415"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 3415"
-generated_at: "2026-11-23T21:25:37.141Z"
+generated_at: "2026-11-29T16:07:35.894Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Except for records obtained pursuant to section 3403(d) or 3413(a) through (h) o
 ## Source Credit
 
 *([Pub. L. 95–630, title XI, § 1115(a)](https://www.govinfo.gov/link/plaw/95/public/630), Nov. 10, 1978, [92 Stat. 3708](https://www.govinfo.gov/link/statute/92/3708).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 95–630, title XI, § 1115(b), Nov. 10, 1978, 92 Stat. 3708, provided that: “This section shall take effect on October 1, 1979.”

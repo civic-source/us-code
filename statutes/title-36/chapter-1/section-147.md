@@ -3,21 +3,24 @@ title: "Section 147 - Choose Respect Day"
 usc_title: 36
 usc_section: "147"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 147"
-generated_at: "2026-11-23T21:26:13.480Z"
+generated_at: "2026-11-29T16:08:09.276Z"
 status: "active"
 ---
 
 # § 147. Choose Respect Day
 
-- **(a)** October 1 is Choose Respect Day.
-- **(b)** All private citizens, organizations, and Federal, State, and local governmental and legislative entities are encouraged to recognize Choose Respect Day through proclamations, activities, and educational efforts in furtherance of changing the culture around the tolerance of violence against women.
-
-Designation
-
-Recognition
+- **(a)** Designation.— October 1 is Choose Respect Day.
+- **(b)** Recognition.— All private citizens, organizations, and Federal, State, and local governmental and legislative entities are encouraged to recognize Choose Respect Day through proclamations, activities, and educational efforts in furtherance of changing the culture around the tolerance of violence against women.
 
 ## Source Credit
 
 *(Added [Pub. L. 117–103, div. W, title XIII, § 1310(b)(1)](https://www.govinfo.gov/link/plaw/117/public/103), Mar. 15, 2022, [136 Stat. 931](https://www.govinfo.gov/link/statute/136/931), § 146; renumbered § 147, [Pub. L. 118–31, div. A, title XVIII, § 1804(a)(1)(A)(i)](https://www.govinfo.gov/link/plaw/118/public/31), Dec. 22, 2023, [137 Stat. 686](https://www.govinfo.gov/link/statute/137/686).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2023—Pub. L. 118–31 renumbered section 146 of this title, relating to Choose Respect Day, as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date Section not effective until Oct. 1 of the first fiscal year beginning after Mar. 15, 2022, see section 4(a) of div. W of Pub. L. 117–103, set out as a note under section 6851 of Title 15, Commerce and Trade.

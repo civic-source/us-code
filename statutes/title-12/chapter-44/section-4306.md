@@ -3,18 +3,25 @@ title: "Section 4306 - Payment of interest"
 usc_title: 12
 usc_section: "4306"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 4306"
-generated_at: "2026-11-23T21:25:37.174Z"
+generated_at: "2026-11-29T16:07:35.921Z"
 status: "active"
 ---
 
 # § 4306. Payment of interest
 
-- **(a)** Interest on an interest-bearing account at any depository institution shall be calculated by such institution on the full amount of principal in the account for each day of the stated calculation period at the rate or rates of interest disclosed pursuant to this chapter.
-- **(b)** Subsection (a) shall not be construed as prohibiting or requiring the use of any particular method of compounding or crediting of interest.
-- **(c)** Interest on accounts that are subject to this chapter shall begin to accrue not later than the business day specified for interest-bearing accounts in section 4005 of this title , subject to subsections (b) and (c) of such section.
+- **(a)** Calculated on full amount of principal Interest on an interest-bearing account at any depository institution shall be calculated by such institution on the full amount of principal in the account for each day of the stated calculation period at the rate or rates of interest disclosed pursuant to this chapter.
+- **(b)** No particular method of compounding interest required Subsection (a) shall not be construed as prohibiting or requiring the use of any particular method of compounding or crediting of interest.
+- **(c)** Date by which interest must accrue Interest on accounts that are subject to this chapter shall begin to accrue not later than the business day specified for interest-bearing accounts in section 4005 of this title, subject to subsections (b) and (c) of such section.
 
 ## Source Credit
 
 *([Pub. L. 102–242, title II, § 267](https://www.govinfo.gov/link/plaw/102/public/242), Dec. 19, 1991, [105 Stat. 2338](https://www.govinfo.gov/link/statute/105/2338); [Pub. L. 102–550, title XVI, § 1604(e)(2)(B)](https://www.govinfo.gov/link/plaw/102/public/550), (C), Oct. 28, 1992, [106 Stat. 4084](https://www.govinfo.gov/link/statute/106/4084).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1992—Subsecs. (a), (c). Pub. L. 102–550 made technical amendment to references to “this chapter” to reflect correction of corresponding provision of original act.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1992 Amendment Amendment by Pub. L. 102–550 effective as if included in the Federal Deposit Insurance Corporation Improvement Act of 1991, Pub. L. 102–242, as of Dec. 19, 1991, see section 1609(a) of Pub. L. 102–550, set out as a note under section 191 of this title.

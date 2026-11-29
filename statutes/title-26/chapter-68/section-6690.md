@@ -3,9 +3,9 @@ title: "Section 6690 - Fraudulent statement or failure to furnish statement to p
 usc_title: 26
 usc_section: "6690"
 chapter: 68
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 6690"
-generated_at: "2026-11-23T21:26:06.919Z"
+generated_at: "2026-11-29T16:08:02.493Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any person required under section 6057(e) to furnish a statement to a participan
 ## Source Credit
 
 *(Added [Pub. L. 93–406, title II, § 1031(b)(2)(A)](https://www.govinfo.gov/link/plaw/93/public/406), Sept. 2, 1974, [88 Stat. 946](https://www.govinfo.gov/link/statute/88/946).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Sept. 2, 1974, see section 1034 of Pub. L. 93–406, set out as a note under section 6057 of this title.

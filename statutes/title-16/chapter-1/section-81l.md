@@ -3,9 +3,9 @@ title: "Section 81l - Additional exchange of lands"
 usc_title: 16
 usc_section: "81l"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 81l"
-generated_at: "2026-11-23T21:25:51.376Z"
+generated_at: "2026-11-29T16:07:46.571Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In order to consolidate Federal holdings in, and to improve, Colonial National H
 ## Source Credit
 
 *(May 13, 1953, ch. 38, [67 Stat. 27](https://www.govinfo.gov/link/statute/67/27).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of act July 3, 1930, ch. 837, 46 Stat. 855, which comprises this subchapter.

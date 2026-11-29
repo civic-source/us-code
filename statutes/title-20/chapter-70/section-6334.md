@@ -3,34 +3,34 @@ title: "Section 6334 - Concentration grants to local educational agencies"
 usc_title: 20
 usc_section: "6334"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 6334"
-generated_at: "2026-11-23T21:25:47.503Z"
+generated_at: "2026-11-29T16:07:44.621Z"
 status: "active"
 ---
 
 # § 6334. Concentration grants to local educational agencies
 
-- **(a)**
-  - **(1)**
+- **(a)** Eligibility for and amount of grants
+  - **(1)** In general
     - **(A)** Except as otherwise provided in this paragraph, each local educational agency which is eligible for a grant under section 6333 of this title for any fiscal year is eligible for an additional grant under this section for that fiscal year if the number of children counted under section 6333(c) of this title in the agency exceeds either—
       - **(i)** 6,500; or
       - **(ii)** 15 percent of the total number of children aged 5 through 17 in the agency.
-    - **(B)** Notwithstanding section 6332 of this title , no State shall receive less than the lesser of—
+    - **(B)** Notwithstanding section 6332 of this title, no State shall receive less than the lesser of—
       - **(i)** 0.25 percent of the total amount allocated to States under this section for fiscal year 2001, plus 0.35 percent of the total amount allocated to States under this section in excess of the amount allocated for fiscal year 2001; or
       - **(ii)** the average of—
         - **(I)** the amount calculated under clause (i); and
         - **(II)** the greater of—
-  - **(2)** For each county or local educational agency eligible to receive an additional grant under this section for any fiscal year, the Secretary shall determine the product of—
+  - **(2)** Determination For each county or local educational agency eligible to receive an additional grant under this section for any fiscal year, the Secretary shall determine the product of—
     - **(A)** the number of children counted under section 6333(c) of this title for that fiscal year; and
     - **(B)** the amount in section 6333(a)(1)(B) of this title for each State except the Commonwealth of Puerto Rico, and the amount in section 6333(a)(4) of this title for the Commonwealth of Puerto Rico.
-  - **(3)** The amount of the additional grant for which an eligible local educational agency or county is eligible under this section for any fiscal year shall be an amount which bears the same ratio to the amount available to carry out this section for that fiscal year as the product determined under paragraph (2) for such local educational agency for that fiscal year bears to the sum of such products for all local educational agencies in the United States for that fiscal year.
-  - **(4)**
+  - **(3)** Amount The amount of the additional grant for which an eligible local educational agency or county is eligible under this section for any fiscal year shall be an amount which bears the same ratio to the amount available to carry out this section for that fiscal year as the product determined under paragraph (2) for such local educational agency for that fiscal year bears to the sum of such products for all local educational agencies in the United States for that fiscal year.
+  - **(4)** Local allocations
     - **(A)** Grant amounts under this section shall be determined in accordance with section 6333(a)(2), (3), and (4) of this title.
     - **(B)** For any fiscal year for which the Secretary allocates funds under this section on the basis of counties, a State may reserve not more than 2 percent of its allocation under this section to make grants to local educational agencies that meet the criteria of paragraph (1)(A)(i) or (ii) and are in ineligible counties that do not meet these criteria.
-- **(b)** In any State for which on January 8, 2002 , the number of children counted under section 6333(c) of this title is less than 0.25 percent of the number of those children counted for all States, the State educational agency shall allocate funds under this section among the local educational agencies in the State either—
+- **(b)** Small States In any State for which on January 8, 2002, the number of children counted under section 6333(c) of this title is less than 0.25 percent of the number of those children counted for all States, the State educational agency shall allocate funds under this section among the local educational agencies in the State either—
   - **(1)** in accordance with paragraphs (2) and (4) of subsection (a); or
-  - **(2)** based on their respective concentrations and numbers of children counted under section 6333(c) of this title , except that only those local educational agencies with concentrations or numbers of children counted under section 6333(c) of this title that exceed the statewide average percentage of such children or the statewide average number of such children shall receive any funds on the basis of this paragraph.
+  - **(2)** based on their respective concentrations and numbers of children counted under section 6333(c) of this title, except that only those local educational agencies with concentrations or numbers of children counted under section 6333(c) of this title that exceed the statewide average percentage of such children or the statewide average number of such children shall receive any funds on the basis of this paragraph.
 
 (aa) $340,000; or
 
@@ -39,3 +39,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 89–10, title I, § 1124A](https://www.govinfo.gov/link/plaw/89/public/10), as added [Pub. L. 107–110, title I, § 101](https://www.govinfo.gov/link/plaw/107/public/110), Jan. 8, 2002, [115 Stat. 1521](https://www.govinfo.gov/link/statute/115/1521).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 6334, Pub. L. 89–10, title I, § 1124A, as added Pub. L. 103–382, title I, § 101, Oct. 20, 1994, 108 Stat. 3569, related to concentration grants to local educational agencies, prior to the general amendment of this subchapter by Pub. L. 107–110.

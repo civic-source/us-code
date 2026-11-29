@@ -3,9 +3,9 @@ title: "Section 17142 - Procurement and acquisition of alternative fuels"
 usc_title: 42
 usc_section: "17142"
 chapter: 152
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 17142"
-generated_at: "2026-11-23T21:26:33.769Z"
+generated_at: "2026-11-29T16:08:24.042Z"
 status: "active"
 ---
 
@@ -14,10 +14,12 @@ status: "active"
 No Federal agency shall enter into a contract for procurement of an alternative or synthetic fuel, including a fuel produced from nonconventional petroleum sources, for any mobility-related use, other than for research or testing, unless the contract specifies that the lifecycle greenhouse gas emissions associated with the production and combustion of the fuel supplied under the contract must, on an ongoing basis, be less than or equal to such emissions from the equivalent conventional fuel produced from conventional petroleum sources.
 
 
-In General
-
-Notification Requirement
-
 ## Source Credit
 
 *([Pub. L. 110–140, title V, § 526](https://www.govinfo.gov/link/plaw/110/public/140), Dec. 19, 2007, [121 Stat. 1663](https://www.govinfo.gov/link/statute/121/1663).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the date that is 1 day after Dec. 19, 2007, see section 1601 of Pub. L. 110–140, set out as a note under section 1824 of Title 2, The Congress.
+Waiver Authority for Alternative Fuel Procurement Requirement Pub. L. 114–328, div. A, title III, § 312, Dec. 23, 2016, 130 Stat. 2073, provided that: “(a) In General.— The Secretary of Defense may waive the requirement under section 526 of the Energy Independence and Security Act of 2007 (Public Law 110–140; 42 U.S.C. 17142) if the Secretary determines it is in the national security interest of the United States. “(b) Notification Requirement.— The Secretary of Defense shall notify the congressional defense committees [Committees on Armed Services and Appropriations of the Senate and the House of Representatives] not later than 15 days after exercising the waiver authority under subsection (a).”

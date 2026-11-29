@@ -3,9 +3,9 @@ title: "Section 3904 - Eligible entities"
 usc_title: 33
 usc_section: "3904"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 3904"
-generated_at: "2026-11-23T21:26:11.492Z"
+generated_at: "2026-11-29T16:08:06.829Z"
 status: "active"
 ---
 
@@ -13,13 +13,13 @@ status: "active"
 
 The following entities are eligible to receive assistance under this chapter:
 
-  - **(1)** A corporation.
-  - **(2)** A partnership.
-  - **(3)** A joint venture.
-  - **(4)** A trust.
-  - **(5)** A Federal, State, or local governmental entity, agency, or instrumentality.
-  - **(6)** A tribal government or consortium of tribal governments.
-  - **(7)** A State infrastructure financing authority.
+- **(1)** A corporation.
+- **(2)** A partnership.
+- **(3)** A joint venture.
+- **(4)** A trust.
+- **(5)** A Federal, State, or local governmental entity, agency, or instrumentality.
+- **(6)** A tribal government or consortium of tribal governments.
+- **(7)** A State infrastructure financing authority.
 
 ## Source Credit
 

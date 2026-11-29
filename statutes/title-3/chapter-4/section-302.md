@@ -3,9 +3,9 @@ title: "Section 302 - Scope of delegation of functions"
 usc_title: 3
 usc_section: "302"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "3 U.S.C. § 302"
-generated_at: "2026-11-23T21:25:20.109Z"
+generated_at: "2026-11-29T16:07:19.068Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The authority conferred by this chapter shall apply to any function vested in th
 ## Source Credit
 
 *(Added Oct. 31, 1951, ch. 655, § 10, [65 Stat. 712](https://www.govinfo.gov/link/statute/65/712).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Similar Provisions; Repeal; Saving Clause For similar provisions contained in prior law, and saving clause in connection therewith, see note preceding section 301 of this title.

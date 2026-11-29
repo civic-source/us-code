@@ -1,13 +1,20 @@
 ---
-title: "Section 1181c - Repealed. Pub. L. 94–579, title VII, § 702 , Oct. 21, 1976 , 90 Stat. 2787"
+title: "Section 1181c - Repealed. Pub. L. 94–579, title VII, § 702, Oct. 21, 1976, 90 Stat. 2787"
 usc_title: 43
 usc_section: "1181c"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 1181c"
-generated_at: "2026-11-23T21:26:19.824Z"
+generated_at: "2026-11-29T16:08:13.750Z"
 status: "repealed"
 ---
 
-# § 1181c. Repealed. Pub. L. 94–579, title VII, § 702 , Oct. 21, 1976 , 90 Stat. 2787
+# § 1181c. Repealed. Pub. L. 94–579, title VII, § 702, Oct. 21, 1976, 90 Stat. 2787
 
+
+## Notes
+
+Section, act Aug. 28, 1937, ch. 876, title I, § 3, 50 Stat. 875, related to classification and reclassification of lands as more suitable for agricultural use.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Pub. L. 94–579, title VII, § 702, Oct. 21, 1976, 90 Stat. 2787, provided that the repeal made by section 702 is effective on and after Oct. 21, 1976, except such effective date to be on and after tenth anniversary of date of approval of this Act, Oct. 21, 1976, insofar as homestead laws apply to public lands in Alaska.
+Savings Provision Repeal by Pub. L. 94–579 not to be construed as terminating any valid lease, permit, patent, etc., existing on Oct. 21, 1976, see section 701 of Pub. L. 94–579, set out as a note under section 1701 of this title.

@@ -3,15 +3,15 @@ title: "Section 3104 - Reports on security clearances"
 usc_title: 50
 usc_section: "3104"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3104"
-generated_at: "2026-11-23T21:26:39.012Z"
+generated_at: "2026-11-29T16:08:28.936Z"
 status: "active"
 ---
 
 # § 3104. Reports on security clearances
 
-- **(a)**
+- **(a)** Report on security clearance determinations
   - **(1)** Not later than February 1 of each year, the President shall submit to Congress a report on the security clearance process. Such report shall include, for each security clearance level—
     - **(A)** the number of employees of the United States Government who—
       - **(i)** held a security clearance at such level as of October 1 of the preceding year; and
@@ -22,7 +22,7 @@ status: "active"
   - **(2)** For purposes of paragraph (1), the President may consider—
     - **(A)** security clearances at the level of confidential and secret as one security clearance level; and
     - **(B)** security clearances at the level of top secret or higher as one security clearance level.
-- **(b)**
+- **(b)** Intelligence community reports
   - **(1)**
     - **(A)** Not later than March 1 of each year, the Director of National Intelligence shall submit a report to the congressional intelligence committees, the Committee on Homeland Security and Governmental Affairs of the Senate, the Committee on Homeland Security of the House of Representatives, and the Committee on Oversight and Reform of the House of Representatives regarding the security clearances processed by each element of the intelligence community during the preceding fiscal year.
     - **(B)** The Director shall submit to the Committee on Armed Services of the Senate and the Committee on Armed Services of the House of Representatives such portions of the report submitted under subparagraph (A) as the Director determines address elements of the intelligence community that are within the Department of Defense.
@@ -49,8 +49,17 @@ status: "active"
     - **(H)** The percentage of security clearance investigations that resulted in incomplete information.
     - **(I)** The percentage of security clearance investigations that did not result in enough information to make a decision on potentially adverse information.
   - **(3)** The report required under this subsection shall be submitted in unclassified form, but may include a classified annex.
-- **(c)** The reports required under subsections (a)(1) and (b) shall be submitted in unclassified form, but may include a classified annex.
+- **(c)** Form The reports required under subsections (a)(1) and (b) shall be submitted in unclassified form, but may include a classified annex.
 
 ## Source Credit
 
 *(July 26, 1947, ch. 343, title V, § 506H, as added [Pub. L. 111–259, title III, § 367(a)(1)(A)](https://www.govinfo.gov/link/plaw/111/public/259), Oct. 7, 2010, [124 Stat. 2703](https://www.govinfo.gov/link/statute/124/2703); amended [Pub. L. 114–113, div. M, title VII, § 701(a)](https://www.govinfo.gov/link/plaw/114/public/113), Dec. 18, 2015, [129 Stat. 2929](https://www.govinfo.gov/link/statute/129/2929); [Pub. L. 116–92, div. E, title LXVI, § 6609(b)](https://www.govinfo.gov/link/plaw/116/public/92), Dec. 20, 2019, [133 Stat. 2217](https://www.govinfo.gov/link/statute/133/2217).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 415a–10 of this title prior to editorial reclassification and renumbering as this section.
+Amendments 2019—Subsec. (a)(1)(C). Pub. L. 116–92, § 6609(b)(1), struck out subpar. (C) which related to security clearance investigations and determinations for each element of the intelligence community. Subsec. (b). Pub. L. 116–92, § 6609(b)(3), added subsec. (b). Former subsec. (b) redesignated (c). Subsec. (c). Pub L. 116–92, § 6609(b)(2), (4), redesignated subsec. (b) as (c) and substituted “subsections (a)(1) and (b)” for “subsection (a)(1)”. 2015—Subsec. (a). Pub. L. 114–113, § 701(a)(1), (2), redesignated subsec. (b) as (a) and struck out former subsec. (a) which related to quadrennial audit of position requirements. Subsecs. (b), (c). Pub. L. 114–113, § 701(a)(2), (3), redesignated subsec. (c) as (b) and substituted “The reports required under subsection (a)(1)” for “The results required under subsection (a)(2) and the reports required under subsection (b)(1)”. Former subsec. (b) redesignated (a).
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Oversight and Reform of House of Representatives changed to Committee on Oversight and Accountability of House of Representatives by House Resolution No. 5, One Hundred Eighteenth Congress, Jan. 9, 2023.
+Initial Audit Pub. L. 111–259, title III, § 367(a)(1)(B), Oct. 7, 2010, 124 Stat. 2704, provided that: “The first audit required to be conducted under section 506H(a)(1) of the National Security Act of 1947 [50 U.S.C. 3104(a)(1)], as added by subparagraph (A) of this paragraph, shall be completed not later than February 1, 2011.”

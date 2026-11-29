@@ -3,9 +3,9 @@ title: "Section 7483 - Notice of appeal"
 usc_title: 26
 usc_section: "7483"
 chapter: 76
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 7483"
-generated_at: "2026-11-23T21:26:06.974Z"
+generated_at: "2026-11-29T16:08:02.545Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Review of a decision of the Tax Court shall be obtained by filing a notice of ap
 ## Source Credit
 
 *(Aug. 16, 1954, ch. 736, 68A Stat. 891; [Pub. L. 91–172, title IX, § 959(a)](https://www.govinfo.gov/link/plaw/91/public/172), Dec. 30, 1969, [83 Stat. 734](https://www.govinfo.gov/link/statute/83/734).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1969—Pub. L. 91–172 substituted references to notice of appeal for references to petition for review, and otherwise generally altered the section as to time for appeal and terminology in order to conform section to the form of the Federal Rules of Appellate Procedure.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1969 Amendment Pub. L. 91–172, title IX, § 962(f), Dec. 30, 1969, 83 Stat. 736, as amended by Pub. L. 99–514, § 2, Oct. 22, 1986, 100 Stat. 2095, provided that: “The amendments made by sections 959 and 960(h) [amending this section and sections 7481, 7482, and 7485 of this title] shall take effect 30 days after the date of the enactment of this Act [Dec. 30, 1969]. In the case of any decision of the Tax Court entered before the 30th day after the date of the enactment of this Act [Dec. 30, 1969], the United States Courts of Appeals shall have jurisdiction to hear an appeal from such decision, if such appeal was filed within the time prescribed by Rule 13(a) of the Federal Rules of Appellate Procedure or by section 7483 of the Internal Revenue Code of 1986 [formerly I.R.C. 1954] as in effect at the time the decision of the Tax Court was entered.”

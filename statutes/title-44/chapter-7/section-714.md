@@ -3,9 +3,9 @@ title: "Section 714 - Printing documents for Congress in two or more editions; p
 usc_title: 44
 usc_section: "714"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 714"
-generated_at: "2026-11-23T21:26:18.381Z"
+generated_at: "2026-11-29T16:08:14.105Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Joint Committee on Printing shall establish rules to be observed by the Dire
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1250](https://www.govinfo.gov/link/statute/82/1250); [Pub. L. 113–235, div. H, title I, § 1301(c)(1)](https://www.govinfo.gov/link/plaw/113/public/235), Dec. 16, 2014, [128 Stat. 2537](https://www.govinfo.gov/link/statute/128/2537).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 136 (Mar. 30, 1906, No. 14, 34 Stat. 826).
+Editorial Notes
+Amendments 2014—Pub. L. 113–235 substituted “Director of the Government Publishing Office” for “Public Printer”.

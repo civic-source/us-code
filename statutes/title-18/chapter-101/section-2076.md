@@ -3,9 +3,9 @@ title: "Section 2076 - Clerk of United States District Court"
 usc_title: 18
 usc_section: "2076"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 2076"
-generated_at: "2026-11-23T21:25:44.113Z"
+generated_at: "2026-11-29T16:07:41.230Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, being a clerk of a district court of the United States, willfully refus
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 796](https://www.govinfo.gov/link/statute/62/796); [Pub. L. 104–294, title VI, § 601(a)(11)](https://www.govinfo.gov/link/plaw/104/public/294), Oct. 11, 1996, [110 Stat. 3498](https://www.govinfo.gov/link/statute/110/3498).)*
+
+## Notes
+
+Historical and Revision Notes Based on section 522 of title 28, U.S.C., 1940 ed., Judicial Code and Judiciary (Feb. 22, 1875, ch. 95, § 6, 18 Stat. 334). The reference to the offense as a misdemeanor was omitted as unnecessary in view of the definition of “misdemeanor” in section 1 of this title. The last sentence providing that conviction should not be a condition precedent to removal from office was omitted as unnecessary. Minor changes were made in phraseology.
+Editorial Notes
+Amendments 1996—Pub. L. 104–294 substituted “fined under this title or imprisoned not more than one year, or both” for “fined not more than $1,000 or imprisoned not more than one year” before period at end.

@@ -3,9 +3,9 @@ title: "Section 396g - Subsurface storage of oil or gas"
 usc_title: 25
 usc_section: "396g"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 396g"
-generated_at: "2026-11-23T21:25:54.572Z"
+generated_at: "2026-11-29T16:07:50.123Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of the Interior, to avoid waste or to promote the conservation of 
 ## Source Credit
 
 *(May 11, 1938, ch. 198, § 8, as added Aug. 1, 1956, ch. 808, [70 Stat. 774](https://www.govinfo.gov/link/statute/70/774).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Repeal of Inconsistent Acts For repeal of inconsistent acts, see section 7 of act May 11, 1938, set out as a note under section 396a of this title.

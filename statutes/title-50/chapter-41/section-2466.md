@@ -3,17 +3,17 @@ title: "Section 2466 - Use of funds for the purchase of options to purchase real
 usc_title: 50
 usc_section: "2466"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 2466"
-generated_at: "2026-11-23T21:26:38.979Z"
+generated_at: "2026-11-29T16:08:28.873Z"
 status: "active"
 ---
 
 # § 2466. Use of funds for the purchase of options to purchase real property
 
-- **(a)** Subject to the limitation in subsection (b), funds authorized to be appropriated for the Administration for the purchase of real property may be expended to purchase options for the purchase of real property.
-- **(b)** The price of any option purchased pursuant to subsection (a) may not exceed the minor construction threshold (as defined in section 2741 of this title ).
-- **(c)** Not later than 14 days after the date an option is purchased pursuant to subsection (a), the Administrator shall submit to the congressional defense committees—
+- **(a)** Authority Subject to the limitation in subsection (b), funds authorized to be appropriated for the Administration for the purchase of real property may be expended to purchase options for the purchase of real property.
+- **(b)** Limitation on price of options The price of any option purchased pursuant to subsection (a) may not exceed the minor construction threshold (as defined in section 2741 of this title).
+- **(c)** Notice Not later than 14 days after the date an option is purchased pursuant to subsection (a), the Administrator shall submit to the congressional defense committees—
   - **(1)** a notification of such purchase; and
   - **(2)** a summary of the rationale for such purchase.
 

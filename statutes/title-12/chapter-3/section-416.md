@@ -3,9 +3,9 @@ title: "Section 416 - Withdrawal of collateral deposited to protect notes and su
 usc_title: 12
 usc_section: "416"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 416"
-generated_at: "2026-11-23T21:25:36.794Z"
+generated_at: "2026-11-29T16:07:35.448Z"
 status: "active"
 ---
 
@@ -17,3 +17,14 @@ Any Federal Reserve bank may at its discretion withdraw collateral deposited wit
 ## Source Credit
 
 *(Dec. 23, 1913, ch. 6, § 16 (par.), [38 Stat. 267](https://www.govinfo.gov/link/statute/38/267); June 21, 1917, ch. 32, § 7, [40 Stat. 237](https://www.govinfo.gov/link/statute/40/237); Aug. 23, 1935, ch. 614, title II, § 203(a), [49 Stat. 704](https://www.govinfo.gov/link/statute/49/704); [Pub. L. 87–66, § 8(b)](https://www.govinfo.gov/link/plaw/87/public/66), June 30, 1961, [75 Stat. 147](https://www.govinfo.gov/link/statute/75/147); [Pub. L. 90–269, § 6](https://www.govinfo.gov/link/plaw/90/public/269), Mar. 18, 1968, [82 Stat. 50](https://www.govinfo.gov/link/statute/82/50).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 4 of the Old Series Currency Adjustment Act, referred to in text, which was classified to section 913 of former Title 31, was repealed by Pub. L. 97–258, § 5(b), Sept. 13, 1982, 96 Stat. 1068, the first section of which enacted Title 31, Money and Finance.
+Codification Section is comprised of the sixth par. (formerly the seventh par.) of section 16 of act Dec. 23, 1913. For classification to this title of other pars. of section 16, see Codification note set out under section 411 of this title.
+Amendments 1968—Pub. L. 90–269 repealed fourth sentence which provided that Federal Reserve banks shall not be required to maintain the reserve or the redemption fund against Federal Reserve notes which have been retired, or as to which payment has been made to the Secretary of the Treasury under section 4 of the Old Series Currency Adjustment Act, on notes of series prior to 1928. 1961—Pub. L. 87–66 provided for recovery of collateral upon payment of notes of series prior to 1928 and removed requirement of reserve or redemption fund for such notes.
+Statutory Notes and Related Subsidiaries
+Change of Name Section 203(a) of act Aug. 23, 1935, changed name of Federal Reserve Board to Board of Governors of the Federal Reserve System.
+Executive Documents
+Transfer of Functions For transfer of functions to Secretary of the Treasury, see note set out under section 55 of this title.

@@ -3,9 +3,9 @@ title: "Section 4335 - Employment of civilian employees of executive branch of G
 usc_title: 2
 usc_section: "4335"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 4335"
-generated_at: "2026-11-23T21:25:21.300Z"
+generated_at: "2026-11-29T16:07:19.891Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Whenever any person has left or leaves any civilian position in any department o
 ## Source Credit
 
 *(June 13, 1945, ch. 189, § 1, [59 Stat. 243](https://www.govinfo.gov/link/statute/59/243); July 1, 1946, ch. 530, [60 Stat. 392](https://www.govinfo.gov/link/statute/60/392); 1978 Reorg. Plan No. 2, § 102, eff. Jan. 1, 1979, 43 F.R. 36037, [92 Stat. 3783](https://www.govinfo.gov/link/statute/92/3783).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 67a of this title prior to editorial reclassification and renumbering as this section.
+Amendments 1946—Act July 1, 1946, reenacted section without change.
+Executive Documents
+Transfer of Functions “Director of the Office of Personnel Management” substituted in text for “Civil Service Commission” pursuant to Reorg. Plan No. 2 of 1978, § 102, 43 F.R. 36037, 92 Stat. 3783, set out under section 1101 of Title 5, Government Organization and Employees, which transferred functions vested by statute in United States Civil Service Commission and Chairman thereof to Director of Office of Personnel Management (except as otherwise specified), effective Jan. 1, 1979, as provided by section 1–102 of Ex. Ord. No. 12107, Dec. 28, 1978, 44 F.R. 1055, set out under section 1101 of Title 5.

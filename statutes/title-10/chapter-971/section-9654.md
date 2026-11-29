@@ -3,9 +3,9 @@ title: "Section 9654 - Supplies: military instruction camps"
 usc_title: 10
 usc_section: "9654"
 chapter: 971
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 9654"
-generated_at: "2026-11-23T21:25:33.012Z"
+generated_at: "2026-11-29T16:07:31.814Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Under such conditions as he may prescribe, the Secretary of the Air Force may is
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 9654 | 10:1182. | May 18, 1916, ch. 124 , 39 Stat. 123 . |
+| 9654 | 10:1182. | May 18, 1916, ch. 124, 39 Stat. 123. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,9 @@ May 18, 1916, ch. 124
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 582; [Pub. L. 116–283, div. A, title IX, § 923(e)(14)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3818](https://www.govinfo.gov/link/statute/134/3818).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 9654 10:1182. May 18, 1916, ch. 124, 39 Stat. 123. The words “at his discretion and” and “belonging to the Government, and which can be spared for that purpose, as may appear to be” are omitted as surplusage. The words “except for property properly expended” are inserted for clarity. The word “stores” is omitted as covered by the word “supplies”.
+Editorial Notes
+Amendments 2021—Pub. L. 116–283 inserted “or Space Force” after “an Air Force” and substituted “science and tactics” for “air science and tactics”.

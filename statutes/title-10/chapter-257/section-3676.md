@@ -3,9 +3,9 @@ title: "Section 3676 - Guidelines"
 usc_title: 10
 usc_section: "3676"
 chapter: 257
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 3676"
-generated_at: "2026-11-23T21:25:32.735Z"
+generated_at: "2026-11-29T16:07:31.327Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Director of the Office of Management and Budget and the Secretary of the Tre
 ## Source Credit
 
 *(Added and amended [Pub. L. 116–283, div. A, title XVIII, § 1825(a)](https://www.govinfo.gov/link/plaw/116/public/283), (h), Jan. 1, 2021, [134 Stat. 4206](https://www.govinfo.gov/link/statute/134/4206), 4208.)*
+
+## Notes
+
+Editorial Notes
+Codification The text of subsec. (g) of section 2401 of this title, which was transferred to this section and amended by Pub. L. 116–283, § 1825(h), was based on Pub. L. 98–94, title XII, § 1202(a)(1), Sept. 24, 1983, 97 Stat. 679; Pub. L. 98–525, title XII, § 1232(a)(2), Oct. 19, 1984, 98 Stat. 2600; Pub. L. 109–163, div. A, title VIII, § 815(c)(1), Jan. 6, 2006, 119 Stat. 3382.
+Amendments 2021—Pub. L. 116–283, § 1825(h), transferred subsec. (g) of section 2401 of this title to this section and struck out subsec. (g) designation at beginning.
+Statutory Notes and Related Subsidiaries
+Effective Date Section and amendment by Pub. L. 116–283 effective Jan. 1, 2022, with additional provisions for delayed implementation and applicability of existing law, see section 1801(d) of Pub. L. 116–283, set out as an Effective Date of 2021 Amendment note preceding section 3001 of this title.

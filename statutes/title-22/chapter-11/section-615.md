@@ -3,9 +3,9 @@ title: "Section 615 - Books and records"
 usc_title: 22
 usc_section: "615"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 615"
-generated_at: "2026-11-23T21:25:58.389Z"
+generated_at: "2026-11-29T16:07:53.297Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Every agent of a foreign principal registered under this subchapter shall keep a
 ## Source Credit
 
 *(June 8, 1938, ch. 327, § 5, [52 Stat. 633](https://www.govinfo.gov/link/statute/52/633); Apr. 29, 1942, ch. 263, § 1, [56 Stat. 256](https://www.govinfo.gov/link/statute/56/256); [Pub. L. 89–486, § 5](https://www.govinfo.gov/link/plaw/89/public/486), July 4, 1966, [80 Stat. 247](https://www.govinfo.gov/link/statute/80/247).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Prior to general amendment of act June 8, 1938, by act Apr. 29, 1942, section related to penalties. Provisions on that subject were incorporated in section 618 of this title by 1942 amendment.
+Amendments 1966—Pub. L. 89–486 inserted “in accordance with such business and accounting practices,” after “under the provisions of this subchapter,”. 1942—Act Apr. 29, 1942, amended section generally.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1966 Amendment Amendment by Pub. L. 89–486 effective ninety days after July 4, 1966, see section 9 of Pub. L. 89–486, set out as a note under section 611 of this title.
+Effective Date of 1942 Amendment Amendment by act Apr. 29, 1942, effective on the sixtieth day after Apr. 29, 1942, except that prior to such sixtieth day the Attorney General may make, prescribe, amend, and rescind such rules, regulations, and forms as may be necessary to carry out act Apr. 29, 1942, see section 3 of act Apr. 29, 1942, set out as a note under section 611 of this title.

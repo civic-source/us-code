@@ -3,11 +3,18 @@ title: "Section 5601 - Transferred"
 usc_title: 42
 usc_section: "5601"
 chapter: 72
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5601"
-generated_at: "2026-11-23T21:26:32.817Z"
+generated_at: "2026-11-29T16:08:23.287Z"
 status: "transferred"
 ---
 
 # § 5601. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 5601 was editorially reclassified as section 11101 of Title 34, Crime Control and Law Enforcement.
+Statutory Notes and Related Subsidiaries
+Short Title of 1994 Amendment Pub. L. 103–322, title XVII, § 170301, Sept. 13, 1994, 108 Stat. 2043, provided that subtitle C (§§ 170301–170303) of title XVII of Pub. L. 103–322, which enacted former section 5776a of this title, amended former sections 5777 and 5778 of this title, and enacted provisions set out as a note under former section 5776a of this title, could be cited as the “Morgan P. Hardiman Task Force on Missing and Exploited Children Act”, prior to repeal by Pub. L. 105–314, title VII, § 703(g), Oct. 30, 1998, 112 Stat. 2989.

@@ -3,21 +3,21 @@ title: "Section 9655 - Engagement with investors"
 usc_title: 22
 usc_section: "9655"
 chapter: 103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 9655"
-generated_at: "2026-11-23T21:25:58.784Z"
+generated_at: "2026-11-29T16:07:54.011Z"
 status: "active"
 ---
 
 # § 9655. Engagement with investors
 
-- **(a)** The Corporation, acting through the Chief Development Officer, shall, in cooperation with the Administrator of the United States Agency for International Development—
+- **(a)** In general The Corporation, acting through the Chief Development Officer, shall, in cooperation with the Administrator of the United States Agency for International Development—
   - **(1)** develop a strategic relationship with private sector entities focused at the nexus of business opportunities and development priorities;
   - **(2)** engage such entities and reduce business risks primarily through direct transaction support and facilitating investment partnerships;
   - **(3)** develop and support tools, approaches, and intermediaries that can mobilize private finance at scale in the developing world;
   - **(4)** pursue highly developmental projects of all sizes, especially those that are small but designed for work in the most underdeveloped areas, including countries with chronic suffering as a result of extreme poverty, fragile institutions, or a history of violence; and
   - **(5)** pursue projects consistent with the policy of the United States described in section 9611 of this title and the Joint Strategic Plan and the Mission Country Development Cooperation Strategies of the United States Agency for International Development.
-- **(b)** To achieve the goals described in subsection (a), the Corporation shall—
+- **(b)** Assistance To achieve the goals described in subsection (a), the Corporation shall—
   - **(1)** develop risk mitigation tools;
   - **(2)** provide transaction structuring support for blended finance models;
   - **(3)** support intermediaries linking capital supply and demand;
@@ -28,7 +28,7 @@ status: "active"
   - **(8)** deliver training and knowledge management tools for engaging private investors;
   - **(9)** partner with private sector entities that provide access to capital and expertise; and
   - **(10)** identify and screen new investment partners.
-- **(c)** The Corporation shall coordinate with the United States Agency for International Development and other agencies and departments, as necessary, on projects and programs supported by the Corporation that include technical assistance.
+- **(c)** Technical assistance The Corporation shall coordinate with the United States Agency for International Development and other agencies and departments, as necessary, on projects and programs supported by the Corporation that include technical assistance.
 
 ## Source Credit
 

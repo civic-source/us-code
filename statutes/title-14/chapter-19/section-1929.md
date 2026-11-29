@@ -3,9 +3,9 @@ title: "Section 1929 - Cadets; appointment as ensign"
 usc_title: 14
 usc_section: "1929"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 1929"
-generated_at: "2026-11-23T21:25:35.408Z"
+generated_at: "2026-11-29T16:07:33.912Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The President may, by and with the advice and consent of the Senate, appoint as 
 ## Source Credit
 
 *(Aug. 4, 1949, ch. 393, [63 Stat. 508](https://www.govinfo.gov/link/statute/63/508), § 185; renumbered § 1929, [Pub. L. 115–282, title I, § 110(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4212](https://www.govinfo.gov/link/statute/132/4212).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 14, U.S.C., 1946 ed., § 15a–1 (May 25, 1943, ch. 99, 57 Stat. 84). Said section has been divided. The proviso is incorporated in section 182 of this title. The other part is incorporated in this section. The last sentence of this section is new as a statute; it makes statutory what has been the practice of years, and is similar to the third sentence of title 34, U.S.C., 1946 ed., § 1057, applicable to graduates of the Naval Academy. 81st Congress, House Report No. 557.
+Editorial Notes
+Amendments 2018—Pub. L. 115–282 renumbered section 185 of this title as this section.

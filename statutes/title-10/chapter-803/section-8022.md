@@ -3,9 +3,9 @@ title: "Section 8022 - Office of Naval Research: duties"
 usc_title: 10
 usc_section: "8022"
 chapter: 803
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8022"
-generated_at: "2026-11-23T21:25:32.884Z"
+generated_at: "2026-11-29T16:07:31.600Z"
 status: "active"
 ---
 
@@ -22,9 +22,9 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 5151(a) | 5 U.S.C. 475 (20th through 111th words). | Aug. 1, 1946, ch. 727, § 1 (22d through 114th words), 60 Stat. 779 . |
-| 5151(b) | 5 U.S.C. 475d(a) (2d sentence). | Aug. 1, 1946, ch. 727, § 5(a) (2d sentence), 60 Stat. 780 . |
-| 5151(c) | 5 U.S.C. 475 (2d sentence). | Aug. 1, 1946, ch. 727, § 1 (2d sentence), 60 Stat. 779 . |
+| 5151(a) | 5 U.S.C. 475 (20th through 111th words). | Aug. 1, 1946, ch. 727, § 1 (22d through 114th words), 60 Stat. 779. |
+| 5151(b) | 5 U.S.C. 475d(a) (2d sentence). | Aug. 1, 1946, ch. 727, § 5(a) (2d sentence), 60 Stat. 780. |
+| 5151(c) | 5 U.S.C. 475 (2d sentence). | Aug. 1, 1946, ch. 727, § 1 (2d sentence), 60 Stat. 779. |
 
 
 Historical and Revision Notes
@@ -55,4 +55,15 @@ Aug. 1, 1946, ch. 727, § 1
 
 ## Source Credit
 
-*(Aug. 10, 1956, ch. 1041, 70A Stat. 291, § 5151; renumbered § 5022, [Pub. L. 99–433, title V, § 511(d)](https://www.govinfo.gov/link/plaw/99/public/433), Oct. 1, 1986, [100 Stat. 1048](https://www.govinfo.gov/link/statute/100/1048); amended [Pub. L. 101–510, div. A, title IX, § 910(b)(1)](https://www.govinfo.gov/link/plaw/101/public/510), Nov. 5, 1990, [104 Stat. 1625](https://www.govinfo.gov/link/statute/104/1625); [Pub. L. 104–201, div. A, title V, § 501(a)](https://www.govinfo.gov/link/plaw/104/public/201), Sept. 23, 1996, [110 Stat. 2510](https://www.govinfo.gov/link/statute/110/2510); [Pub. L. 106–398, § 1 [[div. A]](https://www.govinfo.gov/link/plaw/106/public/398), title IX, § 904(b)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–225; [Pub. L. 107–314, div. A, title V, § 504(f)](https://www.govinfo.gov/link/plaw/107/public/314), Dec. 2, 2002, [116 Stat. 2533](https://www.govinfo.gov/link/statute/116/2533); [Pub. L. 114–328, div. A, title V, § 502(u)](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2104](https://www.govinfo.gov/link/statute/130/2104); renumbered § 8022, [Pub. L. 115–232, div. A, title VIII, § 807(a)(1)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1834](https://www.govinfo.gov/link/statute/132/1834).)*
+*(Aug. 10, 1956, ch. 1041, 70A Stat. 291, § 5151; renumbered § 5022, [Pub. L. 99–433, title V, § 511(d)](https://www.govinfo.gov/link/plaw/99/public/433), Oct. 1, 1986, [100 Stat. 1048](https://www.govinfo.gov/link/statute/100/1048); amended [Pub. L. 101–510, div. A, title IX, § 910(b)(1)](https://www.govinfo.gov/link/plaw/101/public/510), Nov. 5, 1990, [104 Stat. 1625](https://www.govinfo.gov/link/statute/104/1625); [Pub. L. 104–201, div. A, title V, § 501(a)](https://www.govinfo.gov/link/plaw/104/public/201), Sept. 23, 1996, [110 Stat. 2510](https://www.govinfo.gov/link/statute/110/2510); [Pub. L. 106–398, § 1 \[\[div. A\]](https://www.govinfo.gov/link/plaw/106/public/398), title IX, § 904(b)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–225; [Pub. L. 107–314, div. A, title V, § 504(f)](https://www.govinfo.gov/link/plaw/107/public/314), Dec. 2, 2002, [116 Stat. 2533](https://www.govinfo.gov/link/statute/116/2533); [Pub. L. 114–328, div. A, title V, § 502(u)](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2104](https://www.govinfo.gov/link/statute/130/2104); renumbered § 8022, [Pub. L. 115–232, div. A, title VIII, § 807(a)(1)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1834](https://www.govinfo.gov/link/statute/132/1834).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 5151(a) 5 U.S.C. 475 (20th through 111th words). Aug. 1, 1946, ch. 727, § 1 (22d through 114th words), 60 Stat. 779. 5151(b) 5 U.S.C. 475d(a) (2d sentence). Aug. 1, 1946, ch. 727, § 5(a) (2d sentence), 60 Stat. 780. 5151(c) 5 U.S.C. 475 (2d sentence). Aug. 1, 1946, ch. 727, § 1 (2d sentence), 60 Stat. 779. In subsection (c) the words “shall have full force and effect as such” are omitted as surplusage.
+Editorial Notes
+Prior Provisions A prior section 8022 was renumbered section 9022 of this title.
+Amendments 2018—Pub. L. 115–232 renumbered section 5022 of this title as this section. 2016—Subsec. (a). Pub. L. 114–328, which directed amendment of “Section 5022 of title 10, United States Code,” by striking the par. (1) designation and by striking par. (2), without specifying the subsection of section 5022 to be amended, was executed by striking the par. (1) designation before “There is in the Office” in subsec. (a) and by striking par. (2) of subsec. (a) to reflect the probable intent of Congress. Par. (2) of subsec. (a) read as follows: “Unless appointed to higher grade under another provision of law, an officer, while serving in the Office of Naval Research as Chief of Naval Research, has the rank of rear admiral.” 2002—Subsec. (a)(2). Pub. L. 107–314 struck out “(upper half)” after “rear admiral”. 2000—Subsec. (b)(4). Pub. L. 106–398 added par. (4). 1996—Subsec. (a). Pub. L. 104–201 designated existing provisions as par. (1) and added par. (2). 1990—Pub. L. 101–510 added subsec. (a) and redesignated former subsecs. (a) to (c) as (b) to (d), respectively.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Effective Date of 1996 Amendment Pub. L. 104–201, div. A, title V, § 501(b), Sept. 23, 1996, 110 Stat. 2510, provided that: “Paragraph (2) of section 5022(a) [now 8022(a)] of title 10, United States Code, as added by subsection (a), shall take effect upon the occurrence of the first vacancy in the position of Chief of Naval Research after the date of the enactment of this Act [Sept. 23, 1996].”
+Demonstration Project To Increase Small Business and University Participation in Office of Naval Research Efforts To Extend Benefits of Science and Technology Research to Fleet Pub. L. 107–107, div. A, title II, § 262, Dec. 28, 2001, 115 Stat. 1044, directed the Secretary of the Navy to carry out a demonstration project, during the three-year period beginning on Dec. 28, 2001, to increase access to Navy facilities of small businesses and universities that are engaged in science and technology research beneficial to the fleet and provided that the Secretary would submit a report on the demonstration project to Congress by Feb. 1, 2004.

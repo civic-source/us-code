@@ -3,9 +3,9 @@ title: "Section 4578 - Restriction on payment of dual compensation by Secretary 
 usc_title: 2
 usc_section: "4578"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 4578"
-generated_at: "2026-11-23T21:25:21.314Z"
+generated_at: "2026-11-29T16:07:19.911Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Unless otherwise specifically authorized by law, no part of any appropriation di
 ## Source Credit
 
 *(June 27, 1956, ch. 453, [70 Stat. 360](https://www.govinfo.gov/link/statute/70/360).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 66a of this title prior to editorial reclassification and renumbering as this section.

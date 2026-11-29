@@ -3,9 +3,9 @@ title: "Section 4405 - Cross references"
 usc_title: 26
 usc_section: "4405"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 4405"
-generated_at: "2026-11-23T21:26:06.622Z"
+generated_at: "2026-11-29T16:08:02.205Z"
 status: "active"
 ---
 

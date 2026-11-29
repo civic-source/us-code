@@ -3,9 +3,9 @@ title: "Section 463 - Expenses of litigation"
 usc_title: 28
 usc_section: "463"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 463"
-generated_at: "2026-11-23T21:26:01.043Z"
+generated_at: "2026-11-29T16:07:57.612Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Whenever a Chief Justice, justice, judge, officer, or employee of any United Sta
 ## Source Credit
 
 *(Added [Pub. L. 97–164, title I, § 116(a)](https://www.govinfo.gov/link/plaw/97/public/164), Apr. 2, 1982, [96 Stat. 32](https://www.govinfo.gov/link/statute/96/32).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1982, see section 402 of Pub. L. 97–164, set out as an Effective Date of 1982 Amendment note under section 171 of this title.

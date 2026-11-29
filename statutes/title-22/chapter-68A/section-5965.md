@@ -1,13 +1,18 @@
 ---
-title: "Section 5965 - Repealed. Pub. L. 113–291, div. A, title XIII, § 1351(12)(B) , Dec. 19, 2014 , 128 Stat. 3607"
+title: "Section 5965 - Repealed. Pub. L. 113–291, div. A, title XIII, § 1351(12)(B), Dec. 19, 2014, 128 Stat. 3607"
 usc_title: 22
 usc_section: "5965"
 chapter: 68
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 5965"
-generated_at: "2026-11-23T21:25:58.673Z"
+generated_at: "2026-11-29T16:07:53.838Z"
 status: "repealed"
 ---
 
-# §§ 5964, 5965. Repealed. Pub. L. 113–291, div. A, title XIII, § 1351(12)(B) , Dec. 19, 2014 , 128 Stat. 3607
+# §§ 5964, 5965. Repealed. Pub. L. 113–291, div. A, title XIII, § 1351(12)(B), Dec. 19, 2014, 128 Stat. 3607
 
+
+## Notes
+
+Section 5964, Pub. L. 111–84, div. A, title XIII, § 1304, Oct. 28, 2009, 123 Stat. 2558, related to metrics for the Cooperative Threat Reduction Program.
+Section 5965, Pub. L. 111–84, div. A, title XIII, § 1305, Oct. 28, 2009, 123 Stat. 2559, related to Cooperative Threat Reduction Program authority for urgent threat reduction activities.

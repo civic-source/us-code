@@ -3,9 +3,9 @@ title: "Section 1413 - Privileges and immunities"
 usc_title: 2
 usc_section: "1413"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 1413"
-generated_at: "2026-11-23T21:25:21.230Z"
+generated_at: "2026-11-29T16:07:19.828Z"
 status: "active"
 ---
 

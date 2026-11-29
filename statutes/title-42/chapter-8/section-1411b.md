@@ -1,13 +1,17 @@
 ---
-title: "Section 1411b - Repealed. Aug. 7, 1956, ch. 1029 , title IV, § 401(b), 70 Stat. 1103"
+title: "Section 1411b - Repealed. Aug. 7, 1956, ch. 1029, title IV, § 401(b), 70 Stat. 1103"
 usc_title: 42
 usc_section: "1411b"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1411b"
-generated_at: "2026-11-23T21:26:31.971Z"
+generated_at: "2026-11-29T16:08:22.575Z"
 status: "repealed"
 ---
 
-# § 1411b. Repealed. Aug. 7, 1956, ch. 1029 , title IV, § 401(b), 70 Stat. 1103
+# § 1411b. Repealed. Aug. 7, 1956, ch. 1029, title IV, § 401(b), 70 Stat. 1103
 
+
+## Notes
+
+Section, acts July 5, 1952, ch. 578, title I, § 101, 66 Stat. 403; July 31, 1953 ch. 302 title I, § 101, 67 Stat. 307, limited number of housing units to be constructed during fiscal year.

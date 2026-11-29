@@ -3,9 +3,9 @@ title: "Section 68 - Joint applications"
 usc_title: 42
 usc_section: "68"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 68"
-generated_at: "2026-11-23T21:26:30.811Z"
+generated_at: "2026-11-29T16:08:21.549Z"
 status: "active"
 ---
 

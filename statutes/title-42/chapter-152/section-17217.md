@@ -3,9 +3,9 @@ title: "Section 17217 - Applicability of other laws"
 usc_title: 42
 usc_section: "17217"
 chapter: 152
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 17217"
-generated_at: "2026-11-23T21:26:33.776Z"
+generated_at: "2026-11-29T16:08:24.049Z"
 status: "active"
 ---
 

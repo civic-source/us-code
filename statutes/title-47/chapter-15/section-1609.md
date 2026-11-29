@@ -3,9 +3,9 @@ title: "Section 1609 - Severability"
 usc_title: 47
 usc_section: "1609"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 1609"
-generated_at: "2026-11-23T21:26:36.113Z"
+generated_at: "2026-11-29T16:08:27.729Z"
 status: "active"
 ---
 

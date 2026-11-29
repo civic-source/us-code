@@ -3,9 +3,9 @@ title: "Section 7491 - Authorization of appropriations"
 usc_title: 7
 usc_section: "7491"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 7491"
-generated_at: "2026-11-23T21:25:28.433Z"
+generated_at: "2026-11-29T16:07:26.610Z"
 status: "active"
 ---
 

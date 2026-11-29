@@ -3,9 +3,9 @@ title: "Section 171 - Forfeitures and seizures of guns, traps, teams, etc."
 usc_title: 16
 usc_section: "171"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 171"
-generated_at: "2026-11-23T21:25:51.387Z"
+generated_at: "2026-11-29T16:07:46.582Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ All guns, traps, teams, horses, or means of transportation of every nature or de
 ## Source Credit
 
 *(Aug. 22, 1914, ch. 264, § 5, [38 Stat. 700](https://www.govinfo.gov/link/statute/38/700).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is act Aug. 22, 1914, which is classified to sections 163 and 168 to 177 of this title. For complete classification of this Act to the Code, see Tables.

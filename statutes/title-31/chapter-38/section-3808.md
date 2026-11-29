@@ -3,9 +3,9 @@ title: "Section 3808 - Limitations"
 usc_title: 31
 usc_section: "3808"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 3808"
-generated_at: "2026-11-23T21:26:10.600Z"
+generated_at: "2026-11-29T16:08:04.993Z"
 status: "active"
 ---
 
@@ -20,3 +20,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 99–509, title VI, § 6103(a)](https://www.govinfo.gov/link/plaw/99/public/509), Oct. 21, 1986, [100 Stat. 1947](https://www.govinfo.gov/link/statute/100/1947); amended [Pub. L. 117–286, § 4(b)(57)](https://www.govinfo.gov/link/plaw/117/public/286), Dec. 27, 2022, [136 Stat. 4349](https://www.govinfo.gov/link/statute/136/4349); [Pub. L. 118–159, div. E, title LII, § 5203(h)](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 2443](https://www.govinfo.gov/link/statute/138/2443).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2024—Subsec. (a). Pub. L. 118–159 added subsec. (a) and struck out former subsec. (a) which read as follows: “A hearing under section 3803(d)(2) of this title with respect to a claim or statement shall be commenced within 6 years after the date on which such claim or statement is made, presented, or submitted.” 2022—Subsec. (c). Pub. L. 117–286 substituted “chapter 4 of title 5” for “the Inspector General Act of 1978”.

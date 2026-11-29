@@ -3,9 +3,9 @@ title: "Section 1611 - Certain types of property immune from execution"
 usc_title: 28
 usc_section: "1611"
 chapter: 97
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1611"
-generated_at: "2026-11-23T21:26:01.098Z"
+generated_at: "2026-11-29T16:07:57.723Z"
 status: "active"
 ---
 
@@ -22,3 +22,12 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 94–583, § 4(a)](https://www.govinfo.gov/link/plaw/94/public/583), Oct. 21, 1976, [90 Stat. 2897](https://www.govinfo.gov/link/statute/90/2897); amended [Pub. L. 104–114, title III, § 302(e)](https://www.govinfo.gov/link/plaw/104/public/114), Mar. 12, 1996, [110 Stat. 818](https://www.govinfo.gov/link/statute/110/818).)*
+
+## Notes
+
+Editorial Notes
+References in Text The International Organizations Immunities Act, referred to in subsec. (a), is title I of act Dec. 29, 1945, ch. 652, 59 Stat. 669, which is classified principally to subchapter XVIII (§ 288 et seq.) of chapter 7 of Title 22, Foreign Relations and Intercourse. For complete classification of this Act to the Code, see Short Title note set out under section 288 of Title 22 and Tables. Section 302 of the Cuban Liberty and Democratic Solidarity (LIBERTAD) Act of 1996, referred to in subsec. (c), is section 302 of Pub. L. 104–114, which amended this section and enacted section 6082 of Title 22, Foreign Relations and Intercourse.
+Amendments 1996—Subsec. (c). Pub. L. 104–114 added subsec. (c).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–114 effective Aug. 1, 1996, or date determined pursuant to suspension authority of President under section 6085(b) or (c) of Title 22, Foreign Relations and Intercourse, see section 6085 of Title 22.
+Effective Date Section effective 90 days after Oct. 21, 1976, see section 8 of Pub. L. 94–583, set out as a note under section 1602 of this title.

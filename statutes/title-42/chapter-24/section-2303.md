@@ -3,9 +3,9 @@ title: "Section 2303 - Purpose of chapter"
 usc_title: 42
 usc_section: "2303"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2303"
-generated_at: "2026-11-23T21:26:32.411Z"
+generated_at: "2026-11-29T16:08:22.924Z"
 status: "active"
 ---
 

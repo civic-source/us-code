@@ -3,15 +3,15 @@ title: "Section 4907 - Moratoria for species not covered by Convention"
 usc_title: 16
 usc_section: "4907"
 chapter: 69
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 4907"
-generated_at: "2026-11-23T21:25:52.024Z"
+generated_at: "2026-11-29T16:07:47.432Z"
 status: "active"
 ---
 
 # § 4907. Moratoria for species not covered by Convention
 
-- **(a)** The Secretary shall—
+- **(a)** In general The Secretary shall—
   - **(1)** review periodically the trade in species of exotic birds that are not listed in any Appendix to the Convention; and
   - **(2)** after notice and an opportunity for public comment, establish a moratorium or quota on—
     - **(A)** importation of any species of exotic birds from one or more countries of origin for the species, if the Secretary determines that—
@@ -20,7 +20,7 @@ status: "active"
     - **(B)** the importation of all species of exotic birds from a particular country, if—
       - **(i)** the country has not developed and implemented a management program for exotic birds in trade generally, that ensures both the conservation and the humane treatment of exotic birds during capture, transport, and maintenance; and
       - **(ii)** the Secretary finds that the moratorium or quota is necessary for the conservation of the species or is otherwise consistent with the purpose of this chapter.
-- **(b)** The Secretary shall terminate a quota or moratorium established under subsection (a) if the Secretary finds that the reasons for establishing the quota or moratorium no longer exist.
+- **(b)** Termination of quota or moratorium The Secretary shall terminate a quota or moratorium established under subsection (a) if the Secretary finds that the reasons for establishing the quota or moratorium no longer exist.
 
 ## Source Credit
 

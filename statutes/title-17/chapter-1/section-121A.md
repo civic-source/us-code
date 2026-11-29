@@ -3,9 +3,9 @@ title: "Section 121A - Limitations on exclusive rights: reproduction for blind o
 usc_title: 17
 usc_section: "121A"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "17 U.S.C. § 121A"
-generated_at: "2026-11-23T21:25:41.707Z"
+generated_at: "2026-11-29T16:07:40.243Z"
 status: "active"
 ---
 
@@ -14,6 +14,9 @@ status: "active"
 - **(a)** Notwithstanding the provisions of sections 106 and 602, it is not an infringement of copyright for an authorized entity, acting pursuant to this section, to export copies or phonorecords of a previously published literary work or of a previously published musical work that has been fixed in the form of text or notation in accessible formats to another country when the exportation is made either to—
   - **(1)** an authorized entity located in a country that is a Party to the Marrakesh Treaty; or
   - **(2)** an eligible person in a country that is a Party to the Marrakesh Treaty,
+
+  if prior to the exportation of such copies or phonorecords, the authorized entity engaged in the exportation did not know or have reasonable grounds to know that the copies or phonorecords would be used other than by eligible persons.
+
 - **(b)** Notwithstanding the provisions of sections 106 and 602, it is not an infringement of copyright for an authorized entity or an eligible person, or someone acting on behalf of an eligible person, acting pursuant to this section, to import copies or phonorecords of a previously published literary work or of a previously published musical work that has been fixed in the form of text or notation in accessible formats.
 - **(c)** In conducting activities under subsection (a) or (b), an authorized entity shall establish and follow its own practices, in keeping with its particular circumstances, to—
   - **(1)** establish that the persons the authorized entity serves are eligible persons;
@@ -29,7 +32,7 @@ status: "active"
 - **(e)** Nothing in this section shall be construed to limit the ability to engage in any activity otherwise permitted under this title.
 - **(f)** For purposes of this section—
   - **(1)** the terms “accessible format”, “authorized entity”, and “eligible person” have the meanings given those terms in section 121; and
-  - **(2)** the term “Marrakesh Treaty” means the Marrakesh Treaty to Facilitate Access to Published Works by Visually Impaired Persons and Persons with Print Disabilities concluded at Marrakesh, Morocco, on June 28, 2013 .
+  - **(2)** the term “Marrakesh Treaty” means the Marrakesh Treaty to Facilitate Access to Published Works by Visually Impaired Persons and Persons with Print Disabilities concluded at Marrakesh, Morocco, on June 28, 2013.
 
 ## Source Credit
 

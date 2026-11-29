@@ -3,9 +3,9 @@ title: "Section 836a - Rules governing issuance of license"
 usc_title: 16
 usc_section: "836a"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 836a"
-generated_at: "2026-11-23T21:25:51.782Z"
+generated_at: "2026-11-29T16:07:47.058Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The license issued under the terms of this chapter shall be granted in conforman
 ## Source Credit
 
 *([Pub. L. 85–159, § 2](https://www.govinfo.gov/link/plaw/85/public/159), Aug. 21, 1957, [71 Stat. 402](https://www.govinfo.gov/link/statute/71/402); [Pub. L. 95–91, title IV, § 402(a)(1)(A)](https://www.govinfo.gov/link/plaw/95/public/91), Aug. 4, 1977, [91 Stat. 583](https://www.govinfo.gov/link/statute/91/583).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions “Federal Energy Regulatory Commission” substituted for “Federal Power Commission” in subsecs. (a) and (b) pursuant to Pub. L. 95–91, § 402(a)(1)(A), which is classified to section 7172(a)(1)(A) of Title 42, The Public Health and Welfare. The Federal Power Commission was terminated, and its functions, personnel, property, funds, etc., were transferred to the Secretary of Energy (except for certain functions which were transferred to the Federal Energy Regulatory Commission) by sections 7151(b), 7171(a), 7172(a), 7291, and 7293 of Title 42.

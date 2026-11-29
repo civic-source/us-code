@@ -3,9 +3,9 @@ title: "Section 1523 - Tax status of gifts and bequests of property"
 usc_title: 15
 usc_section: "1523"
 chapter: 40
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1523"
-generated_at: "2026-11-23T21:25:39.829Z"
+generated_at: "2026-11-29T16:07:38.247Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ For the purpose of Federal income, estate, and gift taxes, property accepted und
 ## Source Credit
 
 *([Pub. L. 88–611, § 2](https://www.govinfo.gov/link/plaw/88/public/611), Oct. 2, 1964, [78 Stat. 991](https://www.govinfo.gov/link/statute/78/991).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 608b of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 6, 1966, 80 Stat. 378.

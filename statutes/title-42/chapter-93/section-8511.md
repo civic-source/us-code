@@ -3,15 +3,15 @@ title: "Section 8511 - National and State emergency conservation targets"
 usc_title: 42
 usc_section: "8511"
 chapter: 93
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 8511"
-generated_at: "2026-11-23T21:26:33.204Z"
+generated_at: "2026-11-29T16:08:23.609Z"
 status: "active"
 ---
 
 # § 8511. National and State emergency conservation targets
 
-- **(a)**
+- **(a)** Determination and publication of targets
   - **(1)** Whenever the President finds, with respect to any energy source for which the President determines a severe energy supply interruption exists or is imminent or that actions to restrain domestic energy demand are required in order to fulfill the obligations of the United States under the international energy program, the President, in furtherance of the purposes of this chapter, may establish monthly emergency conservation targets for any such energy source for the Nation generally and for each State.
   - **(2)** Any finding of the President under paragraph (1) shall be promptly transmitted to the Congress, accompanied by such information and analysis as is necessary to provide the basis for such finding, and shall be disseminated to the public.
   - **(3)**
@@ -26,19 +26,27 @@ status: "active"
         - **(II)** energy shortages which may affect energy consumption; and
         - **(III)** variations in weather from seasonal norms.
     - **(D)** For purposes of this subsection, the uniform national percentage shall be designed by the President to minimize the impact on the domestic economy of the projected shortage in the energy source for which a target is established by saving an amount of such energy source equivalent to the projected shortage, taking into consideration such other factors related to that shortage as the President considers appropriate.
-- **(b)** The President shall notify the Governor of each State of each target established under subsection (a) for that State, and shall publish in the Federal Register, the targets, the base period consumption for each State and other data on which the targets are based, and the factors considered under subsection (a)(3).
-- **(c)** In connection with the establishment of any national target under subsection (a) the President shall make effective an emergency energy conservation plan for the Federal Government, which plan shall be designed to achieve an equal or greater reduction in use of the energy source for which a target is established than the national percentage referred to in subsection (a)(3)(D). Such plan shall contain measures which the President will implement, in accordance with other applicable provisions of law, to reduce on an emergency basis the use of energy by the Federal Government. In developing such plan the President shall consider the potential for emergency reductions in energy use—
+- **(b)** Notification and publication of targets The President shall notify the Governor of each State of each target established under subsection (a) for that State, and shall publish in the Federal Register, the targets, the base period consumption for each State and other data on which the targets are based, and the factors considered under subsection (a)(3).
+- **(c)** Establishment of targets for Federal agencies In connection with the establishment of any national target under subsection (a) the President shall make effective an emergency energy conservation plan for the Federal Government, which plan shall be designed to achieve an equal or greater reduction in use of the energy source for which a target is established than the national percentage referred to in subsection (a)(3)(D). Such plan shall contain measures which the President will implement, in accordance with other applicable provisions of law, to reduce on an emergency basis the use of energy by the Federal Government. In developing such plan the President shall consider the potential for emergency reductions in energy use—
   - **(1)** by buildings, facilities, and equipment owned, leased, or under contract by the Federal Government; and
   - **(2)** by Federal employees and officials through increased use of car and van pooling, preferential parking for multipassenger vehicles, and greater use of mass transit.
-- **(d)**
+- **(d)** Review of targets
   - **(1)** From time to time, the President shall review and, consistent with subsection (a), modify to the extent the President considers appropriate the national and State energy conservation targets established under this subsection.
   - **(2)** Any modification under this paragraph shall be accompanied by such information and analysis as is necessary to provide the basis therefor and shall be available to the Congress and the public.
   - **(3)**
     - **(A)** Before the end of the 12th month following the establishment of any conservation target under this section, and annually thereafter while such target is in effect, the President shall determine, for the energy source for which that target was established, whether a severe energy supply interruption exists or is imminent or that actions to restrain domestic energy demand are required in order to fulfill the obligations of the United States under the international energy program. The President shall transmit to the Congress and make public the information and other data on which any determination under this subparagraph is based.
     - **(B)** If the President determines such an energy supply interruption does not exist or is not imminent or such actions are not required, the conservation targets established under this section with respect to such energy source shall cease to be effective.
-- **(e)** Each month the Secretary shall determine and publish in the Federal Register (1) the level of consumption for the most recent month for which the President determines accurate data is available, nationally and for each State, of any energy source for which a target under subsection (a) is in effect, and (2) whether the targets under subsection (a) have been substantially met or are likely to be met.
-- **(f)** Notwithstanding any other provision of law, the authority vested in the President under this section may not be delegated.
+- **(e)** Determination and publication of actual consumption nationally and State-by-State Each month the Secretary shall determine and publish in the Federal Register (1) the level of consumption for the most recent month for which the President determines accurate data is available, nationally and for each State, of any energy source for which a target under subsection (a) is in effect, and (2) whether the targets under subsection (a) have been substantially met or are likely to be met.
+- **(f)** Presidential authority not to be delegated Notwithstanding any other provision of law, the authority vested in the President under this section may not be delegated.
 
 ## Source Credit
 
 *([Pub. L. 96–102, title II, § 211](https://www.govinfo.gov/link/plaw/96/public/102), Nov. 5, 1979, [93 Stat. 758](https://www.govinfo.gov/link/statute/93/758).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 753 of title 15, referred to in subsec. (a)(3)(C)(i), was omitted from the Code pursuant to section 760g of Title 15, Commerce and Trade, which provided for the expiration of the President’s authority under that section on Sept. 30, 1981.
+Statutory Notes and Related Subsidiaries
+Termination of Reporting Requirements For termination, effective May 15, 2000, of provisions of law requiring submittal to Congress of any annual, semiannual, or other regular periodic report listed in House Document No. 103–7 (in which a report required under subsec. (d)(3)(A) of this section is listed in the 19th item on page 19), see section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance.

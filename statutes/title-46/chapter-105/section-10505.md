@@ -3,9 +3,9 @@ title: "Section 10505 - Advances"
 usc_title: 46
 usc_section: "10505"
 chapter: 105
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 10505"
-generated_at: "2026-11-23T21:26:37.114Z"
+generated_at: "2026-11-29T16:08:27.012Z"
 status: "active"
 ---
 
@@ -33,3 +33,9 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 571](https://www.govinfo.gov/link/statute/97/571); [Pub. L. 99–640, § 10(b)(4)](https://www.govinfo.gov/link/plaw/99/public/640), Nov. 10, 1986, [100 Stat. 3550](https://www.govinfo.gov/link/statute/100/3550); [Pub. L. 103–206, title IV, § 414](https://www.govinfo.gov/link/plaw/103/public/206), Dec. 20, 1993, [107 Stat. 2437](https://www.govinfo.gov/link/statute/107/2437).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 10505 46:598 46:599 Section 10505 prohibits any person from paying a seaman on a coastwise voyage advance wages, or to pay to another person any form of a seaman’s wages prior to the commencement of the seaman’s employment. It also prohibits a person from seeking or receiving remuneration for providing a seaman with employment. This section also requires that a vessel comply with this section before clearing port. It provides penalties for offenses of its provisions. The section does not apply to fishing vessels, whaling vessels, or yachts, but does apply to vessels taking oysters.
+Editorial Notes
+Amendments 1993—Subsec. (a)(2). Pub. L. 103–206, § 414(1), substituted “$5,000” for “$100”. Subsec. (b). Pub. L. 103–206, § 414(2), substituted “$5,000” for “$500”. 1986—Subsec. (d). Pub. L. 99–640 struck out last sentence which read as follows: “However, this section applies to a vessel taking oysters.”

@@ -3,9 +3,9 @@ title: "Section 102 - General policy"
 usc_title: 32
 usc_section: "102"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "32 U.S.C. § 102"
-generated_at: "2026-11-23T21:26:08.278Z"
+generated_at: "2026-11-29T16:08:04.077Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ In accordance with the traditional military policy of the United States, it is e
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 102 | 50:921(b). | July 9, 1952, ch. 608, § 201(b) , 66 Stat. 482 . |
+| 102 | 50:921(b). | July 9, 1952, ch. 608, § 201(b), 66 Stat. 482. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ July 9, 1952, ch. 608, § 201(b)
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 597.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 102 50:921(b). July 9, 1952, ch. 608, § 201(b), 66 Stat. 482. The words “The Congress further declares * * * as expressed in the National Defense Act of 1916 as amended” and “It is the intent of Congress that” are omitted as surplusage. The words “United States” are substituted for the words “our” and “this Nation”. The words “more * * * than are in” are substituted for the words “in excess of those”. The words “Federal duty” are substituted for the words “military service of the United States”. The words “as long as so needed” are substituted for the words “so long as such necessity exists”.

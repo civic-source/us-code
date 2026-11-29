@@ -3,9 +3,9 @@ title: "Section 690b - Consent of Utah to acquisition of lands for Bear River Re
 usc_title: 16
 usc_section: "690b"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 690b"
-generated_at: "2026-11-23T21:25:51.723Z"
+generated_at: "2026-11-29T16:07:46.966Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ No such area shall be acquired by the Secretary of the Interior unless or until 
 ## Source Credit
 
 *(Apr. 23, 1928, ch. 413, § 3, [45 Stat. 449](https://www.govinfo.gov/link/statute/45/449); 1939 Reorg. Plan No. II, § 4(f), eff. July 1, 1939, 4 F.R. 2731, [53 Stat. 1433](https://www.govinfo.gov/link/statute/53/1433).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions Reorg. Plan No. II of 1939, set out in the Appendix to Title 5, Government Organization and Employees, transferred functions of Secretary of Agriculture relating to conservation of wildlife, game, and migratory birds to Secretary of the Interior.

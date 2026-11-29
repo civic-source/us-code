@@ -3,9 +3,9 @@ title: "Section 568 - Practice of law prohibited"
 usc_title: 28
 usc_section: "568"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 568"
-generated_at: "2026-11-23T21:26:01.058Z"
+generated_at: "2026-11-29T16:07:57.647Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ A United States marshal or deputy marshal may not practice law in any court of t
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 28 U.S.C. 556 . | [None]. |
+|  | 28 U.S.C. 556. | [None]. |
 
 
 Historical and Revision Notes
@@ -25,8 +25,14 @@ Act
 
 28 U.S.C. 556
 
-Act
-
 ## Source Credit
 
 *(Added [Pub. L. 89–554, § 4(c)](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 621](https://www.govinfo.gov/link/statute/80/621), § 575; renumbered § 568, [Pub. L. 100–690, title VII, § 7608(a)(2)(B)](https://www.govinfo.gov/link/plaw/100/public/690), Nov. 18, 1988, [102 Stat. 4514](https://www.govinfo.gov/link/statute/102/4514).)*
+
+## Notes
+
+Historical and Revision Notes 1966 Act Derivation U.S. Code Revised Statutes and Statutes at Large 28 U.S.C. 556. [None]. The words “may not” are substituted for “shall not”.
+1948 Act Prior section 556.—Based on title 28, U.S.C., 1940 ed., §§ 395 and 396 (Mar. 3, 1911, ch. 231, §§ 273, 274, 36 Stat. 1164). Section consolidates parts of sections 395 and 396 of title 28, U.S.C., 1940 ed. Similar provisions in said sections, relating to clerks, are incorporated in section 955 of this title. The revised section substitutes, as simpler and more appropriate, the prohibition against practice of law “in any court of the United States” for the more involved language of section 395 of title 28, U.S.C., 1940 ed., which provided that no clerks or marshals, deputies, or assistants within the district for which appointed “shall act as solicitor, proctor, attorney or counsel, in any cause depending in any of said courts, or in any district for which he is acting as such officer.” Provisions of section 396 of title 28, U.S.C., 1940 ed., for striking the name of an offender from the roll of attorneys and for recommendation of dismissal, were omitted as unnecessary and as covered by section 541 of this title. Changes were made in phraseology.
+Editorial Notes
+Prior Provisions A prior section 568, added Pub. L. 89–554, § 4(c), Sept. 6, 1966, 80 Stat. 620, related to availability of appropriations for transfer of prisoners to narcotic farms, prior to repeal by Pub. L. 100–690, § 7608(a)(1).
+Amendments 1988—Pub. L. 100–690 renumbered section 575 of this title as this section.

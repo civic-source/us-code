@@ -3,17 +3,23 @@ title: "Section 290 - National Institutes of Health Management Fund; establishme
 usc_title: 42
 usc_section: "290"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 290"
-generated_at: "2026-11-23T21:26:30.536Z"
+generated_at: "2026-11-29T16:08:21.346Z"
 status: "active"
 ---
 
 # § 290. National Institutes of Health Management Fund; establishment; advancements; availability; final adjustments of advances
 
-For the purpose of facilitating the economical and efficient conduct of operations in the National Institutes of Health which are financed by two or more appropriations where the costs of operation are not readily susceptible of distribution as charges to such appropriations, there is established the National Institutes of Health Management Fund. Such amounts as the Director of the National Institutes of Health may determine to represent a reasonable distribution of estimated costs among the various appropriations involved may be advanced each year to this fund and shall be available for expenditure for such costs under such regulations as may be prescribed by said Director, including the operation of facilities for the sale of meals to employees and others at rates to be determined by said Director to be sufficient to cover the reasonable value of the meals served and the proceeds thereof shall be deposited to the credit of this fund: Provided , That funds advanced to this fund shall be available only in the fiscal year in which they are advanced: Provided further , That final adjustments of advances in accordance with actual costs shall be effected wherever practicable with the appropriations from which such funds are advanced.
+For the purpose of facilitating the economical and efficient conduct of operations in the National Institutes of Health which are financed by two or more appropriations where the costs of operation are not readily susceptible of distribution as charges to such appropriations, there is established the National Institutes of Health Management Fund. Such amounts as the Director of the National Institutes of Health may determine to represent a reasonable distribution of estimated costs among the various appropriations involved may be advanced each year to this fund and shall be available for expenditure for such costs under such regulations as may be prescribed by said Director, including the operation of facilities for the sale of meals to employees and others at rates to be determined by said Director to be sufficient to cover the reasonable value of the meals served and the proceeds thereof shall be deposited to the credit of this fund: Provided, That funds advanced to this fund shall be available only in the fiscal year in which they are advanced: Provided further, That final adjustments of advances in accordance with actual costs shall be effected wherever practicable with the appropriations from which such funds are advanced.
 
 
 ## Source Credit
 
 *([Pub. L. 85–67, title II, § 201](https://www.govinfo.gov/link/plaw/85/public/67), June 29, 1957, [71 Stat. 220](https://www.govinfo.gov/link/statute/71/220); [Pub. L. 87–290, title II, § 201](https://www.govinfo.gov/link/plaw/87/public/290), Sept. 22, 1961, [75 Stat. 603](https://www.govinfo.gov/link/statute/75/603).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as a part of the Department of Health, Education, and Welfare Appropriation Act, 1958, and not as a part of the Public Health Service Act which comprises this chapter.
+Amendments 1961—Pub. L. 87–290 substituted “reasonable value of the meals served” for “cost of such operation”.

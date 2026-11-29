@@ -3,32 +3,32 @@ title: "Section 1636f - Publication of information on retail purchase prices for
 usc_title: 7
 usc_section: "1636f"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1636f"
-generated_at: "2026-11-23T21:25:28.142Z"
+generated_at: "2026-11-29T16:07:26.227Z"
 status: "active"
 ---
 
 # § 1636f. Publication of information on retail purchase prices for representative meat products
 
-- **(a)** Beginning not later than 90 days after October 22, 1999 , the Secretary shall compile and publish at least monthly (weekly, if practicable) information on retail prices for representative food products made from beef, pork, chicken, turkey, veal, or lamb.
-- **(b)** The report published by the Secretary under subsection (a) shall include—
+- **(a)** In general Beginning not later than 90 days after October 22, 1999, the Secretary shall compile and publish at least monthly (weekly, if practicable) information on retail prices for representative food products made from beef, pork, chicken, turkey, veal, or lamb.
+- **(b)** Information The report published by the Secretary under subsection (a) shall include—
   - **(1)** information on retail prices for each representative food product described in subsection (a); and
   - **(2)** information on total sales quantity (in pounds and dollars) for each representative food product.
-- **(c)** During the period ending 2 years after the initial publication of the report required under subsection (a), the Secretary shall continue to publish the Meat Price Spreads Report in the same manner as the Report was published before October 22, 1999 .
-- **(d)**
-  - **(1)** To ensure the accuracy of the reports required under subsection (a), the Secretary shall obtain the information for the reports from one or more sources including—
+- **(c)** Meat Price Spreads Report During the period ending 2 years after the initial publication of the report required under subsection (a), the Secretary shall continue to publish the Meat Price Spreads Report in the same manner as the Report was published before October 22, 1999.
+- **(d)** Information collection
+  - **(1)** In general To ensure the accuracy of the reports required under subsection (a), the Secretary shall obtain the information for the reports from one or more sources including—
     - **(A)** a consistently representative set of retail transactions; and
     - **(B)** both prices and sales quantities for the transactions.
-  - **(2)** The Secretary may—
+  - **(2)** Source of information The Secretary may—
     - **(A)** obtain the information from retailers or commercial information sources; and
     - **(B)** use valid statistical sampling procedures, if necessary.
-  - **(3)** In providing information on retail prices under this section, the Secretary may make adjustments to take into account differences in—
+  - **(3)** Adjustments In providing information on retail prices under this section, the Secretary may make adjustments to take into account differences in—
     - **(A)** the geographic location of consumption;
     - **(B)** the location of the principal source of supply;
     - **(C)** distribution costs; and
     - **(D)** such other factors as the Secretary determines reflect a verifiable comparative retail price for a representative food product.
-- **(e)** The Secretary—
+- **(e)** Administration The Secretary—
   - **(1)** shall collect information under this section only on a voluntary basis; and
   - **(2)** shall not impose a penalty on a person for failure to provide the information or otherwise compel a person to provide the information.
 

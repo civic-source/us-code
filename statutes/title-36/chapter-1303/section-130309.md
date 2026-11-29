@@ -3,9 +3,9 @@ title: "Section 130309 - Service of process"
 usc_title: 36
 usc_section: "130309"
 chapter: 1303
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 130309"
-generated_at: "2026-11-23T21:26:13.629Z"
+generated_at: "2026-11-29T16:08:09.391Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The corporation shall have a designated agent in the District of Columbia to rec
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 130309 | 36:635(b). | Aug. 4, 1955, ch. 546, § 5(b) , 69 Stat. 488 . |
+| 130309 | 36:635(b). | Aug. 4, 1955, ch. 546, § 5(b), 69 Stat. 488. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ Aug. 4, 1955, ch. 546, § 5(b)
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1376](https://www.govinfo.gov/link/statute/112/1376).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 130309 36:635(b). Aug. 4, 1955, ch. 546, § 5(b), 69 Stat. 488.

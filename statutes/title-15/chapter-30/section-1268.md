@@ -3,9 +3,9 @@ title: "Section 1268 - Proceedings in name of United States; subpenas"
 usc_title: 15
 usc_section: "1268"
 chapter: 30
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1268"
-generated_at: "2026-11-23T21:25:39.808Z"
+generated_at: "2026-11-29T16:07:38.225Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ All criminal proceedings and all libel or injunction proceedings for the enforce
 ## Source Credit
 
 *([Pub. L. 86–613, § 9](https://www.govinfo.gov/link/plaw/86/public/613), July 12, 1960, [74 Stat. 378](https://www.govinfo.gov/link/statute/74/378).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Functions of Secretary of Health, Education, and Welfare under this chapter transferred to Consumer Product Safety Commission, see section 2079 of this title.

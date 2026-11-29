@@ -3,9 +3,9 @@ title: "Section 2703 - Contingent expenses"
 usc_title: 14
 usc_section: "2703"
 chapter: 27
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 2703"
-generated_at: "2026-11-23T21:25:35.438Z"
+generated_at: "2026-11-29T16:07:33.939Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Commandant may expend for contingencies of the Coast Guard a sum not to exce
 ## Source Credit
 
 *(Aug. 4, 1949, ch. 393, [63 Stat. 532](https://www.govinfo.gov/link/statute/63/532), § 476; [Pub. L. 108–293, title II, § 219](https://www.govinfo.gov/link/plaw/108/public/293), Aug. 9, 2004, [118 Stat. 1039](https://www.govinfo.gov/link/statute/118/1039); renumbered § 2703, [Pub. L. 115–282, title I, § 116(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4226](https://www.govinfo.gov/link/statute/132/4226).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 14, U.S.C., 1946 ed., § 15k (Apr. 20, 1939, ch. 75, 53 Stat. 582). The limitation on the amount for such contingencies is increased, and the amount is made available to the Commandant rather than solely to the Superintendent of the Academy as now prescribed by law. The authorization is to cover expenditures incident to the offices of the Commandant and the Superintendent of the Academy. The intent is that the amount authorized will be administered in a manner similar to that now employed by the Superintendent of the Academy under the authority of 14 U.S.C., § 15k. 81st Congress, House Report No. 557.
+Editorial Notes
+Prior Provisions A prior section 2703 was renumbered section 4903 of this title.
+Amendments 2018—Pub. L. 115–282 renumbered section 476 of this title as this section. 2004—Pub. L. 108–293 substituted “$50,000” for “$7,500” and struck out at end “The Commandant may authorize the Superintendent of the Academy to expend not to exceed $2,500 of this amount for contingencies of the Academy.”

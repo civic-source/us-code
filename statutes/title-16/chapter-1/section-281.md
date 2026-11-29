@@ -3,9 +3,9 @@ title: "Section 281 - Purpose"
 usc_title: 16
 usc_section: "281"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 281"
-generated_at: "2026-11-23T21:25:51.405Z"
+generated_at: "2026-11-29T16:07:46.603Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ It is the purpose of this subchapter to facilitate protection and provide interp
 ## Source Credit
 
 *([Pub. L. 89–19, § 1](https://www.govinfo.gov/link/plaw/89/public/19), May 15, 1965, [79 Stat. 110](https://www.govinfo.gov/link/statute/79/110); [Pub. L. 102–576, § 2(1)](https://www.govinfo.gov/link/plaw/102/public/576), Oct. 30, 1992, [106 Stat. 4770](https://www.govinfo.gov/link/statute/106/4770).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1992—Pub. L. 102–576, which directed the insertion of “and in the States of Oregon, Washington, Montana, and Wyoming” after “the Nez Perce Country of Idaho”, was executed by making the insertion after “the Nez Perce country of Idaho” to reflect the probable intent of Congress.
+Statutory Notes and Related Subsidiaries
+Short Title of 1992 Amendment Pub. L. 102–576, § 1, Oct. 30, 1992, 106 Stat. 4770, provided that: “This Act [amending this section and sections 281a to 281c, 281e, and 281f of this title] may be cited as the ‘Nez Perce National Historical Park Additions Act of 1991’.”

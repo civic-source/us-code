@@ -3,9 +3,9 @@ title: "Section 20903 - Reports not evidence in civil actions for damages"
 usc_title: 49
 usc_section: "20903"
 chapter: 209
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 20903"
-generated_at: "2026-11-23T21:26:40.715Z"
+generated_at: "2026-11-29T16:08:30.957Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ No part of an accident or incident report filed by a railroad carrier under sect
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 20903 | 45:41. | May 6, 1910, ch. 208, § 4 , 36 Stat. 351 . |
+| 20903 | 45:41. | May 6, 1910, ch. 208, § 4, 36 Stat. 351. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ May 6, 1910, ch. 208, § 4
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(e)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 887](https://www.govinfo.gov/link/statute/108/887).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 20903 45:41. May 6, 1910, ch. 208, § 4, 36 Stat. 351. The words “civil action” are substituted for “suit or action” for consistency in the revised title and with other titles of the United States Code.

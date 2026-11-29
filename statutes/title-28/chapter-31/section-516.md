@@ -3,9 +3,9 @@ title: "Section 516 - Conduct of litigation reserved to Department of Justice"
 usc_title: 28
 usc_section: "516"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 516"
-generated_at: "2026-11-23T21:26:01.048Z"
+generated_at: "2026-11-29T16:07:57.626Z"
 status: "active"
 ---
 
@@ -16,8 +16,8 @@ Except as otherwise authorized by law, the conduct of litigation in which the Un
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 306 . | R.S. § 361. |
-|  |  | Sept. 3, 1954, ch. 1263, § 11 , 68 Stat. 1229 . |
+|  | 5 U.S.C. 306. | R.S. § 361. |
+|  |  | Sept. 3, 1954, ch. 1263, § 11, 68 Stat. 1229. |
 
 
 Historical and Revision Notes
@@ -31,3 +31,7 @@ Sept. 3, 1954, ch. 1263, § 11
 ## Source Credit
 
 *(Added [Pub. L. 89–554, § 4(c)](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 613](https://www.govinfo.gov/link/statute/80/613).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 306. R.S. § 361. Sept. 3, 1954, ch. 1263, § 11, 68 Stat. 1229. The section is revised to express the effect of the law. As agency heads have long employed, with the approval of Congress, attorneys to advise them in the conduct of their official duties, the first 56 words of R.S. § 361 and of former section 306 of title 5 are omitted as obsolete. The section concentrates the authority for the conduct of litigation in the Department of Justice. The words “Except as otherwise authorized by law,” are added to provide for existing and future exceptions (e.g., section 1037 of title 10). The words “an agency” are added for clarity and to align this section with section 519 which is of similar import. The words “as such officer” are omitted as unnecessary since it is implied that the officer is a party in his official capacity as an officer. So much as prohibits the employment of counsel, other than in the Department of Justice, to conduct litigation is omitted as covered by R.S. § 365, which is codified in section 3106 of title 5, United States Code.

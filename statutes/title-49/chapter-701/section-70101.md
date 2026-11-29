@@ -3,16 +3,16 @@ title: "Section 70101 - National multimodal freight policy"
 usc_title: 49
 usc_section: "70101"
 chapter: 701
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 70101"
-generated_at: "2026-11-23T21:26:41.036Z"
+generated_at: "2026-11-29T16:08:31.489Z"
 status: "active"
 ---
 
 # § 70101. National multimodal freight policy
 
-- **(a)** It is the policy of the United States to maintain and improve the condition and performance of the National Multimodal Freight Network established under section 70103 to ensure that the Network provides a foundation for the United States to compete in the global economy and achieve the goals described in subsection (b).
-- **(b)** The goals of the national multimodal freight policy are—
+- **(a)** In General.— It is the policy of the United States to maintain and improve the condition and performance of the National Multimodal Freight Network established under section 70103 to ensure that the Network provides a foundation for the United States to compete in the global economy and achieve the goals described in subsection (b).
+- **(b)** Goals.— The goals of the national multimodal freight policy are—
   - **(1)** to identify infrastructure improvements, policies, and operational innovations that—
     - **(A)** strengthen the contribution of the National Multimodal Freight Network to the economic competitiveness of the United States;
     - **(B)** reduce congestion and eliminate bottlenecks on the National Multimodal Freight Network; and
@@ -29,17 +29,19 @@ status: "active"
   - **(8)** to improve the flexibility of States to support multi-State corridor planning and the creation of multi-State organizations to increase the ability of States to address multimodal freight connectivity;
   - **(9)** to reduce the adverse environmental impacts of freight movement on the National Multimodal Freight Network; and
   - **(10)** to pursue the goals described in this subsection in a manner that is not burdensome to State and local governments.
-- **(c)** The Assistant Secretary for Multimodal Freight, who shall be responsible for the oversight and implementation of the national multimodal freight policy, shall—
+- **(c)** Implementation.— The Assistant Secretary for Multimodal Freight, who shall be responsible for the oversight and implementation of the national multimodal freight policy, shall—
   - **(1)** carry out sections 70102 and 70103;
   - **(2)** assist with the coordination of modal freight planning; and
   - **(3)** identify interagency data sharing opportunities to promote freight planning and coordination.
 
-In General
-
-Goals
-
-Implementation
-
 ## Source Credit
 
 *(Added [Pub. L. 114–94, div. A, title VIII, § 8001(a)](https://www.govinfo.gov/link/plaw/114/public/94), Dec. 4, 2015, [129 Stat. 1605](https://www.govinfo.gov/link/statute/129/1605); amended [Pub. L. 117–58, div. B, title I, § 21101(d)(1)](https://www.govinfo.gov/link/plaw/117/public/58), Nov. 15, 2021, [135 Stat. 656](https://www.govinfo.gov/link/statute/135/656).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 70101 was transferred and renumbered as section 50901 of Title 51, National and Commercial Space Programs.
+Amendments 2021—Subsec. (c). Pub. L. 117–58 substituted “Assistant Secretary for Multimodal Freight” for “Under Secretary of Transportation for Policy” in introductory provisions.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 2015, see section 1003 of Pub. L. 114–94, set out as an Effective Date of 2015 Amendment note under section 5313 of Title 5, Government Organization and Employees.

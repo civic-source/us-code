@@ -3,22 +3,27 @@ title: "Section 1055 - Members of Advisory Board"
 usc_title: 16
 usc_section: "1055"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1055"
-generated_at: "2026-11-23T21:25:51.806Z"
+generated_at: "2026-11-29T16:07:47.088Z"
 status: "active"
 ---
 
 # § 1055. Members of Advisory Board
 
-- **(a)** The Advisory Board shall be composed of nine members. The Secretary shall designate the Chairman of the Advisory Board. The Assistant Secretary of the Interior for Fish and Wildlife shall be a member of such Board ex officio. The remaining eight members of such Board shall be appointed as follows—
+- **(a)** Appointment and number of members The Advisory Board shall be composed of nine members. The Secretary shall designate the Chairman of the Advisory Board. The Assistant Secretary of the Interior for Fish and Wildlife shall be a member of such Board ex officio. The remaining eight members of such Board shall be appointed as follows—
   - **(1)** two Members of the Senate, appointed by the President of the Senate;
   - **(2)** two Members of the House of Representatives, appointed by the Speaker of the House of Representatives;
   - **(3)** two individuals appointed by the Secretary, one of whom shall be engaged in or closely associated with, sport fishing, and one of whom shall be engaged in, or closely associated with, commercial fishing; and
   - **(4)** two individuals appointed by the Secretary from the public at large.
-- **(b)** Each class of two members of the Advisory Board referred to in subsection (a) shall be appointed for terms of four years, except that, of each such class of two members initially appointed, one shall be appointed for a term of two years. Any person appointed to fill a vacancy occurring prior to the expiration of the term for which his predecessor was appointed shall be appointed only for the remainder of such term. Of each class of two members of such Board referred to in paragraphs (1) and (2) of subsection (a), not more than one shall be from the same political party, and not more than one shall be from the same State. Any member of such Board referred to in such paragraphs (1) and (2) who shall cease to be a Member of Congress during the term of his appointment under this section shall cease to be a member of such Board.
-- **(c)** Any vacancy in the Advisory Board shall be filled in the same manner as in the case of the original appointment.
+- **(b)** Terms of office Each class of two members of the Advisory Board referred to in subsection (a) shall be appointed for terms of four years, except that, of each such class of two members initially appointed, one shall be appointed for a term of two years. Any person appointed to fill a vacancy occurring prior to the expiration of the term for which his predecessor was appointed shall be appointed only for the remainder of such term. Of each class of two members of such Board referred to in paragraphs (1) and (2) of subsection (a), not more than one shall be from the same political party, and not more than one shall be from the same State. Any member of such Board referred to in such paragraphs (1) and (2) who shall cease to be a Member of Congress during the term of his appointment under this section shall cease to be a member of such Board.
+- **(c)** Vacancies Any vacancy in the Advisory Board shall be filled in the same manner as in the case of the original appointment.
 
 ## Source Credit
 
 *([Pub. L. 87–758, § 5](https://www.govinfo.gov/link/plaw/87/public/758), Oct. 9, 1962, [76 Stat. 753](https://www.govinfo.gov/link/statute/76/753).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Termination of Advisory Boards Advisory boards in existence on Jan. 5, 1973, to terminate not later than the expiration of the 2-year period following Jan. 5, 1973, unless, in the case of a board established by the President or an officer of the Federal Government, such board is renewed by appropriate action prior to the expiration of such 2-year period, or in the case of a board established by the Congress, its duration is otherwise provided for by law. See sections 1001(2) and 1013 of Title 5, Government Officers and Employees.

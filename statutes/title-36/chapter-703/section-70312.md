@@ -3,20 +3,20 @@ title: "Section 70312 - Annual report"
 usc_title: 36
 usc_section: "70312"
 chapter: 703
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 70312"
-generated_at: "2026-11-23T21:26:13.589Z"
+generated_at: "2026-11-29T16:08:09.368Z"
 status: "active"
 ---
 
 # § 70312. Annual report
 
-The corporation shall submit an annual report to Congress on the activities of the corporation during the prior fiscal year. The report shall be submitted at the same time as the report of the audit required by section 10101 of this title . The report may not be printed as a public document.
+The corporation shall submit an annual report to Congress on the activities of the corporation during the prior fiscal year. The report shall be submitted at the same time as the report of the audit required by section 10101 of this title. The report may not be printed as a public document.
 
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 70312 | 36:2211. | Jan. 8, 1983 , Pub. L. 97–427, § 12 , 96 Stat. 2266 . |
+| 70312 | 36:2211. | Jan. 8, 1983, Pub. L. 97–427, § 12, 96 Stat. 2266. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,9 @@ Pub. L. 97–427, § 12
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1351](https://www.govinfo.gov/link/statute/112/1351).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 70312 36:2211. Jan. 8, 1983, Pub. L. 97–427, § 12, 96 Stat. 2266.
+Statutory Notes and Related Subsidiaries
+Termination of Reporting Requirements For termination, effective May 15, 2000, of reporting provisions in this section, see section 3003 of Pub. L. 104–66, set out as a note under section 1113 of Title 31, Money and Finance, and page 200 of House Document No. 103–7.

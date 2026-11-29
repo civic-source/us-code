@@ -3,9 +3,9 @@ title: "Section 44110 - Information about aircraft ownership and rights"
 usc_title: 49
 usc_section: "44110"
 chapter: 441
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 44110"
-generated_at: "2026-11-23T21:26:40.878Z"
+generated_at: "2026-11-29T16:08:31.232Z"
 status: "active"
 ---
 
@@ -13,13 +13,13 @@ status: "active"
 
 The Administrator of the Federal Aviation Administration may provide by regulation for—
 
-  - **(1)** endorsing information on each certificate of registration issued under section 44103 of this title and each certificate issued under section 44704 of this title about ownership of the aircraft for which each certificate is issued; and
-  - **(2)** recording transactions affecting an interest in, and for other records, proceedings, and details necessary to decide the rights of a party related to, a civil aircraft of the United States, aircraft engine, propeller, appliance, or spare part.
+- **(1)** endorsing information on each certificate of registration issued under section 44103 of this title and each certificate issued under section 44704 of this title about ownership of the aircraft for which each certificate is issued; and
+- **(2)** recording transactions affecting an interest in, and for other records, proceedings, and details necessary to decide the rights of a party related to, a civil aircraft of the United States, aircraft engine, propeller, appliance, or spare part.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 44110 | 49 App.:1403(g). | Aug. 23, 1958 , Pub. L. 85–726, § 503(g) , 72 Stat. 774 . |
-|  | 49 App.:1655(c)(1). | Oct. 15, 1966 , Pub. L. 89–670, § 6(c)(1) , 80 Stat. 938 ; Jan. 12, 1983 , Pub. L. 97–449, § 7(b) , 96 Stat. 2444 . |
+| 44110 | 49 App.:1403(g). | Aug. 23, 1958, Pub. L. 85–726, § 503(g), 72 Stat. 774. |
+|  | 49 App.:1655(c)(1). | Oct. 15, 1966, Pub. L. 89–670, § 6(c)(1), 80 Stat. 938; Jan. 12, 1983, Pub. L. 97–449, § 7(b), 96 Stat. 2444. |
 
 
 Historical and Revision Notes
@@ -47,3 +47,7 @@ Pub. L. 97–449, § 7(b)
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(e)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1166](https://www.govinfo.gov/link/statute/108/1166).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 44110 49 App.:1403(g). Aug. 23, 1958, Pub. L. 85–726, § 503(g), 72 Stat. 774. 49 App.:1655(c)(1). Oct. 15, 1966, Pub. L. 89–670, § 6(c)(1), 80 Stat. 938; Jan. 12, 1983, Pub. L. 97–449, § 7(b), 96 Stat. 2444. In clause (1), the words “each certificate of registration issued under section 44103 of this title and each certificate issued under section 44704 of this title” are substituted for “certificates of registration, or aircraft certificates” for clarity and because of the restatement. In clause (2), the words “recording transactions” are substituted for “recording of discharges and satisfactions of recorded instruments, and other transactions” to eliminate unnecessary words. The words “title to” are omitted as being included in “interest in”. The words “to decide” are substituted for “to facilitate the determination” to eliminate unnecessary words. The words “related to” are substituted for “dealing with” for clarity. The word “spare” is added for consistency in this section.

@@ -3,9 +3,9 @@ title: "Section 7424 - Intervention"
 usc_title: 26
 usc_section: "7424"
 chapter: 76
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 7424"
-generated_at: "2026-11-23T21:26:06.955Z"
+generated_at: "2026-11-29T16:08:02.526Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ If the United States is not a party to a civil action or suit, the United States
 ## Source Credit
 
 *(Aug. 16, 1954, ch. 736, 68A Stat. 877; [Pub. L. 89–719, title I, § 108](https://www.govinfo.gov/link/plaw/89/public/719), Nov. 2, 1966, [80 Stat. 1140](https://www.govinfo.gov/link/statute/80/1140).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1966—Pub. L. 89–719 substituted “Intervention” for “Civil action to clear title to property” in section catchline and substituted provisions, set out in a single paragraph, granting the government authority to intervene in a court proceeding to assert any lien arising under this title on property which is the subject of a civil action or suit to which the government is not a party with the same procedural rules to apply as where the government is initially joined properly as a party and with the proceedings to have no effect on the government’s lien if the application to intervene is denied, for provisions, formerly set out in three subsections, setting out a procedure by which a person having a lien upon or interest in property referred to in section 7403 could file a civil action to clear title to the property and obtain an adjudication of the matter involved in the same manner as in the case of a civil action filed under section 7403.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1966 Amendment Amendment by Pub. L. 89–719 applicable after Nov. 2, 1966, regardless of when the title or lien of the United States arose or when the lien or interest of another person was acquired, with certain exceptions, see section 114(a) to (c) of Pub. L. 89–719, set out as a note under section 6323 of this title.
+Civil Actions To Clear Title to Property Commenced Before Nov. 2, 1966 Pub. L. 89–719, title I, § 114(d), Nov. 2, 1966, 80 Stat. 1147, provided that civil actions commenced before Nov. 2, 1966, to clear title to property pursuant to this section as in effect before Nov. 2, 1966, were to be determined in accord with this section as in effect before Nov. 2, 1966.

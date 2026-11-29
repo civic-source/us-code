@@ -3,9 +3,9 @@ title: "Section 20149 - Coordination with the Department of Labor"
 usc_title: 49
 usc_section: "20149"
 chapter: 201
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 20149"
-generated_at: "2026-11-23T21:26:40.708Z"
+generated_at: "2026-11-29T16:08:30.943Z"
 status: "active"
 ---
 

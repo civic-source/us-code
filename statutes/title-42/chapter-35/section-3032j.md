@@ -1,13 +1,19 @@
 ---
-title: "Section 3032j - Repealed. Pub. L. 114–144, § 5(d) , Apr. 19, 2016 , 130 Stat. 342"
+title: "Section 3032j - Repealed. Pub. L. 114–144, § 5(d), Apr. 19, 2016, 130 Stat. 342"
 usc_title: 42
 usc_section: "3032j"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3032j"
-generated_at: "2026-11-23T21:26:32.506Z"
+generated_at: "2026-11-29T16:08:22.998Z"
 status: "repealed"
 ---
 
-# § 3032j. Repealed. Pub. L. 114–144, § 5(d) , Apr. 19, 2016 , 130 Stat. 342
+# § 3032j. Repealed. Pub. L. 114–144, § 5(d), Apr. 19, 2016, 130 Stat. 342
 
+
+## Notes
+
+Section, Pub. L. 89–73, title IV, § 421, as added Pub. L. 106–501, title IV, § 401, Nov. 13, 2000, 114 Stat. 2265, related to grants for ombudsman and advocacy demonstration projects.
+A prior section 421 of Pub. L. 89–73 was classified to section 3035 of this title, prior to the general amendment of this subchapter by Pub. L. 106–501.
+Another prior section 421 of Pub. L. 89–73 was classified to section 3035b of this title, prior to the general amendment of this subchapter by Pub. L. 97–115.

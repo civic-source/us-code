@@ -3,9 +3,9 @@ title: "Section 4503 - Security for advance payments"
 usc_title: 41
 usc_section: "4503"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "41 U.S.C. § 4503"
-generated_at: "2026-11-23T21:26:18.816Z"
+generated_at: "2026-11-29T16:08:13.114Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Advance payments under section 4501 of this title may be made only on adequate s
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 4503 | 41:255(d). | June 30, 1949, ch. 288 , title III, § 305(d), 63 Stat. 396 ; July 12, 1952, ch. 703, § 1(m) , 66 Stat. 594 ; Pub. L. 85–800, § 4 , Aug. 28, 1958 , 72 Stat. 966 ; Pub. L. 103–355, title II, § 2051(a)(4) , (5), (d), Oct. 13, 1994 , 108 Stat. 3304 . |
+| 4503 | 41:255(d). | June 30, 1949, ch. 288, title III, § 305(d), 63 Stat. 396; July 12, 1952, ch. 703, § 1(m), 66 Stat. 594; Pub. L. 85–800, § 4, Aug. 28, 1958, 72 Stat. 966; Pub. L. 103–355, title II, § 2051(a)(4), (5), (d), Oct. 13, 1994, 108 Stat. 3304. |
 
 
 Historical and Revision Notes
@@ -46,3 +46,7 @@ Oct. 13, 1994
 ## Source Credit
 
 *([Pub. L. 111–350, § 3](https://www.govinfo.gov/link/plaw/111/public/350), Jan. 4, 2011, [124 Stat. 3791](https://www.govinfo.gov/link/statute/124/3791).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 4503 41:255(d). June 30, 1949, ch. 288, title III, § 305(d), 63 Stat. 396; July 12, 1952, ch. 703, § 1(m), 66 Stat. 594; Pub. L. 85–800, § 4, Aug. 28, 1958, 72 Stat. 966; Pub. L. 103–355, title II, § 2051(a)(4), (5), (d), Oct. 13, 1994, 108 Stat. 3304.

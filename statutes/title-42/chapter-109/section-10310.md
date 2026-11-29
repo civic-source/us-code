@@ -3,25 +3,30 @@ title: "Section 10310 - Produced water research and development"
 usc_title: 42
 usc_section: "10310"
 chapter: 109
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 10310"
-generated_at: "2026-11-23T21:26:33.361Z"
+generated_at: "2026-11-29T16:08:23.731Z"
 status: "active"
 ---
 
 # § 10310. Produced water research and development
 
-- **(a)** As soon as possible after December 27, 2020 , the Secretary of Energy (in this section referred to as the “Secretary”) shall establish a research and development program on produced water to develop—
+- **(a)** Establishment As soon as possible after December 27, 2020, the Secretary of Energy (in this section referred to as the “Secretary”) shall establish a research and development program on produced water to develop—
   - **(1)** new technologies and practices to reduce the environmental impact; and
   - **(2)** opportunities for reprocessing of produced water at natural gas or oil development sites.
-- **(b)** In carrying out the program established under subsection (a), the Secretary shall give priority to projects that develop and bring to market—
+- **(b)** Prioritization In carrying out the program established under subsection (a), the Secretary shall give priority to projects that develop and bring to market—
   - **(1)** effective systems for on-site management or repurposing of produced water; and
   - **(2)** new technologies or approaches to reduce the environmental impact of produced water on local water sources and the environment.
-- **(c)** In carrying out the program established under subsection (a), the Secretary shall carry out science-based research and development activities to pursue—
+- **(c)** Conduct of program In carrying out the program established under subsection (a), the Secretary shall carry out science-based research and development activities to pursue—
   - **(1)** improved efficiency, technologies, and techniques for produced water recycling stations; and
   - **(2)** alternative approaches to treating, reusing, storing, or decontaminating produced water.
-- **(d)** There are authorized to be appropriated to carry out this section $10,000,000 for each of fiscal years 2021 through 2025.
+- **(d)** Authorization of appropriations There are authorized to be appropriated to carry out this section $10,000,000 for each of fiscal years 2021 through 2025.
 
 ## Source Credit
 
 *([Pub. L. 116–260, div. Z, title IV, § 4008](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 2546](https://www.govinfo.gov/link/statute/134/2546).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Energy Act of 2020, and not as part of the Water Resources Research Act of 1984 which comprises this chapter.

@@ -3,18 +3,18 @@ title: "Section 14504 - Liability for noneconomic loss"
 usc_title: 42
 usc_section: "14504"
 chapter: 139
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 14504"
-generated_at: "2026-11-23T21:26:33.641Z"
+generated_at: "2026-11-29T16:08:23.932Z"
 status: "active"
 ---
 
 # § 14504. Liability for noneconomic loss
 
-- **(a)** In any civil action against a volunteer, based on an action of a volunteer acting within the scope of the volunteer’s responsibilities to a nonprofit organization or governmental entity, the liability of the volunteer for noneconomic loss shall be determined in accordance with subsection (b).
-- **(b)**
-  - **(1)** Each defendant who is a volunteer, shall be liable only for the amount of noneconomic loss allocated to that defendant in direct proportion to the percentage of responsibility of that defendant (determined in accordance with paragraph (2)) for the harm to the claimant with respect to which that defendant is liable. The court shall render a separate judgment against each defendant in an amount determined pursuant to the preceding sentence.
-  - **(2)** For purposes of determining the amount of noneconomic loss allocated to a defendant who is a volunteer under this section, the trier of fact shall determine the percentage of responsibility of that defendant for the claimant’s harm.
+- **(a)** General rule In any civil action against a volunteer, based on an action of a volunteer acting within the scope of the volunteer’s responsibilities to a nonprofit organization or governmental entity, the liability of the volunteer for noneconomic loss shall be determined in accordance with subsection (b).
+- **(b)** Amount of liability
+  - **(1)** In general Each defendant who is a volunteer, shall be liable only for the amount of noneconomic loss allocated to that defendant in direct proportion to the percentage of responsibility of that defendant (determined in accordance with paragraph (2)) for the harm to the claimant with respect to which that defendant is liable. The court shall render a separate judgment against each defendant in an amount determined pursuant to the preceding sentence.
+  - **(2)** Percentage of responsibility For purposes of determining the amount of noneconomic loss allocated to a defendant who is a volunteer under this section, the trier of fact shall determine the percentage of responsibility of that defendant for the claimant’s harm.
 
 ## Source Credit
 

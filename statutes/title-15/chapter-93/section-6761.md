@@ -3,9 +3,9 @@ title: "Section 6761 - Coordination with Financial Industry Regulatory Authority
 usc_title: 15
 usc_section: "6761"
 chapter: 93
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 6761"
-generated_at: "2026-11-23T21:25:40.033Z"
+generated_at: "2026-11-29T16:07:38.504Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Association shall coordinate with the Financial Industry Regulatory Authorit
 ## Source Credit
 
 *([Pub. L. 106–102, title III, § 331](https://www.govinfo.gov/link/plaw/106/public/102), as added [Pub. L. 114–1, title II, § 202(a)](https://www.govinfo.gov/link/plaw/114/public/1), Jan. 12, 2015, [129 Stat. 26](https://www.govinfo.gov/link/statute/129/26).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to this section were contained in section 6764(b) of this title, prior to the general amendment of this subchapter by Pub. L. 114–1. A prior section 6761, Pub. L. 106–102, title III, § 331, Nov. 12, 1999, 113 Stat. 1430, related to liability of the Association and the directors, officers, and employees of the Association, prior to the general amendment of this subchapter by Pub. L. 114–1. See section 6758 of this title.

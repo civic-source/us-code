@@ -3,9 +3,9 @@ title: "Section 946 - Effect of exchange of securities before the date of the fi
 usc_title: 11
 usc_section: "946"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 946"
-generated_at: "2026-11-23T21:25:34.947Z"
+generated_at: "2026-11-29T16:07:33.577Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The exchange of a new security under the plan for a claim covered by the plan, w
 ## Source Credit
 
 *([Pub. L. 95–598](https://www.govinfo.gov/link/plaw/95/public/598), Nov. 6, 1978, [92 Stat. 2625](https://www.govinfo.gov/link/statute/92/2625).)*
+
+## Notes
+
+Historical and Revision Notes
+legislative statements The House amendment deletes section 950 of the Senate amendment as unnecessary. The constitutionality of chapter 9 of the House amendment is beyond doubt.
+senate report no. 95–989 [Section 949] This section [enacted as section 946], which follows section 97 of current law [section 417 of former title 11], permits an exchange of a security before the case is filed to constitute an acceptance of the plan if the exchange was under a proposal that later becomes the plan.

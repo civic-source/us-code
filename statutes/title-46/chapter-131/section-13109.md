@@ -3,9 +3,9 @@ title: "Section 13109 - Consultation, cooperation, and regulation"
 usc_title: 46
 usc_section: "13109"
 chapter: 131
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 13109"
-generated_at: "2026-11-23T21:26:37.147Z"
+generated_at: "2026-11-29T16:08:27.040Z"
 status: "active"
 ---
 
@@ -27,3 +27,13 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 597](https://www.govinfo.gov/link/statute/97/597); [Pub. L. 98–369, div. A, title X, § 1011(g)](https://www.govinfo.gov/link/plaw/98/public/369), July 18, 1984, [98 Stat. 1013](https://www.govinfo.gov/link/statute/98/1013).)*
+
+## Notes
+
+1 See References in Text note below.
+Historical and Revision Notes Revised section Source section (U.S. Code) 13109 46:1481 Section 13109 authorizes the Secretary to consult with State and local governments, public and private agencies, and any other persons that have an interest in boating safety. This section also authorizes the Secretary to advise and assist the States and other public and private agencies in the planning and carrying out of their boating safety and facilities improvement programs.
+Editorial Notes
+References in Text Section 141 of title 14, referred to in subsec. (b), was redesignated section 701 of title 14 by Pub. L. 115–282, title I, § 106(b), Dec. 4, 2018, 132 Stat. 4203, and references to section 141 of title 14 deemed to refer to such redesignated section, see section 123(b)(1) of Pub. L. 115–282, set out as a References to Sections of Title 14 as Redesignated by Pub. L. 115–282 note preceding section 101 of Title 14, Coast Guard. Chapter 23 of title 14, referred to in subsec. (b), was comprised of sections 821 to 832 prior to the renumbering of such sections as sections 3901 to 3913, respectively, of title 14 by Pub. L. 115–282, title I, § 119(b), Dec. 4, 2018, 132 Stat. 4236. After renumbering, such sections now comprise chapter 39 of Title 14.
+Amendments 1984—Subsec. (a). Pub. L. 98–369 struck out “and facilities improvement” after “boating safety”. Subsec. (b). Pub. L. 98–369 struck out “and facilities improvement” after “and carrying out boating safety”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–369 effective Oct. 1, 1984, to apply with respect to fiscal years beginning after Sept. 30, 1984, see section 1013 of Pub. L. 98–369, set out as a note under section 13101 of this title.

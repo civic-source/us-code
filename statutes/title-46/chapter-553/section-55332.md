@@ -3,15 +3,15 @@ title: "Section 55332 - Designating American Great Lakes vessels"
 usc_title: 46
 usc_section: "55332"
 chapter: 553
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 55332"
-generated_at: "2026-11-23T21:26:37.310Z"
+generated_at: "2026-11-29T16:08:27.173Z"
 status: "active"
 ---
 
 # § 55332. Designating American Great Lakes vessels
 
-- **(a)** The Secretary of Transportation shall designate a vessel as an American Great Lakes vessel if—
+- **(a)** Designations.— The Secretary of Transportation shall designate a vessel as an American Great Lakes vessel if—
   - **(1)** an application for designation is submitted to the Secretary under regulations prescribed by the Secretary;
   - **(2)** the vessel is documented under the laws of the United States;
   - **(3)** the vessel, on the effective date of the designation, is—
@@ -19,26 +19,18 @@ status: "active"
     - **(B)** at least 1, but not more than 11, years old if the Secretary finds that suitable vessels are not available to provide the type of service for which the vessel will be used after the designation;
   - **(4)** the vessel has not previously been designated as an American Great Lakes vessel; and
   - **(5)** the owner makes an agreement as provided under subsection (b).
-- **(b)** A vessel may be designated as an American Great Lakes vessel only if the person that will be the owner of the vessel at the time of the designation makes an agreement with the Secretary providing that if the Secretary determines that the vessel is necessary to the defense of the United States, the United States Government will have an exclusive right, during the 120-day period following the date of a revocation of the designation under section 55335 of this title , to purchase the vessel for a price equal to the greater of—
+- **(b)** Agreements.— A vessel may be designated as an American Great Lakes vessel only if the person that will be the owner of the vessel at the time of the designation makes an agreement with the Secretary providing that if the Secretary determines that the vessel is necessary to the defense of the United States, the United States Government will have an exclusive right, during the 120-day period following the date of a revocation of the designation under section 55335 of this title, to purchase the vessel for a price equal to the greater of—
   - **(1)** the approximate world market value of the vessel; or
   - **(2)** the cost of the vessel to the owner less a reasonable amount for depreciation.
-- **(c)** Notwithstanding any other law, if the Government does not exercise its right of purchase under an agreement under subsection (b), the owner of the vessel is not prohibited from—
+- **(c)** Certain Foreign Documentation and Sale Not Prohibited.— Notwithstanding any other law, if the Government does not exercise its right of purchase under an agreement under subsection (b), the owner of the vessel is not prohibited from—
   - **(1)** documenting the vessel under the laws of a foreign country; or
   - **(2)** selling the vessel to a person not a citizen of the United States.
-- **(d)** The Secretary shall prescribe regulations establishing requirements for submitting applications under this section.
+- **(d)** Regulations.— The Secretary shall prescribe regulations establishing requirements for submitting applications under this section.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 55332 | 46 App.:1241r. | Pub. L. 101–624, title XV, § 1522 , Nov. 28, 1990 , 104 Stat. 3665 . |
+| 55332 | 46 App.:1241r. | Pub. L. 101–624, title XV, § 1522, Nov. 28, 1990, 104 Stat. 3665. |
 
-
-Designations
-
-Agreements
-
-Certain Foreign Documentation and Sale Not Prohibited
-
-Regulations
 
 Historical and Revision Notes
 
@@ -53,3 +45,7 @@ Nov. 28, 1990
 ## Source Credit
 
 *([Pub. L. 109–304, § 8(c)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1649](https://www.govinfo.gov/link/statute/120/1649).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 55332 46 App.:1241r. Pub. L. 101–624, title XV, § 1522, Nov. 28, 1990, 104 Stat. 3665. In subsection (a), the words “for purposes of sections 1241q to 1241v of this Appendix” are omitted as unnecessary. In subsection (c), before paragraph (1), the words “construction and purchase” before “agreement” are omitted because the source provision for subsection (b) does not say anything about construction. In subsection (d), the words “Not later than 60 days after November 28, 1990” are omitted as obsolete.

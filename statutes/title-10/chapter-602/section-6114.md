@@ -3,19 +3,19 @@ title: "Section 6114 - Nuclear weapons stockpile stewardship, management, and re
 usc_title: 10
 usc_section: "6114"
 chapter: 602
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 6114"
-generated_at: "2026-11-23T21:25:32.810Z"
+generated_at: "2026-11-29T16:07:31.483Z"
 status: "active"
 ---
 
 # § 6114. Nuclear weapons stockpile stewardship, management, and responsiveness plan
 
-- **(a)** The Administrator, in consultation with the Secretary of Defense and other appropriate officials of the departments and agencies of the Federal Government, shall develop and annually update a plan for sustaining the nuclear weapons stockpile. The plan shall cover, at a minimum, stockpile stewardship, stockpile management, stockpile responsiveness, stockpile surveillance, program direction, infrastructure modernization, human capital, and nuclear test readiness. The plan shall be consistent with the programmatic and technical requirements of the most recent annual Nuclear Weapons Stockpile Memorandum.
-- **(b)**
+- **(a)** Plan Requirement.— The Administrator, in consultation with the Secretary of Defense and other appropriate officials of the departments and agencies of the Federal Government, shall develop and annually update a plan for sustaining the nuclear weapons stockpile. The plan shall cover, at a minimum, stockpile stewardship, stockpile management, stockpile responsiveness, stockpile surveillance, program direction, infrastructure modernization, human capital, and nuclear test readiness. The plan shall be consistent with the programmatic and technical requirements of the most recent annual Nuclear Weapons Stockpile Memorandum.
+- **(b)** Submissions to Congress.—
   - **(1)** In accordance with subsection (c), not later than 45 days after each date on which a budget for an odd-numbered fiscal year is submitted to Congress, the Administrator shall submit to the congressional defense committees a detailed report on the plan developed under subsection (a).
   - **(2)** The report required by this subsection shall be submitted in unclassified form, but may include a classified annex.
-- **(c)** Each detailed report on the plan submitted under subsection (b)(1) shall include, at a minimum, the following:
+- **(c)** Elements of Biennial Detailed Report.— Each detailed report on the plan submitted under subsection (b)(1) shall include, at a minimum, the following:
   - **(1)** With respect to stockpile stewardship, stockpile management, and stockpile responsiveness—
     - **(A)** the status of the nuclear weapons stockpile, including the number and age of warheads (including both active and inactive) for each warhead type;
     - **(B)** for each five-year period occurring during the period beginning on the date of the report and ending on the date that is 20 years after the date of the report—
@@ -49,7 +49,7 @@ status: "active"
       - **(ii)** a description of any shortage of such individuals that exists at the time of the assessment compared with any shortage expected to exist during the period covered by the future-years nuclear security program.
   - **(4)** With respect to the nuclear security infrastructure—
     - **(A)** a description of the construction, modernization, and refurbishment measures the Administrator determines necessary to meet the requirements prescribed in—
-      - **(i)** the national security strategy of the United States as set forth in the most recent national security strategy report of the President under section 108 of the National Security Act of 1947 ( 50 U.S.C. 3043 ) if such strategy has been submitted as of the date of the plan;
+      - **(i)** the national security strategy of the United States as set forth in the most recent national security strategy report of the President under section 108 of the National Security Act of 1947 (50 U.S.C. 3043) if such strategy has been submitted as of the date of the plan;
       - **(ii)** the most recent national defense strategy as of the date of the plan; and
       - **(iii)** the most recent Nuclear Posture Review as of the date of the plan;
     - **(B)** an explanation of the targeted needs addressed by the measures described under subparagraph (A);
@@ -74,7 +74,7 @@ status: "active"
     - **(C)** An assessment of manufacturing and handling technology for plutonium and plutonium components.
     - **(D)** An assessment of computational models of plutonium performance under static and dynamic loading, including manufactured and nonmanufactured conditions.
     - **(E)** An identification of any capability gaps with respect to the assessments described in subparagraphs (A) through (D).
-    - **(F)** An estimate of costs relating to the issues, instrumentation, technology, and models described in subparagraphs (A) through (D) over the period covered by the future-years nuclear security program under section 3253 of the National Nuclear Security Administration Act ( 50 U.S.C. 2453 ).
+    - **(F)** An estimate of costs relating to the issues, instrumentation, technology, and models described in subparagraphs (A) through (D) over the period covered by the future-years nuclear security program under section 3253 of the National Nuclear Security Administration Act (50 U.S.C. 2453).
     - **(G)** An estimate of the cost of eliminating the capability gaps identified under subparagraph (E) over the period covered by the future-years nuclear security program.
     - **(H)** Such other items as the Administrator considers important for the integrated management of plutonium for stockpile and stockpile stewardship needs.
   - **(7)** A plan for the research and development, deployment, and lifecycle sustainment of the technologies employed within the nuclear security enterprise to address physical and cyber security threats during the five fiscal years following the date of the report, together with—
@@ -83,10 +83,10 @@ status: "active"
     - **(C)** a detailed description of how the funds identified for each program element specified pursuant to paragraph (1) in the budget for the Administration for each fiscal year during that five-fiscal-year period will help carry out that plan.
   - **(8)** An assessment of whether the programs described by the report can be executed with current and projected budgets and any associated risks.
   - **(9)** Identification of any modifications or updates to the plan since the previous summary or 1 1 So in original. The words “summary or” probably should not appear. detailed report was submitted under subsection (b).
-- **(d)**
+- **(d)** Nuclear Weapons Council Assessment.—
   - **(1)** For each detailed report on the plan submitted under subsection (b)(1), the Nuclear Weapons Council shall conduct an assessment that includes the following:
     - **(A)** An analysis of the plan, including—
-      - **(i)** whether the plan supports the requirements of the national security strategy of the United States referred to in subsection (d)(4)(A)(i), 2 2 See References in Text note below. the most recent the national defense strategy, and the most recent Nuclear Posture Review;
+      - **(i)** whether the plan supports the requirements of the national security strategy of the United States referred to in subsection (d)(4)(A)(i),2 2 See References in Text note below. the most recent the national defense strategy, and the most recent Nuclear Posture Review;
       - **(ii)** whether the modernization and refurbishment measures described under subparagraph (A) of subsection (d)(4) 2 and the schedule described under subparagraph (B) of such subsection 2 are adequate to support such requirements; and
       - **(iii)** whether the plan supports the stockpile responsiveness program under section 6131 in a manner that meets the objectives of such program and an identification of any improvements that may be made to the plan to better carry out such program.
     - **(B)** An analysis of whether the plan adequately addresses the requirements for infrastructure recapitalization of the facilities of the nuclear security enterprise.
@@ -94,9 +94,9 @@ status: "active"
       - **(i)** supporting the annual certification of the nuclear weapons stockpile; and
       - **(ii)** maintaining the long-term safety, security, and reliability of the nuclear weapons stockpile.
   - **(2)** Not later than 180 days after the date on which the Administrator submits the plan under subsection (b)(1), the Nuclear Weapons Council shall submit to the congressional defense committees a report detailing the assessment required under paragraph (1).
-- **(e)** In this section:
-  - **(1)** The term “budget”, with respect to a fiscal year, means the budget for that fiscal year that is submitted to Congress by the President under section 1105(a) of title 31 .
-  - **(2)** The term “future-years nuclear security program” means the program required by section 3253 of the National Nuclear Security Administration Act ( 50 U.S.C. 2453 ).
+- **(e)** Definitions.— In this section:
+  - **(1)** The term “budget”, with respect to a fiscal year, means the budget for that fiscal year that is submitted to Congress by the President under section 1105(a) of title 31.
+  - **(2)** The term “future-years nuclear security program” means the program required by section 3253 of the National Nuclear Security Administration Act (50 U.S.C. 2453).
   - **(3)** The term “national defense strategy” means the review of the defense programs and policies of the United States that is carried out every four years under section 113(g).
   - **(4)** The term “nuclear security budget materials”, with respect to a fiscal year, means the materials submitted to Congress by the Administrator in support of the budget for that fiscal year.
   - **(5)** The term “weapons activities” means each activity within the budget category of weapons activities in the budget of the Administration.
@@ -107,28 +107,23 @@ status: "active"
     - **(D)** nuclear safety; and
     - **(E)** nuclear incident response.
 
-Plan Requirement
-
-Submissions to Congress
-
-Elements of Biennial Detailed Report
-
-Nuclear Weapons Council Assessment
-
-Definitions
-
-Coordination with other amendments made by this act
-
-Report on the Plan for the Nuclear Weapons Stockpile, Nuclear Weapons Complex, and Delivery Platforms.—
-
-Report required
-
-Elements
-
-Sense of Congress
-
 Barack Obama.
 
 ## Source Credit
 
 *(Added and amended [Pub. L. 119–60, div. C, title XXXI](https://www.govinfo.gov/link/plaw/119/public/60), §§ 3111(a), (d)(1)(A), (2)(B), 3121, Dec. 18, 2025, [139 Stat. 1346](https://www.govinfo.gov/link/statute/139/1346), 1461, 1462, 1466.)*
+
+## Notes
+
+1 So in original. The words “summary or” probably should not appear.
+2 See References in Text note below.
+Editorial Notes
+References in Text Subsection (d)(4)(A), referred to in subsec. (d)(1)(A)(i), (ii), was resdesignated subsec. (c)(4)(A) of this section by Pub. L. 119–60, div. C, title XXXI, §§ 3111(d)(1)(A), 3121(3), Dec. 18, 2025, 139 Stat. 1461, 1466. Subsection (d)(4)(B), referred to in subsec. (d)(1)(A)(ii), was redesignated subpar. (C) of subsec. (c)(4) of this section by Pub. L. 119–60, div. C, title XXXI, §§ 3111(d)(1)(A), 3121(3), (4)(B)(ii), Dec. 18, 2025, 139 Stat. 1461, 1466.
+Codification Amendment by section 3121 of Pub. L. 119–60 directed to section 4203 of Pub. L. 107–314 executed to this section pursuant to section 3111(d)(1)(A) of Pub. L. 119–60. See Further Technical Amendments note set out below.
+Prior Provisions A prior section 6114, act Aug. 10, 1956, ch. 1041, 70A Stat. 381, set forth restrictions on civilian employment for enlisted members of the naval service on active duty, prior to repeal by Pub. L. 90–235, § 6(a)(7), Jan. 2, 1968, 81 Stat. 762. Provisions similar to those in this section were contained in section 2523 of Title 50, War and National Defense, prior to repeal by Pub. L. 119–60, § 3111(b)(1).
+Amendments 2025—Pub. L. 119–60, § 3111(d)(2)(B), realigned margins. Subsec. (b)(1). Pub. L. 119–60, §§ 3111(d)(1)(A), 3121(1)(C)(i), (ii), substituted “subsection (c)” for “subsection (d)” and “45 days after each date on which a budget for an odd-numbered fiscal year is submitted to Congress” for “March 15 of each odd-numbered year”. See Codification note above. Pub. L. 119–60, §§ 3111(d)(1)(A), 3121(1)(A), (B), redesignated par. (2) as (1) and realigned margins, and struck out par. (1) which read as follows: “In accordance with subsection (c), not later than March 15 of each even-numbered year, the Administrator shall submit to the congressional defense committees a summary of the plan developed under subsection (a).” See Codification note above. Subsec. (b)(2). Pub. L. 119–60, §§ 3111(d)(1)(A), 3121(1)(B), (C)(iii), redesignated par. (3) as (2) and realigned margins and substituted “report” for “summaries and reports”. Former par. (2) redesignated (1). See Codification note above. Subsec. (b)(3). Pub. L. 119–60, §§ 3111(d)(1)(A), 3121(1)(B), redesignated par. (3) as (2). See Codification note above. Subsec. (c). Pub. L. 119–60, §§ 3111(d)(1)(A), 3121(2)–(4)(A), redesignated subsec. (d) as (c), substituted “subsection (b)(1)” for “subsection (b)(2)” in introductory provisions, and struck out former subsec. (c) which listed the minimum elements required in the biennial plan summary. See Codification note above. Subsec. (c)(4)(A). Pub. L. 119–60, §§ 3111(d)(1)(A), 3121(4)(B)(i), substituted “construction, modernization, and refurbishment” for “modernization and refurbishment” in introductory provisions. See Codification note above. Subsec. (c)(4)(B) to (G). Pub. L. 119–60, §§ 3111(d)(1)(A), 3121(4)(B)(ii)–(iv), added subpars. (B), (D), and (E) and redesignated former subpars. (B), (C), and (D) as (C), (F), and (G), respectively. See Codification note above. Subsec. (d). Pub. L. 119–60, §§ 3111(d)(1)(A), 3121(3), (5), redesignated subsec. (d) as (c) and substituted “subsection (b)(1)” for “subsection (b)(2)” in introductory provisions of pars. (1) and (2). See Codification note above. Subsecs. (e), (f). Pub. L. 119–60, §§ 3111(d)(1)(A), 3121(3), redesignated subsecs. (e) and (f) as (d) and (e), respectively. See Codification note above.
+Statutory Notes and Related Subsidiaries
+Further Technical Amendments Pub. L. 119–60, div. C, title XXXI, § 3111(d)(1), Dec. 18, 2025, 139 Stat. 1461, provided that: “(1) Coordination with other amendments made by this act.— The amendments made by sections 3112 [amending section 6128 of this title], 3113 [enacting section 6137 of this title and amending section 6131 of this title], 3114 [amending section 6227 of this title], 3115 [amending section 6241 of this title], 3116 [amending section 6284 of this title], 3117 [enacting section 6340 of this title], and 3122 [probably should be “3121”, amending section 6114 of this title] of this Act shall take effect immediately after the amendment made by subsection (a) [enacting this subpart] and shall be executed in subpart B of part VI of subtitle A of title 10, United States Code [10 U.S.C. 6101 et seq.], as added by subsection (a), as follows: “(A) The amendment to section 4203 of the Atomic Energy Defense Act ([former] 50 U.S.C. 2523) made by section 3122 [probably should be “3121”] shall be executed with respect to section 6114 of title 10, United States Code, as added by subsection (a). “(B) The amendment to section 4219 of the Atomic Energy Defense Act ([former] 50 U.S.C. 2358a [probably should be “2538a”]) made by section 3112 shall be executed with respect to section 6128 of title 10, United States Code, as added by subsection (a). “(C) The amendment to section 4220(c) of the Atomic Energy Defense Act ([former] 50 U.S.C. 2538b) made by section 3113 shall be executed with respect to section 6131 of title 10, United States Code, as added by subsection (a). “(D) The amendment to subtitle A of title XLII of the Atomic Energy Defense Act ([former] 50 U.S.C. 2521 et seq.) made by section 3113 shall be executed with respect to subchapter I of chapter 602 of title 10, United States Code, as added by subsection (a). “(E) The amendment to section 4510 of the Atomic Energy Defense Act ([former] 50 U.S.C. 2661) made by section 3114 shall be executed with respect to section 6227 of title 10, United States Code, as added by subsection (a). “(F) The amendment to section 4601 of the Atomic Energy Defense Act ([former] 50 U.S.C. 2701) made by section 3115 shall be executed with respect to section 6241 of title 10, United States Code, as added by subsection (a). “(G) The amendment to section 4713 of the Atomic Energy Defense Act ([former] 50 U.S.C. 2753) made by section 3116 shall be executed with respect to section 6284 of title 10, United States Code, as added by subsection (a). “(H) The amendment to subtitle B of title XLVIII of the Atomic Energy Defense Act ([former] 50 U.S.C. 2791 et seq.) made by section 3117 shall be executed with respect to subchapter II of chapter 608 of [title] 10, United States Code, as added by subsection (a).”
+Report on the Plan for the Nuclear Weapons Stockpile, Nuclear Weapons Complex, and Delivery Platforms and Sense of Congress on Follow-on Negotiations to START Treaty Pub. L. 111–84, div. A, title XII, § 1251, Oct. 28, 2009, 123 Stat. 2549, provided that: “(a) Report on the Plan for the Nuclear Weapons Stockpile, Nuclear Weapons Complex, and Delivery Platforms.— “(1) Report required.— Not later than 30 days after the date of the enactment of this Act [Oct. 28, 2009] or at the time a follow-on treaty to the Strategic Arms Reduction Treaty (START Treaty) is submitted by the President to the Senate for its advice and consent, whichever is later, the President shall submit to the congressional defense committees [Committees on Armed Services and Appropriations of the Senate and the House of Representatives], the Committee on Foreign Relations of the Senate, and the Committee on Foreign Affairs of the House of Representatives a report on the plan to— “(A) enhance the safety, security, and reliability of the nuclear weapons stockpile of the United States; “(B) modernize the nuclear weapons complex; and “(C) maintain the delivery platforms for nuclear weapons. “(2) Elements.— The report required under paragraph (1) shall include the following: “(A) A description of the plan to enhance the safety, security, and reliability of the nuclear weapons stockpile of the United States. “(B) A description of the plan to modernize the nuclear weapons complex, including improving the safety of facilities, modernizing the infrastructure, and maintaining the key capabilities and competencies of the nuclear weapons workforce, including designers and technicians. “(C) A description of the plan to maintain delivery platforms for nuclear weapons. “(D) An estimate of budget requirements, including the costs associated with the plans outlined under subparagraphs (A) through (C), over a 10-year period. “(b) Sense of Congress.— It is the sense of Congress that— “(1) the President should maintain the stated position of the United States that the follow-on treaty to the START Treaty not include any limitations on the ballistic missile defense systems, space capabilities, or advanced conventional weapons systems of the United States; “(2) the enhanced safety, security, and reliability of the nuclear weapons stockpile, modernization of the nuclear weapons complex, and maintenance of the nuclear delivery systems are key to enabling further reductions in the nuclear forces of the United States; and “(3) the President should submit budget requests for fiscal year 2011 and subsequent fiscal years for the programs of the National Nuclear Security Administration of the Department of Energy that are adequate to sustain the needed capabilities to support the long-term maintenance of the nuclear stockpile of the United States.”
+Executive Documents
+Annual Update to the Report Specified in Section 1251 of the National Defense Authorization Act for Fiscal Year 2010 (Public Law 111–84) Memorandum of President of the United States, Feb. 7, 2011, 76 F.R. 7477, provided: Memorandum for the Secretary of Defense [and] the Secretary of Energy By the authority vested in me as President by the Constitution and the laws of the United States of America, I hereby direct the Secretaries of Defense and Energy to jointly provide annual updates to the report specified in section 1251 of the National Defense Authorization Act for Fiscal Year 2010 (Public Law 111–84) (the “1251 Report”) [set out as a note above]. I further authorize and direct the Secretaries of Defense and Energy to jointly submit this annual update to the 1251 Report concurrently with the President’s budget each year, beginning in calendar year 2011. The Secretary of Defense is authorized and directed to publish this memorandum in the Federal Register. Barack Obama.

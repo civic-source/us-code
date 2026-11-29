@@ -3,9 +3,9 @@ title: "Section 10144 - Ready Reserve: Individual Ready Reserve"
 usc_title: 10
 usc_section: "10144"
 chapter: 1005
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 10144"
-generated_at: "2026-11-23T21:25:33.021Z"
+generated_at: "2026-11-29T16:07:31.828Z"
 status: "active"
 ---
 
@@ -13,7 +13,7 @@ status: "active"
 
 - **(a)** Within the Ready Reserve of each of the reserve components there is an Individual Ready Reserve. The Individual Ready Reserve consists of those members of the Ready Reserve who are not in the Selected Reserve or the inactive National Guard.
 - **(b)**
-  - **(1)** Within the Individual Ready Reserve of each reserve component there is a category of members, as designated by the Secretary concerned, who are subject to being ordered to active duty involuntarily in accordance with section 12304 of this title . A member may not be placed in that mobilization category unless—
+  - **(1)** Within the Individual Ready Reserve of each reserve component there is a category of members, as designated by the Secretary concerned, who are subject to being ordered to active duty involuntarily in accordance with section 12304 of this title. A member may not be placed in that mobilization category unless—
     - **(A)** the member volunteers for that category; and
     - **(B)** the member is selected for that category by the Secretary concerned, based upon the needs of the service and the grade and military skills of that member.
   - **(2)** A member of the Individual Ready Reserve may not be carried in such mobilization category of members after the end of the 24-month period beginning on the date of the separation of the member from active service.
@@ -23,3 +23,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 103–337, div. A, title XVI, § 1661(a)(1)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2973](https://www.govinfo.gov/link/statute/108/2973); amended [Pub. L. 105–85, div. A, title V, § 511(a)](https://www.govinfo.gov/link/plaw/105/public/85), Nov. 18, 1997, [111 Stat. 1728](https://www.govinfo.gov/link/statute/111/1728).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1997—Pub. L. 105–85 designated existing provisions as subsec. (a) and added subsec. (b).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Dec. 1, 1994, except as otherwise provided, see section 1691 of Pub. L. 103–337, set out as a note under section 10001 of this title.

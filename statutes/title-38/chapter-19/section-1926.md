@@ -3,9 +3,9 @@ title: "Section 1926 - Authority for higher interest rates for amounts payable t
 usc_title: 38
 usc_section: "1926"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 1926"
-generated_at: "2026-11-23T21:26:16.675Z"
+generated_at: "2026-11-29T16:08:10.828Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Notwithstanding sections 1902, 1923, and 1925 of this title, if the beneficiary 
 ## Source Credit
 
 *(Added [Pub. L. 96–128, title III, § 302(a)](https://www.govinfo.gov/link/plaw/96/public/128), Nov. 28, 1979, [93 Stat. 986](https://www.govinfo.gov/link/statute/93/986), § 726; renumbered § 1926 and amended [Pub. L. 102–83](https://www.govinfo.gov/link/plaw/102/public/83), §§ 4(b)(1), (2)(E), 5(a), (c)(1), Aug. 6, 1991, [105 Stat. 404–406](https://www.govinfo.gov/link/statute/105/404).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1991—Pub. L. 102–83, § 5(a), renumbered section 726 of this title as this section. Pub. L. 102–83, § 5(c)(1), substituted “1902, 1923, and 1925” for “702, 723, and 725”. Pub. L. 102–83, § 4(b)(1), (2)(E), substituted “Secretary” for “Administrator”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Nov. 28, 1979, see section 601(b) of Pub. L. 96–128, set out as an Effective Date of 1979 Amendment note under section 1114 of this title.

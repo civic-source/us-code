@@ -3,9 +3,9 @@ title: "Section 80103 - Constitution and bylaws"
 usc_title: 36
 usc_section: "80103"
 chapter: 801
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 80103"
-generated_at: "2026-11-23T21:26:13.599Z"
+generated_at: "2026-11-29T16:08:09.376Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The corporation shall have a constitution and may adopt bylaws for the admission
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 80103 | 36:3503 (1st sentence). | Mar. 3, 1901, ch. 860, § 3 (1st sentence), 31 Stat. 1439 . |
+| 80103 | 36:3503 (1st sentence). | Mar. 3, 1901, ch. 860, § 3 (1st sentence), 31 Stat. 1439. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ Mar. 3, 1901, ch. 860, § 3
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1360](https://www.govinfo.gov/link/statute/112/1360).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 80103 36:3503 (1st sentence). Mar. 3, 1901, ch. 860, § 3 (1st sentence), 31 Stat. 1439. The words “at pleasure” are omitted as unnecessary.

@@ -3,9 +3,9 @@ title: "Section 322 - Determination on application"
 usc_title: 12
 usc_section: "322"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 322"
-generated_at: "2026-11-23T21:25:36.783Z"
+generated_at: "2026-11-29T16:07:35.431Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ In acting upon such applications the Board of Governors of the Federal Reserve S
 ## Source Credit
 
 *(Dec. 23, 1913, ch. 6, § 9 (par.), as added June 21, 1917, ch. 32, § 3, [40 Stat. 233](https://www.govinfo.gov/link/statute/40/233); amended Aug. 23, 1935, ch. 614, title II, § 203(a), [49 Stat. 704](https://www.govinfo.gov/link/statute/49/704).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning act Dec. 23, 1913, ch. 6, 38 Stat. 251, known as the Federal Reserve Act. For complete classification of this Act to the Code, see References in Text note set out under section 226 of this title and Tables.
+Codification Section is comprised of the fourth par. of section 9 of act Dec. 23, 1913, as amended. The fourth par. constituted the second par. of section 9 in 1917 (40 Stat. 232), became the third par. in 1927 (44 Stat. 1229), and became the fourth par. in 1950 (64 Stat. 458). For further details, see Codification note set out under section 321 of this title.
+Statutory Notes and Related Subsidiaries
+Change of Name Section 203(a) of act Aug. 23, 1935, changed name of Federal Reserve Board to Board of Governors of the Federal Reserve System.

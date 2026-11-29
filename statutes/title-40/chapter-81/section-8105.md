@@ -3,9 +3,9 @@ title: "Section 8105 - Approval by Administrator of General Services"
 usc_title: 40
 usc_section: "8105"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 8105"
-generated_at: "2026-11-23T21:26:14.910Z"
+generated_at: "2026-11-29T16:08:08.605Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Subject to applicable provisions of existing law relating to the functions in th
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 8105 | 40:128. | June 14, 1946, ch. 404, § 8 , 60 Stat. 258 . |
+| 8105 | 40:128. | June 14, 1946, ch. 404, § 8, 60 Stat. 258. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,9 @@ June 14, 1946, ch. 404, § 8
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1206](https://www.govinfo.gov/link/statute/116/1206); [Pub. L. 109–284, § 6(23)](https://www.govinfo.gov/link/plaw/109/public/284), Sept. 27, 2006, [120 Stat. 1213](https://www.govinfo.gov/link/statute/120/1213).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 8105 40:128. June 14, 1946, ch. 404, § 8, 60 Stat. 258. The words “On and after June 14, 1946” are omitted as obsolete. The words “National Capital Planning Commission” are substituted for “National Capital Park and Planning Commission” because of section 9 of the Act of June 6, 1924 (ch. 270), as added by section 1 of the Act of July 19, 1952 (ch. 949, 66 Stat. 790). See section 8711(f) of the revised title. The words “Administrator of General Services” are substituted for “Commissioner of Public Buildings” because of section 103(a) of the Federal Property and Administrative Services Act of 1949 (ch. 288, 63 Stat. 380), which is restated as section 303(c) [303(b)] of the revised title. The words “constructed by the Administrator” are substituted for “constructed by the Public Buildings Administration” [subsequently changed to “constructed by the General Services Administration” because of section 103(a)] because of section 101(b) of the Federal Property and Administrative Services Act of 1949 (ch. 288, 63 Stat. 379), which is restated as section 302(a) of the revised title. The words “United States Postal Service” are substituted for “Postmaster General” because of section 4(a) of the Postal Reorganization Act (Public Law 91–375, 84 Stat. 773).
+Editorial Notes
+Amendments 2006—Pub. L. 109–284 substituted “post office” for “post-office”.

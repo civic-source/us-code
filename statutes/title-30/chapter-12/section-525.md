@@ -3,9 +3,9 @@ title: "Section 525 - Future location of claims on mineral lands"
 usc_title: 30
 usc_section: "525"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 525"
-generated_at: "2026-11-23T21:26:00.382Z"
+generated_at: "2026-11-29T16:07:55.812Z"
 status: "active"
 ---
 
@@ -16,6 +16,9 @@ Subject to the conditions and provisions of this chapter, mining claims and mill
 - **(a)** included in a permit or lease issued under the mineral leasing laws; or
 - **(b)** covered by an application or offer for a permit or lease filed under the mineral leasing laws; or
 - **(c)** known to be valuable for minerals subject to disposition under the mineral leasing laws;
+
+to the same extent in all respects as if such lands were not so included or covered or known.
+
 
 ## Source Credit
 

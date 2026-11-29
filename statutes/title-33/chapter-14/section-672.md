@@ -3,9 +3,9 @@ title: "Section 672 - Notice of petition for dumping grounds, etc.; hearing"
 usc_title: 33
 usc_section: "672"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 672"
-generated_at: "2026-11-23T21:26:11.326Z"
+generated_at: "2026-11-29T16:08:06.555Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ A notice specifying briefly the contents of said petition and fixing a time prev
 ## Source Credit
 
 *(Mar. 1, 1893, ch. 183, § 12, [27 Stat. 508](https://www.govinfo.gov/link/statute/27/508).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions California Debris Commission abolished and functions transferred to Secretary of the Army by Pub. L. 99–662, title XI, § 1106, Nov. 17, 1986, 100 Stat. 4229, set out as a note under section 661 of this title.

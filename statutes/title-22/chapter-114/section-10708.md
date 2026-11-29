@@ -3,22 +3,22 @@ title: "Section 10708 - Supporting cybersecurity and cyber resilience in the Wes
 usc_title: 22
 usc_section: "10708"
 chapter: 114
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 10708"
-generated_at: "2026-11-23T21:25:58.803Z"
+generated_at: "2026-11-29T16:07:54.035Z"
 status: "active"
 ---
 
 # § 10708. Supporting cybersecurity and cyber resilience in the Western Balkans
 
-- **(a)** It is the sense of Congress that—
+- **(a)** Sense of Congress It is the sense of Congress that—
   - **(1)** United States support for cybersecurity, cyber resilience, and secure ICT infrastructure in Western Balkans countries will strengthen the region’s ability to defend itself from and respond to malicious cyber activity conducted by nonstate and foreign actors, including foreign governments, that seek to influence the region;
   - **(2)** insecure ICT networks that are vulnerable to manipulation can increase opportunities for—
     - **(A)** the compromise of cyber infrastructure, including data networks, electronic infrastructure, and software systems; and
     - **(B)** the use of online information operations by adversaries and malign actors to undermine United States allies and interests;
   - **(3)** it is in the national security interest of the United States to support the cybersecurity and cyber resilience of Western Balkans countries; and
   - **(4)** it is in the national security interest of the United States to support continued progress to enhance cybersecurity infrastructure in Western Balkan countries in response to threats posed by state and non-state actors, including threats originating from the Russian Federation, the People’s Republic of China, the Islamic Republic of Iran, or the Democratic People’s Republic of Korea.
-- **(b)** Not later than 1 year after December 18, 2025 , the Secretary of State, in coordination with the Secretary of Defense, the Secretary of Homeland Security, and the heads of other relevant Federal agencies, shall submit a report to the appropriate committees of Congress and the Committee on Armed Services of the Senate that contains—
+- **(b)** Interagency report on cybersecurity and the digital information environment in Western Balkans countries Not later than 1 year after December 18, 2025, the Secretary of State, in coordination with the Secretary of Defense, the Secretary of Homeland Security, and the heads of other relevant Federal agencies, shall submit a report to the appropriate committees of Congress and the Committee on Armed Services of the Senate that contains—
   - **(1)** an overview of interagency efforts to strengthen cybersecurity and cyber resilience in Western Balkans countries;
   - **(2)** a review of the information environment in each Western Balkans country;
   - **(3)** a review of existing United States Government cyber and digital initiatives that—

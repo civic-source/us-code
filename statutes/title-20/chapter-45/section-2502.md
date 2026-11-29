@@ -3,23 +3,36 @@ title: "Section 2502 - Funding requirements"
 usc_title: 20
 usc_section: "2502"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 2502"
-generated_at: "2026-11-23T21:25:47.392Z"
+generated_at: "2026-11-29T16:07:44.527Z"
 status: "active"
 ---
 
 # § 2502. Funding requirements
 
-- **(a)** There are authorized to be appropriated for the purpose of this subchapter $10,000,000 for fiscal year 1978. The provisions of section 1226a 1 1 See References in Text note below. of this title shall not apply to the authorization made by this subsection.
-- **(b)**
-  - **(1)** From the sums appropriated under this subchapter, the Secretary of Education shall reserve an amount not to exceed $2,000,000, for the purpose of carrying out section 2505 of this title .
+- **(a)** Authorization of appropriations There are authorized to be appropriated for the purpose of this subchapter $10,000,000 for fiscal year 1978. The provisions of section 1226a 1 1 See References in Text note below. of this title shall not apply to the authorization made by this subsection.
+- **(b)** Availability of amounts appropriated; allotments to States, etc.
+  - **(1)** From the sums appropriated under this subchapter, the Secretary of Education shall reserve an amount not to exceed $2,000,000, for the purpose of carrying out section 2505 of this title.
   - **(2)** From the remainder of the sums appropriated under this subchapter, the Secretary of Education shall reserve such amount, not to exceed 1 per centum thereof, as he may determine necessary and shall allot such amount among the Virgin Islands, Guam, American Samoa, and the Trust Territory of the Pacific Islands, according to their relative need for assistance under this subchapter.
   - **(3)**
-    - **(A)** Of the remainder of the sums appropriated, the Secretary of Education shall allot to each State $100,000, and of the remainder of the sums appropriated the Secretary of Education shall allot to each State an amount which bears the same ratio to such sums for such year as the population of the State bears to the population of all States, for purposes of carrying out section 2501 of this title .
+    - **(A)** Of the remainder of the sums appropriated, the Secretary of Education shall allot to each State $100,000, and of the remainder of the sums appropriated the Secretary of Education shall allot to each State an amount which bears the same ratio to such sums for such year as the population of the State bears to the population of all States, for purposes of carrying out section 2501 of this title.
     - **(B)** For purposes of this paragraph, the term “State” means any of the several States, the District of Columbia, and the Commonwealth of Puerto Rico.
-- **(c)** The Federal share of funds allotted to States under this subchapter shall not exceed 80 per centum of the total cost of the planning undertaken pursuant to this subchapter.
+- **(c)** Federal share The Federal share of funds allotted to States under this subchapter shall not exceed 80 per centum of the total cost of the planning undertaken pursuant to this subchapter.
 
 ## Source Credit
 
 *([Pub. L. 94–482, title III, § 332](https://www.govinfo.gov/link/plaw/94/public/482), Oct. 12, 1976, [90 Stat. 2222](https://www.govinfo.gov/link/statute/90/2222); [Pub. L. 95–207, § 16](https://www.govinfo.gov/link/plaw/95/public/207), Dec. 13, 1977, [91 Stat. 1474](https://www.govinfo.gov/link/statute/91/1474); [Pub. L. 96–88, title III, § 301(a)(1)](https://www.govinfo.gov/link/plaw/96/public/88), title V, § 507, Oct. 17, 1979, [93 Stat. 677](https://www.govinfo.gov/link/statute/93/677), 692.)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 1226a of this title, referred to in subsec. (a), was in the original a reference to section 414 of the General Education Provisions Act. Section 414 of that Act was renumbered as section 422 by Pub. L. 103–382, title II, § 212(b)(1), Oct. 20, 1994, 108 Stat. 3913, and is classified to section 1226a of this title.
+Amendments 1977—Subsec. (b)(2). Pub. L. 95–207, § 16(1), substituted “1 per centum” for “3 per centum” and struck out “the Commonwealth of Puerto Rico,” after “shall allot such amount among”. Subsec. (b)(3)(B). Pub. L. 95–207, § 16(2), substituted “, the District of Columbia, and the Commonwealth of Puerto Rico” for “and the District of Columbia”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 30 days after Oct. 12, 1976, except either as specifically otherwise provided or, if not so specifically otherwise provided, effective July 1, 1976, where section provides for authorization of appropriations, see section 532 of Pub. L. 94–482, set out as an Effective Date of 1976 Amendment note under section 1001 of this title.
+Repeals The directory language of, but not the amendment made by, Pub. L. 95–207, § 16, Dec. 13, 1977, 91 Stat. 1474, cited as a credit to this section, was repealed by Pub. L. 97–35, title V, § 587(a)(4), Aug. 13, 1981, 95 Stat. 480, effective Oct. 1, 1982.
+Transfer of Functions “Secretary of Education” substituted for “Commissioner of Education” and “Commissioner” in subsecs. (b)(1), (2), and (3)(A) pursuant to sections 301(a)(1) and 507 of Pub. L. 96–88, which are classified to sections 3441(a)(1) and 3507 of this title and which transferred functions of Commissioner of Education to Secretary of Education.
+Executive Documents
+Termination of Trust Territory of the Pacific Islands For termination of Trust Territory of the Pacific Islands, see note set out preceding section 1681 of Title 48, Territories and Insular Possessions.

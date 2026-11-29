@@ -3,15 +3,15 @@ title: "Section 7301 - Environmental impact statements"
 usc_title: 42
 usc_section: "7301"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 7301"
-generated_at: "2026-11-23T21:26:33.063Z"
+generated_at: "2026-11-29T16:08:23.460Z"
 status: "active"
 ---
 
 # § 7301. Environmental impact statements
 
-The transfer of functions under subchapters III and IV of this chapter shall not affect the validity of any draft environmental impact statement published before October 1, 1977 .
+The transfer of functions under subchapters III and IV of this chapter shall not affect the validity of any draft environmental impact statement published before October 1, 1977.
 
 
 ## Source Credit

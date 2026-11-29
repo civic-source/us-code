@@ -3,9 +3,9 @@ title: "Section 1589 - Forced labor"
 usc_title: 18
 usc_section: "1589"
 chapter: 77
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1589"
-generated_at: "2026-11-23T21:25:44.079Z"
+generated_at: "2026-11-29T16:07:41.197Z"
 status: "active"
 ---
 
@@ -16,6 +16,9 @@ status: "active"
   - **(2)** by means of serious harm or threats of serious harm to that person or another person;
   - **(3)** by means of the abuse or threatened abuse of law or legal process; or
   - **(4)** by means of any scheme, plan, or pattern intended to cause the person to believe that, if that person did not perform such labor or services, that person or another person would suffer serious harm or physical restraint,
+
+  shall be punished as provided under subsection (d).
+
 - **(b)** Whoever knowingly benefits, financially or by receiving anything of value, from participation in a venture which has engaged in the providing or obtaining of labor or services by any of the means described in subsection (a), knowing or in reckless disregard of the fact that the venture has engaged in the providing or obtaining of labor or services by any of such means, shall be punished as provided in subsection (d).
 - **(c)** In this section:
   - **(1)** The term “abuse or threatened abuse of law or legal process” means the use or threatened use of a law or legal process, whether administrative, civil, or criminal, in any manner or for any purpose for which the law was not designed, in order to exert pressure on another person to cause that person to take some action or refrain from taking some action.
@@ -25,3 +28,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 106–386, div. A, § 112(a)(2)](https://www.govinfo.gov/link/plaw/106/public/386), Oct. 28, 2000, [114 Stat. 1486](https://www.govinfo.gov/link/statute/114/1486); amended [Pub. L. 110–457, title II, § 222(b)(3)](https://www.govinfo.gov/link/plaw/110/public/457), Dec. 23, 2008, [122 Stat. 5068](https://www.govinfo.gov/link/statute/122/5068).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2008—Pub. L. 110–457 amended section generally. Prior to amendment, section provided penalties for knowingly providing or obtaining forced labor.

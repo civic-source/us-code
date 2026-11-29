@@ -3,9 +3,9 @@ title: "Section 28e - Recordation of deferment"
 usc_title: 30
 usc_section: "28e"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 28e"
-generated_at: "2026-11-23T21:26:00.361Z"
+generated_at: "2026-11-29T16:07:55.764Z"
 status: "active"
 ---
 

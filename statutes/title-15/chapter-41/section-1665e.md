@@ -3,9 +3,9 @@ title: "Section 1665e - Consideration of ability to repay"
 usc_title: 15
 usc_section: "1665e"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1665e"
-generated_at: "2026-11-23T21:25:39.863Z"
+generated_at: "2026-11-29T16:07:38.277Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ A card issuer may not open any credit card account for any consumer under an ope
 ## Source Credit
 
 *([Pub. L. 90–321, title I, § 150](https://www.govinfo.gov/link/plaw/90/public/321), as added [Pub. L. 111–24, title I, § 109(a)](https://www.govinfo.gov/link/plaw/111/public/24), May 22, 2009, [123 Stat. 1743](https://www.govinfo.gov/link/statute/123/1743).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 9 months after May 22, 2009, except as otherwise specifically provided, see section 3 of Pub. L. 111–24, set out as an Effective Date of 2009 Amendment note under section 1602 of this title.

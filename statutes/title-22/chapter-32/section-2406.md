@@ -3,9 +3,9 @@ title: "Section 2406 - Development programs for dependable fuel supplies"
 usc_title: 22
 usc_section: "2406"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2406"
-generated_at: "2026-11-23T21:25:58.490Z"
+generated_at: "2026-11-29T16:07:53.522Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ It is of paramount importance that long-range economic plans take cognizance of 
 ## Source Credit
 
 *([Pub. L. 87–195](https://www.govinfo.gov/link/plaw/87/public/195), pt. III, § 647, Sept. 4, 1961, [75 Stat. 462](https://www.govinfo.gov/link/statute/75/462).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Prohibition on Assistance for Nuclear Powerplants for Fiscal Year 1978 Pub. L. 95–92, § 14, Aug. 4, 1977, 91 Stat. 622, which prohibited any funds made available to carry out this chapter for fiscal year 1978 from being used to finance the construction of, the operation or maintenance of, or the supply of fuel for any nuclear powerplant under an agreement of cooperation between the United States and any other country, was repealed by Pub. L. 97–113, title VII, § 734(a)(13), Dec. 29, 1981, 95 Stat. 1560.
+Nuclear Powerplants in Israel or Egypt Pub. L. 93–559, § 43, Dec. 30, 1974, 88 Stat. 1813, which prohibited any funds authorized under Pub. L. 93–559 from being used to finance the construction of, the operation or maintenance of, or the supply of fuel for any nuclear powerplant in Israel or Egypt, was repealed by Pub. L. 97–113, title VII, § 734(a)(8), Dec. 29, 1981, 95 Stat. 1560.

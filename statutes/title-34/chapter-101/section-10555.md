@@ -3,23 +3,28 @@ title: "Section 10555 - Authorization of appropriations"
 usc_title: 34
 usc_section: "10555"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 10555"
-generated_at: "2026-11-23T21:26:09.674Z"
+generated_at: "2026-11-29T16:08:05.633Z"
 status: "active"
 ---
 
 # § 10555. Authorization of appropriations
 
-- **(a)** There are authorized to be appropriated—
+- **(a)** In general There are authorized to be appropriated—
   - **(1)** $75,000,000 for fiscal year 2018, of which—
     - **(A)** $50,000,000 shall be made available to the BJA Director to carry out this subchapter; and
     - **(B)** $25,000,000 shall be made available to the COPS Director to carry out this subchapter; and
   - **(2)** $100,000,000 for each of fiscal years 2019 through 2028, of which, for each fiscal year—
     - **(A)** $67,000,000 shall be made available to the BJA Director to carry out this subchapter; and
     - **(B)** $33,000,000 shall be made available to the COPS Director to carry out this subchapter.
-- **(b)** Any funds appropriated for the Comprehensive School Safety Initiative of the National Institute of Justice in fiscal year 2018 shall instead be used for the purposes in subsection (a).
+- **(b)** Offset Any funds appropriated for the Comprehensive School Safety Initiative of the National Institute of Justice in fiscal year 2018 shall instead be used for the purposes in subsection (a).
 
 ## Source Credit
 
 *([Pub. L. 90–351, title I, § 2705](https://www.govinfo.gov/link/plaw/90/public/351), as added [Pub. L. 115–141, div. S, title V, § 502(5)](https://www.govinfo.gov/link/plaw/115/public/141), Mar. 23, 2018, [132 Stat. 1131](https://www.govinfo.gov/link/statute/132/1131).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 2705 of title I of Pub. L. 90–351, as added Pub. L. 106–386, div. B, title I, § 1108(b), Oct. 28, 2000, 114 Stat. 1502; amended Pub. L. 109–162, title XI, § 1169(a), Jan. 5, 2006, 119 Stat. 3122, was classified to section 3797e of Title 42, The Public Health and Welfare, prior to repeal by section 502(5) of title V of div. S of Pub. L. 115–141.

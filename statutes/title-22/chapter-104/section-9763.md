@@ -3,17 +3,22 @@ title: "Section 9763 - Termination"
 usc_title: 22
 usc_section: "9763"
 chapter: 104
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 9763"
-generated_at: "2026-11-23T21:25:58.788Z"
+generated_at: "2026-11-29T16:07:54.016Z"
 status: "active"
 ---
 
 # § 9763. Termination
 
-The requirement to impose sanctions under this chapter shall terminate on December 31, 2023 .
+The requirement to impose sanctions under this chapter shall terminate on December 31, 2023.
 
 
 ## Source Credit
 
 *([Pub. L. 116–94, div. J, title I, § 183(b)](https://www.govinfo.gov/link/plaw/116/public/94), Dec. 20, 2019, [133 Stat. 3048](https://www.govinfo.gov/link/statute/133/3048).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this title”, meaning title I of div. J of Pub. L. 116–94, Dec. 20, 2019, 133 Stat. 3030, known as the Venezuela Emergency Relief, Democracy Assistance, and Development Act of 2019, and also as the VERDAD Act of 2019, which is classified principally to this chapter. For complete classification of title I to the Code, see Short Title note set out under section 9701 of this title and Tables.

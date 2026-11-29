@@ -3,9 +3,9 @@ title: "Section 304 - Deputy Secretary of Veterans Affairs"
 usc_title: 38
 usc_section: "304"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 304"
-generated_at: "2026-11-23T21:26:16.550Z"
+generated_at: "2026-11-29T16:08:10.649Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ There is in the Department a Deputy Secretary of Veterans Affairs, who is appoin
 ## Source Credit
 
 *(Added [Pub. L. 102–83, § 2(a)](https://www.govinfo.gov/link/plaw/102/public/83), Aug. 6, 1991, [105 Stat. 379](https://www.govinfo.gov/link/statute/105/379).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 210(d) of this title and in section 3(a) of Pub. L. 100–527, known as the Department of Veterans Affairs Act, prior to repeal by Pub. L. 102–83, §§ 2(a), 3(3).
+Executive Documents
+Order of Succession For order of succession during any period when both Secretary and Deputy Secretary of Veterans Affairs are unable to perform functions and duties of office of Secretary, see Ex. Ord. No. 13247, Dec. 18, 2001, 66 F.R. 66271, listed in a table under section 3345 of Title 5, Government Organization and Employees.

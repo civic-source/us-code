@@ -3,9 +3,9 @@ title: "Section 53 - Possessory actions for recovery of mining titles or for dam
 usc_title: 30
 usc_section: "53"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 53"
-generated_at: "2026-11-23T21:26:00.364Z"
+generated_at: "2026-11-29T16:07:55.778Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ No possessory action between persons, in any court of the United States, for the
 ## Source Credit
 
 *(R.S. § 910.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 910 derived from act Feb. 27, 1865, ch. 64, § 9, 13 Stat. 441. Section was formerly classified to section 690 of Title 28 prior to the general revision and enactment of Title 28, Judiciary and Judicial Procedure, by act June 25, 1948, ch. 646, § 1, 62 Stat. 869.

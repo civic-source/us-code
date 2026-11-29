@@ -3,9 +3,9 @@ title: "Section 757 - Prisoners of war or enemy aliens"
 usc_title: 18
 usc_section: "757"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 757"
-generated_at: "2026-11-23T21:25:43.992Z"
+generated_at: "2026-11-29T16:07:41.117Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever procures the escape of any prisoner of war held by the United States or 
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 735](https://www.govinfo.gov/link/statute/62/735); [Pub. L. 103–322, title XXXIII, § 330016(1)(L)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 97b (Apr. 30, 1945, ch. 103, 59 Stat. 101). The second sentence of section 97b of title 18, U.S.C., 1940 ed., was made a separate paragraph.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $10,000” in first par.

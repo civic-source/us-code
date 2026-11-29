@@ -3,9 +3,9 @@ title: "Section 1025 - Printing of monthly publication by Joint Economic Committ
 usc_title: 15
 usc_section: "1025"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1025"
-generated_at: "2026-11-23T21:25:39.776Z"
+generated_at: "2026-11-29T16:07:38.190Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Joint Economic Committee is authorized to issue a monthly publication entitl
 ## Source Credit
 
 *(June 23, 1949, ch. 237, [63 Stat. 264](https://www.govinfo.gov/link/statute/63/264); [Pub. L. 104–186, title II, § 217](https://www.govinfo.gov/link/plaw/104/public/186), Aug. 20, 1996, [110 Stat. 1747](https://www.govinfo.gov/link/statute/110/1747).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as a part of the Employment Act of 1946 which comprises this chapter. “Joint Economic Committee” substituted in text for “Joint Committee on the Economic Report” to conform to act June 18, 1956, ch. 399, § 2, 70 Stat. 290. See section 1024(a) of this title.
+Amendments 1996—Pub. L. 104–186 substituted “Chief Administrative Officer” for “Doorkeeper”.

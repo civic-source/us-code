@@ -3,19 +3,24 @@ title: "Section 16460 - Implementation"
 usc_title: 42
 usc_section: "16460"
 chapter: 149
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 16460"
-generated_at: "2026-11-23T21:26:33.744Z"
+generated_at: "2026-11-29T16:08:24.016Z"
 status: "active"
 ---
 
 # § 16460. Implementation
 
-Not later than 4 months after August 8, 2005 , the Commission shall—
+Not later than 4 months after August 8, 2005, the Commission shall—
 
-  - **(1)** issue such regulations as may be necessary or appropriate to implement this part (other than section 16453 of this title , relating to State access to books and records); and
-  - **(2)** submit to Congress detailed recommendations on technical and conforming amendments to Federal law necessary to carry out this part and the amendments made by this part.
+- **(1)** issue such regulations as may be necessary or appropriate to implement this part (other than section 16453 of this title, relating to State access to books and records); and
+- **(2)** submit to Congress detailed recommendations on technical and conforming amendments to Federal law necessary to carry out this part and the amendments made by this part.
 
 ## Source Credit
 
 *([Pub. L. 109–58, title XII, § 1272](https://www.govinfo.gov/link/plaw/109/public/58), Aug. 8, 2005, [119 Stat. 977](https://www.govinfo.gov/link/statute/119/977).)*
+
+## Notes
+
+Editorial Notes
+References in Text This part, referred to in text, was in the original “this subtitle”, meaning subtitle F (§§ 1261–1277) of title XII of Pub. L. 109–58, Aug. 8, 2005, 119 Stat. 972, which enacted this part, amended sections 824 and 824m of Title 16, Conservation, repealed chapter 2C (§ 79 et seq.) of Title 15, Commerce and Trade, and section 825q of Title 16, and enacted provisions set out as notes under sections 15801 and 16451 of this title. For complete classification of subtitle F to the Code, see Short Title note set out under section 15801 of this title and Tables.

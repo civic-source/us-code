@@ -3,9 +3,9 @@ title: "Section 1592g - Payment of annual sums to local authorities in lieu of t
 usc_title: 42
 usc_section: "1592g"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1592g"
-generated_at: "2026-11-23T21:26:32.102Z"
+generated_at: "2026-11-29T16:08:22.689Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of Housing and Urban Development shall pay from rentals annual sum
 ## Source Credit
 
 *(Sept. 1, 1951, ch. 378, title III, § 308, [65 Stat. 307](https://www.govinfo.gov/link/statute/65/307); [Pub. L. 89–174, § 5(a)](https://www.govinfo.gov/link/plaw/89/public/174), Sept. 9, 1965, [79 Stat. 669](https://www.govinfo.gov/link/statute/79/669).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of functions to Secretary of Housing and Urban Development, see note set out under section 1581 of this title.

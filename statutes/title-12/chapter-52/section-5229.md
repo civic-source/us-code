@@ -3,27 +3,34 @@ title: "Section 5229 - Judicial review and related matters"
 usc_title: 12
 usc_section: "5229"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 5229"
-generated_at: "2026-11-23T21:25:37.234Z"
+generated_at: "2026-11-29T16:07:35.976Z"
 status: "active"
 ---
 
 # § 5229. Judicial review and related matters
 
-- **(a)**
-  - **(1)** Actions by the Secretary pursuant to the authority of this chapter shall be subject to chapter 7 of title 5, including that such final actions shall be held unlawful and set aside if found to be arbitrary, capricious, an abuse of discretion, or not in accordance with law.
-  - **(2)**
-    - **(A)** No injunction or other form of equitable relief shall be issued against the Secretary for actions pursuant to section 1 1 So in original. Probably should be “sections”. 5211, 5212, 5216, and 5219 of this title, other than to remedy a violation of the Constitution.
-    - **(B)** Any request for a temporary restraining order against the Secretary for actions pursuant to this chapter shall be considered and granted or denied by the court within 3 days of the date of the request.
-    - **(C)** Any request for a preliminary injunction against the Secretary for actions pursuant to this chapter shall be considered and granted or denied by the court on an expedited basis consistent with the provisions of rule 65(b)(3) of the Federal Rules of Civil Procedure, or any successor thereto.
-    - **(D)** Any request for a permanent injunction against the Secretary for actions pursuant to this chapter shall be considered and granted or denied by the court on an expedited basis. Whenever possible, the court shall consolidate trial on the merits with any hearing on a request for a preliminary injunction, consistent with the provisions of rule 65(a)(2) of the Federal Rules of Civil Procedure, or any successor thereto.
-  - **(3)** No action or claims may be brought against the Secretary by any person that divests its assets with respect to its participation in a program under this chapter, except as provided in paragraph (1), other than as expressly provided in a written contract with the Secretary.
-  - **(4)** Any injunction or other form of equitable relief issued against the Secretary for actions pursuant to section 1 5211, 5212, 5216, and 5219 of this title, shall be automatically stayed. The stay shall be lifted unless the Secretary seeks a stay from a higher court within 3 calendar days after the date on which the relief is issued.
-- **(b)**
-  - **(1)** The terms of any residential mortgage loan that is part of any purchase by the Secretary under this chapter shall remain subject to all claims and defenses that would otherwise apply, notwithstanding the exercise of authority by the Secretary under this chapter.
-  - **(2)** Any exercise of the authority of the Secretary pursuant to this chapter shall not impair the claims or defenses that would otherwise apply with respect to persons other than the Secretary. Except as established in any contract, a servicer of pooled residential mortgages owes any 2 2 So in original. Probably should be “a”. duty to determine whether the net present value of the payments on the loan, as modified, is likely to be greater than the anticipated net recovery that would result from foreclosure to all investors and holders of beneficial interests in such investment, but not to any individual or groups of investors or beneficial interest holders, and shall be deemed to act in the best interests of all such investors or holders of beneficial interests if the servicer agrees to or implements a modification or workout plan when the servicer takes reasonable loss mitigation actions, including partial payments.
+- **(a)** Judicial review
+  - **(1)** Standard Actions by the Secretary pursuant to the authority of this chapter shall be subject to chapter 7 of title 5, including that such final actions shall be held unlawful and set aside if found to be arbitrary, capricious, an abuse of discretion, or not in accordance with law.
+  - **(2)** Limitations on equitable relief
+    - **(A)** Injunction No injunction or other form of equitable relief shall be issued against the Secretary for actions pursuant to section 1 1 So in original. Probably should be “sections”. 5211, 5212, 5216, and 5219 of this title, other than to remedy a violation of the Constitution.
+    - **(B)** Temporary restraining order Any request for a temporary restraining order against the Secretary for actions pursuant to this chapter shall be considered and granted or denied by the court within 3 days of the date of the request.
+    - **(C)** Preliminary injunction Any request for a preliminary injunction against the Secretary for actions pursuant to this chapter shall be considered and granted or denied by the court on an expedited basis consistent with the provisions of rule 65(b)(3) of the Federal Rules of Civil Procedure, or any successor thereto.
+    - **(D)** Permanent injunction Any request for a permanent injunction against the Secretary for actions pursuant to this chapter shall be considered and granted or denied by the court on an expedited basis. Whenever possible, the court shall consolidate trial on the merits with any hearing on a request for a preliminary injunction, consistent with the provisions of rule 65(a)(2) of the Federal Rules of Civil Procedure, or any successor thereto.
+  - **(3)** Limitation on actions by participating companies No action or claims may be brought against the Secretary by any person that divests its assets with respect to its participation in a program under this chapter, except as provided in paragraph (1), other than as expressly provided in a written contract with the Secretary.
+  - **(4)** Stays Any injunction or other form of equitable relief issued against the Secretary for actions pursuant to section 1 5211, 5212, 5216, and 5219 of this title, shall be automatically stayed. The stay shall be lifted unless the Secretary seeks a stay from a higher court within 3 calendar days after the date on which the relief is issued.
+- **(b)** Related matters
+  - **(1)** Treatment of homeowners’ rights The terms of any residential mortgage loan that is part of any purchase by the Secretary under this chapter shall remain subject to all claims and defenses that would otherwise apply, notwithstanding the exercise of authority by the Secretary under this chapter.
+  - **(2)** Savings clause Any exercise of the authority of the Secretary pursuant to this chapter shall not impair the claims or defenses that would otherwise apply with respect to persons other than the Secretary. Except as established in any contract, a servicer of pooled residential mortgages owes any 2 2 So in original. Probably should be “a”. duty to determine whether the net present value of the payments on the loan, as modified, is likely to be greater than the anticipated net recovery that would result from foreclosure to all investors and holders of beneficial interests in such investment, but not to any individual or groups of investors or beneficial interest holders, and shall be deemed to act in the best interests of all such investors or holders of beneficial interests if the servicer agrees to or implements a modification or workout plan when the servicer takes reasonable loss mitigation actions, including partial payments.
 
 ## Source Credit
 
 *([Pub. L. 110–343, div. A, title I, § 119](https://www.govinfo.gov/link/plaw/110/public/343), Oct. 3, 2008, [122 Stat. 3787](https://www.govinfo.gov/link/statute/122/3787).)*
+
+## Notes
+
+1 So in original. Probably should be “sections”.
+2 So in original. Probably should be “a”.
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act” and was translated as reading “this division”, meaning div. A of Pub. L. 110–343, Oct. 3, 2008, 122 Stat. 3765, known as the Emergency Economic Stabilization Act of 2008, to reflect the probable intent of Congress. For complete classification of division A to the Code, see Short Title note set out under section 5201 of this title and Tables. The Federal Rules of Civil Procedure, referred to in subsec. (a)(2)(C), (D), are set out in the Appendix to Title 28, Judiciary and Judicial Procedure.

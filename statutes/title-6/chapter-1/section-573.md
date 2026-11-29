@@ -3,15 +3,15 @@ title: "Section 573 - Assessments and reports"
 usc_title: 6
 usc_section: "573"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 573"
-generated_at: "2026-11-23T21:25:25.806Z"
+generated_at: "2026-11-29T16:07:24.056Z"
 status: "active"
 ---
 
 # § 573. Assessments and reports
 
-- **(a)** Not later than 1 year after October 4, 2006 , and not less than every 5 years thereafter, the Secretary, acting through the Assistant Director for Emergency Communications, shall conduct an assessment of Federal, State, local, and tribal governments that—
+- **(a)** Baseline assessment Not later than 1 year after October 4, 2006, and not less than every 5 years thereafter, the Secretary, acting through the Assistant Director for Emergency Communications, shall conduct an assessment of Federal, State, local, and tribal governments that—
   - **(1)** defines the range of capabilities needed by emergency response providers and relevant government officials to continue to communicate in the event of natural disasters, acts of terrorism, and other man-made disasters;
   - **(2)** defines the range of interoperable emergency communications capabilities needed for specific events;
   - **(3)** assesses the current available capabilities to meet such communications needs;
@@ -22,9 +22,9 @@ status: "active"
       - **(ii)** the nomenclature used to refer to each channel or frequency used; and
       - **(iii)** the types of communications systems and equipment used; and
     - **(B)** identifies the interoperable emergency communications systems in use by public safety agencies in the United States.
-- **(b)** The baseline assessment under this section may include a classified annex including information provided under subsection (a)(5)(A).
-- **(c)** In conducting the baseline assessment under this section, the Secretary may incorporate findings from assessments conducted before, or ongoing on, October 4, 2006 .
-- **(d)** Not later than one year after October 4, 2006 , and biennially thereafter, the Secretary, acting through the Assistant Director for Emergency Communications, shall submit to Congress a report on the progress of the Department in achieving the goals of, and carrying out its responsibilities under, this subchapter, including—
+- **(b)** Classified annex The baseline assessment under this section may include a classified annex including information provided under subsection (a)(5)(A).
+- **(c)** Savings clause In conducting the baseline assessment under this section, the Secretary may incorporate findings from assessments conducted before, or ongoing on, October 4, 2006.
+- **(d)** Progress reports Not later than one year after October 4, 2006, and biennially thereafter, the Secretary, acting through the Assistant Director for Emergency Communications, shall submit to Congress a report on the progress of the Department in achieving the goals of, and carrying out its responsibilities under, this subchapter, including—
   - **(1)** a description of the findings of the most recent baseline assessment conducted under subsection (a);
   - **(2)** a determination of the degree to which interoperable emergency communications capabilities have been attained to date and the gaps that remain for interoperability to be achieved;
   - **(3)** an evaluation of the ability to continue to communicate and to provide and maintain interoperable emergency communications by emergency managers, emergency response providers, and relevant government officials in the event of—
@@ -36,3 +36,12 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 107–296, title XVIII, § 1803](https://www.govinfo.gov/link/plaw/107/public/296), as added [Pub. L. 109–295, title VI, § 671(b)](https://www.govinfo.gov/link/plaw/109/public/295), Oct. 4, 2006, [120 Stat. 1437](https://www.govinfo.gov/link/statute/120/1437); amended [Pub. L. 115–278, § 2(g)(6)(B)](https://www.govinfo.gov/link/plaw/115/public/278), Nov. 16, 2018, [132 Stat. 4179](https://www.govinfo.gov/link/statute/132/4179).)*
+
+## Notes
+
+1 So in original. Probably should be “(5)”.
+Editorial Notes
+Codification Another section 1803 of Pub. L. 107–296 was renumbered section 1903 and is classified to section 593 of this title.
+Amendments 2018—Subsecs. (a), (d). Pub. L. 115–278 substituted “Assistant Director for Emergency Communications” for “Director for Emergency Communications” in introductory provisions.
+Statutory Notes and Related Subsidiaries
+Change of Name Reference to the Assistant Director for Emergency Communications deemed to be a reference to the Executive Assistant Director for Emergency Communications, see section 571(g) of this title, enacted Jan. 1, 2021.

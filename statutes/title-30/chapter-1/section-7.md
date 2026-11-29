@@ -3,9 +3,9 @@ title: "Section 7 - Fees for tests or investigations"
 usc_title: 30
 usc_section: "7"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 7"
-generated_at: "2026-11-23T21:26:00.359Z"
+generated_at: "2026-11-29T16:07:55.759Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ For tests or investigations authorized by the Secretary of the Interior under th
 ## Source Credit
 
 *(May 16, 1910, ch. 240, § 5, [36 Stat. 370](https://www.govinfo.gov/link/statute/36/370); Feb. 25, 1913, ch. 72, § 5, [37 Stat. 682](https://www.govinfo.gov/link/statute/37/682); June 30, 1932, ch. 314, pt. II, title III, § 311, [47 Stat. 410](https://www.govinfo.gov/link/statute/47/410); Ex. Ord. No. 4239, June 4, 1935; Ex. Ord. No. 6611, Feb. 22, 1934; [Pub. L. 102–285, § 10(b)](https://www.govinfo.gov/link/plaw/102/public/285), May 18, 1992, [106 Stat. 172](https://www.govinfo.gov/link/statute/106/172).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1932—Act June 30, 1932, substituted “Secretary of Commerce” for “Secretary of the Interior” and changed a reasonable fee to be charged to a fee sufficient to compensate for entire cost of services rendered.
+Statutory Notes and Related Subsidiaries
+Change of Name “United States Bureau of Mines” substituted in text for “Bureau of Mines” pursuant to section 10(b) of Pub. L. 102–285, set out as a note under section 1 of this title. For provisions relating to closure and transfer of functions of the United States Bureau of Mines, see Transfer of Functions note set out under section 1 of this title.
+Effective Date of 1932 Amendment Amendment by act June 30, 1932, effective July 1, 1932, see act June 30, 1932, ch. 314, pt. II, title III, § 314, 47 Stat. 411.

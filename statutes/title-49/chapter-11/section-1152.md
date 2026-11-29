@@ -3,9 +3,9 @@ title: "Section 1152 - Joinder and intervention in aviation proceedings"
 usc_title: 49
 usc_section: "1152"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 1152"
-generated_at: "2026-11-23T21:26:40.610Z"
+generated_at: "2026-11-29T16:08:30.778Z"
 status: "active"
 ---
 
@@ -16,9 +16,9 @@ A person interested in or affected by a matter under consideration in a proceedi
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1152 | 49 App.:1489. | Aug. 23, 1958 , Pub. L. 85–726, § 1009 , 72 Stat. 796 . |
-|  | 49 App.:1655(d) (1st sentence). | Oct. 15, 1966 , Pub. L. 89–670, § 6(d) (1st sentence), 80 Stat. 938 . |
-|  | 49 App.:1903(a)(1)(A). | Jan. 3, 1975 , Pub. L. 93–633, § 304(a)(1)(A) , 88 Stat. 2168 . |
+| 1152 | 49 App.:1489. | Aug. 23, 1958, Pub. L. 85–726, § 1009, 72 Stat. 796. |
+|  | 49 App.:1655(d) (1st sentence). | Oct. 15, 1966, Pub. L. 89–670, § 6(d) (1st sentence), 80 Stat. 938. |
+|  | 49 App.:1903(a)(1)(A). | Jan. 3, 1975, Pub. L. 93–633, § 304(a)(1)(A), 88 Stat. 2168. |
 
 
 Historical and Revision Notes
@@ -46,3 +46,7 @@ Pub. L. 93–633, § 304(a)(1)(A)
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(d)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 756](https://www.govinfo.gov/link/statute/108/756).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 1152 49 App.:1489. Aug. 23, 1958, Pub. L. 85–726, § 1009, 72 Stat. 796. 49 App.:1655(d) (1st sentence). Oct. 15, 1966, Pub. L. 89–670, § 6(d) (1st sentence), 80 Stat. 938. 49 App.:1903(a)(1)(A). Jan. 3, 1975, Pub. L. 93–633, § 304(a)(1)(A), 88 Stat. 2168. The words “civil action” are substituted for “proceedings . . . begun originally in any court of the United States” for consistency with rule 2 of the Federal Rules of Civil Procedure (28 App. U.S.C.). The words “section 1132, 1134(b) or (f)(1) (related to an aircraft accident), or 1155(a) of this title” are substituted for “the provisions of this chapter” in 49 App.:1489 because 49 App.:1489 is taken from 49 App.:ch. 20 and the sections in quotations restate the relevant provisions of 49 App.:ch. 20 carried out by the National Transportation Safety Board. The remaining relevant provisions of 49 App.:ch. 20 are restated in part A of subtitle VII of the revised title, and provisions comparable to this section are included as section 46109 of the revised title. The word “rule” is omitted as being synonymous with “regulation”. The word “requirement” is omitted as included in “order”. The words “or any term, condition, or limitation of any certificate or permit” are omitted because the Board does not have authority to issue certificates or permits. The words “may be joined as a party or permitted to intervene” are substituted for “it shall be lawful to include as parties, or to permit the intervention of” for clarity. The text of 49 App.:1489 (words after semicolon) is omitted as surplus.

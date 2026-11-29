@@ -3,9 +3,9 @@ title: "Section 6846 - Legal authority under State law"
 usc_title: 20
 usc_section: "6846"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 6846"
-generated_at: "2026-11-23T21:25:47.539Z"
+generated_at: "2026-11-29T16:07:44.646Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Nothing in this part shall be construed to negate or supersede State law, or the
 ## Source Credit
 
 *([Pub. L. 89–10, title III, § 3125](https://www.govinfo.gov/link/plaw/89/public/10), formerly § 3126, as added [Pub. L. 107–110, title III, § 301](https://www.govinfo.gov/link/plaw/107/public/110), Jan. 8, 2002, [115 Stat. 1705](https://www.govinfo.gov/link/statute/115/1705); renumbered § 3125, [Pub. L. 114–95, title III, § 3001(2)(B)](https://www.govinfo.gov/link/plaw/114/public/95), Dec. 10, 2015, [129 Stat. 1953](https://www.govinfo.gov/link/statute/129/1953).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 6846, Pub. L. 89–10, title III, § 3136, as added Pub. L. 103–382, title I, § 101, Oct. 20, 1994, 108 Stat. 3648, related to national challenge grants for technology in education, prior to the general amendment of this subchapter by Pub. L. 107–110. A prior section 3125 of Pub. L. 89–10 was renumbered section 3124 and is classified to section 6845 of this title.

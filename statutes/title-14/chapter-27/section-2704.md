@@ -3,9 +3,9 @@ title: "Section 2704 - Equipment to prevent accidents"
 usc_title: 14
 usc_section: "2704"
 chapter: 27
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 2704"
-generated_at: "2026-11-23T21:25:35.438Z"
+generated_at: "2026-11-29T16:07:33.939Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ The Coast Guard may make such expenditures as are deemed appropriate for promoti
 ## Source Credit
 
 *(Aug. 4, 1949, ch. 393, [63 Stat. 532](https://www.govinfo.gov/link/statute/63/532), § 477; renumbered § 2704, [Pub. L. 115–282, title I, § 116(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4226](https://www.govinfo.gov/link/statute/132/4226).)*
+
+## Notes
+
+Historical and Revision Notes Derived from title 5, U.S.C., 1946, ed., § 118g (Aug. 2, 1946, ch. 744, § 13, 60 Stat. 809). Because of the wide variety of tasks assigned to Coast Guard personnel it is deemed advisable to broaden this authority to the more general language as rewritten, insofar as Coast Guard personnel are concerned, thus giving complete authority to protect their health. Said section would in no way be affected. Inasmuch as the act cited above applies to executive departments generally, it is not scheduled for repeal by this act. 81st Congress, House Report No. 557.
+Editorial Notes
+Prior Provisions A prior section 2704 was renumbered section 4904 of this title.
+Amendments 2018—Pub. L. 115–282 renumbered section 477 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of authorities, functions, personnel, and assets of the Coast Guard, including the authorities and functions of the Secretary of Transportation relating thereto, to the Department of Homeland Security, and for treatment of related references, see sections 468(b), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.
+Hypothermia Protective Clothing Requirement Pub. L. 107–295, title IV, § 410, Nov. 25, 2002, 116 Stat. 2118, provided that: “The Commandant of the Coast Guard shall ensure that all Coast Guard personnel are equipped with adequate safety equipment, including hypothermia protective clothing where appropriate, while performing search and rescue missions.”

@@ -3,22 +3,22 @@ title: "Section 6683 - Recognition program established"
 usc_title: 20
 usc_section: "6683"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 6683"
-generated_at: "2026-11-23T21:25:47.534Z"
+generated_at: "2026-11-29T16:07:44.642Z"
 status: "active"
 ---
 
 # § 6683. Recognition program established
 
-- **(a)** The Secretary of Education shall establish a national recognition program to be known as the “Recognizing Inspiring School Employees Award Program” or the “award program”. The purpose of the award program shall be to recognize and promote the commitment and excellence exhibited by classified school employees who provide exemplary service to students in prekindergarten through high school.
-- **(b)**
-  - **(1)** Prior to May 31 of each year (beginning with the second calendar year that begins after April 12, 2019 ), the Secretary shall select a classified school employee to receive the Recognizing Inspiring School Employees Award for the year.
-  - **(2)** The award and recognition provided under this subpart shall have no monetary value.
-- **(c)**
-  - **(1)**
-    - **(A)** Not later than November 1 of each year (beginning with the first calendar year that begins after April 12, 2019 ), the Secretary shall solicit nominations of classified school employees from the occupational specialties described in section 6682(1) of this title from the Governor of each State.
-    - **(B)** In order for individuals in a State to be eligible to receive recognition under this section, the Governor of the State shall consider nominations submitted by the following:
+- **(a)** In general The Secretary of Education shall establish a national recognition program to be known as the “Recognizing Inspiring School Employees Award Program” or the “award program”. The purpose of the award program shall be to recognize and promote the commitment and excellence exhibited by classified school employees who provide exemplary service to students in prekindergarten through high school.
+- **(b)** Award
+  - **(1)** In general Prior to May 31 of each year (beginning with the second calendar year that begins after April 12, 2019), the Secretary shall select a classified school employee to receive the Recognizing Inspiring School Employees Award for the year.
+  - **(2)** Non-monetary value The award and recognition provided under this subpart shall have no monetary value.
+- **(c)** Selection process
+  - **(1)** Nomination process
+    - **(A)** In general Not later than November 1 of each year (beginning with the first calendar year that begins after April 12, 2019), the Secretary shall solicit nominations of classified school employees from the occupational specialties described in section 6682(1) of this title from the Governor of each State.
+    - **(B)** Nomination submissions In order for individuals in a State to be eligible to receive recognition under this section, the Governor of the State shall consider nominations submitted by the following:
       - **(i)** Local educational agencies.
       - **(ii)** School administrators.
       - **(iii)** Professional associations.
@@ -27,14 +27,19 @@ status: "active"
       - **(vi)** Nonprofit entities.
       - **(vii)** Parents and students.
       - **(viii)** Any other group determined appropriate by the Secretary.
-  - **(2)** Each Governor of a State who desires individuals in the State to receive recognition under this section shall submit the nominations described in paragraph (1) to the Secretary in such manner as may be required by the Secretary. Each such nomination shall contain, at a minimum, demonstrations of excellence in the following areas:
+  - **(2)** Demonstration Each Governor of a State who desires individuals in the State to receive recognition under this section shall submit the nominations described in paragraph (1) to the Secretary in such manner as may be required by the Secretary. Each such nomination shall contain, at a minimum, demonstrations of excellence in the following areas:
     - **(A)** Work performance.
     - **(B)** School and community involvement.
     - **(C)** Leadership and commitment.
     - **(D)** Local support.
     - **(E)** Enhancement of classified school employees’ image in the community and schools.
-  - **(3)** The Secretary shall develop uniform national guidelines for evaluating nominations submitted under paragraph (2) in order to select the most deserving nominees based on the demonstrations made in the areas described in such paragraph.
+  - **(3)** Selection The Secretary shall develop uniform national guidelines for evaluating nominations submitted under paragraph (2) in order to select the most deserving nominees based on the demonstrations made in the areas described in such paragraph.
 
 ## Source Credit
 
 *([Pub. L. 116–13, § 4](https://www.govinfo.gov/link/plaw/116/public/13), Apr. 12, 2019, [133 Stat. 848](https://www.govinfo.gov/link/statute/133/848).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Recognizing Achievement in Classified School Employees Act, and not as part of the Elementary and Secondary Education Act of 1965 which comprises this chapter.

@@ -3,9 +3,9 @@ title: "Section 1752 - Reports"
 usc_title: 30
 usc_section: "1752"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 1752"
-generated_at: "2026-11-23T21:26:00.448Z"
+generated_at: "2026-11-29T16:07:55.895Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Secretary shall submit to the Congress an annual report on the implementatio
 ## Source Credit
 
 *([Pub. L. 97–451, title III, § 302](https://www.govinfo.gov/link/plaw/97/public/451), Jan. 12, 1983, [96 Stat. 2461](https://www.govinfo.gov/link/statute/96/2461); [Pub. L. 103–437, § 11(a)(2)](https://www.govinfo.gov/link/plaw/103/public/437), Nov. 2, 1994, [108 Stat. 4589](https://www.govinfo.gov/link/statute/108/4589); [Pub. L. 105–362, title IX, § 901(j)(1)](https://www.govinfo.gov/link/plaw/105/public/362), Nov. 10, 1998, [112 Stat. 3290](https://www.govinfo.gov/link/statute/112/3290).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1998—Pub. L. 105–362 struck out subsec. (a) designation and struck out subsec. (b) which read as follows: “Commencing with fiscal year 1984, the Inspector General of the Department of the Interior shall conduct a biennial audit of the Federal royalty management system. The Inspector General shall submit the results of such audit to the Secretary and to the Congress.” 1994—Subsec. (a). Pub. L. 103–437 substituted “Natural Resources” for “Interior and Insular Affairs” after “Committees on”.
+Statutory Notes and Related Subsidiaries
+Termination of Reporting Requirements For termination, effective May 15, 2000, of provisions of law requiring submittal to Congress of any annual, semiannual, or other regular periodic report listed in House Document No. 103–7 (in which a report required under this section is listed on page 111), see section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance.
+Study of the Adequacy of Royalty Management for Minerals on Federal and Indian Lands Pub. L. 97–451, title III, § 303, Jan. 12, 1983, 96 Stat. 2461, directed Secretary to study question of adequacy of royalty management for coal, uranium and other energy and nonenergy minerals on Federal and Indian lands, include proposed legislation if Secretary determined that such legislation was necessary to ensure prompt and proper collection of revenues owed to the United States, the States and Indian tribes or Indian allottees from the sale, lease or other disposal of such minerals, with study to be submitted to Congress not later than one year from Jan. 12, 1983.

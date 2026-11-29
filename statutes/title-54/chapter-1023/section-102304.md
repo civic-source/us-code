@@ -3,47 +3,31 @@ title: "Section 102304 - National Park Service Advisory Council"
 usc_title: 54
 usc_section: "102304"
 chapter: 1023
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "54 U.S.C. § 102304"
-generated_at: "2026-11-23T21:26:42.779Z"
+generated_at: "2026-11-29T16:08:33.085Z"
 status: "active"
 ---
 
 # § 102304. National Park Service Advisory Council
 
-- **(a)** In this section:
-  - **(1)** The term “Board” means the National Park System Advisory Board established under section 102303 of this title .
-  - **(2)** The term “Council” means the National Park Service Advisory Council established under subsection (b).
-- **(b)** There is established a National Park Service Advisory Council that shall provide advice and counsel to the Board.
-- **(c)**
-  - **(1)** Membership on the Council shall be limited to individuals whose term on the Board has expired. Those individuals may serve as long as they remain active except that not more than 12 members may serve on the Council at any one time.
-  - **(2)** Members of the Council shall receive no salary but may be paid expenses incidental to travel when engaged in discharging their duties as members.
-- **(d)** Members of the Council shall not have a vote on the Board.
+- **(a)** Definitions.— In this section:
+  - **(1)** Board.— The term “Board” means the National Park System Advisory Board established under section 102303 of this title.
+  - **(2)** Council.— The term “Council” means the National Park Service Advisory Council established under subsection (b).
+- **(b)** Establishment and Purpose.— There is established a National Park Service Advisory Council that shall provide advice and counsel to the Board.
+- **(c)** Membership.—
+  - **(1)** Eligibility.— Membership on the Council shall be limited to individuals whose term on the Board has expired. Those individuals may serve as long as they remain active except that not more than 12 members may serve on the Council at any one time.
+  - **(2)** Compensation.— Members of the Council shall receive no salary but may be paid expenses incidental to travel when engaged in discharging their duties as members.
+- **(d)** Voting Restriction.— Members of the Council shall not have a vote on the Board.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
 | 102304(a)(1) | no source. |  |
-| 102304(a)(2), (b) | 16 U.S.C. 463(g) (1st sentence). | Aug. 21, 1935, ch. 593, § 3(g) , as added Pub. L. 101–628, title XII, § 1212 , Nov. 28, 1990 , 104 Stat. 4507 ; Pub. L. 104–333, div. I, title VIII, § 814(f)(1)(B) , Nov. 12, 1996 , 110 Stat. 4198 . |
+| 102304(a)(2), (b) | 16 U.S.C. 463(g) (1st sentence). | Aug. 21, 1935, ch. 593, § 3(g), as added Pub. L. 101–628, title XII, § 1212, Nov. 28, 1990, 104 Stat. 4507; Pub. L. 104–333, div. I, title VIII, § 814(f)(1)(B), Nov. 12, 1996, 110 Stat. 4198. |
 | 102304(c)(1) | 16 U.S.C. 463(g) (2d, 3d, 6th, last sentences). |  |
 | 102304(c)(2) | 16 U.S.C. 463(g) (5th sentence). |  |
 | 102304(d) | 16 U.S.C. 463(g) (4th sentence). |  |
 
-
-Definitions
-
-Board
-
-Council
-
-Establishment and Purpose
-
-Membership.—
-
-Eligibility
-
-Compensation
-
-Voting Restriction
 
 Historical and Revision Notes
 
@@ -80,3 +64,7 @@ Nov. 12, 1996
 ## Source Credit
 
 *([Pub. L. 113–287, § 3](https://www.govinfo.gov/link/plaw/113/public/287), Dec. 19, 2014, [128 Stat. 3157](https://www.govinfo.gov/link/statute/128/3157).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 102304(a)(1) no source. 102304(a)(2), (b) 16 U.S.C. 463(g) (1st sentence). Aug. 21, 1935, ch. 593, § 3(g), as added Pub. L. 101–628, title XII, § 1212, Nov. 28, 1990, 104 Stat. 4507; Pub. L. 104–333, div. I, title VIII, § 814(f)(1)(B), Nov. 12, 1996, 110 Stat. 4198. 102304(c)(1) 16 U.S.C. 463(g) (2d, 3d, 6th, last sentences). 102304(c)(2) 16 U.S.C. 463(g) (5th sentence). 102304(d) 16 U.S.C. 463(g) (4th sentence). In subsection (c)(1), the text of 16 U.S.C. 463(g) (6th and last sentences) is omitted as obsolete.

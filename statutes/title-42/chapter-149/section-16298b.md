@@ -3,16 +3,16 @@ title: "Section 16298b - High efficiency turbines"
 usc_title: 42
 usc_section: "16298b"
 chapter: 149
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 16298b"
-generated_at: "2026-11-23T21:26:33.729Z"
+generated_at: "2026-11-29T16:08:24.000Z"
 status: "active"
 ---
 
 # § 16298b. High efficiency turbines
 
-- **(a)** The Secretary, acting through the Assistant Secretary for Fossil Energy (referred to in this section as the “Secretary”), shall establish a multiyear, multiphase program (referred to in this section as the “program”) of research, development, and technology demonstration to improve the efficiency of gas turbines used in power generation systems and aviation.
-- **(b)** The program shall—
+- **(a)** In general The Secretary, acting through the Assistant Secretary for Fossil Energy (referred to in this section as the “Secretary”), shall establish a multiyear, multiphase program (referred to in this section as the “program”) of research, development, and technology demonstration to improve the efficiency of gas turbines used in power generation systems and aviation.
+- **(b)** Program elements The program shall—
   - **(1)** support first-of-a-kind engineering and detailed gas turbine design for small-scale and utility-scale electric power generation, including—
     - **(A)** high temperature materials, including superalloys, coatings, and ceramics;
     - **(B)** improved heat transfer capability;
@@ -28,8 +28,8 @@ status: "active"
   - **(6)** enhance foundational knowledge needed for low-emission combustion systems that can work in high-pressure, high-temperature environments required for high-efficiency cycles;
   - **(7)** increase operational flexibility by reducing turbine start-up times and improving the ability to accommodate flexible power demand; and
   - **(8)** include any other elements necessary to achieve the goals described in subsection (c), as determined by the Secretary, in consultation with private industry.
-- **(c)**
-  - **(1)** The goals of the program shall be—
+- **(c)** Program goals
+  - **(1)** In general The goals of the program shall be—
     - **(A)** in phase I, to develop a conceptual design of, and to develop and demonstrate the technology required for—
       - **(i)** advanced high efficiency gas turbines to achieve, on a lower heating value basis—
         - **(I)** a combined cycle efficiency of not less than 65 percent; or
@@ -38,16 +38,16 @@ status: "active"
     - **(B)** in phase II, to develop a conceptual design of advanced high efficiency gas turbines that can achieve, on a lower heating value basis—
       - **(i)** a combined cycle efficiency of not less than 67 percent; or
       - **(ii)** a simple cycle efficiency of not less than 50 percent.
-  - **(2)** If a goal described in paragraph (1) has been achieved, the Secretary, in consultation with private industry and the National Academy of Sciences, may develop additional goals or phases for advanced gas turbine research and development.
-- **(d)**
-  - **(1)** The Secretary may provide financial assistance, including grants, to carry out the program.
-  - **(2)** Not later than 180 days after December 27, 2020 , the Secretary shall solicit proposals from industry, small businesses, universities, and other appropriate parties for conducting activities under this section.
-  - **(3)** In selecting proposed projects to receive financial assistance under this subsection, the Secretary shall give special consideration to the extent to which the proposed project will—
+  - **(2)** Additional goals If a goal described in paragraph (1) has been achieved, the Secretary, in consultation with private industry and the National Academy of Sciences, may develop additional goals or phases for advanced gas turbine research and development.
+- **(d)** Financial assistance
+  - **(1)** In general The Secretary may provide financial assistance, including grants, to carry out the program.
+  - **(2)** Proposals Not later than 180 days after December 27, 2020, the Secretary shall solicit proposals from industry, small businesses, universities, and other appropriate parties for conducting activities under this section.
+  - **(3)** Considerations In selecting proposed projects to receive financial assistance under this subsection, the Secretary shall give special consideration to the extent to which the proposed project will—
     - **(A)** stimulate the creation or increased retention of jobs in the United States; and
     - **(B)** promote and enhance technology leadership in the United States.
-  - **(4)** The Secretary shall provide financial assistance under this subsection on a competitive basis, with an emphasis on technical merit.
-  - **(5)** Financial assistance provided under this subsection shall be subject to the cost sharing requirements of section 16352 of this title .
-- **(e)** There is authorized to be appropriated to carry out this section $50,000,000 for each of fiscal years 2021 through 2025.
+  - **(4)** Competitive awards The Secretary shall provide financial assistance under this subsection on a competitive basis, with an emphasis on technical merit.
+  - **(5)** Cost sharing Financial assistance provided under this subsection shall be subject to the cost sharing requirements of section 16352 of this title.
+- **(e)** Authorization of appropriations There is authorized to be appropriated to carry out this section $50,000,000 for each of fiscal years 2021 through 2025.
 
 ## Source Credit
 

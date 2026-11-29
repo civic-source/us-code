@@ -3,9 +3,9 @@ title: "Section 3702 - Authorized strength"
 usc_title: 14
 usc_section: "3702"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 3702"
-generated_at: "2026-11-23T21:25:35.455Z"
+generated_at: "2026-11-29T16:07:33.952Z"
 status: "active"
 ---
 
@@ -16,10 +16,14 @@ status: "active"
 - **(c)** The Secretary may vary the authorized end strength of the Coast Guard Selected Reserves for a fiscal year by a number equal to not more than 3 percent of such end strength upon a determination by the Secretary that varying such authorized end strength is in the national interest.
 - **(d)** The Commandant may increase the authorized end strength of the Coast Guard Selected Reserves by a number equal to not more than 2 percent of such authorized end strength upon a determination by the Commandant that such increase would enhance manning and readiness in essential units or in critical specialties or ratings.
 
-Applicability of Certain Benefits
-
-Regulations
-
 ## Source Credit
 
 *(Added [Pub. L. 96–322, § 1](https://www.govinfo.gov/link/plaw/96/public/322), Aug. 4, 1980, [94 Stat. 1003](https://www.govinfo.gov/link/statute/94/1003), § 702; renumbered § 3702, [Pub. L. 115–282, title I, § 118(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4233](https://www.govinfo.gov/link/statute/132/4233); amended [Pub. L. 117–263, div. K, title CXII, § 11234](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 4034](https://www.govinfo.gov/link/statute/136/4034).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 752a of this title prior to the complete revision of former chapter 21 of this title by Pub. L. 96–322.
+Amendments 2022—Subsecs. (c), (d). Pub. L. 117–263 added subsecs. (c) and (d). 2018—Pub. L. 115–282 renumbered section 702 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Coast Guard Reserve Components Transition Initiatives Pub. L. 103–160, title V, § 564(a), (b), Nov. 30, 1993, 107 Stat. 1669, 1670, provided that: “(a) Applicability of Certain Benefits.— The Secretary of Transportation shall prescribe such regulations as necessary so as to apply to the members of the Coast Guard Reserve the provisions of subtitle B of title XLIV of the Defense Conversion, Reinvestment, and Transition Assistance Act of 1992 (division D of Public Law 102–484; 106 Stat. 2712) [enacting section 1331a [now 12731a] of Title 10, Armed Forces, amending sections 1174a, 1175, and 2133 of Title 10 and section 3012 of Title 38, Veterans’ Benefits, and enacting provisions set out as a note under section 12681 of Title 10], including the amendments made by those provisions. For purposes of the application of any of such provisions to the Coast Guard Reserve, any reference in those provisions to the Secretary of Defense or Secretary of a military department shall be treated as referring to the Secretary of Transportation. “(b) Regulations.— Regulations prescribed for the purposes of this section shall to the extent practicable be identical to the regulations prescribed by the Secretary of Defense under those provisions.” [For transfer of authorities, functions, personnel, and assets of the Coast Guard, including the authorities and functions of the Secretary of Transportation relating thereto, to the Department of Homeland Security, and for treatment of related references, see sections 468(b), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.]

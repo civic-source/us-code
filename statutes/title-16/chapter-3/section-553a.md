@@ -1,13 +1,17 @@
 ---
-title: "Section 553a - Repealed. Pub. L. 89–554, § 8(a) , Sept. 6, 1966 , 80 Stat. 655"
+title: "Section 553a - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 655"
 usc_title: 16
 usc_section: "553a"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 553a"
-generated_at: "2026-11-23T21:25:51.673Z"
+generated_at: "2026-11-29T16:07:46.901Z"
 status: "repealed"
 ---
 
-# § 553a. Repealed. Pub. L. 89–554, § 8(a) , Sept. 6, 1966 , 80 Stat. 655
+# § 553a. Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 655
 
+
+## Notes
+
+Section, acts June 29, 1949, ch. 280, title I, 63 Stat. 337; Oct. 15, 1949, ch. 695, § 6(a), 63 Stat. 881, prescribed salary of Chief Forester. See section 5316 of Title 5, Government Organization and Employees.

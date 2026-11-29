@@ -3,9 +3,9 @@ title: "Section 408k - Hunting and fishing; general rules and regulations; prote
 usc_title: 16
 usc_section: "408k"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 408k"
-generated_at: "2026-11-23T21:25:51.431Z"
+generated_at: "2026-11-29T16:07:46.630Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ All hunting or the killing, wounding, or capturing at any time of any wild bird 
 ## Source Credit
 
 *(Mar. 6, 1942, ch. 150, § 3, [56 Stat. 133](https://www.govinfo.gov/link/statute/56/133).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is act Mar. 6, 1942, which is classified to sections 408i to 408q of this title. For complete classification of this Act to the Code, see Tables.

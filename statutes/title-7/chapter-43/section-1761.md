@@ -3,9 +3,9 @@ title: "Section 1761 - Foreign markets; collection of information"
 usc_title: 7
 usc_section: "1761"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1761"
-generated_at: "2026-11-23T21:25:28.181Z"
+generated_at: "2026-11-29T16:07:26.264Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ For the purpose of encouraging and promoting the marketing of agricultural commo
 ## Source Credit
 
 *(Aug. 28, 1954, ch. 1041, title VI, § 601, [68 Stat. 908](https://www.govinfo.gov/link/statute/68/908); [Pub. L. 95–501, title III, § 301(3)](https://www.govinfo.gov/link/plaw/95/public/501), Oct. 21, 1978, [92 Stat. 1688](https://www.govinfo.gov/link/statute/92/1688).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1978—Pub. L. 95–501 substituted “agricultural commodities” for “agricultural products” in four places and substituted “such commodities” for “said products”.
+Statutory Notes and Related Subsidiaries
+World Livestock Market Price Information Pub. L. 101–624, title XV, § 1545, Nov. 28, 1990, 104 Stat. 3695, directed Secretary of Agriculture to develop appropriate methodology for determining world price of livestock and livestock products, to gather and analyze appropriate price and cost of production information concerning such products in foreign countries for purpose of price discovery and to aid in sale of livestock and livestock products in foreign export markets, and to periodically publish such information, prior to repeal by Pub. L. 104–127, title II, § 273, Apr. 4, 1996, 110 Stat. 976.
+Implementation of 1978 Amendment; Regulations Pub. L. 95–501, title VI, § 601, Oct. 21, 1978, 92 Stat. 1691, which required Secretary of Agriculture to implement provisions of Pub. L. 95–501 as expeditiously as possible, was omitted and a new section 601 of Pub. L. 95–501 added as part of the complete revision of Pub. L. 95–501 by Pub. L. 101–624, title XV, § 1531, Nov. 28, 1990, 104 Stat. 3668. See chapter 87 (§ 5601 et seq.) of this title.

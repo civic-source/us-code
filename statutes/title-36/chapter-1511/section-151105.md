@@ -3,9 +3,9 @@ title: "Section 151105 - Powers"
 usc_title: 36
 usc_section: "151105"
 chapter: 1511
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 151105"
-generated_at: "2026-11-23T21:26:13.659Z"
+generated_at: "2026-11-29T16:08:09.410Z"
 status: "active"
 ---
 
@@ -13,17 +13,17 @@ status: "active"
 
 The corporation may—
 
-  - **(1)** adopt and amend bylaws;
-  - **(2)** adopt and alter a corporate seal;
-  - **(3)** acquire, own, lease, encumber, and transfer property to carry out the purposes of the corporation;
-  - **(4)** accept and administer a trust for educational purposes;
-  - **(5)** borrow money, issue instruments of indebtedness, and secure its obligations by granting security interests in its property; and
-  - **(6)** sue and be sued in any court of the United States, or other court of competent jurisdiction.
+- **(1)** adopt and amend bylaws;
+- **(2)** adopt and alter a corporate seal;
+- **(3)** acquire, own, lease, encumber, and transfer property to carry out the purposes of the corporation;
+- **(4)** accept and administer a trust for educational purposes;
+- **(5)** borrow money, issue instruments of indebtedness, and secure its obligations by granting security interests in its property; and
+- **(6)** sue and be sued in any court of the United States, or other court of competent jurisdiction.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 151105 | 36:5303. | June 30, 1906, ch. 3929, § 3 , 34 Stat. 805 ; June 30, 1969 , Pub. L. 91–37, § 1(a) , 83 Stat. 42 . |
-|  | 36:5309. | June 30, 1906, ch. 3929, § 9 , 34 Stat. 807 . |
+| 151105 | 36:5303. | June 30, 1906, ch. 3929, § 3, 34 Stat. 805; June 30, 1969, Pub. L. 91–37, § 1(a), 83 Stat. 42. |
+|  | 36:5309. | June 30, 1906, ch. 3929, § 9, 34 Stat. 807. |
 
 
 Historical and Revision Notes
@@ -47,3 +47,7 @@ June 30, 1906, ch. 3929, § 9
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1398](https://www.govinfo.gov/link/statute/112/1398).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 151105 36:5303. June 30, 1906, ch. 3929, § 3, 34 Stat. 805; June 30, 1969, Pub. L. 91–37, § 1(a), 83 Stat. 42. 36:5309. June 30, 1906, ch. 3929, § 9, 34 Stat. 807. In this section, the text of 36:5309 is omitted as executed and obsolete. In clause (1), the words “adopt and amend” are substituted for “make” for consistency in the revised title. The words “not inconsistent with the provisions of this chapter or of the Constitution of the United States” are omitted as unnecessary. In clause (2), the words “adopt and alter a corporate seal” are substituted for “have and to use a common seal, and to alter and change the same at its pleasure” for consistency in the revised title and to eliminate unnecessary words. Clause (3) is substituted for “take or receive, whether by gift, grant, devise, bequest, or purchase, any real or personal estate, and to hold, grant, transfer, sell, convey, hire, or lease the same for the purpose of its incorporation” for consistency in the revised title and to eliminate unnecessary words. In clause (4), the words “of real or personal estate” and “within the objects of the corporation” are omitted as unnecessary. In clause (5), the words “for its corporate purposes” are omitted as unnecessary. The words “instruments of indebtedness” are substituted for “bonds therefor”, and the words “secure its obligations by granting security interests in its property” are substituted for “secure the same by mortgage, deed of trust, pledge, or otherwise”, for consistency in the revised title and to eliminate unnecessary words.

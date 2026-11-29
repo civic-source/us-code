@@ -3,9 +3,9 @@ title: "Section 7111 - Revision of decisions on grounds of clear and unmistakabl
 usc_title: 38
 usc_section: "7111"
 chapter: 71
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7111"
-generated_at: "2026-11-23T21:26:16.835Z"
+generated_at: "2026-11-29T16:08:11.058Z"
 status: "active"
 ---
 
@@ -21,3 +21,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 105–111, § 1(b)(1)](https://www.govinfo.gov/link/plaw/105/public/111), Nov. 21, 1997, [111 Stat. 2271](https://www.govinfo.gov/link/statute/111/2271); amended [Pub. L. 115–55, § 2(v)](https://www.govinfo.gov/link/plaw/115/public/55), Aug. 23, 2017, [131 Stat. 1113](https://www.govinfo.gov/link/statute/131/1113).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2017—Subsec. (e). Pub. L. 115–55 struck out “, without referral to any adjudicative or hearing official acting on behalf of the Secretary” after “merits”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2017 Amendment Amendment by Pub. L. 115–55 applicable to all claims for which the Secretary of Veterans Affairs provides notice of a decision under section 5104 of this title on or after the later of 540 days after Aug. 23, 2017, or 30 days after the date on which the Secretary submits to Congress a certification of certain capabilities of the Department of Veterans Affairs to carry out the new appeals system established by Pub. L. 115–55 and to address appeals of decisions on legacy claims, with provision for early applicability of the new appeals system to certain claims, see section 2(x) of Pub. L. 115–55, set out as a note under section 101 of this title, and bracketed note thereunder.
+Effective Date Section applicable to any determination made before, on, or after Nov. 21, 1997, see section 1(c)(1) of Pub. L. 105–111, set out as a note under section 5109A of this title.

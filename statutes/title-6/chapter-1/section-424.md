@@ -3,17 +3,22 @@ title: "Section 424 - Increased micro-purchase threshold for certain procurement
 usc_title: 6
 usc_section: "424"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 424"
-generated_at: "2026-11-23T21:25:25.790Z"
+generated_at: "2026-11-29T16:07:24.036Z"
 status: "active"
 ---
 
 # § 424. Increased micro-purchase threshold for certain procurements
 
-In the administration of section 1902 of title 41 with respect to a procurement referred to in section 422 of this title , the amount specified in subsections (a), (d), and (e) of such section 1902 shall be deemed to be $7,500.
+In the administration of section 1902 of title 41 with respect to a procurement referred to in section 422 of this title, the amount specified in subsections (a), (d), and (e) of such section 1902 shall be deemed to be $7,500.
 
 
 ## Source Credit
 
 *([Pub. L. 107–296, title VIII, § 854](https://www.govinfo.gov/link/plaw/107/public/296), Nov. 25, 2002, [116 Stat. 2236](https://www.govinfo.gov/link/statute/116/2236).)*
+
+## Notes
+
+Editorial Notes
+Codification In text, “section 1902 of title 41” substituted for “section 32 of the Office of Federal Procurement Policy Act (41 U.S.C. 428)” and “subsections (a), (d), and (e) of such section 1902” substituted for “subsections (c), (d), and (f) of such section 32” on authority of Pub. L. 111–350, § 6(c), Jan. 4, 2011, 124 Stat. 3854, which Act enacted Title 41, Public Contracts.

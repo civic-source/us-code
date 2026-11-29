@@ -3,9 +3,9 @@ title: "Section 5725 - Transportation expenses; employees assigned to danger are
 usc_title: 5
 usc_section: "5725"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 5725"
-generated_at: "2026-11-23T21:25:23.297Z"
+generated_at: "2026-11-29T16:07:21.405Z"
 status: "active"
 ---
 
@@ -14,6 +14,9 @@ status: "active"
 - **(a)** When an employee of the Government is on duty, or is transferred or assigned to duty, at a place designated by the head of the agency concerned as inside a zone—
   - **(1)** from which his immediate family should be evacuated; or
   - **(2)** to which they are not permitted to accompany him;
+
+  because of military or other reasons which create imminent danger to life or property, or adverse living conditions which seriously affect the health, safety, or accommodations of the immediate family, Government funds may be used to transport his immediate family and household goods, personal effects, and family household pets, under regulations prescribed by the head of the agency, to a location designated by the employee. When circumstances prevent the employee from designating a location, or it is administratively impracticable to determine his intent, the immediate family may designate the location. When the designated location is inside a zone to which movement of families is prohibited under this subsection, the employee or his immediate family may designate an alternate location.
+
 - **(b)** When the employee is assigned to a duty station from which his immediate family is not excluded by the restrictions in subsection (a) of this section, Government funds may be used to transport his immediate family and household goods and personal effects from the designated or alternate location to the duty station.
 - **(c)**
   - **(1)** The expenses authorized under subsection (a) shall, with respect to the transport of family household pets, include the expenses for the shipment of and the payment of any quarantine costs for such pets.
@@ -23,7 +26,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 73b–1(d) . | Sept. 23, 1950, ch. 1010, § 1(c) , 64 Stat. 985 . |
+|  | 5 U.S.C. 73b–1(d). | Sept. 23, 1950, ch. 1010, § 1(c), 64 Stat. 985. |
 
 
 Historical and Revision Notes
@@ -37,3 +40,9 @@ Sept. 23, 1950, ch. 1010, § 1(c)
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 503](https://www.govinfo.gov/link/statute/80/503); [Pub. L. 105–264, § 6(6)](https://www.govinfo.gov/link/plaw/105/public/264), Oct. 19, 1998, [112 Stat. 2356](https://www.govinfo.gov/link/statute/112/2356); [Pub. L. 112–239, div. A, title XI, § 1106](https://www.govinfo.gov/link/plaw/112/public/239), Jan. 2, 2013, [126 Stat. 1973](https://www.govinfo.gov/link/statute/126/1973); [Pub. L. 117–263, div. A, title VI, § 626(b)(2)](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 2628](https://www.govinfo.gov/link/statute/136/2628).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 73b–1(d). Sept. 23, 1950, ch. 1010, § 1(c), 64 Stat. 985. The word “employee” is substituted for “civilian officers and employees” in view of the definition of “employee” in sections 5721 and 2105. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+Amendments 2022—Subsec. (c)(2)(B). Pub. L. 117–263 substituted “subsections (c) and (d) of section 453” for “section 476(b)(1)(H)(iii)”. 2013—Subsec. (a). Pub. L. 112–239, § 1106(1), substituted “, personal effects, and family household pets,” for “and personal effects,” in concluding provisions. Subsec. (c). Pub. L. 112–239, § 1106(2), added subsec. (c). 1998—Subsec. (a). Pub. L. 105–264 substituted “Government” for “United States” in introductory provisions.

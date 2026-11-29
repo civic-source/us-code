@@ -1,13 +1,17 @@
 ---
-title: "Section 3058k - Repealed. Pub. L. 106–501, title VII, § 706 , Nov. 13, 2000 , 114 Stat. 2291"
+title: "Section 3058k - Repealed. Pub. L. 106–501, title VII, § 706, Nov. 13, 2000, 114 Stat. 2291"
 usc_title: 42
 usc_section: "3058k"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3058k"
-generated_at: "2026-11-23T21:26:32.528Z"
+generated_at: "2026-11-29T16:08:23.014Z"
 status: "repealed"
 ---
 
-# § 3058k. Repealed. Pub. L. 106–501, title VII, § 706 , Nov. 13, 2000 , 114 Stat. 2291
+# § 3058k. Repealed. Pub. L. 106–501, title VII, § 706, Nov. 13, 2000, 114 Stat. 2291
 
+
+## Notes
+
+Section, Pub. L. 89–73, title VII, § 741, as added Pub. L. 102–375, title VII, § 705(b), Sept. 30, 1992, 106 Stat. 1287; amended Pub. L. 103–171, § 3(a)(13), Dec. 2, 1993, 107 Stat. 1990, related to State outreach, counseling, and assistance program for insurance and public benefits.

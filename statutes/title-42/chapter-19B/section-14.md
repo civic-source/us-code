@@ -1,13 +1,19 @@
 ---
-title: "Section 14 - Repealed. Pub. L. 104–58, title I, § 104(g)(3) , Nov. 28, 1995 , 109 Stat. 560"
+title: "Section 14 - Repealed. Pub. L. 104–58, title I, § 104(g)(3), Nov. 28, 1995, 109 Stat. 560"
 usc_title: 42
 usc_section: "14"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 14"
-generated_at: "2026-11-23T21:26:32.262Z"
+generated_at: "2026-11-29T16:08:22.807Z"
 status: "repealed"
 ---
 
-# §§ 1962d–12 to 1962d–14. Repealed. Pub. L. 104–58, title I, § 104(g)(3) , Nov. 28, 1995 , 109 Stat. 560
+# §§ 1962d–12 to 1962d–14. Repealed. Pub. L. 104–58, title I, § 104(g)(3), Nov. 28, 1995, 109 Stat. 560
 
+
+## Notes
+
+Section 1962d–12, act Aug. 9, 1955, ch. 682, § 1, 69 Stat. 618, authorized Secretary of the Interior to make investigations of projects for conservation, development, and utilization of Alaskan water resources and to report findings, with recommendations, to President and Congress.
+Section 1962d–13, act Aug. 9, 1955, ch. 682, § 2, 69 Stat. 618, directed Secretary of the Interior, prior to transmission of report on Alaskan water resource projects to Congress, to transmit copies thereof for information and comment to Governor of Alaska and to heads of interested Federal departments and agencies, and to include copies of views of such officials along with transmission of Secretary’s report to Congress.
+Section 1962d–14, act Aug. 9, 1955, ch. 682, § 3, 69 Stat. 618, authorized to be appropriated not more than $250,000 in any one fiscal year for Alaskan water resources investigation.

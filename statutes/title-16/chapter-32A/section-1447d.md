@@ -3,17 +3,17 @@ title: "Section 1447d - Research grant program"
 usc_title: 16
 usc_section: "1447d"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1447d"
-generated_at: "2026-11-23T21:25:51.884Z"
+generated_at: "2026-11-29T16:07:47.188Z"
 status: "active"
 ---
 
 # § 1447d. Research grant program
 
-- **(a)** The Administrator of the National Oceanic and Atmospheric Administration shall administer a grant program to support the administrative functions of each Board.
-- **(b)**
-  - **(1)** Each Board may annually submit a grant application to the Administrator of the National Oceanic and Atmospheric Administration to fund projects aimed at achieving the research priorities set forth in each research plan, including amendments thereto, developed and approved pursuant to section 1447c of this title .
+- **(a)** Program administration The Administrator of the National Oceanic and Atmospheric Administration shall administer a grant program to support the administrative functions of each Board.
+- **(b)** Research grants
+  - **(1)** Each Board may annually submit a grant application to the Administrator of the National Oceanic and Atmospheric Administration to fund projects aimed at achieving the research priorities set forth in each research plan, including amendments thereto, developed and approved pursuant to section 1447c of this title.
   - **(2)** Projects eligible for funding under this section shall include research, investigations, studies, surveys, or demonstrations with respect to—
     - **(A)** baseline assessment of marine environmental quality, including chemical, physical, and biological indicators of environmental quality;
     - **(B)** effects or potential effects of contaminants, including nutrients, toxic chemicals and heavy metals, on the environment, including marine and aquatic organisms;
@@ -34,10 +34,10 @@ status: "active"
     - **(D)** a schedule of milestones and interim products for each research project;
     - **(E)** a description of the relationship of the proposed project to the goals, objectives, and priorities of the research plan for the region and to other research projects; and
     - **(F)** any other information which may be required by the Administrator.
-- **(c)**
+- **(c)** Review and approval of project proposals
   - **(1)** The Administrator of the National Oceanic and Atmospheric Administration shall review the annual grant application and, with the concurrence of the Administrator of the Environmental Protection Agency, approve such grant application with such conditions as are determined to be appropriate based on peer reviews conducted pursuant to paragraph (2).
   - **(2)** The Administrator of the National Oceanic and Atmospheric Administration shall develop a system of peer review of grant applications which shall ensure that only the highest quality research is approved for funding and that each project is reviewed by research scientists outside the region concerned.
-- **(d)** Any recipient of a grant under this section shall report to the appropriate Board, not later than 18 months after award of the grant, on the activities of such recipient conducted pursuant to this subsection. Such report shall include narrative summaries and technical data in such form as the Administrator of the National Oceanic and Atmospheric Administration may require.
+- **(d)** Reporting Any recipient of a grant under this section shall report to the appropriate Board, not later than 18 months after award of the grant, on the activities of such recipient conducted pursuant to this subsection. Such report shall include narrative summaries and technical data in such form as the Administrator of the National Oceanic and Atmospheric Administration may require.
 
 ## Source Credit
 

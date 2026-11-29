@@ -3,11 +3,16 @@ title: "Section 293 - Omitted"
 usc_title: 48
 usc_section: "293"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 293"
-generated_at: "2026-11-23T21:26:37.965Z"
+generated_at: "2026-11-29T16:08:26.153Z"
 status: "omitted"
 ---
 
 # §§ 292, 293. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Sections 292 and 293, relating to Territory of Alaska, were omitted in view of admission of Alaska into the Union. Section 292, act Apr. 13, 1934, ch. 119, § 2, 48 Stat. 583, provided for manufacture and sale of intoxicating liquors. Section 293, act Apr. 13, 1934, ch. 119, § 3, 48 Stat. 584, ratified and approved act to create board of liquor control, and prescribed penalties for violation of rules and regulations of the board.

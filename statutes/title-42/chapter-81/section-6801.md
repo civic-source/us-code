@@ -3,9 +3,9 @@ title: "Section 6801 - Congressional findings and purpose"
 usc_title: 42
 usc_section: "6801"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6801"
-generated_at: "2026-11-23T21:26:32.977Z"
+generated_at: "2026-11-29T16:08:23.390Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 94–385, title II, § 201](https://www.govinfo.gov/link/plaw/94/public/385), Aug. 14, 1976, [90 Stat. 1142](https://www.govinfo.gov/link/statute/90/1142); [Pub. L. 95–91, title III, § 301(a)](https://www.govinfo.gov/link/plaw/95/public/91), title VII, §§ 703, 707, Aug. 4, 1977, [91 Stat. 577](https://www.govinfo.gov/link/statute/91/577), 606, 607.)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 94–385, § 1, Aug. 14, 1976, 90 Stat. 1125, provided: “That this Act [enacting this chapter, section 6327 of this title, section 1701z–8 of Title 12, Banks and Banking, sections 787 and 790 to 790h of Title 15, Commerce and Trade, amending sections 5818, 6211, 6295, 6323, 6325, and 6326 of this title and sections 757, 764, 766, 772, 774, 777 and 784 of Title 15, and enacting provisions set out as notes under sections 6801, 6831, and 6851 of this title, and sections 753, 757, 761, and 790 of Title 15] may be cited as the ‘Energy Conservation and Production Act’.” Pub. L. 94–385, title III, § 301, Aug. 14, 1976, 90 Stat. 1144, provided that: “This title [enacting subchapter II of this chapter] may be cited as the ‘Energy Conservation Standards for New Buildings Act of 1976’.” Pub. L. 94–385, title IV, § 401, Aug. 14, 1976, 90 Stat. 1150, provided that: “This title [enacting subchapter III of this chapter, section 6327 of this title, and section 1701z–8 of Title 12, Banks and Banking, and amending sections 6323, 6325, and 6326 of this title] may be cited as the ‘Energy Conservation in Existing Buildings Act of 1976’.”
+Transfer of Functions “Secretary”, meaning Secretary of Energy, substituted for “Federal Energy Administration” in subsec. (b) pursuant to sections 301(a), 703, and 707 of Pub. L. 95–91, which are classified to sections 7151(a), 7293, and 7297 of this title and which terminated Federal Energy Administration and transferred its functions (with certain exceptions) to Secretary of Energy.

@@ -1,13 +1,17 @@
 ---
-title: "Section 7013 - Repealed. Pub. L. 115–334, title XII, § 12414(a)(7) , Dec. 20, 2018 , 132 Stat. 4981"
+title: "Section 7013 - Repealed. Pub. L. 115–334, title XII, § 12414(a)(7), Dec. 20, 2018, 132 Stat. 4981"
 usc_title: 7
 usc_section: "7013"
 chapter: 98
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 7013"
-generated_at: "2026-11-23T21:25:28.411Z"
+generated_at: "2026-11-29T16:07:26.584Z"
 status: "repealed"
 ---
 
-# § 7013. Repealed. Pub. L. 115–334, title XII, § 12414(a)(7) , Dec. 20, 2018 , 132 Stat. 4981
+# § 7013. Repealed. Pub. L. 115–334, title XII, § 12414(a)(7), Dec. 20, 2018, 132 Stat. 4981
 
+
+## Notes
+
+Section, Pub. L. 103–354, title II, § 295, Oct. 13, 1994, 108 Stat. 3238, related to proposed conforming amendments.

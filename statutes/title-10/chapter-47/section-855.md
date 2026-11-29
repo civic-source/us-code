@@ -3,9 +3,9 @@ title: "Section 855 - Art. 55. Cruel and unusual punishments prohibited"
 usc_title: 10
 usc_section: "855"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 855"
-generated_at: "2026-11-23T21:25:32.338Z"
+generated_at: "2026-11-29T16:07:30.494Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Punishment by flogging, or by branding, marking, or tattooing on the body, or an
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 855 | 50:636. | May 5, 1950, ch. 169, § 1 (Art. 55), 64 Stat. 126 . |
+| 855 | 50:636. | May 5, 1950, ch. 169, § 1 (Art. 55), 64 Stat. 126. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 56.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 855 50:636. May 5, 1950, ch. 169, § 1 (Art. 55), 64 Stat. 126. The word “may” is substituted for the word “shall”.

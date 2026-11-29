@@ -3,9 +3,9 @@ title: "Section 2114 - Protection of seamen against discrimination"
 usc_title: 46
 usc_section: "2114"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 2114"
-generated_at: "2026-11-23T21:26:37.033Z"
+generated_at: "2026-11-29T16:08:26.940Z"
 status: "active"
 ---
 
@@ -23,8 +23,16 @@ status: "active"
     - **(H)** the seaman accurately reported hours of duty under this part.
   - **(2)** The circumstances causing a seaman’s apprehension of serious injury under paragraph (1)(C) must be of such a nature that a reasonable person, under similar circumstances, would conclude that there is a real danger of an injury or serious impairment of health resulting from the performance of duties as ordered by the seaman’s employer.
   - **(3)** To qualify for protection against the seaman’s employer under paragraph (1)(C), the employee must have sought from the employer, and been unable to obtain, correction of the unsafe condition.
-- **(b)** A seaman alleging discharge or discrimination in violation of subsection (a) of this section, or another person at the seaman’s request, may file a complaint with respect to such allegation in the same manner as a complaint may be filed under subsection (b) of section 31105 of title 49 . Such complaint shall be subject to the procedures, requirements, and rights described in that section, including with respect to the right to file an objection, the right of a person to file for a petition for review under subsection (c) of that section, and the requirement to bring a civil action under subsection (d) of that section.
+- **(b)** A seaman alleging discharge or discrimination in violation of subsection (a) of this section, or another person at the seaman’s request, may file a complaint with respect to such allegation in the same manner as a complaint may be filed under subsection (b) of section 31105 of title 49. Such complaint shall be subject to the procedures, requirements, and rights described in that section, including with respect to the right to file an objection, the right of a person to file for a petition for review under subsection (c) of that section, and the requirement to bring a civil action under subsection (d) of that section.
 
 ## Source Credit
 
 *(Added [Pub. L. 98–557, § 13(a)](https://www.govinfo.gov/link/plaw/98/public/557), Oct. 30, 1984, [98 Stat. 2863](https://www.govinfo.gov/link/statute/98/2863); amended [Pub. L. 107–295, title IV, § 428](https://www.govinfo.gov/link/plaw/107/public/295), Nov. 25, 2002, [116 Stat. 2127](https://www.govinfo.gov/link/statute/116/2127); [Pub. L. 111–281, title VI, § 611(a)](https://www.govinfo.gov/link/plaw/111/public/281), Oct. 15, 2010, [124 Stat. 2969](https://www.govinfo.gov/link/statute/124/2969); [Pub. L. 117–263, div. K, title CXVI, § 11605](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 4148](https://www.govinfo.gov/link/statute/136/4148).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2022—Subsec. (a)(1)(B) to (H). Pub. L. 117–263, § 11605(1), added subpar. (B) and redesignated former subpars. (B) to (G) as (C) to (H), respectively. Subsec. (a)(2), (3). Pub. L. 117–263, § 11605(2), substituted “paragraph (1)(C)” for “paragraph (1)(B)”. 2010—Subsec. (a)(1)(C) to (G). Pub. L. 111–281, § 611(a)(1)–(3), added subpars. (C) to (G). Subsec. (b). Pub. L. 111–281, § 611(a)(4), amended subsec. (b) generally. Prior to amendment, subsec. (b) read as follows: “A seaman discharged or otherwise discriminated against in violation of this section may bring an action in an appropriate district court of the United States. In that action, the court may order any appropriate relief, including— “(1) restraining violations of this section; “(2) reinstatement to the seaman’s former position with back pay; “(3) an award of costs and reasonable attorney’s fees to a prevailing plaintiff not exceeding $1,000; and “(4) an award of costs and reasonable attorney’s fees to a prevailing employer not exceeding $1,000 if the court finds that a complaint filed under this section is frivolous or has been brought in bad faith.” 2002—Subsec. (a). Pub. L. 107–295, § 428(a), amended subsec. (a) generally. Prior to amendment, subsec. (a) read as follows: “An owner, charterer, managing operator, agent, master, or individual in charge of a vessel may not discharge or in any manner discriminate against a seaman because the seaman in good faith has reported or is about to report to the Coast Guard that the seaman believes that a violation of this subtitle, or a regulation issued under this subtitle, has occurred.” Subsec. (b)(3), (4). Pub. L. 107–295, § 428(b), added pars. (3) and (4).
+Statutory Notes and Related Subsidiaries
+Savings Provision Pub. L. 111–281, title VI, § 611(b), Oct. 15, 2010, 124 Stat. 2970, provided that: “This section [amending this section] shall not affect the application of section 2114(b) of title 46, United States Code, as in effect before the date of enactment of this Act [Oct. 15, 2010], to an action filed under that section before that date.”
+Transfer of Functions For transfer of authorities, functions, personnel, and assets of the Coast Guard, including the authorities and functions of the Secretary of Transportation relating thereto, to the Department of Homeland Security, and for treatment of related references, see sections 468(b), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.

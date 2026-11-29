@@ -3,9 +3,9 @@ title: "Section 1141 - Declaration of policy; effective merchandising of agricul
 usc_title: 12
 usc_section: "1141"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1141"
-generated_at: "2026-11-23T21:25:36.817Z"
+generated_at: "2026-11-29T16:07:35.484Z"
 status: "active"
 ---
 
@@ -22,3 +22,14 @@ status: "active"
 ## Source Credit
 
 *(June 15, 1929, ch. 24, § 1, [46 Stat. 11](https://www.govinfo.gov/link/statute/46/11); Ex. Ord. No. 6084, Mar. 27, 1933.)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 521 of Title 7, Agriculture.
+Statutory Notes and Related Subsidiaries
+Change of Name “Farm Credit Administration” and “administration” substituted in text for “Federal Farm Loan Board” and “board”, respectively, pursuant to Ex. Ord. No. 6084, set out preceding section 2241 of this title.
+Short Title For short title of this chapter as the Agricultural Marketing Act, see section 1141j(e) of this title.
+Transfer of Functions Establishment of Farm Credit Administration as an independent agency, composition of Farm Credit Administration, appointment of Governor of Farm Credit Administration and duties thereof, including duty to perform functions, etc., of Farm Credit Administration, see section 2241 et seq. of this title.
+Executive Documents
+Exceptions From Transfer of Functions Functions of Farm Credit Administration or any agency, officer, or entity of, under, or subject to supervision of said Administration excepted from functions of officers, agencies, and employees transferred to Secretary of Agriculture by Reorg. Plan No. 2 of 1953, § 1, eff. June 4, 1953, 18 F.R. 3219, 67 Stat. 633, set out in the Appendix to Title 5, Government Organization and Employees.

@@ -3,9 +3,9 @@ title: "Section 321 - Distress signals and communications; equipment on vessels;
 usc_title: 47
 usc_section: "321"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 321"
-generated_at: "2026-11-23T21:26:35.992Z"
+generated_at: "2026-11-29T16:08:27.638Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *(June 19, 1934, ch. 652, title III, § 321, [48 Stat. 1090](https://www.govinfo.gov/link/statute/48/1090); May 20, 1937, ch. 229, § 7, [50 Stat. 191](https://www.govinfo.gov/link/statute/50/191).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1937—Subsec. (a). Act May 20, 1937, struck out provisions which required radio stations on shipboard to be equipped to transmit radio communications or signals of distress on the frequency specified by the Commission, with apparatus capable of transmitting and receiving messages over a distance of at least 100 miles by day or night.

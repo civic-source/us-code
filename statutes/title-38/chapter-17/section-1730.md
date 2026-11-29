@@ -3,9 +3,9 @@ title: "Section 1730 - Community residential care"
 usc_title: 38
 usc_section: "1730"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 1730"
-generated_at: "2026-11-23T21:26:16.661Z"
+generated_at: "2026-11-29T16:08:10.808Z"
 status: "active"
 ---
 
@@ -29,6 +29,9 @@ status: "active"
   - **(2)** If the Secretary determines that a facility is not in compliance with such standards, the Secretary (in accordance with regulations prescribed under this section)—
     - **(A)** shall cease to refer veterans to such facility; and
     - **(B)** may, with the permission of the veteran (or the person or entity authorized by law to give permission on behalf of the veteran), assist in removing a veteran from such fa­cility.
+
+    Regulations prescribed to carry out this paragraph shall provide for reasonable notice and, upon request made on behalf of the facility, a hearing before any action authorized by this paragraph is taken.
+
 - **(d)** The Secretary shall prescribe regulations to carry out this section. Such regulations shall include the standards required by subsection (b) of this section.
 - **(e)**
   - **(1)** To the extent possible, the Secretary shall make available each report of an inspection of a community residential-care facility under subsection (b)(2) or (c)(1) of this section to each Federal, State, and local agency charged with the responsibility of licensing or otherwise regulating or inspecting such facility.
@@ -38,3 +41,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 98–160, title I, § 104(a)](https://www.govinfo.gov/link/plaw/98/public/160), Nov. 21, 1983, [97 Stat. 996](https://www.govinfo.gov/link/statute/97/996), § 630; amended [Pub. L. 102–54, § 14(b)(15)](https://www.govinfo.gov/link/plaw/102/public/54), June 13, 1991, [105 Stat. 284](https://www.govinfo.gov/link/statute/105/284); renumbered § 1730 and amended [Pub. L. 102–83](https://www.govinfo.gov/link/plaw/102/public/83), §§ 4(a)(3), (4), (b)(1), (2)(E), 5(a), Aug. 6, 1991, [105 Stat. 404–406](https://www.govinfo.gov/link/statute/105/404).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1991—Pub. L. 102–83, § 5(a), renumbered section 630 of this title as this section. Subsec. (a). Pub. L. 102–83, § 4(b)(1), (2)(E), substituted “Secretary” for “Administrator” wherever appearing. Pub. L. 102–54 struck out “(1)” after “(a)” and redesignated former subpar. (A) as par. (1), cls. (i) and (ii) as subpars. (A) and (B), respectively, and former subpar. (B) as par. (2). Subsec. (b). Pub. L. 102–83, § 4(b)(1), (2)(E), substituted “Secretary” for “Administrator” wherever appearing and “Secretary’s” for “Administrator’s” in two places. Pub. L. 102–83, § 4(a)(3), (4), substituted “Department” for “Veterans’ Administration” in par. (3). Subsecs. (c) to (f). Pub. L. 102–83, § 4(b)(1), (2)(E), substituted “Secretary” for “Administrator” wherever appearing.

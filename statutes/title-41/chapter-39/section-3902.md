@@ -3,25 +3,21 @@ title: "Section 3902 - Severable services contracts for periods crossing fiscal 
 usc_title: 41
 usc_section: "3902"
 chapter: 39
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "41 U.S.C. § 3902"
-generated_at: "2026-11-23T21:26:18.811Z"
+generated_at: "2026-11-29T16:08:13.106Z"
 status: "active"
 ---
 
 # § 3902. Severable services contracts for periods crossing fiscal years
 
-- **(a)** The head of an executive agency may enter into a contract for the procurement of severable services for a period that begins in one fiscal year and ends in the next fiscal year if (without regard to any option to extend the period of the contract) the contract period does not exceed one year.
-- **(b)** Funds made available for a fiscal year may be obligated for the total amount of a contract entered into under the authority of this section.
+- **(a)** Authority To Enter Into Contract.— The head of an executive agency may enter into a contract for the procurement of severable services for a period that begins in one fiscal year and ends in the next fiscal year if (without regard to any option to extend the period of the contract) the contract period does not exceed one year.
+- **(b)** Obligation of Funds.— Funds made available for a fiscal year may be obligated for the total amount of a contract entered into under the authority of this section.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 3902 | 41:253 l . | June 30, 1949, ch. 288 , title III, § 303L, as added Pub. L. 103–355, title I, § 1073 , Oct. 13, 1994 , 108 Stat. 3271 , as amended Pub. L. 104–106, title XLIII, § 4321(a)(1) , Feb. 10, 1996 , 110 Stat. 671 . |
+| 3902 | 41:253l. | June 30, 1949, ch. 288, title III, § 303L, as added Pub. L. 103–355, title I, § 1073, Oct. 13, 1994, 108 Stat. 3271, as amended Pub. L. 104–106, title XLIII, § 4321(a)(1), Feb. 10, 1996, 110 Stat. 671. |
 
-
-Authority To Enter Into Contract
-
-Obligation of Funds
 
 Historical and Revision Notes
 
@@ -44,3 +40,9 @@ Feb. 10, 1996
 ## Source Credit
 
 *([Pub. L. 111–350, § 3](https://www.govinfo.gov/link/plaw/111/public/350), Jan. 4, 2011, [124 Stat. 3774](https://www.govinfo.gov/link/statute/124/3774).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 3902 41:253l. June 30, 1949, ch. 288, title III, § 303L, as added Pub. L. 103–355, title I, § 1073, Oct. 13, 1994, 108 Stat. 3271, as amended Pub. L. 104–106, title XLIII, § 4321(a)(1), Feb. 10, 1996, 110 Stat. 671.
+Statutory Notes and Related Subsidiaries
+Severable Services and Multiyear Contract Authority of Judicial Entities Pub. L. 113–76, div. E, title III, § 306, Jan. 17, 2014, 128 Stat. 203, provided that: “The Supreme Court of the United States, the Federal Judicial Center, and the United States Sentencing Commission are hereby authorized, now and hereafter, to enter into contracts for the acquisition of severable services for a period that begins in one fiscal year and ends in the next fiscal year and to enter into contracts for multiple years for the acquisition of property and services, to the same extent as executive agencies under the authority of 41 U.S.C. sections 3902 and 3903, respectively.”

@@ -3,9 +3,9 @@ title: "Section 159 - Moneys due incompetents or orphans"
 usc_title: 25
 usc_section: "159"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 159"
-generated_at: "2026-11-23T21:25:54.545Z"
+generated_at: "2026-11-29T16:07:50.093Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary of the Interior is directed to cause settlements to be made with a
 ## Source Credit
 
 *(R.S. § 2108.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 2108 derived from act July 5, 1862, ch. 135, § 6, 12 Stat. 529.
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out in the Appendix to Title 5, Government Organization and Employees.

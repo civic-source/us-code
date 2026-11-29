@@ -3,9 +3,9 @@ title: "Section 4761 - Declaration of purpose"
 usc_title: 42
 usc_section: "4761"
 chapter: 62
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4761"
-generated_at: "2026-11-23T21:26:32.688Z"
+generated_at: "2026-11-29T16:08:23.157Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The purpose of this subchapter is to provide for the general administration of s
 ## Source Credit
 
 *([Pub. L. 91–648, title V, § 501](https://www.govinfo.gov/link/plaw/91/public/648), Jan. 5, 1971, [84 Stat. 1925](https://www.govinfo.gov/link/statute/84/1925).)*
+
+## Notes
+
+Editorial Notes
+References in Text This subchapter, referred to in text, was in the original “this title”, meaning title V of Pub. L. 91–648. See below. Subchapters I, II, III, and IV of this chapter, referred to in text, was in the original “titles I, II, III, and V of this Act”, meaning Pub. L. 91–648, Jan. 5, 1971, 84 Stat. 1909. Titles I, II, and III of the Act are classified generally to subchapters I (§ 4701 et seq.), II (§ 4721 et seq.), and III (§ 4741 et seq.), respectively, of this chapter. Title V of the Act is classified principally to this subchapter. For complete classification of titles I to III and V to the Code, see Tables.

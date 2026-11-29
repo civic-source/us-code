@@ -3,9 +3,9 @@ title: "Section 47527 - Liability of the United States Government for noise dama
 usc_title: 49
 usc_section: "47527"
 chapter: 475
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 47527"
-generated_at: "2026-11-23T21:26:40.997Z"
+generated_at: "2026-11-29T16:08:31.434Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ When a proposed airport noise or access restriction is disapproved under this su
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 47527 | 49 App.:2155. | Nov. 5, 1990 , Pub. L. 101–508, § 9306 , 104 Stat. 1388–382 . |
+| 47527 | 49 App.:2155. | Nov. 5, 1990, Pub. L. 101–508, § 9306, 104 Stat. 1388–382. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Pub. L. 101–508, § 9306
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(e)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1291](https://www.govinfo.gov/link/statute/108/1291).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 47527 49 App.:2155. Nov. 5, 1990, Pub. L. 101–508, § 9306, 104 Stat. 1388–382. The words “under this subchapter” are added for clarity. The words “has exclusive jurisdiction of a civil action under this section” are substituted for “Action for the resolution of such a case shall be brought solely in” for clarity and consistency. The words “Court of Federal Claims” are substituted for “Claims Court” to reflect the change of name of the Court by section 902(b) of the Federal Courts Administration Act of 1992 (Public Law 102–572, 106 Stat. 4516).

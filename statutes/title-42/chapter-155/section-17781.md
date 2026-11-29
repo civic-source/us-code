@@ -3,11 +3,16 @@ title: "Section 17781 - Repealed or Omitted"
 usc_title: 42
 usc_section: "17781"
 chapter: 155
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 17781"
-generated_at: "2026-11-23T21:26:33.797Z"
+generated_at: "2026-11-29T16:08:24.068Z"
 status: "repealed"
 ---
 
 # § 17781. Repealed or Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 110–422, title VII, § 704, Oct. 15, 2008, 122 Stat. 4802, which related to enhancement of NASA’s educational role, was repealed in part and omitted in part. Subsec. (b) was repealed and reenacted as subsec. (d) of section 40903, and subsec. (c) was repealed and reenacted as section 40311, of Title 51, National and Commercial Space Programs, by Pub. L. 111–314, §§ 3, 6, Dec. 18, 2010, 124 Stat. 3328, 3444, which Act enacted Title 51. Subsec. (a), which provided sense of Congress regarding educational and agency use of the International Space Station National Laboratory, was omitted from the Code following the enactment of Title 51.

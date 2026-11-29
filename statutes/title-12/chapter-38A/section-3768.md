@@ -3,21 +3,26 @@ title: "Section 3768 - Deficiency judgment"
 usc_title: 12
 usc_section: "3768"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 3768"
-generated_at: "2026-11-23T21:25:37.152Z"
+generated_at: "2026-11-29T16:07:35.901Z"
 status: "active"
 ---
 
 # § 3768. Deficiency judgment
 
-- **(a)**
-  - **(1)** If after deducting the payments provided for in section 3762 of this title , the price at which the security property is sold at a foreclosure sale is less than the unpaid balance of the debt secured by the security property, resulting in a deficiency, the Secretary may refer the matter to the Attorney General who may commence an action or actions against any or all debtors to recover the deficiency, unless such an action is specifically prohibited by the mortgage.
-  - **(2)** In any action instituted pursuant to this section the United States may recover—
-    - **(A)** any amount authorized by section 3011 of title 28 ; and
+- **(a)** In general
+  - **(1)** Referral to Attorney General If after deducting the payments provided for in section 3762 of this title, the price at which the security property is sold at a foreclosure sale is less than the unpaid balance of the debt secured by the security property, resulting in a deficiency, the Secretary may refer the matter to the Attorney General who may commence an action or actions against any or all debtors to recover the deficiency, unless such an action is specifically prohibited by the mortgage.
+  - **(2)** Other recoveries In any action instituted pursuant to this section the United States may recover—
+    - **(A)** any amount authorized by section 3011 of title 28; and
     - **(B)** the costs of the action.
-- **(b)** Any action commenced to recover a deficiency under this section must be brought not later than 6 years after the date of the last sale of the security property.
+- **(b)** Limitation Any action commenced to recover a deficiency under this section must be brought not later than 6 years after the date of the last sale of the security property.
 
 ## Source Credit
 
 *([Pub. L. 103–327, title II](https://www.govinfo.gov/link/plaw/103/public/327), Sept. 28, 1994, [108 Stat. 2316](https://www.govinfo.gov/link/statute/108/2316).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is based on section 819 of title VIII of S. 2281, One Hundred Third Congress, as reported July 13, 1994, which was enacted into law by Pub. L. 103–327.

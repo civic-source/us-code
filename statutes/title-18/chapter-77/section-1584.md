@@ -3,9 +3,9 @@ title: "Section 1584 - Sale into involuntary servitude"
 usc_title: 18
 usc_section: "1584"
 chapter: 77
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1584"
-generated_at: "2026-11-23T21:25:44.078Z"
+generated_at: "2026-11-29T16:07:41.196Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ status: "active"
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 773](https://www.govinfo.gov/link/statute/62/773); [Pub. L. 103–322, title XXXIII, § 330016(1)(K)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147); [Pub. L. 104–208, div. C, title II, § 218(a)](https://www.govinfo.gov/link/plaw/104/public/208), Sept. 30, 1996, [110 Stat. 3009–573](https://www.govinfo.gov/link/statute/110/3009); [Pub. L. 106–386, div. A, § 112(a)(1)](https://www.govinfo.gov/link/plaw/106/public/386), Oct. 28, 2000, [114 Stat. 1486](https://www.govinfo.gov/link/statute/114/1486); [Pub. L. 110–457, title II, § 222(b)(2)](https://www.govinfo.gov/link/plaw/110/public/457), Dec. 23, 2008, [122 Stat. 5068](https://www.govinfo.gov/link/statute/122/5068).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., §§ 423, 446 (Mar. 4, 1909, ch. 321, §§ 248, 271, 35 Stat. 1139, 1142). Sections consolidated with changes of phraseology necessary to effect consolidation. Reference to persons causing or procuring was omitted as unnecessary in view of definition of “principal” in section 2 of this title. Provisions as to holding of kidnapped persons were omitted as superseded by section 1201 of this title and original text relating to sale or holding to involuntary servitude retained. Words “within the United States” were substituted for “within the jurisdiction of the United States”. (See section 5 of this title defining “United States”.) The punishment provisions were derived from section 446 of title 18, U.S.C., 1940 ed., as more consistent with other sections of this chapter. The requirement of section 423 of title 18, U.S.C., 1940 ed., for payment of one-half the fine “for the use of the person prosecuting the indictment to effect” was omitted as meaningless. (See also reviser’s note under section 1585 of this title.) Mandatory-punishment provisions were rephrased in the alternative. Minor changes were made in phraseology.
+Editorial Notes
+Amendments 2008—Pub. L. 110–457 designated existing provisions as subsec. (a) and added subsec. (b). 2000—Pub. L. 106–386 substituted “20 years” for “10 years” and inserted at end “If death results from the violation of this section, or if the violation includes kidnapping or an attempt to kidnap, aggravated sexual abuse or the attempt to commit aggravated sexual abuse, or an attempt to kill, the defendant shall be fined under this title or imprisoned for any term of years or life, or both.” 1996—Pub. L. 104–208 substituted “10 years” for “five years”. 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $5,000”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–208 applicable with respect to offenses occurring on or after Sept. 30, 1996, see section 218(d) of Pub. L. 104–208, set out as a note under section 1581 of this title.

@@ -1,13 +1,17 @@
 ---
-title: "Section 5414 - Repealed. Pub. L. 106–34, § 10 , June 8, 1999 , 113 Stat. 123"
+title: "Section 5414 - Repealed. Pub. L. 106–34, § 10, June 8, 1999, 113 Stat. 123"
 usc_title: 15
 usc_section: "5414"
 chapter: 80
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 5414"
-generated_at: "2026-11-23T21:25:40.012Z"
+generated_at: "2026-11-29T16:07:38.476Z"
 status: "repealed"
 ---
 
-# § 5414. Repealed. Pub. L. 106–34, § 10 , June 8, 1999 , 113 Stat. 123
+# § 5414. Repealed. Pub. L. 106–34, § 10, June 8, 1999, 113 Stat. 123
 
+
+## Notes
+
+Section, Pub. L. 101–592, § 15, Nov. 16, 1990, 104 Stat. 2952; Pub. L. 105–234, § 1, Aug. 14, 1998, 112 Stat. 1536, related to applicability of this chapter.

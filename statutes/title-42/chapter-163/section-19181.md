@@ -3,16 +3,16 @@ title: "Section 19181 - Agency responsibilities"
 usc_title: 42
 usc_section: "19181"
 chapter: 163
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 19181"
-generated_at: "2026-11-23T21:26:33.876Z"
+generated_at: "2026-11-29T16:08:24.139Z"
 status: "active"
 ---
 
 # § 19181. Agency responsibilities
 
-- **(a)** In consultation with outside stakeholders and the heads of Federal research agencies and the Interagency Working Group on Inclusion in STEM, the Director of the Office of Science and Technology Policy shall develop a uniform set of policy guidelines for Federal research agencies to carry out a sustained program of outreach activities to increase clarity, transparency, and accountability for Federal research agency investments in STEM education and research activities at HBCUs, TCUs, and MSIs, including such institutions in rural areas.
-- **(b)** In developing policy guidelines under subsection (a) the Director of the Office of Science and Technology Policy shall include guidelines that require each Federal research agency—
+- **(a)** In general In consultation with outside stakeholders and the heads of Federal research agencies and the Interagency Working Group on Inclusion in STEM, the Director of the Office of Science and Technology Policy shall develop a uniform set of policy guidelines for Federal research agencies to carry out a sustained program of outreach activities to increase clarity, transparency, and accountability for Federal research agency investments in STEM education and research activities at HBCUs, TCUs, and MSIs, including such institutions in rural areas.
+- **(b)** Outreach activities In developing policy guidelines under subsection (a) the Director of the Office of Science and Technology Policy shall include guidelines that require each Federal research agency—
   - **(1)** to designate a liaison for HBCUs, TCUs, and MSIs responsible for—
     - **(A)** enhancing direct communication with HBCUs, TCUs, and MSIs to increase the Federal research agency’s understanding of the capacity and needs of such institutions and to raise awareness of available Federal funding opportunities at such institutions;
     - **(B)** coordinating programs, activities, and initiatives while accounting for the capacity and needs of HBCUs, TCUs, and MSIs;
@@ -30,16 +30,22 @@ status: "active"
     - **(C)** expand the professional networks of students and faculty of HBCUs, TCUs, and MSIs;
     - **(D)** broaden STEM educational opportunities for students and faculty of HBCUs, TCUs, and MSIs; and
     - **(E)** support the transition of students of HBCUs, TCUs, and MSIs into the STEM workforce; 1 1 So in original. The semicolon probably should be a period.
-- **(c)**
-  - **(1)** Not later than one year after August 9, 2022 , the Director of the Office of Science and Technology Policy, in collaboration with the head of each Federal research agency, shall submit to Congress a report containing a strategic plan which reflects the plans of each Federal research agency to increase the capacity of HBCUs, TCUs, and MSIs to compete effectively for grants, contracts, or cooperative agreements and to encourage HBCUs, TCUs, and MSIs to participate in Federal programs.
-  - **(2)** In developing a strategic plan under paragraph (1), the Director and the head of each Federal research agency shall consider the following:
+- **(c)** Strategic plan
+  - **(1)** In general Not later than one year after August 9, 2022, the Director of the Office of Science and Technology Policy, in collaboration with the head of each Federal research agency, shall submit to Congress a report containing a strategic plan which reflects the plans of each Federal research agency to increase the capacity of HBCUs, TCUs, and MSIs to compete effectively for grants, contracts, or cooperative agreements and to encourage HBCUs, TCUs, and MSIs to participate in Federal programs.
+  - **(2)** Considerations In developing a strategic plan under paragraph (1), the Director and the head of each Federal research agency shall consider the following:
     - **(A)** Issuing new or expanding existing funding opportunities targeted to HBCUs, TCUs, and MSIs.
     - **(B)** Modifying existing research and development program solicitations to incentivize effective partnerships with HBCUs, TCUs, and MSIs.
     - **(C)** Offering planning grants for HBCUs, TCUs, and MSIs to develop or equip grant offices with the requisite depth of knowledge to submit competitive grant proposals and manage awarded grants.
     - **(D)** Offering additional training programs, including individualized and timely guidance to grant officers, faculty, and postdoctoral researchers at HBCUs, TCUs, and MSIs to ensure their understanding of the requirements for an effective grant proposal.
     - **(E)** Other approaches for making current competitive funding models more accessible for underresourced HBCUs, TCUs, and MSIs.
-- **(d)** Not later than two years after August 9, 2022 , and every five years thereafter, the Director of the Office of Science and Technology Policy shall report to Congress on the implementation by Federal research agencies of the policy guidelines developed under this section.
+- **(d)** Report on policy guidelines Not later than two years after August 9, 2022, and every five years thereafter, the Director of the Office of Science and Technology Policy shall report to Congress on the implementation by Federal research agencies of the policy guidelines developed under this section.
 
 ## Source Credit
 
 *([Pub. L. 117–167, div. B, title V, § 10522](https://www.govinfo.gov/link/plaw/117/public/167), Aug. 9, 2022, [136 Stat. 1620](https://www.govinfo.gov/link/statute/136/1620).)*
+
+## Notes
+
+1 So in original. The semicolon probably should be a period.
+Editorial Notes
+Codification Section is comprised of section 10522 of Pub. L. 117–167. Subsec. (e) of section 10522 of Pub. L. 117–167 amended section 6621 of this title.

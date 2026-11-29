@@ -3,9 +3,9 @@ title: "Section 1421o - Federal assistance for fire control, watershed protectio
 usc_title: 48
 usc_section: "1421o"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1421o"
-generated_at: "2026-11-23T21:26:37.995Z"
+generated_at: "2026-11-29T16:08:26.201Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of Agriculture is authorized to provide financial and technical as
 ## Source Credit
 
 *([Pub. L. 93–421, § 1](https://www.govinfo.gov/link/plaw/93/public/421), Sept. 19, 1974, [88 Stat. 1154](https://www.govinfo.gov/link/statute/88/1154).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of the Organic Act of Guam which comprises this chapter.

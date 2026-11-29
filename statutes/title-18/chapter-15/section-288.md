@@ -3,9 +3,9 @@ title: "Section 288 - False claims for postal losses"
 usc_title: 18
 usc_section: "288"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 288"
-generated_at: "2026-11-23T21:25:43.959Z"
+generated_at: "2026-11-29T16:07:41.083Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever makes, alleges, or presents any claim or application for indemnity for t
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 698](https://www.govinfo.gov/link/statute/62/698); [Pub. L. 103–322, title XXXIII, § 330016(1)(G)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147); [Pub. L. 104–294, title VI, § 606(a)](https://www.govinfo.gov/link/plaw/104/public/294), Oct. 11, 1996, [110 Stat. 3511](https://www.govinfo.gov/link/statute/110/3511).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 354 (Mar. 4, 1909, ch. 321, § 224, 35 Stat. 1133; Aug. 5, 1939, ch. 429, 53 Stat. 1203). Reference to persons causing, assisting, aiding, or abetting, was omitted as such persons are made principals by section 2 of this title. Changes in phraseology were made.
+Editorial Notes
+Amendments 1996—Pub. L. 104–294 substituted “$1,000” for “$100” in fifth par. 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $500” in fourth par.

@@ -3,9 +3,9 @@ title: "Section 2277 - Contracts by Animal and Plant Health Inspection Service f
 usc_title: 7
 usc_section: "2277"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2277"
-generated_at: "2026-11-23T21:25:28.291Z"
+generated_at: "2026-11-29T16:07:26.419Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Funds available to the Animal and Plant Health Inspection Service (APHIS) under 
 ## Source Credit
 
 *([Pub. L. 102–142, title VII, § 737](https://www.govinfo.gov/link/plaw/102/public/142), Oct. 28, 1991, [105 Stat. 915](https://www.govinfo.gov/link/statute/105/915).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in the following prior appropriation act: Pub. L. 101–506, title VI, § 641, Nov. 5, 1990, 104 Stat. 1350.

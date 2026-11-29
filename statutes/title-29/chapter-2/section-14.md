@@ -3,9 +3,9 @@ title: "Section 14 - Assistant director of bureau; appointment; duties"
 usc_title: 29
 usc_section: "14"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 14"
-generated_at: "2026-11-23T21:26:02.160Z"
+generated_at: "2026-11-29T16:07:56.569Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ There shall be in the Women’s Bureau an assistant director, to be appointed by
 ## Source Credit
 
 *(June 5, 1920, ch. 248, § 3, [41 Stat. 987](https://www.govinfo.gov/link/statute/41/987).)*
+
+## Notes
+
+Editorial Notes
+Codification Words “who shall receive an annual compensation of $5,000 and” were omitted in view of the Classification Acts. See sections 5101 et seq. and 5331 et seq. of Title 5, Government Organization and Employees.
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of Labor, with certain exceptions, to Secretary of Labor, with power to delegate, see Reorg. Plan No. 6 of 1950, §§ 1, 2, 15 F.R. 3174, 64 Stat. 1263, set out in the Appendix to Title 5, Government Organization and Employees.

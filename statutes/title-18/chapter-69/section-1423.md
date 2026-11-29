@@ -3,9 +3,9 @@ title: "Section 1423 - Misuse of evidence of citizenship or naturalization"
 usc_title: 18
 usc_section: "1423"
 chapter: 69
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1423"
-generated_at: "2026-11-23T21:25:44.065Z"
+generated_at: "2026-11-29T16:07:41.184Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever knowingly uses for any purpose any order, certificate, certificate of na
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 766](https://www.govinfo.gov/link/statute/62/766); [Pub. L. 103–322, title XXXIII, § 330016(1)(K)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on subsections (a)(14), (b), (d) of section 746 of title 8, U.S.C., 1940 ed., Aliens and Nationality (Oct. 14, 1940, ch. 876, § 346(a)(14), (b), (d), 54 Stat. 1165, 1167). Section consolidates subsections (a) paragraph (14), (b), (d), and the general punishment provision of section 746 of title 8, U.S.C., 1940 ed., Aliens and Nationality. The reference “for the purpose of voting” was omitted as surplusage being embraced in the all-inclusive phrase “for any purpose.” Changes in phraseology were made.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $5,000”.

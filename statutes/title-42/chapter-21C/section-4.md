@@ -3,9 +3,9 @@ title: "Section 4 - Establishment Clause unaffected"
 usc_title: 42
 usc_section: "4"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4"
-generated_at: "2026-11-23T21:26:32.298Z"
+generated_at: "2026-11-29T16:08:22.839Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Nothing in this chapter shall be construed to affect, interpret, or in any way a
 ## Source Credit
 
 *([Pub. L. 106–274, § 6](https://www.govinfo.gov/link/plaw/106/public/274), Sept. 22, 2000, [114 Stat. 806](https://www.govinfo.gov/link/statute/114/806).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 106–274, Sept. 22, 2000, 114 Stat. 803, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 2000cc of this title and Tables.

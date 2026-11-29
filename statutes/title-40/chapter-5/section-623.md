@@ -3,36 +3,36 @@ title: "Section 623 - Establishment of a Federal Real Property Council"
 usc_title: 40
 usc_section: "623"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 623"
-generated_at: "2026-11-23T21:26:14.833Z"
+generated_at: "2026-11-29T16:08:08.552Z"
 status: "active"
 ---
 
 # § 623. Establishment of a Federal Real Property Council
 
-- **(a)** There is established a Federal Real Property Council.
-- **(b)** The purpose of the Council shall be—
+- **(a)** Establishment.— There is established a Federal Real Property Council.
+- **(b)** Purpose.— The purpose of the Council shall be—
   - **(1)** to develop guidance and ensure implementation of an efficient and effective real property management strategy;
   - **(2)** to identify opportunities for the Federal Government to better manage property and assets of the Federal Government; and
   - **(3)** to reduce the costs of managing property of the Federal Government, including operations, maintenance, and security associated with Federal property.
-- **(c)**
-  - **(1)** The Council shall be composed exclusively of—
+- **(c)** Composition.—
+  - **(1)** In general.— The Council shall be composed exclusively of—
     - **(A)** the senior real property officers of each Federal agency;
     - **(B)** the Deputy Director for Management of the Office of Management and Budget;
     - **(C)** the Controller of the Office of Management and Budget;
     - **(D)** the Administrator; and
     - **(E)** any other full-time or permanent part-time Federal officials or employees, as the Chairperson determines to be necessary.
-  - **(2)** The Deputy Director for Management of the Office of Management and Budget shall serve as Chairperson of the Council.
-  - **(3)**
-    - **(A)** The Chairperson shall designate an Executive Director to assist in carrying out the duties of the Council.
-    - **(B)** The Executive Director shall—
+  - **(2)** Chairperson.— The Deputy Director for Management of the Office of Management and Budget shall serve as Chairperson of the Council.
+  - **(3)** Executive director.—
+    - **(A)** In general.— The Chairperson shall designate an Executive Director to assist in carrying out the duties of the Council.
+    - **(B)** Qualifications.— The Executive Director shall—
       - **(i)** be appointed from among individuals who have substantial experience in the areas of commercial real estate and development, real property management, and Federal operations and management; and
       - **(ii)** hold no outside employment that may conflict with duties inherent to the position.
-- **(d)**
-  - **(1)** The Council shall meet subject to the call of the Chairperson.
-  - **(2)** The Council shall meet not fewer than 4 times each year.
-- **(e)** The Council, in consultation with the Director and the Administrator, shall—
+- **(d)** Meetings.—
+  - **(1)** In general.— The Council shall meet subject to the call of the Chairperson.
+  - **(2)** Minimum.— The Council shall meet not fewer than 4 times each year.
+- **(e)** Duties.— The Council, in consultation with the Director and the Administrator, shall—
   - **(1)** not later than 1 year after the date of enactment of this subchapter, establish a real property management plan template, to be updated annually, which shall include performance measures, specific milestones, measurable savings, strategies, and Government-wide goals based on the goals established under section 524(a)(7) to reduce surplus property or to achieve better utilization of underutilized property, and evaluation criteria to determine the effectiveness of real property management that are designed—
     - **(A)** to enable Congress and heads of Federal agencies to track progress in the achievement of property management objectives on a Government-wide basis;
     - **(B)** to improve the management of real property; and
@@ -48,7 +48,7 @@ status: "active"
     - **(C)** the progress of Federal agencies toward achieving the goals established under section 524(a)(7);
     - **(D)** if necessary, recommendations for legislation or statutory reforms that would further the goals of the Council, including streamlining the disposal of excess or underutilized real property; and
     - **(E)** a list of entities that are consulted under subsection (f).
-- **(f)** In carrying out the duties described in subsection (e), the Council shall also consult with representatives of—
+- **(f)** Consultation.— In carrying out the duties described in subsection (e), the Council shall also consult with representatives of—
   - **(1)** State, local, and tribal authorities, as appropriate, and other affected communities; and
   - **(2)** appropriate private sector entities and nongovernmental organizations that have expertise in areas of—
     - **(A)** commercial real estate and development;
@@ -57,20 +57,20 @@ status: "active"
     - **(D)** community development, including transportation and planning;
     - **(E)** historic preservation; and
     - **(F)** providing housing to the homeless population.
-- **(g)** The Director and the Administrator shall provide staffing, and administrative support for the Council, as appropriate.
-- **(h)** The Council shall provide, on an annual basis, the real property management plan template required under subsection (e)(1) and the reports required under subsection (e)(7) to—
+- **(g)** Council Resources.— The Director and the Administrator shall provide staffing, and administrative support for the Council, as appropriate.
+- **(h)** Access to Report.— The Council shall provide, on an annual basis, the real property management plan template required under subsection (e)(1) and the reports required under subsection (e)(7) to—
   - **(1)** the Committee on Homeland Security and Governmental Affairs of the Senate;
   - **(2)** the Committee on Environment and Public Works of the Senate;
   - **(3)** the Committee on Oversight and Government Reform of the House of Representatives;
   - **(4)** the Committee on Transportation and Infrastructure of the House of Representatives; and
   - **(5)** the Comptroller General of the United States.
-- **(i)** In this section, surplus property shall not include—
-  - **(1)** any military installation (as defined in section 2910 of the Defense Base Closure and Realignment Act of 1990 ( 10 U.S.C. 2687 note; Public Law 101–510 ));
+- **(i)** Exclusions.— In this section, surplus property shall not include—
+  - **(1)** any military installation (as defined in section 2910 of the Defense Base Closure and Realignment Act of 1990 (10 U.S.C. 2687 note; Public Law 101–510));
   - **(2)** any property that is excepted from the definition of the term “property” under section 102;
   - **(3)** Indian and native Eskimo property held in trust by the Federal Government as described in section 3301(a)(5)(C)(iii);
-  - **(4)** real property operated and maintained by the Tennessee Valley Authority pursuant to the Tennessee Valley Authority Act of 1933 ( 16 U.S.C. 831 et seq.);
+  - **(4)** real property operated and maintained by the Tennessee Valley Authority pursuant to the Tennessee Valley Authority Act of 1933 (16 U.S.C. 831 et seq.);
   - **(5)** any real property the Director excludes for reasons of national security;
-  - **(6)** any public lands (as defined in section 203 of the Public Lands Corps Act of 1993 ( 16 U.S.C. 1722 )) administered by—
+  - **(6)** any public lands (as defined in section 203 of the Public Lands Corps Act of 1993 (16 U.S.C. 1722)) administered by—
     - **(A)** the Secretary of the Interior, acting through—
       - **(i)** the Director of the Bureau of Land Management;
       - **(ii)** the Director of the National Park Service;
@@ -79,38 +79,13 @@ status: "active"
     - **(B)** the Secretary of Agriculture, acting through the Chief of the Forest Service; or
   - **(7)** any property operated and maintained by the United States Postal Service.
 
-Establishment
-
-Purpose
-
-Composition.—
-
-In general
-
-Chairperson
-
-Executive director.—
-
-In general
-
-Qualifications
-
-Meetings.—
-
-In general
-
-Minimum
-
-Duties
-
-Consultation
-
-Council Resources
-
-Access to Report
-
-Exclusions
-
 ## Source Credit
 
 *(Added [Pub. L. 114–318, § 3(a)](https://www.govinfo.gov/link/plaw/114/public/318), Dec. 16, 2016, [130 Stat. 1609](https://www.govinfo.gov/link/statute/130/1609).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of enactment of this subchapter, referred to in subsec. (e)(1), (7), is the date of enactment of Pub. L. 114–318, which was approved Dec. 16, 2016. The Tennessee Valley Authority Act of 1933, referred to in subsec. (i)(4), is act May 18, 1933, ch. 32, 48 Stat. 58, which is classified generally to chapter 12A (§ 831 et seq.) of Title 16, Conservation. For complete classification of this Act to the Code, see section 831 of Title 16 and Tables.
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Oversight and Government Reform of House of Representatives changed to Committee on Oversight and Reform of House of Representatives by House Resolution No. 6, One Hundred Sixteenth Congress, Jan. 9, 2019. Committee on Oversight and Reform of House of Representatives changed to Committee on Oversight and Accountability of House of Representatives by House Resolution No. 5, One Hundred Eighteenth Congress, Jan. 9, 2023.

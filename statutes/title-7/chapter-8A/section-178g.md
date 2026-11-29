@@ -3,9 +3,9 @@ title: "Section 178g - Powers of Secretary of Agriculture"
 usc_title: 7
 usc_section: "178g"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 178g"
-generated_at: "2026-11-23T21:25:27.923Z"
+generated_at: "2026-11-29T16:07:26.011Z"
 status: "active"
 ---
 
@@ -13,7 +13,7 @@ status: "active"
 
 In carrying out the provisions of this subchapter, the Secretary of Agriculture is authorized to—
 
-- **(a)** make grants to States, education institutions, scientific organizations, and Indian tribes as defined in the Indian Self-Determination and Education Assistance Act ( Public Law 93–638 , 25 U.S.C. 450 ), 1 1 See References in Text note below. and enter into contracts with such institutions and organizations and with industrial or engineering firms;
+- **(a)** make grants to States, education institutions, scientific organizations, and Indian tribes as defined in the Indian Self-Determination and Education Assistance Act (Public Law 93–638, 25 U.S.C. 450),1 1 See References in Text note below. and enter into contracts with such institutions and organizations and with industrial or engineering firms;
 - **(b)** acquire the services of biologists, agronomists, foresters, geneticists, chemists, engineers, economists, and other personnel by contract or otherwise;
 - **(c)** utilize the facilities of Federal and State scientific laboratories;
 - **(d)** establish and operate necessary facilities and plantations to carry out the continuous research, testing, development, and programing necessary to effectuate the purposes of this subchapter;
@@ -27,3 +27,10 @@ In carrying out the provisions of this subchapter, the Secretary of Agriculture 
 ## Source Credit
 
 *([Pub. L. 95–592, § 9](https://www.govinfo.gov/link/plaw/95/public/592), Nov. 4, 1978, [92 Stat. 2532](https://www.govinfo.gov/link/statute/92/2532); [Pub. L. 98–284, § 9](https://www.govinfo.gov/link/plaw/98/public/284), May 16, 1984, [98 Stat. 183](https://www.govinfo.gov/link/statute/98/183).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text The Indian Self-Determination and Education Assistance Act (Public Law 93–638, 25 U.S.C. 450), referred to in cl. (a), is Pub. L. 93–638, Jan. 4, 1975, 88 Stat. 2203, which was classified principally to subchapter II (§ 450 et seq.) of chapter 14 of Title 25, Indians, prior to editorial reclassification as chapter 46 (§ 5301 et seq.) of Title 25. For complete classification of this Act to the Code, see Short Title note set out under section 5301 of Title 25 and Tables.
+Amendments 1984—Cl. (h). Pub. L. 98–284, § 9(1), inserted “or the culture of other native agricultural crops which could supply critical agricultural materials”. Cl. (i). Pub. L. 98–284, § 9(2), inserted “or the technology of other native agricultural crops which could supply critical agricultural materials”.

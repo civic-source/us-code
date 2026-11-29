@@ -3,11 +3,16 @@ title: "Section 575 - Omitted"
 usc_title: 25
 usc_section: "575"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 575"
-generated_at: "2026-11-23T21:25:54.585Z"
+generated_at: "2026-11-29T16:07:50.138Z"
 status: "omitted"
 ---
 
 # § 575. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, act July 27, 1939, ch. 387, § 5, 53 Stat. 1129, which related to restoration of lands to tribal ownership, was omitted from the Code as being of special and not general application.

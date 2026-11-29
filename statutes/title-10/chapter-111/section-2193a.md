@@ -3,9 +3,9 @@ title: "Section 2193a - Improvement of education in technical fields: general au
 usc_title: 10
 usc_section: "2193a"
 chapter: 111
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2193a"
-generated_at: "2026-11-23T21:25:32.568Z"
+generated_at: "2026-11-29T16:07:30.978Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Secretary of Defense, in coordination with the Secretary of Education, may e
 ## Source Credit
 
 *(Added and amended [Pub. L. 106–65, div. A, title V, § 580(c)(1)](https://www.govinfo.gov/link/plaw/106/public/65), (2), Oct. 5, 1999, [113 Stat. 632](https://www.govinfo.gov/link/statute/113/632), 633.)*
+
+## Notes
+
+Editorial Notes
+Codification The text of section 2193(b) of this title, which was transferred to, and redesignated as text of, this section, was based on Pub. L. 101–510, div. A, title II, § 247(a)(1), Nov. 5, 1990, 104 Stat. 1521.
+Amendments 1999—Pub. L. 106–65, § 580(c)(2), renumbered section 2193(b) of this title as text of this section. See Codification note above.
+Statutory Notes and Related Subsidiaries
+Pilot Program on Enhancement of Preparation of Dependents of Members of Armed Forces for Careers in Science, Technology, Engineering, and Mathematics Pub. L. 113–291, div. A, title II, § 233, Dec. 19, 2014, 128 Stat. 3334, which required the Secretary of Defense to carry out a pilot program related to the enhancement of preparation of certain students for careers in science, technology, engineering, and mathematics, was repealed by Pub. L. 116–92, div. A, title II, § 211(c), Dec. 20, 2019, 133 Stat. 1255. See section 2192b of this title.

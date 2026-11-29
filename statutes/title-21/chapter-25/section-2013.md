@@ -3,16 +3,16 @@ title: "Section 2013 - NMIC requirements and review"
 usc_title: 21
 usc_section: "2013"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 2013"
-generated_at: "2026-11-23T21:25:56.296Z"
+generated_at: "2026-11-29T16:07:51.418Z"
 status: "active"
 ---
 
 # § 2013. NMIC requirements and review
 
-- **(a)** The NMIC shall promote sharing information regarding successful law enforcement, treatment, environmental, prevention, social services, and other programs related to the production, use, or effects of methamphetamine and grants available for such programs.
-- **(b)** The NMIC shall include—
+- **(a)** In general The NMIC shall promote sharing information regarding successful law enforcement, treatment, environmental, prevention, social services, and other programs related to the production, use, or effects of methamphetamine and grants available for such programs.
+- **(b)** Components The NMIC shall include—
   - **(1)** a toll-free number; and
   - **(2)** a website that provides a searchable database, which—
     - **(A)** provides information on the short-term and long-term effects of methamphetamine use;
@@ -22,11 +22,14 @@ status: "active"
     - **(E)** includes a restricted section that may only be accessed by a law enforcement organization that contains successful strategies, training techniques, and other information that the Council determines helpful to law enforcement agency efforts to identify or combat the production, use, or effects of methamphetamine;
     - **(F)** allows public access to all information not in a restricted section; and
     - **(G)** contains any additional information the Council determines may be useful in identifying or combating the production, use, or effects of methamphetamine.
-- **(c)**
-  - **(1)** Not later than 30 days after the date of submission of an item by a qualified entity, the Council shall review an item submitted for posting on the website described in subsection (b)(2)—
+
+  Thirty days after the website in paragraph (2) is operational, no funds shall be expended to continue the website methresources.gov.
+
+- **(c)** Review of posted information
+  - **(1)** In general Not later than 30 days after the date of submission of an item by a qualified entity, the Council shall review an item submitted for posting on the website described in subsection (b)(2)—
     - **(A)** to evaluate and determine whether the item, as submitted or as modified, meets the requirements for posting; and
     - **(B)** in consultation with the Attorney General, to determine whether the item should be posted in a restricted section of the website.
-  - **(2)** Not later than 45 days after the date of submission of an item, the Council shall—
+  - **(2)** Determination Not later than 45 days after the date of submission of an item, the Council shall—
     - **(A)** post the item on the website described in subsection (b)(2); or
     - **(B)** notify the qualified entity that submitted the item regarding the reason such item shall not be posted and modifications, if any, that the qualified entity may make to allow the item to be posted.
 

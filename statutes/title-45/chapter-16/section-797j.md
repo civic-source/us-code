@@ -3,9 +3,9 @@ title: "Section 797j - Preemption"
 usc_title: 45
 usc_section: "797j"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "45 U.S.C. § 797j"
-generated_at: "2026-11-23T21:26:19.231Z"
+generated_at: "2026-11-29T16:08:14.427Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ No State may adopt or continue in force any law, rule, regulation, order, or sta
 ## Source Credit
 
 *([Pub. L. 93–236, title VII, § 711](https://www.govinfo.gov/link/plaw/93/public/236), as added [Pub. L. 97–35, title XI, § 1143(a)](https://www.govinfo.gov/link/plaw/97/public/35), Aug. 13, 1981, [95 Stat. 667](https://www.govinfo.gov/link/statute/95/667); amended [Pub. L. 103–272, § 7(b)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1379](https://www.govinfo.gov/link/statute/108/1379).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Pub. L. 103–272 struck out “, the National Railroad Passenger Corporation, or the Amtrak Commuter Services Corporation” before “to employ any”.

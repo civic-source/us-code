@@ -3,9 +3,9 @@ title: "Section 3627 - Adjusting free rates"
 usc_title: 39
 usc_section: "3627"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "39 U.S.C. § 3627"
-generated_at: "2026-11-23T21:26:12.788Z"
+generated_at: "2026-11-29T16:08:08.140Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ If Congress fails to appropriate an amount authorized under section 2401(c) of t
 ## Source Credit
 
 *([Pub. L. 91–375](https://www.govinfo.gov/link/plaw/91/public/375), Aug. 12, 1970, [84 Stat. 763](https://www.govinfo.gov/link/statute/84/763); [Pub. L. 95–593, § 11(b)](https://www.govinfo.gov/link/plaw/95/public/593), Nov. 4, 1978, [92 Stat. 2538](https://www.govinfo.gov/link/statute/92/2538); [Pub. L. 99–410, title II, § 201(b)(3)](https://www.govinfo.gov/link/plaw/99/public/410), Aug. 28, 1986, [100 Stat. 928](https://www.govinfo.gov/link/statute/100/928); [Pub. L. 103–31, § 8(h)(3)](https://www.govinfo.gov/link/plaw/103/public/31), May 20, 1993, [107 Stat. 86](https://www.govinfo.gov/link/statute/107/86); [Pub. L. 103–123, title VII, § 704(a)(3)(B)(i)](https://www.govinfo.gov/link/plaw/103/public/123), Oct. 28, 1993, [107 Stat. 1269](https://www.govinfo.gov/link/statute/107/1269); [Pub. L. 109–435, title X, § 1010(g)(5)](https://www.govinfo.gov/link/plaw/109/public/435), Dec. 20, 2006, [120 Stat. 3263](https://www.govinfo.gov/link/statute/120/3263).)*
+
+## Notes
+
+1 So in original. Probably should be followed by “of this title,”.
+Editorial Notes
+Amendments 2006—Pub. L. 109–435 inserted section catchline and struck out former catchline which read the same. 1993—Pub. L. 103–123 substituted “free rates” for “free and reduced rates” in section catchline and “sent free of postage under section 3217 or 3403–3406” for “sent at a free or reduced rate under section 3217, 3403–3406, 3626, or 3629 of this title,” in text. Pub. L. 103–31 substituted “3626, or 3629 of this title” for “or 3626 of this title,”. 1986—Pub. L. 99–410 substituted “3406” for “3405” and struck out “under the Federal Voting Assistance Act of 1955, or under the Overseas Citizens Voting Rights Act of 1975” after “3626 of this title,”. 1978—Pub. L. 95–593 inserted provisions relating to applicability of Overseas Citizens Voting Rights Act of 1975.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1993 Amendments Amendment by Pub. L. 103–123 applicable with respect to rates for mail sent after Sept. 30, 1993, see section 704(c)(1) of Pub. L. 103–123, set out as a note under section 3626 of this title. Amendment by Pub. L. 103–31 effective (1) with respect to a State that, on May 20, 1993, has a provision in the constitution of the State that would preclude compliance with section 20501 et seq. of Title 52, Voting and Elections, unless the State maintained separate Federal and State official lists of eligible voters, on the later of Jan. 1, 1996, or the date that is 120 days after the date by which, under the constitution of the State as in effect on May 20, 1993, it would be legally possible to adopt and place into effect any amendments to the constitution of the State that are necessary to permit compliance with section 20501 et seq. of Title 52 without requiring a special election, and (2) with respect to a State not described above, on Jan. 1, 1995, see section 13 of Pub. L. 103–31, set out as an Effective Date note under section 20501 of Title 52.
+Effective Date of 1986 Amendment Amendment by Pub. L. 99–410 applicable with respect to elections taking place after Dec. 31, 1987, see section 204 of Pub. L. 99–410, set out as an Effective Date note under section 20301 of Title 52, Voting and Elections.

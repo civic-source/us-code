@@ -3,9 +3,9 @@ title: "Section 74 - Management of newly acquired lands"
 usc_title: 16
 usc_section: "74"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 74"
-generated_at: "2026-11-23T21:25:51.463Z"
+generated_at: "2026-11-29T16:07:46.670Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any lands within the boundaries of a wilderness area designated under this Act w
 ## Source Credit
 
 *([Pub. L. 103–433, title VII, § 704](https://www.govinfo.gov/link/plaw/103/public/433), Oct. 31, 1994, [108 Stat. 4497](https://www.govinfo.gov/link/statute/108/4497).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is defined in section 3 of Pub. L. 103–433, which is set out as a Definitions note under section 410aaa of this title.

@@ -3,9 +3,9 @@ title: "Section 1590 - Trafficking with respect to peonage, slavery, involuntary
 usc_title: 18
 usc_section: "1590"
 chapter: 77
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1590"
-generated_at: "2026-11-23T21:25:44.079Z"
+generated_at: "2026-11-29T16:07:41.197Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 106–386, div. A, § 112(a)(2)](https://www.govinfo.gov/link/plaw/106/public/386), Oct. 28, 2000, [114 Stat. 1487](https://www.govinfo.gov/link/statute/114/1487); amended [Pub. L. 110–457, title II, § 222(b)(4)](https://www.govinfo.gov/link/plaw/110/public/457), Dec. 23, 2008, [122 Stat. 5069](https://www.govinfo.gov/link/statute/122/5069).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2008—Pub. L. 110–457 designated existing provisions as subsec. (a) and added subsec. (b).

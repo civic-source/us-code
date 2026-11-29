@@ -3,9 +3,9 @@ title: "Section 323 - Investment of operating cash"
 usc_title: 31
 usc_section: "323"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 323"
-generated_at: "2026-11-23T21:26:10.520Z"
+generated_at: "2026-11-29T16:08:04.852Z"
 status: "active"
 ---
 
@@ -23,7 +23,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 323(a) | 31:1038(1st sentence less 1st, 2d provisos). | Oct. 28, 1977 , Pub. L. 95–147, § 1 , 91 Stat. 1227 . |
+| 323(a) | 31:1038(1st sentence less 1st, 2d provisos). | Oct. 28, 1977, Pub. L. 95–147, § 1, 91 Stat. 1227. |
 | 323(b) | 31:1038(1st, 2d provisos). |  |
 | 323(c) | 31:1038(last sentence). |  |
 
@@ -45,3 +45,9 @@ Pub. L. 95–147, § 1
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 882](https://www.govinfo.gov/link/statute/96/882); [Pub. L. 110–351, title V, § 502](https://www.govinfo.gov/link/plaw/110/public/351), Oct. 7, 2008, [122 Stat. 3980](https://www.govinfo.gov/link/statute/122/3980).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 323(a) 31:1038(1st sentence less 1st, 2d provisos). Oct. 28, 1977, Pub. L. 95–147, § 1, 91 Stat. 1227. 323(b) 31:1038(1st, 2d provisos). 323(c) 31:1038(last sentence). In subsection (a), before clause (1), the words “To manage United States cash” are substituted for “for cash management purposes” for clarity. In clause (1), the words “as security for tax and loan accounts” are omitted as unnecessary. In clause (2), the words “agencies of the United States” are omitted as being included in “the Government”. In subsection (c), the words “Investments in obligations of depositaries maintaining such accounts” and “rates of interest” (the 2d time they appear) are omitted as unnecessary because of the restatement.
+Editorial Notes
+Amendments 2008—Pub. L. 110–351 amended section generally. Prior to amendment, section related to investment of operating cash.

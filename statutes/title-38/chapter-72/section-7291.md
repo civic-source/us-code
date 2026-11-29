@@ -3,15 +3,15 @@ title: "Section 7291 - Date when Court decision becomes final"
 usc_title: 38
 usc_section: "7291"
 chapter: 72
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7291"
-generated_at: "2026-11-23T21:26:16.840Z"
+generated_at: "2026-11-29T16:08:11.064Z"
 status: "active"
 ---
 
 # § 7291. Date when Court decision becomes final
 
-- **(a)** A decision of the United States Court of Appeals for Veterans Claims shall become final upon the expiration of the time allowed for filing, under section 7292 of this title , a notice of appeal from such decision, if no such notice is duly filed within such time. If such a notice is filed within such time, such a decision shall become final—
+- **(a)** A decision of the United States Court of Appeals for Veterans Claims shall become final upon the expiration of the time allowed for filing, under section 7292 of this title, a notice of appeal from such decision, if no such notice is duly filed within such time. If such a notice is filed within such time, such a decision shall become final—
   - **(1)** upon the expiration of the time allowed for filing a petition for certiorari with the Supreme Court of the United States, if the decision of the Court of Appeals for Veterans Claims is affirmed or the appeal is dismissed by the United States Court of Appeals for the Federal Circuit and no petition for certiorari is duly filed;
   - **(2)** upon the denial of a petition for certiorari, if the decision of the Court of Appeals for Veterans Claims is affirmed or the appeal is dismissed by the United States Court of Appeals for the Federal Circuit; or
   - **(3)** upon the expiration of 30 days from the date of issuance of the mandate of the Supreme Court, if that Court directs that the decision of the Court of Appeals for Veterans Claims be affirmed or the appeal dismissed.
@@ -21,12 +21,25 @@ status: "active"
     - **(A)** the time allowed for filing a petition for certiorari has expired and no such petition has been duly filed, or
     - **(B)** the petition for certiorari has been denied, or
     - **(C)** the decision of the United States Court of Appeals for the Federal Circuit has been affirmed by the Supreme Court,
+
+    then the decision of the Court of Appeals for Veterans Claims rendered in accordance with the mandate of the United States Court of Appeals for the Federal Circuit shall become final upon the expiration of 30 days from the time such decision of the Court of Appeals for Veterans Claims was rendered, unless within such 30 days either the Secretary or the petitioner has instituted proceedings to have such decision corrected so that it will accord with the mandate, in which event the decision of the Court of Appeals for Veterans Claims shall become final when so corrected.
+
 - **(c)** If the Supreme Court orders a rehearing, or if the case is remanded by the United States Court of Appeals for the Federal Circuit to the Court of Appeals for Veterans Claims for a rehearing, and if—
   - **(1)** the time allowed for filing a petition for certiorari has expired and no such petition has been duly filed, or
   - **(2)** the petition for certiorari has been denied, or
   - **(3)** the decision of the United States Court of Appeals for the Federal Circuit has been affirmed by the Supreme Court,
+
+  then the decision of the Court of Appeals for Veterans Claims rendered upon such rehearing shall become final in the same manner as though no prior decision of the Court of Appeals for Veterans Claims had been rendered.
+
 - **(d)** As used in this section, the term “mandate”, in case a mandate has been recalled before the expiration of 30 days from the date of issuance thereof, means the final mandate.
 
 ## Source Credit
 
 *(Added [Pub. L. 100–687, div. A, title III, § 301(a)](https://www.govinfo.gov/link/plaw/100/public/687), Nov. 18, 1988, [102 Stat. 4119](https://www.govinfo.gov/link/statute/102/4119), § 4091; renumbered § 7291 and amended [Pub. L. 102–40, title IV, § 402(b)(1)](https://www.govinfo.gov/link/plaw/102/public/40), (d)(1), May 7, 1991, [105 Stat. 238](https://www.govinfo.gov/link/statute/105/238), 239; [Pub. L. 102–83, § 4(b)(1)](https://www.govinfo.gov/link/plaw/102/public/83), (2)(E), Aug. 6, 1991, [105 Stat. 404](https://www.govinfo.gov/link/statute/105/404), 405; [Pub. L. 105–368, title V, § 512(a)(1)](https://www.govinfo.gov/link/plaw/105/public/368), (2)(B), Nov. 11, 1998, [112 Stat. 3341](https://www.govinfo.gov/link/statute/112/3341).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1998—Pub. L. 105–368, § 512(a)(2)(B), substituted “Court decision” for “United States Court of Veterans Appeals decision” in section catchline. Subsecs. (a) to (c). Pub. L. 105–368, § 512(a)(1), substituted “Court of Appeals for Veterans Claims” for “Court of Veterans Appeals” wherever appearing. 1991—Pub. L. 102–40, § 402(b)(1), renumbered section 4091 of this title as this section. Subsec. (a). Pub. L. 102–40, § 402(d)(1), substituted “7292” for “4092” in introductory provisions. Subsec. (b). Pub. L. 102–83 substituted “Secretary” for “Administrator” in pars. (1) and (2).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1998 Amendment Amendment by Pub. L. 105–368 effective on first day of first month beginning more than 90 days after Nov. 11, 1998, see section 513 of Pub. L. 105–368, set out as a note under section 7251 of this title.

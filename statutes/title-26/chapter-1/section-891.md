@@ -3,9 +3,9 @@ title: "Section 891 - Doubling of rates of tax on citizens and corporations of c
 usc_title: 26
 usc_section: "891"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 891"
-generated_at: "2026-11-23T21:26:06.420Z"
+generated_at: "2026-11-29T16:08:01.871Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ Whenever the President finds that, under the laws of any foreign country, citize
 ## Source Credit
 
 *(Aug. 16, 1954, ch. 736, 68A Stat. 283; Mar. 13, 1956, ch. 83, § 5(6), [70 Stat. 49](https://www.govinfo.gov/link/statute/70/49); [Pub. L. 86–69, § 3(f)(1)](https://www.govinfo.gov/link/plaw/86/public/69), June 25, 1959, [73 Stat. 140](https://www.govinfo.gov/link/statute/73/140); [Pub. L. 98–369, div. A, title II, § 211(b)(12)](https://www.govinfo.gov/link/plaw/98/public/369), July 18, 1984, [98 Stat. 755](https://www.govinfo.gov/link/statute/98/755); [Pub. L. 99–514, title X, § 1024(c)(13)](https://www.govinfo.gov/link/plaw/99/public/514), Oct. 22, 1986, [100 Stat. 2408](https://www.govinfo.gov/link/statute/100/2408).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1986—Pub. L. 99–514 struck out reference to section 821. 1984—Pub. L. 98–369 substituted “801” for “802”. 1959—Pub. L. 86–69 struck out reference to section 811. 1956—Act Mar. 13, 1956, inserted reference to section 811.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1986 Amendment Amendment by Pub. L. 99–514 applicable to taxable years beginning after Dec. 31, 1986, see section 1024(e) of Pub. L. 99–514, set out as a note under section 831 of this title.
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–369 applicable to taxable years beginning after Dec. 31, 1983, see section 215 of Pub. L. 98–369, set out as an Effective Date note under section 801 of this title.
+Effective Date of 1959 Amendment Amendment by Pub. L. 86–69 applicable only with respect to taxable years beginning after Dec. 31, 1957, see section 4 of Pub. L. 86–69, set out an Effective Date note under section 381 of this title.
+Effective Date of 1956 Amendment Amendment by act Mar. 13, 1956, applicable only to taxable years beginning after Dec. 31, 1954, see section 6 of act Mar. 13, 1956, set out as a note under section 316 of this title.

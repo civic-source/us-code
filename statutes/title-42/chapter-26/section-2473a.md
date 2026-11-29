@@ -1,13 +1,17 @@
 ---
-title: "Section 2473a - Repealed. Pub. L. 96–470, title I, § 118(b) , Oct. 19, 1980 , 94 Stat. 2241"
+title: "Section 2473a - Repealed. Pub. L. 96–470, title I, § 118(b), Oct. 19, 1980, 94 Stat. 2241"
 usc_title: 42
 usc_section: "2473a"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2473a"
-generated_at: "2026-11-23T21:26:32.423Z"
+generated_at: "2026-11-29T16:08:22.932Z"
 status: "repealed"
 ---
 
-# § 2473a. Repealed. Pub. L. 96–470, title I, § 118(b) , Oct. 19, 1980 , 94 Stat. 2241
+# § 2473a. Repealed. Pub. L. 96–470, title I, § 118(b), Oct. 19, 1980, 94 Stat. 2241
 
+
+## Notes
+
+Section, Pub. L. 87–367, title II, § 206(b), Oct. 4, 1961, 75 Stat. 791, required Administrator of National Aeronautics and Space Administration to submit to Congress, not later than 45 days after close of each fiscal year, a report which sets forth, as of close of such fiscal year, the number of positions established, the name, compensation, and qualification of each incumbent, position or positions held in or outside Federal Government by each incumbent during the 5 years immediately preceding date of appointment, and such other information as required by Congress and authorized Administrator to omit any information deemed detrimental to national security, to inform Congress of such omission, and to supply all information concerning such matter at request of any Congressional committee.

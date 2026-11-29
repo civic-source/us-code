@@ -3,32 +3,36 @@ title: "Section 13553 - Energy subsidy study"
 usc_title: 42
 usc_section: "13553"
 chapter: 134
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 13553"
-generated_at: "2026-11-23T21:26:33.617Z"
+generated_at: "2026-11-29T16:08:23.913Z"
 status: "active"
 ---
 
 # § 13553. Energy subsidy study
 
-- **(a)** The Secretary shall contract with the National Academy of Sciences to conduct a study of energy subsidies that—
-  - **(1)** are in effect on October 24, 1992 ; or
-  - **(2)** have been in effect prior to October 24, 1992 .
-- **(b)** Not later than 18 months after October 24, 1992 , the Secretary shall transmit to the Congress, 1 1 So in original. The comma probably should not appear. the results of such study to be accompanied by recommendations for legislation, if any.
-- **(c)**
-  - **(1)** The study shall identify and quantify the direct and indirect subsidies and other legal and institutional factors that influence decisions in the marketplace concerning fuels and energy technologies.
-  - **(2)** The study shall examine—
+- **(a)** In general The Secretary shall contract with the National Academy of Sciences to conduct a study of energy subsidies that—
+  - **(1)** are in effect on October 24, 1992; or
+  - **(2)** have been in effect prior to October 24, 1992.
+- **(b)** Report to Congress Not later than 18 months after October 24, 1992, the Secretary shall transmit to the Congress,1 1 So in original. The comma probably should not appear. the results of such study to be accompanied by recommendations for legislation, if any.
+- **(c)** Contents
+  - **(1)** In general The study shall identify and quantify the direct and indirect subsidies and other legal and institutional factors that influence decisions in the marketplace concerning fuels and energy technologies.
+  - **(2)** Topics for examination The study shall examine—
     - **(A)** fuel and technology choices that are—
-      - **(i)** available on October 24, 1992 ; or
-      - **(ii)** reasonably foreseeable on October 24, 1992 ;
+      - **(i)** available on October 24, 1992; or
+      - **(ii)** reasonably foreseeable on October 24, 1992;
     - **(B)** production subsidies for the extraction of raw materials;
     - **(C)** subsidies encouraging investment in large capital projects;
     - **(D)** indemnification;
     - **(E)** fuel cycle subsidies, including waste disposal;
     - **(F)** government research and development support; and
     - **(G)** other relevant incentives and disincentives.
-- **(d)** There are authorized to be appropriated to carry out this section $500,000 for each of the fiscal years 1993 and 1994.
+- **(d)** Authorization of appropriations There are authorized to be appropriated to carry out this section $500,000 for each of the fiscal years 1993 and 1994.
 
 ## Source Credit
 
 *([Pub. L. 102–486, title XXX, § 3015](https://www.govinfo.gov/link/plaw/102/public/486), Oct. 24, 1992, [106 Stat. 3129](https://www.govinfo.gov/link/statute/106/3129).)*
+
+## Notes
+
+1 So in original. The comma probably should not appear.

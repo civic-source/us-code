@@ -3,9 +3,9 @@ title: "Section 4314 - Ratings for performance appraisals"
 usc_title: 5
 usc_section: "4314"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 4314"
-generated_at: "2026-11-23T21:25:23.191Z"
+generated_at: "2026-11-29T16:07:21.279Z"
 status: "active"
 ---
 
@@ -21,7 +21,7 @@ status: "active"
     - **(B)** are conducted at least annually, subject to the limitation of subsection (c)(3) of this section;
     - **(C)** in the case of a career appointee, may not be made within 120 days after the beginning of a new Presidential administration; and
     - **(D)** are based on performance during a performance appraisal period the duration of which shall be determined under guidelines established by the Office of Personnel Management, but which may be terminated in any case in which the agency making an appraisal determines that an adequate basis exists on which to appraise and rate the senior executive’s performance;
-  - **(2)** any career appointee receiving a rating at any of the fully successful levels under subsection (a)(1) of this section may be given a performance award under section 5384 of this title ;
+  - **(2)** any career appointee receiving a rating at any of the fully successful levels under subsection (a)(1) of this section may be given a performance award under section 5384 of this title;
   - **(3)** any senior executive receiving an unsatisfactory rating under subsection (a)(3) of this section shall be reassigned or transferred within the Senior Executive Service, or removed from the Senior Executive Service, but any senior executive who receives 2 unsatisfactory ratings in any period of 5 consecutive years shall be removed from the Senior Executive Service; and
   - **(4)** any senior executive who twice in any period of 3 consecutive years receives less than fully successful ratings shall be removed from the Senior Executive Service.
 - **(c)**
@@ -34,3 +34,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 95–454, title IV, § 405(a)](https://www.govinfo.gov/link/plaw/95/public/454), Oct. 13, 1978, [92 Stat. 1169](https://www.govinfo.gov/link/statute/92/1169); amended [Pub. L. 104–66, title II, § 2181(b)](https://www.govinfo.gov/link/plaw/104/public/66), Dec. 21, 1995, [109 Stat. 732](https://www.govinfo.gov/link/statute/109/732).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1995—Subsec. (d). Pub. L. 104–66 struck out subsec. (d) which related to reports to Congress.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 9 months after Oct. 13, 1978, and congressional review of provisions of sections 401 through 412 of Pub. L. 95–454, see section 415(a)(1), (b), of Pub. L. 95–454, set out as a note under section 3131 of this title.

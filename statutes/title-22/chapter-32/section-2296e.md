@@ -3,19 +3,26 @@ title: "Section 2296e - Administrative authorities"
 usc_title: 22
 usc_section: "2296e"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2296e"
-generated_at: "2026-11-23T21:25:58.461Z"
+generated_at: "2026-11-29T16:07:53.463Z"
 status: "active"
 ---
 
 # § 2296e. Administrative authorities
 
-- **(a)** Assistance under this part may be provided to governments or through nongovernmental organizations.
-- **(b)** Except as otherwise provided, any funds that have been allocated under part IV of subchapter II of this chapter for assistance for the independent states of the former Soviet Union may be used in accordance with the provisions of this part.
-- **(c)** Assistance under this part shall be provided on such terms and conditions as the President may determine.
-- **(d)** The authority in this part to provide assistance for the countries of the South Caucasus and Central Asia is in addition to the authority to provide such assistance under the FREEDOM Support Act ( 22 U.S.C. 5801 et seq.) or any other Act, and the authorities applicable to the provision of assistance under part XI of this subchapter may be used to provide assistance under this part.
+- **(a)** Assistance through governments and nongovernmental organizations Assistance under this part may be provided to governments or through nongovernmental organizations.
+- **(b)** Use of economic support funds Except as otherwise provided, any funds that have been allocated under part IV of subchapter II of this chapter for assistance for the independent states of the former Soviet Union may be used in accordance with the provisions of this part.
+- **(c)** Terms and conditions Assistance under this part shall be provided on such terms and conditions as the President may determine.
+- **(d)** Available authorities The authority in this part to provide assistance for the countries of the South Caucasus and Central Asia is in addition to the authority to provide such assistance under the FREEDOM Support Act (22 U.S.C. 5801 et seq.) or any other Act, and the authorities applicable to the provision of assistance under part XI of this subchapter may be used to provide assistance under this part.
 
 ## Source Credit
 
-*([Pub. L. 87–195](https://www.govinfo.gov/link/plaw/87/public/195), pt. I, § 499E, as added [Pub. L. 106–113, div. B, § 1000(a)(2) [title V, § 596(b)]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1535](https://www.govinfo.gov/link/statute/113/1535), 1501A–125.)*
+*([Pub. L. 87–195](https://www.govinfo.gov/link/plaw/87/public/195), pt. I, § 499E, as added [Pub. L. 106–113, div. B, § 1000(a)(2) \[title V, § 596(b)\]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1535](https://www.govinfo.gov/link/statute/113/1535), 1501A–125.)*
+
+## Notes
+
+Editorial Notes
+References in Text The FREEDOM Support Act, referred to in subsec. (d), is Pub. L. 102–511, Oct. 24, 1992, 106 Stat. 3320, also known as the Freedom for Russia and Emerging Eurasian Democracies and Open Markets Support Act of 1992. For complete classification of this Act to the Code, see Short Title note set out under section 5801 of this title and Tables.
+Executive Documents
+Delegation of Functions For delegation of functions of President under this section, see Ex. Ord. No. 12163, Sept. 29, 1979, 44 F.R. 56673, as amended, set out as a note under section 2381 of this title.

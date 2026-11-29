@@ -3,9 +3,9 @@ title: "Section 5026 - Adjustments to Federal financial assistance"
 usc_title: 42
 usc_section: "5026"
 chapter: 66
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5026"
-generated_at: "2026-11-23T21:26:32.711Z"
+generated_at: "2026-11-29T16:08:23.175Z"
 status: "active"
 ---
 
@@ -19,3 +19,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 93–113, title II, § 226](https://www.govinfo.gov/link/plaw/93/public/113), as added [Pub. L. 101–204, title V, § 506](https://www.govinfo.gov/link/plaw/101/public/204), Dec. 7, 1989, [103 Stat. 1818](https://www.govinfo.gov/link/statute/103/1818); amended [Pub. L. 103–82, title III, § 350](https://www.govinfo.gov/link/plaw/103/public/82), Sept. 21, 1993, [107 Stat. 906](https://www.govinfo.gov/link/statute/107/906); [Pub. L. 104–66, title II, § 2011](https://www.govinfo.gov/link/plaw/104/public/66), Dec. 21, 1995, [109 Stat. 726](https://www.govinfo.gov/link/statute/109/726).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1995—Pub. L. 104–66 in subsec. (a), redesignated par. (1)(A) as (1), redesignated par. (1)(B) as (2) and substituted “paragraph (1)” for “subparagraph (A)” after “referred to in”, redesignated former par. (2) as subsec. (b), and struck out former subsec. (b) which read as follows: “The Director shall submit, once every 2 years, to the Committee on Education and Labor of the House of Representatives and the Committee on Labor and Human Resources of the Senate, a report on the extent to which adjustments are made under subsection (a) of this section.” 1993—Subsec. (b). Pub. L. 103–82 struck out par. (1) designation before “The Director shall”, substituted “, once every 2 years” for “annually”, and struck out par. (2) which read as follows: “With respect to each of parts A, B, and C of this subchapter, the Director shall include in such report— “(A) a summary of the number of, and purposes for which, such adjustments are requested by the recipients of grants and contracts under parts A, B, and C of this subchapter, respectively; “(B) a description of the extent that such requests are accommodated; and “(C) a statement explaining the decisions made by the Director with respect to the requested adjustments.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 1993 Amendment Amendment by Pub. L. 103–82 effective Oct. 1, 1993, see section 392 of Pub. L. 103–82, set out as a note under section 4951 of this title.

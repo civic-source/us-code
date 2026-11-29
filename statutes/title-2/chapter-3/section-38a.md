@@ -3,11 +3,16 @@ title: "Section 38a - Transferred"
 usc_title: 2
 usc_section: "38a"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 38a"
-generated_at: "2026-11-23T21:25:21.111Z"
+generated_at: "2026-11-29T16:07:19.675Z"
 status: "transferred"
 ---
 
 # § 38a. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 38a was editorially reclassified as section 5305 of this title.

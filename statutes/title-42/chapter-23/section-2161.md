@@ -3,9 +3,9 @@ title: "Section 2161 - Policy of Commission"
 usc_title: 42
 usc_section: "2161"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2161"
-generated_at: "2026-11-23T21:26:32.358Z"
+generated_at: "2026-11-29T16:08:22.884Z"
 status: "active"
 ---
 
@@ -13,9 +13,14 @@ status: "active"
 
 It shall be the policy of the Commission to control the dissemination and declassification of Restricted Data in such a manner as to assure the common defense and security. Consistent with such policy, the Commission shall be guided by the following principles:
 
-- **(a)** Until effective and enforceable international safeguards against the use of atomic energy for destructive purposes have been established by an international arrangement, there shall be no exchange of Restricted Data with other nations except as authorized by section 2164 of this title ; and
+- **(a)** Until effective and enforceable international safeguards against the use of atomic energy for destructive purposes have been established by an international arrangement, there shall be no exchange of Restricted Data with other nations except as authorized by section 2164 of this title; and
 - **(b)** The dissemination of scientific and technical information relating to atomic energy should be permitted and encouraged so as to provide that free interchange of ideas and criticism which is essential to scientific and industrial progress and public understanding and to enlarge the fund of technical information.
 
 ## Source Credit
 
 *(Aug. 1, 1946, ch. 724, title I, § 141, as added Aug. 30, 1954, ch. 1073, § 1, [68 Stat. 940](https://www.govinfo.gov/link/statute/68/940); renumbered title I, [Pub. L. 102–486, title IX, § 902(a)(8)](https://www.govinfo.gov/link/plaw/102/public/486), Oct. 24, 1992, [106 Stat. 2944](https://www.govinfo.gov/link/statute/106/2944).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to this section were contained in section 1810(a) of this title, prior to the general amendment and renumbering of act Aug. 1, 1946, by act Aug. 30, 1954.

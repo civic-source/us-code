@@ -3,9 +3,9 @@ title: "Section 2191 - Cruelty to seamen"
 usc_title: 18
 usc_section: "2191"
 chapter: 107
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 2191"
-generated_at: "2026-11-23T21:25:44.116Z"
+generated_at: "2026-11-29T16:07:41.233Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, being the master or officer of a vessel of the United States, on the hi
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 800](https://www.govinfo.gov/link/statute/62/800); [Pub. L. 104–294, title VI, § 601(a)(8)](https://www.govinfo.gov/link/plaw/104/public/294), Oct. 11, 1996, [110 Stat. 3498](https://www.govinfo.gov/link/statute/110/3498).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 482 and section 712 of title 46, U.S.C., 1940 ed., Shipping (Dec. 21, 1898, ch. 28, § 22, 30 Stat. 761; Mar. 4, 1909, ch. 321, § 291, 35 Stat. 1145). Section consolidates section 482 of title 18, U.S.C., 1940 ed., and the following language from section 712 of title 46, U.S.C., 1940 ed., Shipping, prohibiting flogging and corporal punishment: “and any master or other officer thereof who shall violate the aforesaid provisions of this section, or either thereof, shall be deemed guilty of a misdemeanor, punishable by imprisonment for not less than three months nor more than two years.” That language was the basis for the addition of the word “flogs” and the words “any corporal or other” for the word “any.” The punishment imposed by section 482 was adopted as that was the later statute as incorporated in 1909 Criminal Code. Words “shall be deemed guilty of a misdemeanor,” contained in said section 712 of title 46, were omitted in view of definitive section 1 of this title. Minor changes were made in phraseology.
+Editorial Notes
+Amendments 1996—Pub. L. 104–294 substituted “fined under this title” for “fined not more than $1,000”.

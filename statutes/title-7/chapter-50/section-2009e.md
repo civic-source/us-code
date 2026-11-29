@@ -3,17 +3,17 @@ title: "Section 2009e - Transfers of funds"
 usc_title: 7
 usc_section: "2009e"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2009e"
-generated_at: "2026-11-23T21:25:28.233Z"
+generated_at: "2026-11-29T16:07:26.321Z"
 status: "active"
 ---
 
 # § 2009e. Transfers of funds
 
-- **(a)** Subject to subsection (b) of this section, the State Director 1 1 So in original. Probably should not be capitalized. of any State may, during any fiscal year, transfer from each account specified in section 2009d(c) of this title a total of not more than 25 percent of the amount in the account that is allocated for the State for the fiscal year to any other account in which amounts are allocated for the State for the fiscal year.
-- **(b)** Except as provided in subsection (c) of this section, a transfer otherwise authorized by subsection (a) of this section to be made during a fiscal year may not be made to the extent that the sum of the amount to be transferred and all amounts so transferred by State directors under subsection (a) of this section during the fiscal year exceeds 10 percent of the total amount made available to carry out the authorities described in section 2009d(d) of this title for the fiscal year.
-- **(c)** Subsections (a) and (b) shall not apply to a transfer of funds by a State director if the State director certifies to the Secretary that—
+- **(a)** General authority Subject to subsection (b) of this section, the State Director 1 1 So in original. Probably should not be capitalized. of any State may, during any fiscal year, transfer from each account specified in section 2009d(c) of this title a total of not more than 25 percent of the amount in the account that is allocated for the State for the fiscal year to any other account in which amounts are allocated for the State for the fiscal year.
+- **(b)** Limitation Except as provided in subsection (c) of this section, a transfer otherwise authorized by subsection (a) of this section to be made during a fiscal year may not be made to the extent that the sum of the amount to be transferred and all amounts so transferred by State directors under subsection (a) of this section during the fiscal year exceeds 10 percent of the total amount made available to carry out the authorities described in section 2009d(d) of this title for the fiscal year.
+- **(c)** Exceptions Subsections (a) and (b) shall not apply to a transfer of funds by a State director if the State director certifies to the Secretary that—
   - **(1)** there is an approved application for a project in the function category to which the funds are to be transferred but funds are not available for the project in the function category; and
   - **(2)**
     - **(A)** there is no such approved application in the function category from which the funds are to be transferred; or
@@ -22,3 +22,7 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 87–128, title III, § 381F](https://www.govinfo.gov/link/plaw/87/public/128), as added [Pub. L. 104–127, title VII, § 761](https://www.govinfo.gov/link/plaw/104/public/127), Apr. 4, 1996, [110 Stat. 1142](https://www.govinfo.gov/link/statute/110/1142).)*
+
+## Notes
+
+1 So in original. Probably should not be capitalized.

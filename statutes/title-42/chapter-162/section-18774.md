@@ -3,16 +3,16 @@ title: "Section 18774 - Data collection on electric vehicle integration with the
 usc_title: 42
 usc_section: "18774"
 chapter: 162
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 18774"
-generated_at: "2026-11-23T21:26:33.845Z"
+generated_at: "2026-11-29T16:08:24.115Z"
 status: "active"
 ---
 
 # § 18774. Data collection on electric vehicle integration with the electricity grids
 
-- **(a)** Not later than 1 year after November 15, 2021 , the Administrator shall develop and implement measures to expand data collection with respect to electric vehicle integration with the electricity grids.
-- **(b)** The sources of the data collected pursuant to subsection (a) may include—
+- **(a)** In general Not later than 1 year after November 15, 2021, the Administrator shall develop and implement measures to expand data collection with respect to electric vehicle integration with the electricity grids.
+- **(b)** Sources of data The sources of the data collected pursuant to subsection (a) may include—
   - **(1)** host-owned or charging-network-owned electric vehicle charging stations;
   - **(2)** aggregators of charging-network electricity demand;
   - **(3)** electric utilities offering managed-charging programs;
@@ -20,7 +20,7 @@ status: "active"
   - **(5)** balancing authority analyses of—
     - **(A)** transformer loading congestion; and
     - **(B)** distribution-system congestion.
-- **(c)** In carrying out subsection (a), the Administrator may consult and enter into agreements with other institutions having relevant data and data collection capabilities, such as—
+- **(c)** Consultation and coordination In carrying out subsection (a), the Administrator may consult and enter into agreements with other institutions having relevant data and data collection capabilities, such as—
   - **(1)** the Secretary of Transportation;
   - **(2)** the Secretary;
   - **(3)** the Administrator of the Environmental Protection Agency;
@@ -30,3 +30,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 117–58, div. D, title IV, § 40414](https://www.govinfo.gov/link/plaw/117/public/58), Nov. 15, 2021, [135 Stat. 1043](https://www.govinfo.gov/link/statute/135/1043).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Wage Rate Requirements For provisions relating to rates of wages to be paid to laborers and mechanics on projects for construction, alteration, or repair work funded under div. D or an amendment by div. D of Pub. L. 117–58, including authority of Secretary of Labor, see section 18851 of this title.

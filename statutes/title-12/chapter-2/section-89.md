@@ -1,13 +1,19 @@
 ---
-title: "Section 89 - Repealed. Pub. L. 103–325, title VI, § 602(e)(2) –(4), Sept. 23, 1994 , 108 Stat. 2291"
+title: "Section 89 - Repealed. Pub. L. 103–325, title VI, § 602(e)(2)–(4), Sept. 23, 1994, 108 Stat. 2291"
 usc_title: 12
 usc_section: "89"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 89"
-generated_at: "2026-11-23T21:25:36.769Z"
+generated_at: "2026-11-29T16:07:35.405Z"
 status: "repealed"
 ---
 
-# §§ 87 to 89. Repealed. Pub. L. 103–325, title VI, § 602(e)(2) –(4), Sept. 23, 1994 , 108 Stat. 2291
+# §§ 87 to 89. Repealed. Pub. L. 103–325, title VI, § 602(e)(2)–(4), Sept. 23, 1994, 108 Stat. 2291
 
+
+## Notes
+
+Section 87, R.S. § 5203, related to restriction on use by bank of its circulating notes.
+Section 88, R.S. § 5206, related to restriction on use by bank of notes of other banks.
+Section 89, R.S. § 5196, related to duty of bank to receive circulating notes of other banks in payment of debts.

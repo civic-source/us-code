@@ -3,9 +3,9 @@ title: "Section 140 - Diversion of appropriations for employees and supplies"
 usc_title: 25
 usc_section: "140"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 140"
-generated_at: "2026-11-23T21:25:54.538Z"
+generated_at: "2026-11-29T16:07:50.091Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The several appropriations made for millers, blacksmiths, engineers, carpenters,
 ## Source Credit
 
 *(Mar. 1, 1907, ch. 2285, [34 Stat. 1016](https://www.govinfo.gov/link/statute/34/1016).)*
+
+## Notes
+
+Executive Documents
+Delegation of Functions For delegation to Secretary of the Interior of authority vested in President by this section, see Ex. Ord. No. 10250, June 5, 1951, 16 F.R. 5385, set out as a note under section 301 of Title 3, The President.

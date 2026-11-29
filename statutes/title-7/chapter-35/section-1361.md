@@ -3,9 +3,9 @@ title: "Section 1361 - Application of subpart"
 usc_title: 7
 usc_section: "1361"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1361"
-generated_at: "2026-11-23T21:25:28.051Z"
+generated_at: "2026-11-29T16:07:26.137Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ This subpart shall apply to the publication and review of farm marketing quotas 
 ## Source Credit
 
 *(Feb. 16, 1938, ch. 30, title III, § 361, [52 Stat. 62](https://www.govinfo.gov/link/statute/52/62); Apr. 3, 1941, ch. 39, § 4, [55 Stat. 92](https://www.govinfo.gov/link/statute/55/92); [Pub. L. 107–171, title I, § 1309(h)(1)](https://www.govinfo.gov/link/plaw/107/public/171), May 13, 2002, [116 Stat. 181](https://www.govinfo.gov/link/statute/116/181); [Pub. L. 108–357, title VI, § 611(h)](https://www.govinfo.gov/link/plaw/108/public/357), Oct. 22, 2004, [118 Stat. 1522](https://www.govinfo.gov/link/statute/118/1522).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2004—Pub. L. 108–357 struck out “tobacco,” after “established for”. 2002—Pub. L. 107–171 struck out “peanuts,” after “cotton,”. 1941—Act Apr. 3, 1941, inserted “peanuts,” after “cotton,”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2004 Amendment Amendment by Pub. L. 108–357 applicable to the 2005 and subsequent crops of tobacco, see section 643 of Pub. L. 108–357, set out as an Effective Date note under section 518 of this title.
+Savings Provision Amendment by sections 611 to 614 of Pub. L. 108–357 not to affect the liability of any person under any provision of law so amended with respect to the 2004 or an earlier crop of tobacco, see section 614 of Pub. L. 108–357, set out as a note under section 515 of this title.

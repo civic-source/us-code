@@ -3,9 +3,9 @@ title: "Section 1066 - Findings"
 usc_title: 20
 usc_section: "1066"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1066"
-generated_at: "2026-11-23T21:25:47.042Z"
+generated_at: "2026-11-29T16:07:44.265Z"
 status: "active"
 ---
 
@@ -13,13 +13,21 @@ status: "active"
 
 The Congress finds that—
 
-  - **(1)** a significant part of the Federal mission in education has been to attain equal opportunity in higher education for low-income, educationally disadvantaged Americans and African Americans;
-  - **(2)** the Nation’s historically Black colleges and universities have played a prominent role in American history and have an unparalleled record of fostering the development of African American youth by recognizing their potential, enhancing their academic and technical skills, and honing their social and political skills through higher education;
-  - **(3)** the academic and residential facilities on the campuses of all historically Black colleges and universities have suffered from neglect, deferred maintenance and are in need of capital improvements in order to provide appropriate settings for learning and social development through higher education;
-  - **(4)** due to their small enrollments, limited endowments and other financial factors normally considered by lenders in construction financing, historically Black colleges and universities often lack access to the sources of funding necessary to undertake the necessary capital improvements through borrowing and bond financing;
-  - **(5)** despite their track record of long-standing and remarkable institutional longevity and viability, historically Black colleges and universities often lack the financial resources necessary to gain access to traditional sources of capital financing such as bank loans and bond financing; and
-  - **(6)** Federal assistance to facilitate low-cost capital basis for historically Black colleges and universities will enable such colleges and universities to continue and expand their educational mission and enhance their significant role in American higher education.
+- **(1)** a significant part of the Federal mission in education has been to attain equal opportunity in higher education for low-income, educationally disadvantaged Americans and African Americans;
+- **(2)** the Nation’s historically Black colleges and universities have played a prominent role in American history and have an unparalleled record of fostering the development of African American youth by recognizing their potential, enhancing their academic and technical skills, and honing their social and political skills through higher education;
+- **(3)** the academic and residential facilities on the campuses of all historically Black colleges and universities have suffered from neglect, deferred maintenance and are in need of capital improvements in order to provide appropriate settings for learning and social development through higher education;
+- **(4)** due to their small enrollments, limited endowments and other financial factors normally considered by lenders in construction financing, historically Black colleges and universities often lack access to the sources of funding necessary to undertake the necessary capital improvements through borrowing and bond financing;
+- **(5)** despite their track record of long-standing and remarkable institutional longevity and viability, historically Black colleges and universities often lack the financial resources necessary to gain access to traditional sources of capital financing such as bank loans and bond financing; and
+- **(6)** Federal assistance to facilitate low-cost capital basis for historically Black colleges and universities will enable such colleges and universities to continue and expand their educational mission and enhance their significant role in American higher education.
 
 ## Source Credit
 
 *([Pub. L. 89–329, title III, § 341](https://www.govinfo.gov/link/plaw/89/public/329), formerly title VII, § 721, as added [Pub. L. 102–325, title VII, § 704](https://www.govinfo.gov/link/plaw/102/public/325), July 23, 1992, [106 Stat. 741](https://www.govinfo.gov/link/statute/106/741); renumbered title III, § 341, [Pub. L. 105–244, title III, § 301(a)(3)](https://www.govinfo.gov/link/plaw/105/public/244), (4), Oct. 7, 1998, [112 Stat. 1636](https://www.govinfo.gov/link/statute/112/1636).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 1132c of this title prior to renumbering by Pub. L. 105–244.
+Prior Provisions A prior section 1066, Pub. L. 89–329, title III, § 351, as added Pub. L. 99–498, title III, § 301(a), Oct. 17, 1986, 100 Stat. 1302, and amended, which related to applications for assistance under this subchapter, was renumbered section 391 of Pub. L. 89–329 by Pub. L. 105–244, title III, § 301(a)(2), Oct. 7, 1998, 112 Stat. 1636, and transferred to section 1068 of this title. Another prior section 1066, Pub. L. 89–329, title III, § 341, as added Pub. L. 96–374, title III, § 301, Oct. 3, 1980, 94 Stat. 1396, related to applications for assistance, prior to the general amendment of this subchapter by Pub. L. 99–498. Another prior section 1066, Pub. L. 89–329, title IV, § 406, Nov. 8, 1965, 79 Stat. 1234; Pub. L. 90–575, title I, § 101(b)(2), Oct. 16, 1968, 82 Stat. 1017, related to allocation of allotted funds to institutions, filing dates for application, criteria for making allocations, additional allocations and payments, prior to the general amendment of part A of subchapter IV of this chapter by Pub. L. 92–318, title I, § 131(b)(1), June 23, 1972, 86 Stat. 247.
+Statutory Notes and Related Subsidiaries
+Effective Date Part effective Oct. 1, 1992, see section 2 of Pub. L. 102–325, set out as an Effective Date of 1992 Amendment note under section 1001 of this title.

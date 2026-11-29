@@ -3,9 +3,9 @@ title: "Section 4143 - Research and development laboratories: contracts for serv
 usc_title: 10
 usc_section: "4143"
 chapter: 305
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 4143"
-generated_at: "2026-11-23T21:25:32.759Z"
+generated_at: "2026-11-29T16:07:31.384Z"
 status: "active"
 ---
 
@@ -18,3 +18,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 97–86, title VI, § 603(a)](https://www.govinfo.gov/link/plaw/97/public/86), Dec. 1, 1981, [95 Stat. 1110](https://www.govinfo.gov/link/statute/95/1110), § 2360; renumbered § 4143, [Pub. L. 116–283, div. A, title XVIII, § 1844(b)](https://www.govinfo.gov/link/plaw/116/public/283), as added [Pub. L. 117–81, div. A, title XVII, § 1701(u)(5)(B)](https://www.govinfo.gov/link/plaw/117/public/81), Dec. 27, 2021, [135 Stat. 2154](https://www.govinfo.gov/link/statute/135/2154); [Pub. L. 116–283, div. A, title XVIII, § 1843(b)(2)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 4245](https://www.govinfo.gov/link/statute/134/4245); [Pub. L. 117–81, div. A, title XVII, § 1701(u)(4)(A)](https://www.govinfo.gov/link/plaw/117/public/81), Dec. 27, 2021, [135 Stat. 2153](https://www.govinfo.gov/link/statute/135/2153).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Pub. L. 116–283, § 1844(b), as added by Pub. L. 117–81, § 1701(u)(5)(B), renumbered section 2360 of this title as this section. Pub. L. 116–283, § 1843(b)(2), which directed the renumbering of section 2360 of this title as section 4112 instead of this section, was repealed by Pub. L. 117–81, § 1701(u)(4)(A), effective as if included therein, so that such renumbering was no longer directed.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2021 Amendment Amendment by Pub. L. 117–81 applicable as if included in the enactment of title XVIII of Pub. L. 116–283 as enacted, see section 1701(a)(2) of Pub. L. 117–81, set out in a note preceding section 3001 of this title and note below. Amendment by Pub. L. 116–283 effective Jan. 1, 2022, with additional provisions for delayed implementation and applicability of existing law, see section 1801(d) of Pub. L. 116–283, set out as a note preceding section 3001 of this title.

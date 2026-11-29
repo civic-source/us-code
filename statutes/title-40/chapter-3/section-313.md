@@ -3,41 +3,29 @@ title: "Section 313 - Tests of materials"
 usc_title: 40
 usc_section: "313"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 313"
-generated_at: "2026-11-23T21:26:14.780Z"
+generated_at: "2026-11-29T16:08:08.521Z"
 status: "active"
 ---
 
 # § 313. Tests of materials
 
-- **(a)** This section applies to any article or commodity tendered by a producer or vendor for sale or lease to the General Services Administration or to any procurement authority acting under the direction and control of the Administrator of General Services pursuant to this subtitle.
-- **(b)** The Administrator, in the Administrator’s discretion and with the consent of the producer or vendor, may have tests conducted, in a manner the Administrator specifies, to—
+- **(a)** Scope.— This section applies to any article or commodity tendered by a producer or vendor for sale or lease to the General Services Administration or to any procurement authority acting under the direction and control of the Administrator of General Services pursuant to this subtitle.
+- **(b)** Authority To Conduct Tests.— The Administrator, in the Administrator’s discretion and with the consent of the producer or vendor, may have tests conducted, in a manner the Administrator specifies, to—
   - **(1)** determine whether an article or commodity conforms to prescribed specifications and standards; or
   - **(2)** aid in the development of specifications and standards.
-- **(c)**
-  - **(1)** The Administrator shall charge the producer or vendor a fee for the tests.
-  - **(2)** If the Administrator determines that conducting the tests predominantly serves the interest of the producer or vendor, the Administrator shall fix the fee in an amount that will recover the costs of conducting the tests, including all components of the costs, determined in accordance with accepted accounting principles.
-  - **(3)** If the Administrator determines that conducting the tests does not predominantly serve the interest of the producer or vendor, the Administrator shall fix the fee in an amount the Administrator determines is reasonable for furnishing the testing service.
+- **(c)** Fees.—
+  - **(1)** In general.— The Administrator shall charge the producer or vendor a fee for the tests.
+  - **(2)** Amount of fee if tests predominantly serve interest of producer or vendor.— If the Administrator determines that conducting the tests predominantly serves the interest of the producer or vendor, the Administrator shall fix the fee in an amount that will recover the costs of conducting the tests, including all components of the costs, determined in accordance with accepted accounting principles.
+  - **(3)** Amount of fee if tests do not predominantly serve interest of producer or vendor.— If the Administrator determines that conducting the tests does not predominantly serve the interest of the producer or vendor, the Administrator shall fix the fee in an amount the Administrator determines is reasonable for furnishing the testing service.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 313(a) | 40:756(g) (1st sentence words before 1st comma). | June 30, 1949, ch. 288 , title I, § 109(g) (1st–3d sentences), as added Sept. 5, 1950, ch. 849, § 3(b) , 64 Stat. 579 ; Pub. L. 86–591 , July 5, 1960 , 74 Stat. 330 . |
+| 313(a) | 40:756(g) (1st sentence words before 1st comma). | June 30, 1949, ch. 288, title I, § 109(g) (1st–3d sentences), as added Sept. 5, 1950, ch. 849, § 3(b), 64 Stat. 579; Pub. L. 86–591, July 5, 1960, 74 Stat. 330. |
 | 313(b) | 40:756(g) (1st sentence words after 1st comma). |  |
 | 313(c) | 40:756(g) (2d, 3d sentences). |  |
 
-
-Scope
-
-Authority To Conduct Tests
-
-Fees.—
-
-In general
-
-Amount of fee if tests predominantly serve interest of producer or vendor
-
-Amount of fee if tests do not predominantly serve interest of producer or vendor
 
 Historical and Revision Notes
 
@@ -62,3 +50,7 @@ July 5, 1960
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1073](https://www.govinfo.gov/link/statute/116/1073).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 313(a) 40:756(g) (1st sentence words before 1st comma). June 30, 1949, ch. 288, title I, § 109(g) (1st–3d sentences), as added Sept. 5, 1950, ch. 849, § 3(b), 64 Stat. 579; Pub. L. 86–591, July 5, 1960, 74 Stat. 330. 313(b) 40:756(g) (1st sentence words after 1st comma). 313(c) 40:756(g) (2d, 3d sentences). In subsection (b), the word “contemplated” is omitted as unnecessary.

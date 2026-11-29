@@ -3,9 +3,9 @@ title: "Section 211 - Investigations to detect and prevent frauds and abuses"
 usc_title: 50
 usc_section: "211"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 211"
-generated_at: "2026-11-23T21:26:38.901Z"
+generated_at: "2026-11-29T16:08:28.733Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ It shall be the duty of the Secretary of the Treasury, from time to time, to ins
 ## Source Credit
 
 *(R.S. § 5307.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 5307 derived from act July 2, 1864, ch. 225, § 10, 13 Stat. 377.

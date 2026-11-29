@@ -3,9 +3,9 @@ title: "Section 2709 - Procurement and sale of stores to members and civilian em
 usc_title: 14
 usc_section: "2709"
 chapter: 27
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 2709"
-generated_at: "2026-11-23T21:25:35.439Z"
+generated_at: "2026-11-29T16:07:33.940Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Such stores as the Secretary may designate may be procured and sold to members o
 ## Source Credit
 
 *(Aug. 4, 1949, ch. 393, [63 Stat. 534](https://www.govinfo.gov/link/statute/63/534), § 487; [Pub. L. 98–557, § 15(a)(2)](https://www.govinfo.gov/link/plaw/98/public/557), (3)(D), (4)(D)(i), Oct. 30, 1984, [98 Stat. 2865](https://www.govinfo.gov/link/statute/98/2865), 2866; renumbered § 2709, [Pub. L. 115–282, title I, § 116(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4226](https://www.govinfo.gov/link/statute/132/4226); [Pub. L. 116–283, div. G, title LVXXXV](https://www.govinfo.gov/link/plaw/116/public/283) [LXXXV], § 8505(a)(22), Jan. 1, 2021, [134 Stat. 4749](https://www.govinfo.gov/link/statute/134/4749).)*
+
+## Notes
+
+Historical and Revision Notes Derived from title 34, U.S.C., 1946 ed., § 533 (Mar. 3, 1909, ch. 255, 35 Stat. 768; Apr. 14, 1937, ch. 78, 50 Stat. 63; June 10, 1939, ch. 196, 53 Stat. 814; Jan. 23, 1942, ch. 15, 56 Stat. 13; Apr. 9, 1943, ch. 39, 57 Stat. 60). Said section granted authority for the Secretary of the Navy to sell designated stores to officers and enlisted men. It is deemed desirable to grant similar authority to the Secretary having control of the Coast Guard. Said section would in no way be affected. 81st Congress, House Report No. 557.
+Editorial Notes
+Amendments 2021—Pub. L. 116–283 substituted “individuals” for “persons”. 2018—Pub. L. 115–282 renumbered section 487 of this title as this section. 1984—Pub. L. 98–557 in section catchline substituted “members” for “officers, enlisted men,” and in text substituted “surviving spouses” for “widows” and “members” for “officers and enlisted men” in two places.

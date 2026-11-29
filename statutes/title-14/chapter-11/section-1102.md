@@ -3,20 +3,20 @@ title: "Section 1102 - Improvements in Coast Guard acquisition management"
 usc_title: 14
 usc_section: "1102"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 1102"
-generated_at: "2026-11-23T21:25:35.394Z"
+generated_at: "2026-11-29T16:07:33.900Z"
 status: "active"
 ---
 
 # § 1102. Improvements in Coast Guard acquisition management
 
-- **(a)**
-  - **(1)** An individual may not be assigned as the project or program manager for a Level 1 acquisition unless the individual holds a Level III acquisition certification as a program manager.
-  - **(2)** An individual may not be assigned as the project or program manager for a Level 2 acquisition unless the individual holds a Level II acquisition certification as a program manager.
-- **(b)**
-  - **(1)** The Commandant shall designate a sufficient number of positions to be in the Coast Guard’s acquisition workforce to perform acquisition-related functions at Coast Guard headquarters and field activities.
-  - **(2)** In designating positions under subsection (a), the Commandant shall include, at a minimum, positions encompassing the following competencies and functions:
+- **(a)** Project or Program Managers.—
+  - **(1)** Level 1 projects.— An individual may not be assigned as the project or program manager for a Level 1 acquisition unless the individual holds a Level III acquisition certification as a program manager.
+  - **(2)** Level 2 projects.— An individual may not be assigned as the project or program manager for a Level 2 acquisition unless the individual holds a Level II acquisition certification as a program manager.
+- **(b)** Acquisition Workforce.—
+  - **(1)** In general.— The Commandant shall designate a sufficient number of positions to be in the Coast Guard’s acquisition workforce to perform acquisition-related functions at Coast Guard headquarters and field activities.
+  - **(2)** Required positions.— In designating positions under subsection (a), the Commandant shall include, at a minimum, positions encompassing the following competencies and functions:
     - **(A)** Program management.
     - **(B)** Systems planning, research, development, engineering, and testing.
     - **(C)** Procurement, including contracting.
@@ -28,50 +28,29 @@ status: "active"
     - **(I)** Acquisition education, training, and career development.
     - **(J)** Construction and facilities engineering.
     - **(K)** Testing and evaluation.
-  - **(3)** The Commandant shall also designate as positions in the acquisition workforce under paragraph (1) those acquisition-related positions located at Coast Guard headquarters units.
-  - **(4)** The Commandant shall ensure that each individual assigned to a position in the acquisition workforce has the appropriate expertise to carry out the responsibilities of that position.
-- **(c)**
-  - **(1)** The Commandant shall establish a management information system capability to improve acquisition workforce management and reporting.
-  - **(2)** Information maintained with such capability shall include the following standardized information on individuals assigned to positions in the workforce:
+  - **(3)** Acquisition management headquarter activities.— The Commandant shall also designate as positions in the acquisition workforce under paragraph (1) those acquisition-related positions located at Coast Guard headquarters units.
+  - **(4)** Appropriate expertise required.— The Commandant shall ensure that each individual assigned to a position in the acquisition workforce has the appropriate expertise to carry out the responsibilities of that position.
+- **(c)** Management Information System.—
+  - **(1)** In general.— The Commandant shall establish a management information system capability to improve acquisition workforce management and reporting.
+  - **(2)** Information maintained.— Information maintained with such capability shall include the following standardized information on individuals assigned to positions in the workforce:
     - **(A)** Qualifications, assignment history, and tenure of those individuals assigned to positions in the acquisition workforce or holding acquisition-related certifications.
     - **(B)** Promotion rates for officers and members of the Coast Guard in the acquisition workforce.
-- **(d)** The Commandant shall ensure that no requirement or preference for officers or members of the Coast Guard is used in the consideration of individuals for positions in the acquisition workforce.
-- **(e)**
-  - **(1)** To establish acquisition management as a core competency of the Coast Guard, the Commandant shall—
+- **(d)** Appointments to Acquisition Positions.— The Commandant shall ensure that no requirement or preference for officers or members of the Coast Guard is used in the consideration of individuals for positions in the acquisition workforce.
+- **(e)** Career Paths.—
+  - **(1)** Identification of career paths.— To establish acquisition management as a core competency of the Coast Guard, the Commandant shall—
     - **(A)** ensure that career paths for officers, members, and employees of the Coast Guard who wish to pursue careers in acquisition are identified in terms of the education, training, experience, and assignments necessary for career progression of those officers, members, and employees to the most senior positions in the acquisition workforce; and
     - **(B)** publish information on such career paths.
-  - **(2)** The Commandant shall ensure that promotion parity is established for officers and members of the Coast Guard who have been assigned to the acquisition workforce relative to officers and members who have not been assigned to the acquisition workforce.
-
-Project or Program Managers.—
-
-Level 1 projects
-
-Level 2 projects
-
-Acquisition Workforce.—
-
-In general
-
-Required positions
-
-Acquisition management headquarter activities
-
-Appropriate expertise required
-
-Management Information System.—
-
-In general
-
-Information maintained
-
-Appointments to Acquisition Positions
-
-Career Paths.—
-
-Identification of career paths
-
-Promotion parity
+  - **(2)** Promotion parity.— The Commandant shall ensure that promotion parity is established for officers and members of the Coast Guard who have been assigned to the acquisition workforce relative to officers and members who have not been assigned to the acquisition workforce.
 
 ## Source Credit
 
 *(Added [Pub. L. 111–281, title IV, § 402(a)](https://www.govinfo.gov/link/plaw/111/public/281), Oct. 15, 2010, [124 Stat. 2931](https://www.govinfo.gov/link/statute/124/2931), § 562; amended [Pub. L. 111–330, § 1(4)](https://www.govinfo.gov/link/plaw/111/public/330), Dec. 22, 2010, [124 Stat. 3569](https://www.govinfo.gov/link/statute/124/3569); [Pub. L. 112–213, title II, § 210(c)(2)(A)](https://www.govinfo.gov/link/plaw/112/public/213), Dec. 20, 2012, [126 Stat. 1551](https://www.govinfo.gov/link/statute/126/1551); [Pub. L. 114–328, div. A, title VIII, § 899(b)(1)(B)](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2333](https://www.govinfo.gov/link/statute/130/2333); renumbered § 1102, [Pub. L. 115–282, title I, § 108(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4208](https://www.govinfo.gov/link/statute/132/4208); [Pub. L. 116–283, div. G, title LVXXXV](https://www.govinfo.gov/link/plaw/116/public/283) [LXXXV], § 8505(a)(10), Jan. 1, 2021, [134 Stat. 4748](https://www.govinfo.gov/link/statute/134/4748).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of enactment of the Coast Guard Authorization Act of 2010 and the date of enactment of this section, referred to in subsec. (b)(1), (2)(A), is the date of enactment of Pub. L. 111–281, which was approved Oct. 15, 2010.
+Amendments 2021—Subsec. (d). Pub. L. 116–283 substituted “individuals” for “persons”. 2018—Pub. L. 115–282 renumbered section 562 of this title as this section. 2016—Subsecs. (b) to (g). Pub. L. 114–328 redesignated subsecs. (c), (d), (f), and (g) as (b), (c), (d), and (e), respectively, and struck out former subsec. (b) which related to guidance on tenure and accountability of program and project managers. 2012—Subsec. (e). Pub. L. 112–213 struck out subsec. (e) which related to annual report on adequacy of acquisition workforce. 2010—Pub. L. 111–330 amended Pub. L. 111–281, § 402(a), which enacted this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2010 Amendment Pub. L. 111–330, § 1, Dec. 22, 2010, 124 Stat. 3569, provided that the amendment made by section 1(4) is effective with the enactment of Pub. L. 111–281.
+Acquisition Workforce Expedited Hiring Authority Pub. L. 111–281, title IV, § 404, Oct. 15, 2010, 124 Stat. 2950, as amended by Pub. L. 112–213, title II, § 218, Dec. 20, 2012, 126 Stat. 1558; Pub. L. 115–282, title VIII, § 804, Dec. 4, 2018, 132 Stat. 4300, which authorized the Commandant of the Coast Guard to recruit and appoint persons directly to certain acqusition positions in the Coast Guard, was repealed by Pub. L. 116–283, div. G, title LVXXXII [LXXXII], § 8219(c), Jan. 1, 2021, 134 Stat. 4656.

@@ -3,16 +3,16 @@ title: "Section 250 - Penalties for civil rights offenses involving sexual misco
 usc_title: 18
 usc_section: "250"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 250"
-generated_at: "2026-11-23T21:25:43.958Z"
+generated_at: "2026-11-29T16:07:41.082Z"
 status: "active"
 ---
 
 # § 250. Penalties for civil rights offenses involving sexual misconduct
 
-- **(a)** It shall be unlawful for any person to, in the course of committing an offense under this chapter or under section 901 of the Fair Housing Act ( 42 U.S.C. 3631 ), engage in, or cause another to engage in, sexual misconduct.
-- **(b)** Any person who violates subsection (a) shall be—
+- **(a)** Offense.— It shall be unlawful for any person to, in the course of committing an offense under this chapter or under section 901 of the Fair Housing Act (42 U.S.C. 3631), engage in, or cause another to engage in, sexual misconduct.
+- **(b)** Penalties.— Any person who violates subsection (a) shall be—
   - **(1)** in the case of an offense involving aggravated sexual abuse, as defined in section 2241, or if the offense involved sexual abuse, as defined in section 2242, or if the offense involved an attempt to commit such aggravated sexual abuse or sexual abuse, fined under this title and imprisoned for any term of years or for life;
   - **(2)** in the case of an offense involving abusive sexual contact of a child who has not attained the age of 16, of the type prohibited by section 2244(a)(5), fined under this title and imprisoned for any term of years or for life;
   - **(3)** in the case of an offense involving a sexual act, as defined in section 2246, with another person without the other person’s permission, and it does not amount to sexual abuse or aggravated sexual abuse, be fined under this title and imprisoned for not more than 40 years;
@@ -26,10 +26,11 @@ status: "active"
     - **(A)** fined under this title and imprisoned for not more than 2 years; and
     - **(B)** if the offense involves a child under the age of 12, imprisoned for not more than 10 years.
 
-Offense
-
-Penalties
-
 ## Source Credit
 
 *(Added [Pub. L. 117–103, div. W, title XII, § 1202(a)(1)](https://www.govinfo.gov/link/plaw/117/public/103), Mar. 15, 2022, [136 Stat. 923](https://www.govinfo.gov/link/statute/136/923).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section not effective until Oct. 1 of the first fiscal year beginning after Mar. 15, 2022, see section 4(a) of div. W of Pub. L. 117–103, set out as a note under section 6851 of Title 15, Commerce and Trade.

@@ -3,9 +3,9 @@ title: "Section 9810 - Distinguished scholar appointment authority"
 usc_title: 5
 usc_section: "9810"
 chapter: 98
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 9810"
-generated_at: "2026-11-23T21:25:23.464Z"
+generated_at: "2026-11-29T16:07:21.634Z"
 status: "active"
 ---
 
@@ -35,3 +35,9 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 108–201, § 3(a)](https://www.govinfo.gov/link/plaw/108/public/201), Feb. 24, 2004, [118 Stat. 470](https://www.govinfo.gov/link/statute/118/470); amended [Pub. L. 118–188, § 2(a)(2)(A)(ii)](https://www.govinfo.gov/link/plaw/118/public/188), Dec. 23, 2024, [138 Stat. 2645](https://www.govinfo.gov/link/statute/138/2645).)*
+
+## Notes
+
+Editorial Notes
+References in Text The General Schedule, referred to in subsec. (b), is set out under section 5332 of this title.
+Amendments 2024—Subsec. (b). Pub. L. 118–188 substituted “3304(h)” for “3304(b)” in introductory provisions.

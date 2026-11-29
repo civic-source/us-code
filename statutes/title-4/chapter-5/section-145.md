@@ -3,9 +3,9 @@ title: "Section 145 - Printing and distribution"
 usc_title: 4
 usc_section: "145"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "4 U.S.C. § 145"
-generated_at: "2026-11-23T21:25:19.978Z"
+generated_at: "2026-11-29T16:07:18.947Z"
 status: "active"
 ---
 
@@ -20,3 +20,12 @@ status: "active"
 ## Source Credit
 
 *(Added Oct. 31, 1951, ch. 655, § 12, [65 Stat. 714](https://www.govinfo.gov/link/statute/65/714); amended [Pub. L. 98–497, title I, § 107(f)](https://www.govinfo.gov/link/plaw/98/public/497), Oct. 19, 1984, [98 Stat. 2292](https://www.govinfo.gov/link/statute/98/2292); [Pub. L. 113–235, div. H, title I, § 1301(b)](https://www.govinfo.gov/link/plaw/113/public/235), (d), Dec. 16, 2014, [128 Stat. 2537](https://www.govinfo.gov/link/statute/128/2537).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1984—Subsec. (a)(1). Pub. L. 98–497 substituted “Archivist” for “Administrator”. Subsec. (a)(2). Pub. L. 98–497 substituted “National Archives and Records Administration” for “General Services Administration”. Subsec. (b). Pub. L. 98–497 substituted “Archivist” for “Administrator” in two places.
+Statutory Notes and Related Subsidiaries
+Change of Name “Director of the Government Publishing Office” substituted for “Public Printer” in subsec. (a) on authority of section 1301(d) of Pub. L. 113–235, set out as a note under section 301 of Title 44, Public Printing and Documents. “Government Publishing Office” substituted for “Government Printing Office” in subsec. (a)(1) on authority of section 1301(b) of Pub. L. 113–235, set out as a note preceding section 301 of Title 44, Public Printing and Documents.
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–497 effective Apr. 1, 1985, see section 301 of Pub. L. 98–497, set out as a note under section 2102 of Title 44, Public Printing and Documents.
+Similar Provisions; Repeal; Saving Clause; Delegation of Functions; Transfer of Property and Personnel See note preceding section 141 of this title.

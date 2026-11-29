@@ -3,9 +3,9 @@ title: "Section 22 - Lands open to purchase by citizens"
 usc_title: 30
 usc_section: "22"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 22"
-generated_at: "2026-11-23T21:26:00.360Z"
+generated_at: "2026-11-29T16:07:55.762Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Except as otherwise provided, all valuable mineral deposits in lands belonging t
 ## Source Credit
 
 *(R.S. § 2319.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 2319 derived from act May 10, 1872, ch. 152, § 1, 17 Stat. 91. Words “Except as otherwise provided,” were editorially supplied on authority of act Feb. 25, 1920, ch. 85, 41 Stat. 437, popularly known as the Mineral Lands Leasing Act, which is classified to chapter 3A (§ 181 et seq.) of this title.
+Statutory Notes and Related Subsidiaries
+Short Title Sections 22 to 24, 26 to 28, 29, 30, 33 to 35, 37, 39 to 43, and 47 of this title are based on sections of the Revised Statutes which are derived from act May 10, 1872, ch. 152, 17 Stat. 91, popularly known as the “General Mining Act of 1872” and as the “Mining Law of 1872”.

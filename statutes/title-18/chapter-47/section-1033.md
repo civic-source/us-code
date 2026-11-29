@@ -3,9 +3,9 @@ title: "Section 1033 - Crimes by or affecting persons engaged in the business of
 usc_title: 18
 usc_section: "1033"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1033"
-generated_at: "2026-11-23T21:25:44.038Z"
+generated_at: "2026-11-29T16:07:41.165Z"
 status: "active"
 ---
 
@@ -15,11 +15,17 @@ status: "active"
   - **(1)** Whoever is engaged in the business of insurance whose activities affect interstate commerce and knowingly, with the intent to deceive, makes any false material statement or report or willfully and materially overvalues any land, property or security—
     - **(A)** in connection with any financial reports or documents presented to any insurance regulatory official or agency or an agent or examiner appointed by such official or agency to examine the affairs of such person, and
     - **(B)** for the purpose of influencing the actions of such official or agency or such an appointed agent or examiner,
+
+    shall be punished as provided in paragraph (2).
+
   - **(2)** The punishment for an offense under paragraph (1) is a fine as established under this title or imprisonment for not more than 10 years, or both, except that the term of imprisonment shall be not more than 15 years if the statement or report or overvaluing of land, property, or security jeopardized the safety and soundness of an insurer and was a significant cause of such insurer being placed in conservation, rehabilitation, or liquidation by an appropriate court.
 - **(b)**
   - **(1)** Whoever—
     - **(A)** acting as, or being an officer, director, agent, or employee of, any person engaged in the business of insurance whose activities affect interstate commerce, or
     - **(B)** is engaged in the business of insurance whose activities affect interstate commerce or is involved (other than as an insured or beneficiary under a policy of insurance) in a transaction relating to the conduct of affairs of such a business,
+
+    willfully embezzles, abstracts, purloins, or misappropriates any of the moneys, funds, premiums, credits, or other property of such person so engaged shall be punished as provided in paragraph (2).
+
   - **(2)** The punishment for an offense under paragraph (1) is a fine as provided under this title or imprisonment for not more than 10 years, or both, except that if such embezzlement, abstraction, purloining, or misappropriation described in paragraph (1) jeopardized the safety and soundness of an insurer and was a significant cause of such insurer being placed in conservation, rehabilitation, or liquidation by an appropriate court, such imprisonment shall be not more than 15 years. If the amount or value so embezzled, abstracted, purloined, or misappropriated does not exceed $5,000, whoever violates paragraph (1) shall be fined as provided in this title or imprisoned not more than one year, or both.
 - **(c)**
   - **(1)** Whoever is engaged in the business of insurance and whose activities affect interstate commerce or is involved (other than as an insured or beneficiary under a policy of insurance) in a transaction relating to the conduct of affairs of such a business, knowingly makes any false entry of material fact in any book, report, or statement of such person engaged in the business of insurance with intent to deceive any person, including any officer, employee, or agent of such person engaged in the business of insurance, any insurance regulatory official or agency, or any agent or examiner appointed by such official or agency to examine the affairs of such person, about the financial condition or solvency of such business shall be punished as provided in paragraph (2).
@@ -34,6 +40,9 @@ status: "active"
   - **(1)** the term “business of insurance” means—
     - **(A)** the writing of insurance, or
     - **(B)** the reinsuring of risks,
+
+    by an insurer, including all acts necessary or incidental to such writing or reinsuring and the activities of persons who act as, or are, officers, directors, agents, or employees of insurers or who are other persons authorized to act on behalf of such persons;
+
   - **(2)** the term “insurer” means any entity the business activity of which is the writing of insurance or the reinsuring of risks, and includes any person who acts as, or is, an officer, director, agent, or employee of that business;
   - **(3)** the term “interstate commerce” means—
     - **(A)** commerce within the District of Columbia, or any territory or possession of the United States;
@@ -45,3 +54,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 103–322, title XXXII, § 320603(a)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2115](https://www.govinfo.gov/link/statute/108/2115).)*
+
+## Notes
+
+Executive Documents
+Termination of Trust Territory of the Pacific Islands For termination of Trust Territory of the Pacific Islands, see note set out preceding section 1681 of Title 48, Territories and Insular Possessions.

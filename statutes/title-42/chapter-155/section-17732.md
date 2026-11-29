@@ -3,11 +3,16 @@ title: "Section 17732 - Repealed or Omitted"
 usc_title: 42
 usc_section: "17732"
 chapter: 155
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 17732"
-generated_at: "2026-11-23T21:26:33.796Z"
+generated_at: "2026-11-29T16:08:24.067Z"
 status: "repealed"
 ---
 
 # § 17732. Repealed or Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section 17732, Pub. L. 110–422, title IV, § 404, Oct. 15, 2008, 122 Stat. 4789, which related to establishment of a lunar outpost, was repealed in part and omitted in part. Subsecs. (a) and (b) were repealed and reenacted as section 70505 of Title 51, National and Commercial Space Programs, by Pub. L. 111–314, §§ 3, 6, Dec. 18, 2010, 124 Stat. 3328, 3444, which Act enacted Title 51. Subsec. (c), providing sense of Congress relating to use of commercial services in support of lunar outpost activities, was omitted from the Code following the enactment of Title 51.

@@ -1,13 +1,17 @@
 ---
-title: "Section 222b - Repealed. Pub. L. 118–159, div. A, title XVI, § 1649(b)(1) , Dec. 23, 2024 , 138 Stat. 2199 ]"
+title: "Section 222b - Repealed. Pub. L. 118–159, div. A, title XVI, § 1649(b)(1), Dec. 23, 2024, 138 Stat. 2199]"
 usc_title: 10
 usc_section: "222b"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 222b"
-generated_at: "2026-11-23T21:25:32.242Z"
+generated_at: "2026-11-29T16:07:30.272Z"
 status: "repealed"
 ---
 
-# [§ 222b. Repealed. Pub. L. 118–159, div. A, title XVI, § 1649(b)(1) , Dec. 23, 2024 , 138 Stat. 2199 ]
+# [§ 222b. Repealed. Pub. L. 118–159, div. A, title XVI, § 1649(b)(1), Dec. 23, 2024, 138 Stat. 2199]
 
+
+## Notes
+
+Section, added and amended Pub. L. 115–232, div. A, title XVI, § 1677(a), (b)(1), Aug. 13, 2018, 132 Stat. 2160, 2161; Pub. L. 116–92, div. A, title XVII, § 1731(a)(13), Dec. 20, 2019, 133 Stat. 1813, related to annual report on the unfunded priorities of the Missile Defense Agency. See section 5513 of this title. Section, as added and amended by Pub. L. 115–232, was based on Pub. L. 114–328, div. A, title XVI, § 1696, Dec. 23, 2016, 130 Stat. 2638.

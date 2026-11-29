@@ -3,9 +3,9 @@ title: "Section 8501 - State regulation of pilots"
 usc_title: 46
 usc_section: "8501"
 chapter: 85
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 8501"
-generated_at: "2026-11-23T21:26:37.099Z"
+generated_at: "2026-11-29T16:08:27.000Z"
 status: "active"
 ---
 
@@ -40,3 +40,9 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 553](https://www.govinfo.gov/link/statute/97/553); [Pub. L. 98–557, § 29(e)](https://www.govinfo.gov/link/plaw/98/public/557), Oct. 30, 1984, [98 Stat. 2874](https://www.govinfo.gov/link/statute/98/2874).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 8501(a) 46:211 8501(b) 46:212 8501(c), (e) 46:213 8501(d) 46:215 Section 8501 establishes the general proposition that the States regulate pilots in the bays, rivers, harbors, and ports of the United States, unless otherwise specifically provided by law. Subsection (a) states this general proposition and uses the word “only” for emphasis on this point. Further, except as specifically provided in law, the Committee intends that this chapter not be construed to annul or affect any regulation established by the laws of a State requiring a vessel entering or leaving a port in that State to employ a pilot licensed or authorized by the laws of that State. In at least two places in current law, this general proposition is stated in both a positive and negative manner. The Committee intends to consolidate those separate statements into one provision to avoid ambiguity and redundancy. Subsections (b) and (c) contain provisions regarding pilotage in waters between two States. Subsection (d) prohibits a State from requiring a State licensed pilot on certain coastwise vessels. Subsection (e) voids any regulation or provision violating this section.
+Editorial Notes
+Amendments 1984—Subsec. (a). Pub. L. 98–557 substituted “subtitle” for “part”.

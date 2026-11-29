@@ -3,26 +3,26 @@ title: "Section 1972 - Genius Prize for Save Our Seas Innovations"
 usc_title: 33
 usc_section: "1972"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 1972"
-generated_at: "2026-11-23T21:26:11.418Z"
+generated_at: "2026-11-29T16:08:06.719Z"
 status: "active"
 ---
 
 # § 1972. Genius Prize for Save Our Seas Innovations
 
-- **(a)**
-  - **(1)** Not later than 1 year after December 18, 2020 , the Secretary shall establish under section 3719 of title 15 a prize competition—
+- **(a)** In general
+  - **(1)** In general Not later than 1 year after December 18, 2020, the Secretary shall establish under section 3719 of title 15 a prize competition—
     - **(A)** to encourage technological innovation with the potential to reduce plastic waste, and associated and potential pollution, and thereby prevent marine debris; and
     - **(B)** to award 1 or more prizes biennially for projects that advance human understanding and innovation in removing and preventing plastic waste, in one of the categories described in paragraph (2).
-  - **(2)** The categories for projects are:
+  - **(2)** Categories for projects The categories for projects are:
     - **(A)** Advancements in materials used in packaging and other products that, if such products enter the coastal or ocean environment, will fully degrade without harming the environment, wildlife, or human health.
     - **(B)** Innovations in production and packaging design that reduce the use of raw materials, increase recycled content, encourage reusability and recyclability, and promote a circular economy.
     - **(C)** Improvements in marine debris detection, monitoring, and cleanup technologies and processes.
     - **(D)** Improvements or improved strategies to increase solid waste collection, processing, sorting, recycling, or reuse.
     - **(E)** New designs or strategies to reduce overall packaging needs and promote reuse.
-- **(b)** The prize competition established under subsection (a) shall be known as the “Genius Prize for Save Our Seas Innovations”.
-- **(c)** In selecting awards for the prize competition, priority shall be given to projects that—
+- **(b)** Designation The prize competition established under subsection (a) shall be known as the “Genius Prize for Save Our Seas Innovations”.
+- **(c)** Prioritization In selecting awards for the prize competition, priority shall be given to projects that—
   - **(1)** have a strategy, submitted with the application or proposal, to move the new technology, process, design, material, or other product supported by the prize to market-scale deployment;
   - **(2)** support the concept of a circular economy; and
   - **(3)** promote development of materials that—
@@ -32,3 +32,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 109–449, § 122](https://www.govinfo.gov/link/plaw/109/public/449), formerly [Pub. L. 116–224, title I, § 122](https://www.govinfo.gov/link/plaw/116/public/224), Dec. 18, 2020, [134 Stat. 1081](https://www.govinfo.gov/link/statute/134/1081); renumbered [Pub. L. 109–449, § 122](https://www.govinfo.gov/link/plaw/109/public/449), by [Pub. L. 119–65, § 4(a)](https://www.govinfo.gov/link/plaw/119/public/65), Dec. 26, 2025, [139 Stat. 1989](https://www.govinfo.gov/link/statute/139/1989).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 4232 of this title prior to renumbering by Pub. L. 119–65.

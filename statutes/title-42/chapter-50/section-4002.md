@@ -3,9 +3,9 @@ title: "Section 4002 - Additional Congressional findings and declaration of purp
 usc_title: 42
 usc_section: "4002"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4002"
-generated_at: "2026-11-23T21:26:32.607Z"
+generated_at: "2026-11-29T16:08:23.078Z"
 status: "active"
 ---
 
@@ -27,3 +27,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 93–234, § 2](https://www.govinfo.gov/link/plaw/93/public/234), Dec. 31, 1973, [87 Stat. 975](https://www.govinfo.gov/link/statute/87/975).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in subsec. (b), means Pub. L. 93–234, Dec. 31, 1973, 87 Stat. 975, known as the Flood Disaster Protection Act of 1973. For complete classification of this Act to the Code, see Short Title of 1973 Amendment note set out under section 4001 of this title and Tables.
+Codification Section was enacted as part of the Flood Disaster Protection Act of 1973, and not as part of the National Flood Insurance Act of 1968 which comprises this chapter.

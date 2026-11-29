@@ -3,9 +3,9 @@ title: "Section 11 - Restriction on officers, clerks, and employees"
 usc_title: 43
 usc_section: "11"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 11"
-generated_at: "2026-11-23T21:26:19.737Z"
+generated_at: "2026-11-29T16:08:13.631Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The officers, clerks, and employees in the Bureau of Land Management are prohibi
 ## Source Credit
 
 *(R.S. § 452; 1946 Reorg. Plan No. 3, § 403, eff. July 16, 1946, 11 F.R. 7876, [60 Stat. 1100](https://www.govinfo.gov/link/statute/60/1100).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 452 derived from acts Apr. 25, 1812, ch. 68, § 10, 2 Stat. 717; July 4, 1836, ch. 352, § 14, 5 Stat. 112.
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out under section 1451 of this title. “Bureau of Land Management” substituted for “General Land Office” on authority of section 403 of Reorg. Plan No. 3 of 1946. See note set out under section 1 of this title.

@@ -1,13 +1,17 @@
 ---
-title: "Section 2291i - Repealed. Pub. L. 104–66, title I, § 1112(a) , Dec. 21, 1995 , 109 Stat. 723"
+title: "Section 2291i - Repealed. Pub. L. 104–66, title I, § 1112(a), Dec. 21, 1995, 109 Stat. 723"
 usc_title: 22
 usc_section: "2291i"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2291i"
-generated_at: "2026-11-23T21:25:58.456Z"
+generated_at: "2026-11-29T16:07:53.453Z"
 status: "repealed"
 ---
 
-# § 2291i. Repealed. Pub. L. 104–66, title I, § 1112(a) , Dec. 21, 1995 , 109 Stat. 723
+# § 2291i. Repealed. Pub. L. 104–66, title I, § 1112(a), Dec. 21, 1995, 109 Stat. 723
 
+
+## Notes
+
+Section, Pub. L. 87–195, pt. I, § 489A, as added Pub. L. 102–583, § 5(a), Nov. 2, 1992, 106 Stat. 4921; amended Pub. L. 103–447, title I, § 101(f)(2), Nov. 2, 1994, 108 Stat. 4692, related to reporting requirements applicable after Sept. 30, 1995.

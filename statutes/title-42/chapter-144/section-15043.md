@@ -3,15 +3,15 @@ title: "Section 15043 - System required"
 usc_title: 42
 usc_section: "15043"
 chapter: 144
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 15043"
-generated_at: "2026-11-23T21:26:33.659Z"
+generated_at: "2026-11-29T16:08:23.942Z"
 status: "active"
 ---
 
 # § 15043. System required
 
-- **(a)** In order for a State to receive an allotment under part B or this part—
+- **(a)** System required In order for a State to receive an allotment under part B or this part—
   - **(1)** the State shall have in effect a system to protect and advocate the rights of individuals with developmental disabilities;
   - **(2)** such system shall—
     - **(A)** have the authority to—
@@ -21,7 +21,7 @@ status: "active"
     - **(C)** on an annual basis, develop, submit to the Secretary, and take action with regard to goals (each of which is related to 1 or more areas of emphasis) and priorities, developed through data driven strategic planning, for the system’s activities;
     - **(D)** on an annual basis, provide to the public, including individuals with developmental disabilities attributable to either physical impairment, mental impairment, or a combination of physical and mental impairment, and their representatives, and as appropriate, non-State agency representatives of the State Councils on Developmental Disabilities, and Centers, in the State, an opportunity to comment on—
       - **(i)** the goals and priorities established by the system and the rationale for the establishment of such goals; and
-      - **(ii)** the activities of the system, including the coordination of services with the entities carrying out advocacy programs under the Rehabilitation Act of 1973 ( 29 U.S.C. 701 et seq.), the Older Americans Act of 1965 ( 42 U.S.C. 3001 et seq.), and the Protection and Advocacy for Mentally Ill Individuals Act of 1986 1 1 See References in Text note below. ( 42 U.S.C. 10801 et seq.), and with entities carrying out other related programs, including the parent training and information centers funded under the Individuals with Disabilities Education Act ( 20 U.S.C. 1400 et seq.), and activities authorized under section 3003 or 3004 of title 29;
+      - **(ii)** the activities of the system, including the coordination of services with the entities carrying out advocacy programs under the Rehabilitation Act of 1973 (29 U.S.C. 701 et seq.), the Older Americans Act of 1965 (42 U.S.C. 3001 et seq.), and the Protection and Advocacy for Mentally Ill Individuals Act of 1986 1 1 See References in Text note below. (42 U.S.C. 10801 et seq.), and with entities carrying out other related programs, including the parent training and information centers funded under the Individuals with Disabilities Education Act (20 U.S.C. 1400 et seq.), and activities authorized under section 3003 or 3004 of title 29;
     - **(E)** establish a grievance procedure for clients or prospective clients of the system to ensure that individuals with developmental disabilities have full access to services of the system;
     - **(F)** not be administered by the State Council on Developmental Disabilities;
     - **(G)** be independent of any agency that provides treatment, services, or habilitation to individuals with developmental disabilities;
@@ -47,15 +47,15 @@ status: "active"
     - **(L)** have the authority to educate policymakers; and
     - **(M)** provide assurances to the Secretary that funds allotted to the State under section 15042 of this title will be used to supplement, and not supplant, the non-Federal funds that would otherwise be made available for the purposes for which the allotted funds are provided;
   - **(3)** to the extent that information is available, the State shall provide to the system—
-    - **(A)** a copy of each independent review, pursuant to section 1396a(a)(30)(C) of this title , of an Intermediate Care Facility (Mental Retardation) within the State, not later than 30 days after the availability of such a review; and
-    - **(B)** information about the adequacy of health care and other services, supports, and assistance that individuals with developmental disabilities who are served through home and community-based waivers (authorized under section 1396n(c) of this title ) receive; and
+    - **(A)** a copy of each independent review, pursuant to section 1396a(a)(30)(C) of this title, of an Intermediate Care Facility (Mental Retardation) within the State, not later than 30 days after the availability of such a review; and
+    - **(B)** information about the adequacy of health care and other services, supports, and assistance that individuals with developmental disabilities who are served through home and community-based waivers (authorized under section 1396n(c) of this title) receive; and
   - **(4)** the agency implementing the system shall not be redesignated unless—
     - **(A)** there is good cause for the redesignation;
     - **(B)** the State has given the agency notice of the intention to make such redesignation, including notice regarding the good cause for such redesignation, and given the agency an opportunity to respond to the assertion that good cause has been shown;
     - **(C)** the State has given timely notice and an opportunity for public comment in an accessible format to individuals with developmental disabilities or their representatives; and
     - **(D)** the system has an opportunity to appeal the redesignation to the Secretary, on the basis that the redesignation was not for good cause.
-- **(b)** Upon application to the Secretary, an American Indian consortium established to provide protection and advocacy services under this part, shall receive funding pursuant to section 15042(a)(6) of this title to provide the services. Such consortium shall be considered to be a system for purposes of this part and shall coordinate the services with other systems serving the same geographic area. The tribal council that designates the consortium shall carry out the responsibilities and exercise the authorities specified for a State in this part, with regard to the consortium.
-- **(c)** In this section, the term “record” includes—
+- **(b)** American Indian consortium Upon application to the Secretary, an American Indian consortium established to provide protection and advocacy services under this part, shall receive funding pursuant to section 15042(a)(6) of this title to provide the services. Such consortium shall be considered to be a system for purposes of this part and shall coordinate the services with other systems serving the same geographic area. The tribal council that designates the consortium shall carry out the responsibilities and exercise the authorities specified for a State in this part, with regard to the consortium.
+- **(c)** Record In this section, the term “record” includes—
   - **(1)** a report prepared or received by any staff at any location at which services, supports, or other assistance is provided to individuals with developmental disabilities;
   - **(2)** a report prepared by an agency or staff person charged with investigating reports of incidents of abuse or neglect, injury, or death occurring at such location, that describes such incidents and the steps taken to investigate such incidents; and
   - **(3)** a discharge planning record.
@@ -63,3 +63,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 106–402, title I, § 143](https://www.govinfo.gov/link/plaw/106/public/402), Oct. 30, 2000, [114 Stat. 1714](https://www.govinfo.gov/link/statute/114/1714); [Pub. L. 108–364, § 3(a)(3)](https://www.govinfo.gov/link/plaw/108/public/364), Oct. 25, 2004, [118 Stat. 1736](https://www.govinfo.gov/link/statute/118/1736).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text The Rehabilitation Act of 1973, referred to in subsec. (a)(2)(D)(ii), is Pub. L. 93–112, Sept. 26, 1973, 87 Stat. 355, which is classified generally to chapter 16 (§ 701 et seq.) of Title 29, Labor. For complete classification of this Act to the Code, see Short Title note set out under section 701 of Title 29 and Tables. The Older Americans Act of 1965, referred to in subsec. (a)(2)(D)(ii), is Pub. L. 89–73, July 14, 1965, 79 Stat. 218, which is classified generally to chapter 35 (§ 3001 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 3001 of this title and Tables. The Protection and Advocacy for Mentally Ill Individuals Act of 1986, referred to in subsec. (a)(2)(D)(ii), was Pub. L. 99–319, May 23, 1986, 100 Stat. 478. Pub. L. 99–319 was renamed the Protection and Advocacy for Individuals with Mental Illness Act by Pub. L. 106–310, div. B, title XXXII, § 3206(a), Oct. 17, 2000, 114 Stat. 1193, and is classified generally to chapter 114 (§ 10801 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 10801 of this title and Tables. The Individuals with Disabilities Education Act, referred to in subsec. (a)(2)(D)(ii), is title VI of Pub. L. 91–230, Apr. 13, 1970, 84 Stat. 175, which is classified generally to chapter 33 (§ 1400 et seq.) of Title 20, Education. For complete classification of this Act to the Code, see section 1400 of Title 20 and Tables.
+Amendments 2004—Subsec. (a)(2)(D)(ii). Pub. L. 108–364 substituted “section 3003 or 3004 of title 29” for “section 3011 or 3012 of title 29”.

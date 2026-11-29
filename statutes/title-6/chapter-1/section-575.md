@@ -3,17 +3,17 @@ title: "Section 575 - Regional emergency communications coordination"
 usc_title: 6
 usc_section: "575"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 575"
-generated_at: "2026-11-23T21:25:25.806Z"
+generated_at: "2026-11-29T16:07:24.056Z"
 status: "active"
 ---
 
 # § 575. Regional emergency communications coordination
 
-- **(a)** There is established in each Regional Office a Regional Emergency Communications Coordination Working Group (in this section referred to as an “RECC Working Group”). Each RECC Working Group shall report to the relevant Regional Administrator and coordinate its activities with the relevant Regional Advisory Council.
-- **(b)** Each RECC Working Group shall consist of the following:
-  - **(1)** Organizations representing the interests of the following:
+- **(a)** In general There is established in each Regional Office a Regional Emergency Communications Coordination Working Group (in this section referred to as an “RECC Working Group”). Each RECC Working Group shall report to the relevant Regional Administrator and coordinate its activities with the relevant Regional Advisory Council.
+- **(b)** Membership Each RECC Working Group shall consist of the following:
+  - **(1)** Non-Federal Organizations representing the interests of the following:
     - **(A)** State officials.
     - **(B)** Local government officials, including sheriffs.
     - **(C)** State police departments.
@@ -23,8 +23,8 @@ status: "active"
     - **(G)** State emergency managers, homeland security directors, or representatives of State Administrative Agencies.
     - **(H)** Local emergency managers or homeland security directors.
     - **(I)** Other emergency response providers as appropriate.
-  - **(2)** Representatives from the Department, the Federal Communications Commission, and other Federal departments and agencies with responsibility for coordinating interoperable emergency communications with or providing emergency support services to State, local, and tribal governments.
-- **(c)** Each RECC Working Group shall coordinate its activities with the following:
+  - **(2)** Federal Representatives from the Department, the Federal Communications Commission, and other Federal departments and agencies with responsibility for coordinating interoperable emergency communications with or providing emergency support services to State, local, and tribal governments.
+- **(c)** Coordination Each RECC Working Group shall coordinate its activities with the following:
   - **(1)** Communications equipment manufacturers and vendors (including broadband data service providers).
   - **(2)** Local exchange carriers.
   - **(3)** Local broadcast media.
@@ -37,12 +37,20 @@ status: "active"
   - **(10)** Ambulance services.
   - **(11)** HAM and amateur radio operators.
   - **(12)** Representatives from other private sector entities and nongovernmental organizations as the Regional Administrator determines appropriate.
-- **(d)** The duties of each RECC Working Group shall include—
+- **(d)** Duties The duties of each RECC Working Group shall include—
   - **(1)** assessing the survivability, sustainability, and interoperability of local emergency communications systems to meet the goals of the National Emergency Communications Plan;
-  - **(2)** reporting annually to the relevant Regional Administrator, the Assistant Director for Emergency Communications, the Chairman of the Federal Communications Commission, and the Assistant Secretary for Communications and Information of the Department of Commerce on the status of its region in building robust and sustainable interoperable voice and data emergency communications networks and, not later than 60 days after the completion of the initial National Emergency Communications Plan under section 572 of this title , on the progress of the region in meeting the goals of such plan;
+  - **(2)** reporting annually to the relevant Regional Administrator, the Assistant Director for Emergency Communications, the Chairman of the Federal Communications Commission, and the Assistant Secretary for Communications and Information of the Department of Commerce on the status of its region in building robust and sustainable interoperable voice and data emergency communications networks and, not later than 60 days after the completion of the initial National Emergency Communications Plan under section 572 of this title, on the progress of the region in meeting the goals of such plan;
   - **(3)** ensuring a process for the coordination of effective multijurisdictional, multi-agency emergency communications networks for use during natural disasters, acts of terrorism, and other man-made disasters through the expanded use of emergency management and public safety communications mutual aid agreements; and
   - **(4)** coordinating the establishment of Federal, State, local, and tribal support services and networks designed to address the immediate and critical human needs in responding to natural disasters, acts of terrorism, and other man-made disasters.
 
 ## Source Credit
 
 *([Pub. L. 107–296, title XVIII, § 1805](https://www.govinfo.gov/link/plaw/107/public/296), as added [Pub. L. 109–295, title VI, § 671(b)](https://www.govinfo.gov/link/plaw/109/public/295), Oct. 4, 2006, [120 Stat. 1439](https://www.govinfo.gov/link/statute/120/1439); amended [Pub. L. 115–278, § 2(g)(6)(B)](https://www.govinfo.gov/link/plaw/115/public/278), Nov. 16, 2018, [132 Stat. 4179](https://www.govinfo.gov/link/statute/132/4179).)*
+
+## Notes
+
+Editorial Notes
+Codification Another section 1805 of Pub. L. 107–296 was renumbered section 1905 and was classified to section 595 of this title, prior to repeal by Pub. L. 115–387, § 2(a)(4), Dec. 21, 2018, 132 Stat. 5163.
+Amendments 2018—Subsec. (d)(2). Pub. L. 115–278 substituted “Assistant Director for Emergency Communications” for “Director for Emergency Communications”.
+Statutory Notes and Related Subsidiaries
+Change of Name Reference to the Assistant Director for Emergency Communications deemed to be a reference to the Executive Assistant Director for Emergency Communications, see section 571(g) of this title, enacted Jan. 1, 2021.

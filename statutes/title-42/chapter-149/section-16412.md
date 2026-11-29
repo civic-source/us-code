@@ -3,16 +3,16 @@ title: "Section 16412 - Training guidelines for nonnuclear electric energy indus
 usc_title: 42
 usc_section: "16412"
 chapter: 149
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 16412"
-generated_at: "2026-11-23T21:26:33.741Z"
+generated_at: "2026-11-29T16:08:24.013Z"
 status: "active"
 ---
 
 # § 16412. Training guidelines for nonnuclear electric energy industry personnel
 
-- **(a)** The Secretary of Labor, in consultation with the Secretary and in conjunction with the electric industry and recognized employee representatives, shall develop model personnel training guidelines to support the reliability and safety of the nonnuclear electric system.
-- **(b)** The training guidelines under subsection (a) shall, at a minimum—
+- **(a)** In general The Secretary of Labor, in consultation with the Secretary and in conjunction with the electric industry and recognized employee representatives, shall develop model personnel training guidelines to support the reliability and safety of the nonnuclear electric system.
+- **(b)** Requirements The training guidelines under subsection (a) shall, at a minimum—
   - **(1)** include training requirements for workers engaged in the construction, operation, inspection, or maintenance of nonnuclear electric generation, transmission, or distribution systems, including requirements relating to—
     - **(A)** competency;
     - **(B)** certification; and

@@ -3,18 +3,18 @@ title: "Section 7810 - Authorization of appropriations"
 usc_title: 16
 usc_section: "7810"
 chapter: 97
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 7810"
-generated_at: "2026-11-23T21:25:52.071Z"
+generated_at: "2026-11-29T16:07:47.500Z"
 status: "active"
 ---
 
 # § 7810. Authorization of appropriations
 
-- **(a)** There is authorized to be appropriated out of funds made available to the Secretary and the Secretary of State $300,000 for each of fiscal years 2017 through 2021 to carry out this chapter and to pay the United States contribution to the Commission under Article 15 of the South Pacific Fisheries Convention.
-- **(b)**
-  - **(1)** Subject to the limits of available appropriations and consistent with applicable law, the Secretary or the Secretary of State may provide appropriate assistance, including grants, to developing nations and international organizations of which such nations are members to assist those nations in meeting their obligations under the South Pacific Fisheries Convention.
-  - **(2)** Subject to the limits of available appropriations and consistent with other applicable law, the Secretary and the Secretary of State are authorized to transfer funds to any foreign government and any international, non-governmental, or international organization, including the Commission, for purposes of carrying out the international responsibilities under paragraph (1).
+- **(a)** In general There is authorized to be appropriated out of funds made available to the Secretary and the Secretary of State $300,000 for each of fiscal years 2017 through 2021 to carry out this chapter and to pay the United States contribution to the Commission under Article 15 of the South Pacific Fisheries Convention.
+- **(b)** International cooperation and assistance
+  - **(1)** In general Subject to the limits of available appropriations and consistent with applicable law, the Secretary or the Secretary of State may provide appropriate assistance, including grants, to developing nations and international organizations of which such nations are members to assist those nations in meeting their obligations under the South Pacific Fisheries Convention.
+  - **(2)** Transfer of funds Subject to the limits of available appropriations and consistent with other applicable law, the Secretary and the Secretary of State are authorized to transfer funds to any foreign government and any international, non-governmental, or international organization, including the Commission, for purposes of carrying out the international responsibilities under paragraph (1).
 
 ## Source Credit
 

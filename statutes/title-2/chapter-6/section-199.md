@@ -3,9 +3,9 @@ title: "Section 199 - Member of commission, board, etc., appointed by President 
 usc_title: 2
 usc_section: "199"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 199"
-generated_at: "2026-11-23T21:25:21.151Z"
+generated_at: "2026-11-29T16:07:19.732Z"
 status: "active"
 ---
 
@@ -15,7 +15,7 @@ status: "active"
   - **(1)** upon recommendation of the Majority Leader of the Senate, if such provision of law specifies that the appointment is to be made on the basis of the appointee’s affiliation with the majority political party,
   - **(2)** upon the recommendation of the Minority Leader of the Senate, if such provision of law specifies that the appointment is to be made on the basis of the appointee’s affiliation with the minority party, and
   - **(3)** upon the joint recommendation of the Majority Leader of the Senate and the Minority Leader of the Senate, if such provision of law does not specify that the appointment is to be made on the appointee’s affiliation with the majority or minority political party.
-- **(b)** The provisions of subsection (a) shall be applicable in the case of appointments made after December 22, 1980 , pursuant to provisions of law enacted on, before, and after, December 22, 1980 .
+- **(b)** The provisions of subsection (a) shall be applicable in the case of appointments made after December 22, 1980, pursuant to provisions of law enacted on, before, and after, December 22, 1980.
 
 ## Source Credit
 

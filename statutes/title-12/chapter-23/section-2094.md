@@ -3,17 +3,24 @@ title: "Section 2094 - Federal land bank association capitalization"
 usc_title: 12
 usc_section: "2094"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 2094"
-generated_at: "2026-11-23T21:25:37.053Z"
+generated_at: "2026-11-29T16:07:35.815Z"
 status: "active"
 ---
 
 # § 2094. Federal land bank association capitalization
 
-In accordance with section 2154a of this title , the Federal land bank association shall provide, through its bylaws and subject to Farm Credit Administration regulations, for its capitalization and the manner in which its stock shall be issued, held, transferred, and retired and its earnings distributed.
+In accordance with section 2154a of this title, the Federal land bank association shall provide, through its bylaws and subject to Farm Credit Administration regulations, for its capitalization and the manner in which its stock shall be issued, held, transferred, and retired and its earnings distributed.
 
 
 ## Source Credit
 
 *([Pub. L. 92–181, title II, § 2](https://www.govinfo.gov/link/plaw/92/public/181).13, as added [Pub. L. 100–233, title IV, § 401](https://www.govinfo.gov/link/plaw/100/public/233), Jan. 6, 1988, [101 Stat. 1636](https://www.govinfo.gov/link/statute/101/1636).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 2094, Pub. L. 92–181, title II, § 2.13, Dec. 10, 1971, 85 Stat. 599; Pub. L. 96–592, title II, § 209, Dec. 24, 1980, 94 Stat. 3442; Pub. L. 99–205, title II, § 205(e)(12)–(14), title III, § 304(b), Dec. 23, 1985, 99 Stat. 1705, 1708; Pub. L. 100–233, title VIII, § 805(h), Jan. 6, 1988, 101 Stat. 1715, related to stock and participation certificates, prior to the general amendment of this subchapter by Pub. L. 100–233, § 401.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 100–233, title IV, § 401, Jan. 6, 1988, 101 Stat. 1622, provided that this section is effective 6 months after Jan. 6, 1988.

@@ -3,16 +3,16 @@ title: "Section 5104 - Manpower requirements plan"
 usc_title: 14
 usc_section: "5104"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 5104"
-generated_at: "2026-11-23T21:25:35.463Z"
+generated_at: "2026-11-29T16:07:33.965Z"
 status: "active"
 ---
 
 # § 5104. Manpower requirements plan
 
-- **(a)** On the date on which the President submits to the Congress a budget for fiscal year 2017 under section 1105 of title 31 , on the date on which the President submits to the Congress a budget for fiscal year 2019 under such section, and every 4 years thereafter, the Commandant shall submit to the Committee on Transportation and Infrastructure of the House of Representatives and the Committee on Commerce, Science, and Transportation of the Senate a manpower requirements plan.
-- **(b)** A manpower requirements plan submitted under subsection (a) shall include for each mission of the Coast Guard—
+- **(a)** In General.— On the date on which the President submits to the Congress a budget for fiscal year 2017 under section 1105 of title 31, on the date on which the President submits to the Congress a budget for fiscal year 2019 under such section, and every 4 years thereafter, the Commandant shall submit to the Committee on Transportation and Infrastructure of the House of Representatives and the Committee on Commerce, Science, and Transportation of the Senate a manpower requirements plan.
+- **(b)** Scope.— A manpower requirements plan submitted under subsection (a) shall include for each mission of the Coast Guard—
   - **(1)** an assessment of all projected mission requirements for the upcoming fiscal year and for each of the 3 fiscal years thereafter;
   - **(2)** the number of active duty, reserve, and civilian personnel assigned or available to fulfill such mission requirements—
     - **(A)** currently; and
@@ -24,17 +24,18 @@ status: "active"
     - **(A)** currently; and
     - **(B)** as projected for the upcoming fiscal year and each of the 3 fiscal years thereafter; and
   - **(5)** an identification of the actions the Commandant will take to address capability gaps identified under paragraph (4).
-- **(c)** In composing a manpower requirements plan for submission under subsection (a), the Commandant shall consider—
-  - **(1)** the marine safety strategy required under section 2116 of title 46 ;
-  - **(2)** information on the adequacy of the acquisition workforce included in the most recent report under section 5103 of this title ; and
+- **(c)** Consideration.— In composing a manpower requirements plan for submission under subsection (a), the Commandant shall consider—
+  - **(1)** the marine safety strategy required under section 2116 of title 46;
+  - **(2)** information on the adequacy of the acquisition workforce included in the most recent report under section 5103 of this title; and
   - **(3)** any other Federal strategic planning effort the Commandant considers appropriate.
-
-In General
-
-Scope
-
-Consideration
 
 ## Source Credit
 
 *(Added [Pub. L. 114–120, title I, § 101(a)](https://www.govinfo.gov/link/plaw/114/public/120), Feb. 8, 2016, [130 Stat. 30](https://www.govinfo.gov/link/statute/130/30), § 2904; renumbered § 5104 and amended [Pub. L. 115–282, title I](https://www.govinfo.gov/link/plaw/115/public/282), §§ 122(b), 123(b)(2), Dec. 4, 2018, [132 Stat. 4239](https://www.govinfo.gov/link/statute/132/4239), 4240.)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Pub. L. 115–282, § 122(b), renumbered section 2904 of this title as this section. Subsec. (c)(2). Pub. L. 115–282, § 123(b)(2), substituted “section 5103” for “section 2903”.
+Statutory Notes and Related Subsidiaries
+Additional Submissions Commandant of the Coast Guard shall submit to the Committee on Homeland Security of the House of Representatives each plan required under this section, see section 101(f) of Pub. L. 114–120, set out as a note under section 5110 of this title.

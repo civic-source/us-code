@@ -3,20 +3,20 @@ title: "Section 20141 - Services to victims"
 usc_title: 34
 usc_section: "20141"
 chapter: 201
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 20141"
-generated_at: "2026-11-23T21:26:09.776Z"
+generated_at: "2026-11-29T16:08:05.723Z"
 status: "active"
 ---
 
 # § 20141. Services to victims
 
-- **(a)** The head of each department and agency of the United States engaged in the detection, investigation, or prosecution of crime shall designate by names and office titles the persons who will be responsible for identifying the victims of crime and performing the services described in subsection (c) at each stage of a criminal case.
-- **(b)** At the earliest opportunity after the detection of a crime at which it may be done without interfering with an investigation, a responsible official shall—
+- **(a)** Designation of responsible officials The head of each department and agency of the United States engaged in the detection, investigation, or prosecution of crime shall designate by names and office titles the persons who will be responsible for identifying the victims of crime and performing the services described in subsection (c) at each stage of a criminal case.
+- **(b)** Identification of victims At the earliest opportunity after the detection of a crime at which it may be done without interfering with an investigation, a responsible official shall—
   - **(1)** identify the victim or victims of a crime;
   - **(2)** inform the victims of their right to receive, on request, the services described in subsection (c); and
   - **(3)** inform each victim of the name, title, and business address and telephone number of the responsible official to whom the victim should address a request for each of the services described in subsection (c).
-- **(c)**
+- **(c)** Description of services
   - **(1)** A responsible official shall—
     - **(A)** inform a victim of the place where the victim may receive emergency medical and social services;
     - **(B)** inform a victim of any restitution or other relief to which the victim may be entitled under this or any other law and 1 1 So in original. Probably should be followed by “the”. manner in which such relief may be obtained;
@@ -39,8 +39,8 @@ status: "active"
   - **(6)** At all times, a responsible official shall ensure that any property of a victim that is being held for evidentiary purposes be maintained in good condition and returned to the victim as soon as it is no longer needed for evidentiary purposes.
   - **(7)** The Attorney General or the head of another department or agency that conducts an investigation of a sexual assault shall pay, either directly or by reimbursement of payment by the victim, the cost of a physical examination of the victim which an investigating officer determines was necessary or useful for evidentiary purposes. The Attorney General shall provide for the payment of the cost of up to 2 anonymous and confidential tests of the victim for sexually transmitted diseases, including HIV, gonorrhea, herpes, chlamydia, and syphilis, during the 12 months following sexual assaults that pose a risk of transmission, and the cost of a counseling session by a medically trained professional on the accuracy of such tests and the risk of transmission of sexually transmitted diseases to the victim as the result of the assault. A victim may waive anonymity and confidentiality of any tests paid for under this section.
   - **(8)** A responsible official shall provide the victim with general information regarding the corrections process, including information about work release, furlough, probation, and eligibility for each.
-- **(d)** This section does not create a cause of action or defense in favor of any person arising out of the failure of a responsible person to provide information as required by subsection (b) or (c).
-- **(e)** For the purposes of this section—
+- **(d)** No cause of action or defense This section does not create a cause of action or defense in favor of any person arising out of the failure of a responsible person to provide information as required by subsection (b) or (c).
+- **(e)** Definitions For the purposes of this section—
   - **(1)** the term “responsible official” means a person designated pursuant to subsection (a) to perform the functions of a responsible official under that section; and
   - **(2)** the term “victim” means a person that has suffered direct physical, emotional, or pecuniary harm as a result of the commission of a crime, including—
     - **(A)** in the case of a victim that is an institutional entity, an authorized representative of the entity; and
@@ -56,3 +56,12 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 101–647, title V, § 503](https://www.govinfo.gov/link/plaw/101/public/647), Nov. 29, 1990, [104 Stat. 4820](https://www.govinfo.gov/link/statute/104/4820); [Pub. L. 103–322, title IV, § 40503(a)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 1946](https://www.govinfo.gov/link/statute/108/1946).)*
+
+## Notes
+
+1 So in original. Probably should be followed by “the”.
+2 See References in Text note below.
+Editorial Notes
+References in Text Section 10606(b)(4) of title 42, referred to in subsec. (c)(3)(D), was in the original “section 1102(b)(4)”, meaning section 1102(b)(4) of Pub. L. 101–647, which has been translated as reading section 502(b)(4) of Pub. L. 101–647 to reflect the probable intent of Congress because Pub. L. 101–647 does not contain a section 1102 and section 502(b)(4) relates to the right of crime victims to be present at public court proceedings. Section 10606 of Title 42, The Public Health and Welfare, was repealed by Pub. L. 108–405, title I, § 102(c), Oct. 30, 2004, 118 Stat. 2264.
+Codification Section was formerly classified to section 10607 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Amendments 1994—Subsec. (c)(7). Pub. L. 103–322 inserted at end “The Attorney General shall provide for the payment of the cost of up to 2 anonymous and confidential tests of the victim for sexually transmitted diseases, including HIV, gonorrhea, herpes, chlamydia, and syphilis, during the 12 months following sexual assaults that pose a risk of transmission, and the cost of a counseling session by a medically trained professional on the accuracy of such tests and the risk of transmission of sexually transmitted diseases to the victim as the result of the assault. A victim may waive anonymity and confidentiality of any tests paid for under this section.”

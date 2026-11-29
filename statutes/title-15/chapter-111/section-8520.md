@@ -3,15 +3,15 @@ title: "Section 8520 - United States Weather Research Program"
 usc_title: 15
 usc_section: "8520"
 chapter: 111
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 8520"
-generated_at: "2026-11-23T21:25:40.086Z"
+generated_at: "2026-11-29T16:07:38.547Z"
 status: "active"
 ---
 
 # § 8520. United States Weather Research Program
 
-- **(a)** The Secretary of Commerce, in cooperation with the Federal Coordinating Council for Science, Engineering, and Technology through the Committee on Earth and Environmental Sciences, shall establish a United States Weather Research Program to—
+- **(a)** Establishment The Secretary of Commerce, in cooperation with the Federal Coordinating Council for Science, Engineering, and Technology through the Committee on Earth and Environmental Sciences, shall establish a United States Weather Research Program to—
   - **(1)** increase benefits to the Nation from the substantial investment in modernizing the public weather warning and forecast system in the United States;
   - **(2)** improve local and regional weather forecasts and warnings;
   - **(3)** address critical weather-related scientific issues;
@@ -30,13 +30,19 @@ status: "active"
   - **(9)** develop and implement a system to track whether extramural research grant goals were accomplished;
   - **(10)** provide facilities for products developed by the Office of Oceanic and Atmospheric Research to be tested in operational simulations, such as test beds;
   - **(11)** encourage academic collaboration with the Office of Oceanic and Atmospheric Research and the National Weather Service by facilitating visiting scholars; and
-  - **(12)** carry out the activities of the Earth Prediction Innovation Center as described in section 8512(b)(2) of this title .
-- **(b)** The Secretary of Commerce, in cooperation with the Committee on Earth and Environmental Sciences, shall prepare and submit to the Committee on Commerce, Science, and Transportation of the Senate and the Committee on Science, Space, and Technology of the House of Representatives a plan for implementation of the United States Weather Research Program which shall—
+  - **(12)** carry out the activities of the Earth Prediction Innovation Center as described in section 8512(b)(2) of this title.
+- **(b)** Implementation plan The Secretary of Commerce, in cooperation with the Committee on Earth and Environmental Sciences, shall prepare and submit to the Committee on Commerce, Science, and Transportation of the Senate and the Committee on Science, Space, and Technology of the House of Representatives a plan for implementation of the United States Weather Research Program which shall—
   - **(1)** establish, for the 10-year period beginning in the year the plan is submitted, the goals and priorities for Federal weather research which most effectively advance the scientific understanding of weather processes and provide information to improve weather warning and forecast systems in the United States;
   - **(2)** describe specific activities, including research activities, data collection and data analysis requirements, predictive modeling, participation in international research efforts, demonstration of potential operational forecast applications, and education and training required to achieve such goals and priorities; and
   - **(3)** set forth the role of each Federal agency and department to be involved in the United States Weather Research Program, identifying and addressing, as appropriate, relevant programs and activities of the Federal agencies and departments that would contribute to such Program.
-- **(c)** In this section, the term “subseasonal” means the time range between 2 weeks and 3 months.
+- **(c)** Subseasonal defined In this section, the term “subseasonal” means the time range between 2 weeks and 3 months.
 
 ## Source Credit
 
 *([Pub. L. 102–567, title I, § 108](https://www.govinfo.gov/link/plaw/102/public/567), Oct. 29, 1992, [106 Stat. 4276](https://www.govinfo.gov/link/statute/106/4276); [Pub. L. 115–25, title I, § 109](https://www.govinfo.gov/link/plaw/115/public/25), Apr. 18, 2017, [131 Stat. 97](https://www.govinfo.gov/link/statute/131/97); [Pub. L. 115–423, § 4(b)](https://www.govinfo.gov/link/plaw/115/public/423), Jan. 7, 2019, [132 Stat. 5457](https://www.govinfo.gov/link/statute/132/5457).)*
+
+## Notes
+
+Editorial Notes
+Codification Pub. L. 115–25, which directed amendment of section 108 of the “Oceanic and Atmospheric Administration Authorization Act of 1992”, was executed to this section, which is section 108 of the National Oceanic and Atmospheric Administration Authorization Act of 1992, to reflect the probable intent of Congress. Section was formerly set out as a note under section 313 of this title. Section was enacted as part of the National Oceanic and Atmospheric Administration Authorization Act of 1992, and not as part of the Weather Research and Forecasting Innovation Act of 2017 which comprises this chapter.
+Amendments 2019—Subsec. (a)(12). Pub. L. 115–423 added par. (12). 2017—Subsec. (a)(5) to (11). Pub. L. 115–25, § 109(1), added pars. (5) to (11). See Codification note above. Subsec. (b). Pub. L. 115–25, § 109(2), substituted “The” for “Not later than 90 days after October 29, 1992, the” in introductory provisions. See Codification note above. Subsec. (c). Pub. L. 115–25, § 109(3), added subsec. (c). See Codification note above.

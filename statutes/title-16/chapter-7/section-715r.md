@@ -3,9 +3,9 @@ title: "Section 715r - Partial invalidity; validity of remainder"
 usc_title: 16
 usc_section: "715r"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 715r"
-generated_at: "2026-11-23T21:25:51.735Z"
+generated_at: "2026-11-29T16:07:46.982Z"
 status: "active"
 ---
 

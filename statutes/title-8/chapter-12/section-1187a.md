@@ -3,9 +3,9 @@ title: "Section 1187a - Provision of assistance to non-program countries"
 usc_title: 8
 usc_section: "1187a"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 1187a"
-generated_at: "2026-11-23T21:25:25.147Z"
+generated_at: "2026-11-29T16:07:23.366Z"
 status: "active"
 ---
 
@@ -13,9 +13,14 @@ status: "active"
 
 The Secretary of Homeland Security, in consultation with the Secretary of State, shall provide assistance in a risk-based manner to countries that do not participate in the visa waiver program under section 1187 of this title to assist those countries in—
 
-  - **(1)** submitting to Interpol information about the theft or loss of passports of citizens or nationals of such a country; and
-  - **(2)** issuing, and validating at the ports of entry of such a country, electronic passports that are fraud-resistant, contain relevant biographic and biometric information (as determined by the Secretary of Homeland Security), and otherwise satisfy internationally accepted standards for electronic passports.
+- **(1)** submitting to Interpol information about the theft or loss of passports of citizens or nationals of such a country; and
+- **(2)** issuing, and validating at the ports of entry of such a country, electronic passports that are fraud-resistant, contain relevant biographic and biometric information (as determined by the Secretary of Homeland Security), and otherwise satisfy internationally accepted standards for electronic passports.
 
 ## Source Credit
 
 *([Pub. L. 114–113, div. O, title II, § 208](https://www.govinfo.gov/link/plaw/114/public/113), Dec. 18, 2015, [129 Stat. 2995](https://www.govinfo.gov/link/statute/129/2995).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Visa Waiver Program Improvement and Terrorist Travel Prevention Act of 2015, and also as part of the Consolidated Appropriations Act, 2016, and not as part of the Immigration and Nationality Act which comprises this chapter.

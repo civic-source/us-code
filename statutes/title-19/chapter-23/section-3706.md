@@ -3,9 +3,9 @@ title: "Section 3706 - Sub-Saharan Africa defined"
 usc_title: 19
 usc_section: "3706"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 3706"
-generated_at: "2026-11-23T21:25:42.849Z"
+generated_at: "2026-11-29T16:07:42.619Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ For purposes of this chapter, the terms “sub-Saharan Africa”, “sub-Saharan
 ## Source Credit
 
 *([Pub. L. 106–200, title I, § 107](https://www.govinfo.gov/link/plaw/106/public/200), May 18, 2000, [114 Stat. 256](https://www.govinfo.gov/link/statute/114/256); [Pub. L. 112–163, § 1(b)](https://www.govinfo.gov/link/plaw/112/public/163), Aug. 10, 2012, [126 Stat. 1274](https://www.govinfo.gov/link/statute/126/1274).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2012—Pub. L. 112–163 inserted item relating to the Republic of South Sudan.

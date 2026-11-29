@@ -3,9 +3,9 @@ title: "Section 1061 - Inclosure of or assertion of right to public lands withou
 usc_title: 43
 usc_section: "1061"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 1061"
-generated_at: "2026-11-23T21:26:19.823Z"
+generated_at: "2026-11-29T16:08:13.748Z"
 status: "active"
 ---
 

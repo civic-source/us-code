@@ -3,28 +3,22 @@ title: "Section 40305 - Assessment agreements"
 usc_title: 46
 usc_section: "40305"
 chapter: 403
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 40305"
-generated_at: "2026-11-23T21:26:37.182Z"
+generated_at: "2026-11-29T16:08:27.069Z"
 status: "active"
 ---
 
 # § 40305. Assessment agreements
 
-- **(a)** An assessment agreement shall be filed with the Federal Maritime Commission and is effective on filing.
-- **(b)** If a complaint is filed with the Commission within 2 years after the date of an assessment agreement, the Commission shall disapprove, cancel, or modify the agreement, or an assessment or charge pursuant to the agreement, that the Commission finds, after notice and opportunity for a hearing, to be unjustly discriminatory or unfair as between carriers, shippers, or ports. The Commission shall issue its final decision in the proceeding within one year after the date the complaint is filed.
-- **(c)** To the extent that the Commission finds under subsection (b) that an assessment or charge is unjustly discriminatory or unfair as between carriers, shippers, or ports, the Commission shall adjust the assessment or charge for the period between the filing of the complaint and the final decision by awarding prospective credits or debits to future assessments and charges. However, if the complainant has ceased activities subject to the assessment or charge, the Commission may award reparations.
+- **(a)** Filing Requirement.— An assessment agreement shall be filed with the Federal Maritime Commission and is effective on filing.
+- **(b)** Complaints.— If a complaint is filed with the Commission within 2 years after the date of an assessment agreement, the Commission shall disapprove, cancel, or modify the agreement, or an assessment or charge pursuant to the agreement, that the Commission finds, after notice and opportunity for a hearing, to be unjustly discriminatory or unfair as between carriers, shippers, or ports. The Commission shall issue its final decision in the proceeding within one year after the date the complaint is filed.
+- **(c)** Adjustments of Assessments and Charges.— To the extent that the Commission finds under subsection (b) that an assessment or charge is unjustly discriminatory or unfair as between carriers, shippers, or ports, the Commission shall adjust the assessment or charge for the period between the filing of the complaint and the final decision by awarding prospective credits or debits to future assessments and charges. However, if the complainant has ceased activities subject to the assessment or charge, the Commission may award reparations.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 40305 | 46 App.:1704(e) (less last sentence). | Pub. L. 98–237, § 5(e) (less last sentence), Mar. 20, 1984 , 98 Stat. 70 ; Pub. L. 105–258, title I, § 104(a)(2) , (b)(1), Oct. 14, 1998 , 112 Stat. 1904 , 1905. |
+| 40305 | 46 App.:1704(e) (less last sentence). | Pub. L. 98–237, § 5(e) (less last sentence), Mar. 20, 1984, 98 Stat. 70; Pub. L. 105–258, title I, § 104(a)(2), (b)(1), Oct. 14, 1998, 112 Stat. 1904, 1905. |
 
-
-Filing Requirement
-
-Complaints
-
-Adjustments of Assessments and Charges
 
 Historical and Revision Notes
 
@@ -45,3 +39,7 @@ Oct. 14, 1998
 ## Source Credit
 
 *([Pub. L. 109–304, § 7](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1531](https://www.govinfo.gov/link/statute/120/1531).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 40305 46 App.:1704(e) (less last sentence). Pub. L. 98–237, § 5(e) (less last sentence), Mar. 20, 1984, 98 Stat. 70; Pub. L. 105–258, title I, § 104(a)(2), (b)(1), Oct. 14, 1998, 112 Stat. 1904, 1905.

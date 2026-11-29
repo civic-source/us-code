@@ -3,15 +3,15 @@ title: "Section 4912 - Fees and access"
 usc_title: 15
 usc_section: "4912"
 chapter: 75
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 4912"
-generated_at: "2026-11-23T21:25:40.008Z"
+generated_at: "2026-11-29T16:07:38.470Z"
 status: "active"
 ---
 
 # § 4912. Fees and access
 
-The Secretary shall provide reasonable public services and access (including electronic access) to any information maintained as part of the Data Bank and may charge reasonable fees consistent with section 552 of title 5 .
+The Secretary shall provide reasonable public services and access (including electronic access) to any information maintained as part of the Data Bank and may charge reasonable fees consistent with section 552 of title 5.
 
 
 ## Source Credit

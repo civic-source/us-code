@@ -3,9 +3,9 @@ title: "Section 1402 - Authority and functions of agency Chief Human Capital Off
 usc_title: 5
 usc_section: "1402"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 1402"
-generated_at: "2026-11-23T21:25:23.115Z"
+generated_at: "2026-11-29T16:07:21.189Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ status: "active"
   - **(2)** assessing workforce characteristics and future needs based on the agency’s mission and strategic plan;
   - **(3)** aligning the agency’s human resources policies and programs with organization mission, strategic goals, and performance outcomes;
   - **(4)** developing and advocating a culture of continuous learning to attract and retain employees with superior abilities;
-  - **(5)** identifying best practices and benchmarking studies, 1 1 So in original. The comma probably should be a semicolon. and
+  - **(5)** identifying best practices and benchmarking studies,1 1 So in original. The comma probably should be a semicolon. and
   - **(6)** applying methods for measuring intellectual capital and identifying links of that capital to organizational performance and growth.
 - **(b)** In addition to the authority otherwise provided by this section, each agency Chief Human Capital Officer—
   - **(1)** shall have access to all records, reports, audits, reviews, documents, papers, recommendations, or other material that—
@@ -27,3 +27,7 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 107–296, title XIII, § 1302(a)](https://www.govinfo.gov/link/plaw/107/public/296), Nov. 25, 2002, [116 Stat. 2288](https://www.govinfo.gov/link/statute/116/2288).)*
+
+## Notes
+
+1 So in original. The comma probably should be a semicolon.

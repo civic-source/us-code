@@ -3,9 +3,9 @@ title: "Section 8473 - Employee Thrift Advisory Council"
 usc_title: 5
 usc_section: "8473"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8473"
-generated_at: "2026-11-23T21:25:23.434Z"
+generated_at: "2026-11-29T16:07:21.589Z"
 status: "active"
 ---
 
@@ -17,7 +17,7 @@ status: "active"
   - **(2)** 2 shall be appointed to represent the respective labor organizations which have been accorded exclusive recognition under section 1203(a) of title 39 representing the largest and second largest numbers of individuals employed by the United States Postal Service;
   - **(3)** 1 shall be appointed to represent the labor organization which has been accorded exclusive recognition under section 1203(a) of title 39 representing the largest number of individuals employed by the United States Postal Service as rural letter carriers;
   - **(4)** 2 shall be appointed to represent the respective managerial organizations (other than an organization described in paragraph (5)) which consult with the United States Postal Service under section 1004(b) of title 39 and which represent the largest and second largest numbers of individuals employed by the United States Postal Service as managerial personnel;
-  - **(5)** 1 shall be appointed to represent the supervisors’ organization as defined in section 1004(h) of title 39 ;
+  - **(5)** 1 shall be appointed to represent the supervisors’ organization as defined in section 1004(h) of title 39;
   - **(6)** 1 shall be appointed to represent employee organizations having as a purpose promoting the interests of women in Government service;
   - **(7)** 1 shall be appointed to represent the organization representing the largest number of individuals receiving annuities under this chapter or chapter 83 of this title;
   - **(8)** 1 shall be appointed to represent the organization representing the largest number of supervisors and management officials (as defined by section 7103(a));
@@ -41,3 +41,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 99–335, title I, § 101(a)](https://www.govinfo.gov/link/plaw/99/public/335), June 6, 1986, [100 Stat. 579](https://www.govinfo.gov/link/statute/100/579); amended [Pub. L. 103–89, § 3(b)(1)(N)](https://www.govinfo.gov/link/plaw/103/public/89), Sept. 30, 1993, [107 Stat. 982](https://www.govinfo.gov/link/statute/107/982); [Pub. L. 106–65, div. A, title VI, § 661(a)(6)](https://www.govinfo.gov/link/plaw/106/public/65), Oct. 5, 1999, [113 Stat. 672](https://www.govinfo.gov/link/statute/113/672); [Pub. L. 117–286, § 4(a)(10)](https://www.govinfo.gov/link/plaw/117/public/286), Dec. 27, 2022, [136 Stat. 4306](https://www.govinfo.gov/link/statute/136/4306).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2022—Subsec. (f). Pub. L. 117–286 substituted “Section 1013(a) of this title” for “Section 14(a)(2) of the Federal Advisory Committee Act”. 1999—Subsec. (a). Pub. L. 106–65, § 661(a)(6)(A), substituted “15 members” for “14 members”. Subsec. (b). Pub. L. 106–65, § 661(a)(6)(B)(i), substituted “15 members” for “14 members” in introductory provisions. Subsec. (b)(10). Pub. L. 106–65, § 661(a)(6)(B)(ii)–(iv), added par. (10). 1993—Subsec. (b)(8). Pub. L. 103–89 substituted “supervisors and management officials (as defined by section 7103(a))” for “individuals subject to the Performance Management and Recognition System under chapter 54 of this title”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1999 Amendment Amendment by Pub. L. 106–65 effective 180 days after Oct. 30, 2000, unless postponed, see section 663 of Pub. L. 106–65, as amended, set out as an Effective Date note under section 8440e of this title.
+Effective Date of 1993 Amendment Amendment by Pub. L. 103–89 effective Nov. 1, 1993, see section 3(c) of Pub. L. 103–89, set out as a note under section 3372 of this title.

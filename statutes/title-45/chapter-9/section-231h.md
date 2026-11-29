@@ -3,9 +3,9 @@ title: "Section 231h - Returns of compensation; conclusiveness"
 usc_title: 45
 usc_section: "231h"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "45 U.S.C. § 231h"
-generated_at: "2026-11-23T21:26:19.198Z"
+generated_at: "2026-11-29T16:08:14.383Z"
 status: "active"
 ---
 

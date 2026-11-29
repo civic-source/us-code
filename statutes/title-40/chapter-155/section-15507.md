@@ -3,9 +3,9 @@ title: "Section 15507 - Payment of non-Federal share for certain Federal grant p
 usc_title: 40
 usc_section: "15507"
 chapter: 155
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 15507"
-generated_at: "2026-11-23T21:26:14.975Z"
+generated_at: "2026-11-29T16:08:08.652Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 Amounts made available to carry out this subtitle shall be available for the payment of the non-Federal share for any project carried out under another Federal grant program—
 
-  - **(1)** for which a Commission is not the sole or primary funding source; and
-  - **(2)** that is consistent with the authorities of the applicable Commission.
+- **(1)** for which a Commission is not the sole or primary funding source; and
+- **(2)** that is consistent with the authorities of the applicable Commission.
 
 ## Source Credit
 

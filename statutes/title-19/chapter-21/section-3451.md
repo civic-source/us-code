@@ -1,13 +1,19 @@
 ---
-title: "Section 3451 - Repealed. Pub. L. 116–113, title VI, § 601 , Jan. 29, 2020 , 134 Stat. 78"
+title: "Section 3451 - Repealed. Pub. L. 116–113, title VI, § 601, Jan. 29, 2020, 134 Stat. 78"
 usc_title: 19
 usc_section: "3451"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 3451"
-generated_at: "2026-11-23T21:25:42.838Z"
+generated_at: "2026-11-29T16:07:42.604Z"
 status: "repealed"
 ---
 
-# § 3451. Repealed. Pub. L. 116–113, title VI, § 601 , Jan. 29, 2020 , 134 Stat. 78
+# § 3451. Repealed. Pub. L. 116–113, title VI, § 601, Jan. 29, 2020, 134 Stat. 78
 
+
+## Notes
+
+Section, Pub. L. 103–182, title IV, § 415, Dec. 8, 1993, 107 Stat. 2148; Pub. L. 104–295, § 21(c)(4), Oct. 11, 1996, 110 Stat. 3530, set out effects of termination of NAFTA country status and transition provisions.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective on the date on which the USMCA entered into force (July 1, 2020), see section 601 of Pub. L. 116–113, set out as a note under former section 3301 of this title.

@@ -3,29 +3,29 @@ title: "Section 587 - Telecommuting and other alternative workplace arrangements
 usc_title: 40
 usc_section: "587"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 587"
-generated_at: "2026-11-23T21:26:14.824Z"
+generated_at: "2026-11-29T16:08:08.546Z"
 status: "active"
 ---
 
 # § 587. Telecommuting and other alternative workplace arrangements
 
-- **(a)** In this section, the term “telecommuting centers” means flexiplace work telecommuting centers.
-- **(b)**
-  - **(1)** The Administrator of General Services may acquire space for, establish, and equip telecommuting centers for use in accordance with this subsection.
-  - **(2)** A telecommuting center may be used by employees of federal agencies, state and local governments, and the private sector. The Administrator shall give federal employees priority in using a telecommuting center. The Administrator may make a telecommuting center available for use by others to the extent it is not fully utilized by federal employees.
-  - **(3)** The Administrator shall charge a user fee for the use of a telecommuting center. The amount of the user fee shall approximate commercial charges for comparable space and services. However, the user fee may not be less than necessary to pay the cost of establishing and operating the telecommuting center, including the reasonable cost of renovation and replacement of furniture, fixtures, and equipment.
-  - **(4)** The Administrator may—
+- **(a)** Definition.— In this section, the term “telecommuting centers” means flexiplace work telecommuting centers.
+- **(b)** Telecommuting Centers Established by Administrator of General Services.—
+  - **(1)** Establishment.— The Administrator of General Services may acquire space for, establish, and equip telecommuting centers for use in accordance with this subsection.
+  - **(2)** Use.— A telecommuting center may be used by employees of federal agencies, state and local governments, and the private sector. The Administrator shall give federal employees priority in using a telecommuting center. The Administrator may make a telecommuting center available for use by others to the extent it is not fully utilized by federal employees.
+  - **(3)** User fees.— The Administrator shall charge a user fee for the use of a telecommuting center. The amount of the user fee shall approximate commercial charges for comparable space and services. However, the user fee may not be less than necessary to pay the cost of establishing and operating the telecommuting center, including the reasonable cost of renovation and replacement of furniture, fixtures, and equipment.
+  - **(4)** Deposit and use of fees.— The Administrator may—
     - **(A)** deposit user fees into the Federal Buildings Fund and use the fees to pay costs incurred in establishing and operating the telecommuting center; and
     - **(B)** accept and retain income received by the General Services Administration, from federal agencies and non-federal sources, to defray costs directly associated with the functions of telecommuting centers.
-- **(c)**
-  - **(1)** In this subsection, the term “alternative workplace arrangements” includes telecommuting, hoteling, virtual offices, and other distributive work arrangements.
-  - **(2)** In considering whether to acquire space, quarters, buildings, or other facilities for use by employees, the head of an executive agency shall consider whether needs can be met using alternative workplace arrangements.
-  - **(3)** The Administrator may provide guidance, assistance, and oversight to any person regarding the establishment and operation of alternative workplace arrangements.
-- **(d)**
-  - **(1)** In this subsection, the term “flexiplace work telecommuting program” means a program under which employees of a department or agency set out in paragraph (2) are permitted to perform all or a portion of their duties at a telecommuting center established under this section or other federal law.
-  - **(2)** For each of the following departments and agencies, in each fiscal year at least $50,000 of amounts made available for salaries and expenses is available only for carrying out a flexiplace work telecommuting program:
+- **(c)** Development of Alternative Workplace Arrangements by Executive Agencies and Others.—
+  - **(1)** Definition.— In this subsection, the term “alternative workplace arrangements” includes telecommuting, hoteling, virtual offices, and other distributive work arrangements.
+  - **(2)** Consideration by executive agencies.— In considering whether to acquire space, quarters, buildings, or other facilities for use by employees, the head of an executive agency shall consider whether needs can be met using alternative workplace arrangements.
+  - **(3)** Guidance from administrator.— The Administrator may provide guidance, assistance, and oversight to any person regarding the establishment and operation of alternative workplace arrangements.
+- **(d)** Amounts Available for Flexiplace Work Telecommuting Programs.—
+  - **(1)** Definition.— In this subsection, the term “flexiplace work telecommuting program” means a program under which employees of a department or agency set out in paragraph (2) are permitted to perform all or a portion of their duties at a telecommuting center established under this section or other federal law.
+  - **(2)** Minimum funding.— For each of the following departments and agencies, in each fiscal year at least $50,000 of amounts made available for salaries and expenses is available only for carrying out a flexiplace work telecommuting program:
     - **(A)** Department of Agriculture.
     - **(B)** Department of Commerce.
     - **(C)** Department of Defense.
@@ -49,39 +49,13 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 587(a), (b)(1)– (4)(A) | 40:490( l )(1)–(3). | June 30, 1949, ch. 288 , title II, § 210( l ), as added Pub. L. 104–208, div. A, title I, § 101(f) [title IV, § 407(a)] , Sept. 30, 1996 , 110 Stat. 3009–337 . |
-| 587(b)(4)(B) | 40:490h. | Pub. L. 104–52, title IV, § 5 , Nov. 19, 1995 , 109 Stat. 486 . |
-| 587(c)(1) | 40:490( l )(4) (words after 3d comma). |  |
-| 587(c)(2) | 40:490( l )(5). |  |
-| 587(c)(3) | 40:490( l )(4) (words before 3d comma). |  |
-| 587(d) | 40:490 note. | Pub. L. 105–277 , div A, § 101(h) [title VI, § 630], Oct. 21, 1998 , 112 Stat. 2681–522 . |
+| 587(a), (b)(1)– (4)(A) | 40:490(l)(1)–(3). | June 30, 1949, ch. 288, title II, § 210(l), as added Pub. L. 104–208, div. A, title I, § 101(f) [title IV, § 407(a)], Sept. 30, 1996, 110 Stat. 3009–337. |
+| 587(b)(4)(B) | 40:490h. | Pub. L. 104–52, title IV, § 5, Nov. 19, 1995, 109 Stat. 486. |
+| 587(c)(1) | 40:490(l)(4) (words after 3d comma). |  |
+| 587(c)(2) | 40:490(l)(5). |  |
+| 587(c)(3) | 40:490(l)(4) (words before 3d comma). |  |
+| 587(d) | 40:490 note. | Pub. L. 105–277, div A, § 101(h) [title VI, § 630], Oct. 21, 1998, 112 Stat. 2681–522. |
 
-
-Definition
-
-Telecommuting Centers Established by Administrator of General Services.—
-
-Establishment
-
-Use
-
-User fees
-
-Deposit and use of fees
-
-Development of Alternative Workplace Arrangements by Executive Agencies and Others.—
-
-Definition
-
-Consideration by executive agencies
-
-Guidance from administrator
-
-Amounts Available for Flexiplace Work Telecommuting Programs.—
-
-Definition
-
-Minimum funding
 
 Historical and Revision Notes
 
@@ -118,3 +92,7 @@ Oct. 21, 1998
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1113](https://www.govinfo.gov/link/statute/116/1113).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 587(a), (b)(1)– (4)(A) 40:490(l)(1)–(3). June 30, 1949, ch. 288, title II, § 210(l), as added Pub. L. 104–208, div. A, title I, § 101(f) [title IV, § 407(a)], Sept. 30, 1996, 110 Stat. 3009–337. 587(b)(4)(B) 40:490h. Pub. L. 104–52, title IV, § 5, Nov. 19, 1995, 109 Stat. 486. 587(c)(1) 40:490(l)(4) (words after 3d comma). 587(c)(2) 40:490(l)(5). 587(c)(3) 40:490(l)(4) (words before 3d comma). 587(d) 40:490 note. Pub. L. 105–277, div A, § 101(h) [title VI, § 630], Oct. 21, 1998, 112 Stat. 2681–522.

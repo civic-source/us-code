@@ -3,9 +3,9 @@ title: "Section 622 - Bribery of or gifts to inspectors or other officers and ac
 usc_title: 21
 usc_section: "622"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 622"
-generated_at: "2026-11-23T21:25:56.212Z"
+generated_at: "2026-11-29T16:07:51.339Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Any person, firm, or corporation, or any agent or employee of any person, firm, 
 ## Source Credit
 
 *(Mar. 4, 1907, ch. 2907, title I, § 22, formerly 20th par., [34 Stat. 1264](https://www.govinfo.gov/link/statute/34/1264); renumbered § 22 and amended [Pub. L. 90–201](https://www.govinfo.gov/link/plaw/90/public/201), §§ 1, 3, Dec. 15, 1967, [81 Stat. 584](https://www.govinfo.gov/link/statute/81/584), 588.)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 90 of this title.
+Amendments 1967—Pub. L. 90–201, § 3, struck out “interstate or foreign” before “commerce” and “of Agriculture” after “Secretary”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1967 Amendment Amendment by Pub. L. 90–201 effective Dec. 15, 1967, except that with respect to equines (other than horses) and their carcasses and parts thereof, meat, and meat food products thereof, amendment effective upon expiration of sixty days after Dec. 15, 1967, see section 20(b) of Pub. L. 90–201, set out as an Effective Date note under section 601 of this title.

@@ -3,9 +3,9 @@ title: "Section 4405 - Injunctions"
 usc_title: 15
 usc_section: "4405"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 4405"
-generated_at: "2026-11-23T21:25:39.991Z"
+generated_at: "2026-11-29T16:07:38.451Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The several district courts of the United States are vested with jurisdiction, f
 ## Source Credit
 
 *([Pub. L. 99–252, § 6](https://www.govinfo.gov/link/plaw/99/public/252), Feb. 27, 1986, [100 Stat. 33](https://www.govinfo.gov/link/statute/100/33).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective one year after Feb. 27, 1986, see section 11(a) of Pub. L. 99–252, set out as a note under section 4401 of this title.

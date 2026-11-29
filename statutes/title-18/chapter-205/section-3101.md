@@ -3,16 +3,14 @@ title: "Section 3101 - Effect of rules of court—(Rule)"
 usc_title: 18
 usc_section: "3101"
 chapter: 205
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3101"
-generated_at: "2026-11-23T21:25:44.177Z"
+generated_at: "2026-11-29T16:07:41.309Z"
 status: "active"
 ---
 
 # § 3101. Effect of rules of court—(Rule)
 
-
-See Federal Rules of Criminal Procedure
 
 ## Source Credit
 
@@ -21,3 +19,5 @@ See Federal Rules of Criminal Procedure
 ## Notes
 
 See Federal Rules of Criminal Procedure Rules generally applicable throughout United States, Rule 54. Acts of Congress superseded, Rule 41(g).
+Editorial Notes
+References in Text Rule 41(g), referred to in text, was relettered 41(h) by 1972 amendment eff. Oct. 1, 1972.

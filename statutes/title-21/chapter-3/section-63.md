@@ -3,9 +3,9 @@ title: "Section 63 - Penalties; acts of agents deemed acts of principals"
 usc_title: 21
 usc_section: "63"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 63"
-generated_at: "2026-11-23T21:25:55.948Z"
+generated_at: "2026-11-29T16:07:51.115Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any person violating any provision of this chapter shall upon conviction thereof
 ## Source Credit
 
 *(Mar. 4, 1923, ch. 262, § 3, [42 Stat. 1487](https://www.govinfo.gov/link/statute/42/1487).)*
+
+## Notes
+
+Editorial Notes
+Codification The original text of this section contained a further provision that no penalty should be enforced for any violation occurring within 30 days after act Mar. 4, 1923 became law and was omitted as temporary and obsolete.

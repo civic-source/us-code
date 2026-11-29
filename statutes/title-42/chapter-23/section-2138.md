@@ -3,9 +3,9 @@ title: "Section 2138 - Suspension of licenses during war or national emergency"
 usc_title: 42
 usc_section: "2138"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2138"
-generated_at: "2026-11-23T21:26:32.340Z"
+generated_at: "2026-11-29T16:08:22.874Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whenever the Congress declares that a state of war or national emergency exists,
 ## Source Credit
 
 *(Aug. 1, 1946, ch. 724, title I, § 108, as added Aug. 30, 1954, ch. 1073, § 1, [68 Stat. 939](https://www.govinfo.gov/link/statute/68/939); amended [Pub. L. 86–373, § 2](https://www.govinfo.gov/link/plaw/86/public/373), Sept. 23, 1959, [73 Stat. 691](https://www.govinfo.gov/link/statute/73/691); renumbered title I, [Pub. L. 102–486, title IX, § 902(a)(8)](https://www.govinfo.gov/link/plaw/102/public/486), Oct. 24, 1992, [106 Stat. 2944](https://www.govinfo.gov/link/statute/106/2944).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning act Aug. 1, 1946, ch. 724, as added by act Aug. 30, 1954, ch. 1073, § 1, 68 Stat. 919, known as the Atomic Energy Act of 1954, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 2011 of this title and Tables.
+Amendments 1959—Pub. L. 86–373 struck out “distributed under the provisions of section 2073(a) of this title,” before “or to order”.

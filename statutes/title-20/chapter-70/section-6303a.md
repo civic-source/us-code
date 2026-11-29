@@ -3,9 +3,9 @@ title: "Section 6303a - Whole-school reform strategy"
 usc_title: 20
 usc_section: "6303a"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 6303a"
-generated_at: "2026-11-23T21:25:47.485Z"
+generated_at: "2026-11-29T16:07:44.609Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Funds available for school improvement grants for fiscal year 2014 and thereafte
 ## Source Credit
 
 *([Pub. L. 114–113, div. H, title III](https://www.govinfo.gov/link/plaw/114/public/113), Dec. 18, 2015, [129 Stat. 2627](https://www.govinfo.gov/link/statute/129/2627).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Department of Education Appropriations Act, 2016, and also as part of the Departments of Labor, Health and Human Services, and Education, and Related Agencies Appropriations Act, 2016, and the Consolidated Appropriations Act, 2016, and not as part of the Elementary and Secondary Education Act of 1965 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Similar Provisions Similar provisions were contained in the following prior appropriation act: Pub. L. 113–235, div. G, title III, Dec. 16, 2014, 128 Stat. 2493.

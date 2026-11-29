@@ -1,13 +1,19 @@
 ---
-title: "Section 1222 - Repealed. Pub. L. 93–380, title V, § 506(a)(1)(B) , Aug. 21, 1974 , 88 Stat. 562"
+title: "Section 1222 - Repealed. Pub. L. 93–380, title V, § 506(a)(1)(B), Aug. 21, 1974, 88 Stat. 562"
 usc_title: 20
 usc_section: "1222"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1222"
-generated_at: "2026-11-23T21:25:47.293Z"
+generated_at: "2026-11-29T16:07:44.458Z"
 status: "repealed"
 ---
 
-# § 1222. Repealed. Pub. L. 93–380, title V, § 506(a)(1)(B) , Aug. 21, 1974 , 88 Stat. 562
+# § 1222. Repealed. Pub. L. 93–380, title V, § 506(a)(1)(B), Aug. 21, 1974, 88 Stat. 562
 
+
+## Notes
+
+Section, Pub. L. 90–247, title IV, § 411, formerly § 402, Jan. 2, 1968, 81 Stat. 814; amended Pub. L. 91–230, title IV, § 401(a)(3), Apr. 13, 1970, 84 Stat. 165; renumbered § 411, Pub. L. 92–318, title III, § 301(a)(1), June 23, 1972, 86 Stat. 326, provided for program planning and evaluation and report to Congressional committees.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Section repealed effective Aug. 21, 1974, see section 506(b) of Pub. L. 93–380, set out as an Effective Date of 1974 Amendment note under section 1225 of this title.

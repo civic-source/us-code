@@ -1,13 +1,20 @@
 ---
-title: "Section 1002 - Repealed. Pub. L. 96–465, title II, § 2205(1) , Oct. 17, 1980 , 94 Stat. 2159"
+title: "Section 1002 - Repealed. Pub. L. 96–465, title II, § 2205(1), Oct. 17, 1980, 94 Stat. 2159"
 usc_title: 22
 usc_section: "1002"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1002"
-generated_at: "2026-11-23T21:25:58.391Z"
+generated_at: "2026-11-29T16:07:53.304Z"
 status: "repealed"
 ---
 
-# § 1002. Repealed. Pub. L. 96–465, title II, § 2205(1) , Oct. 17, 1980 , 94 Stat. 2159
+# § 1002. Repealed. Pub. L. 96–465, title II, § 2205(1), Oct. 17, 1980, 94 Stat. 2159
 
+
+## Notes
+
+Section, acts Aug. 13, 1946, ch. 957, title VI, § 632, 60 Stat. 1015; Aug. 5, 1955, ch. 576, § 9, 69 Stat. 537; Sept. 8, 1960, Pub. L. 86–723, § 21, 74 Stat. 835; July 12, 1976, Pub. L. 94–350, title V, § 519, 90 Stat. 846, related to separation from service of participants in the Foreign Service Retirement and Disability System who are not career ambassadors.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Oct. 17, 1980, see section 2403(d)(1) of Pub. L. 96–465, set out as an Effective Date note under section 3901 of this title.
+Mandatory Retirement Act Aug. 13, 1946, ch. 957, title XI, § 1111, 60 Stat. 1034, which related to mandatory retirement of certain Foreign Service officers, was repealed by Pub. L. 96–465, title II, § 2205(1), Oct. 17, 1980, 94 Stat. 2159.

@@ -3,9 +3,9 @@ title: "Section 101333 - Criteria for providing housing"
 usc_title: 54
 usc_section: "101333"
 chapter: 1013
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "54 U.S.C. § 101333"
-generated_at: "2026-11-23T21:26:42.764Z"
+generated_at: "2026-11-29T16:08:33.073Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Secretary shall maintain criteria under which housing is provided to employe
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 101333 | 16 U.S.C. 17 o (3). | Pub. L. 104–333, div. I, title VIII, § 814(a)(3) , Nov. 12, 1996 , 110 Stat. 4190 . |
+| 101333 | 16 U.S.C. 17o(3). | Pub. L. 104–333, div. I, title VIII, § 814(a)(3), Nov. 12, 1996, 110 Stat. 4190. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,7 @@ Nov. 12, 1996
 ## Source Credit
 
 *([Pub. L. 113–287, § 3](https://www.govinfo.gov/link/plaw/113/public/287), Dec. 19, 2014, [128 Stat. 3127](https://www.govinfo.gov/link/statute/128/3127).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 101333 16 U.S.C. 17o(3). Pub. L. 104–333, div. I, title VIII, § 814(a)(3), Nov. 12, 1996, 110 Stat. 4190. The words “The Secretary shall maintain” are substituted for “On November 12, 1996, the Secretary shall review and revise the existing”, and the word “existing” is omitted, to eliminate obsolete words.

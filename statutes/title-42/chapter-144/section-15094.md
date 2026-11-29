@@ -3,9 +3,9 @@ title: "Section 15094 - Application"
 usc_title: 42
 usc_section: "15094"
 chapter: 144
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 15094"
-generated_at: "2026-11-23T21:26:33.664Z"
+generated_at: "2026-11-29T16:08:23.945Z"
 status: "active"
 ---
 

@@ -3,16 +3,16 @@ title: "Section 3732 - Executive branch initiatives"
 usc_title: 19
 usc_section: "3732"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 3732"
-generated_at: "2026-11-23T21:25:42.851Z"
+generated_at: "2026-11-29T16:07:42.622Z"
 status: "active"
 ---
 
 # § 3732. Executive branch initiatives
 
-- **(a)** The Congress recognizes that the stated policy of the executive branch in 1997, the “Partnership for Growth and Opportunity in Africa” initiative, is a step toward the establishment of a comprehensive trade and development policy for sub-Saharan Africa. It is the sense of the Congress that this Partnership is a companion to the policy goals set forth in this chapter.
-- **(b)** In addition to continuing bilateral and multilateral economic and development assistance, the President shall target technical assistance toward—
+- **(a)** Statement of the Congress The Congress recognizes that the stated policy of the executive branch in 1997, the “Partnership for Growth and Opportunity in Africa” initiative, is a step toward the establishment of a comprehensive trade and development policy for sub-Saharan Africa. It is the sense of the Congress that this Partnership is a companion to the policy goals set forth in this chapter.
+- **(b)** Technical assistance to promote economic reforms and development In addition to continuing bilateral and multilateral economic and development assistance, the President shall target technical assistance toward—
   - **(1)** developing relationships between United States firms and firms in sub-Saharan Africa through a variety of business associations and networks;
   - **(2)** providing assistance to the governments of sub-Saharan African countries to—
     - **(A)** liberalize trade and promote exports;
@@ -27,3 +27,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 106–200, title I, § 122](https://www.govinfo.gov/link/plaw/106/public/200), May 18, 2000, [114 Stat. 268](https://www.govinfo.gov/link/statute/114/268).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsec. (a), was in the original “this title”, meaning title I of Pub. L. 106–200, May 18, 2000, 114 Stat. 252, which is classified principally to this chapter. For complete classification of title I to the Code, see Short Title note set out under section 3701 of this title and Tables.

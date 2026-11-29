@@ -3,19 +3,26 @@ title: "Section 1245 - Ballistic knives"
 usc_title: 15
 usc_section: "1245"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1245"
-generated_at: "2026-11-23T21:25:39.804Z"
+generated_at: "2026-11-29T16:07:38.221Z"
 status: "active"
 ---
 
 # § 1245. Ballistic knives
 
-- **(a)** Whoever in or affecting interstate commerce, within any Territory or possession of the United States, within Indian country (as defined in section 1151 of title 18 ), or within the special maritime and territorial jurisdiction of the United States (as defined in section 7 of title 18 ), knowingly possesses, manufactures, sells, or imports a ballistic knife shall be fined as provided in title 18, or imprisoned not more than ten years, or both.
-- **(b)** Whoever possesses or uses a ballistic knife in the commission of a Federal crime of violence shall be fined as provided in title 18, or imprisoned not less than five years and not more than ten years, or both.
-- **(c)** The exceptions provided in paragraphs (1), (2), and (3) of section 1244 of this title with respect to switchblade knives shall apply to ballistic knives under subsection (a) of this section.
-- **(d)** As used in this section, the term “ballistic knife” means a knife with a detachable blade that is propelled by a spring-operated mechanism.
+- **(a)** Prohibition and penalties for possession, manufacture, sale, or importation Whoever in or affecting interstate commerce, within any Territory or possession of the United States, within Indian country (as defined in section 1151 of title 18), or within the special maritime and territorial jurisdiction of the United States (as defined in section 7 of title 18), knowingly possesses, manufactures, sells, or imports a ballistic knife shall be fined as provided in title 18, or imprisoned not more than ten years, or both.
+- **(b)** Prohibition and penalties for possession or use during commission of Federal crime of violence Whoever possesses or uses a ballistic knife in the commission of a Federal crime of violence shall be fined as provided in title 18, or imprisoned not less than five years and not more than ten years, or both.
+- **(c)** Exceptions The exceptions provided in paragraphs (1), (2), and (3) of section 1244 of this title with respect to switchblade knives shall apply to ballistic knives under subsection (a) of this section.
+- **(d)** “Ballistic knife” defined As used in this section, the term “ballistic knife” means a knife with a detachable blade that is propelled by a spring-operated mechanism.
 
 ## Source Credit
 
 *([Pub. L. 85–623, § 7](https://www.govinfo.gov/link/plaw/85/public/623), as added [Pub. L. 99–570, title X, § 10002](https://www.govinfo.gov/link/plaw/99/public/570), Oct. 27, 1986, [100 Stat. 3207–167](https://www.govinfo.gov/link/statute/100/3207); amended [Pub. L. 100–690, title VI, § 6472](https://www.govinfo.gov/link/plaw/100/public/690), Nov. 18, 1988, [102 Stat. 4379](https://www.govinfo.gov/link/statute/102/4379).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1988—Subsec. (a). Pub. L. 100–690, § 6472(1), substituted “in or affecting interstate commerce, within any Territory or possession of the United States, within Indian country (as defined in section 1151 of title 18), or within the special maritime and territorial jurisdiction of the United States (as defined in section 7 of title 18), knowingly possesses, manufactures, sells, or imports” for “knowingly possesses, manufactures, sells, or imports”. Subsec. (b). Pub. L. 100–690, § 6472(2), struck out “or State” after “Federal”.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 99–570, title X, § 10004, Oct. 27, 1986, 100 Stat. 3207–167, provided that: “The amendments made by this title [enacting this section, amending section 1716 of Title 18, Crimes and Criminal Procedure, and enacting provisions set out as a note under section 1241 of this title] shall take effect 30 days after the date of enactment of this title [Oct. 27, 1986].”

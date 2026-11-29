@@ -3,9 +3,9 @@ title: "Section 8764 - Devices and trophies: transfer to other agencies"
 usc_title: 10
 usc_section: "8764"
 chapter: 875
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8764"
-generated_at: "2026-11-23T21:25:32.953Z"
+generated_at: "2026-11-29T16:07:31.724Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 7544 | 34 U.S.C. 546i . | Aug. 7, 1946, ch. 804, § 4 , 60 Stat. 898 . |
+| 7544 | 34 U.S.C. 546i. | Aug. 7, 1946, ch. 804, § 4, 60 Stat. 898. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,11 @@ Aug. 7, 1946, ch. 804, § 4
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 465, § 7544; renumbered § 8764, [Pub. L. 115–232, div. A, title VIII, § 807(d)(8)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1836](https://www.govinfo.gov/link/statute/132/1836).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 7544 34 U.S.C. 546i. Aug. 7, 1946, ch. 804, § 4, 60 Stat. 898. The words “such * * * as he may in his discretion determine” are omitted as surplusage.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 7544 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

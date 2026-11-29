@@ -3,15 +3,15 @@ title: "Section 19032 - Chief of Research Security"
 usc_title: 42
 usc_section: "19032"
 chapter: 163
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 19032"
-generated_at: "2026-11-23T21:26:33.864Z"
+generated_at: "2026-11-29T16:08:24.129Z"
 status: "active"
 ---
 
 # § 19032. Chief of Research Security
 
-The Director shall appoint a senior agency official within the Office of the Director as a Chief of Research Security, whose primary responsibility shall be to manage the office established under section 19031 of this title .
+The Director shall appoint a senior agency official within the Office of the Director as a Chief of Research Security, whose primary responsibility shall be to manage the office established under section 19031 of this title.
 
 
 ## Source Credit

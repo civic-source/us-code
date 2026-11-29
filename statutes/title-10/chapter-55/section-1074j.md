@@ -3,27 +3,28 @@ title: "Section 1074j - Sub-acute care program"
 usc_title: 10
 usc_section: "1074j"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1074j"
-generated_at: "2026-11-23T21:25:32.399Z"
+generated_at: "2026-11-29T16:07:30.662Z"
 status: "active"
 ---
 
 # § 1074j. Sub-acute care program
 
-- **(a)** The Secretary of Defense shall establish an effective, efficient, and integrated sub-acute care benefits program under this chapter (hereinafter referred to in this section as the “program”). Except as otherwise provided in this section, the types of health care authorized under the program shall be the same as those provided under section 1079 of this title . The Secretary, after consultation with the other administering Secretaries, shall promulgate regulations to carry out this section.
-- **(b)**
-  - **(1)** The program shall include a uniform skilled nursing facility benefit that shall be provided in the manner and under the conditions described in section 1861 (h) and (i) of the Social Security Act ( 42 U.S.C. 1395x (h) and (i)), except that the limitation on the number of days of coverage under section 1812 (a) and (b) of such Act ( 42 U.S.C. 1395d (a) and (b)) shall not be applicable under the program. Skilled nursing facility care for each spell of illness shall continue to be provided for as long as medically necessary and appropriate.
+- **(a)** Establishment.— The Secretary of Defense shall establish an effective, efficient, and integrated sub-acute care benefits program under this chapter (hereinafter referred to in this section as the “program”). Except as otherwise provided in this section, the types of health care authorized under the program shall be the same as those provided under section 1079 of this title. The Secretary, after consultation with the other administering Secretaries, shall promulgate regulations to carry out this section.
+- **(b)** Benefits.—
+  - **(1)** The program shall include a uniform skilled nursing facility benefit that shall be provided in the manner and under the conditions described in section 1861 (h) and (i) of the Social Security Act (42 U.S.C. 1395x (h) and (i)), except that the limitation on the number of days of coverage under section 1812 (a) and (b) of such Act (42 U.S.C. 1395d (a) and (b)) shall not be applicable under the program. Skilled nursing facility care for each spell of illness shall continue to be provided for as long as medically necessary and appropriate.
   - **(2)** In this subsection:
-    - **(A)** The term “skilled nursing facility” has the meaning given such term in section 1819(a) of the Social Security Act ( 42 U.S.C. 1395i–3(a) ).
-    - **(B)** The term “spell of illness” has the meaning given such term in section 1861(a) of such Act ( 42 U.S.C. 1395x(a) ).
-  - **(3)** The program shall include a comprehensive, part-time or intermittent home health care benefit that shall be provided in the manner and under the conditions described in section 1861(m) of the Social Security Act ( 42 U.S.C. 1395x(m) ).
+    - **(A)** The term “skilled nursing facility” has the meaning given such term in section 1819(a) of the Social Security Act (42 U.S.C. 1395i–3(a)).
+    - **(B)** The term “spell of illness” has the meaning given such term in section 1861(a) of such Act (42 U.S.C. 1395x(a)).
+  - **(3)** The program shall include a comprehensive, part-time or intermittent home health care benefit that shall be provided in the manner and under the conditions described in section 1861(m) of the Social Security Act (42 U.S.C. 1395x(m)).
   - **(4)** The Secretary of Defense may take such actions as are necessary to ensure that there is an effective transition in the furnishing of part-time or intermittent home health care benefits for covered beneficiaries who were receiving such benefits before the establishment of the program under this section. The actions taken under this paragraph may include the continuation of such benefits on an extended basis for such time as the Secretary determines appropriate.
-
-Establishment
-
-Benefits
 
 ## Source Credit
 
 *(Added [Pub. L. 107–107, div. A, title VII, § 701(a)(1)](https://www.govinfo.gov/link/plaw/107/public/107), Dec. 28, 2001, [115 Stat. 1158](https://www.govinfo.gov/link/statute/115/1158); amended [Pub. L. 108–375, div. A, title VII, § 713](https://www.govinfo.gov/link/plaw/108/public/375), Oct. 28, 2004, [118 Stat. 1985](https://www.govinfo.gov/link/statute/118/1985).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2004—Subsec. (b)(4). Pub. L. 108–375 added par. (4).

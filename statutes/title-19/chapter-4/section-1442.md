@@ -3,9 +3,9 @@ title: "Section 1442 - Residue cargo"
 usc_title: 19
 usc_section: "1442"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1442"
-generated_at: "2026-11-23T21:25:42.705Z"
+generated_at: "2026-11-29T16:07:42.363Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any vessel having on board merchandise shown by the manifest to be destined to a
 ## Source Credit
 
 *(June 17, 1930, ch. 497, title IV, § 442, [46 Stat. 713](https://www.govinfo.gov/link/statute/46/713).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in R.S. §§ 2776 (as amended by act June 26, 1884, ch. 121, § 29, 23 Stat. 59), 2777–2779, 2782, and 2783, all of which were superseded by act Sept. 21, 1922, ch. 356, title IV, § 442, 42 Stat. 952, and were repealed by section 642 thereof. Section 442 of the 1922 act was superseded by section 442 of act June 17, 1930, comprising this section, and repealed by section 651(a)(1) of the 1930 act. Provisions authorizing the Secretary of the Treasury to require bonds in cases of vessels carrying goods destined for ports other than port of entry were contained in the 1922 act and prior acts. These provisions were omitted from this section. General provisions authorizing the Secretary to require bonds where not specifically required are contained in section 1623 of this title. Special provisions concerning Astoria and Portland were contained in R.S. §§ 2588 and 2590, prior to repeal by section 642 of the act of Sept. 21, 1922, ch. 356.

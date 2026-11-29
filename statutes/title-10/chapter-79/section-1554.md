@@ -3,9 +3,9 @@ title: "Section 1554 - Review of retirement or separation without pay for physic
 usc_title: 10
 usc_section: "1554"
 chapter: 79
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1554"
-generated_at: "2026-11-23T21:25:32.500Z"
+generated_at: "2026-11-29T16:07:30.845Z"
 status: "active"
 ---
 
@@ -18,3 +18,13 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 85–857, § 13(v)(2)](https://www.govinfo.gov/link/plaw/85/public/857), Sept. 2, 1958, [72 Stat. 1267](https://www.govinfo.gov/link/statute/72/1267); amended [Pub. L. 87–651, title I, § 110(a)](https://www.govinfo.gov/link/plaw/87/public/651), Sept. 7, 1962, [76 Stat. 510](https://www.govinfo.gov/link/statute/76/510); [Pub. L. 101–189, div. A, title XVI, § 1621(a)(2)](https://www.govinfo.gov/link/plaw/101/public/189), Nov. 29, 1989, [103 Stat. 1603](https://www.govinfo.gov/link/statute/103/1603); [Pub. L. 111–383, div. A, title V, § 533(a)](https://www.govinfo.gov/link/plaw/111/public/383), Jan. 7, 2011, [124 Stat. 4216](https://www.govinfo.gov/link/statute/124/4216).)*
+
+## Notes
+
+Historical and Revision Notes Sections 1553 and 1554 are restated, without substantive change, to conform to the style adopted for title 10.
+Editorial Notes
+Amendments 2011—Subsec. (a). Pub. L. 111–383 substituted “a member or former member of the uniformed services” for “an officer” and “the member’s case” for “his case”. 1989—Subsec. (c). Pub. L. 101–189 substituted “Secretary of Veterans Affairs” for “Administrator of Veterans’ Affairs”. 1962—Pub. L. 87–651 amended section generally without substantive change to conform to the style adopted for the revision of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1959, see section 2 of Pub. L. 85–857, set out as a note preceding Part I of Title 38, Veterans’ Benefits.
+Executive Documents
+Transfer of Functions For transfer of functions of Public Health Service, see note set out under section 802 of this title.

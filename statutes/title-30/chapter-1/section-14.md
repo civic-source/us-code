@@ -3,9 +3,9 @@ title: "Section 14 - Acquisition of land; cooperation with other agencies"
 usc_title: 30
 usc_section: "14"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 14"
-generated_at: "2026-11-23T21:26:00.359Z"
+generated_at: "2026-11-29T16:07:55.761Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ For the purpose of sections 13 to 16 of this title the Secretary, acting through
 ## Source Credit
 
 *(Dec. 18, 1942, ch. 764, § 2, [56 Stat. 1057](https://www.govinfo.gov/link/statute/56/1057).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For provisions relating to closure and transfer of functions of the United States Bureau of Mines, see note set out under section 1 of this title.

@@ -3,9 +3,9 @@ title: "Section 1437y - Provision of information to law enforcement and other ag
 usc_title: 42
 usc_section: "1437y"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1437y"
-generated_at: "2026-11-23T21:26:32.029Z"
+generated_at: "2026-11-29T16:08:22.634Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Notwithstanding any other provision of law, the Secretary shall, at least 4 time
 ## Source Credit
 
 *(Sept. 1, 1937, ch. 896, title I, § 27, as added [Pub. L. 104–193, title IV, § 404(d)](https://www.govinfo.gov/link/plaw/104/public/193), Aug. 22, 1996, [110 Stat. 2267](https://www.govinfo.gov/link/statute/110/2267); amended [Pub. L. 105–33, title V, § 5564](https://www.govinfo.gov/link/plaw/105/public/33), Aug. 5, 1997, [111 Stat. 639](https://www.govinfo.gov/link/statute/111/639).)*
+
+## Notes
+
+Editorial Notes
+Codification Another section 27 of act Sept. 1, 1937, was renumbered section 28, and is classified to section 1437z of this title.
+Amendments 1997—Pub. L. 105–33 substituted “not lawfully present in the United States” for “unlawfully in the United States” in two places.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1997 Amendment Amendment by Pub. L. 105–33 effective as if included in the enactment of title IV of the Personal Responsibility and Work Opportunity Reconciliation Act of 1996, Pub. L. 104–193, see section 5582 of Pub. L. 105–33, set out as a note under section 1367 of Title 8, Aliens and Nationality.
+Abolition of Immigration and Naturalization Service and Transfer of Functions For abolition of Immigration and Naturalization Service, transfer of functions, and treatment of related references, see note set out under section 1551 of Title 8, Aliens and Nationality.

@@ -3,9 +3,9 @@ title: "Section 1 - Summer fallow farms; upper limit on required set aside acrea
 usc_title: 7
 usc_section: "1"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1"
-generated_at: "2026-11-23T21:25:28.036Z"
+generated_at: "2026-11-29T16:07:26.123Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Notwithstanding any other provision of law, for the 1971 through 1977 crops of w
 ## Source Credit
 
 *([Pub. L. 91–524, title IV, § 410](https://www.govinfo.gov/link/plaw/91/public/524), Nov. 30, 1970, [84 Stat. 1367](https://www.govinfo.gov/link/statute/84/1367); [Pub. L. 93–86, § 1(17)](https://www.govinfo.gov/link/plaw/93/public/86), Aug. 10, 1973, [87 Stat. 230](https://www.govinfo.gov/link/statute/87/230).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Agricultural Act of 1970, and not as part of the Agricultural Adjustment Act of 1938 which comprises this chapter.
+Amendments 1973—Pub. L. 93–86 substituted “1971 through 1977” for “1971, 1972, and 1973”.

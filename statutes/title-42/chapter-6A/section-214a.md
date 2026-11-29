@@ -1,13 +1,17 @@
 ---
-title: "Section 214a - Repealed. Sept. 1, 1954, ch. 1211, § 5 , 68 Stat. 1130"
+title: "Section 214a - Repealed. Sept. 1, 1954, ch. 1211, § 5, 68 Stat. 1130"
 usc_title: 42
 usc_section: "214a"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 214a"
-generated_at: "2026-11-23T21:26:30.219Z"
+generated_at: "2026-11-29T16:08:21.108Z"
 status: "repealed"
 ---
 
-# § 214a. Repealed. Sept. 1, 1954, ch. 1211, § 5 , 68 Stat. 1130
+# § 214a. Repealed. Sept. 1, 1954, ch. 1211, § 5, 68 Stat. 1130
 
+
+## Notes
+
+Section, act July 31, 1953, ch. 296, title II, § 204, 67 Stat. 257, related to allowances for use of taxicabs, etc., around duty posts.

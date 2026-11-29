@@ -1,13 +1,19 @@
 ---
-title: "Section 718 - Repealed. Aug. 4, 1949, ch. 393, § 20 , 63 Stat. 561"
+title: "Section 718 - Repealed. Aug. 4, 1949, ch. 393, § 20, 63 Stat. 561"
 usc_title: 33
 usc_section: "718"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 718"
-generated_at: "2026-11-23T21:26:11.339Z"
+generated_at: "2026-11-29T16:08:06.576Z"
 status: "repealed"
 ---
 
-# § 718. Repealed. Aug. 4, 1949, ch. 393, § 20 , 63 Stat. 561
+# § 718. Repealed. Aug. 4, 1949, ch. 393, § 20, 63 Stat. 561
 
+
+## Notes
+
+Section, act Feb. 26, 1907, ch. 1638, § 6, 34 Stat. 997, related to traveling expenses of Army and Navy officers.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective first day of third month after approval by President [Aug. 4, 1949], see section 19 of act Aug. 4, 1949, set out as an Effective Date note preceding chapter 1 of Title 14, Coast Guard.

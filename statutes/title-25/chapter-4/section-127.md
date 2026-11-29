@@ -1,13 +1,17 @@
 ---
-title: "Section 127 - Repealed. Pub. L. 117–317, § 2(2) , Dec. 27, 2022 , 136 Stat. 4419"
+title: "Section 127 - Repealed. Pub. L. 117–317, § 2(2), Dec. 27, 2022, 136 Stat. 4419"
 usc_title: 25
 usc_section: "127"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 127"
-generated_at: "2026-11-23T21:25:54.537Z"
+generated_at: "2026-11-29T16:07:50.091Z"
 status: "repealed"
 ---
 
-# § 127. Repealed. Pub. L. 117–317, § 2(2) , Dec. 27, 2022 , 136 Stat. 4419
+# § 127. Repealed. Pub. L. 117–317, § 2(2), Dec. 27, 2022, 136 Stat. 4419
 
+
+## Notes
+
+Section, R.S. § 2100; May 29, 1928, ch. 901, § 1(81), 45 Stat. 992, disallowed payment to hostile Indian tribes of moneys or annuities stipulated by a treaty.

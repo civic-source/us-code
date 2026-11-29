@@ -3,9 +3,9 @@ title: "Section 317 - Special policemen"
 usc_title: 44
 usc_section: "317"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 317"
-generated_at: "2026-11-23T21:26:18.378Z"
+generated_at: "2026-11-29T16:08:14.101Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Director of the Government Publishing Office or a delegate of the Director m
 ## Source Credit
 
 *(Added [Pub. L. 91–359, § 1(a)](https://www.govinfo.gov/link/plaw/91/public/359), July 31, 1970, [84 Stat. 668](https://www.govinfo.gov/link/statute/84/668); amended [Pub. L. 113–235, div. H, title I, § 1301(b)](https://www.govinfo.gov/link/plaw/113/public/235), (c)(1), (i)(9), Dec. 16, 2014, [128 Stat. 2537](https://www.govinfo.gov/link/statute/128/2537), 2539.)*
+
+## Notes
+
+Editorial Notes
+Amendments 2014—Pub. L. 113–235, § 1301(i)(9), substituted “a delegate of the Director” for “his delegate”. Pub. L. 113–235, § 1301(c)(1), substituted “Director of the Government Publishing Office” for “Public Printer” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Change of Name “Government Publishing Office” substituted for “Government Printing Office” in text on authority of section 1301(b) of Pub. L. 113–235, set out as a note preceding section 301 of this title.

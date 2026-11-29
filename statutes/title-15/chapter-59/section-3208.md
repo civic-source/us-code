@@ -3,9 +3,9 @@ title: "Section 3208 - Relationship to other applicable law"
 usc_title: 15
 usc_section: "3208"
 chapter: 59
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 3208"
-generated_at: "2026-11-23T21:25:39.966Z"
+generated_at: "2026-11-29T16:07:38.413Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Nothing in this chapter prohibits any State regulatory authority or nonregulated
 ## Source Credit
 
 *([Pub. L. 95–617, title III, § 308](https://www.govinfo.gov/link/plaw/95/public/617), Nov. 9, 1978, [92 Stat. 3153](https://www.govinfo.gov/link/statute/92/3153).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Definitions The definition of State in section 2602 of Title 16, Conservation, applies to this section.

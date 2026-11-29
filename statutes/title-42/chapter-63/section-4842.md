@@ -3,9 +3,9 @@ title: "Section 4842 - Consultation by Secretary with other departments and agen
 usc_title: 42
 usc_section: "4842"
 chapter: 63
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4842"
-generated_at: "2026-11-23T21:26:32.692Z"
+generated_at: "2026-11-29T16:08:23.161Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ In carrying out their respective authorities under this chapter, the Secretary o
 ## Source Credit
 
 *([Pub. L. 91–695, title V, § 502](https://www.govinfo.gov/link/plaw/91/public/695), Jan. 13, 1971, [84 Stat. 2080](https://www.govinfo.gov/link/statute/84/2080); [Pub. L. 94–317, title II, § 204(d)](https://www.govinfo.gov/link/plaw/94/public/317), June 23, 1976, [90 Stat. 706](https://www.govinfo.gov/link/statute/90/706); [Pub. L. 96–88, title V, § 509(b)](https://www.govinfo.gov/link/plaw/96/public/88), Oct. 17, 1979, [93 Stat. 695](https://www.govinfo.gov/link/statute/93/695).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1976—Pub. L. 94–317 substituted “In carrying out their respective authorities under this chapter, the Secretary of Housing and Urban Development and the Secretary of Health, Education, and Welfare shall each” for “In carrying out the authority under this chapter, the Secretary of Health, Education, and Welfare shall”.
+Statutory Notes and Related Subsidiaries
+Change of Name “Secretary of Health and Human Services” substituted in text for “Secretary of Health, Education, and Welfare” pursuant to section 509(b) of Pub. L. 96–88, which is classified to section 3508(b) of Title 20, Education.

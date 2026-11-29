@@ -3,9 +3,9 @@ title: "Section 2011 - Provisions relating to competitive products"
 usc_title: 39
 usc_section: "2011"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "39 U.S.C. § 2011"
-generated_at: "2026-11-23T21:26:12.776Z"
+generated_at: "2026-11-29T16:08:08.123Z"
 status: "active"
 ---
 
@@ -43,6 +43,9 @@ status: "active"
     - **(F)** may be redeemable before maturity in such manner, at such times, and at such redemption premiums;
     - **(G)** may be entitled to such relative priorities of claim on the assets of the Postal Service with respect to principal and interest payments; and
     - **(H)** shall be subject to such other terms and conditions,
+
+    as the Postal Service determines.
+
   - **(4)** Obligations issued by the Postal Service under this subsection—
     - **(A)** shall be negotiable or nonnegotiable and bearer or registered instruments, as specified therein and in any indenture or covenant relating thereto;
     - **(B)** shall contain a recital that such obligations are issued under this section, and such recital shall be conclusive evidence of the regularity of the issuance and sale of such obligations and of their validity;
@@ -83,3 +86,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 109–435, title IV, § 401(a)(1)](https://www.govinfo.gov/link/plaw/109/public/435), Dec. 20, 2006, [120 Stat. 3221](https://www.govinfo.gov/link/statute/120/3221).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of enactment of this section, referred to in subsec. (h)(1)(B), is the date of enactment of Pub. L. 109–435, which was approved Dec. 20, 2006.

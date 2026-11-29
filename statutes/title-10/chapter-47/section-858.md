@@ -3,9 +3,9 @@ title: "Section 858 - Art. 58. Execution of confinement"
 usc_title: 10
 usc_section: "858"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 858"
-generated_at: "2026-11-23T21:25:32.339Z"
+generated_at: "2026-11-29T16:07:30.496Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 858(a) 858(b) | 50:639(a). 50:639(b). | May 5, 1950, ch. 169, § 1 (Art. 58), 64 Stat. 126 . |
+| 858(a) 858(b) | 50:639(a). 50:639(b). | May 5, 1950, ch. 169, § 1 (Art. 58), 64 Stat. 126. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,9 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 57; [Pub. L. 109–163, div. A, title X, § 1057(a)(3)](https://www.govinfo.gov/link/plaw/109/public/163), Jan. 6, 2006, [119 Stat. 3440](https://www.govinfo.gov/link/statute/119/3440).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 858(a) 858(b) 50:639(a). 50:639(b). May 5, 1950, ch. 169, § 1 (Art. 58), 64 Stat. 126. In subsection (a), the words “Secretary concerned” are substituted for the words “Department concerned”, since the “Department” as an entity, cannot issue instructions. The word “are” is substituted for the words “shall be”. The words “of Columbia” are inserted after “District” for clarity. In subsection (b), the word “from” is substituted for the word “in”. The words “does not deprive” are substituted for the words “shall not be construed as depriving”.
+Editorial Notes
+Amendments 2006—Subsec. (a). Pub. L. 109–163 struck out “Territory,” after “State,”.

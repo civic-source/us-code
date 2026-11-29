@@ -3,9 +3,9 @@ title: "Section 99 - Forfeitures and seizures of guns, traps, teams, etc."
 usc_title: 16
 usc_section: "99"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 99"
-generated_at: "2026-11-23T21:25:51.379Z"
+generated_at: "2026-11-29T16:07:46.574Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ All guns, traps, teams, horses, or means of transportation of every nature or de
 ## Source Credit
 
 *(June 30, 1916, ch. 197, § 5, [39 Stat. 245](https://www.govinfo.gov/link/statute/39/245).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is act June 30, 1916, which is classified to sections 95 to 105 of this title. For complete classification of this Act to the Code, see Tables.

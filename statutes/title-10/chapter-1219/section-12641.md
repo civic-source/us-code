@@ -3,9 +3,9 @@ title: "Section 12641 - Standards and procedures: Secretary to prescribe"
 usc_title: 10
 usc_section: "12641"
 chapter: 1219
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 12641"
-generated_at: "2026-11-23T21:25:33.049Z"
+generated_at: "2026-11-29T16:07:31.874Z"
 status: "active"
 ---
 
@@ -21,7 +21,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1001(a) 1001(b) | 10:1036c (1st sentence). 34:440k (1st sentence). 10:1036c (2d sentence). 34:440k (2d sentence). | June 29, 1948, ch. 708, § 304 (less last sentence), 62 Stat. 1088 . |
+| 1001(a) 1001(b) | 10:1036c (1st sentence). 34:440k (1st sentence). 10:1036c (2d sentence). 34:440k (2d sentence). | June 29, 1948, ch. 708, § 304 (less last sentence), 62 Stat. 1088. |
 
 
 Historical and Revision Notes
@@ -37,3 +37,11 @@ June 29, 1948, ch. 708, § 304
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 79, § 1001; renumbered § 12641 and amended [Pub. L. 103–337, div. A, title XVI, § 1662(h)(2)](https://www.govinfo.gov/link/plaw/103/public/337), (4)(A), Oct. 5, 1994, [108 Stat. 2996](https://www.govinfo.gov/link/statute/108/2996).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 1001(a) 1001(b) 10:1036c (1st sentence). 34:440k (1st sentence). 10:1036c (2d sentence). 34:440k (2d sentence). June 29, 1948, ch. 708, § 304 (less last sentence), 62 Stat. 1088. In subsection (a), the words “As soon as may be practicable after the effective date of sections 1036–1036i [440h–440q] of this title” are omitted as executed. The words “not inconsistent with said sections or any other Act” and “appropriate” are omitted as surplusage.
+Editorial Notes
+Amendments 1994—Pub. L. 103–337 renumbered section 1001 of this title as this section and substituted “Standards and procedures: Secretary to prescribe” for “Secretary to prescribe” as section catchline.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–337 effective Dec. 1, 1994, except as otherwise provided, see section 1691 of Pub. L. 103–337, set out as an Effective Date note under section 10001 of this title.

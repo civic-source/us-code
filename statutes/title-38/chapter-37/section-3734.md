@@ -3,15 +3,15 @@ title: "Section 3734 - Annual submission of information on the Veterans Housing 
 usc_title: 38
 usc_section: "3734"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 3734"
-generated_at: "2026-11-23T21:26:16.782Z"
+generated_at: "2026-11-29T16:08:10.983Z"
 status: "active"
 ---
 
 # § 3734. Annual submission of information on the Veterans Housing Benefit Program Fund and housing programs
 
-- **(a)** In the documents providing detailed information on the budget for the Department of Veterans Affairs that the Secretary submits to the Congress in conjunction with the President’s budget submission for each fiscal year pursuant to section 1105 of title 31 , the Secretary shall include—
+- **(a)** In the documents providing detailed information on the budget for the Department of Veterans Affairs that the Secretary submits to the Congress in conjunction with the President’s budget submission for each fiscal year pursuant to section 1105 of title 31, the Secretary shall include—
   - **(1)** a description of the operations of the Veterans Housing Benefit Program Fund during the fiscal year preceding the fiscal year in which such budget is submitted; and
   - **(2)** the needs of such fund, if any, for appropriations for—
     - **(A)** the fiscal year in which the budget is submitted; and
@@ -32,3 +32,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 101–237, title III, § 302(b)(1)](https://www.govinfo.gov/link/plaw/101/public/237), Dec. 18, 1989, [103 Stat. 2070](https://www.govinfo.gov/link/statute/103/2070), § 1834; renumbered § 3734 and amended [Pub. L. 102–83, § 5(a)](https://www.govinfo.gov/link/plaw/102/public/83), (c)(1), Aug. 6, 1991, [105 Stat. 406](https://www.govinfo.gov/link/statute/105/406); [Pub. L. 105–368, title VI, § 602(d)](https://www.govinfo.gov/link/plaw/105/public/368), (e)(1)(F), (3)(A), Nov. 11, 1998, [112 Stat. 3346](https://www.govinfo.gov/link/statute/112/3346), 3347; [Pub. L. 107–14, § 8(a)(9)](https://www.govinfo.gov/link/plaw/107/public/14), June 5, 2001, [115 Stat. 35](https://www.govinfo.gov/link/statute/115/35); [Pub. L. 107–330, title III, § 308(g)(12)](https://www.govinfo.gov/link/plaw/107/public/330), Dec. 6, 2002, [116 Stat. 2829](https://www.govinfo.gov/link/statute/116/2829).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2002—Subsec. (b)(2)(B) to (F). Pub. L. 107–330 redesignated subpars. (C) to (F) as (B) to (E), respectively, and struck out former subpar. (B) which read as follows: “Federal Government payments under section 3729(a)(3) of this title.” 2001—Subsec. (a). Pub. L. 107–14, § 8(a)(9)(A), struck out “United States Code,” after “section 1105 of title 31,” in introductory provisions. Subsec. (a)(2). Pub. L. 107–14, § 8(a)(9)(B), substituted “appropriations for” for “appropriations in”. 1998—Pub. L. 105–368, § 602(e)(3)(A), substituted “Veterans Housing Benefit Program Fund and housing programs” for “Loan Guaranty Revolving Fund and the Guaranty and Indemnity Fund” in section catchline. Subsec. (a)(1). Pub. L. 105–368, § 602(e)(1)(F)(i)(I), substituted “Veterans Housing Benefit Program Fund” for “Loan Guaranty Revolving Fund and the Guaranty and Indemnity Fund”. Subsec. (a)(2). Pub. L. 105–368, § 602(e)(1)(F)(i)(II), substituted “fund,” for “funds,” in introductory provisions. Subsec. (b). Pub. L. 105–368, § 602(e)(1)(F)(ii), substituted “the fund” for “each fund” in introductory provisions. Subsec. (b)(2)(B) to (G). Pub. L. 105–368, § 602(e)(1)(F)(iii), redesignated subpars. (C) to (G) as (B) to (F), respectively, in subpar. (B), substituted “section 3729(a)(3)” for “subsections (a)(3) and (c)(2) of section 3729”, and struck out former subpar. (B) which read as follows: “Federal Government contributions made under clauses (A) and (B) of section 3725(c)(2) of this title.” Subsec. (c). Pub. L. 105–368, § 602(d), added subsec. (c). 1991—Pub. L. 102–83, § 5(a), renumbered section 1834 of this title as this section. Subsec. (b)(2). Pub. L. 102–83, § 5(c)(1), substituted “3729(a)” for “1829(a)” and “3729(b)” for “1829(b)” in subpar. (A), “3725(c)(2)” for “1825(c)(2)” in subpar. (B), and “3729” for “1829” in subpar. (C).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1998 Amendment Amendment by Pub. L. 105–368 effective Oct. 1, 1998, see section 602(f) of Pub. L. 105–368, set out as a note under section 2106 of this title.

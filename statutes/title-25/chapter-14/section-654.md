@@ -3,11 +3,16 @@ title: "Section 654 - Omitted"
 usc_title: 25
 usc_section: "654"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 654"
-generated_at: "2026-11-23T21:25:54.587Z"
+generated_at: "2026-11-29T16:07:50.144Z"
 status: "omitted"
 ---
 
 # § 654. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, act May 18, 1928, ch. 624, § 4, 45 Stat. 602, which related to the filing and verification of claims, was omitted from the Code as being of special and not general application.

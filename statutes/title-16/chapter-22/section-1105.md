@@ -3,9 +3,9 @@ title: "Section 1105 - Compensation"
 usc_title: 16
 usc_section: "1105"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1105"
-generated_at: "2026-11-23T21:25:51.807Z"
+generated_at: "2026-11-29T16:07:47.089Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ No compensation will be attached to the position of United States members of the
 ## Source Credit
 
 *([Pub. L. 88–363, § 6](https://www.govinfo.gov/link/plaw/88/public/363), July 7, 1964, [78 Stat. 300](https://www.govinfo.gov/link/statute/78/300).)*
+
+## Notes
+
+Editorial Notes
+Codification “Section 5703 of title 5” substituted in text for “section 5 of the Administrative Expenses Act of 1946, as amended [5 U.S.C. 73b–2],” on authority of Pub. L. 89–554, § 7(b), Sept. 6, 1966, 80 Stat. 631, the first section of which enacted Title 5, Government Organization and Employees.

@@ -1,13 +1,20 @@
 ---
-title: "Section 9854 - Repealed. Pub. L. 111–358, title X, § 1002(a)(3) , Jan. 4, 2011 , 124 Stat. 4048"
+title: "Section 9854 - Repealed. Pub. L. 111–358, title X, § 1002(a)(3), Jan. 4, 2011, 124 Stat. 4048"
 usc_title: 20
 usc_section: "9854"
 chapter: 78
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 9854"
-generated_at: "2026-11-23T21:25:47.680Z"
+generated_at: "2026-11-29T16:07:44.745Z"
 status: "repealed"
 ---
 
-# §§ 9851 to 9854. Repealed. Pub. L. 111–358, title X, § 1002(a)(3) , Jan. 4, 2011 , 124 Stat. 4048
+# §§ 9851 to 9854. Repealed. Pub. L. 111–358, title X, § 1002(a)(3), Jan. 4, 2011, 124 Stat. 4048
 
+
+## Notes
+
+Section 9851, Pub. L. 110–69, title VI, § 6201, Aug. 9, 2007, 121 Stat. 642, related to Math Now for elementary school and middle school students program.
+Section 9852, Pub. L. 110–69, title VI, § 6202, Aug. 9, 2007, 121 Stat. 649, related to summer term education programs.
+Section 9853, Pub. L. 110–69, title VI, § 6203, Aug. 9, 2007, 121 Stat. 653, related to math skills for secondary school students.
+Section 9854, Pub. L. 110–69, title VI, § 6204, Aug. 9, 2007, 121 Stat. 662, related to peer review of State applications.

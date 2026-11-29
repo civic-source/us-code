@@ -3,30 +3,24 @@ title: "Section 20205 - Governing body"
 usc_title: 36
 usc_section: "20205"
 chapter: 202
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 20205"
-generated_at: "2026-11-23T21:26:13.502Z"
+generated_at: "2026-11-29T16:08:09.299Z"
 status: "active"
 ---
 
 # § 20205. Governing body
 
-- **(a)** The board of directors and the responsibilities of the board are as provided in the bylaws and articles of incorporation.
-- **(b)** The officers and the election of officers are as provided in the bylaws and articles of incorporation.
-- **(c)** The requirements for serving as a director or officer may not discriminate on the basis of race, color, religion, sex, disability, age, or national origin.
+- **(a)** Board of Directors.— The board of directors and the responsibilities of the board are as provided in the bylaws and articles of incorporation.
+- **(b)** Officers.— The officers and the election of officers are as provided in the bylaws and articles of incorporation.
+- **(c)** Nondiscrimination.— The requirements for serving as a director or officer may not discriminate on the basis of race, color, religion, sex, disability, age, or national origin.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 20205(a) | 36 App.:5806. | Nov. 18, 1997 , Pub. L. 105–85, title XV , §§ 1506, 1507, 1508(g) (related to directors and officers), 111 Stat. 1964 , 1965. |
+| 20205(a) | 36 App.:5806. | Nov. 18, 1997, Pub. L. 105–85, title XV, §§ 1506, 1507, 1508(g) (related to directors and officers), 111 Stat. 1964, 1965. |
 | 20205(b) | 36 App.:5807. |  |
 | 20205(c) | 36 App.:5808(g) (related to directors and officers). |  |
 
-
-Board of Directors
-
-Officers
-
-Nondiscrimination
 
 Historical and Revision Notes
 
@@ -45,3 +39,7 @@ Pub. L. 105–85, title XV
 ## Source Credit
 
 *(Added [Pub. L. 105–354, § 1(4)(A)](https://www.govinfo.gov/link/plaw/105/public/354), Nov. 3, 1998, [112 Stat. 3240](https://www.govinfo.gov/link/statute/112/3240).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 20205(a) 36 App.:5806. Nov. 18, 1997, Pub. L. 105–85, title XV, §§ 1506, 1507, 1508(g) (related to directors and officers), 111 Stat. 1964, 1965. 20205(b) 36 App.:5807. 20205(c) 36 App.:5808(g) (related to directors and officers). In subsections (a) and (b), the words “Except as provided in section 5808(g) of this title” and “and in conformity with the laws of the District of Columbia” are omitted as unnecessary. In subsection (c), the words “The requirements for serving as a director or officer” are substituted for “in determining the requirements for serving on the board of directors or as an officer of the association” for consistency in the revised title and to eliminate unnecessary words. The word “disability” is substituted for “handicap” for consistency in the revised title.

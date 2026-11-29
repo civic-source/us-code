@@ -3,9 +3,9 @@ title: "Section 1922 - Establishment of medals for character and service; condit
 usc_title: 42
 usc_section: "1922"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1922"
-generated_at: "2026-11-23T21:26:32.239Z"
+generated_at: "2026-11-29T16:08:22.797Z"
 status: "active"
 ---
 

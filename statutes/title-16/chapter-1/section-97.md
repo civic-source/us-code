@@ -1,13 +1,18 @@
 ---
-title: "Section 97 - Repealed. June 25, 1948, ch. 646, § 39 , 62 Stat. 992 , eff. Sept. 1, 1948"
+title: "Section 97 - Repealed. June 25, 1948, ch. 646, § 39, 62 Stat. 992, eff. Sept. 1, 1948"
 usc_title: 16
 usc_section: "97"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 97"
-generated_at: "2026-11-23T21:25:51.379Z"
+generated_at: "2026-11-29T16:07:46.574Z"
 status: "repealed"
 ---
 
-# §§ 96, 97. Repealed. June 25, 1948, ch. 646, § 39 , 62 Stat. 992 , eff. Sept. 1, 1948
+# §§ 96, 97. Repealed. June 25, 1948, ch. 646, § 39, 62 Stat. 992, eff. Sept. 1, 1948
 
+
+## Notes
+
+Section 96, act June 30, 1916, ch. 197, § 2, 39 Stat. 244, related to inclusion of park in judicial district. See section 128 of Title 28, Judiciary and Judicial Procedure.
+Section 97, act June 30, 1916, ch. 197, § 3, 39 Stat. 244, related to offenses and punishment. See section 13 of Title 18, Crimes and Criminal Procedure.

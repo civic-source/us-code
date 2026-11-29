@@ -3,9 +3,9 @@ title: "Section 3317 - Fees"
 usc_title: 46
 usc_section: "3317"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 3317"
-generated_at: "2026-11-23T21:26:37.048Z"
+generated_at: "2026-11-29T16:08:26.955Z"
 status: "active"
 ---
 
@@ -26,3 +26,12 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 517](https://www.govinfo.gov/link/statute/97/517); [Pub. L. 102–587, title V, § 5211](https://www.govinfo.gov/link/plaw/102/public/587), Nov. 4, 1992, [106 Stat. 5076](https://www.govinfo.gov/link/statute/106/5076); [Pub. L. 116–283, div. G, title LVXXXV](https://www.govinfo.gov/link/plaw/116/public/283) [LXXXV], § 8513(b), Jan. 1, 2021, [134 Stat. 4761](https://www.govinfo.gov/link/statute/134/4761).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 3317 46:390a(b) 46:382b–1 Section 3317 provides the regulatory authority for prescribing fees for the inspection of small passenger vessels and sailing school vessels. Although section 2110 generally prohibits fees of this nature, this provision is consistent with the exception that permits specific statutory authorization for fee collection. Subsection (b) requires the reimbursement of expenses for the conduct of an inspection or examination at a foreign port or place when done there for the convenience of the owner or operator of the vessel.
+Editorial Notes
+Amendments 2021—Subsec. (b). Pub. L. 116–283 substituted “operations and support” for “operating expenses”. 1992—Subsec. (b). Pub. L. 102–587 substituted “under this part of a documented vessel or a foreign vessel” for “under this chapter of a documented vessel”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Apr. 15, 1984, see section 2(g)(1) of Pub. L. 98–89, set out as a note under section 3101 of this title.
+Transfer of Functions For transfer of authorities, functions, personnel, and assets of the Coast Guard, including the authorities and functions of the Secretary of Transportation relating thereto, to the Department of Homeland Security, and for treatment of related references, see sections 468(b), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.

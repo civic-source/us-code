@@ -3,9 +3,9 @@ title: "Section 901 - Severability"
 usc_title: 21
 usc_section: "901"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 901"
-generated_at: "2026-11-23T21:25:56.258Z"
+generated_at: "2026-11-29T16:07:51.384Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ If a provision of this chapter is held invalid, all valid provisions that are se
 ## Source Credit
 
 *([Pub. L. 91–513, title II, § 706](https://www.govinfo.gov/link/plaw/91/public/513), Oct. 27, 1970, [84 Stat. 1284](https://www.govinfo.gov/link/statute/84/1284).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 91–513, Oct. 27, 1970, 84 Stat. 1236. For complete classification of this Act to the Code, see Short Title note set out under section 801 of this title and Tables.

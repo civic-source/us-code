@@ -3,9 +3,9 @@ title: "Section 65 - Separability"
 usc_title: 7
 usc_section: "65"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 65"
-generated_at: "2026-11-23T21:25:27.871Z"
+generated_at: "2026-11-29T16:07:25.954Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7503 - Relation to other audit requirements"
 usc_title: 31
 usc_section: "7503"
 chapter: 75
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 7503"
-generated_at: "2026-11-23T21:26:10.654Z"
+generated_at: "2026-11-29T16:08:05.076Z"
 status: "active"
 ---
 
@@ -21,3 +21,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 98–502, § 2(a)](https://www.govinfo.gov/link/plaw/98/public/502), Oct. 19, 1984, [98 Stat. 2332](https://www.govinfo.gov/link/statute/98/2332); amended [Pub. L. 103–272, § 4(f)(1)(X)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1363](https://www.govinfo.gov/link/statute/108/1363); [Pub. L. 104–156, § 2](https://www.govinfo.gov/link/plaw/104/public/156), July 5, 1996, [110 Stat. 1401](https://www.govinfo.gov/link/statute/110/1401).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1996—Pub. L. 104–156 reenacted section catchline without change and amended text generally, substituting present provisions for similar provisions relating to other audit requirements, including compliance and evaluation audits of individual Federal assistance programs, audits by State and local governmental entities, and provisions requiring Federal agencies to arrange for funding cost of conducting audits that are in addition to audits required by this chapter. 1994—Subsec. (a). Pub. L. 103–272 substituted “extent” for “extend” in second sentence.

@@ -3,9 +3,9 @@ title: "Section 20109 - Service of process"
 usc_title: 36
 usc_section: "20109"
 chapter: 201
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 20109"
-generated_at: "2026-11-23T21:26:13.501Z"
+generated_at: "2026-11-29T16:08:09.298Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The corporation shall have a designated agent in the District of Columbia to rec
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 20109 | 36:975(b). | Aug. 31, 1960 , Pub. L. 86–680, § 5(b) , 74 Stat. 575 . |
+| 20109 | 36:975(b). | Aug. 31, 1960, Pub. L. 86–680, § 5(b), 74 Stat. 575. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Pub. L. 86–680, § 5(b)
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1286](https://www.govinfo.gov/link/statute/112/1286).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 20109 36:975(b). Aug. 31, 1960, Pub. L. 86–680, § 5(b), 74 Stat. 575.

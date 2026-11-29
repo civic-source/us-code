@@ -3,9 +3,9 @@ title: "Section 8506 - Notice of sale"
 usc_title: 38
 usc_section: "8506"
 chapter: 85
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 8506"
-generated_at: "2026-11-23T21:26:16.916Z"
+generated_at: "2026-11-29T16:08:11.150Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ At least ninety days before any sale pursuant to this subchapter, written or pri
 ## Source Credit
 
 *([Pub. L. 85–857](https://www.govinfo.gov/link/plaw/85/public/857), Sept. 2, 1958, [72 Stat. 1258](https://www.govinfo.gov/link/statute/72/1258), § 5206; [Pub. L. 99–576, title VII, § 701(97)](https://www.govinfo.gov/link/plaw/99/public/576), Oct. 28, 1986, [100 Stat. 3300](https://www.govinfo.gov/link/statute/100/3300); renumbered § 8506, [Pub. L. 102–40, title IV, § 402(b)(1)](https://www.govinfo.gov/link/plaw/102/public/40), May 7, 1991, [105 Stat. 238](https://www.govinfo.gov/link/statute/105/238); [Pub. L. 102–83, § 4(a)(3)](https://www.govinfo.gov/link/plaw/102/public/83), (4), Aug. 6, 1991, [105 Stat. 404](https://www.govinfo.gov/link/statute/105/404).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1991—Pub. L. 102–40 renumbered section 5206 of this title as this section. Pub. L. 102–83 substituted “Department” for “Veterans’ Administration”. 1986—Pub. L. 99–576 substituted “the owner’s” for “his” before “executor”.

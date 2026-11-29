@@ -3,32 +3,39 @@ title: "Section 3072a - Reports on exercise of authority"
 usc_title: 50
 usc_section: "3072a"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3072a"
-generated_at: "2026-11-23T21:26:39.006Z"
+generated_at: "2026-11-29T16:08:28.927Z"
 status: "active"
 ---
 
 # § 3072a. Reports on exercise of authority
 
-  - **(1)** Not later than one year after December 13, 2003 , and annually thereafter, the Director of the Federal Bureau of Investigation shall submit to the appropriate committees of Congress a report on the exercise of the authority in section 3072 of this title .
-  - **(2)** Each report under this section shall include, for the one-year period ending on the date of such report, the following:
-    - **(A)** The number of contracts entered into during the period.
-    - **(B)** The cost of each such contract.
-    - **(C)** The length of each such contract.
-    - **(D)** The types of services to be provided under each such contract.
-    - **(E)** The availability, if any, of United States Government personnel to perform functions similar to the services to be provided under each such contract.
-    - **(F)** The efforts of the Federal Bureau of Investigation to fill available personnel vacancies, or request additional personnel positions, in areas relating to the intelligence or counterintelligence mission of the Bureau.
-  - **(3)** Each report under this section shall be submitted in unclassified form, but may include a classified annex.
-  - **(4)** In this section—
-    - **(A)** for purposes of the submittal of the classified annex to any report under this section, the term “appropriate committees of Congress” means—
-      - **(i)** the Select Committee on Intelligence of the Senate; and
-      - **(ii)** the Permanent Select Committee on Intelligence of the House of Representatives; and
-    - **(B)** for purposes of the submittal of the unclassified portion of any report under this section, the term “appropriate committees of Congress” means—
-      - **(i)** the committees specified in subparagraph (A);
-      - **(ii)** the Committees on Appropriations, Governmental Affairs, and the Judiciary of the Senate; and
-      - **(iii)** the Committees on Appropriations, Government Reform and Oversight, and the Judiciary of the House of Representatives.
+- **(1)** Not later than one year after December 13, 2003, and annually thereafter, the Director of the Federal Bureau of Investigation shall submit to the appropriate committees of Congress a report on the exercise of the authority in section 3072 of this title.
+- **(2)** Each report under this section shall include, for the one-year period ending on the date of such report, the following:
+  - **(A)** The number of contracts entered into during the period.
+  - **(B)** The cost of each such contract.
+  - **(C)** The length of each such contract.
+  - **(D)** The types of services to be provided under each such contract.
+  - **(E)** The availability, if any, of United States Government personnel to perform functions similar to the services to be provided under each such contract.
+  - **(F)** The efforts of the Federal Bureau of Investigation to fill available personnel vacancies, or request additional personnel positions, in areas relating to the intelligence or counterintelligence mission of the Bureau.
+- **(3)** Each report under this section shall be submitted in unclassified form, but may include a classified annex.
+- **(4)** In this section—
+  - **(A)** for purposes of the submittal of the classified annex to any report under this section, the term “appropriate committees of Congress” means—
+    - **(i)** the Select Committee on Intelligence of the Senate; and
+    - **(ii)** the Permanent Select Committee on Intelligence of the House of Representatives; and
+  - **(B)** for purposes of the submittal of the unclassified portion of any report under this section, the term “appropriate committees of Congress” means—
+    - **(i)** the committees specified in subparagraph (A);
+    - **(ii)** the Committees on Appropriations, Governmental Affairs, and the Judiciary of the Senate; and
+    - **(iii)** the Committees on Appropriations, Government Reform and Oversight, and the Judiciary of the House of Representatives.
 
 ## Source Credit
 
 *([Pub. L. 108–177, title III, § 311(b)](https://www.govinfo.gov/link/plaw/108/public/177), Dec. 13, 2003, [117 Stat. 2605](https://www.govinfo.gov/link/statute/117/2605).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 409b–1 of this title prior to editorial reclassification and renumbering as this section. Section was enacted as part of the Intelligence Authorization Act for Fiscal Year 2004, and not as part of the National Security Act of 1947 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Government Reform and Oversight of House of Representatives changed to Committee on Government Reform of House of Representatives by House Resolution No. 5, One Hundred Sixth Congress, Jan. 6, 1999. Committee on Government Reform of House of Representatives changed to Committee on Oversight and Government Reform of House of Representatives by House Resolution No. 6, One Hundred Tenth Congress, Jan. 5, 2007. Committee on Oversight and Government Reform of House of Representatives changed to Committee on Oversight and Reform of House of Representatives by House Resolution No. 6, One Hundred Sixteenth Congress, Jan. 9, 2019. Committee on Oversight and Reform of House of Representatives changed to Committee on Oversight and Accountability of House of Representatives by House Resolution No. 5, One Hundred Eighteenth Congress, Jan. 9, 2023.

@@ -3,29 +3,34 @@ title: "Section 6991k - Delivery prohibition"
 usc_title: 42
 usc_section: "6991k"
 chapter: 82
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6991k"
-generated_at: "2026-11-23T21:26:33.040Z"
+generated_at: "2026-11-29T16:08:23.433Z"
 status: "active"
 ---
 
 # § 6991k. Delivery prohibition
 
-- **(a)**
-  - **(1)** Beginning 2 years after August 8, 2005 , it shall be unlawful to deliver to, deposit into, or accept a regulated substance into an underground storage tank at a facility which has been identified by the Administrator or a State implementing agency to be ineligible for such delivery, deposit, or acceptance.
-  - **(2)** Within 1 year after August 8, 2005 , the Administrator shall, in consultation with the States, underground storage tank owners, and product delivery industries, publish guidelines detailing the specific processes and procedures they will use to implement the provisions of this section. The processes and procedures include, at a minimum—
+- **(a)** Requirements
+  - **(1)** Prohibition of delivery or deposit Beginning 2 years after August 8, 2005, it shall be unlawful to deliver to, deposit into, or accept a regulated substance into an underground storage tank at a facility which has been identified by the Administrator or a State implementing agency to be ineligible for such delivery, deposit, or acceptance.
+  - **(2)** Guidance Within 1 year after August 8, 2005, the Administrator shall, in consultation with the States, underground storage tank owners, and product delivery industries, publish guidelines detailing the specific processes and procedures they will use to implement the provisions of this section. The processes and procedures include, at a minimum—
     - **(A)** the criteria for determining which underground storage tank facilities are ineligible for delivery, deposit, or acceptance of a regulated substance;
     - **(B)** the mechanisms for identifying which facilities are ineligible for delivery, deposit, or acceptance of a regulated substance to the underground storage tank owning and fuel delivery industries;
     - **(C)** the process for reclassifying ineligible facilities as eligible for delivery, deposit, or acceptance of a regulated substance;
     - **(D)** one or more processes for providing adequate notice to underground storage tank owners and operators and supplier industries that an underground storage tank has been determined to be ineligible for delivery, deposit, or acceptance of a regulated substance; and
     - **(E)** a delineation of, or a process for determining, the specified geographic areas subject to paragraph (4).
-  - **(3)** States that receive funding under this subchapter shall, at a minimum, comply with the processes and procedures published under paragraph (2).
-  - **(4)**
-    - **(A)** Subject to subparagraph (B), the Administrator or a State may consider not treating an underground storage tank as ineligible for delivery, deposit, or acceptance of a regulated substance if such treatment would jeopardize the availability of, or access to, fuel in any rural and remote areas unless an urgent threat to public health, as determined by the Administrator, exists.
-    - **(B)** Subparagraph (A) shall apply only during the 180-day period following the date of a determination by the Administrator or the appropriate State under subparagraph (A).
-- **(b)** Nothing in this section shall affect or preempt the authority of a State to prohibit the delivery, deposit, or acceptance of a regulated substance to an underground storage tank.
-- **(c)** A person shall not be in violation of subsection (a)(1) if the person has not been provided with notice pursuant to subsection (a)(2)(D) of the ineligibility of a facility for delivery, deposit, or acceptance of a regulated substance as determined by the Administrator or a State, as appropriate, under this section.
+  - **(3)** Compliance States that receive funding under this subchapter shall, at a minimum, comply with the processes and procedures published under paragraph (2).
+  - **(4)** Consideration
+    - **(A)** Rural and remote areas Subject to subparagraph (B), the Administrator or a State may consider not treating an underground storage tank as ineligible for delivery, deposit, or acceptance of a regulated substance if such treatment would jeopardize the availability of, or access to, fuel in any rural and remote areas unless an urgent threat to public health, as determined by the Administrator, exists.
+    - **(B)** Applicability Subparagraph (A) shall apply only during the 180-day period following the date of a determination by the Administrator or the appropriate State under subparagraph (A).
+- **(b)** Effect on State authority Nothing in this section shall affect or preempt the authority of a State to prohibit the delivery, deposit, or acceptance of a regulated substance to an underground storage tank.
+- **(c)** Defense to violation A person shall not be in violation of subsection (a)(1) if the person has not been provided with notice pursuant to subsection (a)(2)(D) of the ineligibility of a facility for delivery, deposit, or acceptance of a regulated substance as determined by the Administrator or a State, as appropriate, under this section.
 
 ## Source Credit
 
 *([Pub. L. 89–272, title II, § 9012](https://www.govinfo.gov/link/plaw/89/public/272), as added [Pub. L. 109–58, title XV, § 1527(a)](https://www.govinfo.gov/link/plaw/109/public/58), Aug. 8, 2005, [119 Stat. 1098](https://www.govinfo.gov/link/statute/119/1098); amended [Pub. L. 109–168, § 1(a)(1)](https://www.govinfo.gov/link/plaw/109/public/168), Jan. 10, 2006, [119 Stat. 3580](https://www.govinfo.gov/link/statute/119/3580).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2006—Subsec. (a)(2)(D). Pub. L. 109–168 substituted “of a regulated” for “or a regulated”.

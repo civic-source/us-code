@@ -3,16 +3,16 @@ title: "Section 2315 - Procedures for judicial review of classified information"
 usc_title: 21
 usc_section: "2315"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 2315"
-generated_at: "2026-11-23T21:25:56.306Z"
+generated_at: "2026-11-29T16:07:51.430Z"
 status: "active"
 ---
 
 # § 2315. Procedures for judicial review of classified information
 
-- **(a)** If a finding under this subchapter, or a prohibition, condition, or penalty imposed as a result of any such finding, is based on classified information (as defined in section 1(a) of the Classified Information Procedures Act (18 U.S.C. App.)) and a court reviews the finding or the imposition of the prohibition, condition, or penalty, the President may submit such information to the court ex parte and in camera.
-- **(b)** Nothing in this section shall be construed—
+- **(a)** In general If a finding under this subchapter, or a prohibition, condition, or penalty imposed as a result of any such finding, is based on classified information (as defined in section 1(a) of the Classified Information Procedures Act (18 U.S.C. App.)) and a court reviews the finding or the imposition of the prohibition, condition, or penalty, the President may submit such information to the court ex parte and in camera.
+- **(b)** Rule of construction Nothing in this section shall be construed—
   - **(1)** to confer or imply any right to judicial review of any finding under this subchapter, or any prohibition, condition, or penalty imposed as a result of any such finding; or
   - **(2)** to limit or restrict any other practice, procedure, right, remedy, or safeguard that—
     - **(A)** relates to the protection of classified information; and
@@ -21,3 +21,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 116–92, div. F, title LXXII, § 7215](https://www.govinfo.gov/link/plaw/116/public/92), Dec. 20, 2019, [133 Stat. 2268](https://www.govinfo.gov/link/statute/133/2268).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 1(a) of the Classified Information Procedures Act, referred to in subsec.(a), is section 1(a) of Pub. L. 95–456, Oct. 15, 1980, 94 Stat. 2025, which is set out in the Appendix to Title 18, Crimes and Criminal Procedure. This subchapter, referred to in subsecs. (a) and (b)(1), was in the original “this subtitle”, meaning subtitle A (§§ 7211–7217) of title LXXII of div. F of Pub. L. 116–92, which is classified principally to this subchapter. For complete classification of subtitle A to the Code, see Tables.
+Executive Documents
+Delegation of Functions Functions and authorities of President under subsection (a) of this section delegated to Secretary of the Treasury, in consultation with the Secretary of State, by section 1(d)(viii) of Memorandum of President of the United States, Mar. 31, 2020, 85 F.R. 22343, set out as a note under section 2311 of this title.

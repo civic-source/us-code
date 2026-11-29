@@ -3,9 +3,9 @@ title: "Section 2222 - Details of law clerks"
 usc_title: 7
 usc_section: "2222"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2222"
-generated_at: "2026-11-23T21:25:28.285Z"
+generated_at: "2026-11-29T16:07:26.410Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Law clerks may be detailed by the Secretary of Agriculture for service in or out
 ## Source Credit
 
 *(Mar. 4, 1911, ch. 238, [36 Stat. 1236](https://www.govinfo.gov/link/statute/36/1236).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 531 of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 6, 1966, 80 Stat. 378.

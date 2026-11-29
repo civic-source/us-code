@@ -3,9 +3,9 @@ title: "Section 1448a - Address to newly naturalized citizens"
 usc_title: 8
 usc_section: "1448a"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 1448a"
-generated_at: "2026-11-23T21:25:25.197Z"
+generated_at: "2026-11-29T16:07:23.472Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Either at the time of the rendition of the decree of naturalization or at such o
 ## Source Credit
 
 *(Feb. 29, 1952, ch. 49, § 2, [66 Stat. 10](https://www.govinfo.gov/link/statute/66/10).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of the Immigration and Nationality Act which comprises this chapter. Section was previously classified to section 154 of former Title 36, Patriotic Societies and Observances.
+Prior Provisions Similar provisions were contained in act May 3, 1940, ch. 183, § 2, 54 Stat. 178, which was classified to section 727a of this title prior to repeal by act Feb. 29, 1952.

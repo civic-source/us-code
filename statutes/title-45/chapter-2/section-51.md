@@ -3,9 +3,9 @@ title: "Section 51 - Liability of common carriers by railroad, in interstate or 
 usc_title: 45
 usc_section: "51"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "45 U.S.C. § 51"
-generated_at: "2026-11-23T21:26:19.181Z"
+generated_at: "2026-11-29T16:08:14.356Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Every common carrier by railroad while engaging in commerce between any of the s
 ## Source Credit
 
 *(Apr. 22, 1908, ch. 149, § 1, [35 Stat. 65](https://www.govinfo.gov/link/statute/35/65); Aug. 11, 1939, ch. 685, § 1, [53 Stat. 1404](https://www.govinfo.gov/link/statute/53/1404).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1939—Act Aug. 11, 1939, inserted last par.
+Statutory Notes and Related Subsidiaries
+Short Title The Act of Apr. 22, 1908, as amended, which comprises this chapter, is popularly known as the “Employers’ Liability Act”. The following are also popularly known as Employers’ Liability Acts: June 11, 1906, ch. 3073, 34 Stat. 232 [Unconstitutional]. Apr. 5, 1910, ch. 143, 36 Stat. 291. See sections 56 and 59 of this title. Aug. 11, 1939, ch. 685, 53 Stat. 1404. See sections 51, 54, 56, and 60 of this title.

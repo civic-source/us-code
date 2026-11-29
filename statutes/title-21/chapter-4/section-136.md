@@ -3,9 +3,9 @@ title: "Section 136 - Additional inspection services"
 usc_title: 21
 usc_section: "136"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 136"
-generated_at: "2026-11-23T21:25:55.959Z"
+generated_at: "2026-11-29T16:07:51.118Z"
 status: "active"
 ---
 

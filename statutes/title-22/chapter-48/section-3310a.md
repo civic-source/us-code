@@ -3,9 +3,9 @@ title: "Section 3310a - Commercial personnel at American Institute of Taiwan"
 usc_title: 22
 usc_section: "3310a"
 chapter: 48
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 3310a"
-generated_at: "2026-11-23T21:25:58.582Z"
+generated_at: "2026-11-29T16:07:53.701Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The American Institute of Taiwan shall employ personnel to perform duties simila
 ## Source Credit
 
 *([Pub. L. 100–418, title II, § 2201](https://www.govinfo.gov/link/plaw/100/public/418), Aug. 23, 1988, [102 Stat. 1327](https://www.govinfo.gov/link/statute/102/1327).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Export Enhancement Act of 1988 and as part of the Omnibus Trade and Competitiveness Act of 1988, and not as part of the Taiwan Relations Act which comprises this chapter.

@@ -3,16 +3,16 @@ title: "Section 2694 - Conservation and cultural activities"
 usc_title: 10
 usc_section: "2694"
 chapter: 159
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2694"
-generated_at: "2026-11-23T21:25:32.657Z"
+generated_at: "2026-11-29T16:07:31.194Z"
 status: "active"
 ---
 
 # § 2694. Conservation and cultural activities
 
-- **(a)** The Secretary of Defense may establish and carry out a program to conduct and manage in a coordinated manner the conservation and cultural activities described in subsection (b).
-- **(b)**
+- **(a)** Establishment.— The Secretary of Defense may establish and carry out a program to conduct and manage in a coordinated manner the conservation and cultural activities described in subsection (b).
+- **(b)** Activities.—
   - **(1)** A conservation or cultural activity eligible for the program that the Secretary establishes under subsection (a) is any activity—
     - **(A)** that has regional or Department of Defense-wide significance and that involves more than one military department or involves a sentinel landscape;
     - **(B)** that is necessary to meet legal requirements or to support military operations or that would contribute to maintaining or improving military installation resilience;
@@ -29,20 +29,17 @@ status: "active"
         - **(I)** that encompasses at least two non-contiguous military installations, if those military installations are not all under the administrative jurisdiction of the same Secretary of a military department; and
         - **(II)** providing synergistic benefits unavailable if the installations acted separately; or
       - **(ii)** for one or more ecosystems within a sentinel landscape.
-- **(c)** The Secretary may negotiate and enter into cooperative agreements with public and private agencies, organizations, institutions, individuals, or other entities to carry out the program established under subsection (a).
-- **(d)** Nothing in this section shall be construed or interpreted as preempting any otherwise applicable Federal, State, or local law or regulation relating to the management of natural and cultural resources on military installations.
-- **(e)** In this section, the term “sentinel landscape” has the meaning given that term in section 2693(g) of this title .
-
-Establishment
-
-Activities
-
-Cooperative Agreements
-
-Effect on Other Laws
-
-Sentinel Landscape Defined
+- **(c)** Cooperative Agreements.— The Secretary may negotiate and enter into cooperative agreements with public and private agencies, organizations, institutions, individuals, or other entities to carry out the program established under subsection (a).
+- **(d)** Effect on Other Laws.— Nothing in this section shall be construed or interpreted as preempting any otherwise applicable Federal, State, or local law or regulation relating to the management of natural and cultural resources on military installations.
+- **(e)** Sentinel Landscape Defined.— In this section, the term “sentinel landscape” has the meaning given that term in section 2693(g) of this title.
 
 ## Source Credit
 
 *(Added [Pub. L. 104–201, div. A, title III, § 332(a)(1)](https://www.govinfo.gov/link/plaw/104/public/201), Sept. 23, 1996, [110 Stat. 2484](https://www.govinfo.gov/link/statute/110/2484); amended [Pub. L. 105–85, div. A, title X, § 1073(a)(59)](https://www.govinfo.gov/link/plaw/105/public/85), Nov. 18, 1997, [111 Stat. 1903](https://www.govinfo.gov/link/statute/111/1903); [Pub. L. 112–81, div. B, title XXVIII, § 2814](https://www.govinfo.gov/link/plaw/112/public/81), Dec. 31, 2011, [125 Stat. 1688](https://www.govinfo.gov/link/statute/125/1688); [Pub. L. 117–81, div. A, title III, § 317(c)](https://www.govinfo.gov/link/plaw/117/public/81), Dec. 27, 2021, [135 Stat. 1632](https://www.govinfo.gov/link/statute/135/1632); [Pub. L. 118–31, div. A, title III, § 311(c)(2)](https://www.govinfo.gov/link/plaw/118/public/31), Dec. 22, 2023, [137 Stat. 215](https://www.govinfo.gov/link/statute/137/215).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2023—Subsec. (e). Pub. L. 118–31 substituted “meaning given that term in section 2693(g) of this title” for “meaning given that term in section 317(f) of the National Defense Authorization Act for Fiscal Year 2018 (Public Law 115–91; 10 U.S.C. 2684a note)”. 2021—Subsec. (b)(1)(A). Pub. L. 117–81, § 317(c)(1)(A)(i), inserted “or involves a sentinel landscape” before semicolon at end. Subsec. (b)(1)(B). Pub. L. 117–81, § 317(c)(1)(A)(ii), inserted “or that would contribute to maintaining or improving military installation resilience” before semicolon at end. Subsec. (b)(2)(A). Pub. L. 117–81, § 317(c)(1)(B)(i), inserted “or nature-based climate resilience plans” before period at end. Subsec. (b)(2)(F)(i). Pub. L. 117–81, § 317(c)(1)(B)(ii)(I), inserted a dash after “single ecosystem”, designated remaining existing provisions as subcl. (I), redesignated provisions of existing cl. (ii) as subcl. (II) of cl. (i), and realigned margins. Subsec. (b)(2)(F)(ii). Pub. L. 117–81, § 317(c)(1)(B)(ii)(II), added cl. (ii). Former cl. (ii) redesignated cl. (i)(II). Subsec. (e). Pub. L. 117–81, § 317(c)(2), added subsec. (e). 2011—Subsec. (b)(2)(B). Pub. L. 112–81, § 2814(1), inserted “and sustainability” after “safety”. Subsec. (b)(2)(F). Pub. L. 112–81, § 2814(2), added subpar. (F). 1997—Subsec. (b)(1)(D). Pub. L. 105–85 substituted “executive agency” for “executive ageny”.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 104–201, div. A, title III, § 332(b), Sept. 23, 1996, 110 Stat. 2485, provided that: “Section 2694 of title 10, United States Code, as added by subsection (a), shall take effect on October 1, 1996.”

@@ -3,9 +3,9 @@ title: "Section 4104 - Transfer of offenders on probation"
 usc_title: 18
 usc_section: "4104"
 chapter: 306
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 4104"
-generated_at: "2026-11-23T21:25:44.238Z"
+generated_at: "2026-11-29T16:07:41.388Z"
 status: "active"
 ---
 
@@ -21,3 +21,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 95–144, § 1](https://www.govinfo.gov/link/plaw/95/public/144), Oct. 28, 1977, [91 Stat. 1215](https://www.govinfo.gov/link/statute/91/1215); amended [Pub. L. 107–273, div. B, title IV, § 4002(e)(6)](https://www.govinfo.gov/link/plaw/107/public/273), Nov. 2, 2002, [116 Stat. 1810](https://www.govinfo.gov/link/statute/116/1810).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2002—Subsec. (d). Pub. L. 107–273 substituted “section 3565 of this title and the applicable provisions of” for “section 3653 of this title and rule 32(f) of”.

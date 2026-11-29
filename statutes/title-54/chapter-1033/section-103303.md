@@ -3,9 +3,9 @@ title: "Section 103303 - Performance of duties of commissions"
 usc_title: 54
 usc_section: "103303"
 chapter: 1033
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "54 U.S.C. § 103303"
-generated_at: "2026-11-23T21:26:42.782Z"
+generated_at: "2026-11-29T16:08:33.089Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The duties of commissions in charge of national military parks shall be performe
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 103303 | 16 U.S.C. 421 . | Aug. 24, 1912, ch. 355, § 1 (last undesignated paragraph under heading “ national military parks ” under heading “ UNDER THE WAR DEPARTMENT ”), 37 Stat. 442 ; July 26, 1947, ch. 343 , title II, § 205(a), 61 Stat. 501 . |
+| 103303 | 16 U.S.C. 421. | Aug. 24, 1912, ch. 355, § 1 (last undesignated paragraph under heading “national military parks” under heading “UNDER THE WAR DEPARTMENT”), 37 Stat. 442; July 26, 1947, ch. 343, title II, § 205(a), 61 Stat. 501. |
 
 
 Historical and Revision Notes
@@ -37,8 +37,10 @@ July 26, 1947, ch. 343
 
 61 Stat. 501
 
-OFFICE OF NATIONAL PARKS, BUILDINGS, AND RESERVATIONS
-
 ## Source Credit
 
 *([Pub. L. 113–287, § 3](https://www.govinfo.gov/link/plaw/113/public/287), Dec. 19, 2014, [128 Stat. 3166](https://www.govinfo.gov/link/statute/128/3166).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 103303 16 U.S.C. 421. Aug. 24, 1912, ch. 355, § 1 (last undesignated paragraph under heading “national military parks” under heading “UNDER THE WAR DEPARTMENT”), 37 Stat. 442; July 26, 1947, ch. 343, title II, § 205(a), 61 Stat. 501. Section 103303 is substituted for 16 U.S.C. 421 to eliminate obsolete words because there no longer are park commissioners for the national military parks. The references to the Secretary of the Army are changed to the Secretary the Interior because the administrative functions of certain national military parks were transferred to the Department of the Interior by section 2 of Executive Order No. 6166, June 10, 1933, and section 1 of Executive Order No. 6228, July 28, 1933, set out as a note under section 901 of Title 5, Government Organization and Employees. References to the National Park Service were substituted for references to the Office of National Parks, Buildings, and Reservations in section 2 of Executive Order No. 6166 because of the last paragraph under the heading “OFFICE OF NATIONAL PARKS, BUILDINGS, AND RESERVATIONS” in section 1 of the Act of March 2, 1934 (ch. 38, 48 Stat. 389).

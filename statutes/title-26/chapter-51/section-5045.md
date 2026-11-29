@@ -3,9 +3,9 @@ title: "Section 5045 - Cross references"
 usc_title: 26
 usc_section: "5045"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 5045"
-generated_at: "2026-11-23T21:26:06.693Z"
+generated_at: "2026-11-29T16:08:02.264Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ For provisions relating to the establishment and operation of wineries, see subc
 ## Source Credit
 
 *(Added [Pub. L. 85–859, title II, § 201](https://www.govinfo.gov/link/plaw/85/public/859), Sept. 2, 1958, [72 Stat. 1333](https://www.govinfo.gov/link/statute/72/1333).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 5045, act Aug. 16, 1954, ch. 736, 68A Stat. 611, consisted of provisions similar to those comprising this section, prior to the general revision of this chapter by Pub. L. 85–859.

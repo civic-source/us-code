@@ -3,9 +3,9 @@ title: "Section 1633 - Exemption for State-regulated transactions"
 usc_title: 15
 usc_section: "1633"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1633"
-generated_at: "2026-11-23T21:25:39.841Z"
+generated_at: "2026-11-29T16:07:38.260Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Bureau shall by regulation exempt from the requirements of this part any cla
 ## Source Credit
 
 *([Pub. L. 90–321, title I, § 123](https://www.govinfo.gov/link/plaw/90/public/321), May 29, 1968, [82 Stat. 152](https://www.govinfo.gov/link/statute/82/152); [Pub. L. 111–203, title X, § 1100A(2)](https://www.govinfo.gov/link/plaw/111/public/203), July 21, 2010, [124 Stat. 2107](https://www.govinfo.gov/link/statute/124/2107).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2010—Pub. L. 111–203 substituted “Bureau” for “Board”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2010 Amendment Amendment by Pub. L. 111–203 effective on the designated transfer date, see section 1100H of Pub. L. 111–203, set out as a note under section 552a of Title 5, Government Organization and Employees.

@@ -3,11 +3,17 @@ title: "Section 5655 - Transferred"
 usc_title: 42
 usc_section: "5655"
 chapter: 72
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5655"
-generated_at: "2026-11-23T21:26:32.818Z"
+generated_at: "2026-11-29T16:08:23.288Z"
 status: "transferred"
 ---
 
 # § 5655. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 5655 was editorially reclassified as section 11145 of Title 34, Crime Control and Law Enforcement.
+Prior Provisions A prior section 5655, Pub. L. 93–415, title II, § 245, Sept. 7, 1974, 88 Stat. 1127; Pub. L. 95–115, § 5(c), Oct. 3, 1977, 91 Stat. 1057; Pub. L. 96–509, § 19(l), Dec. 8, 1980, 94 Stat. 2765, provided for the functions of the Advisory Committee, prior to repeal by Pub. L. 98–473, title II, §§ 634, 670(a), Oct. 12, 1984, 98 Stat. 2119, 2129, effective Oct. 12, 1984. A prior section 245 of Pub. L. 93–415 was classified to section 5659 of this title prior to repeal by Pub. L. 107–273. Another prior section 245 of Pub. L. 93–415 was classified to section 5656 of this title prior to repeal by Pub. L. 100–690.

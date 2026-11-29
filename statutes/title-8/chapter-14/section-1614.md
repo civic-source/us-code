@@ -3,9 +3,9 @@ title: "Section 1614 - Notification and information reporting"
 usc_title: 8
 usc_section: "1614"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 1614"
-generated_at: "2026-11-23T21:25:25.212Z"
+generated_at: "2026-11-29T16:07:23.492Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Each Federal agency that administers a program to which section 1611, 1612, or 1
 ## Source Credit
 
 *([Pub. L. 104–193, title IV, § 404(a)](https://www.govinfo.gov/link/plaw/104/public/193), Aug. 22, 1996, [110 Stat. 2267](https://www.govinfo.gov/link/statute/110/2267).)*
+
+## Notes
+
+Editorial Notes
+References in Text This subchapter, referred to in text, was in the original “this subtitle”, meaning subtitle A of title IV of Pub. L. 104–193, Aug. 22, 1996, 110 Stat. 2261, which enacted this subchapter and sections 611a and 1437y of Title 42, The Public Health and Welfare, and amended section 1383 of Title 42. For complete classification of this subtitle to the Code, see Tables.

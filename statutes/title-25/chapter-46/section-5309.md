@@ -3,9 +3,9 @@ title: "Section 5309 - Use of excess funds"
 usc_title: 25
 usc_section: "5309"
 chapter: 46
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 5309"
-generated_at: "2026-11-23T21:25:54.722Z"
+generated_at: "2026-11-29T16:07:50.350Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Beginning in fiscal year 1998 and thereafter, where the actual costs of construc
 ## Source Credit
 
 *([Pub. L. 105–83, title III, § 310](https://www.govinfo.gov/link/plaw/105/public/83), Nov. 14, 1997, [111 Stat. 1590](https://www.govinfo.gov/link/statute/111/1590).)*
+
+## Notes
+
+Editorial Notes
+References in Text Public Law 93–638, referred to in text, is Pub. L. 93–638, Jan. 4, 1975, 88 Stat. 2203, known as the Indian Self-Determination and Education Assistance Act, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 5301 of this title and Tables. Public Law 103–413, referred to in text, is Pub. L. 103–413, Oct. 25, 1994, 108 Stat. 4250, known as the Indian Self-Determination Act Amendments of 1994, which is classified principally to subchapter IV (§ 5361 et seq.) of this chapter. For complete classification of this Act to the Code, see Short Title of 1994 Amendment note set out under section 5301 of this title and Tables. Public Law 100–297, referred to in text, is Pub. L. 100–297, Apr. 28, 1988, 102 Stat. 130, known as the Augustus F. Hawkins-Robert T. Stafford Elementary and Secondary School Improvement Amendments of 1988. For complete classification of this Act to the Code, see Short Title of 1988 Amendments note set out under section 6301 of Title 20, Education, and Tables.
+Codification Section was enacted as part of the Department of the Interior and Related Agencies Appropriations Act, 1998, and not as part of the Indian Self-Determination and Education Assistance Act which comprises this chapter. Section was formerly classified to section 450e–2 of this title prior to editorial reclassification and renumbering as this section.
+Prior Provisions Provisions similar to those in this section were contained in the following prior appropriation acts: Pub. L. 104–208, div. A, title I, § 101(d) [title III, § 310], Sept. 30, 1996, 110 Stat. 3009–181, 3009–221. Pub. L. 104–134, title I, § 101(c) [title III, § 310], Apr. 26, 1996, 110 Stat. 1321–156, 1321–197; renumbered title I, Pub. L. 104–140, § 1(a), May 2, 1996, 110 Stat. 1327.

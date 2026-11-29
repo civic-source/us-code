@@ -3,20 +3,28 @@ title: "Section 3053 - Reburial of human remains and cultural items"
 usc_title: 25
 usc_section: "3053"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 3053"
-generated_at: "2026-11-23T21:25:54.682Z"
+generated_at: "2026-11-29T16:07:50.287Z"
 status: "active"
 ---
 
 # § 3053. Reburial of human remains and cultural items
 
-- **(a)** In consultation with an affected Indian tribe or lineal descendant, the Secretary may authorize the use of National Forest System land by the Indian tribe or lineal descendant for the reburial of human remains or cultural items in the possession of the Indian tribe or lineal descendant that have been disinterred from National Forest System land or an adjacent site.
-- **(b)** With the consent of the affected Indian tribe or lineal descendent, the Secretary may recover and rebury, at Federal expense or using other available funds, human remains and cultural items described in subsection (a) at the National Forest System land identified under that subsection.
-- **(c)**
-  - **(1)** Subject to paragraph (2), the Secretary may authorize such uses of reburial sites on National Forest System land, or on the National Forest System land immediately surrounding a reburial site, as the Secretary determines to be necessary for management of the National Forest System.
-  - **(2)** In carrying out paragraph (1), the Secretary shall avoid adverse impacts to cultural items and human remains, to the maximum extent practicable.
+- **(a)** Reburial sites In consultation with an affected Indian tribe or lineal descendant, the Secretary may authorize the use of National Forest System land by the Indian tribe or lineal descendant for the reburial of human remains or cultural items in the possession of the Indian tribe or lineal descendant that have been disinterred from National Forest System land or an adjacent site.
+- **(b)** Reburial With the consent of the affected Indian tribe or lineal descendent, the Secretary may recover and rebury, at Federal expense or using other available funds, human remains and cultural items described in subsection (a) at the National Forest System land identified under that subsection.
+- **(c)** Authorization of use
+  - **(1)** In general Subject to paragraph (2), the Secretary may authorize such uses of reburial sites on National Forest System land, or on the National Forest System land immediately surrounding a reburial site, as the Secretary determines to be necessary for management of the National Forest System.
+  - **(2)** Avoidance of adverse impacts In carrying out paragraph (1), the Secretary shall avoid adverse impacts to cultural items and human remains, to the maximum extent practicable.
 
 ## Source Credit
 
 *([Pub. L. 110–234, title VIII, § 8103](https://www.govinfo.gov/link/plaw/110/public/234), May 22, 2008, [122 Stat. 1287](https://www.govinfo.gov/link/statute/122/1287); [Pub. L. 110–246, § 4(a)](https://www.govinfo.gov/link/plaw/110/public/246), title VIII, § 8103, June 18, 2008, [122 Stat. 1664](https://www.govinfo.gov/link/statute/122/1664), 2049.)*
+
+## Notes
+
+Editorial Notes
+Codification Pub. L. 110–234 and Pub. L. 110–246 enacted identical sections. Pub. L. 110–234 was repealed by section 4(a) of Pub. L. 110–246.
+Statutory Notes and Related Subsidiaries
+Effective Date Section and repeal of Pub. L. 110–234 by Pub. L. 110–246 effective May 22, 2008, the date of enactment of Pub. L. 110–234, see section 4 of Pub. L. 110–246, set out as a note under section 8701 of Title 7, Agriculture.
+Definition of “Secretary” “Secretary” as meaning the Secretary of Agriculture, see section 8701 of Title 7, Agriculture.

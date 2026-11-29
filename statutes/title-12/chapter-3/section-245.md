@@ -3,9 +3,9 @@ title: "Section 245 - Vacancies during recess of Senate"
 usc_title: 12
 usc_section: "245"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 245"
-generated_at: "2026-11-23T21:25:36.778Z"
+generated_at: "2026-11-29T16:07:35.420Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The President shall have power to fill all vacancies that may happen on the Boar
 ## Source Credit
 
 *(Dec. 23, 1913, ch. 6, § 10 (par.), [38 Stat. 260](https://www.govinfo.gov/link/statute/38/260); June 3, 1922, ch. 205, [42 Stat. 620](https://www.govinfo.gov/link/statute/42/620); Aug. 23, 1935, ch. 614, title II, § 203(a), 49, Stat. 704.)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of fifth par. of section 10 of act Dec. 23, 1913. For classification to this title of other pars. of section 10, see Codification note set out under section 241 of this title.
+Statutory Notes and Related Subsidiaries
+Change of Name Section 203(a) of act Aug. 23, 1935, changed name of Federal Reserve Board to Board of Governors of the Federal Reserve System.

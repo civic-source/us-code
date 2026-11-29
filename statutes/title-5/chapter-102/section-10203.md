@@ -3,15 +3,15 @@ title: "Section 10203 - Basic pay"
 usc_title: 5
 usc_section: "10203"
 chapter: 102
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 10203"
-generated_at: "2026-11-23T21:25:23.468Z"
+generated_at: "2026-11-29T16:07:21.639Z"
 status: "active"
 ---
 
 # § 10203. Basic pay
 
-- **(a)** The annual rates of basic pay of members of the United States Secret Service Uniformed Division shall be fixed in accordance with the following schedule of rates, except that the payable annual rate of basic pay for positions at the Lieutenant, Captain, and Inspector ranks is limited to 95 percent of the rate of pay for level V of the Executive Schedule under subchapter II of chapter 53.
+- **(a)** In General.— The annual rates of basic pay of members of the United States Secret Service Uniformed Division shall be fixed in accordance with the following schedule of rates, except that the payable annual rate of basic pay for positions at the Lieutenant, Captain, and Inspector ranks is limited to 95 percent of the rate of pay for level V of the Executive Schedule under subchapter II of chapter 53.
 
 | Rank | Step 1 | Step 2 | Step 3 | Step 4 | Step 5 | Step 6 | Step 7 | Step 8 | Step 9 | Step 10 | Step 11 | Step 12 | Step 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -24,7 +24,7 @@ status: "active"
 | Assistant Chief | The rate of basic pay 1 the Assistant Chief position will be equal to 95 percent of the rate of pay for level V of the Executive Schedule. |  |  |  |  |  |  |  |  |  |  |  |  |
 | Chief | The rate of basic pay 1 the Chief position will be equal to the rate of pay for level V of the Executive Schedule. |  |  |  |  |  |  |  |  |  |  |  |  |
 
-- **(b)**
+- **(b)** Schedule Adjustment.—
   - **(1)**
     - **(A)** Effective at the beginning of the first pay period commencing on or after the first day of the month in which an adjustment in the rates of basic pay under the General Schedule takes effect under section 5303 or other authority, the schedule of annual rates of basic pay of members (except the Deputy Chiefs, Assistant Chief and Chief) shall be adjusted by the Secretary by a percentage amount corresponding to the percentage adjustment made in the rates of pay under the General Schedule.
     - **(B)** The Secretary may establish a methodology of schedule adjustment that—
@@ -32,8 +32,6 @@ status: "active"
       - **(ii)** preserves the established percentage differences among rates of different ranks at the same step position.
   - **(2)** Notwithstanding paragraph (1), the payable annual rate of basic pay for positions at the Lieutenant, Captain, and Inspector ranks after adjustment under paragraph (1) may not exceed 95 percent of the rate of pay for level V of the Executive Schedule under subchapter II of chapter 53.
   - **(3)** Locality-based comparability payments authorized under section 5304 shall be applicable to the basic pay for all ranks under this section, except locality-based comparability payments may not be paid at a rate which, when added to the rate of basic pay otherwise payable to the member, would cause the total to exceed the rate of basic pay payable for level IV of the Executive Schedule.
-
-In General
 
 1 So in original. Probably should be followed by “for”.
 
@@ -57,8 +55,13 @@ Chief
 
 1
 
-Schedule Adjustment.—
-
 ## Source Credit
 
 *(Added [Pub. L. 111–282, § 2(a)](https://www.govinfo.gov/link/plaw/111/public/282), Oct. 15, 2010, [124 Stat. 3034](https://www.govinfo.gov/link/statute/124/3034).)*
+
+## Notes
+
+Editorial Notes
+References in Text Levels IV and V of the Executive Schedule, referred to in subsecs. (a) and (b)(2), (3), are set out in sections 5315 and 5316, respectively, of this title. The General Schedule, referred to in subsec. (b)(1)(A), is set out under section 5332 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on first day of first pay period which begins after Oct. 15, 2010, see section 5 of Pub. L. 111–282, set out as an Effective Date of 2010 Amendment note under section 5102 of this title.

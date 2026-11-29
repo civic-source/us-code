@@ -3,9 +3,9 @@ title: "Section 1966 - Emergency Credit Revolving Fund utilization"
 usc_title: 7
 usc_section: "1966"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1966"
-generated_at: "2026-11-23T21:25:28.209Z"
+generated_at: "2026-11-29T16:07:26.294Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Secretary is authorized to utilize the revolving fund created by section 114
 ## Source Credit
 
 *([Pub. L. 87–128, title III, § 326](https://www.govinfo.gov/link/plaw/87/public/128), Aug. 8, 1961, [75 Stat. 312](https://www.govinfo.gov/link/statute/75/312).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 1148a of title 12, referred to in text, was repealed by Pub. L. 92–181, title V, § 5.26(a), Dec. 10, 1971, 85 Stat. 624. See section 2252 of Title 12, Banks and Banking. The Emergency Credit Revolving Fund, referred to in text, was abolished and its assets and liabilities transferred to the Agricultural Credit Insurance Fund by section 1929 of this title.

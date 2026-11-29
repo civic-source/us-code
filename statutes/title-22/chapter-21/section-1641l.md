@@ -3,9 +3,9 @@ title: "Section 1641l - Unpaid balance of claim; claims of United States unaffec
 usc_title: 22
 usc_section: "1641l"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1641l"
-generated_at: "2026-11-23T21:25:58.407Z"
+generated_at: "2026-11-29T16:07:53.340Z"
 status: "active"
 ---
 

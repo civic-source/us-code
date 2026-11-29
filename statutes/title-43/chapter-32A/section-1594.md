@@ -3,9 +3,9 @@ title: "Section 1594 - Colorado River Basin Salinity Control Ad­visory Council"
 usc_title: 43
 usc_section: "1594"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 1594"
-generated_at: "2026-11-23T21:26:19.848Z"
+generated_at: "2026-11-29T16:08:13.787Z"
 status: "active"
 ---
 
@@ -20,3 +20,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 93–320, title II, § 204](https://www.govinfo.gov/link/plaw/93/public/320), June 24, 1974, [88 Stat. 272](https://www.govinfo.gov/link/statute/88/272).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Termination of Advisory Councils Advisory councils established after Jan. 5, 1973, to terminate not later than the expiration of the 2-year period beginning on the date of their establishment, unless, in the case of a council established by the President or an officer of the Federal Government, such council is renewed by appropriate action prior to the expiration of such 2-year period, or in the case of a council established by the Congress, its duration is otherwise provided for by law. See sections 1001(2) and 1013 of Title 5, Government Organization and Employees.

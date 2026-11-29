@@ -3,17 +3,25 @@ title: "Section 5001 - Purpose"
 usc_title: 16
 usc_section: "5001"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 5001"
-generated_at: "2026-11-23T21:25:52.025Z"
+generated_at: "2026-11-29T16:07:47.433Z"
 status: "active"
 ---
 
 # § 5001. Purpose
 
-It is the purpose of this chapter to implement the Convention for the Conservation of Anadromous Stocks in the North Pacific Ocean, signed in Moscow, February 11, 1992 .
+It is the purpose of this chapter to implement the Convention for the Conservation of Anadromous Stocks in the North Pacific Ocean, signed in Moscow, February 11, 1992.
 
 
 ## Source Credit
 
 *([Pub. L. 102–567, title VIII, § 802](https://www.govinfo.gov/link/plaw/102/public/567), Oct. 29, 1992, [106 Stat. 4309](https://www.govinfo.gov/link/statute/106/4309); [Pub. L. 102–587, title VIII, § 8002](https://www.govinfo.gov/link/plaw/102/public/587), Nov. 4, 1992, [106 Stat. 5098](https://www.govinfo.gov/link/statute/106/5098); [Pub. L. 106–562, title III, § 304(a)](https://www.govinfo.gov/link/plaw/106/public/562), Dec. 23, 2000, [114 Stat. 2806](https://www.govinfo.gov/link/statute/114/2806).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this title”, meaning title VIII of Pub. L. 102–567, which is classified generally to this chapter. For complete classification of title VIII to the Code, see Short Title note below and Tables.
+Codification Title VIII of Pub. L. 102–567 and Pub. L. 102–587 enacted identical sections. Title VIII of Pub. L. 102–587 was repealed by Pub. L. 106–562.
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 102–587, title VIII, § 8001, Nov. 4, 1992, 106 Stat. 5098, which provided that title VIII of Pub. L. 102–587, which enacted this chapter and repealed sections 1021 to 1023, 1025 to 1027, 1029, 1030, and 1032 to 1035 of this title and provisions set out as notes under section 1021 of this title, could be cited as the “North Pacific Anadromous Stocks Convention Act of 1992”, was repealed by Pub. L. 106–562, title III, § 304(a), Dec. 23, 2000, 114 Stat. 2806. Pub. L. 102–567, title VIII, § 801, Oct. 29, 1992, 106 Stat. 4309, provided that: “This title [enacting this chapter and repealing sections 1021 to 1023, 1025 to 1027, 1029, 1030, and 1032 to 1035 of this title and provisions set out as notes under section 1021 of this title] may be cited as the ‘North Pacific Anadromous Stocks Act of 1992’.”

@@ -3,9 +3,9 @@ title: "Section 4282 - Arrested but unconvicted persons"
 usc_title: 18
 usc_section: "4282"
 chapter: 315
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 4282"
-generated_at: "2026-11-23T21:25:44.245Z"
+generated_at: "2026-11-29T16:07:41.397Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ On the release from custody of a person arrested on a charge of violating any la
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 856](https://www.govinfo.gov/link/statute/62/856); [Pub. L. 98–473, title II, § 207](https://www.govinfo.gov/link/plaw/98/public/473), Oct. 12, 1984, [98 Stat. 1986](https://www.govinfo.gov/link/statute/98/1986).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 746a (July 3, 1926, ch. 795, § 2, as added June 21, 1941, ch. 212, 55 Stat. 254). The phrase “informed against” was inserted in two places in view of the fact that under the Federal Rules of Criminal Procedure the use of informations may be expected to increase. See Rule 7(b). The section was extended to cover a person held as a material witness and unable to make bail. His predicament obviously calls for the relief afforded by the revised section. Changes were made in phraseology and surplusage omitted.
+Editorial Notes
+Amendments 1984—Pub. L. 98–473 substituted “and detained pursuant to chapter 207” for “and not admitted to bail” and struck out “and unable to make bail” after “held as a material witness”.
+Executive Documents
+Admission of Alaska as State Admission of Alaska into the Union was accomplished Jan. 3, 1959, on issuance of Proc. No. 3269, Jan. 3, 1959, 24 F.R. 81, 73 Stat. c16, as required by sections 1 and 8(c) of Pub. L. 85–508, July 7, 1958, 72 Stat. 339, set out as notes preceding section 21 of Title 48, Territories and Insular Possessions.

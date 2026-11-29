@@ -3,9 +3,9 @@ title: "Section 4202 - Exaction of excessive fees for verification of invoices; 
 usc_title: 22
 usc_section: "4202"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4202"
-generated_at: "2026-11-23T21:25:58.636Z"
+generated_at: "2026-11-29T16:07:53.778Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The fee provided by law for the verification of invoices by consular officers sh
 ## Source Credit
 
 *(R.S. § 1716.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 1716 derived from act Mar. 3, 1869, ch. 125, § 3, 15 Stat. 321. Section was not enacted as part of the Foreign Service Act of 1980 which comprises this chapter. Section was formerly classified to section 1182 of this title, and prior thereto to section 85 of this title.

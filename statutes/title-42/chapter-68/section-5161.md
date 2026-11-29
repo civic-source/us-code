@@ -3,18 +3,24 @@ title: "Section 5161 - Audits and investigations"
 usc_title: 42
 usc_section: "5161"
 chapter: 68
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5161"
-generated_at: "2026-11-23T21:26:32.750Z"
+generated_at: "2026-11-29T16:08:23.216Z"
 status: "active"
 ---
 
 # § 5161. Audits and investigations
 
-- **(a)** Subject to the provisions of chapter 75 of title 31, relating to requirements for single audits, the President shall conduct audits and investigations as necessary to assure compliance with this chapter, and in connection therewith may question such persons as may be necessary to carry out such audits and investigations.
-- **(b)** For purposes of audits and investigations under this section, the President and Comptroller General may inspect any books, documents, papers, and records of any person relating to any activity undertaken or funded under this chapter.
-- **(c)** The President may require audits by State and local governments in connection with assistance under this chapter when necessary to assure compliance with this chapter or related regulations.
+- **(a)** In general Subject to the provisions of chapter 75 of title 31, relating to requirements for single audits, the President shall conduct audits and investigations as necessary to assure compliance with this chapter, and in connection therewith may question such persons as may be necessary to carry out such audits and investigations.
+- **(b)** Access to records For purposes of audits and investigations under this section, the President and Comptroller General may inspect any books, documents, papers, and records of any person relating to any activity undertaken or funded under this chapter.
+- **(c)** State and local audits The President may require audits by State and local governments in connection with assistance under this chapter when necessary to assure compliance with this chapter or related regulations.
 
 ## Source Credit
 
 *([Pub. L. 93–288, title III, § 318](https://www.govinfo.gov/link/plaw/93/public/288), as added [Pub. L. 100–707, title I, § 105(m)(1)](https://www.govinfo.gov/link/plaw/100/public/707), Nov. 23, 1988, [102 Stat. 4695](https://www.govinfo.gov/link/statute/102/4695).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 93–288, May 22, 1974, 88 Stat. 143. For complete classification of this Act to the Code, see Short Title note set out under section 5121 of this title and Tables.
+Prior Provisions A prior section 318 of Pub. L. 93–288 was renumbered section 315 by Pub. L. 100–707 and is classified to section 5158 of this title.

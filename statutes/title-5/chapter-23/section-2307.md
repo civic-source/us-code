@@ -1,13 +1,17 @@
 ---
-title: "Section 2307 - Repealed. Pub. L. 115–91, div. A, title X, § 1097(b)(1)(A) , Dec. 12, 2017 , 131 Stat. 1616 ]"
+title: "Section 2307 - Repealed. Pub. L. 115–91, div. A, title X, § 1097(b)(1)(A), Dec. 12, 2017, 131 Stat. 1616]"
 usc_title: 5
 usc_section: "2307"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 2307"
-generated_at: "2026-11-23T21:25:23.127Z"
+generated_at: "2026-11-29T16:07:21.203Z"
 status: "repealed"
 ---
 
-# [§ 2307. Repealed. Pub. L. 115–91, div. A, title X, § 1097(b)(1)(A) , Dec. 12, 2017 , 131 Stat. 1616 ]
+# [§ 2307. Repealed. Pub. L. 115–91, div. A, title X, § 1097(b)(1)(A), Dec. 12, 2017, 131 Stat. 1616]
 
+
+## Notes
+
+Section, added Pub. L. 115–73, title I, § 107(b), Oct. 26, 2017, 131 Stat. 1239, related to information on whistleblower protections and agency responsibilities.

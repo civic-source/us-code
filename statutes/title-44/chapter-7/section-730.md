@@ -3,9 +3,9 @@ title: "Section 730 - Distribution of documents to Members of Congress"
 usc_title: 44
 usc_section: "730"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 730"
-generated_at: "2026-11-23T21:26:18.382Z"
+generated_at: "2026-11-29T16:08:14.107Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ When, in the division among Senators, and Representatives, of documents printed 
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1253](https://www.govinfo.gov/link/statute/82/1253); [Pub. L. 104–186, title II, § 223(3)](https://www.govinfo.gov/link/plaw/104/public/186), Aug. 20, 1996, [110 Stat. 1751](https://www.govinfo.gov/link/statute/110/1751); [Pub. L. 113–235, div. H, title I, § 1301(c)(1)](https://www.govinfo.gov/link/plaw/113/public/235), Dec. 16, 2014, [128 Stat. 2537](https://www.govinfo.gov/link/statute/128/2537).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 157 (Jan. 12, 1895, ch. 23, § 68, 28 Stat. 612; Apr. 6, 1904, ch. 862, 33 Stat. 159; July 2, 1954, ch. 455, title I, § 101, 68 Stat. 397). “House of Representatives Publications Distribution Service” is substituted for “House Folding Room” because of the change of name under authority of Public Law 88–652.
+Editorial Notes
+Amendments 2014—Pub. L. 113–235 substituted “Director of the Government Publishing Office” for “Public Printer”. 1996—Pub. L. 104–186 substituted “and Sergeant at Arms” for “, Sergeant at Arms, and Doorkeeper”.

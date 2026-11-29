@@ -3,9 +3,9 @@ title: "Section 2430h - Enterprise for the Americas Board"
 usc_title: 22
 usc_section: "2430h"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2430h"
-generated_at: "2026-11-23T21:25:58.494Z"
+generated_at: "2026-11-29T16:07:53.530Z"
 status: "active"
 ---
 
@@ -13,15 +13,23 @@ status: "active"
 
 For purposes of this subchapter, the Enterprise for the Americas Board shall—
 
-  - **(1)** advise the Secretary of State on the negotiations of Americas Framework Agreements;
-  - **(2)** ensure, in consultation with—
-    - **(A)** the government of the beneficiary country,
-    - **(B)** nongovernmental organizations of the beneficiary country,
-    - **(C)** nongovernmental organizations of the region (if appropriate),
-    - **(D)** environmental, scientific, child survival and child development, and academic leaders of the beneficiary country, and
-    - **(E)** environmental, scientific, child survival and child development, and academic leaders of the region (as appropriate),
-  - **(3)** review the programs, operations, and fiscal audits of each administering body.
+- **(1)** advise the Secretary of State on the negotiations of Americas Framework Agreements;
+- **(2)** ensure, in consultation with—
+  - **(A)** the government of the beneficiary country,
+  - **(B)** nongovernmental organizations of the beneficiary country,
+  - **(C)** nongovernmental organizations of the region (if appropriate),
+  - **(D)** environmental, scientific, child survival and child development, and academic leaders of the beneficiary country, and
+  - **(E)** environmental, scientific, child survival and child development, and academic leaders of the region (as appropriate),
+
+  that a suitable administering body is identified for each Americas Fund; and
+
+- **(3)** review the programs, operations, and fiscal audits of each administering body.
 
 ## Source Credit
 
 *([Pub. L. 87–195](https://www.govinfo.gov/link/plaw/87/public/195), pt. IV, § 709, as added [Pub. L. 102–549, title VI, § 602(a)](https://www.govinfo.gov/link/plaw/102/public/549), Oct. 28, 1992, [106 Stat. 3668](https://www.govinfo.gov/link/statute/106/3668).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 709 of Pub. L. 87–195, pt. IV, Sept. 4, 1961, 75 Stat. 465, amended section 279a of this title, prior to repeal by Pub. L. 87–565, pt. IV, § 401, Aug. 1, 1962, 76 Stat. 263, except insofar as section 709 affected section 279a.

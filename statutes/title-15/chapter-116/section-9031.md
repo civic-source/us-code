@@ -3,9 +3,9 @@ title: "Section 9031 - Funding for the DOL Office of Inspector General for overs
 usc_title: 15
 usc_section: "9031"
 chapter: 116
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 9031"
-generated_at: "2026-11-23T21:25:40.118Z"
+generated_at: "2026-11-29T16:07:38.573Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ There are appropriated, out of moneys in the Treasury not otherwise appropriated
 ## Source Credit
 
 *([Pub. L. 116–136, div. A, title II, § 2115](https://www.govinfo.gov/link/plaw/116/public/136), Mar. 27, 2020, [134 Stat. 334](https://www.govinfo.gov/link/statute/134/334).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text The Inspector General Act of 1978, referred to in text, is Pub. L. 95–452, Oct. 12, 1978, 92 Stat. 1101, which was set out in the Appendix to Title 5, Government Organization and Employees, and was substantially repealed and restated in chapter 4 (§ 401 et seq.) of Title 5 by Pub. L. 117–286, §§ 3(b), 7, Dec. 27, 2022, 136 Stat. 4206, 4361. For disposition of sections of the Act into chapter 4 of Title 5, see Disposition Table preceding section 101 of Title 5. This subtitle, referred to in text, is subtitle A (§ 2101 et seq.) of title II of div. A of Pub. L. 116–136, Mar. 27, 2020, 134 Stat. 313, known as the Relief for Workers Affected by Coronavirus Act. For complete classification of subtitle A to the Code, see Short Title note set out under section 9001 of this title and Tables.

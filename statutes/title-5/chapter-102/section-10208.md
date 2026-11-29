@@ -3,9 +3,9 @@ title: "Section 10208 - Demotions"
 usc_title: 5
 usc_section: "10208"
 chapter: 102
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 10208"
-generated_at: "2026-11-23T21:25:23.469Z"
+generated_at: "2026-11-29T16:07:21.640Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ When a member is changed or demoted from any rank to a lower rank, the Secretary
 ## Source Credit
 
 *(Added [Pub. L. 111–282, § 2(a)](https://www.govinfo.gov/link/plaw/111/public/282), Oct. 15, 2010, [124 Stat. 3037](https://www.govinfo.gov/link/statute/124/3037).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on first day of first pay period which begins after Oct. 15, 2010, see section 5 of Pub. L. 111–282, set out as an Effective Date of 2010 Amendment note under section 5102 of this title.

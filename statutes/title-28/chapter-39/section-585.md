@@ -3,9 +3,9 @@ title: "Section 585 - Vacancies"
 usc_title: 28
 usc_section: "585"
 chapter: 39
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 585"
-generated_at: "2026-11-23T21:26:01.059Z"
+generated_at: "2026-11-29T16:07:57.649Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 95–598, title II, § 224(a)](https://www.govinfo.gov/link/plaw/95/public/598), Nov. 6, 1978, [92 Stat. 2663](https://www.govinfo.gov/link/statute/92/2663); amended [Pub. L. 99–554, title I, § 112](https://www.govinfo.gov/link/plaw/99/public/554), Oct. 27, 1986, [100 Stat. 3091](https://www.govinfo.gov/link/statute/100/3091).)*
+
+## Notes
+
+Editorial Notes
+Codification Section 408(c) of Pub. L. 95–598, as amended, which provided for the repeal of this section and the deletion of any references to United States Trustees in this title at a prospective date, was repealed by section 307(b) of Pub. L. 99–554. See note set out preceding section 581 of this title.
+Amendments 1986—Pub. L. 99–554 amended section generally. Prior to amendment, section read as follows: “The Attorney General may appoint an acting United States trustee for a district in which the office of United States trustee is vacant, or may designate a United States trustee for another judicial district to serve as trustee for the district in which such vacancy exists. The individual so appointed or designated may serve until the earlier of 90 days after such appointment or designation, as the case may be, or the date on which the vacancy is filled by appointment under section 581 of this title.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 1986 Amendment Amendment by Pub. L. 99–554 effective 30 days after Oct. 27, 1986, see section 302(a) of Pub. L. 99–554, set out as a note under section 581 of this title.

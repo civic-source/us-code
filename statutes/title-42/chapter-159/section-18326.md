@@ -3,20 +3,20 @@ title: "Section 18326 - Development of technologies and in-space capabilities fo
 usc_title: 42
 usc_section: "18326"
 chapter: 159
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 18326"
-generated_at: "2026-11-23T21:26:33.820Z"
+generated_at: "2026-11-29T16:08:24.092Z"
 status: "active"
 ---
 
 # § 18326. Development of technologies and in-space capabilities for beyond near-Earth space missions
 
-- **(a)** The Administrator may initiate activities to develop the following:
+- **(a)** Development authorized The Administrator may initiate activities to develop the following:
   - **(1)** Technologies identified as necessary elements of missions beyond low-Earth orbit.
   - **(2)** In-space capabilities such as refueling and storage technology, orbital transfer stages, innovative in-space propulsion technology, communications, and data management that facilitate a broad range of users (including military and commercial) and applications defining the architecture and design of such missions.
   - **(3)** Spacesuit development and associated life support technology.
   - **(4)** Flagship missions.
-- **(b)** In developing technologies and capabilities under subsection (a), the Administrator may make investments—
+- **(b)** Investments In developing technologies and capabilities under subsection (a), the Administrator may make investments—
   - **(1)** in space technologies such as advanced propulsion, propellant depots, in situ resource utilization, and robotic payloads or capabilities that enable human missions beyond low-Earth orbit ultimately leading to Mars;
   - **(2)** in a space-based transfer vehicle including these technologies with an ability to conduct space-based operations that provide capabilities—
     - **(A)** to integrate with the Space Launch System and other space-based systems;
@@ -27,9 +27,14 @@ status: "active"
   - **(5)** in technologies and capabilities relating to in-space propellant transfer and storage;
   - **(6)** in technologies and capabilities relating to in situ resource utilization; and
   - **(7)** in expanded research to understand the greatest biological impediments to human deep space missions, especially the radiation challenge.
-- **(c)** The Administrator may utilize the ISS as a testbed for any technology or capability developed under subsection (a) in a manner consistent with the provisions of this chapter.
-- **(d)** The Administrator shall coordinate development of technologies and capabilities under this section through an overall agency technology approach, as authorized by section 905 of this Act.
+- **(c)** Utilization of ISS as testbed The Administrator may utilize the ISS as a testbed for any technology or capability developed under subsection (a) in a manner consistent with the provisions of this chapter.
+- **(d)** Coordination The Administrator shall coordinate development of technologies and capabilities under this section through an overall agency technology approach, as authorized by section 905 of this Act.
 
 ## Source Credit
 
 *([Pub. L. 111–267, title III, § 308](https://www.govinfo.gov/link/plaw/111/public/267), Oct. 11, 2010, [124 Stat. 2818](https://www.govinfo.gov/link/statute/124/2818).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 905 of this Act, referred to in subsec. (d), is Pub. L. 111–267, title IX, § 905, Oct. 11, 2010, 124 Stat. 2836, which is not classified to the Code.

@@ -3,9 +3,9 @@ title: "Section 9652 - Rifles and ammunition for target practice: educational in
 usc_title: 10
 usc_section: "9652"
 chapter: 971
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 9652"
-generated_at: "2026-11-23T21:25:33.011Z"
+generated_at: "2026-11-29T16:07:31.814Z"
 status: "active"
 ---
 
@@ -17,7 +17,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 9652(a) 9652(b) 9652(c) | 10:1185 (1st par.). 10:1185 (last par., less 1st 22, and last 19, words). 10:1185 (1st 22, and last 19, words of last par.). | Apr. 27, 1914, ch. 72 (last proviso and last par. under “Manufacture of Arms”), 38 Stat. 370 . |
+| 9652(a) 9652(b) 9652(c) | 10:1185 (1st par.). 10:1185 (last par., less 1st 22, and last 19, words). 10:1185 (1st 22, and last 19, words of last par.). | Apr. 27, 1914, ch. 72 (last proviso and last par. under “Manufacture of Arms”), 38 Stat. 370. |
 
 
 Historical and Revision Notes
@@ -35,3 +35,7 @@ Apr. 27, 1914, ch. 72
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 582.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 9652(a) 9652(b) 9652(c) 10:1185 (1st par.). 10:1185 (last par., less 1st 22, and last 19, words). 10:1185 (1st 22, and last 19, words of last par.). Apr. 27, 1914, ch. 72 (last proviso and last par. under “Manufacture of Arms”), 38 Stat. 370. In subsection (a), the words, “and carrying on military training” and “the maintenance of” are omitted as surplusage. In clause (2), the words “suitable to said arm” are omitted as surplusage. In subsection (b), the words “shall use it for target practice” are substituted for the words “insuring the designed use of the property issued”. The words “take proper care of it” are substituted for the words “providing against loss to the United States through lack of proper care”.

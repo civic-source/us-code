@@ -3,11 +3,16 @@ title: "Section 8701 - Omitted"
 usc_title: 42
 usc_section: "8701"
 chapter: 95
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 8701"
-generated_at: "2026-11-23T21:26:33.214Z"
+generated_at: "2026-11-29T16:08:23.616Z"
 status: "omitted"
 ---
 
 # § 8701. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 96–294, title I, § 100, June 30, 1980, 94 Stat. 616, which related to Congressional findings, declarations, and purposes, was omitted from the Code in view of termination of United States Synthetic Fuels Corporation. See note set out under section 8791 of this title.

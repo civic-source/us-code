@@ -3,16 +3,16 @@ title: "Section 9494 - Activities performed as auxiliary of the Air Force"
 usc_title: 10
 usc_section: "9494"
 chapter: 959
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 9494"
-generated_at: "2026-11-23T21:25:33.004Z"
+generated_at: "2026-11-29T16:07:31.805Z"
 status: "active"
 ---
 
 # § 9494. Activities performed as auxiliary of the Air Force
 
-- **(a)** The Secretary of the Air Force may furnish to the Civil Air Patrol in accordance with this section any equipment, supplies, and other resources that the Secretary determines necessary to enable the Civil Air Patrol to fulfill the missions assigned by the Secretary to the Civil Air Patrol as an auxiliary of the Air Force.
-- **(b)** The Secretary of the Air Force may, under subsection (a)—
+- **(a)** Air Force Support for Activities.— The Secretary of the Air Force may furnish to the Civil Air Patrol in accordance with this section any equipment, supplies, and other resources that the Secretary determines necessary to enable the Civil Air Patrol to fulfill the missions assigned by the Secretary to the Civil Air Patrol as an auxiliary of the Air Force.
+- **(b)** Forms of Air Force Support.— The Secretary of the Air Force may, under subsection (a)—
   - **(1)** give, lend, or sell to the Civil Air Patrol without regard to subtitle I of title 40 and division C (except sections 3302, 3501(b), 3509, 3906, 4710, and 4711) of subtitle I of title 41—
     - **(A)** major items of equipment (including aircraft, motor vehicles, computers, and communications equipment) that are excess to the military departments; and
     - **(B)** necessary related supplies and training aids that are excess to the military departments;
@@ -31,17 +31,19 @@ status: "active"
     - **(A)** articles of the Air Force uniform to cadets without cost; and
     - **(B)** any other support that the Secretary of the Air Force determines is consistent with Air Force missions and objectives; and
   - **(12)** provide support, including appropriated funds, for the Civil Air Patrol aerospace education program to the extent that the Secretary of the Air Force determines appropriate for furthering the fulfillment of Air Force missions and objectives.
-- **(c)**
+- **(c)** Assistance by Other Agencies.—
   - **(1)** The Secretary of the Air Force may arrange for the use by the Civil Air Patrol of such facilities and services under the jurisdiction of the Secretary of the Army, the Secretary of the Navy, or the head of any other department or agency of the United States as the Secretary of the Air Force considers to be needed by the Civil Air Patrol to carry out its mission.
   - **(2)** An arrangement for use of facilities or services of a military department or other department or agency under this subsection shall be subject to the agreement of the Secretary of the military department or head of the other department or agency, as the case may be.
-  - **(3)** Each arrangement under this subsection shall be made in accordance with regulations prescribed under section 9498 of this title .
-
-Air Force Support for Activities
-
-Forms of Air Force Support
-
-Assistance by Other Agencies
+  - **(3)** Each arrangement under this subsection shall be made in accordance with regulations prescribed under section 9498 of this title.
 
 ## Source Credit
 
-*(Added [Pub. L. 106–398, § 1 [[div. A]](https://www.govinfo.gov/link/plaw/106/public/398), title X, § 1090(a)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–296, § 9444; amended [Pub. L. 107–217, § 3(b)(35)](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1298](https://www.govinfo.gov/link/statute/116/1298); [Pub. L. 111–350, § 5(b)(54)](https://www.govinfo.gov/link/plaw/111/public/350), Jan. 4, 2011, [124 Stat. 3847](https://www.govinfo.gov/link/statute/124/3847); renumbered § 9494 and amended [Pub. L. 115–232, div. A, title VIII](https://www.govinfo.gov/link/plaw/115/public/232), §§ 806(a)(1), 809(a), Aug. 13, 2018, [132 Stat. 1832](https://www.govinfo.gov/link/statute/132/1832), 1840.)*
+*(Added [Pub. L. 106–398, § 1 \[\[div. A\]](https://www.govinfo.gov/link/plaw/106/public/398), title X, § 1090(a)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–296, § 9444; amended [Pub. L. 107–217, § 3(b)(35)](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1298](https://www.govinfo.gov/link/statute/116/1298); [Pub. L. 111–350, § 5(b)(54)](https://www.govinfo.gov/link/plaw/111/public/350), Jan. 4, 2011, [124 Stat. 3847](https://www.govinfo.gov/link/statute/124/3847); renumbered § 9494 and amended [Pub. L. 115–232, div. A, title VIII](https://www.govinfo.gov/link/plaw/115/public/232), §§ 806(a)(1), 809(a), Aug. 13, 2018, [132 Stat. 1832](https://www.govinfo.gov/link/statute/132/1832), 1840.)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Pub. L. 115–232, § 806(a)(1), renumbered section 9444 of this title as this section. Subsec. (c)(3). Pub. L. 115–232, § 809(a), substituted “section 9498” for “section 9448”. 2011—Subsec. (b)(1). Pub. L. 111–350 substituted “division C (except sections 3302, 3501(b), 3509, 3906, 4710, and 4711) of subtitle I of title 41” for “title III of the Federal Property and Administrative Services Act of 1949 (41 U.S.C. 251 et seq.)” in introductory provisions. 2002—Subsec. (b)(1). Pub. L. 107–217, in introductory provisions, inserted “subtitle I of title 40 and title III of” before “the Federal Property and Administrative Services Act of 1949” and substituted “(41 U.S.C. 251 et seq.)” for “(40 U.S.C. 471 et seq.)”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Effective Date Section effective 120 days after Oct. 30, 2000, see section 1 [[div. A], title X, § 1090(c)] of Pub. L. 106–398, set out as a note under section 9491 of this title.

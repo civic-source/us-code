@@ -3,15 +3,15 @@ title: "Section 7411 - Findings and purpose"
 usc_title: 7
 usc_section: "7411"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 7411"
-generated_at: "2026-11-23T21:25:28.424Z"
+generated_at: "2026-11-29T16:07:26.602Z"
 status: "active"
 ---
 
 # § 7411. Findings and purpose
 
-- **(a)** Congress finds the following:
+- **(a)** Findings Congress finds the following:
   - **(1)** The production of agricultural commodities plays a significant role in the economy of the United States. Thousands of producers in the United States are involved in the production of agricultural commodities, and such commodities are consumed by millions of people throughout the United States and foreign countries.
   - **(2)** Agricultural commodities must be of high quality, readily available, handled properly, and marketed efficiently to ensure that consumers have an adequate supply.
   - **(3)** The maintenance and expansion of existing markets and the development of new markets for agricultural commodities through generic commodity promotion, research, and information programs are vital to the welfare of persons engaged in the production, marketing, and consumption of such commodities, as well as to the general economy of the United States.
@@ -21,12 +21,12 @@ status: "active"
   - **(7)** The cooperative development, financing, and implementation of a coordinated national program of research, promotion, and information regarding agricultural commodities are necessary to maintain and expand existing markets and to develop new markets for these commodities.
   - **(8)** Agricultural commodities move in interstate and foreign commerce, and agricultural commodities and their products that do not move in such channels of commerce directly burden or affect interstate commerce in agricultural commodities and their products.
   - **(9)** Commodity promotion programs have the ability to provide significant conservation benefits to producers and the public.
-- **(b)** The purpose of this subchapter is to authorize the establishment, through the exercise by the Secretary of Agriculture of the authority provided in this subchapter, of an orderly program for developing, financing, and carrying out an effective, continuous, and coordinated program of generic promotion, research, and information regarding agricultural commodities designed to—
+- **(b)** Purpose The purpose of this subchapter is to authorize the establishment, through the exercise by the Secretary of Agriculture of the authority provided in this subchapter, of an orderly program for developing, financing, and carrying out an effective, continuous, and coordinated program of generic promotion, research, and information regarding agricultural commodities designed to—
   - **(1)** strengthen the position of agricultural commodity industries in the marketplace;
   - **(2)** maintain and expand existing domestic and foreign markets and uses for agricultural commodities;
   - **(3)** develop new markets and uses for agricultural commodities; or
   - **(4)** assist producers in meeting their conservation objectives.
-- **(c)** Nothing in this subchapter provides for the control of production or otherwise limits the right of any person to produce, handle, or import an agricultural commodity.
+- **(c)** Rule of construction Nothing in this subchapter provides for the control of production or otherwise limits the right of any person to produce, handle, or import an agricultural commodity.
 
 ## Source Credit
 

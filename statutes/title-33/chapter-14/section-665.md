@@ -3,9 +3,9 @@ title: "Section 665 - Survey for debris reservoirs; study of methods of mines an
 usc_title: 33
 usc_section: "665"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 665"
-generated_at: "2026-11-23T21:26:11.325Z"
+generated_at: "2026-11-29T16:08:06.554Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ It shall further examine, survey, and determine the utility and practicability, 
 ## Source Credit
 
 *(Mar. 1, 1893, ch. 183, § 5, [27 Stat. 507](https://www.govinfo.gov/link/statute/27/507).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions California Debris Commission abolished and functions transferred to Secretary of the Army by Pub. L. 99–662, title XI, § 1106, Nov. 17, 1986, 100 Stat. 4229, set out as a note under section 661 of this title.

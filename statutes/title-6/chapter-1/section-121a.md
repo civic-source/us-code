@@ -3,9 +3,9 @@ title: "Section 121a - Homeland Security Intelligence Program"
 usc_title: 6
 usc_section: "121a"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 121a"
-generated_at: "2026-11-23T21:25:25.747Z"
+generated_at: "2026-11-29T16:07:23.966Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ There is established within the Department of Homeland Security a Homeland Secur
 ## Source Credit
 
 *([Pub. L. 112–277, title V, § 501](https://www.govinfo.gov/link/plaw/112/public/277), Jan. 14, 2013, [126 Stat. 2476](https://www.govinfo.gov/link/statute/126/2476).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Intelligence Authorization Act for Fiscal Year 2013, and not as part of the Homeland Security Act of 2002 which comprises this chapter.

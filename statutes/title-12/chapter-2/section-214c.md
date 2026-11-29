@@ -3,9 +3,9 @@ title: "Section 214c - Conversions in contravention of State law"
 usc_title: 12
 usc_section: "214c"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 214c"
-generated_at: "2026-11-23T21:25:36.774Z"
+generated_at: "2026-11-29T16:07:35.414Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ No conversion of a national banking association into a State bank or its merger 
 ## Source Credit
 
 *(Aug. 17, 1950, ch. 729, § 4, [64 Stat. 456](https://www.govinfo.gov/link/statute/64/456); July 12, 1952, ch. 696, [66 Stat. 590](https://www.govinfo.gov/link/statute/66/590); Sept. 3, 1954, ch. 1263, § 25, [68 Stat. 1235](https://www.govinfo.gov/link/statute/68/1235).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1954—Act Sept. 3, 1954, substituted “this subchapter and section 321 of this title” for “sections 214 to 214c, 264(e)(2), (i)(2), (v)(4), and 321 of this title”. 1952—Act July 12, 1952, amended section so that the limitation of this section beyond which State law cannot go will be measured by the standard set out in section 214a of this title for National-to-State conversions.

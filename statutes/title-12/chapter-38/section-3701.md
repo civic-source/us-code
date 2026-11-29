@@ -3,9 +3,9 @@ title: "Section 3701 - Findings and purpose"
 usc_title: 12
 usc_section: "3701"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 3701"
-generated_at: "2026-11-23T21:25:37.143Z"
+generated_at: "2026-11-29T16:07:35.896Z"
 status: "active"
 ---
 
@@ -23,3 +23,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 97–35, title III, § 362](https://www.govinfo.gov/link/plaw/97/public/35), Aug. 13, 1981, [95 Stat. 422](https://www.govinfo.gov/link/statute/95/422); [Pub. L. 102–550, title V, § 517(a)](https://www.govinfo.gov/link/plaw/102/public/550), Oct. 28, 1992, [106 Stat. 3791](https://www.govinfo.gov/link/statute/106/3791).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1992—Subsec. (a)(1). Pub. L. 102–550, § 517(a)(1), substituted “multifamily mortgages” for “real estate mortgages which the Secretary holds pursuant to title II of the National Housing Act or section 312 of the Housing Act of 1964 covering multiunit residential and nonresidential properties”. Subsec. (b). Pub. L. 102–550, § 517(a)(2), substituted “multifamily mortgages” for “multiunit residential and nonresidential mortgages held by the Secretary of Housing and Urban Development pursuant to title II of the National Housing Act or section 312 of the Housing Act of 1964”.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 97–35, title III, § 371, Aug. 13, 1981, 95 Stat. 431, provided that: “(a) Except as otherwise provided in this subtitle, the provisions of this subtitle [for classification of subtitle A (§ 300–371) of title III of Pub. L. 97–35, see Tables] shall take effect on October 1, 1981. “(b) The amendments made by sections 324, 325, and 326(a) [amending section 1437f of Title 42, The Public Health and Welfare] shall apply only with respect to contracts entered into on and after October 1, 1981.”
+Short Title Pub. L. 97–35, title III, § 361, Aug. 13, 1981, 95 Stat. 422, provided that: “This part [enacting this chapter] may be cited as the ‘Multifamily Mortgage Foreclosure Act of 1981’.”

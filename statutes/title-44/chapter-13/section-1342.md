@@ -1,13 +1,17 @@
 ---
-title: "Section 1342 - Repealed. Pub. L. 104–127, title IV, § 384 , Apr. 4, 1996 , 110 Stat. 1016 ]"
+title: "Section 1342 - Repealed. Pub. L. 104–127, title IV, § 384, Apr. 4, 1996, 110 Stat. 1016]"
 usc_title: 44
 usc_section: "1342"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 1342"
-generated_at: "2026-11-23T21:26:18.393Z"
+generated_at: "2026-11-29T16:08:14.116Z"
 status: "repealed"
 ---
 
-# [§ 1342. Repealed. Pub. L. 104–127, title IV, § 384 , Apr. 4, 1996 , 110 Stat. 1016 ]
+# [§ 1342. Repealed. Pub. L. 104–127, title IV, § 384, Apr. 4, 1996, 110 Stat. 1016]
 
+
+## Notes
+
+Section, Pub. L. 90–620, Oct. 22, 1968, 82 Stat. 1272, related to reports and congressional allotments for soil area surveys.

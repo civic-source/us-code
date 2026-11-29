@@ -3,9 +3,9 @@ title: "Section 316k - Penalties"
 usc_title: 43
 usc_section: "316k"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 316k"
-generated_at: "2026-11-23T21:26:19.753Z"
+generated_at: "2026-11-29T16:08:13.655Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Within one year from the date of the establishment of any district the Secretary
 ## Source Credit
 
 *(Mar. 4, 1927, ch. 513, § 12, [44 Stat. 1454](https://www.govinfo.gov/link/statute/44/1454).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 471k of Title 48, Territories and Insular Possessions.

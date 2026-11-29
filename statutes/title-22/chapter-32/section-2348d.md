@@ -3,17 +3,25 @@ title: "Section 2348d - Data on costs incurred in support of United Nations peac
 usc_title: 22
 usc_section: "2348d"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2348d"
-generated_at: "2026-11-23T21:25:58.472Z"
+generated_at: "2026-11-29T16:07:53.482Z"
 status: "active"
 ---
 
 # § 2348d. Data on costs incurred in support of United Nations peacekeeping operations
 
-- **(a)** The President shall annually provide to the Secretary General of the United Nations data regarding all costs incurred by the United States Department of Defense during the preceding year in support of all United Nations Security Council resolutions as reported to the Congress pursuant to section 8079 of the Department of Defense Appropriations Act, 1998.
-- **(b)** The President shall request that the United Nations compile and publish information concerning costs incurred by United Nations members in support of such resolutions.
+- **(a)** United States costs The President shall annually provide to the Secretary General of the United Nations data regarding all costs incurred by the United States Department of Defense during the preceding year in support of all United Nations Security Council resolutions as reported to the Congress pursuant to section 8079 of the Department of Defense Appropriations Act, 1998.
+- **(b)** United Nations member costs The President shall request that the United Nations compile and publish information concerning costs incurred by United Nations members in support of such resolutions.
 
 ## Source Credit
 
-*([Pub. L. 87–195](https://www.govinfo.gov/link/plaw/87/public/195), pt. II, § 554, as added [Pub. L. 106–113, div. B, § 1000(a)(7) [div. A, title VII, § 722]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1536](https://www.govinfo.gov/link/statute/113/1536), 1501A–462.)*
+*([Pub. L. 87–195](https://www.govinfo.gov/link/plaw/87/public/195), pt. II, § 554, as added [Pub. L. 106–113, div. B, § 1000(a)(7) \[div. A, title VII, § 722\]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1536](https://www.govinfo.gov/link/statute/113/1536), 1501A–462.)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 8079 of the Department of Defense Appropriations Act, 1998, referred to in subsec. (a), is section 8079 of Pub. L. 105–56, title VIII, Oct. 8, 1997, 111 Stat. 1236, which is not classified to the Code.
+Prior Provisions A prior section 554 of Pub. L. 87–195 was renumbered section 553 and is classified to section 2348c of this title.
+Executive Documents
+Delegation of Functions For delegation of functions of President under this section, see Ex. Ord. No. 12163, Sept. 29, 1979, 44 F.R. 56673, as amended, set out as a note under section 2381 of this title.

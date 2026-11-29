@@ -3,9 +3,9 @@ title: "Section 598 - Coercion by means of relief appropriations"
 usc_title: 18
 usc_section: "598"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 598"
-generated_at: "2026-11-23T21:25:43.973Z"
+generated_at: "2026-11-29T16:07:41.100Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever uses any part of any appropriation made by Congress for work relief, rel
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 721](https://www.govinfo.gov/link/statute/62/721); [Pub. L. 103–322, title XXXIII, § 330016(1)(H)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., §§ 61f, 61g (Aug. 2, 1939, 11:50 a.m., E.S.T., ch. 410. §§ 7, 8, 53 Stat. 1148). This section consolidates sections 61f and 61g of title 18, U.S.C., 1940 ed., with changes of phraseology necessary to effect consolidation. The punishment provision was derived from section 61g of title 18, U.S.C., 1940 ed., which, by reference, was made applicable to this section.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $1,000”.

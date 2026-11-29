@@ -3,9 +3,9 @@ title: "Section 121 - State statutes as operative on termination of transportati
 usc_title: 27
 usc_section: "121"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "27 U.S.C. § 121"
-generated_at: "2026-11-23T21:26:00.002Z"
+generated_at: "2026-11-29T16:07:55.277Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ All fermented, distilled, or other intoxicating liquors or liquids transported i
 ## Source Credit
 
 *(Aug. 8, 1890, ch. 728, [26 Stat. 313](https://www.govinfo.gov/link/statute/26/313).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Act Aug. 8, 1890, is popularly known as the “Wilson Act” or the “Original Packages Act”.

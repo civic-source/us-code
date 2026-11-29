@@ -3,9 +3,9 @@ title: "Section 1701w - Budget, debt management, and related counseling services
 usc_title: 12
 usc_section: "1701w"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1701w"
-generated_at: "2026-11-23T21:25:36.857Z"
+generated_at: "2026-11-29T16:07:35.545Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of Housing and Urban Development is authorized to provide, or cont
 ## Source Credit
 
 *([Pub. L. 90–448, title I, § 101(e)](https://www.govinfo.gov/link/plaw/90/public/448), Aug. 1, 1968, [82 Stat. 484](https://www.govinfo.gov/link/statute/82/484).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Housing and Urban Development Act of 1968, and not as part of the National Housing Act which comprises this chapter.

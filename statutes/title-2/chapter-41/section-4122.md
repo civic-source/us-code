@@ -3,9 +3,9 @@ title: "Section 4122 - Deposit of fees for services by Office of Attending Physi
 usc_title: 2
 usc_section: "4122"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 4122"
-generated_at: "2026-11-23T21:25:21.296Z"
+generated_at: "2026-11-29T16:07:19.887Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 102–392, title I, § 104](https://www.govinfo.gov/link/plaw/102/public/392), Oct. 6, 1992, [106 Stat. 1710](https://www.govinfo.gov/link/statute/106/1710).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 117h of this title prior to editorial reclassification and renumbering as this section. Section is from the Congressional Operations Appropriations Act, 1993, which is title I of the Legislative Branch Appropriations Act, 1993.

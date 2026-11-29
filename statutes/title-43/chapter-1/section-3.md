@@ -1,13 +1,17 @@
 ---
-title: "Section 3 - Repealed. Pub. L. 89–554, § 8(a) , Sept. 6, 1966 , 80 Stat. 632 , 636"
+title: "Section 3 - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 632, 636"
 usc_title: 43
 usc_section: "3"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 3"
-generated_at: "2026-11-23T21:26:19.737Z"
+generated_at: "2026-11-29T16:08:13.630Z"
 status: "repealed"
 ---
 
-# § 3. Repealed. Pub. L. 89–554, § 8(a) , Sept. 6, 1966 , 80 Stat. 632 , 636
+# § 3. Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 632, 636
 
+
+## Notes
+
+Section, acts July 11, 1890, ch. 667, § 1, 26 Stat. 257; June 17, 1910, ch. 297, 36 Stat. 512, provided for the office of an assistant commissioner of the General Land Office, which was subsequently abolished by Reorg. Plan No. 3 of 1946, § 403, eff. July 16, 1946, 11 F.R. 7876, 60 Stat. 1100. That Plan provided for a Bureau of Land Management, including an Associate Director and as many Assistant Directors as the Secretary of the Interior may find necessary. See note set out under section 1 of this title.

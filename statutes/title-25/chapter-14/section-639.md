@@ -1,13 +1,19 @@
 ---
-title: "Section 639 - Repealed. Pub. L. 104–193, title I, § 110(u) , Aug. 22, 1996 , 110 Stat. 2175"
+title: "Section 639 - Repealed. Pub. L. 104–193, title I, § 110(u), Aug. 22, 1996, 110 Stat. 2175"
 usc_title: 25
 usc_section: "639"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 639"
-generated_at: "2026-11-23T21:25:54.586Z"
+generated_at: "2026-11-29T16:07:50.141Z"
 status: "repealed"
 ---
 
-# § 639. Repealed. Pub. L. 104–193, title I, § 110(u) , Aug. 22, 1996 , 110 Stat. 2175
+# § 639. Repealed. Pub. L. 104–193, title I, § 110(u), Aug. 22, 1996, 110 Stat. 2175
 
+
+## Notes
+
+Section, acts Apr. 19, 1950, ch. 92, § 9, 64 Stat. 47; Oct. 30, 1972, Pub. L. 92–603, title III, § 303(c), 86 Stat. 1484; Dec. 31, 1973, Pub. L. 93–233, § 19(a), 87 Stat. 974, related to additional Social Security contributions to States for State expenditures for aid to dependent children to Navajo and Hopi Indians.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective July 1, 1997, with transition rules relating to State options to accelerate such date, rules relating to claims, actions, and proceedings commenced before such date, rules relating to closing out of accounts for terminated or substantially modified programs and continuance in office of Assistant Secretary for Family Support, and provisions relating to termination of entitlement under AFDC program, see section 116 of Pub. L. 104–193, as amended, set out as an Effective Date note under section 601 of Title 42, The Public Health and Welfare.

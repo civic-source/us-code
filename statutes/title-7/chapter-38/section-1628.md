@@ -1,13 +1,17 @@
 ---
-title: "Section 1628 - Repealed. Pub. L. 93–86, § 2 , Aug. 10, 1973 , 87 Stat. 246"
+title: "Section 1628 - Repealed. Pub. L. 93–86, § 2, Aug. 10, 1973, 87 Stat. 246"
 usc_title: 7
 usc_section: "1628"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1628"
-generated_at: "2026-11-23T21:25:28.133Z"
+generated_at: "2026-11-29T16:07:26.220Z"
 status: "repealed"
 ---
 
-# § 1628. Repealed. Pub. L. 93–86, § 2 , Aug. 10, 1973 , 87 Stat. 246
+# § 1628. Repealed. Pub. L. 93–86, § 2, Aug. 10, 1973, 87 Stat. 246
 
+
+## Notes
+
+Section, acts Aug. 14, 1946, ch. 966, title III, § 301, 60 Stat. 1091; Dec. 29, 1967, Pub. L. 90–233, 81 Stat. 752, provided for establishment and staffing of a national advisory committee to aid in implementing the research and service work authorized under the act of Aug. 14, 1946, and set forth functions of such committee.

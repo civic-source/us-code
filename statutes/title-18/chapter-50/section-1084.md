@@ -3,9 +3,9 @@ title: "Section 1084 - Transmission of wagering information; penalties"
 usc_title: 18
 usc_section: "1084"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1084"
-generated_at: "2026-11-23T21:25:44.042Z"
+generated_at: "2026-11-29T16:07:41.167Z"
 status: "active"
 ---
 
@@ -20,3 +20,9 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 87–216, § 2](https://www.govinfo.gov/link/plaw/87/public/216), Sept. 13, 1961, [75 Stat. 491](https://www.govinfo.gov/link/statute/75/491); amended [Pub. L. 100–690, title VII, § 7024](https://www.govinfo.gov/link/plaw/100/public/690), Nov. 18, 1988, [102 Stat. 4397](https://www.govinfo.gov/link/statute/102/4397); [Pub. L. 101–647, title XII, § 1205(g)](https://www.govinfo.gov/link/plaw/101/public/647), Nov. 29, 1990, [104 Stat. 4831](https://www.govinfo.gov/link/statute/104/4831); [Pub. L. 103–322, title XXXIII, § 330016(1)(L)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Subsec. (a). Pub. L. 103–322 substituted “fined under this title” for “fined not more than $10,000”. 1990—Subsec. (e). Pub. L. 101–647 inserted “commonwealth,” before “territory or possession of the United States”. 1988—Subsec. (b). Pub. L. 100–690, § 7024(a), inserted “or foreign country” after “State” in two places. Subsec. (c). Pub. L. 100–690, § 7024(b)(2), struck out “, Commonwealth of Puerto Rico, territory, possession, or the District of Columbia” after “State”. Subsec. (e). Pub. L. 100–690, § 7024(b)(1), added subsec. (e).
+Short Title This section is popularly known as the “Wire Act”.

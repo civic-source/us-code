@@ -1,13 +1,18 @@
 ---
-title: "Section 126 - Repealed. June 25, 1948, ch. 646, § 39 , 62 Stat. 992 , eff. Sept. 1, 1948"
+title: "Section 126 - Repealed. June 25, 1948, ch. 646, § 39, 62 Stat. 992, eff. Sept. 1, 1948"
 usc_title: 16
 usc_section: "126"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 126"
-generated_at: "2026-11-23T21:25:51.381Z"
+generated_at: "2026-11-29T16:07:46.577Z"
 status: "repealed"
 ---
 
-# §§ 125, 126. Repealed. June 25, 1948, ch. 646, § 39 , 62 Stat. 992 , eff. Sept. 1, 1948
+# §§ 125, 126. Repealed. June 25, 1948, ch. 646, § 39, 62 Stat. 992, eff. Sept. 1, 1948
 
+
+## Notes
+
+Section 125, act Aug. 21, 1916, ch. 368, § 2, 39 Stat. 522, related to inclusion of park in judicial district. See section 117 of Title 28, Judiciary and Judicial Procedure.
+Section 126, act Aug. 21, 1916, ch. 368, § 3, 39 Stat. 522, related to offenses. See section 13 of Title 18, Crimes and Criminal Procedure.

@@ -3,9 +3,9 @@ title: "Section 1952 - Reports on ownership and control"
 usc_title: 12
 usc_section: "1952"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1952"
-generated_at: "2026-11-23T21:25:37.047Z"
+generated_at: "2026-11-29T16:07:35.803Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Where the Secretary determines that the making of appropriate reports by uninsur
 ## Source Credit
 
 *([Pub. L. 91–508, title I, § 122](https://www.govinfo.gov/link/plaw/91/public/508), Oct. 26, 1970, [84 Stat. 1116](https://www.govinfo.gov/link/statute/84/1116).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on first day of seventh calendar month which begins after Oct. 26, 1970, except that the Secretary of the Treasury may, by regulation, provide that this section be effective on any date not earlier than the publication of such regulations in the Federal Register and not later than first day of thirteenth calendar month which begins after Oct. 26, 1970, see section 401(a), (b) of Pub. L. 91–508, set out as a note under section 1951 of this title.

@@ -3,9 +3,9 @@ title: "Section 383 - Vested rights and State laws unaffected"
 usc_title: 43
 usc_section: "383"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 383"
-generated_at: "2026-11-23T21:26:19.758Z"
+generated_at: "2026-11-29T16:08:13.668Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Nothing in this Act shall be construed as affecting or intended to affect or to 
 ## Source Credit
 
 *(June 17, 1902, ch. 1093, § 8, [32 Stat. 390](https://www.govinfo.gov/link/statute/32/390).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is act June 17, 1902, popularly known as the Reclamation Act, which is classified generally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 371 of this title and Tables.
+Codification Section is comprised of section 8 (less proviso) of act June 17, 1902. The remainder of section 8 is classified to section 372 of this title.
+Statutory Notes and Related Subsidiaries
+Section as Unaffected by Submerged Lands Act Provisions of this section as not amended, modified or repealed by the Submerged Lands Act, see section 1303 of this title.

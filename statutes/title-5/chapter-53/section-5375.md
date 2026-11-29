@@ -3,9 +3,9 @@ title: "Section 5375 - Police force of the National Zoological Park"
 usc_title: 5
 usc_section: "5375"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 5375"
-generated_at: "2026-11-23T21:25:23.255Z"
+generated_at: "2026-11-29T16:07:21.349Z"
 status: "active"
 ---
 
@@ -13,11 +13,21 @@ status: "active"
 
 The Secretary of the Smithsonian Institution shall fix the annual rates of basic pay for positions on the police force of the National Zoological Park as follows:
 
-  - **(1)** Private, not more than the maximum annual rate of basic pay payable for grade GS–7 of the General Schedule.
-  - **(2)** Sergeant, not more than the maximum annual rate of basic pay payable for grade GS–8 of the General Schedule.
-  - **(3)** Lieutenant, not more than the maximum annual rate of basic pay payable for grade GS–9 of the General Schedule.
-  - **(4)** Captain, not more than the maximum annual rate of basic pay payable for grade GS–10 of the General Schedule.
+- **(1)** Private, not more than the maximum annual rate of basic pay payable for grade GS–7 of the General Schedule.
+- **(2)** Sergeant, not more than the maximum annual rate of basic pay payable for grade GS–8 of the General Schedule.
+- **(3)** Lieutenant, not more than the maximum annual rate of basic pay payable for grade GS–9 of the General Schedule.
+- **(4)** Captain, not more than the maximum annual rate of basic pay payable for grade GS–10 of the General Schedule.
 
 ## Source Credit
 
 *(Added [Pub. L. 91–34, § 1(a)](https://www.govinfo.gov/link/plaw/91/public/34), June 30, 1969, [83 Stat. 41](https://www.govinfo.gov/link/statute/83/41), § 5365; amended [Pub. L. 94–183, § 2(20)](https://www.govinfo.gov/link/plaw/94/public/183), Dec. 31, 1975, [89 Stat. 1058](https://www.govinfo.gov/link/statute/89/1058); renumbered § 5375, [Pub. L. 95–454, title VIII, § 801(a)(3)(A)(ii)](https://www.govinfo.gov/link/plaw/95/public/454), Oct. 13, 1978, [92 Stat. 1221](https://www.govinfo.gov/link/statute/92/1221); [Pub. L. 101–263, § 1(a)](https://www.govinfo.gov/link/plaw/101/public/263), Apr. 4, 1990, [104 Stat. 125](https://www.govinfo.gov/link/statute/104/125); [Pub. L. 102–378, § 2(33)](https://www.govinfo.gov/link/plaw/102/public/378), Oct. 2, 1992, [106 Stat. 1350](https://www.govinfo.gov/link/statute/106/1350).)*
+
+## Notes
+
+Editorial Notes
+References in Text General Schedule, referred to in text, is set out under section 5332 of this title.
+Amendments 1992—Par. (2). Pub. L. 102–378 substituted “GS–8” for “GS–8,”. 1990—Pub. L. 101–263 inserted “the” before “National” in section catchline and amended text generally. Prior to amendment, text read as follows: “The Secretary of the Smithsonian Institution shall fix the per annum rates of basic pay of positions on the police force of the National Zoological Park in accordance with the following provisions: “(1) Private—not more than the rate for GS–7, Step 5; “(2) Sergeant—not more than the rate for GS–8, Step 5; “(3) Lieutenant—not more than the rate for GS–9, Step 5; “(4) Captain—not more than the rate for GS–10, Step 5.” 1975—Pub. L. 94–183 struck out designation “(a)” at beginning.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1990 Amendment Pub. L. 101–263, § 2, Apr. 4, 1990, 104 Stat. 125, provided that: “The amendments made by section 1 [amending this section] shall apply with respect to pay periods beginning after the date of the enactment of this Act [Apr. 4, 1990].”
+Effective Date Pub. L. 91–34, § 3(a), June 30, 1969, 83 Stat. 41, provided that: “The foregoing provisions of this Act [enacting this section and amending sections 5102 and 5109 of this title and section 193n of former Title 40, Public Buildings, Property, and Works] shall become effective at the beginning of the first pay period which commences on or after the date of enactment of this Act [June 30, 1969].”
+Reduction of Basic Pay Rate Pub. L. 91–34, § 3(b), June 30, 1969, 83 Stat. 41, provided that: “No rate of basic pay shall be reduced by reason of the enactment of this Act [enacting this section and amending sections 5102 and 5109 of this title and section 193n of former Title 40, Public Buildings, Property, and Works].”

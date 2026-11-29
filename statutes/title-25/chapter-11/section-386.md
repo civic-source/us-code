@@ -3,9 +3,9 @@ title: "Section 386 - Reimbursement of construction charges"
 usc_title: 25
 usc_section: "386"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 386"
-generated_at: "2026-11-23T21:25:54.569Z"
+generated_at: "2026-11-29T16:07:50.121Z"
 status: "active"
 ---
 

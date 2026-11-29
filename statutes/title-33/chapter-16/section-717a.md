@@ -1,13 +1,17 @@
 ---
-title: "Section 717a - Repealed. Pub. L. 89–554, § 8(a) , Sept. 6, 1966 , 80 Stat. 647"
+title: "Section 717a - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 647"
 usc_title: 33
 usc_section: "717a"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 717a"
-generated_at: "2026-11-23T21:26:11.339Z"
+generated_at: "2026-11-29T16:08:06.576Z"
 status: "repealed"
 ---
 
-# § 717a. Repealed. Pub. L. 89–554, § 8(a) , Sept. 6, 1966 , 80 Stat. 647
+# § 717a. Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 647
 
+
+## Notes
+
+Section, act Feb. 25, 1929, ch. 313, § 5, 45 Stat. 1262, provided for the detail of superintendents and engineers to duty at Washington.

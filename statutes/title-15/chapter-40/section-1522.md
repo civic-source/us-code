@@ -3,9 +3,9 @@ title: "Section 1522 - Acceptance of gifts and bequests for purposes of the Depa
 usc_title: 15
 usc_section: "1522"
 chapter: 40
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1522"
-generated_at: "2026-11-23T21:25:39.829Z"
+generated_at: "2026-11-29T16:07:38.246Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary of Commerce is hereby authorized to accept, hold, administer, and 
 ## Source Credit
 
 *([Pub. L. 88–611, § 1](https://www.govinfo.gov/link/plaw/88/public/611), Oct. 2, 1964, [78 Stat. 991](https://www.govinfo.gov/link/statute/78/991).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 608a of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 6, 1966, 80 Stat. 378.
+Statutory Notes and Related Subsidiaries
+Transfer of Funds Pub. L. 88–611, § 4(b), Oct. 2, 1964, 78 Stat. 991, provided that: “All gifts and bequests received under the provisions of law repealed by subsection (a) of this section [which repealed section 278a of this title, section 883g of Title 33, Navigation and Navigable Waters, and section 1126(g) of former Title 46, Shipping] and all funds held on the date of enactment of this Act [Oct. 2, 1964] in the United States Merchant Marine Academy general gift fund, established by subsection (g) of section 216 of the Merchant Marine Act, 1936 [section 1126(g) of former Title 46], shall be transferred to the fund authorized by this Act [sections 1522 to 1524 of this title] and shall be administered in accordance with the provisions of this Act [sections 1522 to 1524 of this title].”

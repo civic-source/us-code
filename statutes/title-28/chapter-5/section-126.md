@@ -3,9 +3,9 @@ title: "Section 126 - Vermont"
 usc_title: 28
 usc_section: "126"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 126"
-generated_at: "2026-11-23T21:26:01.012Z"
+generated_at: "2026-11-29T16:07:57.558Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Vermont constitutes one judicial district. Court shall be held at Bennington, Br
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 893](https://www.govinfo.gov/link/statute/62/893); [Pub. L. 88–312](https://www.govinfo.gov/link/plaw/88/public/312), May 28, 1964, [78 Stat. 201](https://www.govinfo.gov/link/statute/78/201); [Pub. L. 98–620, title IV, § 410](https://www.govinfo.gov/link/plaw/98/public/620), Nov. 8, 1984, [98 Stat. 3362](https://www.govinfo.gov/link/statute/98/3362).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 191 (Mar. 3, 1911, ch. 231, § 110, 36 Stat. 1127; Feb. 1, 1912, ch. 26, 37 Stat. 58; Feb. 28, 1929, ch. 360, 45 Stat. 1345). Provision that “any stated term may, when adjourned, be adjourned to meet at any of the other places at Montpelier or Newport,” was omitted as unnecessary and inconsistent with sections 140 and 141 of this title. Changes in arrangement and phraseology were made.
+Editorial Notes
+Amendments 1984—Pub. L. 98–620 provided for holding court at Bennington. 1964—Pub. L. 88–312 provided for holding court at Montpelier and Saint Johnsbury.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–620 effective Jan. 1, 1985, and not to affect the composition, or preclude the service, of any grand or petit jury summoned, impaneled, or actually serving on that date, see section 411 of Pub. L. 98–620, set out as a note under section 85 of this title.

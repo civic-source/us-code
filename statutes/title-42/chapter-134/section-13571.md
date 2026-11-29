@@ -3,9 +3,9 @@ title: "Section 13571 - Purposes"
 usc_title: 42
 usc_section: "13571"
 chapter: 134
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 13571"
-generated_at: "2026-11-23T21:26:33.619Z"
+generated_at: "2026-11-29T16:08:23.914Z"
 status: "active"
 ---
 
@@ -13,9 +13,9 @@ status: "active"
 
 The purposes of this subchapter are to—
 
-  - **(1)** promote national energy policy and energy security, diversity, and economic competitiveness benefits that result from the increased use of coal;
-  - **(2)** mitigate financial risks, reduce the cost of clean coal generation, and increase the marketplace acceptance of clean coal generation and pollution control equipment and processes; and
-  - **(3)** facilitate the environmental performance of clean coal generation.
+- **(1)** promote national energy policy and energy security, diversity, and economic competitiveness benefits that result from the increased use of coal;
+- **(2)** mitigate financial risks, reduce the cost of clean coal generation, and increase the marketplace acceptance of clean coal generation and pollution control equipment and processes; and
+- **(3)** facilitate the environmental performance of clean coal generation.
 
 ## Source Credit
 

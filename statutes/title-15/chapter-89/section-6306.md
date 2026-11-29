@@ -3,15 +3,15 @@ title: "Section 6306 - Review"
 usc_title: 15
 usc_section: "6306"
 chapter: 89
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 6306"
-generated_at: "2026-11-23T21:25:40.020Z"
+generated_at: "2026-11-29T16:07:38.488Z"
 status: "active"
 ---
 
 # § 6306. Review
 
-- **(a)** Each boxing commission shall establish each of the following procedures:
+- **(a)** Procedures Each boxing commission shall establish each of the following procedures:
   - **(1)** Procedures to evaluate the professional records and physician’s certification of each boxer participating in a professional boxing match in the State, and to deny authorization for a boxer to fight where appropriate.
   - **(2)** Procedures to ensure that, except as provided in subsection (b), no boxer is permitted to box while under suspension from any boxing commission due to—
     - **(A)** a recent knockout or series of consecutive losses;
@@ -23,10 +23,17 @@ status: "active"
   - **(4)** Procedures to revoke a suspension where a boxer—
     - **(A)** was suspended under subparagraph (A) or (B) of paragraph (2) of this subsection, and has furnished further proof of a sufficiently improved medical or physical condition; or
     - **(B)** furnishes proof under subparagraph (C) or (D) of paragraph (2) that a suspension was not, or is no longer, merited by the facts.
-- **(b)** A boxing commission may allow a boxer who is under suspension in any State to participate in a professional boxing match—
+- **(b)** Suspension in another State A boxing commission may allow a boxer who is under suspension in any State to participate in a professional boxing match—
   - **(1)** for any reason other than those listed in subsection (a) if such commission notifies in writing and consults with the designated official of the suspending State’s boxing commission prior to the grant of approval for such individual to participate in that professional boxing match; or
   - **(2)** if the boxer appeals to the Association of Boxing Commissions, and the Association of Boxing Commissions determines that the suspension of such boxer was without sufficient grounds, for an improper purpose, or not related to the health and safety of the boxer or the purposes of this chapter.
 
 ## Source Credit
 
 *([Pub. L. 104–272, § 7](https://www.govinfo.gov/link/plaw/104/public/272), Oct. 9, 1996, [110 Stat. 3311](https://www.govinfo.gov/link/statute/110/3311); [Pub. L. 106–210, § 7(b)](https://www.govinfo.gov/link/plaw/106/public/210), (d), May 26, 2000, [114 Stat. 328](https://www.govinfo.gov/link/statute/114/328).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2000—Subsec. (a)(2)(E). Pub. L. 106–210, § 7(b), added subpar. (E). Subsec. (a)(3). Pub. L. 106–210, § 7(d), substituted “boxer, licensee, manager, matchmaker, promoter, or other boxing service provider” for “boxer” the first place appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective July 1, 1997, see section 23(2) of Pub. L. 104–272, set out as a note under section 6301 of this title.

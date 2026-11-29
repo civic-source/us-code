@@ -3,15 +3,15 @@ title: "Section 3332 - Functions of Appraisal Subcommittee"
 usc_title: 12
 usc_section: "3332"
 chapter: 34
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 3332"
-generated_at: "2026-11-23T21:25:37.130Z"
+generated_at: "2026-11-29T16:07:35.885Z"
 status: "active"
 ---
 
 # § 3332. Functions of Appraisal Subcommittee
 
-- **(a)** The Appraisal Subcommittee shall—
+- **(a)** In general The Appraisal Subcommittee shall—
   - **(1)** monitor the requirements established by States—
     - **(A)** for the certification and licensing of individuals who are qualified to perform appraisals in connection with federally related transactions, including a code of professional responsibility; and
     - **(B)** for the registration and supervision of the operations and activities of an appraisal management company;
@@ -21,8 +21,16 @@ status: "active"
   - **(3)** maintain a national registry of State certified and licensed appraisers and State credentialed trainee appraisers who are eligible to perform appraisals in federally related transactions;
   - **(4)** transmit an annual report to the Congress not later than June 15 of each year that describes the manner in which each function assigned to the Appraisal Subcommittee has been carried out during the preceding year, detailing the activities of the Appraisal Subcommittee, including the results of all audits of State appraiser regulatory agencies, and provides an accounting of disapproved actions and warnings taken in the previous year, including a description of the conditions causing the disapproval and actions taken to achieve compliance; and
   - **(5)** maintain a national registry of appraisal management companies that either are registered with and subject to supervision of a State appraiser certifying and licensing agency or are operating subsidiaries of a Federally regulated financial institution.
-- **(b)** The Appraisal Subcommittee shall monitor and review the practices, procedures, activities, and organizational structure of the Appraisal Foundation.
+- **(b)** Monitoring and reviewing foundation The Appraisal Subcommittee shall monitor and review the practices, procedures, activities, and organizational structure of the Appraisal Foundation.
 
 ## Source Credit
 
 *([Pub. L. 101–73, title XI, § 1103](https://www.govinfo.gov/link/plaw/101/public/73), Aug. 9, 1989, [103 Stat. 512](https://www.govinfo.gov/link/statute/103/512); [Pub. L. 111–203, title III, § 367(6)](https://www.govinfo.gov/link/plaw/111/public/203), title XIV, § 1473(b), (f)(1), July 21, 2010, [124 Stat. 1557](https://www.govinfo.gov/link/statute/124/1557), 2190, 2191; [Pub. L. 119–101, title IV, § 403(c)](https://www.govinfo.gov/link/plaw/119/public/101), July 11, 2026, [140 Stat. 900](https://www.govinfo.gov/link/statute/140/900).)*
+
+## Notes
+
+Editorial Notes
+Codification Paragraph (4) of subsection (a), which required the Appraisal Subcommittee to submit an annual report to Congress on the manner in which assigned functions were carried out, terminated, effective May 15, 2000, pursuant to section 3003 of Pub. L. 104–66, set out as a note under section 1113 of Title 31, Money and Finance. See, also, page 170 of House Document No. 103–7.
+Amendments 2026—Subsec. (a)(3). Pub. L. 119–101, § 403(c)(1)(A), inserted “and State credentialed trainee appraisers” after “licensed appraisers” and struck out “and” at end. Subsec. (a)(4). Pub. L. 119–101, § 403(c)(1)(D), substituted “year, detailing” for “year. The report shall also detail”, “provides” for “provide”, and “; and” for period at end. Pub. L. 119–101, § 403(c)(1)(B), (C), redesignated par. (5) as (4) and struck out former par. (4). See Codification note above. Subsec. (a)(5), (6). Pub. L. 119–101, § 403(c)(1)(C), redesignated par. (6) as (5). Former par. (5) redesignated (4). 2010—Subsec. (a)(1). Pub. L. 111–203, § 1473(f)(1)(A), amended par. (1) generally. Prior to amendment, par. (1) read as follows: “monitor the requirements established by States for the certification and licensing of individuals who are qualified to perform appraisals in connection with federally related transactions, including a code of professional responsibility;”. Subsec. (a)(2). Pub. L. 111–203, § 367(6), struck out “and the Resolution Trust Corporation” after “agencies” in introductory provisions. Subsec. (a)(5). Pub. L. 111–203, § 1473(b), added par. (5). Subsec. (a)(6). Pub. L. 111–203, § 1473(f)(1)(B), added par. (6).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2010 Amendment Amendment by section 367(6) of Pub. L. 111–203 effective on the transfer date, see section 351 of Pub. L. 111–203, set out as a note under section 906 of Title 2, The Congress. Amendment by section 1473(b), (f)(1), of Pub. L. 111–203 effective on the date on which final regulations implementing that amendment take effect, or on the date that is 18 months after the designated transfer date if such regulations have not been issued by that date, see section 1400(c) of Pub. L. 111–203, set out as a note under section 1601 of Title 15, Commerce and Trade.

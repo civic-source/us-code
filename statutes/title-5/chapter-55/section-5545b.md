@@ -3,9 +3,9 @@ title: "Section 5545b - Pay for firefighters"
 usc_title: 5
 usc_section: "5545b"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 5545b"
-generated_at: "2026-11-23T21:25:23.281Z"
+generated_at: "2026-11-29T16:07:21.373Z"
 status: "active"
 ---
 
@@ -27,10 +27,22 @@ status: "active"
     - **(B)** an amount equal to the firefighter’s basic hourly rate (as computed under paragraph (1)(B)) for all hours outside the basic 40-hour workweek that are within such firefighter’s regular tour of duty (including overtime hours).
 - **(d)**
   - **(1)** A firefighter who is subject to this section shall receive overtime pay in accordance with section 5542, but shall not receive premium pay provided by other provisions of this subchapter.
-  - **(2)** For the purpose of applying section 7(k) of the Fair Labor Standards Act of 1938 to a firefighter who is subject to this section, no violation referred to in such section 7(k) shall be deemed to have occurred if the requirements of section 5542(a) are met, applying section 5542(a) as provided in subsection (f) of that section: Provided , That the overtime hourly rate of pay for such firefighter shall in all cases be an amount equal to one and one-half times the firefighter’s hourly rate of basic pay under subsection (b)(1)(A) or (c)(1)(B) of this section, as applicable.
+  - **(2)** For the purpose of applying section 7(k) of the Fair Labor Standards Act of 1938 to a firefighter who is subject to this section, no violation referred to in such section 7(k) shall be deemed to have occurred if the requirements of section 5542(a) are met, applying section 5542(a) as provided in subsection (f) of that section: Provided, That the overtime hourly rate of pay for such firefighter shall in all cases be an amount equal to one and one-half times the firefighter’s hourly rate of basic pay under subsection (b)(1)(A) or (c)(1)(B) of this section, as applicable.
   - **(3)** The Office of Personnel Management may prescribe regulations, with respect to firefighters subject to this section, that would permit an agency to reduce or eliminate the variation in the amount of firefighters’ biweekly pay caused by work scheduling cycles that result in varying hours in the regular tours of duty from pay period to pay period. Under such regulations, the pay that a firefighter would otherwise receive for regular tours of duty over the work scheduling cycle shall, to the extent practicable, remain unaffected.
   - **(4)** Notwithstanding section 8114(e)(1), overtime pay for a firefighter subject to this section for hours in a regular tour of duty shall be included in any computation of pay under section 8114.
 
 ## Source Credit
 
-*(Added [Pub. L. 105–277, div. A, § 101(h) [title VI, § 628(a)(2)]](https://www.govinfo.gov/link/plaw/105/public/277), Oct. 21, 1998, [112 Stat. 2681–480](https://www.govinfo.gov/link/statute/112/2681), 2681–519; amended [Pub. L. 106–554, § 1(a)(3) [title VI, § 641(a)]](https://www.govinfo.gov/link/plaw/106/public/554), Dec. 21, 2000, [114 Stat. 2763](https://www.govinfo.gov/link/statute/114/2763), 2763A–169.)*
+*(Added [Pub. L. 105–277, div. A, § 101(h) \[title VI, § 628(a)(2)\]](https://www.govinfo.gov/link/plaw/105/public/277), Oct. 21, 1998, [112 Stat. 2681–480](https://www.govinfo.gov/link/statute/112/2681), 2681–519; amended [Pub. L. 106–554, § 1(a)(3) \[title VI, § 641(a)\]](https://www.govinfo.gov/link/plaw/106/public/554), Dec. 21, 2000, [114 Stat. 2763](https://www.govinfo.gov/link/statute/114/2763), 2763A–169.)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 7(k) of the Fair Labor Standards Act of 1938, referred to in subsec. (d)(2), is classified to section 207(k) of Title 29, Labor.
+Amendments 2000—Subsec. (d)(4). Pub. L. 106–554 added par. (4).
+Effective Date of 2000 Amendment Pub. L. 106–554, § 1(a)(3) [title VI, § 641(b)], Dec. 21, 2000, 114 Stat. 2763, 2763A–169, provided that: “The amendment in subsection (a) [amending this section] shall be effective as if it had been enacted as part of the Federal Firefighters Overtime Pay Reform Act of 1998 [Pub. L. 105–277, div A, § 101(h) [title VI, § 628]] (112 Stat. 2681–519).”
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on first day of first applicable pay period which begins on or after Oct. 1, 1998, see section 101(h) [title VI, § 628(e)] of Pub. L. 105–277, set out as an Effective Date of 1998 Amendment note under section 4109 of this title.
+Regulations Pub. L. 105–277, div. A, § 101(h) [title VI, § 628(f)], Oct. 21, 1998, 112 Stat. 2681–480, 2681–521, provided that: “Under regulations prescribed by the Office of Personnel Management, a firefighter subject to section 5545b of title 5, United States Code, as added by this section, whose regular tours of duty average 60 hours or less per workweek and do not include a basic 40-hour workweek, shall, upon implementation of this section, be granted an increase in basic pay equal to 2 step-increases of the applicable General Schedule grade, and such increase shall not be an equivalent increase in pay. If such increase results in a change to a longer waiting period for the firefighter’s next step increase, the firefighter shall be credited with an additional year of service for the purpose of such waiting period. If such increase results in a rate of basic pay which is above the maximum rate of the applicable grade, such resulting pay rate shall be treated as a retained rate of basic pay in accordance with section 5363 of title 5, United States Code.”
+Eligibility for Pay Increase Pub. L. 106–31, title III, § 3032, May 21, 1999, 113 Stat. 104, provided that: “(a) The treatment provided to firefighters under section 628(f) of the Treasury and General Government Appropriations Act, 1999 (as included in section 101(h) of division A of the Omnibus Consolidated and Emergency Supplemental Appropriations Act, 1999 (Public Law 105–277)) [set out as a note above] shall be provided to any firefighter who— “(1) on the effective date of section 5545b of title 5, United States Code [see Effective Date note above]— “(A) was subject to such section; and “(B) had a regular tour of duty that averaged more than 60 hours per week; and “(2) before December 31, 1999, is involuntarily moved without a break in service from the regular tour of duty under paragraph (1) to a regular tour of duty that— “(A) averages 60 hours or less per week; and “(B) does not include a basic 40-hour workweek. “(b) Subsection (a) shall apply to firefighters described under that subsection as of the effective date of section 5545b of title 5, United States Code. “(c) The Office of Personnel Management may prescribe regulations necessary to implement this section.”
+No Reduction in Regular Pay Pub. L. 105–277, div. A, § 101(h) [title VI, § 628(g)], Oct. 21, 1998, 112 Stat. 2681–480, 2681–521, provided that: “Under regulations prescribed by the Office of Personnel Management, the regular pay (over the established work scheduling cycle) of a firefighter subject to section 5545b of title 5, United States Code, as added by this section, shall not be reduced as a result of the implementation of this section.”

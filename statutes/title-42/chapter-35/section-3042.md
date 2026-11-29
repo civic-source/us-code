@@ -1,13 +1,21 @@
 ---
-title: "Section 3042 - Repealed. Pub. L. 95–478, title V, § 501(a) , Oct. 18, 1978 , 92 Stat. 1558"
+title: "Section 3042 - Repealed. Pub. L. 95–478, title V, § 501(a), Oct. 18, 1978, 92 Stat. 1558"
 usc_title: 42
 usc_section: "3042"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3042"
-generated_at: "2026-11-23T21:26:32.508Z"
+generated_at: "2026-11-29T16:08:23.000Z"
 status: "repealed"
 ---
 
-# § 3042. Repealed. Pub. L. 95–478, title V, § 501(a) , Oct. 18, 1978 , 92 Stat. 1558
+# § 3042. Repealed. Pub. L. 95–478, title V, § 501(a), Oct. 18, 1978, 92 Stat. 1558
 
+
+## Notes
+
+Section, Pub. L. 89–73, title V, § 511, as added Pub. L. 93–29, title V, § 501, May 3, 1973, 87 Stat. 54, related to personnel staffing grant program. See section 3030d(b)(2) of this title.
+A prior section 3042, Pub. L. 89–73, title V, § 502, July 14, 1965, 79 Stat. 225, related to payments of training project grants, providing in subsec. (a) for contribution by recipients; subsec. (b) adjustments, advances or reimbursement, installments, and conditions; and subsec. (c) consultation of Secretary with State agency prior to making grants or contracts, prior to repeal by Pub. L. 93–29, title IV, § 401, May 3, 1973, 87 Stat. 45.
+A prior section 3043, Pub. L. 89–73, title V, § 503, as added Pub. L. 90–42, § 6, July 1, 1967, 81 Stat. 108, related to study of need for trained personnel; and consultations with other government and private agencies and organizations, prior to repeal by Pub. L. 93–29, title IV, § 401, May 3, 1973, 87 Stat. 45.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Pub. L. 95–478, title V, § 501(a), Oct. 18, 1978, 92 Stat. 1558, provided that the repeal by that section is effective at the close of Sept. 30, 1978.

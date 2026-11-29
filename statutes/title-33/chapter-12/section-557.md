@@ -3,9 +3,9 @@ title: "Section 557 - Payment of costs of printing"
 usc_title: 33
 usc_section: "557"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 557"
-generated_at: "2026-11-23T21:26:11.315Z"
+generated_at: "2026-11-29T16:08:06.537Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The printing of matter relating to river and harbor works, including all reports
 ## Source Credit
 
 *(July 25, 1912, ch. 253, § 13, [37 Stat. 234](https://www.govinfo.gov/link/statute/37/234); July 1, 1916, ch. 209, § 1, [39 Stat. 330](https://www.govinfo.gov/link/statute/39/330); July 26, 1947, ch. 343, title II, § 205(a), [61 Stat. 501](https://www.govinfo.gov/link/statute/61/501).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is from section 1 of act July 1, 1916, repealing section 13 of act July 25, 1912. Section 1 of that act was a provision, following an appropriation for printing for the War Department, of the Sundry Civil Appropriation Act for 1917. The repealed section 13 of act July 25, 1912, read as follows: “The printing of matter relating to river and harbor works, including all reports, compilations, regulations, and so forth, whose preparation is allowable under War Department regulations, may, upon recommendation of the Chief of Engineers and approval by the Secretary of War, be paid for from river and harbor appropriations.”
+Statutory Notes and Related Subsidiaries
+Change of Name Department of War designated Department of the Army and title of Secretary of War changed to Secretary of the Army by section 205(a) of act July 26, 1947, ch. 343, title II, 61 Stat. 501. Section 205(a) of act July 26, 1947, was repealed by section 53 of act Aug. 10, 1956, ch. 1041, 70A Stat. 641. Section 1 of act Aug. 10, 1956, enacted “Title 10, Armed Forces” which in sections 3010 to 3013 continued Department of the Army under administrative supervision of Secretary of the Army.

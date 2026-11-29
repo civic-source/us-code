@@ -3,9 +3,9 @@ title: "Section 3513 - Director review of agency activities; reporting; agency r
 usc_title: 44
 usc_section: "3513"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 3513"
-generated_at: "2026-11-23T21:26:18.432Z"
+generated_at: "2026-11-29T16:08:14.169Z"
 status: "active"
 ---
 
@@ -15,10 +15,17 @@ status: "active"
 - **(b)** Each agency having an activity reviewed under subsection (a) shall, within 60 days after receipt of a report on the review, provide a written plan to the Director describing steps (including milestones) to—
   - **(1)** be taken to address information resources management problems identified in the report; and
   - **(2)** improve agency performance and the accomplishment of agency missions.
-- **(c)** Notwithstanding any other provision of law, the Director shall treat or review a rule or order prescribed or proposed by the Director of the Bureau of Consumer Financial Protection on the same terms and conditions as apply to any rule or order prescribed or proposed by the Board of Governors of the Federal Reserve System.
-
-Comparable Treatment
+- **(c)** Comparable Treatment.— Notwithstanding any other provision of law, the Director shall treat or review a rule or order prescribed or proposed by the Director of the Bureau of Consumer Financial Protection on the same terms and conditions as apply to any rule or order prescribed or proposed by the Board of Governors of the Federal Reserve System.
 
 ## Source Credit
 
 *(Added [Pub. L. 104–13, § 2](https://www.govinfo.gov/link/plaw/104/public/13), May 22, 1995, [109 Stat. 181](https://www.govinfo.gov/link/statute/109/181); amended [Pub. L. 111–203, title X, § 1100D(b)](https://www.govinfo.gov/link/plaw/111/public/203), July 21, 2010, [124 Stat. 2111](https://www.govinfo.gov/link/statute/124/2111).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3513, added Pub. L. 96–511, § 2(a), Dec. 11, 1980, 94 Stat. 2822; amended Pub. L. 98–497, title I, § 107(b)(27), Oct. 19, 1984, 98 Stat. 2291, related to periodic review of agency activities by Director and report of review and agency response to it prior to the general amendment of this chapter by Pub. L. 104–13.
+Amendments 2010—Subsec. (c). Pub. L. 111–203 added subsec. (c).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2010 Amendment Amendment by Pub. L. 111–203 effective on the designated transfer date, see section 1100H of Pub. L. 111–203, set out as a note under section 552a of Title 5, Government Organization and Employees.
+Effective Date Section effective Oct. 1, 1995, except as otherwise provided, see section 4(a) of Pub. L. 104–13, set out as a note under section 3501 of this title.

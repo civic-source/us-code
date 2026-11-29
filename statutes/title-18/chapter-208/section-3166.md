@@ -3,9 +3,9 @@ title: "Section 3166 - District plans—contents"
 usc_title: 18
 usc_section: "3166"
 chapter: 208
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3166"
-generated_at: "2026-11-23T21:25:44.184Z"
+generated_at: "2026-11-29T16:07:41.319Z"
 status: "active"
 ---
 
@@ -14,7 +14,7 @@ status: "active"
 - **(a)** Each plan shall include a description of the time limits, procedural techniques, innovations, systems and other methods, including the development of reliable methods for gathering and monitoring information and statistics, by which the district court, the United States attorney, the Federal public defender, if any, and private attorneys experienced in the defense of criminal cases, have expedited or intend to expedite the trial or other disposition of criminal cases, consistent with the time limits and other objectives of this chapter.
 - **(b)** Each plan shall include information concerning the implementation of the time limits and other objectives of this chapter, including:
   - **(1)** the incidence of and reasons for, requests or allowances of extensions of time beyond statutory or district standards;
-  - **(2)** the incidence of, and reasons for, periods of delay under section 3161(h) of this title ;
+  - **(2)** the incidence of, and reasons for, periods of delay under section 3161(h) of this title;
   - **(3)** the incidence of, and reasons for, the invocation of sanctions for noncompliance with time standards, or the failure to invoke such sanctions, and the nature of the sanction, if any invoked for noncompliance;
   - **(4)** the new timetable set, or requested to be set, for an extension;
   - **(5)** the effect on criminal justice administration of the prevailing time limits and sanctions, including the effects on the prosecution, the defense, the courts, the correctional process, costs, transfers and appeals;
@@ -39,4 +39,9 @@ status: "active"
 
 ## Source Credit
 
-*(Added [Pub. L. 93–619, title I, § 101](https://www.govinfo.gov/link/plaw/93/public/619), Jan. 3, 1975, [88 Stat. 2082](https://www.govinfo.gov/link/statute/88/2082); amended [Pub. L. 96–43, § 9(a)](https://www.govinfo.gov/link/plaw/96/public/43) –(c), Aug. 2, 1979, [93 Stat. 329](https://www.govinfo.gov/link/statute/93/329); [Pub. L. 101–647, title XXXV, § 3578](https://www.govinfo.gov/link/plaw/101/public/647), Nov. 29, 1990, [104 Stat. 4929](https://www.govinfo.gov/link/statute/104/4929).)*
+*(Added [Pub. L. 93–619, title I, § 101](https://www.govinfo.gov/link/plaw/93/public/619), Jan. 3, 1975, [88 Stat. 2082](https://www.govinfo.gov/link/statute/88/2082); amended [Pub. L. 96–43, § 9(a)](https://www.govinfo.gov/link/plaw/96/public/43)–(c), Aug. 2, 1979, [93 Stat. 329](https://www.govinfo.gov/link/statute/93/329); [Pub. L. 101–647, title XXXV, § 3578](https://www.govinfo.gov/link/plaw/101/public/647), Nov. 29, 1990, [104 Stat. 4929](https://www.govinfo.gov/link/statute/104/4929).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1990—Subsec. (b)(8). Pub. L. 101–647 substituted “extension” for “extention”. 1979—Subsec. (b)(9). Pub. L. 96–43, § 9(a), added par. (9). Subsec. (c)(7). Pub. L. 96–43, § 9(b), added par. (7). Subsec. (f). Pub. L. 96–43, § 9(c), added subsec. (f).

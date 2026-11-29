@@ -3,9 +3,9 @@ title: "Section 43 - Office and place of meeting"
 usc_title: 15
 usc_section: "43"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 43"
-generated_at: "2026-11-23T21:25:39.476Z"
+generated_at: "2026-11-29T16:07:37.801Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The principal office of the Commission shall be in the city of Washington, but i
 ## Source Credit
 
 *(Sept. 26, 1914, ch. 311, § 3, [38 Stat. 719](https://www.govinfo.gov/link/statute/38/719).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions For transfer of functions of Federal Trade Commission, with certain exceptions, to Chairman of such Commission, see Reorg. Plan No. 8 of 1950, § 1, eff. May 24, 1950, 15 F.R. 3175, 64 Stat. 1264, set out under section 41 of this title.

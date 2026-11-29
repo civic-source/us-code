@@ -3,20 +3,16 @@ title: "Section 101932 - Award of commercial services contracts"
 usc_title: 54
 usc_section: "101932"
 chapter: 1019
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "54 U.S.C. § 101932"
-generated_at: "2026-11-23T21:26:42.771Z"
+generated_at: "2026-11-29T16:08:33.083Z"
 status: "active"
 ---
 
 # § 101932. Award of commercial services contracts
 
-- **(a)** Except as provided in subsection (c), commercial services contracts shall be awarded by the Secretary through a competitive selection process.
-- **(b)** Before awarding a new commercial services contract, the Secretary shall publicly solicit proposals for the contract, except as provided in subsection (c). In connection with such solicitation, the Secretary shall prepare a request for proposals and shall publish notice of its availability.
-
-Competitive Selection Process
-
-Solicitation of Proposals
+- **(a)** Competitive Selection Process.— Except as provided in subsection (c), commercial services contracts shall be awarded by the Secretary through a competitive selection process.
+- **(b)** Solicitation of Proposals.— Before awarding a new commercial services contract, the Secretary shall publicly solicit proposals for the contract, except as provided in subsection (c). In connection with such solicitation, the Secretary shall prepare a request for proposals and shall publish notice of its availability.
 
 ## Source Credit
 

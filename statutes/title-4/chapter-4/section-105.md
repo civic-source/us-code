@@ -3,17 +3,22 @@ title: "Section 105 - State, and so forth, taxation affecting Federal areas; sal
 usc_title: 4
 usc_section: "105"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "4 U.S.C. § 105"
-generated_at: "2026-11-23T21:25:19.973Z"
+generated_at: "2026-11-29T16:07:18.939Z"
 status: "active"
 ---
 
 # § 105. State, and so forth, taxation affecting Federal areas; sales or use tax
 
 - **(a)** No person shall be relieved from liability for payment of, collection of, or accounting for any sales or use tax levied by any State, or by any duly constituted taxing authority therein, having jurisdiction to levy such a tax, on the ground that the sale or use, with respect to which such tax is levied, occurred in whole or in part within a Federal area; and such State or taxing authority shall have full jurisdiction and power to levy and collect any such tax in any Federal area within such State to the same extent and with the same effect as though such area was not a Federal area.
-- **(b)** The provisions of subsection (a) shall be applicable only with respect to sales or purchases made, receipts from sales received, or storage or use occurring, after December 31, 1940 .
+- **(b)** The provisions of subsection (a) shall be applicable only with respect to sales or purchases made, receipts from sales received, or storage or use occurring, after December 31, 1940.
 
 ## Source Credit
 
 *(July 30, 1947, ch. 389, [61 Stat. 644](https://www.govinfo.gov/link/statute/61/644).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Taxation With Respect to Essential Support Activities or Functions of Non-Governmental Persons in Congressionally-Controlled Locations in District of Columbia Pub. L. 100–202, § 101(i) [title III, § 307], Dec. 22, 1987, 101 Stat. 1329–290, 1329–309, as amended by Pub. L. 104–186, title II, § 214, Aug. 20, 1996, 110 Stat. 1745, provided that: “(a) Notwithstanding section 105 of title 4, United States Code, or any other provision of law, no person shall be required to pay, collect, or account for any sales, use, or similar excise tax, or any personal property tax, with respect to an essential support activity or function conducted by a nongovernmental person in the Capitol, the House Office Buildings, the Senate Office Buildings, the Capitol Grounds, or any other location under the control of the Congress in the District of Columbia. “(b) As used in this section— “(1) the term ‘essential support activity or function’ means a support activity or function so designated by the Committee on House Oversight [now Committee on House Administration] of the House of Representatives or the Committee on Rules and Administration of the Senate, acting jointly or separately, as appropriate; “(2) the term ‘personal property tax’ means a tax of a State, a subdivision of a State, or any other authority of a State, that is levied on, levied with respect to, or measured by, the value of personal property; “(3) the term ‘sales, use, or similar excise tax’ means a tax of a State, a subdivision of a State, or any other authority of a State, that is levied on, levied with respect to, or measured by, sales, receipts from sales, or purchases, or by storage, possession, or use of personal property; and “(4) the term ‘State’ means a State of the United States, the District of Columbia, or a territory or possession of the United States. “(c) This section shall apply to any sale, receipt, purchase, storage, possession, use, or valuation taking place after December 31, 1986.”

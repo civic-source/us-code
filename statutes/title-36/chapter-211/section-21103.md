@@ -3,9 +3,9 @@ title: "Section 21103 - Purposes"
 usc_title: 36
 usc_section: "21103"
 chapter: 211
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 21103"
-generated_at: "2026-11-23T21:26:13.514Z"
+generated_at: "2026-11-29T16:08:09.314Z"
 status: "active"
 ---
 
@@ -13,20 +13,20 @@ status: "active"
 
 The purposes of the corporation are as provided in the articles of incorporation and include a continuing commitment, on a national basis, to—
 
-  - **(1)** keep alive and develop the spirit that promoted world services;
-  - **(2)** maintain the ties of fellowship born of that service, and assist and further all patriotic work;
-  - **(3)** inculcate a sense of individual obligation to the community, State, and Nation;
-  - **(4)** assist veterans of World War I, World War II, the Korean Conflict, Vietnam, and other strategic areas and their dependents in the presentation of claims to the Department of Veterans Affairs, and aid in any way in their power the men and women who served and died or were wounded or incapacitated during hostilities;
-  - **(5)** perpetuate the memory of those whose lives were sacrificed in our wars;
-  - **(6)** maintain true allegiance to the United States;
-  - **(7)** inculcate lessons of patriotism and love of country in the communities in which we live;
-  - **(8)** inspire respect for the Stars and Stripes in the youth of America;
-  - **(9)** extend needful assistance to all Gold Star Mothers and, when possible, to their descendants; and
-  - **(10)** promote peace and good will for the United States and all other Nations.
+- **(1)** keep alive and develop the spirit that promoted world services;
+- **(2)** maintain the ties of fellowship born of that service, and assist and further all patriotic work;
+- **(3)** inculcate a sense of individual obligation to the community, State, and Nation;
+- **(4)** assist veterans of World War I, World War II, the Korean Conflict, Vietnam, and other strategic areas and their dependents in the presentation of claims to the Department of Veterans Affairs, and aid in any way in their power the men and women who served and died or were wounded or incapacitated during hostilities;
+- **(5)** perpetuate the memory of those whose lives were sacrificed in our wars;
+- **(6)** maintain true allegiance to the United States;
+- **(7)** inculcate lessons of patriotism and love of country in the communities in which we live;
+- **(8)** inspire respect for the Stars and Stripes in the youth of America;
+- **(9)** extend needful assistance to all Gold Star Mothers and, when possible, to their descendants; and
+- **(10)** promote peace and good will for the United States and all other Nations.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 21103 | 36:2403. | June 12, 1984 , Pub. L. 98–314, § 3 , 98 Stat. 237 ; June 13, 1991 , Pub. L. 102–54, § 13(n)(6) , 105 Stat. 278 . |
+| 21103 | 36:2403. | June 12, 1984, Pub. L. 98–314, § 3, 98 Stat. 237; June 13, 1991, Pub. L. 102–54, § 13(n)(6), 105 Stat. 278. |
 
 
 Historical and Revision Notes
@@ -48,3 +48,7 @@ Pub. L. 102–54, § 13(n)(6)
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1292](https://www.govinfo.gov/link/statute/112/1292).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 21103 36:2403. June 12, 1984, Pub. L. 98–314, § 3, 98 Stat. 237; June 13, 1991, Pub. L. 102–54, § 13(n)(6), 105 Stat. 278. Before clause (1), the word “objects” is omitted as included in “purposes”. In clause (6), the words “of America” are omitted for consistency in the revised title and with other titles of the United States Code.

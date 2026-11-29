@@ -3,49 +3,36 @@ title: "Section 3982 - Assignments to Foreign Service positions"
 usc_title: 22
 usc_section: "3982"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 3982"
-generated_at: "2026-11-23T21:25:58.607Z"
+generated_at: "2026-11-29T16:07:53.740Z"
 status: "active"
 ---
 
 # § 3982. Assignments to Foreign Service positions
 
-- **(a)**
+- **(a)** Positions assignable; basis for assignment
   - **(1)** The Secretary (with the concurrence of the agency concerned) may assign a member of the Service to any position classified under section 3981 of this title in which that member is eligible to serve (other than as chief of mission or ambassador at large), and may assign a member from one such position to another such position as the needs of the Service may require.
   - **(2)** In making assignments under paragraph (1), the Secretary shall assure that a member of the Service is not assigned to or prohibited from being assigned to a position at a post in a particular geographic area, or domestically, in a position working on issues relating to a particular country or geographic area, on the basis of the race, ethnicity, or religion of that member.
-- **(b)** Positions designated as Foreign Service positions normally shall be filled by the assignment of members of the Service to those positions. Subject to that limitation—
+- **(b)** Filling of positions by members of Service; employment of members of State Department and other agencies Positions designated as Foreign Service positions normally shall be filled by the assignment of members of the Service to those positions. Subject to that limitation—
   - **(1)** Foreign Service positions may be filled by the assignment for specified tours of duty of employees of the Department and, under interagency agreements, employees of other agencies; and
   - **(2)** Senior Foreign Service positions may also be filled by other members of the Service.
-- **(c)** The President may assign a career member of the Service to serve as charge d’affaires or otherwise as the head of a mission (or as the head of a United States office abroad which is designated under section 3902(a)(3) 1 1 See References in Text note below. of this title by the Secretary of State as diplomatic in nature) for such period as the public interest may require.
-- **(d)** The Secretary of State, in conjunction with the heads of the other agencies utilizing the Foreign Service personnel system, shall implement policies and procedures to insure that Foreign Service officers and members of the Senior Foreign Service of all agencies are able to compete for chief of mission positions and have opportunities on an equal basis to compete for assignments outside their areas of specialization.
-
-In General
-
-Consideration of Certain Promotion Issues
-
-Reporting and Oversight
-
-Sense of Congress
-
-Definitions
-
-Family togetherness
-
-Tandem foreign service personnel; tandem
-
-Family Togetherness in Assignments
-
-Entry-level foreign service personnel
-
-Tenured foreign service personnel
-
-Updates to antinepotism policy
-
-Temporary supervision of tandem spouse
-
-Report
+- **(c)** Charge d’affaires The President may assign a career member of the Service to serve as charge d’affaires or otherwise as the head of a mission (or as the head of a United States office abroad which is designated under section 3902(a)(3) 1 1 See References in Text note below. of this title by the Secretary of State as diplomatic in nature) for such period as the public interest may require.
+- **(d)** Competitive ability with respect to chief of mission positions and for assignments outside areas of specialization The Secretary of State, in conjunction with the heads of the other agencies utilizing the Foreign Service personnel system, shall implement policies and procedures to insure that Foreign Service officers and members of the Senior Foreign Service of all agencies are able to compete for chief of mission positions and have opportunities on an equal basis to compete for assignments outside their areas of specialization.
 
 ## Source Credit
 
 *([Pub. L. 96–465, title I, § 502](https://www.govinfo.gov/link/plaw/96/public/465), Oct. 17, 1980, [94 Stat. 2093](https://www.govinfo.gov/link/statute/94/2093); [Pub. L. 98–164, title I, § 130(b)](https://www.govinfo.gov/link/plaw/98/public/164), Nov. 22, 1983, [97 Stat. 1027](https://www.govinfo.gov/link/statute/97/1027); [Pub. L. 114–323, title IV, § 414(d)](https://www.govinfo.gov/link/plaw/114/public/323), Dec. 16, 2016, [130 Stat. 1933](https://www.govinfo.gov/link/statute/130/1933); [Pub. L. 117–81, div. E, title LI, § 5109(2)](https://www.govinfo.gov/link/plaw/117/public/81), Dec. 27, 2021, [135 Stat. 2349](https://www.govinfo.gov/link/statute/135/2349).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 3902(a)(3) of this title, referred to in subsec. (c), was redesignated section 3902(3) of this title pursuant to Pub. L. 98–164, which struck out the designation “(a)” and subsec. (b) of section 3902.
+Amendments 2021—Subsec. (a)(2). Pub. L. 117–81 inserted “, or domestically, in a position working on issues relating to a particular country or geographic area,” after “particular geographic area”. 2016—Subsec. (a)(2). Pub. L. 114–323 inserted “or prohibited from being assigned to” after “assigned to” and struck out “exclusively” before “on the basis”. 1983—Subsec. (d). Pub. L. 98–164 added subsec. (d).
+Statutory Notes and Related Subsidiaries
+Assignment Process Modernization Pub. L. 118–159, div. G, title LXXI, § 7107, Dec. 23, 2024, 138 Stat. 2524, provided that: “(a) In General.— Not later than 18 months after the date of the enactment of this Act [Dec. 23, 2024], the Secretary [of State] shall modernize the Foreign Service bidding process, and should consider incorporating the following elements: “(1) A stable-pair matching, preference-ranking system for non-directed Foreign Service employees and hiring bureaus, allowing for a more strategic alignment of workforce and resources. “(2) Incorporation of lessons learned from the previous stable-pair matching bidding pilot framework referred to as ‘iMatch’ but applied more expansively to include non-directed assignments up through FS–01 positions, taking advantage of efficiency benefits such as tandem assignment functionalities. “(3) Mechanisms to ensure transparency, efficiency, effectiveness, accountability, and flexibility in the assignment process, while maintaining equal opportunities for all employees in the Foreign Service. “(4) An independent auditing process to ensure adherence to established rules, effectiveness in meeting the Department’s [Department of State’s] needs, and prevention of bias or manipulation, including through the use of protected categories in making assignment decisions. “(b) Consideration of Certain Promotion Issues.— In parallel with assignment process modernization efforts, the Secretary shall— “(1) assess whether any point systems tied to promotion incentives should consider service in hard-to-fill or critical positions; and “(2) assess whether the practice of dividing the assignment process into winter and summer cycles is necessary or efficient compared to stable matching processes. “(c) Reporting and Oversight.— Not later than 18 months after the date of the enactment of this Act, the Secretary shall provide the appropriate congressional committees [Committee on Foreign Relations of the Senate and Committee on Foreign Affairs of the House of Representatives] a report on the implementation of the assignment process under this section, including— “(1) data on match rates, including in filling critical or priority positions, officer and hiring office satisfaction, and the impact on tandem placements; “(2) recommendations for further modifications to the bidding process; “(3) an overview of the strategy used to communicate any changes to the workforce; and “(4) results of analysis into additional transparency efforts, including those described in subsection (a)(3).”
+Supporting Tandem Spouses in the Foreign Service Pub. L. 118–31, div. F, title LXII, § 6227, Dec. 22, 2023, 137 Stat. 980, provided that: “(a) Sense of Congress.— It is the sense of Congress that— “(1) challenges finding and maintaining spousal employment and family dissatisfaction are one of the leading reasons employees cite for leaving the Department [of State]; “(2) tandem Foreign Service personnel represent important members of the Foreign Service community, who act as force multipliers for our diplomacy; “(3) the Department can and should do more to keep tandem spouses posted together and consider family member employment needs when assigning tandem officers; and “(4) common sense steps providing more flexibility in the assignments process would improve outcomes for tandem officers without disadvantaging other Foreign Service Officers. “(b) Definitions.— In this section: “(1) Family togetherness.— The term ‘family togetherness’ means facilitating the placement of Foreign Service personnel at the same United States diplomatic post when both spouses are members of a tandem couple of Foreign Service personnel. “(2) Tandem foreign service personnel; tandem.— The terms ‘tandem Foreign Service personnel’ and ‘tandem’ mean a member of a couple of which one spouse is a career or career candidate employee of the Foreign Service and the other spouse is a career or career candidate employee of the Foreign Service or an employee of one of the agencies authorized to use the Foreign Service Personnel System under section 202 of the Foreign Service Act of 1980 (22 U.S.C. 3922). “(c) Family Togetherness in Assignments.— Not later than 90 days after the date of enactment of this division [Dec. 22, 2023], the Department shall amend and update its policies to further promote the principle of family togetherness in the Foreign Service, which shall include the following: “(1) Entry-level foreign service personnel.— The Secretary [of State] shall adopt policies and procedures to facilitate the assignment of entry-level tandem Foreign Service personnel on directed assignments to the same diplomatic post or country as their tandem spouse if they request to be assigned to the same post or country. The Secretary shall also provide a written justification to the requesting personnel explaining any denial of a request that would result in tandem spouses not serving together at the same post or country. “(2) Tenured foreign service personnel.— The Secretary shall add family togetherness to the criteria when making a needs of the Service determination, as defined by the Foreign Affairs Manual, for the placement of tenured tandem Foreign Service personnel at United States diplomatic posts. “(3) Updates to antinepotism policy.— The Secretary shall update antinepotism policies so that nepotism rules only apply when an employee and a relative are placed into positions wherein they jointly and exclusively control government resources, property, or money or establish government policy. “(4) Temporary supervision of tandem spouse.— The Secretary shall update policies to allow for a tandem spouse to temporarily supervise another tandem spouse for up to 90 days in a calendar year, including at a United States diplomatic mission. “(d) Report.— Not later than 90 days after the date of enactment of this division, and annually thereafter for two years, the Secretary shall submit to the appropriate congressional committees [Committee on Foreign Relations of the Senate and Committee on Foreign Affairs of the House of Representatives] a report that includes— “(1) the number of Foreign Service tandem spouses currently serving; “(2) the number of Foreign Service tandems currently serving in separate locations, or, to the extent possible, that are on leave without pay (LWOP); and “(3) an estimate of the cost savings that would result if all Foreign Service tandem spouses were placed at a single post.”
+Report Respecting Policies and Procedures Adopted To Improve Competitive Ability of Personnel Pub. L. 98–164, title I, § 130(c), Nov. 22, 1983, 97 Stat. 1028, directed Secretary of State, not later than one year after Nov. 22, 1983, to submit a report to Speaker of House of Representatives and chairman of Committee on Foreign Relations of Senate describing policies and procedures adopted pursuant to the amendment made by section 130(b) of Pub. L. 98–164, adding subsec. (d) of this section, prior to repeal by Pub. L. 103–236, title I, § 139(10), Apr. 30, 1994, 108 Stat. 398.
+Executive Documents
+Delegation of Functions Functions of President under subsec. (c) delegated to Secretary of State, see section 1 of Ex. Ord. No. 12293, Feb. 23, 1981, 46 F.R. 13969, set out as a note under section 3901 of this title.

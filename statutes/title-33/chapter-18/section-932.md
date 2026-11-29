@@ -3,9 +3,9 @@ title: "Section 932 - Security for compensation"
 usc_title: 33
 usc_section: "932"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 932"
-generated_at: "2026-11-23T21:26:11.352Z"
+generated_at: "2026-11-29T16:08:06.603Z"
 status: "active"
 ---
 
@@ -19,3 +19,10 @@ status: "active"
 ## Source Credit
 
 *(Mar. 4, 1927, ch. 509, § 32, [44 Stat. 1439](https://www.govinfo.gov/link/statute/44/1439); [Pub. L. 98–426](https://www.govinfo.gov/link/plaw/98/public/426), §§ 20, 27(a)(2), Sept. 28, 1984, [98 Stat. 1652](https://www.govinfo.gov/link/statute/98/1652), 1654.)*
+
+## Notes
+
+Editorial Notes
+Amendments 1984—Subsec. (a)(1). Pub. L. 98–426, § 27(a)(2), substituted “Secretary” for “commission”. See Transfer of Functions note set out under section 902 of this title. Subsec. (a)(2). Pub. L. 98–426, § 20, inserted “based on the employer’s financial condition, the employer’s previous record of payments, and other relevant factors,” after “in an amount determined by the commission,”. Pub. L. 98–426, § 27(a)(2), substituted “Secretary” for “commission”. See Transfer of Functions note set out under section 902 of this title. Subsec. (b). Pub. L. 98–426, § 27(a)(2), substituted “Secretary” for “commission”. See Transfer of Functions note set out under section 902 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–426 effective Sept. 28, 1984, see section 28(e)(1) of Pub. L. 98–426, set out as a note under section 901 of this title.

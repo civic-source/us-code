@@ -3,17 +3,17 @@ title: "Section 32 - Followup monitoring and treatment of certified-eligible WTC
 usc_title: 42
 usc_section: "32"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 32"
-generated_at: "2026-11-23T21:26:30.964Z"
+generated_at: "2026-11-29T16:08:21.655Z"
 status: "active"
 ---
 
 # § 300mm–32. Followup monitoring and treatment of certified-eligible WTC survivors for WTC-related health conditions
 
-- **(a)** Subject to subsection (b), the provisions of sections 300mm–21 and 300mm–22 of this title shall apply to followup monitoring and treatment of WTC-related health conditions for certified-eligible WTC survivors in the same manner as such provisions apply to the monitoring and treatment of WTC-related health conditions for enrolled WTC responders.
-- **(b)** The list of health conditions for screening-eligible WTC survivors and certified-eligible WTC survivors consists of the following:
-  - **(1)**
+- **(a)** In general Subject to subsection (b), the provisions of sections 300mm–21 and 300mm–22 of this title shall apply to followup monitoring and treatment of WTC-related health conditions for certified-eligible WTC survivors in the same manner as such provisions apply to the monitoring and treatment of WTC-related health conditions for enrolled WTC responders.
+- **(b)** List of WTC-related health conditions for survivors The list of health conditions for screening-eligible WTC survivors and certified-eligible WTC survivors consists of the following:
+  - **(1)** Aerodigestive disorders
     - **(A)** Interstitial lung diseases.
     - **(B)** Chronic respiratory disorder—fumes/vapors.
     - **(C)** Asthma.
@@ -26,7 +26,7 @@ status: "active"
     - **(J)** Chronic laryngitis.
     - **(K)** Gastroesophageal reflux disorder (GERD).
     - **(L)** Sleep apnea exacerbated by or related to a condition described in a previous clause.
-  - **(2)**
+  - **(2)** Mental health conditions
     - **(A)** Posttraumatic stress disorder (PTSD).
     - **(B)** Major depressive disorder.
     - **(C)** Panic disorder.
@@ -37,7 +37,7 @@ status: "active"
     - **(H)** Dysthymic disorder.
     - **(I)** Adjustment disorder.
     - **(J)** Substance abuse.
-  - **(3)** Any cancer (or type of cancer) or other condition added to the list in section 300mm–22(a)(3) of this title pursuant to paragraph (5) or (6) of section 300mm–22(a) of this title , as such provisions are applied under subsection (a) with respect to certified-eligible WTC survivors.
+  - **(3)** Additional conditions Any cancer (or type of cancer) or other condition added to the list in section 300mm–22(a)(3) of this title pursuant to paragraph (5) or (6) of section 300mm–22(a) of this title, as such provisions are applied under subsection (a) with respect to certified-eligible WTC survivors.
 
 ## Source Credit
 

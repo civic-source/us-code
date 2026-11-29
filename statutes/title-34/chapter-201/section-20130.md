@@ -3,17 +3,17 @@ title: "Section 20130 - Study and reports on barriers to survivors’ economic s
 usc_title: 34
 usc_section: "20130"
 chapter: 201
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 20130"
-generated_at: "2026-11-23T21:26:09.775Z"
+generated_at: "2026-11-29T16:08:05.722Z"
 status: "active"
 ---
 
 # § 20130. Study and reports on barriers to survivors’ economic security access
 
-- **(a)** The Secretary of Health and Human Services, in consultation with the Secretary of Labor, shall conduct a study on the barriers that survivors of domestic violence, dating violence, sexual assault, or stalking throughout the United States experience in maintaining economic security, including the impact of the COVID–19 pandemic on such victims’ ability to maintain economic security, as a result of issues related to domestic violence, dating violence, sexual assault, or stalking.
-- **(b)** Not later than 1 year after March 15, 2022 , and every 5 years thereafter, the Secretary of Health and Human Services, in consultation with the Secretary of Labor, shall submit a report to Congress on the study conducted under subsection (a).
-- **(c)** The study and reports under this section shall include—
+- **(a)** Study The Secretary of Health and Human Services, in consultation with the Secretary of Labor, shall conduct a study on the barriers that survivors of domestic violence, dating violence, sexual assault, or stalking throughout the United States experience in maintaining economic security, including the impact of the COVID–19 pandemic on such victims’ ability to maintain economic security, as a result of issues related to domestic violence, dating violence, sexual assault, or stalking.
+- **(b)** Reports Not later than 1 year after March 15, 2022, and every 5 years thereafter, the Secretary of Health and Human Services, in consultation with the Secretary of Labor, shall submit a report to Congress on the study conducted under subsection (a).
+- **(c)** Contents The study and reports under this section shall include—
   - **(1)** identification of geographic areas in which State laws, regulations, and practices have a strong impact on the ability of survivors of domestic violence, dating violence, sexual assault, or stalking to exercise—
     - **(A)** any rights under this title (including any amendments made by this title) without compromising personal safety or the safety of others, including family members and excluding the abuser; and
     - **(B)** other components of economic security, including financial empowerment, affordable housing, transportation, health care access, credit history, and quality education and training opportunities;
@@ -27,3 +27,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 117–103, div. W, title VII, § 704](https://www.govinfo.gov/link/plaw/117/public/103), Mar. 15, 2022, [136 Stat. 894](https://www.govinfo.gov/link/statute/136/894).)*
+
+## Notes
+
+Editorial Notes
+References in Text This title, referred to in subsec. (c)(1)(A), means title VII of div. W of Pub. L. 117–103, Mar. 15, 2022, 136 Stat. 889, which enacted this section, amended section 12501 of this title and section 602 of Title 42, The Public Health and Welfare, and enacted provisions set out as notes under section 12501 of this title and section 602 of Title 42. For complete classification of title VII to the Code, see Tables. This Act, referred to in subsec. (c)(4), (5), is div. W of Pub. L. 117–103, Mar. 15, 2022, 136 Stat. 840, known as the Violence Against Women Act Reauthorization Act of 2022. For complete classification of this Act to the Code, see section 1 of div. W of Pub. L. 117–103, set out as a Short Title of 2022 Amendment note under section 10101 of this title, and Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Section not effective until Oct. 1 of the first fiscal year beginning after Mar. 15, 2022, see section 4(a) of div. W of Pub. L. 117–103, set out as a note under section 6851 of Title 15, Commerce and Trade.
+Definitions For definitions of terms used in this section, see section 12291 of this title, as made applicable by section 2(b) of div. W of Pub. L. 117–103, which is set out as a note under section 12291 of this title.

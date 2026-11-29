@@ -3,9 +3,9 @@ title: "Section 101111 - Purpose and establishment of Foundation"
 usc_title: 54
 usc_section: "101111"
 chapter: 1011
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "54 U.S.C. § 101111"
-generated_at: "2026-11-23T21:26:42.761Z"
+generated_at: "2026-11-29T16:08:33.069Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ To encourage private gifts of real and personal property, or any income from, or
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 101111 | 16 U.S.C. 19e . | Pub. L. 90–209, § 1 , Dec. 18, 1967 , 81 Stat. 656 . |
+| 101111 | 16 U.S.C. 19e. | Pub. L. 90–209, § 1, Dec. 18, 1967, 81 Stat. 656. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,7 @@ Dec. 18, 1967
 ## Source Credit
 
 *([Pub. L. 113–287, § 3](https://www.govinfo.gov/link/plaw/113/public/287), Dec. 19, 2014, [128 Stat. 3120](https://www.govinfo.gov/link/statute/128/3120).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 101111 16 U.S.C. 19e. Pub. L. 90–209, § 1, Dec. 18, 1967, 81 Stat. 656.

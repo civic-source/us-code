@@ -3,15 +3,15 @@ title: "Section 9652 - Effective dates; savings provisions"
 usc_title: 42
 usc_section: "9652"
 chapter: 103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 9652"
-generated_at: "2026-11-23T21:26:33.269Z"
+generated_at: "2026-11-29T16:08:23.660Z"
 status: "active"
 ---
 
 # § 9652. Effective dates; savings provisions
 
-- **(a)** Unless otherwise provided, all provisions of this chapter shall be effective on December 11, 1980 .
+- **(a)** Unless otherwise provided, all provisions of this chapter shall be effective on December 11, 1980.
 - **(b)** Any regulation issued pursuant to any provisions of section 1321 of title 33 which is repealed or superseded by this chapter and which is in effect on the date immediately preceding the effective date of this chapter shall be deemed to be a regulation issued pursuant to the authority of this chapter and shall remain in full force and effect unless or until superseded by new regulations issued thereunder.
 - **(c)** Any regulation—
   - **(1)** respecting financial responsibility,
@@ -22,3 +22,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 96–510, title III, § 302](https://www.govinfo.gov/link/plaw/96/public/510), Dec. 11, 1980, [94 Stat. 2808](https://www.govinfo.gov/link/statute/94/2808).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsecs. (a), (b), (c)(2), (3), and (d), was in the original “this Act”, meaning Pub. L. 96–510, Dec. 11, 1980, 94 Stat. 2767, known as the Comprehensive Environmental Response, Compensation, and Liability Act of 1980, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 9601 of this title and Tables.

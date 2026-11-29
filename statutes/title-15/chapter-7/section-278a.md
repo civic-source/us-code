@@ -1,13 +1,17 @@
 ---
-title: "Section 278a - Repealed. Pub. L. 88–611, § 4(a)(1) , Oct. 2, 1964 , 78 Stat. 991"
+title: "Section 278a - Repealed. Pub. L. 88–611, § 4(a)(1), Oct. 2, 1964, 78 Stat. 991"
 usc_title: 15
 usc_section: "278a"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 278a"
-generated_at: "2026-11-23T21:25:39.618Z"
+generated_at: "2026-11-29T16:07:37.998Z"
 status: "repealed"
 ---
 
-# § 278a. Repealed. Pub. L. 88–611, § 4(a)(1) , Oct. 2, 1964 , 78 Stat. 991
+# § 278a. Repealed. Pub. L. 88–611, § 4(a)(1), Oct. 2, 1964, 78 Stat. 991
 
+
+## Notes
+
+Section, act Mar. 3, 1901, ch. 872, § 11, as added July 22, 1950, ch. 486, § 2, 64 Stat. 373; amended Aug. 3, 1956, ch. 906, § 2, 70 Stat. 959; Sept. 2, 1958, Pub. L. 85–890, § 2, 72 Stat. 1712, provided for acceptance of gifts and bequests. See sections 1522 and 1523 of this title.

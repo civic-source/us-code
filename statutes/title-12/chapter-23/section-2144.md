@@ -3,15 +3,15 @@ title: "Section 2144 - Consolidation of functions"
 usc_title: 12
 usc_section: "2144"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 2144"
-generated_at: "2026-11-23T21:25:37.056Z"
+generated_at: "2026-11-29T16:07:35.820Z"
 status: "active"
 ---
 
 # § 2144. Consolidation of functions
 
-Subject to section 2143 of this title , to the greatest extent practicable, the functions of the consolidated bank shall be consolidated in the central office of the bank.
+Subject to section 2143 of this title, to the greatest extent practicable, the functions of the consolidated bank shall be consolidated in the central office of the bank.
 
 
 ## Source Credit

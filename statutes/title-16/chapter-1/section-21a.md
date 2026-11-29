@@ -3,9 +3,9 @@ title: "Section 21a - Revision of boundaries; contiguous national forests; juris
 usc_title: 16
 usc_section: "21a"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 21a"
-generated_at: "2026-11-23T21:25:51.365Z"
+generated_at: "2026-11-29T16:07:46.559Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The boundary of the Yellowstone National Park is changed so as to read as follow
 ## Source Credit
 
 *(Mar. 1, 1929, ch. 437, § 1, [45 Stat. 1435](https://www.govinfo.gov/link/statute/45/1435); Apr. 19, 1930, ch. 190, [46 Stat. 220](https://www.govinfo.gov/link/statute/46/220).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1930—Act Apr. 19, 1930, struck out “Provided, That whereas it is the purpose and intent of Congress to retain the areas hereby added to the park in its original wilderness character, therefore, no new roads shall be constructed and no hotels or permanent camps shall be authorized or permitted to be maintained on such lands”.

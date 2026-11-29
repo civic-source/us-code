@@ -3,9 +3,9 @@ title: "Section 12441 - Grants to protect the privacy and confidentiality of vic
 usc_title: 34
 usc_section: "12441"
 chapter: 121
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 12441"
-generated_at: "2026-11-23T21:26:09.745Z"
+generated_at: "2026-11-29T16:08:05.695Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Attorney General, through the Director of the Office on Violence Against Wom
 ## Source Credit
 
 *([Pub. L. 103–322, title IV, § 41101](https://www.govinfo.gov/link/plaw/103/public/322), as added [Pub. L. 109–162, title I, § 107](https://www.govinfo.gov/link/plaw/109/public/162), Jan. 5, 2006, [119 Stat. 2983](https://www.govinfo.gov/link/statute/119/2983).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 14043b of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

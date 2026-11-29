@@ -3,23 +3,23 @@ title: "Section 6228 - Reporting on penetrations of networks of contractors and 
 usc_title: 10
 usc_section: "6228"
 chapter: 605
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 6228"
-generated_at: "2026-11-23T21:25:32.822Z"
+generated_at: "2026-11-29T16:07:31.498Z"
 status: "active"
 ---
 
 # § 6228. Reporting on penetrations of networks of contractors and subcontractors
 
-- **(a)** The Administrator shall establish procedures that require each contractor and subcontractor to report to the Chief Information Officer when a covered network of the contractor or subcontractor that meets the criteria established pursuant to subsection (b) is successfully penetrated.
-- **(b)**
+- **(a)** Procedures for Reporting Penetrations.— The Administrator shall establish procedures that require each contractor and subcontractor to report to the Chief Information Officer when a covered network of the contractor or subcontractor that meets the criteria established pursuant to subsection (b) is successfully penetrated.
+- **(b)** Establishment of Criteria for Covered Networks.—
   - **(1)** The Administrator shall, in consultation with the officials specified in paragraph (2), establish criteria for covered networks to be subject to the procedures for reporting penetrations under subsection (a).
   - **(2)** The officials specified in this paragraph are the following officials of the Administration:
     - **(A)** The Deputy Administrator for Defense Programs.
     - **(B)** The Associate Administrator for Acquisition and Project Management.
     - **(C)** The Chief Information Officer.
     - **(D)** Any other official of the Administration the Administrator considers necessary.
-- **(c)**
+- **(c)** Procedure Requirements.—
   - **(1)**
     - **(A)** The procedures established pursuant to subsection (a) shall require each contractor or subcontractor to submit to the Chief Information Officer a report on each successful penetration of a covered network of the contractor or subcontractor that meets the criteria established pursuant to subsection (b) not later than 60 days after the discovery of the successful penetration.
     - **(B)** Subject to subparagraph (C), each report required by subparagraph (A) with respect to a successful penetration of a covered network of a contractor or subcontractor shall include the following:
@@ -42,7 +42,7 @@ status: "active"
     - **(B)** that may be called upon to assist in the diagnosis, detection, or mitigation of cyber incidents;
     - **(C)** that conduct counterintelligence or law enforcement investigations; or
     - **(D)** for national security purposes, including cyber situational awareness and defense purposes.
-- **(d)** In this section:
+- **(d)** Definitions.— In this section:
   - **(1)** The term “Chief Information Officer” means the Associate Administrator for Information Management and Chief Information Officer of the Administration.
   - **(2)** The term “contractor” means a private entity that has entered into a contract or contractual action of any kind with the Administration to furnish supplies, equipment, materials, or services of any kind.
   - **(3)** The term “covered network” includes any network or information system that accesses, receives, or stores—
@@ -50,30 +50,12 @@ status: "active"
     - **(B)** sensitive unclassified information germane to any program of the Administration, as determined by the Administrator.
   - **(4)** The term “subcontractor” means a private entity that has entered into a contract or contractual action with a contractor or another subcontractor to furnish supplies, equipment, materials, or services of any kind in connection with another contract in support of any program of the Administration.
 
-Procedures for Reporting Penetrations
-
-Establishment of Criteria for Covered Networks
-
-Procedure Requirements
-
-Definitions
-
-In general
-
-Officials specified
-
-Rapid reporting
-
-In general
-
-Elements
-
-Avoidance of delays in reporting
-
-Access to equipment and information by administration personnel
-
-Dissemination of information
-
 ## Source Credit
 
 *(Added and amended [Pub. L. 119–60, div. C, title XXXI, § 3111(a)](https://www.govinfo.gov/link/plaw/119/public/60), (d)(2), Dec. 18, 2025, [139 Stat. 1407](https://www.govinfo.gov/link/statute/139/1407), 1462.)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 2662 of Title 50, War and National Defense, prior to repeal by Pub. L. 119–60, § 3111(b)(1).
+Amendments 2025—Pub. L. 119–60, § 3111(d)(2)(B), realigned margins. Subsec. (b). Pub. L. 119–60, § 3111(d)(2)(A), struck out pars. (1) and (2) headings which read as follows: “In general” and “Officials specified”, respectively. Subsec. (c)(1). Pub. L. 119–60, § 3111(d)(2)(A), struck out headings for par. (1) “Rapid reporting” and subpars. (A) to (C) “In general”, “Elements”, and “Avoidance of delays in reporting”, respectively. Subsec. (c)(2), (3). Pub. L. 119–60, § 3111(d)(2)(A), struck out pars. (2) and (3) headings which read as follows: “Access to equipment and information by administration personnel” and “Dissemination of information”, respectively. Subsec. (d). Pub. L. 119–60, § 3111(d)(2)(A), struck out pars. (1) to (4) headings which corresponded to the defined term in each par.

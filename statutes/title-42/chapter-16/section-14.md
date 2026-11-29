@@ -3,15 +3,15 @@ title: "Section 14 - Broader Impacts Review Criterion"
 usc_title: 42
 usc_section: "14"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 14"
-generated_at: "2026-11-23T21:26:32.220Z"
+generated_at: "2026-11-29T16:08:22.781Z"
 status: "active"
 ---
 
 # § 1862p–14. Broader Impacts Review Criterion
 
-- **(a)** The Foundation shall apply a broader impacts review criterion to identify and demonstrate project support of the following goals:
+- **(a)** Goals The Foundation shall apply a broader impacts review criterion to identify and demonstrate project support of the following goals:
   - **(1)** Increasing the economic competitiveness of the United States.
   - **(2)** Advancing of the health and welfare of the American public.
   - **(3)** Supporting the national defense of the United States.
@@ -19,7 +19,7 @@ status: "active"
   - **(5)** Developing an American STEM workforce that is globally competitive through improved pre-kindergarten through grade 12 STEM education and teacher development, and improved undergraduate STEM education and instruction.
   - **(6)** Improving public scientific literacy and engagement with science and technology in the United States.
   - **(7)** Expanding participation of women and individuals from underrepresented groups in STEM.
-- **(b)** Not later than 6 months after January 4, 2011 , the Director shall develop and implement a policy for the Broader Impacts Review Criterion that—
+- **(b)** Policy Not later than 6 months after January 4, 2011, the Director shall develop and implement a policy for the Broader Impacts Review Criterion that—
   - **(1)** provides for educating professional staff at the Foundation, merit review panels, and applicants for Foundation research grants on the policy developed under this subsection;
   - **(2)** clarifies that the activities of grant recipients undertaken to satisfy the Broader Impacts Review Criterion shall—
     - **(A)** to the extent practicable employ proven strategies and models and draw on existing programs and activities; and
@@ -31,3 +31,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 111–358, title V, § 526](https://www.govinfo.gov/link/plaw/111/public/358), Jan. 4, 2011, [124 Stat. 4019](https://www.govinfo.gov/link/statute/124/4019); [Pub. L. 114–329, title I, § 102(c)](https://www.govinfo.gov/link/plaw/114/public/329), Jan. 6, 2017, [130 Stat. 2972](https://www.govinfo.gov/link/statute/130/2972).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the America COMPETES Reauthorization Act of 2010, also known as the America Creating Opportunities to Meaningfully Promote Excellence in Technology, Education, and Science Reauthorization Act of 2010, and also as part of the National Science Foundation Authorization Act of 2010, and not as part of the National Science Foundation Act of 1950 which comprises this chapter.
+Amendments 2017—Subsec. (a). Pub. L. 114–329 amended subsec. (a) generally. Prior to amendment, text read as follows: “The Foundation shall apply a Broader Impacts Review Criterion to achieve the following goals: “(1) Increased economic competitiveness of the United States. “(2) Development of a globally competitive STEM workforce. “(3) Increased participation of women and underrepresented minorities in STEM. “(4) Increased partnerships between academia and industry. “(5) Improved pre-K–12 STEM education and teacher development. “(6) Improved undergraduate STEM education. “(7) Increased public scientific literacy. “(8) Increased national security.”
+Statutory Notes and Related Subsidiaries
+Definitions For definitions of terms used in this section, see section 2 of Pub. L. 111–358, set out as a note under section 6621 of this title, and section 502 of Pub. L. 111–358, set out as a note under section 1862p of this title.

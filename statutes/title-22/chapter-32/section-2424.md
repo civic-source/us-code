@@ -1,13 +1,17 @@
 ---
-title: "Section 2424 - Repealed. Pub. L. 95–88, title I, § 123(c) , Aug. 3, 1977 , 91 Stat. 541"
+title: "Section 2424 - Repealed. Pub. L. 95–88, title I, § 123(c), Aug. 3, 1977, 91 Stat. 541"
 usc_title: 22
 usc_section: "2424"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2424"
-generated_at: "2026-11-23T21:25:58.492Z"
+generated_at: "2026-11-29T16:07:53.527Z"
 status: "repealed"
 ---
 
-# § 2424. Repealed. Pub. L. 95–88, title I, § 123(c) , Aug. 3, 1977 , 91 Stat. 541
+# § 2424. Repealed. Pub. L. 95–88, title I, § 123(c), Aug. 3, 1977, 91 Stat. 541
 
+
+## Notes
+
+Section, Pub. L. 87–195, pt. III, § 664, as added Pub. L. 93–559, § 33, Dec. 30, 1974, 88 Stat. 1805, authorized the President to waive provisions which prohibited assistance to countries trading with designated countries.

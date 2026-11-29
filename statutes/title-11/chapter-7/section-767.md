@@ -3,9 +3,9 @@ title: "Section 767 - Commodity broker liquidation and forward contract merchant
 usc_title: 11
 usc_section: "767"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 767"
-generated_at: "2026-11-23T21:25:34.943Z"
+generated_at: "2026-11-29T16:07:33.573Z"
 status: "active"
 ---
 
@@ -16,4 +16,9 @@ Notwithstanding any other provision of this title, the exercise of rights by a f
 
 ## Source Credit
 
-*(Added [Pub. L. 109–8, title IX, § 907](https://www.govinfo.gov/link/plaw/109/public/8) (l), Apr. 20, 2005, [119 Stat. 181](https://www.govinfo.gov/link/statute/119/181).)*
+*(Added [Pub. L. 109–8, title IX, § 907](https://www.govinfo.gov/link/plaw/109/public/8)(l), Apr. 20, 2005, [119 Stat. 181](https://www.govinfo.gov/link/statute/119/181).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 180 days after Apr. 20, 2005, and not applicable with respect to cases commenced under this title before such effective date, except as otherwise provided, see section 1501 of Pub. L. 109–8, set out as an Effective Date of 2005 Amendment note under section 101 of this title.

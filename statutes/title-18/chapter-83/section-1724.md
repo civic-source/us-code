@@ -3,9 +3,9 @@ title: "Section 1724 - Postage on mail delivered by foreign vessels"
 usc_title: 18
 usc_section: "1724"
 chapter: 83
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1724"
-generated_at: "2026-11-23T21:25:44.090Z"
+generated_at: "2026-11-29T16:07:41.208Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Except as otherwise provided by treaty or convention the Postal Service may requ
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 784](https://www.govinfo.gov/link/statute/62/784); Sept. 25, 1951, ch. 413, § 1(4), [65 Stat. 336](https://www.govinfo.gov/link/statute/65/336); [Pub. L. 91–375, § 6(j)(32)](https://www.govinfo.gov/link/plaw/91/public/375), Aug. 12, 1970, [84 Stat. 780](https://www.govinfo.gov/link/statute/84/780).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 326 (Mar. 4, 1909, ch. 321, § 203, 35 Stat. 1127; Feb. 6, 1929, ch. 157, 45 Stat. 1153).
+Editorial Notes
+Amendments 1970—Pub. L. 91–375 substituted “Postal Service” and “Postal Service or its representative” for “Postmaster General” and “Postmaster General or his representative”, respectively, in two places. 1951—Act Sept. 25, 1951, repealed former first paragraph relating to penalties for failure to pay postage on or unlawful conveyance of mail to or from any part of the United States by foreign vessels.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1970 Amendment Amendment by Pub. L. 91–375 effective within 1 year after Aug. 12, 1970, on date established therefor by Board of Governors of United States Postal Service and published by it in Federal Register, see section 15(a) of Pub. L. 91–375, set out as an Effective Date note preceding section 101 of Title 39, Postal Service.

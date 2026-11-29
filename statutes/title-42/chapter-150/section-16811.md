@@ -1,13 +1,17 @@
 ---
-title: "Section 16811 - Repealed. Pub. L. 111–314, § 6 , Dec. 18, 2010 , 124 Stat. 3444"
+title: "Section 16811 - Repealed. Pub. L. 111–314, § 6, Dec. 18, 2010, 124 Stat. 3444"
 usc_title: 42
 usc_section: "16811"
 chapter: 150
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 16811"
-generated_at: "2026-11-23T21:26:33.753Z"
+generated_at: "2026-11-29T16:08:24.026Z"
 status: "repealed"
 ---
 
-# § 16811. Repealed. Pub. L. 111–314, § 6 , Dec. 18, 2010 , 124 Stat. 3444
+# § 16811. Repealed. Pub. L. 111–314, § 6, Dec. 18, 2010, 124 Stat. 3444
 
+
+## Notes
+
+Section, Pub. L. 109–155, title VI, § 621, Dec. 30, 2005, 119 Stat. 2935, related to commercial technology transfer program. See section 50116 of Title 51, National and Commercial Space Programs.

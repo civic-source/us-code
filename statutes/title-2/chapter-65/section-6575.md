@@ -3,9 +3,9 @@ title: "Section 6575 - Fees for copies from Senate journals"
 usc_title: 2
 usc_section: "6575"
 chapter: 65
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 6575"
-generated_at: "2026-11-23T21:25:21.362Z"
+generated_at: "2026-11-29T16:07:19.951Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Secretary of the Senate is entitled, for transcribing and certifying extract
 ## Source Credit
 
 *(R.S. § 71; [Pub. L. 104–186, title II, § 204(61)](https://www.govinfo.gov/link/plaw/104/public/186), Aug. 20, 1996, [110 Stat. 1738](https://www.govinfo.gov/link/statute/110/1738).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 114 of this title prior to editorial reclassification and renumbering as this section. R.S. § 71 derived from acts Sept. 15, 1789, ch. 14, § 6, 1 Stat. 69; Aug. 8, 1846, ch. 107, § 2, 9 Stat. 80; and Apr. 23, 1856, ch. 20, 11 Stat. 5.
+Amendments 1996—Pub. L. 104–186 substituted “Secretary of the Senate is” for “Secretary of the Senate and the Clerk of the House of Representatives, respectively, are” and struck out “or from the journal of the House of Representatives,” after “has been removed,”.

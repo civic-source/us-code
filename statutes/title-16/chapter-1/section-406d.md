@@ -1,13 +1,18 @@
 ---
-title: "Section 406d - Repealed. Sept. 14, 1950, ch. 950, § 1 , 64 Stat. 849"
+title: "Section 406d - Repealed. Sept. 14, 1950, ch. 950, § 1, 64 Stat. 849"
 usc_title: 16
 usc_section: "406d"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 406d"
-generated_at: "2026-11-23T21:25:51.427Z"
+generated_at: "2026-11-29T16:07:46.624Z"
 status: "repealed"
 ---
 
-# §§ 406 to 406d. Repealed. Sept. 14, 1950, ch. 950, § 1 , 64 Stat. 849
+# §§ 406 to 406d. Repealed. Sept. 14, 1950, ch. 950, § 1, 64 Stat. 849
 
+
+## Notes
+
+Sections, act Feb. 26, 1929, ch. 331, §§ 1–5, 45 Stat. 1314–1316, related to Grand Teton National Park of Wyoming. See section 406d–1 et seq. of this title. See, also, sections 482m and 673b, relating to Teton National Forest, and National Elk Refuge, in Wyoming, respectively.
+Sections 406 to 406d were not enacted as part of act Sept. 14, 1950, ch. 950, 64 Stat. 849, which comprises this subchapter.

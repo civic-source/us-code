@@ -3,9 +3,9 @@ title: "Section 2160a - Review of Nuclear Proliferation Assessment Statements"
 usc_title: 42
 usc_section: "2160a"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2160a"
-generated_at: "2026-11-23T21:26:32.350Z"
+generated_at: "2026-11-29T16:08:22.882Z"
 status: "active"
 ---
 
@@ -17,3 +17,14 @@ No court or regulatory body shall have any jurisdiction under any law to compel 
 ## Source Credit
 
 *([Pub. L. 95–242, title IV, § 406](https://www.govinfo.gov/link/plaw/95/public/242), Mar. 10, 1978, [92 Stat. 148](https://www.govinfo.gov/link/statute/92/148); [Pub. L. 105–277, div. G, title XII, § 1225(e)(5)](https://www.govinfo.gov/link/plaw/105/public/277), Oct. 21, 1998, [112 Stat. 2681–775](https://www.govinfo.gov/link/statute/112/2681).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, means the Nuclear Non-Proliferation Act of 1978, Pub. L. 95–242, Mar. 10, 1978, 92 Stat. 120, which is classified principally to chapter 47 (§ 3201 et seq.) of Title 22, Foreign Relations and Intercourse. For complete classification of this Act to the Code, see Short Title note set out under section 3201 of Title 22 and Tables.
+Codification Section was enacted as part of the Nuclear Non-Proliferation Act of 1978, and not as part of the Atomic Energy Act of 1954 which comprises this chapter.
+Amendments 1998—Pub. L. 105–277 inserted “, or any annexes thereto,” before “called for in”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1998 Amendment Amendment by Pub. L. 105–277 effective on earlier of Apr. 1, 1999, or date of abolition of the United States Arms Control and Disarmament Agency pursuant to reorganization plan described in section 6601 of Title 22, Foreign Relations and Intercourse, see section 1201 of Pub. L. 105–277, set out as an Effective Date note under section 6511 of Title 22.
+Effective Date Section effective Mar. 10, 1978, except as otherwise provided and regardless of any requirements for the promulgation of implementing regulations, see section 603(c) of Pub. L. 95–242, set out as a note under section 3201 of Title 22, Foreign Relations and Intercourse.
+Definitions For definitions of terms used in this section, see section 3203 of Title 22, Foreign Relations and Intercourse.

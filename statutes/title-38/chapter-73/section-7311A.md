@@ -3,16 +3,16 @@ title: "Section 7311A - Quality management officers"
 usc_title: 38
 usc_section: "7311A"
 chapter: 73
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7311A"
-generated_at: "2026-11-23T21:26:16.851Z"
+generated_at: "2026-11-29T16:08:11.073Z"
 status: "active"
 ---
 
 # § 7311A. Quality management officers
 
-- **(a)**
-  - **(1)** The Under Secretary for Health shall designate an official of the Veterans Health Administration to act as the principal quality management officer for the quality-assurance program required by section 7311 of this title . The official so designated may be known as the “National Quality Management Officer of the Veterans Health Administration” (in this section referred to as the “National Quality Management Officer”).
+- **(a)** National Quality Management Officer.—
+  - **(1)** The Under Secretary for Health shall designate an official of the Veterans Health Administration to act as the principal quality management officer for the quality-assurance program required by section 7311 of this title. The official so designated may be known as the “National Quality Management Officer of the Veterans Health Administration” (in this section referred to as the “National Quality Management Officer”).
   - **(2)** The National Quality Management Officer shall report directly to the Under Secretary for Health in the discharge of responsibilities and duties of the Officer under this section.
   - **(3)** The National Quality Management Officer shall be the official within the Veterans Health Administration who is principally responsible for the quality-assurance program referred to in paragraph (1). In carrying out that responsibility, the Officer shall be responsible for the following:
     - **(A)** Establishing and enforcing the requirements of the program referred to in paragraph (1).
@@ -23,28 +23,25 @@ status: "active"
   - **(4)** The requirements under paragraph (3) shall include requirements regarding the following:
     - **(A)** A confidential system for the submittal of reports by Veterans Health Administration personnel regarding quality management at Department facilities.
     - **(B)** Mechanisms for the peer review of the actions of individuals appointed in the Veterans Health Administration in the position of physician.
-- **(b)**
+- **(b)** Quality Management Officers for VISNs.—
   - **(1)** The Regional Director of each Veterans Integrated Services Network shall appoint an official of the Network to act as the quality management officer of the Network.
   - **(2)** The quality management officer for a Veterans Integrated Services Network shall report to the Regional Director of the Veterans Integrated Services Network, and to the National Quality Management Officer, regarding the discharge of the responsibilities and duties of the officer under this section.
   - **(3)** The quality management officer for a Veterans Integrated Services Network shall—
     - **(A)** direct the quality management office in the Network; and
     - **(B)** coordinate, monitor, and oversee the quality management programs and activities of the Administration medical facilities in the Network in order to ensure the thorough and uniform discharge of quality management requirements under such programs and activities throughout such facilities.
-- **(c)**
+- **(c)** Quality Management Officers for Medical Facilities.—
   - **(1)** The director of each Veterans Health Administration medical facility shall appoint a quality management officer for that facility.
   - **(2)** The quality management officer for a facility shall report directly to the director of the facility, and to the quality management officer of the Veterans Integrated Services Network in which the facility is located, regarding the discharge of the responsibilities and duties of the quality management officer under this section.
   - **(3)** The quality management officer for a facility shall be responsible for designing, disseminating, and implementing quality management programs and activities for the facility that meet the requirements established by the National Quality Management Officer under subsection (a).
-- **(d)**
+- **(d)** Authorization of Appropriations.—
   - **(1)** Except as provided in paragraph (2), there are authorized to be appropriated such sums as may be necessary to carry out this section.
   - **(2)** There is authorized to be appropriated to carry out the provisions of subparagraphs (B), (C), and (D) of subsection (a)(3), $25,000,000 for the two-year period of fiscal years beginning after the date of the enactment of this section.
-
-National Quality Management Officer
-
-Quality Management Officers for VISNs
-
-Quality Management Officers for Medical Facilities
-
-Authorization of Appropriations
 
 ## Source Credit
 
 *(Added [Pub. L. 111–163, title V, § 505(a)(1)](https://www.govinfo.gov/link/plaw/111/public/163), May 5, 2010, [124 Stat. 1158](https://www.govinfo.gov/link/statute/124/1158).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of the enactment of this section, referred to in subsec. (d)(2), is the date of enactment of Pub. L. 111–163, which was approved May 5, 2010.

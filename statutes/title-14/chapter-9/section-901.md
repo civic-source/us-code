@@ -3,9 +3,9 @@ title: "Section 901 - Disposal of certain material"
 usc_title: 14
 usc_section: "901"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 901"
-generated_at: "2026-11-23T21:25:35.385Z"
+generated_at: "2026-11-29T16:07:33.894Z"
 status: "active"
 ---
 
@@ -28,3 +28,9 @@ status: "active"
 ## Source Credit
 
 *(Aug. 4, 1949, ch. 393, [63 Stat. 547](https://www.govinfo.gov/link/statute/63/547), § 641; Oct. 31, 1951, ch. 654, § 2(11), [65 Stat. 707](https://www.govinfo.gov/link/statute/65/707); [Pub. L. 97–295, § 2(4)](https://www.govinfo.gov/link/plaw/97/public/295), Oct. 12, 1982, [96 Stat. 1301](https://www.govinfo.gov/link/statute/96/1301); [Pub. L. 102–587, title V, § 5202](https://www.govinfo.gov/link/plaw/102/public/587), Nov. 4, 1992, [106 Stat. 5071](https://www.govinfo.gov/link/statute/106/5071); [Pub. L. 104–324, title IV, § 408](https://www.govinfo.gov/link/plaw/104/public/324), title XI, § 1119, Oct. 19, 1996, [110 Stat. 3925](https://www.govinfo.gov/link/statute/110/3925), 3973; [Pub. L. 107–217, § 3(c)(3)](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1298](https://www.govinfo.gov/link/statute/116/1298); [Pub. L. 111–350, § 5(c)(3)](https://www.govinfo.gov/link/plaw/111/public/350), Jan. 4, 2011, [124 Stat. 3847](https://www.govinfo.gov/link/statute/124/3847); [Pub. L. 114–120, title II, § 209(10)](https://www.govinfo.gov/link/plaw/114/public/120), Feb. 8, 2016, [130 Stat. 41](https://www.govinfo.gov/link/statute/130/41); renumbered § 901, [Pub. L. 115–282, title I, § 107(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4205](https://www.govinfo.gov/link/statute/132/4205).)*
+
+## Notes
+
+Historical and Revision Notes Subsection (a) is based on title 14, U.S.C., 1946 ed., § 43a (Apr. 10, 1936, ch. 179, 49 Stat. 1195). The authorization is enlarged to include any public body or private organization not organized for profit, and the authority to make disposal is placed in the Commandant rather than in the Secretary. Subsection (b) is based on title 33, U.S.C., 1946 ed., § 752a (May 22, 1926, ch. 371, § 5, 44 Stat. 626). Changes were made in phraseology. 81st Congress, House Report No. 557.
+Editorial Notes
+Amendments 2018—Pub. L. 115–282 renumbered section 641 of this title as this section. 2016—Subsec. (d)(3). Pub. L. 114–120 substituted “Guard installation” for “Guard, installation”. 2011—Subsec. (a). Pub. L. 111–350 substituted “division C (except sections 3302, 3501(b), 3509, 3906, 4710, and 4711) of subtitle I of title 41” for “title III of the Federal Property and Administrative Services Act of 1949 (41 U.S.C. 251 et seq.)”. 2002—Subsec. (a). Pub. L. 107–217, § 3(c)(3)(A), inserted “subtitle I of title 40 and title III of” before “the Federal Property and Administrative Services Act of 1949” and substituted “(41 U.S.C. 251 et seq.)” for “(40 U.S.C. 471 et seq.)”. Subsec. (c)(2). Pub. L. 107–217, § 3(c)(3)(B), substituted “sections 541–555 of title 40” for “section 203 of the Federal Property and Administrative Services Act of 1949 (40 U.S.C. 484)”. 1996—Subsec. (a). Pub. L. 104–324, § 408, inserted “to the Coast Guard Auxiliary, including any incorporated unit thereof,” after “with or without charge,” and struck out “to any incorporated unit of the Coast Guard Auxiliary,” after “Boy Scouts of America,”. Subsec. (c)(2). Pub. L. 104–324, § 1119, inserted “, except that the Commandant may conduct sales of materials for which the proceeds of sale will not exceed $5,000 under regulations prescribed by the Commandant” before period at end. 1992—Subsecs. (c) to (e). Pub. L. 102–587 added subsecs. (c) to (e). 1982—Subsec. (a). Pub. L. 97–295 substituted “(40 U.S.C. 471 et seq.)” for “, as amended,” after “Act of 1949”. 1951—Subsec. (a). Act Oct. 31, 1951, inserted reference to applicable regulations of the Federal Property and Administrative Services Act of 1949, as amended, and substituted “incorporated” for “regularly organized flotilla or other organized”.

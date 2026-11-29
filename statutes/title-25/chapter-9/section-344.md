@@ -3,9 +3,9 @@ title: "Section 344 - Cancellation of allotment of unsuitable land"
 usc_title: 25
 usc_section: "344"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 344"
-generated_at: "2026-11-23T21:25:54.564Z"
+generated_at: "2026-11-29T16:07:50.116Z"
 status: "active"
 ---
 

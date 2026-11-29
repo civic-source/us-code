@@ -1,13 +1,21 @@
 ---
-title: "Section 2825 - Repealed. Pub. L. 97–35, title VI, § 683(a) , Aug. 13, 1981 , 95 Stat. 519"
+title: "Section 2825 - Repealed. Pub. L. 97–35, title VI, § 683(a), Aug. 13, 1981, 95 Stat. 519"
 usc_title: 42
 usc_section: "2825"
 chapter: 34
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2825"
-generated_at: "2026-11-23T21:26:32.434Z"
+generated_at: "2026-11-29T16:08:22.944Z"
 status: "repealed"
 ---
 
-# §§ 2823 to 2825. Repealed. Pub. L. 97–35, title VI, § 683(a) , Aug. 13, 1981 , 95 Stat. 519
+# §§ 2823 to 2825. Repealed. Pub. L. 97–35, title VI, § 683(a), Aug. 13, 1981, 95 Stat. 519
 
+
+## Notes
+
+Section 2823, Pub. L. 88–452, title II, § 230, as added Pub. L. 90–222, title I, § 104, Dec. 23, 1967, 81 Stat. 703; amended Pub. L. 95–568, § 6(a), Nov. 2, 1978, 92 Stat. 2427, related to technical assistance and training.
+Section 2824, Pub. L. 88–452, title II, § 231, as added Pub. L. 90–222, title I, § 104, Dec. 23, 1967, 81 Stat. 703; amended Pub. L. 92–424, § 15, Sept. 19, 1972, 86 Stat. 695; Pub. L. 95–568, §§ 6(b), 17(a)(10), Nov. 2, 1978, 92 Stat. 2428, 2440, set forth provisions relating to commencement and termination of State agency assistance.
+Section 2825, Pub. L. 88–452, title II, § 232, as added Pub. L. 90–222, title I, § 104, Dec. 23, 1967, 81 Stat. 703; amended Pub. L. 95–568, §§ 6(c), 17(a)(11), Nov. 2, 1978, 92 Stat. 2428, 2440, related to development, etc., of research and pilot programs.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Oct. 1, 1981, see section 9912(a) of this title, prior to the general amendment of chapter 106 (§ 9901 et seq.) of this title by Pub. L. 105–285.

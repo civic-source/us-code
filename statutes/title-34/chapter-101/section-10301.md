@@ -3,9 +3,9 @@ title: "Section 10301 - Purposes"
 usc_title: 34
 usc_section: "10301"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 10301"
-generated_at: "2026-11-23T21:26:09.641Z"
+generated_at: "2026-11-29T16:08:05.604Z"
 status: "active"
 ---
 
@@ -13,10 +13,18 @@ status: "active"
 
 The purposes of this part are—
 
-  - **(1)** to enhance the appeal of service in public safety agencies;
-  - **(2)** to extend the benefits of higher education to qualified and deserving persons who, by virtue of the death of or total disability of an eligible officer, may not be able to afford it otherwise; and
-  - **(3)** to allow the family members of eligible officers to attain the vocational and educational status which they would have attained had a parent or spouse not been killed or disabled in the line of duty.
+- **(1)** to enhance the appeal of service in public safety agencies;
+- **(2)** to extend the benefits of higher education to qualified and deserving persons who, by virtue of the death of or total disability of an eligible officer, may not be able to afford it otherwise; and
+- **(3)** to allow the family members of eligible officers to attain the vocational and educational status which they would have attained had a parent or spouse not been killed or disabled in the line of duty.
 
 ## Source Credit
 
 *([Pub. L. 90–351, title I, § 1211](https://www.govinfo.gov/link/plaw/90/public/351), as added [Pub. L. 104–238, § 2(2)](https://www.govinfo.gov/link/plaw/104/public/238), Oct. 3, 1996, [110 Stat. 3114](https://www.govinfo.gov/link/statute/110/3114); amended [Pub. L. 105–390, § 2(2)](https://www.govinfo.gov/link/plaw/105/public/390), Nov. 13, 1998, [112 Stat. 3495](https://www.govinfo.gov/link/statute/112/3495).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 3796d of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Amendments 1998—Par. (1). Pub. L. 105–390 substituted “public safety” for “civilian Federal law enforcement”.
+Statutory Notes and Related Subsidiaries
+Short Title For short title of Pub. L. 104–238, which enacted this subchapter, as the “Federal Law Enforcement Dependents Assistance Act of 1996”, see section 1 of Pub. L. 104–238, set out as a Short Title of 1996 Act note under section 10101 of this title.

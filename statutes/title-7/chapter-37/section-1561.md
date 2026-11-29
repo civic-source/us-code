@@ -3,9 +3,9 @@ title: "Section 1561 - Definition of terms"
 usc_title: 7
 usc_section: "1561"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1561"
-generated_at: "2026-11-23T21:25:28.120Z"
+generated_at: "2026-11-29T16:07:26.207Z"
 status: "active"
 ---
 
@@ -22,7 +22,7 @@ status: "active"
   - **(5)** The term “foreign commerce” means commerce between the United States, its possessions, or any Territory of the United States, and any foreign country.
   - **(6)**
   - **(7)** The term—
-    - **(A)** “Agricultural seeds” shall mean grass, forage, and field crop seeds which the Secretary of Agriculture finds are used for seeding purposes in the United States and which he lists in the rules and regulations prescribed under section 1592 of this title .
+    - **(A)** “Agricultural seeds” shall mean grass, forage, and field crop seeds which the Secretary of Agriculture finds are used for seeding purposes in the United States and which he lists in the rules and regulations prescribed under section 1592 of this title.
     - **(B)** “Vegetable seeds” shall include the seeds of those crops that are or may be grown in gardens or on truck farms and are or may be generally known and sold under the name of vegetable seeds.
   - **(8)** For the purpose of subchapter II, the term “weed seeds” means the seeds or bulblets of plants recognized as weeds either by the law or rules and regulations of—
     - **(A)** The State into which the seed is offered for transportation, or transported; or
@@ -36,10 +36,10 @@ status: "active"
   - **(10)** The term “origin” means the State, District of Columbia, Puerto Rico, or possession of the United States, or the foreign country, or designated portion thereof, where the seed was grown.
   - **(11)** The term “kind” means one or more related species or subspecies which singly or collectively is known by one common name, for example, soybean, flax, carrot, radish, cabbage, cauliflower, and so forth.
   - **(12)** The term “variety” means a subdivision of a kind which is characterized by growth, plant, fruit, seed, or other characters by which it can be differentiated from other sorts of the same kind, for example, Marquis wheat, Flat Dutch cabbage, Manchu soybeans, Oxheart carrot, and so forth.
-  - **(13)** The term “type” means either (A) a group of varieties so nearly similar that the individual varieties cannot be clearly differentiated except under special conditions, or (B) when used with a variety name means seed of the variety named which may be mixed with seed of other varieties of the same kind and of similar character, the manner of and the circumstances connected with the use of the designation to be governed by rules and regulations prescribed under section 1592 of this title .
-  - **(14)** The term “germination” means the percentage of seeds capable of producing normal seedlings under ordinarily favorable conditions (not including seeds which produce weak, malformed, or obviously abnormal sprouts), determined by methods prescribed under section 1593 of this title .
-  - **(15)** The term “hard seeds” means the percentage of seeds which because of hardness or impermeability do not absorb moisture or germinate under prescribed tests but remain hard during the period prescribed for germination of the kind of seed concerned, determined by methods prescribed under section 1593 of this title .
-  - **(16)** The term “inert matter” means all matter not seeds, and includes among others broken seeds, sterile florets, chaff, fungus bodies, and stones, determined by methods prescribed under section 1593 of this title .
+  - **(13)** The term “type” means either (A) a group of varieties so nearly similar that the individual varieties cannot be clearly differentiated except under special conditions, or (B) when used with a variety name means seed of the variety named which may be mixed with seed of other varieties of the same kind and of similar character, the manner of and the circumstances connected with the use of the designation to be governed by rules and regulations prescribed under section 1592 of this title.
+  - **(14)** The term “germination” means the percentage of seeds capable of producing normal seedlings under ordinarily favorable conditions (not including seeds which produce weak, malformed, or obviously abnormal sprouts), determined by methods prescribed under section 1593 of this title.
+  - **(15)** The term “hard seeds” means the percentage of seeds which because of hardness or impermeability do not absorb moisture or germinate under prescribed tests but remain hard during the period prescribed for germination of the kind of seed concerned, determined by methods prescribed under section 1593 of this title.
+  - **(16)** The term “inert matter” means all matter not seeds, and includes among others broken seeds, sterile florets, chaff, fungus bodies, and stones, determined by methods prescribed under section 1593 of this title.
   - **(17)** The term “label” means the display or displays of written, printed, or graphic matter upon or attached to the container of seed.
   - **(18)** The term “labeling” includes all labels, and other written, printed, and graphic representations, in any form whatsoever, accompanying and pertaining to any seed whether in bulk or in containers, and includes invoices.
   - **(19)** The term “advertisement” means all representations, other than those on the label, disseminated in any manner or by any means, relating to seed within the scope of this chapter.
@@ -55,10 +55,17 @@ status: "active"
 
 (b) Omitted
 
-c
-
-c
-
 ## Source Credit
 
 *(Aug. 9, 1939, ch. 615, title I, § 101, [53 Stat. 1275](https://www.govinfo.gov/link/statute/53/1275); June 25, 1948, ch. 646, § 1, [62 Stat. 870](https://www.govinfo.gov/link/statute/62/870); Aug. 1, 1956, ch. 852, § 1, [70 Stat. 908](https://www.govinfo.gov/link/statute/70/908); [Pub. L. 85–581](https://www.govinfo.gov/link/plaw/85/public/581), §§ 1–3, Aug. 1, 1958, [72 Stat. 476](https://www.govinfo.gov/link/statute/72/476); [Pub. L. 89–686](https://www.govinfo.gov/link/plaw/89/public/686), §§ 1–3, 19, Oct. 15, 1966, [80 Stat. 975](https://www.govinfo.gov/link/statute/80/975), 979; [Pub. L. 91–89, § 1](https://www.govinfo.gov/link/plaw/91/public/89), Oct. 17, 1969, [83 Stat. 134](https://www.govinfo.gov/link/statute/83/134); [Pub. L. 97–439, § 5(a)](https://www.govinfo.gov/link/plaw/97/public/439), Jan. 8, 1983, [96 Stat. 2288](https://www.govinfo.gov/link/statute/96/2288).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted without a subsec. (b). Former subsec. (a)(6)(b), which extended the former term “circuit court of appeals,” in case the principal place of business or residence of the person against whom a cease and desist order was issued was in the District of Columbia, to the United States Court of Appeals for the District of Columbia, for purposes of this chapter, has been omitted from the Code as obsolete due to the enactment of act June 25, 1948. The District of Columbia is now a judicial circuit under sections 41 and 43 of Title 28, Judiciary and Judicial Procedure. See, also, Change of Name notes under sections 1599, 1600, and 1601 of this title.
+Amendments 1983—Subsec. (a)(8). Pub. L. 97–439, § 5(a)(1)(B), struck out “(A)” before “For the purpose of subchapter II of this chapter”. Subsec. (a)(8)(A). Pub. L. 97–439, § 5(a)(1)(C), substituted “(A)” for “(i)” before “The State into which”. Subsec. (a)(8)(B). Pub. L. 97–439, § 5(a)(1)(A), (D), substituted “(B)” for “(ii)” before “Puerto Rico, Guam, or District of Columbia” and struck out a former subpar. (B) which had, for purposes of subchapter III, defined “weed seeds” to mean seeds or bulblets of plants found by Secretary to be detrimental to agricultural interests of the United States or any part thereof. Subsec. (a)(17). Pub. L. 97–439, § 5(a)(2), redesignated par. (18) as (17). Former par. (17), which, for purposes of subchapter III, had defined “pure live seed” as the portion of any lot of seed subject to this chapter consisting of live agricultural or vegetable seed determined by methods prescribed under section 1593 of this title, was struck out. Subsec. (a)(18) to (25). Pub. L. 97–439, § 5(a)(2), redesignated pars. (18) through (25) as (17) through (24), respectively. 1969—Subsec. (a)(25). Pub. L. 91–89 inserted provision authorizing Secretary (after due notice, hearing, and full consideration of the views of interested parties) to approve of the standards and procedures of seed certifying agencies authorized under the laws of a State, Territory, or possession. 1966—Subsec. (a)(1). Pub. L. 89–686, § 1, struck out references to “Alaska,” and “Hawaii,” before and after “District of Columbia,”. Subsec. (a)(4). Pub. L. 89–686, § 19, inserted “treatment” before “variety”. Subsec. (a)(7)(A). Pub. L. 89–686, § 2, redefined “agricultural seeds” to be such as are listed in rules and regulations rather than in statutory text as added to or taken therefrom pursuant to rules and regulations. Subsec. (a)(8)(A)(ii), (9)(A)(ii). Pub. L. 89–686, § 1, struck out reference to “Alaska, Hawaii,” before “Puerto Rico”. Subsec. (a)(10). Pub. L. 89–686, § 1, struck out references to “Alaska,” and “Hawaii,” before and after “District of Columbia,”. Subsec. (a)(11). Pub. L. 89–686, § 3, substituted “soybean, flax, carrot, radish” for “wheat, oat, vetch, sweetclover”. 1958—Subsec. (a)(7)(A). Pub. L. 85–581, § 1, included sugar beets in list of seeds subject to this chapter by striking out “excluding sugar beet” after “Beta vulgaris L.—Field beet”. Subsec. (a)(24). Pub. L. 85–581, § 2, added par. (24). Subsec. (a)(25). Pub. L. 85–581, § 3, added par. (25). 1956—Subsec. (a)(8)(A)(ii). Act Aug. 1, 1956, § 1(a), inserted “Guam” after “Puerto Rico”. Subsec. (a)(9)(A)(ii). Act Aug. 1, 1956, § 1(b), inserted “Guam” after “Puerto Rico”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1958 Amendment Pub. L. 85–581, § 16, provided that: “This Act, and the amendments [amending sections 1561, 1562, 1571 to 1574, 1581, 1582, and 1586 of this title] made hereby, shall take effect upon the date of enactment [Aug. 1, 1958].”
+Effective Date See section 1610 of this title.
+Executive Documents
+Admission of Alaska and Hawaii to Statehood Alaska was admitted into the Union on Jan. 3, 1959, on issuance of Proc. No. 3269, Jan. 3, 1959, 24 F.R. 81, 73 Stat. c16, and Hawaii was admitted into the Union on Aug. 21, 1959, on issuance of Proc. No. 3309, Aug. 21, 1959, 24 F.R. 6868, 73 Stat. c74. For Alaska Statehood Law, see Pub. L. 85–508, July 7, 1958, 72 Stat. 339, set out as a note preceding section 21 of Title 48, Territories and Insular Possessions. For Hawaii Statehood Law, see Pub. L. 86–3, Mar. 18, 1959, 73 Stat. 4, set out as a note preceding section 491 of Title 48.

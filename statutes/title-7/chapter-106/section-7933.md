@@ -3,16 +3,16 @@ title: "Section 7933 - Term of loans"
 usc_title: 7
 usc_section: "7933"
 chapter: 106
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 7933"
-generated_at: "2026-11-23T21:25:28.455Z"
+generated_at: "2026-11-29T16:07:26.641Z"
 status: "active"
 ---
 
 # § 7933. Term of loans
 
-- **(a)** In the case of each loan commodity, a marketing assistance loan under section 7931 of this title shall have a term of 9 months beginning on the first day of the first month after the month in which the loan is made.
-- **(b)** The Secretary may not extend the term of a marketing assistance loan for any loan commodity.
+- **(a)** Term of loan In the case of each loan commodity, a marketing assistance loan under section 7931 of this title shall have a term of 9 months beginning on the first day of the first month after the month in which the loan is made.
+- **(b)** Extensions prohibited The Secretary may not extend the term of a marketing assistance loan for any loan commodity.
 
 ## Source Credit
 

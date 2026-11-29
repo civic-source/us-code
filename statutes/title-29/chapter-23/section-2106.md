@@ -3,9 +3,9 @@ title: "Section 2106 - Procedures encouraged where not required"
 usc_title: 29
 usc_section: "2106"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 2106"
-generated_at: "2026-11-23T21:26:02.313Z"
+generated_at: "2026-11-29T16:07:56.859Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ It is the sense of Congress that an employer who is not required to comply with 
 ## Source Credit
 
 *([Pub. L. 100–379, § 7](https://www.govinfo.gov/link/plaw/100/public/379), Aug. 4, 1988, [102 Stat. 894](https://www.govinfo.gov/link/statute/102/894).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 6 months after Aug. 4, 1988, see section 11 of Pub. L. 100–379, set out as a note under section 2101 of this title.

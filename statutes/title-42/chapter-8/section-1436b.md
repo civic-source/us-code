@@ -3,17 +3,23 @@ title: "Section 1436b - Financial assistance in impacted areas"
 usc_title: 42
 usc_section: "1436b"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1436b"
-generated_at: "2026-11-23T21:26:31.975Z"
+generated_at: "2026-11-29T16:08:22.578Z"
 status: "active"
 ---
 
 # § 1436b. Financial assistance in impacted areas
 
-The Secretary of Housing and Urban Development shall not exclude from consideration for financial assistance under federally assisted housing programs proposals for housing projects solely because the site proposed is located within an impacted area. For the purposes of this section, the term “federally assisted housing programs” means any program authorized by the United States Housing Act of 1937 [ 42 U.S.C. 1437 et seq.], sections 1715z and 1715z–1 of title 12, section 101 of the Housing and Urban Development Act of 1965 [ 12 U.S.C. 1701s ], or section 1701q of title 12 .
+The Secretary of Housing and Urban Development shall not exclude from consideration for financial assistance under federally assisted housing programs proposals for housing projects solely because the site proposed is located within an impacted area. For the purposes of this section, the term “federally assisted housing programs” means any program authorized by the United States Housing Act of 1937 [42 U.S.C. 1437 et seq.], sections 1715z and 1715z–1 of title 12, section 101 of the Housing and Urban Development Act of 1965 [12 U.S.C. 1701s], or section 1701q of title 12.
 
 
 ## Source Credit
 
 *([Pub. L. 96–399, title II, § 216](https://www.govinfo.gov/link/plaw/96/public/399), Oct. 8, 1980, [94 Stat. 1638](https://www.govinfo.gov/link/statute/94/1638).)*
+
+## Notes
+
+Editorial Notes
+References in Text The United States Housing Act of 1937, referred to in text, is act Sept. 1, 1937, ch. 896, as revised generally by Pub. L. 93–383, title II, § 201(a), Aug. 22, 1974, 88 Stat. 653, which is classified generally to this chapter (§ 1437 et seq.). For complete classification of this Act to the Code, see Short Title note set out under section 1437 of this title and Tables. Section 101 of the Housing and Urban Development Act of 1965, referred to in text, is section 101 of Pub. L. 89–117, title I, Aug. 10, 1965, 79 Stat. 451, which enacted section 1701s of Title 12, Banks and Banking, and amended sections 1451 and 1465 of this title.
+Codification Section was enacted as part of the Housing and Community Development Act of 1980, and not as part of the United States Housing Act of 1937 which comprises this chapter.

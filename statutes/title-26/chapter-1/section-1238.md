@@ -1,13 +1,19 @@
 ---
-title: "Section 1238 - Repealed. Pub. L. 101–508, title XI, § 11801(a)(35) , Nov. 5, 1990 , 104 Stat. 1388–521 ]"
+title: "Section 1238 - Repealed. Pub. L. 101–508, title XI, § 11801(a)(35), Nov. 5, 1990, 104 Stat. 1388–521]"
 usc_title: 26
 usc_section: "1238"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 1238"
-generated_at: "2026-11-23T21:26:06.474Z"
+generated_at: "2026-11-29T16:08:01.955Z"
 status: "repealed"
 ---
 
-# [§ 1238. Repealed. Pub. L. 101–508, title XI, § 11801(a)(35) , Nov. 5, 1990 , 104 Stat. 1388–521 ]
+# [§ 1238. Repealed. Pub. L. 101–508, title XI, § 11801(a)(35), Nov. 5, 1990, 104 Stat. 1388–521]
 
+
+## Notes
+
+Section, acts Aug. 16, 1954, ch. 736, 68A Stat. 332; Oct. 4, 1976, Pub. L. 94–455, title XIX, §§ 1901(b)(3)(K), 1951(c)(2)(A), 90 Stat. 1793, 1840, related to amortization in excess of depreciation.
+Statutory Notes and Related Subsidiaries
+Savings Provision For provisions that nothing in repeal by Pub. L. 101–508 be construed to affect treatment of certain transactions occurring, property acquired, or items of income, loss, deduction, or credit taken into account prior to Nov. 5, 1990, for purposes of determining liability for tax for periods ending after Nov. 5, 1990, see section 11821(b) of Pub. L. 101–508, set out as a note under section 45K of this title.

@@ -3,9 +3,9 @@ title: "Section 77qqq - Special powers of trustee; duties of paying agents"
 usc_title: 15
 usc_section: "77qqq"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 77qqq"
-generated_at: "2026-11-23T21:25:39.516Z"
+generated_at: "2026-11-29T16:07:37.865Z"
 status: "active"
 ---
 
@@ -19,3 +19,10 @@ status: "active"
 ## Source Credit
 
 *(May 27, 1933, ch. 38, title III, § 317, as added Aug. 3, 1939, ch. 411, [53 Stat. 1173](https://www.govinfo.gov/link/statute/53/1173); amended [Pub. L. 101–550, title IV, § 416](https://www.govinfo.gov/link/plaw/101/public/550), Nov. 15, 1990, [104 Stat. 2731](https://www.govinfo.gov/link/statute/104/2731); [Pub. L. 111–203, title IX, § 985(c)(2)](https://www.govinfo.gov/link/plaw/111/public/203), July 21, 2010, [124 Stat. 1934](https://www.govinfo.gov/link/statute/124/1934).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2010—Subsec. (a)(1). Pub. L. 111–203 substituted “(1) in the” for “(1) , in the”. 1990—Subsec. (a). Pub. L. 101–550, § 416(1)–(3), in introductory provisions, substituted “trustee shall be authorized” for “to be qualified shall contain provisions”, in par. (1) struck out “authorizing the indenture trustee” after the paragraph designation, and in par. (2) struck out “authorizing such trustee” after the paragraph designation. Subsec. (b). Pub. L. 101–550, § 416(4), substituted “Each” for “The indenture to be qualified shall provide that each”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2010 Amendment Amendment by Pub. L. 111–203 effective 1 day after July 21, 2010, except as otherwise provided, see section 4 of Pub. L. 111–203, set out as an Effective Date note under section 5301 of Title 12, Banks and Banking.

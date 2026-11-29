@@ -3,9 +3,9 @@ title: "Section 2242 - Application"
 usc_title: 28
 usc_section: "2242"
 chapter: 153
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 2242"
-generated_at: "2026-11-23T21:26:01.120Z"
+generated_at: "2026-11-29T16:07:57.752Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Application for a writ of habeas corpus shall be in writing signed and verified 
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 965](https://www.govinfo.gov/link/statute/62/965).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 454 (R.S. § 754). Words “or by someone acting in his behalf” were added. This follows the actual practice of the courts, as set forth in United States ex rel. Funaro v. Watchorn, C.C. 1908, 164 F. 152; Collins v. Traeger, C.C.A. 1928, 27 F.2d 842, and cases cited. The third paragraph is new. It was added to conform to existing practice as approved by judicial decisions. See Dorsey v. Gill (App.D.C.) 148 F.2d 857, 865, 866. See also Holiday v. Johnston, 61 S.Ct. 1015, 313 U.S. 342, 85 L.Ed. 1392. Changes were made in phraseology.

@@ -3,9 +3,9 @@ title: "Section 246 - Powers of Secretary of the Treasury as affected by chapter
 usc_title: 12
 usc_section: "246"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 246"
-generated_at: "2026-11-23T21:25:36.778Z"
+generated_at: "2026-11-29T16:07:35.420Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Nothing in this chapter contained shall be construed as taking away any powers h
 ## Source Credit
 
 *(Dec. 23, 1913, ch. 6, § 10 (par.), [38 Stat. 261](https://www.govinfo.gov/link/statute/38/261); June 3, 1922, ch. 205, [42 Stat. 621](https://www.govinfo.gov/link/statute/42/621); Aug. 23, 1935, ch. 614, title II, § 203(a), [49 Stat. 704](https://www.govinfo.gov/link/statute/49/704).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning act Dec. 23, 1913, ch. 6, 38 Stat. 251, known as the Federal Reserve Act. For complete classification of this Act to the Code, see References in Text note set out under section 226 of this title and Tables.
+Codification Section is comprised of sixth par. of section 10 of act Dec. 23, 1913. For classification to this title of other pars. of section 10, see Codification note set out under section 241 of this title.
+Statutory Notes and Related Subsidiaries
+Change of Name Section 203(a) of act Aug. 23, 1935, changed name of Federal Reserve Board to Board of Governors of the Federal Reserve System.

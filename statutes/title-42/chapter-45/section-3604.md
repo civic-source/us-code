@@ -3,9 +3,9 @@ title: "Section 3604 - Discrimination in the sale or rental of housing and other
 usc_title: 42
 usc_section: "3604"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3604"
-generated_at: "2026-11-23T21:26:32.582Z"
+generated_at: "2026-11-29T16:08:23.056Z"
 status: "active"
 ---
 
@@ -20,7 +20,7 @@ As made applicable by section 3603 of this title and except as exempted by secti
 - **(e)** For profit, to induce or attempt to induce any person to sell or rent any dwelling by representations regarding the entry or prospective entry into the neighborhood of a person or persons of a particular race, color, religion, sex, handicap, familial status, or national origin.
 - **(f)**
   - **(1)** To discriminate in the sale or rental, or to otherwise make unavailable or deny, a dwelling to any buyer or renter because of a handicap of—
-    - **(A)** that buyer or renter, 1 1 So in original. The comma probably should be a semicolon.
+    - **(A)** that buyer or renter,1 1 So in original. The comma probably should be a semicolon.
     - **(B)** a person residing in or intending to reside in that dwelling after it is so sold, rented, or made available; or
     - **(C)** any person associated with that buyer or renter.
   - **(2)** To discriminate against any person in the terms, conditions, or privileges of sale or rental of a dwelling, or in the provision of services or facilities in connection with such dwelling, because of a handicap of—
@@ -28,9 +28,9 @@ As made applicable by section 3603 of this title and except as exempted by secti
     - **(B)** a person residing in or intending to reside in that dwelling after it is so sold, rented, or made available; or
     - **(C)** any person associated with that person.
   - **(3)** For purposes of this subsection, discrimination includes—
-    - **(A)** a refusal to permit, at the expense of the handicapped person, reasonable modifications of existing premises occupied or to be occupied by such person if such modifications may be necessary to afford such person full enjoyment of the premises except that, in the case of a rental, the landlord may where it is reasonable to do so condition permission for a modification on the renter agreeing to restore the interior of the premises to the condition that existed before the modification, reasonable wear and tear excepted. 2 2 So in original. The period probably should be a semicolon.
+    - **(A)** a refusal to permit, at the expense of the handicapped person, reasonable modifications of existing premises occupied or to be occupied by such person if such modifications may be necessary to afford such person full enjoyment of the premises except that, in the case of a rental, the landlord may where it is reasonable to do so condition permission for a modification on the renter agreeing to restore the interior of the premises to the condition that existed before the modification, reasonable wear and tear excepted.2 2 So in original. The period probably should be a semicolon.
     - **(B)** a refusal to make reasonable accommodations in rules, policies, practices, or services, when such accommodations may be necessary to afford such person equal opportunity to use and enjoy a dwelling; or
-    - **(C)** in connection with the design and construction of covered multifamily dwellings for first occupancy after the date that is 30 months after September 13, 1988 , a failure to design and construct those dwellings in such a manner that—
+    - **(C)** in connection with the design and construction of covered multifamily dwellings for first occupancy after the date that is 30 months after September 13, 1988, a failure to design and construct those dwellings in such a manner that—
       - **(i)** the public use and common use portions of such dwellings are readily accessible to and usable by handicapped persons;
       - **(ii)** all the doors designed to allow passage into and within all premises within such dwellings are sufficiently wide to allow passage by handicapped persons in wheelchairs; and
       - **(iii)** all premises within such dwellings contain the following features of adaptive design:
@@ -56,3 +56,12 @@ As made applicable by section 3603 of this title and except as exempted by secti
 ## Source Credit
 
 *([Pub. L. 90–284, title VIII, § 804](https://www.govinfo.gov/link/plaw/90/public/284), Apr. 11, 1968, [82 Stat. 83](https://www.govinfo.gov/link/statute/82/83); [Pub. L. 93–383, title VIII, § 808(b)(1)](https://www.govinfo.gov/link/plaw/93/public/383), Aug. 22, 1974, [88 Stat. 729](https://www.govinfo.gov/link/statute/88/729); [Pub. L. 100–430](https://www.govinfo.gov/link/plaw/100/public/430), §§ 6(a)–(b)(2), (e), 15, Sept. 13, 1988, [102 Stat. 1620](https://www.govinfo.gov/link/statute/102/1620), 1622, 1623, 1636.)*
+
+## Notes
+
+1 So in original. The comma probably should be a semicolon.
+2 So in original. The period probably should be a semicolon.
+Editorial Notes
+Amendments 1988—Pub. L. 100–430, § 6(e), inserted “and other prohibited practices” in section catchline. Subsecs. (a), (b). Pub. L. 100–430, § 6(b)(2), inserted “familial status,” after “sex,”. Subsecs. (c) to (e). Pub. L. 100–430, § 6(b)(1), inserted “handicap, familial status,” after “sex,”. Subsec. (f). Pub. L. 100–430, § 6(a), added subsec. (f). Subsec. (f)(3)(A). Pub. L. 100–430, § 15, which directed the substitution of “except that, in the case of a rental, the landlord may where it is reasonable to do so condition permission for a modification on the renter agreeing to restore the interior of the premises to the condition that existed before the modification, reasonable wear and tear excepted.” for the period at the end of subpar. (A) was executed by making the substitution for a semicolon as the probable intent of Congress because subpar. (A) ended with a semicolon, not a period. 1974—Pub. L. 93–383 inserted “, sex” after “religion” wherever appearing in cls. (a) to (e).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1988 Amendment Amendment by Pub. L. 100–430 effective on 180th day beginning after Sept. 13, 1988, see section 13(a) of Pub. L. 100–430, set out as a note under section 3601 of this title.

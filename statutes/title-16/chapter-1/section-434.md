@@ -3,17 +3,23 @@ title: "Section 434 - National monument in Riverside County, California"
 usc_title: 16
 usc_section: "434"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 434"
-generated_at: "2026-11-23T21:25:51.526Z"
+generated_at: "2026-11-29T16:07:46.730Z"
 status: "active"
 ---
 
 # § 434. National monument in Riverside County, California
 
-The Secretary of the Interior is authorized to set apart the following-described lands located in the county of Riverside, in the State of California, as a national monument, which shall be under the exclusive control of the Secretary of the Interior, who shall administer and protect the same under the provisions of the Act of Congress approved June 8, 1906 , entitled “An Act for the preservation of American antiquities,” 1 1 See References in Text note below. and under such regulations as he may prescribe: The west half of the southwest quarter of section 2, the southeast quarter of section 3, all of section 10, the west half of the northwest quarter of section 11, all of section 14, all in township 5 south, range 4 east, San Bernardino base and meridian, containing one thousand six hundred acres: Provided , That before such reservation and dedication as herein authorized shall become effective the consent and relinquishment of the Agua Caliente Band of Indians shall first be obtained, covering its right, title, and interest in and to the lands herein described, and payment therefor to the members of said band on a per capita basis, at a price to be agreed upon, when there shall be donated for such purposes to the Secretary of the Interior a fund in an amount to be fixed and determined by him as sufficient to compensate the Indians therefor.
+The Secretary of the Interior is authorized to set apart the following-described lands located in the county of Riverside, in the State of California, as a national monument, which shall be under the exclusive control of the Secretary of the Interior, who shall administer and protect the same under the provisions of the Act of Congress approved June 8, 1906, entitled “An Act for the preservation of American antiquities,” 1 1 See References in Text note below. and under such regulations as he may prescribe: The west half of the southwest quarter of section 2, the southeast quarter of section 3, all of section 10, the west half of the northwest quarter of section 11, all of section 14, all in township 5 south, range 4 east, San Bernardino base and meridian, containing one thousand six hundred acres: Provided, That before such reservation and dedication as herein authorized shall become effective the consent and relinquishment of the Agua Caliente Band of Indians shall first be obtained, covering its right, title, and interest in and to the lands herein described, and payment therefor to the members of said band on a per capita basis, at a price to be agreed upon, when there shall be donated for such purposes to the Secretary of the Interior a fund in an amount to be fixed and determined by him as sufficient to compensate the Indians therefor.
 
 
 ## Source Credit
 
 *(Aug. 26, 1922, ch. 295, § 1, [42 Stat. 832](https://www.govinfo.gov/link/statute/42/832).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text The Act of Congress approved June 8, 1906, entitled “An Act for the preservation of American antiquities,”, referred to in text, is act June 8, 1906, ch. 3060, 34 Stat. 225, known as the Antiquities Act of 1906, which was classified generally to sections 431, 432, and 433 of this title. The Act was repealed and restated as section 1866(b) of Title 18, Crimes and Criminal Procedure, and sections 320301(a) to (c), 320302, and 320303 of Title 54, National Park Service and Related Programs, by Pub. L. 113–287, §§ 3, 4(a)(1), 7, Dec. 19, 2014, 128 Stat. 3094, 3260, 3272. For complete classification of this Act to the Code, see Tables. For disposition of former sections of this title, see Disposition Table preceding section 100101 of Title 54.

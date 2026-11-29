@@ -3,9 +3,9 @@ title: "Section 12307 - Regulations on numbering and fees"
 usc_title: 46
 usc_section: "12307"
 chapter: 123
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 12307"
-generated_at: "2026-11-23T21:26:37.141Z"
+generated_at: "2026-11-29T16:08:27.034Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 The authority issuing a number under this chapter may prescribe regulations and establish fees to carry out the intent of this chapter. The fees shall apply equally to residents and nonresidents of the State. A State issuing authority may impose only conditions for vessel numbering that are—
 
-  - **(1)** prescribed by this chapter or regulations of the Secretary about the standard numbering system; or
-  - **(2)** related to proof of payment of State or local taxes.
+- **(1)** prescribed by this chapter or regulations of the Secretary about the standard numbering system; or
+- **(2)** related to proof of payment of State or local taxes.
 
 | Historical and Revision Notes | Col 2 |
 | --- | --- |
@@ -28,3 +28,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 591](https://www.govinfo.gov/link/statute/97/591).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 12307 46:1472 Section 12307 provides the States or the Secretary with the authority to prescribe regulations and establish fees for carrying out the requirements of this chapter. The fee must apply equally to residents and nonresidents of the State in which the vessel is numbered.

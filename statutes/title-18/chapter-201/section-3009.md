@@ -3,16 +3,14 @@ title: "Section 3009 - Records—(Rule)"
 usc_title: 18
 usc_section: "3009"
 chapter: 201
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3009"
-generated_at: "2026-11-23T21:25:44.172Z"
+generated_at: "2026-11-29T16:07:41.300Z"
 status: "active"
 ---
 
 # § 3009. Records—(Rule)
 
-
-See Federal Rules of Criminal Procedure
 
 ## Source Credit
 
@@ -21,3 +19,7 @@ See Federal Rules of Criminal Procedure
 ## Notes
 
 See Federal Rules of Criminal Procedure Keeping of records by district court clerks and magistrate judges, rule 55.
+Editorial Notes
+Amendments 1968—Pub. L. 90–578 substituted “magistrates” for “commissioners”.
+Statutory Notes and Related Subsidiaries
+Change of Name Words “magistrate judges” substituted for “magistrates” in text pursuant to section 321 of Pub. L. 101–650, set out as a note under section 631 of Title 28, Judiciary and Judicial Procedure.

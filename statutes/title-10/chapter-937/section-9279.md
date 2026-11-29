@@ -3,9 +3,9 @@ title: "Section 9279 - Distinguished flying cross: award; limitations"
 usc_title: 10
 usc_section: "9279"
 chapter: 937
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 9279"
-generated_at: "2026-11-23T21:25:32.984Z"
+generated_at: "2026-11-29T16:07:31.774Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 8749(a) 8749(b) 8749(c) | 10:1429 (less 2d and last sentences). 10:1429 (2d sentence). 10:1429 (last sentence, less 1st 49 words). | July 2, 1926, ch. 721, § 12 (less 1st 49 words of last sentence), 44 Stat. 789 ; July 30, 1937, ch. 545, § 4 , 50 Stat. 549 . |
+| 8749(a) 8749(b) 8749(c) | 10:1429 (less 2d and last sentences). 10:1429 (2d sentence). 10:1429 (last sentence, less 1st 49 words). | July 2, 1926, ch. 721, § 12 (less 1st 49 words of last sentence), 44 Stat. 789; July 30, 1937, ch. 545, § 4, 50 Stat. 549. |
 
 
 Historical and Revision Notes
@@ -38,3 +38,11 @@ July 30, 1937, ch. 545, § 4
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 541, § 8749; renumbered § 9279, [Pub. L. 115–232, div. A, title VIII, § 806(b)(11)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1833](https://www.govinfo.gov/link/statute/132/1833); [Pub. L. 116–92, div. A, title V, § 582(b)(4)](https://www.govinfo.gov/link/plaw/116/public/92), Dec. 20, 2019, [133 Stat. 1412](https://www.govinfo.gov/link/statute/133/1412); [Pub. L. 118–159, div. A, title V, § 521(k)(1)](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 1882](https://www.govinfo.gov/link/statute/138/1882).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 8749(a) 8749(b) 8749(c) 10:1429 (less 2d and last sentences). 10:1429 (2d sentence). 10:1429 (last sentence, less 1st 49 words). July 2, 1926, ch. 721, § 12 (less 1st 49 words of last sentence), 44 Stat. 789; July 30, 1937, ch. 545, § 4, 50 Stat. 549. In subsection (a), the words “under such rules and regulations as he may prescribe” are omitted, since the President has inherent authority to issue regulations appropriate to exercising his functions. The words “but not in the name of Congress” are omitted as surplusage, since a medal is presented in the name of Congress only if the law so directs. The word “award” is substituted for the word “present” to cover the determination of the recipients as well as the actual presentation of the medal. The words “since the 6th day of April, 1917, has distinguished, or who, after July 2, 1926” and 10:1429 (proviso of 1st sentence) are omitted as executed.
+Editorial Notes
+Amendments 2024—Subsec. (a). Pub. L. 118–159 inserted “or Space Force” after “Air Force” and “or space” after “aerial”. 2019—Subsec. (c). Pub. L. 116–92 struck out subsec. (c) which read as follows: “No distinguished flying cross, or device in place thereof, may be awarded or presented to a person whose service after he distinguished himself has not been honorable.” 2018—Pub. L. 115–232 renumbered section 8749 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

@@ -3,9 +3,9 @@ title: "Section 4913 - Regulations of Page Board"
 usc_title: 2
 usc_section: "4913"
 chapter: 49
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 4913"
-generated_at: "2026-11-23T21:25:21.321Z"
+generated_at: "2026-11-29T16:07:19.918Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Page Board shall have authority to prescribe such regulations as may be nece
 ## Source Credit
 
 *([Pub. L. 97–377, title I, § 127](https://www.govinfo.gov/link/plaw/97/public/377), Dec. 21, 1982, [96 Stat. 1914](https://www.govinfo.gov/link/statute/96/1914).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 88b–4 of this title prior to editorial reclassification and renumbering as this section. Section is based on section 3 of House Resolution No. 611, Ninety-seventh Congress, Nov. 30, 1982, which was enacted into permanent law by Pub. L. 97–377.

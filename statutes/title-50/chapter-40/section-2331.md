@@ -3,20 +3,26 @@ title: "Section 2331 - Procurement of detection equipment for United States bord
 usc_title: 50
 usc_section: "2331"
 chapter: 40
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 2331"
-generated_at: "2026-11-23T21:26:38.963Z"
+generated_at: "2026-11-29T16:08:28.857Z"
 status: "active"
 ---
 
 # § 2331. Procurement of detection equipment for United States border security
 
-Of the amount authorized to be appropriated by section 301, 1 1 See References in Text note below. $15,000,000 is available for the procurement of—
+Of the amount authorized to be appropriated by section 301,1 1 See References in Text note below. $15,000,000 is available for the procurement of—
 
-  - **(1)** equipment capable of detecting the movement of weapons of mass destruction and related materials into the United States;
-  - **(2)** equipment capable of interdicting the movement of weapons of mass destruction and related materials into the United States; and
-  - **(3)** materials and technologies related to use of equipment described in paragraph (1) or (2).
+- **(1)** equipment capable of detecting the movement of weapons of mass destruction and related materials into the United States;
+- **(2)** equipment capable of interdicting the movement of weapons of mass destruction and related materials into the United States; and
+- **(3)** materials and technologies related to use of equipment described in paragraph (1) or (2).
 
 ## Source Credit
 
 *([Pub. L. 104–201, div. A, title XIV, § 1421](https://www.govinfo.gov/link/plaw/104/public/201), Sept. 23, 1996, [110 Stat. 2725](https://www.govinfo.gov/link/statute/110/2725).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 301, referred to in text, is section 301 of Pub. L. 104–201, div. A, title III, Sept. 23, 1996, 110 Stat. 2475, which is not classified to the Code.

@@ -3,9 +3,9 @@ title: "Section 2145 - Consultation and cooperation with Federal, State, and loc
 usc_title: 7
 usc_section: "2145"
 chapter: 54
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2145"
-generated_at: "2026-11-23T21:25:28.277Z"
+generated_at: "2026-11-29T16:07:26.394Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 89–544, § 15](https://www.govinfo.gov/link/plaw/89/public/544), Aug. 24, 1966, [80 Stat. 352](https://www.govinfo.gov/link/statute/80/352); [Pub. L. 91–579, § 16](https://www.govinfo.gov/link/plaw/91/public/579), Dec. 24, 1970, [84 Stat. 1563](https://www.govinfo.gov/link/statute/84/1563); [Pub. L. 94–279, § 11](https://www.govinfo.gov/link/plaw/94/public/279), Apr. 22, 1976, [90 Stat. 419](https://www.govinfo.gov/link/statute/90/419); [Pub. L. 98–443, § 9(i)](https://www.govinfo.gov/link/plaw/98/public/443), Oct. 4, 1984, [98 Stat. 1708](https://www.govinfo.gov/link/statute/98/1708); [Pub. L. 99–198, title XVII, § 1757](https://www.govinfo.gov/link/plaw/99/public/198), Dec. 23, 1985, [99 Stat. 1650](https://www.govinfo.gov/link/statute/99/1650); [Pub. L. 104–88, title III, § 312](https://www.govinfo.gov/link/plaw/104/public/88), Dec. 29, 1995, [109 Stat. 948](https://www.govinfo.gov/link/statute/109/948).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1995—Subsec. (a). Pub. L. 104–88 substituted “Surface Transportation Board” for “Interstate Commerce Commission” in last sentence. 1985—Subsec. (a). Pub. L. 99–198 inserted provision requiring that the Secretary consult with the Secretary of Health and Human Services prior to the issuance of regulations. 1984—Subsec. (a). Pub. L. 98–443 substituted “the Secretary of Transportation” for “the Civil Aeronautics Board”. 1976—Subsec. (a). Pub. L. 94–279 inserted “, or administration of statutes regulating the transportation in commerce or handling in connection therewith of any animals” after “exhibition”, and inserted provisions requiring the Secretary, prior to promulgating standards governing air transportation of animals in commerce, to consult with the specified Federal agencies concerned. 1970—Subsec. (a). Pub. L. 91–579, § 16(1), inserted reference to exhibition of animals. Subsec. (b). Pub. L. 91–579, § 16(2), substituted “carrying out” for “effectuating”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1995 Amendment Amendment by Pub. L. 104–88 effective Jan. 1, 1996, see section 2 of Pub. L. 104–88, set out as an Effective Date note under section 1301 of Title 49, Transportation.
+Effective Date of 1985 Amendment Amendment by Pub. L. 99–198 effective one year after Dec. 23, 1985, see section 1759 of Pub. L. 99–198, set out as a note under section 2131 of this title.
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–443 effective Jan. 1, 1985, see section 9(v) of Pub. L. 98–443, set out as a note under section 5314 of Title 5, Government Organization and Employees.
+Effective Date of 1970 Amendment Amendment by Pub. L. 91–579 effective one year after Dec. 24, 1970, see section 23 of Pub. L. 91–579, set out as a note under section 2131 of this title.

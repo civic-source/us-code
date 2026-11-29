@@ -3,9 +3,9 @@ title: "Section 2034 - Dower or curtesy interests"
 usc_title: 26
 usc_section: "2034"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 2034"
-generated_at: "2026-11-23T21:26:06.526Z"
+generated_at: "2026-11-29T16:08:02.059Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The value of the gross estate shall include the value of all property to the ext
 ## Source Credit
 
 *(Aug. 16, 1954, ch. 736, 68A Stat. 381; [Pub. L. 87–834, § 18(a)(2)(B)](https://www.govinfo.gov/link/plaw/87/public/834), Oct. 16, 1962, [76 Stat. 1052](https://www.govinfo.gov/link/statute/76/1052).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1962—Pub. L. 87–834 struck out provisions which excepted real property situated outside of the United States.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1962 Amendment Amendment by Pub. L. 87–834 applicable to estates of decedents dying after Oct. 16, 1962, except as otherwise provided, see section 18(b) of Pub. L. 87–834, set out as a note under section 2031 of this title.

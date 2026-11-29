@@ -3,9 +3,9 @@ title: "Section 7102 - Assignment of members of Board"
 usc_title: 38
 usc_section: "7102"
 chapter: 71
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7102"
-generated_at: "2026-11-23T21:26:16.833Z"
+generated_at: "2026-11-29T16:08:11.055Z"
 status: "active"
 ---
 
@@ -16,8 +16,16 @@ status: "active"
 - **(c)**
   - **(1)** The Secretary shall ensure that there is offered to each member of the Board an annual training on military sexual trauma and proceedings that concern a claim for compensation based on military sexual trauma experienced by a veteran.
   - **(2)** A proceeding that concerns a claim specified in paragraph (1) may not be assigned to an individual member of the Board or to a panel of members unless the individual member, or each member of the panel, as the case may be, has completed the annual training most recently offered to that member pursuant to such paragraph.
-  - **(3)** In this subsection, the term “military sexual trauma” has the meaning given that term in section 1166(c) of this title .
+  - **(3)** In this subsection, the term “military sexual trauma” has the meaning given that term in section 1166(c) of this title.
 
 ## Source Credit
 
 *([Pub. L. 85–857](https://www.govinfo.gov/link/plaw/85/public/857), Sept. 2, 1958, [72 Stat. 1241](https://www.govinfo.gov/link/statute/72/1241), § 4002; [Pub. L. 98–223, title II, § 208(c)](https://www.govinfo.gov/link/plaw/98/public/223), (d), Mar. 2, 1984, [98 Stat. 44](https://www.govinfo.gov/link/statute/98/44); renumbered § 7102 and amended [Pub. L. 102–40, title IV, § 402(b)(1)](https://www.govinfo.gov/link/plaw/102/public/40), (d)(1), May 7, 1991, [105 Stat. 238](https://www.govinfo.gov/link/statute/105/238), 239; [Pub. L. 102–83, § 4(a)(3)](https://www.govinfo.gov/link/plaw/102/public/83), (4), Aug. 6, 1991, [105 Stat. 404](https://www.govinfo.gov/link/statute/105/404); [Pub. L. 103–271, § 6(a)](https://www.govinfo.gov/link/plaw/103/public/271), July 1, 1994, [108 Stat. 741](https://www.govinfo.gov/link/statute/108/741); [Pub. L. 117–300, § 1(a)](https://www.govinfo.gov/link/plaw/117/public/300), Dec. 27, 2022, [136 Stat. 4379](https://www.govinfo.gov/link/statute/136/4379).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2022—Subsec. (c). Pub. L. 117–300 added subsec. (c). 1994—Pub. L. 103–271 amended section generally, substituting present provisions for provisions authorizing Chairman to divide Board into sections of three members and to assign proceedings thereto, and provisions relating to assignment where section is composed of fewer than three members, limiting annual period of service, prohibiting more than one member to be a temporary or acting member, and relating to hearing docket and report of determination. 1991—Pub. L. 102–40, § 402(b)(1), renumbered section 4002 of this title as this section. Subsec. (a)(2)(A)(ii). Pub. L. 102–83 substituted “Department” for “Veterans’ Administration”. Subsec. (a)(3). Pub. L. 102–40, § 402(d)(1), substituted “7101(c)” for “4001(c)”. 1984—Subsec. (a)(1). Pub. L. 98–223, § 208(d)(1), designated provision authorizing the Chairman from time to time to divide the Board into sections of three members, assign members to the Board thereto, and designated the chief thereof, as par. (1). Subsec. (a)(2). Pub. L. 98–223, § 208(d)(2), designated provision relating to authority of the Chairman in the case where a section is composed of fewer than three members as a result of absence, vacancy, or inability of a member to serve as subpar. (A), and in subpar. (A) as so designated, inserted provision authorizing the Chairman to designate an employee of the Veterans’ Administration to serve as an acting member of the Board on such section for a period of not to exceed 90 days, and added subpar. (B). Subsec. (a)(3). Pub. L. 98–223, § 208(d)(2), added par. (3). Subsec. (b). Pub. L. 98–223, § 208(d)(3), designated provision relating to the maintenance of a hearing docket and the holding of formal recorded hearings upon which a final determination will be made as subsec. (b). Pub. L. 98–223, § 208(c), struck out “associate” before “member” in two places. Subsec. (c). Pub. L. 98–223, § 208(d)(4), designated provision relating to the section making a determination on any proceeding or motion in connection therewith assigned to the section by the Board and making a report on such determination, which report constitutes its final disposition of the proceeding, as subsec. (c).
+Statutory Notes and Related Subsidiaries
+First Training Pub. L. 117–300, § 1(b), Dec. 27, 2022, 136 Stat. 4379, provided that: “The Secretary of Veterans Affairs shall ensure that each member of the Board of Veterans’ Appeals is offered the first annual training under section 7102(c) of title 38, United States Code, as amended by subsection (a), by not later than 180 days after the date of the enactment of this Act [Dec. 27, 2022].”
+Applicability of Limitation Under Subsection (c)(2) Pub. L. 117–300, § 1(c), Dec. 27, 2022, 136 Stat. 4379, provided that: “The limitation under section 7102(c)(2) of title 38, United States Code, as added by subsection (a), shall apply with respect to the assignment of proceedings on or after the date that is 180 days after the date of the enactment of this Act [Dec. 27, 2022].”

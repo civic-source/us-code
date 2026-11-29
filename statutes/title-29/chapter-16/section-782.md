@@ -3,18 +3,23 @@ title: "Section 782 - Compensation of National Council members"
 usc_title: 29
 usc_section: "782"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 782"
-generated_at: "2026-11-23T21:26:02.211Z"
+generated_at: "2026-11-29T16:07:56.650Z"
 status: "active"
 ---
 
 # § 782. Compensation of National Council members
 
-- **(a)** Members of the National Council shall be entitled to receive compensation at a rate equal to the rate of pay for level 4 of the Senior Executive Service Schedule under section 5382 of title 5 , including travel time, for each day they are engaged in the performance of their duties as members of the National Council.
-- **(b)** Members of the National Council who are full-time officers or employees of the United States shall receive no additional pay on account of their service on the National Council except for compensation for travel expenses as provided under subsection (c) of this section.
-- **(c)** While away from their homes or regular places of business in the performance of services for the National Council, members of the National Council shall be allowed travel expenses, including per diem in lieu of subsistence, in the same manner as persons employed intermittently in the Government service are allowed expenses under section 5703 of title 5 .
+- **(a)** Rate Members of the National Council shall be entitled to receive compensation at a rate equal to the rate of pay for level 4 of the Senior Executive Service Schedule under section 5382 of title 5, including travel time, for each day they are engaged in the performance of their duties as members of the National Council.
+- **(b)** Full-time officers or employees of United States Members of the National Council who are full-time officers or employees of the United States shall receive no additional pay on account of their service on the National Council except for compensation for travel expenses as provided under subsection (c) of this section.
+- **(c)** Travel expenses While away from their homes or regular places of business in the performance of services for the National Council, members of the National Council shall be allowed travel expenses, including per diem in lieu of subsistence, in the same manner as persons employed intermittently in the Government service are allowed expenses under section 5703 of title 5.
 
 ## Source Credit
 
 *([Pub. L. 93–112, title IV, § 402](https://www.govinfo.gov/link/plaw/93/public/112), as added [Pub. L. 105–220, title IV, § 407](https://www.govinfo.gov/link/plaw/105/public/220), Aug. 7, 1998, [112 Stat. 1200](https://www.govinfo.gov/link/statute/112/1200).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 782, Pub. L. 93–112, title IV, § 402, as added Pub. L. 95–602, title I, § 117, Nov. 6, 1978, 92 Stat. 2978; amended Pub. L. 100–630, title II, § 205(d), Nov. 7, 1988, 102 Stat. 3310; Pub. L. 102–569, title IV, § 403, Oct. 29, 1992, 106 Stat. 4423, related to compensation of National Council members, prior to the general amendment of this subchapter by Pub. L. 105–220. Another prior section 782, Pub. L. 93–112, title IV, § 402, Sept. 26, 1973, 87 Stat. 387, authorized the Secretary to obtain information from Federal agencies, prior to repeal by Pub. L. 95–602, § 117.

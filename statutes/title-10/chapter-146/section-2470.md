@@ -3,9 +3,9 @@ title: "Section 2470 - Depot-level activities of the Department of Defense: auth
 usc_title: 10
 usc_section: "2470"
 chapter: 146
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2470"
-generated_at: "2026-11-23T21:25:32.616Z"
+generated_at: "2026-11-29T16:07:31.094Z"
 status: "active"
 ---
 

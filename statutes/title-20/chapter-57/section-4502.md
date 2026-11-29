@@ -3,16 +3,16 @@ title: "Section 4502 - Foundation"
 usc_title: 20
 usc_section: "4502"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 4502"
-generated_at: "2026-11-23T21:25:47.453Z"
+generated_at: "2026-11-29T16:07:44.583Z"
 status: "active"
 ---
 
 # § 4502. Foundation
 
-- **(a)** In order to commemorate the bicentennial of the Constitution, there is established, as an independent establishment of the executive branch, the James Madison Memorial Fellowship Foundation.
-- **(b)**
+- **(a)** Establishment In order to commemorate the bicentennial of the Constitution, there is established, as an independent establishment of the executive branch, the James Madison Memorial Fellowship Foundation.
+- **(b)** Board of Trustees; membership; term of office
   - **(1)** The Foundation shall be subject to the supervision and direction of a Board of Trustees. The Board shall be composed of thirteen members, as follows:
     - **(A)** Two Members of the Senate, of different political parties, shall be appointed by the President upon the recommendation of the President pro tempore of the Senate, in consultation with the Majority Leader and Minority Leader of the Senate.
     - **(B)** Two Members of the House of Representatives, of different political parties, shall be appointed by the President upon the recommendation of the Speaker of the House, in consultation with the Minority Leader of the House of Representatives.
@@ -23,11 +23,17 @@ status: "active"
   - **(3)** A member of the Board whose term has expired may continue to serve until the earlier of—
     - **(A)** the date on which a successor has taken office; or
     - **(B)** the date on which the Congress adjourns sine die to end the session of Congress that commences after the date on which the member’s term expired.
-- **(c)** Members of the Board shall elect from the members of the Board a Chairman and such other officers as may be necessary to carry out the duties of the Foundation.
-- **(d)**
+- **(c)** Officers Members of the Board shall elect from the members of the Board a Chairman and such other officers as may be necessary to carry out the duties of the Foundation.
+- **(d)** Reimbursement for expenses
   - **(1)** Subject to paragraph (2), members of the Board shall serve without pay.
-  - **(2)** Members of the Board and the President, Executive Secretary, and other personnel of the Foundation shall be entitled to reimbursement for travel, subsistence, and other necessary expenses incurred in the performance of their duties at rates applicable to judges of the United States under section 456(a) of title 28 .
+  - **(2)** Members of the Board and the President, Executive Secretary, and other personnel of the Foundation shall be entitled to reimbursement for travel, subsistence, and other necessary expenses incurred in the performance of their duties at rates applicable to judges of the United States under section 456(a) of title 28.
 
 ## Source Credit
 
-*([Pub. L. 99–500, § 101(b) [title VIII, § 803]](https://www.govinfo.gov/link/plaw/99/public/500), Oct. 18, 1986, [100 Stat. 1783–39](https://www.govinfo.gov/link/statute/100/1783), 1783–76, and [Pub. L. 99–591, § 101(b) [title VIII, § 803]](https://www.govinfo.gov/link/plaw/99/public/591), Oct. 30, 1986, [100 Stat. 3341–39](https://www.govinfo.gov/link/statute/100/3341), 3341–76; [Pub. L. 101–208, § 1](https://www.govinfo.gov/link/plaw/101/public/208), Dec. 7, 1989, [103 Stat. 1836](https://www.govinfo.gov/link/statute/103/1836); [Pub. L. 102–221, § 1(1)](https://www.govinfo.gov/link/plaw/102/public/221), Dec. 11, 1991, [105 Stat. 1676](https://www.govinfo.gov/link/statute/105/1676).)*
+*([Pub. L. 99–500, § 101(b) \[title VIII, § 803\]](https://www.govinfo.gov/link/plaw/99/public/500), Oct. 18, 1986, [100 Stat. 1783–39](https://www.govinfo.gov/link/statute/100/1783), 1783–76, and [Pub. L. 99–591, § 101(b) \[title VIII, § 803\]](https://www.govinfo.gov/link/plaw/99/public/591), Oct. 30, 1986, [100 Stat. 3341–39](https://www.govinfo.gov/link/statute/100/3341), 3341–76; [Pub. L. 101–208, § 1](https://www.govinfo.gov/link/plaw/101/public/208), Dec. 7, 1989, [103 Stat. 1836](https://www.govinfo.gov/link/statute/103/1836); [Pub. L. 102–221, § 1(1)](https://www.govinfo.gov/link/plaw/102/public/221), Dec. 11, 1991, [105 Stat. 1676](https://www.govinfo.gov/link/statute/105/1676).)*
+
+## Notes
+
+Editorial Notes
+Codification Pub. L. 99–591 is a corrected version of Pub. L. 99–500.
+Amendments 1991—Subsec. (b)(3). Pub. L. 102–221 added par. (3). 1989—Subsec. (d). Pub. L. 101–208 amended subsec. (d) generally. Prior to amendment, subsec. (d) read as follows: “Members of the Board shall serve without pay, but shall be entitled to reimbursement for travel, subsistence, and other necessary expenses incurred in the performance of their duties.”

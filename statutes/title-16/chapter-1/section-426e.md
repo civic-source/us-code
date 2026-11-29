@@ -3,9 +3,9 @@ title: "Section 426e - Lands acquired declared national battlefield; name"
 usc_title: 16
 usc_section: "426e"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 426e"
-generated_at: "2026-11-23T21:25:51.507Z"
+generated_at: "2026-11-29T16:07:46.712Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Upon the ceding of jurisdiction by the legislature of the State of Tennessee and
 ## Source Credit
 
 *(Mar. 3, 1927, ch. 374, § 6, [44 Stat. 1400](https://www.govinfo.gov/link/statute/44/1400); [Pub. L. 86–443, § 2](https://www.govinfo.gov/link/plaw/86/public/443), Apr. 22, 1960, [74 Stat. 82](https://www.govinfo.gov/link/statute/74/82).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name “Stones River National Battlefield” and “national battlefield” substituted in text for “Stones River National Park” and “national park”, respectively, in view of redesignation of Stones River National Military Park as Stones River National Battlefield by Pub. L. 86–443. See section 426l of this title.

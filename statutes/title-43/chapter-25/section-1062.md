@@ -3,9 +3,9 @@ title: "Section 1062 - Suits for violations of law"
 usc_title: 43
 usc_section: "1062"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 1062"
-generated_at: "2026-11-23T21:26:19.823Z"
+generated_at: "2026-11-29T16:08:13.748Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ It shall be the duty of the United States attorney for the proper district, on a
 ## Source Credit
 
 *(Feb. 25, 1885, ch. 149, § 2, [23 Stat. 321](https://www.govinfo.gov/link/statute/23/321); Mar. 3, 1911, ch. 231, § 291, [36 Stat. 1167](https://www.govinfo.gov/link/statute/36/1167); June 25, 1948, ch. 646, § 1, [62 Stat. 909](https://www.govinfo.gov/link/statute/62/909); [Pub. L. 98–620, title IV, § 402(43)](https://www.govinfo.gov/link/plaw/98/public/620), Nov. 8, 1984, [98 Stat. 3360](https://www.govinfo.gov/link/statute/98/3360).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1984—Pub. L. 98–620 struck out provision that any suit brought under this section had precedence for hearing and trial over other cases on the civil docket of the court, and had to be tried and determined at the earliest practicable day.
+Statutory Notes and Related Subsidiaries
+Change of Name Act June 25, 1948, eff. Sept. 1, 1948, substituted “United States attorney” for “district attorney of the United States.” See section 541 of Title 28, Judiciary and Judicial Procedure, and Historical and Revision Notes thereunder. The words “district court” substituted for “district or circuit court” in two places to conform to act Mar. 3, 1911, which abolished the circuit courts and transferred their powers and duties to the district courts.
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–620 not applicable to cases pending on Nov. 8, 1984, see section 403 of Pub. L. 98–620, set out as a note under section 1657 of Title 28, Judiciary and Judicial Procedure.

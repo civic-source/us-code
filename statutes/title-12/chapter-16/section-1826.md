@@ -3,9 +3,9 @@ title: "Section 1826 - Forms of obligations; preparation by Secretary of the Tre
 usc_title: 12
 usc_section: "1826"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1826"
-generated_at: "2026-11-23T21:25:37.003Z"
+generated_at: "2026-11-29T16:07:35.742Z"
 status: "active"
 ---
 
@@ -16,4 +16,9 @@ In order that the Corporation may be supplied with such forms of notes, debentur
 
 ## Source Credit
 
-*(Sept. 21, 1950, ch. 967, § 2 [16], [64 Stat. 890](https://www.govinfo.gov/link/statute/64/890).)*
+*(Sept. 21, 1950, ch. 967, § 2[16], [64 Stat. 890](https://www.govinfo.gov/link/statute/64/890).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Section is derived from subsec. (q) of former section 264 of this title. See Codification note set out under section 1811 of this title.

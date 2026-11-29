@@ -3,9 +3,9 @@ title: "Section 7404 - Authority to bring civil action for estate taxes"
 usc_title: 26
 usc_section: "7404"
 chapter: 76
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 7404"
-generated_at: "2026-11-23T21:26:06.952Z"
+generated_at: "2026-11-29T16:08:02.522Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ If the estate tax imposed by chapter 11 is not paid on or before the due date th
 ## Source Credit
 
 *(Aug. 16, 1954, ch. 736, 68A Stat. 874; [Pub. L. 94–455, title XIX, § 1906(b)(13)(A)](https://www.govinfo.gov/link/plaw/94/public/455), Oct. 4, 1976, [90 Stat. 1834](https://www.govinfo.gov/link/statute/90/1834).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1976—Pub. L. 94–455 struck out “or his delegate” after “Secretary”.

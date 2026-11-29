@@ -3,9 +3,9 @@ title: "Section 2279g - Transactions to accomplish mergers exempt from certain S
 usc_title: 12
 usc_section: "2279g"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 2279g"
-generated_at: "2026-11-23T21:25:37.089Z"
+generated_at: "2026-11-29T16:07:35.850Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ No State or political subdivision thereof may treat the merger or consolidation 
 ## Source Credit
 
 *([Pub. L. 92–181, title VII, § 7](https://www.govinfo.gov/link/plaw/92/public/181).14, as added [Pub. L. 100–399, title IV, § 408(u)](https://www.govinfo.gov/link/plaw/100/public/399), Aug. 17, 1988, [102 Stat. 1003](https://www.govinfo.gov/link/statute/102/1003).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Agricultural Credit Act of 1987, referred to in text, is Pub. L. 100–233, Jan. 6, 1988, 101 Stat. 1568. Title IV of that Act amended this chapter. For complete classification of this Act to the Code see Short Title of 1988 Amendment note set out under section 2001 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective as if enacted immediately after enactment of Pub. L. 100–233, which was approved Jan. 6, 1988, see section 1001(a) of Pub. L. 100–399, set out as an Effective Date of 1988 Amendment note under section 2002 of this title.

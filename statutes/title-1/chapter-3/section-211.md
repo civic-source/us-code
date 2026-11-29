@@ -3,9 +3,9 @@ title: "Section 211 - Copies to Members of Congress"
 usc_title: 1
 usc_section: "211"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "1 U.S.C. § 211"
-generated_at: "2026-11-23T21:25:19.921Z"
+generated_at: "2026-11-29T16:07:18.851Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ In addition to quotas provided for by section 210 of this title there shall be p
 ## Source Credit
 
 *(July 30, 1947, ch. 388, [61 Stat. 640](https://www.govinfo.gov/link/statute/61/640).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Limitation on Copies of New Editions for House of Representatives Pub. L. 92–342, § 101, July 10, 1972, 86 Stat. 447, provided that: “Hereafter, appropriations for authorized printing and binding for the Congress shall not be available under the authority of the Act of July 30, 1947 (1 U.S.C. 211) for the printing, publication, and distribution of more than two copies of new editions of the Code of Laws of the United States and of the Code of the District of Columbia for each Member of the House of Representatives.”
+Written Requests for Documents Copies of District of Columbia Code and Supplements not available to Senators or Representatives unless specifically requested by them, in writing, see Pub. L. 94–59, title VIII, § 801, July 25, 1975, 89 Stat. 296, set out as a note under section 1317 of Title 44, Public Printing and Documents.

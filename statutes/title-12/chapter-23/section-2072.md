@@ -3,9 +3,9 @@ title: "Section 2072 - Board of directors"
 usc_title: 12
 usc_section: "2072"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 2072"
-generated_at: "2026-11-23T21:25:37.052Z"
+generated_at: "2026-11-29T16:07:35.812Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Each production credit association shall elect from the voting members of such a
 ## Source Credit
 
 *([Pub. L. 92–181, title II, § 2](https://www.govinfo.gov/link/plaw/92/public/181).1, as added [Pub. L. 100–233, title IV, § 401](https://www.govinfo.gov/link/plaw/100/public/233), Jan. 6, 1988, [101 Stat. 1630](https://www.govinfo.gov/link/statute/101/1630); amended [Pub. L. 100–399, title IV, § 401(n)](https://www.govinfo.gov/link/plaw/100/public/399), Aug. 17, 1988, [102 Stat. 997](https://www.govinfo.gov/link/statute/102/997); [Pub. L. 102–237, title V, § 502(c)](https://www.govinfo.gov/link/plaw/102/public/237), Dec. 13, 1991, [105 Stat. 1868](https://www.govinfo.gov/link/statute/105/1868).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 2072, Pub. L. 92–181, title II, § 2.1, Dec. 10, 1971, 85 Stat. 591; Pub. L. 96–592, title II, § 201, Dec. 24, 1980, 94 Stat. 3439; Pub. L. 99–205, title II, § 205(e)(1), Dec. 23, 1985, 99 Stat. 1704; Pub. L. 100–233, title VII, § 705(c), title VIII, §§ 802(i), 805(d), Jan. 6, 1988, 101 Stat. 1707, 1711, 1715; Pub. L. 100–399, title VI, § 604, title IX, § 901(b), Aug. 17, 1988, 102 Stat. 1006, 1007, related to corporate existence and general corporate powers, prior to the general amendment of this subchapter by Pub. L. 100–233, § 401.
+Amendments 1991—Pub. L. 102–237 substituted “stockholder, or agent” for “or stockholder”. 1988—Pub. L. 100–399 struck out the comma after “except that”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1988 Amendment Amendment by Pub. L. 100–399 effective immediately after amendment made by section 401 of Pub. L. 100–233, which was effective 6 months after Jan. 6, 1988, see section 1001(b) of Pub. L. 100–399, set out as a note under section 2002 of this title.
+Effective Date Pub. L. 100–233, title IV, § 401, Jan. 6, 1988, 101 Stat. 1622, provided in part that this section is effective 6 months after Jan. 6, 1988.

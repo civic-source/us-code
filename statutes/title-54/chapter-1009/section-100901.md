@@ -3,67 +3,45 @@ title: "Section 100901 - Authority of Secretary to carry out certain activities"
 usc_title: 54
 usc_section: "100901"
 chapter: 1009
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "54 U.S.C. § 100901"
-generated_at: "2026-11-23T21:26:42.759Z"
+generated_at: "2026-11-29T16:08:33.066Z"
 status: "active"
 ---
 
 # § 100901. Authority of Secretary to carry out certain activities
 
-- **(a)** To facilitate the administration of the System, the Secretary, under such terms and conditions as the Secretary may consider advisable, may carry out the activities described in this section.
-- **(b)** The Secretary may enter into contracts that provide for the sale or lease to persons, States, or political subdivisions of States, of services, resources, or water available within a System unit, as long as the activity does not jeopardize or unduly interfere with the primary natural or historic resource of the System unit, if the person, State, or political subdivision—
+- **(a)** In General.— To facilitate the administration of the System, the Secretary, under such terms and conditions as the Secretary may consider advisable, may carry out the activities described in this section.
+- **(b)** Services, Resources, or Water Contracts.— The Secretary may enter into contracts that provide for the sale or lease to persons, States, or political subdivisions of States, of services, resources, or water available within a System unit, as long as the activity does not jeopardize or unduly interfere with the primary natural or historic resource of the System unit, if the person, State, or political subdivision—
   - **(1)** provides public accommodations or services within the immediate vicinity of the System unit to individuals visiting the System unit; and
   - **(2)** demonstrates to the Secretary that there are no reasonable alternatives by which to acquire or perform the necessary services, resources, or water.
-- **(c)** The Secretary may acquire, and have installed, air conditioning units for any Government-owned passenger motor vehicles used by the Service, where assigned duties necessitate long periods in automobiles or in regions of the United States where high temperatures and humidity are common and prolonged.
-- **(d)** The Secretary may erect and maintain fire protection facilities, water lines, telephone lines, electric lines, and other utility facilities adjacent to any System unit, where necessary, to provide service in the System unit.
-- **(e)** The Secretary may furnish, on a reimbursement of appropriation basis, supplies, and rent equipment, to persons and agencies that, in cooperation with and subject to the approval of the Secretary, render services or perform functions that facilitate or supplement the activities of the Department of the Interior in the administration of the System. The reimbursements may be credited to the appropriation current at the time reimbursements are received.
-- **(f)** The Secretary may contract, under terms and conditions that the Secretary considers to be in the interest of the Federal Government, for the sale, operation, maintenance, repair, or relocation of Government-owned electric and telephone lines and other utility facilities used for the administration and protection of the System, regardless of whether the lines and facilities are located within or outside the System.
-- **(g)** The Secretary may acquire—
+- **(c)** Vehicular Air Conditioning.— The Secretary may acquire, and have installed, air conditioning units for any Government-owned passenger motor vehicles used by the Service, where assigned duties necessitate long periods in automobiles or in regions of the United States where high temperatures and humidity are common and prolonged.
+- **(d)** Utility Facilities.— The Secretary may erect and maintain fire protection facilities, water lines, telephone lines, electric lines, and other utility facilities adjacent to any System unit, where necessary, to provide service in the System unit.
+- **(e)** Supplies and Rental of Equipment.— The Secretary may furnish, on a reimbursement of appropriation basis, supplies, and rent equipment, to persons and agencies that, in cooperation with and subject to the approval of the Secretary, render services or perform functions that facilitate or supplement the activities of the Department of the Interior in the administration of the System. The reimbursements may be credited to the appropriation current at the time reimbursements are received.
+- **(f)** Contracts for Utility Facilities.— The Secretary may contract, under terms and conditions that the Secretary considers to be in the interest of the Federal Government, for the sale, operation, maintenance, repair, or relocation of Government-owned electric and telephone lines and other utility facilities used for the administration and protection of the System, regardless of whether the lines and facilities are located within or outside the System.
+- **(g)** Rights of Way Necessary To Construct, Improve, and Maintain Roads.— The Secretary may acquire—
   - **(1)** rights of way necessary to construct, improve, and maintain roads within the authorized boundaries of any System unit; and
   - **(2)** land and interests in land adjacent to the rights of way, when—
     - **(A)** considered necessary by the Secretary—
       - **(i)** to provide adequate protection of natural features; or
       - **(ii)** to avoid traffic and other hazards resulting from private road access connections; or
     - **(B)** the acquisition of adjacent residual tracts, which otherwise would remain after acquiring the rights of way, would be in the public interest.
-- **(h)**
-  - **(1)** The Secretary may operate, repair, maintain, and replace motor and other equipment on a reimbursable basis when the equipment is used on Federal projects of the System, chargeable to other appropriations, or on work of other Federal agencies, when requested by the agencies.
-  - **(2)** Reimbursement shall be—
+- **(h)** Operation and Maintenance of Motor and Other Equipment.—
+  - **(1)** In general.— The Secretary may operate, repair, maintain, and replace motor and other equipment on a reimbursable basis when the equipment is used on Federal projects of the System, chargeable to other appropriations, or on work of other Federal agencies, when requested by the agencies.
+  - **(2)** Reimbursement.— Reimbursement shall be—
     - **(A)** made from appropriations applicable to the work on which the equipment is used at rental rates established by the Secretary, based on actual or estimated cost of operation, repair, maintenance, depreciation, and equipment management control; and
     - **(B)** credited to appropriations currently available at the time adjustment is effected.
-  - **(3)** The Secretary may rent equipment for fire control purposes to State, county, private, or other non-Federal agencies that cooperate with the Secretary in the administration of the System and other areas in fire control. The rental shall be under the terms of written cooperative agreements. The amount collected for the rentals shall be credited to appropriations currently available at the time payment is received.
+  - **(3)** Rental of equipment for fire control purposes.— The Secretary may rent equipment for fire control purposes to State, county, private, or other non-Federal agencies that cooperate with the Secretary in the administration of the System and other areas in fire control. The rental shall be under the terms of written cooperative agreements. The amount collected for the rentals shall be credited to appropriations currently available at the time payment is received.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 100901(a) | 16 U.S.C. 1a–2 (matter before (a)). | Pub. L. 91–383, § 3 (matter before (a)), Aug. 18, 1970 , 84 Stat. 826 . |
-|  | 16 U.S.C. 1b (matter before (1)). | Aug. 8, 1953, ch. 384, § 1 (matter before (1)), (2), (5) through (8), 67 Stat. 495 , 496; Pub. L. 91–383, § 2(a) , Aug. 18, 1970 , 84 Stat. 826 . |
-| 100901(b) | 16 U.S.C. 1a–2(e) . | Pub. L. 91–383, § 3(e) , Aug. 18, 1970 , 84 Stat. 827 ; Pub. L. 94–458, § 1(1) , Oct. 7, 1976 , 90 Stat. 1939 ; Pub. L. 106–176, title I, § 118(2) , (3), Mar. 10, 2000 , 114 Stat. 28 . |
-| 100901(c) | 16 U.S.C. 1a–2(f) . | Pub. L. 91–383, § 3(f) , Aug. 18, 1970 , 84 Stat. 827 ; Pub. L. 106–176, title I, § 118(2) , (3), Mar. 10, 2000 , 114 Stat. 28 . |
-| 100901(d) | 16 U.S.C. 1b(2) . |  |
+| 100901(a) | 16 U.S.C. 1a–2 (matter before (a)). | Pub. L. 91–383, § 3 (matter before (a)), Aug. 18, 1970, 84 Stat. 826. |
+|  | 16 U.S.C. 1b (matter before (1)). | Aug. 8, 1953, ch. 384, § 1 (matter before (1)), (2), (5) through (8), 67 Stat. 495, 496; Pub. L. 91–383, § 2(a), Aug. 18, 1970, 84 Stat. 826. |
+| 100901(b) | 16 U.S.C. 1a–2(e). | Pub. L. 91–383, § 3(e), Aug. 18, 1970, 84 Stat. 827; Pub. L. 94–458, § 1(1), Oct. 7, 1976, 90 Stat. 1939; Pub. L. 106–176, title I, § 118(2), (3), Mar. 10, 2000, 114 Stat. 28. |
+| 100901(c) | 16 U.S.C. 1a–2(f). | Pub. L. 91–383, § 3(f), Aug. 18, 1970, 84 Stat. 827; Pub. L. 106–176, title I, § 118(2), (3), Mar. 10, 2000, 114 Stat. 28. |
+| 100901(d) | 16 U.S.C. 1b(2). |  |
 | 100901(e) through (h) | 16 U.S.C. 1b(5) through (8). |  |
 
-
-In General
-
-Services, Resources, or Water Contracts
-
-Vehicular Air Conditioning
-
-Utility Facilities
-
-Supplies and Rental of Equipment
-
-Contracts for Utility Facilities
-
-Rights of Way Necessary To Construct, Improve, and Maintain Roads
-
-Operation and Maintenance of Motor and Other Equipment.—
-
-In general
-
-Reimbursement
-
-Rental of equipment for fire control purposes
 
 Historical and Revision Notes
 
@@ -136,3 +114,7 @@ Mar. 10, 2000
 ## Source Credit
 
 *([Pub. L. 113–287, § 3](https://www.govinfo.gov/link/plaw/113/public/287), Dec. 19, 2014, [128 Stat. 3112](https://www.govinfo.gov/link/statute/128/3112).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 100901(a) 16 U.S.C. 1a–2 (matter before (a)). Pub. L. 91–383, § 3 (matter before (a)), Aug. 18, 1970, 84 Stat. 826. 16 U.S.C. 1b (matter before (1)). Aug. 8, 1953, ch. 384, § 1 (matter before (1)), (2), (5) through (8), 67 Stat. 495, 496; Pub. L. 91–383, § 2(a), Aug. 18, 1970, 84 Stat. 826. 100901(b) 16 U.S.C. 1a–2(e). Pub. L. 91–383, § 3(e), Aug. 18, 1970, 84 Stat. 827; Pub. L. 94–458, § 1(1), Oct. 7, 1976, 90 Stat. 1939; Pub. L. 106–176, title I, § 118(2), (3), Mar. 10, 2000, 114 Stat. 28. 100901(c) 16 U.S.C. 1a–2(f). Pub. L. 91–383, § 3(f), Aug. 18, 1970, 84 Stat. 827; Pub. L. 106–176, title I, § 118(2), (3), Mar. 10, 2000, 114 Stat. 28. 100901(d) 16 U.S.C. 1b(2). 100901(e) through (h) 16 U.S.C. 1b(5) through (8). In subsection (a), the words “and he may use applicable appropriations for the aforesaid system for the following purposes” in 16 U.S.C. 1b (matter before (1)) are omitted as unnecessary.

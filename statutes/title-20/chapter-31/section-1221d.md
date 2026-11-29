@@ -1,13 +1,19 @@
 ---
-title: "Section 1221d - Repealed. Pub. L. 96–374, title X, § 1001(c) , Oct. 3, 1980 , 94 Stat. 1491"
+title: "Section 1221d - Repealed. Pub. L. 96–374, title X, § 1001(c), Oct. 3, 1980, 94 Stat. 1491"
 usc_title: 20
 usc_section: "1221d"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1221d"
-generated_at: "2026-11-23T21:25:47.292Z"
+generated_at: "2026-11-29T16:07:44.457Z"
 status: "repealed"
 ---
 
-# § 1221d. Repealed. Pub. L. 96–374, title X, § 1001(c) , Oct. 3, 1980 , 94 Stat. 1491
+# § 1221d. Repealed. Pub. L. 96–374, title X, § 1001(c), Oct. 3, 1980, 94 Stat. 1491
 
+
+## Notes
+
+Section, Pub. L. 90–247, title IV. § 404, as added Pub. L. 92–318, title III, § 301(a)(2), June 23, 1972, 86 Stat. 327; amended Pub. L. 94–482, title IV, § 402, Oct. 12, 1976, 90 Stat. 2226; Pub. L. 96–49, § 13, Aug. 13, 1979, 93 Stat. 354, related to grants and contracts for improvement of post-secondary education.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Oct. 1, 1980, see section 1393(a) of Pub. L. 96–374, set out as an Effective Date of 1980 Amendment note under section 1001 of this title.

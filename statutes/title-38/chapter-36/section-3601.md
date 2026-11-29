@@ -3,9 +3,9 @@ title: "Section 3601 - Definition of emergency situation"
 usc_title: 38
 usc_section: "3601"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 3601"
-generated_at: "2026-11-23T21:26:16.752Z"
+generated_at: "2026-11-29T16:08:10.936Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 In this chapter, the term “emergency situation” means a situation that—
 
-  - **(1)** the President declares is an emergency; and
-  - **(2)** the Secretary determines is an emergency for purposes of the laws administered by the Secretary.
+- **(1)** the President declares is an emergency; and
+- **(2)** the Secretary determines is an emergency for purposes of the laws administered by the Secretary.
 
 ## Source Credit
 

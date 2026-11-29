@@ -3,9 +3,9 @@ title: "Section 1318 - Benefits for survivors of certain veterans rated totally 
 usc_title: 38
 usc_section: "1318"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 1318"
-generated_at: "2026-11-23T21:26:16.600Z"
+generated_at: "2026-11-29T16:08:10.721Z"
 status: "active"
 ---
 
@@ -20,8 +20,15 @@ status: "active"
   - **(1)** the surviving spouse was married to the veteran for one year or more immediately preceding the veteran’s death; or
   - **(2)** a child was born of the marriage or was born to them before the marriage.
 - **(d)** If a surviving spouse or a child receives any money or property of value pursuant to an award in a judicial proceeding based upon, or a settlement or compromise of, any cause of action for damages for the death of a veteran described in subsection (a) of this section, benefits under this chapter payable to such surviving spouse or child by virtue of this section shall not be paid for any month following a month in which any such money or property is received until such time as the total amount of such benefits that would otherwise have been payable equals the total of the amount of the money received and the fair market value of the property received.
-- **(e)** For purposes of sections 1448(d) and 1450(c) of title 10, eligibility for benefits under this chapter by virtue of this section shall be deemed eligibility for dependency and indemnity compensation under section 1311(a) of this title .
+- **(e)** For purposes of sections 1448(d) and 1450(c) of title 10, eligibility for benefits under this chapter by virtue of this section shall be deemed eligibility for dependency and indemnity compensation under section 1311(a) of this title.
 
 ## Source Credit
 
 *(Added [Pub. L. 100–687, div. B, title XIV, § 1403(a)(1)](https://www.govinfo.gov/link/plaw/100/public/687), Nov. 18, 1988, [102 Stat. 4130](https://www.govinfo.gov/link/statute/102/4130), § 418; amended [Pub. L. 101–237, title I, § 113](https://www.govinfo.gov/link/plaw/101/public/237), Dec. 18, 1989, [103 Stat. 2065](https://www.govinfo.gov/link/statute/103/2065); renumbered § 1318 and amended [Pub. L. 102–83](https://www.govinfo.gov/link/plaw/102/public/83), §§ 4(b)(1), (2)(E), 5(a), (c)(1), Aug. 6, 1991, [105 Stat. 404–406](https://www.govinfo.gov/link/statute/105/404); [Pub. L. 106–117, title V, § 501(b)](https://www.govinfo.gov/link/plaw/106/public/117), Nov. 30, 1999, [113 Stat. 1573](https://www.govinfo.gov/link/statute/113/1573); [Pub. L. 106–419, title IV, § 404(a)(2)](https://www.govinfo.gov/link/plaw/106/public/419), Nov. 1, 2000, [114 Stat. 1864](https://www.govinfo.gov/link/statute/114/1864); [Pub. L. 111–275, title VI, § 603(a)](https://www.govinfo.gov/link/plaw/111/public/275), Oct. 13, 2010, [124 Stat. 2885](https://www.govinfo.gov/link/statute/124/2885).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2010—Subsec. (b)(3). Pub. L. 111–275 struck out “who died after September 30, 1999,” after “prisoner of war”. 2000—Subsec. (b)(3). Pub. L. 106–419 substituted “not less than” for “not later than”. 1999—Subsec. (b). Pub. L. 106–117, § 501(b)(1), substituted “rated totally disabling if—” for “that either—” in introductory provisions. Subsec. (b)(1). Pub. L. 106–117, § 501(b)(2), inserted “the disability” after “(1)” and struck out “or” after “death;”. Subsec. (b)(2). Pub. L. 106–117, § 501(b)(3), substituted “the disability was continuously rated totally disabling” for “if so rated for a lesser period, was so rated continuously” and substituted “; or” for the period at the end. Subsec. (b)(3). Pub. L. 106–117, § 501(b)(4), added par. (3). 1991—Pub. L. 102–83, § 5(a), renumbered section 418 of this title as this section. Subsec. (a). Pub. L. 102–83, § 4(b)(1), (2)(E), substituted “Secretary” for “Administrator”. Subsec. (e). Pub. L. 102–83, § 5(c)(1), substituted “1311(a)” for “411(a)”. 1989—Subsec. (c)(1). Pub. L. 101–237 substituted “one year” for “two years”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2010 Amendment Pub. L. 111–275, title VI, § 603(b), Oct. 13, 2010, 124 Stat. 2885, provided that: “The amendment made by subsection (a) [amending this section] shall take effect on October 1, 2011.”

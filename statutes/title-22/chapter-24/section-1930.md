@@ -1,13 +1,17 @@
 ---
-title: "Section 1930 - Repealed. Pub. L. 86–108 , ch. II, § 205(j), July 24, 1959 , 73 Stat. 250"
+title: "Section 1930 - Repealed. Pub. L. 86–108, ch. II, § 205(j), July 24, 1959, 73 Stat. 250"
 usc_title: 22
 usc_section: "1930"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1930"
-generated_at: "2026-11-23T21:25:58.418Z"
+generated_at: "2026-11-29T16:07:53.364Z"
 status: "repealed"
 ---
 
-# § 1930. Repealed. Pub. L. 86–108 , ch. II, § 205(j), July 24, 1959 , 73 Stat. 250
+# § 1930. Repealed. Pub. L. 86–108, ch. II, § 205(j), July 24, 1959, 73 Stat. 250
 
+
+## Notes
+
+Section, acts Aug. 26, 1954, ch. 937, ch. II, § 410, 68 Stat. 846; July 8, 1955, ch. 301, § 8(h), 69 Stat. 287; July 18, 1956, ch. 627, § 8(h), 70 Stat. 558; Aug. 14, 1957, Pub. L. 85–141, § 8(j), 71 Stat. 361; June 30, 1958, Pub. L. 85–477, ch. II, § 205(h), ch. V, § 501(14), 72 Stat. 267, 271, authorized appropriations for carrying out objectives of Mutual Defense Assistance Control Act of 1951, section 1611 et seq. of this title.

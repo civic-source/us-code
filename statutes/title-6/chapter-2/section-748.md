@@ -3,22 +3,22 @@ title: "Section 748 - Training and exercises"
 usc_title: 6
 usc_section: "748"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 748"
-generated_at: "2026-11-23T21:25:25.843Z"
+generated_at: "2026-11-29T16:07:24.093Z"
 status: "active"
 ---
 
 # § 748. Training and exercises
 
-- **(a)**
-  - **(1)** Beginning not later than 180 days after October 4, 2006 , the Administrator, in coordination with the heads of appropriate Federal agencies, the National Council on Disability, and the National Advisory Council, shall carry out a national training program to implement the national preparedness goal, National Incident Management System, National Response Plan, and other related plans and strategies.
-  - **(2)** In developing and implementing the national training program, the Administrator shall—
+- **(a)** National training program
+  - **(1)** In general Beginning not later than 180 days after October 4, 2006, the Administrator, in coordination with the heads of appropriate Federal agencies, the National Council on Disability, and the National Advisory Council, shall carry out a national training program to implement the national preparedness goal, National Incident Management System, National Response Plan, and other related plans and strategies.
+  - **(2)** Training partners In developing and implementing the national training program, the Administrator shall—
     - **(A)** work with government training facilities, academic institutions, private organizations, and other entities that provide specialized, state-of-the-art training for emergency managers or emergency response providers; and
     - **(B)** utilize, as appropriate, training courses provided by community colleges, State and local public safety academies, State and private universities, and other facilities.
-- **(b)**
-  - **(1)** Beginning not later than 180 days after October 4, 2006 , the Administrator, in coordination with the heads of appropriate Federal agencies, the National Council on Disability, and the National Advisory Council, shall carry out a national exercise program to test and evaluate the national preparedness goal, National Incident Management System, National Response Plan, and other related plans and strategies.
-  - **(2)** The national exercise program—
+- **(b)** National exercise program
+  - **(1)** In general Beginning not later than 180 days after October 4, 2006, the Administrator, in coordination with the heads of appropriate Federal agencies, the National Council on Disability, and the National Advisory Council, shall carry out a national exercise program to test and evaluate the national preparedness goal, National Incident Management System, National Response Plan, and other related plans and strategies.
+  - **(2)** Requirements The national exercise program—
     - **(A)** shall be—
       - **(i)** as realistic as practicable, based on current risk assessments, including credible and emerging threats, vulnerabilities, and consequences, and designed to stress the national preparedness system;
       - **(ii)** designed, as practicable, to simulate the partial or complete incapacitation of a State, local, or tribal government;
@@ -30,10 +30,15 @@ status: "active"
       - **(i)** conform to the requirements under subparagraph (A);
       - **(ii)** are consistent with any applicable State, local, or tribal strategy or plan; and
       - **(iii)** provide for systematic evaluation of readiness.
-  - **(3)** The Administrator shall periodically, but not less than biennially, perform national exercises for the following purposes:
+  - **(3)** National level exercises The Administrator shall periodically, but not less than biennially, perform national exercises for the following purposes:
     - **(A)** To test and evaluate the capability of Federal, State, local, and tribal governments to detect, disrupt, and prevent threatened or actual catastrophic acts of terrorism, especially those involving weapons of mass destruction.
     - **(B)** To test and evaluate the readiness of Federal, State, local, and tribal governments to respond and recover in a coordinated and unified manner to catastrophic incidents.
 
 ## Source Credit
 
 *([Pub. L. 109–295, title VI, § 648](https://www.govinfo.gov/link/plaw/109/public/295), Oct. 4, 2006, [120 Stat. 1427](https://www.govinfo.gov/link/statute/120/1427); [Pub. L. 110–53, title IV](https://www.govinfo.gov/link/plaw/110/public/53), §§ 402, 403, Aug. 3, 2007, [121 Stat. 302](https://www.govinfo.gov/link/statute/121/302), 303; [Pub. L. 116–64, § 3](https://www.govinfo.gov/link/plaw/116/public/64), Oct. 9, 2019, [133 Stat. 1123](https://www.govinfo.gov/link/statute/133/1123).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2019—Subsec. (b)(2)(A)(i). Pub. L. 116–64 inserted “and emerging” after “credible”. 2007—Subsec. (b)(2)(A)(iv) to (vi). Pub. L. 110–53, § 402, added cls. (iv) to (vi) and struck out former cls. (iv) and (v) which read as follows: “(iv) designed to provide for systematic evaluation of readiness; and “(v) designed to address the unique requirements of populations with special needs; and”. Subsec. (b)(2)(B). Pub. L. 110–53, § 403, in introductory provisions, substituted “shall include a selection of model exercises that State, local, and tribal governments can readily adapt for use and provide assistance to State, local, and tribal governments with the design, implementation, and evaluation of exercises (whether a model exercise program or an exercise designed locally)” for “shall provide assistance to State, local, and tribal governments with the design, implementation, and evaluation of exercises”.

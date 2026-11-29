@@ -3,20 +3,16 @@ title: "Section 150408 - Exclusive right to name, seals, emblems, and badges"
 usc_title: 36
 usc_section: "150408"
 chapter: 1504
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 150408"
-generated_at: "2026-11-23T21:26:13.648Z"
+generated_at: "2026-11-29T16:08:09.403Z"
 status: "active"
 ---
 
 # § 150408. Exclusive right to name, seals, emblems, and badges
 
-- **(a)** The corporation shall have the sole and exclusive right to use the names “National American Indian Veterans, Incorporated” and “National American Indian Veterans”, and such seals, emblems, and badges as the corporation may lawfully adopt.
-- **(b)** Nothing in this section interferes or conflicts with any established or vested rights.
-
-In General
-
-Effect
+- **(a)** In General.— The corporation shall have the sole and exclusive right to use the names “National American Indian Veterans, Incorporated” and “National American Indian Veterans”, and such seals, emblems, and badges as the corporation may lawfully adopt.
+- **(b)** Effect.— Nothing in this section interferes or conflicts with any established or vested rights.
 
 ## Source Credit
 

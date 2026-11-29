@@ -3,9 +3,9 @@ title: "Section 2113 - Eligibility of officers for consideration for promotion"
 usc_title: 14
 usc_section: "2113"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 2113"
-generated_at: "2026-11-23T21:25:35.413Z"
+generated_at: "2026-11-29T16:07:33.916Z"
 status: "active"
 ---
 
@@ -34,3 +34,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 88–130, § 1(10)(C)](https://www.govinfo.gov/link/plaw/88/public/130), Sept. 24, 1963, [77 Stat. 179](https://www.govinfo.gov/link/statute/77/179), § 257; amended [Pub. L. 94–546, § 1(19)](https://www.govinfo.gov/link/plaw/94/public/546), Oct. 18, 1976, [90 Stat. 2520](https://www.govinfo.gov/link/statute/90/2520); [Pub. L. 98–557, § 17(b)(1)](https://www.govinfo.gov/link/plaw/98/public/557), Oct. 30, 1984, [98 Stat. 2867](https://www.govinfo.gov/link/statute/98/2867); [Pub. L. 109–241, title II, § 203](https://www.govinfo.gov/link/plaw/109/public/241), July 11, 2006, [120 Stat. 520](https://www.govinfo.gov/link/statute/120/520); renumbered § 2113 and amended [Pub. L. 115–282, title I](https://www.govinfo.gov/link/plaw/115/public/282), §§ 112(b), 123(b)(2), Dec. 4, 2018, [132 Stat. 4216](https://www.govinfo.gov/link/statute/132/4216), 4240; [Pub. L. 116–283, div. G, title LVXXXII](https://www.govinfo.gov/link/plaw/116/public/283) [LXXXII], § 8202(a), Jan. 1, 2021, [134 Stat. 4642](https://www.govinfo.gov/link/statute/134/4642).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Subsec. (g). Pub. L. 116–283 added subsec. (g). 2018—Pub. L. 115–282, § 112(b), renumbered section 257 of this title as this section. Subsec. (b). Pub. L. 115–282, § 123(b)(2), substituted “section 2125” for “section 275”. Subsec. (e). Pub. L. 115–282, § 123(b)(2), substituted “section 2156” for “section 295”. 2006—Subsec. (f). Pub. L. 109–241 added subsec. (f). 1984—Subsec. (e). Pub. L. 98–557 added subsec. (e). 1976—Subsec. (a). Pub. L. 94–546, § 1(19)(a), substituted “promotion year” for “fiscal year”. Subsec. (d). Pub. L. 94–546, § 1(19)(b), struck out cl. (3) “if serving in a grade below captain, has not twice failed of selection for promotion to the next higher grade.”

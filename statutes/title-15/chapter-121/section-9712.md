@@ -3,16 +3,16 @@ title: "Section 9712 - Availability to the public of flood-related data"
 usc_title: 15
 usc_section: "9712"
 chapter: 121
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 9712"
-generated_at: "2026-11-23T21:25:40.155Z"
+generated_at: "2026-11-29T16:07:38.601Z"
 status: "active"
 ---
 
 # § 9712. Availability to the public of flood-related data
 
-- **(a)** The Administrator shall make flood-related data available to the public on the website of the National Oceanic and Atmospheric Administration.
-- **(b)** The Administrator may make the data under subsection (a) freely accessible or available at a cost that does not exceed the cost of preparing the data.
+- **(a)** In general The Administrator shall make flood-related data available to the public on the website of the National Oceanic and Atmospheric Administration.
+- **(b)** Cost The Administrator may make the data under subsection (a) freely accessible or available at a cost that does not exceed the cost of preparing the data.
 
 ## Source Credit
 

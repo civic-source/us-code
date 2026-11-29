@@ -3,9 +3,9 @@ title: "Section 25a - Delegate to House of Representatives from District of Colu
 usc_title: 2
 usc_section: "25a"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 25a"
-generated_at: "2026-11-23T21:25:21.108Z"
+generated_at: "2026-11-29T16:07:19.670Z"
 status: "active"
 ---
 
@@ -18,6 +18,16 @@ status: "active"
   - **(3)** he holds no other paid public office; and
   - **(4)** he has resided in the District of Columbia continuously since the beginning of the three-year period ending on such date.
 
+  He shall forfeit his office upon failure to maintain the qualifications required by this subsection.
+
+
 ## Source Credit
 
 *([Pub. L. 91–405, title II, § 202](https://www.govinfo.gov/link/plaw/91/public/405), Sept. 22, 1970, [84 Stat. 848](https://www.govinfo.gov/link/statute/84/848).)*
+
+## Notes
+
+Editorial Notes
+References in Text The District of Columbia Election Act, referred to in subsecs. (a) and (b)(1), is act Aug. 12, 1955, ch. 862, 69 Stat. 699, which is not classified to the Code.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 91–405, title II, § 206(b), Sept. 22, 1970, 84 Stat. 855, provided that: “This title and the amendments made by this title [enacting this section and section 25b of this title and amending section 2106 of Title 5, Government Organization and Employees, sections 4342, 6954, and 9342 of Title 10, Armed Forces, sections 201, 203, 204, 591, 594, and 595 of Title 18, Crimes and Criminal Procedure, and section 10307 of Title 52, Voting and Elections] shall take effect on the date of its enactment [Sept. 22, 1970].”

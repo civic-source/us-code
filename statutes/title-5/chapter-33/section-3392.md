@@ -3,9 +3,9 @@ title: "Section 3392 - General appointment provisions"
 usc_title: 5
 usc_section: "3392"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 3392"
-generated_at: "2026-11-23T21:25:23.165Z"
+generated_at: "2026-11-29T16:07:21.257Z"
 status: "active"
 ---
 
@@ -22,12 +22,22 @@ status: "active"
   - **(2)** An election under paragraph (1) may also be made by any career appointee who is appointed to a civilian position in the executive branch—
     - **(A)** which is not in the Senior Executive Service; and
     - **(B)** which is covered by the Executive Schedule, or the rate of basic pay for which is fixed by statute at a rate equal to 1 of the levels of the Executive Schedule.
+
+    An election under this paragraph shall remain effective so long as the appointee continues to serve in the same position.
+
 - **(d)** Appointment or removal of a person to or from any Senior Executive Service position in an independent regulatory commission shall not be subject, directly or indirectly, to review or approval by any officer or entity within the Executive Office of the President.
-
-Election by persons previously appointed
-
-Retroactive performance awards
 
 ## Source Credit
 
 *(Added [Pub. L. 95–454, title IV, § 403(a)](https://www.govinfo.gov/link/plaw/95/public/454), Oct. 13, 1978, [92 Stat. 1161](https://www.govinfo.gov/link/statute/92/1161); amended [Pub. L. 101–335, § 7(a)](https://www.govinfo.gov/link/plaw/101/public/335), July 17, 1990, [104 Stat. 325](https://www.govinfo.gov/link/statute/104/325).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Executive Schedule, referred to in subsec. (c), is set out as section 5311 et seq. of this title.
+Prior Provisions A prior section 3392, added Pub. L. 95–437, § 3(a), Oct. 10, 1978, 92 Stat. 1056, which related to the establishment of part-time career employment programs, was renumbered as section 3402 of this title by Pub. L. 95–454, title IX, § 906(c)(1)(B), Oct. 13, 1978, 92 Stat. 1226.
+Amendments 1990—Subsec. (c). Pub. L. 101–335 designated existing provisions as par. (1), redesignated former pars. (1) and (2) as subpars. (A) and (B), respectively, and added par. (2).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1990 Amendment Pub. L. 101–335, § 7(b)(1), July 17, 1990, 104 Stat. 325, provided that: “The amendments made by this section [amending this section] shall take effect on the date of enactment of this Act [July 17, 1990].”
+Effective Date Section effective 9 months after Oct. 13, 1978, and congressional review of provisions of sections 401 through 412 of Pub. L. 95–454, see section 415(a)(1), (b) of Pub. L. 95–454, set out as an Effective Date note under section 3131 of this title.
+Election by Persons Previously Appointed; Retroactive Performance Awards Pub. L. 101–335, § 7(b)(2), (3), July 17, 1990, 104 Stat. 325, as amended by Pub. L. 102–378, § 7(a), Oct. 2, 1992, 106 Stat. 1359, provided that: “(2) Election by persons previously appointed.— The Office of Personnel Management shall prescribe regulations (including procedures and deadlines) under which an election under section 3392(c)(2) of title 5, United States Code (as amended by this section) may be made by any individual who— “(A) on the date of enactment of this Act [July 17, 1990], is serving in a civilian position in the executive branch which— “(i) is not in the Senior Executive Service; and “(ii) satisfies section 3392(c)(2)(B) of such title 5 (as so amended); “(B) was appointed to that position on or after November 1, 1986, and has served continuously in such position since then; “(C) was a career appointee (within the meaning of section 3132(a)(4) of such title 5) immediately before having been so appointed; and “(D) was not, based on such individual’s appointment to the position described in subparagraph (A), eligible to make an election under section 3392(c) of such title 5 (as then in effect). An election under this paragraph shall be effective as of the date of appointment to the position described in subparagraph (A). “(3) Retroactive performance awards.— If an individual elects under paragraph (2) to continue to be subject to performance awards, the head of the agency in which such individual is serving shall determine whether to grant retroactive performance awards for any fiscal years prior to fiscal year 1991 to such individual, and the amount of any such awards, without regard to the provisions of subsection (b) of section 5383 of title 5, United States Code, and subsections (b) and (c) of section 5384 of such title. Before granting an award, the head of the agency shall make a written determination that the individual’s performance during the fiscal year for which the award is given was at least fully successful, and shall consider the recommendation of the agency’s performance review board with respect to the award. No such award for performance during any fiscal year may be less than 5 percent nor more than 15 percent of the individual’s rate of basic pay as of the end of such fiscal year.” [Pub. L. 102–378, § 7(b), Oct. 2, 1992, 106 Stat. 1359, provided that: “The amendment made by subsection (a) [enacting section 7(b)(3) of Pub. L. 101–335, set out above] shall be effective as if enacted as a part of section 7 of the Thrift Savings Plan Technical Amendments Act of 1990 [Pub. L. 101–335].” ]

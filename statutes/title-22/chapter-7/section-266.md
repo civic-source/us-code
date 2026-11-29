@@ -3,9 +3,9 @@ title: "Section 266 - International commission of congresses of navigation; auth
 usc_title: 22
 usc_section: "266"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 266"
-generated_at: "2026-11-23T21:25:58.331Z"
+generated_at: "2026-11-29T16:07:53.216Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ The sum of $3,000 a year is authorized to be appropriated, out of any money in t
 ## Source Credit
 
 *(June 28, 1902, ch. 1306, [32 Stat. 485](https://www.govinfo.gov/link/statute/32/485); June 26, 1934, ch. 756, § 2, [48 Stat. 1225](https://www.govinfo.gov/link/statute/48/1225); July 26, 1947, ch. 343, title II, § 205(a), [61 Stat. 501](https://www.govinfo.gov/link/statute/61/501).)*
+
+## Notes
+
+Editorial Notes
+Codification Act June 26, 1934, ch. 756, § 2(a), 48 Stat. 1225, which was classified to section 725a of former Title 31, Money and Finance, provided for the repeal, effective July 1, 1935, of the permanent appropriations under the appropriations titles listed in section 2(b) of such Act, and further provided that such portions of any Acts as made permanent appropriations to be expended under such accounts were amended so as to authorize, in lieu thereof, annual appropriations from the general fund of the Treasury in identical terms and in such amounts as were provided by the laws providing such permanent appropriations. The text of section 2(b)(12) of such Act provides as follows: “Permanent International Commission of Congresses of Navigation (fiscal year) (8–887).” See 1934 Amendment note below.
+Amendments 1934—Act June 26, 1934, substituted “The sum of $3,000 a year is authorized to be appropriated” for “The sum of $3,000 a year is hereby appropriated”.
+Statutory Notes and Related Subsidiaries
+Change of Name Department of War designated Department of the Army and title of Secretary of War changed to Secretary of the Army by section 205(a) of act July 26, 1947, ch. 343, title II, 61 Stat. 501. Section 205(a) of act July 26, 1947, was repealed by section 53 of act Aug. 10, 1956, ch. 1041, 70A Stat. 641. Section 1 of act Aug. 10, 1956, enacted “Title 10, Armed Forces” which in sections 3010 to 3013 continued Department of the Army under administrative supervision of Secretary of the Army.
+Effective Date of 1934 Amendment Act June 26, 1934, ch. 756, § 2(a), 48 Stat. 1225, provided that the permanent appropriations under the appropriations titles listed in section 2(b) of such Act were repealed, effective July 1, 1935.

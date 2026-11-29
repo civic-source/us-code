@@ -3,15 +3,15 @@ title: "Section 1856b - Emergency assistance"
 usc_title: 42
 usc_section: "1856b"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1856b"
-generated_at: "2026-11-23T21:26:32.195Z"
+generated_at: "2026-11-29T16:08:22.759Z"
 status: "active"
 ---
 
 # § 1856b. Emergency assistance
 
-In the absence of any agreement authorized or ratified by section 1856a of this title , each agency head is authorized to render emergency assistance in extinguishing fires and in preserving life and property from fire, within the vicinity of any place at which such agency maintains fire-protection facilities, when the rendition of such assistance is determined, under regulations prescribed by the agency head, to be in the best interest of the United States.
+In the absence of any agreement authorized or ratified by section 1856a of this title, each agency head is authorized to render emergency assistance in extinguishing fires and in preserving life and property from fire, within the vicinity of any place at which such agency maintains fire-protection facilities, when the rendition of such assistance is determined, under regulations prescribed by the agency head, to be in the best interest of the United States.
 
 
 ## Source Credit

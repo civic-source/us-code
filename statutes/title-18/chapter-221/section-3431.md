@@ -3,16 +3,14 @@ title: "Section 3431 - Term of court; power of court unaffected by expiration—
 usc_title: 18
 usc_section: "3431"
 chapter: 221
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3431"
-generated_at: "2026-11-23T21:25:44.200Z"
+generated_at: "2026-11-29T16:07:41.336Z"
 status: "active"
 ---
 
 # § 3431. Term of court; power of court unaffected by expiration—(Rule)
 
-
-See Federal Rules of Criminal Procedure
 
 ## Source Credit
 
@@ -21,3 +19,5 @@ See Federal Rules of Criminal Procedure
 ## Notes
 
 See Federal Rules of Criminal Procedure Expiration of term without significance in criminal cases, Rule 45(c).
+Editorial Notes
+References in Text Rule 45(c) of the Federal Rules of Criminal Procedure, referred to in text, was rescinded Feb. 28, 1966, eff. July 1, 1966.

@@ -1,13 +1,17 @@
 ---
-title: "Section 859 - Repealed. June 16, 1942, ch. 413, § 19 , 56 Stat. 369 , eff. June 1, 1942"
+title: "Section 859 - Repealed. June 16, 1942, ch. 413, § 19, 56 Stat. 369, eff. June 1, 1942"
 usc_title: 33
 usc_section: "859"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 859"
-generated_at: "2026-11-23T21:26:11.342Z"
+generated_at: "2026-11-29T16:08:06.585Z"
 status: "repealed"
 ---
 
-# § 859. Repealed. June 16, 1942, ch. 413, § 19 , 56 Stat. 369 , eff. June 1, 1942
+# § 859. Repealed. June 16, 1942, ch. 413, § 19, 56 Stat. 369, eff. June 1, 1942
 
+
+## Notes
+
+Section, act June 10, 1922, ch. 212, 42 Stat. 625–633, related to pay and allowances of commissioned officers.

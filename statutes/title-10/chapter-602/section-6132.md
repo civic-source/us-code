@@ -3,16 +3,16 @@ title: "Section 6132 - Long-term plan for meeting national security requirements
 usc_title: 10
 usc_section: "6132"
 chapter: 602
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 6132"
-generated_at: "2026-11-23T21:25:32.816Z"
+generated_at: "2026-11-29T16:07:31.487Z"
 status: "active"
 ---
 
 # § 6132. Long-term plan for meeting national security requirements for unencumbered uranium
 
-- **(a)** Not later than December 31 of each odd-numbered year through 2031, the Secretary of Energy shall submit to the congressional defense committees a plan for meeting national security requirements for unencumbered uranium through 2070.
-- **(b)** The plan required by subsection (a) shall include the following:
+- **(a)** In General.— Not later than December 31 of each odd-numbered year through 2031, the Secretary of Energy shall submit to the congressional defense committees a plan for meeting national security requirements for unencumbered uranium through 2070.
+- **(b)** Plan Requirements.— The plan required by subsection (a) shall include the following:
   - **(1)** An inventory of unencumbered uranium (other than depleted uranium), by program source and enrichment level, that, as of the date of the plan, is allocated to national security requirements.
   - **(2)** An inventory of unencumbered uranium (other than depleted uranium), by program source and enrichment level, that, as of the date of the plan, is not allocated to national security requirements but could be allocated to such requirements.
   - **(3)** An identification of national security requirements for unencumbered uranium through 2070, by program source and enrichment level.
@@ -24,22 +24,17 @@ status: "active"
     - **(A)** when additional enrichment of uranium will be required to meet national security requirements; and
     - **(B)** the options the Secretary is considering to meet such requirements, including an estimated cost and timeline for each option and a description of any changes to policy or law that the Secretary determines would be required for each option.
   - **(9)** An assessment of how options to provide additional enriched uranium to meet national security requirements could, as an additional benefit, contribute to the establishment of a sustained domestic enrichment capacity and allow the commercial sector of the United States to reduce reliance on importing uranium from adversary countries.
-- **(c)** The plan required by subsection (a) shall be submitted in unclassified form, but may include a classified annex.
-- **(d)** Not later than 180 days after the date on which the congressional defense committees receive each plan under subsection (a), the Comptroller General of the United States shall provide to the Committees on Armed Services of the House of Representatives and the Senate a briefing that includes an assessment of the plan.
-- **(e)** In this section:
+- **(c)** Form of Plan.— The plan required by subsection (a) shall be submitted in unclassified form, but may include a classified annex.
+- **(d)** Comptroller General Briefing.— Not later than 180 days after the date on which the congressional defense committees receive each plan under subsection (a), the Comptroller General of the United States shall provide to the Committees on Armed Services of the House of Representatives and the Senate a briefing that includes an assessment of the plan.
+- **(e)** Definitions.— In this section:
   - **(1)** The term “depleted”, with respect to uranium, means that the uranium is depleted in uranium-235 compared with natural uranium.
   - **(2)** The term “unencumbered”, with respect to uranium, means that the United States has no obligation to foreign governments to use the uranium for only peaceful purposes.
-
-In General
-
-Plan Requirements
-
-Form of Plan
-
-Comptroller General Briefing
-
-Definitions
 
 ## Source Credit
 
 *(Added [Pub. L. 119–60, div. C, title XXXI, § 3111(a)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1367](https://www.govinfo.gov/link/statute/139/1367).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 2538c of Title 50, War and National Defense, prior to repeal by Pub. L. 119–60, § 3111(b)(1).

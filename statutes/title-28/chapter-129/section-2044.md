@@ -3,9 +3,9 @@ title: "Section 2044 - Payment of fine with bond money"
 usc_title: 28
 usc_section: "2044"
 chapter: 129
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 2044"
-generated_at: "2026-11-23T21:26:01.118Z"
+generated_at: "2026-11-29T16:07:57.745Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ On motion of the United States attorney, the court shall order any money belongi
 ## Source Credit
 
 *(Added [Pub. L. 101–647, title XXXVI, § 3629(a)](https://www.govinfo.gov/link/plaw/101/public/647), Nov. 29, 1990, [104 Stat. 4966](https://www.govinfo.gov/link/statute/104/4966).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 180 days after Nov. 29, 1990, see section 3631 of Pub. L. 101–647, set out as a note under section 3001 of this title.

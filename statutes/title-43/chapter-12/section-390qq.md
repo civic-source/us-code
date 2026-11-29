@@ -3,9 +3,9 @@ title: "Section 390qq - Isolated tracts"
 usc_title: 43
 usc_section: "390qq"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 390qq"
-generated_at: "2026-11-23T21:26:19.773Z"
+generated_at: "2026-11-29T16:08:13.681Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Neither the ownership limitations of this subchapter nor the ownership limitatio
 ## Source Credit
 
 *([Pub. L. 97–293, title II, § 217](https://www.govinfo.gov/link/plaw/97/public/293), Oct. 12, 1982, [96 Stat. 1270](https://www.govinfo.gov/link/statute/96/1270).)*
+
+## Notes
+
+Editorial Notes
+References in Text Federal reclamation law, referred to in text, is defined in section 390aa of this title.

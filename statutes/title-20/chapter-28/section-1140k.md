@@ -3,17 +3,23 @@ title: "Section 1140k - Definition of student with a print disability"
 usc_title: 20
 usc_section: "1140k"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1140k"
-generated_at: "2026-11-23T21:25:47.257Z"
+generated_at: "2026-11-29T16:07:44.437Z"
 status: "active"
 ---
 
 # § 1140k. Definition of student with a print disability
 
-In this subpart, the term “student with a print disability” means a student with a disability who experiences barriers to accessing instructional material in nonspecialized formats, including an individual described in section 121(d)(2) of title 17 .
+In this subpart, the term “student with a print disability” means a student with a disability who experiences barriers to accessing instructional material in nonspecialized formats, including an individual described in section 121(d)(2) of title 17.
 
 
 ## Source Credit
 
 *([Pub. L. 89–329, title VII, § 771](https://www.govinfo.gov/link/plaw/89/public/329), as added [Pub. L. 110–315, title VII, § 709(2)](https://www.govinfo.gov/link/plaw/110/public/315), Aug. 14, 2008, [122 Stat. 3367](https://www.govinfo.gov/link/statute/122/3367).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 121(d) of title 17, referred to in text, was amended by Pub. L. 115–261, § 2(a)(1)(D), Oct. 9, 2018, 132 Stat. 3667, and no longer defines blind or other persons with disabilities. However, section 121(d) of title 17, as amended, does define “eligible person” to include blind persons, persons with visual impairment or perceptual or reading disability, and persons with other physical disabilities that inhibit reading skills.
+Prior Provisions A prior section 771 of Pub. L. 89–329 was renumbered section 781, and is classified to section 1141 of this title. Another prior section 771 of Pub. L. 89–329 was classified to section 1132h of this title, prior to repeal by Pub. L. 102–325. Another prior section 771 of Pub. L. 89–329 was classified to section 1132d–11 of this title, prior to the general amendment of this subchapter by Pub. L. 96–374.

@@ -1,13 +1,19 @@
 ---
-title: "Section 1071 - Repealed. Pub. L. 96–465, title II, § 2205(1) , Oct. 17, 1980 , 94 Stat. 2159"
+title: "Section 1071 - Repealed. Pub. L. 96–465, title II, § 2205(1), Oct. 17, 1980, 94 Stat. 2159"
 usc_title: 22
 usc_section: "1071"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1071"
-generated_at: "2026-11-23T21:25:58.392Z"
+generated_at: "2026-11-29T16:07:53.305Z"
 status: "repealed"
 ---
 
-# § 1071. Repealed. Pub. L. 96–465, title II, § 2205(1) , Oct. 17, 1980 , 94 Stat. 2159
+# § 1071. Repealed. Pub. L. 96–465, title II, § 2205(1), Oct. 17, 1980, 94 Stat. 2159
 
+
+## Notes
+
+Section, acts Aug. 13, 1946, ch. 957, title VIII, § 811, 60 Stat. 1020; Aug. 5, 1955, ch. 576, § 10, 69 Stat. 537; Sept. 8, 1960, Pub. L. 86–723, § 33, 74 Stat. 839; Feb. 28, 1970, Pub. L. 91–201, title I, § 102(a), 84 Stat. 17; July 12, 1976, Pub. L. 94–350, title V, § 504, 90 Stat. 836; Aug. 17, 1977, Pub. L. 95–105, title IV, § 409(a), 91 Stat. 854, Ex. Ord. No. 12145, § 1–103, July 18, 1979, 44 F.R. 42653, related to rate of contributions to Fund.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Feb. 15, 1981, except as otherwise provided, see section 2403 of Pub. L. 96–465, set out as an Effective Date note under section 3901 of this title.

@@ -3,17 +3,26 @@ title: "Section 1359ll - Period of effectiveness"
 usc_title: 7
 usc_section: "1359ll"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1359ll"
-generated_at: "2026-11-23T21:25:28.051Z"
+generated_at: "2026-11-29T16:07:26.136Z"
 status: "active"
 ---
 
 # § 1359ll. Period of effectiveness
 
-- **(a)** This subpart shall be effective only for the 2008 through 2031 crop years for sugar.
-- **(b)** The Secretary shall administer flexible marketing allotments for sugar for the 2007 crop year for sugar on the terms and conditions provided in this subpart as in effect on the day before the date of enactment of this section.
+- **(a)** In general This subpart shall be effective only for the 2008 through 2031 crop years for sugar.
+- **(b)** Transition The Secretary shall administer flexible marketing allotments for sugar for the 2007 crop year for sugar on the terms and conditions provided in this subpart as in effect on the day before the date of enactment of this section.
 
 ## Source Credit
 
-*(Feb. 16, 1938, ch. 30, title III, § 359 l, as added [Pub. L. 110–234, title I, § 1403(k)](https://www.govinfo.gov/link/plaw/110/public/234), May 22, 2008, [122 Stat. 989](https://www.govinfo.gov/link/statute/122/989), and [Pub. L. 110–246, § 4(a)](https://www.govinfo.gov/link/plaw/110/public/246), title I, § 1403(k), June 18, 2008, [122 Stat. 1664](https://www.govinfo.gov/link/statute/122/1664), 1717; amended [Pub. L. 113–79, title I, § 1301(b)(2)](https://www.govinfo.gov/link/plaw/113/public/79), Feb. 7, 2014, [128 Stat. 688](https://www.govinfo.gov/link/statute/128/688); [Pub. L. 115–334, title I, § 1301(b)(2)](https://www.govinfo.gov/link/plaw/115/public/334), Dec. 20, 2018, [132 Stat. 4511](https://www.govinfo.gov/link/statute/132/4511); [Pub. L. 119–21, title I, § 10312(f)](https://www.govinfo.gov/link/plaw/119/public/21), July 4, 2025, [139 Stat. 99](https://www.govinfo.gov/link/statute/139/99).)*
+*(Feb. 16, 1938, ch. 30, title III, § 359l, as added [Pub. L. 110–234, title I, § 1403(k)](https://www.govinfo.gov/link/plaw/110/public/234), May 22, 2008, [122 Stat. 989](https://www.govinfo.gov/link/statute/122/989), and [Pub. L. 110–246, § 4(a)](https://www.govinfo.gov/link/plaw/110/public/246), title I, § 1403(k), June 18, 2008, [122 Stat. 1664](https://www.govinfo.gov/link/statute/122/1664), 1717; amended [Pub. L. 113–79, title I, § 1301(b)(2)](https://www.govinfo.gov/link/plaw/113/public/79), Feb. 7, 2014, [128 Stat. 688](https://www.govinfo.gov/link/statute/128/688); [Pub. L. 115–334, title I, § 1301(b)(2)](https://www.govinfo.gov/link/plaw/115/public/334), Dec. 20, 2018, [132 Stat. 4511](https://www.govinfo.gov/link/statute/132/4511); [Pub. L. 119–21, title I, § 10312(f)](https://www.govinfo.gov/link/plaw/119/public/21), July 4, 2025, [139 Stat. 99](https://www.govinfo.gov/link/statute/139/99).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of enactment of this section, referred to in subsec. (b), is the date of enactment of Pub. L. 110–246, which was approved June 18, 2008.
+Codification Provisions of law applicable to sugarcane or sugar beets for the 2024 crop year pursuant to title I of Pub. L. 113–79 and amendment made by section 1301 of Pub. L. 115–334 applicable to the 2025 crop year for sugarcane or sugar beets, see section 4101(c)(1) of Pub. L. 118–158, set out in an Extension of Agricultural Programs note under section 9001 of this title. Provisions of law applicable to sugarcane or sugar beets for the 2023 crop year pursuant to title I of Pub. L. 113–79 and amendment made by section 1301 of Pub. L. 115–334 applicable to the 2024 crop year for sugarcane or sugar beets, see section 102(c)(1) of Pub. L. 118–22, set out in an Extension of Agricultural Programs note under section 9001 of this title. Pub. L. 110–234 and Pub. L. 110–246 enacted identical sections. Pub. L. 110–234 was repealed by section 4(a) of Pub. L. 110–246.
+Amendments 2025—Subsec. (a). Pub. L. 119–21 substituted “2031” for “2023”. 2018—Subsec. (a). Pub. L. 115–334 substituted “2023” for “2018”. 2014—Subsec. (a). Pub. L. 113–79 substituted “2018” for “2012”.
+Statutory Notes and Related Subsidiaries
+Effective Date Enactment of this section and repeal of Pub. L. 110–234 by Pub. L. 110–246 effective May 22, 2008, the date of enactment of Pub. L. 110–234, see section 4 of Pub. L. 110–246, set out as a note under section 8701 of this title.

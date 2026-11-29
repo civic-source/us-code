@@ -3,9 +3,9 @@ title: "Section 279 - Assignment of Coast Guard personnel to naval vessels for l
 usc_title: 10
 usc_section: "279"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 279"
-generated_at: "2026-11-23T21:25:32.249Z"
+generated_at: "2026-11-29T16:07:30.295Z"
 status: "active"
 ---
 
@@ -21,3 +21,13 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 99–570, title III, § 3053(b)(1)](https://www.govinfo.gov/link/plaw/99/public/570), Oct. 27, 1986, [100 Stat. 3207–75](https://www.govinfo.gov/link/statute/100/3207), § 379; amended [Pub. L. 100–456, div. A, title XI, § 1104(a)](https://www.govinfo.gov/link/plaw/100/public/456), Sept. 29, 1988, [102 Stat. 2045](https://www.govinfo.gov/link/statute/102/2045); [Pub. L. 107–296, title XVII, § 1704(b)(1)](https://www.govinfo.gov/link/plaw/107/public/296), Nov. 25, 2002, [116 Stat. 2314](https://www.govinfo.gov/link/statute/116/2314); renumbered § 279, [Pub. L. 114–328, div. A, title XII, § 1241(a)(2)](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2497](https://www.govinfo.gov/link/statute/130/2497).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 374 of this title, referred to in subsecs. (c) and (d), was renumbered section 274 of this title by Pub. L. 114–328, div. A, title XII, § 1241(a)(2), Dec. 23, 2016, 130 Stat. 2497.
+Prior Provisions A prior section 279, added Pub. L. 103–160, div. A, title VIII, § 822(d)(1), Nov. 30, 1993, 107 Stat. 1707, authorized acceptance of gratuitous services of officers of reserve components, prior to repeal by Pub. L. 103–337, div. A, title XVI, §§ 1661(a)(2)(A), 1691, Oct. 5, 1994, 108 Stat. 2979, 3026, effective Dec. 1, 1994. See section 10212 of this title. Another prior section 279, added Pub. L. 85–861, § 1(5)(C), Sept. 2, 1958, 72 Stat. 1439; amended Pub. L. 94–273, § 11(2), Apr. 21, 1976, 90 Stat. 378, directed Secretary of Defense to report to President and Congress, in January of each year, on the status of training of each reserve component and the progress made in strengthening the reserve components during the preceding fiscal year, prior to repeal by Pub. L. 95–485, § 406(b)(1).
+Amendments 2016—Pub. L. 114–328 renumbered section 379 of this title as this section. 2002—Subsecs. (a), (b)(1), (c). Pub. L. 107–296 substituted “of Homeland Security” for “of Transportation”. 1988—Pub. L. 100–456 amended section generally, substituting “every appropriate surface naval vessel” for “appropriate surface naval vessels” in subsec. (a), substituting “section 374(b)(4)(A)” for “section 374(a)(1)” in subsec. (c), and inserting “(as defined in section 374(b)(4)(B) of this title)” in subsec. (d).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2002 Amendment Amendment by Pub. L. 107–296 effective on the date of transfer of the Coast Guard to the Department of Homeland Security, see section 1704(g) of Pub. L. 107–296, set out as a note under section 101 of this title.

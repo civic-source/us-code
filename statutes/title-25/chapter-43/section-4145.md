@@ -3,9 +3,9 @@ title: "Section 4145 - Purpose"
 usc_title: 25
 usc_section: "4145"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 4145"
-generated_at: "2026-11-23T21:25:54.708Z"
+generated_at: "2026-11-29T16:07:50.323Z"
 status: "active"
 ---
 

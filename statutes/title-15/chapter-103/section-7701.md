@@ -3,15 +3,15 @@ title: "Section 7701 - Congressional findings and policy"
 usc_title: 15
 usc_section: "7701"
 chapter: 103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 7701"
-generated_at: "2026-11-23T21:25:40.065Z"
+generated_at: "2026-11-29T16:07:38.532Z"
 status: "active"
 ---
 
 # § 7701. Congressional findings and policy
 
-- **(a)** The Congress finds the following:
+- **(a)** Findings The Congress finds the following:
   - **(1)** Electronic mail has become an extremely important and popular means of communication, relied on by millions of Americans on a daily basis for personal and commercial purposes. Its low cost and global reach make it extremely convenient and efficient, and offer unique opportunities for the development and growth of frictionless commerce.
   - **(2)** The convenience and efficiency of electronic mail are threatened by the extremely rapid growth in the volume of unsolicited commercial electronic mail. Unsolicited commercial electronic mail is currently estimated to account for over half of all electronic mail traffic, up from an estimated 7 percent in 2001, and the volume continues to rise. Most of these messages are fraudulent or deceptive in one or more respects.
   - **(3)** The receipt of unsolicited commercial electronic mail may result in costs to recipients who cannot refuse to accept such mail and who incur costs for the storage of such mail, or for the time spent accessing, reviewing, and discarding such mail, or for both.
@@ -24,7 +24,7 @@ status: "active"
   - **(10)** Many senders of bulk unsolicited commercial electronic mail use computer programs to gather large numbers of electronic mail addresses on an automated basis from Internet websites or online services where users must post their addresses in order to make full use of the website or service.
   - **(11)** Many States have enacted legislation intended to regulate or reduce unsolicited commercial electronic mail, but these statutes impose different standards and requirements. As a result, they do not appear to have been successful in addressing the problems associated with unsolicited commercial electronic mail, in part because, since an electronic mail address does not specify a geographic location, it can be extremely difficult for law-abiding businesses to know with which of these disparate statutes they are required to comply.
   - **(12)** The problems associated with the rapid growth and abuse of unsolicited commercial electronic mail cannot be solved by Federal legislation alone. The development and adoption of technological approaches and the pursuit of cooperative efforts with other countries will be necessary as well.
-- **(b)** On the basis of the findings in subsection (a), the Congress determines that—
+- **(b)** Congressional determination of public policy On the basis of the findings in subsection (a), the Congress determines that—
   - **(1)** there is a substantial government interest in regulation of commercial electronic mail on a nationwide basis;
   - **(2)** senders of commercial electronic mail should not mislead recipients as to the source or content of such mail; and
   - **(3)** recipients of commercial electronic mail have a right to decline to receive additional commercial electronic mail from the same source.
@@ -32,3 +32,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 108–187, § 2](https://www.govinfo.gov/link/plaw/108/public/187), Dec. 16, 2003, [117 Stat. 2699](https://www.govinfo.gov/link/statute/117/2699).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 108–187, § 16, Dec. 16, 2003, 117 Stat. 2719, provided that: “The provisions of this Act [see Short Title note below], other than section 9 [enacting section 7708 of this title], shall take effect on January 1, 2004.”
+Short Title Pub. L. 108–187, § 1, Dec. 16, 2003, 117 Stat. 2699, provided that: “This Act [enacting this chapter and section 1037 of Title 18, Crimes and Criminal Procedure, amending section 227 of Title 47, Telecommunications, and enacting provisions listed in a table relating to sentencing guidelines set out as a note under section 994 of Title 28, Judiciary and Judicial Procedure] may be cited as the ‘Controlling the Assault of Non-Solicited Pornography and Marketing Act of 2003’, or the ‘CAN-SPAM Act of 2003’.”

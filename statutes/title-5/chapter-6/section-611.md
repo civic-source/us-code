@@ -3,9 +3,9 @@ title: "Section 611 - Judicial review"
 usc_title: 5
 usc_section: "611"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 611"
-generated_at: "2026-11-23T21:25:23.083Z"
+generated_at: "2026-11-29T16:07:21.153Z"
 status: "active"
 ---
 
@@ -30,3 +30,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 96–354, § 3(a)](https://www.govinfo.gov/link/plaw/96/public/354), Sept. 19, 1980, [94 Stat. 1169](https://www.govinfo.gov/link/statute/94/1169); amended [Pub. L. 104–121, title II, § 242](https://www.govinfo.gov/link/plaw/104/public/121), Mar. 29, 1996, [110 Stat. 865](https://www.govinfo.gov/link/statute/110/865).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1996—Pub. L. 104–121 amended section generally. Prior to amendment, section read as follows: “(a) Except as otherwise provided in subsection (b), any determination by an agency concerning the applicability of any of the provisions of this chapter to any action of the agency shall not be subject to judicial review. “(b) Any regulatory flexibility analysis prepared under sections 603 and 604 of this title and the compliance or noncompliance of the agency with the provisions of this chapter shall not be subject to judicial review. When an action for judicial review of a rule is instituted, any regulatory flexibility analysis for such rule shall constitute part of the whole record of agency action in connection with the review. “(c) Nothing in this section bars judicial review of any other impact statement or similar analysis required by any other law if judicial review of such statement or analysis is otherwise provided by law.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–121 effective on expiration of 90 days after Mar. 29, 1996, but inapplicable to interpretative rules for which a notice of proposed rulemaking was published prior to Mar. 29, 1996, see section 245 of Pub. L. 104–121, set out as a note under section 601 of this title.
+Effective Date Section effective Jan. 1, 1981, see section 4 of Pub. L. 96–354, set out as a note under section 601 of this title.

@@ -3,9 +3,9 @@ title: "Section 137c - Withdrawal of books from Library of Congress"
 usc_title: 2
 usc_section: "137c"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 137c"
-generated_at: "2026-11-23T21:25:21.134Z"
+generated_at: "2026-11-29T16:07:19.713Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The chief judge and associate judges of the United States Court of Appeals for t
 ## Source Credit
 
 *(Joint Res. No. 9, Jan. 27, 1894, [28 Stat. 577](https://www.govinfo.gov/link/statute/28/577); June 7, 1934, ch. 426, [48 Stat. 926](https://www.govinfo.gov/link/statute/48/926); June 25, 1936, ch. 804, [49 Stat. 1921](https://www.govinfo.gov/link/statute/49/1921); June 25, 1948, ch. 646, § 32(a), (b), [62 Stat. 991](https://www.govinfo.gov/link/statute/62/991); May 24, 1949, ch. 139, § 127, [63 Stat. 107](https://www.govinfo.gov/link/statute/63/107).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name Act June 25, 1948, eff. Sept. 1, 1948, as amended by act May 24, 1949, substituted “United States District Court for the District of Columbia” for “District Court of the United States for the District of Columbia”, “chief judge” for “chief justice” and “associate judges” for “associate justices” wherever appearing. Act June 25, 1936, substituted “District Court of the United States for the said District” for “Supreme Court for the said District”. Act June 7, 1934, substituted “United States Court of Appeals for the District of Columbia” for “Court of Appeals of the District of Columbia”.

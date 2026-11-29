@@ -3,9 +3,9 @@ title: "Section 1010 - Department of Housing and Urban Development and Federal H
 usc_title: 18
 usc_section: "1010"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1010"
-generated_at: "2026-11-23T21:25:44.030Z"
+generated_at: "2026-11-29T16:07:41.157Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, for the purpose of obtaining any loan or advance of credit from any per
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 751](https://www.govinfo.gov/link/statute/62/751); [Pub. L. 90–19, § 24(c)](https://www.govinfo.gov/link/plaw/90/public/19), May 25, 1967, [81 Stat. 28](https://www.govinfo.gov/link/statute/81/28); [Pub. L. 103–322, title XXXIII, § 330016(1)(K)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on section 1731(a) of title 12, U.S.C., 1940 ed., Banks and Banking (June 27, 1934, ch. 847, § 512(a), 48 Stat. 1265; Feb. 3, 1938, ch. 13, § 9, 52 Stat. 24). Reference to persons causing or procuring was omitted as unnecessary in view of definition of “principal” in section 2 of this title. “$5,000” was substituted for “$3,000” to make this section more consistent in its punishment provisions with comparable sections. (See section 1008 of this title.) Minor changes in phraseology were made.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $5,000”. 1967—Pub. L. 90–19 included reference to Department of Housing and Urban Development in section catchline and substituted in text “Department of Housing and Urban Development” for “Federal Housing Administration” and “Department” for “Administration” in two places, respectively.

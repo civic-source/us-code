@@ -3,22 +3,22 @@ title: "Section 4417 - Functions of Institute"
 usc_title: 20
 usc_section: "4417"
 chapter: 56
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 4417"
-generated_at: "2026-11-23T21:25:47.446Z"
+generated_at: "2026-11-29T16:07:44.580Z"
 status: "active"
 ---
 
 # § 4417. Functions of Institute
 
-- **(a)** The primary functions of the Institute shall be—
+- **(a)** Primary functions The primary functions of the Institute shall be—
   - **(1)** to provide scholarly study of, and instruction in, Indian art and culture, and
   - **(2)** to establish programs which culminate in the awarding of degrees in the various fields of Indian art and culture.
-- **(b)**
+- **(b)** Administrative entities
   - **(1)** The Board shall be responsible for establishing the policies and internal organization that relate to the control and monitoring of all subdivisions, administrative entities, and departments of the Institute.
   - **(2)** The specific responsibilities of each subdivision, entity, and department of the Institute are solely within the discretion of the Board, or its designee.
   - **(3)** The Board shall establish, within the Institute, departments for the study of culture and arts and for research and exchange, and a museum. The Board shall establish the areas of competency for the departments created under this paragraph, which may include (but are not limited to) Departments of Arts and Sciences, Visual Arts, Performing Arts, Language, Literature and Museology and a learning resources center, programs of institutional support and development, research programs, fellowship programs, seminars, publications, scholar-in-residence programs and inter-institutional programs of cooperation at national and international levels.
-- **(c)** In addition to the centers and programs described in subsection (b), the Institute shall develop such programs and centers as the Board determines are necessary to—
+- **(c)** Other programs In addition to the centers and programs described in subsection (b), the Institute shall develop such programs and centers as the Board determines are necessary to—
   - **(1)** foster research and scholarship in Indian art and culture through—
     - **(A)** resident programs;
     - **(B)** cooperative programs; and
@@ -29,3 +29,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 99–498, title XV, § 1510](https://www.govinfo.gov/link/plaw/99/public/498), Oct. 17, 1986, [100 Stat. 1606](https://www.govinfo.gov/link/statute/100/1606); [Pub. L. 101–644, title V, § 502](https://www.govinfo.gov/link/plaw/101/public/644), Nov. 29, 1990, [104 Stat. 4668](https://www.govinfo.gov/link/statute/104/4668); [Pub. L. 102–325, title XIII, § 1331(d)](https://www.govinfo.gov/link/plaw/102/public/325), July 23, 1992, [106 Stat. 807](https://www.govinfo.gov/link/statute/106/807).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1992—Subsec. (b). Pub. L. 102–325 amended subsec. (b) generally. Prior to amendment, subsec. (b) read as follows: “There shall be established within the Institute— “(1) a Center for Culture and Art Studies to be administered by a director (appointed by the President of the Institute, with the approval of the Board), which shall include (but not be limited to) Departments of Arts and Sciences, Visual Arts, Performing Arts, Language, Literature, and Museology; “(2) a Center for Research and Cultural Exchange, administered by a director (appointed by the President of the Institute, with the approval of the Board), which shall include— “(A) a learning resources center; “(B) programs of institutional support and development; “(C) research programs; “(D) fellowship programs; “(E) seminars; “(F) publications; “(G) scholar-in-residence and artist-in-residence programs; and “(H) inter-institutional programs of cooperation at national and international levels; and “(3) a Museum of American Indian and Alaska Native Arts, which shall be under the direction of the President of the Institute.” 1990—Subsec. (b)(2). Pub. L. 101–644, § 502(1), redesignated subpars. (B) to (I) as (A) to (H), respectively, and struck out former subpar. (A) which related to a museum of Indian arts. Subsec. (b)(3). Pub. L. 101–644, § 502(2)–(4), added par. (3).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1992 Amendment Amendment by Pub. L. 102–325 effective Oct. 1, 1992, see section 2 of Pub. L. 102–325, set out as a note under section 1001 of this title.

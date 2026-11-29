@@ -3,16 +3,14 @@ title: "Section 3482 - Evidence and witnesses—(Rule)"
 usc_title: 18
 usc_section: "3482"
 chapter: 223
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3482"
-generated_at: "2026-11-23T21:25:44.201Z"
+generated_at: "2026-11-29T16:07:41.337Z"
 status: "active"
 ---
 
 # § 3482. Evidence and witnesses—(Rule)
 
-
-See Federal Rules of Criminal Procedure
 
 ## Source Credit
 
@@ -21,3 +19,5 @@ See Federal Rules of Criminal Procedure
 ## Notes
 
 See Federal Rules of Criminal Procedure Competency and privileges of witnesses and admissibility of evidence governed by principles of common law, Rule 26.
+Editorial Notes
+References in Text Rule 26 of the Federal Rules of Criminal Procedure, referred to in text, was amended in 1972. The subject matter is covered by the Federal Rules of Evidence, set out in the Appendix to Title 28, Judiciary and Judicial Procedure.

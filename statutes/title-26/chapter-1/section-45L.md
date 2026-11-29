@@ -3,68 +3,80 @@ title: "Section 45L - New energy efficient home credit"
 usc_title: 26
 usc_section: "45L"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 45L"
-generated_at: "2026-11-23T21:26:05.936Z"
+generated_at: "2026-11-29T16:08:01.259Z"
 status: "active"
 ---
 
 # § 45L. New energy efficient home credit
 
-- **(a)**
-  - **(1)** For purposes of section 38, in the case of an eligible contractor, the new energy efficient home credit for the taxable year is the applicable amount for each qualified new energy efficient home which is—
+- **(a)** Allowance of credit
+  - **(1)** In general For purposes of section 38, in the case of an eligible contractor, the new energy efficient home credit for the taxable year is the applicable amount for each qualified new energy efficient home which is—
     - **(A)** constructed by the eligible contractor, and
     - **(B)** acquired by a person from such eligible contractor for use as a residence during the taxable year.
-  - **(2)** For purposes of paragraph (1), the applicable amount is an amount equal to—
+  - **(2)** Applicable amount For purposes of paragraph (1), the applicable amount is an amount equal to—
     - **(A)** in the case of a dwelling unit which is eligible to participate in the Energy Star Residential New Construction Program or the Energy Star Manufactured New Homes program—
       - **(i)** which meets the requirements of subsection (c)(1)(A) (and which does not meet the requirements of subsection (c)(1)(B)), $2,500, and
       - **(ii)** which meets the requirements of subsection (c)(1)(B), $5,000, and
     - **(B)** in the case of a dwelling unit which is part of a building eligible to participate in the Energy Star Multifamily New Construction Program—
       - **(i)** which meets the requirements of subsection (c)(1)(A) (and which does not meet the requirements of subsection (c)(1)(B)), $500, and
       - **(ii)** which meets the requirements of subsection (c)(1)(B), $1,000.
-- **(b)** For purposes of this section—
-  - **(1)** The term “eligible contractor” means—
+- **(b)** Definitions For purposes of this section—
+  - **(1)** Eligible contractor The term “eligible contractor” means—
     - **(A)** the person who constructed the qualified new energy efficient home, or
     - **(B)** in the case of a qualified new energy efficient home which is a manufactured home, the manufactured home producer of such home.
-  - **(2)** The term “qualified new energy efficient home” means a dwelling unit—
+  - **(2)** Qualified new energy efficient home The term “qualified new energy efficient home” means a dwelling unit—
     - **(A)** located in the United States,
     - **(B)** the construction of which is substantially completed after the date of the enactment of this section, and
     - **(C)** which meets the energy saving requirements of subsection (c).
-  - **(3)** The term “construction” includes substantial reconstruction and rehabilitation.
-  - **(4)** The term “acquire” includes purchase.
-- **(c)**
-  - **(1)**
-    - **(A)** A dwelling unit meets the requirements of this subparagraph if such dwelling unit meets the requirements of paragraph (2) or (3) (whichever is applicable).
-    - **(B)** A dwelling unit meets the requirements of this subparagraph if such dwelling unit is certified as a zero energy ready home under the zero energy ready home program of the Department of Energy as in effect on January 1, 2023 (or any successor program determined by the Secretary).
-  - **(2)** A dwelling unit meets the requirements of this paragraph if—
+  - **(3)** Construction The term “construction” includes substantial reconstruction and rehabilitation.
+  - **(4)** Acquire The term “acquire” includes purchase.
+- **(c)** Energy saving requirements
+  - **(1)** In general
+    - **(A)** In general A dwelling unit meets the requirements of this subparagraph if such dwelling unit meets the requirements of paragraph (2) or (3) (whichever is applicable).
+    - **(B)** Zero energy ready home program A dwelling unit meets the requirements of this subparagraph if such dwelling unit is certified as a zero energy ready home under the zero energy ready home program of the Department of Energy as in effect on January 1, 2023 (or any successor program determined by the Secretary).
+  - **(2)** Single-family home requirements A dwelling unit meets the requirements of this paragraph if—
     - **(A)** such dwelling unit meets—
       - **(i)**
-        - **(I)** in the case of a dwelling unit acquired before January 1, 2025 , the Energy Star Single-Family New Homes National Program Requirements 3.1, or
-        - **(II)** in the case of a dwelling unit acquired after December 31, 2024 , the Energy Star Single-Family New Homes National Program Requirements 3.2, and
-      - **(ii)** the most recent Energy Star Single-Family New Homes Program Requirements applicable to the location of such dwelling unit (as in effect on the latter of January 1, 2023 , or January 1 of two calendar years prior to the date the dwelling unit was acquired), or
-    - **(B)** such dwelling unit meets the most recent Energy Star Manufactured Home National program requirements as in effect on the latter of January 1, 2023 , or January 1 of two calendar years prior to the date such dwelling unit is acquired.
-  - **(3)** A dwelling unit meets the requirements of this paragraph if—
-    - **(A)** such dwelling unit meets the most recent Energy Star Multifamily New Construction National Program Requirements (as in effect on either January 1, 2023 , or January 1 of three calendar years prior to the date the dwelling was acquired, whichever is later), and
-    - **(B)** such dwelling unit meets the most recent Energy Star Multifamily New Construction Regional Program Requirements applicable to the location of such dwelling unit (as in effect on either January 1, 2023 , or January 1 of three calendar years prior to the date the dwelling was acquired, whichever is later).
-- **(d)**
-  - **(1)** A certification described in subsection (c) shall be made in accordance with guidance prescribed by the Secretary, after consultation with the Secretary of Energy. Such guidance shall specify procedures and methods for calculating energy and cost savings.
-  - **(2)** Any certification described in subsection (c) shall be made in writing in a manner which specifies in readily verifiable fashion the energy efficient building envelope components and energy efficient heating or cooling equipment installed and their respective rated energy efficiency performance.
-- **(e)** For purposes of this subtitle, if a credit is allowed under this section in connection with any expenditure for any property, the increase in the basis of such property which would (but for this subsection) result from such expenditure shall be reduced by the amount of the credit so determined. This subsection shall not apply for purposes of determining the adjusted basis of any building under section 42.
-- **(f)** For purposes of this section, expenditures taken into account under section 47 or 48(a) shall not be taken into account under this section.
-- **(g)**
-  - **(1)** In the case of a qualifying residence described in subsection (a)(2)(B) meeting the prevailing wage requirements of paragraph (2)(A), the credit amount allowed with respect to such residence shall be—
+        - **(I)** in the case of a dwelling unit acquired before January 1, 2025, the Energy Star Single-Family New Homes National Program Requirements 3.1, or
+        - **(II)** in the case of a dwelling unit acquired after December 31, 2024, the Energy Star Single-Family New Homes National Program Requirements 3.2, and
+      - **(ii)** the most recent Energy Star Single-Family New Homes Program Requirements applicable to the location of such dwelling unit (as in effect on the latter of January 1, 2023, or January 1 of two calendar years prior to the date the dwelling unit was acquired), or
+    - **(B)** such dwelling unit meets the most recent Energy Star Manufactured Home National program requirements as in effect on the latter of January 1, 2023, or January 1 of two calendar years prior to the date such dwelling unit is acquired.
+  - **(3)** Multi-family home requirements A dwelling unit meets the requirements of this paragraph if—
+    - **(A)** such dwelling unit meets the most recent Energy Star Multifamily New Construction National Program Requirements (as in effect on either January 1, 2023, or January 1 of three calendar years prior to the date the dwelling was acquired, whichever is later), and
+    - **(B)** such dwelling unit meets the most recent Energy Star Multifamily New Construction Regional Program Requirements applicable to the location of such dwelling unit (as in effect on either January 1, 2023, or January 1 of three calendar years prior to the date the dwelling was acquired, whichever is later).
+- **(d)** Certification
+  - **(1)** Method of certification A certification described in subsection (c) shall be made in accordance with guidance prescribed by the Secretary, after consultation with the Secretary of Energy. Such guidance shall specify procedures and methods for calculating energy and cost savings.
+  - **(2)** Form Any certification described in subsection (c) shall be made in writing in a manner which specifies in readily verifiable fashion the energy efficient building envelope components and energy efficient heating or cooling equipment installed and their respective rated energy efficiency performance.
+- **(e)** Basis adjustment For purposes of this subtitle, if a credit is allowed under this section in connection with any expenditure for any property, the increase in the basis of such property which would (but for this subsection) result from such expenditure shall be reduced by the amount of the credit so determined. This subsection shall not apply for purposes of determining the adjusted basis of any building under section 42.
+- **(f)** Coordination with investment credit For purposes of this section, expenditures taken into account under section 47 or 48(a) shall not be taken into account under this section.
+- **(g)** Prevailing wage requirement
+  - **(1)** In general In the case of a qualifying residence described in subsection (a)(2)(B) meeting the prevailing wage requirements of paragraph (2)(A), the credit amount allowed with respect to such residence shall be—
     - **(A)** $2,500 in the case of a residence which meets the requirements of subparagraph (A) of subsection (c)(1) (and which does not meet the requirements of subparagraph (B) of such subsection), and
     - **(B)** $5,000 in the case of a residence which meets the requirements of subsection (c)(1)(B).
-  - **(2)**
-    - **(A)** The requirements described in this subparagraph with respect to any qualified residence are that the taxpayer shall ensure that any laborers and mechanics employed by the taxpayer or any contractor or subcontractor in the construction of such residence shall be paid wages at rates not less than the prevailing rates for construction, alteration, or repair of a similar character in the locality in which such residence is located as most recently determined by the Secretary of Labor, in accordance with subchapter IV of chapter 31 of title 40, United States Code.
-    - **(B)** Rules similar to the rules of section 45(b)(7)(B) shall apply.
-  - **(3)** The Secretary shall issue such regulations or other guidance as the Secretary determines necessary to carry out the purposes of this subsection, including regulations or other guidance which provides for requirements for recordkeeping or information reporting for purposes of administering the requirements of this subsection.
-- **(h)** This section shall not apply to any qualified new energy efficient home acquired after June 30, 2026 .
-
-In general
-
-Extension of credit
+  - **(2)** Prevailing wage requirements
+    - **(A)** In general The requirements described in this subparagraph with respect to any qualified residence are that the taxpayer shall ensure that any laborers and mechanics employed by the taxpayer or any contractor or subcontractor in the construction of such residence shall be paid wages at rates not less than the prevailing rates for construction, alteration, or repair of a similar character in the locality in which such residence is located as most recently determined by the Secretary of Labor, in accordance with subchapter IV of chapter 31 of title 40, United States Code.
+    - **(B)** Correction and penalty related to failure to satisfy wage requirements Rules similar to the rules of section 45(b)(7)(B) shall apply.
+  - **(3)** Regulations and guidance The Secretary shall issue such regulations or other guidance as the Secretary determines necessary to carry out the purposes of this subsection, including regulations or other guidance which provides for requirements for recordkeeping or information reporting for purposes of administering the requirements of this subsection.
+- **(h)** Termination This section shall not apply to any qualified new energy efficient home acquired after June 30, 2026.
 
 ## Source Credit
 
-*(Added [Pub. L. 109–58, title XIII, § 1332(a)](https://www.govinfo.gov/link/plaw/109/public/58), Aug. 8, 2005, [119 Stat. 1024](https://www.govinfo.gov/link/statute/119/1024); amended [Pub. L. 109–432, div. A, title II, § 205](https://www.govinfo.gov/link/plaw/109/public/432), Dec. 20, 2006, [120 Stat. 2945](https://www.govinfo.gov/link/statute/120/2945); [Pub. L. 110–172, § 11(a)(7)](https://www.govinfo.gov/link/plaw/110/public/172), Dec. 29, 2007, [121 Stat. 2485](https://www.govinfo.gov/link/statute/121/2485); [Pub. L. 110–343, div. B, title III, § 304](https://www.govinfo.gov/link/plaw/110/public/343), Oct. 3, 2008, [122 Stat. 3845](https://www.govinfo.gov/link/statute/122/3845); [Pub. L. 111–312, title VII, § 703(a)](https://www.govinfo.gov/link/plaw/111/public/312), Dec. 17, 2010, [124 Stat. 3311](https://www.govinfo.gov/link/statute/124/3311); [Pub. L. 112–240, title IV, § 408(a)](https://www.govinfo.gov/link/plaw/112/public/240), (b), Jan. 2, 2013, [126 Stat. 2342](https://www.govinfo.gov/link/statute/126/2342); [Pub. L. 113–295, div. A, title I, § 156(a)](https://www.govinfo.gov/link/plaw/113/public/295), Dec. 19, 2014, [128 Stat. 4021](https://www.govinfo.gov/link/statute/128/4021); [Pub. L. 114–113, div. Q, title I, § 188(a)](https://www.govinfo.gov/link/plaw/114/public/113), Dec. 18, 2015, [129 Stat. 3074](https://www.govinfo.gov/link/statute/129/3074); [Pub. L. 115–123, div. D, title I, § 40410(a)](https://www.govinfo.gov/link/plaw/115/public/123), Feb. 9, 2018, [132 Stat. 150](https://www.govinfo.gov/link/statute/132/150); [Pub. L. 116–94, div. Q, title I, § 129(a)](https://www.govinfo.gov/link/plaw/116/public/94), Dec. 20, 2019, [133 Stat. 3232](https://www.govinfo.gov/link/statute/133/3232); [Pub. L. 116–260, div. EE, title I, § 146(a)](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 3055](https://www.govinfo.gov/link/statute/134/3055); [Pub. L. 117–169, title I, § 13304(a)](https://www.govinfo.gov/link/plaw/117/public/169) –(e), Aug. 16, 2022, [136 Stat. 1952–1954](https://www.govinfo.gov/link/statute/136/1952); [Pub. L. 119–21, title VII, § 70508](https://www.govinfo.gov/link/plaw/119/public/21), July 4, 2025, [139 Stat. 251](https://www.govinfo.gov/link/statute/139/251).)*
+*(Added [Pub. L. 109–58, title XIII, § 1332(a)](https://www.govinfo.gov/link/plaw/109/public/58), Aug. 8, 2005, [119 Stat. 1024](https://www.govinfo.gov/link/statute/119/1024); amended [Pub. L. 109–432, div. A, title II, § 205](https://www.govinfo.gov/link/plaw/109/public/432), Dec. 20, 2006, [120 Stat. 2945](https://www.govinfo.gov/link/statute/120/2945); [Pub. L. 110–172, § 11(a)(7)](https://www.govinfo.gov/link/plaw/110/public/172), Dec. 29, 2007, [121 Stat. 2485](https://www.govinfo.gov/link/statute/121/2485); [Pub. L. 110–343, div. B, title III, § 304](https://www.govinfo.gov/link/plaw/110/public/343), Oct. 3, 2008, [122 Stat. 3845](https://www.govinfo.gov/link/statute/122/3845); [Pub. L. 111–312, title VII, § 703(a)](https://www.govinfo.gov/link/plaw/111/public/312), Dec. 17, 2010, [124 Stat. 3311](https://www.govinfo.gov/link/statute/124/3311); [Pub. L. 112–240, title IV, § 408(a)](https://www.govinfo.gov/link/plaw/112/public/240), (b), Jan. 2, 2013, [126 Stat. 2342](https://www.govinfo.gov/link/statute/126/2342); [Pub. L. 113–295, div. A, title I, § 156(a)](https://www.govinfo.gov/link/plaw/113/public/295), Dec. 19, 2014, [128 Stat. 4021](https://www.govinfo.gov/link/statute/128/4021); [Pub. L. 114–113, div. Q, title I, § 188(a)](https://www.govinfo.gov/link/plaw/114/public/113), Dec. 18, 2015, [129 Stat. 3074](https://www.govinfo.gov/link/statute/129/3074); [Pub. L. 115–123, div. D, title I, § 40410(a)](https://www.govinfo.gov/link/plaw/115/public/123), Feb. 9, 2018, [132 Stat. 150](https://www.govinfo.gov/link/statute/132/150); [Pub. L. 116–94, div. Q, title I, § 129(a)](https://www.govinfo.gov/link/plaw/116/public/94), Dec. 20, 2019, [133 Stat. 3232](https://www.govinfo.gov/link/statute/133/3232); [Pub. L. 116–260, div. EE, title I, § 146(a)](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 3055](https://www.govinfo.gov/link/statute/134/3055); [Pub. L. 117–169, title I, § 13304(a)](https://www.govinfo.gov/link/plaw/117/public/169)–(e), Aug. 16, 2022, [136 Stat. 1952–1954](https://www.govinfo.gov/link/statute/136/1952); [Pub. L. 119–21, title VII, § 70508](https://www.govinfo.gov/link/plaw/119/public/21), July 4, 2025, [139 Stat. 251](https://www.govinfo.gov/link/statute/139/251).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of the enactment of this section, referred to in subsec. (b)(2)(B), is the date of enactment of Pub. L. 109–58, which was approved Aug. 8, 2005.
+Amendments 2025—Subsec. (h). Pub. L. 119–21 substituted “June 30, 2026” for “December 31, 2032”. 2022—Subsec. (a)(2). Pub. L. 117–169, § 13304(b), amended par. (2) generally. Prior to amendment, par. (2) related to applicable amount for dwelling unit. Subsec. (c). Pub. L. 117–169, § 13304(c), amended subsec. (c) generally. Prior to amendment, subsec. (c) related to energy saving requirements of dwelling unit. Subsec. (e). Pub. L. 117–169, § 13304(e), inserted at end “This subsection shall not apply for purposes of determining the adjusted basis of any building under section 42.” Subsec. (g). Pub. L. 117–169, § 13304(d), added subsec. (g). Former subsec. (g) redesignated (h). Pub. L. 117–169, § 13304(a), substituted “December 31, 2032” for “December 31, 2021”. Subsec. (h). Pub. L. 117–169, § 13304(d), redesignated subsec. (g) as (h). 2020—Subsec. (g). Pub. L. 116–260 substituted “December 31, 2021” for “December 31, 2020”. 2019—Subsec. (g). Pub. L. 116–94 substituted “December 31, 2020” for “December 31, 2017”. 2018—Subsec. (g). Pub. L. 115–123 substituted “December 31, 2017” for “December 31, 2016”. 2015—Subsec. (g). Pub. L. 114–113 substituted “December 31, 2016” for “December 31, 2014”. 2014—Subsec. (g). Pub. L. 113–295 substituted “December 31, 2014” for “December 31, 2013”. 2013—Subsec. (c)(1)(A)(i). Pub. L. 112–240, § 408(b), substituted “2006 International Energy Conservation Code, as such Code (including supplements) is in effect on January 1, 2006” for “2003 International Energy Conservation Code, as such Code (including supplements) is in effect on the date of the enactment of this section”. Subsec. (g). Pub. L. 112–240, § 408(a), substituted “December 31, 2013” for “December 31, 2011”. 2010—Subsec. (g). Pub. L. 111–312 substituted “December 31, 2011” for “December 31, 2009”. 2008—Subsec. (g). Pub. L. 110–343 substituted “December 31, 2009” for “December 31, 2008”. 2007—Subsec. (c)(2), (3). Pub. L. 110–172 substituted “part 3280” for “section 3280” in par. (2) and in introductory provisions of par. (3). 2006—Subsec. (g). Pub. L. 109–432 substituted “2008” for “2007”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2022 Amendment Pub. L. 117–169, title I, § 13304(f), Aug. 16, 2022, 136 Stat. 1954, provided that: “(1) In general.— Except as provided in paragraph (2), the amendments made by this section [amending this section] shall apply to dwelling units acquired after December 31, 2022. “(2) Extension of credit.— The amendments made by subsection (a) [amending this section] shall apply to dwelling units acquired after December 31, 2021.”
+Effective Date of 2020 Amendment Pub. L. 116–260, div. EE, title I, § 146(b), Dec. 27, 2020, 134 Stat. 3055, provided that: “The amendment made by this section [amending this section] shall apply to homes acquired after December 31, 2020.”
+Effective Date of 2019 Amendment Pub. L. 116–94, div. Q, title I, § 129(b), Dec. 20, 2019, 133 Stat. 3232, provided that: “The amendment made by this section [amending this section] shall apply to homes acquired after December 31, 2017.”
+Effective Date of 2018 Amendment Pub. L. 115–123, div. D, title I, § 40410(b), Feb. 9, 2018, 132 Stat. 150, provided that: “The amendment made by this section [amending this section] shall apply to homes acquired after December 31, 2016.”
+Effective Date of 2015 Amendment Pub. L. 114–113, div. Q, title I, § 188(b), Dec. 18, 2015, 129 Stat. 3074, provided that: “The amendment made by this section [amending this section] shall apply to homes acquired after December 31, 2014.”
+Effective Date of 2014 Amendment Pub. L. 113–295, div. A, title I, § 156(b), Dec. 19, 2014, 128 Stat. 4022, provided that: “The amendment made by this section [amending this section] shall apply to homes acquired after December 31, 2013.”
+Effective Date of 2013 Amendment Pub. L. 112–240, title IV, § 408(c), Jan. 2, 2013, 126 Stat. 2342, provided that: “The amendments made by this section [amending this section] shall apply to homes acquired after December 31, 2011.”
+Effective Date of 2010 Amendment Pub. L. 111–312, title VII, § 703(b), Dec. 17, 2010, 124 Stat. 3311, provided that: “The amendment made by this section [amending this section] shall apply to homes acquired after December 31, 2009.”
+Effective Date Section applicable to qualified new energy efficient homes acquired after Dec. 31, 2005, in taxable years ending after such date, see section 1332(f) of Pub. L. 109–58, set out as an Effective Date of 2005 Amendments note under section 38 of this title.

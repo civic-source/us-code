@@ -3,9 +3,9 @@ title: "Section 455 - Appropriations for travel: may not be used for attendance 
 usc_title: 37
 usc_section: "455"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "37 U.S.C. § 455"
-generated_at: "2026-11-23T21:26:14.245Z"
+generated_at: "2026-11-29T16:08:11.493Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Appropriations of the Department of Defense that are available for travel may no
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 412 | 5:174a. | Aug. 1, 1953, ch. 305, § 605 , 67 Stat. 349 . |
+| 412 | 5:174a. | Aug. 1, 1953, ch. 305, § 605, 67 Stat. 349. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,10 @@ Aug. 1, 1953, ch. 305, § 605
 ## Source Credit
 
 *([Pub. L. 87–649](https://www.govinfo.gov/link/plaw/87/public/649), Sept. 7, 1962, [76 Stat. 476](https://www.govinfo.gov/link/statute/76/476), § 412; renumbered § 455, [Pub. L. 112–81, div. A, title VI, § 631(d)(1)](https://www.govinfo.gov/link/plaw/112/public/81), Dec. 31, 2011, [125 Stat. 1460](https://www.govinfo.gov/link/statute/125/1460).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 412 5:174a. Aug. 1, 1953, ch. 305, § 605, 67 Stat. 349. The words “may not . . . be used” are substituted for the words “shall not be available”. The words “on and after August 1, 1953” are omitted as executed. The words “Secretary concerned” are substituted for the words “Secretary of the department concerned” to conform to other sections of this revised title and to the definition in section 101(5) of this revised title. So much of the source statute as relates to civilian employees is omitted as superseded by the Act of July 7, 1958, Pub. L. 85–507, 72 Stat. 327.
+Editorial Notes
+Prior Provisions Act Aug. 1, 1953, cited as the source of this section in the Historical and Revision Notes above, is known as the Department of Defense Appropriation Act, 1954. Similar provisions were contained in the following prior appropriation acts: July 10, 1952, ch. 630, title VI, § 606, 66 Stat. 531. Oct. 18, 1951, ch. 512, title VI, § 606, 65 Stat. 445. Sept. 6, 1950, ch. 896, ch. X, title VI, § 607, 64 Stat. 752. Oct. 29, 1949, ch. 787, title VI, § 607, 63 Stat. 1018. June 24, 1948, ch. 632, 62 Stat. 652. July 30, 1947, ch. 357, title I, 61 Stat. 554. July 16, 1946, ch. 583, 60 Stat. 545. July 3, 1945, ch. 265, 59 Stat. 388. June 28, 1944, ch. 303, 58 Stat. 577.
+Amendments 2011—Pub. L. 112–81 renumbered section 412 of this title as this section.

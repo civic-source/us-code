@@ -1,13 +1,17 @@
 ---
-title: "Section 1230 - Repealed. Pub. L. 103–382, title II, § 212(a)(1) , Oct. 20, 1994 , 108 Stat. 3913"
+title: "Section 1230 - Repealed. Pub. L. 103–382, title II, § 212(a)(1), Oct. 20, 1994, 108 Stat. 3913"
 usc_title: 20
 usc_section: "1230"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1230"
-generated_at: "2026-11-23T21:25:47.297Z"
+generated_at: "2026-11-29T16:07:44.461Z"
 status: "repealed"
 ---
 
-# § 1230. Repealed. Pub. L. 103–382, title II, § 212(a)(1) , Oct. 20, 1994 , 108 Stat. 3913
+# § 1230. Repealed. Pub. L. 103–382, title II, § 212(a)(1), Oct. 20, 1994, 108 Stat. 3913
 
+
+## Notes
+
+Section, Pub. L. 90–247, title IV, § 421, as added Pub. L. 93–380, title V, § 507(a), Aug. 21, 1974, 88 Stat. 565; amended Pub. L. 94–482, title IV, § 404(a), Oct. 12, 1976, 90 Stat. 2230; Pub. L. 96–88, title III, § 301(a)(1), title V, § 507, Oct. 17, 1979, 93 Stat. 677, 692, specified programs subject to provisions of this subchapter.

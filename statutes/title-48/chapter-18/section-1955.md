@@ -3,9 +3,9 @@ title: "Section 1955 - Audit certification"
 usc_title: 48
 usc_section: "1955"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1955"
-generated_at: "2026-11-23T21:26:38.131Z"
+generated_at: "2026-11-29T16:08:26.296Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The chief officer of any agency conducting an audit pursuant to paragraph (1) of
 ## Source Credit
 
 *([Pub. L. 101–219, title I, § 106](https://www.govinfo.gov/link/plaw/101/public/219), Dec. 12, 1989, [103 Stat. 1871](https://www.govinfo.gov/link/statute/103/1871).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly set out as a note under section 1681 of this title.

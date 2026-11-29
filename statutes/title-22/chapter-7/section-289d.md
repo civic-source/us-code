@@ -3,11 +3,16 @@ title: "Section 289d - Omitted"
 usc_title: 22
 usc_section: "289d"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 289d"
-generated_at: "2026-11-23T21:25:58.372Z"
+generated_at: "2026-11-29T16:07:53.274Z"
 status: "omitted"
 ---
 
 # § 289d. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, act July 1, 1947, ch. 185, § 5, 61 Stat. 216, authorized appropriations in the form of advance contributions to the Preparatory Commission of the Organization during the interim period between July 1, 1947 and the coming into force of the constitution of the Organization.

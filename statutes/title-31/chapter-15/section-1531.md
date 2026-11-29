@@ -3,9 +3,9 @@ title: "Section 1531 - Transfers of functions and activities"
 usc_title: 31
 usc_section: "1531"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 1531"
-generated_at: "2026-11-23T21:26:10.557Z"
+generated_at: "2026-11-29T16:08:04.925Z"
 status: "active"
 ---
 
@@ -23,7 +23,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1531(a), (b) | 31:581c(a)(1st sentence), (b)(1st sentence). | Sept. 12, 1950, ch. 946, § 202 , 64 Stat. 838 . |
+| 1531(a), (b) | 31:581c(a)(1st sentence), (b)(1st sentence). | Sept. 12, 1950, ch. 946, § 202, 64 Stat. 838. |
 | 1531(c), (d) | 31:581c(a)(last sentence), (b)(last sentence). |  |
 
 
@@ -40,3 +40,9 @@ Sept. 12, 1950, ch. 946, § 202
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 932](https://www.govinfo.gov/link/statute/96/932).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 1531(a), (b) 31:581c(a)(1st sentence), (b)(1st sentence). Sept. 12, 1950, ch. 946, § 202, 64 Stat. 838. 1531(c), (d) 31:581c(a)(last sentence), (b)(last sentence). In subsections (a) and (b), the defined term “executive agency” in section 102 of the revised title is substituted for “department or establishment” for consistency and clarity. In subsection (a), the words “organizational unit or agency” are substituted for “agency”, and the word “appropriation” is substituted for “said funds”, for consistency and clarity. Subsection (d) is substituted for “which are hereby authorized to be established” because of the restatement.
+Statutory Notes and Related Subsidiaries
+Prohibition on Transfer of Funds to Other Departments and Agencies Pub. L. 101–189, div. A, title XVI, § 1604, Nov. 29, 1989, 103 Stat. 1598, provided that funds available for military functions of Department of Defense could not be made available to any other department or agency of Federal Government pursuant to a provision of law enacted after Nov. 29, 1989, unless, not less than 30 days before such funds were made available to such other department or agency, Secretary of Defense submitted to congressional defense committees a report describing effect on military preparedness of making such funds available to such department or agency, prior to repeal and restatement in section 2215 of Title 10, Armed Forces, by Pub. L. 103–160, div. A, title XI, § 1106(a)(1), (b), Nov. 30, 1993, 107 Stat. 1750.

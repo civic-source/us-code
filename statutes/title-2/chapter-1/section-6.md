@@ -3,9 +3,9 @@ title: "Section 6 - Reduction of representation"
 usc_title: 2
 usc_section: "6"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 6"
-generated_at: "2026-11-23T21:25:21.107Z"
+generated_at: "2026-11-29T16:07:19.669Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Should any State deny or abridge the right of any of the male inhabitants thereo
 ## Source Credit
 
 *(R.S. § 22.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 22 derived from act Feb. 2, 1872, ch. 11, § 6, 17 Stat. 29.

@@ -3,9 +3,9 @@ title: "Section 1j - Additional increase in capital stock of Bank; subscription 
 usc_title: 22
 usc_section: "1j"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1j"
-generated_at: "2026-11-23T21:25:58.361Z"
+generated_at: "2026-11-29T16:07:53.247Z"
 status: "active"
 ---
 
@@ -18,4 +18,9 @@ status: "active"
 
 ## Source Credit
 
-*(July 31, 1945, ch. 339, § 51, as added [Pub. L. 99–190, § 101(i) [title I, (a)]](https://www.govinfo.gov/link/plaw/99/public/190), Dec. 19, 1985, [99 Stat. 1291](https://www.govinfo.gov/link/statute/99/1291), 1294.)*
+*(July 31, 1945, ch. 339, § 51, as added [Pub. L. 99–190, § 101(i) \[title I, (a)\]](https://www.govinfo.gov/link/plaw/99/public/190), Dec. 19, 1985, [99 Stat. 1291](https://www.govinfo.gov/link/statute/99/1291), 1294.)*
+
+## Notes
+
+Editorial Notes
+Codification Section 51 of act July 31, 1945, is based on section 301 of title III of H.R. 2253, Ninety-ninth Congress, as reported May 15, 1985, and enacted into law by Pub. L. 99–190.

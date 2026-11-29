@@ -3,9 +3,9 @@ title: "Section 60503 - Submission of reports to Congress"
 usc_title: 34
 usc_section: "60503"
 chapter: 605
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 60503"
-generated_at: "2026-11-23T21:26:09.860Z"
+generated_at: "2026-11-29T16:08:05.797Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Not later than January 31 of each year, the Attorney General shall submit to the
 ## Source Credit
 
 *([Pub. L. 110–199, § 5](https://www.govinfo.gov/link/plaw/110/public/199), Apr. 9, 2008, [122 Stat. 660](https://www.govinfo.gov/link/statute/122/660).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is Pub. L. 110–199, Apr. 9, 2008, 122 Stat. 657, known as the Second Chance Act of 2007: Community Safety Through Recidivism Prevention and also as the Second Chance Act of 2007. For complete classification of this Act to the Code, see Short Title of 2008 Act note set out under section 10101 of this title and Tables.
+Codification Section was formerly classified to section 17503 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

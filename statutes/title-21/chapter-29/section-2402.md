@@ -3,16 +3,16 @@ title: "Section 2402 - Major international doping fraud conspiracies"
 usc_title: 21
 usc_section: "2402"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 2402"
-generated_at: "2026-11-23T21:25:56.309Z"
+generated_at: "2026-11-29T16:07:51.433Z"
 status: "active"
 ---
 
 # § 2402. Major international doping fraud conspiracies
 
-- **(a)** It shall be unlawful for any person, other than an athlete, to knowingly carry into effect, attempt to carry into effect, or conspire with any other person to carry into effect a scheme in commerce to influence by use of a prohibited substance or prohibited method any major international sports competition.
-- **(b)** There is extraterritorial Federal jurisdiction over an offense under this section.
+- **(a)** In general It shall be unlawful for any person, other than an athlete, to knowingly carry into effect, attempt to carry into effect, or conspire with any other person to carry into effect a scheme in commerce to influence by use of a prohibited substance or prohibited method any major international sports competition.
+- **(b)** Extraterritorial jurisdiction There is extraterritorial Federal jurisdiction over an offense under this section.
 
 ## Source Credit
 

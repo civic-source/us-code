@@ -1,13 +1,17 @@
 ---
-title: "Section 819 - Repealed. Aug. 26, 1935, ch. 687 , title II, § 212, 49 Stat. 847"
+title: "Section 819 - Repealed. Aug. 26, 1935, ch. 687, title II, § 212, 49 Stat. 847"
 usc_title: 16
 usc_section: "819"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 819"
-generated_at: "2026-11-23T21:25:51.759Z"
+generated_at: "2026-11-29T16:07:47.023Z"
 status: "repealed"
 ---
 
-# § 819. Repealed. Aug. 26, 1935, ch. 687 , title II, § 212, 49 Stat. 847
+# § 819. Repealed. Aug. 26, 1935, ch. 687, title II, § 212, 49 Stat. 847
 
+
+## Notes
+
+Section, act June 10, 1920, ch. 285, pt. I, § 25, 41 Stat. 1076, related to offenses and punishment. See section 825m et seq. of this title.

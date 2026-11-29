@@ -3,45 +3,52 @@ title: "Section 3227 - Authorization of appropriations"
 usc_title: 29
 usc_section: "3227"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 3227"
-generated_at: "2026-11-23T21:26:02.349Z"
+generated_at: "2026-11-29T16:07:56.907Z"
 status: "active"
 ---
 
 # § 3227. Authorization of appropriations
 
-- **(a)** There are authorized to be appropriated to carry out section 3221 of this title (not including subsection (k) of such section)—
+- **(a)** Native American programs There are authorized to be appropriated to carry out section 3221 of this title (not including subsection (k) of such section)—
   - **(1)** $46,082,000 for fiscal year 2015;
   - **(2)** $49,641,000 for fiscal year 2016;
   - **(3)** $50,671,000 for fiscal year 2017;
   - **(4)** $51,795,000 for fiscal year 2018;
   - **(5)** $53,013,000 for fiscal year 2019; and
   - **(6)** $54,137,000 for fiscal year 2020.
-- **(b)** There are authorized to be appropriated to carry out section 3222 of this title —
+- **(b)** Migrant and seasonal farmworker programs There are authorized to be appropriated to carry out section 3222 of this title—
   - **(1)** $81,896,000 for fiscal year 2015;
   - **(2)** $88,222,000 for fiscal year 2016;
   - **(3)** $90,052,000 for fiscal year 2017;
   - **(4)** $92,050,000 for fiscal year 2018;
   - **(5)** $94,214,000 for fiscal year 2019; and
   - **(6)** $96,211,000 for fiscal year 2020.
-- **(c)** There are authorized to be appropriated to carry out section 3223 of this title —
+- **(c)** Technical assistance There are authorized to be appropriated to carry out section 3223 of this title—
   - **(1)** $3,000,000 for fiscal year 2015;
   - **(2)** $3,232,000 for fiscal year 2016;
   - **(3)** $3,299,000 for fiscal year 2017;
   - **(4)** $3,372,000 for fiscal year 2018;
   - **(5)** $3,451,000 for fiscal year 2019; and
   - **(6)** $3,524,000 for fiscal year 2020.
-- **(d)** There are authorized to be appropriated to carry out section 3224 of this title —
+- **(d)** Evaluations and research There are authorized to be appropriated to carry out section 3224 of this title—
   - **(1)** $91,000,000 for fiscal year 2015;
   - **(2)** $98,029,000 for fiscal year 2016;
   - **(3)** $100,063,000 for fiscal year 2017;
   - **(4)** $102,282,000 for fiscal year 2018;
   - **(5)** $104,687,000 for fiscal year 2019; and
   - **(6)** $106,906,000 for fiscal year 2020.
-- **(e)** If, as of July 22, 2014 , any unobligated funds appropriated to carry out section 2913 of this title , as in effect on the day before July 22, 2014 , remain available, the Secretary of Labor shall continue to use such funds to carry out such section, as in effect on such day, until all of such funds are expended.
-- **(f)** If, as of July 22, 2014 , any unobligated funds appropriated to carry out subsections (f) and (g) of section 2918 of this title , as in effect on the day before July 22, 2014 , remain available, the Secretary of Labor shall continue to use such funds to carry out such subsections, as in effect on such day, until all of such funds are expended.
+- **(e)** Assistance for veterans If, as of July 22, 2014, any unobligated funds appropriated to carry out section 2913 of this title, as in effect on the day before July 22, 2014, remain available, the Secretary of Labor shall continue to use such funds to carry out such section, as in effect on such day, until all of such funds are expended.
+- **(f)** Assistance for eligible workers If, as of July 22, 2014, any unobligated funds appropriated to carry out subsections (f) and (g) of section 2918 of this title, as in effect on the day before July 22, 2014, remain available, the Secretary of Labor shall continue to use such funds to carry out such subsections, as in effect on such day, until all of such funds are expended.
 
 ## Source Credit
 
 *([Pub. L. 113–128, title I, § 172](https://www.govinfo.gov/link/plaw/113/public/128), July 22, 2014, [128 Stat. 1585](https://www.govinfo.gov/link/statute/128/1585).)*
+
+## Notes
+
+Editorial Notes
+References in Text Sections 2913 and 2918 of this title, referred to in subsecs. (e) and (f), were repealed by Pub. L. 113–128, title V, § 511(a), July 22, 2014, 128 Stat. 1705, effective July 1, 2015.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the first day of the first full program year after July 22, 2014 (July 1, 2015), see section 506 of Pub. L. 113–128, set out as a note under section 3101 of this title.

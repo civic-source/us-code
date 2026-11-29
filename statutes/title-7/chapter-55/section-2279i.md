@@ -3,9 +3,9 @@ title: "Section 2279i - Cooperation with State and other agencies; expenditures"
 usc_title: 7
 usc_section: "2279i"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2279i"
-generated_at: "2026-11-23T21:25:28.295Z"
+generated_at: "2026-11-29T16:07:26.423Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In carrying on the activities of the Department of Agriculture involving coopera
 ## Source Credit
 
 *(July 24, 1919, ch. 26, [41 Stat. 270](https://www.govinfo.gov/link/statute/41/270).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 450b of this title prior to editorial reclassification and renumbering as this section, and to section 563 of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 6, 1966, 80 Stat. 378.

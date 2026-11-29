@@ -3,16 +3,16 @@ title: "Section 1643c - Ownership of claims by nationals"
 usc_title: 22
 usc_section: "1643c"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1643c"
-generated_at: "2026-11-23T21:25:58.409Z"
+generated_at: "2026-11-29T16:07:53.342Z"
 status: "active"
 ---
 
 # § 1643c. Ownership of claims by nationals
 
-- **(a)** A claim shall not be considered under section 1643b(a) of this title unless the property on which the claim was based was owned wholly or partially, directly or indirectly by a national of the United States on the date of the loss and if considered shall be considered only to the extent the claim has been held by one or more nationals of the United States continuously thereafter until the date of filing with the Commission.
-- **(b)** A claim for disability under section 1643b(b) of this title may be considered if it is filed by the disabled person or by his successors in interest; and a claim for death under section 1643b(b) of this title may be considered if filed by the personal representative of decedent’s estate or by a person or persons for pecuniary losses and damage sustained on account of such death. A claim shall not be considered under this section unless the disabled or deceased person was a national of the United States at the time of injury or death and if considered, shall be considered only to the extent the claim has been held by a national or nationals of the United States continuously until the date of filing with the Commission.
+- **(a)** Requirements for consideration of claims for property loss A claim shall not be considered under section 1643b(a) of this title unless the property on which the claim was based was owned wholly or partially, directly or indirectly by a national of the United States on the date of the loss and if considered shall be considered only to the extent the claim has been held by one or more nationals of the United States continuously thereafter until the date of filing with the Commission.
+- **(b)** Requirements for consideration of claims for disability or death A claim for disability under section 1643b(b) of this title may be considered if it is filed by the disabled person or by his successors in interest; and a claim for death under section 1643b(b) of this title may be considered if filed by the personal representative of decedent’s estate or by a person or persons for pecuniary losses and damage sustained on account of such death. A claim shall not be considered under this section unless the disabled or deceased person was a national of the United States at the time of injury or death and if considered, shall be considered only to the extent the claim has been held by a national or nationals of the United States continuously until the date of filing with the Commission.
 
 ## Source Credit
 

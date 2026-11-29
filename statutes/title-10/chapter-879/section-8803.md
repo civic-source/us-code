@@ -3,9 +3,9 @@ title: "Section 8803 - Sales: veterans under treatment"
 usc_title: 10
 usc_section: "8803"
 chapter: 879
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8803"
-generated_at: "2026-11-23T21:25:32.956Z"
+generated_at: "2026-11-29T16:07:31.729Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ A person who has been separated honorably or under honorable conditions from the
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 7603 | 34 U.S.C. 536 . | June 5, 1920, ch. 240 (par. under “Purchase of Army Stores by Discharged Receiving Treatment from the Public Health Service”), 41 Stat. 976 . |
+| 7603 | 34 U.S.C. 536. | June 5, 1920, ch. 240 (par. under “Purchase of Army Stores by Discharged Receiving Treatment from the Public Health Service”), 41 Stat. 976. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,11 @@ June 5, 1920, ch. 240
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 471, § 7603; [Pub. L. 101–189, div. A, title XVI, § 1621(a)(1)](https://www.govinfo.gov/link/plaw/101/public/189), Nov. 29, 1989, [103 Stat. 1602](https://www.govinfo.gov/link/statute/103/1602); renumbered § 8803, [Pub. L. 115–232, div. A, title VIII, § 807(d)(9)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1837](https://www.govinfo.gov/link/statute/132/1837); [Pub. L. 116–283, div. A, title IX, § 924(d)(3)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3826](https://www.govinfo.gov/link/statute/134/3826); [Pub. L. 118–159, div. A, title VI, § 642](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 1938](https://www.govinfo.gov/link/statute/138/1938).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 7603 34 U.S.C. 536. June 5, 1920, ch. 240 (par. under “Purchase of Army Stores by Discharged Receiving Treatment from the Public Health Service”), 41 Stat. 976. The word “separated” is substituted for the word “discharged”. The words “under honorable conditions” are added since this provision is interpreted as benefiting personnel discharged under honorable conditions. The words “Air Force” are supplied under the authority of § 305(a) of the National Security Act of 1947, as amended (5 U.S.C. 171l). The words “Veterans’ Administration” are added under the authority of the Act of August 9, 1921, ch. 57, 42 Stat. 148, which transferred care of veterans to the Veterans’ Bureau, the Act of June 7, 1924, ch. 320, 43 Stat. 610, which transferred all hospitals under the jurisdiction of the Public Health Service to the Veterans’ Bureau, and the Act of July 3, 1930, ch. 863, § 1, 46 Stat. 1016, under which the President by Executive Order No. 5398, July 21, 1930, transferred the Veterans’ Bureau to the Veterans’ Administration. The words “while undergoing such care and treatment” are omitted as surplusage.
+Editorial Notes
+Amendments 2024—Pub. L. 118–159 substituted “, the Space Force, or the Coast Guard” for “, or the Space Force”. 2021—Pub. L. 116–283 substituted “the Marine Corps, or the Space Force” for “or the Marine Corps”. 2018—Pub. L. 115–232 renumbered section 7603 of this title as this section. 1989—Pub. L. 101–189 substituted “Department of Veterans Affairs” for “Veterans’ Administration”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

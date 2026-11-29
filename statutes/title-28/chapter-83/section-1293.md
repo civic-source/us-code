@@ -1,13 +1,18 @@
 ---
-title: "Section 1293 - Repealed. Pub. L. 87–189, § 3 , Aug. 30, 1961 , 75 Stat. 417 ]"
+title: "Section 1293 - Repealed. Pub. L. 87–189, § 3, Aug. 30, 1961, 75 Stat. 417]"
 usc_title: 28
 usc_section: "1293"
 chapter: 83
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1293"
-generated_at: "2026-11-23T21:26:01.081Z"
+generated_at: "2026-11-29T16:07:57.689Z"
 status: "repealed"
 ---
 
-# [§ 1293. Repealed. Pub. L. 87–189, § 3 , Aug. 30, 1961 , 75 Stat. 417 ]
+# [§ 1293. Repealed. Pub. L. 87–189, § 3, Aug. 30, 1961, 75 Stat. 417]
 
+
+## Notes
+
+Section, acts June 25, 1948, ch. 646, 62 Stat. 929; Mar. 18, 1959, Pub. L. 86–3, § 14(b), 73 Stat. 10, provided for appeal from supreme court of Puerto Rico to court of appeals for first circuit. See section 1258 of this title.
+A subsequent section 1293, added Pub. L. 95–598, title II, § 236(a), Nov. 6, 1978, 92 Stat. 2667, which related to bankruptcy appeals, did not become effective pursuant to section 402(b) of Pub. L. 95–598, as amended, set out as an Effective Date note preceding section 101 of Title 11, Bankruptcy.

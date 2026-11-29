@@ -3,15 +3,15 @@ title: "Section 950cc - Public notice, assessments, and reporting requirements"
 usc_title: 7
 usc_section: "950cc"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 950cc"
-generated_at: "2026-11-23T21:25:28.016Z"
+generated_at: "2026-11-29T16:07:26.100Z"
 status: "active"
 ---
 
 # § 950cc. Public notice, assessments, and reporting requirements
 
-- **(a)** The Secretary shall promptly make available to the public, 1 1 So in original. The comma probably should not appear. a fully searchable database on the website of the Rural Utilities Service that contains information on all retail broadband projects provided assistance or for which assistance is sought that are administered by the Secretary, including, at a minimum—
+- **(a)** Notice requirements The Secretary shall promptly make available to the public,1 1 So in original. The comma probably should not appear. a fully searchable database on the website of the Rural Utilities Service that contains information on all retail broadband projects provided assistance or for which assistance is sought that are administered by the Secretary, including, at a minimum—
   - **(1)** notice of each application for assistance describing the application, including—
     - **(A)** the identity of the applicant;
     - **(B)** a description of each application, including—
@@ -25,17 +25,17 @@ status: "active"
     - **(C)** the purpose for which the entity is receiving the assistance; and
     - **(D)** each annual report submitted under subsection (c) (redacted to protect any proprietary information in the report); and
   - **(3)** such other information as is sufficient to allow the public to understand assistance provided.
-- **(b)**
-  - **(1)** The Secretary shall, with respect to a retail broadband application for assistance, which is outside an area in which the applicant receives Federal universal service support—
+- **(b)** Service area assessment
+  - **(1)** In general The Secretary shall, with respect to a retail broadband application for assistance, which is outside an area in which the applicant receives Federal universal service support—
     - **(A)** after giving notice required by subsection (a)(1), afford service providers not less than 45 days to voluntarily submit information required by the Secretary onto the agency’s online mapping tool with respect to areas that are coterminous with the proposed service area of the application (or any parts thereof), such that the Secretary may assess whether the application submitted meets the eligibility requirements under this subchapter; and
     - **(B)** if no broadband service provider submits information under paragraph (1), consider the number of providers in the proposed service area to be established by using any other data regarding the availability of broadband service that the Secretary may collect or obtain through reasonable efforts.
-  - **(2)** In the case of an application given the highest priority under section 950bb(c)(2)(A)(i) of this title , the Secretary shall confirm that each unserved rural community identified in the application is eligible for funding by—
+  - **(2)** Assessment of unserved communities In the case of an application given the highest priority under section 950bb(c)(2)(A)(i) of this title, the Secretary shall confirm that each unserved rural community identified in the application is eligible for funding by—
     - **(A)** conferring with, and obtaining data from, the Chair of the Federal Communications Commission and the Administrator of the National Telecommunications and Information Administration with respect to the service level in the service area proposed in the application;
     - **(B)** reviewing any other source that is relevant to service data validation, as determined by the Secretary; and
     - **(C)** performing site-specific testing to verify the unavailability of any retail broadband service.
-  - **(3)** For purposes of section 552 of title 5 , information received by the Secretary pursuant to paragraph (1)(A) of this subsection shall be exempt from disclosure pursuant to subsection (b)(2)(B) of such section 552.
-- **(c)**
-  - **(1)** The Secretary shall require any entity receiving assistance for a project which provides retail broadband service to submit an annual report for 3 years after completion of the project, in a format specified by the Secretary, that describes—
+  - **(3)** FOIA exemption For purposes of section 552 of title 5, information received by the Secretary pursuant to paragraph (1)(A) of this subsection shall be exempt from disclosure pursuant to subsection (b)(2)(B) of such section 552.
+- **(c)** Reporting broadband improvements to USDA
+  - **(1)** In general The Secretary shall require any entity receiving assistance for a project which provides retail broadband service to submit an annual report for 3 years after completion of the project, in a format specified by the Secretary, that describes—
     - **(A)** the use by the entity of the assistance, including new equipment and capacity enhancements that support high-speed broadband access for educational institutions, health care providers, and public safety service providers (including the estimated number of end users who are currently using or forecasted to use the new or upgraded infrastructure); and
     - **(B)** the progress towards fulfilling the objectives for which the assistance was granted, including—
       - **(i)** the number of service points that will receive new broadband service, existing network service improvements, and facility upgrades resulting from the Federal assistance;
@@ -43,16 +43,16 @@ status: "active"
       - **(iii)** the average price of the most subscribed tier of broadband service in a proposed service area;
       - **(iv)** new subscribers generated from the project; and
       - **(v)** any metrics the Secretary determines to be appropriate.
-  - **(2)**
-    - **(A)** As a condition of receiving assistance under section 950bb of this title , a recipient of assistance shall provide to the Secretary complete, reliable, and precise geolocation information that indicates the location of new broadband service that is being provided or upgraded within the service territory supported by the grant, loan, or loan guarantee not later than 30 days after the earlier of—
+  - **(2)** Additional reporting
+    - **(A)** Broadband buildout data As a condition of receiving assistance under section 950bb of this title, a recipient of assistance shall provide to the Secretary complete, reliable, and precise geolocation information that indicates the location of new broadband service that is being provided or upgraded within the service territory supported by the grant, loan, or loan guarantee not later than 30 days after the earlier of—
       - **(i)** the date of completion of any project milestone established by the Secretary; or
       - **(ii)** the date of completion of the project.
-    - **(B)** The Secretary shall require any entity receiving assistance under section 950bb–1 of this title to submit a semiannual report for 5 years after completion of the project, in a format specified by the Secretary, that describes—
+    - **(B)** Reporting for middle mile projects The Secretary shall require any entity receiving assistance under section 950bb–1 of this title to submit a semiannual report for 5 years after completion of the project, in a format specified by the Secretary, that describes—
       - **(i)** the use by the entity of the assistance to construct, improve, or acquire middle mile infrastructure;
-      - **(ii)** the progress towards meeting the end-user connection plan submitted under section 950bb–1(d)(1)(A)(iii) of this title ; and
+      - **(ii)** the progress towards meeting the end-user connection plan submitted under section 950bb–1(d)(1)(A)(iii) of this title; and
       - **(iii)** any additional metrics the Secretary determines to be appropriate.
-    - **(C)** The Secretary may require any additional reporting and information by any recipient of any broadband assistance under this chapter so as to ensure compliance with this section.
-- **(d)** Each year, the Secretary shall submit to the Congress a report that describes the extent of participation in the broadband assistance programs administered by the Secretary for the preceding fiscal year, including a description of—
+    - **(C)** Additional reporting The Secretary may require any additional reporting and information by any recipient of any broadband assistance under this chapter so as to ensure compliance with this section.
+- **(d)** Annual report on broadband projects and service to Congress Each year, the Secretary shall submit to the Congress a report that describes the extent of participation in the broadband assistance programs administered by the Secretary for the preceding fiscal year, including a description of—
   - **(1)** the number of applications received and accepted, including any special loan terms or conditions for which the Secretary provided additional assistance to unserved areas;
   - **(2)**
     - **(A)** the communities proposed to be served in each application submitted for the fiscal year; and
@@ -67,7 +67,7 @@ status: "active"
     - **(C)** average broadband speeds and prices on a local and statewide basis;
     - **(D)** any changes in broadband adoption rates; and
     - **(E)** any specific activities that increased high speed broadband access for educational institutions, health care providers, and public safety service providers.
-- **(e)** Not less than 3 but not more than 5 percent of program level amounts available pursuant to amounts appropriated to carry out subchapter VI shall be set aside to be used for—
+- **(e)** Limitations on reservation of funds Not less than 3 but not more than 5 percent of program level amounts available pursuant to amounts appropriated to carry out subchapter VI shall be set aside to be used for—
   - **(1)** conducting oversight under such subchapter;
   - **(2)** implementing accountability measures and related activities authorized under such subchapter; and
   - **(3)** carrying out this section.
@@ -75,3 +75,7 @@ status: "active"
 ## Source Credit
 
 *(May 20, 1936, ch. 432, title VII, § 701, as added [Pub. L. 115–334, title VI, § 6207](https://www.govinfo.gov/link/plaw/115/public/334), Dec. 20, 2018, [132 Stat. 4740](https://www.govinfo.gov/link/statute/132/4740).)*
+
+## Notes
+
+1 So in original. The comma probably should not appear.

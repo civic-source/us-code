@@ -3,15 +3,15 @@ title: "Section 4451 - Report on certain U.S. Customs and Border Protection agre
 usc_title: 19
 usc_section: "4451"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 4451"
-generated_at: "2026-11-23T21:25:42.887Z"
+generated_at: "2026-11-29T16:07:42.708Z"
 status: "active"
 ---
 
 # § 4451. Report on certain U.S. Customs and Border Protection agreements
 
-- **(a)** Not later than one year after entering into an agreement under a program specified in subsection (b), and annually thereafter until the termination of the program, the Commissioner shall submit to the Committee on Finance and the Committee on Homeland Security and Governmental Affairs of the Senate and the Committee on Ways and Means and the Committee on Homeland Security of the House of Representatives a report that includes the following:
+- **(a)** In general Not later than one year after entering into an agreement under a program specified in subsection (b), and annually thereafter until the termination of the program, the Commissioner shall submit to the Committee on Finance and the Committee on Homeland Security and Governmental Affairs of the Senate and the Committee on Ways and Means and the Committee on Homeland Security of the House of Representatives a report that includes the following:
   - **(1)** A description of the development of the program, including an identification of the authority under which the program operates.
   - **(2)** A description of the type of entity with which U.S. Customs and Border Protection entered into the agreement and the amount that entity reimbursed U.S. Customs and Border Protection under the agreement.
   - **(3)** An identification of the type of port of entry to which the agreement relates and an assessment of how the agreement provides economic benefits and security benefits (if applicable) at the port of entry.
@@ -28,13 +28,19 @@ status: "active"
       - **(i)** fees collected under the agreement; and
       - **(ii)** fees collected from sources other than under the agreement, including fees paid by passengers and air carriers; and
     - **(B)** an assessment of the revenue described in subparagraph (A) compared with the operating costs of U.S. Customs and Border Protection at the airport.
-- **(b)** A program specified in this subsection is—
-  - **(1)** the program for entering into reimbursable fee agreements for the provision of U.S. Customs and Border Protection services established by section 560 of the Department of Homeland Security Appropriations Act, 2013 (division D of Public Law 113–6 ; 127 Stat. 378 );
-  - **(2)** the pilot program authorizing U.S. Customs and Border Protection to enter into partnerships with private sector and government entities at ports of entry established by section 559 of the Department of Homeland Security Appropriations Act, 2014 (division F of Public Law 113–76 ; 6 U.S.C. 211 note);
-  - **(3)** the program under which U.S. Customs and Border Protection collects a fee for the use of customs services at designated facilities under section 58b of this title ;
+- **(b)** Program specified A program specified in this subsection is—
+  - **(1)** the program for entering into reimbursable fee agreements for the provision of U.S. Customs and Border Protection services established by section 560 of the Department of Homeland Security Appropriations Act, 2013 (division D of Public Law 113–6; 127 Stat. 378);
+  - **(2)** the pilot program authorizing U.S. Customs and Border Protection to enter into partnerships with private sector and government entities at ports of entry established by section 559 of the Department of Homeland Security Appropriations Act, 2014 (division F of Public Law 113–76; 6 U.S.C. 211 note);
+  - **(3)** the program under which U.S. Customs and Border Protection collects a fee for the use of customs services at designated facilities under section 58b of this title;
   - **(4)** the program established by subchapter VII of this chapter authorizing U.S. Customs and Border Protection to establish preclearance operations in foreign countries; or
-  - **(5)** the program for entering into reimbursable fee agreements with U.S. Customs and Border Protection established under section 301 of title 6 .
+  - **(5)** the program for entering into reimbursable fee agreements with U.S. Customs and Border Protection established under section 301 of title 6.
 
 ## Source Credit
 
 *([Pub. L. 114–125, title IX, § 907](https://www.govinfo.gov/link/plaw/114/public/125), Feb. 24, 2016, [130 Stat. 234](https://www.govinfo.gov/link/statute/130/234); [Pub. L. 114–279, § 3](https://www.govinfo.gov/link/plaw/114/public/279), Dec. 16, 2016, [130 Stat. 1422](https://www.govinfo.gov/link/statute/130/1422).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 560 of the Department of Homeland Security Appropriations Act, 2013 (division D of Public Law 113–6; 127 Stat. 378), referred to in subsec. (b)(1), is not classified to the Code. Subchapter VII of this chapter, referred to in subsec. (b)(4), was in the original “subtitle B of title VIII of this Act”, meaning subtitle B (§§ 811–819) of title VIII of Pub. L. 114–125, which is classified principally to subchapter VII of this chapter. For complete classification of subtitle B to the Code, see Short Title note set out under section 4301 of this title and Tables.
+Amendments 2016—Subsec. (b)(5). Pub. L. 114–279 added par. (5).

@@ -3,9 +3,9 @@ title: "Section 5116 - Standards for Indians appointed to Indian Office"
 usc_title: 25
 usc_section: "5116"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 5116"
-generated_at: "2026-11-23T21:25:54.718Z"
+generated_at: "2026-11-29T16:07:50.341Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ The Secretary of the Interior is directed to establish standards of health, age,
 ## Source Credit
 
 *(June 18, 1934, ch. 576, § 12, [48 Stat. 986](https://www.govinfo.gov/link/statute/48/986).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 472 of this title prior to editorial reclassification and renumbering as this section.
+Statutory Notes and Related Subsidiaries
+Conversion to Career Appointment Status of Indian appointed to Federal service under excepted appointment to be converted to career appointment in competitive service after three years of continuous service and satisfactory performance, see section 5323(m) of this title.
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out in the Appendix to Title 5, Government Organization and Employees.

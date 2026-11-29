@@ -3,9 +3,9 @@ title: "Section 2182 - Inventions conceived during Commission contracts; ownersh
 usc_title: 42
 usc_section: "2182"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2182"
-generated_at: "2026-11-23T21:26:32.362Z"
+generated_at: "2026-11-29T16:08:22.887Z"
 status: "active"
 ---
 
@@ -16,4 +16,14 @@ Any invention or discovery, useful in the production or utilization of special n
 
 ## Source Credit
 
-*(Aug. 1, 1946, ch. 724, title I, § 152, as added Aug. 30, 1954, ch. 1073, § 1, [68 Stat. 944](https://www.govinfo.gov/link/statute/68/944); amended [Pub. L. 87–206, § 10](https://www.govinfo.gov/link/plaw/87/public/206), Sept. 6, 1961, [75 Stat. 477](https://www.govinfo.gov/link/statute/75/477); [Pub. L. 87–615, § 11](https://www.govinfo.gov/link/plaw/87/public/615), Aug. 29, 1962, [76 Stat. 411](https://www.govinfo.gov/link/statute/76/411); [Pub. L. 97–164, title I, § 162(2)](https://www.govinfo.gov/link/plaw/97/public/164), Apr. 2, 1982, [96 Stat. 49](https://www.govinfo.gov/link/statute/96/49); [Pub. L. 98–622, title II, § 205(b)](https://www.govinfo.gov/link/plaw/98/public/622), Nov. 8, 1984, [98 Stat. 3388](https://www.govinfo.gov/link/statute/98/3388); renumbered title I, [Pub. L. 102–486, title IX, § 902(a)(8)](https://www.govinfo.gov/link/plaw/102/public/486), Oct. 24, 1992, [106 Stat. 2944](https://www.govinfo.gov/link/statute/106/2944); [Pub. L. 106–113, div. B, § 1000(a)(9) [title IV, § 4732(b)(19)]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1536](https://www.govinfo.gov/link/statute/113/1536), 1501A–585; [Pub. L. 112–29, § 7(d)(1)](https://www.govinfo.gov/link/plaw/112/public/29), Sept. 16, 2011, [125 Stat. 315](https://www.govinfo.gov/link/statute/125/315).)*
+*(Aug. 1, 1946, ch. 724, title I, § 152, as added Aug. 30, 1954, ch. 1073, § 1, [68 Stat. 944](https://www.govinfo.gov/link/statute/68/944); amended [Pub. L. 87–206, § 10](https://www.govinfo.gov/link/plaw/87/public/206), Sept. 6, 1961, [75 Stat. 477](https://www.govinfo.gov/link/statute/75/477); [Pub. L. 87–615, § 11](https://www.govinfo.gov/link/plaw/87/public/615), Aug. 29, 1962, [76 Stat. 411](https://www.govinfo.gov/link/statute/76/411); [Pub. L. 97–164, title I, § 162(2)](https://www.govinfo.gov/link/plaw/97/public/164), Apr. 2, 1982, [96 Stat. 49](https://www.govinfo.gov/link/statute/96/49); [Pub. L. 98–622, title II, § 205(b)](https://www.govinfo.gov/link/plaw/98/public/622), Nov. 8, 1984, [98 Stat. 3388](https://www.govinfo.gov/link/statute/98/3388); renumbered title I, [Pub. L. 102–486, title IX, § 902(a)(8)](https://www.govinfo.gov/link/plaw/102/public/486), Oct. 24, 1992, [106 Stat. 2944](https://www.govinfo.gov/link/statute/106/2944); [Pub. L. 106–113, div. B, § 1000(a)(9) \[title IV, § 4732(b)(19)\]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1536](https://www.govinfo.gov/link/statute/113/1536), 1501A–585; [Pub. L. 112–29, § 7(d)(1)](https://www.govinfo.gov/link/plaw/112/public/29), Sept. 16, 2011, [125 Stat. 315](https://www.govinfo.gov/link/statute/125/315).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2011—Pub. L. 112–29 substituted “Patent Trial and Appeal Board” for “Board of Patent Appeals and Interferences” in two places and inserted “and derivation” after “established for interference”. 1999—Pub. L. 106–113 substituted “Under Secretary of Commerce for Intellectual Property and Director of the United States Patent and Trademark Office” for “Commissioner of Patents” wherever appearing. 1984—Pub. L. 98–622, in third par., substituted “the Board of Patent Appeals and Interferences” for “a Board of Patent Interferences” and “the Board of Patent Interferences”. 1982—Pub. L. 97–164 substituted “United States Court of Appeals for the Federal Circuit” for “Court of Customs and Patent Appeals” in third par. 1962—Pub. L. 87–615 substituted “allowance” for “allowances” before “forward copies of the application” in first par. 1961—Pub. L. 87–206 clarified language concerning Commission’s patent rights on inventions made or conceived under contract, subcontract, or arrangement with Commission, striking out language extending Commission’s patent rights to other relationships and activities in connection with Commission contracts, provided for waiver of patent rights consistent with the policy of this section and for finality of determinations of Commission, and dispensed with need for statement to Commissioner of Patents under certain circumstances.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2011 Amendment Amendment by Pub. L. 112–29 effective upon the expiration of the 1-year period beginning on Sept. 16, 2011, and applicable to proceedings commenced on or after that effective date, with certain exceptions, see section 7(e) of Pub. L. 112–29, set out as a note under section 6 of Title 35, Patents.
+Effective Date of 1999 Amendment Amendment by Pub. L. 106–113 effective 4 months after Nov. 29, 1999, see section 1000(a)(9) [title IV, § 4731] of Pub. L. 106–113, set out as a note under section 1 of Title 35, Patents.
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–622, effective three months after Nov. 8, 1984, see section 207 of Pub. L. 98–622, set out as a note under section 41 of Title 35, Patents.
+Effective Date of 1982 Amendment Amendment by Pub. L. 97–164 effective Oct. 1, 1982, see section 402 of Pub. L. 97–164, set out as a note under section 171 of Title 28, Judiciary and Judicial Procedure.

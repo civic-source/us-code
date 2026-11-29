@@ -3,9 +3,9 @@ title: "Section 9454 - Buildings and grounds: buildings for religious worship"
 usc_title: 10
 usc_section: "9454"
 chapter: 953
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 9454"
-generated_at: "2026-11-23T21:25:33.001Z"
+generated_at: "2026-11-29T16:07:31.801Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Secretary of the Air Force may authorize any denomination, sect, or religiou
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 9354 | 10:1126. | July 8, 1898, ch. 636 , 30 Stat. 722 . |
+| 9354 | 10:1126. | July 8, 1898, ch. 636, 30 Stat. 722. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,11 @@ July 8, 1898, ch. 636
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 567, § 9354; renumbered § 9454, [Pub. L. 115–232, div. A, title VIII, § 806(a)(3)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1832](https://www.govinfo.gov/link/statute/132/1832).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 9354 10:1126. July 8, 1898, ch. 636, 30 Stat. 722. The words “in his discretion” and “Government of” are omitted as surplusage. The words “United States” are substituted for the word “Government”.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 9354 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

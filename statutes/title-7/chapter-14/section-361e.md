@@ -3,9 +3,9 @@ title: "Section 361e - Payment of allotments to State agricultural experiment st
 usc_title: 7
 usc_section: "361e"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 361e"
-generated_at: "2026-11-23T21:25:27.951Z"
+generated_at: "2026-11-29T16:07:26.033Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Sums available for allotment to the States under the terms of sections 361a to 3
 ## Source Credit
 
 *(Mar. 2, 1887, ch. 314, § 5, [24 Stat. 441](https://www.govinfo.gov/link/statute/24/441); Aug. 11, 1955, ch. 790, § 1, [69 Stat. 673](https://www.govinfo.gov/link/statute/69/673); [Pub. L. 94–273, § 9(2)](https://www.govinfo.gov/link/plaw/94/public/273), Apr. 21, 1976, [90 Stat. 378](https://www.govinfo.gov/link/statute/90/378); [Pub. L. 105–185, title II, § 203(c)(3)](https://www.govinfo.gov/link/plaw/105/public/185), June 23, 1998, [112 Stat. 535](https://www.govinfo.gov/link/statute/112/535).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 368a of this title. See sections 361c and 361d of this title.
+Amendments 1998—Pub. L. 105–185, § 203(c)(3), substituted “Multistate Research Fund, State Agricultural Experiment Stations” for “regional research fund authorized by section 361c(c)(3) of this title” in first sentence. 1976—Pub. L. 94–273 substituted “October” for “July” and “December” for “September”. 1955—Act Aug. 11, 1955, amended section generally to provide for quarterly payment of allotments, to require annual report of allotments and disbursements, and to provide for replacement of funds diminished, lost, or misapplied. For provisions which authorized appropriations for investigations and experiments, see sections 361c and 361d of this title.

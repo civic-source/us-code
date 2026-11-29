@@ -3,17 +3,22 @@ title: "Section 12836 - Labor"
 usc_title: 42
 usc_section: "12836"
 chapter: 130
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 12836"
-generated_at: "2026-11-23T21:26:33.558Z"
+generated_at: "2026-11-29T16:08:23.875Z"
 status: "active"
 ---
 
 # § 12836. Labor
 
-- **(a)** Any contract for the construction of affordable housing with 12 or more units assisted with funds made available under this part shall contain a provision requiring that not less than the wages prevailing in the locality, as predetermined by the Secretary of Labor pursuant to sections 3141–3144, 3146, and 3147 of title 40, shall be paid to all laborers and mechanics employed in the development of affordable housing involved, and participating jurisdictions shall require certification as to compliance with the provisions of this section prior to making any payment under such contract.
-- **(b)** Subsection (a) shall not apply if the individual receives no compensation or is paid expenses, reasonable benefits, or a nominal fee to perform the services for which the individual volunteered and such persons are not otherwise employed at any time in the construction work.
+- **(a)** In general Any contract for the construction of affordable housing with 12 or more units assisted with funds made available under this part shall contain a provision requiring that not less than the wages prevailing in the locality, as predetermined by the Secretary of Labor pursuant to sections 3141–3144, 3146, and 3147 of title 40, shall be paid to all laborers and mechanics employed in the development of affordable housing involved, and participating jurisdictions shall require certification as to compliance with the provisions of this section prior to making any payment under such contract.
+- **(b)** Waiver Subsection (a) shall not apply if the individual receives no compensation or is paid expenses, reasonable benefits, or a nominal fee to perform the services for which the individual volunteered and such persons are not otherwise employed at any time in the construction work.
 
 ## Source Credit
 
 *([Pub. L. 101–625, title II, § 286](https://www.govinfo.gov/link/plaw/101/public/625), Nov. 28, 1990, [104 Stat. 4126](https://www.govinfo.gov/link/statute/104/4126).)*
+
+## Notes
+
+Editorial Notes
+Codification In subsec. (a), “sections 3141–3144, 3146, and 3147 of title 40” substituted for “the Davis-Bacon Act (40 U.S.C. 276a—276a–5)” on authority of Pub. L. 107–217, § 5(c), Aug. 21, 2002, 116 Stat. 1303, the first section of which enacted Title 40, Public Buildings, Property, and Works.

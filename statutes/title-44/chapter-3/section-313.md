@@ -3,9 +3,9 @@ title: "Section 313 - Examining boards: paper; bindery materials; machinery"
 usc_title: 44
 usc_section: "313"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 313"
-generated_at: "2026-11-23T21:26:18.378Z"
+generated_at: "2026-11-29T16:08:14.101Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Deputy Director of the Government Publishing Office, the superintendent of p
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1242](https://www.govinfo.gov/link/statute/82/1242); [Pub. L. 113–235, div. H, title I, § 1301(b)](https://www.govinfo.gov/link/plaw/113/public/235), (c)(1), (e)(1), Dec. 16, 2014, [128 Stat. 2537](https://www.govinfo.gov/link/statute/128/2537).)*
+
+## Notes
+
+Historical and Revision Notes Based on U.S. Code, 1964 ed., § 49 (Jan. 12, 1895, ch. 23, § 20, 28 Stat. 603; May 27, 1908, ch. 200, § 1, 35 Stat. 382; June 7, 1924, ch. 303, § 1, 43 Stat. 509).
+Editorial Notes
+Amendments 2014—Pub. L. 113–235, § 1301(e)(1), substituted “Deputy Director of the Government Publishing Office” for “Deputy Public Printer” wherever appearing. Pub. L. 113–235, § 1301(c)(1), substituted “Director of the Government Publishing Office” for “Public Printer”.
+Statutory Notes and Related Subsidiaries
+Change of Name “Government Publishing Office” substituted for “Government Printing Office” in text on authority of section 1301(b) of Pub. L. 113–235, set out as a note preceding section 301 of this title.

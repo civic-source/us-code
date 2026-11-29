@@ -3,9 +3,9 @@ title: "Section 958 - Persons ineligible as receivers"
 usc_title: 28
 usc_section: "958"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 958"
-generated_at: "2026-11-23T21:26:01.078Z"
+generated_at: "2026-11-29T16:07:57.682Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ A person holding any civil or military office or employment under the United Sta
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 926](https://www.govinfo.gov/link/statute/62/926).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 527 (May 28, 1896, ch. 252, § 20, 29 Stat. 184; Dec. 28, 1945, ch. 592, 59 Stat. 659). Provisions of section 527 of title 28, U.S.C., 1940 ed., relating to ineligibility of various persons as United States commissioner appear as section 631 of this title. Words “janitor of any Government building” were omitted as covered by words “person holding any civil or military employment under the United States” used in the revised section. The general language of the revised section was substituted for the provisions of section 527 of title 28, U.S.C., 1940 ed., enumerating certain officers and employees. The exception of Alaska by reference to “section 591 of this title” in section 527 of title 28, U.S.C., 1940 ed., was omitted as surplusage. Alaska is excluded by reason of the words “any court of the United States” which are limited by definitive section 451 of this title. Changes in phraseology were made.

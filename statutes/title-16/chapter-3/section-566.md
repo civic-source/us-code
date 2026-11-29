@@ -1,13 +1,19 @@
 ---
-title: "Section 566 - Repealed. Pub. L. 95–313, § 16(a)(1) , formerly § 13(a)(1), July 1, 1978 , 92 Stat. 374 ; renumbered § 16(a)(1), Pub. L. 101–624, title XII, § 1215(1) , Nov. 28, 1990 , 104 Stat. 3525"
+title: "Section 566 - Repealed. Pub. L. 95–313, § 16(a)(1), formerly § 13(a)(1), July 1, 1978, 92 Stat. 374; renumbered § 16(a)(1), Pub. L. 101–624, title XII, § 1215(1), Nov. 28, 1990, 104 Stat. 3525"
 usc_title: 16
 usc_section: "566"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 566"
-generated_at: "2026-11-23T21:25:51.676Z"
+generated_at: "2026-11-29T16:07:46.906Z"
 status: "repealed"
 ---
 
-# § 566. Repealed. Pub. L. 95–313, § 16(a)(1) , formerly § 13(a)(1), July 1, 1978 , 92 Stat. 374 ; renumbered § 16(a)(1), Pub. L. 101–624, title XII, § 1215(1) , Nov. 28, 1990 , 104 Stat. 3525
+# § 566. Repealed. Pub. L. 95–313, § 16(a)(1), formerly § 13(a)(1), July 1, 1978, 92 Stat. 374; renumbered § 16(a)(1), Pub. L. 101–624, title XII, § 1215(1), Nov. 28, 1990, 104 Stat. 3525
 
+
+## Notes
+
+Section, acts June 7, 1924, ch. 348, § 3, 43 Stat. 653; May 5, 1944, ch. 189, 58 Stat. 216; May 5, 1972, Pub. L. 92–288, § 3(a), 86 Stat. 134, authorized expenditures by the Secretary of Agriculture for study of effects of tax and other laws on forest perpetuation, etc.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Oct. 1, 1978, see section 17 of Pub. L. 95–313, set out as an Effective Date note under section 2101 of this title.

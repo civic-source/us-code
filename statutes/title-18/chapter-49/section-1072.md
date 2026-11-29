@@ -3,9 +3,9 @@ title: "Section 1072 - Concealing escaped prisoner"
 usc_title: 18
 usc_section: "1072"
 chapter: 49
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1072"
-generated_at: "2026-11-23T21:25:44.041Z"
+generated_at: "2026-11-29T16:07:41.166Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Whoever willfully harbors or conceals any prisoner after his escape from the cus
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 755](https://www.govinfo.gov/link/statute/62/755).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., §§ 753i, 910 (May 14, 1930, ch. 274, § 10, 46 Stat. 327; May 27, 1930, ch. 339, § 10, 46 Stat. 390). Section consolidates similar language of said sections of title 18, U.S.C., 1940 ed. Remaining provisions are in section 752 of this title. Words “willfully harbors” were added in conformity with section 1071 of this title. Punishment for harboring violators of the Espionage laws is provided in section 792 of this title. Punishment for harboring deserters from the armed forces is provided in section 1381 of this title. Minor changes were made in phraseology.

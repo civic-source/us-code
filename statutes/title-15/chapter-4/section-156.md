@@ -3,9 +3,9 @@ title: "Section 156 - Dissolution of corporation; trustees"
 usc_title: 15
 usc_section: "156"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 156"
-generated_at: "2026-11-23T21:25:39.608Z"
+generated_at: "2026-11-29T16:07:37.981Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In case of the voluntary dissolution of a China Trade Act corporation or revocat
 ## Source Credit
 
 *(Sept. 19, 1922, ch. 346, § 16, [42 Stat. 854](https://www.govinfo.gov/link/statute/42/854).)*
+
+## Notes
+
+Editorial Notes
+References in Text United States Court for China, referred to in text, has been abolished. See Codification note set out under section 142 of this title.

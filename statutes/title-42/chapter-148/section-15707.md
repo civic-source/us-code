@@ -3,9 +3,9 @@ title: "Section 15707 - Coordination"
 usc_title: 42
 usc_section: "15707"
 chapter: 148
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 15707"
-generated_at: "2026-11-23T21:26:33.674Z"
+generated_at: "2026-11-29T16:08:23.951Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of Commerce, the Director of the National Institute of Standards a
 ## Source Credit
 
 *([Pub. L. 108–360, title II, § 209](https://www.govinfo.gov/link/plaw/108/public/360), Oct. 25, 2004, [118 Stat. 1680](https://www.govinfo.gov/link/statute/118/1680).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this title”, meaning title II of Pub. L. 108–360, Oct. 25, 2004, 118 Stat. 1675, which is classified principally to this chapter. For complete classification of title II to the Code, see Short Title note set out under section 15701 of this title and Tables.

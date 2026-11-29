@@ -3,9 +3,9 @@ title: "Section 1765 - Foreign service appropriations; applicability"
 usc_title: 7
 usc_section: "1765"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1765"
-generated_at: "2026-11-23T21:25:28.182Z"
+generated_at: "2026-11-29T16:07:26.264Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Provisions in annual appropriation Acts of the Department of State facilitating 
 ## Source Credit
 
 *(Aug. 28, 1954, ch. 1041, title VI, § 605, [68 Stat. 909](https://www.govinfo.gov/link/statute/68/909); [Pub. L. 95–501, title III, § 301(4)](https://www.govinfo.gov/link/plaw/95/public/501), Oct. 21, 1978, [92 Stat. 1688](https://www.govinfo.gov/link/statute/92/1688).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1978—Pub. L. 95–501 substituted “this subchapter” for “this chapter”.

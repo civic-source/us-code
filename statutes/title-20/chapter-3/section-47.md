@@ -3,9 +3,9 @@ title: "Section 47 - Acting Secretary"
 usc_title: 20
 usc_section: "47"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 47"
-generated_at: "2026-11-23T21:25:46.913Z"
+generated_at: "2026-11-29T16:07:44.149Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The chancellor of the Smithsonian Institution may, by an instrument in writing f
 ## Source Credit
 
 *(May 13, 1884, ch. 44, [23 Stat. 21](https://www.govinfo.gov/link/statute/23/21).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Similar prior provisions were contained in act Jan. 24, 1879, ch. 21, 20 Stat. 264.

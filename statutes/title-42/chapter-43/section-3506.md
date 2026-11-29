@@ -3,17 +3,26 @@ title: "Section 3506 - Travel and subsistence expenses of officers and employees
 usc_title: 42
 usc_section: "3506"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3506"
-generated_at: "2026-11-23T21:26:32.565Z"
+generated_at: "2026-11-29T16:08:23.043Z"
 status: "active"
 ---
 
 # § 3506. Travel and subsistence expenses of officers and employees in connection with attendance at meetings or in performing advisory services
 
-To the extent and under the conditions provided by regulations of the Secretary, officers (including commissioned officers of the Public Health Service) and employees of the Department of Health and Human Services may on and after June 29, 1957 , in connection with their attendance at meetings or in performing advisory services concerned with the functions or activities of the Department, be permitted to accept payment, in cash or in kind, from non-Federal agencies, organizations, and individuals, for travel and subsistence expenses, to be retained by them to cover the cost thereof or deposited to the credit of the appropriation from which the cost thereof is paid, as may be provided, in such regulations.
+To the extent and under the conditions provided by regulations of the Secretary, officers (including commissioned officers of the Public Health Service) and employees of the Department of Health and Human Services may on and after June 29, 1957, in connection with their attendance at meetings or in performing advisory services concerned with the functions or activities of the Department, be permitted to accept payment, in cash or in kind, from non-Federal agencies, organizations, and individuals, for travel and subsistence expenses, to be retained by them to cover the cost thereof or deposited to the credit of the appropriation from which the cost thereof is paid, as may be provided, in such regulations.
 
 
 ## Source Credit
 
 *([Pub. L. 85–67, title II, § 211](https://www.govinfo.gov/link/plaw/85/public/67), June 29, 1957, [71 Stat. 224](https://www.govinfo.gov/link/statute/71/224); [Pub. L. 96–88, title V, § 509(b)](https://www.govinfo.gov/link/plaw/96/public/88), Oct. 17, 1979, [93 Stat. 695](https://www.govinfo.gov/link/statute/93/695).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 623f of former Title 5, Executive Departments and Government Officers and Employees, prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 1, 1966, 80 Stat. 378.
+Statutory Notes and Related Subsidiaries
+Change of Name “Secretary of Health and Human Services” and “Department of Health and Human Services” substituted in text for “Secretary of Health, Education, and Welfare” and “Department of Health, Education, and Welfare”, respectively, pursuant to section 509(b) of Pub. L. 96–88, which is classified to section 3508(b) of Title 20, Education.
+Executive Documents
+Transfer of Functions Functions of Public Health Service, Surgeon General of Public Health Service, and all other officers and employees of Public Health Service, and functions of all agencies of or in Public Health Service transferred to Secretary of Health, Education, and Welfare by Reorg. Plan No. 3 of 1966, eff. June 25, 1966, 31 F.R. 8855, 80 Stat. 1610, set out in the Appendix to Title 5, Government Organization and Employees.

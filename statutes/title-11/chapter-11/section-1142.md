@@ -3,9 +3,9 @@ title: "Section 1142 - Implementation of plan"
 usc_title: 11
 usc_section: "1142"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 1142"
-generated_at: "2026-11-23T21:25:34.956Z"
+generated_at: "2026-11-29T16:07:33.591Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 95–598](https://www.govinfo.gov/link/plaw/95/public/598), Nov. 6, 1978, [92 Stat. 2639](https://www.govinfo.gov/link/statute/92/2639); [Pub. L. 98–353, title III, § 514(a)](https://www.govinfo.gov/link/plaw/98/public/353), (c), (d), July 10, 1984, [98 Stat. 387](https://www.govinfo.gov/link/statute/98/387).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1984—Pub. L. 98–353, § 514(a), substituted “Implementation” for “Execution” in section catchline. Subsec. (a). Pub. L. 98–353, § 514(c), struck out the comma after “shall carry out the plan”. Subsec. (b). Pub. L. 98–353, § 514(d), inserted “a” after “by”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–353 effective with respect to cases filed 90 days after July 10, 1984, see section 552(a) of Pub. L. 98–353, set out as a note under section 101 of this title.

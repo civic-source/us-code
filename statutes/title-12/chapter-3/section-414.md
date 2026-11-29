@@ -3,9 +3,9 @@ title: "Section 414 - Authority of Board of Governors respecting issuance of not
 usc_title: 12
 usc_section: "414"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 414"
-generated_at: "2026-11-23T21:25:36.794Z"
+generated_at: "2026-11-29T16:07:35.448Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ The Board of Governors of the Federal Reserve System shall have the right, actin
 ## Source Credit
 
 *(Dec. 23, 1913, ch. 6, § 16 (par.), [38 Stat. 266](https://www.govinfo.gov/link/statute/38/266); June 21, 1917, ch. 32, § 7, [40 Stat. 237](https://www.govinfo.gov/link/statute/40/237); Jan. 30, 1934, ch. 6, § 2(b)(5), [48 Stat. 338](https://www.govinfo.gov/link/statute/48/338); Aug. 23, 1935, ch. 614, title II, § 203(a), [49 Stat. 704](https://www.govinfo.gov/link/statute/49/704); June 12, 1945, ch. 186, § 1(b), [59 Stat. 237](https://www.govinfo.gov/link/statute/59/237); [Pub. L. 90–269, § 4](https://www.govinfo.gov/link/plaw/90/public/269), Mar. 18, 1968, [82 Stat. 50](https://www.govinfo.gov/link/statute/82/50).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Subchapter XIII of this chapter, referred to in text, was in the original “section 18 of this Act”, meaning section 18 of act Dec. 23, 1913, ch. 6, 38 Stat. 251, known as the Federal Reserve Act. Section 18 of the act was classified generally to subchapter XIII (§ 441 et seq.) of this chapter.
+Codification Section is comprised of fourth par. of section 16 of act Dec. 23, 1913. For classification to this title of other pars. of section 16, see Codification note set out under section 411 of this title.
+Amendments 1968—Pub. L. 90–269 repealed first sentence provisions that Board of Governors require each Federal Reserve bank to maintain on deposit in the Treasury a sum in gold certificates sufficient, in the judgment of the Secretary of the Treasury, for redemption of Federal Reserve notes issued to such bank, but not less than 5 percent of total amount of notes issued less amount of gold certificates held by the Federal Reserve agent as collateral security, and counting and including such deposit of gold certificates as part of the 25 percent reserve formerly required by section 413 of this title to be maintained against Federal Reserve notes in actual circulation and substituted in the first, formerly second sentence, “Board of Governors of the Federal Reserve System” for “Board”. 1945—Act June 12, 1945, substituted in first sentence “25 per centum reserve required by section 413 of this title to be maintained against Federal Reserve notes in actual circulation” for “40 per centum reserve required by section 413 of this title”. 1934—Act Jan. 30, 1934, amended first sentence.
+Statutory Notes and Related Subsidiaries
+Change of Name Section 203(a) of act Aug. 23, 1935, changed name of Federal Reserve Board to Board of Governors of the Federal Reserve System.

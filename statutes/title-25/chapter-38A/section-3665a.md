@@ -3,17 +3,17 @@ title: "Section 3665a - Office of Tribal Justice"
 usc_title: 25
 usc_section: "3665a"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 3665a"
-generated_at: "2026-11-23T21:25:54.696Z"
+generated_at: "2026-11-29T16:07:50.309Z"
 status: "active"
 ---
 
 # § 3665a. Office of Tribal Justice
 
-- **(a)** Not later than 90 days after July 29, 2010 , the Attorney General shall establish the Office of Tribal Justice as a component of the Department.
-- **(b)** The Attorney General shall provide to the Office of Tribal Justice such personnel and funds as are necessary to establish the Office of Tribal Justice as a component of the Department under subsection (a).
-- **(c)** The Office of Tribal Justice shall—
+- **(a)** In general Not later than 90 days after July 29, 2010, the Attorney General shall establish the Office of Tribal Justice as a component of the Department.
+- **(b)** Personnel and funding The Attorney General shall provide to the Office of Tribal Justice such personnel and funds as are necessary to establish the Office of Tribal Justice as a component of the Department under subsection (a).
+- **(c)** Duties The Office of Tribal Justice shall—
   - **(1)** serve as the program and legal policy advisor to the Attorney General with respect to the treaty and trust relationship between the United States and Indian tribes;
   - **(2)** serve as the point of contact for federally recognized tribal governments and tribal organizations with respect to questions and comments regarding policies and programs of the Department and issues relating to public safety and justice in Indian country; and
   - **(3)** coordinate with other bureaus, agencies, offices, and divisions within the Department of Justice to ensure that each component has an accountable process to ensure meaningful and timely consultation with tribal leaders in the development of regulatory policies and other actions that affect—
@@ -25,3 +25,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 106–559, title I, § 106](https://www.govinfo.gov/link/plaw/106/public/559), as added [Pub. L. 111–211, title II, § 214(a)(2)(B)](https://www.govinfo.gov/link/plaw/111/public/211), July 29, 2010, [124 Stat. 2270](https://www.govinfo.gov/link/statute/124/2270).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 106 of Pub. L. 106–559 was renumbered section 107 and is classified to section 3666 of this title.

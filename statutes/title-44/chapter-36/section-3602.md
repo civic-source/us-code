@@ -3,9 +3,9 @@ title: "Section 3602 - Office of Electronic Government"
 usc_title: 44
 usc_section: "3602"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 3602"
-generated_at: "2026-11-23T21:26:18.441Z"
+generated_at: "2026-11-29T16:08:14.180Z"
 status: "active"
 ---
 
@@ -21,7 +21,7 @@ status: "active"
   - **(1)** chapter 35;
   - **(2)** subtitle III of title 40, United States Code;
   - **(3)** section 552a of title 5 (commonly referred to as the “Privacy Act”);
-  - **(4)** the Government Paperwork Elimination Act ( 44 U.S.C. 3504 note); and
+  - **(4)** the Government Paperwork Elimination Act (44 U.S.C. 3504 note); and
   - **(5)** the Federal Information Security Management Act of 2002.
 - **(e)** The Administrator shall work with the Administrator of the Office of Information and Regulatory Affairs and with other offices within the Office of Management and Budget to oversee implementation of electronic Government under this chapter, chapter 35, the E-Government Act of 2002, and other relevant statutes, in a manner consistent with law, relating to—
   - **(1)** capital planning and investment control for information technology;
@@ -39,7 +39,7 @@ status: "active"
   - **(5)** Oversee the distribution of funds from, and ensure appropriate administration and coordination of, the E-Government Fund established under section 3604.
   - **(6)** Coordinate with the Administrator of General Services regarding programs undertaken by the General Services Administration to promote electronic government and the efficient use of information technologies by agencies.
   - **(7)** Lead the activities of the Chief Information Officers Council established under section 3603 on behalf of the Deputy Director for Management, who shall chair the council.
-  - **(8)** Assist the Director in establishing policies which shall set the framework for information technology standards for the Federal Government developed by the National Institute of Standards and Technology and promulgated by the Secretary of Commerce under section 11331 of title 40 , taking into account, if appropriate, recommendations of the Chief Information Officers Council, experts, and interested parties from the private and nonprofit sectors and State, local, and tribal governments, and maximizing the use of commercial standards as appropriate, including the following:
+  - **(8)** Assist the Director in establishing policies which shall set the framework for information technology standards for the Federal Government developed by the National Institute of Standards and Technology and promulgated by the Secretary of Commerce under section 11331 of title 40, taking into account, if appropriate, recommendations of the Chief Information Officers Council, experts, and interested parties from the private and nonprofit sectors and State, local, and tribal governments, and maximizing the use of commercial standards as appropriate, including the following:
     - **(A)** Standards and guidelines for interconnectivity and interoperability as described under section 3504.
     - **(B)** Consistent with the process under section 207(d) of the E-Government Act of 2002, standards and guidelines for categorizing Federal Government electronic information to enable efficient use of technologies, such as through the use of extensible markup language.
     - **(C)** Standards and guidelines for Federal Government computer system efficiency and security.
@@ -57,7 +57,7 @@ status: "active"
   - **(11)** Oversee the work of the General Services Administration and other agencies in developing the integrated Internet-based system under section 204 of the E-Government Act of 2002.
   - **(12)** Coordinate with the Administrator for Federal Procurement Policy to ensure effective implementation of electronic procurement initiatives.
   - **(13)** Assist Federal agencies, including the General Services Administration, the Department of Justice, and the United States Access Board in—
-    - **(A)** implementing accessibility standards under section 508 of the Rehabilitation Act of 1973 ( 29 U.S.C. 794d ); and
+    - **(A)** implementing accessibility standards under section 508 of the Rehabilitation Act of 1973 (29 U.S.C. 794d); and
     - **(B)** ensuring compliance with those standards through the budget review process and other means.
   - **(14)** Oversee the development of enterprise architectures within and across agencies.
   - **(15)** Assist the Director and the Deputy Director for Management in overseeing agency efforts to ensure that electronic Government activities incorporate adequate, risk-based, and cost-effective security compatible with business processes.
@@ -68,3 +68,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 107–347, title I, § 101(a)](https://www.govinfo.gov/link/plaw/107/public/347), Dec. 17, 2002, [116 Stat. 2902](https://www.govinfo.gov/link/statute/116/2902).)*
+
+## Notes
+
+Editorial Notes
+References in Text The E-Government Act of 2002, referred to in text, is Pub. L. 107–347, Dec. 17, 2002, 116 Stat. 2899. Title II of the Act, including sections 204 and 207(d) of the Act, is set out as a note under section 3501 of this title. For complete classification of this Act to the Code, see Tables. The Government Paperwork Elimination Act, referred to in subsec. (d)(4), is title XVII of Pub. L. 105–277, div. C, Oct. 21, 1998, 112 Stat. 2681–749, which amended section 3504 of this title and enacted provisions set out as a note under section 3504 of this title. For complete classification of this Act to the Code, see Tables. The Federal Information Security Management Act of 2002, referred to in subsec. (d)(5), probably means title III of Pub. L. 107–347, Dec. 17, 2002, 116 Stat. 2946, which was classified principally to subchapter III of chapter 35 of this title and was repealed by Pub. L. 113–283, § 2(a), Dec. 18, 2014, 128 Stat. 3073. For complete classification of this Act to the Code, see Short Title of 2002 Amendments note set out under section 101 of this title and Tables. Another Federal Information Security Management Act of 2002 is title X of Pub. L. 107–296, Nov. 25, 116 Stat. 2259. For complete classification of this Act to the Code, see Short Title note set out under section 101 of Title 6, Domestic Security.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 120 days after Dec. 17, 2002, see section 402(a) of Pub. L. 107–347, set out as a note under section 3601 of this title.

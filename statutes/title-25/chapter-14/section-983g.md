@@ -3,11 +3,16 @@ title: "Section 983g - Omitted"
 usc_title: 25
 usc_section: "983g"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 983g"
-generated_at: "2026-11-23T21:25:54.594Z"
+generated_at: "2026-11-29T16:07:50.160Z"
 status: "omitted"
 ---
 
 # § 983g. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 101–484, § 9, Oct. 31, 1990, 104 Stat. 1169, which directed the Secretary of the Interior to prescribe regulations necessary to carry out the provisions of this subchapter, was omitted from the Code as being of special and not general application.

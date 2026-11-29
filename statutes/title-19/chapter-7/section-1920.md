@@ -3,9 +3,9 @@ title: "Section 1920 - Suits by and against Secretary of Commerce"
 usc_title: 19
 usc_section: "1920"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1920"
-generated_at: "2026-11-23T21:25:42.763Z"
+generated_at: "2026-11-29T16:07:42.459Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ In providing technical and financial assistance under sections 1913 and 1914 1 1
 ## Source Credit
 
 *([Pub. L. 87–794, title III, § 320](https://www.govinfo.gov/link/plaw/87/public/794), Oct. 11, 1962, [76 Stat. 892](https://www.govinfo.gov/link/statute/76/892).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Sections 1913 and 1914 of this title, referred to in text, were repealed by Pub. L. 93–618, title VI, § 602(e), Jan. 3, 1975, 88 Stat. 2072.
+Codification Reference to “section 517 of title 28” substituted in text for reference to section 316 of title 5, and reference to “section 519 of title 28” substituted for reference to section 507(b) of title 28 on authority of Pub. L. 89–554, § 7(b), Sept. 6, 1966, 80 Stat. 631, the first section of which enacted Title 5, Government Organization and Employees.

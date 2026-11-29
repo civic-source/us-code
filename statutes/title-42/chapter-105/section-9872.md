@@ -3,9 +3,9 @@ title: "Section 9872 - Allotments"
 usc_title: 42
 usc_section: "9872"
 chapter: 105
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 9872"
-generated_at: "2026-11-23T21:26:33.320Z"
+generated_at: "2026-11-29T16:08:23.701Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 97–35, title VI, § 670B](https://www.govinfo.gov/link/plaw/97/public/35), as added [Pub. L. 98–558, title I, § 109](https://www.govinfo.gov/link/plaw/98/public/558), Oct. 30, 1984, [98 Stat. 2880](https://www.govinfo.gov/link/statute/98/2880).)*
+
+## Notes
+
+Executive Documents
+Termination of Trust Territory of the Pacific Islands For termination of Trust Territory of the Pacific Islands, see note set out preceding section 1681 of Title 48, Territories and Insular Possessions.

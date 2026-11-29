@@ -3,9 +3,9 @@ title: "Section 5754 - Retention bonuses"
 usc_title: 5
 usc_section: "5754"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 5754"
-generated_at: "2026-11-23T21:25:23.300Z"
+generated_at: "2026-11-29T16:07:21.410Z"
 status: "active"
 ---
 
@@ -58,3 +58,12 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 108–411, title I, § 101(a)(1)](https://www.govinfo.gov/link/plaw/108/public/411), Oct. 30, 2004, [118 Stat. 2307](https://www.govinfo.gov/link/statute/118/2307); amended [Pub. L. 114–323, title IV, § 412(2)](https://www.govinfo.gov/link/plaw/114/public/323), Dec. 16, 2016, [130 Stat. 1932](https://www.govinfo.gov/link/statute/130/1932).)*
+
+## Notes
+
+Editorial Notes
+References in Text The General Schedule, referred to in subsec. (a)(1)(A), is set out under section 5332 of this title.
+Prior Provisions A prior section 5754, added Pub. L. 101–509, title V, § 529 [title II, § 208(a)], Nov. 5, 1990, 104 Stat. 1427, 1459, which related to retention allowances, was repealed by Pub. L. 108–411, title I, § 101(a)(1), Oct. 30, 2004, 118 Stat. 2305.
+Amendments 2016—Subsec. (a)(2)(A). Pub. L. 114–323 inserted “, excluding members of the Foreign Service other than chiefs of mission and ambassadors at large” before semicolon at end.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the first day of the first applicable pay period beginning on or after the 180th day after Oct. 30, 2004, with exception for payment of certain retention allowances, see section 101(d) of Pub. L. 108–411, set out as a note under section 5753 of this title.

@@ -3,9 +3,9 @@ title: "Section 8868 - Disposition of prize money"
 usc_title: 10
 usc_section: "8868"
 chapter: 883
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8868"
-generated_at: "2026-11-23T21:25:32.964Z"
+generated_at: "2026-11-29T16:07:31.739Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The net proceeds of all property condemned as prize shall be decreed to the Unit
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 7668 | 34 U.S.C. 1151 . | R.S. 4630; R.S. 4641. |
+| 7668 | 34 U.S.C. 1151. | R.S. 4630; R.S. 4641. |
 
 
 Historical and Revision Notes
@@ -28,3 +28,11 @@ Historical and Revision Notes
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 480, § 7668; renumbered § 8868, [Pub. L. 115–232, div. A, title VIII, § 807(d)(9)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1837](https://www.govinfo.gov/link/statute/132/1837).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 7668 34 U.S.C. 1151. R.S. 4630; R.S. 4641. R.S. 4630 provided that in some circumstances the captors were to receive the net proceeds of prize property and in other circumstances they were to receive half and the United States was to receive the other half. The Act of March 3, 1899, ch. 413, § 13, 30 Stat. 1007, repealed “all provisions of law authorizing the distribution among captors of the whole or any portion of the proceeds of vessels, or any property hereafter captured, condemned as prize”. Thus the only part of R.S. 4630 that remains in effect, as is indicated in 34 U.S.C. 1151, is that part which provides that proceeds shall be decreed to the United States. The section is so worded. R.S. 4641 stated how proceeds decreed to captors should be divided among them. These provisions were eliminated by the Act of March 3, 1899, supra. All that remains of R.S. 4641, as is indicated in 34 U.S.C. 1151, is the provision that proceeds decreed to the United States shall be paid into the Treasury, and the section is worded accordingly.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 7668 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

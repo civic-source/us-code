@@ -3,21 +3,21 @@ title: "Section 5102 - Matching grants to States"
 usc_title: 7
 usc_section: "5102"
 chapter: 82
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 5102"
-generated_at: "2026-11-23T21:25:28.357Z"
+generated_at: "2026-11-29T16:07:26.510Z"
 status: "active"
 ---
 
 # § 5102. Matching grants to States
 
-- **(a)** Within 60 days after the Secretary certifies the State as a qualifying State under section 5101(b) of this title , the Secretary shall provide financial assistance to the State, in accordance with subsection (b), for the operation and administration of the mediation program.
-- **(b)**
-  - **(1)** Subject to paragraph (2), the Secretary shall pay to a State under subsection (a) not more than 70 percent of the cost of the operation and administration of the mediation program within the State.
-  - **(2)** The Secretary shall not pay more than $500,000 per year to a single State under subsection (a).
-- **(c)**
-  - **(1)** Each State that receives an amount paid under subsection (a) shall use that amount only for the operation and administration of the mediation program of the State with respect to which the amount was paid.
-  - **(2)** For purposes of paragraph (1), operation and administration expenses for which a grant may be used include—
+- **(a)** Matching grants Within 60 days after the Secretary certifies the State as a qualifying State under section 5101(b) of this title, the Secretary shall provide financial assistance to the State, in accordance with subsection (b), for the operation and administration of the mediation program.
+- **(b)** Amount of grant
+  - **(1)** In general Subject to paragraph (2), the Secretary shall pay to a State under subsection (a) not more than 70 percent of the cost of the operation and administration of the mediation program within the State.
+  - **(2)** Maximum amount The Secretary shall not pay more than $500,000 per year to a single State under subsection (a).
+- **(c)** Use of grant
+  - **(1)** In general Each State that receives an amount paid under subsection (a) shall use that amount only for the operation and administration of the mediation program of the State with respect to which the amount was paid.
+  - **(2)** Operation and administration expenses For purposes of paragraph (1), operation and administration expenses for which a grant may be used include—
     - **(A)** salaries;
     - **(B)** reasonable fees and costs of mediators;
     - **(C)** office rent and expenses, such as utilities and equipment rental;
@@ -28,8 +28,13 @@ status: "active"
     - **(H)** costs associated with publicity and promotion of the mediation program;
     - **(I)** preparation of the parties for mediation; and
     - **(J)** financial advisory and counseling services for parties requesting mediation.
-- **(d)** If the Secretary determines that a State has not complied with subsection (c), such State shall not be eligible for additional financial assistance under this chapter.
+- **(d)** Penalty If the Secretary determines that a State has not complied with subsection (c), such State shall not be eligible for additional financial assistance under this chapter.
 
 ## Source Credit
 
 *([Pub. L. 100–233, title V, § 502](https://www.govinfo.gov/link/plaw/100/public/233), Jan. 6, 1988, [101 Stat. 1663](https://www.govinfo.gov/link/statute/101/1663); [Pub. L. 102–554, § 22](https://www.govinfo.gov/link/plaw/102/public/554), Oct. 28, 1992, [106 Stat. 4161](https://www.govinfo.gov/link/statute/106/4161); [Pub. L. 103–354, title II, § 282(f)(1)(A)](https://www.govinfo.gov/link/plaw/103/public/354), Oct. 13, 1994, [108 Stat. 3235](https://www.govinfo.gov/link/statute/108/3235); [Pub. L. 106–472, title III, § 306(b)](https://www.govinfo.gov/link/plaw/106/public/472), Nov. 9, 2000, [114 Stat. 2072](https://www.govinfo.gov/link/statute/114/2072).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2000—Subsec. (c). Pub. L. 106–472 designated existing provisions as par. (1), inserted heading, and added par. (2). 1994—Subsecs. (a), (b)(1), (c). Pub. L. 103–354 struck out “agricultural loan” before “mediation program”. 1992—Subsec. (b)(1). Pub. L. 102–554, § 22(1), substituted “70” for “50”. Subsec. (c). Pub. L. 102–554, § 22(2), inserted before period at end “with respect to which the amount was paid”.

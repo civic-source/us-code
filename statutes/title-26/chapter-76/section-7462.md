@@ -3,9 +3,9 @@ title: "Section 7462 - Publication of reports"
 usc_title: 26
 usc_section: "7462"
 chapter: 76
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 7462"
-generated_at: "2026-11-23T21:26:06.970Z"
+generated_at: "2026-11-29T16:08:02.540Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Tax Court shall provide for the publication of its reports at the Government
 ## Source Credit
 
 *(Aug. 16, 1954, ch. 736, 68A Stat. 887; [Pub. L. 113–235, div. H, title I, § 1301(b)](https://www.govinfo.gov/link/plaw/113/public/235), Dec. 16, 2014, [128 Stat. 2537](https://www.govinfo.gov/link/statute/128/2537).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name “Government Publishing Office” substituted for “Government Printing Office” in text on authority of section 1301(b) of Pub. L. 113–235, set out as a note preceding section 301 of Title 44, Public Printing and Documents.

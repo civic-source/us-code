@@ -3,17 +3,15 @@ title: "Section 4334 - Other statutory obligations of agencies"
 usc_title: 42
 usc_section: "4334"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4334"
-generated_at: "2026-11-23T21:26:32.647Z"
+generated_at: "2026-11-29T16:08:23.120Z"
 status: "active"
 ---
 
 # § 4334. Other statutory obligations of agencies
 
-  - **(1)** to comply with criteria or standards of environmental quality,
-  - **(2)** to coordinate or consult with any other Federal or State agency, or
-  - **(3)** to act, or refrain from acting contingent upon the recommendations or certification of any other Federal or State agency.
+Nothing in section 4332 or 4333 of this title shall in any way affect the specific statutory obligations of any Federal agency (1) to comply with criteria or standards of environmental quality, (2) to coordinate or consult with any other Federal or State agency, or (3) to act, or refrain from acting contingent upon the recommendations or certification of any other Federal or State agency.
 
 
 ## Source Credit

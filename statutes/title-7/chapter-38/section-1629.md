@@ -3,9 +3,9 @@ title: "Section 1629 - Establishment of committees to assist in research and ser
 usc_title: 7
 usc_section: "1629"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1629"
-generated_at: "2026-11-23T21:25:28.134Z"
+generated_at: "2026-11-29T16:07:26.220Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ In the furtherance of the research and service work authorized by this Act, the 
 ## Source Credit
 
 *(Aug. 14, 1946, ch. 966, title III, § 302, [60 Stat. 1091](https://www.govinfo.gov/link/statute/60/1091).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is act Aug. 14, 1946, ch. 966, 60 Stat. 1082, which enacted this chapter and sections 427h, 427j, and 3105 of this title and amended section 3104 of this title. For complete classification of this Act to the Code, see Tables. The national advisory committee, referred to in text, was established by section 1628 of this title, which was subsequently repealed by Pub. L. 93–86, § 2, Aug. 10, 1973, 87 Stat. 246.
+Codification Section was not enacted as part of the Agricultural Marketing Act of 1946 which comprises this chapter.

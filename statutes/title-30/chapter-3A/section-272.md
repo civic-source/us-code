@@ -3,17 +3,22 @@ title: "Section 272 - Leases to permittees; privileges extended to oil and gas p
 usc_title: 30
 usc_section: "272"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 272"
-generated_at: "2026-11-23T21:26:00.379Z"
+generated_at: "2026-11-29T16:07:55.807Z"
 status: "active"
 ---
 
 # § 272. Leases to permittees; privileges extended to oil and gas permittees
 
-Upon showing to the satisfaction of the Secretary of the Interior that valuable deposits of sulphur have been discovered by the permittee within the area covered by his permit, and that the land is chiefly valuable therefor, the permittee shall be entitled to a lease for any or all of the land embraced in the prospecting permit, at a royalty of 5 per centum of the quantity or gross value of the output of sulphur at the point of shipment to market, such lease to be taken in compact form by legal subdivisions of the public-land surveys; or if the land be not surveyed, by survey executed at the cost of the permittee in accordance with regulations prescribed by the Secretary of the Interior: Provided , That where any person having been granted an oil and gas permit makes a discovery of sulphur in lands covered by said permit, he shall have the same privilege of leasing not to exceed six hundred and forty acres of said land under the same terms and conditions as are given a sulphur permittee under the provisions of this section.
+Upon showing to the satisfaction of the Secretary of the Interior that valuable deposits of sulphur have been discovered by the permittee within the area covered by his permit, and that the land is chiefly valuable therefor, the permittee shall be entitled to a lease for any or all of the land embraced in the prospecting permit, at a royalty of 5 per centum of the quantity or gross value of the output of sulphur at the point of shipment to market, such lease to be taken in compact form by legal subdivisions of the public-land surveys; or if the land be not surveyed, by survey executed at the cost of the permittee in accordance with regulations prescribed by the Secretary of the Interior: Provided, That where any person having been granted an oil and gas permit makes a discovery of sulphur in lands covered by said permit, he shall have the same privilege of leasing not to exceed six hundred and forty acres of said land under the same terms and conditions as are given a sulphur permittee under the provisions of this section.
 
 
 ## Source Credit
 
 *(Apr. 17, 1926, ch. 158, § 2, [44 Stat. 301](https://www.govinfo.gov/link/statute/44/301).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of act Feb. 25, 1920, ch. 85, 41 Stat. 437, known as the Mineral Leasing Act, which comprises this chapter.

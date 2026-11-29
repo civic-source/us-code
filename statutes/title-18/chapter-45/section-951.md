@@ -3,9 +3,9 @@ title: "Section 951 - Agents of foreign governments"
 usc_title: 18
 usc_section: "951"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 951"
-generated_at: "2026-11-23T21:25:44.019Z"
+generated_at: "2026-11-29T16:07:41.145Z"
 status: "active"
 ---
 
@@ -28,3 +28,13 @@ status: "active"
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 743](https://www.govinfo.gov/link/statute/62/743); [Pub. L. 97–462, § 6](https://www.govinfo.gov/link/plaw/97/public/462), Jan. 12, 1983, [96 Stat. 2530](https://www.govinfo.gov/link/statute/96/2530); [Pub. L. 98–473, title II, § 1209](https://www.govinfo.gov/link/plaw/98/public/473), Oct. 12, 1984, [98 Stat. 2164](https://www.govinfo.gov/link/statute/98/2164); [Pub. L. 99–569, title VII, § 703](https://www.govinfo.gov/link/plaw/99/public/569), Oct. 27, 1986, [100 Stat. 3205](https://www.govinfo.gov/link/statute/100/3205); [Pub. L. 103–199, title II, § 202](https://www.govinfo.gov/link/plaw/103/public/199), Dec. 17, 1993, [107 Stat. 2321](https://www.govinfo.gov/link/statute/107/2321); [Pub. L. 103–322, title XXXIII, § 330016(1)(R)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2148](https://www.govinfo.gov/link/statute/108/2148).)*
+
+## Notes
+
+1 See References in Text note below.
+Historical and Revision Notes Based on section 601 of title 22, U.S.C., 1940 ed., Foreign Relations and Intercourse (June 15, 1917, ch. 30, title VIII, § 3, 40 Stat. 226; Mar. 28, 1940, ch. 72, § 6, 54 Stat. 80). Mandatory punishment provision was rephrased in the alternative. Minor changes in phraseology were made.
+Editorial Notes
+References in Text Section 11 of the Export Administration Act of 1979, referred to in subsec. (e)(2)(B), was classified to section 4610 of Title 50, War and National Defense, prior to repeal by Pub. L. 115–232, div. A, title XVII, § 1766(a), Aug. 13, 2018, 132 Stat. 2232. Provisions relating to penalties are covered generally in section 4819 of Title 50, as enacted by Pub. L. 115–232.
+Amendments 1994—Subsec. (a). Pub. L. 103–322 substituted “fined under this title” for “fined not more than $75,000”. 1993—Subsec. (e)(2)(A). Pub. L. 103–199 substituted “Cuba or any other country that the President determines (and so reports to the Congress) poses a threat to the national security interest of the United States for purposes of this section” for “the Soviet Union, the German Democratic Republic, Hungary, Czechoslovakia, Poland, Bulgaria, Romania, or Cuba”. 1986—Subsec. (e). Pub. L. 99–569 added subsec. (e). 1984—Pub. L. 98–473 designated existing provisions as subsec. (a), substituted “Attorney General if required in subsection (b)” for “Secretary of State”, and added subsecs. (b) to (d). 1983—Pub. L. 97–462 increased limitation on fines to $75,000 from $5,000.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1983 Amendment Amendment by Pub. L. 97–462 effective 45 days after Jan. 12, 1983, see section 4 of Pub. L. 97–462, set out as a note under section 2071 of Title 28, Judiciary and Judicial Procedure.

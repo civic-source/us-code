@@ -3,16 +3,16 @@ title: "Section 1073d - Military medical treatment facilities"
 usc_title: 10
 usc_section: "1073d"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1073d"
-generated_at: "2026-11-23T21:25:32.392Z"
+generated_at: "2026-11-29T16:07:30.640Z"
 status: "active"
 ---
 
 # § 1073d. Military medical treatment facilities
 
-- **(a)** To support the medical readiness of the armed forces and the readiness of medical personnel, the Secretary of Defense, in consultation with the Secretaries of the military departments, shall maintain the military medical treatment facilities described in subsections (b), (c), and (d).
-- **(b)**
+- **(a)** In General.— To support the medical readiness of the armed forces and the readiness of medical personnel, the Secretary of Defense, in consultation with the Secretaries of the military departments, shall maintain the military medical treatment facilities described in subsections (b), (c), and (d).
+- **(b)** Medical Centers.—
   - **(1)** The Secretary of Defense shall maintain medical centers in areas with a large population of members of the armed forces and covered beneficiaries.
   - **(2)** Medical centers shall serve as referral facilities for members and covered beneficiaries who require comprehensive health care services that support medical readiness.
   - **(3)** Medical centers shall consist of the following:
@@ -57,7 +57,7 @@ status: "active"
     - **(D)** In this paragraph:
       - **(i)** The term “core casualty receiving facility” means a Role 4 medical treatment facility that serves as a medical hub for the receipt and treatment of casualties, including civilian casualties, that may result from combat or from an event the President determines or declares as a natural disaster, mass casualty event, or other national emergency.
       - **(ii)** The term “Role 4 medical treatment facility” means a medical treatment facility that provides the full range of preventative, curative, acute, convalescent, restorative, and rehabilitative care.
-- **(c)**
+- **(c)** Hospitals.—
   - **(1)** The Secretary of Defense shall maintain hospitals in areas where civilian health care facilities are unable to support the health care needs of members of the armed forces and covered beneficiaries.
   - **(2)** Hospitals shall provide—
     - **(A)** inpatient and outpatient health services to maintain medical readiness; and
@@ -65,14 +65,14 @@ status: "active"
   - **(3)** Hospitals shall consist of inpatient and outpatient care facilities with limited specialty care that the Secretary determines—
     - **(A)** is cost effective; or
     - **(B)** is not available at civilian health care facilities in the area of the hospital.
-- **(d)**
+- **(d)** Ambulatory Care Centers.—
   - **(1)** The Secretary of Defense shall maintain ambulatory care centers in areas where civilian health care facilities are able to support the health care needs of members of the armed forces and covered beneficiaries.
   - **(2)** Ambulatory care centers shall provide the outpatient health services required to maintain medical readiness, including with respect to partnerships established pursuant to section 706 of the National Defense Authorization Act for Fiscal Year 2017.
   - **(3)** Ambulatory care centers shall consist of outpatient care facilities with limited specialty care that the Secretary determines—
     - **(A)** is cost effective; or
     - **(B)** is not available at civilian health care facilities in the area of the ambulatory care center.
-- **(e)**
-  - **(1)** In carrying out subsection (a), the Secretary of Defense shall ensure that each covered facility maintains, at a minimum, inpatient capabilities that the Secretary determines are similar to the inpatient capabilities of such facility on September 30, 2016 .
+- **(e)** Maintenance of Inpatient Capabilities at Military Medical Treatment Facilities Located Outside the United States.—
+  - **(1)** In carrying out subsection (a), the Secretary of Defense shall ensure that each covered facility maintains, at a minimum, inpatient capabilities that the Secretary determines are similar to the inpatient capabilities of such facility on September 30, 2016.
   - **(2)** The Secretary may not eliminate the inpatient capabilities of a covered facility until the day that is 180 days after the Secretary provides a briefing to the Committees on Armed Services of the Senate and the House of Representatives regarding the proposed elimination. During any such briefing, the Secretary shall certify the following:
     - **(A)** The Secretary has entered into agreements with hospitals or medical centers in the host nation of such covered facility that—
       - **(i)** replace the inpatient capabilities the Secretary proposes to eliminate; and
@@ -82,7 +82,7 @@ status: "active"
       - **(i)** a transition plan for continuity of health care for such member or covered beneficiary; and
       - **(ii)** a public forum to discuss the concerns of the member or covered beneficiary regarding the proposed reduction.
   - **(3)** In this subsection, the term “covered facility” means a military medical treatment facility located outside the United States.
-- **(f)**
+- **(f)** Notification Required to Modify Scope of Services Provided at Military Medical Treatment Facilities.—
   - **(1)** The Secretary of Defense may not modify the scope of medical care provided at a military medical treatment facility, or the beneficiary population served at the facility, unless—
     - **(A)** the Secretary submits to the Committees on Armed Services of the House of Representatives and the Senate a notification of the proposed modification in scope;
     - **(B)** a period of 180 days has elapsed following the date on which the Secretary submits such notification; and
@@ -92,40 +92,18 @@ status: "active"
     - **(B)** An endorsement from the Surgeon General of the military department concerned that the proposed modification will have no effect on the training or readiness of military medical personnel in the military department concerned.
     - **(C)** An assessment from the Director of the Defense Health Agency that explains how members of the armed forces and covered beneficiaries receiving services at the facility will continue to receive care.
 
-In General
-
-Medical Centers
-
-Hospitals
-
-Ambulatory Care Centers
-
-Maintenance of Inpatient Capabilities at Military Medical Treatment Facilities Located Outside the United States
-
-Notification Required to Modify Scope of Services Provided at Military Medical Treatment Facilities
-
-Designation
-
-Operational
-
-In General
-
-Location of Centers
-
-Policies for Referral of Beneficiaries
-
-Identification of Medical Personnel Billets and Staffing
-
-Briefing
-
-Military Medical Center Defined
-
-“In addition to the centers of excellence designated under section 1073d(b)(4) of title 10 , United States Code, as added by paragraph (1), the Secretary of Defense may establish satellite centers of excellence to provide specialty care for certain conditions, including with respect to—
-
-Exception
-
-Definitions
-
 ## Source Credit
 
 *(Added [Pub. L. 114–328, div. A, title VII, § 703(a)(1)](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2197](https://www.govinfo.gov/link/statute/130/2197); amended [Pub. L. 115–91, div. A, title VII, § 711](https://www.govinfo.gov/link/plaw/115/public/91), Dec. 12, 2017, [131 Stat. 1436](https://www.govinfo.gov/link/statute/131/1436); [Pub. L. 117–263, div. A, title VII](https://www.govinfo.gov/link/plaw/117/public/263), §§ 712, 713(a), 714(a), 715, Dec. 23, 2022, [136 Stat. 2657](https://www.govinfo.gov/link/statute/136/2657), 2659, 2660; [Pub. L. 118–159, div. A, title XVII, § 1701(a)(19)](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 2204](https://www.govinfo.gov/link/statute/138/2204); [Pub. L. 119–60, div. A, title VII, § 714](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 922](https://www.govinfo.gov/link/statute/139/922).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 706 of the National Defense Authorization Act for Fiscal Year 2017, referred to in subsec. (d)(2), is section 706 of Pub. L. 114–328, which is set out as a note under section 1096 of this title.
+Amendments 2025—Subsec. (f)(2). Pub. L. 119–60 struck out “information demonstrating” after “shall contain”, substituted “the following:” for “the extent to which the commander of the military installation at which the facility is located has been consulted regarding such modification, to ensure that the proposed modification in scope would have no impact on the operational plan for such installation.”, and added subpars. (A) to (C). 2024—Subsec. (b)(5)(C)(ii). Pub. L. 118–159 substituted “fulfill” for “fulfil”. 2022—Subsec. (b)(3)(D). Pub. L. 117–263, § 712, substituted “, level two, or level three” for “or level two”. Subsec. (b)(4). Pub. L. 117–263, § 713(a), amended par. (4) generally. Prior to amendment, par. (4) read as follows: “The Secretary may designate a medical center as a regional center of excellence for unique and highly specialized health care services, including with respect to polytrauma, organ transplantation, and burn care.” Subsec. (b)(5). Pub. L. 117–263, § 714(a), added par. (5). Subsec. (f). Pub. L. 117–263, § 715, added subsec. (f). 2017—Subsec. (e). Pub. L. 115–91 added subsec. (e).
+Statutory Notes and Related Subsidiaries
+Deadline Pub. L. 117–263, div. A, title VII, § 713(b), Dec. 23, 2022, 136 Stat. 2658, provided that: “The Secretary of Defense shall designate certain major medical centers as regional centers of excellence in accordance with section 1073d(b)(4)(A) of title 10, United States Code, as added by subsection (a), by not later than one year after the date of the enactment of this Act [Dec. 23, 2022].”
+Timeline for Establishment Pub. L. 117–263, div. A, title VII, § 714(b), Dec. 23, 2022, 136 Stat. 2660, provided that: “(1) Designation.— Not later than October 1, 2024, the Secretary of Defense shall designate four military medical treatment facilities as core casualty receiving facilities under section 1073d(b)(5) of title 10, United States Code (as added by subsection (a)). “(2) Operational.— Not later than October 1, 2025, the Secretary shall ensure that each such designated military medical treatment facility is fully staffed and operational as a core casualty receiving facility, in accordance with the requirements of such section 1073d(b)(5).”
+Establishment of Centers of Excellence for Enhanced Treatment of Ocular Injuries Pub. L. 117–81, div. A, title VII, § 721, Dec. 27, 2021, 135 Stat. 1791, provided that: “(a) In General.— Not later than October 1, 2023, the Secretary of Defense, acting through the Director of the Defense Health Agency, shall establish within the Defense Health Agency not fewer than four regional centers of excellence for the enhanced treatment of— “(1) ocular wounds or injuries; and “(2) vision dysfunction related to traumatic brain injury. “(b) Location of Centers.— Each center of excellence established under subsection (a) shall be located at a military medical center that provides graduate medical education in ophthalmology and related subspecialties and shall be the primary center for providing specialized medical services for vision for members of the Armed Forces in the region in which the center of excellence is located. “(c) Policies for Referral of Beneficiaries.— Not later than October 1, 2023, the Director of the Defense Health Agency shall publish on a publicly available internet website of the Department of Defense policies for the referral of eligible beneficiaries of the Department to centers of excellence established under subsection (a) for evaluation and treatment. “(d) Identification of Medical Personnel Billets and Staffing.— The Secretary of each military department, in conjunction with the Joint Staff Surgeon and the Director of the Defense Health Agency, shall identify specific medical personnel billets essential for the evaluation and treatment of ocular sensory injuries and ensure that centers of excellence established under subsection (a) are staffed with such personnel at the level required for the enduring medical support of each such center. “(e) Briefing.— Not later than December 31, 2023, the Secretary of Defense shall provide to the Committees on Armed Services of the Senate and the House of Representatives a briefing that— “(1) describes the establishment of each center of excellence established under subsection (a), to include the location, capability, and capacity of each such center; “(2) describes the referral policy published by the Defense Health Agency under subsection (c); “(3) identifies the medical personnel billets identified under subsection (d); and “(4) provides a plan for the staffing of personnel at such centers to ensure the enduring medical support of each such center. “(f) Military Medical Center Defined.— In this section, the term ‘military medical center’ means a medical center described in section 1073d(b) of title 10, United States Code.”
+Satellite Centers Pub. L. 114–328, div. A, title VII, § 703(a)(3), Dec. 23, 2016, 130 Stat. 2198, provided that: “In addition to the centers of excellence designated under section 1073d(b)(4) of title 10, United States Code, as added by paragraph (1), the Secretary of Defense may establish satellite centers of excellence to provide specialty care for certain conditions, including with respect to— “(A) post-traumatic stress; “(B) traumatic brain injury; and “(C) such other conditions as the Secretary considers appropriate.”
+Limitation on Restructure and Realignment of Military Medical Treatment Facilities Pub. L. 114–328, div. A, title VII, § 703(b), (e), Dec. 23, 2016, 130 Stat. 2198, 2200, provided that: “(b) Exception.— In carrying out section 1073d of title 10, United States Code, as added by subsection (a)(1), the Secretary of Defense may not restructure or realign the infrastructure of, or modify the health care services provided by, a military medical treatment facility unless the Secretary determines that, if such a restructure, realignment, or modification will eliminate the ability of a covered beneficiary to access health care services at a military medical treatment facility, the covered beneficiary will be able to access such health care services through the purchased care component of the TRICARE program.” “(e) Definitions.—In this section [enacting this section and provisions set out as notes under this section], the terms ‘covered beneficiary’ and ‘TRICARE program’ have the meaning given those terms in section 1072 of title 10, United States Code.”

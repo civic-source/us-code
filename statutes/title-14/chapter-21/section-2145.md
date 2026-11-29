@@ -3,9 +3,9 @@ title: "Section 2145 - Regular lieutenant commanders and commanders; retirement 
 usc_title: 14
 usc_section: "2145"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 2145"
-generated_at: "2026-11-23T21:25:35.419Z"
+generated_at: "2026-11-29T16:07:33.921Z"
 status: "active"
 ---
 
@@ -22,3 +22,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 88–130, § 1(10)(C)](https://www.govinfo.gov/link/plaw/88/public/130), Sept. 24, 1963, [77 Stat. 185](https://www.govinfo.gov/link/statute/77/185), § 285; amended [Pub. L. 93–283, § 1(7)](https://www.govinfo.gov/link/plaw/93/public/283), May 14, 1974, [88 Stat. 140](https://www.govinfo.gov/link/statute/88/140); [Pub. L. 94–546, § 1(24)](https://www.govinfo.gov/link/plaw/94/public/546), Oct. 18, 1976, [90 Stat. 2521](https://www.govinfo.gov/link/statute/90/2521); [Pub. L. 107–295, title IV, § 412](https://www.govinfo.gov/link/plaw/107/public/295), Nov. 25, 2002, [116 Stat. 2118](https://www.govinfo.gov/link/statute/116/2118); renumbered § 2145 and amended [Pub. L. 115–282, title I](https://www.govinfo.gov/link/plaw/115/public/282), §§ 112(b), 123(b)(2), Dec. 4, 2018, [132 Stat. 4216](https://www.govinfo.gov/link/statute/132/4216), 4240.)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Pub. L. 115–282, § 112(b), renumbered section 285 of this title as this section. Subsec. (b). Pub. L. 115–282, § 123(b)(2), substituted “section 2106” for “section 251”. 2002—Pub. L. 107–295 designated existing provisions as subsec. (a) and added subsecs. (b) and (c). 1976—Pub. L. 94–546 substituted “promotion year” for “fiscal year” in cl. (1). 1974—Pub. L. 93–283 substituted “if he has completed at least 20 years of active service or is eligible” for “if eligible” in cl. (1).
+Statutory Notes and Related Subsidiaries
+Retired Pay on or Prior to September 24, 1963 Savings provisions in section 5(g) of Pub. L. 88–130 providing that Pub. L. 88–130 does not affect the retired pay of anyone retired on or prior to Sept. 24, 1963, are set out as a note under section 2101 of this title.
+Effectiveness of Election, Change, or Revocation of Election of Annuity Savings provisions in section 5(h) of Pub. L. 88–130 providing that notwithstanding section 1431 of Title 10, Armed Forces, an election, change or revocation thereof affecting an annuity, by an officer retired under this section, is effective if made prior to the first day of the third month following September 1963, are set out as a note under section 2101 of this title.

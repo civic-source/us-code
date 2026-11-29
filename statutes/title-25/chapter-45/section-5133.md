@@ -3,17 +3,23 @@ title: "Section 5133 - Revolving fund; loans; regulations"
 usc_title: 25
 usc_section: "5133"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 5133"
-generated_at: "2026-11-23T21:25:54.719Z"
+generated_at: "2026-11-29T16:07:50.343Z"
 status: "active"
 ---
 
 # § 5133. Revolving fund; loans; regulations
 
-The Secretary of the Interior, or his designated representative, is authorized, under such regulations as the Secretary may prescribe, to make loans from the revolving fund established pursuant to the Acts of June 18, 1934 ( 48 Stat. 984 ) [ 25 U.S.C. 5101 et seq.], and June 26, 1936 ( 49 Stat. 1967 ), to tribes, bands, groups, and individual Indians, not otherwise eligible for loans under said Acts: Provided , That no portion of these funds shall be loaned to Indians of less than one-quarter Indian blood.
+The Secretary of the Interior, or his designated representative, is authorized, under such regulations as the Secretary may prescribe, to make loans from the revolving fund established pursuant to the Acts of June 18, 1934 (48 Stat. 984) [25 U.S.C. 5101 et seq.], and June 26, 1936 (49 Stat. 1967), to tribes, bands, groups, and individual Indians, not otherwise eligible for loans under said Acts: Provided, That no portion of these funds shall be loaned to Indians of less than one-quarter Indian blood.
 
 
 ## Source Credit
 
 *(May 7, 1948, ch. 266, [62 Stat. 211](https://www.govinfo.gov/link/statute/62/211).)*
+
+## Notes
+
+Editorial Notes
+References in Text Act of June 18, 1934, referred to in text, is act June 18, 1934, ch. 576, 48 Stat. 984, popularly known as the Indian Reorganization Act, which is classified generally to this chapter. Provisions of the Act establishing the revolving fund are set out in section 5113 of this title. For complete classification of this Act to the Code, see Short Title note set out under section 5101 of this title and Tables. Act of June 26, 1936, referred to in text, is act June 26, 1936, ch. 831, 49 Stat. 1967, popularly known as the Oklahoma Welfare Act, which was classified generally to subchapter VIII (§ 501 et seq.) of chapter 14 of this title prior to editorial reclassification as chapter 45A (§ 5201 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 5201 of this title and Tables. Provisions of the Act relating to the revolving fund appear in section 5206 of this title. Funds in the revolving fund authorized by these Acts, and certain other sums, to be administered after Apr. 12, 1974, as a single Indian Revolving Loan Fund, see section 1461 of this title.
+Codification Section was formerly classified to section 482 of this title prior to editorial reclassification and renumbering as this section.

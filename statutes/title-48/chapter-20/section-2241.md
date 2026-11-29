@@ -3,9 +3,9 @@ title: "Section 2241 - Sense of Congress regarding permanent, pro-growth fiscal 
 usc_title: 48
 usc_section: "2241"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 2241"
-generated_at: "2026-11-23T21:26:38.146Z"
+generated_at: "2026-11-29T16:08:26.315Z"
 status: "active"
 ---
 

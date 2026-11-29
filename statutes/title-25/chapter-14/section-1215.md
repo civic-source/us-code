@@ -3,11 +3,16 @@ title: "Section 1215 - Omitted"
 usc_title: 25
 usc_section: "1215"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 1215"
-generated_at: "2026-11-23T21:25:54.596Z"
+generated_at: "2026-11-29T16:07:50.164Z"
 status: "omitted"
 ---
 
 # § 1215. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 103–454, title II, § 205, Nov. 2, 1994, 108 Stat. 4793; Pub. L. 104–109, § 10, Feb. 12, 1996, 110 Stat. 765, which related to prohibition against duplicative services, was omitted from the Code as being of special and not general application.

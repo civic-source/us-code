@@ -3,18 +3,25 @@ title: "Section 12261 - Authority of Attorney General"
 usc_title: 34
 usc_section: "12261"
 chapter: 121
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 12261"
-generated_at: "2026-11-23T21:26:09.734Z"
+generated_at: "2026-11-29T16:08:05.685Z"
 status: "active"
 ---
 
 # § 12261. Authority of Attorney General
 
-- **(a)** With the funds available to carry out this part for the benefit of Federal prisoners, the Attorney General, acting through the Director of the Bureau of Prisons, shall select eligible prisoners to live in community correctional facilities with their children.
-- **(b)** In implementing this part, 1 1 See References in Text note below. the Attorney General may enter into contracts with appropriate public or private agencies to provide housing, sustenance, services, and supervision of inmates eligible for placement in community correctional facilities under this part. 1
-- **(c)** At the discretion of the Attorney General, Federal participants may be placed in State projects as defined in subpart 1. For such participants, the Attorney General shall, with funds available under section 13883(b)(2) 1 of title 42, reimburse the State for all project costs related to the Federal participant’s placement, including administrative costs.
+- **(a)** In general With the funds available to carry out this part for the benefit of Federal prisoners, the Attorney General, acting through the Director of the Bureau of Prisons, shall select eligible prisoners to live in community correctional facilities with their children.
+- **(b)** General contracting authority In implementing this part,1 1 See References in Text note below. the Attorney General may enter into contracts with appropriate public or private agencies to provide housing, sustenance, services, and supervision of inmates eligible for placement in community correctional facilities under this part.1
+- **(c)** Use of State facilities At the discretion of the Attorney General, Federal participants may be placed in State projects as defined in subpart 1. For such participants, the Attorney General shall, with funds available under section 13883(b)(2) 1 of title 42, reimburse the State for all project costs related to the Federal participant’s placement, including administrative costs.
 
 ## Source Credit
 
 *([Pub. L. 103–322, title III, § 31921](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 1896](https://www.govinfo.gov/link/statute/108/1896).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text This part, referred to in subsec. (b), was in the original “this title” and was translated as reading “this subtitle”, meaning subtitle S of title III of Pub. L. 103–322, to reflect the probable intent of Congress. Section 13883 of title 42, referred to in subsec. (c), was omitted from the Code as obsolete.
+Codification Section was formerly classified to section 13901 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

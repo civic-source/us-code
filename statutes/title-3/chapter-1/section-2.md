@@ -1,13 +1,17 @@
 ---
-title: "Section 2 - Repealed. Pub. L. 117–328, div. P, title I, § 102(a) , Dec. 29, 2022 , 136 Stat. 5233 ]"
+title: "Section 2 - Repealed. Pub. L. 117–328, div. P, title I, § 102(a), Dec. 29, 2022, 136 Stat. 5233]"
 usc_title: 3
 usc_section: "2"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "3 U.S.C. § 2"
-generated_at: "2026-11-23T21:25:20.076Z"
+generated_at: "2026-11-29T16:07:19.036Z"
 status: "repealed"
 ---
 
-# [§ 2. Repealed. Pub. L. 117–328, div. P, title I, § 102(a) , Dec. 29, 2022 , 136 Stat. 5233 ]
+# [§ 2. Repealed. Pub. L. 117–328, div. P, title I, § 102(a), Dec. 29, 2022, 136 Stat. 5233]
 
+
+## Notes
+
+Section, act June 25, 1948, ch. 644, 62 Stat. 672, related to failure to make choice on prescribed day.

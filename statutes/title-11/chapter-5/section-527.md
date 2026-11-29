@@ -3,9 +3,9 @@ title: "Section 527 - Disclosures"
 usc_title: 11
 usc_section: "527"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 527"
-generated_at: "2026-11-23T21:25:34.923Z"
+generated_at: "2026-11-29T16:07:33.552Z"
 status: "active"
 ---
 
@@ -28,3 +28,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 109–8, title II, § 228(a)](https://www.govinfo.gov/link/plaw/109/public/8), Apr. 20, 2005, [119 Stat. 69](https://www.govinfo.gov/link/statute/119/69); amended [Pub. L. 111–327, § 2(a)(21)](https://www.govinfo.gov/link/plaw/111/public/327), Dec. 22, 2010, [124 Stat. 3560](https://www.govinfo.gov/link/statute/124/3560).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2010—Subsec. (b). Pub. L. 111–327 substituted “Schedules, and Statement of Financial Affairs, and in some cases a Statement of Intention,” for “Schedules and Statement of Financial Affairs, as well as in some cases a Statement of Intention” in third sentence of fourth undesignated par.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 180 days after Apr. 20, 2005, and not applicable with respect to cases commenced under this title before such effective date, except as otherwise provided, see section 1501 of Pub. L. 109–8, set out as an Effective Date of 2005 Amendment note under section 101 of this title.

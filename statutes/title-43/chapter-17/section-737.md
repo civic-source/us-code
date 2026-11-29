@@ -3,9 +3,9 @@ title: "Section 737 - Unrestricted deeds for townsite lands held by Alaska nativ
 usc_title: 43
 usc_section: "737"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 737"
-generated_at: "2026-11-23T21:26:19.806Z"
+generated_at: "2026-11-29T16:08:13.729Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The trustee or trustees to whom a patent has been issued for a townsite surveyed
 ## Source Credit
 
 *(Feb. 26, 1948, ch. 72, [62 Stat. 35](https://www.govinfo.gov/link/statute/62/35).)*
+
+## Notes
+
+1 See References in Text note below.
+2 So in original.
+Editorial Notes
+References in Text Sections 732 and 735 of this title, referred to in text, were repealed by Pub. L. 94–579, title VII, § 703(a), Oct. 21, 1976, 90 Stat. 2789.
+Codification Section was formerly classified to section 355e of Title 48, Territories and Insular Possessions.

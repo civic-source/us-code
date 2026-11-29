@@ -3,9 +3,9 @@ title: "Section 7303 - Functions of Veterans Health Administration: research pro
 usc_title: 38
 usc_section: "7303"
 chapter: 73
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7303"
-generated_at: "2026-11-23T21:26:16.846Z"
+generated_at: "2026-11-29T16:08:11.069Z"
 status: "active"
 ---
 
@@ -17,7 +17,7 @@ status: "active"
   - **(3)** Such program shall stress—
     - **(A)** research into spinal-cord injuries and other diseases that lead to paralysis of the lower extremities; and
     - **(B)** research into injuries and illnesses particularly related to service.
-  - **(4)** In carrying out such research program, the Secretary shall act in cooperation with the entities described in section 7302(d) of this title .
+  - **(4)** In carrying out such research program, the Secretary shall act in cooperation with the entities described in section 7302(d) of this title.
 - **(b)** Prosthetic research shall include research and testing in the field of prosthetic, orthotic, and orthopedic appliances and sensory devices. In order that the unique investigative material and research data in the possession of the Government may result in the improvement of such appliances and devices for all disabled persons, the Secretary (through the Under Secretary for Health) shall make the results of such research available to any person, and shall consult and cooperate with the Secretary of Health and Human Services and the Secretary of Education, in connection with programs carried out under section 204(b)(3) of the Rehabilitation Act of 1973 (relating to the establishment and support of Rehabilitation Engineering Research Centers).
 - **(c)**
   - **(1)** In conducting or supporting clinical research, the Secretary shall ensure that, whenever possible and appropriate—
@@ -31,20 +31,18 @@ status: "active"
     - **(B)** The members of the Advisory Committee on Women Veterans.
     - **(C)** Members of appropriate task forces and working groups within the Department (including the Women Veterans Working Group and the Task Force on Treatment of Women Who Suffer Sexual Abuse).
 
-Research on Moral Injury
-
-Authorization of Appropriations
-
-In General
-
-Identification of Review Boards
-
-Report.—
-
-In general
-
-Elements
-
 ## Source Credit
 
 *(Added [Pub. L. 102–40, title IV, § 401(a)(3)](https://www.govinfo.gov/link/plaw/102/public/40), May 7, 1991, [105 Stat. 211](https://www.govinfo.gov/link/statute/105/211); amended [Pub. L. 102–405, title III, § 302(c)(1)](https://www.govinfo.gov/link/plaw/102/public/405), Oct. 9, 1992, [106 Stat. 1984](https://www.govinfo.gov/link/statute/106/1984); [Pub. L. 103–452, title I, § 102(a)](https://www.govinfo.gov/link/plaw/103/public/452), (b)(1), Nov. 2, 1994, [108 Stat. 4785](https://www.govinfo.gov/link/statute/108/4785), 4786; [Pub. L. 105–220, title IV, § 414(c)](https://www.govinfo.gov/link/plaw/105/public/220), Aug. 7, 1998, [112 Stat. 1242](https://www.govinfo.gov/link/statute/112/1242); [Pub. L. 107–135, title II, § 205(a)](https://www.govinfo.gov/link/plaw/107/public/135), Jan. 23, 2002, [115 Stat. 2460](https://www.govinfo.gov/link/statute/115/2460); [Pub. L. 108–170, title IV, § 401(b)](https://www.govinfo.gov/link/plaw/108/public/170), Dec. 6, 2003, [117 Stat. 2061](https://www.govinfo.gov/link/statute/117/2061).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 204(b)(3) of the Rehabilitation Act of 1973, referred to in subsec. (b), is classified to section 764(b)(3) of Title 29, Labor.
+Amendments 2003—Subsec. (e). Pub. L. 108–170 struck out subsec. (e) which read as follows: “Amounts for the activities of the field offices of the Office of Research Compliance and Assurance of the Department shall be derived from amounts appropriated for the Veterans Health Administration for Medical Care (rather than from amounts appropriated for the Veterans Health Administration for Medical and Prosthetic Research).” 2002—Subsec. (e). Pub. L. 107–135 added subsec. (e). 1998—Subsec. (b). Pub. L. 105–220 substituted “section 204(b)(3) of the Rehabilitation Act of 1973” for “section 204(b)(2) of the Rehabilitation Act of 1973 (29 U.S.C. 762(b)(2))”. 1994—Pub. L. 103–452 transferred text of subsec. (c) to the end of subsec. (a)(1), struck out subsec. (c) designation, and added new subsecs. (c) and (d). 1992—Subsec. (b). Pub. L. 102–405 substituted “Under Secretary for Health” for “Chief Medical Director”.
+Statutory Notes and Related Subsidiaries
+Expansion of Suicide Prevention and Mental Health Research Pub. L. 117–328, div. V, title V, § 506, Dec. 29, 2022, 136 Stat. 5516, provided that: “(a) Research on Moral Injury.— The Secretary of Veterans Affairs, acting through the Office of Research and Development of the Department of Veterans Affairs, shall conduct suicide prevention and mental health care improvement research on how moral injury relates to the mental health needs of veterans who served in the Armed Forces after September 11, 2001, and best practices for mental health treatment for such veterans. “(b) Authorization of Appropriations.— There is authorized to be appropriated to the Department of Veterans Affairs an additional $10,000,000 to be used by the Center of Excellence for Suicide Prevention of the Department and the Rocky Mountain Mental Illness Research Education and Clinical Center for purposes of conducting research on the factors impacting veteran suicide and best practices for early intervention and support.”
+Use by Department of Veterans Affairs of Commercial Institutional Review Boards in Sponsored Research Trials Pub. L. 116–171, title VII, § 704, Oct. 17, 2020, 134 Stat. 829, provided that: “(a) In General.— Not later than 90 days after the date of the enactment of this Act [Oct. 17, 2020], the Secretary of Veterans Affairs shall complete all necessary policy revisions within the directive of the Veterans Health Administration numbered 1200.05 and titled ‘Requirements for the Protection of Human Subjects in Research’, to allow sponsored clinical research of the Department of Veterans Affairs to use accredited commercial institutional review boards to review research proposal protocols of the Department. “(b) Identification of Review Boards.— Not later than 90 days after the completion of the policy revisions under subsection (a), the Secretary shall— “(1) identify accredited commercial institutional review boards for use in connection with sponsored clinical research of the Department; and “(2) establish a process to modify existing approvals in the event that a commercial institutional review board loses its accreditation during an ongoing clinical trial. “(c) Report.— “(1) In general.— Not later than 90 days after the completion of the policy revisions under subsection (a), and annually thereafter, the Secretary shall submit to the Committee on Veterans’ Affairs of the Senate and the Committee on Veterans’ Affairs of the House of Representatives a report on all approvals of institutional review boards used by the Department, including central institutional review boards and commercial institutional review boards. “(2) Elements.— The report required by paragraph (1) shall include, at a minimum, the following: “(A) The name of each clinical trial with respect to which the use of an institutional review board has been approved. “(B) The institutional review board or institutional review boards used in the approval process for each clinical trial. “(C) The amount of time between submission and approval.”
+Applicability to Fiscal Year 2002 Pub. L. 107–135, title II, § 205(b), Jan. 23, 2002, 115 Stat. 2460, related to transfer of appropriations for fiscal year 2002 to carry out subsec. (e) of this section for that fiscal year.
+Post-Traumatic Stress Disorder Research Pub. L. 102–405, title I, § 122(a), Oct. 9, 1992, 106 Stat. 1981, provided that: “In carrying out research and awarding grants under chapter 73 of title 38, United States Code, the Secretary shall assign a high priority to the conduct of research on mental illness, including research regarding (1) post-traumatic stress disorder, (2) post-traumatic stress disorder in association with substance abuse, and (3) the treatment of those disorders.”
+Research Relating to Women Veterans’ Health Pub. L. 102–585, title I, § 109, Nov. 4, 1992, 106 Stat. 4948, provided for initiation and expansion of research relating to health of women veterans and authorization of appropriations for fiscal years 1993 through 1995 to carry out such studies, prior to repeal by Pub. L. 103–452, title I, § 102(b)(2), Nov. 2, 1994, 108 Stat. 4786.

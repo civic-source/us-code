@@ -3,9 +3,9 @@ title: "Section 425i - Report of completion of acquisition of land and work of c
 usc_title: 16
 usc_section: "425i"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 425i"
-generated_at: "2026-11-23T21:25:51.506Z"
+generated_at: "2026-11-29T16:07:46.711Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Upon completion of the acquisition of the land and the work of the commission, t
 ## Source Credit
 
 *(Feb. 14, 1927, ch. 127, § 10, [44 Stat. 1094](https://www.govinfo.gov/link/statute/44/1094); Ex. Ord. No. 6166, § 2, June 10, 1933; Ex. Ord. No. 6228, § 1, July 28, 1933.)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions Transfer of administrative functions of park, see note set out under section 425 of this title.

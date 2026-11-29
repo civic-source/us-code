@@ -3,9 +3,9 @@ title: "Section 1428 - Surrender of canceled naturalization certificate"
 usc_title: 18
 usc_section: "1428"
 chapter: 69
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1428"
-generated_at: "2026-11-23T21:25:44.066Z"
+generated_at: "2026-11-29T16:07:41.185Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ Whoever, having in his possession or control a certificate of naturalization or 
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 767](https://www.govinfo.gov/link/statute/62/767); [Pub. L. 103–322, title XXXIII, § 330016(1)(K)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on subsections (a) par. (31), (b), (d) of section 746 of title 8, U.S.C., 1940 ed., Aliens and Nationality (Oct. 14, 1940, ch. 876, § 346(a) par. (31), (b), (d), 54 Stat. 1167). Subsection (b) of said section 746 of title 8 is the authority for inserting “or a copy thereof” after “citizenship.” Changes were made in phraseology.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $5,000”.
+Statutory Notes and Related Subsidiaries
+Abolition of Immigration and Naturalization Service and Transfer of Functions For abolition of Immigration and Naturalization Service, transfer of functions, and treatment of related references, see note set out under section 1551 of Title 8, Aliens and Nationality.
+Executive Documents
+Transfer of Functions Functions of all other officers of Department of Justice and functions of all agencies and employees of such Department, with a few exceptions, transferred to Attorney General, with power vested, in him to authorize their performance or performance of any of his functions by any of such officers, agencies, and employees, by Reorg. Plan No. 2, of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3173, 64 Stat. 1261, set out in the Appendix to Title 5, Government Organization and Employees.

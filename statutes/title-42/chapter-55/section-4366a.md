@@ -3,11 +3,19 @@ title: "Section 4366a - Omitted"
 usc_title: 42
 usc_section: "4366a"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4366a"
-generated_at: "2026-11-23T21:26:32.660Z"
+generated_at: "2026-11-29T16:08:23.126Z"
 status: "omitted"
 ---
 
 # § 4366a. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 101–617, § 4, Nov. 16, 1990, 104 Stat. 3287, which related to development of data base of environmental research articles indexed by geographic location, expired 10 years after Nov. 16, 1990, pursuant to section 6 of Pub. L. 101–617, formerly set out as a Termination Date note under this section.
+Statutory Notes and Related Subsidiaries
+Termination Date Pub. L. 101–617, § 6, Nov. 16, 1990, 104 Stat. 3287, provided that Pub. L. 101–617, which enacted this section and provisions formerly set out under this section, was to expire 10 years after Nov. 16, 1990.
+Short Title; Findings; Purpose; Authorization Pub. L. 101–617, §§ 1–3, 5, Nov. 16, 1990, 104 Stat. 3287, which provided that Pub. L. 101–617, which enacted this section and provisions formerly set out under this section, could be cited as the “Environmental Research Geographic Location Information Act”, and further provided for findings, purpose to develop data base of environmental research articles indexed by geographic location, and authorization of appropriations, expired 10 years after Nov. 16, 1990, pursuant to section 6 of Pub. L. 101–617, formerly set out as a note under this section.

@@ -3,9 +3,9 @@ title: "Section 2621 - National defense waiver"
 usc_title: 15
 usc_section: "2621"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 2621"
-generated_at: "2026-11-23T21:25:39.940Z"
+generated_at: "2026-11-29T16:07:38.387Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Administrator shall waive compliance with any provision of this chapter upon
 ## Source Credit
 
 *([Pub. L. 94–469, title I, § 22](https://www.govinfo.gov/link/plaw/94/public/469), Oct. 11, 1976, [90 Stat. 2044](https://www.govinfo.gov/link/statute/90/2044); renumbered title I, [Pub. L. 99–519, § 3(c)(1)](https://www.govinfo.gov/link/plaw/99/public/519), Oct. 22, 1986, [100 Stat. 2989](https://www.govinfo.gov/link/statute/100/2989).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1977, see section 31 of Pub. L. 94–469, set out as a note under section 2601 of this title.

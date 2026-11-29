@@ -3,20 +3,25 @@ title: "Section 6036 - Assistance by independent states of former Soviet Union f
 usc_title: 22
 usc_section: "6036"
 chapter: 69
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 6036"
-generated_at: "2026-11-23T21:25:58.675Z"
+generated_at: "2026-11-29T16:07:53.841Z"
 status: "active"
 ---
 
 # § 6036. Assistance by independent states of former Soviet Union for Cuban Government
 
-- **(a)** Not later than 90 days after March 12, 1996 , the President shall submit to the appropriate congressional committees a report detailing progress toward the withdrawal of personnel of any independent state of the former Soviet Union (within the meaning of section 5801 of this title ), including advisers, technicians, and military personnel, from the Cienfuegos nuclear facility in Cuba.
-- **(b)**
-- **(d)**
-  - **(1)** The Congress expresses its strong disapproval of the extension by Russia of credits equivalent to $200,000,000 in support of the intelligence facility at Lourdes, Cuba, in November 1994.
-  - **(2)**
+- **(a)** Reporting requirement Not later than 90 days after March 12, 1996, the President shall submit to the appropriate congressional committees a report detailing progress toward the withdrawal of personnel of any independent state of the former Soviet Union (within the meaning of section 5801 of this title), including advisers, technicians, and military personnel, from the Cienfuegos nuclear facility in Cuba.
+- **(b)** , (c) Omitted
+- **(d)** Facilities at Lourdes, Cuba
+  - **(1)** Disapproval of credits The Congress expresses its strong disapproval of the extension by Russia of credits equivalent to $200,000,000 in support of the intelligence facility at Lourdes, Cuba, in November 1994.
+  - **(2)** Omitted
 
 ## Source Credit
 
 *([Pub. L. 104–114, title I, § 106](https://www.govinfo.gov/link/plaw/104/public/114), Mar. 12, 1996, [110 Stat. 795](https://www.govinfo.gov/link/statute/110/795).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of section 106 of Pub. L. 104–114. Subsecs. (b), (c), and (d)(2) of section 106 of Pub. L. 104–114 amended sections 2295a and 2295b of this title.

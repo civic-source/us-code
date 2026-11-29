@@ -3,9 +3,9 @@ title: "Section 6635 - Staff and consultant support"
 usc_title: 42
 usc_section: "6635"
 chapter: 79
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6635"
-generated_at: "2026-11-23T21:26:32.971Z"
+generated_at: "2026-11-29T16:08:23.385Z"
 status: "active"
 ---
 
@@ -19,3 +19,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 94–282, title III, § 305](https://www.govinfo.gov/link/plaw/94/public/282), May 11, 1976, [90 Stat. 470](https://www.govinfo.gov/link/statute/90/470).)*
+
+## Notes
+
+Executive Documents
+Abolition of President’s Committee on Science and Technology; Transfer of Functions See note set out under section 6631 of this title.

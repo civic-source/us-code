@@ -3,9 +3,9 @@ title: "Section 2521 - Subpoenas and incidental powers"
 usc_title: 28
 usc_section: "2521"
 chapter: 165
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 2521"
-generated_at: "2026-11-23T21:26:01.136Z"
+generated_at: "2026-11-29T16:07:57.785Z"
 status: "active"
 ---
 
@@ -21,3 +21,10 @@ status: "active"
 ## Source Credit
 
 *(Added Sept. 3, 1954, ch. 1263, § 59(a), [68 Stat. 1248](https://www.govinfo.gov/link/statute/68/1248); amended [Pub. L. 102–572, title IX, § 910(a)](https://www.govinfo.gov/link/plaw/102/public/572), Oct. 29, 1992, [106 Stat. 4519](https://www.govinfo.gov/link/statute/106/4519).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1992—Pub. L. 102–572 inserted “and incidental powers” in section catchline, designated existing provisions as subsec. (a), and added subsecs. (b) and (c).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1992 Amendment Amendment by Pub. L. 102–572 effective Oct. 29, 1992, see section 911 of Pub. L. 102–572, set out as a note under section 171 of this title.

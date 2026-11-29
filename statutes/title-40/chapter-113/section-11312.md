@@ -3,16 +3,16 @@ title: "Section 11312 - Capital planning and investment control"
 usc_title: 40
 usc_section: "11312"
 chapter: 113
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 11312"
-generated_at: "2026-11-23T21:26:14.944Z"
+generated_at: "2026-11-29T16:08:08.628Z"
 status: "active"
 ---
 
 # § 11312. Capital planning and investment control
 
-- **(a)** In fulfilling the responsibilities assigned under section 3506(h) of title 44 , the head of each executive agency shall design and implement in the executive agency a process for maximizing the value, and assessing and managing the risks, of the information technology acquisitions of the executive agency.
-- **(b)** The process of an executive agency shall—
+- **(a)** Design of Process.— In fulfilling the responsibilities assigned under section 3506(h) of title 44, the head of each executive agency shall design and implement in the executive agency a process for maximizing the value, and assessing and managing the risks, of the information technology acquisitions of the executive agency.
+- **(b)** Content of Process.— The process of an executive agency shall—
   - **(1)** provide for the selection of investments in information technology (including information security needs) to be made by the executive agency, the management of those investments, and the evaluation of the results of those investments;
   - **(2)** be integrated with the processes for making budget, financial, and program management decisions in the executive agency;
   - **(3)** include minimum criteria to be applied in considering whether to undertake a particular investment in information systems, including criteria related to the quantitatively expressed projected net, risk-adjusted return on investment and specific quantitative and qualitative criteria for comparing and prioritizing alternative information systems investment projects;
@@ -22,12 +22,8 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 11312 | 40:1422. | Pub. L. 104–106, div. E, title LI, § 5122 , Feb. 10, 1996 , 110 Stat. 683 . |
+| 11312 | 40:1422. | Pub. L. 104–106, div. E, title LI, § 5122, Feb. 10, 1996, 110 Stat. 683. |
 
-
-Design of Process
-
-Content of Process
 
 Historical and Revision Notes
 
@@ -42,3 +38,9 @@ Feb. 10, 1996
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1239](https://www.govinfo.gov/link/statute/116/1239); [Pub. L. 108–458, title VIII, § 8401(3)](https://www.govinfo.gov/link/plaw/108/public/458), Dec. 17, 2004, [118 Stat. 3869](https://www.govinfo.gov/link/statute/118/3869).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 11312 40:1422. Pub. L. 104–106, div. E, title LI, § 5122, Feb. 10, 1996, 110 Stat. 683.
+Editorial Notes
+Amendments 2004—Subsec. (b)(1). Pub. L. 108–458 substituted “investments in information technology (including information security needs)” for “information technology investments”.

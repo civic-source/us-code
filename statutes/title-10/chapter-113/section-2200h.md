@@ -3,15 +3,15 @@ title: "Section 2200h - Program elements"
 usc_title: 10
 usc_section: "2200h"
 chapter: 113
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2200h"
-generated_at: "2026-11-23T21:25:32.570Z"
+generated_at: "2026-11-29T16:07:30.982Z"
 status: "active"
 ---
 
 # § 2200h. Program elements
 
-- **(a)** In establishing the program, the Secretary of Defense shall determine the following:
+- **(a)** In General.— In establishing the program, the Secretary of Defense shall determine the following:
   - **(1)** A methodology to identify and target critical skills gaps in Department of Defense occupations relating to acquisition, science, engineering, or other civilian occupations determined by the Secretary of Defense.
   - **(2)** A mechanism to track and report the success of the program in eliminating any critical skills gaps identified under paragraph (1).
   - **(3)** Criteria for an accredited civilian educational institution to participate in the program.
@@ -21,44 +21,25 @@ status: "active"
   - **(7)** Criteria required for a member of the program to be released from a term of service.
   - **(8)** The method by which a successful graduate of the program may gain immediate employment in the Department of Defense, in accordance with subsection (b).
   - **(9)** Resources required for implementation of the program.
-- **(b)**
-  - **(1)** The head of an element of the Department of Defense that partners with an institution participating in the program may, without regard to the provisions of subchapter I of chapter 33 of title 5, appoint a member of the program to a position in such element for a term of one year.
-  - **(2)**
-    - **(A)** The head of an element described in paragraph (1) may—
+- **(b)** Hiring Authority.—
+  - **(1)** Members.— The head of an element of the Department of Defense that partners with an institution participating in the program may, without regard to the provisions of subchapter I of chapter 33 of title 5, appoint a member of the program to a position in such element for a term of one year.
+  - **(2)** Graduates.—
+    - **(A)** In general.— The head of an element described in paragraph (1) may—
       - **(i)** renew the appointment 1 a successful graduate of the program serving a one-year term under such paragraph until such graduate is appointed to a permanent position in such element, except that the appointment may not be renewed for more than a total of four one-year terms; and
-      - **(ii)** without regard to the provisions of subchapter I of chapter 33 of title 5, appoint a graduate holding a position under an appointment renewed under clause (i) to a vacant position in the civil service (as such term is defined in section 2101 of title 5 , United States Code) in the Department.
-    - **(B)** The position of a graduate in a term or permanent position described in subparagraph (A) shall be classified at the level of GS–9 under the General Schedule under subchapter III of chapter 53 of title 5, or an equivalent level for which the participant is qualified, without regard to any minimum time-in-grade or time-based experience requirements.
-    - **(C)** The authority under this section may not be used for more than 60 graduates of the program in any calendar year.
-  - **(3)**
-    - **(A)** The basic pay of an individual appointed under this subsection shall be paid from amounts available in the Department of Defense Acquisition Workforce Development Account established under section 1705 of this title .
-    - **(B)** Payment under subparagraph (A) may be made only during the term of the appointment of such an individual and may not exceed a total of four years of payments for any one individual, including renewals under paragraph (1) or (2).
-    - **(C)** Nothing in this paragraph shall be construed to affect the authority of the Secretary of Defense to pay compensation from other available appropriations.
-  - **(4)** The authority under this subsection shall terminate on December 31, 2029 .
-
-In General
-
-Hiring Authority.—
-
-Members
-
-Graduates.—
-
-In general
-
-Level
-
-Limit
-
-Compensation.—
-
-In general
-
-Limitation
-
-Relation to other authority
-
-Sunset
+      - **(ii)** without regard to the provisions of subchapter I of chapter 33 of title 5, appoint a graduate holding a position under an appointment renewed under clause (i) to a vacant position in the civil service (as such term is defined in section 2101 of title 5, United States Code) in the Department.
+    - **(B)** Level.— The position of a graduate in a term or permanent position described in subparagraph (A) shall be classified at the level of GS–9 under the General Schedule under subchapter III of chapter 53 of title 5, or an equivalent level for which the participant is qualified, without regard to any minimum time-in-grade or time-based experience requirements.
+    - **(C)** Limit.— The authority under this section may not be used for more than 60 graduates of the program in any calendar year.
+  - **(3)** Compensation.—
+    - **(A)** In general.— The basic pay of an individual appointed under this subsection shall be paid from amounts available in the Department of Defense Acquisition Workforce Development Account established under section 1705 of this title.
+    - **(B)** Limitation.— Payment under subparagraph (A) may be made only during the term of the appointment of such an individual and may not exceed a total of four years of payments for any one individual, including renewals under paragraph (1) or (2).
+    - **(C)** Relation to other authority.— Nothing in this paragraph shall be construed to affect the authority of the Secretary of Defense to pay compensation from other available appropriations.
+  - **(4)** Sunset.— The authority under this subsection shall terminate on December 31, 2029.
 
 ## Source Credit
 
 *(Added [Pub. L. 116–92, div. A, title VIII, § 860(a)](https://www.govinfo.gov/link/plaw/116/public/92), Dec. 20, 2019, [133 Stat. 1514](https://www.govinfo.gov/link/statute/133/1514); amended [Pub. L. 116–283, div. A, title X, § 1081(a)(4)(A)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3870](https://www.govinfo.gov/link/statute/134/3870); [Pub. L. 119–60, div. A, title VIII, § 823(a)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 954](https://www.govinfo.gov/link/statute/139/954).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2025—Subsec. (a). Pub. L. 119–60, § 823(a)(1), (2), inserted “, in accordance with subsection (b)” before period at end of par. (8), designated existing provisions as subsec. (a), and inserted heading. Subsec. (b). Pub. L. 119–60, § 823(a)(3), added subsec. (b). 2021—Pub. L. 116–283 substituted “§” for “SEC.” in section designation.

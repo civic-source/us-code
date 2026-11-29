@@ -3,9 +3,9 @@ title: "Section 5103 - Load line requirements"
 usc_title: 46
 usc_section: "5103"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 5103"
-generated_at: "2026-11-23T21:26:37.070Z"
+generated_at: "2026-11-29T16:08:26.979Z"
 status: "active"
 ---
 
@@ -13,8 +13,14 @@ status: "active"
 
 - **(a)** A vessel may be operated only if the vessel has been assigned load lines.
 - **(b)** The owner, charterer, managing operator, agent, master, and individual in charge of a vessel shall mark and maintain the load lines permanently and conspicuously in the way prescribed by the Secretary.
-- **(c)** A fishing vessel built on or before July 1, 2013 , that undergoes a major conversion completed after the later of July 1, 2013 , or the date the Secretary establishes standards for an alternate loadline compliance program, shall comply with such an alternative loadline compliance program that is developed in cooperation with the commercial fishing industry and prescribed by the Secretary.
+- **(c)** A fishing vessel built on or before July 1, 2013, that undergoes a major conversion completed after the later of July 1, 2013, or the date the Secretary establishes standards for an alternate loadline compliance program, shall comply with such an alternative loadline compliance program that is developed in cooperation with the commercial fishing industry and prescribed by the Secretary.
 
 ## Source Credit
 
 *([Pub. L. 99–509, title V, § 5101(2)](https://www.govinfo.gov/link/plaw/99/public/509), Oct. 21, 1986, [100 Stat. 1915](https://www.govinfo.gov/link/statute/100/1915); [Pub. L. 111–281, title VI, § 604(d)(2)](https://www.govinfo.gov/link/plaw/111/public/281), Oct. 15, 2010, [124 Stat. 2965](https://www.govinfo.gov/link/statute/124/2965); [Pub. L. 112–213, title III, § 305(d)(2)](https://www.govinfo.gov/link/plaw/112/public/213), Dec. 20, 2012, [126 Stat. 1565](https://www.govinfo.gov/link/statute/126/1565).)*
+
+## Notes
+
+Historical and Revision Notes Revised section 5103 Source: Section (U.S. Code) 46 App. U.S.C. 86c, 88b. Section 5103(a) prohibits a vessel that is subject to load line requirements from operating, unless it has load lines assigned by the Secretary. Section 5103(b) requires that load lines be permanently and conspicuously maintained in the manner prescribed by the Secretary.
+Editorial Notes
+Amendments 2012—Subsec. (c). Pub. L. 112–213 substituted “July 1, 2013,” for “July 1, 2012,” in two places and substituted “major conversion” for “substantial change to the dimension of or type of the vessel”. 2010—Subsec. (c). Pub. L. 111–281 added subsec. (c).

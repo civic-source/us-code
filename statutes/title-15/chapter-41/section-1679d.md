@@ -3,18 +3,18 @@ title: "Section 1679d - Credit repair organizations contracts"
 usc_title: 15
 usc_section: "1679d"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1679d"
-generated_at: "2026-11-23T21:25:39.867Z"
+generated_at: "2026-11-29T16:07:38.282Z"
 status: "active"
 ---
 
 # § 1679d. Credit repair organizations contracts
 
-- **(a)** No services may be provided by any credit repair organization for any consumer—
+- **(a)** Written contracts required No services may be provided by any credit repair organization for any consumer—
   - **(1)** unless a written and dated contract (for the purchase of such services) which meets the requirements of subsection (b) has been signed by the consumer; or
   - **(2)** before the end of the 3-business-day period beginning on the date the contract is signed.
-- **(b)** No contract referred to in subsection (a) meets the requirements of this subsection unless such contract includes (in writing)—
+- **(b)** Terms and conditions of contract No contract referred to in subsection (a) meets the requirements of this subsection unless such contract includes (in writing)—
   - **(1)** the terms and conditions of payment, including the total amount of all payments to be made by the consumer to the credit repair organization or to any other person;
   - **(2)** a full and detailed description of the services to be performed by the credit repair organization for the consumer, including—
     - **(A)** all guarantees of performance; and
@@ -27,3 +27,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 90–321, title IV, § 406](https://www.govinfo.gov/link/plaw/90/public/321), as added [Pub. L. 104–208, div. A, title II, § 2451](https://www.govinfo.gov/link/plaw/104/public/208), Sept. 30, 1996, [110 Stat. 3009–458](https://www.govinfo.gov/link/statute/110/3009).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions For a prior section 406 of Pub. L. 90–321, see note set out under section 1679 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section applicable after the end of the 6-month period beginning on Sept. 30, 1996, except with respect to contracts entered into by a credit repair organization before the end of such period, see section 413 of Pub. L. 90–321, as added by Pub. L. 104–208, set out as a note under section 1679 of this title.

@@ -3,9 +3,9 @@ title: "Section 47 - Use of aircraft or motor vehicles to hunt certain wild hors
 usc_title: 18
 usc_section: "47"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 47"
-generated_at: "2026-11-23T21:25:43.939Z"
+generated_at: "2026-11-29T16:07:41.054Z"
 status: "active"
 ---
 
@@ -20,3 +20,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 86–234, § 1(a)](https://www.govinfo.gov/link/plaw/86/public/234), Sept. 8, 1959, [73 Stat. 470](https://www.govinfo.gov/link/statute/73/470); amended [Pub. L. 103–322, title XXXIII, § 330016(1)(G)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Subsecs. (a), (b). Pub. L. 103–322 substituted “fined under this title” for “fined not more than $500”.

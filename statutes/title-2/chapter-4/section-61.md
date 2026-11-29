@@ -3,11 +3,16 @@ title: "Section 61 - Transferred"
 usc_title: 2
 usc_section: "61"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 61"
-generated_at: "2026-11-23T21:25:21.123Z"
+generated_at: "2026-11-29T16:07:19.685Z"
 status: "transferred"
 ---
 
 # § 61. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 61 was editorially reclassified as section 4574 of this title.

@@ -3,9 +3,9 @@ title: "Section 9701 - Fees and charges for Government services and things of va
 usc_title: 31
 usc_section: "9701"
 chapter: 97
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 9701"
-generated_at: "2026-11-23T21:26:10.659Z"
+generated_at: "2026-11-29T16:08:05.085Z"
 status: "active"
 ---
 
@@ -25,7 +25,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 9701 | 31:483a. | Aug. 31, 1951, ch. 376, § 501 , 65 Stat. 290 . |
+| 9701 | 31:483a. | Aug. 31, 1951, ch. 376, § 501, 65 Stat. 290. |
 
 
 Historical and Revision Notes
@@ -39,3 +39,9 @@ Aug. 31, 1951, ch. 376, § 501
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 1051](https://www.govinfo.gov/link/statute/96/1051).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 9701 31:483a. Aug. 31, 1951, ch. 376, § 501, 65 Stat. 290. In the section, the words “agency (except a mixed-ownership Government corporation)” are substituted for “Federal agency (including wholly owned Government corporations as defined in the Government Corporation Control Act of 1945 [31 U.S.C. 841 et seq.]” because of section 101 of the revised title and for consistency. In subsection (a), the words “each service or thing of value provided” are substituted for “any work, service, publication, report, document, benefit, privilege, authority, use, franchise, license, permit, certificate, registration or similar thing of value or utility performed, furnished, provided, granted, prepared, or issued” for consistency and to eliminate unnecessary words. The words “(including groups, associations, organizations, partnerships, corporations, or businesses)” are omitted as being included in “person” under 1:1. In subsection (b), before clause (1), the words “may prescribe regulations establishing the charge for a service or thing of value provided by the agency” are substituted for “is authorized by regulation . . . to prescribe therefor such fee, charge, or price, if any, as he shall determine, in case none exists, or redetermine, in case of any existing one” for consistency, to eliminate unnecessary words, and because of the restatement. In clause (1), the words “and equitable” are omitted as being included in “fair”. In clause (2)(A), the words “direct and indirect” are omitted as surplus. In clause (2)(B), the words “of the service or thing” are added for clarity. In clause (2)(D), the words “and any amount so determined or redetermined shall be collected and paid into the Treasury as miscellaneous receipts” are omitted as unnecessary because of section 3302(a) of this title. Subsection (c) is substituted for 31:483a(provisos) for clarity and to eliminate unnecessary words.
+Statutory Notes and Related Subsidiaries
+Short Title of 1992 Amendment Pub. L. 102–393, title VI, § 638(a), Oct. 6, 1992, 106 Stat. 1779, provided that: “This section [enacting section 9703 of this title and amending sections 981 and 982 of Title 18, Crimes and Criminal Procedure, section 1509 of Title 21, Food and Drugs, section 524 of Title 28, Judiciary and Judicial Procedure, and section 2003 of Title 39, Postal Service] may be cited as the ‘Treasury Forfeiture Fund Act of 1992’.”

@@ -3,9 +3,9 @@ title: "Section 2686 - Utilities and services: sale; expansion and extension of 
 usc_title: 10
 usc_section: "2686"
 chapter: 159
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2686"
-generated_at: "2026-11-23T21:25:32.652Z"
+generated_at: "2026-11-29T16:07:31.171Z"
 status: "active"
 ---
 
@@ -26,7 +26,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 2481(a) | 5:626s. 5:626s–1 (less words between semicolon and colon). 10:1269. | July 30, 1947, ch. 394 , 61 Stat. 675 ; Aug. 8, 1949, ch. 403, § 5 , 63 Stat. 576 . |
+| 2481(a) | 5:626s. 5:626s–1 (less words between semicolon and colon). 10:1269. | July 30, 1947, ch. 394, 61 Stat. 675; Aug. 8, 1949, ch. 403, § 5, 63 Stat. 576. |
 |  | 10:1269a (less words between semicolon and colon). |  |
 |  | 34:553a. |  |
 |  | 34:553b (less words between semicolon and colon). |  |
@@ -57,3 +57,12 @@ Aug. 8, 1949, ch. 403, § 5
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 141, § 2481; [Pub. L. 86–156](https://www.govinfo.gov/link/plaw/86/public/156), Aug. 14, 1959, [73 Stat. 338](https://www.govinfo.gov/link/statute/73/338); renumbered § 2686, [Pub. L. 105–85, div. A, title III, § 371(b)(1)](https://www.govinfo.gov/link/plaw/105/public/85), Nov. 18, 1997, [111 Stat. 1705](https://www.govinfo.gov/link/statute/111/1705); [Pub. L. 116–283, div. A, title IX, § 924(b)(2)(A)(viii)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3821](https://www.govinfo.gov/link/statute/134/3821).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 2481(a) 5:626s. 5:626s–1 (less words between semicolon and colon). 10:1269. July 30, 1947, ch. 394, 61 Stat. 675; Aug. 8, 1949, ch. 403, § 5, 63 Stat. 576. 10:1269a (less words between semicolon and colon). 34:553a. 34:553b (less words between semicolon and colon). 2481(b) 5:626s–1 (words between semicolon and colon). 10:1269a (words between semicolon and colon). 34:553b (words between semicolon and colon). 2481(c) 5:626s–2. 10:1269b. 34:553c. In subsection (a), the words “within his establishment”, “of time”, and the opening clauses of 5:626s–1, 10:1269a, and 34:553b, are omitted as surplusage. The words “not available from another local source” are substituted for the words “not otherwise available from local private or public sources”. In subsection (b), the words “of sales under subsection (a)” are substituted for the words “received for any such utilities and related services sold pursuant to the authority of said sections”. The words “or appropriations” are omitted as surplusage.
+Editorial Notes
+Prior Provisions A prior section 2686, added Pub. L. 95–82, title V, § 504(a)(1), Aug. 1, 1977, 91 Stat. 371; amended Pub. L. 95–356, title V, § 503(a), Sept. 8, 1978, 92 Stat. 579; Pub. L. 96–125, title V, § 502(a), Nov. 26, 1979, 93 Stat. 940; Pub. L. 96–418, title V, § 504(a), Oct. 10, 1980, 94 Stat. 1765, related to military family housing leases, prior to repeal by Pub. L. 97–214, §§ 7(1), 12(a), July 12, 1982, 96 Stat. 173, 176, effective Oct. 1, 1982, and applicable to military construction projects, and to construction and acquisition of military family housing authorized before, on, or after such date. See section 2828(a), (b) of this title.
+Amendments 2021—Subsec. (a). Pub. L. 116–283 substituted “Marine Corps, Space Force,” for “Marine Corps,” in introductory provisions. 1997—Pub. L. 105–85 renumbered section 2481 of this title as this section. 1959—Subsec. (a). Pub. L. 86–156, § 1(1), substituted “concerned” for “of a military department” and inserted “or Coast Guard,” after “Marine Corps,”. Subsec. (c). Pub. L. 86–156, § 1(2), struck out “of the military department” after “Secretary”.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of authorities, functions, personnel, and assets of the Coast Guard, including the authorities and functions of the Secretary of Transportation relating thereto, to the Department of Homeland Security, and for treatment of related references, see sections 468(b), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.

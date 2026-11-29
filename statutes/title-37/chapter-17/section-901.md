@@ -3,9 +3,9 @@ title: "Section 901 - Wartime pay of officer of armed force exercising command h
 usc_title: 37
 usc_section: "901"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "37 U.S.C. § 901"
-generated_at: "2026-11-23T21:26:14.262Z"
+generated_at: "2026-11-29T16:08:11.510Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ In time of war, an officer of an armed force who is serving with troops operatin
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 901 | 37:235a. | Apr. 26, 1898, ch. 191, § 7 (less last proviso), 30 Stat. 365 . |
+| 901 | 37:235a. | Apr. 26, 1898, ch. 191, § 7 (less last proviso), 30 Stat. 365. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ Apr. 26, 1898, ch. 191, § 7
 ## Source Credit
 
 *([Pub. L. 87–649](https://www.govinfo.gov/link/plaw/87/public/649), Sept. 7, 1962, [76 Stat. 486](https://www.govinfo.gov/link/statute/76/486).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 901 37:235a. Apr. 26, 1898, ch. 191, § 7 (less last proviso), 30 Stat. 365. Applicability of the source law to the Air Force is based on Transfer Order No. 25(zzz), of the Secretary of Defense, dated October 14, 1948. Its applicability, other than to the Army and the Air Force, is based upon an opinion of the Judge Advocate General of the Navy, JAG 135: DDC; dmt.; 4229, dated July 29, 1960. The words “(but not above that of pay grade O–7)” are substituted for section 235a (proviso) of existing title 37.

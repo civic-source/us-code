@@ -3,9 +3,9 @@ title: "Section 1608 - Service; time to answer; default"
 usc_title: 28
 usc_section: "1608"
 chapter: 97
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1608"
-generated_at: "2026-11-23T21:26:01.097Z"
+generated_at: "2026-11-29T16:07:57.721Z"
 status: "active"
 ---
 
@@ -16,6 +16,9 @@ status: "active"
   - **(2)** if no special arrangement exists, by delivery of a copy of the summons and complaint in accordance with an applicable international convention on service of judicial documents; or
   - **(3)** if service cannot be made under paragraphs (1) or (2), by sending a copy of the summons and complaint and a notice of suit, together with a translation of each into the official language of the foreign state, by any form of mail requiring a signed receipt, to be addressed and dispatched by the clerk of the court to the head of the ministry of foreign affairs of the foreign state concerned, or
   - **(4)** if service cannot be made within 30 days under paragraph (3), by sending two copies of the summons and complaint and a notice of suit, together with a translation of each into the official language of the foreign state, by any form of mail requiring a signed receipt, to be addressed and dispatched by the clerk of the court to the Secretary of State in Washington, District of Columbia, to the attention of the Director of Special Consular Services—and the Secretary shall transmit one copy of the papers through diplomatic channels to the foreign state and shall send to the clerk of the court a certified copy of the diplomatic note indicating when the papers were transmitted.
+
+  As used in this subsection, a “notice of suit” shall mean a notice addressed to a foreign state and in a form prescribed by the Secretary of State by regulation.
+
 - **(b)** Service in the courts of the United States and of the States shall be made upon an agency or instrumentality of a foreign state:
   - **(1)** by delivery of a copy of the summons and complaint in accordance with any special arrangement for service between the plaintiff and the agency or instrumentality; or
   - **(2)** if no special arrangement exists, by delivery of a copy of the summons and complaint either to an officer, a managing or general agent, or to any other agent authorized by appointment or by law to receive service of process in the United States; or in accordance with an applicable international convention on service of judicial documents; or
@@ -32,3 +35,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 94–583, § 4(a)](https://www.govinfo.gov/link/plaw/94/public/583), Oct. 21, 1976, [90 Stat. 2894](https://www.govinfo.gov/link/statute/90/2894).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 90 days after Oct. 21, 1976, see section 8 of Pub. L. 94–583, set out as a note under section 1602 of this title.

@@ -3,9 +3,9 @@ title: "Section 872 - Habeas corpus; mandamus; suit to restrain assessment or co
 usc_title: 48
 usc_section: "872"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 872"
-generated_at: "2026-11-23T21:26:37.976Z"
+generated_at: "2026-11-29T16:08:26.182Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The supreme and district courts of Puerto Rico and the respective judges thereof
 ## Source Credit
 
 *(Mar. 2, 1917, ch. 145, § 48, [39 Stat. 967](https://www.govinfo.gov/link/statute/39/967); Mar. 4, 1927, ch. 503, § 7, [44 Stat. 1421](https://www.govinfo.gov/link/statute/44/1421); May 17, 1932, ch. 190, [47 Stat. 158](https://www.govinfo.gov/link/statute/47/158).)*
+
+## Notes
+
+Editorial Notes
+Codification “United States District Court for the District of Puerto Rico” substituted in text for “District Court of the United States for Puerto Rico” in view of section 132(a) of Title 28, Judiciary and Judicial Procedure, which states that “There shall be in each judicial district a district court which shall be a court of record known as the United States District Court for the district” and section 119 of Title 28 which states that “Puerto Rico constitutes one judicial district”.
+Amendments 1927—Act Mar. 4, 1927, added second paragraph.
+Statutory Notes and Related Subsidiaries
+Change of Name “Puerto Rico” substituted in text for “Porto Rico” pursuant to act May 17, 1932, which is classified to section 731a of this title.

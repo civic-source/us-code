@@ -3,9 +3,9 @@ title: "Section 6103 - Opening of bids"
 usc_title: 41
 usc_section: "6103"
 chapter: 61
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "41 U.S.C. § 6103"
-generated_at: "2026-11-23T21:26:18.826Z"
+generated_at: "2026-11-29T16:08:13.121Z"
 status: "active"
 ---
 
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 111–350, § 3](https://www.govinfo.gov/link/plaw/111/public/350), Jan. 4, 2011, [124 Stat. 3803](https://www.govinfo.gov/link/statute/124/3803).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 6103 41:8. R.S. § 3710.

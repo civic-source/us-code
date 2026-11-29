@@ -3,9 +3,9 @@ title: "Section 27 - Offending vessels to show nationality"
 usc_title: 47
 usc_section: "27"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 27"
-generated_at: "2026-11-23T21:26:35.925Z"
+generated_at: "2026-11-29T16:08:27.582Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Any person having the custody of the papers necessary for the preparation of the
 ## Source Credit
 
 *(Feb. 29, 1888, ch. 17, § 7, [25 Stat. 42](https://www.govinfo.gov/link/statute/25/42).)*
+
+## Notes
+
+Editorial Notes
+Codification The original enactment of this section did not contain the words, “with respect to reports of infractions, by officers commanding vessels of war or vessels especially commissioned,” which have been inserted in view of article 10 of the Convention, referred to in text, and set out as a note below.
+Statutory Notes and Related Subsidiaries
+Provision of International Convention Article 10 of the International Convention for the Protection of Submarine Cables, made at Paris on May (March) 14, 1884, and proclaimed by the President of the United States on May 22, 1885, 24 Stat. 996, referred to in this section, read as follows: “Evidence of violations of this convention may be obtained by all methods of securing proof that are allowed by the laws of the country of the court before which a case has been brought. “When the officers commanding the vessels of war or the vessels specially commissioned for that purpose, of one of the High Contracting Parties, shall have reason to believe that an infraction of the measures provided for by this Convention has been committed by a vessel other than a vessel of war, they may require the captain or master to exhibit the official documents furnishing evidence of the nationality of the said vessel. Summary mention of such exhibition shall at once be made on the documents exhibited. “Reports may, moreover, be prepared by the said officers, whatever may be the nationality of the inculpated vessel. These reports shall be drawn up in the form and in the language in use in the country to which the officer drawing them up belongs; they may be used as evidence in the country in which they shall be invoked, and according to the laws of such country. The accused parties and the witnesses shall have the right to add or to cause to be added thereto, in their own language, any explanations that they may deem proper; these declarations shall be duly signed.”

@@ -3,16 +3,16 @@ title: "Section 2341c - Criteria for funding environmental infrastructure projec
 usc_title: 33
 usc_section: "2341c"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 2341c"
-generated_at: "2026-11-23T21:26:11.451Z"
+generated_at: "2026-11-29T16:08:06.774Z"
 status: "active"
 ---
 
 # § 2341c. Criteria for funding environmental infrastructure projects
 
-- **(a)** Not later than 180 days after December 27, 2020 , the Secretary shall develop specific criteria for the evaluation and ranking of individual environmental assistance projects authorized by Congress (including projects authorized pursuant to environmental assistance programs) for the Secretary to carry out.
-- **(b)** For the purposes of carrying out this section, the Secretary shall evaluate, at a minimum—
+- **(a)** In general Not later than 180 days after December 27, 2020, the Secretary shall develop specific criteria for the evaluation and ranking of individual environmental assistance projects authorized by Congress (including projects authorized pursuant to environmental assistance programs) for the Secretary to carry out.
+- **(b)** Minimum criteria For the purposes of carrying out this section, the Secretary shall evaluate, at a minimum—
   - **(1)** the nature and extent of the positive and negative local economic impacts of the project, including—
     - **(A)** the benefits of the project to the local economy;
     - **(B)** the extent to which the project will enhance local development;
@@ -25,9 +25,17 @@ status: "active"
   - **(4)** the funding capability of the Corps of Engineers with respect to the project;
   - **(5)** whether the project could be carried out under other Federal authorities at an equivalent cost to the non-Federal interest; and
   - **(6)** any other criteria that the Secretary considers to be appropriate.
-- **(c)** The Secretary shall include the criteria developed under subsection (a) in the annual Civil Works Direct Program Development Policy Guidance of the Secretary.
-- **(d)** For fiscal year 2022, and biennially thereafter, in conjunction with the President’s annual budget submission to Congress under section 1105(a) of title 31 , the Secretary shall submit to the Committee on Environment and Public Works and the Committee on Appropriations of the Senate and the Committee on Transportation and Infrastructure and the Committee on Appropriations of the House of Representatives a report that identifies the Secretary’s ranking of individual environmental assistance projects authorized by Congress for the Secretary to carry out, in accordance with the criteria developed under this section.
+- **(c)** Inclusion in guidance The Secretary shall include the criteria developed under subsection (a) in the annual Civil Works Direct Program Development Policy Guidance of the Secretary.
+- **(d)** Report to Congress For fiscal year 2022, and biennially thereafter, in conjunction with the President’s annual budget submission to Congress under section 1105(a) of title 31, the Secretary shall submit to the Committee on Environment and Public Works and the Committee on Appropriations of the Senate and the Committee on Transportation and Infrastructure and the Committee on Appropriations of the House of Representatives a report that identifies the Secretary’s ranking of individual environmental assistance projects authorized by Congress for the Secretary to carry out, in accordance with the criteria developed under this section.
 
 ## Source Credit
 
 *([Pub. L. 116–260, div. AA, title I, § 137](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 2650](https://www.govinfo.gov/link/statute/134/2650).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Water Resources Development Act of 2020, and not as part of the Water Resources Development Act of 1986 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+“Secretary” Defined Secretary means the Secretary of the Army, see section 2 of div. AA of Pub. L. 116–260, set out as a note under section 2201 of this title.
+Definitions For definition of “economically disadvantaged community” as used in this section, see section 160 of div. AA of Pub. L. 116–260, set out as a note under section 2201 of this title.

@@ -3,15 +3,15 @@ title: "Section 7844 - General applicability of State educational agency assuran
 usc_title: 20
 usc_section: "7844"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 7844"
-generated_at: "2026-11-23T21:25:47.615Z"
+generated_at: "2026-11-29T16:07:44.702Z"
 status: "active"
 ---
 
 # § 7844. General applicability of State educational agency assurances
 
-- **(a)** A State educational agency, in consultation with the Governor of the State, that submits a consolidated State plan or consolidated State application under this chapter, whether separately or under section 7842 of this title , shall have on file with the Secretary a single set of assurances, applicable to each program for which the plan or application is submitted, that provides that—
+- **(a)** Assurances A State educational agency, in consultation with the Governor of the State, that submits a consolidated State plan or consolidated State application under this chapter, whether separately or under section 7842 of this title, shall have on file with the Secretary a single set of assurances, applicable to each program for which the plan or application is submitted, that provides that—
   - **(1)** each such program will be administered in accordance with all applicable statutes, regulations, program plans, and applications;
   - **(2)**
     - **(A)** the control of funds provided under each such program and title to property acquired with program funds will be in a public agency, a 1 1 So in original. Probably should be “an”. eligible private agency, institution, or organization, or an Indian tribe, if the law authorizing the program provides for assistance to those entities; and
@@ -26,8 +26,16 @@ status: "active"
     - **(A)** make reports to the Secretary as may be necessary to enable the Secretary to perform the Secretary’s duties under each such program; and
     - **(B)** maintain such records, provide such information to the Secretary, and afford such access to the records as the Secretary may find necessary to carry out the Secretary’s duties; and
   - **(7)** before the plan or application was submitted to the Secretary, the State afforded a reasonable opportunity for public comment on the plan or application and considered such comment.
-- **(b)** Section 441 of the General Education Provisions Act [ 20 U.S.C. 1232d ] shall not apply to programs under this chapter.
+- **(b)** GEPA provision Section 441 of the General Education Provisions Act [20 U.S.C. 1232d] shall not apply to programs under this chapter.
 
 ## Source Credit
 
 *([Pub. L. 89–10, title VIII, § 8304](https://www.govinfo.gov/link/plaw/89/public/10), formerly title IX, § 9304, as added [Pub. L. 107–110, title IX, § 901](https://www.govinfo.gov/link/plaw/107/public/110), Jan. 8, 2002, [115 Stat. 1969](https://www.govinfo.gov/link/statute/115/1969); renumbered title VIII, § 8304, and amended [Pub. L. 114–95, title VIII](https://www.govinfo.gov/link/plaw/114/public/95), §§ 8001(a)(3), (b)(3), 8010, Dec. 10, 2015, [129 Stat. 2088](https://www.govinfo.gov/link/statute/129/2088), 2089, 2102.)*
+
+## Notes
+
+1 So in original. Probably should be “an”.
+Editorial Notes
+Amendments 2015—Subsec. (a). Pub. L. 114–95, § 8001(b)(3), made technical amendment to reference in original act which appears in introductory provisions as reference to section 7842 of this title. Subsec. (a)(2). Pub. L. 114–95, § 8010, substituted “eligible” for “nonprofit” in subpars. (A) and (B).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2015 Amendment Amendment by Pub. L. 114–95 effective Dec. 10, 2015, except with respect to certain noncompetitive programs and competitive programs, see section 5 of Pub. L. 114–95, set out as a note under section 6301 of this title.

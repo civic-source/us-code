@@ -3,9 +3,9 @@ title: "Section 5928 - Danger pay allowance"
 usc_title: 5
 usc_section: "5928"
 chapter: 59
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 5928"
-generated_at: "2026-11-23T21:25:23.305Z"
+generated_at: "2026-11-29T16:07:21.417Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ An employee serving in a foreign area may be granted a danger pay allowance on t
 ## Source Credit
 
 *(Added [Pub. L. 96–465, title II, § 2311(a)](https://www.govinfo.gov/link/plaw/96/public/465), Oct. 17, 1980, [94 Stat. 2166](https://www.govinfo.gov/link/statute/94/2166); amended [Pub. L. 98–164, title I, § 131](https://www.govinfo.gov/link/plaw/98/public/164), Nov. 22, 1983, [97 Stat. 1028](https://www.govinfo.gov/link/statute/97/1028); [Pub. L. 108–199, div. D, title V, § 591(b)](https://www.govinfo.gov/link/plaw/108/public/199), Jan. 23, 2004, [118 Stat. 207](https://www.govinfo.gov/link/statute/118/207); [Pub. L. 109–140, § 4(c)](https://www.govinfo.gov/link/plaw/109/public/140), Dec. 22, 2005, [119 Stat. 2651](https://www.govinfo.gov/link/statute/119/2651).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2005—Pub. L. 109–140 substituted “35 percent of the basic pay of the employee” for “25 percent of the basic pay of the employee or 35 percent of the basic pay of the employee in the case of an employee of the United States Agency for International Development” in two places. 2004—Pub. L. 108–199 inserted “or 35 percent of the basic pay of the employee in the case of an employee of the United States Agency for International Development” after “25 percent of the basic pay of the employee” in two places. 1983—Pub. L. 98–164 inserted provision that presence of nonessential personnel or dependents shall not preclude payment of an allowance under this section, and that each instance where an allowance under this section is initiated or terminated, the Secretary of State shall inform the Speaker of the House of Representatives and the Committee on Foreign Relations of the Senate of action taken and circumstances justifying it.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Feb. 15, 1981, except as otherwise provided, see section 2403 of Pub. L. 96–465, set out as a note under section 3901 of Title 22, Foreign Relations and Intercourse.
+Danger Pay Allowance; DEA or FBI Employee Pub. L. 101–246, title I, § 151, Feb. 16, 1990, 104 Stat. 42, as amended by Pub. L. 107–273, div. C, title I, § 11005, Nov. 2, 2002, 116 Stat. 1817; Pub. L. 116–260, div. B, title II, § 221, Dec. 27, 2020, 134 Stat. 1266, provided that: “The Secretary of State may not deny a request by the Drug Enforcement Administration, the Federal Bureau of Investigation, or the United States Marshals Service to authorize a danger pay allowance (under section 5928 of title 5, United States Code) for any employee of such agency.”
+Greater Utilization of Danger Pay Allowance Pub. L. 98–533, title III, § 304, Oct. 19, 1984, 98 Stat. 2711, provided that: “In recognition of the current epidemic of worldwide terrorist activity and the courage and sacrifice of employees of United States agencies overseas, civilian as well as military, it is the sense of Congress that the provisions of section 5928 of title 5, United States Code, relating to the payment of danger pay allowance, should be more extensively utilized at United States missions abroad.”

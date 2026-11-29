@@ -3,9 +3,9 @@ title: "Section 1 - Execution of provisions of section 687c; authority of Secret
 usc_title: 43
 usc_section: "1"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 1"
-generated_at: "2026-11-23T21:26:19.806Z"
+generated_at: "2026-11-29T16:08:13.728Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of the Interior is authorized to perform any and all acts, and to 
 ## Source Credit
 
 *(July 3, 1926, ch. 745, § 2, [44 Stat. 822](https://www.govinfo.gov/link/statute/44/822).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 361 of Title 48, Territories and Insular Possessions.

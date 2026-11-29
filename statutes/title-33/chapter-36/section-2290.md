@@ -3,17 +3,22 @@ title: "Section 2290 - Flood control in Trust Territory of the Pacific Islands"
 usc_title: 33
 usc_section: "2290"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 2290"
-generated_at: "2026-11-23T21:26:11.439Z"
+generated_at: "2026-11-29T16:08:06.755Z"
 status: "active"
 ---
 
 # § 2290. Flood control in Trust Territory of the Pacific Islands
 
-The Secretary is authorized to use the authority contained in section 205 of the Flood Control Act of 1948 ( 33 U.S.C. 701s ), section 2 of the Flood Control Act of August 28, 1937 ( 33 U.S.C. 701g ), section 14 of the Flood Control Act of 1946 ( 33 U.S.C. 701r ), section 107 of the River and Harbor Act of 1960 ( 33 U.S.C. 577 ), section 3 of the Act entitled “An Act authorizing Federal participation in the cost of protecting the shores of publicly owned property”, approved August 13, 1946 ( 33 U.S.C. 426g ), and section 111 of the River and Harbor Act of 1968 ( 33 U.S.C. 426i ) in the Trust Territory of the Pacific Islands.
+The Secretary is authorized to use the authority contained in section 205 of the Flood Control Act of 1948 (33 U.S.C. 701s), section 2 of the Flood Control Act of August 28, 1937 (33 U.S.C. 701g), section 14 of the Flood Control Act of 1946 (33 U.S.C. 701r), section 107 of the River and Harbor Act of 1960 (33 U.S.C. 577), section 3 of the Act entitled “An Act authorizing Federal participation in the cost of protecting the shores of publicly owned property”, approved August 13, 1946 (33 U.S.C. 426g), and section 111 of the River and Harbor Act of 1968 (33 U.S.C. 426i) in the Trust Territory of the Pacific Islands.
 
 
 ## Source Credit
 
 *([Pub. L. 99–662, title IX, § 915(h)](https://www.govinfo.gov/link/plaw/99/public/662), Nov. 17, 1986, [100 Stat. 4191](https://www.govinfo.gov/link/statute/100/4191).)*
+
+## Notes
+
+Executive Documents
+Termination of Trust Territory of the Pacific Islands For termination of Trust Territory of the Pacific Islands, see note set out preceding section 1681 of Title 48, Territories and Insular Possessions.

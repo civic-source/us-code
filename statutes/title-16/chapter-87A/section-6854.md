@@ -3,15 +3,15 @@ title: "Section 6854 - Data consolidation and publication of route and area data
 usc_title: 16
 usc_section: "6854"
 chapter: 87
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 6854"
-generated_at: "2026-11-23T21:25:52.055Z"
+generated_at: "2026-11-29T16:07:47.479Z"
 status: "active"
 ---
 
 # § 6854. Data consolidation and publication of route and area data for public recreational use
 
-- **(a)** Beginning not later than 5 years after April 29, 2022 , each of the Secretaries, to the maximum extent practicable, shall make publicly available on the website of the Department of the Interior, the Forest Service, and the Corps of Engineers, as applicable, geographic information system data with respect to the following:
+- **(a)** In general Beginning not later than 5 years after April 29, 2022, each of the Secretaries, to the maximum extent practicable, shall make publicly available on the website of the Department of the Interior, the Forest Service, and the Corps of Engineers, as applicable, geographic information system data with respect to the following:
   - **(1)** Status information with respect to whether roads and trails on the Federal land are open or closed.
   - **(2)** The dates on which roads and trails on the Federal land are seasonally closed.
   - **(3)** The classes of vehicles and types of recreational uses that are allowed on each segment of roads and trails on the Federal land, including the permissibility of—
@@ -23,11 +23,16 @@ status: "active"
     - **(F)** nonmechanized transportation; and
     - **(G)** over-snow vehicles.
   - **(4)** The boundaries of areas where hunting or recreational shooting (including archery, firearm discharge, and target shooting) is regulated or closed on the Federal land.
-- **(b)**
-  - **(1)** The Secretaries, to the maximum extent practicable, shall update the data described in subsection (a) not less frequently than twice per year.
-  - **(2)** The Secretaries shall develop a process to allow members of the public to submit questions or comments regarding the information described in subsection (a).
-- **(c)** Geographic information system data made publicly available under subsection (a) shall not disclose information regarding the nature, location, character, or ownership of historic, paleontological, or archaeological resources, consistent with applicable law.
+- **(b)** Updates
+  - **(1)** In general The Secretaries, to the maximum extent practicable, shall update the data described in subsection (a) not less frequently than twice per year.
+  - **(2)** Public comment The Secretaries shall develop a process to allow members of the public to submit questions or comments regarding the information described in subsection (a).
+- **(c)** Effect Geographic information system data made publicly available under subsection (a) shall not disclose information regarding the nature, location, character, or ownership of historic, paleontological, or archaeological resources, consistent with applicable law.
 
 ## Source Credit
 
 *([Pub. L. 117–114, § 5](https://www.govinfo.gov/link/plaw/117/public/114), Apr. 29, 2022, [136 Stat. 1176](https://www.govinfo.gov/link/statute/136/1176); [Pub. L. 118–234, title III, § 354(2)](https://www.govinfo.gov/link/plaw/118/public/234), Jan. 4, 2025, [138 Stat. 2917](https://www.govinfo.gov/link/statute/138/2917).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2025—Subsec. (a)(4). Pub. L. 118–234 substituted “regulated or closed” for “permanently restricted or prohibited”.

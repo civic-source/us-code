@@ -3,9 +3,9 @@ title: "Section 4603 - Administrative services"
 usc_title: 16
 usc_section: "4603"
 chapter: 66
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 4603"
-generated_at: "2026-11-23T21:25:52.019Z"
+generated_at: "2026-11-29T16:07:47.425Z"
 status: "active"
 ---
 

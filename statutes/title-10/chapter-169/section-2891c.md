@@ -3,15 +3,15 @@ title: "Section 2891c - Transparency regarding finances and performance metrics"
 usc_title: 10
 usc_section: "2891c"
 chapter: 169
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2891c"
-generated_at: "2026-11-23T21:25:32.700Z"
+generated_at: "2026-11-29T16:07:31.264Z"
 status: "active"
 ---
 
 # § 2891c. Transparency regarding finances and performance metrics
 
-- **(a)**
+- **(a)** Submission of Landlord Financial Information.—
   - **(1)** Not less frequently than annually, the Secretary of Defense shall require that each landlord submit to the Secretary a report providing information regarding all housing units provided by the landlord.
   - **(2)** Information provided under paragraph (1) by a landlord shall include the following:
     - **(A)** A comprehensive summary of the landlord’s financial performance.
@@ -32,7 +32,7 @@ status: "active"
     - **(C)** the term “preferred return fees” means fees associated with any claims on profits furnished to preferred investors with an interest in the housing unit.
     - **(D)** the term “residual cashflow distribution” means the steps a specific housing project takes to restructure after it is determined that the project is in an unacceptable financial condition.
     - **(E)** the term “deferred fee” means any fee that was not paid to a person in a calendar year in order to meet other financial obligations of the landlord.
-- **(b)**
+- **(b)** Availability of Information on Performance Metrics and Use of Incentive Fees.—
   - **(1)** Not less frequently than annually, the Secretary of Defense shall make available, upon request of a tenant, at the applicable installation housing office the following:
     - **(A)** An assessment of the indicators underlying the performance metrics for each contract for the provision or management of housing units to ensure such indicators adequately measure the condition and quality of each housing unit covered by the contract.
     - **(B)** Information regarding the use by the Secretary concerned of incentive fees to support contracts for the provision or management of housing units.
@@ -52,10 +52,11 @@ status: "active"
     - **(C)** Whether incentive fees were paid in full, or were withheld in part or in full, during the period covered by the release of information.
     - **(D)** If any incentive fees were withheld, the reasons for such withholding.
 
-Submission of Landlord Financial Information
-
-Availability of Information on Performance Metrics and Use of Incentive Fees
-
 ## Source Credit
 
-*(Added [Pub. L. 116–92, div. B, title XXX, § 3016(a)](https://www.govinfo.gov/link/plaw/116/public/92), Dec. 20, 2019, [133 Stat. 1927](https://www.govinfo.gov/link/statute/133/1927); amended [Pub. L. 116–283, div. B, title XXVIII, § 2814(a)](https://www.govinfo.gov/link/plaw/116/public/283) –(d)(1), Jan. 1, 2021, [134 Stat. 4327](https://www.govinfo.gov/link/statute/134/4327), 4328; [Pub. L. 119–60, div. B, title XXVIII, § 2825](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1308](https://www.govinfo.gov/link/statute/139/1308).)*
+*(Added [Pub. L. 116–92, div. B, title XXX, § 3016(a)](https://www.govinfo.gov/link/plaw/116/public/92), Dec. 20, 2019, [133 Stat. 1927](https://www.govinfo.gov/link/statute/133/1927); amended [Pub. L. 116–283, div. B, title XXVIII, § 2814(a)](https://www.govinfo.gov/link/plaw/116/public/283)–(d)(1), Jan. 1, 2021, [134 Stat. 4327](https://www.govinfo.gov/link/statute/134/4327), 4328; [Pub. L. 119–60, div. B, title XXVIII, § 2825](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1308](https://www.govinfo.gov/link/statute/139/1308).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2025—Subsec. (a)(2)(G), (H). Pub. L. 119–60 added subpars. (G) and (H). 2021—Pub. L. 116–283, § 2814(d)(1), amended section catchline generally. Prior to amendment, catchline read as follows: “Financial transparency”. Subsec. (b). Pub. L. 116–283, § 2814(a)(1), inserted “Performance Metrics and” before “Use of Incentive Fees” in heading. Subsec. (b)(1). Pub. L. 116–283, § 2814(a)(2), substituted “shall make available, upon request of a tenant, at the applicable installation housing office the following: (A) An assessment of the indicators underlying the performance metrics for each contract for the provision or management of housing units to ensure such indicators adequately measure the condition and quality of each housing unit covered by the contract. (B) Information” for “shall publish, on a publicly accessible website, information”. Subsec. (b)(2). Pub. L. 116–283, § 2814(b)(2), added par. (2). Former par. (2) redesignated (3). Subsec. (b)(3). Pub. L. 116–283, § 2814(b)(1), (c), redesignated par. (2) as (3) and substituted “paragraph (1)(B)” for “paragraph (1)” and “each contract for the provision or management of housing units” for “each contract” in introductory provisions.

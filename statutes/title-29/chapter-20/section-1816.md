@@ -1,13 +1,19 @@
 ---
-title: "Section 1816 - Repealed. Pub. L. 99–603, title I, § 101(b)(1)(C) , Nov. 6, 1986 , 100 Stat. 3372"
+title: "Section 1816 - Repealed. Pub. L. 99–603, title I, § 101(b)(1)(C), Nov. 6, 1986, 100 Stat. 3372"
 usc_title: 29
 usc_section: "1816"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 1816"
-generated_at: "2026-11-23T21:26:02.308Z"
+generated_at: "2026-11-29T16:07:56.852Z"
 status: "repealed"
 ---
 
-# § 1816. Repealed. Pub. L. 99–603, title I, § 101(b)(1)(C) , Nov. 6, 1986 , 100 Stat. 3372
+# § 1816. Repealed. Pub. L. 99–603, title I, § 101(b)(1)(C), Nov. 6, 1986, 100 Stat. 3372
 
+
+## Notes
+
+Section, Pub. L. 97–470, title I, § 106, Jan. 14, 1983, 96 Stat. 2589, prohibited employment of illegal aliens.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal applicable to employment, recruitment, referral, or utilization of services of an individual occurring on or after first day of seventh month beginning after Nov. 6, 1986, see section 101(b)(2) of Pub. L. 99–603, as amended, set out as an Effective Date of 1986 Amendment note under section 1802 of this title.

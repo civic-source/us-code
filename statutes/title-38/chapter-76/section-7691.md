@@ -3,19 +3,23 @@ title: "Section 7691 - Establishment"
 usc_title: 38
 usc_section: "7691"
 chapter: 76
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7691"
-generated_at: "2026-11-23T21:26:16.891Z"
+generated_at: "2026-11-29T16:08:11.111Z"
 status: "active"
 ---
 
 # § 7691. Establishment
 
-As part of the Educational Assistance Program, the Secretary may carry out a student loan repayment program under section 5379 of title 5 . The program shall be known as the Department of Veterans Affairs Specialty Education Loan Repayment Program (in this chapter referred to as the “Specialty Education Loan Repayment Program”).
+As part of the Educational Assistance Program, the Secretary may carry out a student loan repayment program under section 5379 of title 5. The program shall be known as the Department of Veterans Affairs Specialty Education Loan Repayment Program (in this chapter referred to as the “Specialty Education Loan Repayment Program”).
 
-
-“In the case of an applicant who applies before receiving a residency match and whom the Secretary of Veterans Affairs selects for participation in the Specialty Education Loan Repayment Program under subchapter VIII of chapter 76 of title 38, United States Code, as enacted by subsection (a), the Secretary shall offer participation to the applicant not later than 28 days after—
 
 ## Source Credit
 
 *(Added [Pub. L. 115–182, title III, § 303(a)](https://www.govinfo.gov/link/plaw/115/public/182), June 6, 2018, [132 Stat. 1464](https://www.govinfo.gov/link/statute/132/1464).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Offer Deadline Pub. L. 115–182, title III, § 303(e), June 6, 2018, 132 Stat. 1467, as amended by Pub. L. 115–251, title II, § 211(b)(6)(B), Sept. 29, 2018, 132 Stat. 3177, provided that: “In the case of an applicant who applies before receiving a residency match and whom the Secretary of Veterans Affairs selects for participation in the Specialty Education Loan Repayment Program under subchapter VIII of chapter 76 of title 38, United States Code, as enacted by subsection (a), the Secretary shall offer participation to the applicant not later than 28 days after— “(1) the applicant matches with a residency in a medical specialty described in section 7692 of title 38, United States Code, as enacted by subsection (a); and “(2) such match is published.”
+Publicity Pub. L. 115–182, title III, § 303(f), June 6, 2018, 132 Stat. 1467, provided that: “The Secretary of Veterans Affairs shall take such steps as the Secretary determines are appropriate to publicize the Specialty Education Loan Repayment Program established under subchapter VIII of chapter 76 of title 38, United States Code, as enacted by subsection (a).”

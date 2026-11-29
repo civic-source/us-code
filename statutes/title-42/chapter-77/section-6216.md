@@ -3,16 +3,16 @@ title: "Section 6216 - Annual Home Heating Readiness Reports"
 usc_title: 42
 usc_section: "6216"
 chapter: 77
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6216"
-generated_at: "2026-11-23T21:26:32.850Z"
+generated_at: "2026-11-29T16:08:23.318Z"
 status: "active"
 ---
 
 # § 6216. Annual Home Heating Readiness Reports
 
-- **(a)** On or before September 1 of each year, the Secretary, acting through the Administrator of the Energy Information Agency, shall submit to Congress a Home Heating Readiness Report on the readiness of the natural gas, heating oil and propane industries to supply fuel under various weather conditions, including rapid decreases in temperature.
-- **(b)** The Home Heating Readiness Report shall include—
+- **(a)** In general On or before September 1 of each year, the Secretary, acting through the Administrator of the Energy Information Agency, shall submit to Congress a Home Heating Readiness Report on the readiness of the natural gas, heating oil and propane industries to supply fuel under various weather conditions, including rapid decreases in temperature.
+- **(b)** Contents The Home Heating Readiness Report shall include—
   - **(1)** estimates of the consumption, expenditures, and average price per gallon of heating oil and propane and thousand cubic feet of natural gas for the upcoming period of October through March for various weather conditions, with special attention to extreme weather, and various regions of the country;
   - **(2)** an evaluation of—
     - **(A)** global and regional crude oil and refined product supplies;
@@ -24,7 +24,7 @@ status: "active"
     - **(G)** any other factor affecting the functional capability of the heating oil industry and propane industry that has the potential to affect national or regional supplies and prices;
   - **(3)** recommendations on steps that the Federal, State, and local governments can take to prevent or alleviate the impact of sharp and sustained increases in the price of natural gas, heating oil, and propane; and
   - **(4)** recommendations on steps that companies engaged in the production, refining, storage, transportation of heating oil or propane, or any other activity related to the heating oil industry or propane industry, can take to prevent or alleviate the impact of sharp and sustained increases in the price of heating oil and propane.
-- **(c)** The Secretary may request information necessary to prepare the Home Heating Readiness Report from companies described in subsection (b)(4).
+- **(c)** Information requests The Secretary may request information necessary to prepare the Home Heating Readiness Report from companies described in subsection (b)(4).
 
 ## Source Credit
 

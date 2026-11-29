@@ -1,13 +1,19 @@
 ---
-title: "Section 1863 - Repealed. Pub. L. 100–418, title I, § 1501(b)(2) , Aug. 23, 1988 , 102 Stat. 1259"
+title: "Section 1863 - Repealed. Pub. L. 100–418, title I, § 1501(b)(2), Aug. 23, 1988, 102 Stat. 1259"
 usc_title: 19
 usc_section: "1863"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1863"
-generated_at: "2026-11-23T21:25:42.762Z"
+generated_at: "2026-11-29T16:07:42.457Z"
 status: "repealed"
 ---
 
-# § 1863. Repealed. Pub. L. 100–418, title I, § 1501(b)(2) , Aug. 23, 1988 , 102 Stat. 1259
+# § 1863. Repealed. Pub. L. 100–418, title I, § 1501(b)(2), Aug. 23, 1988, 102 Stat. 1259
 
+
+## Notes
+
+Section, Pub. L. 93–618, title I, § 127(c), Jan. 3, 1975, 88 Stat. 1993, directed that reports to Congress be submitted annually and within 60 days after any action was taken under section 1862 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal of section applicable with respect to investigations initiated under section 1862(b) of this title on or after Aug. 23, 1988, see section 1501(d)(1) of Pub. L. 100–418, set out as an Effective Date of 1988 Amendment note under section 1862 of this title.

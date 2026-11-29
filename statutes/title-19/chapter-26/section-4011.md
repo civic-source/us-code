@@ -3,19 +3,25 @@ title: "Section 4011 - Approval and entry into force of the Agreement"
 usc_title: 19
 usc_section: "4011"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 4011"
-generated_at: "2026-11-23T21:25:42.869Z"
+generated_at: "2026-11-29T16:07:42.685Z"
 status: "active"
 ---
 
 # § 4011. Approval and entry into force of the Agreement
 
-- **(a)** Pursuant to section 3805 of this title and section 2191 of this title , the Congress approves—
-  - **(1)** the Dominican Republic-Central America-United States Free Trade Agreement entered into on August 5, 2004 , with the Governments of Costa Rica, the Dominican Republic, El Salvador, Guatemala, Honduras, and Nicaragua, and submitted to the Congress on June 23, 2005 ; and
-  - **(2)** the statement of administrative action proposed to implement the Agreement that was submitted to the Congress on June 23, 2005 .
-- **(b)** At such time as the President determines that countries listed in subsection (a)(1) have taken measures necessary to comply with the provisions of the Agreement that are to take effect on the date on which the Agreement enters into force, the President is authorized to provide for the Agreement to enter into force with respect to those countries that provide for the Agreement to enter into force for them.
+- **(a)** Approval of Agreement and statement of administrative action Pursuant to section 3805 of this title and section 2191 of this title, the Congress approves—
+  - **(1)** the Dominican Republic-Central America-United States Free Trade Agreement entered into on August 5, 2004, with the Governments of Costa Rica, the Dominican Republic, El Salvador, Guatemala, Honduras, and Nicaragua, and submitted to the Congress on June 23, 2005; and
+  - **(2)** the statement of administrative action proposed to implement the Agreement that was submitted to the Congress on June 23, 2005.
+- **(b)** Conditions for entry into force of the Agreement At such time as the President determines that countries listed in subsection (a)(1) have taken measures necessary to comply with the provisions of the Agreement that are to take effect on the date on which the Agreement enters into force, the President is authorized to provide for the Agreement to enter into force with respect to those countries that provide for the Agreement to enter into force for them.
 
 ## Source Credit
 
 *([Pub. L. 109–53, title I, § 101](https://www.govinfo.gov/link/plaw/109/public/53), Aug. 2, 2005, [119 Stat. 464](https://www.govinfo.gov/link/statute/119/464).)*
+
+## Notes
+
+Termination of Section For termination of section by section 107(d) of Pub. L. 109–53, see Effective and Termination Dates note below.
+Statutory Notes and Related Subsidiaries
+Effective and Termination Dates Section effective on the date the Dominican Republic-Central America-United States Free Trade Agreement enters into force (Mar. 1, 2006) and to cease to have effect on the date the Agreement ceases to be in force with respect to the United States, and, during any period in which a country ceases to be a CAFTA–DR country, to cease to have effect with respect to such country, see section 107 of Pub. L. 109–53, set out as a note under section 4001 of this title.

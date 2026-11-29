@@ -3,19 +3,25 @@ title: "Section 21731 - Report"
 usc_title: 34
 usc_section: "21731"
 chapter: 217
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 21731"
-generated_at: "2026-11-23T21:26:09.814Z"
+generated_at: "2026-11-29T16:08:05.753Z"
 status: "active"
 ---
 
 # § 21731. Report
 
-- **(a)** Not later than 1 year after the date on which the collection of statistical data under section 21722(a)(1) of this title begins and once each year thereafter, the Director of the Office for Victims of Crime shall submit a report to the Committee on the Judiciary of the Senate and the Committee on the Judiciary of the House of Representatives that addresses, to the extent data are available, the nature, extent, and amount of funding under the Victims of Crime Act of 1984 ( 42 U.S.C. 10601 et seq.) 1 1 See References in Text note below. for victims of crime who are elders.
-- **(b)** The report required under subsection (a) shall include—
+- **(a)** In general Not later than 1 year after the date on which the collection of statistical data under section 21722(a)(1) of this title begins and once each year thereafter, the Director of the Office for Victims of Crime shall submit a report to the Committee on the Judiciary of the Senate and the Committee on the Judiciary of the House of Representatives that addresses, to the extent data are available, the nature, extent, and amount of funding under the Victims of Crime Act of 1984 (42 U.S.C. 10601 et seq.) 1 1 See References in Text note below. for victims of crime who are elders.
+- **(b)** Contents The report required under subsection (a) shall include—
   - **(1)** an analysis of victims’ assistance, victims’ compensation, and discretionary grants under which elder abuse victims (including elder victims of financial abuse, financial exploitation, and fraud) received assistance; and
   - **(2)** recommendations for improving services for victims of elder abuse.
 
 ## Source Credit
 
 *([Pub. L. 115–70, title III, § 302](https://www.govinfo.gov/link/plaw/115/public/70), Oct. 18, 2017, [131 Stat. 1212](https://www.govinfo.gov/link/statute/131/1212).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text The Victims of Crime Act of 1984, referred to in subsec. (a), is chapter XIV of title II of Pub. L. 98–473, Oct. 12, 1984, 98 Stat. 2170, which was classified principally to chapter 112 (§ 10601 et seq.) of Title 42, The Public Health and Welfare, prior to editorial reclassification as chapter 201 (§ 20101 et seq.) of this title. For complete classification of this Act to the Code, see Short Title of 1984 Act note set out under section 10101 of this title and Tables.

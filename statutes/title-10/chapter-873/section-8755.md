@@ -3,36 +3,29 @@ title: "Section 8755 - Disclosures for offerors for certain shipbuilding major d
 usc_title: 10
 usc_section: "8755"
 chapter: 873
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8755"
-generated_at: "2026-11-23T21:25:32.952Z"
+generated_at: "2026-11-29T16:07:31.723Z"
 status: "active"
 ---
 
 # § 8755. Disclosures for offerors for certain shipbuilding major defense acquisition program contracts
 
-- **(a)** Any covered offeror seeking to be awarded a shipbuilding construction contract as part of a major defense acquisition program with funds from the Shipbuilding and Conversion, Navy account shall disclose along with the offer and any subsequent revisions of the offer (including the final proposal revision offer) if any part of the planned contract performance will or is expected to include foreign government subsidized performance, foreign financing, foreign financial guarantees, or foreign tax concessions.
-- **(b)** A disclosure required under subsection (a) shall be made in a form prescribed by the Secretary of the Navy and shall include a specific description of the extent to which the planned contract performance will include, with or without contingencies, any foreign government subsidized performance, foreign financing, foreign financial guarantees, or foreign tax concessions.
-- **(c)** Not later than 5 days after awarding a contract described under subsection (a), the Secretary of the Navy shall notify the congressional defense committees and summarize the disclosure provided under such subsection.
-- **(d)** In this section:
-  - **(1)** The term “covered offeror” means any offeror that requires or may reasonably be expected to require, during the period of performance on a shipbuilding construction contract described in subsection (a), a method to mitigate or negate foreign ownership under section 2004.34(f)(6) of title 32, Code of Federal Regulations.
-  - **(2)** The term “foreign government subsidized performance” means any financial support, materiel, services, or guarantees of support, services, supply, performance, or intellectual property concessions, that may be provided to or for the covered offeror or the customer of the offeror by a foreign government or entity effectively owned or controlled by a foreign government, which may have the effect of supplementing, supplying, servicing, or reducing the cost or price of an end item, or supporting, financing in whole or in part, or guaranteeing contract performance by the offeror.
-  - **(3)** The term “major defense acquisition program” has the meaning given the term in section 4201 of this title .
-
-In General
-
-Requirements
-
-Congressional Notification
-
-Definitions
-
-Covered offeror
-
-Foreign government subsidized performance
-
-Major defense acquisition program
+- **(a)** In General.— Any covered offeror seeking to be awarded a shipbuilding construction contract as part of a major defense acquisition program with funds from the Shipbuilding and Conversion, Navy account shall disclose along with the offer and any subsequent revisions of the offer (including the final proposal revision offer) if any part of the planned contract performance will or is expected to include foreign government subsidized performance, foreign financing, foreign financial guarantees, or foreign tax concessions.
+- **(b)** Requirements.— A disclosure required under subsection (a) shall be made in a form prescribed by the Secretary of the Navy and shall include a specific description of the extent to which the planned contract performance will include, with or without contingencies, any foreign government subsidized performance, foreign financing, foreign financial guarantees, or foreign tax concessions.
+- **(c)** Congressional Notification.— Not later than 5 days after awarding a contract described under subsection (a), the Secretary of the Navy shall notify the congressional defense committees and summarize the disclosure provided under such subsection.
+- **(d)** Definitions.— In this section:
+  - **(1)** Covered offeror.— The term “covered offeror” means any offeror that requires or may reasonably be expected to require, during the period of performance on a shipbuilding construction contract described in subsection (a), a method to mitigate or negate foreign ownership under section 2004.34(f)(6) of title 32, Code of Federal Regulations.
+  - **(2)** Foreign government subsidized performance.— The term “foreign government subsidized performance” means any financial support, materiel, services, or guarantees of support, services, supply, performance, or intellectual property concessions, that may be provided to or for the covered offeror or the customer of the offeror by a foreign government or entity effectively owned or controlled by a foreign government, which may have the effect of supplementing, supplying, servicing, or reducing the cost or price of an end item, or supporting, financing in whole or in part, or guaranteeing contract performance by the offeror.
+  - **(3)** Major defense acquisition program.— The term “major defense acquisition program” has the meaning given the term in section 4201 of this title.
 
 ## Source Credit
 
 *(Added [Pub. L. 116–283, div. A, title VIII, § 803(a)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3734](https://www.govinfo.gov/link/statute/134/3734), § 2339c; renumbered § 8755 and amended [Pub. L. 117–81, div. A, title XVII, § 1701(e)(1)(A)](https://www.govinfo.gov/link/plaw/117/public/81), Dec. 27, 2021, [135 Stat. 2138](https://www.govinfo.gov/link/statute/135/2138).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Pub. L. 117–81 renumbered section 2339c of this title as this section and substituted “section 4201” for “section 2430” in subsec. (d)(3).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2021 Amendment Amendment by Pub. L. 117–81, which renumbered section 2339c of this title as this section, deemed to have taken effect immediately before section 1881 of Pub. L. 116–283, subsec. (a) of which had repealed chapter 137 of this title, where section 2339c of this title was located. See section 881(a) of Pub. L. 117–263, set out as a note under section 4027 of this title.

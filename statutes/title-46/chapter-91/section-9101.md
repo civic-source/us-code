@@ -3,9 +3,9 @@ title: "Section 9101 - Standards for foreign tank vessels"
 usc_title: 46
 usc_section: "9101"
 chapter: 91
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 9101"
-generated_at: "2026-11-23T21:26:37.103Z"
+generated_at: "2026-11-29T16:08:27.004Z"
 status: "active"
 ---
 
@@ -39,3 +39,11 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 556](https://www.govinfo.gov/link/statute/97/556); [Pub. L. 101–380, title IV, § 4106(a)](https://www.govinfo.gov/link/plaw/101/public/380), Aug. 18, 1990, [104 Stat. 513](https://www.govinfo.gov/link/statute/104/513).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 9101(a) 46:391a(11) 9101(b) 46:391a(10)(B) Section 9101 requires monitoring of manning standards for foreign tank vessels operating on the navigable waters of the United States and transferring oil or hazardous material in the United States. Subsection (a) requires the Secretary of Transportation to evaluate the manning, training, qualification, and watchkeeping standards of foreign countries whose tank vessels operate on United States waters, or use transfer facilities, and to decide if the standards are equivalent or more stringent than United States standards. Subsection (b) authorizes the Secretary to specify the number of tankermen required on a foreign tank vessel and to have certified tankermen who can understand English when transferring oil or hazardous material in the United States. This requirement is to be made part of the terminal operating procedures.
+Editorial Notes
+Amendments 1990—Subsec. (a). Pub. L. 101–380 amended subsec. (a) generally. Prior to amendment, subsec. (a) read as follows: “The Secretary shall— “(1) periodically evaluate the manning, training, qualification, and watchkeeping standards prescribed by the certificating country of a foreign vessel to which chapter 37 of this title applies, that operates on the navigable waters of the United States and transfers oil or hazardous material in a port or place under the jurisdiction of the United States; and “(2) after each evaluation made under clause (1) of this subsection, decide whether the foreign country, whose system for licensing and certification of seamen was evaluated, has standards that are equivalent to or more stringent than United States standards or international standards accepted by the United States.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 1990 Amendment Amendment by Pub. L. 101–380 applicable to incidents occurring after Aug. 18, 1990, see section 1020 of Pub. L. 101–380, set out as an Effective Date note under section 2701 of Title 33, Navigation and Navigable Waters.

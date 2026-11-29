@@ -3,9 +3,9 @@ title: "Section 1000 - Short title"
 usc_title: 7
 usc_section: "1000"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1000"
-generated_at: "2026-11-23T21:25:28.019Z"
+generated_at: "2026-11-29T16:07:26.103Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Sections 1001 to 1006, 1006c to 1006e, 1007, 1008 to 1010, 1011, 1012, and 1013 
 ## Source Credit
 
 *(July 22, 1937, ch. 517, [50 Stat. 522](https://www.govinfo.gov/link/statute/50/522).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Repeals Pub. L. 87–128, title III, § 341(a), Aug. 8, 1961, 75 Stat. 318, repealed titles I, II, and IV of the Bankhead-Jones Farm Tenant Act, sections 1001 to 1006, 1006c to 1006e, 1007, 1008, 1009, 1014 to 1025, and 1027 to 1029 of this title. Section 341(a) of Pub. L. 87–128 also provided that reference to any provision of the Bankhead-Jones Farm Tenant Act superseded by any provision of title III of Pub. L. 87–128 shall be construed as referring to the appropriate provision of such title. See section 1921 et seq. of this title. Section 1013 expired by its own terms and has been omitted.

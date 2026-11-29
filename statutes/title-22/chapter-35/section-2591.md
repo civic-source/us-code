@@ -1,13 +1,19 @@
 ---
-title: "Section 2591 - Repealed. Pub. L. 105–277, div. G , subdiv. A, title XII, § 1222, Oct. 21, 1998 , 112 Stat. 2681–768"
+title: "Section 2591 - Repealed. Pub. L. 105–277, div. G, subdiv. A, title XII, § 1222, Oct. 21, 1998, 112 Stat. 2681–768"
 usc_title: 22
 usc_section: "2591"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2591"
-generated_at: "2026-11-23T21:25:58.510Z"
+generated_at: "2026-11-29T16:07:53.566Z"
 status: "repealed"
 ---
 
-# § 2591. Repealed. Pub. L. 105–277, div. G , subdiv. A, title XII, § 1222, Oct. 21, 1998 , 112 Stat. 2681–768
+# § 2591. Repealed. Pub. L. 105–277, div. G, subdiv. A, title XII, § 1222, Oct. 21, 1998, 112 Stat. 2681–768
 
+
+## Notes
+
+Section, Pub. L. 87–297, title IV, § 49, formerly § 51, as added Pub. L. 98–202, § 4, Dec. 2, 1983, 97 Stat. 1382; amended Pub. L. 103–199, title IV, § 401(b), Dec. 17, 1993, 107 Stat. 2324; renumbered § 49 and amended Pub. L. 103–236, title VII, §§ 717(a)(2), 719(g), Apr. 30, 1994, 108 Stat. 498, 502, related to specialists fluent in Russian or other languages of the independent states of the former Soviet Union.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Apr. 1, 1999, see section 1201 of Pub. L. 105–277, set out as an Effective Date note under section 6511 of this title.

@@ -3,9 +3,9 @@ title: "Section 213 - Jurisdiction of confiscation proceedings"
 usc_title: 50
 usc_section: "213"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 213"
-generated_at: "2026-11-23T21:26:38.901Z"
+generated_at: "2026-11-29T16:08:28.734Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Such prizes and capture shall be condemned in the district court of the United S
 ## Source Credit
 
 *(R.S. § 5309; Feb. 27, 1877, ch. 69, § 1, [19 Stat. 253](https://www.govinfo.gov/link/statute/19/253); Mar. 3, 1911, ch. 231, § 291, [36 Stat. 1167](https://www.govinfo.gov/link/statute/36/1167).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 5309 derived from act Aug. 6, 1861, ch. 60, § 2, 12 Stat. 319. Act Mar. 3, 1911, conferred the powers and duties of the former circuit courts upon the district courts.
+Amendments 1877—Act Feb. 27, 1877, inserted “may” after “any district in which the same”.

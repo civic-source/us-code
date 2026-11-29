@@ -3,9 +3,9 @@ title: "Section 308 - Debtor reporting requirements"
 usc_title: 11
 usc_section: "308"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 308"
-generated_at: "2026-11-23T21:25:34.892Z"
+generated_at: "2026-11-29T16:07:33.517Z"
 status: "active"
 ---
 
@@ -25,3 +25,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 109–8, title IV, § 434(a)(1)](https://www.govinfo.gov/link/plaw/109/public/8), Apr. 20, 2005, [119 Stat. 111](https://www.govinfo.gov/link/statute/119/111); amended [Pub. L. 111–327, § 2(a)(10)](https://www.govinfo.gov/link/plaw/111/public/327), Dec. 22, 2010, [124 Stat. 3558](https://www.govinfo.gov/link/statute/124/3558).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Federal Rules of Bankruptcy Procedure, referred to in subsec. (b)(4)(A), are set out in the Appendix to this title.
+Amendments 2010—Subsec. (b). Pub. L. 111–327, § 2(a)(10)(A), substituted “debtor in a small business case” for “small business debtor” in introductory provisions. Subsec. (b)(4) to (6). Pub. L. 111–327, § 2(a)(10)(B), struck out subpar. (A) designation before “whether the debtor” in par. (4) and redesignated cls. (i) and (ii) of former subpar. (A) as subpars. (A) and (B), respectively, redesignated former subpars. (B) and (C) of par. (4) as pars. (5) and (6), respectively, and, in par. (5), substituted “paragraph (4)(A)” for “subparagraph (A)(i)” and “paragraph (4)(B)” for “subparagraph (A)(ii)”.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 109–8, title IV, § 434(b), Apr. 20, 2005, 119 Stat. 111, provided that: “The amendments made by subsection (a) [enacting this section] shall take effect 60 days after the date on which rules are prescribed under section 2075 of title 28, United States Code, to establish forms to be used to comply with section 308 of title 11, United States Code, as added by subsection (a) [See Bankruptcy Form No. 25C, eff. Dec. 1, 2008].”

@@ -3,15 +3,15 @@ title: "Section 648c - SBA and USPTO partnerships"
 usc_title: 15
 usc_section: "648c"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 648c"
-generated_at: "2026-11-23T21:25:39.687Z"
+generated_at: "2026-11-29T16:07:38.110Z"
 status: "active"
 ---
 
 # § 648c. SBA and USPTO partnerships
 
-- **(a)** Beginning not later than 180 days after October 9, 2018 , the Administrator, in consultation with the Director, shall develop partnership agreements that—
+- **(a)** In general Beginning not later than 180 days after October 9, 2018, the Administrator, in consultation with the Director, shall develop partnership agreements that—
   - **(1)** provide for the—
     - **(A)** development of high-quality training, including in-person or modular training sessions, for small business concerns relating to domestic and international protection of intellectual property;
     - **(B)** leveraging of training materials already developed for the education of inventors and small business concerns; and
@@ -22,10 +22,14 @@ status: "active"
       - **(i)** a small business development center; and
       - **(ii)** the headquarters or a regional office of the USPTO.
 
-“Congress finds that—
-
-“In this Act [see Short Title of 2018 Amendment note set out under section 631 of this title ]—
-
 ## Source Credit
 
 *([Pub. L. 115–259, § 4](https://www.govinfo.gov/link/plaw/115/public/259), Oct. 9, 2018, [132 Stat. 3664](https://www.govinfo.gov/link/statute/132/3664).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Small Business Innovation Protection Act of 2017, and not as part of the Small Business Act which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Findings Pub. L. 115–259, § 3, Oct. 9, 2018, 132 Stat. 3664, provided that: “Congress finds that— “(1) the USPTO and the SBA are positioned to— “(A) build upon several successful intellectual property and training programs aimed at small business concerns; and “(B) increase the availability of and the participation in the programs described in subparagraph (A) across the United States; and “(2) any education and training program administered by the USPTO and the SBA should be scalable so that the program is able to reach more small business concerns.”
+Definitions Pub. L. 115–259, § 2, Oct. 9, 2018, 132 Stat. 3664, provided that: “In this Act [see Short Title of 2018 Amendment note set out under section 631 of this title]— “(1) the term ‘Administrator’ means the Administrator of the SBA; “(2) the term ‘Director’ means the Under Secretary of Commerce for Intellectual Property and Director of the USPTO; “(3) the term ‘SBA’ means the Small Business Administration; “(4) the term ‘small business concern’ has the meaning given the term in section 3(a) of the Small Business Act (15 U.S.C. 632(a)); “(5) the term ‘small business development center’ means a center described in section 21 of the Small Business Act (15 U.S.C. 648); and “(6) the term ‘USPTO’ means the United States Patent and Trademark Office.”

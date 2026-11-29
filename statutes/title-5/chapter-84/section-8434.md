@@ -3,9 +3,9 @@ title: "Section 8434 - Annuities: methods of payment; election; purchase"
 usc_title: 5
 usc_section: "8434"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8434"
-generated_at: "2026-11-23T21:25:23.424Z"
+generated_at: "2026-11-29T16:07:21.576Z"
 status: "active"
 ---
 
@@ -21,7 +21,7 @@ status: "active"
     - **(E)** a method which provides for the payment of a monthly annuity—
       - **(i)** to the annuitant for the joint lives of the annuitant and an individual who is designated by the annuitant under regulations prescribed by the Executive Director and (I) is a former spouse of the annuitant, or (II) has an insurable interest in the annuitant; and
       - **(ii)** to the one of them who survives the other of them for the life of the survivor.
-- **(b)** Subject to section 8435(b) of this title , under such regulations as the Executive Director shall prescribe, an employee, Member, former employee, or former Member who elects under section 8433 of this title to receive an annuity under this subchapter shall elect, on or before the date on which an annuity contract is purchased to provide for that annuity, one of the methods of payment prescribed under subsection (a).
+- **(b)** Subject to section 8435(b) of this title, under such regulations as the Executive Director shall prescribe, an employee, Member, former employee, or former Member who elects under section 8433 of this title to receive an annuity under this subchapter shall elect, on or before the date on which an annuity contract is purchased to provide for that annuity, one of the methods of payment prescribed under subsection (a).
 - **(c)** Notwithstanding the elimination of a method of payment by the Board, an employee, Member, former employee, or former Member may elect the eliminated method if the elimination of such method becomes effective less than 5 years before the date on which that individual’s annuity commences.
 - **(d)**
   - **(1)** Not earlier than 90 days (or such shorter period as the Executive Director may by regulation prescribe) before an annuity is to commence under this subchapter, the Executive Director shall expend the balance in the annuitant’s account to purchase an annuity contract from any entity which, in the normal course of its business, sells and provides annuities.
@@ -35,3 +35,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 99–335, title I, § 101(a)](https://www.govinfo.gov/link/plaw/99/public/335), June 6, 1986, [100 Stat. 546](https://www.govinfo.gov/link/statute/100/546); amended [Pub. L. 100–238, title I, § 129](https://www.govinfo.gov/link/plaw/100/public/238), Jan. 8, 1988, [101 Stat. 1759](https://www.govinfo.gov/link/statute/101/1759); [Pub. L. 101–335](https://www.govinfo.gov/link/plaw/101/public/335), §§ 4(a), 5(b), July 17, 1990, [104 Stat. 321](https://www.govinfo.gov/link/statute/104/321); [Pub. L. 103–226, § 9(c)](https://www.govinfo.gov/link/plaw/103/public/226), (i)(8), Mar. 30, 1994, [108 Stat. 120](https://www.govinfo.gov/link/statute/108/120), 122.)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Subsec. (b). Pub. L. 103–226, § 9(i)(8), substituted “section 8435(b)” for “section 8435(c)”. Subsec. (c). Pub. L. 103–226, § 9(c), amended subsec. (c) generally. Prior to amendment, subsec. (c) read as follows: “Notwithstanding an elimination of a method of payment by the Board— “(1) an employee, Member, former employee, or former Member who is entitled under section 8412 of this title to an immediate annuity not reduced under section 8415(f) of this title may elect the eliminated method if the elimination of such method became effective less than 5 years before the date on which the annuity commences; and “(2) any other employee, Member, former employee, or former Member may elect such method of payment for amounts contributed by or on behalf of the employee, Member, former employee, or former Member under section 8432 of this title before such effective date and for earnings attributable to such amounts.” 1990—Subsec. (b). Pub. L. 101–335, § 5(b)(1), substituted “an annuity contract is purchased to provide for that annuity,” for “the annuity commences,”. Subsec. (d)(1). Pub. L. 101–335, § 5(b)(2), substituted “Not earlier than 90 days (or such shorter period as the Executive Director may by regulation prescribe) before an annuity” for “At the time an annuity”. Subsec. (e). Pub. L. 101–335, § 4(a), added subsec. (e). 1988—Subsec. (a)(2)(C), (D). Pub. L. 100–238 amended subpars. (C) and (D) generally. Prior to amendment, subpars. (C) and (D) read as follows: “(C) a method described in subparagraph (A) which provides annual increases in the amount of the annuity payable; “(D) a method described in subparagraph (B) which provides annual increases in the amount of the annuity payable; and”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–226 effective Mar. 10, 1995, see section 9(j) of Pub. L. 103–226, set out as a note under section 8351 of this title.
+Effective Date of 1990 Amendment Pub. L. 101–335, § 4(b), July 17, 1990, 104 Stat. 321, provided that: “The amendment made by subsection (a) [amending this section] shall take effect 30 days after the date of enactment of this Act [July 17, 1990].” Amendment by section 5(b) of Pub. L. 101–335 effective Apr. 1, 1987, see section 5(d) of Pub. L. 101–335, set out as a note under section 8433 of this title.

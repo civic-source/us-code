@@ -3,9 +3,9 @@ title: "Section 620 - Falsely ascribing deductions or charges to taxes; penalty"
 usc_title: 7
 usc_section: "620"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 620"
-generated_at: "2026-11-23T21:25:27.992Z"
+generated_at: "2026-11-29T16:07:26.078Z"
 status: "active"
 ---
 
@@ -18,3 +18,8 @@ status: "active"
 ## Source Credit
 
 *(May 12, 1933, ch. 25, title I, § 20, as added May 9, 1934, ch. 263, § 16, [48 Stat. 677](https://www.govinfo.gov/link/statute/48/677).)*
+
+## Notes
+
+Editorial Notes
+Constitutionality Unconstitutionality of processing and floor stock taxes, see note set out under section 616 of this title.

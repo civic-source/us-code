@@ -3,9 +3,9 @@ title: "Section 7425 - Employees: laws not applicable"
 usc_title: 38
 usc_section: "7425"
 chapter: 74
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7425"
-generated_at: "2026-11-23T21:26:16.873Z"
+generated_at: "2026-11-29T16:08:11.094Z"
 status: "active"
 ---
 
@@ -17,7 +17,7 @@ status: "active"
   - **(3)** Subchapter VIII of chapter 33 of title 5.
   - **(4)** Subchapter V of chapter 35 of title 5.
   - **(5)** Subchapter II of chapter 43 of title 5.
-  - **(6)** Section 4507 of title 5 .
+  - **(6)** Section 4507 of title 5.
   - **(7)** Subchapter VIII of chapter 53 of title 5.
   - **(8)** Subchapter V of chapter 75 of title 5.
 - **(b)** Except as provided in subsection (c), and notwithstanding any other provision of law, no provision of title 5 or any other law pertaining to the civil service system which is inconsistent with any provision of section 7306 of this title or this chapter shall be considered to supersede, override, or otherwise modify such provision of that section or this chapter except to the extent that such provision of title 5 or of such other law specifically provides, by specific reference to a provision of this chapter, or such provision to be superseded, overridden, or otherwise modified.
@@ -26,3 +26,13 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 102–40, title IV, § 401(b)(3)(B)](https://www.govinfo.gov/link/plaw/102/public/40), May 7, 1991, [105 Stat. 231](https://www.govinfo.gov/link/statute/105/231); amended [Pub. L. 116–283, div. A, title XI, § 1103(d)(1)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3887](https://www.govinfo.gov/link/statute/134/3887).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 413 of the Civil Service Reform Act of 1978, referred to in subsec. (a)(1), is section 413 of Pub. L. 95–454, title IV, Oct. 13, 1978, 92 Stat. 1175, which is set out as a note under section 3133 of Title 5, Government Organization and Employees.
+Prior Provisions Provisions similar to those in this section were contained in sections 4101(e) and 4119 of this title prior to the repeal of those sections as part of the complete revision of chapter 73 of this title by Pub. L. 102–40.
+Amendments 2021—Subsec. (b). Pub. L. 116–283, § 1103(d)(1)(A), substituted “Except as provided in subsection (c), and notwithstanding” for “Notwithstanding”. Subsec. (c). Pub. L. 116–283, § 1103(d)(1)(B), added subsec. (c).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2021 Amendment Pub. L. 116–283, div. A, title XI, § 1103(d)(2), Jan. 1, 2021, 134 Stat. 3888, provided that: “The amendments made by paragraph (1) [amending this section] shall apply with respect to any event for which leave may be taken under subchapter V of chapter 63 of title 5, United States Code, occurring on or after October 1, 2020.”
+Department of Veterans Affairs: Including Military Service in Determining Family and Medical Leave Eligibility Pub. L. 118–31, div. A, title XI, § 1114(c), Dec. 22, 2023, 137 Stat. 432, provided that: “Not later than 6 months after the date of enactment of this Act [Dec. 22, 2023], the Secretary of Veterans Affairs shall modify the family and medical leave program provided by operation of section 7425(c) of title 38, United States Code, to conform with the requirements of the amendment made by subsection (a) [amending section 6381 of Title 5, Government Organization and Employees] with respect to military service in section 6381(1)(B)(ii) of title 5, United States Code, as added by such subsection.”

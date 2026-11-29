@@ -3,16 +3,16 @@ title: "Section 2152g - Annual report"
 usc_title: 22
 usc_section: "2152g"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2152g"
-generated_at: "2026-11-23T21:25:58.441Z"
+generated_at: "2026-11-29T16:07:53.420Z"
 status: "active"
 ---
 
 # § 2152g. Annual report
 
-- **(a)** Not later than one year after the date on which the President transmits to the appropriate congressional committees the strategy required by section 4(a), and annually thereafter, the President shall transmit to the appropriate congressional committees a report on the implementation of this Act and the amendments made by this Act.
-- **(b)** The report shall contain the following information for grants, cooperative agreements, contracts, contributions, and other forms of assistance awarded or entered into under section 2152f of this title :
+- **(a)** Report Not later than one year after the date on which the President transmits to the appropriate congressional committees the strategy required by section 4(a), and annually thereafter, the President shall transmit to the appropriate congressional committees a report on the implementation of this Act and the amendments made by this Act.
+- **(b)** Contents The report shall contain the following information for grants, cooperative agreements, contracts, contributions, and other forms of assistance awarded or entered into under section 2152f of this title:
   - **(1)** The amount of funding, the name of recipient organizations, the location of programs and activities, the status of progress of programs and activities, and the estimated number of orphans and other vulnerable children who received direct or indirect assistance under the programs and activities.
   - **(2)** The results of the monitoring and evaluation system with respect to assistance for orphans and other vulnerable children.
   - **(3)** The percentage of assistance provided in support of orphans or other vulnerable children affected by HIV/AIDS.
@@ -21,3 +21,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 109–95, § 5](https://www.govinfo.gov/link/plaw/109/public/95), Nov. 8, 2005, [119 Stat. 2117](https://www.govinfo.gov/link/statute/119/2117).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 4(a), referred to in subsec. (a), is section 4(a) of Pub. L. 109–95, which is set out as a note under section 2152f of this title. This Act, referred to in subsec. (a), is Pub. L. 109–95, Nov. 8, 2005, 119 Stat. 2111, known as the Assistance for Orphans and Other Vulnerable Children in Developing Countries Act of 2005, which enacted this section and section 2152f of this title and enacted provisions set out as notes under this section and sections 2151 and 2152f of this title. For complete classification of this Act to the Code, see Short Title of 2005 Amendment note set out under section 2151 of this title and Tables.
+Codification Section was enacted as part of the Assistance for Orphans and Other Vulnerable Children in Developing Countries Act of 2005, and not as part of the Foreign Assistance Act of 1961 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Appropriate Congressional Committees Defined Pub. L. 109–95, § 6, Nov. 8, 2005, 119 Stat. 2118, provided that: “In this Act [see Short Title of 2005 Amendment note set out under section 2151 of this title], the term ‘appropriate congressional committees’ means the Committee on Appropriations and the Committee on Foreign Relations of the Senate and the Committee on Appropriations and the Committee on International Relations [now Committee on Foreign Affairs] of the House of Representatives.”

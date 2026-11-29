@@ -3,9 +3,9 @@ title: "Section 1718 - Distribution of Government publications to the Library of
 usc_title: 44
 usc_section: "1718"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 1718"
-generated_at: "2026-11-23T21:26:18.398Z"
+generated_at: "2026-11-29T16:08:14.126Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ There shall be printed and furnished to the Library of Congress for official use
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1282](https://www.govinfo.gov/link/statute/82/1282); [Pub. L. 97–276, § 101(e)](https://www.govinfo.gov/link/plaw/97/public/276), Oct. 2, 1982, [96 Stat. 1189](https://www.govinfo.gov/link/statute/96/1189).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 139 (Jan. 28, 1899, No. 12, 30 Stat. 1388; Mar. 2, 1901, No. 16, §§ 1, 2, 31 Stat. 1464; June 20, 1936, ch. 630, title IV, § 6, 49 Stat. 1550). Reference to the Official Register is omitted as obsolete. The authorization for its compilation was repealed by Public Law 88–626 [86–626].
+Editorial Notes
+Codification The 1982 amendment by Pub. L. 97–276 is based on section 305(a) of S. 2939, Ninety-seventh Congress, 2d Session, as reported Sept. 22, 1982, and incorporated by reference in section 101(e) of Pub. L. 97–276, to be effective as if enacted into law.
+Amendments 1982—Pub. L. 97–276 substituted “not to exceed twenty-five copies of” for “, and for international exchange as provided by section 1719 of this title, not to exceed one hundred and fifty copies of”.

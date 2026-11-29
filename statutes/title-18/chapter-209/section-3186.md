@@ -3,9 +3,9 @@ title: "Section 3186 - Secretary of State to surrender fugitive"
 usc_title: 18
 usc_section: "3186"
 chapter: 209
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3186"
-generated_at: "2026-11-23T21:25:44.191Z"
+generated_at: "2026-11-29T16:07:41.327Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ The Secretary of State may order the person committed under sections 3184 or 318
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 824](https://www.govinfo.gov/link/statute/62/824).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 653 (R.S. § 5272). Changes were made in phraseology and surplusage was deleted.

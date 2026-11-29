@@ -3,27 +3,31 @@ title: "Section 906 - Art. 106. Impersonation of officer, noncommissioned or pet
 usc_title: 10
 usc_section: "906"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 906"
-generated_at: "2026-11-23T21:25:32.349Z"
+generated_at: "2026-11-29T16:07:30.515Z"
 status: "active"
 ---
 
 # § 906. Art. 106. Impersonation of officer, noncommissioned or petty officer, or agent or official
 
-- **(a)** Any person subject to this chapter who, wrongfully and willfully, impersonates—
+- **(a)** In General.— Any person subject to this chapter who, wrongfully and willfully, impersonates—
   - **(1)** an officer, a noncommissioned officer, or a petty officer;
   - **(2)** an agent of superior authority of one of the armed forces; or
   - **(3)** an official of a government;
-- **(b)** Any person subject to this chapter who, wrongfully, willfully, and with intent to defraud, impersonates any person referred to in paragraph (1), (2), or (3) of subsection (a) shall be punished as a court-martial may direct.
-- **(c)** Any person subject to this chapter who, wrongfully, willfully, and without intent to defraud, impersonates an official of a government by committing an act that exercises or asserts the authority of the office that the person claims to have shall be punished as a court-martial may direct.
 
-In General
+  shall be punished as a court-martial may direct.
 
-Impersonation With Intent to Defraud
-
-Impersonation of Government Official Without Intent to Defraud
+- **(b)** Impersonation With Intent to Defraud.— Any person subject to this chapter who, wrongfully, willfully, and with intent to defraud, impersonates any person referred to in paragraph (1), (2), or (3) of subsection (a) shall be punished as a court-martial may direct.
+- **(c)** Impersonation of Government Official Without Intent to Defraud.— Any person subject to this chapter who, wrongfully, willfully, and without intent to defraud, impersonates an official of a government by committing an act that exercises or asserts the authority of the office that the person claims to have shall be punished as a court-martial may direct.
 
 ## Source Credit
 
 *(Added [Pub. L. 114–328, title LX, § 5417](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2945](https://www.govinfo.gov/link/statute/130/2945).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 906 was renumbered section 903 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on Jan. 1, 2019, as designated by the President, with implementing regulations and provisions relating to applicability to various situations, see section 5542 of Pub. L. 114–328 and Ex. Ord. No. 13825, set out as notes under section 801 of this title.

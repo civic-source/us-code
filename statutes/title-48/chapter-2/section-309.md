@@ -1,13 +1,17 @@
 ---
-title: "Section 309 - Repealed. Feb. 10, 1939, ch. 2, § 4(a) , 53 Stat. 1"
+title: "Section 309 - Repealed. Feb. 10, 1939, ch. 2, § 4(a), 53 Stat. 1"
 usc_title: 48
 usc_section: "309"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 309"
-generated_at: "2026-11-23T21:26:37.965Z"
+generated_at: "2026-11-29T16:08:26.153Z"
 status: "repealed"
 ---
 
-# § 309. Repealed. Feb. 10, 1939, ch. 2, § 4(a) , 53 Stat. 1
+# § 309. Repealed. Feb. 10, 1939, ch. 2, § 4(a), 53 Stat. 1
 
+
+## Notes
+
+Section, act July 18, 1914, ch. 187, 38 Stat. 517, related to taxation of railroads.

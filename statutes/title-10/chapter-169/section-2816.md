@@ -3,19 +3,19 @@ title: "Section 2816 - Consideration of energy security and energy resilience in
 usc_title: 10
 usc_section: "2816"
 chapter: 169
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2816"
-generated_at: "2026-11-23T21:25:32.680Z"
+generated_at: "2026-11-29T16:07:31.237Z"
 status: "active"
 ---
 
 # § 2816. Consideration of energy security and energy resilience in life-cycle cost for military construction
 
-- **(a)**
+- **(a)** In General.—
   - **(1)** The Secretary concerned, when evaluating the life-cycle designed cost of a covered military construction project, shall include as a facility requirement the long-term consideration of energy security and energy resilience that would ensure that the resulting facility is capable of continuing to perform its missions, during the life of the facility, in the event of a natural or human-caused disaster, an attack, or any other unplanned event that would otherwise interfere with the ability of the facility to perform its missions.
   - **(2)** A facility requirement under paragraph (1) shall not be weighed, for cost purposes, against other facility requirements in determining the design of the facility.
-- **(b)** The Secretary shall include the requirements of subsection (a) in applying the latest version of the building life-cycle cost program, as developed by the National Institute of Standards and Technology, to consider on-site distributed energy assets in a building design for a covered military construction project.
-- **(c)**
+- **(b)** Inclusion in the Building Life-cycle Cost Program.— The Secretary shall include the requirements of subsection (a) in applying the latest version of the building life-cycle cost program, as developed by the National Institute of Standards and Technology, to consider on-site distributed energy assets in a building design for a covered military construction project.
+- **(c)** Covered Military Construction Project Defined.—
   - **(1)** In this section, the term “covered military construction project” means a military construction project for a facility that is used to perform critical functions during a natural or human-caused disaster, an attack, or any other unplanned event.
   - **(2)** For purposes of paragraph (1), the term “facility” includes at a minimum any of the following:
     - **(A)** Operations centers.
@@ -28,12 +28,6 @@ status: "active"
     - **(H)** Armories and readiness centers of the National Guard.
     - **(I)** Communications facilities.
     - **(J)** Satellite and missile launch and control facilities.
-
-In General
-
-Inclusion in the Building Life-cycle Cost Program
-
-Covered Military Construction Project Defined
 
 ## Source Credit
 

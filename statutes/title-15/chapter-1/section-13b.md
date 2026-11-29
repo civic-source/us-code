@@ -3,9 +3,9 @@ title: "Section 13b - Cooperative association; return of net earnings or surplus
 usc_title: 15
 usc_section: "13b"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 13b"
-generated_at: "2026-11-23T21:25:39.466Z"
+generated_at: "2026-11-29T16:07:37.788Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Nothing in this Act shall prevent a cooperative association from returning to it
 ## Source Credit
 
 *(June 19, 1936, ch. 592, § 4, [49 Stat. 1528](https://www.govinfo.gov/link/statute/49/1528).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is act June 19, 1936, ch. 592, 49 Stat. 1526, popularly known as the Robinson-Patman Antidiscrimination Act and also as the Robinson-Patman Price Discrimination Act, which enacted sections 13a, 13b, and 21a of this title and amended section 13 of this title. For complete classification of this Act to the Code, see Short Title note set out under section 13 of this title and Tables.

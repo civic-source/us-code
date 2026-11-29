@@ -3,9 +3,9 @@ title: "Section 4147 - Funding"
 usc_title: 12
 usc_section: "4147"
 chapter: 42
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 4147"
-generated_at: "2026-11-23T21:25:37.169Z"
+generated_at: "2026-11-29T16:07:35.917Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ The Secretary shall use not more than $25,000,000 of the amounts made available 
 ## Source Credit
 
 *([Pub. L. 100–242, title II, § 257](https://www.govinfo.gov/link/plaw/100/public/242), as added [Pub. L. 102–550, title III, § 312](https://www.govinfo.gov/link/plaw/102/public/550), Oct. 28, 1992, [106 Stat. 3769](https://www.govinfo.gov/link/statute/106/3769).)*
+
+## Notes
+
+1 So in original. Probably should be “section”.

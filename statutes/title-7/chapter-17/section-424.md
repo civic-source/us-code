@@ -3,11 +3,16 @@ title: "Section 424 - Transferred"
 usc_title: 7
 usc_section: "424"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 424"
-generated_at: "2026-11-23T21:25:27.957Z"
+generated_at: "2026-11-29T16:07:26.041Z"
 status: "transferred"
 ---
 
 # § 424. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 424 was editorially reclassified as section 2121 of this title.

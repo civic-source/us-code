@@ -3,9 +3,9 @@ title: "Section 283 - Public subscription to capital stock"
 usc_title: 12
 usc_section: "283"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 283"
-generated_at: "2026-11-23T21:25:36.781Z"
+generated_at: "2026-11-29T16:07:35.428Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ No individual, copartnership, or corporation other than a member bank of its dis
 ## Source Credit
 
 *(Dec. 23, 1913, ch. 6, § 2 (par.), [38 Stat. 253](https://www.govinfo.gov/link/statute/38/253).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of the ninth par. of section 2 of act Dec. 23, 1913. For classification of other pars. of section 2 of this Act, see Codification note set out under section 222 of this title.

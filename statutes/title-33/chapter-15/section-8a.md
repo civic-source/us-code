@@ -3,9 +3,9 @@ title: "Section 8a - Discontinuance of preliminary examination reports"
 usc_title: 33
 usc_section: "8a"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 8a"
-generated_at: "2026-11-23T21:26:11.328Z"
+generated_at: "2026-11-29T16:08:06.558Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ For preliminary examinations and surveys authorized in previous river and harbor
 ## Source Credit
 
 *([Pub. L. 85–500, title II, § 208](https://www.govinfo.gov/link/plaw/85/public/500), July 3, 1958, [72 Stat. 319](https://www.govinfo.gov/link/statute/72/319).)*
+
+## Notes
+
+Editorial Notes
+References in Text Previous river and harbor and flood-control Acts, referred to in text, means those acts prior to the River and Harbor Act of 1958 and the Flood Control Act of 1958, titles I and II of Pub. L. 85–500.

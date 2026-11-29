@@ -3,9 +3,9 @@ title: "Section 3176 - Administrator of General Services to furnish services in 
 usc_title: 40
 usc_section: "3176"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 3176"
-generated_at: "2026-11-23T21:26:14.859Z"
+generated_at: "2026-11-29T16:08:08.570Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Sections 1535 and 1536 of title 31 are extended so that the Administrator of Gen
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 3176 | 40:298b. | June 16, 1949, ch. 218 , title IV, § 405, 63 Stat. 199 . |
+| 3176 | 40:298b. | June 16, 1949, ch. 218, title IV, § 405, 63 Stat. 199. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ June 16, 1949, ch. 218
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1156](https://www.govinfo.gov/link/statute/116/1156).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 3176 40:298b. June 16, 1949, ch. 218, title IV, § 405, 63 Stat. 199. The words “Sections 1535 and 1536 of title 31” are substituted for “section 601 of the Economy Act, approved June 30, 1932, as amended” because of section 4(b) of the Act of September 13, 1982 (Public Law 97–258, 96 Stat. 1067), the first section of which enacted Title 31, United States Code. The words “Administrator of General Services” are substituted for “Public Buildings Administration” because of section 103(a) of the Federal Property and Administrative Services Act of 1949 (ch. 288, 63 Stat. 380), which is restated as section 303(c) [303(b)] of the revised title. The words “Secretary of State” are substituted for “State Department” because of 22:2651.

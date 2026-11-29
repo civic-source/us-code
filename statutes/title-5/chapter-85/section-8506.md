@@ -3,9 +3,9 @@ title: "Section 8506 - Dissemination of information"
 usc_title: 5
 usc_section: "8506"
 chapter: 85
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8506"
-generated_at: "2026-11-23T21:25:23.439Z"
+generated_at: "2026-11-29T16:07:21.593Z"
 status: "active"
 ---
 
@@ -16,13 +16,16 @@ status: "active"
   - **(2)** the periods of Federal service;
   - **(3)** the amount of Federal wages; and
   - **(4)** the reasons for termination of Federal service.
-- **(b)** The agency administering the unemployment compensation law of a State shall furnish the Secretary such information as he considers necessary or appropriate in carrying out this subchapter. The information is deemed the report required by the Secretary for the purpose of section 503(a)(6) of title 42 .
+
+  The employing agency shall make the findings in the form and manner prescribed by regulations of the Secretary. The regulations shall include provision for correction by the employing agency of errors and omissions. This subsection does not apply with respect to Federal service and Federal wages covered by subchapter II of this chapter.
+
+- **(b)** The agency administering the unemployment compensation law of a State shall furnish the Secretary such information as he considers necessary or appropriate in carrying out this subchapter. The information is deemed the report required by the Secretary for the purpose of section 503(a)(6) of title 42.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 42 U.S.C. 1367 . | Sept. 1, 1954, ch. 1212, § 4(a) “Sec. 1507”, 68 Stat. 1134 . |
-|  |  | Aug. 28, 1958 , Pub. L. 85–848, § 4 , 72 Stat. 1089 . |
-|  |  | Sept. 13, 1960 , Pub. L. 86–778, § 531(f) , 74 Stat. 984 . |
+|  | 42 U.S.C. 1367. | Sept. 1, 1954, ch. 1212, § 4(a) “Sec. 1507”, 68 Stat. 1134. |
+|  |  | Aug. 28, 1958, Pub. L. 85–848, § 4, 72 Stat. 1089. |
+|  |  | Sept. 13, 1960, Pub. L. 86–778, § 531(f), 74 Stat. 984. |
 
 
 Historical and Revision Notes
@@ -48,3 +51,11 @@ Pub. L. 86–778, § 531(f)
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 589](https://www.govinfo.gov/link/statute/80/589); [Pub. L. 94–566, title III, § 313(a)](https://www.govinfo.gov/link/plaw/94/public/566), Oct. 20, 1976, [90 Stat. 2680](https://www.govinfo.gov/link/statute/90/2680).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 42 U.S.C. 1367. Sept. 1, 1954, ch. 1212, § 4(a) “Sec. 1507”, 68 Stat. 1134. Aug. 28, 1958, Pub. L. 85–848, § 4, 72 Stat. 1089. Sept. 13, 1960, Pub. L. 86–778, § 531(f), 74 Stat. 984. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+Amendments 1976—Subsec. (a). Pub. L. 94–566 struck out provision that findings made in accordance with the Secretary’s regulations were final and conclusive for the purpose of sections 8502(d) and 8503(c) of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1976 Amendment Pub. L. 94–566, title III, § 313(b), Oct. 20, 1976, 90 Stat. 2680, provided that: “The amendment made by subsection (a) [amending this section] shall apply with respect to findings made after the date of the enactment of this Act [Oct. 20, 1976].”

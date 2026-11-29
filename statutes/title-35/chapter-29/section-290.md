@@ -3,9 +3,9 @@ title: "Section 290 - Notice of patent suits"
 usc_title: 35
 usc_section: "290"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "35 U.S.C. § 290"
-generated_at: "2026-11-23T21:26:08.625Z"
+generated_at: "2026-11-29T16:08:04.317Z"
 status: "active"
 ---
 
@@ -16,4 +16,12 @@ The clerks of the courts of the United States, within one month after the filing
 
 ## Source Credit
 
-*(July 19, 1952, ch. 950, [66 Stat. 814](https://www.govinfo.gov/link/statute/66/814); [Pub. L. 106–113, div. B, § 1000(a)(9) [title IV, § 4732(a)(10)(A)]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1536](https://www.govinfo.gov/link/statute/113/1536), 1501A–582; [Pub. L. 107–273, div. C, title III, § 13206(b)(1)(B)](https://www.govinfo.gov/link/plaw/107/public/273), Nov. 2, 2002, [116 Stat. 1906](https://www.govinfo.gov/link/statute/116/1906).)*
+*(July 19, 1952, ch. 950, [66 Stat. 814](https://www.govinfo.gov/link/statute/66/814); [Pub. L. 106–113, div. B, § 1000(a)(9) \[title IV, § 4732(a)(10)(A)\]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1536](https://www.govinfo.gov/link/statute/113/1536), 1501A–582; [Pub. L. 107–273, div. C, title III, § 13206(b)(1)(B)](https://www.govinfo.gov/link/plaw/107/public/273), Nov. 2, 2002, [116 Stat. 1906](https://www.govinfo.gov/link/statute/116/1906).)*
+
+## Notes
+
+Historical and Revision Notes Based on Title 35, U.S.C., 1946 ed., § 70, part (R.S. 4921, amended (1) Mar. 3, 1897, ch. 391, § 6, 29 Stat. 694, (2) Feb. 18, 1922, ch. 58, § 8, 42 Stat. 392, (3) Aug. 1, 1946, ch. 726, § 1, 60 Stat. 778). This is the last sentence of R.S. 4921, third paragraph, with minor changes in language.
+Editorial Notes
+Amendments 2002—Pub. L. 107–273 made technical correction to directory language of Pub. L. 106–113. See 1999 Amendment note below. 1999—Pub. L. 106–113, as amended by Pub. L. 107–273, substituted “Director” for “Commissioner” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1999 Amendment Amendment by Pub. L. 106–113 effective 4 months after Nov. 29, 1999, see section 1000(a)(9) [title IV, § 4731] of Pub. L. 106–113, set out as a note under section 1 of this title.

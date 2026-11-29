@@ -3,9 +3,9 @@ title: "Section 2153e - Protection of environment"
 usc_title: 42
 usc_section: "2153e"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2153e"
-generated_at: "2026-11-23T21:26:32.344Z"
+generated_at: "2026-11-29T16:08:22.878Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ The President shall endeavor to provide in any agreement entered into pursuant t
 ## Source Credit
 
 *([Pub. L. 95–242, title IV, § 407](https://www.govinfo.gov/link/plaw/95/public/242), Mar. 10, 1978, [92 Stat. 148](https://www.govinfo.gov/link/statute/92/148).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Nuclear Non-Proliferation Act of 1978, and not as part of the Atomic Energy Act of 1954 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Mar. 10, 1978, except as otherwise provided and regardless of any requirements for the promulgation of implementing regulations, see section 603(c) of Pub. L. 95–242, set out as a note under section 3201 of Title 22, Foreign Relations and Intercourse.
+Executive Documents
+Delegation of Functions Secretary of State responsible for performing functions vested in President under this section, see section 2(a) of Ex. Ord. No. 12058, May 11, 1978, 43 F.R. 20947, set out under section 3201 of Title 22, Foreign Relations and Intercourse.
+Performance of Functions Pending Development of Procedures The performance of functions under the Nuclear Non-Proliferation Act of 1978, Pub. L. 95–242, Mar. 10, 1978, 92 Stat. 120, not to be delayed pending development of procedures even though as many as 120 days [after Mar. 10, 1978] are allowed for establishing those procedures, see section 5(b) of Ex. Ord. No. 12058, May 11, 1978, 43 F.R. 20947, set out under section 3201 of Title 22, Foreign Relations and Intercourse.

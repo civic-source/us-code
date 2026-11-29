@@ -3,9 +3,9 @@ title: "Section 1128 - Prisoner-of-war medal: issue"
 usc_title: 10
 usc_section: "1128"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1128"
-generated_at: "2026-11-23T21:25:32.429Z"
+generated_at: "2026-11-29T16:07:30.717Z"
 status: "active"
 ---
 
@@ -29,3 +29,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 99–145, title V, § 532(a)(1)](https://www.govinfo.gov/link/plaw/99/public/145), Nov. 8, 1985, [99 Stat. 633](https://www.govinfo.gov/link/statute/99/633); amended [Pub. L. 101–189, div. A, title V, § 516(a)](https://www.govinfo.gov/link/plaw/101/public/189), Nov. 29, 1989, [103 Stat. 1441](https://www.govinfo.gov/link/statute/103/1441); [Pub. L. 112–239, div. A, title V, § 584](https://www.govinfo.gov/link/plaw/112/public/239), Jan. 2, 2013, [126 Stat. 1767](https://www.govinfo.gov/link/statute/126/1767).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2013—Subsec. (a)(2) to (4). Pub. L. 112–239, § 584(1), inserted “or” at end of par. (2), substituted period at end for “; or” in par. (3), and struck out par. (4) which read as follows: “by foreign armed forces that are hostile to the United States, under circumstances which the Secretary concerned finds to have been comparable to those under which persons have generally been held captive by enemy armed forces during periods of armed conflict.” Subsecs. (b) to (i). Pub. L. 112–239, § 584(2), (3), added subsec. (b) and redesignated former subsecs. (b) to (h) as (c) to (i), respectively. 1989—Subsec. (a)(4). Pub. L. 101–189 added par. (4).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1989 Amendment Pub. L. 101–189, div. A, title V, § 516(b), Nov. 29, 1989, 103 Stat. 1442, provided that: “Paragraph (4) of section 1128(a) of title 10, United States Code, as added by subsection (a), applies with respect to periods of captivity after April 5, 1917.”
+Effective Date Pub. L. 99–145, title V, § 532(b), Nov. 8, 1985, 99 Stat. 634, provided that: “Section 1128 of title 10, United States Code, as added by subsection (a), applies with respect to any person taken prisoner and held captive after April 5, 1917.”

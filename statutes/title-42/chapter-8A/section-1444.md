@@ -3,9 +3,9 @@ title: "Section 1444 - Separability"
 usc_title: 42
 usc_section: "1444"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1444"
-generated_at: "2026-11-23T21:26:32.044Z"
+generated_at: "2026-11-29T16:08:22.646Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Except as may be otherwise expressly provided in this Act, all powers and author
 ## Source Credit
 
 *(July 15, 1949, ch. 338, title VI, § 611, [63 Stat. 443](https://www.govinfo.gov/link/statute/63/443).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is act July 15, 1949, ch. 338, 63 Stat. 413, known as the Housing Act of 1949, which is classified principally to this chapter (§ 1441 et seq.). For complete classification of this Act to the Code, see Short Title note set out under section 1441 of this title and Tables.

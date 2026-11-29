@@ -3,9 +3,9 @@ title: "Section 3309 - Preference eligibles; examinations; additional points for
 usc_title: 5
 usc_section: "3309"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 3309"
-generated_at: "2026-11-23T21:25:23.148Z"
+generated_at: "2026-11-29T16:07:21.236Z"
 status: "active"
 ---
 
@@ -13,16 +13,16 @@ status: "active"
 
 A preference eligible who receives a passing grade in an examination for entrance into the competitive service is entitled to additional points above his earned rating, as follows—
 
-  - **(1)** a preference eligible under section 2108(3)(C)–(G) of this title—10 points; and
-  - **(2)** a preference eligible under section 2108(3)(A)–(B) of this title—5 points.
+- **(1)** a preference eligible under section 2108(3)(C)–(G) of this title—10 points; and
+- **(2)** a preference eligible under section 2108(3)(A)–(B) of this title—5 points.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 852 (1st sentence). | June 27, 1944, ch. 287, § 3 (less proviso), 58 Stat. 388 . |
-|  |  | Jan. 19, 1948, ch. 1, § 2 , 62 Stat. 3 . |
-|  |  | Dec. 27, 1950, ch. 1151, § 2(a) , 64 Stat. 1117 . |
-|  |  | July 14, 1952, ch. 728, § 2 , 66 Stat. 627 . |
-|  |  | Aug. 14, 1953, ch. 485, § 1(a) “Sec. 3 (1st sentence)”, 67 Stat. 581 . |
+|  | 5 U.S.C. 852 (1st sentence). | June 27, 1944, ch. 287, § 3 (less proviso), 58 Stat. 388. |
+|  |  | Jan. 19, 1948, ch. 1, § 2, 62 Stat. 3. |
+|  |  | Dec. 27, 1950, ch. 1151, § 2(a), 64 Stat. 1117. |
+|  |  | July 14, 1952, ch. 728, § 2, 66 Stat. 627. |
+|  |  | Aug. 14, 1953, ch. 485, § 1(a) “Sec. 3 (1st sentence)”, 67 Stat. 581. |
 
 
 Historical and Revision Notes
@@ -52,3 +52,9 @@ Aug. 14, 1953, ch. 485, § 1(a)
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 419](https://www.govinfo.gov/link/statute/80/419); [Pub. L. 90–83, § 1(8)](https://www.govinfo.gov/link/plaw/90/public/83), Sept. 11, 1967, [81 Stat. 197](https://www.govinfo.gov/link/statute/81/197); [Pub. L. 105–85, div. A, title XI, § 1102(b)](https://www.govinfo.gov/link/plaw/105/public/85), Nov. 18, 1997, [111 Stat. 1922](https://www.govinfo.gov/link/statute/111/1922).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 852 (1st sentence). June 27, 1944, ch. 287, § 3 (less proviso), 58 Stat. 388. Jan. 19, 1948, ch. 1, § 2, 62 Stat. 3. Dec. 27, 1950, ch. 1151, § 2(a), 64 Stat. 1117. July 14, 1952, ch. 728, § 2, 66 Stat. 627. Aug. 14, 1953, ch. 485, § 1(a) “Sec. 3 (1st sentence)”, 67 Stat. 581. The word “competitive” is added before “service” for clarity. Application of this section to the excepted service in the executive branch and to the government of the District of Columbia, as provided in former section 858, is carried into section 3320. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+Amendments 1997—Par. (2). Pub. L. 105–85 substituted “section 2108(3)(A)–(B)” for “section 2108(3)(A)”. 1967—Cl. (1). Pub. L. 90–83 substituted “section 2108(3)(C)–(G)” for “section 2108(3)(B)–(F).” See Historical and Revision Notes under section 3305 of this title.

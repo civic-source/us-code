@@ -3,15 +3,15 @@ title: "Section 1693h - Liability of financial institutions"
 usc_title: 15
 usc_section: "1693h"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1693h"
-generated_at: "2026-11-23T21:25:39.888Z"
+generated_at: "2026-11-29T16:07:38.313Z"
 status: "active"
 ---
 
 # § 1693h. Liability of financial institutions
 
-- **(a)** Subject to subsections (b) and (c), a financial institution shall be liable to a consumer for all damages proximately caused by—
+- **(a)** Action or failure to act proximately causing damages Subject to subsections (b) and (c), a financial institution shall be liable to a consumer for all damages proximately caused by—
   - **(1)** the financial institution’s failure to make an electronic fund transfer, in accordance with the terms and conditions of an account, in the correct amount or in a timely manner when properly instructed to do so by the consumer, except where—
     - **(A)** the consumer’s account has insufficient funds;
     - **(B)** the funds are subject to legal process or other encumbrance restricting such transfer;
@@ -20,12 +20,20 @@ status: "active"
     - **(E)** as otherwise provided in regulations of the Bureau;
   - **(2)** the financial institution’s failure to make an electronic fund transfer due to insufficient funds when the financal 1 1 So in original. Probably should be “financial”. institution failed to credit, in accordance with the terms and conditions of an account, a deposit of funds to the consumer’s account which would have provided sufficient funds to make the transfer, and
   - **(3)** the financial institution’s failure to stop payment of a preauthorized transfer from a consumer’s account when instructed to do so in accordance with the terms and conditions of the account.
-- **(b)** A financial institution shall not be liable under subsection (a)(1) or (2) if the financial institution shows by a preponderance of the evidence that its action or failure to act resulted from—
+- **(b)** Acts of God and technical malfunctions A financial institution shall not be liable under subsection (a)(1) or (2) if the financial institution shows by a preponderance of the evidence that its action or failure to act resulted from—
   - **(1)** an act of God or other circumstance beyond its control, that it exercised reasonable care to prevent such an occurrence, and that it exercised such diligence as the circumstances required; or
   - **(2)** a technical malfunction which was known to the consumer at the time he attempted to initiate an electronic fund transfer or, in the case of a preauthorized transfer, at the time such transfer should have occurred.
-- **(c)** In the case of a failure described in subsection (a) which was not intentional and which resulted from a bona fide error, notwithstanding the maintenance of procedures reasonably adapted to avoid any such error, the financial institution shall be liable for actual damages proved.
-- **(d)** If the notice required to be posted pursuant to section 1693b(d)(3)(B)(i) of this title by an automated teller machine operator has been posted by such operator in compliance with such section and the notice is subsequently removed, damaged, or altered by any person other than the operator of the automated teller machine, the operator shall have no liability under this section for failure to comply with section 1693b(d)(3)(B)(i) of this title .
+- **(c)** Intent In the case of a failure described in subsection (a) which was not intentional and which resulted from a bona fide error, notwithstanding the maintenance of procedures reasonably adapted to avoid any such error, the financial institution shall be liable for actual damages proved.
+- **(d)** Exception for damaged notices If the notice required to be posted pursuant to section 1693b(d)(3)(B)(i) of this title by an automated teller machine operator has been posted by such operator in compliance with such section and the notice is subsequently removed, damaged, or altered by any person other than the operator of the automated teller machine, the operator shall have no liability under this section for failure to comply with section 1693b(d)(3)(B)(i) of this title.
 
 ## Source Credit
 
 *([Pub. L. 90–321, title IX, § 910](https://www.govinfo.gov/link/plaw/90/public/321), as added [Pub. L. 95–630, title XX, § 2001](https://www.govinfo.gov/link/plaw/95/public/630), Nov. 10, 1978, [92 Stat. 3735](https://www.govinfo.gov/link/statute/92/3735); amended [Pub. L. 106–102, title VII, § 705](https://www.govinfo.gov/link/plaw/106/public/102), Nov. 12, 1999, [113 Stat. 1465](https://www.govinfo.gov/link/statute/113/1465); [Pub. L. 111–203, title X, § 1084(1)](https://www.govinfo.gov/link/plaw/111/public/203), July 21, 2010, [124 Stat. 2081](https://www.govinfo.gov/link/statute/124/2081).)*
+
+## Notes
+
+1 So in original. Probably should be “financial”.
+Editorial Notes
+Amendments 2010—Subsec. (a)(1)(E). Pub. L. 111–203 substituted “Bureau” for “Board”. 1999—Subsec. (d). Pub. L. 106–102 added subsec. (d).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2010 Amendment Amendment by Pub. L. 111–203 effective on the designated transfer date, see section 1100H of Pub. L. 111–203, set out as a note under section 552a of Title 5, Government Organization and Employees.

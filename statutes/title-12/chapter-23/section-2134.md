@@ -3,9 +3,9 @@ title: "Section 2134 - Taxation"
 usc_title: 12
 usc_section: "2134"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 2134"
-generated_at: "2026-11-23T21:25:37.056Z"
+generated_at: "2026-11-29T16:07:35.819Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Each bank for cooperatives and its obligations are instrumentalities of the Unit
 ## Source Credit
 
 *([Pub. L. 92–181, title III, § 3](https://www.govinfo.gov/link/plaw/92/public/181).13, Dec. 10, 1971, [85 Stat. 608](https://www.govinfo.gov/link/statute/85/608); [Pub. L. 99–205, title II, § 205(e)(10)](https://www.govinfo.gov/link/plaw/99/public/205), Dec. 23, 1985, [99 Stat. 1705](https://www.govinfo.gov/link/statute/99/1705); [Pub. L. 100–233, title VIII, § 805(p)](https://www.govinfo.gov/link/plaw/100/public/233), Jan. 6, 1988, [101 Stat. 1716](https://www.govinfo.gov/link/statute/101/1716).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1988—Pub. L. 100–233 inserted before period at end “, except that interest on such obligations shall be subject to Federal income taxation in the hands of the holder”. 1985—Pub. L. 99–205 struck out last two sentences relating to exemption of banks for cooperatives and their property, franchises, capital, reserves, surplus, other funds, and income from Federal and non-Federal taxation except for Federal income taxation of interest on obligations of such banks and for Federal and non-Federal taxation of real and tangible personal property of such banks to same extent as similar property is taxed, and making such exemption provisions applicable only for any year or part thereof in which stock in such banks was held by the Governor of the Farm Credit Administration.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1985 Amendment Amendment by Pub. L. 99–205 effective thirty days after Dec. 23, 1985, see section 401 of Pub. L. 99–205, set out as a note under section 2001 of this title.

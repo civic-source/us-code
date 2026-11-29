@@ -3,9 +3,9 @@ title: "Section 1594 - Reimbursement for financial institution charges incurred 
 usc_title: 10
 usc_section: "1594"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1594"
-generated_at: "2026-11-23T21:25:32.519Z"
+generated_at: "2026-11-29T16:07:30.875Z"
 status: "active"
 ---
 
@@ -23,3 +23,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 101–189, div. A, title VI, § 664(b)(1)](https://www.govinfo.gov/link/plaw/101/public/189), Nov. 29, 1989, [103 Stat. 1466](https://www.govinfo.gov/link/statute/103/1466); amended [Pub. L. 101–510, div. A, title XIV, § 1484(k)(6)](https://www.govinfo.gov/link/plaw/101/public/510), Nov. 5, 1990, [104 Stat. 1719](https://www.govinfo.gov/link/statute/104/1719); [Pub. L. 102–25, title VII, § 701(e)(8)(A)](https://www.govinfo.gov/link/plaw/102/public/25), Apr. 6, 1991, [105 Stat. 115](https://www.govinfo.gov/link/statute/105/115); [Pub. L. 105–261, div. A, title V, § 564(b)](https://www.govinfo.gov/link/plaw/105/public/261), Oct. 17, 1998, [112 Stat. 2029](https://www.govinfo.gov/link/statute/112/2029).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1998—Subsec. (d)(1). Pub. L. 105–261 amended par. (1) generally. Prior to amendment, par. (1) read as follows: “The term ‘financial institution’ has the meaning given the term ‘financial organization’ in section 3332(a) of title 31.” 1991—Pub. L. 102–25 struck out “mandatory” after “error in” in section catchline. 1990—Subsec. (d). Pub. L. 101–510 substituted “In this section” for “in this section”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section applicable with respect to pay and allowances deposited (or scheduled to be deposited) on or after first day of first month beginning after Nov. 29, 1989, see section 664(c) of Pub. L. 101–189, set out as an Effective Date of 1989 Amendment note under section 1053 of this title.

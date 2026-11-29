@@ -3,20 +3,20 @@ title: "Section 10370 - Effect"
 usc_title: 42
 usc_section: "10370"
 chapter: 109
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 10370"
-generated_at: "2026-11-23T21:26:33.367Z"
+generated_at: "2026-11-29T16:08:23.735Z"
 status: "active"
 ---
 
 # § 10370. Effect
 
-- **(a)** Nothing in this chapter supersedes or limits any existing authority provided, or responsibility conferred, by any provision of law.
-- **(b)**
-  - **(1)** Nothing in this chapter preempts or affects any—
+- **(a)** In general Nothing in this chapter supersedes or limits any existing authority provided, or responsibility conferred, by any provision of law.
+- **(b)** Effect on State water law
+  - **(1)** In general Nothing in this chapter preempts or affects any—
     - **(A)** State water law; or
     - **(B)** interstate compact governing water.
-  - **(2)** The Secretary shall comply with applicable State water laws in carrying out this chapter.
+  - **(2)** Compliance required The Secretary shall comply with applicable State water laws in carrying out this chapter.
 
 ## Source Credit
 

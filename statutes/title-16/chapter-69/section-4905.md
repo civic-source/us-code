@@ -3,26 +3,26 @@ title: "Section 4905 - List of approved species"
 usc_title: 16
 usc_section: "4905"
 chapter: 69
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 4905"
-generated_at: "2026-11-23T21:25:52.024Z"
+generated_at: "2026-11-29T16:07:47.432Z"
 status: "active"
 ---
 
 # § 4905. List of approved species
 
-- **(a)**
-  - **(1)** One year after October 23, 1992 , and periodically thereafter, the Secretary shall, after notice and an opportunity for public comment, publish in the Federal Register a list of species of exotic birds that are listed in an Appendix to the Convention and that are not subject to a prohibition or suspension of importation otherwise applicable under section 4904(a), (b), or (c) of this title.
-  - **(2)** The Secretary shall list a species under paragraph (1) with respect to—
+- **(a)** Listing
+  - **(1)** In general One year after October 23, 1992, and periodically thereafter, the Secretary shall, after notice and an opportunity for public comment, publish in the Federal Register a list of species of exotic birds that are listed in an Appendix to the Convention and that are not subject to a prohibition or suspension of importation otherwise applicable under section 4904(a), (b), or (c) of this title.
+  - **(2)** Manner of listing The Secretary shall list a species under paragraph (1) with respect to—
     - **(A)** the countries of origin from which the species may be imported; and
     - **(B)** if appropriate, the qualifying facilities in those countries from which the species may be imported.
-  - **(3)** In making a determination required under this subsection, the Secretary shall—
+  - **(3)** Bases for determinations In making a determination required under this subsection, the Secretary shall—
     - **(A)** use the best scientific information available; and
     - **(B)** consider the adequacy of regulatory and enforcement mechanisms in all countries of origin for the species, including such mechanisms for control of illegal trade.
-- **(b)** The Secretary shall include a species of exotic birds in the list under subsection (a) if the Secretary determines that—
+- **(b)** Captive bred species The Secretary shall include a species of exotic birds in the list under subsection (a) if the Secretary determines that—
   - **(1)** the species is regularly bred in captivity and no wild-caught birds of the species are in trade; or
   - **(2)** the species is bred in a qualifying facility.
-- **(c)** The Secretary shall include in the list under subsection (a) a species of exotic birds that is listed in an Appendix to the Convention if the Secretary finds the Convention is being effectively implemented with respect to that species because of each of the following:
+- **(c)** Non-captive bred species The Secretary shall include in the list under subsection (a) a species of exotic birds that is listed in an Appendix to the Convention if the Secretary finds the Convention is being effectively implemented with respect to that species because of each of the following:
   - **(1)** Each country of origin for which the species is listed is effectively implementing the Convention, particularly with respect to—
     - **(A)** the establishment of a scientific authority or other equivalent authority;
     - **(B)** the requirements of Article IV of the Convention with respect to that species; and

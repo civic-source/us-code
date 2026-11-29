@@ -3,9 +3,9 @@ title: "Section 1713 - Authorization of use of environmentally-approved herbicid
 usc_title: 21
 usc_section: "1713"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 1713"
-generated_at: "2026-11-23T21:25:56.293Z"
+generated_at: "2026-11-29T16:07:51.415Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of State, the Attorney General, the Secretary of Agriculture, the 
 ## Source Credit
 
 *([Pub. L. 105–277, div. C, title VIII, § 834](https://www.govinfo.gov/link/plaw/105/public/277), Oct. 21, 1998, [112 Stat. 2681–702](https://www.govinfo.gov/link/statute/112/2681).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Western Hemisphere Drug Elimination Act, and not as part of the Office of National Drug Control Policy Reauthorization Act of 1998 which comprises this chapter.

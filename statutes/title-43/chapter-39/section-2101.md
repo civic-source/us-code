@@ -3,9 +3,9 @@ title: "Section 2101 - Findings"
 usc_title: 43
 usc_section: "2101"
 chapter: 39
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 2101"
-generated_at: "2026-11-23T21:26:19.890Z"
+generated_at: "2026-11-29T16:08:13.845Z"
 status: "active"
 ---
 
@@ -19,3 +19,8 @@ The Congress finds that—
 ## Source Credit
 
 *([Pub. L. 100–298, § 2](https://www.govinfo.gov/link/plaw/100/public/298), Apr. 28, 1988, [102 Stat. 432](https://www.govinfo.gov/link/statute/102/432).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 100–298, § 1, Apr. 28, 1988, 102 Stat. 432, provided that: “This Act [enacting this chapter] may be cited as the ‘Abandoned Shipwreck Act of 1987’.”

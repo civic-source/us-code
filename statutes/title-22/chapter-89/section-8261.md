@@ -3,16 +3,16 @@ title: "Section 8261 - The United Nations Democracy Fund"
 usc_title: 22
 usc_section: "8261"
 chapter: 89
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 8261"
-generated_at: "2026-11-23T21:25:58.736Z"
+generated_at: "2026-11-29T16:07:53.935Z"
 status: "active"
 ---
 
 # § 8261. The United Nations Democracy Fund
 
-- **(a)** It is the sense of Congress that the United States should work with other countries to enhance the goals and work of the United Nations Democracy Fund, an essential tool to promote democracy, and in particular support civil society in foreign countries in their efforts to help consolidate democracy and bring about transformational change.
-- **(b)** There is authorized to be appropriated $14,000,000 for each of fiscal years 2008 and 2009 to the Secretary for a United States contribution to the United Nations Democracy Fund.
+- **(a)** Sense of Congress It is the sense of Congress that the United States should work with other countries to enhance the goals and work of the United Nations Democracy Fund, an essential tool to promote democracy, and in particular support civil society in foreign countries in their efforts to help consolidate democracy and bring about transformational change.
+- **(b)** Authorization of appropriations There is authorized to be appropriated $14,000,000 for each of fiscal years 2008 and 2009 to the Secretary for a United States contribution to the United Nations Democracy Fund.
 
 ## Source Credit
 

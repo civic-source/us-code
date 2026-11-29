@@ -3,26 +3,31 @@ title: "Section 20989 - Fugitive Safe Surrender"
 usc_title: 34
 usc_section: "20989"
 chapter: 209
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 20989"
-generated_at: "2026-11-23T21:26:09.806Z"
+generated_at: "2026-11-29T16:08:05.746Z"
 status: "active"
 ---
 
 # § 20989. Fugitive Safe Surrender
 
-- **(a)** Congress finds the following:
+- **(a)** Findings Congress finds the following:
   - **(1)** Fugitive Safe Surrender is a program of the United States Marshals Service, in partnership with public, private, and faith-based organizations, which temporarily transforms a church into a courthouse, so fugitives can turn themselves in, in an atmosphere where they feel more comfortable to do so, and have nonviolent cases adjudicated immediately.
   - **(2)** In the 4-day pilot program in Cleveland, Ohio, over 800 fugitives turned themselves in. By contrast, a successful Fugitive Task Force sweep, conducted for 3 days after Fugitive Safe Surrender, resulted in the arrest of 65 individuals.
   - **(3)** Fugitive Safe Surrender is safer for defendants, law enforcement, and innocent bystanders than needing to conduct a sweep.
   - **(4)** Based upon the success of the pilot program, Fugitive Safe Surrender should be expanded to other cities throughout the United States.
-- **(b)** The United States Marshals Service shall establish, direct, and coordinate a program (to be known as the “Fugitive Safe Surrender Program”), under which the United States Marshals Service shall apprehend Federal, State, and local fugitives in a safe, secure, and peaceful manner to be coordinated with law enforcement and community leaders in designated cities throughout the United States.
-- **(c)** There are authorized to be appropriated to the United States Marshals Service to carry out this section—
+- **(b)** Establishment The United States Marshals Service shall establish, direct, and coordinate a program (to be known as the “Fugitive Safe Surrender Program”), under which the United States Marshals Service shall apprehend Federal, State, and local fugitives in a safe, secure, and peaceful manner to be coordinated with law enforcement and community leaders in designated cities throughout the United States.
+- **(c)** Authorization of appropriations There are authorized to be appropriated to the United States Marshals Service to carry out this section—
   - **(1)** $3,000,000 for fiscal year 2007;
   - **(2)** $5,000,000 for fiscal year 2008; and
   - **(3)** $8,000,000 for fiscal year 2009.
-- **(d)** Nothing in this section shall be construed to limit any existing authority under any other provision of Federal or State law for law enforcement agencies to locate or apprehend fugitives through task forces or any other means.
+- **(d)** Other existing applicable law Nothing in this section shall be construed to limit any existing authority under any other provision of Federal or State law for law enforcement agencies to locate or apprehend fugitives through task forces or any other means.
 
 ## Source Credit
 
 *([Pub. L. 109–248, title VI, § 632](https://www.govinfo.gov/link/plaw/109/public/248), July 27, 2006, [120 Stat. 641](https://www.govinfo.gov/link/statute/120/641).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 16989 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

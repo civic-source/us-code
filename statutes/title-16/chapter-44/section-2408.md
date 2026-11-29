@@ -3,18 +3,23 @@ title: "Section 2408 - Criminal offenses"
 usc_title: 16
 usc_section: "2408"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 2408"
-generated_at: "2026-11-23T21:25:51.948Z"
+generated_at: "2026-11-29T16:07:47.326Z"
 status: "active"
 ---
 
 # § 2408. Criminal offenses
 
-- **(a)** A person is guilty of an offense if he willfully commits any act prohibited by section 2403(a) of this title .
-- **(b)** Any offense described in subsection (a) is punishable by a fine of $10,000, or imprisonment for not more than one year, or both.
-- **(c)** A conviction under subsection (a) for any act shall not be deemed to preclude a conviction for such act under any other law, including, but not limited to, the Marine Mammal Protection Act of 1972 [ 16 U.S.C. 1361 et seq.], the Endangered Species Act of 1973 [ 16 U.S.C. 1531 et seq.], and the Migratory Bird Treaty Act [ 16 U.S.C. 703 et seq.].
+- **(a)** Offenses A person is guilty of an offense if he willfully commits any act prohibited by section 2403(a) of this title.
+- **(b)** Punishment Any offense described in subsection (a) is punishable by a fine of $10,000, or imprisonment for not more than one year, or both.
+- **(c)** Offenses under other laws A conviction under subsection (a) for any act shall not be deemed to preclude a conviction for such act under any other law, including, but not limited to, the Marine Mammal Protection Act of 1972 [16 U.S.C. 1361 et seq.], the Endangered Species Act of 1973 [16 U.S.C. 1531 et seq.], and the Migratory Bird Treaty Act [16 U.S.C. 703 et seq.].
 
 ## Source Credit
 
 *([Pub. L. 95–541, § 9](https://www.govinfo.gov/link/plaw/95/public/541), Oct. 28, 1978, [92 Stat. 2054](https://www.govinfo.gov/link/statute/92/2054).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Marine Mammal Protection Act of 1972, referred to in subsec. (c), is Pub. L. 92–522, Oct. 21, 1972, 86 Stat. 1027, which is classified generally to chapter 31 (§ 1361 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 1361 of this title and Tables. The Endangered Species Act of 1973, referred to in subsec. (c), is Pub. L. 93–205, Dec. 28, 1973, 87 Stat. 884, which is classified generally to chapter 35 (§ 1531 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 1531 of this title and Tables. The Migratory Bird Treaty Act, referred to in subsec. (c), is act July 3, 1918, ch. 128, 40 Stat. 755, which is classified generally to subchapter II (§ 703 et seq.) of chapter 7 of this title. For complete classification of this Act to the Code, see section 710 of this title and Tables.

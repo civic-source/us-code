@@ -3,9 +3,9 @@ title: "Section 7702 - Actions involving discrimination"
 usc_title: 5
 usc_section: "7702"
 chapter: 77
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 7702"
-generated_at: "2026-11-23T21:25:23.344Z"
+generated_at: "2026-11-29T16:07:21.473Z"
 status: "active"
 ---
 
@@ -15,14 +15,20 @@ status: "active"
   - **(1)** Notwithstanding any other provision of law, and except as provided in paragraph (2) of this subsection, in the case of any employee or applicant for employment who—
     - **(A)** has been affected by an action which the employee or applicant may appeal to the Merit Systems Protection Board, and
     - **(B)** alleges that a basis for the action was discrimination prohibited by—
-      - **(i)** section 717 of the Civil Rights Act of 1964 ( 42 U.S.C. 2000e–16 ),
-      - **(ii)** section 6(d) of the Fair Labor Standards Act of 1938 ( 29 U.S.C. 206(d) ),
-      - **(iii)** section 501 of the Rehabilitation Act of 1973 ( 29 U.S.C. 791 ),
-      - **(iv)** sections 12 and 15 of the Age Discrimination in Employment Act of 1967 ( 29 U.S.C. 631 , 633a), or
+      - **(i)** section 717 of the Civil Rights Act of 1964 (42 U.S.C. 2000e–16),
+      - **(ii)** section 6(d) of the Fair Labor Standards Act of 1938 (29 U.S.C. 206(d)),
+      - **(iii)** section 501 of the Rehabilitation Act of 1973 (29 U.S.C. 791),
+      - **(iv)** sections 12 and 15 of the Age Discrimination in Employment Act of 1967 (29 U.S.C. 631, 633a), or
       - **(v)** any rule, regulation, or policy directive prescribed under any provision of law described in clauses (i) through (iv) of this subparagraph,
+
+    the Board shall, within 120 days of the filing of the appeal, decide both the issue of discrimination and the appealable action in accordance with the Board’s appellate procedures under section 7701 of this title and this section.
+
   - **(2)** In any matter before an agency which involves—
     - **(A)** any action described in paragraph (1)(A) of this subsection; and
     - **(B)** any issue of discrimination prohibited under any provision of law described in paragraph (1)(B) of this subsection;
+
+    the agency shall resolve such matter within 120 days. The decision of the agency in any such matter shall be a judicially reviewable action unless the employee appeals the matter to the Board under paragraph (1) of this subsection.
+
   - **(3)** Any decision of the Board under paragraph (1) of this subsection shall be a judicially reviewable action as of—
     - **(A)** the date of issuance of the decision if the employee or applicant does not file a petition with the Equal Employment Opportunity Commission under subsection (b)(1) of this section, or
     - **(B)** the date the Commission determines not to consider the decision under subsection (b)(2) of this section.
@@ -41,8 +47,11 @@ status: "active"
 - **(c)** Within 30 days after receipt by the Board of the decision of the Commission under subsection (b)(5)(B) of this section, the Board shall consider the decision and—
   - **(1)** concur and adopt in whole the decision of the Commission; or
   - **(2)** to the extent that the Board finds that, as a matter of law, (A) the Commission decision constitutes an incorrect interpretation of any provision of any civil service law, rule, regulation or policy directive, or (B) the Commission decision involving such provision is not supported by the evidence in the record as a whole—
-      - **(i)** reaffirm the initial decision of the Board; or
-      - **(ii)** reaffirm the initial decision of the Board with such revisions as it determines appropriate.
+    - **(i)** reaffirm the initial decision of the Board; or
+    - **(ii)** reaffirm the initial decision of the Board with such revisions as it determines appropriate.
+
+  If the Board takes the action provided under paragraph (1), the decision of the Board shall be a judicially reviewable action.
+
 - **(d)**
   - **(1)** If the Board takes any action under subsection (c)(2) of this section, the matter shall be immediately certified to a special panel described in paragraph (6) of this subsection. Upon certification, the Board shall, within 5 days (excluding Saturdays, Sundays, and holidays), transmit to the special panel the administrative record in the proceeding, including—
     - **(A)** the factual record compiled under this section,
@@ -59,6 +68,9 @@ status: "active"
       - **(i)** an individual appointed by the President, by and with the advice and consent of the Senate, to serve for a term of 6 years as chairman of the special panel each time it is convened;
       - **(ii)** one member of the Board designated by the Chairman of the Board each time a panel is convened; and
       - **(iii)** one member of the Commission designated by the Chairman of the Commission each time a panel is convened.
+
+      The chairman of the special panel may be removed by the President only for inefficiency, neglect of duty, or malfeasance in office.
+
     - **(B)** The chairman is entitled to pay at a rate equal to the maximum annual rate of basic pay payable under the General Schedule for each day he is engaged in the performance of official business on the work of the special panel.
     - **(C)** The Board and the Commission shall provide such administrative assistance to the special panel as may be necessary and, to the extent practicable, shall equally divide the costs of providing the administrative assistance.
 - **(e)**
@@ -66,6 +78,9 @@ status: "active"
     - **(A)** the 120th day following the filing of any matter described in subsection (a)(2) of this section with an agency, there is no judicially reviewable action under this section or an appeal under paragraph (2) of this subsection;
     - **(B)** the 120th day following the filing of an appeal with the Board under subsection (a)(1) of this section, there is no judicially reviewable action (unless such action is not as the result of the filing of a petition by the employee under subsection (b)(1) of this section); or
     - **(C)** the 180th day following the filing of a petition with the Equal Employment Opportunity Commission under subsection (b)(1) of this section, there is no final agency action under subsection (b), (c), or (d) of this section;
+
+    an employee shall be entitled to file a civil action to the same extent and in the same manner as provided in section 717(c) of the Civil Rights Act of 1964 (42 U.S.C. 2000e–16(c)), section 15(c) of the Age Discrimination in Employment Act of 1967 (29 U.S.C. 633a(c)), or section 16(b) of the Fair Labor Standards Act of 1938 (29 U.S.C. 216(b)).
+
   - **(2)** If, at any time after the 120th day following the filing of any matter described in subsection (a)(2) of this section with an agency, there is no judicially reviewable action, the employee may appeal the matter to the Board under subsection (a)(1) of this section.
   - **(3)** Nothing in this section shall be construed to affect the right to trial de novo under any provision of law described in subsection (a)(1) of this section after a judicially reviewable action, including the decision of an agency under subsection (a)(2) of this section.
 - **(f)** In any case in which an employee is required to file any action, appeal, or petition under this section and the employee timely files the action, appeal, or petition with an agency other than the agency with which the action, appeal, or petition is to be filed, the employee shall be treated as having timely filed the action, appeal, or petition as of the date it is filed with the proper agency.
@@ -73,3 +88,12 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 95–454, title II, § 205](https://www.govinfo.gov/link/plaw/95/public/454), Oct. 13, 1978, [92 Stat. 1140](https://www.govinfo.gov/link/statute/92/1140); amended [Pub. L. 96–54, § 2(a)(46)](https://www.govinfo.gov/link/plaw/96/public/54), Aug. 14, 1979, [93 Stat. 384](https://www.govinfo.gov/link/statute/93/384).)*
+
+## Notes
+
+Editorial Notes
+References in Text The General Schedule, referred to in subsec. (d)(6)(B), is set out under section 5332 of this title.
+Amendments 1979—Subsec. (a)(1)(A). Pub. L. 96–54, § 2(a)(46)(A), substituted “affected” for “effected”. Subsec. (a)(1)(B)(i). Pub. L. 96–54, § 2(a)(46)(B), substituted “2000e–16” for “2000e–16c”. Subsec. (e)(1). Pub. L. 96–54, § 2(a)(46)(C), (D), substituted “of this section” for “of this title” in subpar. (C), and “216(b)” for “216(d)” in provision following subpar. (C).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1979 Amendment Amendment by Pub. L. 96–54 effective July 12, 1979, see section 2(b) of Pub. L. 96–54, set out as a note under section 305 of this title.
+Effective Date Section effective 90 days after Oct. 13, 1978, see section 907 of Pub. L. 95–454, set out as an Effective Date of 1978 Amendment note under section 1101 of this title.

@@ -3,16 +3,16 @@ title: "Section 1508b - Stacked Income Protection Plan for producers of upland c
 usc_title: 7
 usc_section: "1508b"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1508b"
-generated_at: "2026-11-23T21:25:28.105Z"
+generated_at: "2026-11-29T16:07:26.196Z"
 status: "active"
 ---
 
 # § 1508b. Stacked Income Protection Plan for producers of upland cotton
 
-- **(a)** Beginning not later than the 2015 crop of upland cotton, the Corporation shall make available to producers of upland cotton an additional policy (to be known as the “Stacked Income Protection Plan”), which shall provide coverage consistent with the Group Risk Income Protection Plan (and the associated Harvest Revenue Option Endorsement) offered by the Corporation for the 2011 crop year.
-- **(b)** The Corporation may modify the Stacked Income Protection Plan on a program-wide basis, except that the Stacked Income Protection Plan shall comply with the following requirements:
+- **(a)** Availability Beginning not later than the 2015 crop of upland cotton, the Corporation shall make available to producers of upland cotton an additional policy (to be known as the “Stacked Income Protection Plan”), which shall provide coverage consistent with the Group Risk Income Protection Plan (and the associated Harvest Revenue Option Endorsement) offered by the Corporation for the 2011 crop year.
+- **(b)** Required terms The Corporation may modify the Stacked Income Protection Plan on a program-wide basis, except that the Stacked Income Protection Plan shall comply with the following requirements:
   - **(1)** Provide coverage for revenue loss of not less than 10 percent and not more than 30 percent of expected county revenue, specified in increments of 5 percent. The deductible shall be the minimum percent of revenue loss at which indemnities are triggered under the plan, not to be less than 10 percent of the expected county revenue.
   - **(2)** Be offered to producers of upland cotton in all counties with upland cotton production—
     - **(A)** at a county-wide level to the fullest extent practicable; or
@@ -26,17 +26,22 @@ status: "active"
   - **(5)** Use a multiplier factor to establish maximum protection per acre (referred to as a “protection factor”) of not less than the higher of the level established on a program wide basis or 120 percent.
   - **(6)** Pay an indemnity based on the amount that the expected county revenue exceeds the actual county revenue, as applied to the individual coverage of the producer. Indemnities under the Stacked Income Protection Plan shall not include or overlap the amount of the deductible selected under paragraph (1).
   - **(7)** In all counties for which data are available, establish separate coverage levels for irrigated and nonirrigated practices.
-- **(c)** Notwithstanding section 1508(d) of this title , the premium for the Stacked Income Protection Plan shall—
+- **(c)** Premium Notwithstanding section 1508(d) of this title, the premium for the Stacked Income Protection Plan shall—
   - **(1)** be sufficient to cover anticipated losses and a reasonable reserve; and
-  - **(2)** include an amount for operating and administrative expenses established in accordance with section 1508(k)(4)(F) of this title .
-- **(d)** Subject to section 1508(e)(4) of this title , the amount of premium paid by the Corporation for all qualifying coverage levels of the Stacked Income Protection Plan shall be—
+  - **(2)** include an amount for operating and administrative expenses established in accordance with section 1508(k)(4)(F) of this title.
+- **(d)** Payment of portion of premium by corporation Subject to section 1508(e)(4) of this title, the amount of premium paid by the Corporation for all qualifying coverage levels of the Stacked Income Protection Plan shall be—
   - **(1)** 80 percent of the amount of the premium established under subsection (c) for the coverage level selected; and
-  - **(2)** the amount determined under subsection (c)(2), subject to section 1508(k)(4)(F) of this title , for the coverage to cover administrative and operating expenses.
-- **(e)** The Stacked Income Protection Plan is in addition to all other coverages available to producers of upland cotton.
-- **(f)** Effective beginning with the 2019 crop year, a farm shall not be eligible for the Stacked Income Protection Plan for upland cotton for a crop year for which the farm is enrolled in coverage for seed cotton under—
-  - **(1)** price loss coverage under section 9016 of this title ; or
-  - **(2)** agriculture risk coverage under section 9017 of this title .
+  - **(2)** the amount determined under subsection (c)(2), subject to section 1508(k)(4)(F) of this title, for the coverage to cover administrative and operating expenses.
+- **(e)** Relation to other coverages The Stacked Income Protection Plan is in addition to all other coverages available to producers of upland cotton.
+- **(f)** Limitation Effective beginning with the 2019 crop year, a farm shall not be eligible for the Stacked Income Protection Plan for upland cotton for a crop year for which the farm is enrolled in coverage for seed cotton under—
+  - **(1)** price loss coverage under section 9016 of this title; or
+  - **(2)** agriculture risk coverage under section 9017 of this title.
 
 ## Source Credit
 
 *(Feb. 16, 1938, ch. 30, title V, § 508B, as added [Pub. L. 113–79, title XI, § 11017(a)](https://www.govinfo.gov/link/plaw/113/public/79), Feb. 7, 2014, [128 Stat. 964](https://www.govinfo.gov/link/statute/128/964); amended [Pub. L. 115–123, div. F, § 60101(a)(10)](https://www.govinfo.gov/link/plaw/115/public/123), Feb. 9, 2018, [132 Stat. 310](https://www.govinfo.gov/link/statute/132/310).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Subsec. (f). Pub. L. 115–123 added subsec. (f).

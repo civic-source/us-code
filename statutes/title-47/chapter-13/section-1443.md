@@ -3,16 +3,16 @@ title: "Section 1443 - Public safety wireless communications research and develo
 usc_title: 47
 usc_section: "1443"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 1443"
-generated_at: "2026-11-23T21:26:36.101Z"
+generated_at: "2026-11-29T16:08:27.722Z"
 status: "active"
 ---
 
 # § 1443. Public safety wireless communications research and development
 
-- **(a)** From amounts made available from the Public Safety Trust Fund, the Director of NIST, in consultation with the Commission, the Secretary of Homeland Security, and the National Institute of Justice of the Department of Justice, as appropriate, shall conduct research and assist with the development of standards, technologies, and applications to advance wireless public safety communications.
-- **(b)** In carrying out the requirement under subsection (a), the Director of NIST, in consultation with the First Responder Network Authority and the public safety advisory committee established under section 1425(a) of this title , shall—
+- **(a)** NIST directed research and development program From amounts made available from the Public Safety Trust Fund, the Director of NIST, in consultation with the Commission, the Secretary of Homeland Security, and the National Institute of Justice of the Department of Justice, as appropriate, shall conduct research and assist with the development of standards, technologies, and applications to advance wireless public safety communications.
+- **(b)** Required activities In carrying out the requirement under subsection (a), the Director of NIST, in consultation with the First Responder Network Authority and the public safety advisory committee established under section 1425(a) of this title, shall—
   - **(1)** document public safety wireless communications technical requirements;
   - **(2)** accelerate the development of the capability for communications between currently deployed public safety narrowband systems and the nationwide public safety broadband network;
   - **(3)** establish a research plan, and direct research, that addresses the wireless communications needs of public safety entities beyond what can be provided by the current generation of broadband technology;

@@ -3,9 +3,9 @@ title: "Section 289 - False claims for pensions"
 usc_title: 18
 usc_section: "289"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 289"
-generated_at: "2026-11-23T21:25:43.959Z"
+generated_at: "2026-11-29T16:07:41.083Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever knowingly and willfully makes, or presents any false, fictitious or frau
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 699](https://www.govinfo.gov/link/statute/62/699); [Pub. L. 102–54, § 13(f)(1)](https://www.govinfo.gov/link/plaw/102/public/54), June 13, 1991, [105 Stat. 275](https://www.govinfo.gov/link/statute/105/275); [Pub. L. 103–322, title XXXIII, § 330016(1)(L)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on section 81 of title 18, section 126 of title 38, Pensions, Bonuses, and Veterans’ Relief, and section 787 of title 43, Public Lands, all of U.S.C., 1940 ed. (R.S. § 4746; July 7, 1898, ch. 578, 30 Stat. 718; Aug. 17, 1912, ch. 301, § 1, 37 Stat. 312; July 3, 1930, ch. 863, § 2, 46 Stat. 1016). Reference to persons aiding or assisting or causing or procuring was omitted as unnecessary in view of definition of “principal” in section 2 of this title. Words “or bounty land”, before “prosecution of any claim for pension”, were omitted as obsolete. (See reviser’s note under section 290 of this title.) Upon authority of 1930 enactment words “Administrator of Veterans’ Affairs” were substituted for “Commissioner of Pensions or of the Secretary of the Interior”, which appeared in 1898 enactment. The fine was changed from “$500” for “$10,000” to conform with punishment provision of section 287 of this title. Minor changes in phraseology were also made.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $10,000”. 1991—Pub. L. 102–54 substituted “Secretary of Veterans Affairs” for “Administrator of Veterans’ Affairs”.

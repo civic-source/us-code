@@ -3,9 +3,9 @@ title: "Section 4410 - Revisions to Plan"
 usc_title: 16
 usc_section: "4410"
 chapter: 64
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 4410"
-generated_at: "2026-11-23T21:25:52.018Z"
+generated_at: "2026-11-29T16:07:47.423Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary shall, in 1998 and at five-year intervals thereafter, undertake wi
 ## Source Credit
 
 *([Pub. L. 101–233, § 11](https://www.govinfo.gov/link/plaw/101/public/233), Dec. 13, 1989, [103 Stat. 1976](https://www.govinfo.gov/link/statute/103/1976); [Pub. L. 103–375, § 2(c)](https://www.govinfo.gov/link/plaw/103/public/375), Oct. 19, 1994, [108 Stat. 3494](https://www.govinfo.gov/link/statute/108/3494).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Pub. L. 103–375 substituted “1998” for “1991”, inserted “and Mexico” after “Canada”, and struck out at end “The Secretary shall invite and encourage the appropriate officials in Mexico to participate in any revisions of the Plan.”

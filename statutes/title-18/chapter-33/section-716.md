@@ -3,9 +3,9 @@ title: "Section 716 - Public employee insignia and uniform"
 usc_title: 18
 usc_section: "716"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 716"
-generated_at: "2026-11-23T21:25:43.991Z"
+generated_at: "2026-11-29T16:07:41.116Z"
 status: "active"
 ---
 
@@ -16,6 +16,9 @@ status: "active"
   - **(2)** knowingly transfers, in interstate or foreign commerce, a genuine official insignia or uniform to an individual, knowing that such individual is not authorized to possess it under the law of the place in which the badge is the official official 1 1 So in original. insignia or uniform;
   - **(3)** knowingly receives a genuine official insignia or uniform in a transfer prohibited by paragraph (2); or
   - **(4)** being a person not authorized to possess a genuine official insignia or uniform under the law of the place in which the badge is the official official 1 insignia or uniform, knowingly transports that badge in interstate or foreign commerce,
+
+  shall be fined under this title or imprisoned not more than 6 months, or both.
+
 - **(b)** It is a defense to a prosecution under this section that the insignia or uniform is other than a counterfeit insignia or uniform and is not used to mislead or deceive, or is used or is intended to be used exclusively—
   - **(1)** as a memento, or in a collection or exhibit;
   - **(2)** for decorative purposes;
@@ -34,3 +37,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 106–547, § 3(a)](https://www.govinfo.gov/link/plaw/106/public/547), Dec. 19, 2000, [114 Stat. 2739](https://www.govinfo.gov/link/statute/114/2739); amended [Pub. L. 109–162, title XI, § 1191(a)](https://www.govinfo.gov/link/plaw/109/public/162), Jan. 5, 2006, [119 Stat. 3128](https://www.govinfo.gov/link/statute/119/3128).)*
+
+## Notes
+
+1 So in original.
+2 So in original. The word “and” probably should not appear.
+Editorial Notes
+Amendments 2006—Pub. L. 109–162, § 1191(a)(6), substituted “Public employee insignia and uniform” for “Police badges” in section catchline. Subsec. (a)(1). Pub. L. 109–162, § 1191(a)(1), substituted “official insignia or uniform” for “police badge”. Subsec. (a)(2). Pub. L. 109–162, § 1191(a)(1), (2), substituted “official insignia or uniform to” for “police badge to” and “official insignia or uniform;” for “badge of the police;”. Subsec. (a)(3). Pub. L. 109–162, § 1191(a)(1), substituted “official insignia or uniform” for “police badge”. Subsec. (a)(4). Pub. L. 109–162, § 1191(a)(1), (2), substituted “official insignia or uniform under” for “police badge under” and “official insignia or uniform,” for “badge of the police,”. Subsec. (b). Pub. L. 109–162, § 1191(a)(3)(C), which directed the insertion of “is not used to mislead or deceive, or” before “is used or intended” was executed by making the insertion before “is used or is intended”, to reflect the probable intent of Congress. Pub. L. 109–162, § 1191(a)(3)(A), (B), substituted “the insignia or uniform” for “the badge” and inserted “is other than a counterfeit insignia or uniform and” before “is used or is intended to be used”. Pub. L. 109–162, § 1191(a)(1), which directed substitution of “official insignia or uniform” for “police badge” could not be executed because the term “police badge” did not appear. Subsec. (c)(3) to (5). Pub. L. 109–162, § 1191(a)(4), added pars. (3) to (5). Subsec. (d). Pub. L. 109–162, § 1191(a)(5), added subsec. (d).

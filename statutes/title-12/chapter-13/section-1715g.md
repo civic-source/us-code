@@ -3,9 +3,9 @@ title: "Section 1715g - Insurance of mortgage where mortgagor is not occupant of
 usc_title: 12
 usc_section: "1715g"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1715g"
-generated_at: "2026-11-23T21:25:36.880Z"
+generated_at: "2026-11-29T16:07:35.583Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Secretary is hereby authorized to insure any mortgage otherwise eligible for
 ## Source Credit
 
 *(June 27, 1934, ch. 847, title II, § 216, as added Sept. 1, 1951, ch. 378, title VI, § 607, [65 Stat. 315](https://www.govinfo.gov/link/statute/65/315); amended [Pub. L. 90–19, § 1(a)(3)](https://www.govinfo.gov/link/plaw/90/public/19), May 25, 1967, [81 Stat. 17](https://www.govinfo.gov/link/statute/81/17); [Pub. L. 91–621, § 7(a)](https://www.govinfo.gov/link/plaw/91/public/621), Dec. 31, 1970, [84 Stat. 1865](https://www.govinfo.gov/link/statute/84/1865); [Pub. L. 100–242, title IV, § 406(b)(8)](https://www.govinfo.gov/link/plaw/100/public/242), Feb. 5, 1988, [101 Stat. 1901](https://www.govinfo.gov/link/statute/101/1901).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning act June 27, 1934, ch. 847, 48 Stat. 1246, which is classified principally to this chapter (§ 1701 et seq.). For complete classification of this Act to the Code, see Tables.
+Amendments 1988—Pub. L. 100–242 substituted “with respect to the occupancy of the mortgagor” for “that the mortgagor be the occupant” and “meet such requirement” for “occupy the property” wherever appearing. 1970—Pub. L. 91–621 substituted “on active duty in a uniformed service” and “release from active duty” for “into military service” and “discharge from military service”. 1967—Pub. L. 90–19 substituted “Secretary” for “Commissioner” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1988 Amendment Amendment by Pub. L. 100–242 applicable only with respect to mortgages insured pursuant to conditional commitment issued on or after Feb. 5, 1988, or in accordance with direct endorsement program (24 CFR 200.163), if approved underwriter of mortgagee signs appraisal report for property on or after Feb. 5, 1988, see section 406(d) of Pub. L. 100–242, set out as a note under section 1709 of this title.

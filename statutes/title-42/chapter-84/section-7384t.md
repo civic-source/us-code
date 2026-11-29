@@ -3,23 +3,23 @@ title: "Section 7384t - Medical benefits"
 usc_title: 42
 usc_section: "7384t"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 7384t"
-generated_at: "2026-11-23T21:26:33.070Z"
+generated_at: "2026-11-29T16:08:23.470Z"
 status: "active"
 ---
 
 # § 7384t. Medical benefits
 
-- **(a)** The United States shall furnish, to an individual receiving medical benefits under this section for an illness, the services, appliances, and supplies prescribed or recommended by a qualified physician for that illness, which the President considers likely to cure, give relief, or reduce the degree or the period of that illness.
-- **(b)**
+- **(a)** Medical benefits provided The United States shall furnish, to an individual receiving medical benefits under this section for an illness, the services, appliances, and supplies prescribed or recommended by a qualified physician for that illness, which the President considers likely to cure, give relief, or reduce the degree or the period of that illness.
+- **(b)** Persons furnishing benefits
   - **(1)** These services, appliances, and supplies shall be furnished by or on the order of United States medical officers and hospitals, or, at the individual’s option, by or on the order of physicians and hospitals designated or approved by the President.
   - **(2)** The individual may initially select a physician to provide medical services, appliances, and supplies under this section in accordance with such regulations and instructions as the President considers necessary.
-- **(c)** The individual may be furnished necessary and reasonable transportation and expenses incident to the securing of such services, appliances, and supplies.
-- **(d)** An individual receiving benefits under this section shall be furnished those benefits as of the date on which that individual submitted the claim for those benefits in accordance with this subchapter.
-- **(e)** The benefits provided under this section, when authorized or approved by the President, shall be paid from the compensation fund established under section 7384e of this title .
-- **(f)** This section shall take effect on July 31, 2001 , unless Congress otherwise provides in an Act enacted before that date.
+- **(c)** Transportation and expenses The individual may be furnished necessary and reasonable transportation and expenses incident to the securing of such services, appliances, and supplies.
+- **(d)** Commencement of benefits An individual receiving benefits under this section shall be furnished those benefits as of the date on which that individual submitted the claim for those benefits in accordance with this subchapter.
+- **(e)** Payment from compensation fund The benefits provided under this section, when authorized or approved by the President, shall be paid from the compensation fund established under section 7384e of this title.
+- **(f)** Effective date This section shall take effect on July 31, 2001, unless Congress otherwise provides in an Act enacted before that date.
 
 ## Source Credit
 
-*([Pub. L. 106–398, § 1 [div. C, title XXXVI, § 3629]](https://www.govinfo.gov/link/plaw/106/public/398), Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–507.)*
+*([Pub. L. 106–398, § 1 \[div. C, title XXXVI, § 3629\]](https://www.govinfo.gov/link/plaw/106/public/398), Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–507.)*

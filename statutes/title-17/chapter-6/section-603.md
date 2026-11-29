@@ -3,9 +3,9 @@ title: "Section 603 - Importation prohibitions: Enforcement and disposition of e
 usc_title: 17
 usc_section: "603"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "17 U.S.C. § 603"
-generated_at: "2026-11-23T21:25:41.723Z"
+generated_at: "2026-11-29T16:07:40.258Z"
 status: "active"
 ---
 
@@ -20,3 +20,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 94–553, title I, § 101](https://www.govinfo.gov/link/plaw/94/public/553), Oct. 19, 1976, [90 Stat. 2590](https://www.govinfo.gov/link/statute/90/2590); [Pub. L. 104–153, § 8](https://www.govinfo.gov/link/plaw/104/public/153), July 2, 1996, [110 Stat. 1388](https://www.govinfo.gov/link/statute/110/1388).)*
+
+## Notes
+
+Historical and Revision Notes
+house report no. 94–1476 The importation prohibitions of both sections 601 and 602 would be enforced under section 603, which is similar to section 109 of the statute now in effect [section 109 of former title 17]. Subsection (a) would authorize the Secretary of the Treasury and the United States Postal Service to make regulations for this purpose, and subsection (c) provides for the disposition of excluded articles. Subsection (b) of section 603 deals only with the prohibition against importation of “piratical” copies or phonorecords, and is aimed at solving problems that have arisen under the present statute. Since the United States Customs Service is often in no position to make determinations as to whether particular articles are “piratical,” section 603(b) would permit the Customs regulations to require the person seeking exclusion either to obtain a court order enjoining importation, or to furnish proof of his claim and to post bond.
+Editorial Notes
+Amendments 1996—Subsec. (c). Pub. L. 104–153 substituted a period at end for “; however, the articles may be returned to the country of export whenever it is shown to the satisfaction of the Secretary of the Treasury that the importer had no reasonable grounds for believing that his or her acts constituted a violation of law.”

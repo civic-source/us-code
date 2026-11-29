@@ -3,16 +3,16 @@ title: "Section 15102 - National Commercial Fishing Safety Advisory Committee"
 usc_title: 46
 usc_section: "15102"
 chapter: 151
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 15102"
-generated_at: "2026-11-23T21:26:37.150Z"
+generated_at: "2026-11-29T16:08:27.044Z"
 status: "active"
 ---
 
 # § 15102. National Commercial Fishing Safety Advisory Committee
 
-- **(a)** There is established a National Commercial Fishing Safety Advisory Committee (in this section referred to as the “Committee”).
-- **(b)** The Committee shall—
+- **(a)** Establishment.— There is established a National Commercial Fishing Safety Advisory Committee (in this section referred to as the “Committee”).
+- **(b)** Function.— The Committee shall—
   - **(1)** advise and provide recommendations in writing to the Secretary on matters relating to the safe operation of vessels to which chapter 45 of this title applies, including the matters of—
     - **(A)** navigation safety;
     - **(B)** safety equipment and procedures;
@@ -21,10 +21,10 @@ status: "active"
     - **(E)** personnel qualifications and training;
   - **(2)** review regulations proposed under chapter 45 of this title (during preparation of the regulations); and
   - **(3)** review marine casualties and investigations of vessels covered by chapter 45 of this title and make recommendations to the Secretary to improve safety and reduce vessel casualties.
-- **(c)**
-  - **(1)** The Committee shall consist of 18 members appointed by the Secretary in accordance with this section and section 15109 of this chapter.
-  - **(2)** Each member of the Committee shall have particular expertise, knowledge, and experience in matters relating to the function of the Committee.
-  - **(3)** Members of the Committee shall be appointed as follows:
+- **(c)** Membership.—
+  - **(1)** In general.— The Committee shall consist of 18 members appointed by the Secretary in accordance with this section and section 15109 of this chapter.
+  - **(2)** Expertise.— Each member of the Committee shall have particular expertise, knowledge, and experience in matters relating to the function of the Committee.
+  - **(3)** Representation.— Members of the Committee shall be appointed as follows:
     - **(A)** 10 members shall represent the commercial fishing industry and—
       - **(i)** as a group, shall together reflect a regional and representational balance; and
       - **(ii)** as individuals, shall each have experience—
@@ -39,25 +39,14 @@ status: "active"
       - **(i)** an independent expert or consultant in maritime safety;
       - **(ii)** a marine surveyor who provides services to vessels to which chapter 45 of this title applies; and
       - **(iii)** a person familiar with issues affecting fishing communities and the families of fishermen.
-- **(d)** A quorum of 10 members is required to send any written recommendations from the Committee to the Secretary.
-- **(e)** Nothing in this section shall preclude the Secretary from taking emergency action to ensure safety and preservation of life at sea.
-
-Establishment
-
-Function
-
-Membership.—
-
-In general
-
-Expertise
-
-Representation
-
-Quorum
-
-Savings Clause
+- **(d)** Quorum.— A quorum of 10 members is required to send any written recommendations from the Committee to the Secretary.
+- **(e)** Savings Clause.— Nothing in this section shall preclude the Secretary from taking emergency action to ensure safety and preservation of life at sea.
 
 ## Source Credit
 
 *(Added [Pub. L. 115–282, title VI, § 601(a)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4281](https://www.govinfo.gov/link/statute/132/4281); amended [Pub. L. 116–283, div. G, title LVXXXIII](https://www.govinfo.gov/link/plaw/116/public/283) [LXXXIII], § 8335(a)(1), Jan. 1, 2021, [134 Stat. 4706](https://www.govinfo.gov/link/statute/134/4706).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Subsec. (b)(1). Pub. L. 116–283, § 8335(a)(1)(A)(i)(I), inserted “and provide recommendations in writing to” after “advise” in introductory provisions. Subsec. (b)(3). Pub. L. 116–283, § 8335(a)(1)(A)(i)(II), (ii), added par. (3). Subsecs. (d), (e). Pub. L. 116–283, § 8335(a)(1)(B), added subsecs. (d) and (e).

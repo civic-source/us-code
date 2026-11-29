@@ -3,9 +3,9 @@ title: "Section 129 - Office rent and clerk hire for consolidated land offices"
 usc_title: 43
 usc_section: "129"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 129"
-generated_at: "2026-11-23T21:26:19.746Z"
+generated_at: "2026-11-29T16:08:13.645Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ The Secretary of the Interior is authorized to make a reasonable allowance for o
 ## Source Credit
 
 *(R.S. § 2255; 1946 Reorg. Plan No. 3, § 403, eff. July 16, 1946, 11 F.R. 7876, [60 Stat. 1100](https://www.govinfo.gov/link/statute/60/1100).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 84 of this title, referred to in text, was repealed by Pub. L. 86–649, title II, § 202(b), July 14, 1960, 74 Stat. 507. See section 1734 of this title.
+Codification R.S. § 2255 derived from act Feb. 18, 1861, ch. 38, § 2, 12 Stat. 131.
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out under section 1451 of this title. Words “by the register” following “to approve the employment” omitted on authority of section 403 of Reorg. Plan No. 3 of 1946. See note set out under section 1 of this title.

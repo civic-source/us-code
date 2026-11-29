@@ -3,9 +3,9 @@ title: "Section 1140e - Authorization of appropriations"
 usc_title: 20
 usc_section: "1140e"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1140e"
-generated_at: "2026-11-23T21:25:47.256Z"
+generated_at: "2026-11-29T16:07:44.436Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ There are authorized to be appropriated to carry out this subpart such sums as m
 ## Source Credit
 
 *([Pub. L. 89–329, title VII, § 765](https://www.govinfo.gov/link/plaw/89/public/329), as added [Pub. L. 110–315, title VII, § 709(2)](https://www.govinfo.gov/link/plaw/110/public/315), Aug. 14, 2008, [122 Stat. 3365](https://www.govinfo.gov/link/statute/122/3365).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 765 of Pub. L. 89–329 was classified to section 1140d of this title, prior to repeal by Pub. L. 110–315. Another prior section 765 of Pub. L. 89–329 was classified to section 1132d–4 of this title, prior to the general amendment of this subchapter by Pub. L. 96–374.

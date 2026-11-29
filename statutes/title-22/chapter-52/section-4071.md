@@ -3,9 +3,9 @@ title: "Section 4071 - Establishment; application of Federal Employees’ Retire
 usc_title: 22
 usc_section: "4071"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4071"
-generated_at: "2026-11-23T21:25:58.621Z"
+generated_at: "2026-11-29T16:07:53.761Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 96–465, title I, § 851](https://www.govinfo.gov/link/plaw/96/public/465), as added [Pub. L. 99–335, title IV, § 415](https://www.govinfo.gov/link/plaw/99/public/335), June 6, 1986, [100 Stat. 615](https://www.govinfo.gov/link/statute/100/615).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Part effective Jan. 1, 1987, see section 702(a) of Pub. L. 99–335, set out as a note under section 8401 of Title 5, Government Organization and Employees.

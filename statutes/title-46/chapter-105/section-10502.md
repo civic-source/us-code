@@ -3,9 +3,9 @@ title: "Section 10502 - Shipping articles agreements"
 usc_title: 46
 usc_section: "10502"
 chapter: 105
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 10502"
-generated_at: "2026-11-23T21:26:37.113Z"
+generated_at: "2026-11-29T16:08:27.012Z"
 status: "active"
 ---
 
@@ -30,3 +30,11 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 570](https://www.govinfo.gov/link/statute/97/570); [Pub. L. 103–206, title IV, § 413](https://www.govinfo.gov/link/plaw/103/public/206), Dec. 20, 1993, [107 Stat. 2437](https://www.govinfo.gov/link/statute/107/2437).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 10502 46:574 Section 10502 requires the master on a vessel engaged on a coastwise voyage to sign a shipping agreement with each member of the crew and lists provisions which must be and provisions which may not be included in the agreement.
+Editorial Notes
+Amendments 1993—Subsec. (a). Pub. L. 103–206, § 413(1), amended subsec. (a) generally. Prior to amendment, subsec. (a) read as follows: “Before proceeding on a voyage, the master of a vessel to which this chapter applies shall make a shipping articles agreement in writing with each seaman on board, declaring the nature of the voyage or the period of time for which the seaman is engaged.” Subsecs. (d) to (f). Pub. L. 103–206, § 413(2), added subsecs. (d) to (f).
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of authorities, functions, personnel, and assets of the Coast Guard, including the authorities and functions of the Secretary of Transportation relating thereto, to the Department of Homeland Security, and for treatment of related references, see sections 468(b), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.

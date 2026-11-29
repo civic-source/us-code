@@ -3,9 +3,9 @@ title: "Section 422 - Moores Creek National Battlefield; establishment"
 usc_title: 16
 usc_section: "422"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 422"
-generated_at: "2026-11-23T21:25:51.500Z"
+generated_at: "2026-11-29T16:07:46.706Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ In order to preserve for historical and professional military study one of the m
 ## Source Credit
 
 *(June 2, 1926, ch. 448, § 1, [44 Stat. 684](https://www.govinfo.gov/link/statute/44/684); [Pub. L. 96–344, § 12](https://www.govinfo.gov/link/plaw/96/public/344), Sept. 8, 1980, [94 Stat. 1136](https://www.govinfo.gov/link/statute/94/1136).)*
+
+## Notes
+
+1 So in original. Probably should be “distant”.
+Statutory Notes and Related Subsidiaries
+Change of Name In the first undesignated par., “battlefield” substituted for “military park” and in last undesignated par., “Battlefield” substituted for “Military Park” on authority of Pub. L. 96–344, § 12, Sept. 8, 1980, 94 Stat. 1136, which redesignated Moores Creek National Military Park as Moores Creek National Battlefield.

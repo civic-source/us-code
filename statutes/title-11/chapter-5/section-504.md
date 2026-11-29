@@ -3,9 +3,9 @@ title: "Section 504 - Sharing of compensation"
 usc_title: 11
 usc_section: "504"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 504"
-generated_at: "2026-11-23T21:25:34.908Z"
+generated_at: "2026-11-29T16:07:33.536Z"
 status: "active"
 ---
 
@@ -22,3 +22,12 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 95–598](https://www.govinfo.gov/link/plaw/95/public/598), Nov. 6, 1978, [92 Stat. 2582](https://www.govinfo.gov/link/statute/92/2582); [Pub. L. 109–8, title III, § 326](https://www.govinfo.gov/link/plaw/109/public/8), Apr. 20, 2005, [119 Stat. 99](https://www.govinfo.gov/link/statute/119/99).)*
+
+## Notes
+
+Historical and Revision Notes
+senate report no. 95–989 Section 504 prohibits the sharing of compensation, or fee splitting, among attorneys, other professionals, or trustees. The section provides only two exceptions: partners or associates in the same professional association, partnership, or corporation may share compensation inter se; and attorneys for petitioning creditors that join in a petition commencing an involuntary case may share compensation.
+Editorial Notes
+Amendments 2005—Subsec. (c). Pub. L. 109–8 added subsec. (c).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2005 Amendment Amendment by Pub. L. 109–8 effective 180 days after Apr. 20, 2005, and not applicable with respect to cases commenced under this title before such effective date, except as otherwise provided, see section 1501 of Pub. L. 109–8, set out as a note under section 101 of this title.

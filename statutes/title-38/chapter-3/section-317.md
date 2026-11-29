@@ -3,9 +3,9 @@ title: "Section 317 - Center for Minority Veterans"
 usc_title: 38
 usc_section: "317"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 317"
-generated_at: "2026-11-23T21:26:16.553Z"
+generated_at: "2026-11-29T16:08:10.657Z"
 status: "active"
 ---
 
@@ -24,8 +24,8 @@ status: "active"
   - **(7)** Consult with, and provide assistance and information to, officials responsible for administering Federal, State, local, and private programs that assist veterans, to encourage those officials to adopt policies which promote the use of those programs by veterans who are minorities.
   - **(8)** Advise the Secretary when laws or policies have the effect of discouraging the use of benefits by veterans who are minorities.
   - **(9)** Publicize the results of medical research which are of particular significance to veterans who are minorities.
-  - **(10)** Advise the Secretary and other appropriate officials on the effectiveness of the Department’s efforts to accomplish the goals of section 492B of the Public Health Service Act ( 42 U.S.C. 289a–2 ) with respect to the inclusion of minorities in clinical research and on particular health conditions affecting the health of members of minority groups which should be studied as part of the Department’s medical research program and promote cooperation between the Department and other sponsors of medical research of potential benefit to veterans who are minorities.
-  - **(11)** Provide support and administrative services to the Advisory Committee on Minority Veterans provided for under section 544 of this title .
+  - **(10)** Advise the Secretary and other appropriate officials on the effectiveness of the Department’s efforts to accomplish the goals of section 492B of the Public Health Service Act (42 U.S.C. 289a–2) with respect to the inclusion of minorities in clinical research and on particular health conditions affecting the health of members of minority groups which should be studied as part of the Department’s medical research program and promote cooperation between the Department and other sponsors of medical research of potential benefit to veterans who are minorities.
+  - **(11)** Provide support and administrative services to the Advisory Committee on Minority Veterans provided for under section 544 of this title.
   - **(12)** Perform such other duties consistent with this section as the Secretary shall prescribe.
 - **(e)** The Secretary shall ensure that the Director is furnished sufficient resources to enable the Director to carry out the functions of the Center in a timely manner.
 - **(f)** The Secretary shall include in documents submitted to Congress by the Secretary in support of the President’s budget for each fiscal year—
@@ -34,8 +34,14 @@ status: "active"
   - **(3)** a report on the activities and significant accomplishments of the Center during the preceding fiscal year.
 - **(g)** In this section—
   - **(1)** The term “veterans who are minorities” means veterans who are minority group members.
-  - **(2)** The term “minority group member” has the meaning given such term in section 544(d) of this title .
+  - **(2)** The term “minority group member” has the meaning given such term in section 544(d) of this title.
 
 ## Source Credit
 
-*(Added [Pub. L. 103–446, title V, § 509(a)](https://www.govinfo.gov/link/plaw/103/public/446), Nov. 2, 1994, [108 Stat. 4665](https://www.govinfo.gov/link/statute/108/4665); amended [Pub. L. 104–275, title V, § 501(a)](https://www.govinfo.gov/link/plaw/104/public/275) –(c), Oct. 9, 1996, [110 Stat. 3340](https://www.govinfo.gov/link/statute/110/3340).)*
+*(Added [Pub. L. 103–446, title V, § 509(a)](https://www.govinfo.gov/link/plaw/103/public/446), Nov. 2, 1994, [108 Stat. 4665](https://www.govinfo.gov/link/statute/108/4665); amended [Pub. L. 104–275, title V, § 501(a)](https://www.govinfo.gov/link/plaw/104/public/275)–(c), Oct. 9, 1996, [110 Stat. 3340](https://www.govinfo.gov/link/statute/110/3340).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Prior section 317, added Pub. L. 102–218, § 1(a), Dec. 11, 1991, 105 Stat. 1671; amended Pub. L. 103–446, title XII, § 1201(e)(4), Nov. 2, 1994, 108 Stat. 4685, related to Chief Minority Affairs Officer, prior to repeal by Pub. L. 103–446, § 509(a).
+Amendments 1996—Subsec. (b). Pub. L. 104–275, § 501(a), inserted “career or” before “noncareer”. Subsec. (d)(10) to (12). Pub. L. 104–275, § 501(b), added pars. (10) and (11) and redesignated former par. (10) as (12). Subsec. (g). Pub. L. 104–275, § 501(c), added subsec. (g).

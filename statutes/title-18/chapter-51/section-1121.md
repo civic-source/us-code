@@ -3,9 +3,9 @@ title: "Section 1121 - Killing persons aiding Federal investigations or State co
 usc_title: 18
 usc_section: "1121"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1121"
-generated_at: "2026-11-23T21:25:44.046Z"
+generated_at: "2026-11-29T16:07:41.171Z"
 status: "active"
 ---
 
@@ -17,6 +17,9 @@ status: "active"
     - **(B)** because of the performance of the victim’s official duties; or
     - **(C)** because of the victim’s status as a public servant; or
   - **(2)** any person assisting a Federal criminal investigation, while that assistance is being rendered and because of it,
+
+  shall be sentenced according to the terms of section 1111, including by sentence of death or by imprisonment for life.
+
 - **(b)**
   - **(1)** Whoever, in a circumstance described in paragraph (3) of this subsection, while incarcerated, intentionally kills any State correctional officer engaged in, or on account of the performance of such officer’s official duties, shall be sentenced to a term of imprisonment which shall not be less than 20 years, and may be sentenced to life imprisonment or death.
   - **(2)** As used in this section, the term, “State correctional officer” includes any officer or employee of any prison, jail, or other detention facility, operated by, or under contract to, either a State or local governmental agency, whose job responsibilities include providing for the custody of incarcerated individuals.
@@ -28,3 +31,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 103–322, title VI, § 60015(a)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 1974](https://www.govinfo.gov/link/statute/108/1974); amended [Pub. L. 104–294, title VI, § 607(k)](https://www.govinfo.gov/link/plaw/104/public/294), Oct. 11, 1996, [110 Stat. 3512](https://www.govinfo.gov/link/statute/110/3512).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1996—Subsec. (c). Pub. L. 104–294 added subsec. (c).

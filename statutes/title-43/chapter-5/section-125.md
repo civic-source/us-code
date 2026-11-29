@@ -3,9 +3,9 @@ title: "Section 125 - Annexation of discontinued district to adjacent district"
 usc_title: 43
 usc_section: "125"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 125"
-generated_at: "2026-11-23T21:26:19.746Z"
+generated_at: "2026-11-29T16:08:13.645Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Whenever the cost of collecting the revenue from the sales of the public lands i
 ## Source Credit
 
 *(R.S. § 2250.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 2250 derived from act Mar. 3, 1853, ch. 97, § 1, 10 Stat. 189, 194.
+Executive Documents
+Delegation of Functions For delegation to Secretary of the Interior of authority vested in President by this section, see Ex. Ord. No. 10250, June 5, 1951, 16 F.R. 5385, set out as a note under section 301 of Title 3, The President.

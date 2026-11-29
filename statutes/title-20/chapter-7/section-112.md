@@ -3,15 +3,15 @@ title: "Section 112 - Enforcement of section 111"
 usc_title: 20
 usc_section: "112"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 112"
-generated_at: "2026-11-23T21:25:46.952Z"
+generated_at: "2026-11-29T16:07:44.183Z"
 status: "active"
 ---
 
 # § 112. Enforcement of section 111
 
-It shall be the duty of the proper officers in control of any school described in section 111 of this title to enforce the provisions of this chapter; and any such officer, school director, committee, superintendent, or teacher who shall refuse or neglect to comply with the requirements of this chapter, or shall neglect or fail to make proper provisions for the instruction required and in the manner specified by section 111 of this title , for all pupils in each and every school under his jurisdiction, shall be removed from office, and the vacancy filled as in other cases.
+It shall be the duty of the proper officers in control of any school described in section 111 of this title to enforce the provisions of this chapter; and any such officer, school director, committee, superintendent, or teacher who shall refuse or neglect to comply with the requirements of this chapter, or shall neglect or fail to make proper provisions for the instruction required and in the manner specified by section 111 of this title, for all pupils in each and every school under his jurisdiction, shall be removed from office, and the vacancy filled as in other cases.
 
 
 ## Source Credit

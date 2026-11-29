@@ -3,17 +3,17 @@ title: "Section 8809 - Implementation; penalties"
 usc_title: 22
 usc_section: "8809"
 chapter: 95
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 8809"
-generated_at: "2026-11-23T21:25:58.756Z"
+generated_at: "2026-11-29T16:07:53.968Z"
 status: "active"
 ---
 
 # § 8809. Implementation; penalties
 
-- **(a)** The President may exercise all authorities provided under sections 1702 and 1704 of title 50 to carry out this chapter.
-- **(b)** The penalties provided for in subsections (b) and (c) of section 1705 of title 50 shall apply to a person that violates, attempts to violate, conspires to violate, or causes a violation of this chapter or regulations prescribed under this chapter to the same extent that such penalties apply to a person that commits an unlawful act described in section 1705(a) of title 50 .
-- **(c)** The following provisions of the Iran Sanctions Act of 1996 ( Public Law 104–172 ; 50 U.S.C. 1701 note) shall apply with respect to the imposition of sanctions under sections 8803(d), 8804(a), and 8805(a) of this title to the same extent that such provisions apply with respect to the imposition of sanctions under section 5(a) of the Iran Sanctions Act of 1996, and, as appropriate, instead of sections 8803(i), 8804(g), and 8805(e) of this title:
+- **(a)** Implementation The President may exercise all authorities provided under sections 1702 and 1704 of title 50 to carry out this chapter.
+- **(b)** Penalties The penalties provided for in subsections (b) and (c) of section 1705 of title 50 shall apply to a person that violates, attempts to violate, conspires to violate, or causes a violation of this chapter or regulations prescribed under this chapter to the same extent that such penalties apply to a person that commits an unlawful act described in section 1705(a) of title 50.
+- **(c)** Application of certain provisions of Iran Sanctions Act of 1996 The following provisions of the Iran Sanctions Act of 1996 (Public Law 104–172; 50 U.S.C. 1701 note) shall apply with respect to the imposition of sanctions under sections 8803(d), 8804(a), and 8805(a) of this title to the same extent that such provisions apply with respect to the imposition of sanctions under section 5(a) of the Iran Sanctions Act of 1996, and, as appropriate, instead of sections 8803(i), 8804(g), and 8805(e) of this title:
   - **(1)** Paragraphs (1)(A), (2)(A), and (2)(B)(i) of section 4(c).
   - **(2)** Subsections (c), (d), and (f) of section 5.
   - **(3)** Section 8.
@@ -24,3 +24,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 112–239, div. A, title XII, § 1253](https://www.govinfo.gov/link/plaw/112/public/239), Jan. 2, 2013, [126 Stat. 2017](https://www.govinfo.gov/link/statute/126/2017).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsecs. (a) and (b), was in the original “this subtitle”, meaning subtitle D (§§ 1241–1255) of title XII of div. A of Pub. L. 112–239, Jan. 2, 2013, 126 Stat. 2004, known as the Iran Freedom and Counter-Proliferation Act of 2012, which is classified principally to this chapter. For complete classification of subtitle D to the Code, see Short Title note set out under section 8801 of this title and Tables.
+Executive Documents
+Delegation of Functions For delegation of certain functions and authorities vested in the President by this section, see Memorandum of President of the United States, June 3, 2013, 78 F.R. 35545, set out as a note under section 8801 of this title.

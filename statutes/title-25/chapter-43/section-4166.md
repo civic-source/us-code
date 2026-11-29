@@ -3,9 +3,9 @@ title: "Section 4166 - GAO audits"
 usc_title: 25
 usc_section: "4166"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 4166"
-generated_at: "2026-11-23T21:25:54.710Z"
+generated_at: "2026-11-29T16:07:50.326Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ To the extent that the financial transactions of Indian tribes and recipients of
 ## Source Credit
 
 *([Pub. L. 104–330, title IV, § 406](https://www.govinfo.gov/link/plaw/104/public/330), Oct. 26, 1996, [110 Stat. 4041](https://www.govinfo.gov/link/statute/110/4041); [Pub. L. 108–271, § 8(b)](https://www.govinfo.gov/link/plaw/108/public/271), July 7, 2004, [118 Stat. 814](https://www.govinfo.gov/link/statute/118/814).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 104–330, Oct. 26, 1996, 110 Stat. 4016, known as the Native American Housing Assistance and Self-Determination Act of 1996. For complete classification of this Act to the Code, see Short Title note set out under section 4101 of this title and Tables.
+Amendments 2004—Pub. L. 108–271 substituted “Government Accountability Office” for “General Accounting Office”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1997, except as otherwise expressly provided, see section 107 of Pub. L. 104–330, set out as a note under section 4101 of this title.

@@ -3,20 +3,28 @@ title: "Section 7310 - Advisory committee"
 usc_title: 15
 usc_section: "7310"
 chapter: 99
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 7310"
-generated_at: "2026-11-23T21:25:40.053Z"
+generated_at: "2026-11-29T16:07:38.523Z"
 status: "active"
 ---
 
 # § 7310. Advisory committee
 
-- **(a)** The Director, in consultation with the United States Fire Administration and other appropriate Federal agencies, shall establish an advisory committee to advise the Director on carrying out this chapter and to review the procedures developed under section 7301(c)(1) of this title and the reports issued under section 7307 of this title .
-- **(b)** On January 1 of each year, the advisory committee shall transmit to the Committee on Science of the House of Representatives and to the Committee on Commerce, Science, and Transportation of the Senate a report that includes—
+- **(a)** Establishment and functions The Director, in consultation with the United States Fire Administration and other appropriate Federal agencies, shall establish an advisory committee to advise the Director on carrying out this chapter and to review the procedures developed under section 7301(c)(1) of this title and the reports issued under section 7307 of this title.
+- **(b)** Annual report On January 1 of each year, the advisory committee shall transmit to the Committee on Science of the House of Representatives and to the Committee on Commerce, Science, and Transportation of the Senate a report that includes—
   - **(1)** an evaluation of Team activities, along with recommendations to improve the operation and effectiveness of Teams; and
   - **(2)** an assessment of the implementation of the recommendations of Teams and of the advisory committee.
-- **(c)** Section 1013 of title 5 shall not apply to the advisory committee established under this section.
+- **(c)** Duration of advisory committee Section 1013 of title 5 shall not apply to the advisory committee established under this section.
 
 ## Source Credit
 
 *([Pub. L. 107–231, § 11](https://www.govinfo.gov/link/plaw/107/public/231), Oct. 1, 2002, [116 Stat. 1476](https://www.govinfo.gov/link/statute/116/1476); [Pub. L. 117–286, § 4(a)(77)](https://www.govinfo.gov/link/plaw/117/public/286), Dec. 27, 2022, [136 Stat. 4314](https://www.govinfo.gov/link/statute/136/4314).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsec. (a), was in the original “this Act”, meaning Pub. L. 107–231, Oct. 1, 2002, 116 Stat. 1471, known as the National Construction Safety Team Act, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 7301 of this title and Tables.
+Amendments 2022—Subsec. (c). Pub. L. 117–286 substituted “Section 1013 of title 5” for “Section 14 of the Federal Advisory Committee Act”.
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Science of House of Representatives changed to Committee on Science and Technology of House of Representatives by House Resolution No. 6, One Hundred Tenth Congress, Jan. 5, 2007. Committee on Science and Technology of House of Representatives changed to Committee on Science, Space, and Technology of House of Representatives by House Resolution No. 5, One Hundred Twelfth Congress, Jan. 5, 2011.

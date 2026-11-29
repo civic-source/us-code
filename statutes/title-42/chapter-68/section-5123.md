@@ -3,9 +3,9 @@ title: "Section 5123 - References"
 usc_title: 42
 usc_section: "5123"
 chapter: 68
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5123"
-generated_at: "2026-11-23T21:26:32.737Z"
+generated_at: "2026-11-29T16:08:23.209Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Except as otherwise specifically provided, any reference in this chapter to “S
 ## Source Credit
 
 *([Pub. L. 93–288, title I, § 103](https://www.govinfo.gov/link/plaw/93/public/288), as added [Pub. L. 113–2, div. B, § 1110(d)](https://www.govinfo.gov/link/plaw/113/public/2), Jan. 29, 2013, [127 Stat. 49](https://www.govinfo.gov/link/statute/127/49).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 93–288, May 22, 1974, 88 Stat. 143. For complete classification of this Act to the Code, see Short Title note set out under section 5121 of this title and Tables.

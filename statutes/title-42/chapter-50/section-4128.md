@@ -3,9 +3,9 @@ title: "Section 4128 - Rules and regulations"
 usc_title: 42
 usc_section: "4128"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4128"
-generated_at: "2026-11-23T21:26:32.640Z"
+generated_at: "2026-11-29T16:08:23.107Z"
 status: "active"
 ---
 
@@ -17,3 +17,14 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 93–234, title II, § 205](https://www.govinfo.gov/link/plaw/93/public/234), Dec. 31, 1973, [87 Stat. 983](https://www.govinfo.gov/link/statute/87/983); [Pub. L. 98–181, title I](https://www.govinfo.gov/link/plaw/98/public/181) [title IV, § 451(e)(1)], Nov. 30, 1983, [97 Stat. 1229](https://www.govinfo.gov/link/statute/97/1229); [Pub. L. 112–141, div. F, title II, § 100238(a)(1)](https://www.govinfo.gov/link/plaw/112/public/141), July 6, 2012, [126 Stat. 958](https://www.govinfo.gov/link/statute/126/958).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, means Pub. L. 93–234, Dec. 31, 1973, 87 Stat. 975, known as the Flood Disaster Protection Act of 1973. For complete classification of this Act to the Code, see Short Title of 1973 Amendment note set out under section 4001 of this title and Tables.
+Codification Section was enacted as part of the Flood Disaster Protection Act of 1973, and not as part of the National Flood Insurance Act of 1968 which comprises this chapter.
+Amendments 2012—Pub. L. 112–141 substituted “Administrator” for “Director” in subsecs (a) and (b). 1983—Pub. L. 98–181 substituted “Director” for “Secretary” in subsecs. (a) and (b).
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of all functions, personnel, assets, components, authorities, grant programs, and liabilities of the Federal Emergency Management Agency, including the functions of the Under Secretary for Federal Emergency Management relating thereto, to the Federal Emergency Management Agency, see section 315(a)(1) of Title 6, Domestic Security. For transfer of functions, personnel, assets, and liabilities of the Federal Emergency Management Agency, including the functions of the Director of the Federal Emergency Management Agency relating thereto, to the Secretary of Homeland Security, and for treatment of related references, see former section 313(1) and sections 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.
+Executive Documents
+Floodplain Management For provisions relating to the reduction of the risk of flood loss, the minimization of the impact of floods on human safety, health and welfare, and the management of floodplains, see Ex. Ord. No. 11988, May 24, 1977, 42 F.R. 26951, set out as a note under section 4321 of this title.

@@ -3,9 +3,9 @@ title: "Section 53111 - Authorization of appropriations"
 usc_title: 46
 usc_section: "53111"
 chapter: 531
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 53111"
-generated_at: "2026-11-23T21:26:37.252Z"
+generated_at: "2026-11-29T16:08:27.129Z"
 status: "active"
 ---
 
@@ -13,18 +13,23 @@ status: "active"
 
 There are authorized to be appropriated for payments under section 53106, to remain available until expended—
 
-  - **(1)** $300,000,000 for each of fiscal years 2018, 2019, and 2020;
-  - **(2)** $494,008,000 for fiscal year 2021;
-  - **(3)** $318,000,000 for each of fiscal years 2022, 2023, and 2024;
-  - **(4)** $390,000,000 for each of fiscal years 2025 and 2026;
-  - **(5)** $400,500,000 for each of fiscal years 2027 and 2028;
-  - **(6)** $411,300,000 for each of fiscal years 2029and 2030;
-  - **(7)** $422,400,000 for each of fiscal years 2031 and 2032.
-  - **(8)** $433,800,000 for each of fiscal years 2033 and 2034;
-  - **(9)** $445,560,000 for each of fiscal years 2035 and 2036;
-  - **(10)** $457,560,000 for each of fiscal years 2037 and 2038; and
-  - **(11)** $469,920,000 for each of fiscal years 2039 and 2040.
+- **(1)** $300,000,000 for each of fiscal years 2018, 2019, and 2020;
+- **(2)** $494,008,000 for fiscal year 2021;
+- **(3)** $318,000,000 for each of fiscal years 2022, 2023, and 2024;
+- **(4)** $390,000,000 for each of fiscal years 2025 and 2026;
+- **(5)** $400,500,000 for each of fiscal years 2027 and 2028;
+- **(6)** $411,300,000 for each of fiscal years 2029and 2030;
+- **(7)** $422,400,000 for each of fiscal years 2031 and 2032.
+- **(8)** $433,800,000 for each of fiscal years 2033 and 2034;
+- **(9)** $445,560,000 for each of fiscal years 2035 and 2036;
+- **(10)** $457,560,000 for each of fiscal years 2037 and 2038; and
+- **(11)** $469,920,000 for each of fiscal years 2039 and 2040.
 
 ## Source Credit
 
 *(Added [Pub. L. 108–136, div. C, title XXXV, § 3531(a)](https://www.govinfo.gov/link/plaw/108/public/136), Nov. 24, 2003, [117 Stat. 1817](https://www.govinfo.gov/link/statute/117/1817); amended [Pub. L. 111–383, div. C, title XXXV, § 3502(3)](https://www.govinfo.gov/link/plaw/111/public/383), Jan. 7, 2011, [124 Stat. 4518](https://www.govinfo.gov/link/statute/124/4518); [Pub. L. 112–239, div. C, title XXXV, § 3508(i)](https://www.govinfo.gov/link/plaw/112/public/239), Jan. 2, 2013, [126 Stat. 2225](https://www.govinfo.gov/link/statute/126/2225); [Pub. L. 114–92, div. C, title XXXV, § 3504(b)](https://www.govinfo.gov/link/plaw/114/public/92), Nov. 25, 2015, [129 Stat. 1219](https://www.govinfo.gov/link/statute/129/1219); [Pub. L. 114–113, div. O, title I, § 101(e)(2)](https://www.govinfo.gov/link/plaw/114/public/113), Dec. 18, 2015, [129 Stat. 2988](https://www.govinfo.gov/link/statute/129/2988); [Pub. L. 115–232, div. C, title XXXV, § 3546(p)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 2327](https://www.govinfo.gov/link/statute/132/2327); [Pub. L. 116–92, div. C, title XXXV, § 3502(d)](https://www.govinfo.gov/link/plaw/116/public/92), Dec. 20, 2019, [133 Stat. 1969](https://www.govinfo.gov/link/statute/133/1969); [Pub. L. 116–283, div. C, title XXXV, § 3501(c)(1)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 4397](https://www.govinfo.gov/link/statute/134/4397); [Pub. L. 118–159, div. C, title XXXV, § 3502(d)](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 2305](https://www.govinfo.gov/link/statute/138/2305).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2024—Par. (3). Pub. L. 118–159, § 3502(d)(1), substituted “and 2024” for “2024, and 2025”. Par. (4). Pub. L. 118–159, § 3502(d)(3), added par. (4). Former par. (4) redesignated (5). Par. (5). Pub. L. 118–159, § 3502(d)(4), substituted “$400,500,000” for “$348,000,000” and “2027” for “2026, 2027,”. Pub. L. 118–159, § 3502(d)(2), redesignated par. (4) as (5). Former par. (5) redesignated (6). Par. (6). Pub. L. 118–159, § 3502(d)(5), substituted “$411,300,000” for “$378,000,000” and “and 2030;” for “, 2030, and 2031; and”. Pub. L. 118–159, § 3502(d)(2), redesignated par. (5) as (6). Former par. (6) redesignated (7). Par. (7). Pub. L. 118–159, § 3502(d)(6), substituted “$422,400,000” for “$408,000,000” and “2031 and 2032” for “2032, 2033, 2034, and 2035”. Pub. L. 118–159, § 3502(d)(2), redesignated par. (6) as (7). Pars. (8) to (11). Pub. L. 118–159, § 3502(d)(7), added pars. (8) to (11). 2021—Par. (2). Pub. L. 116–283 substituted “$494,008,000” for “$314,007,780”. 2019—Pars. (3) to (6). Pub. L. 116–92 substituted “$318,000,000 for each of fiscal years 2022, 2023, 2024, and 2025;” for “$222,000,000 for each fiscal year thereafter through fiscal year 2025.” in par. (3) and added pars. (4) to (6). 2018—Pub. L. 115–232 redesignated pars. (5) to (7) as (1) to (3), respectively, and struck out former pars. (1) to (4) which set out authorized amounts for fiscal years 2006 to 2017. 2015—Par. (3). Pub. L. 114–113, § 101(e)(2)(A), substituted “and 2015” for “2015, 2017, and 2018;”. Pub. L. 114–92 struck out “2016,” after “2015,”. Pars. (4) to (7). Pub. L. 114–113, § 101(e)(2)(B), (C), added pars. (4) to (6), redesignated former par. (5) as (7), and struck out former par. (4) which read as follows: “$210,000,000 for each of fiscal years 2019, 2020, and 2021; and”. 2013—Par. (2). Pub. L. 112–239, § 3508(i)(1), struck out “and” at end. Pars. (3) to (5). Pub. L. 112–239, § 3508(i)(2), which directed amendment of par. (3) “to read as follows” and then set out pars. (3) to (5), was executed by amending par. (3) generally and adding pars. (4) and (5) to reflect the probable intent of Congress. Prior to amendment, par. (3) read as follows: “$186,000,000 for each fiscal year thereafter through fiscal year 2025.” 2011—Par. (3). Pub. L. 111–383 substituted “2025” for “2015”.

@@ -3,44 +3,32 @@ title: "Section 2538 - Inclusion and command review of information on covered mi
 usc_title: 14
 usc_section: "2538"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 2538"
-generated_at: "2026-11-23T21:25:35.438Z"
+generated_at: "2026-11-29T16:07:33.938Z"
 status: "active"
 ---
 
 # § 2538. Inclusion and command review of information on covered misconduct in personnel service records
 
-- **(a)**
-  - **(1)** If a complaint of covered misconduct is made against a member of the Coast Guard and the member is convicted by court-martial or receives nonjudicial punishment or punitive administrative action for such covered misconduct, a notation to that effect shall be placed in the personnel service record of the member, regardless of the grade of the member.
-  - **(2)** The purpose of the inclusion of information in personnel service records under paragraph (1) is to alert supervisors and commanders to any member of their command who has received a court-martial conviction, nonjudicial punishment, or punitive administrative action for covered misconduct in order—
+- **(a)** Information on Reports on Covered Misconduct.—
+  - **(1)** In general.— If a complaint of covered misconduct is made against a member of the Coast Guard and the member is convicted by court-martial or receives nonjudicial punishment or punitive administrative action for such covered misconduct, a notation to that effect shall be placed in the personnel service record of the member, regardless of the grade of the member.
+  - **(2)** Purpose.— The purpose of the inclusion of information in personnel service records under paragraph (1) is to alert supervisors and commanders to any member of their command who has received a court-martial conviction, nonjudicial punishment, or punitive administrative action for covered misconduct in order—
     - **(A)** to reduce the likelihood that repeat offenses will escape the notice of supervisors and commanders; and
     - **(B)** to help inform commissioning or promotability of the member;
-  - **(3)** A notation under paragraph (1) may not be placed in the restricted section of the personnel service record of a member.
-  - **(4)** Nothing in this subsection may be construed to prohibit or limit the capacity of a member of the Coast Guard to challenge or appeal the placement of a notation, or location of placement of a notation, in the personnel service record of the member in accordance with procedures otherwise applicable to such challenges or appeals.
-- **(b)**
-  - **(1)** Under policy to be prescribed by the Secretary, the commanding officer of a unit or facility to which a covered member is assigned or transferred shall review the history of covered misconduct as documented in the personnel service record of a covered member in order to become familiar with such history of the covered member.
-  - **(2)** In this subsection, the term “covered member” means a member of the Coast Guard who, at the time of assignment or transfer as described in paragraph (1), has a history of 1 or more covered misconduct offenses as documented in the personnel service record of such member or such other records or files as the Commandant shall specify in the policy prescribed under subparagraph (A). 1 1 So in original. Probably should be “paragraph (1).”.
-- **(c)** Under policy to be prescribed by the Secretary, the Commandant shall establish procedures that are consistent with the law, policies, and practices of the Department of Defense in effect on the date of enactment of the Coast Guard Authorization Act of 2025 to consider and review the personnel service record of a former member of the Armed Forces to determine the suitability of the individual for civilian employment in the Coast Guard.
-
-Information on Reports on Covered Misconduct.—
-
-In general
-
-Purpose
-
-Limitation on placement
-
-Construction
-
-Command Review of History of Covered Misconduct.—
-
-In general
-
-Covered member defined
-
-Review of Personnel Service Record to Determine Suitability for Civilian Employment
+  - **(3)** Limitation on placement.— A notation under paragraph (1) may not be placed in the restricted section of the personnel service record of a member.
+  - **(4)** Construction.— Nothing in this subsection may be construed to prohibit or limit the capacity of a member of the Coast Guard to challenge or appeal the placement of a notation, or location of placement of a notation, in the personnel service record of the member in accordance with procedures otherwise applicable to such challenges or appeals.
+- **(b)** Command Review of History of Covered Misconduct.—
+  - **(1)** In general.— Under policy to be prescribed by the Secretary, the commanding officer of a unit or facility to which a covered member is assigned or transferred shall review the history of covered misconduct as documented in the personnel service record of a covered member in order to become familiar with such history of the covered member.
+  - **(2)** Covered member defined.— In this subsection, the term “covered member” means a member of the Coast Guard who, at the time of assignment or transfer as described in paragraph (1), has a history of 1 or more covered misconduct offenses as documented in the personnel service record of such member or such other records or files as the Commandant shall specify in the policy prescribed under subparagraph (A).1 1 So in original. Probably should be “paragraph (1).”.
+- **(c)** Review of Personnel Service Record to Determine Suitability for Civilian Employment.— Under policy to be prescribed by the Secretary, the Commandant shall establish procedures that are consistent with the law, policies, and practices of the Department of Defense in effect on the date of enactment of the Coast Guard Authorization Act of 2025 to consider and review the personnel service record of a former member of the Armed Forces to determine the suitability of the individual for civilian employment in the Coast Guard.
 
 ## Source Credit
 
 *(Added [Pub. L. 119–60, div. G, title LXXV, § 7511(a)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1806](https://www.govinfo.gov/link/statute/139/1806).)*
+
+## Notes
+
+1 So in original. Probably should be “paragraph (1).”.
+Editorial Notes
+References in Text The date of enactment of the Coast Guard Authorization Act of 2025, referred to in subsec. (c), is the date of enactment of div. G of Pub. L. 119–60, which was approved Dec. 18, 2025.

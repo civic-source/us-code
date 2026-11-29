@@ -3,9 +3,9 @@ title: "Section 269c - International Statistical Bureau at The Hague; authorizat
 usc_title: 22
 usc_section: "269c"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 269c"
-generated_at: "2026-11-23T21:25:58.332Z"
+generated_at: "2026-11-29T16:07:53.218Z"
 status: "active"
 ---
 

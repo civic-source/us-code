@@ -3,9 +3,9 @@ title: "Section 618 - Delivery of inspectors’ certificates, and of copies"
 usc_title: 21
 usc_section: "618"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 618"
-generated_at: "2026-11-23T21:25:56.211Z"
+generated_at: "2026-11-29T16:07:51.338Z"
 status: "active"
 ---
 
@@ -16,4 +16,13 @@ The inspectors provided for under this subchapter shall be authorized to give of
 
 ## Source Credit
 
-*(Mar. 4, 1907, ch. 2907, title I, § 18, formerly 16th par., [34 Stat. 1263](https://www.govinfo.gov/link/statute/34/1263); renumbered § 18 and amended [Pub. L. 90–201](https://www.govinfo.gov/link/plaw/90/public/201), §§ 1, 12(a), (h), Dec. 15, 1967, [81 Stat. 584](https://www.govinfo.gov/link/statute/81/584), 592; [Pub. L. 107–171, title X, § 10418(b)(4)](https://www.govinfo.gov/link/plaw/107/public/171), May 13, 2002, [116 Stat. 508](https://www.govinfo.gov/link/statute/116/508); [Pub. L. 109–97, title VII, § 798[(a)]](https://www.govinfo.gov/link/plaw/109/public/97) (1), Nov. 10, 2005, [119 Stat. 2166](https://www.govinfo.gov/link/statute/119/2166).)*
+*(Mar. 4, 1907, ch. 2907, title I, § 18, formerly 16th par., [34 Stat. 1263](https://www.govinfo.gov/link/statute/34/1263); renumbered § 18 and amended [Pub. L. 90–201](https://www.govinfo.gov/link/plaw/90/public/201), §§ 1, 12(a), (h), Dec. 15, 1967, [81 Stat. 584](https://www.govinfo.gov/link/statute/81/584), 592; [Pub. L. 107–171, title X, § 10418(b)(4)](https://www.govinfo.gov/link/plaw/107/public/171), May 13, 2002, [116 Stat. 508](https://www.govinfo.gov/link/statute/116/508); [Pub. L. 109–97, title VII, § 798\[(a)\]](https://www.govinfo.gov/link/plaw/109/public/97)(1), Nov. 10, 2005, [119 Stat. 2166](https://www.govinfo.gov/link/statute/119/2166).)*
+
+## Notes
+
+Editorial Notes
+Codification “Provided for under this subchapter” was in the original “provided for herein”. Section was formerly classified to section 86 of this title.
+Amendments 2005—Pub. L. 109–97 substituted “amenable species” for “cattle, sheep, swine, goats, horses, mules, and other equines” in two places. 2002—Pub. L. 107–171 substituted “of the carcasses and products of cattle, sheep, swine, goats, horses, mules, and other equines” for “of the cattle, sheep, swine, goats, horses, mules, and other equines, their carcasses and products as described in this subchapter”. 1967—Pub. L. 90–201, § 12(a), (h), included horses, mules, and other equines in the list of animals and struck out “sound and wholesome” before “conditions”, respectively.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2005 Amendment Amendment by Pub. L. 109–97 effective the day after 120 days after Nov. 10, 2005, see section 798(b) of Pub. L. 109–97, set out as a note under section 601 of this title.
+Effective Date of 1967 Amendment Amendment by Pub. L. 90–201 effective Dec. 15, 1967, except that with respect to equines (other than horses) and their carcasses and parts thereof, meat, and meat food products thereof, amendment effective upon expiration of sixty days after Dec. 15, 1967, see section 20(b) of Pub. L. 90–201, set out as an Effective Date note under section 601 of this title.

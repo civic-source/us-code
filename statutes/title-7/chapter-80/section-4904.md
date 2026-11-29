@@ -3,9 +3,9 @@ title: "Section 4904 - Notice and hearings"
 usc_title: 7
 usc_section: "4904"
 chapter: 80
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 4904"
-generated_at: "2026-11-23T21:25:28.355Z"
+generated_at: "2026-11-29T16:07:26.508Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 99–198, title XVI, § 1645](https://www.govinfo.gov/link/plaw/99/public/198), Dec. 23, 1985, [99 Stat. 1623](https://www.govinfo.gov/link/statute/99/1623); [Pub. L. 103–189, § 8(c)](https://www.govinfo.gov/link/plaw/103/public/189), Dec. 14, 1993, [107 Stat. 2261](https://www.govinfo.gov/link/statute/107/2261).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1993—Subsec. (a). Pub. L. 103–189 substituted “, handlers, and importers” for “and handlers” and “, handlers, or importers” for “or handlers”.

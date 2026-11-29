@@ -3,9 +3,9 @@ title: "Section 2727 - Accounting of collections in budget presentation document
 usc_title: 22
 usc_section: "2727"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2727"
-generated_at: "2026-11-23T21:25:58.538Z"
+generated_at: "2026-11-29T16:07:53.640Z"
 status: "active"
 ---
 

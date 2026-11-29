@@ -3,9 +3,9 @@ title: "Section 101901 - Utility services"
 usc_title: 54
 usc_section: "101901"
 chapter: 1019
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "54 U.S.C. § 101901"
-generated_at: "2026-11-23T21:26:42.768Z"
+generated_at: "2026-11-29T16:08:33.078Z"
 status: "active"
 ---
 
@@ -16,8 +16,8 @@ To facilitate the administration of the System, the Secretary, under such terms 
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 101901 | 16 U.S.C. 1b (matter before (1)). | Aug. 8, 1953, ch. 384, § 1 (matter before (1)), (4), 67 Stat. 495 ; Pub. L. 91–383, § 2(a) , Aug. 18, 1970 , 84 Stat. 826 . |
-|  | 16 U.S.C. 1b(4) . |  |
+| 101901 | 16 U.S.C. 1b (matter before (1)). | Aug. 8, 1953, ch. 384, § 1 (matter before (1)), (4), 67 Stat. 495; Pub. L. 91–383, § 2(a), Aug. 18, 1970, 84 Stat. 826. |
+|  | 16 U.S.C. 1b(4). |  |
 
 
 Historical and Revision Notes
@@ -41,3 +41,7 @@ Aug. 18, 1970
 ## Source Credit
 
 *([Pub. L. 113–287, § 3](https://www.govinfo.gov/link/plaw/113/public/287), Dec. 19, 2014, [128 Stat. 3137](https://www.govinfo.gov/link/statute/128/3137).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 101901 16 U.S.C. 1b (matter before (1)). Aug. 8, 1953, ch. 384, § 1 (matter before (1)), (4), 67 Stat. 495; Pub. L. 91–383, § 2(a), Aug. 18, 1970, 84 Stat. 826. 16 U.S.C. 1b(4). The words “and he may use applicable appropriations for the aforesaid system for the following purposes” are omitted as unnecessary.

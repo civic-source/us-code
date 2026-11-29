@@ -3,9 +3,9 @@ title: "Section 3102 - Definitions"
 usc_title: 19
 usc_section: "3102"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 3102"
-generated_at: "2026-11-23T21:25:42.834Z"
+generated_at: "2026-11-29T16:07:42.596Z"
 status: "active"
 ---
 
@@ -13,11 +13,16 @@ status: "active"
 
 For purposes of this chapter—
 
-  - **(1)** The term “Trade Representative” means the United States Trade Representative.
-  - **(2)** The term “telecommunications product” means—
-    - **(A)** any paging devices provided for under item 685.65 of such Schedules, and
-    - **(B)** any article classified under any of the following item numbers of such Schedules: 684.57 684.67 685.28 685.39 684.58 684.80 685.30 685.48 684.59 685.16 685.31 688.17 684.65 685.24 685.33 688.41 684.66 685.25 685.34 707.90.
+- **(1)** The term “Trade Representative” means the United States Trade Representative.
+- **(2)** The term “telecommunications product” means—
+  - **(A)** any paging devices provided for under item 685.65 of such Schedules, and
+  - **(B)** any article classified under any of the following item numbers of such Schedules: 684.57 684.67 685.28 685.39 684.58 684.80 685.30 685.48 684.59 685.16 685.31 688.17 684.65 685.24 685.33 688.41 684.66 685.25 685.34 707.90.
 
 ## Source Credit
 
 *([Pub. L. 100–418, title I, § 1373](https://www.govinfo.gov/link/plaw/100/public/418), Aug. 23, 1988, [102 Stat. 1217](https://www.govinfo.gov/link/statute/102/1217).)*
+
+## Notes
+
+Editorial Notes
+References in Text Such Schedules, referred to in par. (2), to be treated as a reference to the Harmonized Tariff Schedule, pursuant to section 3012 of this title. The Harmonized Tariff Schedule is not set out in the Code. See Publication of Harmonized Tariff Schedule note set out under section 1202 of this title.

@@ -3,16 +3,14 @@ title: "Section 3437 - Severance—(Rule)"
 usc_title: 18
 usc_section: "3437"
 chapter: 221
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3437"
-generated_at: "2026-11-23T21:25:44.200Z"
+generated_at: "2026-11-29T16:07:41.336Z"
 status: "active"
 ---
 
 # § 3437. Severance—(Rule)
 
-
-See Federal Rules of Criminal Procedure
 
 ## Source Credit
 

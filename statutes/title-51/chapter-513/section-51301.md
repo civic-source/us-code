@@ -3,9 +3,9 @@ title: "Section 51301 - Definitions"
 usc_title: 51
 usc_section: "51301"
 chapter: 513
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "51 U.S.C. § 51301"
-generated_at: "2026-11-23T21:26:42.556Z"
+generated_at: "2026-11-29T16:08:33.375Z"
 status: "active"
 ---
 
@@ -13,21 +13,11 @@ status: "active"
 
 In this chapter:
 
-  - **(1)** The term “asteroid resource” means a space resource found on or within a single asteroid.
-  - **(2)**
-    - **(A)** The term “space resource” means an abiotic resource in situ in outer space.
-    - **(B)** The term “space resource” includes water and minerals.
-  - **(3)** The term “United States citizen” has the meaning given the term “citizen of the United States” in section 50902.
-
-Asteroid resource
-
-Space resource.—
-
-In general
-
-Inclusions
-
-United states citizen
+- **(1)** Asteroid resource.— The term “asteroid resource” means a space resource found on or within a single asteroid.
+- **(2)** Space resource.—
+  - **(A)** In general.— The term “space resource” means an abiotic resource in situ in outer space.
+  - **(B)** Inclusions.— The term “space resource” includes water and minerals.
+- **(3)** United states citizen.— The term “United States citizen” has the meaning given the term “citizen of the United States” in section 50902.
 
 ## Source Credit
 

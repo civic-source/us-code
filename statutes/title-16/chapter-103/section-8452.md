@@ -3,18 +3,18 @@ title: "Section 8452 - Broadband internet connectivity at developed recreation s
 usc_title: 16
 usc_section: "8452"
 chapter: 103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 8452"
-generated_at: "2026-11-23T21:25:52.079Z"
+generated_at: "2026-11-29T16:07:47.510Z"
 status: "active"
 ---
 
 # § 8452. Broadband internet connectivity at developed recreation sites
 
-- **(a)** The Secretary and the Chief of the Forest Service shall enter into an agreement with the Secretary of Commerce to foster the installation or construction of broadband internet infrastructure at developed recreation sites on Federal recreational lands and waters to establish broadband internet connectivity—
+- **(a)** In general The Secretary and the Chief of the Forest Service shall enter into an agreement with the Secretary of Commerce to foster the installation or construction of broadband internet infrastructure at developed recreation sites on Federal recreational lands and waters to establish broadband internet connectivity—
   - **(1)** subject to the availability of appropriations; and
   - **(2)** in accordance with applicable law.
-- **(b)** Not later than 3 years after January 4, 2025 , and annually thereafter through fiscal year 2031, the Secretary and the Chief of the Forest Service, in coordination with States and local communities, shall make publicly available—
+- **(b)** Identification Not later than 3 years after January 4, 2025, and annually thereafter through fiscal year 2031, the Secretary and the Chief of the Forest Service, in coordination with States and local communities, shall make publicly available—
   - **(1)** a list of the highest priority developed recreation sites, as determined under subsection (c), on Federal recreational lands and waters that lack broadband internet;
   - **(2)** to the extent practicable, an estimate of—
     - **(A)** the cost to equip each of those sites with broadband internet infrastructure; and
@@ -22,7 +22,7 @@ status: "active"
   - **(3)** a list of potential—
     - **(A)** barriers to operating the infrastructure described in paragraph (2)(A); and
     - **(B)** methods to recover the costs of that operation.
-- **(c)** In selecting developed recreation sites for the list described in subsection (b)(1), the Secretary and the Chief of the Forest Service shall give priority to developed recreation sites—
+- **(c)** Priorities In selecting developed recreation sites for the list described in subsection (b)(1), the Secretary and the Chief of the Forest Service shall give priority to developed recreation sites—
   - **(1)** at which broadband internet infrastructure has not been constructed due to—
     - **(A)** geographic challenges; or
     - **(B)** the location having an insufficient number of nearby permanent residents, despite high seasonal or daily visitation levels; or

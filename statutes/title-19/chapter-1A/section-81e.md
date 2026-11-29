@@ -3,9 +3,9 @@ title: "Section 81e - Vessels entering or leaving zone; coastwise trade"
 usc_title: 19
 usc_section: "81e"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 81e"
-generated_at: "2026-11-23T21:25:42.686Z"
+generated_at: "2026-11-29T16:07:42.321Z"
 status: "active"
 ---
 

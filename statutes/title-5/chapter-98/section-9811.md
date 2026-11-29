@@ -3,9 +3,9 @@ title: "Section 9811 - Travel and transportation expenses of certain new appoint
 usc_title: 5
 usc_section: "9811"
 chapter: 98
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 9811"
-generated_at: "2026-11-23T21:25:23.464Z"
+generated_at: "2026-11-29T16:07:21.634Z"
 status: "active"
 ---
 
@@ -17,7 +17,7 @@ status: "active"
     - **(B)** a term appointment;
     - **(C)** an excepted service appointment that provides for noncompetitive conversion to a career or career-conditional appointment;
     - **(D)** a career or limited term Senior Executive Service appointment;
-    - **(E)** an appointment made under section 20113(b)(1) of title 51 ;
+    - **(E)** an appointment made under section 20113(b)(1) of title 51;
     - **(F)** an appointment to a position established under section 3104; or
     - **(G)** an appointment to a position established under section 5108; or
   - **(2)** a student trainee who, upon completion of academic work, is converted to an appointment in the Administration that is identified in paragraph (1) in accordance with an appropriate authority.
@@ -26,3 +26,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 108–201, § 3(a)](https://www.govinfo.gov/link/plaw/108/public/201), Feb. 24, 2004, [118 Stat. 472](https://www.govinfo.gov/link/statute/118/472); amended [Pub. L. 111–314, § 4(a)](https://www.govinfo.gov/link/plaw/111/public/314), Dec. 18, 2010, [124 Stat. 3440](https://www.govinfo.gov/link/statute/124/3440).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2010—Subsec. (a)(1)(E). Pub. L. 111–314 substituted “section 20113(b)(1) of title 51” for “section 203(c)(2)(A) of the National Aeronautics and Space Act of 1958 (42 U.S.C. 2473(c)(2)(A))”.

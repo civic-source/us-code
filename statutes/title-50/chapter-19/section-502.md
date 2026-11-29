@@ -3,9 +3,9 @@ title: "Section 502 - Acquisition of land"
 usc_title: 50
 usc_section: "502"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 502"
-generated_at: "2026-11-23T21:26:38.906Z"
+generated_at: "2026-11-29T16:08:28.743Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of the Air Force is authorized in discharging the authority given 
 ## Source Credit
 
 *(May 11, 1949, ch. 98, § 2, [63 Stat. 66](https://www.govinfo.gov/link/statute/63/66).)*
+
+## Notes
+
+Editorial Notes
+Codification “Section 3324(a) and (b) of title 31” substituted in text for “section 3648, Revised Statutes, as amended [31 U.S.C. 529]” on authority of Pub. L. 97–258, § 4(b), Sept. 13, 1982, 96 Stat. 1067, the first section of which enacted Title 31, Money and Finance.

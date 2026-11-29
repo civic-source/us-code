@@ -3,9 +3,9 @@ title: "Section 152 - Care and use of Smithsonian Library"
 usc_title: 2
 usc_section: "152"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 152"
-generated_at: "2026-11-23T21:25:21.137Z"
+generated_at: "2026-11-29T16:07:19.717Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Smithsonian Institution shall have the use of the library referred to in sec
 ## Source Credit
 
 *(R.S. § 100.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 100 derived from act Apr. 5, 1866, ch. 25, § 2, 14 Stat. 13.

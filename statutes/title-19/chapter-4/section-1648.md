@@ -3,9 +3,9 @@ title: "Section 1648 - Uncertified checks, United States notes, and national ban
 usc_title: 19
 usc_section: "1648"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1648"
-generated_at: "2026-11-23T21:25:42.738Z"
+generated_at: "2026-11-29T16:07:42.423Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Customs officers may receive uncertified checks, United States notes, and circul
 ## Source Credit
 
 *(June 17, 1930, ch. 497, title IV, § 648, [46 Stat. 762](https://www.govinfo.gov/link/statute/46/762); [Pub. L. 91–271, title III, § 301(kk)](https://www.govinfo.gov/link/plaw/91/public/271), June 2, 1970, [84 Stat. 291](https://www.govinfo.gov/link/statute/84/291).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1970—Pub. L. 91–271 substituted reference to customs officers for reference to collectors of customs.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1970 Amendment For effective date of amendment by Pub. L. 91–271, see section 203 of Pub. L. 91–271, set out as a note under section 1500 of this title.

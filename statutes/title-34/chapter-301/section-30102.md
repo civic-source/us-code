@@ -3,24 +3,29 @@ title: "Section 30102 - Development and support of cybersecurity forensic capabi
 usc_title: 34
 usc_section: "30102"
 chapter: 301
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 30102"
-generated_at: "2026-11-23T21:26:09.816Z"
+generated_at: "2026-11-29T16:08:05.756Z"
 status: "active"
 ---
 
 # § 30102. Development and support of cybersecurity forensic capabilities
 
-- **(a)** The Attorney General shall establish such regional computer forensic laboratories as the Attorney General considers appropriate, and provide support to existing computer forensic laboratories, in order that all such computer forensic laboratories have the capability—
+- **(a)** In general The Attorney General shall establish such regional computer forensic laboratories as the Attorney General considers appropriate, and provide support to existing computer forensic laboratories, in order that all such computer forensic laboratories have the capability—
   - **(1)** to provide forensic examinations with respect to seized or intercepted computer evidence relating to criminal activity (including cyberterrorism);
   - **(2)** to provide training and education for Federal, State, and local law enforcement personnel and prosecutors regarding investigations, forensic analyses, and prosecutions of computer-related crime (including cyberterrorism);
   - **(3)** to assist Federal, State, and local law enforcement in enforcing Federal, State, and local criminal laws relating to computer-related crime;
   - **(4)** to facilitate and promote the sharing of Federal law enforcement expertise and information about the investigation, analysis, and prosecution of computer-related crime with State and local law enforcement personnel and prosecutors, including the use of multijurisdictional task forces; and
   - **(5)** to carry out such other activities as the Attorney General considers appropriate.
-- **(b)**
-  - **(1)** There is hereby authorized to be appropriated in each fiscal year $50,000,000 for purposes of carrying out this section.
-  - **(2)** Amounts appropriated pursuant to the authorization of appropriations in paragraph (1) shall remain available until expended.
+- **(b)** Authorization of appropriations
+  - **(1)** Authorization There is hereby authorized to be appropriated in each fiscal year $50,000,000 for purposes of carrying out this section.
+  - **(2)** Availability Amounts appropriated pursuant to the authorization of appropriations in paragraph (1) shall remain available until expended.
 
 ## Source Credit
 
 *([Pub. L. 107–56, title VIII, § 816](https://www.govinfo.gov/link/plaw/107/public/56), Oct. 26, 2001, [115 Stat. 385](https://www.govinfo.gov/link/statute/115/385).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified as a note under section 509 of Title 28, Judiciary and Judicial Procedure, prior to editorial reclassification and renumbering as this section.

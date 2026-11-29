@@ -3,9 +3,9 @@ title: "Section 1003 - Demands against the United States"
 usc_title: 18
 usc_section: "1003"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1003"
-generated_at: "2026-11-23T21:25:44.028Z"
+generated_at: "2026-11-29T16:07:41.153Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever knowingly and fraudulently demands or endeavors to obtain any share or s
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 749](https://www.govinfo.gov/link/statute/62/749); [Pub. L. 103–322, title XXXIII, § 330016(1)(H)](https://www.govinfo.gov/link/plaw/103/public/322), (L), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147); [Pub. L. 104–294, title VI, § 606(a)](https://www.govinfo.gov/link/plaw/104/public/294), Oct. 11, 1996, [110 Stat. 3511](https://www.govinfo.gov/link/statute/110/3511).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 79 (Mar. 4, 1909, ch. 321, § 34, 35 Stat. 1095). Words “prize money” were deleted on the ground that they are an anachronism and were so before 1909. (See reviser’s note under section 915 of this title.) Mandatory punishment provision was rephrased in the alternative. The smaller punishment for an offense involving $100 or less was added. (See reviser’s note to sections 641 and 645 of this title.) The maximum term of “five years” was substituted for “ten years” and “$10,000” was substituted for “$5,000” as being more in harmony with punishment provision of similar sections. (See reviser’s note under section 1001 of this title.) Minor changes in phraseology were made.
+Editorial Notes
+Amendments 1996—Pub. L. 104–294 substituted “$1,000” for “$100”. 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $10,000” after “instrument, shall be” and for “fined not more than $1,000” after “he shall be”.

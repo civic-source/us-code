@@ -3,9 +3,9 @@ title: "Section 2701 - Congressional findings and declaration of purpose"
 usc_title: 12
 usc_section: "2701"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 2701"
-generated_at: "2026-11-23T21:25:37.107Z"
+generated_at: "2026-11-29T16:07:35.863Z"
 status: "active"
 ---
 
@@ -20,3 +20,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 94–50, title I, § 102](https://www.govinfo.gov/link/plaw/94/public/50), July 2, 1975, [89 Stat. 249](https://www.govinfo.gov/link/statute/89/249).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 94–50, § 1, July 2, 1975, 89 Stat. 249, provided: “That this Act [enacting this chapter, amending sections 1723e and 1735b of this title and sections 1452 and 4106 of Title 42, The Public Health and Welfare, enacting provisions set out as a note under this section, and amending provisions set out as a note under section 1723e of this title] may be cited as the ‘Emergency Housing Act of 1975’.” Pub. L. 94–50, title I, § 101, July 2, 1975, 89 Stat. 249, provided that: “This title [enacting this chapter] may be cited as the ‘Emergency Homeowners’ Relief Act’.”

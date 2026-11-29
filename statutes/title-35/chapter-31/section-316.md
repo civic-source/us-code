@@ -3,15 +3,15 @@ title: "Section 316 - Conduct of inter partes review"
 usc_title: 35
 usc_section: "316"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "35 U.S.C. § 316"
-generated_at: "2026-11-23T21:26:08.630Z"
+generated_at: "2026-11-29T16:08:04.321Z"
 status: "active"
 ---
 
 # § 316. Conduct of inter partes review
 
-- **(a)** The Director shall prescribe regulations—
+- **(a)** Regulations.— The Director shall prescribe regulations—
   - **(1)** providing that the file of any proceeding under this chapter shall be made available to the public, except that any petition or document filed with the intent that it be sealed shall, if accompanied by a motion to seal, be treated as sealed pending the outcome of the ruling on the motion;
   - **(2)** setting forth the standards for the showing of sufficient grounds to institute a review under section 314(a);
   - **(3)** establishing procedures for the submission of supplemental information after the petition is filed;
@@ -27,32 +27,24 @@ status: "active"
   - **(11)** requiring that the final determination in an inter partes review be issued not later than 1 year after the date on which the Director notices the institution of a review under this chapter, except that the Director may, for good cause shown, extend the 1-year period by not more than 6 months, and may adjust the time periods in this paragraph in the case of joinder under section 315(c);
   - **(12)** setting a time period for requesting joinder under section 315(c); and
   - **(13)** providing the petitioner with at least 1 opportunity to file written comments within a time period established by the Director.
-- **(b)** In prescribing regulations under this section, the Director shall consider the effect of any such regulation on the economy, the integrity of the patent system, the efficient administration of the Office, and the ability of the Office to timely complete proceedings instituted under this chapter.
-- **(c)** The Patent Trial and Appeal Board shall, in accordance with section 6, conduct each inter partes review instituted under this chapter.
-- **(d)**
-  - **(1)** During an inter partes review instituted under this chapter, the patent owner may file 1 motion to amend the patent in 1 or more of the following ways:
+- **(b)** Considerations.— In prescribing regulations under this section, the Director shall consider the effect of any such regulation on the economy, the integrity of the patent system, the efficient administration of the Office, and the ability of the Office to timely complete proceedings instituted under this chapter.
+- **(c)** Patent Trial and Appeal Board.— The Patent Trial and Appeal Board shall, in accordance with section 6, conduct each inter partes review instituted under this chapter.
+- **(d)** Amendment of the Patent.—
+  - **(1)** In general.— During an inter partes review instituted under this chapter, the patent owner may file 1 motion to amend the patent in 1 or more of the following ways:
     - **(A)** Cancel any challenged patent claim.
     - **(B)** For each challenged claim, propose a reasonable number of substitute claims.
-  - **(2)** Additional motions to amend may be permitted upon the joint request of the petitioner and the patent owner to materially advance the settlement of a proceeding under section 317, or as permitted by regulations prescribed by the Director.
-  - **(3)** An amendment under this subsection may not enlarge the scope of the claims of the patent or introduce new matter.
-- **(e)** In an inter partes review instituted under this chapter, the petitioner shall have the burden of proving a proposition of unpatentability by a preponderance of the evidence.
-
-Regulations
-
-Considerations
-
-Patent Trial and Appeal Board
-
-Amendment of the Patent.—
-
-In general
-
-Additional motions
-
-Scope of claims
-
-Evidentiary Standards
+  - **(2)** Additional motions.— Additional motions to amend may be permitted upon the joint request of the petitioner and the patent owner to materially advance the settlement of a proceeding under section 317, or as permitted by regulations prescribed by the Director.
+  - **(3)** Scope of claims.— An amendment under this subsection may not enlarge the scope of the claims of the patent or introduce new matter.
+- **(e)** Evidentiary Standards.— In an inter partes review instituted under this chapter, the petitioner shall have the burden of proving a proposition of unpatentability by a preponderance of the evidence.
 
 ## Source Credit
 
-*(Added [Pub. L. 106–113, div. B, § 1000(a)(9) [title IV, § 4604(a)]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1536](https://www.govinfo.gov/link/statute/113/1536), 1501A–569; amended [Pub. L. 107–273, div. C, title III, § 13202(c)(1)](https://www.govinfo.gov/link/plaw/107/public/273), Nov. 2, 2002, [116 Stat. 1902](https://www.govinfo.gov/link/statute/116/1902); [Pub. L. 112–29, § 6(a)](https://www.govinfo.gov/link/plaw/112/public/29), Sept. 16, 2011, [125 Stat. 302](https://www.govinfo.gov/link/statute/125/302).)*
+*(Added [Pub. L. 106–113, div. B, § 1000(a)(9) \[title IV, § 4604(a)\]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1536](https://www.govinfo.gov/link/statute/113/1536), 1501A–569; amended [Pub. L. 107–273, div. C, title III, § 13202(c)(1)](https://www.govinfo.gov/link/plaw/107/public/273), Nov. 2, 2002, [116 Stat. 1902](https://www.govinfo.gov/link/statute/116/1902); [Pub. L. 112–29, § 6(a)](https://www.govinfo.gov/link/plaw/112/public/29), Sept. 16, 2011, [125 Stat. 302](https://www.govinfo.gov/link/statute/125/302).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2011—Pub. L. 112–29 amended section generally. Prior to amendment, section related to certificate of patentability, unpatentability, and claim cancellation. 2002—Pub. L. 107–273 made technical correction to directory language of Pub. L. 106–113, which enacted this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2011 Amendment Amendment by Pub. L. 112–29 effective upon the expiration of the 1-year period beginning on Sept. 16, 2011, and applicable to any patent issued before, on, or after that effective date, with provisions for graduated implementation, see section 6(c)(2) of Pub. L. 112–29, set out as a note under section 311 of this title.
+Effective Date Section effective Nov. 29, 1999, and applicable to any patent issuing from an original application filed in the United States on or after that date, see section 1000(a)(9) [title IV, § 4608(a)] of Pub. L. 106–113, set out as an Effective Date of 1999 Amendment note under section 41 of this title.

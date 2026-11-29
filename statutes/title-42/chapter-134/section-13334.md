@@ -3,21 +3,21 @@ title: "Section 13334 - Nonfuel use of coal"
 usc_title: 42
 usc_section: "13334"
 chapter: 134
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 13334"
-generated_at: "2026-11-23T21:26:33.594Z"
+generated_at: "2026-11-29T16:08:23.900Z"
 status: "active"
 ---
 
 # § 13334. Nonfuel use of coal
 
-- **(a)** The Secretary shall prepare a plan for and carry out a program of research, development, demonstration, and commercial application with respect to technologies for the nonfuel use of coal, including—
+- **(a)** Program The Secretary shall prepare a plan for and carry out a program of research, development, demonstration, and commercial application with respect to technologies for the nonfuel use of coal, including—
   - **(1)** production of coke and other carbon products derived from coal;
   - **(2)** production of coal-derived, carbon-based chemical intermediates that are precursors of value-added chemicals and polymers;
   - **(3)** production of chemicals from coal-derived synthesis gas;
   - **(4)** coal treatment processes, including methodologies such as solvent-extraction techniques that produce low ash, low sulfur, coal-based chemical feedstocks; and
   - **(5)** waste utilization, including recovery, processing, and marketing of products derived from sulfur, carbon dioxide, nitrogen, and ash from coal.
-- **(b)** The plan described in subsection (a) shall address and evaluate—
+- **(b)** Plan contents The plan described in subsection (a) shall address and evaluate—
   - **(1)** the known and potential processes for using coal in the creation of products in the chemical, utility, fuel, and carbon-based materials industries;
   - **(2)** the costs, benefits, and economic feasibility of using coal products in the chemical and materials industries, including value-added chemicals, carbon-based products, coke, and waste derived from coal;
   - **(3)** the economics of coproduction of products from coal in conjunction with the production of electric power, thermal energy, and fuel;

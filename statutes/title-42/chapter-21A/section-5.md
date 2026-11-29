@@ -3,9 +3,9 @@ title: "Section 5 - Border and customs searches"
 usc_title: 42
 usc_section: "5"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5"
-generated_at: "2026-11-23T21:26:32.295Z"
+generated_at: "2026-11-29T16:08:22.837Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ This chapter shall not impair or affect the ability of a government officer or e
 ## Source Credit
 
 *([Pub. L. 96–440, title I, § 105](https://www.govinfo.gov/link/plaw/96/public/440), Oct. 13, 1980, [94 Stat. 1880](https://www.govinfo.gov/link/statute/94/1880).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1981, except that insofar as such provisions are applicable to a State or any governmental unit other than the United States, the section is effective one year from Oct. 13, 1980, see section 108 of Pub. L. 96–440, set out as a note under section 2000aa of this title.

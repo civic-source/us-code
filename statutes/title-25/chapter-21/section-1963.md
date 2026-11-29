@@ -3,9 +3,9 @@ title: "Section 1963 - Severability"
 usc_title: 25
 usc_section: "1963"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 1963"
-generated_at: "2026-11-23T21:25:54.647Z"
+generated_at: "2026-11-29T16:07:50.243Z"
 status: "active"
 ---
 

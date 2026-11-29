@@ -3,9 +3,9 @@ title: "Section 1714 - Deposit of royalty funds to Indian accounts"
 usc_title: 30
 usc_section: "1714"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 1714"
-generated_at: "2026-11-23T21:26:00.444Z"
+generated_at: "2026-11-29T16:07:55.891Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Deposits of any royalty funds derived from the production of oil or gas from, or
 ## Source Credit
 
 *([Pub. L. 97–451, title I, § 104(b)](https://www.govinfo.gov/link/plaw/97/public/451), Jan. 12, 1983, [96 Stat. 2452](https://www.govinfo.gov/link/statute/96/2452).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 97–451, title I, § 104(c), Jan. 12, 1983, 96 Stat. 2452, provided that: “The provisions of this section [enacting this section and amending section 191 of this title] shall apply with respect to payments received by the Secretary after October 1, 1983, unless the Secretary, by rule, prescribes an earlier effective date.”

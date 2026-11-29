@@ -3,21 +3,21 @@ title: "Section 33 - Followup monitoring and treatment of other individuals with
 usc_title: 42
 usc_section: "33"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 33"
-generated_at: "2026-11-23T21:26:30.965Z"
+generated_at: "2026-11-29T16:08:21.655Z"
 status: "active"
 ---
 
 # § 300mm–33. Followup monitoring and treatment of other individuals with WTC-related health conditions
 
-- **(a)** Subject to subsection (c), the provisions of section 300mm–32 of this title shall apply to the followup monitoring and treatment of WTC-related health conditions in the case of individuals described in subsection (b) in the same manner as such provisions apply to the followup monitoring and treatment of WTC-related health conditions for certified-eligible WTC survivors.
-- **(b)** An individual described in this subsection is an individual who, regardless of location of residence—
+- **(a)** In general Subject to subsection (c), the provisions of section 300mm–32 of this title shall apply to the followup monitoring and treatment of WTC-related health conditions in the case of individuals described in subsection (b) in the same manner as such provisions apply to the followup monitoring and treatment of WTC-related health conditions for certified-eligible WTC survivors.
+- **(b)** Individuals described An individual described in this subsection is an individual who, regardless of location of residence—
   - **(1)** is not an enrolled WTC responder or a certified-eligible WTC survivor; and
   - **(2)** is diagnosed at a Clinical Center of Excellence with a WTC-related health condition for certified-eligible WTC survivors.
-- **(c)**
-  - **(1)** The WTC Program Administrator shall limit benefits for any fiscal year under subsection (a) in a manner so that payments under this section for such fiscal year do not exceed the amount specified in paragraph (2) for such fiscal year.
-  - **(2)** The amount specified in this paragraph for—
+- **(c)** Limitation
+  - **(1)** In general The WTC Program Administrator shall limit benefits for any fiscal year under subsection (a) in a manner so that payments under this section for such fiscal year do not exceed the amount specified in paragraph (2) for such fiscal year.
+  - **(2)** Limitation The amount specified in this paragraph for—
     - **(A)** the last calendar quarter of fiscal year 2011 is $5,000,000;
     - **(B)** fiscal year 2012 is $20,000,000; or
     - **(C)** a succeeding fiscal year is the amount specified in this paragraph for the previous fiscal year increased by the annual percentage increase in the medical care component of the consumer price index for all urban consumers.

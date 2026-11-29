@@ -3,15 +3,15 @@ title: "Section 6177 - Other programs relating to technology development"
 usc_title: 10
 usc_section: "6177"
 chapter: 604
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 6177"
-generated_at: "2026-11-23T21:25:32.819Z"
+generated_at: "2026-11-29T16:07:31.494Z"
 status: "active"
 ---
 
 # § 6177. Other programs relating to technology development
 
-- **(a)**
+- **(a)** Incremental Technology Development Program.—
   - **(1)** The Secretary may establish a program, to be known as the “Incremental Technology Development Program”, to improve the efficiency and effectiveness of the defense environmental cleanup processes of the Office.
   - **(2)**
     - **(A)** In carrying out the Incremental Technology Development Program, the Secretary shall focus on the continuous improvement of new or available technologies, including—
@@ -30,7 +30,7 @@ status: "active"
       - **(ii)** a review process that, if practicable, is conducted in an independent manner consistent with Department guidance on selecting and funding public-private partnerships.
     - **(C)** The Federal share of the costs of the development, demonstration, testing, permitting, and deployment of new technologies carried out under this paragraph shall be not more than 70 percent.
     - **(D)** Not later than 120 days before the date on which the Secretary enters into the first agreement under subparagraph (A), the Secretary shall provide to the congressional defense committees a briefing on the process of selecting and funding efforts within the Incremental Technology Development Program, including with respect to the plans of the Secretary to ensure a scientifically rigorous process that minimizes potential conflicts of interest.
-- **(b)**
+- **(b)** High-Impact Technology Development Program.—
   - **(1)** The Secretary shall establish a program, to be known as the “High-Impact Technology Development Program”, under which the Secretary shall enter into agreements with nongovernmental entities for projects that pursue technologies that, with respect to the mission—
     - **(A)** holistically address difficult challenges;
     - **(B)** hold the promise of breakthrough improvements; or
@@ -64,7 +64,7 @@ status: "active"
       - **(i)** transparent and open competition; and
       - **(ii)** a review process that, if practicable, is conducted in an independent manner consistent with Department guidance on selecting and funding public-private partnerships.
     - **(B)** Not later than 120 days before the date on which the Secretary enters into the first agreement under paragraph (1), the Secretary shall provide to the congressional defense committees a briefing on the process of selecting and funding efforts within the High-Impact Technology Development Program, including with respect to the plans of the Secretary to ensure a scientifically rigorous process that minimizes potential conflicts of interest.
-- **(c)**
+- **(c)** Environmental Management University Program.—
   - **(1)** The Secretary shall establish a program, to be known as the “Environmental Management University Program”, to—
     - **(A)** engage faculty, post-doctoral fellows or researchers, and graduate students of institutions of higher education on subjects relating to the mission to show a clear path for students for employment within the environmental management enterprise;
     - **(B)** provide institutions of higher education and the Department access to advances in engineering and science;
@@ -83,69 +83,21 @@ status: "active"
   - **(4)** In carrying out the Environmental Management University Program, the Secretary may make research grants for strategic partnerships among scientists, faculty, post-doctoral fellows or researchers, and graduate students of institutions of higher education for three-year research projects.
   - **(5)** In carrying out the Environmental Management University Program, the Secretary may establish a summer internship program for undergraduates of institutions of higher education to work on projects relating to environmental management.
   - **(6)** In carrying out the Environmental Management University Program, the Secretary may hold workshops with the Office of Environmental Management, the Office of Science, and members of academia and industry concerning environmental management challenges and solutions.
-- **(d)** In this section:
+- **(d)** Definitions.— In this section:
   - **(1)** The term “complex” means all sites managed in whole or in part by the Office.
   - **(2)** The term “Department” means the Department of Energy.
-  - **(3)** The term “institution of higher education” has the meaning given the term in section 101(a) of the Higher Education Act of 1965 ( 20 U.S.C. 1001(a) ).
+  - **(3)** The term “institution of higher education” has the meaning given the term in section 101(a) of the Higher Education Act of 1965 (20 U.S.C. 1001(a)).
   - **(4)** The term “mission” means the mission of the Office.
-  - **(5)** The term “National Laboratory” has the meaning given the term in section 2 of the Energy Policy Act of 2005 ( 42 U.S.C. 15801 ).
+  - **(5)** The term “National Laboratory” has the meaning given the term in section 2 of the Energy Policy Act of 2005 (42 U.S.C. 15801).
   - **(6)** The term “Office” means the Office of Environmental Management of the Department.
   - **(7)** The term “Secretary” means the Secretary of Energy, acting through the Assistant Secretary for Environmental Management.
-
-Incremental Technology Development Program
-
-High-Impact Technology Development Program
-
-Environmental Management University Program
-
-Definitions
-
-Establishment
-
-Focus
-
-Improvements
-
-Other areas
-
-Use of new and emerging technologies
-
-Development and demonstration
-
-Collaboration required
-
-Agreements to carry out projects
-
-Authority
-
-Selection
-
-Cost-sharing
-
-Briefing
-
-Establishment
-
-Areas of focus
-
-Project selection
-
-Selection
-
-Briefing
-
-Establishment
-
-Areas of focus
-
-Individual research grants
-
-Grants for interdisciplinary collaborations
-
-Hiring of undergraduates
-
-Workshops
 
 ## Source Credit
 
 *(Added and amended [Pub. L. 119–60, div. C, title XXXI, § 3111(a)](https://www.govinfo.gov/link/plaw/119/public/60), (d)(2), Dec. 18, 2025, [139 Stat. 1389](https://www.govinfo.gov/link/statute/139/1389), 1462.)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 2586a of Title 50, War and National Defense, prior to repeal by Pub. L. 119–60, § 3111(b)(1).
+Amendments 2025—Pub. L. 119–60, § 3111(d)(2)(B), realigned margins. Subsec. (a)(1). Pub. L. 119–60, § 3111(d)(2)(A), struck out par. (1) heading which read as follows: “Establishment”. Subsec. (a)(2). Pub. L. 119–60, § 3111(d)(2)(A), struck out headings for par. (2) “Focus” and subpars. (A) and (B) “Improvements” and “Other areas”, respectively. Subsec. (a)(3). Pub. L. 119–60, § 3111(d)(2)(A), struck out headings for par. (3) “Use of new and emerging technologies” and subpars. (A) and (B) “Development and demonstration” and “Collaboration required”, respectively. Subsec. (a)(4). Pub. L. 119–60, § 3111(d)(2)(A), struck out headings for par. (4) “Agreements to carry out projects” and subpars. (A) to (D) “Authority”, “Selection”, “Cost-sharing”, and “Briefing”, respectively. Subsec. (b)(1), (2). Pub. L. 119–60, § 3111(d)(2)(A), struck out pars. (1) and (2) headings which read as follows: “Establishment” and “Areas of focus”, respectively. Subsec. (b)(3). Pub. L. 119–60, § 3111(d)(2)(A), struck out headings for par. (3) “Project selection” and subpars. (A) and (B) “Selection” and “Briefing”, respectively. Subsec. (c). Pub. L. 119–60, § 3111(d)(2)(A), struck out pars. (1) to (6) headings which read as follows: “Establishment”, “Areas of focus”, “Individual research grants”, “Grants for interdisciplinary collaborations”, “Hiring of undergraduates”, and “Workshops”, respectively.

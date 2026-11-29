@@ -3,24 +3,28 @@ title: "Section 5962 - Safe schools program authorized"
 usc_title: 20
 usc_section: "5962"
 chapter: 68
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 5962"
-generated_at: "2026-11-23T21:25:47.476Z"
+generated_at: "2026-11-29T16:07:44.600Z"
 status: "active"
 ---
 
 # § 5962. Safe schools program authorized
 
-- **(a)**
-  - **(1)** From funds appropriated pursuant to the authority of subsection (b)(1), the Secretary shall make competitive grants to eligible local educational agencies to enable such agencies to carry out projects and activities designed to achieve Goal Six 1 1 So in original. Probably should be “Goal Seven”. of the National Education Goals by helping to ensure that all schools are safe and free of violence.
-  - **(2)** Grants under this subchapter may not exceed—
+- **(a)** Authority
+  - **(1)** In general From funds appropriated pursuant to the authority of subsection (b)(1), the Secretary shall make competitive grants to eligible local educational agencies to enable such agencies to carry out projects and activities designed to achieve Goal Six 1 1 So in original. Probably should be “Goal Seven”. of the National Education Goals by helping to ensure that all schools are safe and free of violence.
+  - **(2)** Grant duration and amount Grants under this subchapter may not exceed—
     - **(A)** two fiscal years in duration; and
     - **(B)** $3,000,000.
-  - **(3)** To the extent practicable, grants under this subchapter shall be awarded to eligible local educational agencies serving rural, as well as urban, areas.
-- **(b)**
-  - **(1)** There are authorized to be appropriated $50,000,000 for fiscal year 1994 to carry out this subchapter.
-  - **(2)** The Secretary is authorized in each fiscal year to reserve not more than 10 percent of the amount appropriated pursuant to the authority of paragraph (1) to carry out national activities described in section 5966 of this title , of which 50 percent of such amount shall be available in such fiscal year to carry out the program described in section 5966(b) of this title .
+  - **(3)** Geographic distribution To the extent practicable, grants under this subchapter shall be awarded to eligible local educational agencies serving rural, as well as urban, areas.
+- **(b)** Authorization of appropriations and reservation
+  - **(1)** Authorization There are authorized to be appropriated $50,000,000 for fiscal year 1994 to carry out this subchapter.
+  - **(2)** Reservation The Secretary is authorized in each fiscal year to reserve not more than 10 percent of the amount appropriated pursuant to the authority of paragraph (1) to carry out national activities described in section 5966 of this title, of which 50 percent of such amount shall be available in such fiscal year to carry out the program described in section 5966(b) of this title.
 
 ## Source Credit
 
 *([Pub. L. 103–227, title VII, § 702](https://www.govinfo.gov/link/plaw/103/public/227), Mar. 31, 1994, [108 Stat. 204](https://www.govinfo.gov/link/statute/108/204).)*
+
+## Notes
+
+1 So in original. Probably should be “Goal Seven”.

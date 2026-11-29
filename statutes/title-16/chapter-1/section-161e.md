@@ -3,17 +3,22 @@ title: "Section 161e - Additional lands, buildings, or other real and personal p
 usc_title: 16
 usc_section: "161e"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 161e"
-generated_at: "2026-11-23T21:25:51.386Z"
+generated_at: "2026-11-29T16:07:46.582Z"
 status: "active"
 ---
 
 # § 161e. Additional lands, buildings, or other real and personal property
 
-The Secretary of the Interior is authorized to acquire, and the State of Montana is authorized to convey to the United States, without regard to the requirements contained in section 11 of the Act approved February 22, 1889 ( 25 Stat. 676 ), any lands, interests in lands, buildings, or other property, real and personal, owned by the State of Montana within the boundaries of Glacier National Park. The aforesaid properties may be acquired from the State of Montana by the Secretary of the Interior for such consideration as he may deem advisable, when the acquisition of such property would, in his judgment, be in the best interests of the United States.
+The Secretary of the Interior is authorized to acquire, and the State of Montana is authorized to convey to the United States, without regard to the requirements contained in section 11 of the Act approved February 22, 1889 (25 Stat. 676), any lands, interests in lands, buildings, or other property, real and personal, owned by the State of Montana within the boundaries of Glacier National Park. The aforesaid properties may be acquired from the State of Montana by the Secretary of the Interior for such consideration as he may deem advisable, when the acquisition of such property would, in his judgment, be in the best interests of the United States.
 
 
 ## Source Credit
 
 *(Mar. 16, 1948, ch. 133, [62 Stat. 80](https://www.govinfo.gov/link/statute/62/80).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 11 of the Act approved February 22, 1889 (25 Stat. 676), referred to in text, was not classified to the Code.

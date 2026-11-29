@@ -3,42 +3,37 @@ title: "Section 6329c - Weather and safety leave"
 usc_title: 5
 usc_section: "6329c"
 chapter: 63
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 6329c"
-generated_at: "2026-11-23T21:25:23.328Z"
+generated_at: "2026-11-29T16:07:21.441Z"
 status: "active"
 ---
 
 # § 6329c. Weather and safety leave
 
-- **(a)** In this section—
+- **(a)** Definitions.— In this section—
   - **(1)** the term “agency”—
-    - **(A)** means an Executive agency (as defined in section 105 of this title );
+    - **(A)** means an Executive agency (as defined in section 105 of this title);
     - **(B)** includes the Department of Veterans Affairs; and
     - **(C)** does not include the Government Accountability Office; and
   - **(2)** the term “employee”—
     - **(A)** has the meaning given the term in section 2105; and
     - **(B)** does not include an intermittent employee who does not have an established regular tour of duty during the administrative workweek.
-- **(b)** An agency may approve the provision of leave under this section to an employee or a group of employees without loss of or reduction in the pay of the employee or employees, leave to which the employee or employees are otherwise entitled, or credit to the employee or employees for time or service only if the employee or group of employees is prevented from safely traveling to or performing work at an approved location due to—
+- **(b)** Leave for Weather and Safety Issues.— An agency may approve the provision of leave under this section to an employee or a group of employees without loss of or reduction in the pay of the employee or employees, leave to which the employee or employees are otherwise entitled, or credit to the employee or employees for time or service only if the employee or group of employees is prevented from safely traveling to or performing work at an approved location due to—
   - **(1)** an act of God;
   - **(2)** a terrorist attack; or
   - **(3)** another condition that prevents the employee or group of employees from safely traveling to or performing work at an approved location.
-- **(c)** An agency shall record leave provided under this section separately from leave authorized under any other provision of law.
-- **(d)** Not later than 270 days after the date of enactment of this section, the Director of the Office of Personnel Management shall prescribe regulations to carry out this section, including—
+- **(c)** Records.— An agency shall record leave provided under this section separately from leave authorized under any other provision of law.
+- **(d)** Regulations.— Not later than 270 days after the date of enactment of this section, the Director of the Office of Personnel Management shall prescribe regulations to carry out this section, including—
   - **(1)** guidance to agencies regarding the appropriate purposes for providing leave under this section; and
   - **(2)** the proper recording of leave provided under this section.
-- **(e)** Notwithstanding subsection (a) of section 7421 of title 38 , this section shall apply to an employee described in subsection (b) of that section.
-
-Definitions
-
-Leave for Weather and Safety Issues
-
-Records
-
-Regulations
-
-Relation to Other Laws
+- **(e)** Relation to Other Laws.— Notwithstanding subsection (a) of section 7421 of title 38, this section shall apply to an employee described in subsection (b) of that section.
 
 ## Source Credit
 
 *(Added [Pub. L. 114–328, div. A, title XI, § 1138(e)(1)](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2469](https://www.govinfo.gov/link/statute/130/2469).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of enactment of this section, subsec. (d), is the date of enactment of Pub. L. 114–328, which was approved Dec. 23, 2016.

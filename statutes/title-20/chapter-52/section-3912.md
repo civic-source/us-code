@@ -3,9 +3,9 @@ title: "Section 3912 - Functional objectives; uses of funds"
 usc_title: 20
 usc_section: "3912"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 3912"
-generated_at: "2026-11-23T21:25:47.424Z"
+generated_at: "2026-11-29T16:07:44.561Z"
 status: "active"
 ---
 
@@ -26,3 +26,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 98–377, title I, § 102](https://www.govinfo.gov/link/plaw/98/public/377), as added [Pub. L. 99–159, title II, § 201](https://www.govinfo.gov/link/plaw/99/public/159), Nov. 22, 1985, [99 Stat. 894](https://www.govinfo.gov/link/statute/99/894).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3912, Pub. L. 98–377, title I, § 102, Aug. 11, 1984, 98 Stat. 1268, related to submission, contents, etc., of applications, prior to the general revision of this subchapter by section 201 of Pub. L. 99–159.

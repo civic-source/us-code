@@ -3,9 +3,9 @@ title: "Section 703 - Reenlistment leave"
 usc_title: 10
 usc_section: "703"
 chapter: 40
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 703"
-generated_at: "2026-11-23T21:25:32.313Z"
+generated_at: "2026-11-29T16:07:30.439Z"
 status: "active"
 ---
 
@@ -16,10 +16,13 @@ status: "active"
   - **(1)** authorized not more than thirty days of leave, exclusive of travel time, at an authorized place selected by the member; and
   - **(2)** transported at the expense of the United States to and from that place.
 
+  Leave under this subsection may not be charged or credited to leave that accrued or that may accrue under section 701 of this title. The provisions of this subsection shall be effective only in the case of members who extend their required tours of duty on or before June 30, 1973.
+
+
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 703 | 37:31a(a) (4th and 7th sentences). | Aug. 9, 1946, ch. 931, § 3(a) (4th and 7th sentences), 60 Stat. 963 . |
-|  | 37:32(f) (last 8 words) | Aug. 9, 1946, ch. 931, § 2(f) (last 8 words), 60 Stat. 963 . |
+| 703 | 37:31a(a) (4th and 7th sentences). | Aug. 9, 1946, ch. 931, § 3(a) (4th and 7th sentences), 60 Stat. 963. |
+|  | 37:32(f) (last 8 words) | Aug. 9, 1946, ch. 931, § 2(f) (last 8 words), 60 Stat. 963. |
 
 
 Historical and Revision Notes
@@ -37,3 +40,11 @@ Aug. 9, 1946, ch. 931, § 2(f)
 ## Source Credit
 
 *(Added [Pub. L. 87–649, § 3(1)](https://www.govinfo.gov/link/plaw/87/public/649), Sept. 7, 1962, [76 Stat. 493](https://www.govinfo.gov/link/statute/76/493); amended [Pub. L. 89–735](https://www.govinfo.gov/link/plaw/89/public/735), Nov. 2, 1966, [80 Stat. 1163](https://www.govinfo.gov/link/statute/80/1163); [Pub. L. 90–330](https://www.govinfo.gov/link/plaw/90/public/330), June 5, 1968, [82 Stat. 170](https://www.govinfo.gov/link/statute/82/170); [Pub. L. 91–302](https://www.govinfo.gov/link/plaw/91/public/302), July 2, 1970, [84 Stat. 368](https://www.govinfo.gov/link/statute/84/368); [Pub. L. 92–481](https://www.govinfo.gov/link/plaw/92/public/481), Oct. 9, 1972, [86 Stat. 795](https://www.govinfo.gov/link/statute/86/795); [Pub. L. 115–91, div. A, title VI, § 618(c)](https://www.govinfo.gov/link/plaw/115/public/91), Dec. 12, 2017, [131 Stat. 1426](https://www.govinfo.gov/link/statute/131/1426).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 703 37:31a(a) (4th and 7th sentences). Aug. 9, 1946, ch. 931, § 3(a) (4th and 7th sentences), 60 Stat. 963. 37:32(f) (last 8 words) Aug. 9, 1946, ch. 931, § 2(f) (last 8 words), 60 Stat. 963. The 4th sentence of section 31a(a) of existing title 37 is omitted as executed. The words “, or his designated representative,” are substituted for the last 8 words of section 32(f) of existing title 37.
+Editorial Notes
+Amendments 2017—Subsec. (b). Pub. L. 115–91 inserted “or paragraph (1) or (3) of section 351(a)” after “section 310(a)(2)” in introductory provisions. 1972—Subsec. (b). Pub. L. 92–481 substituted “June 30, 1973” for “June 30, 1972”. 1970—Subsec. (b). Pub. L. 91–302 substituted “June 30, 1972” for “June 30, 1970”. 1968—Subsec. (b). Pub. L. 90–330 substituted “June 30, 1970” for “June 30, 1968”. 1966—Pub. L. 89–735 designated existing provisions as subsec. (a) and added subsec. (b).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Nov. 1, 1962, see section 15 of Pub. L. 87–649, set out as a note preceding section 101 of Title 37, Pay and Allowances of the Uniformed Services.

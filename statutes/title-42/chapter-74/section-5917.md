@@ -1,13 +1,17 @@
 ---
-title: "Section 5917 - Repealed. Pub. L. 109–58, title X, § 1009(b)(12) , Aug. 8, 2005 , 119 Stat. 936"
+title: "Section 5917 - Repealed. Pub. L. 109–58, title X, § 1009(b)(12), Aug. 8, 2005, 119 Stat. 936"
 usc_title: 42
 usc_section: "5917"
 chapter: 74
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5917"
-generated_at: "2026-11-23T21:26:32.842Z"
+generated_at: "2026-11-29T16:08:23.306Z"
 status: "repealed"
 ---
 
-# § 5917. Repealed. Pub. L. 109–58, title X, § 1009(b)(12) , Aug. 8, 2005 , 119 Stat. 936
+# § 5917. Repealed. Pub. L. 109–58, title X, § 1009(b)(12), Aug. 8, 2005, 119 Stat. 936
 
+
+## Notes
+
+Section, Pub. L. 93–577, § 18, as added Pub. L. 94–187, title III, § 313, Dec. 31, 1975, 89 Stat. 1075; amended Pub. L. 95–91, title III, § 301(a), title VII, §§ 703, 707, Aug. 4, 1977, 91 Stat. 577, 606, 607, related to energy information.

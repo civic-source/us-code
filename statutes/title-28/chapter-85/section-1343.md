@@ -3,16 +3,16 @@ title: "Section 1343 - Civil rights and elective franchise"
 usc_title: 28
 usc_section: "1343"
 chapter: 85
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1343"
-generated_at: "2026-11-23T21:26:01.085Z"
+generated_at: "2026-11-29T16:07:57.696Z"
 status: "active"
 ---
 
 # § 1343. Civil rights and elective franchise
 
 - **(a)** The district courts shall have original jurisdiction of any civil action authorized by law to be commenced by any person:
-  - **(1)** To recover damages for injury to his person or property, or because of the deprivation of any right or privilege of a citizen of the United States, by any act done in furtherance of any conspiracy mentioned in section 1985 of Title 42 ;
+  - **(1)** To recover damages for injury to his person or property, or because of the deprivation of any right or privilege of a citizen of the United States, by any act done in furtherance of any conspiracy mentioned in section 1985 of Title 42;
   - **(2)** To recover damages from any person who fails to prevent or to aid in preventing any wrongs mentioned in section 1985 of Title 42 which he had knowledge were about to occur and power to prevent;
   - **(3)** To redress the deprivation, under color of any State law, statute, ordinance, regulation, custom or usage, of any right, privilege or immunity secured by the Constitution of the United States or by any Act of Congress providing for equal rights of citizens or of all persons within the jurisdiction of the United States;
   - **(4)** To recover damages or to secure equitable or other relief under any Act of Congress providing for the protection of civil rights, including the right to vote.
@@ -23,3 +23,11 @@ status: "active"
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 932](https://www.govinfo.gov/link/statute/62/932); Sept. 3, 1954, ch. 1263, § 42, [68 Stat. 1241](https://www.govinfo.gov/link/statute/68/1241); [Pub. L. 85–315, part III, § 121](https://www.govinfo.gov/link/plaw/85/public/315), Sept. 9, 1957, [71 Stat. 637](https://www.govinfo.gov/link/statute/71/637); [Pub. L. 96–170, § 2](https://www.govinfo.gov/link/plaw/96/public/170), Dec. 29, 1979, [93 Stat. 1284](https://www.govinfo.gov/link/statute/93/1284).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 41(12), (13), and (14) (Mar. 3, 1911, ch. 231, § 24, pars. 12, 13, 14, 36 Stat. 1092). Words “civil action” were substituted for “suits,” “suits at law or in equity” in view of Rule 2 of the Federal Rules of Civil Procedure. Numerous changes were made in arrangement and phraseology.
+Editorial Notes
+Amendments 1979—Pub. L. 96–170 designated existing provisions as subsec. (a) and added subsec. (b). 1957—Pub. L. 85–315 inserted “and elective franchise” in section catchline and added par. (4). 1954—Act Sept. 3, 1954, substituted “section 1985 of Title 42” for “section 47 of Title 8” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1979 Amendment Pub. L. 96–170, § 3, Dec. 29, 1979, 93 Stat. 1284, provided that: “The amendments made by this Act [amending this section and section 1983 of Title 42, The Public Health and Welfare] shall apply with respect to any deprivation of rights, privileges, or immunities secured by the Constitution and laws occurring after the date of the enactment of this Act [Dec. 29, 1979].”

@@ -3,25 +3,25 @@ title: "Section 3026 - Deputy Directors of National Intelligence"
 usc_title: 50
 usc_section: "3026"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3026"
-generated_at: "2026-11-23T21:26:38.994Z"
+generated_at: "2026-11-29T16:08:28.910Z"
 status: "active"
 ---
 
 # § 3026. Deputy Directors of National Intelligence
 
-- **(a)**
+- **(a)** Principal Deputy Director of National Intelligence
   - **(1)** There is a Principal Deputy Director of National Intelligence who shall be appointed by the President, by and with the advice and consent of the Senate.
   - **(2)** In the event of a vacancy in the position of Principal Deputy Director of National Intelligence, the Director of National Intelligence shall recommend to the President an individual for appointment as Principal Deputy Director of National Intelligence.
   - **(3)** Any individual nominated for appointment as Principal Deputy Director of National Intelligence shall have extensive national security experience and management expertise.
   - **(4)** The individual serving as Principal Deputy Director of National Intelligence shall not, while so serving, serve in any capacity in any other element of the intelligence community.
   - **(5)** The Principal Deputy Director of National Intelligence shall assist the Director of National Intelligence in carrying out the duties and responsibilities of the Director.
   - **(6)** The Principal Deputy Director of National Intelligence shall act for, and exercise the powers of, the Director of National Intelligence during the absence or disability of the Director of National Intelligence or during a vacancy in the position of Director of National Intelligence.
-- **(b)**
+- **(b)** Deputy Directors of National Intelligence
   - **(1)** There may be not more than four Deputy Directors of National Intelligence who shall be appointed by the Director of National Intelligence.
   - **(2)** Each Deputy Director of National Intelligence appointed under this subsection shall have such duties, responsibilities, and authorities as the Director of National Intelligence may assign or are specified by law.
-- **(c)**
+- **(c)** Military status of Director of National Intelligence and Principal Deputy Director of National Intelligence
   - **(1)** Not more than one of the individuals serving in the positions specified in paragraph (2) may be a commissioned officer of the Armed Forces in active status.
   - **(2)** The positions referred to in this paragraph are the following:
     - **(A)** The Director of National Intelligence.
@@ -39,3 +39,10 @@ status: "active"
 ## Source Credit
 
 *(July 26, 1947, ch. 343, title I, § 103A, as added [Pub. L. 108–458, title I, § 1011(a)](https://www.govinfo.gov/link/plaw/108/public/458), Dec. 17, 2004, [118 Stat. 3656](https://www.govinfo.gov/link/statute/118/3656).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 403–3a of this title prior to editorial reclassification and renumbering as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date For Determination by President that section take effect on Apr. 21, 2005, see Memorandum of President of the United States, Apr. 21, 2005, 70 F.R. 23925, set out as a note under section 3001 of this title. Section effective not later than six months after Dec. 17, 2004, except as otherwise expressly provided, see section 1097(a) of Pub. L. 108–458, set out in an Effective Date of 2004 Amendment; Transition Provisions note under section 3001 of this title.

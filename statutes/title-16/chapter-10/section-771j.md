@@ -3,11 +3,16 @@ title: "Section 771j - Omitted"
 usc_title: 16
 usc_section: "771j"
 chapter: 10
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 771j"
-generated_at: "2026-11-23T21:25:51.748Z"
+generated_at: "2026-11-29T16:07:47.003Z"
 status: "omitted"
 ---
 
 # §§ 771 to 771j. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Sections, act May 2, 1932, ch. 154, §§ 1–11, 47 Stat. 142–144, constituting the Northern Pacific Halibut Act of 1932, are covered by act May 17, 1982, Pub. L. 97–176, §§ 1–13, 96 Stat. 78–84, incorporated in sections 773 to 773k of this title.

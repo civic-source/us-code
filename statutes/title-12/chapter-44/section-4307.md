@@ -3,9 +3,9 @@ title: "Section 4307 - Periodic statements"
 usc_title: 12
 usc_section: "4307"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 4307"
-generated_at: "2026-11-23T21:25:37.174Z"
+generated_at: "2026-11-29T16:07:35.921Z"
 status: "active"
 ---
 
@@ -13,10 +13,10 @@ status: "active"
 
 Each depository institution shall include on or with each periodic statement provided to each account holder at such institution a clear and conspicuous disclosure of the following information with respect to such account:
 
-  - **(1)** The annual percentage yield earned.
-  - **(2)** The amount of interest earned.
-  - **(3)** The amount of any fees or charges imposed.
-  - **(4)** The number of days in the reporting period.
+- **(1)** The annual percentage yield earned.
+- **(2)** The amount of interest earned.
+- **(3)** The amount of any fees or charges imposed.
+- **(4)** The number of days in the reporting period.
 
 ## Source Credit
 

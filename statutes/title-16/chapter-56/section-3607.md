@@ -3,17 +3,24 @@ title: "Section 3607 - Enforcement"
 usc_title: 16
 usc_section: "3607"
 chapter: 56
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 3607"
-generated_at: "2026-11-23T21:25:51.978Z"
+generated_at: "2026-11-29T16:07:47.367Z"
 status: "active"
 ---
 
 # § 3607. Enforcement
 
-The Secretary of Commerce and the Secretary of the department in which the Coast Guard is operating shall enforce the provisions of this chapter and any regulation issued under this chapter. For purposes of such enforcement, such provisions and regulations shall be considered to be provisions of the Act of 1976 [ 16 U.S.C. 1801 et seq.] to which section 311(a), (b), (c), and (d) of the Act of 1976 ( 16 U.S.C. 1861(a) , (b), (c), and (d), respectively) apply.
+The Secretary of Commerce and the Secretary of the department in which the Coast Guard is operating shall enforce the provisions of this chapter and any regulation issued under this chapter. For purposes of such enforcement, such provisions and regulations shall be considered to be provisions of the Act of 1976 [16 U.S.C. 1801 et seq.] to which section 311(a), (b), (c), and (d) of the Act of 1976 (16 U.S.C. 1861(a), (b), (c), and (d), respectively) apply.
 
 
 ## Source Credit
 
 *([Pub. L. 97–389, title III, § 308](https://www.govinfo.gov/link/plaw/97/public/389), Dec. 29, 1982, [96 Stat. 1953](https://www.govinfo.gov/link/statute/96/1953).)*
+
+## Notes
+
+Editorial Notes
+References in Text For Act of 1976, referred to in text, see section 3601(1) of this title and References in Text note set out under section 3601 of this title.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of authorities, functions, personnel, and assets of the Coast Guard, including the authorities and functions of the Secretary of Transportation relating thereto, to the Department of Homeland Security, and for treatment of related references, see sections 468(b), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.

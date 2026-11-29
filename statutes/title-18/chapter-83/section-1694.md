@@ -3,9 +3,9 @@ title: "Section 1694 - Carriage of matter out of mail over post routes"
 usc_title: 18
 usc_section: "1694"
 chapter: 83
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1694"
-generated_at: "2026-11-23T21:25:44.083Z"
+generated_at: "2026-11-29T16:07:41.202Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Whoever, having charge or control of any conveyance operating by land, air, or w
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 776](https://www.govinfo.gov/link/statute/62/776); [Pub. L. 103–322, title XXXIII, § 330016(1)(A)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2146](https://www.govinfo.gov/link/statute/108/2146).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 307 (Mar. 4, 1909, ch. 321, § 184, 35 Stat. 1124). Words “by land, air, or water” were substituted for “stagecoach, railway car, steamboat” with necessary minor changes in phraseology. Enumeration of persons having charge was omitted as unnecessary.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $50”.
+Statutory Notes and Related Subsidiaries
+Study of Private Carriage of Mail; Reports to President and Congress Congressional findings of need for study and reevaluation of restrictions on private carriage of letters and packets contained in this section and submission by United States Postal Service of reports to President and Congress for modernization of law, regulations, and administrative practices, see section 7 of Pub. L. 91–375, set out as a note under section 601 of Title 39, Postal Service.

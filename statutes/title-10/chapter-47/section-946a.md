@@ -3,16 +3,16 @@ title: "Section 946a - Art. 146a. Annual reports"
 usc_title: 10
 usc_section: "946a"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 946a"
-generated_at: "2026-11-23T21:25:32.358Z"
+generated_at: "2026-11-29T16:07:30.539Z"
 status: "active"
 ---
 
 # § 946a. Art. 146a. Annual reports
 
-- **(a)** Not later than December 31 each year, the Court of Appeals for the Armed Forces shall submit a report that, with respect to the previous fiscal year, provides information on the number and status of completed and pending cases before the Court, and such other matters as the Court considers appropriate regarding the operation of this chapter.
-- **(b)** Not later than December 31 each year, the Judge Advocates General and the Staff Judge Advocate to the Commandant of the Marine Corps shall each submit a report, with respect to the preceding fiscal year, containing the following:
+- **(a)** Court of Appeals for the Armed Forces.— Not later than December 31 each year, the Court of Appeals for the Armed Forces shall submit a report that, with respect to the previous fiscal year, provides information on the number and status of completed and pending cases before the Court, and such other matters as the Court considers appropriate regarding the operation of this chapter.
+- **(b)** Service Reports.— Not later than December 31 each year, the Judge Advocates General and the Staff Judge Advocate to the Commandant of the Marine Corps shall each submit a report, with respect to the preceding fiscal year, containing the following:
   - **(1)** Data on the number and status of pending cases.
   - **(2)** Data on the number and status of completed cases, including—
     - **(A)** information on race, ethnicity, rank, and sex demographic for the victim and the accused;
@@ -28,20 +28,21 @@ status: "active"
     - **(A)** An explanation of measures implemented by the armed force concerned to ensure the ability of judge advocates—
       - **(i)** to participate competently as trial counsel and defense counsel in cases under this chapter;
       - **(ii)** to preside as military judges in cases under this chapter; and
-      - **(iii)** to perform the duties of Special Victims’ Counsel, when so designated under section 1044e of this title .
+      - **(iii)** to perform the duties of Special Victims’ Counsel, when so designated under section 1044e of this title.
     - **(B)** The explanation under subparagraph (A) shall specifically identify the measures that focus on capital cases, national security cases, sexual assault cases, and proceedings of military commissions.
   - **(5)** The independent views of each Judge Advocate General and of the Staff Judge Advocate to the Commandant of the Marine Corps as to the sufficiency of resources available within the respective armed forces, including total workforce, funding, training, and officer and enlisted grade structure, to capably perform military justice functions.
   - **(6)** Such other matters regarding the operation of this chapter as may be appropriate.
-- **(c)** Each report under this section shall be submitted—
+- **(c)** Submission.— Each report under this section shall be submitted—
   - **(1)** to the Committee on Armed Services of the Senate and the Committee on Armed Services of the House of Representatives; and
   - **(2)** to the Secretary of Defense, the Secretaries of the military departments, and the Secretary of the department in which the Coast Guard is operating when it is not operating as a service in the Navy.
-
-Court of Appeals for the Armed Forces
-
-Service Reports
-
-Submission
 
 ## Source Credit
 
 *(Added [Pub. L. 114–328, div. E, title LXII, § 5522](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2964](https://www.govinfo.gov/link/statute/130/2964); amended [Pub. L. 116–283, div. A, title V, § 542(d)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3612](https://www.govinfo.gov/link/statute/134/3612); [Pub. L. 118–159, div. A, title V, § 566(a)](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 1904](https://www.govinfo.gov/link/statute/138/1904).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2024—Subsec. (b)(2) to (6). Pub. L. 118–159 added par. (2) and redesignated former pars. (2) to (5) as (3) to (6), respectively. 2021—Subsec. (b)(2)(D). Pub. L. 116–283 added subpar. (D).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on Jan. 1, 2019, as designated by the President, with implementing regulations and provisions relating to applicability to various situations, see section 5542 of Pub. L. 114–328 and Ex. Ord. 13825, set out as notes under section 801 of this title.

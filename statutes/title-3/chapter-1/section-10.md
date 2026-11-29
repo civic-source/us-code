@@ -3,9 +3,9 @@ title: "Section 10 - Sealing and endorsing certificates"
 usc_title: 3
 usc_section: "10"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "3 U.S.C. § 10"
-generated_at: "2026-11-23T21:25:20.078Z"
+generated_at: "2026-11-29T16:07:19.037Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The electors shall seal up the certificates of votes so made by them, together w
 ## Source Credit
 
 *(June 25, 1948, ch. 644, [62 Stat. 674](https://www.govinfo.gov/link/statute/62/674); [Pub. L. 117–328, div. P, title I, § 106(b)](https://www.govinfo.gov/link/plaw/117/public/328), Dec. 29, 2022, [136 Stat. 5236](https://www.govinfo.gov/link/statute/136/5236).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2022—Pub. L. 117–328 substituted “the certificates of votes so made by them, together with the annexed certificates of ascertainment of appointment of electors” for “the certificates so made by them”.

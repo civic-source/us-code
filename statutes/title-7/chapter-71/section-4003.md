@@ -3,15 +3,15 @@ title: "Section 4003 - Study of potential for expansion of United States agricul
 usc_title: 7
 usc_section: "4003"
 chapter: 71
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 4003"
-generated_at: "2026-11-23T21:25:28.341Z"
+generated_at: "2026-11-29T16:07:26.489Z"
 status: "active"
 ---
 
 # § 4003. Study of potential for expansion of United States agricultural export markets; report to President and Congress
 
-- **(a)** The Secretary of Agriculture, in consultation with the United States Trade Representative and any other appropriate agency of the United States Government as determined by the Secretary, shall perform a study of the potential for expansion of United States agricultural export markets and the use of agricultural exports in obtaining natural resources or other commodities and products needed by the United States. The Secretary shall complete the study and submit to the President and Congress a report on the study before June 30, 1981 .
+- **(a)** The Secretary of Agriculture, in consultation with the United States Trade Representative and any other appropriate agency of the United States Government as determined by the Secretary, shall perform a study of the potential for expansion of United States agricultural export markets and the use of agricultural exports in obtaining natural resources or other commodities and products needed by the United States. The Secretary shall complete the study and submit to the President and Congress a report on the study before June 30, 1981.
 - **(b)** In performing the study, the Secretary shall determine for the next five years—
   - **(1)** world food, feed, and fiber needs;
   - **(2)** estimated United States and world food, feed, and fiber production capabilities;
@@ -22,3 +22,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 96–494, title II, § 210](https://www.govinfo.gov/link/plaw/96/public/494), Dec. 3, 1980, [94 Stat. 2576](https://www.govinfo.gov/link/statute/94/2576).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Dec. 3, 1980, see section 213 of Pub. L. 96–494, set out as a note under section 4001 of this title.

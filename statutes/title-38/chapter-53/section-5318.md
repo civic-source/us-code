@@ -3,9 +3,9 @@ title: "Section 5318 - Review of Social Security Administration death informatio
 usc_title: 38
 usc_section: "5318"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 5318"
-generated_at: "2026-11-23T21:26:16.821Z"
+generated_at: "2026-11-29T16:08:11.038Z"
 status: "active"
 ---
 
@@ -20,3 +20,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 101–508, title VIII, § 8053(b)(1)](https://www.govinfo.gov/link/plaw/101/public/508), Nov. 5, 1990, [104 Stat. 1388–352](https://www.govinfo.gov/link/statute/104/1388), § 3118; renumbered § 5318, [Pub. L. 102–40, title IV, § 402(b)(1)](https://www.govinfo.gov/link/plaw/102/public/40), May 7, 1991, [105 Stat. 238](https://www.govinfo.gov/link/statute/105/238); [Pub. L. 108–183, title VII, § 708(c)(4)(A)](https://www.govinfo.gov/link/plaw/108/public/183), (B)(i), Dec. 16, 2003, [117 Stat. 2674](https://www.govinfo.gov/link/statute/117/2674).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2003—Pub. L. 108–183, § 708(c)(4)(B)(i), substituted “Social Security Administration” for “Department of Health and Human Services” in section catchline. Subsec. (a). Pub. L. 108–183, § 708(c)(4)(A)(i), substituted “Social Security Administration” for “Department of Health and Human Services” in introductory provisions. Subsec. (b). Pub. L. 108–183, § 708(c)(4)(A)(ii), substituted “Social Security Administration” for “Department of Health and Human Services”, “Commissioner of Social Security” for “Secretary of Health and Human Services” after “through the”, “Commissioner” for “Secretary of Health and Human Services” after “available to the”, and “the Secretary and the Commissioner” for “such Secretaries”. 1991—Pub. L. 102–40 renumbered section 3118 of this title as this section.

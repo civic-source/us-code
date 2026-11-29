@@ -3,15 +3,15 @@ title: "Section 1750 - Definitions"
 usc_title: 12
 usc_section: "1750"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1750"
-generated_at: "2026-11-23T21:25:36.931Z"
+generated_at: "2026-11-29T16:07:35.665Z"
 status: "active"
 ---
 
 # § 1750. Definitions
 
-As used in this subchapter, the terms “mortgage”, “first mortgage”, “mortgagee”, “mortgagor”, “maturity date”, and “State” shall have the same meaning as in section 1707 of this title .
+As used in this subchapter, the terms “mortgage”, “first mortgage”, “mortgagee”, “mortgagor”, “maturity date”, and “State” shall have the same meaning as in section 1707 of this title.
 
 
 ## Source Credit

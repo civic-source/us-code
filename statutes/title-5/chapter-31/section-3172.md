@@ -3,28 +3,22 @@ title: "Section 3172 - Presidential Innovation Fellows Program advisory board"
 usc_title: 5
 usc_section: "3172"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 3172"
-generated_at: "2026-11-23T21:25:23.141Z"
+generated_at: "2026-11-29T16:07:21.222Z"
 status: "active"
 ---
 
 # § 3172. Presidential Innovation Fellows Program advisory board
 
-- **(a)** The Administrator of General Services shall continue an advisory board to advise the Director of the Presidential Innovation Fellows Program by recommending such priorities and standards as may be beneficial to fulfill the mission of the Presidential Innovation Fellows Program and assist in identifying potential projects and placements for fellows. The advisory board may not participate in the selection process under section 3171(f).
-- **(b)** The Administrator shall designate a representative to serve as the Chair of the advisory board. In addition to the Chair, the membership of the advisory board shall include—
+- **(a)** In General.— The Administrator of General Services shall continue an advisory board to advise the Director of the Presidential Innovation Fellows Program by recommending such priorities and standards as may be beneficial to fulfill the mission of the Presidential Innovation Fellows Program and assist in identifying potential projects and placements for fellows. The advisory board may not participate in the selection process under section 3171(f).
+- **(b)** Chair; Membership.— The Administrator shall designate a representative to serve as the Chair of the advisory board. In addition to the Chair, the membership of the advisory board shall include—
   - **(1)** the Deputy Director for Management of the Office of Management and Budget;
   - **(2)** the Director of the Office of Personnel Management;
   - **(3)** the Administrator of the Office of Electronic Government of the Office of Management and Budget;
   - **(4)** the Assistant to the President and Chief Technology Officer; and
   - **(5)** other individuals as may be designated by the Administrator.
-- **(c)** The advisory board may consult with industry, academia, or nonprofits to ensure the Presidential Innovation Fellows Program is continually identifying opportunities to apply advanced skillsets and innovative practices in effective ways to address the Nation’s most significant challenges.
-
-In General
-
-Chair; Membership
-
-Consultation
+- **(c)** Consultation.— The advisory board may consult with industry, academia, or nonprofits to ensure the Presidential Innovation Fellows Program is continually identifying opportunities to apply advanced skillsets and innovative practices in effective ways to address the Nation’s most significant challenges.
 
 ## Source Credit
 

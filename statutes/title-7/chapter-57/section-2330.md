@@ -3,9 +3,9 @@ title: "Section 2330 - Publications"
 usc_title: 7
 usc_section: "2330"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2330"
-generated_at: "2026-11-23T21:25:28.296Z"
+generated_at: "2026-11-29T16:07:26.426Z"
 status: "active"
 ---
 
@@ -21,3 +21,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 91–577, title I, § 10](https://www.govinfo.gov/link/plaw/91/public/577), Dec. 24, 1970, [84 Stat. 1543](https://www.govinfo.gov/link/statute/84/1543); [Pub. L. 96–574](https://www.govinfo.gov/link/plaw/96/public/574), §§ 5–8, Dec. 22, 1980, [94 Stat. 3350](https://www.govinfo.gov/link/statute/94/3350); [Pub. L. 103–349, § 13(b)](https://www.govinfo.gov/link/plaw/103/public/349), Oct. 6, 1994, [108 Stat. 3143](https://www.govinfo.gov/link/statute/108/3143).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Subsec. (a). Pub. L. 103–349 substituted “the Secretary” for “he” before “shall” in introductory provisions. 1980—Subsec. (a)(1). Pub. L. 96–574, § 5, substituted provisions respecting descriptions for provisions respecting specifications. Subsec. (b). Pub. L. 96–574, §§ 6, 7, struck out subsec. (b) which related to photolithography and lithography, redesignated subsec. (c) as (b) and substituted “plant breeding” for “the useful arts”. Subsecs. (c), (d). Pub. L. 96–574, §§ 7, 8, redesignated subsec. (d) as (c) and substituted “descriptions” for “specifications” in two places. Former subsec. (c) redesignated (b).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–349 effective 180 days after Oct. 6, 1994, see section 15 of Pub. L. 103–349, set out as a note under section 2401 of this title.

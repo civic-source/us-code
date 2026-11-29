@@ -3,9 +3,9 @@ title: "Section 2405 - Garnishment"
 usc_title: 28
 usc_section: "2405"
 chapter: 161
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 2405"
-generated_at: "2026-11-23T21:26:01.129Z"
+generated_at: "2026-11-29T16:07:57.771Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ In any action or suit commenced by the United States against a corporation for t
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 971](https://www.govinfo.gov/link/statute/62/971).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., §§ 748, 749, and 750 (R.S. §§ 935, 936, 937). Changes were made in phraseology.

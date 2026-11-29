@@ -3,9 +3,9 @@ title: "Section 6118 - Form of certifications regarding the safety or reliabilit
 usc_title: 10
 usc_section: "6118"
 chapter: 602
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 6118"
-generated_at: "2026-11-23T21:25:32.812Z"
+generated_at: "2026-11-29T16:07:31.485Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any certification submitted to the President by the Secretary of Defense or the 
 ## Source Credit
 
 *(Added [Pub. L. 119–60, div. C, title XXXI, § 3111(a)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1356](https://www.govinfo.gov/link/statute/139/1356).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 2526 of Title 50, War and National Defense, prior to repeal by Pub. L. 119–60, § 3111(b)(1).

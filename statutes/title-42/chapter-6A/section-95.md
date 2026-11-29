@@ -3,9 +3,9 @@ title: "Section 95 - Uniform fraud and abuse referral format"
 usc_title: 42
 usc_section: "95"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 95"
-generated_at: "2026-11-23T21:26:30.911Z"
+generated_at: "2026-11-29T16:08:21.623Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ The Secretary shall request the National Association of Insurance Commissioners 
 ## Source Credit
 
 *(July 1, 1944, ch. 373, title XXVII, § 2795, formerly § 2794, as added [Pub. L. 111–148, title VI, § 6603](https://www.govinfo.gov/link/plaw/111/public/148), Mar. 23, 2010, [124 Stat. 780](https://www.govinfo.gov/link/statute/124/780); renumbered § 2795, [Pub. L. 117–328, div. FF, title I, § 1331(b)](https://www.govinfo.gov/link/plaw/117/public/328), Dec. 29, 2022, [136 Stat. 5698](https://www.govinfo.gov/link/statute/136/5698).)*
+
+## Notes
+
+1 So in original. Probably should be “issuers”.

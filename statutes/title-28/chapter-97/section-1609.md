@@ -3,9 +3,9 @@ title: "Section 1609 - Immunity from attachment and execution of property of a f
 usc_title: 28
 usc_section: "1609"
 chapter: 97
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1609"
-generated_at: "2026-11-23T21:26:01.097Z"
+generated_at: "2026-11-29T16:07:57.722Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Subject to existing international agreements to which the United States is a par
 ## Source Credit
 
 *(Added [Pub. L. 94–583, § 4(a)](https://www.govinfo.gov/link/plaw/94/public/583), Oct. 21, 1976, [90 Stat. 2895](https://www.govinfo.gov/link/statute/90/2895).)*
+
+## Notes
+
+1 So in original. Probably should be followed by a comma.
+Editorial Notes
+References in Text The time of enactment of this Act, referred to in text, probably means the time of enactment of Pub. L. 94–583, which was approved Oct. 21, 1976.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 90 days after Oct. 21, 1976, see section 8 of Pub. L. 94–583, set out as a note under section 1602 of this title.

@@ -3,9 +3,9 @@ title: "Section 1731 - Handwriting"
 usc_title: 28
 usc_section: "1731"
 chapter: 115
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1731"
-generated_at: "2026-11-23T21:26:01.101Z"
+generated_at: "2026-11-29T16:07:57.726Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ The admitted or proved handwriting of any person shall be admissible, for purpos
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 945](https://www.govinfo.gov/link/statute/62/945).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 638 (Feb. 26, 1913, ch. 79, 37 Stat. 683). Words “as a basis for comparison by witnesses, or by the jury, court, or officer conducting such proceeding”, were omitted as superfluous. Changes were made in phraseology.

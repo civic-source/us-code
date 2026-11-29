@@ -3,9 +3,9 @@ title: "Section 6179 - Public participation in planning for defense environmenta
 usc_title: 10
 usc_section: "6179"
 chapter: 604
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 6179"
-generated_at: "2026-11-23T21:25:32.820Z"
+generated_at: "2026-11-29T16:07:31.495Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of Energy shall consult with the Administrator of the Environmenta
 ## Source Credit
 
 *(Added [Pub. L. 119–60, div. C, title XXXI, § 3111(a)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1393](https://www.govinfo.gov/link/statute/139/1393).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 2588 of Title 50, War and National Defense, prior to repeal by Pub. L. 119–60, § 3111(b)(1).

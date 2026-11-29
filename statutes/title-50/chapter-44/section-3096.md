@@ -3,25 +3,30 @@ title: "Section 3096 - Specificity of National Intelligence Program budget amoun
 usc_title: 50
 usc_section: "3096"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3096"
-generated_at: "2026-11-23T21:26:39.010Z"
+generated_at: "2026-11-29T16:08:28.932Z"
 status: "active"
 ---
 
 # § 3096. Specificity of National Intelligence Program budget amounts for counterterrorism, counterproliferation, counternarcotics, and counterintelligence
 
-- **(a)** The budget justification materials submitted to Congress in support of the budget of the President for a fiscal year that is submitted to Congress under section 1105(a) of title 31 shall set forth separately the aggregate amount requested for that fiscal year for the National Intelligence Program for each of the following:
+- **(a)** In general The budget justification materials submitted to Congress in support of the budget of the President for a fiscal year that is submitted to Congress under section 1105(a) of title 31 shall set forth separately the aggregate amount requested for that fiscal year for the National Intelligence Program for each of the following:
   - **(1)** Counterterrorism.
   - **(2)** Counterproliferation.
   - **(3)** Counternarcotics.
   - **(4)** Counterintelligence.
-- **(b)** Amounts set forth under subsection (a) may be set forth in unclassified form or classified form, at the election of the Director of National Intelligence.
-
-Inclusion of Counternarcotics as Special Topic
-
-Contents
+- **(b)** Election of classified or unclassified form Amounts set forth under subsection (a) may be set forth in unclassified form or classified form, at the election of the Director of National Intelligence.
 
 ## Source Credit
 
 *(July 26, 1947, ch. 343, title V, § 506, as added [Pub. L. 107–306, title III, § 311(a)](https://www.govinfo.gov/link/plaw/107/public/306), Nov. 27, 2002, [116 Stat. 2390](https://www.govinfo.gov/link/statute/116/2390); amended [Pub. L. 108–458, title I, § 1074(b)(1)(A)](https://www.govinfo.gov/link/plaw/108/public/458), Dec. 17, 2004, [118 Stat. 3694](https://www.govinfo.gov/link/statute/118/3694); [Pub. L. 112–87, title V, § 505(2)](https://www.govinfo.gov/link/plaw/112/public/87), Jan. 3, 2012, [125 Stat. 1897](https://www.govinfo.gov/link/statute/125/1897).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 415a of this title prior to editorial reclassification and renumbering as this section.
+Amendments 2012—Subsec. (b). Pub. L. 112–87 substituted “Director of National Intelligence.” for “Director of Central Intelligence.” 2004—Pub. L. 108–458, § 1074(b)(1)(A)(ii), struck out “Foreign” before “Intelligence” in section catchline. Subsec. (a). Pub. L. 108–458, § 1074(b)(1)(A)(i), substituted “National Intelligence Program” for “National Foreign Intelligence Program”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2004 Amendment For Determination by President that amendment by Pub. L. 108–458 take effect on Apr. 21, 2005, see Memorandum of President of the United States, Apr. 21, 2005, 70 F.R. 23925, set out as a note under section 3001 of this title. Amendment by Pub. L. 108–458 effective not later than six months after Dec. 17, 2004, except as otherwise expressly provided, see section 1097(a) of Pub. L. 108–458, set out in an Effective Date of 2004 Amendment; Transition Provisions note under section 3001 of this title.
+Inclusion of Counternarcotics as Special Topic in Certain Budget Justification Materials Pub. L. 118–31, div. G, title III, § 7320, Dec. 22, 2023, 137 Stat. 1036, as amended by Pub. L. 119–60, div. F, title LXVIII, § 6804(b)(3), Dec. 18, 2025, 139 Stat. 1657, provided that: “(a) Inclusion of Counternarcotics as Special Topic.— For the purposes of the congressional budget justification book for the National Intelligence Program (as such term is defined in section 3 of the National Security Act of 1947 (50 U.S.C. 3003)) for each of fiscal years 2025 through 2026, and for any subsequent fiscal year as the Director of National Intelligence determines appropriate, information with respect to the aggregate amount of funding requested for counternarcotics required to be included as part of the budget justification materials submitted to Congress under section 506(a)(3) of such Act [50 U.S.C. 3096(a)(3)] shall be included as a provision relating to a special topic in such congressional budget justification book. “(b) Contents.— With respect to a fiscal year, the special topic provision included in the congressional budget justification book pursuant to subsection (a) regarding the aggregate amount of funding requested for counternarcotics shall include— “(1) a summary of the main activities and investments that such requested funding would support; “(2) a breakdown of such requested funding by program, budget category, intelligence discipline, and any other appropriate classification; “(3) a comparison of aggregate requested funding and aggregate enacted funding for counternarcotics for the current fiscal year and the previous fiscal year; “(4) the number of full-time equivalent civilian and military personnel assigned to the counternarcotics mission of the intelligence community; and “(5) such other information as the Director of National Intelligence determines appropriate.” [For definition of “intelligence community” as used in section 7320 of Pub. L. 118–31, set out above, see section 7002 of Pub. L. 118–31, set out as a note under section 3003 of this title.]

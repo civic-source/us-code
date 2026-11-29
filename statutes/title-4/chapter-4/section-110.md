@@ -3,9 +3,9 @@ title: "Section 110 - Same; definitions"
 usc_title: 4
 usc_section: "110"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "4 U.S.C. § 110"
-generated_at: "2026-11-23T21:25:19.973Z"
+generated_at: "2026-11-29T16:07:18.940Z"
 status: "active"
 ---
 
@@ -13,7 +13,7 @@ status: "active"
 
 As used in sections 105–109 of this title—
 
-- **(a)** The term “person” shall have the meaning assigned to it in section 3797 of title 26 .
+- **(a)** The term “person” shall have the meaning assigned to it in section 3797 of title 26.
 - **(b)** The term “sales or use tax” means any tax levied on, with respect to, or measured by, sales, receipts from sales, purchases, storage, or use of tangible personal property, except a tax with respect to which the provisions of section 104 of this title are applicable.
 - **(c)** The term “income tax” means any tax levied on, with respect to, or measured by, net income, gross income, or gross receipts.
 - **(d)** The term “State” includes any Territory or possession of the United States.
@@ -22,3 +22,8 @@ As used in sections 105–109 of this title—
 ## Source Credit
 
 *(July 30, 1947, ch. 389, [61 Stat. 645](https://www.govinfo.gov/link/statute/61/645).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 3797 of title 26, referred to in subsec. (a), is a reference to section 3797 of the Internal Revenue Code of 1939, which was repealed by section 7851 of the Internal Revenue Code of 1954, Title 26, and is covered by section 7701(a)(1) of Title 26. The Internal Revenue Code of 1954 was redesignated the Internal Revenue Code of 1986 by Pub. L. 99–514, § 2, Oct. 22, 1986, 100 Stat. 2095. For table of comparisons of the 1939 Code to the 1986 Code, see Table I preceding section 1 of Title 26, Internal Revenue Code. See also section 7852(b) of Title 26, Internal Revenue Code, for provision that references in any other law to a provision of the 1939 Code, unless expressly incompatible with the intent thereof, shall be deemed a reference to the corresponding provision of the 1986 Code.

@@ -3,9 +3,9 @@ title: "Section 2319 - Critical skill training bonus"
 usc_title: 14
 usc_section: "2319"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 2319"
-generated_at: "2026-11-23T21:25:35.428Z"
+generated_at: "2026-11-29T16:07:33.932Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 108–293, title II, § 204(a)](https://www.govinfo.gov/link/plaw/108/public/293), Aug. 9, 2004, [118 Stat. 1032](https://www.govinfo.gov/link/statute/118/1032), § 374; renumbered § 2319, [Pub. L. 115–282, title I, § 113(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4221](https://www.govinfo.gov/link/statute/132/4221).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Pub. L. 115–282 renumbered section 374 of this title as this section.

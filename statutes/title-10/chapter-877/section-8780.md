@@ -3,9 +3,9 @@ title: "Section 8780 - Heat and light for Young Men’s Christian Association bu
 usc_title: 10
 usc_section: "8780"
 chapter: 877
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8780"
-generated_at: "2026-11-23T21:25:32.956Z"
+generated_at: "2026-11-29T16:07:31.728Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Secretary of the Navy may furnish, without charge, heat and light to any bui
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 7580 | 34 U.S.C. 527 . | Mar. 4, 1911, ch. 239 , 36 Stat. 1274 (2d proviso). |
+| 7580 | 34 U.S.C. 527. | Mar. 4, 1911, ch. 239, 36 Stat. 1274 (2d proviso). |
 
 
 Historical and Revision Notes
@@ -32,3 +32,11 @@ Mar. 4, 1911, ch. 239
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 470, § 7580; renumbered § 8780, [Pub. L. 115–232, div. A, title VIII, § 807(d)(9)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1837](https://www.govinfo.gov/link/statute/132/1837).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 7580 34 U.S.C. 527. Mar. 4, 1911, ch. 239, 36 Stat. 1274 (2d proviso). The words “naval activity” are substituted for the words “navy yards and stations” to use present terminology and provide the same coverage.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 7580 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

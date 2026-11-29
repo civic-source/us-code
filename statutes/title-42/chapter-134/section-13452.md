@@ -3,15 +3,15 @@ title: "Section 13452 - Natural gas and electric heating and cooling technologie
 usc_title: 42
 usc_section: "13452"
 chapter: 134
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 13452"
-generated_at: "2026-11-23T21:26:33.607Z"
+generated_at: "2026-11-29T16:08:23.907Z"
 status: "active"
 ---
 
 # § 13452. Natural gas and electric heating and cooling technologies
 
-- **(a)**
+- **(a)** Program direction
   - **(1)** The Secretary shall conduct a 5-year program, in accordance with sections 13541 and 13542 of this title, on energy efficient natural gas and electric heating and cooling technologies for residential and commercial buildings.
   - **(2)** The natural gas heating and cooling program shall include activities on—
     - **(A)** thermally activated heat pumps, including absorption heat pumps and engine-driven heat pumps; and
@@ -20,7 +20,7 @@ status: "active"
     - **(A)** advanced heat pumps;
     - **(B)** thermal storage; and
     - **(C)** advanced electric HVAC (heating, ventilating, and air conditioning) and refrigeration systems that utilize replacements for chlorofluorocarbons.
-- **(b)** Within 180 days after October 24, 1992 , the Secretary shall solicit proposals for conducting activities under this section.
+- **(b)** Proposals Within 180 days after October 24, 1992, the Secretary shall solicit proposals for conducting activities under this section.
 
 ## Source Credit
 

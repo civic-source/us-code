@@ -3,9 +3,9 @@ title: "Section 832 - Participation in nuclear and weapons of mass destruction t
 usc_title: 18
 usc_section: "832"
 chapter: 39
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 832"
-generated_at: "2026-11-23T21:25:43.995Z"
+generated_at: "2026-11-29T16:07:41.120Z"
 status: "active"
 ---
 
@@ -18,8 +18,15 @@ status: "active"
   - **(1)** “nuclear weapons program” means a program or plan for the development, acquisition, or production of any nuclear weapon or weapons;
   - **(2)** “weapons of mass destruction program” means a program or plan for the development, acquisition, or production of any weapon or weapons of mass destruction (as defined in section 2332a(c));
   - **(3)** “foreign terrorist power” means a terrorist organization designated under section 219 of the Immigration and Nationality Act, or a state sponsor of terrorism designated under section 6(j) 1 1 See References in Text note below. of the Export Administration Act of 1979 or section 620A of the Foreign Assistance Act of 1961; and
-  - **(4)** “nuclear weapon” means any weapon that contains or uses nuclear material as defined in section 831(f)(1). 1
+  - **(4)** “nuclear weapon” means any weapon that contains or uses nuclear material as defined in section 831(f)(1).1
 
 ## Source Credit
 
 *(Added [Pub. L. 108–458, title VI, § 6803(c)(2)](https://www.govinfo.gov/link/plaw/108/public/458), Dec. 17, 2004, [118 Stat. 3768](https://www.govinfo.gov/link/statute/118/3768).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 219 of the Immigration and Nationality Act, referred to in subsec. (d)(3), is classified to section 1189 of Title 8, Aliens and Nationality. Section 6(j) of the Export Administration Act of 1979, referred to in subsec. (d)(3), was classified to section 4605(j) of Title 50, War and National Defense, prior to repeal by Pub. L. 115–232, div. A, title XVII, § 1766(a), Aug. 13, 2018, 132 Stat. 2232. For provisions similar to those of former section 4605(j) of Title 50, see section 4813(c) of Title 50, as enacted by Pub. L. 115–232. Section 620A of the Foreign Assistance Act of 1961, referred to in subsec. (d)(3), is classified to section 2371 of Title 22, Foreign Relations and Intercourse. Section 831(f)(1), referred to in subsec. (d)(4), was redesignated section 831(g)(1) by Pub. L. 114–23, title VIII, § 812(d), June 2, 2015, 129 Stat. 312.
+Prior Provisions A prior section 832, acts June 25, 1948, ch. 645, 62 Stat. 738; Sept. 6, 1960, Pub. L. 86–710, 74 Stat. 809, related to transportation of explosives, radioactive materials, etiologic agents, and other dangerous articles, prior to repeal by Pub. L. 96–129, title II, § 216(b), Nov. 30, 1979, 93 Stat. 1015.

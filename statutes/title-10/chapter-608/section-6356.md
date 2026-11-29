@@ -3,16 +3,16 @@ title: "Section 6356 - Authority to use passenger carriers for contractor commut
 usc_title: 10
 usc_section: "6356"
 chapter: 608
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 6356"
-generated_at: "2026-11-23T21:25:32.831Z"
+generated_at: "2026-11-29T16:07:31.509Z"
 status: "active"
 ---
 
 # § 6356. Authority to use passenger carriers for contractor commuting
 
-- **(a)** If and to the extent that the Administrator deems it appropriate to further mission activities under section 3211 of the National Nuclear Security Administration Act ( 50 U.S.C. 2401 ), a passenger carrier may be used to provide transportation services to contractor employees between the covered facility of the contractor employee and a mass transit facility in accordance with any applicable transportation plan adopted by the Administrator pursuant to this section.
-- **(b)**
+- **(a)** Authority.— If and to the extent that the Administrator deems it appropriate to further mission activities under section 3211 of the National Nuclear Security Administration Act (50 U.S.C. 2401), a passenger carrier may be used to provide transportation services to contractor employees between the covered facility of the contractor employee and a mass transit facility in accordance with any applicable transportation plan adopted by the Administrator pursuant to this section.
+- **(b)** Plan Requests and Approval.—
   - **(1)** The Administrator—
     - **(A)** shall—
       - **(i)** provide Management and Operating contractors at covered facilities the opportunity to, on a voluntary basis, submit, through the cognizant contracting officer of the applicable covered facility, a plan to provide transportation services described in subsection (a) for contractor employees at the covered facility; and
@@ -26,27 +26,23 @@ status: "active"
       - **(iii)** a summary of the benefits that will be provided under the plan and how costs will be monitored; and
       - **(iv)** a description of how the plan will alleviate traffic congestion, reduce commuting times, and improve recruitment and retention of contractor employees.
   - **(3)** The Administrator may delegate to the Senior Procurement Executive of the Administration the approval of any plan submitted under this subsection.
-- **(c)** The Administration may reimburse a contractor for the costs of transportation services incurred pursuant to a plan approved under subsection (b) using funds appropriated to the Administration.
-- **(d)** In carrying out a plan approved under subsection (b), the Administrator, to the maximum extent practicable and consistent with sound budget policy, shall—
+- **(c)** Reimbursement.— The Administration may reimburse a contractor for the costs of transportation services incurred pursuant to a plan approved under subsection (b) using funds appropriated to the Administration.
+- **(d)** Implementation.— In carrying out a plan approved under subsection (b), the Administrator, to the maximum extent practicable and consistent with sound budget policy, shall—
   - **(1)** require the use of alternative fuel vehicles to provide transportation services;
-  - **(2)** ensure funds spent for this plan further the mission activities of the Administration under section 3211 of the National Nuclear Security Administration Act ( 50 U.S.C. 2401 ); and
+  - **(2)** ensure funds spent for this plan further the mission activities of the Administration under section 3211 of the National Nuclear Security Administration Act (50 U.S.C. 2401); and
   - **(3)** ensure that the time during which a contractor employee uses transportation services shall not be included for purposes of calculating the hours of work for such contractor employee.
-- **(e)** In this section:
+- **(e)** Definitions.— In this section:
   - **(1)** The term “contractor employee” means an employee of a Management and Operating contractor or subcontractor employee at any tier.
-  - **(2)** The term “covered facility” means any facility of the Administration that directly supports the mission of the Administration under section 3211 of the National Nuclear Security Administration Act ( 50 U.S.C. 2401 ).
+  - **(2)** The term “covered facility” means any facility of the Administration that directly supports the mission of the Administration under section 3211 of the National Nuclear Security Administration Act (50 U.S.C. 2401).
   - **(3)** The term “Management and Operating contractor” means a management and operating contractor that manages a covered facility.
   - **(4)** The term “passenger carrier” means a passenger motor vehicle, aircraft, boat, ship, train, or other similar means of transportation that is owned, leased, or provided pursuant to contract or subcontract by the Federal Government or through a contractor of the Administration.
-
-Authority
-
-Plan Requests and Approval
-
-Reimbursement
-
-Implementation
-
-Definitions
 
 ## Source Credit
 
 *(Added and amended [Pub. L. 119–60, div. C, title XXXI, § 3111(a)](https://www.govinfo.gov/link/plaw/119/public/60), (d)(2)(B), Dec. 18, 2025, [139 Stat. 1456](https://www.govinfo.gov/link/statute/139/1456), 1462.)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 2815 of Title 50, War and National Defense, prior to repeal by Pub. L. 119–60, § 3111(b)(1).
+Amendments 2025—Pub. L. 119–60, § 3111(d)(2)(B), realigned margins.

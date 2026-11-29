@@ -3,21 +3,21 @@ title: "Section 1147 - National Summit on Retirement Savings"
 usc_title: 29
 usc_section: "1147"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 1147"
-generated_at: "2026-11-23T21:26:02.265Z"
+generated_at: "2026-11-29T16:07:56.789Z"
 status: "active"
 ---
 
 # § 1147. National Summit on Retirement Savings
 
-- **(a)** Not later than July 15, 1998 , the President shall convene a National Summit on Retirement Income Savings at the White House, to be co-hosted by the President and the Speaker and the Minority Leader of the House of Representatives and the Majority Leader and Minority Leader of the Senate. Such a National Summit shall be convened thereafter in 2001 and 2005 on or after September 1 of each year involved. Such a National Summit shall—
+- **(a)** Authority to call Summit Not later than July 15, 1998, the President shall convene a National Summit on Retirement Income Savings at the White House, to be co-hosted by the President and the Speaker and the Minority Leader of the House of Representatives and the Majority Leader and Minority Leader of the Senate. Such a National Summit shall be convened thereafter in 2001 and 2005 on or after September 1 of each year involved. Such a National Summit shall—
   - **(1)** advance the public’s knowledge and understanding of retirement savings and its critical importance to the future well-being of American workers and their families;
   - **(2)** facilitate the development of a broad-based, public education program to encourage and enhance individual commitment to a personal retirement savings strategy;
   - **(3)** develop recommendations for additional research, reforms, and actions in the field of private pensions and individual retirement savings; and
   - **(4)** disseminate the report of, and information obtained by, the National Summit and exhibit materials and works of the National Summit.
-- **(b)** The National Summit shall be planned and conducted under the direction of the Secretary, in consultation with, and with the assistance of, the heads of such other Federal departments and agencies as the President may designate. Such assistance may include the assignment of personnel. The Secretary shall, in planning and conducting the National Summit, consult with the congressional leaders specified in subsection (e)(2). The Secretary shall also, in carrying out the Secretary’s duties under this subsection, consult and coordinate with at least one organization made up of private sector businesses and associations partnered with Government entities to promote long-term financial security in retirement through savings.
-- **(c)** The purpose of the National Summit shall be—
+- **(b)** Planning and direction The National Summit shall be planned and conducted under the direction of the Secretary, in consultation with, and with the assistance of, the heads of such other Federal departments and agencies as the President may designate. Such assistance may include the assignment of personnel. The Secretary shall, in planning and conducting the National Summit, consult with the congressional leaders specified in subsection (e)(2). The Secretary shall also, in carrying out the Secretary’s duties under this subsection, consult and coordinate with at least one organization made up of private sector businesses and associations partnered with Government entities to promote long-term financial security in retirement through savings.
+- **(c)** Purpose of National Summit The purpose of the National Summit shall be—
   - **(1)** to increase the public awareness of the value of personal savings for retirement;
   - **(2)** to advance the public’s knowledge and understanding of retirement savings and its critical importance to the future well-being of American workers and their families;
   - **(3)** to facilitate the development of a broad-based, public education program to encourage and enhance individual commitment to a personal retirement savings strategy;
@@ -27,15 +27,15 @@ status: "active"
   - **(7)** to examine the impact and effectiveness of government programs at the Federal, State, and local levels to educate the public about, and to encourage, retirement income savings;
   - **(8)** to develop such specific and comprehensive recommendations for the legislative and executive branches of the Government and for private sector action as may be appropriate for promoting private pensions and individual retirement savings; and
   - **(9)** to develop recommendations for the coordination of Federal, State, and local retirement income savings initiatives among the Federal, State, and local levels of government and for the coordination of such initiatives.
-- **(d)** The scope of the National Summit shall consist of issues relating to individual and employer-based retirement savings and shall not include issues relating to the old-age, survivors, and disability insurance program under title II of the Social Security Act [ 42 U.S.C. 401 et seq.].
-- **(e)**
-  - **(1)** To carry out the purposes of the National Summit, the National Summit shall bring together—
+- **(d)** Scope of National Summit The scope of the National Summit shall consist of issues relating to individual and employer-based retirement savings and shall not include issues relating to the old-age, survivors, and disability insurance program under title II of the Social Security Act [42 U.S.C. 401 et seq.].
+- **(e)** National Summit participants
+  - **(1)** In general To carry out the purposes of the National Summit, the National Summit shall bring together—
     - **(A)** professionals and other individuals working in the fields of employee benefits and retirement savings;
     - **(B)** Members of Congress and officials in the executive branch;
     - **(C)** representatives of State and local governments;
     - **(D)** representatives of private sector institutions, including individual employers, concerned about promoting the issue of retirement savings and facilitating savings among American workers; and
     - **(E)** representatives of the general public.
-  - **(2)** The participants in the National Summit shall include the following individuals or their designees:
+  - **(2)** Statutorily required participation The participants in the National Summit shall include the following individuals or their designees:
     - **(A)** the Speaker and the Minority Leader of the House of Representatives;
     - **(B)** the Majority Leader and the Minority Leader of the Senate;
     - **(C)** the Chairman and ranking Member of the Committee on Education and the Workforce of the House of Representatives;
@@ -43,37 +43,49 @@ status: "active"
     - **(E)** the Chairman and ranking Member of the Special Committee on Aging of the Senate;
     - **(F)** the Chairman and ranking Member of the Subcommittees on Labor, Health and Human Services, and Education of the Senate and House of Representatives; and
     - **(G)** the parties referred to in subsection (b).
-  - **(3)**
-    - **(A)** There shall be not more than 200 additional participants. Of such additional participants—
+  - **(3)** Additional participants
+    - **(A)** In general There shall be not more than 200 additional participants. Of such additional participants—
       - **(i)** one-half shall be appointed by the President, in consultation with the elected leaders of the President’s party in Congress (either the Speaker of the House of Representatives or the Minority Leader of the House of Representatives, and either the Majority Leader or the Minority Leader of the Senate; 1 1 So in original. A closing parenthesis probably should precede the semicolon. and
       - **(ii)** one-half shall be appointed by the elected leaders of Congress of the party to which the President does not belong (one-half of that allotment to be appointed by either the Speaker of the House of Representatives or the Minority Leader of the House of Representatives, and one-half of that allotment to be appointed by either the Majority Leader or the Minority Leader of the Senate).
-    - **(B)** The additional participants described in subparagraph (A) shall be—
-      - **(i)** appointed not later than January 31, 1998 ;
+    - **(B)** Appointment requirements The additional participants described in subparagraph (A) shall be—
+      - **(i)** appointed not later than January 31, 1998;
       - **(ii)** selected without regard to political affiliation or past partisan activity; and
       - **(iii)** representative of the diversity of thought in the fields of employee benefits and retirement income savings.
-  - **(4)** The National Summit shall be presided over equally by representatives of the executive and legislative branches.
-- **(f)**
-  - **(1)** In administering this section, the Secretary shall—
+  - **(4)** Presiding officers The National Summit shall be presided over equally by representatives of the executive and legislative branches.
+- **(f)** National Summit administration
+  - **(1)** Administration In administering this section, the Secretary shall—
     - **(A)** request the cooperation and assistance of such other Federal departments and agencies and other parties referred to in subsection (b) as may be appropriate in the carrying out of this section;
     - **(B)** furnish all reasonable assistance to State agencies, area agencies, and other appropriate organizations to enable them to organize and conduct conferences in conjunction with the National Summit;
     - **(C)** make available for public comment a proposed agenda for the National Summit that reflects to the greatest extent possible the purposes for the National Summit set out in this section;
     - **(D)** prepare and make available background materials for the use of participants in the National Summit that the Secretary considers necessary; and
     - **(E)** appoint and fix the pay of such additional personnel as may be necessary to carry out the provisions of this section without regard to provisions of title 5 governing appointments in the competitive service, and without regard to chapter 51 and subchapter III of chapter 53 of such title relating to classification and General Schedule pay rates.
-  - **(2)** The Secretary shall, in carrying out the responsibilities and functions of the Secretary under this section, and as part of the National Summit, ensure that—
+  - **(2)** Duties The Secretary shall, in carrying out the responsibilities and functions of the Secretary under this section, and as part of the National Summit, ensure that—
     - **(A)** the National Summit shall be conducted in a manner that ensures broad participation of Federal, State, and local agencies and private organizations, professionals, and others involved in retirement income savings and provides a strong basis for assistance to be provided under paragraph (1)(B);
     - **(B)** the agenda prepared under paragraph (1)(C) for the National Summit is published in the Federal Register; and
     - **(C)** the personnel appointed under paragraph (1)(E) shall be fairly balanced in terms of points of views represented and shall be appointed without regard to political affiliation or previous partisan activities.
-  - **(3)** The provisions of chapter 10 of title 5 shall not apply to the National Summit.
-- **(g)** The Secretary shall prepare a report describing the activities of the National Summit and shall submit the report to the President, the Speaker and Minority Leader of the House of Representatives, the Majority and Minority Leaders of the Senate, and the chief executive officers of the States not later than 90 days after the date on which the National Summit is adjourned.
-- **(h)** For purposes of this section, the term “State” means a State, the District of Columbia, the Commonwealth of Puerto Rico, the Commonwealth of the Northern Mariana Islands, Guam, the Virgin Islands, American Samoa, and any other territory or possession of the United States.
-- **(i)**
-  - **(1)** There is authorized to be appropriated for fiscal years beginning on or after October 1, 1997 , such sums as are necessary to carry out this section.
-  - **(2)** In order to facilitate the National Summit as a public-private partnership, the Secretary may accept private contributions, in the form of money, supplies, or services, to defray the costs of the National Summit.
-- **(j)** The financial obligation for the Department of Labor for fiscal year 1998 shall not exceed the lesser of—
+  - **(3)** Nonapplication of chapter 10 of title 5 The provisions of chapter 10 of title 5 shall not apply to the National Summit.
+- **(g)** Report The Secretary shall prepare a report describing the activities of the National Summit and shall submit the report to the President, the Speaker and Minority Leader of the House of Representatives, the Majority and Minority Leaders of the Senate, and the chief executive officers of the States not later than 90 days after the date on which the National Summit is adjourned.
+- **(h)** “State” defined For purposes of this section, the term “State” means a State, the District of Columbia, the Commonwealth of Puerto Rico, the Commonwealth of the Northern Mariana Islands, Guam, the Virgin Islands, American Samoa, and any other territory or possession of the United States.
+- **(i)** Authorization of appropriations
+  - **(1)** In general There is authorized to be appropriated for fiscal years beginning on or after October 1, 1997, such sums as are necessary to carry out this section.
+  - **(2)** Authorization to accept private contributions In order to facilitate the National Summit as a public-private partnership, the Secretary may accept private contributions, in the form of money, supplies, or services, to defray the costs of the National Summit.
+- **(j)** Financial obligation for fiscal year 1998 The financial obligation for the Department of Labor for fiscal year 1998 shall not exceed the lesser of—
   - **(1)** one-half of the costs of the National Summit; or
   - **(2)** $250,000.
-- **(k)** The Secretary may enter into contracts to carry out the Secretary’s responsibilities under this section. The Secretary shall enter into a contract on a sole-source basis to ensure the timely completion of the National Summit in fiscal year 1998.
+
+  The private sector organization described in subsection (b) and contracted with by the Secretary shall be obligated for the balance of the cost of the National Summit.
+
+- **(k)** Contracts The Secretary may enter into contracts to carry out the Secretary’s responsibilities under this section. The Secretary shall enter into a contract on a sole-source basis to ensure the timely completion of the National Summit in fiscal year 1998.
 
 ## Source Credit
 
 *([Pub. L. 93–406, title I, § 517](https://www.govinfo.gov/link/plaw/93/public/406), as added [Pub. L. 105–92, § 4(a)](https://www.govinfo.gov/link/plaw/105/public/92), Nov. 19, 1997, [111 Stat. 2141](https://www.govinfo.gov/link/statute/111/2141); amended [Pub. L. 117–286, § 4(a)(190)](https://www.govinfo.gov/link/plaw/117/public/286), Dec. 27, 2022, [136 Stat. 4327](https://www.govinfo.gov/link/statute/136/4327).)*
+
+## Notes
+
+1 So in original. A closing parenthesis probably should precede the semicolon.
+Editorial Notes
+References in Text The Social Security Act, referred to in subsec. (d), is act Aug. 14, 1935, ch. 531, 49 Stat. 620. Title II of the Act is classified generally to subchapter II (§ 401 et seq.) of chapter 7 of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see section 1305 of Title 42 and Tables.
+Amendments 2022—Subsec. (f)(3). Pub. L. 117–286 substituted “chapter 10 of title 5” for “FACA” in heading and “chapter 10 of title 5” for “the Federal Advisory Committee Act (5 U.S.C. App.)” in text.
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Labor and Human Resources of Senate changed to Committee on Health, Education, Labor, and Pensions of Senate by Senate Resolution No. 20, One Hundred Sixth Congress, Jan. 19, 1999.

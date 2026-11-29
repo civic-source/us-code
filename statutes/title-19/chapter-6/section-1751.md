@@ -3,20 +3,25 @@ title: "Section 1751 - Designation of fairs"
 usc_title: 19
 usc_section: "1751"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1751"
-generated_at: "2026-11-23T21:25:42.761Z"
+generated_at: "2026-11-29T16:07:42.454Z"
 status: "active"
 ---
 
 # § 1751. Designation of fairs
 
-- **(a)** When the Secretary of Commerce is satisfied that the public interest in promoting trade will be served by allowance of the privileges provided for in this chapter to any fair to be held in the United States, he shall so advise the Secretary of the Treasury, designating (1) the name of the fair, (2) the place where the fair will be held, (3) the date when the fair will open and the date when it will close, and (4) the name of the operator of the fair.
-- **(b)** For purposes of this chapter—
+- **(a)** Notice to Secretary of the Treasury When the Secretary of Commerce is satisfied that the public interest in promoting trade will be served by allowance of the privileges provided for in this chapter to any fair to be held in the United States, he shall so advise the Secretary of the Treasury, designating (1) the name of the fair, (2) the place where the fair will be held, (3) the date when the fair will open and the date when it will close, and (4) the name of the operator of the fair.
+- **(b)** Definitions For purposes of this chapter—
   - **(1)** The term “fair” means any fair, exhibition, or exposition designated by the Secretary of Commerce pursuant to this section.
   - **(2)** The term “closing date” in the case of any fair means the date designated pursuant to subsection (a)(3) as the date when the fair will close, or (if earlier) the date on which such fair actually closes.
-- **(c)** The Secretary of Commerce may prescribe such regulations as he deems necessary or appropriate to carry out the provisions of this section.
+- **(c)** Regulations The Secretary of Commerce may prescribe such regulations as he deems necessary or appropriate to carry out the provisions of this section.
 
 ## Source Credit
 
 *([Pub. L. 86–14, § 2](https://www.govinfo.gov/link/plaw/86/public/14), Apr. 22, 1959, [73 Stat. 18](https://www.govinfo.gov/link/statute/73/18).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 86–14, § 1, Apr. 22, 1959, 73 Stat. 18, provided: “This Act [enacting this chapter] may be cited as the ‘Trade Fair Act of 1959’.”

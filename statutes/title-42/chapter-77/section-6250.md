@@ -3,9 +3,9 @@ title: "Section 6250 - Establishment"
 usc_title: 42
 usc_section: "6250"
 chapter: 77
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6250"
-generated_at: "2026-11-23T21:26:32.858Z"
+generated_at: "2026-11-29T16:08:23.324Z"
 status: "active"
 ---
 
@@ -20,3 +20,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 94–163, title I, § 181](https://www.govinfo.gov/link/plaw/94/public/163), as added [Pub. L. 106–469, title II, § 201(a)(3)](https://www.govinfo.gov/link/plaw/106/public/469), Nov. 9, 2000, [114 Stat. 2034](https://www.govinfo.gov/link/statute/114/2034).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsec. (a), was in the original “this Act”, meaning Pub. L. 94–163, Dec. 22, 1975, 89 Stat. 871, known as the Energy Policy and Conservation Act. For complete classification of this Act to the Code, see Short Title note set out under section 6201 of this title and Tables.
+Prior Provisions A prior section 181 of Pub. L. 94–163 was renumbered section 191 and was classified to section 6251 of this title, prior to repeal by Pub. L. 109–58.

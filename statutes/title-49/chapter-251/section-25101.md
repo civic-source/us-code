@@ -3,15 +3,15 @@ title: "Section 25101 - Corridor Identification and Development Program"
 usc_title: 49
 usc_section: "25101"
 chapter: 251
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 25101"
-generated_at: "2026-11-23T21:26:40.750Z"
+generated_at: "2026-11-29T16:08:31.010Z"
 status: "active"
 ---
 
 # § 25101. Corridor Identification and Development Program
 
-- **(a)** Not later than 180 days after the date of enactment of the Passenger Rail Expansion and Rail Safety Act of 2021, the Secretary of Transportation shall establish a program to facilitate the development of intercity passenger rail corridors. The program shall include—
+- **(a)** In General.— Not later than 180 days after the date of enactment of the Passenger Rail Expansion and Rail Safety Act of 2021, the Secretary of Transportation shall establish a program to facilitate the development of intercity passenger rail corridors. The program shall include—
   - **(1)** a process for eligible entities described in subsection (b) to submit proposals for the development of intercity passenger rail corridors;
   - **(2)** a process for the Secretary to review and select proposals in accordance with subsection (c);
   - **(3)** criteria for determining the level of readiness for Federal financial assistance of an intercity passenger rail corridor, which shall include—
@@ -24,8 +24,8 @@ status: "active"
   - **(5)** the creation of a pipeline of intercity passenger rail corridor projects under subsection (g);
   - **(6)** planning guidance to achieve the purposes of this section, including guidance for intercity passenger rail corridors not selected under this section; and
   - **(7)** such other features as the Secretary considers relevant to the successful development of intercity passenger rail corridors.
-- **(b)** The Secretary may receive proposals under this section from Amtrak, States, groups of States, entities implementing interstate compacts, regional passenger rail authorities, regional planning organizations, political subdivisions of a State, federally recognized Indian Tribes, and other public entities, as determined by the Secretary.
-- **(c)** In selecting intercity passenger rail corridors pursuant to subsection (a), the Secretary shall consider—
+- **(b)** Eligible Entities.— The Secretary may receive proposals under this section from Amtrak, States, groups of States, entities implementing interstate compacts, regional passenger rail authorities, regional planning organizations, political subdivisions of a State, federally recognized Indian Tribes, and other public entities, as determined by the Secretary.
+- **(c)** Corridor Selection.— In selecting intercity passenger rail corridors pursuant to subsection (a), the Secretary shall consider—
   - **(1)** whether the route was identified as part of a regional or interregional intercity passenger rail systems planning study;
   - **(2)** projected ridership, revenues, capital investment, and operating funding requirements;
   - **(3)** anticipated environmental, congestion mitigation, and other public benefits;
@@ -40,7 +40,7 @@ status: "active"
   - **(12)** whether the corridor would enhance the regional equity and geographic diversity of intercity passenger rail service;
   - **(13)** whether the corridor is or would be integrated into the national rail passenger transportation system and whether the corridor would create benefits for other passenger rail routes and services; and
   - **(14)** whether a passenger rail operator, including a private rail carrier, has expressed support for the corridor.
-- **(d)** For each corridor proposal selected for development under this section, the Secretary shall partner with the entity that submitted the proposal, relevant States, and Amtrak, as appropriate, to prepare a service development plan (or to update an existing service development plan), which shall include—
+- **(d)** Service Development Plans.— For each corridor proposal selected for development under this section, the Secretary shall partner with the entity that submitted the proposal, relevant States, and Amtrak, as appropriate, to prepare a service development plan (or to update an existing service development plan), which shall include—
   - **(1)** a detailed description of the proposed intercity passenger rail service, including train frequencies, peak and average operating speeds, and trip times;
   - **(2)** a corridor project inventory that—
     - **(A)** identifies the capital projects necessary to achieve the proposed intercity passenger rail service, including—
@@ -65,14 +65,14 @@ status: "active"
   - **(10)** an intermodal plan describing how the new or improved corridor facilitates travel connections with other passenger transportation services;
   - **(11)** a description of the anticipated environmental benefits of the corridor; and
   - **(12)** a description of the corridor’s impacts on highway and aviation congestion, energy consumption, land use, and economic development in the service area.
-- **(e)** In partnering on the preparation of a service development plan under subsection (d), the Secretary shall consult with—
+- **(e)** Consultation.— In partnering on the preparation of a service development plan under subsection (d), the Secretary shall consult with—
   - **(1)** Amtrak;
   - **(2)** appropriate State and regional transportation authorities and local officials;
   - **(3)** representatives of employee labor organizations representing railroad and other appropriate employees;
   - **(4)** host railroads for the proposed corridor; and
   - **(5)** other stakeholders, as determined by the Secretary.
-- **(f)** Every 5 years, after the initial development of the service development plan under subsection (d), if at least 40 percent of the work to implement a service development plan prepared under subsection (d) has not yet been completed, the plan’s sponsor, in consultation with the Secretary, shall determine whether such plan should be updated.
-- **(g)** Not later than 1 year after the establishment of the program under this section, and by February 1st of each year thereafter, the Secretary shall submit to the Committee on Commerce, Science, and Transportation of the Senate, the Committee on Appropriations of the Senate, and the Committee on Transportation and Infrastructure of the House of Representatives, and the Committee on Appropriations of the House of Representatives a project pipeline, in accordance with this section, that—
+- **(f)** Updates.— Every 5 years, after the initial development of the service development plan under subsection (d), if at least 40 percent of the work to implement a service development plan prepared under subsection (d) has not yet been completed, the plan’s sponsor, in consultation with the Secretary, shall determine whether such plan should be updated.
+- **(g)** Project Pipeline.— Not later than 1 year after the establishment of the program under this section, and by February 1st of each year thereafter, the Secretary shall submit to the Committee on Commerce, Science, and Transportation of the Senate, the Committee on Appropriations of the Senate, and the Committee on Transportation and Infrastructure of the House of Representatives, and the Committee on Appropriations of the House of Representatives a project pipeline, in accordance with this section, that—
   - **(1)** identifies intercity passenger rail corridors selected for development under this section;
   - **(2)** identifies capital projects for Federal investment, project applicants, and proposed Federal funding levels, as applicable, consistent with the corridor project inventory;
   - **(3)** specifies the order in which the Secretary would provide Federal financial assistance, subject to the availability of funds, to projects that have identified sponsors, including a method and plan for apportioning funds to project sponsors for a 5-year period, which may be altered by the Secretary, as necessary, if recipients are not carrying out projects on the anticipated schedule;
@@ -80,28 +80,18 @@ status: "active"
   - **(5)** takes into consideration the existing commitments and anticipated Federal, project applicant, sponsor, and other relevant funding levels for the next 5 fiscal years based on information currently available to the Secretary;
   - **(6)** is prioritized based on the level of readiness of the corridor; and
   - **(7)** reflects consultation with Amtrak.
-- **(h)** In this section, the term “intercity passenger rail corridor” means—
+- **(h)** Definition.— In this section, the term “intercity passenger rail corridor” means—
   - **(1)** a new intercity passenger rail route of less than 750 miles;
   - **(2)** the enhancement of an existing intercity passenger rail route of less than 750 miles;
   - **(3)** the restoration of service over all or portions of an intercity passenger rail route formerly operated by Amtrak; or
   - **(4)** the increase of service frequency of a long-distance intercity passenger rail route.
 
-In General
-
-Eligible Entities
-
-Corridor Selection
-
-Service Development Plans
-
-Consultation
-
-Updates
-
-Project Pipeline
-
-Definition
-
 ## Source Credit
 
 *(Added [Pub. L. 117–58, div. B, title II, § 22308(a)](https://www.govinfo.gov/link/plaw/117/public/58), Nov. 15, 2021, [135 Stat. 730](https://www.govinfo.gov/link/statute/135/730).)*
+
+## Notes
+
+1 So in original. Probably should be “section 22910;”.
+Editorial Notes
+References in Text The date of enactment of the Passenger Rail Expansion and Rail Safety Act of 2021, referred to in subsec. (a), is the date of enactment of title II of div. B of Pub. L. 117–58, which was approved Nov. 15, 2021.

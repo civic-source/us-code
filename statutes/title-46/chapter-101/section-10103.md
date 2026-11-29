@@ -3,9 +3,9 @@ title: "Section 10103 - Reports"
 usc_title: 46
 usc_section: "10103"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 10103"
-generated_at: "2026-11-23T21:26:37.106Z"
+generated_at: "2026-11-29T16:08:27.007Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 |
 | --- | --- |
-| 10103 | 46:643( l ) |
+| 10103 | 46:643(l) |
 
 
 Historical and Revision Notes
@@ -26,3 +26,9 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 560](https://www.govinfo.gov/link/statute/97/560); [Pub. L. 103–206, title IV, § 417](https://www.govinfo.gov/link/plaw/103/public/206), Dec. 20, 1993, [107 Stat. 2438](https://www.govinfo.gov/link/statute/107/2438).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 10103 46:643(l) Section 10103 requires that masters who engage or discharge seamen submit to the Coast Guard reports of the manning of the vessel, and reports of shipping agreements which are not supervised by a shipping commissioner. It also contains a number of exceptions for specified vessels.
+Editorial Notes
+Amendments 1993—Subsec. (a). Pub. L. 103–206 struck out “without a shipping commissioner being present” after “discharges a seaman” and inserted “to the vessel owner” after “shall submit reports”.

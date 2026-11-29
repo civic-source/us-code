@@ -3,9 +3,9 @@ title: "Section 4552 - Certificates to pay rolls of employees of House"
 usc_title: 2
 usc_section: "4552"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 4552"
-generated_at: "2026-11-23T21:25:21.306Z"
+generated_at: "2026-11-29T16:07:19.898Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Clerk, Sergeant at Arms, and Chief Administrative Officer of the House of Re
 ## Source Credit
 
 *(Mar. 3, 1901, ch. 830, § 1, [31 Stat. 968](https://www.govinfo.gov/link/statute/31/968); [Pub. L. 104–186, title II, § 204(41)](https://www.govinfo.gov/link/plaw/104/public/186), Aug. 20, 1996, [110 Stat. 1736](https://www.govinfo.gov/link/statute/110/1736).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 89 of this title prior to editorial reclassification and renumbering as this section.
+Amendments 1996—Pub. L. 104–186 substituted “and Chief Administrative Officer” for “Doorkeeper, and Postmaster”.

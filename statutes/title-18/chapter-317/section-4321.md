@@ -3,9 +3,9 @@ title: "Section 4321 - Board of Advisers"
 usc_title: 18
 usc_section: "4321"
 chapter: 317
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 4321"
-generated_at: "2026-11-23T21:25:44.245Z"
+generated_at: "2026-11-29T16:07:41.398Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Four citizens of the United States of prominence and distinction, appointed by t
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 856](https://www.govinfo.gov/link/statute/62/856); [Pub. L. 98–473, title II, § 223(n)](https://www.govinfo.gov/link/plaw/98/public/473), Oct. 12, 1984, [98 Stat. 2030](https://www.govinfo.gov/link/statute/98/2030).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 816 (June 7, 1924, ch. 287, § 7, 43 Stat. 474; May 14, 1930, ch. 274, § 1, 46 Stat. 325). The provisions relating to the appointment of the board in the first instance were omitted as executed. “Warden” was substituted for “superintendent” and “Federal Reformatory for Women” for “United States Industrial Institution for Women” to conform to existing administrative usage. Minor changes were made in translation, phraseology, and arrangement.
+Editorial Notes
+Amendments 1984—Pub. L. 98–473 struck out “parole or” before “discharge” at end of first par.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–473 effective Nov. 1, 1987, and applicable only to offenses committed after the taking effect of such amendment, see section 235(a)(1) of Pub. L. 98–473, set out as an Effective Date note under section 3551 of this title.

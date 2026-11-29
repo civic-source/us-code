@@ -3,15 +3,15 @@ title: "Section 8697 - Battle force ship employment, maintenance, and manning ba
 usc_title: 10
 usc_section: "8697"
 chapter: 863
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8697"
-generated_at: "2026-11-23T21:25:32.943Z"
+generated_at: "2026-11-29T16:07:31.709Z"
 status: "active"
 ---
 
 # § 8697. Battle force ship employment, maintenance, and manning baseline plans
 
-- **(a)** Not later than 45 days after the date of the delivery of the first ship in a new class of battle force ships, the Secretary of the Navy shall submit to the congressional defense committees a report on the employment, maintenance, and manning baseline plans for the class, including a description of the following:
+- **(a)** In General.— Not later than 45 days after the date of the delivery of the first ship in a new class of battle force ships, the Secretary of the Navy shall submit to the congressional defense committees a report on the employment, maintenance, and manning baseline plans for the class, including a description of the following:
   - **(1)** The sustainment and maintenance plans for the class that encompass the number of years the class is expected to be in service, including—
     - **(A)** the allocation of maintenance tasks among organizational, intermediate, depot, or other activities;
     - **(B)** the planned duration and interval of maintenance for all depot-level maintenance availabilities; and
@@ -38,7 +38,7 @@ status: "active"
   - **(8)** Personnel assigned to the ship on the delivery date, including—
     - **(A)** the number of officers by grade and designator; and
     - **(B)** the number of enlisted personnel by rate and rating.
-  - **(9)** For each critical hull, mechanical, electrical, propulsion, and combat system of the class as so designated by the Senior Technical Authority pursuant to section 8669b(c)(2)(C) of this title , the following:
+  - **(9)** For each critical hull, mechanical, electrical, propulsion, and combat system of the class as so designated by the Senior Technical Authority pursuant to section 8669b(c)(2)(C) of this title, the following:
     - **(A)** The Government-provided training available for personnel assigned to the ship at the time of delivery, including the nature, objectives, duration, and location of the training.
     - **(B)** The contractor-provided training available for personnel assigned to the ship at the time of delivery, including the nature, objectives, duration, and location of the training.
     - **(C)** Plans to adjust how the training described in subparagraphs (A) and (B) will be provided to personnel after delivery, including the nature and timeline of those adjustments.
@@ -48,7 +48,7 @@ status: "active"
     - **(C)** Deployment.
     - **(D)** Maintenance.
     - **(E)** Sustainment.
-- **(b)** Not less than 30 days before implementing a significant change to the baseline plans described in subsection (a) or any subsequent significant change, the Secretary of the Navy shall submit to the congressional defense committees written notification of the change, including for each such change the following:
+- **(b)** Notification Required.— Not less than 30 days before implementing a significant change to the baseline plans described in subsection (a) or any subsequent significant change, the Secretary of the Navy shall submit to the congressional defense committees written notification of the change, including for each such change the following:
   - **(1)** An explanation of the change.
   - **(2)** The desired outcome.
   - **(3)** The rationale.
@@ -66,27 +66,24 @@ status: "active"
     - **(A)** for the year in which the change is made;
     - **(B)** over the five years thereafter; and
     - **(C)** over the expected service life of the relevant class of battle force ships.
-- **(c)**
+- **(c)** Treatment of Certain Ships.—
   - **(1)** For the purposes of this section, the Secretary of the Navy shall treat as the first ship in a new class of battle force ships the following:
     - **(A)** U.S.S. John F. Kennedy (CVN–79).
     - **(B)** U.S.S. Michael Monsoor (DDG–1001).
     - **(C)** U.S.S. Jack H. Lucas (DDG–125).
   - **(2)** For each ship described in paragraph (1), the Senior Technical Authority shall identify critical systems for the purposes of subsection (a)(9).
-- **(d)** In this section:
+- **(d)** Definitions.— In this section:
   - **(1)** The term “battle force ship” means the following:
     - **(A)** A commissioned United States Ship warship capable of contributing to combat operations.
     - **(B)** A United States Naval Ship that contributes directly to Navy warfighting or support missions.
-  - **(2)** The term “delivery” has the meaning provided for in section 8671 of this title .
-  - **(3)** The term “Senior Technical Authority” has the meaning provided for in section 8669b of this title .
-
-In General
-
-Notification Required
-
-Treatment of Certain Ships
-
-Definitions
+  - **(2)** The term “delivery” has the meaning provided for in section 8671 of this title.
+  - **(3)** The term “Senior Technical Authority” has the meaning provided for in section 8669b of this title.
 
 ## Source Credit
 
 *(Added [Pub. L. 117–263, div. A, title X, § 1026(a)](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 2765](https://www.govinfo.gov/link/statute/136/2765), § 8696; renumbered § 8697, [Pub. L. 118–31, div. A, title XVIII, § 1801(a)(39)](https://www.govinfo.gov/link/plaw/118/public/31), Dec. 22, 2023, [137 Stat. 685](https://www.govinfo.gov/link/statute/137/685).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2023—Pub. L. 118–31 renumbered section 8696 of this title relating to battle force ship employment, maintenance, and manning baseline plans as this section.

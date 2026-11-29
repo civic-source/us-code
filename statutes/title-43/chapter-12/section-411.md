@@ -3,9 +3,9 @@ title: "Section 411 - Surveys for, location, and construction of irrigation work
 usc_title: 43
 usc_section: "411"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 411"
-generated_at: "2026-11-23T21:26:19.776Z"
+generated_at: "2026-11-29T16:08:13.684Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ The Secretary of the Interior is authorized and directed to make examinations an
 ## Source Credit
 
 *(June 17, 1902, ch. 1093, § 2, [32 Stat. 388](https://www.govinfo.gov/link/statute/32/388); Aug. 7, 1946, ch. 770, § 1(7), [60 Stat. 867](https://www.govinfo.gov/link/statute/60/867).)*
+
+## Notes
+
+Editorial Notes
+References in Text Herein, referred to in text, means in act June 17, 1902, popularly known as the Reclamation Act, which is classified generally to this chapter. For complete classification of act June 17, 1902, to the Code, see Short Title note set out under section 371 of this title and Tables.
+Prior Provisions Provisions similar to those in this section were contained in acts Mar. 2, 1889, ch. 411, § 1, 25 Stat. 960; Oct. 2, 1888, ch. 1069, § 1, 25 Stat. 526.
+Amendments 1946—Act Aug. 7, 1946, struck out provisions requiring annual reports to Congress as to results of those examinations and surveys.
+Statutory Notes and Related Subsidiaries
+Section as Unaffected by Submerged Lands Act Provisions of this section as not amended, modified or repealed by the Submerged Lands Act, see section 1303 of this title.

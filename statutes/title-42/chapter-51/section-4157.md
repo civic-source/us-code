@@ -3,11 +3,16 @@ title: "Section 4157 - Omitted"
 usc_title: 42
 usc_section: "4157"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4157"
-generated_at: "2026-11-23T21:26:32.642Z"
+generated_at: "2026-11-29T16:08:23.109Z"
 status: "omitted"
 ---
 
 # § 4157. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 90–480, § 7, as added Pub. L. 94–541, title II, § 201(7), Oct. 18, 1976, 90 Stat. 2508; amended Pub. L. 103–437, § 15(n), Nov. 2, 1994, 108 Stat. 4593, which required the Administrator of General Services to report to Congress during the first week of January of each year on his activities and those of other departments, agencies, and instrumentalities of the Federal Government under this chapter during the preceding fiscal year and required the Architectural and Transportation Barriers Compliance Board established by section 792 of title 29 to report to the Public Works and Transportation Committee of the House of Representatives and the Environment and Public Works Committee of the Senate during the first week of January of each year on its activities and actions to insure compliance with the standards prescribed under this chapter, terminated, effective May 15, 2000, pursuant to section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance. See, also, item 6 on page 155 and item 10 on page 173 of House Document No. 103–7.

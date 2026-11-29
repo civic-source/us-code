@@ -3,20 +3,28 @@ title: "Section 2378a - Depleted uranium ammunition"
 usc_title: 22
 usc_section: "2378a"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2378a"
-generated_at: "2026-11-23T21:25:58.481Z"
+generated_at: "2026-11-29T16:07:53.502Z"
 status: "active"
 ---
 
 # § 2378a. Depleted uranium ammunition
 
-- **(a)** Except as provided in subsection (b), none of the funds made available to carry out this chapter or any other Act may be made available to facilitate in any way the sale of M–833 antitank shells or any comparable antitank shells containing a depleted uranium penetrating component to any country other than—
+- **(a)** Prohibition Except as provided in subsection (b), none of the funds made available to carry out this chapter or any other Act may be made available to facilitate in any way the sale of M–833 antitank shells or any comparable antitank shells containing a depleted uranium penetrating component to any country other than—
   - **(1)** a country that is a member of the North Atlantic Treaty Organization;
-  - **(2)** a country that has been designated as a major non-NATO ally (as defined in section 2403(q) of this title ); or
+  - **(2)** a country that has been designated as a major non-NATO ally (as defined in section 2403(q) of this title); or
   - **(3)** Taiwan.
-- **(b)** The prohibition contained in subsection (a) shall not apply with respect to the use of funds to facilitate the sale of antitank shells to a country if the President determines that to do so is in the national security interest of the United States.
+- **(b)** Exception The prohibition contained in subsection (a) shall not apply with respect to the use of funds to facilitate the sale of antitank shells to a country if the President determines that to do so is in the national security interest of the United States.
 
 ## Source Credit
 
 *([Pub. L. 87–195](https://www.govinfo.gov/link/plaw/87/public/195), pt. III, § 620J, formerly § 620G, as added [Pub. L. 104–164, title I, § 149](https://www.govinfo.gov/link/plaw/104/public/164), July 21, 1996, [110 Stat. 1436](https://www.govinfo.gov/link/statute/110/1436); renumbered § 620J, [Pub. L. 109–446, § 2(b)(1)](https://www.govinfo.gov/link/plaw/109/public/446), Dec. 21, 2006, [120 Stat. 3318](https://www.govinfo.gov/link/statute/120/3318).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsec. (a), was in the original “this Act”, meaning Pub. L. 87–195, Sept. 4, 1961, 75 Stat. 424, known as the Foreign Assistance Act of 1961. For complete classification of this Act to the Code, see Short Title note set out under section 2151 of this title and Tables.
+Codification Another section 620J of Pub. L. 87–195 was renumbered section 620m and is classified to section 2378d of this title.
+Executive Documents
+Delegation of Functions For delegation of functions of President under this section, see Ex. Ord. No. 12163, Sept. 29, 1979, 44 F.R. 56673, as amended, set out as a note under section 2381 of this title.

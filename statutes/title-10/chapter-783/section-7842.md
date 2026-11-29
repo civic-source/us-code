@@ -3,9 +3,9 @@ title: "Section 7842 - Settlement of accounts of line officers"
 usc_title: 10
 usc_section: "7842"
 chapter: 783
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 7842"
-generated_at: "2026-11-23T21:25:32.881Z"
+generated_at: "2026-11-29T16:07:31.594Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Comptroller General shall settle the account of a line officer of the Army f
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 4842 | 31:44 (1st sentence). | June 10, 1921, ch. 18, § 304 (1st par. 1st sentence), 42 Stat. 24 . |
+| 4842 | 31:44 (1st sentence). | June 10, 1921, ch. 18, § 304 (1st par. 1st sentence), 42 Stat. 24. |
 |  | 31:95. | R.S. § 278. |
 
 
@@ -31,3 +31,12 @@ June 10, 1921, ch. 18, § 304
 ## Source Credit
 
 *(Added [Pub. L. 97–258, § 2(b)(10)(B)](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 1057](https://www.govinfo.gov/link/statute/96/1057), § 4842; renumbered § 7842, [Pub. L. 115–232, div. A, title VIII, § 808(d)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1839](https://www.govinfo.gov/link/statute/132/1839).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 4842 31:44 (1st sentence). June 10, 1921, ch. 18, § 304 (1st par. 1st sentence), 42 Stat. 24. 31:95. R.S. § 278. The words “Comptroller General” are substituted for “General Accounting Office” for consistency. The words “audit and” are omitted as surplus. The words “for their services as such” and “by the affidavit of the officer or otherwise” are omitted as surplus. The words “to account for property or make a report or return” are added for clarity. The words “in the hands of the enemy” are omitted as surplus.
+Editorial Notes
+Prior Provisions Prior sections 7851 to 7854, 7861 to 7863, 7881, and 7901 to 7903 were renumbered sections 8901 to 8904, 8911 to 8913, 8921, and 8931 to 8933 of this title, respectively. A prior section 7911, Pub. L. 110–181, div. A, title III, § 377(a), Jan. 28, 2008, 122 Stat. 84, related to issuance of arms, tentage, and equipment for educational institutions not maintaining units of the Reserve Officers’ Training Corps, prior to repeal by Pub. L. 112–239, div. A, title V, § 552(b), Jan. 2, 2013, 126 Stat. 1741. Prior sections 7912, 7913, and 7921 were renumbered sections 8942, 8943, and 8951 of this title, respectively.
+Amendments 2018—Pub. L. 115–232 renumbered section 4842 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

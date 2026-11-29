@@ -3,9 +3,9 @@ title: "Section 1653 - Aliens as pirates"
 usc_title: 18
 usc_section: "1653"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1653"
-generated_at: "2026-11-23T21:25:44.082Z"
+generated_at: "2026-11-29T16:07:41.199Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Whoever, being a citizen or subject of any foreign state, is found and taken on 
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 774](https://www.govinfo.gov/link/statute/62/774).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 496 (Mar. 4, 1909, ch. 321, § 305, 35 Stat. 1147.) Minor change was made in phraseology.

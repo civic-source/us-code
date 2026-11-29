@@ -3,26 +3,22 @@ title: "Section 220314 - Annual report and audit"
 usc_title: 36
 usc_section: "220314"
 chapter: 2203
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 220314"
-generated_at: "2026-11-23T21:26:13.742Z"
+generated_at: "2026-11-29T16:08:09.473Z"
 status: "active"
 ---
 
 # § 220314. Annual report and audit
 
-- **(a)** The corporation shall submit an annual report to each House of Congress on the activities of the corporation during the prior fiscal year. The report shall be submitted as soon as practical after the end of each fiscal year.
-- **(b)** In addition to complying with the audit requirements of section 10101 of this title , the corporation shall comply with section 5108 of title 40 .
+- **(a)** Annual Report.— The corporation shall submit an annual report to each House of Congress on the activities of the corporation during the prior fiscal year. The report shall be submitted as soon as practical after the end of each fiscal year.
+- **(b)** Audit.— In addition to complying with the audit requirements of section 10101 of this title, the corporation shall comply with section 5108 of title 40.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 220314(a) | 36:1217. | Oct. 20, 1978 , Pub. L. 95–493 , §§ 13(b), 17, 92 Stat. 1646 , 1647. |
+| 220314(a) | 36:1217. | Oct. 20, 1978, Pub. L. 95–493, §§ 13(b), 17, 92 Stat. 1646, 1647. |
 | 220314(b) | 36:1213(b). |  |
 
-
-Annual Report
-
-Audit
 
 Historical and Revision Notes
 
@@ -39,3 +35,11 @@ Pub. L. 95–493
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1465](https://www.govinfo.gov/link/statute/112/1465); [Pub. L. 107–217, § 3(i)(2)](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1300](https://www.govinfo.gov/link/statute/116/1300).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 220314(a) 36:1217. Oct. 20, 1978, Pub. L. 95–493, §§ 13(b), 17, 92 Stat. 1646, 1647. 220314(b) 36:1213(b). In subsection (b), the words “In addition to complying with the audit requirements of section 10101 of this title” are added for clarity.
+Editorial Notes
+Amendments 2002—Subsec. (b). Pub. L. 107–217 substituted “section 5108 of title 40” for “section 451 of the Legislative Reorganization Act of 1970 (40 U.S.C. 193m–1)”.
+Statutory Notes and Related Subsidiaries
+Termination of Reporting Requirements For termination, effective May 15, 2000, of reporting provisions in subsec. (a) of this section, see section 3003 of Pub. L. 104–66, set out as a note under section 1113 of Title 31, Money and Finance, and page 207 of House Document No. 103–7.

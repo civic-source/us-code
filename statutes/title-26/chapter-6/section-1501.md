@@ -3,9 +3,9 @@ title: "Section 1501 - Privilege to file consolidated returns"
 usc_title: 26
 usc_section: "1501"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 1501"
-generated_at: "2026-11-23T21:26:06.516Z"
+generated_at: "2026-11-29T16:08:02.045Z"
 status: "active"
 ---
 

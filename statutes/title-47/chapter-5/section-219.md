@@ -3,9 +3,9 @@ title: "Section 219 - Reports by carriers; contents and requirements generally"
 usc_title: 47
 usc_section: "219"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 219"
-generated_at: "2026-11-23T21:26:35.941Z"
+generated_at: "2026-11-29T16:08:27.598Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ status: "active"
 ## Source Credit
 
 *(June 19, 1934, ch. 652, title II, § 219, [48 Stat. 1077](https://www.govinfo.gov/link/statute/48/1077); Aug. 2, 1956, ch. 874, § 2, [70 Stat. 931](https://www.govinfo.gov/link/statute/70/931); [Pub. L. 87–444](https://www.govinfo.gov/link/plaw/87/public/444), §§ 1, 2, Apr. 27, 1962, [76 Stat. 63](https://www.govinfo.gov/link/statute/76/63); [Pub. L. 101–239, title III, § 3002(e)](https://www.govinfo.gov/link/plaw/101/public/239), Dec. 19, 1989, [103 Stat. 2131](https://www.govinfo.gov/link/statute/103/2131).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsec. (a), was in the original “this Act”, meaning act June 19, 1934, ch. 652, 48 Stat. 1064, known as the Communications Act of 1934, which is classified principally to this chapter. For complete classification of this Act to the Code, see section 609 of this title and Tables.
+Amendments 1989—Subsec. (b). Pub. L. 101–239 substituted “$1,200” for “$100”. 1962—Subsec. (a). Pub. L. 87–444, § 1, struck out “under oath” after “require annual report”. Subsec. (b). Pub. L. 87–444, § 2, struck out provisions that the periodical or special reports be under oath whenever the Commission so required. 1956—Subsec. (a). Act Aug. 2, 1956, substituted “Except as otherwise required by the Commission, such” for “Such” at beginning of second sentence.

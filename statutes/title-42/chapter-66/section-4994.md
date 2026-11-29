@@ -1,13 +1,19 @@
 ---
-title: "Section 4994 - Repealed. Pub. L. 103–82, title III, § 333(1) , Sept. 21, 1993 , 107 Stat. 903"
+title: "Section 4994 - Repealed. Pub. L. 103–82, title III, § 333(1), Sept. 21, 1993, 107 Stat. 903"
 usc_title: 42
 usc_section: "4994"
 chapter: 66
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4994"
-generated_at: "2026-11-23T21:26:32.707Z"
+generated_at: "2026-11-29T16:08:23.172Z"
 status: "repealed"
 ---
 
-# § 4994. Repealed. Pub. L. 103–82, title III, § 333(1) , Sept. 21, 1993 , 107 Stat. 903
+# § 4994. Repealed. Pub. L. 103–82, title III, § 333(1), Sept. 21, 1993, 107 Stat. 903
 
+
+## Notes
+
+Section, Pub. L. 93–113, title I, § 124, as added Pub. L. 99–570, title IV, § 4301(1), Oct. 27, 1986, 100 Stat. 3207–152; amended Pub. L. 100–690, title III, § 3401(a)(1), Nov. 18, 1988, 102 Stat. 4252; Pub. L. 101–204, title III, § 302, title VI, § 603, Dec. 7, 1989, 103 Stat. 1813, 1820, related to drug abuse education and prevention services and activities.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Oct. 1, 1993, see section 392 of Pub. L. 103–82, set out as an Effective Date of 1993 Amendment note under section 4951 of this title.

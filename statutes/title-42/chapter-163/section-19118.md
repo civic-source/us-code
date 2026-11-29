@@ -3,9 +3,9 @@ title: "Section 19118 - Ethical, legal, and societal considerations"
 usc_title: 42
 usc_section: "19118"
 chapter: 163
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 19118"
-generated_at: "2026-11-23T21:26:33.873Z"
+generated_at: "2026-11-29T16:08:24.136Z"
 status: "active"
 ---
 

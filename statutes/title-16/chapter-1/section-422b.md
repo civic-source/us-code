@@ -3,9 +3,9 @@ title: "Section 422b - Duties of Secretary of the Interior"
 usc_title: 16
 usc_section: "422b"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 422b"
-generated_at: "2026-11-23T21:25:51.500Z"
+generated_at: "2026-11-29T16:07:46.706Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The affairs of the Moores Creek National Battlefield shall be subject to the sup
 ## Source Credit
 
 *(June 2, 1926, ch. 448, § 3, [44 Stat. 685](https://www.govinfo.gov/link/statute/44/685); Ex. Ord. No. 6166, § 2, June 10, 1933; Ex. Ord. No. 6228, § 1, July 28, 1933; [Pub. L. 96–344, § 12](https://www.govinfo.gov/link/plaw/96/public/344), Sept. 8, 1980, [94 Stat. 1136](https://www.govinfo.gov/link/statute/94/1136).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name “Battlefield” and “battlefield” substituted in text for “Military Park” and “park”, respectively, on authority of Pub. L. 96–344, § 12, Sept. 8, 1980, 94 Stat. 1136, which redesignated Moores Creek National Military Park as Moores Creek National Battlefield.
+Executive Documents
+Transfer of Functions Transfer of administrative functions of park, see note set out under section 422a of this title.

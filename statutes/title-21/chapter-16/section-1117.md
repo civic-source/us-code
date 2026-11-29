@@ -1,13 +1,19 @@
 ---
-title: "Section 1117 - Repealed. Pub. L. 98–24, § 4(b) , Apr. 26, 1983 , 97 Stat. 183"
+title: "Section 1117 - Repealed. Pub. L. 98–24, § 4(b), Apr. 26, 1983, 97 Stat. 183"
 usc_title: 21
 usc_section: "1117"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 1117"
-generated_at: "2026-11-23T21:25:56.273Z"
+generated_at: "2026-11-29T16:07:51.396Z"
 status: "repealed"
 ---
 
-# § 1117. Repealed. Pub. L. 98–24, § 4(b) , Apr. 26, 1983 , 97 Stat. 183
+# § 1117. Repealed. Pub. L. 98–24, § 4(b), Apr. 26, 1983, 97 Stat. 183
 
+
+## Notes
+
+Section, Pub. L. 92–255, title II, § 207, as added Pub. L. 96–181, § 4, Jan. 2, 1980, 93 Stat. 1311, required the President to make annual reports to the Congress on the drug abuse prevention activities under this subchapter. See section 290aa–4 of Title 42, The Public Health and Welfare.
+A prior section 1117, Pub. L. 92–255, title II, § 207, as added Pub. L. 94–237, § 4(b), Mar. 19, 1976, 90 Stat. 243, which provided for acceptance of uncompensated services, was omitted in the general revision of this subchapter by Pub. L. 96–181, § 4, Jan. 2, 1980, 93 Stat. 1309.
+Another prior section 1117, Pub. L. 92–255, title II, § 207, Mar. 21, 1972, 86 Stat. 68, which provided for the procurement of experts and consultants by the Director, was repealed by Pub. L. 92–255, title I, § 104, Mar. 21, 1972, 86 Stat. 67, eff. June 30, 1975.

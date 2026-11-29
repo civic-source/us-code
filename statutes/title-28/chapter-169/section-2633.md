@@ -3,9 +3,9 @@ title: "Section 2633 - Procedure and fees"
 usc_title: 28
 usc_section: "2633"
 chapter: 169
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 2633"
-generated_at: "2026-11-23T21:26:01.137Z"
+generated_at: "2026-11-29T16:07:57.787Z"
 status: "active"
 ---
 
@@ -18,3 +18,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 96–417, title III, § 301](https://www.govinfo.gov/link/plaw/96/public/417), Oct. 10, 1980, [94 Stat. 1732](https://www.govinfo.gov/link/statute/94/1732).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 2633, acts June 25, 1948, ch. 646, 62 Stat. 980; June 2, 1970, Pub. L. 91–271, title I, § 114, 84 Stat. 279; July 26, 1979, Pub. L. 96–39, title X, § 1001(b)(4)(D), 93 Stat. 306, related to precedence of cases, prior to the general revision of this chapter by Pub. L. 96–417. See section 2647 of this title.

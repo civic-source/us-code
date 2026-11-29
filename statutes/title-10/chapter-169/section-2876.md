@@ -3,9 +3,9 @@ title: "Section 2876 - Rental guarantees"
 usc_title: 10
 usc_section: "2876"
 chapter: 169
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2876"
-generated_at: "2026-11-23T21:25:32.697Z"
+generated_at: "2026-11-29T16:07:31.259Z"
 status: "active"
 ---
 
@@ -13,9 +13,14 @@ status: "active"
 
 The Secretary concerned may enter into agreements with eligible entities that acquire or construct military family housing units or military unaccompanied housing units under this subchapter in order to assure—
 
-  - **(1)** the occupancy of such units at levels specified in the agreements; or
-  - **(2)** rental income derived from rental of such units at levels specified in the agreements.
+- **(1)** the occupancy of such units at levels specified in the agreements; or
+- **(2)** rental income derived from rental of such units at levels specified in the agreements.
 
 ## Source Credit
 
 *(Added [Pub. L. 104–106, div. B, title XXVIII, § 2801(a)(1)](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 546](https://www.govinfo.gov/link/statute/110/546); amended [Pub. L. 106–65, div. B, title XXVIII, § 2803(e)](https://www.govinfo.gov/link/plaw/106/public/65), Oct. 5, 1999, [113 Stat. 849](https://www.govinfo.gov/link/statute/113/849).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1999—Pub. L. 106–65 substituted “eligible entities” for “private persons” in introductory provisions.

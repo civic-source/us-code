@@ -3,11 +3,16 @@ title: "Section 2 - Transferred"
 usc_title: 42
 usc_section: "2"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2"
-generated_at: "2026-11-23T21:26:32.269Z"
+generated_at: "2026-11-29T16:08:22.812Z"
 status: "transferred"
 ---
 
 # § 1973gg–2. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 1973gg–2 was editorially reclassified as section 20503 of Title 52, Voting and Elections.

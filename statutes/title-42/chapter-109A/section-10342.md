@@ -3,9 +3,9 @@ title: "Section 10342 - Research program"
 usc_title: 42
 usc_section: "10342"
 chapter: 109
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 10342"
-generated_at: "2026-11-23T21:26:33.361Z"
+generated_at: "2026-11-29T16:08:23.732Z"
 status: "active"
 ---
 

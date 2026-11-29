@@ -3,21 +3,26 @@ title: "Section 5652 - Relief from unfair trade practices"
 usc_title: 7
 usc_section: "5652"
 chapter: 87
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 5652"
-generated_at: "2026-11-23T21:25:28.364Z"
+generated_at: "2026-11-29T16:07:26.523Z"
 status: "active"
 ---
 
 # § 5652. Relief from unfair trade practices
 
-- **(a)**
-  - **(1)** The Secretary may, for each article described in paragraph (2), make available some or all of the commercial export promotion programs of the Department of Agriculture and the Commodity Credit Corporation to help mitigate or offset the effects of the unfair trade practice serving as the basis for the proceeding described in paragraph (2).
-  - **(2)** Paragraph (1) shall apply in the case of articles for which the United States has instituted, under any international trade agreement, any dispute settlement proceeding based on an unfair trade practice if such proceeding has been prevented from progressing to a decision by the refusal of the party maintaining the unfair trade practice to permit the proceeding to progress.
-- **(b)** For any article described in subsection (a)(2), the Secretary shall—
+- **(a)** Use of programs
+  - **(1)** In general The Secretary may, for each article described in paragraph (2), make available some or all of the commercial export promotion programs of the Department of Agriculture and the Commodity Credit Corporation to help mitigate or offset the effects of the unfair trade practice serving as the basis for the proceeding described in paragraph (2).
+  - **(2)** Commodities specified Paragraph (1) shall apply in the case of articles for which the United States has instituted, under any international trade agreement, any dispute settlement proceeding based on an unfair trade practice if such proceeding has been prevented from progressing to a decision by the refusal of the party maintaining the unfair trade practice to permit the proceeding to progress.
+- **(b)** Consultations required For any article described in subsection (a)(2), the Secretary shall—
   - **(1)** promptly consult with representatives of the industry producing such articles and other allied groups or individuals regarding specific actions or the development of an integrated marketing strategy utilizing some or all of the commercial export programs of the Department of Agriculture and the Commodity Credit Corporation to help mitigate or offset the effects of the unfair trade practice identified in subsection (a)(2); and
   - **(2)** ascertain and take into account the industry preference for the practical use of available commercial export promotion programs in implementing subsection (a)(1).
 
 ## Source Credit
 
 *([Pub. L. 95–501, title III, § 301](https://www.govinfo.gov/link/plaw/95/public/501), formerly § 302, as added [Pub. L. 101–624, title XV, § 1531](https://www.govinfo.gov/link/plaw/101/public/624), Nov. 28, 1990, [104 Stat. 3680](https://www.govinfo.gov/link/statute/104/3680); renumbered § 301, [Pub. L. 110–246, title III, § 3103(b)(2)](https://www.govinfo.gov/link/plaw/110/public/246), June 18, 2008, [122 Stat. 1832](https://www.govinfo.gov/link/statute/122/1832).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 301 of Pub. L. 95–501 was classified to section 5651 of this title prior to repeal by Pub. L. 110–246. Another prior section 301 of Pub. L. 95–501 amended sections 1761, 1762, 1764, and 1765 of this title prior to the complete revision of Pub. L. 95–501 by Pub. L. 101–624.

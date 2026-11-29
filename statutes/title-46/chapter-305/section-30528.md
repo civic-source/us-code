@@ -3,9 +3,9 @@ title: "Section 30528 - Vicarious liability for medical malpractice with regard 
 usc_title: 46
 usc_section: "30528"
 chapter: 305
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 30528"
-generated_at: "2026-11-23T21:26:37.160Z"
+generated_at: "2026-11-29T16:08:27.051Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ In a civil action by any person in which the owner or operator of a vessel or em
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 30510 | 46 App.:183(g). | R.S. § 4283(g); Pub. L. 104–324, § 1129(a) , Oct. 19, 1996 , 110 Stat. 3984 . |
+| 30510 | 46 App.:183(g). | R.S. § 4283(g); Pub. L. 104–324, § 1129(a), Oct. 19, 1996, 110 Stat. 3984. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,9 @@ Oct. 19, 1996
 ## Source Credit
 
 *([Pub. L. 109–304, § 6(c)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1515](https://www.govinfo.gov/link/statute/120/1515), § 30510; renumbered § 30528, [Pub. L. 117–263, div. K, title CXV, § 11503(a)(3)](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 4130](https://www.govinfo.gov/link/statute/136/4130).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 30510 46 App.:183(g). R.S. § 4283(g); Pub. L. 104–324, § 1129(a), Oct. 19, 1996, 110 Stat. 3984. The words “civil action” are substituted for “suit” for consistency in the revised title. The words “is entitled to rely on any statutory” are substituted for “shall be entitled to rely upon any and all statutory” to eliminate unnecessary words.
+Editorial Notes
+Amendments 2022—Pub. L. 117–263 renumbered section 30510 of this title as this section.

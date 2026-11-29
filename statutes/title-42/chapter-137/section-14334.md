@@ -3,15 +3,15 @@ title: "Section 14334 - Limitations on sale of button cell mercuric-oxide batter
 usc_title: 42
 usc_section: "14334"
 chapter: 137
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 14334"
-generated_at: "2026-11-23T21:26:33.638Z"
+generated_at: "2026-11-29T16:08:23.930Z"
 status: "active"
 ---
 
 # § 14334. Limitations on sale of button cell mercuric-oxide batteries
 
-No person shall sell, offer for sale, or offer for promotional purposes any button cell mercuric-oxide battery for use in the United States on or after May 13, 1996 .
+No person shall sell, offer for sale, or offer for promotional purposes any button cell mercuric-oxide battery for use in the United States on or after May 13, 1996.
 
 
 ## Source Credit

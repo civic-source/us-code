@@ -3,15 +3,15 @@ title: "Section 1641f - Amount of award"
 usc_title: 22
 usc_section: "1641f"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1641f"
-generated_at: "2026-11-23T21:25:58.407Z"
+generated_at: "2026-11-29T16:07:53.340Z"
 status: "active"
 ---
 
 # § 1641f. Amount of award
 
-The amount of any award made pursuant to this subchapter based on a claim of a national of the United States other than the national of the United States to whom the claim originally accrued shall not exceed the amount of the actual consideration last paid therefor either prior to January 1, 1953 , or between that date and the filing of the claim, whichever is less.
+The amount of any award made pursuant to this subchapter based on a claim of a national of the United States other than the national of the United States to whom the claim originally accrued shall not exceed the amount of the actual consideration last paid therefor either prior to January 1, 1953, or between that date and the filing of the claim, whichever is less.
 
 
 ## Source Credit

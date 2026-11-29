@@ -3,17 +3,17 @@ title: "Section 716 - Claims for overpayment of pay and allowances, and travel a
 usc_title: 32
 usc_section: "716"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "32 U.S.C. § 716"
-generated_at: "2026-11-23T21:26:08.303Z"
+generated_at: "2026-11-29T16:08:04.112Z"
 status: "active"
 ---
 
 # § 716. Claims for overpayment of pay and allowances, and travel and transportation allowances
 
-- **(a)** A claim of the United States against a person arising out of an erroneous payment of any pay or allowances made before, on, or after October 2, 1972 , or arising out of an erroneous payment of travel and transportation allowances, to or on behalf of a member or former member of the National Guard, the collection of which would be against equity and good conscience and not in the best interest of the United States, may be waived in whole or in part by—
+- **(a)** A claim of the United States against a person arising out of an erroneous payment of any pay or allowances made before, on, or after October 2, 1972, or arising out of an erroneous payment of travel and transportation allowances, to or on behalf of a member or former member of the National Guard, the collection of which would be against equity and good conscience and not in the best interest of the United States, may be waived in whole or in part by—
   - **(1)** the Director of the Office of Management and Budget; or
-  - **(2)** the Secretary concerned, as defined in section 101(5) of title 37 , when—
+  - **(2)** the Secretary concerned, as defined in section 101(5) of title 37, when—
     - **(A)** the claim is in an amount aggregating not more than $10,000; and
     - **(B)** the waiver is made in accordance with standards which the Director of the Office of Management and Budget shall prescribe.
 - **(b)** The Director of the Office of Management and Budget or the Secretary concerned, as the case may be, may not exercise his authority under this section to waive any claim—
@@ -27,3 +27,13 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 92–453, § 2(1)](https://www.govinfo.gov/link/plaw/92/public/453), Oct. 2, 1972, [86 Stat. 759](https://www.govinfo.gov/link/statute/86/759); amended [Pub. L. 96–513, title V, § 515(9)](https://www.govinfo.gov/link/plaw/96/public/513), Dec. 12, 1980, [94 Stat. 2937](https://www.govinfo.gov/link/statute/94/2937); [Pub. L. 99–224, § 3(a)](https://www.govinfo.gov/link/plaw/99/public/224), Dec. 28, 1985, [99 Stat. 1742](https://www.govinfo.gov/link/statute/99/1742); [Pub. L. 102–190, div. A, title VI, § 657(c)](https://www.govinfo.gov/link/plaw/102/public/190), Dec. 5, 1991, [105 Stat. 1393](https://www.govinfo.gov/link/statute/105/1393); [Pub. L. 104–316, title I, § 116](https://www.govinfo.gov/link/plaw/104/public/316), Oct. 19, 1996, [110 Stat. 3835](https://www.govinfo.gov/link/statute/110/3835); [Pub. L. 109–364, div. A, title VI, § 671(b)](https://www.govinfo.gov/link/plaw/109/public/364), Oct. 17, 2006, [120 Stat. 2270](https://www.govinfo.gov/link/statute/120/2270).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2006—Subsec. (a)(2)(A). Pub. L. 109–364, § 671(b)(1), substituted “$10,000” for “$1,500”. Subsec. (b)(2). Pub. L. 109–364, § 671(b)(2), substituted “five” for “three”. 1996—Subsec. (a)(1). Pub. L. 104–316, § 116(1)(A), substituted “Director of the Office of Management and Budget” for “Comptroller General”. Subsec. (a)(2). Pub. L. 104–316, § 116(1)(B), inserted “and” at end of subpar. (A), redesignated subpar. (C) as (B) and substituted “Director of the Office of Management and Budget” for “Comptroller General”, and struck out former subpar. (B) which read as follows: “the claim is not the subject of an exception made by the Comptroller General in the account of any accountable officer or official; and”. Subsec. (b). Pub. L. 104–316, § 116(2), substituted “The Director of the Office of Management and Budget” for “Comptroller General” in introductory provisions. 1991—Subsec. (a)(2)(A). Pub. L. 102–190 substituted “$1,500” for “$500”. 1985—Pub. L. 99–224, § 3(a)(1), substituted “and travel” for “other than travel” in section catchline. Subsec. (a). Pub. L. 99–224, § 3(a)(2), substituted “made before, on, or after October 2, 1972, or arising out of an erroneous payment of travel and transportation allowances” for “, other than travel and transportation allowances, made before or after October 2, 1972”. Subsec. (b)(2). Pub. L. 99–224, § 3(a)(3), struck out “of pay or allowances, other than travel and transportation allowances,” before “was discovered”. 1980—Subsec. (a). Pub. L. 96–513 substituted “October 2, 1972” for “the effective date of this section”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2006 Amendment Amendment by Pub. L. 109–364 effective Mar. 1, 2007, see section 671(c) of Pub. L. 109–364, set out as a note under section 2774 of Title 10, Armed Forces.
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–316 effective 60 days after Oct. 19, 1996, see section 101(e) of Pub. L. 104–316, set out as a note under section 4593 of Title 2, The Congress.
+Effective Date of 1985 Amendment Amendment by Pub. L. 99–224 applicable to any claim arising out of an erroneous payment of travel and transportation allowances made on or after Dec. 28, 1985, see section 4 of Pub. L. 99–224, set out as a note under section 5584 of Title 5, Government Organization and Employees.
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–513 effective Dec. 12, 1980, see section 701(b)(3) of Pub. L. 96–513, set out as a note under section 101 of Title 10, Armed Forces.

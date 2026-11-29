@@ -3,9 +3,9 @@ title: "Section 1432 - Information on United States participation in United Nati
 usc_title: 22
 usc_section: "1432"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1432"
-generated_at: "2026-11-23T21:25:58.395Z"
+generated_at: "2026-11-29T16:07:53.316Z"
 status: "active"
 ---
 

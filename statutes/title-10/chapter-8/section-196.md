@@ -3,9 +3,9 @@ title: "Section 196 - Renumbered § 4173]"
 usc_title: 10
 usc_section: "196"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 196"
-generated_at: "2026-11-23T21:25:32.237Z"
+generated_at: "2026-11-29T16:07:30.261Z"
 status: "renumbered"
 ---
 

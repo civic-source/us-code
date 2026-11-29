@@ -3,9 +3,9 @@ title: "Section 7617 - Breach of agreement: liability"
 usc_title: 38
 usc_section: "7617"
 chapter: 76
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7617"
-generated_at: "2026-11-23T21:26:16.885Z"
+generated_at: "2026-11-29T16:08:11.106Z"
 status: "active"
 ---
 
@@ -19,18 +19,34 @@ status: "active"
   - **(4)** In the case of a participant who is enrolled in a program or education or training leading to employment as a physician, the participant fails to successfully complete post-graduate training leading to eligibility for board certification in a specialty.
   - **(5)** The participant fails to become licensed to practice medicine, osteopathy, dentistry, podiatry, or optometry in a State, fails to become licensed as a registered nurse in a State, or fails to meet any applicable licensure requirement in the case of any other health-care personnel who provide either direct patient-care services or services incident to direct patient-care services, during a period of time determined under regulations prescribed by the Secretary.
   - **(6)** In the case of a participant who is a part-time student, the participant fails to maintain employment, while enrolled in the course of training being pursued by such participant, as a Department employee permanently assigned to a Department health-care facility.
+
+  Liability under this subsection is in lieu of any service obligation arising under the participant’s agreement.
+
 - **(c)**
   - **(1)** If a participant in the Scholarship Program breaches the agreement by failing (for any reason) to complete such participant’s period of obligated service, the United States shall be entitled to recover from the participant an amount determined in accordance with the following formula:
-    - **(A)** “A” is the amount the United States is entitled to recover.
-    - **(B)** “Φ” is the sum of (i) the amounts paid under this subchapter to or on behalf of the participant, and (ii) the interest on such amounts which would be payable if at the time the amounts were paid they were loans bearing interest at the maximum legal prevailing rate, as determined by the Treasurer of the United States.
-    - **(C)** “t” is the total number of months in the participant’s period of obligated service, including any additional period of obligated service in accordance with section 7616(b)(4) of this title .
-    - **(D)** “s” is the number of months of such period served by the participant in accordance with section 7613 of this title .
+
+  t−s
+
+
+  A=3Φ A——B
+
+
+  t
+
+
+  In such formula:
+
+  - **(A)** “A” is the amount the United States is entitled to recover.
+  - **(B)** “Φ” is the sum of (i) the amounts paid under this subchapter to or on behalf of the participant, and (ii) the interest on such amounts which would be payable if at the time the amounts were paid they were loans bearing interest at the maximum legal prevailing rate, as determined by the Treasurer of the United States.
+  - **(C)** “t” is the total number of months in the participant’s period of obligated service, including any additional period of obligated service in accordance with section 7616(b)(4) of this title.
+  - **(D)** “s” is the number of months of such period served by the participant in accordance with section 7613 of this title.
   - **(2)** Any amount of damages which the United States is entitled to recover under this section shall be paid to the United States within the one-year period beginning on the date of the breach of the agreement.
-
-A
-
-B
 
 ## Source Credit
 
 *(Added [Pub. L. 100–322, title II, § 216(b)](https://www.govinfo.gov/link/plaw/100/public/322), May 20, 1988, [102 Stat. 524](https://www.govinfo.gov/link/statute/102/524), § 4317; renumbered § 7617 and amended [Pub. L. 102–40, title IV, § 402(b)(1)](https://www.govinfo.gov/link/plaw/102/public/40), (d)(1), May 7, 1991, [105 Stat. 238](https://www.govinfo.gov/link/statute/105/238), 239; [Pub. L. 102–83, § 4(a)(3)](https://www.govinfo.gov/link/plaw/102/public/83), (4), (b)(1), (2)(E), Aug. 6, 1991, [105 Stat. 404](https://www.govinfo.gov/link/statute/105/404), 405; [Pub. L. 115–182, title III, § 301(b)](https://www.govinfo.gov/link/plaw/115/public/182), June 6, 2018, [132 Stat. 1463](https://www.govinfo.gov/link/statute/132/1463).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Subsec. (b)(4) to (6). Pub. L. 115–182, which directed addition of par. (4) and redesignation of former pars. (4) and (5) as pars. (5) and (6), respectively, without specifying the subsec. amended, was executed to subsec. (b) to reflect the probable intent of Congress. 1991—Pub. L. 102–40, § 402(b)(1), renumbered section 4317 of this title as this section. Subsec. (a). Pub. L. 102–40, § 402(d)(1), substituted “7603” for “4303”. Subsec. (b)(1), (4). Pub. L. 102–83, § 4(b)(1), (2)(E), substituted “Secretary” for “Administrator”. Subsec. (b)(5). Pub. L. 102–83, § 4(a)(3), (4), substituted “Department” for “Veterans’ Administration” in two places. Subsec. (c)(1). Pub. L. 102–40, § 402(d)(1), substituted “7616(b)(4)” for “4316(b)(4)” in subpar. (C) and “7613” for “4313” in subpar. (D).

@@ -3,9 +3,9 @@ title: "Section 11244 - Demonstration projects to provide services to youth in r
 usc_title: 34
 usc_section: "11244"
 chapter: 111
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 11244"
-generated_at: "2026-11-23T21:26:09.707Z"
+generated_at: "2026-11-29T16:08:05.666Z"
 status: "active"
 ---
 
@@ -32,3 +32,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 93–415, title III, § 344](https://www.govinfo.gov/link/plaw/93/public/415), as added [Pub. L. 102–586, § 3(g)(1)(C)](https://www.govinfo.gov/link/plaw/102/public/586), Nov. 4, 1992, [106 Stat. 5024](https://www.govinfo.gov/link/statute/106/5024); amended [Pub. L. 106–71, § 3(r)(2)](https://www.govinfo.gov/link/plaw/106/public/71), Oct. 12, 1999, [113 Stat. 1043](https://www.govinfo.gov/link/statute/113/1043); [Pub. L. 108–96, title I, § 114](https://www.govinfo.gov/link/plaw/108/public/96), Oct. 10, 2003, [117 Stat. 1170](https://www.govinfo.gov/link/statute/117/1170).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 5714–24 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section. Some section numbers or references in amendment notes below reflect the classification of such sections or references prior to editorial reclassification.
+Amendments 2003—Pub. L. 108–96 substituted “Demonstration” for “Temporary demonstration” in section catchline. 1999—Subsec. (a)(1). Pub. L. 106–71 substituted “The Secretary” for “With funds appropriated under section 5751(c) of this title, the Secretary”.

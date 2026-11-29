@@ -3,18 +3,18 @@ title: "Section 8433 - Civil penalties"
 usc_title: 42
 usc_section: "8433"
 chapter: 92
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 8433"
-generated_at: "2026-11-23T21:26:33.202Z"
+generated_at: "2026-11-29T16:08:23.606Z"
 status: "active"
 ---
 
 # § 8433. Civil penalties
 
-- **(a)** Any person who violates any provision of this chapter, or rule or order thereunder, shall be subject to a civil penalty, which shall be assessed by the Secretary, of not more than $25,000 for each violation. Each day of violation shall constitute a separate violation.
-- **(b)** In the case of any electric powerplant granted an exemption, any person who operates such powerplant during any 12-calendar-month period in excess of that authorized in such exemption, shall be liable for a civil penalty, which shall be assessed by the Secretary. The amount of such civil penalty may not exceed $10 per barrel of petroleum or $3 per Mcf of natural gas used in operation of such powerplant in excess of that authorized in such exemption.
-- **(c)**
-- **(d)**
+- **(a)** General civil penalty Any person who violates any provision of this chapter, or rule or order thereunder, shall be subject to a civil penalty, which shall be assessed by the Secretary, of not more than $25,000 for each violation. Each day of violation shall constitute a separate violation.
+- **(b)** Civil penalty for operation in excess of exemption In the case of any electric powerplant granted an exemption, any person who operates such powerplant during any 12-calendar-month period in excess of that authorized in such exemption, shall be liable for a civil penalty, which shall be assessed by the Secretary. The amount of such civil penalty may not exceed $10 per barrel of petroleum or $3 per Mcf of natural gas used in operation of such powerplant in excess of that authorized in such exemption.
+- **(c)** Repealed. Pub. L. 100–42, § 1(c)(20)(C), May 21, 1987, 101 Stat. 314
+- **(d)** Assessment
   - **(1)** Before issuing an order assessing a civil penalty against any person under this chapter, the Secretary shall provide to such person notice of the proposed penalty. Such notice shall inform such person of his opportunity to elect in writing within 30 days after the date of receipt of such notice to have the procedures of paragraph (3) (in lieu of those of paragraph (2)) apply with respect to such assessment.
   - **(2)**
     - **(A)** Unless an election is made within 30 calendar days after receipt of notice under paragraph (1) to have paragraph (3) apply with respect to such penalty, the Secretary shall assess the penalty, by order, after a determination of violation has been made on the record after an opportunity for an agency hearing pursuant to section 554 of title 5 before an administrative law judge appointed under section 3105 of such title 5. Such assessment order shall include the administrative law judge’s findings and the basis for such assessment.
@@ -25,10 +25,16 @@ status: "active"
     - **(C)** Any election to have this paragraph apply may not be revoked except with the consent of the Secretary.
   - **(4)** If any person fails to pay an assessment of a civil penalty after it has become a final and unappealable order under paragraph (2), or after the appropriate district court has entered final judgment in favor of the Secretary under paragraph (3), the Secretary shall institute an action to recover the amount of such penalty in any appropriate district court of the United States. In such action, the validity and appropriateness of such final assessment order or judgment shall not be subject to review.
   - **(5)**
-    - **(A)** Notwithstanding the provisions of title 28, or of section 7192(c) of this title , the Secretary shall be represented by the general counsel of the Department of Energy (or any attorney or attorneys within the Department of Energy designated by the Secretary) who shall supervise, conduct, and argue any civil litigation to which paragraph (3) of this subsection applies (including any related collection action under paragraph (4)) in a court of the United States or in any other court, except the Supreme Court. However, the Secretary or the general counsel shall consult with the Attorney General concerning such litigation, and the Attorney General shall provide, on request, such assistance in the conduct of such litigation as may be appropriate.
-    - **(B)** Subject to the provisions of section 7192(c) of this title , the Secretary shall be represented by the Attorney General, or the Solicitor General, as appropriate, in actions under this subsection, except to the extent provided in subparagraph (A) of this paragraph.
+    - **(A)** Notwithstanding the provisions of title 28, or of section 7192(c) of this title, the Secretary shall be represented by the general counsel of the Department of Energy (or any attorney or attorneys within the Department of Energy designated by the Secretary) who shall supervise, conduct, and argue any civil litigation to which paragraph (3) of this subsection applies (including any related collection action under paragraph (4)) in a court of the United States or in any other court, except the Supreme Court. However, the Secretary or the general counsel shall consult with the Attorney General concerning such litigation, and the Attorney General shall provide, on request, such assistance in the conduct of such litigation as may be appropriate.
+    - **(B)** Subject to the provisions of section 7192(c) of this title, the Secretary shall be represented by the Attorney General, or the Solicitor General, as appropriate, in actions under this subsection, except to the extent provided in subparagraph (A) of this paragraph.
     - **(C)** Section 7172(d) of this title shall not apply with respect to the functions of the Secretary under this subsection.
 
 ## Source Credit
 
 *([Pub. L. 95–620, title VII, § 723](https://www.govinfo.gov/link/plaw/95/public/620), Nov. 9, 1978, [92 Stat. 3333](https://www.govinfo.gov/link/statute/92/3333); [Pub. L. 100–42, § 1(c)(20)](https://www.govinfo.gov/link/plaw/100/public/42), May 21, 1987, [101 Stat. 313](https://www.govinfo.gov/link/statute/101/313).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsecs. (a) and (d)(1), was in the original “this Act”, meaning Pub. L. 95–620, Nov. 9, 1978, 92 Stat. 3289, known as the Powerplant and Industrial Fuel Use Act of 1978, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 8301 of this title and Tables.
+Amendments 1987—Subsec. (a). Pub. L. 100–42, § 1(c)(20)(A), struck out “(other than section 8372 of this title)” after “this chapter”. Subsec. (b). Pub. L. 100–42, § 1(c)(20)(B), (C), struck out “(1)” before “In the case of” and struck out par. (2) which read as follows: “Any person operating a major fuel-burning installation granted an exemption which, for any 12-calendar-month period, uses petroleum or natural gas, or both, in excess of that use allowed by such exemption shall be liable for a civil penalty, which shall be assessed by the Secretary. The amount of such civil penalty may not exceed $10 per barrel of petroleum or $3 per Mcf of natural gas which was used in excess of that use allowed by such exemption.” Subsec. (c). Pub. L. 100–42, § 1(c)(20)(C), struck out subsec. (c) which set forth civil penalties for violation of section 8372 of this title.

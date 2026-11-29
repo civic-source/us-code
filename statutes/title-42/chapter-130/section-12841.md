@@ -3,20 +3,20 @@ title: "Section 12841 - Nonapplicability of certain requirements for small proje
 usc_title: 42
 usc_section: "12841"
 chapter: 130
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 12841"
-generated_at: "2026-11-23T21:26:33.559Z"
+generated_at: "2026-11-29T16:08:23.876Z"
 status: "active"
 ---
 
 # § 12841. Nonapplicability of certain requirements for small projects
 
-Notwithstanding any other provision of law, the requirements of section 1701u of title 12 , and any implementing regulations or guidance, shall not apply to an activity assisted under this subchapter that involves rehabilitation, construction, or other development of housing if—
+Notwithstanding any other provision of law, the requirements of section 1701u of title 12, and any implementing regulations or guidance, shall not apply to an activity assisted under this subchapter that involves rehabilitation, construction, or other development of housing if—
 
-  - **(1)** the recipient of assistance under this subchapter is—
-    - **(A)** a State recipient pursuant to section 12746 of this title ; or
-    - **(B)** a participating jurisdiction that received a total allocation of less than $3,000,000 in the most recent fiscal year pursuant to section 12746 of this title ; and
-  - **(2)** the total number of dwelling units assisted as a part of such activity is not more than 50.
+- **(1)** the recipient of assistance under this subchapter is—
+  - **(A)** a State recipient pursuant to section 12746 of this title; or
+  - **(B)** a participating jurisdiction that received a total allocation of less than $3,000,000 in the most recent fiscal year pursuant to section 12746 of this title; and
+- **(2)** the total number of dwelling units assisted as a part of such activity is not more than 50.
 
 ## Source Credit
 

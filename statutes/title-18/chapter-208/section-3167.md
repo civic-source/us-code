@@ -3,15 +3,15 @@ title: "Section 3167 - Reports to Congress"
 usc_title: 18
 usc_section: "3167"
 chapter: 208
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3167"
-generated_at: "2026-11-23T21:25:44.184Z"
+generated_at: "2026-11-29T16:07:41.319Z"
 status: "active"
 ---
 
 # § 3167. Reports to Congress
 
-- **(a)** The Administrative Office of the United States Courts, with the approval of the Judicial Conference, shall submit periodic reports to Congress detailing the plans submitted pursuant to section 3165. The reports shall be submitted within three months following the final dates for the submission of plans under section 3165(e) of this title .
+- **(a)** The Administrative Office of the United States Courts, with the approval of the Judicial Conference, shall submit periodic reports to Congress detailing the plans submitted pursuant to section 3165. The reports shall be submitted within three months following the final dates for the submission of plans under section 3165(e) of this title.
 - **(b)** Such reports shall include recommendations for legislative changes or additional appropriations to achieve the time limits and objectives of this chapter. The report shall also contain pertinent information such as the state of the criminal docket at the time of the adoption of the plan; the extent of pretrial detention and release; and a description of the time limits, procedural techniques, innovations, systems, and other methods by which the trial or other disposition of criminal cases have been expedited or may be expedited in the districts. Such reports shall also include the following:
   - **(1)** The reasons why, in those cases not in compliance with the time limits of subsections (b) and (c) of section 3161, the provisions of section 3161(h) have not been adequate to accommodate reasonable periods of delay.
   - **(2)** The category of offenses, the number of defendants, and the number of counts involved in those cases which are not meeting the time limits specified in subsections (b) and (c) of section 3161.
@@ -19,7 +19,7 @@ status: "active"
   - **(4)** The nature of the remedial measures which have been employed to improve conditions and practices in those districts with low compliance experience under this chapter or to promote the adoption of practices and procedures which have been successful in those districts with high compliance experience under this chapter.
   - **(5)** If a district has experienced difficulty in complying with this chapter, but an application for relief under section 3174 has not been made, the reason why such application has not been made.
   - **(6)** The impact of compliance with the time limits of subsections (b) and (c) of section 3161 upon the civil case calendar in each district as demonstrated by the information assembled and statistics compiled and submitted under sections 3166 and 3170.
-- **(c)** Not later than December 31, 1979 , the Department of Justice shall prepare and submit to the Congress a report which sets forth the impact of the implementation of this chapter upon the office of the United States Attorney in each district and which shall also include—
+- **(c)** Not later than December 31, 1979, the Department of Justice shall prepare and submit to the Congress a report which sets forth the impact of the implementation of this chapter upon the office of the United States Attorney in each district and which shall also include—
   - **(1)** the reasons why, in those cases not in compliance, the provisions of section 3161(h) have not been adequate to accommodate reasonable periods of delay;
   - **(2)** the nature of the remedial measures which have been employed to improve conditions and practices in the offices of the United States Attorneys in those districts with low compliance experience under this chapter or to promote the adoption of practices and procedures which have been successful in those districts with high compliance experience under this chapter;
   - **(3)** the additional resources for the offices of the United States Attorneys which would be necessary to achieve compliance with the time limits of subsections (b) and (c) of section 3161;
@@ -29,3 +29,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 93–619, title I, § 101](https://www.govinfo.gov/link/plaw/93/public/619), Jan. 3, 1975, [88 Stat. 2083](https://www.govinfo.gov/link/statute/88/2083); amended [Pub. L. 96–43, § 9(e)](https://www.govinfo.gov/link/plaw/96/public/43), Aug. 2, 1979, [93 Stat. 330](https://www.govinfo.gov/link/statute/93/330).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1979—Subsec. (b). Pub. L. 96–43, § 9(e)(1), inserted last sentence containing pars. (1) to (6). Subsec. (c). Pub. L. 96–43, § 9(e)(2), added subsec. (c).

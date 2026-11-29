@@ -3,27 +3,23 @@ title: "Section 3310 - Quantities to order"
 usc_title: 41
 usc_section: "3310"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "41 U.S.C. § 3310"
-generated_at: "2026-11-23T21:26:18.806Z"
+generated_at: "2026-11-29T16:08:13.100Z"
 status: "active"
 ---
 
 # § 3310. Quantities to order
 
-- **(a)** Each executive agency shall procure supplies in a quantity that—
+- **(a)** Factors Affecting Quantity To Order.— Each executive agency shall procure supplies in a quantity that—
   - **(1)** will result in the total cost and unit cost most advantageous to the Federal Government, where practicable; and
   - **(2)** does not exceed the quantity reasonably expected to be required by the agency.
-- **(b)** Each solicitation for a contract for supplies shall, if practicable, include a provision inviting each offeror responding to the solicitation to state an opinion on whether the quantity of supplies proposed to be procured is economically advantageous to the Federal Government and, if applicable, to recommend a quantity that would be more economically advantageous to the Federal Government. Each recommendation shall include a quotation of the total price and the unit price for supplies procured in each recommended quantity.
+- **(b)** Offeror’s Opinion of Quantity.— Each solicitation for a contract for supplies shall, if practicable, include a provision inviting each offeror responding to the solicitation to state an opinion on whether the quantity of supplies proposed to be procured is economically advantageous to the Federal Government and, if applicable, to recommend a quantity that would be more economically advantageous to the Federal Government. Each recommendation shall include a quotation of the total price and the unit price for supplies procured in each recommended quantity.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 3310 | 41:253f. | June 30, 1949, ch. 288 , title III, § 303F, formerly § 303G, as added Pub. L. 98–577, title II, § 205(a) , Oct. 30, 1984 , 98 Stat. 3073 ; renumbered § 303F, Pub. L. 99–145, title XIII, § 1304(c)(4)(A) , Nov. 8, 1985 , 99 Stat. 742 . |
+| 3310 | 41:253f. | June 30, 1949, ch. 288, title III, § 303F, formerly § 303G, as added Pub. L. 98–577, title II, § 205(a), Oct. 30, 1984, 98 Stat. 3073; renumbered § 303F, Pub. L. 99–145, title XIII, § 1304(c)(4)(A), Nov. 8, 1985, 99 Stat. 742. |
 
-
-Factors Affecting Quantity To Order
-
-Offeror’s Opinion of Quantity
 
 Historical and Revision Notes
 
@@ -46,3 +42,7 @@ Nov. 8, 1985
 ## Source Credit
 
 *([Pub. L. 111–350, § 3](https://www.govinfo.gov/link/plaw/111/public/350), Jan. 4, 2011, [124 Stat. 3761](https://www.govinfo.gov/link/statute/124/3761).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 3310 41:253f. June 30, 1949, ch. 288, title III, § 303F, formerly § 303G, as added Pub. L. 98–577, title II, § 205(a), Oct. 30, 1984, 98 Stat. 3073; renumbered § 303F, Pub. L. 99–145, title XIII, § 1304(c)(4)(A), Nov. 8, 1985, 99 Stat. 742. In subsection (b), the words “or quantities” are omitted because of 1:1.

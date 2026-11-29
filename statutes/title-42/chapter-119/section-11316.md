@@ -3,16 +3,16 @@ title: "Section 11316 - Transfer of functions"
 usc_title: 42
 usc_section: "11316"
 chapter: 119
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 11316"
-generated_at: "2026-11-23T21:26:33.409Z"
+generated_at: "2026-11-29T16:08:23.764Z"
 status: "active"
 ---
 
 # § 11316. Transfer of functions
 
-- **(a)** The Council shall be the successor to the Federal Task Force on the Homeless of the Department of Health and Human Services. The property, records, and undistributed program funds of the Task Force shall be transferred to the Council.
-- **(b)** The Secretary of Health and Human Services shall terminate the Federal Task Force on the Homeless of the Department of Health and Human Services as soon as practicable following the first meeting of the Council.
+- **(a)** Transfers from HHS Task Force The Council shall be the successor to the Federal Task Force on the Homeless of the Department of Health and Human Services. The property, records, and undistributed program funds of the Task Force shall be transferred to the Council.
+- **(b)** Termination of HHS Task Force The Secretary of Health and Human Services shall terminate the Federal Task Force on the Homeless of the Department of Health and Human Services as soon as practicable following the first meeting of the Council.
 
 ## Source Credit
 

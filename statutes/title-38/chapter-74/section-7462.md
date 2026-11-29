@@ -3,9 +3,9 @@ title: "Section 7462 - Major adverse actions involving professional conduct or c
 usc_title: 38
 usc_section: "7462"
 chapter: 74
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7462"
-generated_at: "2026-11-23T21:26:16.880Z"
+generated_at: "2026-11-29T16:08:11.102Z"
 status: "active"
 ---
 
@@ -56,3 +56,9 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 102–40, title II, § 203(a)](https://www.govinfo.gov/link/plaw/102/public/40), May 7, 1991, [105 Stat. 203](https://www.govinfo.gov/link/statute/105/203); amended [Pub. L. 102–405, title III, § 302(c)(1)](https://www.govinfo.gov/link/plaw/102/public/405), Oct. 9, 1992, [106 Stat. 1984](https://www.govinfo.gov/link/statute/106/1984); [Pub. L. 115–41, title II, § 208(b)](https://www.govinfo.gov/link/plaw/115/public/41), June 23, 2017, [131 Stat. 878](https://www.govinfo.gov/link/statute/131/878); [Pub. L. 116–61, § 6(7)](https://www.govinfo.gov/link/plaw/116/public/61), Sept. 30, 2019, [133 Stat. 1117](https://www.govinfo.gov/link/statute/133/1117).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this subchapter were contained in section 4110 of this title prior to the repeal of that section as part of the complete revision of chapter 73 of this title by Pub. L. 102–40.
+Amendments 2019—Subsec. (b)(4)(A). Pub. L. 116–61 inserted “notice” after “written”. 2017—Subsec. (b)(1). Pub. L. 115–41, § 208(b)(1)(A), in introductory provisions, inserted “, within the aggregate time period specified in paragraph (5)(A),” after “is entitled”. Subsec. (b)(1)(A). Pub. L. 115–41, § 208(b)(1)(B), substituted “Advance written notice” for “At least 30 days advance written notice” and “a statement” for “and a statement” and inserted “and a file containing all the evidence in support of each charge,” after “with respect to each charge,”. Subsec. (b)(1)(B). Pub. L. 115–41, § 208(b)(1)(C), substituted “The opportunity, within the time period provided for in paragraph (4)(A)” for “A reasonable time, but not less than seven days”. Subsec. (b)(3). Pub. L. 115–41, § 208(b)(2), added par. (3) and struck out former par. (3) which related to requirement that deciding official render a written decision within 21 days of receipt of the employee’s answer. Subsec. (b)(4)(A). Pub. L. 115–41, § 208(b)(3)(A), added subpar. (A) and struck out former subpar. (A) which read as follows: “The Secretary may require that any answer and submission under paragraph (1)(B) be submitted so as to be received within 30 days of the date of the written notice of the charges, except that the Secretary shall allow the granting of extensions for good cause shown.” Subsec. (b)(4)(B). Pub. L. 115–41, § 208(b)(3)(B), substituted “seven business days” for “30 days”. Subsec. (b)(5), (6). Pub. L. 115–41, § 208(b)(4), added pars. (5) and (6). 1992—Subsec. (b)(1). Pub. L. 102–405 substituted “Under Secretary for Health” for “Chief Medical Director” in subpars. (A) and (B).

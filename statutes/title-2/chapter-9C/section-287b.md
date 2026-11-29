@@ -3,9 +3,9 @@ title: "Section 287b - Staff; Deputy Parliamentarian; delegation of functions"
 usc_title: 2
 usc_section: "287b"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 287b"
-generated_at: "2026-11-23T21:25:21.154Z"
+generated_at: "2026-11-29T16:07:19.737Z"
 status: "active"
 ---
 
@@ -19,3 +19,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 95–94, title I, § 115](https://www.govinfo.gov/link/plaw/95/public/94), Aug. 5, 1977, [91 Stat. 668](https://www.govinfo.gov/link/statute/91/668).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is based on section 3 of House Resolution No. 502, Ninety-fifth Congress, Apr. 20, 1977, which was enacted into permanent law by Pub. L. 95–94.

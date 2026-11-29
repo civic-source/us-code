@@ -3,9 +3,9 @@ title: "Section 3719 - Reports on debt collection activities"
 usc_title: 31
 usc_section: "3719"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 3719"
-generated_at: "2026-11-23T21:26:10.588Z"
+generated_at: "2026-11-29T16:08:04.980Z"
 status: "active"
 ---
 
@@ -25,7 +25,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 3719(a) | 31 App.:955(a). | Oct. 25, 1982 , Pub. L. 97–365, § 12 , 96 Stat. 1756 . |
+| 3719(a) | 31 App.:955(a). | Oct. 25, 1982, Pub. L. 97–365, § 12, 96 Stat. 1756. |
 | 3719(b) | 31 App.:955(b). |  |
 
 
@@ -44,3 +44,12 @@ Pub. L. 97–365, § 12
 ## Source Credit
 
 *(Added [Pub. L. 97–452, § 1(16)(A)](https://www.govinfo.gov/link/plaw/97/public/452), Jan. 12, 1983, [96 Stat. 2473](https://www.govinfo.gov/link/statute/96/2473); amended [Pub. L. 104–134, title III, § 31001(aa)(3)](https://www.govinfo.gov/link/plaw/104/public/134), Apr. 26, 1996, [110 Stat. 1321–380](https://www.govinfo.gov/link/statute/110/1321).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 3719(a) 31 App.:955(a). Oct. 25, 1982, Pub. L. 97–365, § 12, 96 Stat. 1756. 3719(b) 31 App.:955(b). In subsection (a), before clause (1), the words “of the United States” are omitted as surplus. The words “the head of” are added for consistency in the revised title and with other titles of the United States Code. In clause (1)(C), the words “uncollectible loans and accounts receivable” are added for clarity. In clause (1)(F), the words “Attorney General” are substituted for “Department of Justice” for consistency in the revised title and with other titles of the Code, including 28:503, 509. In subsection (b), the word “submitted” is substituted for “received by each agency” for clarity.
+Editorial Notes
+Amendments 1996—Subsec. (a). Pub. L. 104–134, § 31001(aa)(3)(A)(i), amended first sentence generally. Prior to amendment, first sentence read as follows: “In consultation with the Secretary of the Treasury and the Comptroller General, the Director of the Office of Management and Budget shall prescribe regulations requiring the head of each agency with outstanding debts to prepare and submit to the Director and the Secretary at least once each year a report summarizing the status of loans and accounts receivable managed by the head of the agency.” Subsec. (a)(3). Pub. L. 104–134, § 31001(aa)(3)(A)(ii), substituted “Secretary” for “Director”. Subsec. (b). Pub. L. 104–134, § 31001(aa)(3)(B), which directed that subsec. (b) be amended by substituting “Secretary” for “Director”, was executed by making the substitution to both places where “Director” appeared.
+Statutory Notes and Related Subsidiaries
+Termination of Reporting Requirements For termination, effective May 15, 2000, of provisions of law requiring submittal to Congress of any annual, semiannual, or other regular periodic report listed in House Document No. 103–7 (in which the reporting requirement under subsec. (b) of this section is listed on page 42), see section 3003 of Pub. L. 104–66, as amended, and section 1(a)(4) [div. A, § 1402(1)] of Pub. L. 106–554, set out as notes under section 1113 of this title.
+Consolidation of Reports Pub. L. 104–134, title III, § 31001(aa)(4), Apr. 26, 1996, 110 Stat. 1321–380, provided that: “Notwithstanding any other provision of law, the Secretary of the Treasury may consolidate reports concerning debt collection otherwise required to be submitted by the Secretary into one annual report.”

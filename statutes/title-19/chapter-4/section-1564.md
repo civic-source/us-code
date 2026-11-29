@@ -3,9 +3,9 @@ title: "Section 1564 - Liens"
 usc_title: 19
 usc_section: "1564"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1564"
-generated_at: "2026-11-23T21:25:42.727Z"
+generated_at: "2026-11-29T16:07:42.401Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ Whenever a customs officer shall be notified in writing of the existence of a li
 ## Source Credit
 
 *(June 17, 1930, ch. 497, title IV, § 564, [46 Stat. 747](https://www.govinfo.gov/link/statute/46/747); [Pub. L. 91–271, title III, § 301(w)](https://www.govinfo.gov/link/plaw/91/public/271), June 2, 1970, [84 Stat. 290](https://www.govinfo.gov/link/statute/84/290); [Pub. L. 98–573, title II, § 212(c)(A)](https://www.govinfo.gov/link/plaw/98/public/573), formerly § 212(b)(7)(A), Oct. 30, 1984, [98 Stat. 2984](https://www.govinfo.gov/link/statute/98/2984), renumbered [Pub. L. 99–514, title XVIII, § 1889(3)](https://www.govinfo.gov/link/plaw/99/public/514), Oct. 22, 1986, [100 Stat. 2925](https://www.govinfo.gov/link/statute/100/2925).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in act Sept. 21, 1922, ch. 356, title IV, § 564, 42 Stat. 978. That section was superseded by section 564 of act June 17, 1930, comprising this section, and repealed by section 651(a)(1) of the 1930 act. Provisions somewhat similar to those in this section were contained in R.S. § 2981, as amended by act June 10, 1880, ch. 190, § 10, 21 Stat. 175, and act May 21, 1896, ch. 217, 29 Stat. 129, which also required notice to be given the party claiming the lien before delivery of the goods, and provided that possession by officers of the customs should not affect the discharge of the lien. That section was repealed by act Sept. 21, 1922, ch. 356, title IV, § 642, 42 Stat. 989.
+Amendments 1984—Pub. L. 98–573 inserted provision making this section applicable to licensed customs brokers who otherwise possess a lien for the purposes stated above upon the merchandise under the statutes or common law, or by order of any court of competent jurisdiction, of any State. 1970—Pub. L. 91–271 substituted reference to customs officer for reference to collector of customs.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–573 effective on close of 180th day following Oct. 30, 1984, see section 214(d) of Pub. L. 98–573, set out as a note under section 1304 of this title.
+Effective Date of 1970 Amendment For effective date of amendment by Pub. L. 91–271, see section 203 of Pub. L. 91–271, set out as a note under section 1500 of this title.
+Plan Amendments Not Required Until January 1, 1989 For provisions directing that if any amendments made by subtitle A or subtitle C of title XI [§§ 1101–1147 and 1171–1177] or title XVIII [§§ 1801–1899A] of Pub. L. 99–514 require an amendment to any plan, such plan amendment shall not be required to be made before the first plan year beginning on or after Jan. 1, 1989, see section 1140 of Pub. L. 99–514, as amended, set out as a note under section 401 of Title 26, Internal Revenue Code.

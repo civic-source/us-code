@@ -1,13 +1,18 @@
 ---
-title: "Section 5176 - Repealed. Pub. L. 106–390, title I, § 104(c)(2) , Oct. 30, 2000 , 114 Stat. 1559"
+title: "Section 5176 - Repealed. Pub. L. 106–390, title I, § 104(c)(2), Oct. 30, 2000, 114 Stat. 1559"
 usc_title: 42
 usc_section: "5176"
 chapter: 68
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5176"
-generated_at: "2026-11-23T21:26:32.762Z"
+generated_at: "2026-11-29T16:08:23.228Z"
 status: "repealed"
 ---
 
-# § 5176. Repealed. Pub. L. 106–390, title I, § 104(c)(2) , Oct. 30, 2000 , 114 Stat. 1559
+# § 5176. Repealed. Pub. L. 106–390, title I, § 104(c)(2), Oct. 30, 2000, 114 Stat. 1559
 
+
+## Notes
+
+Section, Pub. L. 93–288, title IV, § 409, formerly § 406, May 22, 1974, 88 Stat. 155; renumbered § 409, Pub. L. 100–707, title I, § 106(e), Nov. 23, 1988, 102 Stat. 4703, related to minimum standards for public and private structures.
+A prior section 409 of Pub. L. 93–288 was renumbered section 412 by Pub. L. 100–707 and is classified to section 5179 of this title.

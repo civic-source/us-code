@@ -3,9 +3,9 @@ title: "Section 831u - Surveys; cooperation with States or other agencies"
 usc_title: 16
 usc_section: "831u"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 831u"
-generated_at: "2026-11-23T21:25:51.776Z"
+generated_at: "2026-11-29T16:07:47.046Z"
 status: "active"
 ---
 
@@ -19,3 +19,8 @@ Franklin D. Roosevelt.
 ## Source Credit
 
 *(May 18, 1933, ch. 32, § 22, [48 Stat. 69](https://www.govinfo.gov/link/statute/48/69).)*
+
+## Notes
+
+Executive Documents
+Ex. Ord. No. 6161. Conservation and Development of the Natural Resources of the Tennessee River Drainage Basin Ex. Ord. No. 6161, June 8, 1933, provided: In accordance with the provisions of section 22 and section 23 of the Tennessee Valley Authority Act of 1933 [sections 831u and 831v of this title], the President hereby authorizes and directs the Board of Directors of the Tennessee Valley Authority to make such surveys, general plans, studies, experiments, and demonstrations as may be necessary and suitable to aid the proper use, conservation, and development of the natural resources of the Tennessee River drainage basin, and of such adjoining territory as may be related to or materially affected by the development consequent to this act, and to promote the general welfare of the citizens of said area; within the limits of appropriations made therefor by Congress. Franklin D. Roosevelt.

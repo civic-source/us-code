@@ -3,9 +3,9 @@ title: "Section 3142 - Base closings and realignments"
 usc_title: 42
 usc_section: "3142"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3142"
-generated_at: "2026-11-23T21:26:32.535Z"
+generated_at: "2026-11-29T16:08:23.022Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Notwithstanding any other provision of law, the Secretary may provide to an elig
 ## Source Credit
 
 *([Pub. L. 89–136, title II, § 202](https://www.govinfo.gov/link/plaw/89/public/136), as added [Pub. L. 105–393, title I, § 102(a)](https://www.govinfo.gov/link/plaw/105/public/393), Nov. 13, 1998, [112 Stat. 3602](https://www.govinfo.gov/link/statute/112/3602).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3142, Pub. L. 89–136, title II, § 202, Aug. 26, 1965, 79 Stat. 556; Pub. L. 93–423, § 4(b), Sept. 27, 1974, 88 Stat. 1158; Pub. L. 94–487, title I, §§ 107(c), (d), 108, Oct. 12, 1976, 90 Stat. 2332, authorized business loans and loan guarantees, prior to repeal by Pub. L. 105–393, § 102(a). A prior section 3142–1, Pub. L. 91–596, § 28(d), Dec. 29, 1970, 84 Stat. 1618; Pub. L. 93–237, § 2(c), Jan. 2, 1974, 87 Stat. 1024, which authorized loans for small business compliance with occupational safety and health standards, was omitted from the Code in view of the repeal of subchapter II of this chapter by Pub. L. 105–393. A prior section 3142a, Pub. L. 89–298, title II, § 217, Oct. 27, 1965, 79 Stat. 1088, which authorized purchase of indebtedness and loans for waterways projects, was transferred to section 2220 of Title 33, Navigation and Navigable Waters.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Feb. 11, 1999, see section 105 of Pub. L. 105–393, set out as a note under section 3121 of this title.

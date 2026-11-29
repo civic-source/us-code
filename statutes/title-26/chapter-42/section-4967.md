@@ -3,23 +3,28 @@ title: "Section 4967 - Taxes on prohibited benefits"
 usc_title: 26
 usc_section: "4967"
 chapter: 42
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 4967"
-generated_at: "2026-11-23T21:26:06.656Z"
+generated_at: "2026-11-29T16:08:02.232Z"
 status: "active"
 ---
 
 # § 4967. Taxes on prohibited benefits
 
-- **(a)**
-  - **(1)** There is hereby imposed on the advice of any person described in subsection (d) to have a sponsoring organization make a distribution from a donor advised fund which results in such person or any other person described in subsection (d) receiving, directly or indirectly, a more than incidental benefit as a result of such distribution, a tax equal to 125 percent of such benefit. The tax imposed by this paragraph shall be paid by any person described in subsection (d) who advises as to the distribution or who receives such a benefit as a result of the distribution.
-  - **(2)** There is hereby imposed on the agreement of any fund manager to the making of a distribution, knowing that such distribution would confer a benefit described in paragraph (1), a tax equal to 10 percent of the amount of such benefit. The tax imposed by this paragraph shall be paid by any fund manager who agreed to the making of the distribution.
-- **(b)** No tax shall be imposed under this section with respect to any distribution if a tax has been imposed with respect to such distribution under section 4958.
-- **(c)** For purposes of subsection (a)—
-  - **(1)** If more than one person is liable under paragraph (1) or (2) of subsection (a) with respect to a distribution described in subsection (a), all such persons shall be jointly and severally liable under such paragraph with respect to such distribution.
-  - **(2)** With respect to any one distribution described in subsection (a), the maximum amount of the tax imposed by subsection (a)(2) shall not exceed $10,000.
-- **(d)** A person is described in this subsection if such person is described in section 4958(f)(7) with respect to a donor advised fund.
+- **(a)** Imposition of taxes
+  - **(1)** On the donor, donor advisor, or related person There is hereby imposed on the advice of any person described in subsection (d) to have a sponsoring organization make a distribution from a donor advised fund which results in such person or any other person described in subsection (d) receiving, directly or indirectly, a more than incidental benefit as a result of such distribution, a tax equal to 125 percent of such benefit. The tax imposed by this paragraph shall be paid by any person described in subsection (d) who advises as to the distribution or who receives such a benefit as a result of the distribution.
+  - **(2)** On the fund management There is hereby imposed on the agreement of any fund manager to the making of a distribution, knowing that such distribution would confer a benefit described in paragraph (1), a tax equal to 10 percent of the amount of such benefit. The tax imposed by this paragraph shall be paid by any fund manager who agreed to the making of the distribution.
+- **(b)** Exception No tax shall be imposed under this section with respect to any distribution if a tax has been imposed with respect to such distribution under section 4958.
+- **(c)** Special rules For purposes of subsection (a)—
+  - **(1)** Joint and several liability If more than one person is liable under paragraph (1) or (2) of subsection (a) with respect to a distribution described in subsection (a), all such persons shall be jointly and severally liable under such paragraph with respect to such distribution.
+  - **(2)** Limit for management With respect to any one distribution described in subsection (a), the maximum amount of the tax imposed by subsection (a)(2) shall not exceed $10,000.
+- **(d)** Person described A person is described in this subsection if such person is described in section 4958(f)(7) with respect to a donor advised fund.
 
 ## Source Credit
 
 *(Added [Pub. L. 109–280, title XII, § 1231(a)](https://www.govinfo.gov/link/plaw/109/public/280), Aug. 17, 2006, [120 Stat. 1097](https://www.govinfo.gov/link/statute/120/1097).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section applicable to taxable years beginning after Aug. 17, 2006, see section 1231(c) of Pub. L. 109–280, set out as an Effective Date of 2006 Amendment note under section 4963 of this title.

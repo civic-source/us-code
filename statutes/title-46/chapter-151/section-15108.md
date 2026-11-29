@@ -3,20 +3,20 @@ title: "Section 15108 - National Towing Safety Advisory Committee"
 usc_title: 46
 usc_section: "15108"
 chapter: 151
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 15108"
-generated_at: "2026-11-23T21:26:37.152Z"
+generated_at: "2026-11-29T16:08:27.045Z"
 status: "active"
 ---
 
 # § 15108. National Towing Safety Advisory Committee
 
-- **(a)** There is established a National Towing Safety Advisory Committee (in this section referred to as the “Committee”).
-- **(b)** The Committee shall advise the Secretary on matters relating to shallow-draft inland navigation, coastal waterway navigation, and towing safety.
-- **(c)**
-  - **(1)** The Committee shall consist of 18 members appointed by the Secretary in accordance with this section and section 15109 of this chapter.
-  - **(2)** Each member of the Committee shall have particular expertise, knowledge, and experience in matters relating to the function of the Committee.
-  - **(3)** Members of the Committee shall be appointed as follows:
+- **(a)** Establishment.— There is established a National Towing Safety Advisory Committee (in this section referred to as the “Committee”).
+- **(b)** Function.— The Committee shall advise the Secretary on matters relating to shallow-draft inland navigation, coastal waterway navigation, and towing safety.
+- **(c)** Membership.—
+  - **(1)** In general.— The Committee shall consist of 18 members appointed by the Secretary in accordance with this section and section 15109 of this chapter.
+  - **(2)** Expertise.— Each member of the Committee shall have particular expertise, knowledge, and experience in matters relating to the function of the Committee.
+  - **(3)** Representation.— Members of the Committee shall be appointed as follows:
     - **(A)** 7 members shall represent the barge and towing industry, reflecting a regional geographic balance.
     - **(B)** 1 member shall represent the offshore mineral and oil supply vessel industry.
     - **(C)** 1 member shall represent masters and pilots of towing vessels who hold active licenses and have experience on the Western Rivers and the Gulf Intracoastal Waterway.
@@ -26,18 +26,6 @@ status: "active"
     - **(G)** 2 members shall represent port districts, authorities, or terminal operators.
     - **(H)** 2 members shall represent shippers and, of the 2, 1 shall be engaged in the shipment of oil or hazardous materials by barge.
     - **(I)** 2 members shall represent the general public.
-
-Establishment
-
-Function
-
-Membership.—
-
-In general
-
-Expertise
-
-Representation
 
 ## Source Credit
 

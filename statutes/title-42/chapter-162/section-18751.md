@@ -3,24 +3,24 @@ title: "Section 18751 - Infrastructure planning for micro and small modular nucl
 usc_title: 42
 usc_section: "18751"
 chapter: 162
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 18751"
-generated_at: "2026-11-23T21:26:33.842Z"
+generated_at: "2026-11-29T16:08:24.113Z"
 status: "active"
 ---
 
 # § 18751. Infrastructure planning for micro and small modular nuclear reactors
 
-- **(a)** In this section:
-  - **(1)** The term “advanced nuclear reactor” has the meaning given the term in section 16271(b) of this title .
-  - **(2)** The term “isolated community” has the meaning given the term in section 17392(a) of this title .
-  - **(3)** The term “micro-reactor” means an advanced nuclear reactor that has an electric power production capacity that is not greater than 50 megawatts.
-  - **(4)** The term “National Laboratory” has the meaning given the term in section 15801 of this title .
-  - **(5)** The term “small modular reactor” means an advanced nuclear reactor—
+- **(a)** Definitions In this section:
+  - **(1)** Advanced nuclear reactor The term “advanced nuclear reactor” has the meaning given the term in section 16271(b) of this title.
+  - **(2)** Isolated community The term “isolated community” has the meaning given the term in section 17392(a) of this title.
+  - **(3)** Micro-reactor The term “micro-reactor” means an advanced nuclear reactor that has an electric power production capacity that is not greater than 50 megawatts.
+  - **(4)** National Laboratory The term “National Laboratory” has the meaning given the term in section 15801 of this title.
+  - **(5)** Small modular reactor The term “small modular reactor” means an advanced nuclear reactor—
     - **(A)** with a rated capacity of less than 300 electrical megawatts; and
     - **(B)** that can be constructed and operated in combination with similar reactors at a single site.
-- **(b)** Not later than 180 days after November 15, 2021 , the Secretary shall submit to the Committee on Energy and Natural Resources of the Senate and the Committees on Energy and Commerce and Science, Space, and Technology of the House of Representatives a report that describes how the Department could enhance energy resilience and reduce carbon emissions with the use of micro-reactors and small modular reactors.
-- **(c)** The report required by subsection (b) shall address the following:
+- **(b)** Report Not later than 180 days after November 15, 2021, the Secretary shall submit to the Committee on Energy and Natural Resources of the Senate and the Committees on Energy and Commerce and Science, Space, and Technology of the House of Representatives a report that describes how the Department could enhance energy resilience and reduce carbon emissions with the use of micro-reactors and small modular reactors.
+- **(c)** Elements The report required by subsection (b) shall address the following:
   - **(1)** An evaluation by the Department of current resilience and carbon reduction requirements for energy for facilities of the Department to determine whether changes are needed to address—
     - **(A)** the need to provide uninterrupted power to facilities of the Department for at least 3 days during power grid failures;
     - **(B)** the need for protection against cyber threats and electromagnetic pulses; and
@@ -32,11 +32,16 @@ status: "active"
     - **(A)** for deploying a micro-reactor and a small modular reactor to produce energy for use by a facility of the Department in the United States by 2026;
     - **(B)** for deploying a small modular reactor to produce energy for use by a facility of the Department in the United States by 2029; and
     - **(C)** to include micro-reactors and small modular reactors in the planning for meeting future facility energy needs.
-- **(d)**
-  - **(1)** The Secretary shall offer financial and technical assistance to entities to conduct feasibility studies for the purpose of identifying suitable locations for the deployment of micro-reactors, small modular reactors, and advanced nuclear reactors in isolated communities.
-  - **(2)** Prior to providing financial and technical assistance under paragraph (1), the Secretary shall conduct robust community engagement and outreach for the purpose of identifying levels of interest in isolated communities.
-  - **(3)** The Secretary shall not disburse more than 50 percent of the amounts available for financial assistance under this subsection to the National Laboratories.
+- **(d)** Financial and technical assistance for siting micro-reactors, small modular reactors, and advanced nuclear reactors
+  - **(1)** In general The Secretary shall offer financial and technical assistance to entities to conduct feasibility studies for the purpose of identifying suitable locations for the deployment of micro-reactors, small modular reactors, and advanced nuclear reactors in isolated communities.
+  - **(2)** Requirement Prior to providing financial and technical assistance under paragraph (1), the Secretary shall conduct robust community engagement and outreach for the purpose of identifying levels of interest in isolated communities.
+  - **(3)** Limitation The Secretary shall not disburse more than 50 percent of the amounts available for financial assistance under this subsection to the National Laboratories.
 
 ## Source Credit
 
 *([Pub. L. 117–58, div. D, title III, § 40321](https://www.govinfo.gov/link/plaw/117/public/58), Nov. 15, 2021, [135 Stat. 1016](https://www.govinfo.gov/link/statute/135/1016).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Wage Rate Requirements For provisions relating to rates of wages to be paid to laborers and mechanics on projects for construction, alteration, or repair work funded under div. D or an amendment by div. D of Pub. L. 117–58, including authority of Secretary of Labor, see section 18851 of this title.

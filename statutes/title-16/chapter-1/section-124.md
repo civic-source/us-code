@@ -3,9 +3,9 @@ title: "Section 124 - Jurisdiction by the United States; fugitives from justice"
 usc_title: 16
 usc_section: "124"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 124"
-generated_at: "2026-11-23T21:25:51.381Z"
+generated_at: "2026-11-29T16:07:46.577Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Sole and exclusive jurisdiction is assumed by the United States over the territo
 ## Source Credit
 
 *(Aug. 21, 1916, ch. 368, § 1, [39 Stat. 521](https://www.govinfo.gov/link/statute/39/521).)*
+
+## Notes
+
+Editorial Notes
+Codification A provision accepting the act of the Oregon Legislature which ceded to the United States exclusive jurisdiction over the territory referred to in this section has been omitted as executed.

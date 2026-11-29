@@ -3,25 +3,21 @@ title: "Section 20301 - Organization"
 usc_title: 36
 usc_section: "20301"
 chapter: 203
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 20301"
-generated_at: "2026-11-23T21:26:13.504Z"
+generated_at: "2026-11-29T16:08:09.301Z"
 status: "active"
 ---
 
 # § 20301. Organization
 
-- **(a)** American Academy of Arts and Letters (in this chapter, the “corporation”) is a federally chartered corporation.
-- **(b)** The corporation is declared to be incorporated in the District of Columbia.
+- **(a)** Federal Charter.— American Academy of Arts and Letters (in this chapter, the “corporation”) is a federally chartered corporation.
+- **(b)** Place of Incorporation.— The corporation is declared to be incorporated in the District of Columbia.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 20301 | 36:4201. | Apr. 17, 1916, ch. 77, § 1 , 39 Stat. 51 . |
+| 20301 | 36:4201. | Apr. 17, 1916, ch. 77, § 1, 39 Stat. 51. |
 
-
-Federal Charter
-
-Place of Incorporation
 
 Historical and Revision Notes
 
@@ -34,3 +30,7 @@ Apr. 17, 1916, ch. 77, § 1
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1286](https://www.govinfo.gov/link/statute/112/1286).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 20301 36:4201. Apr. 17, 1916, ch. 77, § 1, 39 Stat. 51. This section is substituted for the source provision for consistency in the revised title and to eliminate executed and unnecessary words.

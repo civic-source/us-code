@@ -3,15 +3,15 @@ title: "Section 7119 - Activities to support the effective use of technology"
 usc_title: 20
 usc_section: "7119"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 7119"
-generated_at: "2026-11-23T21:25:47.550Z"
+generated_at: "2026-11-29T16:07:44.653Z"
 status: "active"
 ---
 
 # § 7119. Activities to support the effective use of technology
 
-- **(a)** Subject to section 7116(f) of this title , each local educational agency, or consortium of such agencies, that receives an allocation under section 7115(a) 1 1 See References in Text note below. of this title shall use a portion of such funds to improve the use of technology to improve the academic achievement, academic growth, and digital literacy of all students, including by meeting the needs of such agency or consortium that are identified in the needs assessment conducted under section 7116(d) of this title (if applicable), which may include—
+- **(a)** Uses of funds Subject to section 7116(f) of this title, each local educational agency, or consortium of such agencies, that receives an allocation under section 7115(a) 1 1 See References in Text note below. of this title shall use a portion of such funds to improve the use of technology to improve the academic achievement, academic growth, and digital literacy of all students, including by meeting the needs of such agency or consortium that are identified in the needs assessment conducted under section 7116(d) of this title (if applicable), which may include—
   - **(1)** providing educators, school leaders, and administrators with the professional learning tools, devices, content, and resources to—
     - **(A)** personalize learning to improve student academic achievement;
     - **(B)** discover, adapt, and share relevant high-quality educational resources;
@@ -26,8 +26,16 @@ status: "active"
     - **(B)** ongoing professional development for teachers, principals, other school leaders, or other personnel involved in the project that is designed to support the implementation and academic success of the project;
   - **(5)** providing professional development in the use of technology (which may be provided through partnerships with outside organizations) to enable teachers and instructional leaders to increase student achievement in the areas of science, technology, engineering, and mathematics, including computer science; and
   - **(6)** providing students in rural, remote, and underserved areas with the resources to take advantage of high-quality digital learning experiences, digital resources, and access to online courses taught by effective educators.
-- **(b)** A local educational agency, or consortium of such agencies, shall not use more than 15 percent of funds for purchasing technology infrastructure as described in subsection (a)(2)(B), which shall include technology infrastructure purchased for the activities under subsection (a)(4)(A).
+- **(b)** Special rule A local educational agency, or consortium of such agencies, shall not use more than 15 percent of funds for purchasing technology infrastructure as described in subsection (a)(2)(B), which shall include technology infrastructure purchased for the activities under subsection (a)(4)(A).
 
 ## Source Credit
 
 *([Pub. L. 89–10, title IV, § 4109](https://www.govinfo.gov/link/plaw/89/public/10), as added [Pub. L. 114–95, title IV, § 4101](https://www.govinfo.gov/link/plaw/114/public/95), Dec. 10, 2015, [129 Stat. 1981](https://www.govinfo.gov/link/statute/129/1981).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 7115(a) of this title, referred to in subsec. (a), was in the original “section 4015(a)”, and was translated as meaning section 4105(a) of the Elementary and Secondary Education Act of 1965, Pub. L. 89–10, to reflect the probable intent of Congress, because that Act does not contain a section 4015 and section 4105(a) refers to allocations.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Dec. 10, 2015, except with respect to certain noncompetitive programs and competitive programs, see section 5 of Pub. L. 114–95, set out as an Effective Date of 2015 Amendment note under section 6301 of this title.

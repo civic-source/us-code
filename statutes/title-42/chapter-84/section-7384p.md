@@ -3,9 +3,9 @@ title: "Section 7384p - Responsibilities of Secretary of Health and Human Servic
 usc_title: 42
 usc_section: "7384p"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 7384p"
-generated_at: "2026-11-23T21:26:33.069Z"
+generated_at: "2026-11-29T16:08:23.469Z"
 status: "active"
 ---
 
@@ -16,4 +16,4 @@ The Secretary of Health and Human Services shall carry out that Secretary’s re
 
 ## Source Credit
 
-*([Pub. L. 106–398, § 1 [div. C, title XXXVI, § 3625]](https://www.govinfo.gov/link/plaw/106/public/398), Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–504.)*
+*([Pub. L. 106–398, § 1 \[div. C, title XXXVI, § 3625\]](https://www.govinfo.gov/link/plaw/106/public/398), Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–504.)*

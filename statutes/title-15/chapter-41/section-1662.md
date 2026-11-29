@@ -3,9 +3,9 @@ title: "Section 1662 - Advertising of downpayments and installments"
 usc_title: 15
 usc_section: "1662"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1662"
-generated_at: "2026-11-23T21:25:39.862Z"
+generated_at: "2026-11-29T16:07:38.276Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 No advertisement to aid, promote, or assist directly or indirectly any extension of consumer credit may state
 
-  - **(1)** that a specific periodic consumer credit amount or installment amount can be arranged, unless the creditor usually and customarily arranges credit payments or installments for that period and in that amount.
-  - **(2)** that a specified downpayment is required in connection with any extension of consumer credit, unless the creditor usually and customarily arranges downpayments in that amount.
+- **(1)** that a specific periodic consumer credit amount or installment amount can be arranged, unless the creditor usually and customarily arranges credit payments or installments for that period and in that amount.
+- **(2)** that a specified downpayment is required in connection with any extension of consumer credit, unless the creditor usually and customarily arranges downpayments in that amount.
 
 ## Source Credit
 

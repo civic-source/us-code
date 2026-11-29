@@ -3,16 +3,16 @@ title: "Section 1123 - Language resource centers"
 usc_title: 20
 usc_section: "1123"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1123"
-generated_at: "2026-11-23T21:25:47.236Z"
+generated_at: "2026-11-29T16:07:44.419Z"
 status: "active"
 ---
 
 # § 1123. Language resource centers
 
-- **(a)** The Secretary is authorized to make grants to and enter into contracts with institutions of higher education, or consortia of such institutions, for the purpose of establishing, strengthening, and operating a small number of national language resource and training centers, which shall serve as resources to improve the capacity to teach and learn foreign languages effectively.
-- **(b)** The activities carried out by the centers described in subsection (a)—
+- **(a)** Language resource centers authorized The Secretary is authorized to make grants to and enter into contracts with institutions of higher education, or consortia of such institutions, for the purpose of establishing, strengthening, and operating a small number of national language resource and training centers, which shall serve as resources to improve the capacity to teach and learn foreign languages effectively.
+- **(b)** Authorized activities The activities carried out by the centers described in subsection (a)—
   - **(1)** shall include effective dissemination efforts, whenever appropriate; and
   - **(2)** may include—
     - **(A)** the conduct and dissemination of research on new and improved teaching methods, including the use of advanced educational technology;
@@ -22,8 +22,14 @@ status: "active"
     - **(E)** a significant focus on the teaching and learning needs of the less commonly taught languages, including an assessment of the strategic needs of the United States, the determination of ways to meet those needs nationally, and the publication and dissemination of instructional materials in the less commonly taught languages;
     - **(F)** the development and dissemination of materials designed to serve as a resource for foreign language teachers at the elementary and secondary school levels; and
     - **(G)** the operation of intensive summer language institutes to train advanced foreign language students, to provide professional development, and to improve language instruction through preservice and inservice language training for teachers.
-- **(c)** Grants under this section shall reflect the purposes of this part and be made on such conditions as the Secretary determines to be necessary to carry out the provisions of this section.
+- **(c)** Conditions for grants Grants under this section shall reflect the purposes of this part and be made on such conditions as the Secretary determines to be necessary to carry out the provisions of this section.
 
 ## Source Credit
 
 *([Pub. L. 89–329, title VI, § 603](https://www.govinfo.gov/link/plaw/89/public/329), as added [Pub. L. 105–244, title VI, § 601](https://www.govinfo.gov/link/plaw/105/public/244), Oct. 7, 1998, [112 Stat. 1777](https://www.govinfo.gov/link/statute/112/1777); amended [Pub. L. 110–315, title VI](https://www.govinfo.gov/link/plaw/110/public/315), §§ 603, 610(a), Aug. 14, 2008, [122 Stat. 3336](https://www.govinfo.gov/link/statute/122/3336), 3338.)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 1123, Pub. L. 89–329, title VI, § 603, as added Pub. L. 96–374, title VI, § 601(a), Oct. 3, 1980, 94 Stat. 1466; amended Pub. L. 99–498, title VI, § 603, Oct. 17, 1986, 100 Stat. 1515; Pub. L. 102–325, title VI, § 601, July 23, 1992, 106 Stat. 722; Pub. L. 103–208, § 2(j)(12), Dec. 20, 1993, 107 Stat. 2481, authorized grants for language resource centers, prior to the general amendment of this part by Pub. L. 105–244. Another prior section 1123, Pub. L. 89–329, title VI, § 603, Nov. 8, 1965, 79 Stat. 1262, related to the State plans for carrying out the program of equipment grants to institutions of higher education, prior to the general amendment of this subchapter by Pub. L. 96–374.
+Amendments 2008—Subsec. (a). Pub. L. 110–315, § 610(a), substituted “consortia” for “combinations”. Subsec. (c). Pub. L. 110–315, § 603, inserted “reflect the purposes of this part and” after “section shall”.

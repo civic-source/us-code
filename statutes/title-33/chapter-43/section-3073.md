@@ -3,9 +3,9 @@ title: "Section 3073 - Medical and dental care"
 usc_title: 33
 usc_section: "3073"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 3073"
-generated_at: "2026-11-23T21:26:11.478Z"
+generated_at: "2026-11-29T16:08:06.806Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary may provide medical and dental care, including care in private fac
 ## Source Credit
 
 *([Pub. L. 107–372, title II, § 263](https://www.govinfo.gov/link/plaw/107/public/372), Dec. 19, 2002, [116 Stat. 3093](https://www.govinfo.gov/link/statute/116/3093).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 857–3(b) of this title prior to repeal by Pub. L. 107–372.

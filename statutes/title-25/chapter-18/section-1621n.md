@@ -3,16 +3,16 @@ title: "Section 1621n - Comprehensive school health education programs"
 usc_title: 25
 usc_section: "1621n"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 1621n"
-generated_at: "2026-11-23T21:25:54.620Z"
+generated_at: "2026-11-29T16:07:50.192Z"
 status: "active"
 ---
 
 # § 1621n. Comprehensive school health education programs
 
-- **(a)** The Secretary, acting through the Service and in consultation with the Secretary of the Interior, may award grants to Indian tribes to develop comprehensive school health education programs for children from preschool through grade 12 in schools located on Indian reservations.
-- **(b)** Grants awarded under this section may be used to—
+- **(a)** Award of grants The Secretary, acting through the Service and in consultation with the Secretary of the Interior, may award grants to Indian tribes to develop comprehensive school health education programs for children from preschool through grade 12 in schools located on Indian reservations.
+- **(b)** Use of grants Grants awarded under this section may be used to—
   - **(1)** develop health education curricula;
   - **(2)** train teachers in comprehensive school health education curricula;
   - **(3)** integrate school-based, community-based, and other public and private health promotion efforts;
@@ -25,15 +25,15 @@ status: "active"
   - **(10)** develop accident prevention and safety education programs;
   - **(11)** develop activities for the prevention and control of communicable diseases; and
   - **(12)** develop community and environmental health education programs.
-- **(c)** The Secretary shall provide technical assistance to Indian tribes in the development of health education plans, and the dissemination of health education materials and information on existing health programs and resources.
-- **(d)** The Secretary shall establish criteria for the review and approval of applications for grants made pursuant to this section.
-- **(e)** Recipients of grants under this section shall submit to the Secretary an annual report on activities undertaken with funds provided under this section. Such reports shall include a statement of—
+- **(c)** Assistance The Secretary shall provide technical assistance to Indian tribes in the development of health education plans, and the dissemination of health education materials and information on existing health programs and resources.
+- **(d)** Criteria for review and approval of applications The Secretary shall establish criteria for the review and approval of applications for grants made pursuant to this section.
+- **(e)** Report of recipient Recipients of grants under this section shall submit to the Secretary an annual report on activities undertaken with funds provided under this section. Such reports shall include a statement of—
   - **(1)** the number of preschools, elementary schools, and secondary schools served;
   - **(2)** the number of students served;
   - **(3)** any new curricula established with funds provided under this section;
   - **(4)** the number of teachers trained in the health curricula; and
   - **(5)** the involvement of parents, members of the community, and community health workers in programs established with funds provided under this section.
-- **(f)**
+- **(f)** Program development
   - **(1)** The Secretary of the Interior, acting through the Bureau of Indian Affairs and in cooperation with the Secretary, shall develop a comprehensive school health education program for children from preschool through grade 12 in schools operated by the Bureau of Indian Affairs.
   - **(2)** Such program shall include—
     - **(A)** school programs on nutrition education, personal health, and fitness;
@@ -46,7 +46,7 @@ status: "active"
     - **(A)** provide training to teachers in comprehensive school health education curricula;
     - **(B)** ensure the integration and coordination of school-based programs with existing services and health programs available in the community; and
     - **(C)** encourage healthy, tobacco-free school environments.
-- **(g)** There are authorized to be appropriated to carry out this section $15,000,000 for fiscal year 1993 and such sums as may be necessary for each of the fiscal years 1994, 1995, 1996, 1997, 1998, 1999, and 2000.
+- **(g)** Authorization of appropriations There are authorized to be appropriated to carry out this section $15,000,000 for fiscal year 1993 and such sums as may be necessary for each of the fiscal years 1994, 1995, 1996, 1997, 1998, 1999, and 2000.
 
 ## Source Credit
 

@@ -3,21 +3,25 @@ title: "Section 354 - Investigative authority of Inspector General"
 usc_title: 49
 usc_section: "354"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 354"
-generated_at: "2026-11-23T21:26:40.594Z"
+generated_at: "2026-11-29T16:08:30.755Z"
 status: "active"
 ---
 
 # § 354. Investigative authority of Inspector General
 
-- **(a)** The statutory authority of the Inspector General of the Department of Transportation includes authority to conduct, pursuant to Federal criminal statutes, investigations of allegations that a person or entity has engaged in fraudulent or other criminal activity relating to the programs and operations of the Department or its operating administrations.
-- **(b)** The authority to conduct investigations referred to in subsection (a) extends to any person or entity subject to the laws and regulations of the Department or its operating administrations, whether or not they are recipients of funds from the Department or its operating administrations.
-
-In General
-
-Regulated Entities
+- **(a)** In General.— The statutory authority of the Inspector General of the Department of Transportation includes authority to conduct, pursuant to Federal criminal statutes, investigations of allegations that a person or entity has engaged in fraudulent or other criminal activity relating to the programs and operations of the Department or its operating administrations.
+- **(b)** Regulated Entities.— The authority to conduct investigations referred to in subsection (a) extends to any person or entity subject to the laws and regulations of the Department or its operating administrations, whether or not they are recipients of funds from the Department or its operating administrations.
 
 ## Source Credit
 
 *(Added and amended [Pub. L. 108–168, § 8(a)](https://www.govinfo.gov/link/plaw/108/public/168), (b)(1), Dec. 6, 2003, [117 Stat. 2034](https://www.govinfo.gov/link/statute/117/2034).)*
+
+## Notes
+
+Editorial Notes
+Codification The text of section 228 of Pub. L. 106–159, formerly set out as a note under section 4 of the Inspector General Act of 1978, Pub. L. 95–452, formerly set out in the Appendix to Title 5, Government Organization and Employees, which was transferred to this section, redesignated as text of section, and amended by Pub. L. 108–168, § 8(a), (b)(1), was based on Pub. L. 106–159, title II, § 228, Dec. 9, 1999, 113 Stat. 1773.
+Amendments 2003—Pub. L. 108–168 renumbered section 228 of Pub. L. 106–159 as this section and substituted “Investigative authority of Inspector General” for “DOT Authority” in section catchline. See Codification note above.
+Statutory Notes and Related Subsidiaries
+Deposit of Forfeited Funds Pub. L. 113–235, div. K, title I, Dec. 16, 2014, 128 Stat. 2724, provided in part: “That hereafter funds transferred to the Office of the Inspector General through forfeiture proceedings or from the Department of Justice Assets Forfeiture Fund or the Department of the Treasury Forfeiture Fund, as a participating agency, as an equitable share from the forfeiture of property in investigations in which the Office of Inspector General participates, or through the granting of a Petition for Remission or Mitigation, shall be deposited to the credit of this account [Office of Inspector General, Salaries and Expenses] for law enforcement activities authorized under the Inspector General Act of 1978, as amended [see 5 U.S.C. 401 et seq.], to remain available until expended.” Similar provisions were contained in the following prior appropriation act: Pub. L. 113–76, div. L, title I, Jan. 17, 2014, 128 Stat. 600.

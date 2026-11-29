@@ -3,9 +3,9 @@ title: "Section 327 - Surrender of stock and cancellation of memberships"
 usc_title: 12
 usc_section: "327"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 327"
-generated_at: "2026-11-23T21:25:36.783Z"
+generated_at: "2026-11-29T16:07:35.431Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ If at any time it shall appear to the Board of Governors of the Federal Reserve 
 ## Source Credit
 
 *(Dec. 23, 1913, ch. 6, § 9 (par.), [38 Stat. 259](https://www.govinfo.gov/link/statute/38/259); June 21, 1917, ch. 32, § 3, [40 Stat. 233](https://www.govinfo.gov/link/statute/40/233); Apr. 23, 1930, ch. 207, § 2, [46 Stat. 251](https://www.govinfo.gov/link/statute/46/251); Aug. 23, 1935, ch. 614, title II, § 203(a), [49 Stat. 704](https://www.govinfo.gov/link/statute/49/704).)*
+
+## Notes
+
+Editorial Notes
+References in Text This subchapter, referred to in text, was in the original “this section”, meaning section 9 of act Dec. 23, 1913, which is classified generally to this subchapter (§ 321 et seq.).
+Codification Section is comprised of the ninth par. of section 9 of act Dec. 23, 1913, as amended. The ninth par. constituted the seventh par. of section 9 in 1917 (40 Stat. 232), became the eighth par. in 1927 (44 Stat. 1229), and became the ninth par. in 1950 (64 Stat. 458). For further details, see Codification note set out under section 321 of this title.
+Amendments 1930—Act Apr. 23, 1930, inserted “or has ceased to exercise banking functions without a receiver or liquidating agent having been appointed therefor,” to first sentence.
+Statutory Notes and Related Subsidiaries
+Change of Name Section 203(a) of act Aug. 23, 1935, changed name of Federal Reserve Board to Board of Governors of the Federal Reserve System.

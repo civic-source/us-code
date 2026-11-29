@@ -3,11 +3,16 @@ title: "Section 855 - Omitted"
 usc_title: 43
 usc_section: "855"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 855"
-generated_at: "2026-11-23T21:26:19.810Z"
+generated_at: "2026-11-29T16:08:13.734Z"
 status: "omitted"
 ---
 
 # § 855. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, act Mar. 2, 1923, ch. 184, 42 Stat. 1429, authorized Secretary of the Interior to convey certain lands to State of Wyoming which were to be selected in lieu of tract numbered 60, township 56, north, of range 69 west of the sixth principal meridian in that State.

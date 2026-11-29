@@ -3,34 +3,26 @@ title: "Section 130301 - Organization"
 usc_title: 36
 usc_section: "130301"
 chapter: 1303
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 130301"
-generated_at: "2026-11-23T21:26:13.627Z"
+generated_at: "2026-11-29T16:08:09.389Z"
 status: "active"
 ---
 
 # § 130301. Organization
 
-- **(a)** Legion of Valor of the United States of America, Incorporated (in this chapter, the “corporation”), is a federally chartered corporation.
-- **(b)** The corporation is declared to be incorporated and domiciled in the District of Columbia.
-- **(c)** Except as otherwise provided, the corporation has perpetual existence.
-- **(d)** Any reference to the Army and Navy Legion of Valor of the United States of America, Incorporated, is deemed to refer to the Legion of Valor of the United States of America, Incorporated.
+- **(a)** Federal Charter.— Legion of Valor of the United States of America, Incorporated (in this chapter, the “corporation”), is a federally chartered corporation.
+- **(b)** Place of Incorporation and Domicile.— The corporation is declared to be incorporated and domiciled in the District of Columbia.
+- **(c)** Perpetual Existence.— Except as otherwise provided, the corporation has perpetual existence.
+- **(d)** References to Army and Navy Legion of Valor of the United States of America, Incorporated.— Any reference to the Army and Navy Legion of Valor of the United States of America, Incorporated, is deemed to refer to the Legion of Valor of the United States of America, Incorporated.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 130301(a) | 36:631 (related to creation and declaration of incorporation). 36:632. | Aug. 4, 1955, ch. 546 , §§ 1, 2, 4(1), 69 Stat. 486 , 487. |
+| 130301(a) | 36:631 (related to creation and declaration of incorporation). 36:632. | Aug. 4, 1955, ch. 546, §§ 1, 2, 4(1), 69 Stat. 486, 487. |
 | 130301(b) | 36:631 (related to place of incorporation and domicile). |  |
 | 130301(c) | 36:631 (related to perpetual succession). 36:634(1). |  |
-| 130301(d) | 36:648. | June 21, 1961 , Pub. L. 87–56, § 1 , 75 Stat. 95 . |
+| 130301(d) | 36:648. | June 21, 1961, Pub. L. 87–56, § 1, 75 Stat. 95. |
 
-
-Federal Charter
-
-Place of Incorporation and Domicile
-
-Perpetual Existence
-
-References to Army and Navy Legion of Valor of the United States of America, Incorporated
 
 Historical and Revision Notes
 
@@ -55,3 +47,7 @@ Pub. L. 87–56, § 1
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1374](https://www.govinfo.gov/link/statute/112/1374).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 130301(a) 36:631 (related to creation and declaration of incorporation). 36:632. Aug. 4, 1955, ch. 546, §§ 1, 2, 4(1), 69 Stat. 486, 487. 130301(b) 36:631 (related to place of incorporation and domicile). 130301(c) 36:631 (related to perpetual succession). 36:634(1). 130301(d) 36:648. June 21, 1961, Pub. L. 87–56, § 1, 75 Stat. 95. This section is substituted for the source provisions for consistency in the revised title and to eliminate executed and unnecessary words. In subsection (a), the text of 36:632 is omitted as executed and obsolete. In subsection (d), the words “The corporation known as the Army and Navy Legion of Valor of the United States of America, Incorporated, which was incorporated by the Act entitled ‘An Act to Incorporate the Army and Navy Legion of Valor of the United States of America’, approved August 4, 1955 (69 Stat. 486), shall be known and designated on and after June 21, 1961 as the Legion of Valor of the United States of America, Incorporated, and” are omitted as executed. The words “such corporation under the name of” and “such corporation under and by the name of” are omitted as unnecessary. The words “is deemed” are substituted for “shall be held” for consistency in the revised title.

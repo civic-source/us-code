@@ -3,9 +3,9 @@ title: "Section 416 - Use of protective equipment or measures by employees"
 usc_title: 6
 usc_section: "416"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 416"
-generated_at: "2026-11-23T21:25:25.789Z"
+generated_at: "2026-11-29T16:07:24.035Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ None of the funds made available in this or any other Act for fiscal year 2013 a
 ## Source Credit
 
 *([Pub. L. 113–6, div. D, title V, § 540](https://www.govinfo.gov/link/plaw/113/public/6), Mar. 26, 2013, [127 Stat. 373](https://www.govinfo.gov/link/statute/127/373).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, means div. D of Pub. L. 113–6, Mar. 26, 2013, 127 Stat. 342, known as the Department of Homeland Security Appropriations Act, 2013. For complete classification of this Act to the Code, see Tables.
+Codification Section was enacted as part of the Department of Homeland Security Appropriations Act, 2013, and not as part of the Homeland Security Act of 2002 which comprises this chapter.

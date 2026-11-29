@@ -3,9 +3,9 @@ title: "Section 9819 - Maintenance of price comparison tool"
 usc_title: 26
 usc_section: "9819"
 chapter: 100
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 9819"
-generated_at: "2026-11-23T21:26:07.049Z"
+generated_at: "2026-11-29T16:08:02.633Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ A group health plan shall offer price comparison guidance by telephone and make 
 ## Source Credit
 
 *(Added [Pub. L. 116–260, div. BB, title I, § 114(b)(1)](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 2874](https://www.govinfo.gov/link/statute/134/2874).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 116–260, div. BB, title I, § 114(d), Dec. 27, 2020, 134 Stat. 2875, provided that: “The amendments made by this section [enacting this section, section 1185h of Title 29, Labor, and section 300gg–114 of Title 42, The Public Health and Welfare] shall apply with respect to plan years beginning on or after January 1, 2022.”

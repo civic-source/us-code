@@ -3,9 +3,9 @@ title: "Section 423 - Petersburg National Battlefield; establishment"
 usc_title: 16
 usc_section: "423"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 423"
-generated_at: "2026-11-23T21:25:51.500Z"
+generated_at: "2026-11-29T16:07:46.707Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ In order to commemorate the campaign and siege and defense of Petersburg, Virgin
 ## Source Credit
 
 *(July 3, 1926, ch. 746, § 1, [44 Stat. 822](https://www.govinfo.gov/link/statute/44/822); Ex. Ord. No. 6166, § 2, June 10, 1933; Ex. Ord. No. 6228, § 1, July 28, 1933; [Pub. L. 87–603, § 1](https://www.govinfo.gov/link/plaw/87/public/603), Aug. 24, 1962, [76 Stat. 403](https://www.govinfo.gov/link/statute/76/403).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name “National battlefield” substituted in text for “national military park” in view of redesignation of Petersburg National Military Park as Petersburg National Battlefield by Pub. L. 87–603. See section 423h–1 of this title.
+Transfer of Portion of Lands to Secretary of the Army Act June 5, 1942, ch. 345, 56 Stat. 322, provided: “That the Secretary of the Interior shall transfer to the Secretary of War [Army] jurisdiction over all lands owned by the United States lying south and east of the Hickory Hill Road within the Petersburg National Military Park in the Commonwealth of Virginia. Upon the date of the transfer, the lands shall cease to be a part of the Petersburg National Military Park and the Secretary of War [Army] shall thereafter administer the lands for military purposes.”
+Executive Documents
+Transfer of Functions Administrative functions of Petersburg National Military Park transferred to Department of the Interior by Ex. Ord. Nos. 6166 and 6228, set out as notes under section 901 of Title 5, Government Organization and Employees. National Park Service substituted for Office of National Parks, Buildings, and Reservations referred to in Ex. Ord. No. 6166, § 2, by act Mar. 2, 1934, ch. 38, § 1, 48 Stat. 389.

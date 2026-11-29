@@ -3,9 +3,9 @@ title: "Section 30145 - Importing motor vehicles or equipment requiring further 
 usc_title: 49
 usc_section: "30145"
 chapter: 301
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 30145"
-generated_at: "2026-11-23T21:26:40.763Z"
+generated_at: "2026-11-29T16:08:31.034Z"
 status: "active"
 ---
 
@@ -13,12 +13,12 @@ status: "active"
 
 Section 30112(a) of this title does not apply to a motor vehicle or motor vehicle equipment if the vehicle or equipment—
 
-  - **(1)** requires further manufacturing to perform its intended function as decided under regulations prescribed by the Secretary of Transportation; and
-  - **(2)** is accompanied at the time of importation by a written statement issued by the manufacturer indicating the applicable motor vehicle safety standard prescribed under this chapter with which it does not comply.
+- **(1)** requires further manufacturing to perform its intended function as decided under regulations prescribed by the Secretary of Transportation; and
+- **(2)** is accompanied at the time of importation by a written statement issued by the manufacturer indicating the applicable motor vehicle safety standard prescribed under this chapter with which it does not comply.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 30145 | 15:1397(e). | Sept. 9, 1966 , Pub. L. 89–563 , 80 Stat. 718 , § 108(e); added Oct. 31, 1988 , Pub. L. 100–562, § 2(b) , 102 Stat. 2822 . |
+| 30145 | 15:1397(e). | Sept. 9, 1966, Pub. L. 89–563, 80 Stat. 718, § 108(e); added Oct. 31, 1988, Pub. L. 100–562, § 2(b), 102 Stat. 2822. |
 
 
 Historical and Revision Notes
@@ -40,3 +40,7 @@ Pub. L. 100–562, § 2(b)
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(e)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 964](https://www.govinfo.gov/link/statute/108/964).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 30145 15:1397(e). Sept. 9, 1966, Pub. L. 89–563, 80 Stat. 718, § 108(e); added Oct. 31, 1988, Pub. L. 100–562, § 2(b), 102 Stat. 2822. In clause (2), the word “importation” is substituted for “entry” for clarity and consistency in this chapter. The words “of the incomplete motor vehicle or item of equipment” are omitted as unnecessary because of the restatement. The words “prescribed under this chapter” are substituted for “Federal” for consistency in this chapter.

@@ -3,9 +3,9 @@ title: "Section 2241 - Atomic safety and licensing boards; establishment; member
 usc_title: 42
 usc_section: "2241"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2241"
-generated_at: "2026-11-23T21:26:32.384Z"
+generated_at: "2026-11-29T16:08:22.907Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *(Aug. 1, 1946, ch. 724, title I, § 191, as added [Pub. L. 87–615, § 1](https://www.govinfo.gov/link/plaw/87/public/615), Aug. 29, 1962, [76 Stat. 409](https://www.govinfo.gov/link/statute/76/409); amended [Pub. L. 91–560, § 10](https://www.govinfo.gov/link/plaw/91/public/560), Dec. 19, 1970, [84 Stat. 1474](https://www.govinfo.gov/link/statute/84/1474); renumbered title I, [Pub. L. 102–486, title IX, § 902(a)(8)](https://www.govinfo.gov/link/plaw/102/public/486), Oct. 24, 1992, [106 Stat. 2944](https://www.govinfo.gov/link/statute/106/2944).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsec. (a), was in the original “this Act”, meaning act Aug. 1, 1946, ch. 724, as added by act Aug. 30, 1954, ch. 1073, § 1, 68 Stat. 919, known as the Atomic Energy Act of 1954, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 2011 of this title and Tables.
+Codification In subsec. (a), “sections 556(b) and 557(b) of title 5” substituted for “sections 7(a) and 8(a) of the Administrative Procedure Act [5 U.S.C. 1006(a), 1007(a)]” on authority of Pub. L. 89–554, § 7(b), Sept. 6, 1966, 80 Stat. 631, the first section of which enacted Title 5, Government Organization and Employees.
+Amendments 1970—Subsec. (a). Pub. L. 91–560 required that two members of the board should have such technical or other qualifications the Commission deems appropriate to the issues to be decided.

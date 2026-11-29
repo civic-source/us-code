@@ -3,9 +3,9 @@ title: "Section 2097 - Liens on stock"
 usc_title: 12
 usc_section: "2097"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 2097"
-generated_at: "2026-11-23T21:25:37.054Z"
+generated_at: "2026-11-29T16:07:35.815Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Each Federal land bank association shall have a first lien on the stock and part
 ## Source Credit
 
 *([Pub. L. 92–181, title II, § 2](https://www.govinfo.gov/link/plaw/92/public/181).15, formerly § 2.16, as added [Pub. L. 100–233, title IV, § 401](https://www.govinfo.gov/link/plaw/100/public/233), Jan. 6, 1988, [101 Stat. 1637](https://www.govinfo.gov/link/statute/101/1637); renumbered § 2.15, [Pub. L. 100–399, title IV, § 401(w)](https://www.govinfo.gov/link/plaw/100/public/399), Aug. 17, 1988, [102 Stat. 999](https://www.govinfo.gov/link/statute/102/999).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 2097, Pub. L. 92–181, title II, § 2.16, Dec. 10, 1971, 85 Stat. 602; Pub. L. 96–592, title II, § 211, Dec. 24, 1980, 94 Stat. 3443, related to other services, prior to the general amendment of this subchapter by Pub. L. 100–233, § 401. A prior section 2.15 of Pub. L. 92–181 was renumbered section 2.14 and is classified to section 2096 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 100–233, title IV, § 401, Jan. 6, 1988, 101 Stat. 1622, provided that this section is effective 6 months after Jan. 6, 1988.

@@ -3,9 +3,9 @@ title: "Section 1642k - Time limitation on completion of affairs of Commission"
 usc_title: 22
 usc_section: "1642k"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1642k"
-generated_at: "2026-11-23T21:25:58.409Z"
+generated_at: "2026-11-29T16:07:53.342Z"
 status: "active"
 ---
 

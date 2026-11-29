@@ -3,9 +3,9 @@ title: "Section 2281 - Congressional findings and declaration of purpose"
 usc_title: 12
 usc_section: "2281"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 2281"
-generated_at: "2026-11-23T21:25:37.098Z"
+generated_at: "2026-11-29T16:07:35.856Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ The Congress finds that demands for funds through Federal and federally assisted
 ## Source Credit
 
 *([Pub. L. 93–224, § 2](https://www.govinfo.gov/link/plaw/93/public/224), Dec. 29, 1973, [87 Stat. 937](https://www.govinfo.gov/link/statute/87/937).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 93–224, § 20, Dec. 29, 1973, 87 Stat. 942, provided that: “This Act [enacting this chapter and amending section 24 of this title] becomes effective upon the date of its enactment [Dec. 29, 1973], except that section 7 [section 2286 of this title] becomes effective upon the expiration of thirty days after such date [Dec. 29, 1973].”
+Short Title Pub. L. 93–224, § 1, Dec. 29, 1973, 87 Stat. 937, provided: “That this Act [enacting this chapter and amending section 24 of this title] may be cited as the ‘Federal Financing Bank Act of 1973’.”
+Separability Pub. L. 93–224, § 19, Dec. 29, 1973, 87 Stat. 942, provided that: “If any provision of this Act [enacting this chapter and amending section 24 of this title], or the application thereof to any person or circumstance, is held invalid, the validity of the remainder of the Act [this chapter], and the application of such provisions to other persons or circumstances, shall not be affected.”
+Termination of Advisory Councils Advisory councils established after Jan. 5, 1973, to terminate not later than the expiration of the 2-year period beginning on the date of their establishment, unless, in the case of a council established by the President or an officer of the Federal Government, such council is renewed by appropriate action prior to the expiration of such 2-year period, or in the case of a council established by the Congress, its duration is otherwise provided for by law. See sections 1001(2) and 1013 of Title 5, Government Organization and Employees.
+Executive Documents
+Executive Order No. 11782 Ex. Ord. No. 11782, May 6, 1974, 39 F.R. 15991, which established the Federal Financing Bank Advisory Council and provided for its membership, functions, etc., was revoked by Ex. Ord. No. 12379, § 15, Aug. 17, 1982, 47 F.R. 36099, formerly set out as a note under section 1013 of Title 5, Government Organization and Employees.

@@ -3,9 +3,9 @@ title: "Section 2504 - Duties; authorization of grants for historical publicatio
 usc_title: 44
 usc_section: "2504"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 2504"
-generated_at: "2026-11-23T21:26:18.414Z"
+generated_at: "2026-11-29T16:08:14.145Z"
 status: "active"
 ---
 
@@ -16,16 +16,16 @@ status: "active"
 - **(c)** The Commission may conduct institutes, training and educational programs, and recommend candidates for fellowships related to the activities of the Commission and may disseminate information about documentary sources through guides, directories, and other technical publications.
 - **(d)** The Commission may recommend the expenditure of appropriated or donated funds for the collecting, describing, preserving, compiling and publishing (including microfilming and other forms of reproduction) of documentary sources significant to the history of the United States and for the activities described in subsection (c).
 - **(e)** The Archivist of the United States may, within the limits of available appropriated and donated funds, make grants to State and local agencies and to nonprofit organizations, institutions, and individuals, for those activities in subsection (d) after considering the advice and recommendations of the Commission.
-- **(f)**
-  - **(1)** The Archivist, with the recommendation of the Commission, may make grants, on a competitive basis and in accordance with this subsection, to eligible entities to promote the historical preservation of, and public access to, historical records and documents relating to any former President who does not have a Presidential archival depository currently managed and maintained by the Federal Government pursuant to section 2112 (commonly known as the “Presidential Libraries Act of 1955”).
-  - **(2)** For purposes of this subsection, an eligible entity is—
+- **(f)** Grants for Presidential Centers of Historical Excellence.—
+  - **(1)** In general.— The Archivist, with the recommendation of the Commission, may make grants, on a competitive basis and in accordance with this subsection, to eligible entities to promote the historical preservation of, and public access to, historical records and documents relating to any former President who does not have a Presidential archival depository currently managed and maintained by the Federal Government pursuant to section 2112 (commonly known as the “Presidential Libraries Act of 1955”).
+  - **(2)** Eligible entity.— For purposes of this subsection, an eligible entity is—
     - **(A)** an organization described under section 501(c)(3) of the Internal Revenue Code of 1986 and exempt from taxation under section 501(a) of that Code; or
     - **(B)** a State or local government of the United States.
-  - **(3)** Amounts received by an eligible entity under paragraph (1) shall be used to promote the historical preservation of, and public access to, historical records or historical documents relating to any former President covered under paragraph (1).
-  - **(4)** Amounts received by an eligible entity under paragraph (1) may not be used for the maintenance, operating costs, or construction of any facility to house the historical records or historical documents relating to any former President covered under paragraph (1).
-  - **(5)**
-    - **(A)** An eligible entity seeking a grant under this subsection shall submit to the Commission an application at such time, in such manner, and containing or accompanied by such information as the Commission may require, including a description of the activities for which a grant under this subsection is sought.
-    - **(B)** The Commission shall not consider or recommend a grant application submitted under subparagraph (A) unless an eligible entity establishes that such entity—
+  - **(3)** Use of funds.— Amounts received by an eligible entity under paragraph (1) shall be used to promote the historical preservation of, and public access to, historical records or historical documents relating to any former President covered under paragraph (1).
+  - **(4)** Prohibition on use of funds.— Amounts received by an eligible entity under paragraph (1) may not be used for the maintenance, operating costs, or construction of any facility to house the historical records or historical documents relating to any former President covered under paragraph (1).
+  - **(5)** Application.—
+    - **(A)** In general.— An eligible entity seeking a grant under this subsection shall submit to the Commission an application at such time, in such manner, and containing or accompanied by such information as the Commission may require, including a description of the activities for which a grant under this subsection is sought.
+    - **(B)** Approval of application.— The Commission shall not consider or recommend a grant application submitted under subparagraph (A) unless an eligible entity establishes that such entity—
       - **(i)** possesses, with respect to any former President covered under paragraph (1), historical works and collections of historical sources that the Commission considers appropriate for preserving, publishing, or otherwise recording at the public expense;
       - **(ii)** has appropriate facilities and space for preservation of, and public access to, the historical works and collections of historical sources;
       - **(iii)** shall ensure preservation of, and public access to, such historical works and collections of historical sources at no charge to the public;
@@ -57,26 +57,17 @@ status: "active"
     - **(S)** $10,000,000 for fiscal year 2009.
   - **(2)** Amounts appropriated under this subsection shall be available until expended when so provided in appropriation Acts.
 
-Grants for Presidential Centers of Historical Excellence.—
-
-In general
-
-Eligible entity
-
-Use of funds
-
-Prohibition on use of funds
-
-Application.—
-
-In general
-
-Approval of application
-
-In General
-
-Maintenance
-
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1294](https://www.govinfo.gov/link/statute/82/1294); [Pub. L. 92–546, § 1(c)](https://www.govinfo.gov/link/plaw/92/public/546), Oct. 25, 1972, [86 Stat. 1155](https://www.govinfo.gov/link/statute/86/1155); [Pub. L. 93–536, § 1(c)](https://www.govinfo.gov/link/plaw/93/public/536), Dec. 22, 1974, [88 Stat. 1735](https://www.govinfo.gov/link/statute/88/1735); [Pub. L. 96–98, § 1](https://www.govinfo.gov/link/plaw/96/public/98), Nov. 1, 1979, [93 Stat. 731](https://www.govinfo.gov/link/statute/93/731); [Pub. L. 98–189](https://www.govinfo.gov/link/plaw/98/public/189), Nov. 30, 1983, [97 Stat. 1323](https://www.govinfo.gov/link/statute/97/1323); [Pub. L. 98–497, title I, § 107(b)(10)](https://www.govinfo.gov/link/plaw/98/public/497), Oct. 19, 1984, [98 Stat. 2287](https://www.govinfo.gov/link/statute/98/2287); [Pub. L. 100–365, § 4](https://www.govinfo.gov/link/plaw/100/public/365), July 13, 1988, [102 Stat. 824](https://www.govinfo.gov/link/statute/102/824); [Pub. L. 103–262, § 1](https://www.govinfo.gov/link/plaw/103/public/262), May 31, 1994, [108 Stat. 706](https://www.govinfo.gov/link/statute/108/706); [Pub. L. 104–274, § 1](https://www.govinfo.gov/link/plaw/104/public/274), Oct. 9, 1996, [110 Stat. 3321](https://www.govinfo.gov/link/statute/110/3321); [Pub. L. 106–410](https://www.govinfo.gov/link/plaw/106/public/410), Nov. 1, 2000, [114 Stat. 1788](https://www.govinfo.gov/link/statute/114/1788); [Pub. L. 108–383, § 6](https://www.govinfo.gov/link/plaw/108/public/383), Oct. 30, 2004, [118 Stat. 2219](https://www.govinfo.gov/link/statute/118/2219); [Pub. L. 110–404, § 2](https://www.govinfo.gov/link/plaw/110/public/404), Oct. 13, 2008, [122 Stat. 4281](https://www.govinfo.gov/link/statute/122/4281).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 393(d) (June 30, 1949, ch. 288, title V, § 503(d), as added Sept. 5, 1950, ch. 849, § 6(d), 64 Stat. 583, and amended July 28, 1964, Pub. L. 88–383, 78 Stat. 335).
+Editorial Notes
+References in Text Section 501 of the Internal Revenue Code of 1986, referred to in subsec. (f)(2)(A), is classified to section 501 of Title 26, Internal Revenue Code.
+Amendments 2008—Subsecs. (f), (g). Pub. L. 110–404 added subsec. (f) and redesignated former subsec. (f) as (g). 2004—Subsec. (f)(1)(P) to (S). Pub. L. 108–383 added subpars. (P) to (S). 2000—Subsec. (f)(1)(L) to (O). Pub. L. 106–410 added subpars. (L) to (O). 1996—Subsec. (f)(1)(H) to (K). Pub. L. 104–274 added subpars. (H) to (K). 1994—Subsec. (f)(1)(D) to (G). Pub. L. 103–262 added subpars. (D) to (G). 1988—Pub. L. 100–365 substituted current section catchline for “Duties; authorization of grants for collection, reproduction, and publication of documentary historical source material”, and amended text generally, revising and restating as subsecs. (a) to (f) provisions of former subsecs. (a) and (b). 1984—Subsec. (a). Pub. L. 98–497, § 107(b)(10)(A)–(D), substituted “Archivist of the United States” for “Administrator of General Services” in third sentence, substituted “Archivist” for “Administrator” in fourth sentence, inserted “and Records” after “Historical Preservation” in fourth sentence, and substituted “transmit to the President and the Congress” for “transmit to the Administrator” in last sentence. Subsec. (b). Pub. L. 98–497, § 107(b)(10)(E), substituted “National Archives and Records Administration” for “General Services Administration”. 1983—Subsec. (b). Pub. L. 98–189 substituted provisions authorizing appropriations for fiscal year ending Sept. 30, 1984, and for each of the four succeeding fiscal years, for provisions authorizing appropriations for fiscal year ending Sept. 30, 1981. 1979—Subsec. (b). Pub. L. 96–98 substituted provisions authorizing appropriations for fiscal year ending Sept. 30, 1981, for provisions authorizing appropriations for fiscal year ending June 30, 1975, and for each of four succeeding fiscal years. 1974—Subsec. (b). Pub. L. 93–536 substituted “1975” for “1973” and “$4,000,000” for “$2,000,000”. 1972—Pub. L. 92–546 designated existing provisions as subsec. (a) and added subsec. (b).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–497 effective Apr. 1, 1985, see section 301 of Pub. L. 98–497, set out as a note under section 2102 of this title.
+Termination of Reporting Requirements For termination, effective May 15, 2000, of provisions in subsec. (a) of this section relating to the requirement that the Chairman of the Commission transmit biennial reports to Congress, see section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance, and the 16th item on page 183 of House Document No. 103–7.
+Grants for Establishment of State and Local Databases for Records of Servitude, Emancipation, and Post–Civil War Reconstruction Pub. L. 110–404, § 8, Oct. 13, 2008, 122 Stat. 4285, provided that: “(a) In General.— The Executive Director of the National Historical Publications and Records Commission of the National Archives and Records Administration may make grants to States, colleges and universities, museums, libraries, and genealogical associations to preserve records and establish electronically searchable databases consisting of local records of servitude, emancipation, and post-Civil War reconstruction. “(b) Maintenance.— Any database established using a grant under this section shall be maintained by appropriate agencies or institutions designated by the Executive Director of the National Historical Publications and Records Commission.”

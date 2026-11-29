@@ -3,9 +3,9 @@ title: "Section 1160 - Property damaged in committing offense"
 usc_title: 18
 usc_section: "1160"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1160"
-generated_at: "2026-11-23T21:25:44.049Z"
+generated_at: "2026-11-29T16:07:41.173Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whenever a non-Indian, in the commission of an offense within the Indian country
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 759](https://www.govinfo.gov/link/statute/62/759); [Pub. L. 103–322, title XXXIII, § 330004(9)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2141](https://www.govinfo.gov/link/statute/108/2141).)*
+
+## Notes
+
+Historical and Revision Notes Based on sections 227, 228 of title 25, U.S.C., 1940 ed., Indians (R.S. 2154, 2155). Section consolidates said sections 227 and 228 of title 25, U.S.C., 1940 ed., Indians, with such changes in phraseology as were necessary to effect consolidation. The phrase “or whose person was injured,” which followed the words “friendly Indian to whom the property may belong,” was deleted as meaningless.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “non-Indian” for “white person” in first par.

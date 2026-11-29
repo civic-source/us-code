@@ -3,19 +3,19 @@ title: "Section 10 - Reporting requirements"
 usc_title: 7
 usc_section: "10"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 10"
-generated_at: "2026-11-23T21:25:28.241Z"
+generated_at: "2026-11-29T16:07:26.331Z"
 status: "active"
 ---
 
 # § 2009cc–10. Reporting requirements
 
-- **(a)** Each rural business investment company that participates in the program established under this subchapter shall provide to the Secretary such information as the Secretary may require, including—
+- **(a)** Rural business investment companies Each rural business investment company that participates in the program established under this subchapter shall provide to the Secretary such information as the Secretary may require, including—
   - **(1)** information relating to the measurement criteria that the rural business investment company proposed in the program application of the rural business investment company; and
   - **(2)** in each case in which the rural business investment company under this subchapter makes an investment in, or a loan or grant to, a business that is not located in a rural area, a report on the number and percentage of employees of the business who reside in those areas.
-- **(b)**
-  - **(1)** The Secretary shall prepare and make available to the public an annual report on the program established under this subchapter, including detailed information on—
+- **(b)** Public reports
+  - **(1)** In general The Secretary shall prepare and make available to the public an annual report on the program established under this subchapter, including detailed information on—
     - **(A)** the number of rural business investment companies licensed by the Secretary during the previous fiscal year;
     - **(B)** the aggregate amount of leverage that rural business investment companies have received from the Federal Government during the previous fiscal year;
     - **(C)** the aggregate number of each type of leveraged instruments used by rural business investment companies during the previous fiscal year and how each number compares to previous fiscal years;
@@ -25,9 +25,9 @@ status: "active"
     - **(G)** the amount of Federal Government leverage that each licensee received in the previous fiscal year and the types of leverage instruments each licensee used;
     - **(H)** for each type of financing instrument, the sizes, types of geographic locations, and other characteristics of the small business investment companies using the instrument during the previous fiscal year, including the extent to which the investment companies have used the leverage from each instrument to make loans or equity investments in rural areas; and
     - **(I)** the actions of the Secretary to carry out this subchapter.
-  - **(2)** In compiling the report required under paragraph (1), the Secretary may not—
+  - **(2)** Prohibition In compiling the report required under paragraph (1), the Secretary may not—
     - **(A)** compile the report in a manner that permits identification of any particular type of investment by an individual rural business investment company or small business concern in which a rural business investment company invests; and
-    - **(B)** may not release any information that is prohibited under section 1905 of title 18 .
+    - **(B)** may not release any information that is prohibited under section 1905 of title 18.
 
 ## Source Credit
 

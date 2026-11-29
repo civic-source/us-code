@@ -3,9 +3,9 @@ title: "Section 678 - Modification and revocation of permit to mine"
 usc_title: 33
 usc_section: "678"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 678"
-generated_at: "2026-11-23T21:26:11.326Z"
+generated_at: "2026-11-29T16:08:06.555Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The said commission may, at any time when the condition of the navigable rivers 
 ## Source Credit
 
 *(Mar. 1, 1893, ch. 183, § 18, [27 Stat. 509](https://www.govinfo.gov/link/statute/27/509); June 19, 1934, ch. 661, § 1, [48 Stat. 1118](https://www.govinfo.gov/link/statute/48/1118).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1934—Act June 19, 1934, inserted “or in case of failure to pay the tax prescribed by section 683 of this title within thirty days after same becomes due”.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions California Debris Commission abolished and functions transferred to Secretary of the Army by Pub. L. 99–662, title XI, § 1106, Nov. 17, 1986, 100 Stat. 4229, set out as a note under section 661 of this title.

@@ -3,9 +3,9 @@ title: "Section 44503 - Reducing nonessential expenditures"
 usc_title: 49
 usc_section: "44503"
 chapter: 445
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 44503"
-generated_at: "2026-11-23T21:26:40.884Z"
+generated_at: "2026-11-29T16:08:31.244Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Secretary of Transportation shall attempt to reduce the capital, operating, 
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 44503 | 49 App.:1704. | July 12, 1976 , Pub. L. 94–353, § 25 , 90 Stat. 885 . |
+| 44503 | 49 App.:1704. | July 12, 1976, Pub. L. 94–353, § 25, 90 Stat. 885. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Pub. L. 94–353, § 25
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(e)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1176](https://www.govinfo.gov/link/statute/108/1176).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 44503 49 App.:1704. July 12, 1976, Pub. L. 94–353, § 25, 90 Stat. 885. The words “in accordance with this section” and “due” are omitted as surplus. The word “personnel” is substituted for “manpower” for consistency in the revised title.

@@ -3,16 +3,16 @@ title: "Section 5985 - Applications"
 usc_title: 20
 usc_section: "5985"
 chapter: 68
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 5985"
-generated_at: "2026-11-23T21:25:47.479Z"
+generated_at: "2026-11-29T16:07:44.601Z"
 status: "active"
 ---
 
 # § 5985. Applications
 
-- **(a)** Each eligible entity desiring a grant under this subchapter shall submit an application to the Secretary, at such time, in such manner and containing or accompanied by such information as the Secretary may reasonably require.
-- **(b)** Each application submitted pursuant to subsection (a) shall—
+- **(a)** Application required Each eligible entity desiring a grant under this subchapter shall submit an application to the Secretary, at such time, in such manner and containing or accompanied by such information as the Secretary may reasonably require.
+- **(b)** Contents of application Each application submitted pursuant to subsection (a) shall—
   - **(1)** define the learning objectives and course content of each seminar to be held and describe the manner in which seminar participants shall receive substantive academic instruction in the principles, institutions and processes of American government;
   - **(2)** provide assurances that educators successfully participating in each seminar will qualify for either graduate credit or professional development or advancement credit according to the criteria established by a State or local educational agency;
   - **(3)** describe the manner in which seminar participants shall receive exposure to a broad array of individuals who are actively involved in the political process, including political party representatives drawn equally from the major political parties, as well as representatives of other organizations involved in the political process;
@@ -30,7 +30,7 @@ status: "active"
     - **(B)** development and distribution of instructional materials;
     - **(C)** scholarships for participating teachers; and
     - **(D)** program assessment and evaluation.
-- **(c)** The Secretary, in approving applications for assistance under this subchapter, shall give priority to applications which demonstrate that—
+- **(c)** Priority The Secretary, in approving applications for assistance under this subchapter, shall give priority to applications which demonstrate that—
   - **(1)** the applicant will serve teachers who teach in schools with a large number or concentration of economically disadvantaged students;
   - **(2)** the applicant has demonstrated national experience in conducting or coordinating accredited summer seminars in American government or civics education for elementary and secondary school teachers;
   - **(3)** the applicant will coordinate or conduct seminars on a national or multistate basis through a collaboration with an institution of higher education, State higher education agency or a public or private nonprofit organization, with experience in coordinating or conducting teacher training programs in American government and civics education;

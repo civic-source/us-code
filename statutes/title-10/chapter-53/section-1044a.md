@@ -3,9 +3,9 @@ title: "Section 1044a - Authority to act as notary"
 usc_title: 10
 usc_section: "1044a"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1044a"
-generated_at: "2026-11-23T21:25:32.377Z"
+generated_at: "2026-11-29T16:07:30.571Z"
 status: "active"
 ---
 
@@ -22,10 +22,17 @@ status: "active"
   - **(3)** All adjutants, assistant adjutants, and personnel adjutants, including reserve members when not in a duty status.
   - **(4)** All other members of the uniformed services, including reserve members when not in a duty status, who are designated by regulations of the uniformed services or by statute to have those powers.
   - **(5)** For the performance of notarial acts at locations outside the United States, all employees of a military department or the Coast Guard who are designated by regulations of the Secretary concerned or by statute to have those powers for exercise outside the United States.
-  - **(6)** All civilian paralegals serving at military legal assistance offices, supervised by a military legal assistance counsel (as defined in section 1044d(g) of this title ).
+  - **(6)** All civilian paralegals serving at military legal assistance offices, supervised by a military legal assistance counsel (as defined in section 1044d(g) of this title).
 - **(c)** No fee may be paid to or received by any person for the performance of a notarial act authorized in this section.
 - **(d)** The signature of any such person acting as notary, together with the title of that person’s offices, is prima facie evidence that the signature is genuine, that the person holds the designated title, and that the person is authorized to perform a notarial act.
 
 ## Source Credit
 
 *(Added [Pub. L. 101–510, div. A, title V, § 551(a)(1)](https://www.govinfo.gov/link/plaw/101/public/510), Nov. 5, 1990, [104 Stat. 1566](https://www.govinfo.gov/link/statute/104/1566); amended [Pub. L. 104–201, div. A, title V, § 573](https://www.govinfo.gov/link/plaw/104/public/201), Sept. 23, 1996, [110 Stat. 2534](https://www.govinfo.gov/link/statute/110/2534); [Pub. L. 107–107, div. A, title XI, § 1103](https://www.govinfo.gov/link/plaw/107/public/107), Dec. 28, 2001, [115 Stat. 1236](https://www.govinfo.gov/link/statute/115/1236); [Pub. L. 114–328, div. A, title V, § 523(b)](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2116](https://www.govinfo.gov/link/statute/130/2116); [Pub. L. 116–259, title II, § 205(b)(1)](https://www.govinfo.gov/link/plaw/116/public/259), Dec. 23, 2020, [134 Stat. 1167](https://www.govinfo.gov/link/statute/134/1167).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2020—Subsec. (a)(1). Pub. L. 116–259, § 205(b)(1)(A), substituted “uniformed services” for “armed forces”. Subsec. (b)(4). Pub. L. 116–259, § 205(b)(1)(B), substituted “uniformed services” for “armed forces” in two places. 2016—Subsec. (b)(6). Pub. L. 114–328 added par. (6). 2001—Subsec. (b)(2). Pub. L. 107–107, § 1103(a), substituted “legal assistance attorneys” for “legal assistance officers”. Subsec. (b)(5). Pub. L. 107–107, § 1103(b), added par. (5). 1996—Subsec. (b)(1). Pub. L. 104–201, § 573(1), substituted “, including reserve judge advocates when not in a duty status” for “on active duty or performing inactive-duty training”. Subsec. (b)(3). Pub. L. 104–201, § 573(2), substituted “adjutants, including reserve members when not in a duty status” for “adjutants on active duty or performing inactive-duty training”. Subsec. (b)(4). Pub. L. 104–201, § 573(3), substituted “members of the armed forces, including reserve members when not in a duty status,” for “persons on active duty or performing inactive-duty training”.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of authorities, functions, personnel, and assets of the Coast Guard, including the authorities and functions of the Secretary of Transportation relating thereto, to the Department of Homeland Security, and for treatment of related references, see sections 468(b), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.

@@ -3,21 +3,21 @@ title: "Section 6403 - National coral reef resilience strategy"
 usc_title: 16
 usc_section: "6403"
 chapter: 83
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 6403"
-generated_at: "2026-11-23T21:25:52.038Z"
+generated_at: "2026-11-29T16:07:47.456Z"
 status: "active"
 ---
 
 # § 6403. National coral reef resilience strategy
 
-- **(a)** The Administrator shall—
-  - **(1)** not later than 2 years after December 23, 2022 , develop a national coral reef resilience strategy; and
+- **(a)** In general The Administrator shall—
+  - **(1)** not later than 2 years after December 23, 2022, develop a national coral reef resilience strategy; and
   - **(2)** review and revise the strategy—
     - **(A)** not less frequently than once every 15 years;
     - **(B)** not less frequently than once every 5 years, in the case of guidance on best practices under subsection (b)(4); and
     - **(C)** as appropriate.
-- **(b)** The strategy required by subsection (a) shall include the following:
+- **(b)** Elements The strategy required by subsection (a) shall include the following:
   - **(1)** A discussion addressing—
     - **(A)** continuing and emerging threats to the resilience of United States coral reef ecosystems;
     - **(B)** remaining gaps in coral reef ecosystem research, monitoring, and assessment;
@@ -39,17 +39,17 @@ status: "active"
     - **(G)** science-based adaptive management and restoration efforts; and
     - **(H)** management of coral reef emergencies and disasters.
   - **(2)** A statement of national goals and objectives designed to guide—
-    - **(A)** future Federal coral reef management and restoration activities authorized under section 6402 of this title ;
-    - **(B)** conservation and restoration priorities for grants awarded under section 6410 of this title ; and
+    - **(A)** future Federal coral reef management and restoration activities authorized under section 6402 of this title;
+    - **(B)** conservation and restoration priorities for grants awarded under section 6410 of this title; and
     - **(C)** research priorities for the reef research coordination institutes designated under section 6412(b)(1)(B) 1 1 See References in Text note below. of this title.
-  - **(3)** A designation of priority areas for conservation, and priority areas for restoration, to support the review and approval of grants under section 6410(e) of this title .
-  - **(4)** Technical assistance in the form of general templates for use by covered reef managers and Federal reef managers to guide the development of coral reef action plans under section 6404 of this title , including guidance on the best science-based practices to respond to coral reef emergencies that can be included in coral reef action plans.
-- **(c)** In developing all elements of the strategy required by subsection (a), the Administrator shall—
+  - **(3)** A designation of priority areas for conservation, and priority areas for restoration, to support the review and approval of grants under section 6410(e) of this title.
+  - **(4)** Technical assistance in the form of general templates for use by covered reef managers and Federal reef managers to guide the development of coral reef action plans under section 6404 of this title, including guidance on the best science-based practices to respond to coral reef emergencies that can be included in coral reef action plans.
+- **(c)** Consultations In developing all elements of the strategy required by subsection (a), the Administrator shall—
   - **(1)** consult with the Secretary of the Interior, the Task Force, covered States, and covered Native entities;
   - **(2)** consult with the Secretary of Defense, as appropriate;
-  - **(3)** engage stakeholders, including covered States, coral reef stewardship partnerships, reef research institutes and research centers described in section 6412 1 of this title, and recipients of grants under section 6410 of this title ; and
+  - **(3)** engage stakeholders, including covered States, coral reef stewardship partnerships, reef research institutes and research centers described in section 6412 1 of this title, and recipients of grants under section 6410 of this title; and
   - **(4)** solicit public review and comment regarding scoping and the draft strategy.
-- **(d)** The Administrator shall—
+- **(d)** Submission to Congress; publication The Administrator shall—
   - **(1)** submit the strategy required by subsection (a) and any revisions to the strategy to the appropriate congressional committees; and
   - **(2)** publish the strategy and any such revisions on public websites of—
     - **(A)** the Coral Reef Conservation Program of the National Oceanic and Atmospheric Administration; and
@@ -58,3 +58,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 106–562, title II, § 204](https://www.govinfo.gov/link/plaw/106/public/562), as added [Pub. L. 117–263, div. J, title C, § 10001(a)](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 3933](https://www.govinfo.gov/link/statute/136/3933).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 6412 of this title, referred to in subsecs. (b)(2)(C) and (c)(3), probably should be a reference to section 6411 of this title which relates to reef research coordination institutes and coral reef research centers. Subsec. (b)(1)(B) of section 6412 of this title probably should be a reference to section 6411(a)(1) of this title which requires the designation of reef research coordination institutes. Section 6412(b) does not contain a par. (1)(B).
+Prior Provisions A prior section 6403, Pub. L. 106–562, title II, § 204, Dec. 23, 2000, 114 Stat. 2801, related to coral reef conservation program, prior to repeal by Pub. L. 117–263, div. J, title C, § 10001(a), Dec. 23, 2022, 136 Stat. 3931.

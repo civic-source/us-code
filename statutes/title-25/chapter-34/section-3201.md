@@ -3,15 +3,15 @@ title: "Section 3201 - Findings and purpose"
 usc_title: 25
 usc_section: "3201"
 chapter: 34
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 3201"
-generated_at: "2026-11-23T21:25:54.687Z"
+generated_at: "2026-11-29T16:07:50.295Z"
 status: "active"
 ---
 
 # § 3201. Findings and purpose
 
-- **(a)** The Congress, after careful review of the problem of child abuse on Indian reservations and the historical and special relationship of the Federal Government with Indian people,
+- **(a)** Findings The Congress, after careful review of the problem of child abuse on Indian reservations and the historical and special relationship of the Federal Government with Indian people,
   - **(1)** finds that—
     - **(A)** incidents of abuse of children on Indian reservations are grossly underreported;
     - **(B)** such underreporting is often a result of the lack of a mandatory Federal reporting law;
@@ -22,7 +22,7 @@ status: "active"
   - **(2)** declares that two major goals of the United States are to—
     - **(A)** identify the scope of incidents of abuse of children and family violence in Indian country and to reduce such incidents; and
     - **(B)** provide funds for mental health treatment for Indian victims of child abuse and family violence on Indian reservations.
-- **(b)** The purposes of this chapter are to—
+- **(b)** Purpose The purposes of this chapter are to—
   - **(1)** require that reports of abused Indian children are made to the appropriate authorities in an effort to prevent further abuse;
   - **(2)** establish a reliable data base for statistical purposes and to authorize a study to determine the need for a central registry for reported incidents of abuse;
   - **(3)** authorize such other actions as are necessary to ensure effective child protection in Indian country;
@@ -36,3 +36,12 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 101–630, title IV, § 402](https://www.govinfo.gov/link/plaw/101/public/630), Nov. 28, 1990, [104 Stat. 4544](https://www.govinfo.gov/link/statute/104/4544).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsec. (b), was in the original “this title”, meaning title IV of Pub. L. 101–630, Nov. 28, 1990, 104 Stat. 4544, known as the Indian Child Protection and Family Violence Prevention Act, which is classified principally to this chapter. For complete classification of title IV to the Code, see Short Title note below and Tables.
+Statutory Notes and Related Subsidiaries
+Short Title of 2024 Amendment Pub. L. 118–160, § 1, Dec. 23, 2024, 138 Stat. 2567, provided that: “This Act [amending sections 3202, 3208, 3209, and 3210 of this title] may be cited as the ‘Native American Child Protection Act’.”
+Short Title of 2016 Amendment Pub. L. 114–165, § 1, June 3, 2016, 130 Stat. 415, provided that: “This Act [amending section 3207 of this title] may be cited as the ‘Native American Children’s Safety Act’.”
+Short Title Pub. L. 101–630, title IV, § 401, Nov. 28, 1990, 104 Stat. 4544, provided that: “This title [enacting this chapter and section 1169 of Title 18, Crimes and Criminal Procedure] may be cited as the ‘Indian Child Protection and Family Violence Prevention Act’.”

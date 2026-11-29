@@ -3,9 +3,9 @@ title: "Section 4007 - Expenses of prisoners"
 usc_title: 18
 usc_section: "4007"
 chapter: 301
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 4007"
-generated_at: "2026-11-23T21:25:44.232Z"
+generated_at: "2026-11-29T16:07:41.378Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The expenses attendant upon the confinement of persons arrested or committed und
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 848](https://www.govinfo.gov/link/statute/62/848).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 701 (R.S. § 5536). Provision authorizing expenses for transportation was omitted as covered by similar provision in section 4008 of this title. Minor changes of phraseology were made.
+Statutory Notes and Related Subsidiaries
+Payment of Costs of Incarceration by Federal Prisoners Pub. L. 100–690, title VII, § 7301, Nov. 18, 1988, 102 Stat. 4463, provided that not later than 1 year after Nov. 18, 1988, the United States Sentencing Commission would study the feasibility of requiring prisoners incarcerated in Federal correctional institutions to pay some or all of the costs incident to the prisoner’s confinement, including, but not limited to, the costs of food, housing, and shelter.

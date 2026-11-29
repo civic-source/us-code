@@ -1,13 +1,17 @@
 ---
-title: "Section 46f - Repealed. Pub. L. 104–186, title II, § 203(18)(A) , Aug. 20, 1996 , 110 Stat. 1727"
+title: "Section 46f - Repealed. Pub. L. 104–186, title II, § 203(18)(A), Aug. 20, 1996, 110 Stat. 1727"
 usc_title: 2
 usc_section: "46f"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 46f"
-generated_at: "2026-11-23T21:25:21.120Z"
+generated_at: "2026-11-29T16:07:19.678Z"
 status: "repealed"
 ---
 
-# § 46f. Repealed. Pub. L. 104–186, title II, § 203(18)(A) , Aug. 20, 1996 , 110 Stat. 1727
+# § 46f. Repealed. Pub. L. 104–186, title II, § 203(18)(A), Aug. 20, 1996, 110 Stat. 1727
 
+
+## Notes
+
+Section, acts June 23, 1949, ch. 238, § 1, 63 Stat. 264; May 29, 1951, ch. 117, § 1, 65 Stat. 47; Mar. 10, 1953, ch. 6, § 1, 67 Stat. 5; Feb. 27, 1956, ch. 74, § 1, 70 Stat. 31; Sept. 21, 1959, Pub. L. 86–340, § 1, 73 Stat. 605, related to telephone, telegraph, and radiotelegraph allowances for Representatives, Delegates, and Resident Commissioner.

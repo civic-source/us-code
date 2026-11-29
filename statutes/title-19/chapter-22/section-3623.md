@@ -3,9 +3,9 @@ title: "Section 3623 - Study of milk marketing order system"
 usc_title: 19
 usc_section: "3623"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 3623"
-generated_at: "2026-11-23T21:25:42.848Z"
+generated_at: "2026-11-29T16:07:42.616Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary of Agriculture shall conduct a study to determine the effects of t
 ## Source Credit
 
 *([Pub. L. 103–465, title IV, § 425](https://www.govinfo.gov/link/plaw/103/public/465), Dec. 8, 1994, [108 Stat. 4965](https://www.govinfo.gov/link/statute/108/4965).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the date of entry into force of the WTO Agreement with respect to the United States (Jan. 1, 1995), except as otherwise provided, see section 451 of Pub. L. 103–465, set out as a note under section 3601 of this title.
+Executive Documents
+Uruguay Round Agreements: Entry Into Force The Uruguay Round Agreements, including the World Trade Organization Agreement and agreements annexed to that Agreement, as referred to in section 3511(d) of this title, entered into force with respect to the United States on Jan. 1, 1995. See note set out under section 3511 of this title.

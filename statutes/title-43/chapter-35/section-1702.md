@@ -3,9 +3,9 @@ title: "Section 1702 - Definitions"
 usc_title: 43
 usc_section: "1702"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 1702"
-generated_at: "2026-11-23T21:26:19.869Z"
+generated_at: "2026-11-29T16:08:13.820Z"
 status: "active"
 ---
 
@@ -23,8 +23,8 @@ Without altering in any way the meaning of the following terms as used in any ot
 - **(f)** The term “right-of-way” includes an easement, lease, permit, or license to occupy, use, or traverse public lands granted for the purpose listed in subchapter V of this chapter.
 - **(g)** The term “Secretary”, unless specifically designated otherwise, means the Secretary of the Interior.
 - **(h)** The term “sustained yield” means the achievement and maintenance in perpetuity of a high-level annual or regular periodic output of the various renewable resources of the public lands consistent with multiple use.
-- **(i)** The term “wilderness” as used in section 1782 of this title shall have the same meaning as it does in section 1131(c) of title 16 .
-- **(j)** The term “withdrawal” means withholding an area of Federal land from settlement, sale, location, or entry, under some or all of the general land laws, for the purpose of limiting activities under those laws in order to maintain other public values in the area or reserving the area for a particular public purpose or program; or transferring jurisdiction over an area of Federal land, other than “property” governed by the Federal Property and Administrative Services Act, as amended ( 40 U.S.C. 472 ) 1 1 See References in Text note below. from one department, bureau or agency to another department, bureau or agency.
+- **(i)** The term “wilderness” as used in section 1782 of this title shall have the same meaning as it does in section 1131(c) of title 16.
+- **(j)** The term “withdrawal” means withholding an area of Federal land from settlement, sale, location, or entry, under some or all of the general land laws, for the purpose of limiting activities under those laws in order to maintain other public values in the area or reserving the area for a particular public purpose or program; or transferring jurisdiction over an area of Federal land, other than “property” governed by the Federal Property and Administrative Services Act, as amended (40 U.S.C. 472) 1 1 See References in Text note below. from one department, bureau or agency to another department, bureau or agency.
 - **(k)** An “allotment management plan” means a document prepared in consultation with the lessees or permittees involved, which applies to livestock operations on the public lands or on lands within National Forests in the eleven contiguous Western States and which:
   - **(1)** prescribes the manner in, and extent to, which livestock operations will be conducted in order to meet the multiple-use, sustained-yield, economic and other needs and objectives as determined for the lands by the Secretary concerned; and
   - **(2)** describes the type, location, ownership, and general specifications for the range improvements to be installed and maintained on the lands to meet the livestock grazing and other objectives of land management; and
@@ -38,3 +38,10 @@ Without altering in any way the meaning of the following terms as used in any ot
 ## Source Credit
 
 *([Pub. L. 94–579, title I, § 103](https://www.govinfo.gov/link/plaw/94/public/579), Oct. 21, 1976, [90 Stat. 2745](https://www.govinfo.gov/link/statute/90/2745).)*
+
+## Notes
+
+1 See References in Text note below.
+2 So in original. Probably should be followed by closing quotation marks.
+Editorial Notes
+References in Text This Act, referred to in the opening par. and in subsec. (k), is Pub. L. 94–579, Oct. 21, 1976, 90 Stat. 2743, known as the Federal Land Policy and Management Act of 1976. For complete classification of this Act to the Code, see Tables. The Federal Property and Administrative Services Act of 1949, referred to in subsec. (j), is act June 30, 1949, ch. 288, 63 Stat. 377, which was substantially repealed and restated in chapters 1 to 11 of Title 40, Public Buildings, Property, and Works, and division C of subtitle I of Title 41, Public Contracts, by Pub. L. 107–217, §§ 1, 6(b), Aug. 21, 2002, 116 Stat. 1062, 1304, which Act enacted Title 40, and Pub. L. 111–350, §§ 3, 7(b), Jan. 4, 2011, 124 Stat. 3677, 3855, which Act enacted Title 41. For complete classification of this Act to the Code, see Short Title of 1949 Act note set out under section 101 of Title 41 and Tables. For disposition of sections of former Titles 40 and 41, see Disposition Tables preceding section 101 of Title 40 and section 101 of Title 41.

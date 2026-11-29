@@ -3,9 +3,9 @@ title: "Section 216 - Penalties and injunctions"
 usc_title: 18
 usc_section: "216"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 216"
-generated_at: "2026-11-23T21:25:43.953Z"
+generated_at: "2026-11-29T16:07:41.076Z"
 status: "active"
 ---
 
@@ -20,3 +20,9 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 101–194, title IV, § 407(a)](https://www.govinfo.gov/link/plaw/101/public/194), Nov. 30, 1989, [103 Stat. 1753](https://www.govinfo.gov/link/statute/103/1753); amended [Pub. L. 101–280, § 5(f)](https://www.govinfo.gov/link/plaw/101/public/280), May 4, 1990, [104 Stat. 159](https://www.govinfo.gov/link/statute/104/159).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 216, acts June 25, 1948, ch. 645, 62 Stat. 695, § 216, formerly § 221, amended Aug. 21, 1958, Pub. L. 85–699, title VII, § 702(a)–(c), 72 Stat. 698; Aug. 18, 1959, Pub. L. 86–168, title I, § 104(h), 73 Stat. 387, and renumbered Oct. 23, 1962, Pub. L. 87–849, § 1(d), 76 Stat. 1125, related to receipt or charge of commissions or gifts for farm loan, land bank, or small business transactions, prior to repeal by Pub. L. 98–473, title II, § 1107(b), Oct. 12, 1984, 98 Stat. 2146. Another prior section 216, act June 25, 1948, ch. 645, 62 Stat. 694, which related to procurement of a contract by an officer or Member of Congress, was repealed by section 1(c) of Pub. L. 87–849.
+Amendments 1990—Subsec. (a). Pub. L. 101–280, § 5(f)(1), substituted “section 203, 204, 205, 207, 208, or 209” for “sections 203, 204, 205, 207, 208, and 209”. Subsec. (b). Pub. L. 101–280, § 5(f)(2), substituted “section 203, 204, 205, 207, 208, or 209” for “sections 203, 204, 205, 207, 208, and 209”.

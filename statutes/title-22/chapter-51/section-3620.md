@@ -3,24 +3,30 @@ title: "Section 3620 - Authority of Ambassador; independence of Commission regar
 usc_title: 22
 usc_section: "3620"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 3620"
-generated_at: "2026-11-23T21:25:58.590Z"
+generated_at: "2026-11-29T16:07:53.712Z"
 status: "active"
 ---
 
 # § 3620. Authority of Ambassador; independence of Commission regarding its Panama Canal responsibilities
 
-- **(a)** The United States Ambassador to the Republic of Panama shall have full responsibility for the coordination of the transfer to the Republic of Panama of those functions that are to be assumed by the Republic of Panama pursuant to the Panama Canal Treaty of 1977 and related agreements.
-- **(b)**
+- **(a)** Authority of Ambassador The United States Ambassador to the Republic of Panama shall have full responsibility for the coordination of the transfer to the Republic of Panama of those functions that are to be assumed by the Republic of Panama pursuant to the Panama Canal Treaty of 1977 and related agreements.
+- **(b)** Independence of Commission regarding its Panama Canal responsibilities
   - **(1)** The Commission shall not be subject to the direction or supervision of the United States Chief of Mission in the Republic of Panama with respect to the responsibilities of the Commission for the operation, management, or maintenance of the Panama Canal, as established in this chapter or any other Act or in the Panama Canal Treaty of 1977 and related agreements, except that the Commission shall keep the Ambassador fully and currently informed with respect to all activities and operations of the Commission.
   - **(2)** Except as provided in paragraph (1) of this subsection, section 3927 of this title shall apply with respect to the activities of the Commission.
-- **(c)**
-  - **(1)** The Secretary of State may enter into one or more agreements to provide for the United States to furnish administrative services relating to the benefits described in paragraph (2) after December 31, 1999 , and to establish appropriate procedures for providing advance funding for the services.
+- **(c)** Agreements for United States to provide post-transfer administrative services for certain employee benefits
+  - **(1)** The Secretary of State may enter into one or more agreements to provide for the United States to furnish administrative services relating to the benefits described in paragraph (2) after December 31, 1999, and to establish appropriate procedures for providing advance funding for the services.
   - **(2)** The benefits referred to in paragraph (1) are the following:
-    - **(A)** Pension, disability, and medical benefits provided by the Panama Canal Commission pursuant to section 3682 of this title .
+    - **(A)** Pension, disability, and medical benefits provided by the Panama Canal Commission pursuant to section 3682 of this title.
     - **(B)** Compensation for work injuries covered by chapter 81 of title 5.
 
 ## Source Credit
 
 *([Pub. L. 96–70, title I, § 1110](https://www.govinfo.gov/link/plaw/96/public/70), Sept. 27, 1979, [93 Stat. 459](https://www.govinfo.gov/link/statute/93/459); [Pub. L. 105–85, div. C, title XXXV, § 3550(d)(4)](https://www.govinfo.gov/link/plaw/105/public/85), Nov. 18, 1997, [111 Stat. 2074](https://www.govinfo.gov/link/statute/111/2074); [Pub. L. 105–261, div. C, title XXXV, § 3506](https://www.govinfo.gov/link/plaw/105/public/261), Oct. 17, 1998, [112 Stat. 2269](https://www.govinfo.gov/link/statute/112/2269).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsec. (b)(1), was in the original “this Act”, meaning Pub. L. 96–70, Sept. 27, 1979, 93 Stat. 452, known as the Panama Canal Act of 1979, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 3601 of this title and Tables.
+Amendments 1998—Subsec. (c). Pub. L. 105–261 added subsec. (c). 1997—Subsec. (b)(2). Pub. L. 105–85 substituted “section 3927” for “section 2680a”.

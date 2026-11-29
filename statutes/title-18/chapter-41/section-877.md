@@ -3,9 +3,9 @@ title: "Section 877 - Mailing threatening communications from foreign country"
 usc_title: 18
 usc_section: "877"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 877"
-generated_at: "2026-11-23T21:25:44.000Z"
+generated_at: "2026-11-29T16:07:41.126Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Whoever knowingly deposits in any post office or authorized depository for mail 
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 741](https://www.govinfo.gov/link/statute/62/741); [Pub. L. 91–375, § 6(j)(8)](https://www.govinfo.gov/link/plaw/91/public/375), Aug. 12, 1970, [84 Stat. 777](https://www.govinfo.gov/link/statute/84/777); [Pub. L. 103–322, title XXXIII](https://www.govinfo.gov/link/plaw/103/public/322), §§ 330016(1)(G), (H), (K), 330021(2), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147), 2150.)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 338b (July 8, 1932, ch. 464, § 2, 47 Stat. 649; May 15, 1939, ch. 133, § 1, 53 Stat. 742). Reference to persons causing or procuring was omitted as unnecessary in view of definition of “principal” in section 2 of this title. Provisions as to district of trial were omitted as covered by sections 3237 and 3239 of this title.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322, § 330021(2), substituted “kidnapped” for “kidnaped” in first par. Pub. L. 103–322, § 330016(1)(K), substituted “fined under this title” for “fined not more than $5,000” in first and second pars. Pub. L. 103–322, § 330016(1)(H), substituted “fined under this title” for “fined not more than $1,000” in third par. Pub. L. 103–322, § 330016(1)(G), substituted “fined under this title” for “fined not more than $500” in fourth par. 1970—Pub. L. 91–375 substituted “Postal Service” for “Post Office Department of the United States” in two places in first par.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1970 Amendment Amendment by Pub. L. 91–375 effective within 1 year after Aug. 12, 1970, on date established therefor by Board of Governors of United States Postal Service and published by it in Federal Register, see section 15(a) of Pub. L. 91–375, set out as an Effective Date note preceding section 101 of Title 39, Postal Service.

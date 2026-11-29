@@ -3,9 +3,9 @@ title: "Section 1701v - Congressional findings and declaration for improved arch
 usc_title: 12
 usc_section: "1701v"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1701v"
-generated_at: "2026-11-23T21:25:36.857Z"
+generated_at: "2026-11-29T16:07:35.545Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Congress finds that Federal aids to housing have not contributed fully to im
 ## Source Credit
 
 *([Pub. L. 90–448, § 4](https://www.govinfo.gov/link/plaw/90/public/448), Aug. 1, 1968, [82 Stat. 477](https://www.govinfo.gov/link/statute/82/477).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Housing and Urban Development Act of 1968, and not as part of the National Housing Act which comprises this chapter.

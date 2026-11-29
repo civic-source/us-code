@@ -1,13 +1,17 @@
 ---
-title: "Section 3917 - Repealed. Pub. L. 104–66, title II, § 2141(a) , Dec. 21, 1995 , 109 Stat. 731"
+title: "Section 3917 - Repealed. Pub. L. 104–66, title II, § 2141(a), Dec. 21, 1995, 109 Stat. 731"
 usc_title: 20
 usc_section: "3917"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 3917"
-generated_at: "2026-11-23T21:25:47.425Z"
+generated_at: "2026-11-29T16:07:44.564Z"
 status: "repealed"
 ---
 
-# § 3917. Repealed. Pub. L. 104–66, title II, § 2141(a) , Dec. 21, 1995 , 109 Stat. 731
+# § 3917. Repealed. Pub. L. 104–66, title II, § 2141(a), Dec. 21, 1995, 109 Stat. 731
 
+
+## Notes
+
+Section, Pub. L. 98–377, title I, § 107, as added Pub. L. 99–159, title II, § 201, Nov. 22, 1985, 99 Stat. 896; amended Pub. L. 103–437, § 7(c), Nov. 2, 1994, 108 Stat. 4588, related to developing and annual update of a strategic plan for science and engineering education.

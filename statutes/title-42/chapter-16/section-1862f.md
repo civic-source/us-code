@@ -3,9 +3,9 @@ title: "Section 1862f - Research center consortia"
 usc_title: 42
 usc_section: "1862f"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1862f"
-generated_at: "2026-11-23T21:26:32.201Z"
+generated_at: "2026-11-29T16:08:22.765Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In Foundation programs making grants to research centers, the Director shall enc
 ## Source Credit
 
 *([Pub. L. 100–570, title I, § 110](https://www.govinfo.gov/link/plaw/100/public/570), Oct. 31, 1988, [102 Stat. 2869](https://www.govinfo.gov/link/statute/102/2869).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the National Science Foundation Authorization Act of 1988, and not as part of the National Science Foundation Act of 1950 which comprises this chapter.

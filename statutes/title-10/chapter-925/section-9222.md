@@ -3,9 +3,9 @@ title: "Section 9222 - Rank: commissioned officers serving under temporary appoi
 usc_title: 10
 usc_section: "9222"
 chapter: 925
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 9222"
-generated_at: "2026-11-23T21:25:32.981Z"
+generated_at: "2026-11-29T16:07:31.770Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The President may, in accordance with the needs of the Air Force or the Space Fo
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 8572 | 10:506d(c) (last sentence). | Aug. 7, 1947, ch. 512, § 515(c) (last sentence), 61 Stat. 907 . |
+| 8572 | 10:506d(c) (last sentence). | Aug. 7, 1947, ch. 512, § 515(c) (last sentence), 61 Stat. 907. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,11 @@ Aug. 7, 1947, ch. 512, § 515(c)
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 529, § 8572; renumbered § 9222, [Pub. L. 115–232, div. A, title VIII, § 806(b)(7)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1832](https://www.govinfo.gov/link/statute/132/1832); amended [Pub. L. 116–283, div. A, title IX, § 923(c)(6)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3811](https://www.govinfo.gov/link/statute/134/3811).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 8572 10:506d(c) (last sentence). Aug. 7, 1947, ch. 512, § 515(c) (last sentence), 61 Stat. 907. The word “commissioned” is inserted for clarity, since the source statute related only to commissioned officers. The words “in his discretion, from time to time” are omitted as surplusage.
+Editorial Notes
+Amendments 2021—Pub. L. 116–283 inserted “or the Space Force” after “the Air Force” in two places. 2018—Pub. L. 115–232 renumbered section 8572 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

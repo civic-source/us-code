@@ -3,16 +3,16 @@ title: "Section 399e - Nanotechnology"
 usc_title: 21
 usc_section: "399e"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 399e"
-generated_at: "2026-11-23T21:25:56.197Z"
+generated_at: "2026-11-29T16:07:51.324Z"
 status: "active"
 ---
 
 # § 399e. Nanotechnology
 
-- **(a)** The Secretary of Health and Human Services (referred to in this section as the “Secretary”) shall intensify and expand activities related to enhancing scientific knowledge regarding nanomaterials included or intended for inclusion in products regulated under the Federal Food, Drug, and Cosmetic Act ( 21 U.S.C. 301 et seq.) or other statutes administered by the Food and Drug Administration, to address issues relevant to the regulation of those products, including the potential toxicology of such nanomaterials, the potential benefit of new therapies derived from nanotechnology, the effects of such nanomaterials on biological systems, and the interaction of such nanomaterials with biological systems.
-- **(b)** In conducting activities related to nanotechnology, the Secretary may—
+- **(a)** In general The Secretary of Health and Human Services (referred to in this section as the “Secretary”) shall intensify and expand activities related to enhancing scientific knowledge regarding nanomaterials included or intended for inclusion in products regulated under the Federal Food, Drug, and Cosmetic Act (21 U.S.C. 301 et seq.) or other statutes administered by the Food and Drug Administration, to address issues relevant to the regulation of those products, including the potential toxicology of such nanomaterials, the potential benefit of new therapies derived from nanotechnology, the effects of such nanomaterials on biological systems, and the interaction of such nanomaterials with biological systems.
+- **(b)** Activities In conducting activities related to nanotechnology, the Secretary may—
   - **(1)** assess scientific literature and data on general nanomaterials interactions with biological systems and on specific nanomaterials of concern to the Food and Drug Administration;
   - **(2)** in cooperation with other Federal agencies, develop and organize information using databases and models that will facilitate the identification of generalized principles and characteristics regarding the behavior of classes of nanomaterials with biological systems;
   - **(3)** promote Food and Drug Administration programs and participate in collaborative efforts, to further the understanding of the science of novel properties of nanomaterials that might contribute to toxicity;
@@ -26,3 +26,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 112–144, title XI, § 1126](https://www.govinfo.gov/link/plaw/112/public/144), July 9, 2012, [126 Stat. 1116](https://www.govinfo.gov/link/statute/126/1116).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Federal Food, Drug, and Cosmetic Act, referred to in subsec. (a), is act June 25, 1938, ch. 675, 52 Stat. 1040, which is classified generally to this chapter. For complete classification of this Act to the Code, see section 301 of this title and Tables. This Act, referred to in subsec. (b)(6), is Pub. L. 112–144, July 9, 2012, 126 Stat. 993, known as the Food and Drug Administration Safety and Innovation Act. For complete classification of this Act to the Code, see Tables.
+Codification Section was enacted as part of the Food and Drug Administration Safety and Innovation Act, and not as part of the Federal Food, Drug, and Cosmetic Act which comprises this chapter.

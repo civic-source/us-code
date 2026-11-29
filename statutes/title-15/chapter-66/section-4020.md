@@ -3,9 +3,9 @@ title: "Section 4020 - Rules and regulations"
 usc_title: 15
 usc_section: "4020"
 chapter: 66
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 4020"
-generated_at: "2026-11-23T21:25:39.987Z"
+generated_at: "2026-11-29T16:07:38.444Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary, with the concurrence of the Attorney General, shall promulgate su
 ## Source Credit
 
 *([Pub. L. 97–290, title III, § 310](https://www.govinfo.gov/link/plaw/97/public/290), Oct. 8, 1982, [96 Stat. 1245](https://www.govinfo.gov/link/statute/96/1245).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in original “this Act”, meaning Pub. L. 97–290, Oct. 8, 1982, 96 Stat. 1233, which enacted this chapter and section 6a of this title and section 635a–4 of Title 12, Banks and Banking, amended section 45 of this title and sections 372 and 1843 of Title 12, and enacted provisions set out as notes under sections 1, 4001, and 4011 of this title and sections 1841 and 1843 of Title 12. For complete classification of this Act to the Code, see Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 8, 1982, see section 312 of Pub. L. 97–290, set out as a note under section 4011 of this title.

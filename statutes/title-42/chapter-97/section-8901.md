@@ -3,27 +3,32 @@ title: "Section 8901 - Introductory provisions"
 usc_title: 42
 usc_section: "8901"
 chapter: 97
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 8901"
-generated_at: "2026-11-23T21:26:33.222Z"
+generated_at: "2026-11-29T16:08:23.625Z"
 status: "active"
 ---
 
 # § 8901. Introductory provisions
 
-- **(a)** The Congress finds and declares that acid precipitation resulting from other than natural sources—
+- **(a)** Congressional statement of findings and purpose The Congress finds and declares that acid precipitation resulting from other than natural sources—
   - **(1)** could contribute to the increasing pollution of natural and man-made water systems;
   - **(2)** could adversely affect agricultural and forest crops;
   - **(3)** could adversely affect fish and wildlife and natural ecosystems generally;
   - **(4)** could contribute to corrosion of metals, wood, paint, and masonry used in construction and ornamentation of buildings and public monuments;
   - **(5)** could adversely affect public health and welfare; and
   - **(6)** could affect areas distant from sources and thus involve issues of national and international policy.
-- **(b)** The Congress declares that it is the purpose of this subchapter—
+- **(b)** Congressional declaration of purpose The Congress declares that it is the purpose of this subchapter—
   - **(1)** to identify the causes and sources of acid precipitation;
   - **(2)** to evaluate the environmental, social, and economic effects of acid precipitation; and
   - **(3)** based on the results of the research program established by this subchapter and to the extent consistent with existing law, to take action to the extent necessary and practicable (A) to limit or eliminate the identified emissions which are sources of acid precipitation, and (B) to remedy or otherwise ameliorate the harmful effects which may result from acid precipitation.
-- **(c)** For purposes of this subchapter the term “acid precipitation” means the wet or dry deposition from the atmosphere of acid chemical compounds.
+- **(c)** “Acid precipitation” defined For purposes of this subchapter the term “acid precipitation” means the wet or dry deposition from the atmosphere of acid chemical compounds.
 
 ## Source Credit
 
 *([Pub. L. 96–294, title VII, § 702](https://www.govinfo.gov/link/plaw/96/public/294), June 30, 1980, [94 Stat. 770](https://www.govinfo.gov/link/statute/94/770).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Section 701 of title VII Pub. L. 96–294 provided that: “This title [enacting this chapter] may be cited as the ‘Acid Precipitation Act of 1980’.”

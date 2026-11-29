@@ -3,9 +3,9 @@ title: "Section 3548 - Semiannual report on contracts and task orders"
 usc_title: 42
 usc_section: "3548"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3548"
-generated_at: "2026-11-23T21:26:32.580Z"
+generated_at: "2026-11-29T16:08:23.055Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary shall submit semi-annually to the Committees on Appropriations a l
 ## Source Credit
 
 *([Pub. L. 105–18, title II, § 10001](https://www.govinfo.gov/link/plaw/105/public/18), June 12, 1997, [111 Stat. 201](https://www.govinfo.gov/link/statute/111/201).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the 1997 Emergency Supplemental Appropriations Act for Recovery from Natural Disasters, and for Overseas Peacekeeping Efforts, Including Those in Bosnia, and not as part of the Department of Housing and Urban Development Act which comprises this chapter.

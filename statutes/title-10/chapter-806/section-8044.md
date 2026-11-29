@@ -3,9 +3,9 @@ title: "Section 8044 - Assistant Commandant of the Marine Corps"
 usc_title: 10
 usc_section: "8044"
 chapter: 806
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8044"
-generated_at: "2026-11-23T21:25:32.886Z"
+generated_at: "2026-11-29T16:07:31.604Z"
 status: "active"
 ---
 
@@ -21,3 +21,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 99–433, title V, § 513(b)](https://www.govinfo.gov/link/plaw/99/public/433), Oct. 1, 1986, [100 Stat. 1054](https://www.govinfo.gov/link/statute/100/1054), § 5044; renumbered § 8044, [Pub. L. 115–232, div. A, title VIII, § 807(a)(1)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1834](https://www.govinfo.gov/link/statute/132/1834).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 5202 of this title prior to enactment of Pub. L. 99–433.
+Amendments 2018—Pub. L. 115–232 renumbered section 5044 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

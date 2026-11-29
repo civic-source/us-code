@@ -3,27 +3,32 @@ title: "Section 2273 - Coins treated as gifts"
 usc_title: 2
 usc_section: "2273"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 2273"
-generated_at: "2026-11-23T21:25:21.293Z"
+generated_at: "2026-11-29T16:07:19.885Z"
 status: "active"
 ---
 
 # § 2273. Coins treated as gifts
 
-- **(a)** In this section, the term “covered grounds” means—
-  - **(1)** the grounds described under section 5102 of title 40 ;
-  - **(2)** the Capitol Buildings defined under section 5101 of title 40 , including the Capitol Visitor Center; and
-  - **(3)** the Library of Congress buildings and grounds described under section 167j of this title .
-- **(b)** In the case of any coins in any fountains on covered grounds—
+- **(a)** Definition In this section, the term “covered grounds” means—
+  - **(1)** the grounds described under section 5102 of title 40;
+  - **(2)** the Capitol Buildings defined under section 5101 of title 40, including the Capitol Visitor Center; and
+  - **(3)** the Library of Congress buildings and grounds described under section 167j of this title.
+- **(b)** Treatment of coins In the case of any coins in any fountains on covered grounds—
   - **(1)** such coins shall be treated as gifts to the United States; and
   - **(2)** the Architect of the Capitol shall—
     - **(A)** collect such coins at such times and in such manner as the Architect determines appropriate; and
     - **(B)** except as provided under subsection (c), deposit the collected coins in accordance with subsection (d).
-- **(c)** Any amount collected under this section shall first be used to reimburse the Architect of the Capitol for any costs incurred in the collection and processing of the coins, and maintaining fountains under the jurisdiction of the Architect of the Capitol. The amount of any such reimbursement is appropriated to the account from which such costs were paid and may be used for any authorized purpose of that account.
-- **(d)** The Architect of the Capitol shall deposit coins collected under this section in the Miscellaneous Receipts Account of the Capitol Visitor Center Revolving Fund established under section 2231 of this title .
-- **(e)** Amounts deposited in the Miscellaneous Receipts Account of the Capitol Visitor Center Revolving Fund under this section shall be available as provided under section 2233(b) of this title .
+- **(c)** Cost reimbursement Any amount collected under this section shall first be used to reimburse the Architect of the Capitol for any costs incurred in the collection and processing of the coins, and maintaining fountains under the jurisdiction of the Architect of the Capitol. The amount of any such reimbursement is appropriated to the account from which such costs were paid and may be used for any authorized purpose of that account.
+- **(d)** Deposit of coins The Architect of the Capitol shall deposit coins collected under this section in the Miscellaneous Receipts Account of the Capitol Visitor Center Revolving Fund established under section 2231 of this title.
+- **(e)** Authorized use and availability Amounts deposited in the Miscellaneous Receipts Account of the Capitol Visitor Center Revolving Fund under this section shall be available as provided under section 2233(b) of this title.
 
 ## Source Credit
 
 *([Pub. L. 110–437, title V, § 504](https://www.govinfo.gov/link/plaw/110/public/437), Oct. 20, 2008, [122 Stat. 4998](https://www.govinfo.gov/link/statute/122/4998); [Pub. L. 117–103, div. I, title I, § 131](https://www.govinfo.gov/link/plaw/117/public/103), Mar. 15, 2022, [136 Stat. 516](https://www.govinfo.gov/link/statute/136/516).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2022—Subsec. (c). Pub. L. 117–103 inserted “, and maintaining fountains under the jurisdiction of the Architect of the Capitol” before period at end of first sentence.

@@ -3,9 +3,9 @@ title: "Section 903 - Application of State law"
 usc_title: 21
 usc_section: "903"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 903"
-generated_at: "2026-11-23T21:25:56.258Z"
+generated_at: "2026-11-29T16:07:51.384Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ No provision of this subchapter shall be construed as indicating an intent on th
 ## Source Credit
 
 *([Pub. L. 91–513, title II, § 708](https://www.govinfo.gov/link/plaw/91/public/513), Oct. 27, 1970, [84 Stat. 1284](https://www.govinfo.gov/link/statute/84/1284).)*
+
+## Notes
+
+Editorial Notes
+References in Text This subchapter, referred to in text, was in the original “this title”, meaning title II of Pub. L. 91–513, Oct. 27, 1970, 84 Stat. 1242, and is popularly known as the “Controlled Substances Act”. For complete classification of title II to the Code, see second paragraph of Short Title note set out under section 801 of this title and Tables.

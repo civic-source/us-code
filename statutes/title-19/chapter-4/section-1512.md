@@ -3,9 +3,9 @@ title: "Section 1512 - Deposit of duty receipts"
 usc_title: 19
 usc_section: "1512"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1512"
-generated_at: "2026-11-23T21:25:42.719Z"
+generated_at: "2026-11-29T16:07:42.386Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ All moneys paid to any customs officer for unascertained duties or for duties pa
 ## Source Credit
 
 *(June 17, 1930, ch. 497, title IV, § 512, [46 Stat. 734](https://www.govinfo.gov/link/statute/46/734); [Pub. L. 91–271, title III, § 301(q)](https://www.govinfo.gov/link/plaw/91/public/271), June 2, 1970, [84 Stat. 290](https://www.govinfo.gov/link/statute/84/290).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in R.S. § 3010, which was superseded by act Sept. 21, 1922, ch. 356, title IV, § 512, 42 Stat. 969, and was repealed by section 642 thereof. Section 512 of the 1922 act was superseded by section 512 of act June 17, 1930, comprising this section, and repealed by section 651(a)(1) of the 1930 act.
+Amendments 1970—Pub. L. 91–271 substituted references to customs officers for references to collectors wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1970 Amendment For effective date of amendment by Pub. L. 91–271, see section 203 of Pub. L. 91–271, set out as a note under section 1500 of this title.

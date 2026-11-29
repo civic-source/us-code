@@ -3,9 +3,9 @@ title: "Section 1832 - Theft of trade secrets"
 usc_title: 18
 usc_section: "1832"
 chapter: 90
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1832"
-generated_at: "2026-11-23T21:25:44.095Z"
+generated_at: "2026-11-29T16:07:41.212Z"
 status: "active"
 ---
 
@@ -17,8 +17,18 @@ status: "active"
   - **(3)** receives, buys, or possesses such information, knowing the same to have been stolen or appropriated, obtained, or converted without authorization;
   - **(4)** attempts to commit any offense described in paragraphs (1) through (3); or
   - **(5)** conspires with one or more other persons to commit any offense described in paragraphs (1) through (3), and one or more of such persons do any act to effect the object of the conspiracy,
+
+  shall, except as provided in subsection (b), be fined under this title or imprisoned not more than 10 years, or both.
+
 - **(b)** Any organization that commits any offense described in subsection (a) shall be fined not more than the greater of $5,000,000 or 3 times the value of the stolen trade secret to the organization, including expenses for research and design and other costs of reproducing the trade secret that the organization has thereby avoided.
 
 ## Source Credit
 
 *(Added [Pub. L. 104–294, title I, § 101(a)](https://www.govinfo.gov/link/plaw/104/public/294), Oct. 11, 1996, [110 Stat. 3489](https://www.govinfo.gov/link/statute/110/3489); amended [Pub. L. 112–236, § 2](https://www.govinfo.gov/link/plaw/112/public/236), Dec. 28, 2012, [126 Stat. 1627](https://www.govinfo.gov/link/statute/126/1627); [Pub. L. 114–153, § 3(a)(1)](https://www.govinfo.gov/link/plaw/114/public/153), May 11, 2016, [130 Stat. 382](https://www.govinfo.gov/link/statute/130/382).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2016—Subsec. (b). Pub. L. 114–153 substituted “the greater of $5,000,000 or 3 times the value of the stolen trade secret to the organization, including expenses for research and design and other costs of reproducing the trade secret that the organization has thereby avoided” for “$5,000,000”. 2012—Subsec. (a). Pub. L. 112–236 substituted “a product or service used in or intended for use in” for “or included in a product that is produced for or placed in” in introductory provisions.
+Statutory Notes and Related Subsidiaries
+Report on Theft of Trade Secrets Occurring Abroad Pub. L. 114–153, § 4, May 11, 2016, 130 Stat. 382, which requires biannual reports on the theft of trade secrets of United States companies occurring outside of the United States, was editorially reclassified as section 41310 of Title 34, Crime Control and Law Enforcement.

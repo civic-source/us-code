@@ -3,9 +3,9 @@ title: "Section 131 - Acquisition"
 usc_title: 41
 usc_section: "131"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "41 U.S.C. § 131"
-generated_at: "2026-11-23T21:26:18.773Z"
+generated_at: "2026-11-29T16:08:13.041Z"
 status: "active"
 ---
 
@@ -13,20 +13,20 @@ status: "active"
 
 In division B, the term “acquisition”—
 
-  - **(1)** means the process of acquiring, with appropriated amounts, by contract for purchase or lease, property or services (including construction) that support the missions and goals of an executive agency, from the point at which the requirements of the executive agency are established in consultation with the chief acquisition officer of the executive agency; and
-  - **(2)** includes—
-    - **(A)** the process of acquiring property or services that are already in existence, or that must be created, developed, demonstrated, and evaluated;
-    - **(B)** the description of requirements to satisfy agency needs;
-    - **(C)** solicitation and selection of sources;
-    - **(D)** award of contracts;
-    - **(E)** contract performance;
-    - **(F)** contract financing;
-    - **(G)** management and measurement of contract performance through final delivery and payment; and
-    - **(H)** technical and management functions directly related to the process of fulfilling agency requirements by contract.
+- **(1)** means the process of acquiring, with appropriated amounts, by contract for purchase or lease, property or services (including construction) that support the missions and goals of an executive agency, from the point at which the requirements of the executive agency are established in consultation with the chief acquisition officer of the executive agency; and
+- **(2)** includes—
+  - **(A)** the process of acquiring property or services that are already in existence, or that must be created, developed, demonstrated, and evaluated;
+  - **(B)** the description of requirements to satisfy agency needs;
+  - **(C)** solicitation and selection of sources;
+  - **(D)** award of contracts;
+  - **(E)** contract performance;
+  - **(F)** contract financing;
+  - **(G)** management and measurement of contract performance through final delivery and payment; and
+  - **(H)** technical and management functions directly related to the process of fulfilling agency requirements by contract.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 131 | 41:403(16). | Pub. L. 93–400, § 4(16) , as added Pub. L. 108–136, title XIV, § 1411 , Nov. 24, 2003 , 117 Stat. 1663 . |
+| 131 | 41:403(16). | Pub. L. 93–400, § 4(16), as added Pub. L. 108–136, title XIV, § 1411, Nov. 24, 2003, 117 Stat. 1663. |
 
 
 Historical and Revision Notes
@@ -44,3 +44,7 @@ Nov. 24, 2003
 ## Source Credit
 
 *([Pub. L. 111–350, § 3](https://www.govinfo.gov/link/plaw/111/public/350), Jan. 4, 2011, [124 Stat. 3682](https://www.govinfo.gov/link/statute/124/3682).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 131 41:403(16). Pub. L. 93–400, § 4(16), as added Pub. L. 108–136, title XIV, § 1411, Nov. 24, 2003, 117 Stat. 1663.

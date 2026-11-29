@@ -1,13 +1,17 @@
 ---
-title: "Section 4243 - Repealed. Pub. L. 107–111, § 6(a)(3) , Jan. 8, 2002 , 115 Stat. 2096"
+title: "Section 4243 - Repealed. Pub. L. 107–111, § 6(a)(3), Jan. 8, 2002, 115 Stat. 2096"
 usc_title: 16
 usc_section: "4243"
 chapter: 62
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 4243"
-generated_at: "2026-11-23T21:25:52.012Z"
+generated_at: "2026-11-29T16:07:47.418Z"
 status: "repealed"
 ---
 
-# § 4243. Repealed. Pub. L. 107–111, § 6(a)(3) , Jan. 8, 2002 , 115 Stat. 2096
+# § 4243. Repealed. Pub. L. 107–111, § 6(a)(3), Jan. 8, 2002, 115 Stat. 2096
 
+
+## Notes
+
+Section, Pub. L. 100–478, title II, § 2304, Oct. 7, 1988, 102 Stat. 2322, directed Secretary to determine within 3 months after the 8th Conference of the Parties to CITES whether the importation of illegally harvested ivory into the United States had been substantially stopped, and upon a determination that it had not been substantially stopped, to recommend to Congress necessary legislation or other actions to achieve the purposes of this chapter.

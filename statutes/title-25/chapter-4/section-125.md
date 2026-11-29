@@ -3,9 +3,9 @@ title: "Section 125 - Expenditure of moneys of tribes of Quapaw Agency"
 usc_title: 25
 usc_section: "125"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 125"
-generated_at: "2026-11-23T21:25:54.537Z"
+generated_at: "2026-11-29T16:07:50.091Z"
 status: "active"
 ---
 

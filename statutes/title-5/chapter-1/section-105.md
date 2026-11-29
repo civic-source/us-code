@@ -3,9 +3,9 @@ title: "Section 105 - Executive agency"
 usc_title: 5
 usc_section: "105"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 105"
-generated_at: "2026-11-23T21:25:23.019Z"
+generated_at: "2026-11-29T16:07:21.071Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ For the purpose of this title, “Executive agency” means an Executive departm
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 379](https://www.govinfo.gov/link/statute/80/379).)*
+
+## Notes
+
+Historical and Revision Notes The section is supplied to avoid the necessity for defining “Executive agency” each time it is used in this title.

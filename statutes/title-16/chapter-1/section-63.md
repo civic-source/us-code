@@ -3,9 +3,9 @@ title: "Section 63 - Water rights"
 usc_title: 16
 usc_section: "63"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 63"
-generated_at: "2026-11-23T21:25:51.624Z"
+generated_at: "2026-11-29T16:07:46.835Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Nothing in this subchapter shall constitute an express or implied claim or denia
 ## Source Credit
 
 *([Pub. L. 106–399, title II, § 203](https://www.govinfo.gov/link/plaw/106/public/399), Oct. 30, 2000, [114 Stat. 1667](https://www.govinfo.gov/link/statute/114/1667).)*
+
+## Notes
+
+Editorial Notes
+References in Text This subchapter, referred to in text, was in the original “this Act”, meaning Pub. L. 106–399, Oct. 30, 2000, 114 Stat. 1655, known as the Steens Mountain Cooperative Management and Protection Act of 2000, which is classified generally to this subchapter. For complete classification of this Act to the Code, see Short Title note set out under section 460nnn of this title and Tables.

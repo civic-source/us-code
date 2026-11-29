@@ -3,9 +3,9 @@ title: "Section 10009 - Evaluation"
 usc_title: 20
 usc_section: "10009"
 chapter: 80
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 10009"
-generated_at: "2026-11-23T21:25:47.686Z"
+generated_at: "2026-11-29T16:07:44.749Z"
 status: "active"
 ---
 

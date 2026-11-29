@@ -3,9 +3,9 @@ title: "Section 438 - Rules and regulations; simplified reports"
 usc_title: 29
 usc_section: "438"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 438"
-generated_at: "2026-11-23T21:26:02.182Z"
+generated_at: "2026-11-29T16:07:56.608Z"
 status: "active"
 ---
 

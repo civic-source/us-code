@@ -3,9 +3,9 @@ title: "Section 1265 - C.O.D. shipments prohibited"
 usc_title: 18
 usc_section: "1265"
 chapter: 59
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1265"
-generated_at: "2026-11-23T21:25:44.053Z"
+generated_at: "2026-11-29T16:07:41.177Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Any railroad or express company, or other common carrier which, or any person wh
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 762](https://www.govinfo.gov/link/statute/62/762); [Pub. L. 103–322, title XXXIII, § 330016(1)(K)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 389 (Mar. 4, 1909, ch. 321, § 239, 35 Stat. 1136; June 25, 1936, ch. 815, § 7, 49 Stat. 1929). Changes similar to those made in section 1264 of this title were also made in this section.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $5,000”.

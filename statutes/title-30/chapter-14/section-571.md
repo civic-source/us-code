@@ -3,9 +3,9 @@ title: "Section 571 - Declaration of policy"
 usc_title: 30
 usc_section: "571"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 571"
-generated_at: "2026-11-23T21:26:00.385Z"
+generated_at: "2026-11-29T16:07:55.815Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ It is hereby recognized that the presence of large volumes of water in anthracit
 ## Source Credit
 
 *(July 15, 1955, ch. 369, § 1, [69 Stat. 352](https://www.govinfo.gov/link/statute/69/352); [Pub. L. 87–818, § 1(1)](https://www.govinfo.gov/link/plaw/87/public/818), Oct. 15, 1962, [76 Stat. 934](https://www.govinfo.gov/link/statute/76/934).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1962—Pub. L. 87–818 declared it to be the policy of the Congress “to seal abandoned coal mines and to fill voids in abandoned coal mines, in those instances where such work is in the interest of the public health or safety”.

@@ -3,45 +3,37 @@ title: "Section 14525 - State development planning process"
 usc_title: 40
 usc_section: "14525"
 chapter: 145
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 14525"
-generated_at: "2026-11-23T21:26:14.968Z"
+generated_at: "2026-11-29T16:08:08.647Z"
 status: "active"
 ---
 
 # § 14525. State development planning process
 
-- **(a)** Pursuant to policies the Appalachian Regional Commission establishes, each state member shall submit a development plan for the area of the State within the Appalachian region. The plan shall—
+- **(a)** State Development Plan.— Pursuant to policies the Appalachian Regional Commission establishes, each state member shall submit a development plan for the area of the State within the Appalachian region. The plan shall—
   - **(1)** be submitted according to a schedule the Commission prescribes;
   - **(2)** reflect the goals, objectives, and priorities identified in the regional development plan and in any subregional development plan that may be approved for the subregion of which the State is a part;
   - **(3)** describe the state organization and continuous process for Appalachian development planning, including—
     - **(A)** the procedures established by the State for the participation of local development districts in the process;
     - **(B)** how the process is related to overall statewide planning and budgeting processes; and
-    - **(C)** the method of coordinating planning and projects in the region under this subtitle, the Public Works and Economic Development Act of 1965 ( 42 U.S.C. 3121 et seq.), and other federal, state, and local programs;
+    - **(C)** the method of coordinating planning and projects in the region under this subtitle, the Public Works and Economic Development Act of 1965 (42 U.S.C. 3121 et seq.), and other federal, state, and local programs;
   - **(4)** set forth the goals, objectives, and priorities of the State for the region, as established by the Governor, and identify the needs on which the goals, objectives, and priorities are based; and
   - **(5)** describe the development strategies for achieving the goals, objectives, and priorities, including funding sources, and recommendations for specific projects to receive assistance under this subtitle.
-- **(b)** The Commission shall encourage the preparation and execution of areawide action programs that specify interrelated projects and schedules of actions, the necessary agency funding, and other commitments to implement the programs. The programs shall make appropriate use of existing plans affecting the area.
-- **(c)** Local development districts certified by the State as described in section 14102(a)(2) of this title provide the linkage between state and substate planning and development. The districts shall assist the States in the coordination of areawide programs and projects and may prepare and adopt areawide plans or action programs. In carrying out the development planning process, including the selection of programs and projects for assistance, States shall consult with local development districts, local units of government, and citizen groups and shall consider the goals, objectives, priorities, and recommendations of those bodies.
-- **(d)** To the maximum extent practicable, federal departments, agencies, and instrumentalities undertaking or providing financial assistance for programs or projects in the region shall—
+- **(b)** Areawide Action Programs.— The Commission shall encourage the preparation and execution of areawide action programs that specify interrelated projects and schedules of actions, the necessary agency funding, and other commitments to implement the programs. The programs shall make appropriate use of existing plans affecting the area.
+- **(c)** Local Development Districts.— Local development districts certified by the State as described in section 14102(a)(2) of this title provide the linkage between state and substate planning and development. The districts shall assist the States in the coordination of areawide programs and projects and may prepare and adopt areawide plans or action programs. In carrying out the development planning process, including the selection of programs and projects for assistance, States shall consult with local development districts, local units of government, and citizen groups and shall consider the goals, objectives, priorities, and recommendations of those bodies.
+- **(d)** Federal Responsibilities.— To the maximum extent practicable, federal departments, agencies, and instrumentalities undertaking or providing financial assistance for programs or projects in the region shall—
   - **(1)** take into account the policies, goals, and objectives the Commission and its member States establish pursuant to this subtitle;
   - **(2)** recognize Appalachian state development strategies approved by the Commission as satisfying requirements for overall economic development planning under the programs or projects; and
   - **(3)** accept the boundaries and organization of any local development district certified under this subtitle that the Governor may designate as the areawide agency required under any of those programs undertaken or assisted by those federal departments, agencies, and instrumentalities.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 14525(a) | 40 App.:225(a). | Pub. L. 89–4, title II, § 225 , as added Pub. L. 94–188, title I, § 118 , Dec. 31, 1975 , 89 Stat. 1084 ; Pub. L. 107–149, § 13(h) , Mar. 12, 2002 , 116 Stat. 72 . |
+| 14525(a) | 40 App.:225(a). | Pub. L. 89–4, title II, § 225, as added Pub. L. 94–188, title I, § 118, Dec. 31, 1975, 89 Stat. 1084; Pub. L. 107–149, § 13(h), Mar. 12, 2002, 116 Stat. 72. |
 | 14525(b) | 40 App.:225(b)(2). |  |
 | 14525(c) | 40 App.:225(b)(1). |  |
 | 14525(d) | 40 App.:225(c). |  |
 
-
-State Development Plan
-
-Areawide Action Programs
-
-Local Development Districts
-
-Federal Responsibilities
 
 Historical and Revision Notes
 
@@ -70,3 +62,9 @@ Mar. 12, 2002
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1275](https://www.govinfo.gov/link/statute/116/1275).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 14525(a) 40 App.:225(a). Pub. L. 89–4, title II, § 225, as added Pub. L. 94–188, title I, § 118, Dec. 31, 1975, 89 Stat. 1084; Pub. L. 107–149, § 13(h), Mar. 12, 2002, 116 Stat. 72. 14525(b) 40 App.:225(b)(2). 14525(c) 40 App.:225(b)(1). 14525(d) 40 App.:225(c).
+Editorial Notes
+References in Text The Public Works and Economic Development Act of 1965, referred to in subsec. (a)(3)(C), is Pub. L. 89–136, Aug. 26, 1965, 79 Stat. 552, which is classified principally to chapter 38 (§ 3121 et seq.) of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see Short Title note set out under section 3121 of Title 42 and Tables.

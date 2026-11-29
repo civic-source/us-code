@@ -3,9 +3,9 @@ title: "Section 617o - Officials of ratifying States; authority to act in adviso
 usc_title: 43
 usc_section: "617o"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 617o"
-generated_at: "2026-11-23T21:26:19.796Z"
+generated_at: "2026-11-29T16:08:13.715Z"
 status: "active"
 ---
 

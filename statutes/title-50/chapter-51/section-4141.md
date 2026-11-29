@@ -3,9 +3,9 @@ title: "Section 4141 - Claims settlement period"
 usc_title: 50
 usc_section: "4141"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 4141"
-generated_at: "2026-11-23T21:26:39.089Z"
+generated_at: "2026-11-29T16:08:29.059Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Commission shall complete its affairs in connection with the settlement of c
 ## Source Credit
 
 *(July 3, 1948, ch. 826, title II, § 211, as added [Pub. L. 87–846, title I, § 103](https://www.govinfo.gov/link/plaw/87/public/846), Oct. 22, 1962, [76 Stat. 1111](https://www.govinfo.gov/link/statute/76/1111).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 2017j of the former Appendix to this title prior to editorial reclassification and renumbering as this section.
+Statutory Notes and Related Subsidiaries
+Protests Relating to Awards by Commission; Notice by Publication in Federal Register Notwithstanding the provisions of this section and section 4140 of this title, receipt and consideration of filed and published protests relating to awards made by the Foreign Claims Settlement Commission which result in modification of such awards shall be certified and paid by the Secretary of the Treasury out of the War Claims Fund in accordance with section 4143 of this title. See section 615 of act Mar. 10, 1950, ch. 54, as added by Pub. L. 94–542, Oct. 18, 1976; 90 Stat. 2512, set out as a note under section 1623 of Title 22, Foreign Relations and Intercourse.

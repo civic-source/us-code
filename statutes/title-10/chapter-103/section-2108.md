@@ -3,9 +3,9 @@ title: "Section 2108 - Advanced standing; interruption of training; delay in sta
 usc_title: 10
 usc_section: "2108"
 chapter: 103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2108"
-generated_at: "2026-11-23T21:25:32.554Z"
+generated_at: "2026-11-29T16:07:30.954Z"
 status: "active"
 ---
 
@@ -20,3 +20,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 88–647, title II, § 201(1)](https://www.govinfo.gov/link/plaw/88/public/647), Oct. 13, 1964, [78 Stat. 1068](https://www.govinfo.gov/link/statute/78/1068); amended [Pub. L. 96–357, § 1(d)](https://www.govinfo.gov/link/plaw/96/public/357), Sept. 24, 1980, [94 Stat. 1180](https://www.govinfo.gov/link/statute/94/1180).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1980—Subsec. (d). Pub. L. 96–357 authorized delay in starting obligated period of active duty for training or other service in an active or inactive status in a reserved component until completion of resident graduate or professional study or military junior college studies.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–357 effective Oct. 1, 1980, see section 1(e) of Pub. L. 96–357, set out as a note under section 2107a of this title.

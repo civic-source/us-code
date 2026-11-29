@@ -3,9 +3,9 @@ title: "Section 970 - Noncontainerized cargo"
 usc_title: 6
 usc_section: "970"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 970"
-generated_at: "2026-11-23T21:25:25.859Z"
+generated_at: "2026-11-29T16:07:24.105Z"
 status: "active"
 ---
 

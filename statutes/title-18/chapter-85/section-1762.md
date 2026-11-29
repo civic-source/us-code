@@ -3,9 +3,9 @@ title: "Section 1762 - Marking packages"
 usc_title: 18
 usc_section: "1762"
 chapter: 85
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1762"
-generated_at: "2026-11-23T21:25:44.094Z"
+generated_at: "2026-11-29T16:07:41.211Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ status: "active"
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 786](https://www.govinfo.gov/link/statute/62/786); [Pub. L. 102–393, title V, § 535(b)](https://www.govinfo.gov/link/plaw/102/public/393), Oct. 6, 1992, [106 Stat. 1764](https://www.govinfo.gov/link/statute/106/1764); [Pub. L. 103–322, title XXXIII, § 330016(1)(H)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147); [Pub. L. 104–294, title VI, § 601(a)(7)](https://www.govinfo.gov/link/plaw/104/public/294), Oct. 11, 1996, [110 Stat. 3498](https://www.govinfo.gov/link/statute/110/3498).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., §§ 396c, 396d, 396e (July 24, 1935, ch. 412, §§ 2, 3, 4, 49 Stat. 494, 495). Section consolidates sections 396c, 396d, and 396e of title 18, U.S.C., 1940 ed. Words “upon conviction thereof” were deleted as unnecessary, since punishment cannot be imposed until after conviction. Words “transported in violation of this section or section 1761” were added after the word “merchandise” to continue existing law. The provisions of said section 396e of title 18, U.S.C., 1940 ed., relating to venue, were omitted as covered by section 3237 of this title. Minor changes were made in translations and phraseology.
+Editorial Notes
+Amendments 1996—Subsec. (b). Pub. L. 104–294 substituted “fined under this title” for “fined not more than $50,000”. 1994—Pub. L. 103–322, which directed the amendment of this section by substituting “under this title” for “not more than $1,000”, could not be executed because the phrase “not more than $1,000” did not appear in text subsequent to amendment of subsec. (b) by Pub. L. 102–393. See 1992 Amendment note below. 1992—Subsec. (b). Pub. L. 102–393 substituted “$50,000” for “$1,000”.

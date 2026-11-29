@@ -1,13 +1,20 @@
 ---
-title: "Section 8224 - Repealed. Pub. L. 105–277, div. A, § 101(f) [title VIII, § 301(c)(2)] , Oct. 21, 1998 , 112 Stat. 2681–337 , 2681–410"
+title: "Section 8224 - Repealed. Pub. L. 105–277, div. A, § 101(f) [title VIII, § 301(c)(2)], Oct. 21, 1998, 112 Stat. 2681–337, 2681–410"
 usc_title: 20
 usc_section: "8224"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 8224"
-generated_at: "2026-11-23T21:25:47.633Z"
+generated_at: "2026-11-29T16:07:44.715Z"
 status: "repealed"
 ---
 
-# §§ 8221 to 8224. Repealed. Pub. L. 105–277, div. A, § 101(f) [title VIII, § 301(c)(2)] , Oct. 21, 1998 , 112 Stat. 2681–337 , 2681–410
+# §§ 8221 to 8224. Repealed. Pub. L. 105–277, div. A, § 101(f) [title VIII, § 301(c)(2)], Oct. 21, 1998, 112 Stat. 2681–337, 2681–410
 
+
+## Notes
+
+Section 8221, Pub. L. 89–10, title X, § 10801, as added Pub. L. 103–382, title I, § 101, Oct. 20, 1994, 108 Stat. 3844, related to findings and purposes.
+Section 8222, Pub. L. 89–10, title X, § 10802, as added Pub. L. 103–382, title I, § 101, Oct. 20, 1994, 108 Stat. 3844, related to grant authorization.
+Section 8223, Pub. L. 89–10, title X, § 10803, as added Pub. L. 103–382, title I, § 101, Oct. 20, 1994, 108 Stat. 3844, prohibited use of grant funds for construction.
+Section 8224, Pub. L. 89–10, title X, § 10804, as added Pub. L. 103–382, title I, § 101, Oct. 20, 1994, 108 Stat. 3844, related to authorization of appropriations.

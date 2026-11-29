@@ -3,9 +3,9 @@ title: "Section 2678 - Feral horses and burros: removal from military installati
 usc_title: 10
 usc_section: "2678"
 chapter: 159
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2678"
-generated_at: "2026-11-23T21:25:32.650Z"
+generated_at: "2026-11-29T16:07:31.166Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ When feral horses or burros are found on an installation under the jurisdiction 
 ## Source Credit
 
 *(Added [Pub. L. 101–510, div. A, title XIV, § 1481(h)(1)](https://www.govinfo.gov/link/plaw/101/public/510), Nov. 5, 1990, [104 Stat. 1708](https://www.govinfo.gov/link/statute/104/1708).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in Pub. L. 101–165, title IX, § 9030, Nov. 21, 1989, 103 Stat. 1135, which was set out as a note under section 2241 of this title, prior to repeal by Pub. L. 101–510, § 1481(h)(3). A prior section 2678, added Pub. L. 85–861, § 1(51), Sept. 2, 1958, 72 Stat. 1460, related to acquisition of mortgaged housing units, prior to repeal by Pub. L. 97–214, §§ 7(1), 12(a), July 12, 1982, 96 Stat. 173, 176, effective Oct. 1, 1982, and applicable to military construction projects, and to construction and acquisition of military family housing authorized before, on, or after such date.

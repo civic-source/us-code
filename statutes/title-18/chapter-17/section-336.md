@@ -3,9 +3,9 @@ title: "Section 336 - Issuance of circulating obligations of less than $1"
 usc_title: 18
 usc_section: "336"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 336"
-generated_at: "2026-11-23T21:25:43.960Z"
+generated_at: "2026-11-29T16:07:41.085Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever makes, issues, circulates, or pays out any note, check, memorandum, toke
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 701](https://www.govinfo.gov/link/statute/62/701); [Pub. L. 103–322, title XXXIII, § 330016(1)(G)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 293 (Mar. 4, 1909, ch. 321, § 178, 35 Stat. 1122). Numerous suggestions, of which that of Mr. E. M. Million, of Arlington, Va., is typical, recommend that this section be omitted as obsolete or revised to except commercial obligations. However, since the decisions make it plain that only obligations intended to circulate as money are within the provisions of this section and that commercial checks of less than $1 are not affected, there seems no reason so to rewrite the section. (See U.S. v. Monongahela Bridge Co., Fed. Cas. No. 15,796; Stettinius v. U.S., Fed. Cas. No. 13,387.) Minor changes were made in phraseology.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $500”.

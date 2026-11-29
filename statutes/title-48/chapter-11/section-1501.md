@@ -3,9 +3,9 @@ title: "Section 1501 - Lands in Territories"
 usc_title: 48
 usc_section: "1501"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1501"
-generated_at: "2026-11-23T21:26:38.007Z"
+generated_at: "2026-11-29T16:08:26.212Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ No alien or person who is not a citizen of the United States, or who has not dec
 ## Source Credit
 
 *(Mar. 3, 1887, ch. 340, § 1, [24 Stat. 476](https://www.govinfo.gov/link/statute/24/476); Mar. 2, 1897, ch. 363, [29 Stat. 618](https://www.govinfo.gov/link/statute/29/618).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 71 of Title 8, Aliens and Nationality.

@@ -3,24 +3,27 @@ title: "Section 41306 - Report to Congress on banking law offenses"
 usc_title: 34
 usc_section: "41306"
 chapter: 413
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 41306"
-generated_at: "2026-11-23T21:26:09.847Z"
+generated_at: "2026-11-29T16:08:05.785Z"
 status: "active"
 ---
 
 # § 41306. Report to Congress on banking law offenses
 
-- **(a)**
-  - **(1)** The Attorney General shall compile and collect data concerning—
+- **(a)** In general
+  - **(1)** Data collection The Attorney General shall compile and collect data concerning—
     - **(A)** the nature and number of civil and criminal investigations, prosecutions, and related proceedings, and civil enforcement and recovery proceedings, in progress with respect to banking law offenses under sections 981, 1008, 1032, and 3322(d) of title 18 and section 1833a of title 12 and conspiracies to commit any such offense, including inactive investigations of such offenses;
     - **(B)** the number of—
       - **(i)** investigations, prosecutions, and related proceedings described in subparagraph (A) which are inactive as of the close of the reporting period but have not been closed or declined; and
       - **(ii)** unaddressed referrals which allege criminal misconduct involving offenses described in subparagraph (A),
+
+      and the reasons such matters are inactive and the referrals unaddressed;
+
     - **(C)** the nature and number of such matters closed, settled, or litigated to conclusion; and
     - **(D)** the results achieved, including convictions and pretrial diversions, fines and penalties levied, restitution assessed and collected, and damages recovered, in such matters.
-  - **(2)** The Attorney General shall analyze and report to the Congress on the data described in paragraph (1) and its coordination and other related activities named in section 41501(c)(2) 1 1 So in original. Probably should be “41501(c)(3)”. of this title and shall provide such report on the data monthly through December 31, 1991 , and quarterly after such date.
-- **(b)** The report required by subsection (a) shall—
+  - **(2)** Analysis and report The Attorney General shall analyze and report to the Congress on the data described in paragraph (1) and its coordination and other related activities named in section 41501(c)(2) 1 1 So in original. Probably should be “41501(c)(3)”. of this title and shall provide such report on the data monthly through December 31, 1991, and quarterly after such date.
+- **(b)** Specifics of report The report required by subsection (a) shall—
   - **(1)** categorize data as to various types of financial institutions and appropriate dollar loss categories;
   - **(2)** disclose data for each Federal judicial district;
   - **(3)** describe the activities of the Financial Institution Fraud Unit; and
@@ -34,3 +37,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 101–647, title XXV, § 2546](https://www.govinfo.gov/link/plaw/101/public/647), Nov. 29, 1990, [104 Stat. 4885](https://www.govinfo.gov/link/statute/104/4885).)*
+
+## Notes
+
+1 So in original. Probably should be “41501(c)(3)”.
+Editorial Notes
+Codification Section was formerly classified as a note under section 522 of Title 28, Judiciary and Judicial Procedure, prior to editorial reclassification and renumbering as this section.

@@ -3,9 +3,9 @@ title: "Section 4860 - Reimbursement of Department of the Treasury"
 usc_title: 22
 usc_section: "4860"
 chapter: 58
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4860"
-generated_at: "2026-11-23T21:25:58.653Z"
+generated_at: "2026-11-29T16:07:53.799Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of State shall reimburse the appropriate appropriations account of
 ## Source Credit
 
 *([Pub. L. 99–399, title IV, § 411](https://www.govinfo.gov/link/plaw/99/public/399), Aug. 27, 1986, [100 Stat. 867](https://www.govinfo.gov/link/statute/100/867).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of the functions, personnel, assets, and obligations of the United States Secret Service, including the functions of the Secretary of the Treasury relating thereto, to the Secretary of Homeland Security, and for treatment of related references, see sections 381, 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.

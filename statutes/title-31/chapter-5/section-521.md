@@ -3,9 +3,9 @@ title: "Section 521 - Employees"
 usc_title: 31
 usc_section: "521"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 521"
-generated_at: "2026-11-23T21:26:10.525Z"
+generated_at: "2026-11-29T16:08:04.867Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Director of the Office of Management and Budget shall appoint and fix the pa
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 521 | 31:17(a)(related to employees). | June 10, 1921, ch. 18, § 208(a) (related to employees), 42 Stat. 22 ; Reorg. Plan No. 1 of 1939, eff. July 1, 1939 , § 1, 53 Stat. 1423 ; Reorg. Plan No. 2 of 1970, eff. July 1, 1970 , § 102(a), 84 Stat. 2085 . |
+| 521 | 31:17(a)(related to employees). | June 10, 1921, ch. 18, § 208(a)(related to employees), 42 Stat. 22; Reorg. Plan No. 1 of 1939, eff. July 1, 1939, § 1, 53 Stat. 1423; Reorg. Plan No. 2 of 1970, eff. July 1, 1970, § 102(a), 84 Stat. 2085. |
 
 
 Historical and Revision Notes
@@ -38,3 +38,7 @@ July 1, 1970
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 886](https://www.govinfo.gov/link/statute/96/886).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 521 31:17(a)(related to employees). June 10, 1921, ch. 18, § 208(a)(related to employees), 42 Stat. 22; Reorg. Plan No. 1 of 1939, eff. July 1, 1939, § 1, 53 Stat. 1423; Reorg. Plan No. 2 of 1970, eff. July 1, 1970, § 102(a), 84 Stat. 2085. The words “attorneys and other” are omitted as being included in “employees”.

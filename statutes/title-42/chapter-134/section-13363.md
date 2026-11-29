@@ -3,9 +3,9 @@ title: "Section 13363 - Conventional coal technology transfer"
 usc_title: 42
 usc_section: "13363"
 chapter: 134
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 13363"
-generated_at: "2026-11-23T21:26:33.597Z"
+generated_at: "2026-11-29T16:08:23.902Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ If the Secretary determines that the utilization of a clean coal technology is n
 ## Source Credit
 
 *([Pub. L. 102–486, title XIII, § 1333](https://www.govinfo.gov/link/plaw/102/public/486), Oct. 24, 1992, [106 Stat. 2984](https://www.govinfo.gov/link/statute/106/2984).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Sections 13361 and 13362 of this title, referred to in text, was in the original “sections 1321 and 1322” and was translated as reading “sections 1331 and 1332” meaning sections 1331 and 1332 of Pub. L. 102–486, to reflect the probable intent of Congress, because Pub. L. 102–486 does not contain a section 1322 and sections 1331 and 1332 of Pub. L. 102–486 relate to export of clean coal technology.

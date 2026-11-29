@@ -3,9 +3,9 @@ title: "Section 1264 - Delivery to consignee"
 usc_title: 18
 usc_section: "1264"
 chapter: 59
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1264"
-generated_at: "2026-11-23T21:25:44.053Z"
+generated_at: "2026-11-29T16:07:41.177Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, being an officer, agent, or employee of any railroad company, express c
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 761](https://www.govinfo.gov/link/statute/62/761); [Pub. L. 103–322, title XXXIII, § 330016(1)(H)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 388 (Mar. 4, 1909, ch. 321, § 238, 35 Stat. 1136; June 25, 1936, ch. 815, § 6, 49 Stat. 1929). Reference to persons causing or procuring was omitted as unnecessary in view of definition of “principal” in section 2 of this title. Words “Territory, or District of the United States, or place noncontiguous to but subject to the jurisdiction thereof,” which appeared twice, were omitted. See section 5 of this title defining the “United States.” Minor changes were made in phraseology.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $1,000”.

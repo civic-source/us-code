@@ -3,9 +3,9 @@ title: "Section 715 - Oceanographic research"
 usc_title: 14
 usc_section: "715"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 715"
-generated_at: "2026-11-23T21:25:35.383Z"
+generated_at: "2026-11-29T16:07:33.891Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Coast Guard shall conduct such oceanographic research, use such equipment or
 ## Source Credit
 
 *(Added [Pub. L. 87–396, § 1](https://www.govinfo.gov/link/plaw/87/public/396), Oct. 5, 1961, [75 Stat. 827](https://www.govinfo.gov/link/statute/75/827), § 94; renumbered § 715, [Pub. L. 115–282, title I, § 106(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4203](https://www.govinfo.gov/link/statute/132/4203).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Pub. L. 115–282 renumbered section 94 of this title as this section.

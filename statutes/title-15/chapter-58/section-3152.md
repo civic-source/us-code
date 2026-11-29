@@ -3,18 +3,24 @@ title: "Section 3152 - Labor standards"
 usc_title: 15
 usc_section: "3152"
 chapter: 58
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 3152"
-generated_at: "2026-11-23T21:25:39.965Z"
+generated_at: "2026-11-29T16:07:38.412Z"
 status: "active"
 ---
 
 # § 3152. Labor standards
 
-- **(a)** Any new program enacted and funded pursuant to the implementation of this chapter shall, subject to any limitations on maximum annual compensation as may be provided in the law authorizing such programs, provide that persons employed are paid equal wages for equal work, and that such policies and programs create a net increase in employment through work that would not otherwise be done or are essential to fulfill national priority purposes.
-- **(b)** Any person employed in any reservoir project enacted and funded pursuant to the implementation of section 3116(c)(1) of this title , or in any other job created pursuant to implementation of this chapter, shall, subject to any limitations on maximum annual compensation as may be provided in the law authorizing such programs, be paid not less than the pay received by others performing the same type of work for the same employer, and in no case less than the minimum wage under the Fair Labor Standards Act of 1938 [ 29 U.S.C. 201 et seq.]. No person employed in any reservoir project enacted and funded pursuant to implementation of section 3116(c)(1) of this title shall perform work of the type to which sections 3141–3144, 3146, and 3147 of title 40 apply, except as otherwise may be specifically authorized by law.
-- **(c)** Any recommendation by the President for legislation to implement any program enacted pursuant to the provisions of this chapter, requiring the use of funds under this chapter, and submitted pursuant to the requirements of this chapter, shall contain appropriate wage provisions based upon existing wage standard legislation.
+- **(a)** Equal wages; increase in employment Any new program enacted and funded pursuant to the implementation of this chapter shall, subject to any limitations on maximum annual compensation as may be provided in the law authorizing such programs, provide that persons employed are paid equal wages for equal work, and that such policies and programs create a net increase in employment through work that would not otherwise be done or are essential to fulfill national priority purposes.
+- **(b)** Wage rates; work limitations of reservoir projects employees Any person employed in any reservoir project enacted and funded pursuant to the implementation of section 3116(c)(1) of this title, or in any other job created pursuant to implementation of this chapter, shall, subject to any limitations on maximum annual compensation as may be provided in the law authorizing such programs, be paid not less than the pay received by others performing the same type of work for the same employer, and in no case less than the minimum wage under the Fair Labor Standards Act of 1938 [29 U.S.C. 201 et seq.]. No person employed in any reservoir project enacted and funded pursuant to implementation of section 3116(c)(1) of this title shall perform work of the type to which sections 3141–3144, 3146, and 3147 of title 40 apply, except as otherwise may be specifically authorized by law.
+- **(c)** Recommendations of President Any recommendation by the President for legislation to implement any program enacted pursuant to the provisions of this chapter, requiring the use of funds under this chapter, and submitted pursuant to the requirements of this chapter, shall contain appropriate wage provisions based upon existing wage standard legislation.
 
 ## Source Credit
 
 *([Pub. L. 95–523, title IV, § 402](https://www.govinfo.gov/link/plaw/95/public/523), Oct. 27, 1978, [92 Stat. 1908](https://www.govinfo.gov/link/statute/92/1908).)*
+
+## Notes
+
+Editorial Notes
+References in Text For definition of “this chapter”, referred to in text, see References in Text note set out under section 3102 of this title. The Fair Labor Standards Act, referred to in subsec. (b), is act June 25, 1938, ch. 676. 52 Stat. 1060, which is classified generally to chapter 8 (§ 201 et seq.) of Title 29, Labor. For complete classification of this Act to the Code, see section 201 of Title 29, and Tables.
+Codification “Sections 3141–3144, 3146, and 3147 of title 40 apply” substituted in subsec. (b) for “the Davis-Bacon Act (40 U.S.C. 276a—276a–5) applies” on authority of Pub. L. 107–217, § 5(c), Aug. 21, 2002, 116 Stat. 1303, the first section of which enacted Title 40, Public Buildings, Property, and Works.

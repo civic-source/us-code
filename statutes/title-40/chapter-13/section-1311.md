@@ -3,9 +3,9 @@ title: "Section 1311 - Authority of President to obtain release"
 usc_title: 40
 usc_section: "1311"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 1311"
-generated_at: "2026-11-23T21:26:14.845Z"
+generated_at: "2026-11-29T16:08:08.561Z"
 status: "active"
 ---
 
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1138](https://www.govinfo.gov/link/statute/116/1138).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 1311 40:305. R.S. § 3752.

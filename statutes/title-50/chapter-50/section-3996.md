@@ -3,19 +3,27 @@ title: "Section 3996 - Perfection or defense of rights"
 usc_title: 50
 usc_section: "3996"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3996"
-generated_at: "2026-11-23T21:26:39.082Z"
+generated_at: "2026-11-29T16:08:29.050Z"
 status: "active"
 ---
 
 # § 3996. Perfection or defense of rights
 
-- **(a)** This subchapter shall not affect the right of a servicemember to take action during a period of military service that is authorized by law or regulations of the Department of the Interior, for the perfection, defense, or further assertion of rights initiated or acquired before entering military service.
-- **(b)**
-  - **(1)** A servicemember during a period of military service may make any affidavit or submit any proof required by law, practice, or regulation of the Department of the Interior in connection with the entry, perfection, defense, or further assertion of rights initiated or acquired before entering military service before an officer authorized to provide notary services under section 1044a of title 10 or any superior commissioned officer.
-  - **(2)** Such affidavits shall be binding in law and subject to the same penalties as prescribed by section 1001 of title 18 .
+- **(a)** Right to take action not affected This subchapter shall not affect the right of a servicemember to take action during a period of military service that is authorized by law or regulations of the Department of the Interior, for the perfection, defense, or further assertion of rights initiated or acquired before entering military service.
+- **(b)** Affidavits and proofs
+  - **(1)** In general A servicemember during a period of military service may make any affidavit or submit any proof required by law, practice, or regulation of the Department of the Interior in connection with the entry, perfection, defense, or further assertion of rights initiated or acquired before entering military service before an officer authorized to provide notary services under section 1044a of title 10 or any superior commissioned officer.
+  - **(2)** Legal status of affidavits Such affidavits shall be binding in law and subject to the same penalties as prescribed by section 1001 of title 18.
 
 ## Source Credit
 
 *(Oct. 17, 1940, ch. 888, title V, § 506, as added [Pub. L. 108–189, § 1](https://www.govinfo.gov/link/plaw/108/public/189), Dec. 19, 2003, [117 Stat. 2857](https://www.govinfo.gov/link/statute/117/2857).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 566 of the former Appendix to this title prior to editorial reclassification and renumbering as this section.
+Prior Provisions A prior section 506 of act Oct. 17, 1940, ch. 888, art. V, 54 Stat. 1188; Pub. L. 102–12, § 9(21), Mar. 18, 1991, 105 Stat. 41, related to mineral permits and leases and the suspension of operations and term of permits and leases, prior to the general amendment of this Act by Pub. L. 108–189. See section 3995 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section applicable to any case not final before Dec. 19, 2003, see section 3 of Pub. L. 108–189, set out as a note under section 3901 of this title.

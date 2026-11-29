@@ -3,9 +3,9 @@ title: "Section 70502 - Exploration plan and programs"
 usc_title: 51
 usc_section: "70502"
 chapter: 705
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "51 U.S.C. § 70502"
-generated_at: "2026-11-23T21:26:42.566Z"
+generated_at: "2026-11-29T16:08:33.389Z"
 status: "active"
 ---
 
@@ -13,14 +13,14 @@ status: "active"
 
 The Administrator shall—
 
-  - **(1)** construct an architecture and implementation plan for the Administration’s human exploration program that is not critically dependent on the achievement of milestones by fixed dates;
-  - **(2)** implement an exploration research and technology development program to enable human and robotic operations consistent with section 20302(b) of this title ;
-  - **(3)** conduct an in-situ resource utilization technology program to develop the capability to use space resources to increase independence from Earth, and sustain exploration beyond low-Earth orbit; and
-  - **(4)** pursue aggressively automated rendezvous and docking capabilities that can support the International Space Station and other mission requirements.
+- **(1)** construct an architecture and implementation plan for the Administration’s human exploration program that is not critically dependent on the achievement of milestones by fixed dates;
+- **(2)** implement an exploration research and technology development program to enable human and robotic operations consistent with section 20302(b) of this title;
+- **(3)** conduct an in-situ resource utilization technology program to develop the capability to use space resources to increase independence from Earth, and sustain exploration beyond low-Earth orbit; and
+- **(4)** pursue aggressively automated rendezvous and docking capabilities that can support the International Space Station and other mission requirements.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 70502 | 42 U.S.C. 16763 . | Pub. L. 109–155, title V, § 503 , Dec. 30, 2005 , 119 Stat. 2929 . |
+| 70502 | 42 U.S.C. 16763. | Pub. L. 109–155, title V, § 503, Dec. 30, 2005, 119 Stat. 2929. |
 
 
 Historical and Revision Notes
@@ -38,3 +38,9 @@ Dec. 30, 2005
 ## Source Credit
 
 *([Pub. L. 111–314, § 3](https://www.govinfo.gov/link/plaw/111/public/314), Dec. 18, 2010, [124 Stat. 3430](https://www.govinfo.gov/link/statute/124/3430); [Pub. L. 115–10, title IV, § 415](https://www.govinfo.gov/link/plaw/115/public/10), Mar. 21, 2017, [131 Stat. 34](https://www.govinfo.gov/link/statute/131/34).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 70502 42 U.S.C. 16763. Pub. L. 109–155, title V, § 503, Dec. 30, 2005, 119 Stat. 2929.
+Editorial Notes
+Amendments 2017—Par. (2). Pub. L. 115–10 amended par. (2) generally. Prior to amendment, par. (2) read as follows: “implement an exploration technology development program to enable lunar human and robotic operations consistent with section 20302(b) of this title, including surface power to use on the Moon and other locations;”.

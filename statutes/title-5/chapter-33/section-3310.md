@@ -3,9 +3,9 @@ title: "Section 3310 - Preference eligibles; examinations; guards, elevator oper
 usc_title: 5
 usc_section: "3310"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 3310"
-generated_at: "2026-11-23T21:25:23.148Z"
+generated_at: "2026-11-29T16:07:21.237Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ In examinations for positions of guards, elevator operators, messengers, and cus
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 852 (2d sentence). | June 27, 1944, ch. 287, § 3 (proviso), 58 Stat. 388 . Aug. 14, 1953, ch. 485, § 1(a) “Sec. 3 (2d sentence)”, 67 Stat. 581 . |
+|  | 5 U.S.C. 852 (2d sentence). | June 27, 1944, ch. 287, § 3 (proviso), 58 Stat. 388. Aug. 14, 1953, ch. 485, § 1(a) “Sec. 3 (2d sentence)”, 67 Stat. 581. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,9 @@ Aug. 14, 1953, ch. 485, § 1(a)
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 420](https://www.govinfo.gov/link/statute/80/420); [Pub. L. 117–168, title IX, § 905](https://www.govinfo.gov/link/plaw/117/public/168), Aug. 10, 2022, [136 Stat. 1811](https://www.govinfo.gov/link/statute/136/1811).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 852 (2d sentence). June 27, 1944, ch. 287, § 3 (proviso), 58 Stat. 388. Aug. 14, 1953, ch. 485, § 1(a) “Sec. 3 (2d sentence)”, 67 Stat. 581. The words “in the competitive service” are added for clarity. The reference to “examinations held prior to December 31, 1954, for positions of apprentices” is omitted as obsolete. Application of this section to the excepted service in the executive branch and to the government of the District of Columbia, as provided in former section 858, is carried into section 3320. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+Amendments 2022—Pub. L. 117–168 inserted “(other than for positions of housekeeping aides in the Department of Veterans Affairs)” after “competitive service”.

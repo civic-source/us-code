@@ -3,22 +3,28 @@ title: "Section 2317 - Rapid response information system"
 usc_title: 50
 usc_section: "2317"
 chapter: 40
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 2317"
-generated_at: "2026-11-23T21:26:38.963Z"
+generated_at: "2026-11-29T16:08:28.857Z"
 status: "active"
 ---
 
 # § 2317. Rapid response information system
 
-- **(a)**
+- **(a)** Inventory of rapid response assets
   - **(1)** The head of each Federal Response Plan agency shall develop and maintain an inventory of physical equipment and assets under the jurisdiction of that agency that could be made available to aid State and local officials in search and rescue and other disaster management and mitigation efforts associated with an emergency involving weapons of mass destruction. The agency head shall submit a copy of the inventory, and any updates of the inventory, to the Administrator of the Federal Emergency Management Agency for inclusion in the master inventory required under subsection (b).
   - **(2)** Each inventory shall include a separate listing of any equipment that is excess to the needs of that agency and could be considered for disposal as excess or surplus property for use for response and training with regard to emergencies involving weapons of mass destruction.
-- **(b)** The Administrator of the Federal Emergency Management Agency shall compile and maintain a comprehensive listing of all inventories prepared under subsection (a). The first such master list shall be completed not later than December 31, 1997 , and shall be updated annually thereafter.
-- **(c)** Not later than December 31, 1997 , the Administrator of the Federal Emergency Management Agency shall develop and incorporate into existing Federal emergency response plans and programs prepared under section 5196(b) of title 42 guidance on accessing and using the physical equipment and assets included in the master list developed under subsection 1 1 So in original. Probably should be “subsection (b)”. to respond to emergencies involving weapons of mass destruction.
-- **(d)** The Administrator of the Federal Emergency Management Agency, in consultation with the Secretary of Defense, shall prepare a database on chemical and biological agents and munitions characteristics and safety precautions for civilian use. The initial design and compilation of the database shall be completed not later than December 31, 1997 .
-- **(e)** The Administrator of the Federal Emergency Management Agency shall design and maintain a system to give Federal, State, and local officials access to the inventory listing and database maintained under this section in the event of an emergency involving weapons of mass destruction or to prepare and train to respond to such an emergency. The system shall include a secure but accessible emergency response hotline to access information and request assistance.
+- **(b)** Master inventory The Administrator of the Federal Emergency Management Agency shall compile and maintain a comprehensive listing of all inventories prepared under subsection (a). The first such master list shall be completed not later than December 31, 1997, and shall be updated annually thereafter.
+- **(c)** Addition to Federal response plan Not later than December 31, 1997, the Administrator of the Federal Emergency Management Agency shall develop and incorporate into existing Federal emergency response plans and programs prepared under section 5196(b) of title 42 guidance on accessing and using the physical equipment and assets included in the master list developed under subsection 1 1 So in original. Probably should be “subsection (b)”. to respond to emergencies involving weapons of mass destruction.
+- **(d)** Database on chemical and biological materials The Administrator of the Federal Emergency Management Agency, in consultation with the Secretary of Defense, shall prepare a database on chemical and biological agents and munitions characteristics and safety precautions for civilian use. The initial design and compilation of the database shall be completed not later than December 31, 1997.
+- **(e)** Access to inventory and database The Administrator of the Federal Emergency Management Agency shall design and maintain a system to give Federal, State, and local officials access to the inventory listing and database maintained under this section in the event of an emergency involving weapons of mass destruction or to prepare and train to respond to such an emergency. The system shall include a secure but accessible emergency response hotline to access information and request assistance.
 
 ## Source Credit
 
 *([Pub. L. 104–201, div. A, title XIV, § 1417](https://www.govinfo.gov/link/plaw/104/public/201), Sept. 23, 1996, [110 Stat. 2724](https://www.govinfo.gov/link/statute/110/2724); [Pub. L. 109–295, title VI, § 612(c)](https://www.govinfo.gov/link/plaw/109/public/295), Oct. 4, 2006, [120 Stat. 1410](https://www.govinfo.gov/link/statute/120/1410).)*
+
+## Notes
+
+1 So in original. Probably should be “subsection (b)”.
+Statutory Notes and Related Subsidiaries
+Change of Name “Administrator of the Federal Emergency Management Agency” substituted for “Director of the Federal Emergency Management Agency” wherever appearing in text on authority of section 612(c) of Pub. L. 109–295, set out as a note under section 313 of Title 6, Domestic Security. Any reference to the Administrator of the Federal Emergency Management Agency in title VI of Pub. L. 109–295 or an amendment by title VI to be considered to refer and apply to the Director of the Federal Emergency Management Agency until Mar. 31, 2007, see section 612(f)(2) of Pub. L. 109–295, set out as a note under section 313 of Title 6.

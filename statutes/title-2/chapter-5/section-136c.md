@@ -3,17 +3,22 @@ title: "Section 136c - Authorized additional expenses and services for which Lib
 usc_title: 2
 usc_section: "136c"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 136c"
-generated_at: "2026-11-23T21:25:21.134Z"
+generated_at: "2026-11-29T16:07:19.712Z"
 status: "active"
 ---
 
 # § 136c. Authorized additional expenses and services for which Library of Congress salary appropriations are available
 
-From and after October 1, 1983 , appropriations in this Act available to the Library of Congress for salaries shall be available for expenses of personnel security and suitability investigations of Library employees; special and temporary services (including employees engaged by day or hour or in piecework); and services as authorized by section 3109 of title 5 .
+From and after October 1, 1983, appropriations in this Act available to the Library of Congress for salaries shall be available for expenses of personnel security and suitability investigations of Library employees; special and temporary services (including employees engaged by day or hour or in piecework); and services as authorized by section 3109 of title 5.
 
 
 ## Source Credit
 
 *([Pub. L. 98–51, title II, § 201](https://www.govinfo.gov/link/plaw/98/public/51), July 14, 1983, [97 Stat. 276](https://www.govinfo.gov/link/statute/97/276).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is Pub. L. 98–51, July 14, 1983, 97 Stat. 263, known as the Legislative Branch Appropriations Act, 1984. See page 36 of Senate Report 98–161, 98th Congress, 1st Session, to accompany H.R. 3135, which became Pub. L. 98–51. For complete classification of this Act to the Code, see Tables.

@@ -3,19 +3,19 @@ title: "Section 3426 - Liaison for Proprietary Institutions of Higher Education"
 usc_title: 20
 usc_section: "3426"
 chapter: 48
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 3426"
-generated_at: "2026-11-23T21:25:47.409Z"
+generated_at: "2026-11-29T16:07:44.550Z"
 status: "active"
 ---
 
 # § 3426. Liaison for Proprietary Institutions of Higher Education
 
-- **(a)** There shall be in the Department a Liaison for Proprietary Institutions of Higher Education, who shall be an officer of the Department appointed by the Secretary.
-- **(b)** The Secretary shall appoint, not later than 6 months after October 7, 1998 , a Liaison for Proprietary Institutions of Higher Education who shall be a person who—
+- **(a)** Establishment There shall be in the Department a Liaison for Proprietary Institutions of Higher Education, who shall be an officer of the Department appointed by the Secretary.
+- **(b)** Appointment The Secretary shall appoint, not later than 6 months after October 7, 1998, a Liaison for Proprietary Institutions of Higher Education who shall be a person who—
   - **(1)** has attained a certificate or degree from a proprietary institution of higher education; or
   - **(2)** has been employed in a proprietary institution setting for not less than 5 years.
-- **(c)** The Liaison for Proprietary Institutions of Higher Education shall—
+- **(c)** Duties The Liaison for Proprietary Institutions of Higher Education shall—
   - **(1)** serve as the principal advisor to the Secretary on matters affecting proprietary institutions of higher education;
   - **(2)** provide guidance to programs within the Department that involve functions affecting proprietary institutions of higher education; and
   - **(3)** work with the Federal Interagency Committee on Education to improve the coordination of—
@@ -26,3 +26,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 96–88, title II, § 219](https://www.govinfo.gov/link/plaw/96/public/88), as added [Pub. L. 105–244, title IX, § 961](https://www.govinfo.gov/link/plaw/105/public/244), Oct. 7, 1998, [112 Stat. 1836](https://www.govinfo.gov/link/statute/112/1836).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1998, except as otherwise provided in Pub. L. 105–244, see section 3 of Pub. L. 105–244, set out as an Effective Date of 1998 Amendment note under section 1001 of this title.

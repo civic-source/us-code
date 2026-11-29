@@ -3,20 +3,20 @@ title: "Section 8118 - Authority for transfer of real property; Department of Ve
 usc_title: 38
 usc_section: "8118"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 8118"
-generated_at: "2026-11-23T21:26:16.903Z"
+generated_at: "2026-11-29T16:08:11.130Z"
 status: "active"
 ---
 
 # § 8118. Authority for transfer of real property; Department of Veterans Affairs Capital Asset Fund
 
 - **(a)**
-  - **(1)** The Secretary may transfer real property under the jurisdiction or control of the Secretary (including structures and equipment associated therewith) to another department or agency of the United States, to a State (or a political subdivision of a State), or to any public or private entity, including an Indian tribe. Such a transfer may be made only if the Secretary receives compensation of not less than the fair market value of the property, except that no compensation is required, or compensation at less than fair market value may be accepted, in the case of a transfer to a grant and per diem provider (as defined in section 2002 of this title ). When a transfer is made to a grant and per diem provider for less than fair market value, the Secretary shall require in the terms of the conveyance that if the property transferred is used for any purpose other than a purpose under chapter 20 of this title, all right, title, and interest to the property shall revert to the United States.
-  - **(2)** The Secretary may exercise the authority provided by this section notwithstanding sections 521, 522, and 541 through 545 of title 40. Any such transfer shall be in accordance with this section and section 8122 of this title .
+  - **(1)** The Secretary may transfer real property under the jurisdiction or control of the Secretary (including structures and equipment associated therewith) to another department or agency of the United States, to a State (or a political subdivision of a State), or to any public or private entity, including an Indian tribe. Such a transfer may be made only if the Secretary receives compensation of not less than the fair market value of the property, except that no compensation is required, or compensation at less than fair market value may be accepted, in the case of a transfer to a grant and per diem provider (as defined in section 2002 of this title). When a transfer is made to a grant and per diem provider for less than fair market value, the Secretary shall require in the terms of the conveyance that if the property transferred is used for any purpose other than a purpose under chapter 20 of this title, all right, title, and interest to the property shall revert to the United States.
+  - **(2)** The Secretary may exercise the authority provided by this section notwithstanding sections 521, 522, and 541 through 545 of title 40. Any such transfer shall be in accordance with this section and section 8122 of this title.
   - **(3)** The authority provided by this section may not be used in a case to which section 8164 of this title applies.
   - **(4)** The Secretary may enter into partnerships or agreements with public or private entities dedicated to historic preservation to facilitate the transfer, leasing, or adaptive use of structures or properties specified in subsection (b)(3)(D).
-  - **(5)** The authority of the Secretary under paragraph (1) expires on December 11, 2026 .
+  - **(5)** The authority of the Secretary under paragraph (1) expires on December 11, 2026.
 - **(b)**
   - **(1)** There is established in the Treasury of the United States a revolving fund to be known as the Department of Veterans Affairs Capital Asset Fund (hereinafter in this section referred to as the “Fund”). Amounts in the Fund shall remain available until expended.
   - **(2)** Proceeds from the transfer of real property under this section shall be deposited into the Fund.
@@ -33,3 +33,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 108–422, title IV, § 411(a)(1)](https://www.govinfo.gov/link/plaw/108/public/422), Nov. 30, 2004, [118 Stat. 2388](https://www.govinfo.gov/link/statute/118/2388); amended [Pub. L. 112–37, § 10(g)](https://www.govinfo.gov/link/plaw/112/public/37), Oct. 5, 2011, [125 Stat. 397](https://www.govinfo.gov/link/statute/125/397); [Pub. L. 115–251, title I, § 105](https://www.govinfo.gov/link/plaw/115/public/251), Sept. 29, 2018, [132 Stat. 3168](https://www.govinfo.gov/link/statute/132/3168); [Pub. L. 116–159, div. E, title I, § 5103](https://www.govinfo.gov/link/plaw/116/public/159), Oct. 1, 2020, [134 Stat. 748](https://www.govinfo.gov/link/statute/134/748); [Pub. L. 117–180, div. E, title IV, § 405](https://www.govinfo.gov/link/plaw/117/public/180), Sept. 30, 2022, [136 Stat. 2139](https://www.govinfo.gov/link/statute/136/2139); [Pub. L. 118–83, div. B, title III, § 337](https://www.govinfo.gov/link/plaw/118/public/83), Sept. 26, 2024, [138 Stat. 1542](https://www.govinfo.gov/link/statute/138/1542); [Pub. L. 119–37, div. G, title IV, § 7405](https://www.govinfo.gov/link/plaw/119/public/37), Nov. 12, 2025, [139 Stat. 654](https://www.govinfo.gov/link/statute/139/654); [Pub. L. 119–103, div. D, title IV, § 4407](https://www.govinfo.gov/link/plaw/119/public/103), Sept. 2, 2026, [140 Stat. 1010](https://www.govinfo.gov/link/statute/140/1010).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2026—Subsec. (a)(5). Pub. L. 119–103 substituted “December 11, 2026” for “September 30, 2026”. 2025—Subsec. (a)(5). Pub. L. 119–37 substituted “September 30, 2026” for “September 30, 2025”. 2024—Subsec. (a)(5). Pub. L. 118–83 substituted “September 30, 2025” for “September 30, 2024”. 2022—Subsec. (a)(5). Pub. L. 117–180 substituted “September 30, 2024” for “September 30, 2022”. 2020—Subsec. (a)(5). Pub. L. 116–159 substituted “September 30, 2022” for “September 30, 2020”. 2018—Subsec. (a)(5). Pub. L. 115–251 substituted “September 30, 2020” for “December 31, 2018”. 2011—Subsec. (a)(5). Pub. L. 112–37 substituted “December 31, 2018” for “the date that is seven years after the date of the enactment of this section”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2025 Amendment Amendment by Pub. L. 119–37 effective as if enacted on Sept. 30, 2025, see section 7406 of Pub. L. 119–37, set out as a note under section 111A of this title.
+Transfer of Unobligated Balances to Capital Asset Fund Pub. L. 108–422, title IV, § 411(d), Nov. 30, 2004, 118 Stat. 2389, provided that: “Any unobligated balances in the nursing home revolving fund under section 8116 of title 38, United States Code, as of the date of the enactment of this Act [Nov. 30, 2004] shall be deposited in the Department of Veterans Affairs Capital Asset Fund established under section 8118 of title 38, United States Code (as added by subsection (a)).” [Section 411(d) of Pub. L. 108–422, set out above, is effective at the end of the 30-day period beginning on the date on which the Secretary of Veterans Affairs certifies to Congress that the Secretary is in compliance with section 1710B(b) of this title, see section 411(f) of Pub. L. 108–422, set out as an Effective Date of 2004 Amendment note under section 1710B of this title.]

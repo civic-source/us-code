@@ -3,9 +3,9 @@ title: "Section 3202 - Congressional statement of purpose"
 usc_title: 22
 usc_section: "3202"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 3202"
-generated_at: "2026-11-23T21:25:58.578Z"
+generated_at: "2026-11-29T16:07:53.694Z"
 status: "active"
 ---
 
@@ -21,3 +21,10 @@ It is the purpose of this chapter to promote the policies set forth above by—
 ## Source Credit
 
 *([Pub. L. 95–242, § 3](https://www.govinfo.gov/link/plaw/95/public/242), Mar. 10, 1978, [92 Stat. 120](https://www.govinfo.gov/link/statute/92/120).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 95–242, Mar. 10, 1978, 92 Stat. 120, known as the Nuclear Non-Proliferation Act of 1978. For complete classification of this Act to the Code, see Short Title note set out under section 3201 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Mar. 10, 1978, except as otherwise provided and regardless of any requirements for the promulgation of implementing regulations, see section 603(c) of Pub. L. 95–242, set out as a note under section 3201 of this title.

@@ -3,19 +3,22 @@ title: "Section 4013 - Petitions"
 usc_title: 16
 usc_section: "4013"
 chapter: 60
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 4013"
-generated_at: "2026-11-23T21:25:52.010Z"
+generated_at: "2026-11-29T16:07:47.414Z"
 status: "active"
 ---
 
 # § 4013. Petitions
 
-- **(a)** Any person subject to assessment under section 4012 of this title may file a written petition with the Secretary alleging that—
+- **(a)** Filing of petition Any person subject to assessment under section 4012 of this title may file a written petition with the Secretary alleging that—
   - **(1)** the assessment,
   - **(2)** the plan approved under section 4011(a)(1) of this title on which the assessment is based, or
   - **(3)** any obligation imposed under the plan,
-- **(b)** Any such petition shall be in writing and filed within the period prescribed by the Secretary. A person who files a petition under this section shall be given an opportunity for a hearing regarding the petition in accordance with regulations issued by the Secretary. After such a hearing, or if no hearing is requested, after consideration of all documentation and other evidence, the Secretary shall make a ruling upon such petition.
+
+  is not in accordance with law and requesting the Secretary to modify or take other appropriate action regarding the assessment or plan.
+
+- **(b)** Form of petition Any such petition shall be in writing and filed within the period prescribed by the Secretary. A person who files a petition under this section shall be given an opportunity for a hearing regarding the petition in accordance with regulations issued by the Secretary. After such a hearing, or if no hearing is requested, after consideration of all documentation and other evidence, the Secretary shall make a ruling upon such petition.
 
 ## Source Credit
 

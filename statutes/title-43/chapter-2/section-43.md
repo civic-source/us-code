@@ -3,9 +3,9 @@ title: "Section 43 - Copies to Senators, Representatives, and Delegates"
 usc_title: 43
 usc_section: "43"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 43"
-generated_at: "2026-11-23T21:26:19.742Z"
+generated_at: "2026-11-29T16:08:13.638Z"
 status: "active"
 ---
 

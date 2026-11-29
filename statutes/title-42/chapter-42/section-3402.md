@@ -3,9 +3,9 @@ title: "Section 3402 - State facilities and personnel for care and treatment; en
 usc_title: 42
 usc_section: "3402"
 chapter: 42
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3402"
-generated_at: "2026-11-23T21:26:32.562Z"
+generated_at: "2026-11-29T16:08:23.039Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ The Surgeon General and the Attorney General are authorized to give representati
 ## Source Credit
 
 *([Pub. L. 89–793, title VI, § 602](https://www.govinfo.gov/link/plaw/89/public/793), Nov. 8, 1966, [80 Stat. 1450](https://www.govinfo.gov/link/statute/80/1450).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of the Narcotic Addict Rehabilitation Act of 1966, which is classified to subchapters II and III of this chapter, chapter 314 (§ 4251 et seq.) of Title 18, Crimes and Criminal Procedure, and chapter 175 (§ 2901 et seq.) of Title 28, Judiciary and Judicial Procedure.
+Statutory Notes and Related Subsidiaries
+Change of Name “Secretary of Health and Human Services” substituted for “Secretary of Health, Education, and Welfare” pursuant to section 509(b) of Pub. L. 96–88, which is classified to section 3508(b) of Title 20, Education.
+Executive Documents
+Transfer of Functions Functions of Public Health Service, Surgeon General of Public Health Service, and all other officers and employees of Public Health Service, and functions of all agencies of or in Public Health Service transferred to Secretary of Health, Education, and Welfare by Reorg. Plan No. 3 of 1966, eff. June 25, 1956, 31 F.R. 8855, 80 Stat. 1610, set out as a note under section 202 of this title.

@@ -3,9 +3,9 @@ title: "Section 2106 - Selection boards; convening of boards"
 usc_title: 14
 usc_section: "2106"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 2106"
-generated_at: "2026-11-23T21:25:35.412Z"
+generated_at: "2026-11-29T16:07:33.915Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ At least once a year and at such other times as the needs of the service require
 ## Source Credit
 
 *(Added [Pub. L. 88–130, § 1(10)(C)](https://www.govinfo.gov/link/plaw/88/public/130), Sept. 24, 1963, [77 Stat. 178](https://www.govinfo.gov/link/statute/77/178), § 251; renumbered § 2106, [Pub. L. 115–282, title I, § 112(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4216](https://www.govinfo.gov/link/statute/132/4216).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Pub. L. 115–282 renumbered section 251 of this title as this section.

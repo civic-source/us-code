@@ -3,20 +3,20 @@ title: "Section 1 - Top water bank"
 usc_title: 43
 usc_section: "1"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 1"
-generated_at: "2026-11-23T21:26:19.803Z"
+generated_at: "2026-11-29T16:08:13.724Z"
 status: "active"
 ---
 
 # § 620n–1. Top water bank
 
 - **(a)** The Secretary of the Interior may create and operate within the available capacity of Navajo Reservoir a top water bank.
-- **(b)** Water made available for the top water bank in accordance with subsections (c) and (d) shall not be subject to section 11 of Public Law 87–483 ( 76 Stat. 99 ).
+- **(b)** Water made available for the top water bank in accordance with subsections (c) and (d) shall not be subject to section 11 of Public Law 87–483 (76 Stat. 99).
 - **(c)** The top water bank authorized under subsection (a) shall be operated in a manner that—
   - **(1)** is consistent with applicable law, except that, notwithstanding any other provision of law, water for purposes other than irrigation may be stored in the Navajo Reservoir pursuant to the rules governing the top water bank established under this section; and
   - **(2)** does not impair the ability of the Secretary of the Interior to deliver water under contracts entered into under—
-    - **(A)** Public Law 87–483 ( 76 Stat. 96 ); and
+    - **(A)** Public Law 87–483 (76 Stat. 96); and
     - **(B)** New Mexico State Engineer File Nos. 2847, 2848, 2849, and 2917.
 - **(d)**
   - **(1)** The Secretary of the Interior, in cooperation with the State of New Mexico (acting through the Interstate Stream Commission), shall develop any terms and procedures for the storage, accounting, and release of water in the top water bank that are necessary to comply with subsection (c).
@@ -31,3 +31,11 @@ status: "active"
 ## Source Credit
 
 *(Apr. 11, 1956, ch. 203, § 16, as added [Pub. L. 111–11, title X, § 10401(b)(2)](https://www.govinfo.gov/link/plaw/111/public/11), Mar. 30, 2009, [123 Stat. 1371](https://www.govinfo.gov/link/statute/123/1371).)*
+
+## Notes
+
+Termination of Section For termination of section by section 10701(e)(2) of Pub. L. 111–11, see Termination Date note below.
+Editorial Notes
+References in Text Public Law 87–483, referred to in subsecs. (b) and (c)(2)(A), is Pub. L. 87–483, June 13, 1962, 76 Stat. 96, which was classified principally to subchapter XXX (§ 615ii et seq.) of chapter 12 of this title, and was omitted from the Code. Section 11 of Pub. L. 87–483 was classified to § 615ss of this title prior to being omitted from the Code.
+Statutory Notes and Related Subsidiaries
+Termination Date Section to be null and void on issuance of a court order terminating a certain Agreement and Contract between New Mexico, the Navajo Nation, and the United States, see section 10701(e)(2) of Pub. L. 111–11, set out as an Agreement note under section 620 of this title.

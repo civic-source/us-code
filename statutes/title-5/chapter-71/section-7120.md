@@ -3,9 +3,9 @@ title: "Section 7120 - Standards of conduct for labor organizations"
 usc_title: 5
 usc_section: "7120"
 chapter: 71
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 7120"
-generated_at: "2026-11-23T21:25:23.335Z"
+generated_at: "2026-11-29T16:07:21.455Z"
 status: "active"
 ---
 
@@ -22,10 +22,15 @@ status: "active"
 - **(c)** A labor organization which has or seeks recognition as a representative of employees under this chapter shall file financial and other reports with the Assistant Secretary of Labor for Labor Management Relations, provide for bonding of officials and employees of the organization, and comply with trusteeship and election standards.
 - **(d)** The Assistant Secretary shall prescribe such regulations as are necessary to carry out the purposes of this section. Such regulations shall conform generally to the principles applied to labor organizations in the private sector. Complaints of violations of this section shall be filed with the Assistant Secretary. In any matter arising under this section, the Assistant Secretary may require a labor organization to cease and desist from violations of this section and require it to take such actions as he considers appropriate to carry out the policies of this section.
 - **(e)** This chapter does not authorize participation in the management of a labor organization or acting as a representative of a labor organization by a management official, a supervisor, or a confidential employee, except as specifically provided in this chapter, or by an employee if the participation or activity would result in a conflict or apparent conflict of interest or would otherwise be incompatible with law or with the official duties of the employee.
-- **(f)** In the case of any labor organization which by omission or commission has willfully and intentionally, with regard to any strike, work stoppage, or slowdown, violated section 7116(b)(7) of this title , the Authority shall, upon an appropriate finding by the Authority of such violation—
+- **(f)** In the case of any labor organization which by omission or commission has willfully and intentionally, with regard to any strike, work stoppage, or slowdown, violated section 7116(b)(7) of this title, the Authority shall, upon an appropriate finding by the Authority of such violation—
   - **(1)** revoke the exclusive recognition status of the labor organization, which shall then immediately cease to be legally entitled and obligated to represent employees in the unit; or
   - **(2)** take any other appropriate disciplinary action.
 
 ## Source Credit
 
 *(Added [Pub. L. 95–454, title VII, § 701](https://www.govinfo.gov/link/plaw/95/public/454), Oct. 13, 1978, [92 Stat. 1210](https://www.govinfo.gov/link/statute/92/1210).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 90 days after Oct. 13, 1978, see section 907 of Pub. L. 95–454, set out as an Effective Date of 1978 Amendment note under section 1101 of this title.

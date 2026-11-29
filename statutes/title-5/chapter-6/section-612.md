@@ -3,9 +3,9 @@ title: "Section 612 - Reports and intervention rights"
 usc_title: 5
 usc_section: "612"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 612"
-generated_at: "2026-11-23T21:25:23.083Z"
+generated_at: "2026-11-29T16:07:21.153Z"
 status: "active"
 ---
 
@@ -18,3 +18,13 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 96–354, § 3(a)](https://www.govinfo.gov/link/plaw/96/public/354), Sept. 19, 1980, [94 Stat. 1170](https://www.govinfo.gov/link/statute/94/1170); amended [Pub. L. 104–121, title II, § 243(b)](https://www.govinfo.gov/link/plaw/104/public/121), Mar. 29, 1996, [110 Stat. 866](https://www.govinfo.gov/link/statute/110/866).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1996—Subsec. (a). Pub. L. 104–121, § 243(b)(1), which directed substitution of “the Committees on the Judiciary and Small Business of the Senate and House of Representatives” for “the committees on the Judiciary of the Senate and the House of Representatives, the Select Committee on Small Business of the Senate, and the Committee on Small Business of the House of Representatives”, was executed by making the substitution for “the Committees on the Judiciary of the Senate and House of Representatives, the Select Committee on Small Business of the Senate, and the Committee on Small Business of the House of Representatives” to reflect the probable intent of Congress. Subsec. (b). Pub. L. 104–121, § 243(b)(2), substituted “his or her views with respect to compliance with this chapter, the adequacy of the rulemaking record with respect to small entities and the” for “his views with respect to the”.
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Small Business of Senate changed to Committee on Small Business and Entrepreneurship of Senate. See Senate Resolution No. 123, One Hundred Seventh Congress, June 29, 2001.
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–121 effective on expiration of 90 days after Mar. 29, 1996, but inapplicable to interpretative rules for which a notice of proposed rulemaking was published prior to Mar. 29, 1996, see section 245 of Pub. L. 104–121, set out as a note under section 601 of this title.
+Effective Date Section effective Jan. 1, 1981, see section 4 of Pub. L. 96–354, set out as a note under section 601 of this title.
+Termination of Reporting Requirements For termination, effective May 15, 2000, of reporting provisions in subsec. (a) of this section, see section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance, and page 191 of House Document No. 103–7.

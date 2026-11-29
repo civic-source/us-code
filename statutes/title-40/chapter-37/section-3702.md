@@ -3,38 +3,30 @@ title: "Section 3702 - Work hours"
 usc_title: 40
 usc_section: "3702"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 3702"
-generated_at: "2026-11-23T21:26:14.871Z"
+generated_at: "2026-11-29T16:08:08.579Z"
 status: "active"
 ---
 
 # § 3702. Work hours
 
-- **(a)** The wages of every laborer and mechanic employed by any contractor or subcontractor in the performance of work on a contract described in section 3701 of this title shall be computed on the basis of a standard workweek of 40 hours. Work in excess of the standard workweek is permitted subject to this section. For each workweek in which the laborer or mechanic is so employed, wages include compensation, at a rate not less than one and one-half times the basic rate of pay, for all hours worked in excess of 40 hours in the workweek.
-- **(b)** A contract described in section 3701 of this title , and any obligation of the Federal Government, a territory of the United States, or the District of Columbia in connection with that contract, must provide that—
+- **(a)** Standard Workweek.— The wages of every laborer and mechanic employed by any contractor or subcontractor in the performance of work on a contract described in section 3701 of this title shall be computed on the basis of a standard workweek of 40 hours. Work in excess of the standard workweek is permitted subject to this section. For each workweek in which the laborer or mechanic is so employed, wages include compensation, at a rate not less than one and one-half times the basic rate of pay, for all hours worked in excess of 40 hours in the workweek.
+- **(b)** Contract Requirements.— A contract described in section 3701 of this title, and any obligation of the Federal Government, a territory of the United States, or the District of Columbia in connection with that contract, must provide that—
   - **(1)** a contractor or subcontractor contracting for any part of the contract work which may require or involve the employment of laborers or mechanics shall not require or permit any laborer or mechanic, in any workweek in which the laborer or mechanic is employed on that work, to work more than 40 hours in that workweek, except as provided in this chapter; and
   - **(2)** when a violation of clause (1) occurs, the contractor and any subcontractor responsible for the violation are liable—
     - **(A)** to the affected employee for the employee’s unpaid wages; and
     - **(B)** to the Government, the District of Columbia, or a territory for liquidated damages as provided in the contract.
-- **(c)** Liquidated damages under subsection (b)(2)(B) shall be computed for each individual employed as a laborer or mechanic in violation of this chapter and shall be equal to $10 for each calendar day on which the individual was required or permitted to work in excess of the standard workweek without payment of the overtime wages required by this chapter.
-- **(d)** Subject to section 3703 of this title , the governmental agency for which the contract work is done or which is providing financial assistance for the work may withhold, or have withheld, from money payable because of work performed by a contractor or subcontractor, amounts administratively determined to be necessary to satisfy the liabilities of the contractor or subcontractor for unpaid wages and liquidated damages as provided in this section.
+- **(c)** Liquidated Damages.— Liquidated damages under subsection (b)(2)(B) shall be computed for each individual employed as a laborer or mechanic in violation of this chapter and shall be equal to $10 for each calendar day on which the individual was required or permitted to work in excess of the standard workweek without payment of the overtime wages required by this chapter.
+- **(d)** Amounts Withheld To Satisfy Liabilities.— Subject to section 3703 of this title, the governmental agency for which the contract work is done or which is providing financial assistance for the work may withhold, or have withheld, from money payable because of work performed by a contractor or subcontractor, amounts administratively determined to be necessary to satisfy the liabilities of the contractor or subcontractor for unpaid wages and liquidated damages as provided in this section.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 3702(a) | 40:328(a). | Pub. L. 87–581, title I, § 102 , Aug. 13, 1962 , 76 Stat. 357 ; Pub. L. 99–145, title XII, § 1241(a) , Nov. 8, 1985 , 99 Stat. 734 . |
+| 3702(a) | 40:328(a). | Pub. L. 87–581, title I, § 102, Aug. 13, 1962, 76 Stat. 357; Pub. L. 99–145, title XII, § 1241(a), Nov. 8, 1985, 99 Stat. 734. |
 | 3702(b) | 40:328(b) (words before (1)), (1), (2) (1st sentence). |  |
 | 3702(c) | 40:328(b)(2) (2d sentence). |  |
 | 3702(d) | 40:328(b)(2) (last sentence). |  |
 
-
-Standard Workweek
-
-Contract Requirements
-
-Liquidated Damages
-
-Amounts Withheld To Satisfy Liabilities
 
 Historical and Revision Notes
 
@@ -61,3 +53,9 @@ Nov. 8, 1985
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1169](https://www.govinfo.gov/link/statute/116/1169); [Pub. L. 109–284, § 6(15)](https://www.govinfo.gov/link/plaw/109/public/284), Sept. 27, 2006, [120 Stat. 1213](https://www.govinfo.gov/link/statute/120/1213).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 3702(a) 40:328(a). Pub. L. 87–581, title I, § 102, Aug. 13, 1962, 76 Stat. 357; Pub. L. 99–145, title XII, § 1241(a), Nov. 8, 1985, 99 Stat. 734. 3702(b) 40:328(b) (words before (1)), (1), (2) (1st sentence). 3702(c) 40:328(b)(2) (2d sentence). 3702(d) 40:328(b)(2) (last sentence). In subsection (a). the words “Notwithstanding any other provision of law” are omitted as unnecessary.
+Editorial Notes
+Amendments 2006—Subsec. (d). Pub. L. 109–284 substituted “To” for “to” in heading.

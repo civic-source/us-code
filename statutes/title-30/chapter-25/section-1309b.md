@@ -3,9 +3,9 @@ title: "Section 1309b - Research"
 usc_title: 30
 usc_section: "1309b"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 1309b"
-generated_at: "2026-11-23T21:26:00.433Z"
+generated_at: "2026-11-29T16:07:55.877Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ The Office of Surface Mining Reclamation and Enforcement is authorized to conduc
 ## Source Credit
 
 *([Pub. L. 95–87, title VII, § 721](https://www.govinfo.gov/link/plaw/95/public/87), as added [Pub. L. 102–486, title XXV, § 2504(c)(3)](https://www.govinfo.gov/link/plaw/102/public/486), Oct. 24, 1992, [106 Stat. 3105](https://www.govinfo.gov/link/statute/106/3105).)*
+
+## Notes
+
+1 So in original. Probably should be capitalized.
+2 See References in Text note below.
+Editorial Notes
+References in Text Section 1231(c)(6) of this title, referred to in text, was repealed and paragraph (8) of section 1231(c) was redesignated (6) by Pub. L. 109–432, div. C, title II, § 201(a)(1), Dec. 20, 2006, 120 Stat. 3006.
+Statutory Notes and Related Subsidiaries
+Change of Name Bureau of Mines redesignated United States Bureau of Mines by section 10(b) of Pub. L. 102–285, set out as a note under section 1 of this title. For provisions relating to closure and transfer of functions of the United States Bureau of Mines, see Transfer of Functions note set out under section 1 of this title.

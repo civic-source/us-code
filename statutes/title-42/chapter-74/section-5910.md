@@ -1,13 +1,17 @@
 ---
-title: "Section 5910 - Repealed. Pub. L. 104–66, title II, § 2021(i) , Dec. 21, 1995 , 109 Stat. 727"
+title: "Section 5910 - Repealed. Pub. L. 104–66, title II, § 2021(i), Dec. 21, 1995, 109 Stat. 727"
 usc_title: 42
 usc_section: "5910"
 chapter: 74
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5910"
-generated_at: "2026-11-23T21:26:32.841Z"
+generated_at: "2026-11-29T16:08:23.305Z"
 status: "repealed"
 ---
 
-# § 5910. Repealed. Pub. L. 104–66, title II, § 2021(i) , Dec. 21, 1995 , 109 Stat. 727
+# § 5910. Repealed. Pub. L. 104–66, title II, § 2021(i), Dec. 21, 1995, 109 Stat. 727
 
+
+## Notes
+
+Section, Pub. L. 93–577, § 11, Dec. 31, 1974, 88 Stat. 1892; Pub. L. 95–91, title III, § 301(a), title VII, §§ 703, 707, Aug. 4, 1977, 91 Stat. 577, 606, 607; 1977 Reorg. Plan No. 1, § 5E, 42 F.R. 56101, 91 Stat. 1634, related to environmental evaluations by Administrator of Environmental Protection Agency.

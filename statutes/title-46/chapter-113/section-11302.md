@@ -3,9 +3,9 @@ title: "Section 11302 - Manner of making entries"
 usc_title: 46
 usc_section: "11302"
 chapter: 113
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 11302"
-generated_at: "2026-11-23T21:26:37.125Z"
+generated_at: "2026-11-29T16:08:27.019Z"
 status: "active"
 ---
 
@@ -13,11 +13,11 @@ status: "active"
 
 Each entry made in the official logbook—
 
-  - **(1)** shall be made as soon as possible after the occurrence;
-  - **(2)** if not made on the day of the occurrence, shall be dated and state the date of the occurrence;
-  - **(3)** if the entry is about an occurrence happening before the vessel’s arrival at the final port of discharge, shall be made not later than 24 hours after the arrival;
-  - **(4)** shall be signed by the master; and
-  - **(5)** shall be signed by the chief mate or another seaman.
+- **(1)** shall be made as soon as possible after the occurrence;
+- **(2)** if not made on the day of the occurrence, shall be dated and state the date of the occurrence;
+- **(3)** if the entry is about an occurrence happening before the vessel’s arrival at the final port of discharge, shall be made not later than 24 hours after the arrival;
+- **(4)** shall be signed by the master; and
+- **(5)** shall be signed by the chief mate or another seaman.
 
 | Historical and Revision Notes | Col 2 |
 | --- | --- |
@@ -31,3 +31,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 581](https://www.govinfo.gov/link/statute/97/581).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 11302 46:202 Section 11302 describes the manner in which entries shall be made in the logbook, specifying when they shall be made, who shall sign them, and requiring that they shall be dated.

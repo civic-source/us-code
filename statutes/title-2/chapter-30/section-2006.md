@@ -3,9 +3,9 @@ title: "Section 2006 - Withdrawal by Representative of request for vacant rooms"
 usc_title: 2
 usc_section: "2006"
 chapter: 30
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 2006"
-generated_at: "2026-11-23T21:25:21.270Z"
+generated_at: "2026-11-29T16:07:19.868Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ A Representative or Representative-elect making request for the assignment of a 
 ## Source Credit
 
 *(May 28, 1908, No. 30, [35 Stat. 578](https://www.govinfo.gov/link/statute/35/578).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was classified to section 179 of former Title 40, prior to the enactment of Title 40, Public Buildings, Property, and Works, by Pub. L. 107–217, § 1, Aug. 21, 2002, 116 Stat. 1062.

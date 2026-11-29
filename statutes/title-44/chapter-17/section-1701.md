@@ -3,9 +3,9 @@ title: "Section 1701 - Publications for public distribution to be distributed by
 usc_title: 44
 usc_section: "1701"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 1701"
-generated_at: "2026-11-23T21:26:18.396Z"
+generated_at: "2026-11-29T16:08:14.124Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Money appropriated by any Act may not be used for services in an executive depar
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1278](https://www.govinfo.gov/link/statute/82/1278); [Pub. L. 113–235, div. H, title I, § 1301(b)](https://www.govinfo.gov/link/plaw/113/public/235), (c), Dec. 16, 2014, [128 Stat. 2537](https://www.govinfo.gov/link/statute/128/2537).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 95 (Aug. 23, 1912, ch. 350, § 8, 37 Stat. 414; July 2, 1954, ch. 455, title I, § 101, 68 Stat. 397). “House of Representatives Publications Distribution Service” is substituted for “House Folding Room” because of the change of name under authority of Public Law 88–652. The term “executive department, independent office, and establishment of the Government” is substituted for “executive department and other Government establishment” for uniformity.
+Editorial Notes
+Amendments Pub. L. 113–235, § 1301(c), substituted “Director of the Government Publishing Office” for “Public Printer” wherever appearing in section catchline and text.
+Statutory Notes and Related Subsidiaries
+Change of Name “Government Publishing Office” substituted for “Government Printing Office” in text on authority of section 1301(b) of Pub. L. 113–235, set out as a note preceding section 301 of this title.

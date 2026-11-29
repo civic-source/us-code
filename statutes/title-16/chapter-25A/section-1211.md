@@ -3,9 +3,9 @@ title: "Section 1211 - Congressional statement of purpose"
 usc_title: 16
 usc_section: "1211"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1211"
-generated_at: "2026-11-23T21:25:51.837Z"
+generated_at: "2026-11-29T16:07:47.121Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ For the purpose of conserving and protecting coral reef resources of the tropica
 ## Source Credit
 
 *([Pub. L. 91–427, § 1](https://www.govinfo.gov/link/plaw/91/public/427), Sept. 26, 1970, [84 Stat. 884](https://www.govinfo.gov/link/statute/84/884); 1970 Reorg. Plan No. 4, eff. Oct. 3, 1970, 35 F.R. 15627, [84 Stat. 2090](https://www.govinfo.gov/link/statute/84/2090).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions “Secretary of Commerce” substituted in text for “Secretary of the Interior” in view of: creation of National Oceanic and Atmospheric Administration in Department of Commerce and Office of Administrator of such Administration; abolition of Bureau of Commercial Fisheries in Department of the Interior and Office of Director of such Bureau; transfers of functions, including functions formerly vested by law in Secretary of the Interior or Department of the Interior which were administered through Bureau of Commercial Fisheries or were primarily related to such Bureau, exclusive of certain enumerated functions with respect to Great Lakes fishery research, Missouri River Reservoir research, Gulf Breeze Biological Laboratory, and Trans-Alaska pipeline investigations; and transfer of marine sport fish program of Bureau of Sport Fisheries and Wildlife by Reorg. Plan No. 4 of 1970, eff. Oct. 3, 1970, 35 F.R. 15627, 84 Stat. 2090, set out in the Appendix to Title 5, Government Organization and Employees.
+Termination of Trust Territory of the Pacific Islands For termination of Trust Territory of the Pacific Islands, see note set out preceding section 1681 of Title 48, Territories and Insular Possessions.

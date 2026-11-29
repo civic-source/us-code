@@ -3,9 +3,9 @@ title: "Section 1457 - Publication and distribution of citizenship textbooks; us
 usc_title: 8
 usc_section: "1457"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 1457"
-generated_at: "2026-11-23T21:25:25.198Z"
+generated_at: "2026-11-29T16:07:23.475Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Authorization is granted for the publication and distribution of the citizenship
 ## Source Credit
 
 *(June 27, 1952, ch. 477, title III, ch. 2, § 346, [66 Stat. 266](https://www.govinfo.gov/link/statute/66/266).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Abolition of Immigration and Naturalization Service and Transfer of Functions For abolition of Immigration and Naturalization Service, transfer of functions, and treatment of related references, see note set out under section 1551 of this title.

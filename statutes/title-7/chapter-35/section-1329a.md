@@ -3,9 +3,9 @@ title: "Section 1329a - Discontinuance of acreage allotments on corn"
 usc_title: 7
 usc_section: "1329a"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1329a"
-generated_at: "2026-11-23T21:25:28.033Z"
+generated_at: "2026-11-29T16:07:26.120Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Notwithstanding any other provision of law, acreage allotments and a commercial 
 ## Source Credit
 
 *(Feb. 16, 1938, ch. 30, title III, § 330, as added Oct. 31, 1949, ch. 792, title I, § 104(b)(1), as added [Pub. L. 85–835, title II, § 201](https://www.govinfo.gov/link/plaw/85/public/835), Aug. 28, 1958, [72 Stat. 994](https://www.govinfo.gov/link/statute/72/994).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Inapplicability of Section Section inapplicable to 2014 through 2018 crops of covered commodities, cotton, and sugar and inapplicable to milk during period beginning Feb. 7, 2014, through Dec. 31, 2018, see section 9092(a)(1) of this title. Section inapplicable to 2008 through 2012 crops of covered commodities, peanuts, and sugar and inapplicable to milk during period beginning June 18, 2008, through Dec. 31, 2012, see section 8782(a)(1) of this title. Section inapplicable to 2002 through 2007 crops of covered commodities, peanuts, and sugar and inapplicable to milk during period beginning May 13, 2002, through Dec. 31, 2007, see section 7992(a)(1) of this title. Section inapplicable to 1996 through 2001 crops of loan commodities, peanuts, and sugar and inapplicable to milk during period beginning Apr. 4, 1996, and ending Dec. 31, 2002, see section 7301(a)(1)(A) of this title.
+1958 Referendum for Selection of Alternative Corn Program; Operative Status of Certain Provisions Corn producers voted for adoption of price support program as provided in section 1444a(b) of this title (254,262) rather than alternative corn acreage allotment and price support program (102,907), the ballot making operative sections 1329a and 1444b and repeal of section 1441(d)(4) of this title.

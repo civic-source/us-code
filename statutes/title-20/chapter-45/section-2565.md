@@ -3,20 +3,26 @@ title: "Section 2565 - Wayne Morse Chair of Law and Politics"
 usc_title: 20
 usc_section: "2565"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 2565"
-generated_at: "2026-11-23T21:25:47.394Z"
+generated_at: "2026-11-29T16:07:44.529Z"
 status: "active"
 ---
 
 # § 2565. Wayne Morse Chair of Law and Politics
 
-- **(a)** The Secretary of Education (hereinafter in this section referred to as the “Secretary”) is authorized to provide financial assistance in accordance with the provisions of this section to assist in establishing the Wayne Morse Chair of Law and Politics at the University of Oregon, of Eugene, Oregon.
-- **(b)**
+- **(a)** Establishment The Secretary of Education (hereinafter in this section referred to as the “Secretary”) is authorized to provide financial assistance in accordance with the provisions of this section to assist in establishing the Wayne Morse Chair of Law and Politics at the University of Oregon, of Eugene, Oregon.
+- **(b)** Federal share; application for financial assistance
   - **(1)** For purposes of this section, the Federal share of the cost of establishing the Wayne Morse Chair of Law and Politics shall not exceed 50 per centum.
   - **(2)** No financial assistance under this section may be made except upon an application at such time, in such manner, and containing or accompanied by such information, as the Secretary may reasonably require.
-- **(c)** There are authorized to be appropriated such sums, not to exceed $500,000, as may be necessary to carry out the provisions of this section. Funds appropriated pursuant to this section shall remain available until expended.
+- **(c)** Authorization of appropriations There are authorized to be appropriated such sums, not to exceed $500,000, as may be necessary to carry out the provisions of this section. Funds appropriated pursuant to this section shall remain available until expended.
 
 ## Source Credit
 
 *([Pub. L. 94–482, title V, § 525](https://www.govinfo.gov/link/plaw/94/public/482), Oct. 12, 1976, [90 Stat. 2241](https://www.govinfo.gov/link/statute/90/2241); [Pub. L. 96–88, title III, § 301(a)(1)](https://www.govinfo.gov/link/plaw/96/public/88), title V, § 507, Oct. 17, 1979, [93 Stat. 677](https://www.govinfo.gov/link/statute/93/677), 692.)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 30 days after Oct. 12, 1976, except either as specifically otherwise provided or, if not so specifically otherwise provided, effective July 1, 1976, where section provides for authorization of appropriations, see section 532 of Pub. L. 94–482, set out as an Effective Date of 1976 Amendment note under section 1001 of this title.
+Transfer of Functions “Secretary” substituted for “Commissioner” in subsecs. (a) and (b) pursuant to sections 301(a)(1) and 507 of Pub. L. 96–88, which are classified to sections 3441(a)(1) and 3507 of this title and which transferred functions of Commissioner of Education to Secretary of Education.

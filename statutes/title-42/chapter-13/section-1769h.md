@@ -1,13 +1,19 @@
 ---
-title: "Section 1769h - Repealed. Pub. L. 111–296, title IV, § 441(a)(14) , Dec. 13, 2010 , 124 Stat. 3264"
+title: "Section 1769h - Repealed. Pub. L. 111–296, title IV, § 441(a)(14), Dec. 13, 2010, 124 Stat. 3264"
 usc_title: 42
 usc_section: "1769h"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1769h"
-generated_at: "2026-11-23T21:26:32.167Z"
+generated_at: "2026-11-29T16:08:22.737Z"
 status: "repealed"
 ---
 
-# § 1769h. Repealed. Pub. L. 111–296, title IV, § 441(a)(14) , Dec. 13, 2010 , 124 Stat. 3264
+# § 1769h. Repealed. Pub. L. 111–296, title IV, § 441(a)(14), Dec. 13, 2010, 124 Stat. 3264
 
+
+## Notes
+
+Section, act June 4, 1946, ch. 281, § 27, as added Pub. L. 103–448, title I, § 124, Nov. 2, 1994, 108 Stat. 4732; amended Pub. L. 105–220, title IV, § 414(d), Aug. 7, 1998, 112 Stat. 1242; Pub. L. 105–336, title I, § 113, Oct. 31, 1998, 112 Stat. 3157, related to accommodation of the special dietary needs of individuals with disabilities.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Oct. 1, 2010, except as otherwise specifically provided, see section 445 of Pub. L. 111–296, set out as an Effective Date of 2010 Amendment note under section 1751 of this title.

@@ -3,33 +3,33 @@ title: "Section 8742 - Identification of, and imposition of sanctions with respe
 usc_title: 22
 usc_section: "8742"
 chapter: 94
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 8742"
-generated_at: "2026-11-23T21:25:58.752Z"
+generated_at: "2026-11-29T16:07:53.960Z"
 status: "active"
 ---
 
 # § 8742. Identification of, and imposition of sanctions with respect to, persons that support or conduct certain transactions with Iran’s Revolutionary Guard Corps or other sanctioned persons
 
-- **(a)**
-  - **(1)** Not later than 90 days after August 10, 2012 , and every 180 days thereafter, the President shall submit to the appropriate congressional committees a report identifying foreign persons that the President determines, on or after August 10, 2012 , knowingly—
-    - **(A)** materially assist, sponsor, or provide financial, material, or technological support for, or goods or services in support of, Iran’s Revolutionary Guard Corps or any of its officials, agents, or affiliates the property and interests in property of which are blocked pursuant to the International Emergency Economic Powers Act ( 50 U.S.C. 1701 et seq.);
+- **(a)** Identification
+  - **(1)** In general Not later than 90 days after August 10, 2012, and every 180 days thereafter, the President shall submit to the appropriate congressional committees a report identifying foreign persons that the President determines, on or after August 10, 2012, knowingly—
+    - **(A)** materially assist, sponsor, or provide financial, material, or technological support for, or goods or services in support of, Iran’s Revolutionary Guard Corps or any of its officials, agents, or affiliates the property and interests in property of which are blocked pursuant to the International Emergency Economic Powers Act (50 U.S.C. 1701 et seq.);
     - **(B)** engage in a significant transaction or transactions with Iran’s Revolutionary Guard Corps or any of its officials, agents, or affiliates—
       - **(i)** the property and interests in property of which are blocked pursuant to that Act; or
-      - **(ii)** that are identified under section 8741(a)(1) of this title or pursuant to paragraph (4)(A) of section 8513(c) of this title , as added by section 312; or
+      - **(ii)** that are identified under section 8741(a)(1) of this title or pursuant to paragraph (4)(A) of section 8513(c) of this title, as added by section 312; or
     - **(C)** engage in a significant transaction or transactions with—
       - **(i)** a person subject to financial sanctions pursuant to United Nations Security Council Resolution 1737 (2006), 1747 (2007), 1803 (2008), or 1929 (2010), or any other resolution that is adopted by the Security Council and imposes sanctions with respect to Iran or modifies such sanctions; or
       - **(ii)** a person acting on behalf of or at the direction of, or owned or controlled by, a person described in clause (i).
-  - **(2)** A report submitted under paragraph (1) shall be submitted in unclassified form but may contain a classified annex.
-  - **(3)** For purposes of paragraph (1), the term “transaction” includes a barter transaction.
-- **(b)** If the President determines under subsection (a)(1) that a foreign person has knowingly engaged in an activity described in that subsection, the President—
+  - **(2)** Form of report A report submitted under paragraph (1) shall be submitted in unclassified form but may contain a classified annex.
+  - **(3)** Barter transactions For purposes of paragraph (1), the term “transaction” includes a barter transaction.
+- **(b)** Imposition of sanctions If the President determines under subsection (a)(1) that a foreign person has knowingly engaged in an activity described in that subsection, the President—
   - **(1)** shall impose 5 or more of the sanctions described in section 6(a) of the Iran Sanctions Act of 1996, as amended by section 204; and
-  - **(2)** may impose additional sanctions pursuant to the International Emergency Economic Powers Act ( 50 U.S.C. 1701 et seq.) with respect to the person.
-- **(c)** The President may terminate a sanction imposed with respect to a foreign person pursuant to subsection (b) if the President determines that the person—
+  - **(2)** may impose additional sanctions pursuant to the International Emergency Economic Powers Act (50 U.S.C. 1701 et seq.) with respect to the person.
+- **(c)** Termination The President may terminate a sanction imposed with respect to a foreign person pursuant to subsection (b) if the President determines that the person—
   - **(1)** no longer engages in the activity for which the sanction was imposed; and
   - **(2)** has provided assurances to the President that the person will not engage in any activity described in subsection (a)(1) in the future.
-- **(d)**
-  - **(1)** The President may waive the imposition of sanctions under subsection (b) with respect to a foreign person if the President—
+- **(d)** Waiver of imposition of sanctions
+  - **(1)** In general The President may waive the imposition of sanctions under subsection (b) with respect to a foreign person if the President—
     - **(A)**
       - **(i)** determines that the person has ceased the activity for which sanctions would otherwise be imposed and has taken measures to prevent a recurrence of the activity; or
       - **(ii)** determines that it is essential to the national security interests of the United States to do so; and
@@ -37,11 +37,11 @@ status: "active"
       - **(i)** identifies the foreign person with respect to which the waiver applies;
       - **(ii)** describes the activity that would otherwise subject the foreign person to the imposition of sanctions under subsection (b); and
       - **(iii)** sets forth the reasons for the determination.
-  - **(2)** A report submitted under paragraph (1)(B) shall be submitted in unclassified form but may contain a classified annex.
-- **(e)** Notwithstanding any other provision of this subchapter and subject to paragraph (2), the President shall not be required to make any identification of a foreign person under subsection (a) or any identification or designation of a foreign person under section 8741(a) of this title if the President—
+  - **(2)** Form of report A report submitted under paragraph (1)(B) shall be submitted in unclassified form but may contain a classified annex.
+- **(e)** Waiver of identifications and designations Notwithstanding any other provision of this subchapter and subject to paragraph (2), the President shall not be required to make any identification of a foreign person under subsection (a) or any identification or designation of a foreign person under section 8741(a) of this title if the President—
   - **(1)** determines that doing so would cause damage to the national security of the United States; and
   - **(2)** notifies the appropriate congressional committees of the exercise of the authority provided under this subsection.
-- **(f)** The following provisions of the Iran Sanctions Act of 1996, as amended by this Act, apply with respect to the imposition under subsection (b)(1) of sanctions relating to activities described in subsection (a)(1) to the same extent that such provisions apply with respect to the imposition of sanctions under section 5(a) of the Iran Sanctions Act of 1996:
+- **(f)** Application of provisions of Iran Sanctions Act of 1996 The following provisions of the Iran Sanctions Act of 1996, as amended by this Act, apply with respect to the imposition under subsection (b)(1) of sanctions relating to activities described in subsection (a)(1) to the same extent that such provisions apply with respect to the imposition of sanctions under section 5(a) of the Iran Sanctions Act of 1996:
   - **(1)** Subsections (c) and (e) of section 4.
   - **(2)** Subsections (c), (d), and (f) of section 5.
   - **(3)** Section 8.
@@ -54,3 +54,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 112–158, title III, § 302](https://www.govinfo.gov/link/plaw/112/public/158), Aug. 10, 2012, [126 Stat. 1243](https://www.govinfo.gov/link/statute/126/1243).)*
+
+## Notes
+
+Termination of Section For termination of section, see section 8785(a) of this title.
+Editorial Notes
+References in Text The International Emergency Economic Powers Act, referred to in subsecs. (a)(1)(A), (B)(i) and (b)(2), is title II of Pub. L. 95–223, Dec. 28, 1977, 91 Stat. 1626, which is classified generally to chapter 35 (§ 1701 et seq.) of Title 50, War and National Defense. For complete classification of this Act to the Code, see Short Title note set out under section 1701 of Title 50 and Tables. Section 8513(c) of this title, as added by section 312, referred to in subsec. (a)(1)(B)(ii), means section 8513(c) of this title, as added by section 312 of Pub. L. 112–158. The Iran Sanctions Act of 1996, referred to in subsecs. (b)(1) and (f), is Pub. L. 104–172, Aug. 5, 1996, 110 Stat. 1541, which is set out as a note under section 1701 of Title 50, War and National Defense. Section 6(a) of the Act, as amended by section 204, is section 6(a) of Pub. L. 104–172, as amended by section 204 of Pub. L. 112–158. This Act, referred to in subsec. (f), is Pub. L. 112–158, Aug. 10, 2012, 126 Stat. 1214, known as the Iran Threat Reduction and Syria Human Rights Act of 2012, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 8701 of this title and Tables.

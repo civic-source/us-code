@@ -3,16 +3,16 @@ title: "Section 894 - Actions to address sexual harassment at National Oceanic a
 usc_title: 33
 usc_section: "894"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 894"
-generated_at: "2026-11-23T21:26:11.347Z"
+generated_at: "2026-11-29T16:08:06.594Z"
 status: "active"
 ---
 
 # § 894. Actions to address sexual harassment at National Oceanic and Atmospheric Administration
 
-- **(a)** Not later than 1 year after December 23, 2016 , the Secretary of Commerce shall, acting through the Under Secretary for Oceans and Atmosphere, develop a policy on the prevention of and response to sexual harassment involving employees of the National Oceanic and Atmospheric Administration, members of the commissioned officer corps of the Administration, and individuals who work with or conduct business on behalf of the Administration.
-- **(b)** The policy developed under subsection (a) shall include—
+- **(a)** Required policy Not later than 1 year after December 23, 2016, the Secretary of Commerce shall, acting through the Under Secretary for Oceans and Atmosphere, develop a policy on the prevention of and response to sexual harassment involving employees of the National Oceanic and Atmospheric Administration, members of the commissioned officer corps of the Administration, and individuals who work with or conduct business on behalf of the Administration.
+- **(b)** Matters to be specified in policy The policy developed under subsection (a) shall include—
   - **(1)** establishment of a program to promote awareness of the incidence of sexual harassment;
   - **(2)** clear procedures an individual should follow in the case of an occurrence of sexual harassment, including—
     - **(A)** a specification of the person or persons to whom an alleged occurrence of sexual harassment should be reported by an individual and options for confidential reporting, including—
@@ -23,14 +23,14 @@ status: "active"
     - **(A)** questions regarding sexual harassment can be confidentially asked and confidentially answered; and
     - **(B)** incidents of sexual harassment can be reported on a restricted or unrestricted basis; and
   - **(4)** a prohibition on retaliation and consequences for retaliatory actions.
-- **(c)** In developing the policy required by subsection (a), the Secretary may consult or receive assistance from such State, local, and national organizations and subject matter experts as the Secretary considers appropriate.
-- **(d)** The Secretary shall ensure that the policy developed under subsection (a) is available to—
+- **(c)** Consultation and assistance In developing the policy required by subsection (a), the Secretary may consult or receive assistance from such State, local, and national organizations and subject matter experts as the Secretary considers appropriate.
+- **(d)** Availability of policy The Secretary shall ensure that the policy developed under subsection (a) is available to—
   - **(1)** all employees of the Administration and members of the commissioned officer corps of the Administration, including those employees and members who conduct field work for the Administration; and
   - **(2)** the public.
-- **(e)** The Secretary shall designate out of existing staff at least 1 employee of the Administration who is tasked with handling matters relating to equal employment opportunity or sexual harassment at each marine and aviation center of the Administration.
-- **(f)**
-  - **(1)** Not less frequently than 4 times each year, the Director of the Civil Rights Office of the Administration shall submit to the Under Secretary a report on sexual harassment in the Administration.
-  - **(2)** Each report submitted under paragraph (1) shall include the following:
+- **(e)** Geographic distribution of equal employment opportunity personnel The Secretary shall designate out of existing staff at least 1 employee of the Administration who is tasked with handling matters relating to equal employment opportunity or sexual harassment at each marine and aviation center of the Administration.
+- **(f)** Quarterly reports
+  - **(1)** In general Not less frequently than 4 times each year, the Director of the Civil Rights Office of the Administration shall submit to the Under Secretary a report on sexual harassment in the Administration.
+  - **(2)** Contents Each report submitted under paragraph (1) shall include the following:
     - **(A)** The number of sexual harassment cases, both actionable and non-actionable, involving individuals covered by the policy developed under subsection (a).
     - **(B)** The number of open actionable sexual harassment cases and how long the cases have been open.
     - **(C)** Such trends or region-specific issues as the Director may have discovered with respect to sexual harassment in the Administration.
@@ -39,3 +39,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 114–328, div. C, title XXXV, § 3541](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2800](https://www.govinfo.gov/link/statute/130/2800); [Pub. L. 116–259, title V, § 504(a)(1)](https://www.govinfo.gov/link/plaw/116/public/259), Dec. 23, 2020, [134 Stat. 1180](https://www.govinfo.gov/link/statute/134/1180).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2020—Subsec. (b)(3)(B). Pub. L. 116–259 substituted “can be reported on a restricted or unrestricted basis” for “can be confidentially reported”.

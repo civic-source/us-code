@@ -3,22 +3,29 @@ title: "Section 2211a - Preserving United States harbors"
 usc_title: 33
 usc_section: "2211a"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 2211a"
-generated_at: "2026-11-23T21:26:11.422Z"
+generated_at: "2026-11-29T16:08:06.728Z"
 status: "active"
 ---
 
 # § 2211a. Preserving United States harbors
 
-- **(a)** Upon a request from a non-Federal interest, the Secretary shall review a report developed by the non-Federal interest that provides an economic justification for Federal investment in the operation and maintenance of a federally authorized harbor or inland harbor (referred to in this section as a “federally authorized harbor”).
-- **(b)** A report submitted under subsection (a) may provide for an economic justification of Federal investment in the operation and maintenance of a federally authorized harbor based on—
+- **(a)** In general Upon a request from a non-Federal interest, the Secretary shall review a report developed by the non-Federal interest that provides an economic justification for Federal investment in the operation and maintenance of a federally authorized harbor or inland harbor (referred to in this section as a “federally authorized harbor”).
+- **(b)** Justification of investment A report submitted under subsection (a) may provide for an economic justification of Federal investment in the operation and maintenance of a federally authorized harbor based on—
   - **(1)** the projected economic benefits, including transportation savings and job creation; and
   - **(2)** other factors, including navigation safety, national security, and sustainability of subsistence harbors.
-- **(c)** Not later than 180 days after the date on which the Secretary receives a report under subsection (a), the Secretary shall provide to the non-Federal interest a written response to the report, including an assessment of the information provided by the non-Federal interest.
-- **(d)** As the Secretary determines to be appropriate, the Secretary may use the information provided in the report under subsection (a) to justify additional operation and maintenance funding for a federally authorized harbor in accordance with section 2211(b) of this title .
-- **(e)** Nothing in this section may be construed to preclude the operation and maintenance of a federally authorized harbor under section 2211(b) of this title .
+- **(c)** Written response Not later than 180 days after the date on which the Secretary receives a report under subsection (a), the Secretary shall provide to the non-Federal interest a written response to the report, including an assessment of the information provided by the non-Federal interest.
+- **(d)** Prioritization As the Secretary determines to be appropriate, the Secretary may use the information provided in the report under subsection (a) to justify additional operation and maintenance funding for a federally authorized harbor in accordance with section 2211(b) of this title.
+- **(e)** Limitation on statutory construction Nothing in this section may be construed to preclude the operation and maintenance of a federally authorized harbor under section 2211(b) of this title.
 
 ## Source Credit
 
 *([Pub. L. 113–121, title II, § 2107](https://www.govinfo.gov/link/plaw/113/public/121), June 10, 2014, [128 Stat. 1281](https://www.govinfo.gov/link/statute/128/1281).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Water Resources Reform and Development Act of 2014, and not as part of the Water Resources Development Act of 1986 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+“Secretary” Defined Secretary means the Secretary of the Army, see section 2 of Pub. L. 113–121, set out as a note under section 2201 of this title.

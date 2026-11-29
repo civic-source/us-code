@@ -3,15 +3,15 @@ title: "Section 20914 - Information required in registration"
 usc_title: 34
 usc_section: "20914"
 chapter: 209
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 20914"
-generated_at: "2026-11-23T21:26:09.796Z"
+generated_at: "2026-11-29T16:08:05.738Z"
 status: "active"
 ---
 
 # § 20914. Information required in registration
 
-- **(a)** The sex offender shall provide the following information to the appropriate official for inclusion in the sex offender registry:
+- **(a)** Provided by the offender The sex offender shall provide the following information to the appropriate official for inclusion in the sex offender registry:
   - **(1)** The name of the sex offender (including any alias used by the individual).
   - **(2)** The Social Security number of the sex offender.
   - **(3)** The address of each residence at which the sex offender resides or will reside.
@@ -20,7 +20,7 @@ status: "active"
   - **(6)** The license plate number and a description of any vehicle owned or operated by the sex offender.
   - **(7)** Information relating to intended travel of the sex offender outside the United States, including any anticipated dates and places of departure, arrival, or return, carrier and flight numbers for air travel, destination country and address or other contact information therein, means and purpose of travel, and any other itinerary or other travel-related information required by the Attorney General.
   - **(8)** Any other information required by the Attorney General.
-- **(b)** The jurisdiction in which the sex offender registers shall ensure that the following information is included in the registry for that sex offender:
+- **(b)** Provided by the jurisdiction The jurisdiction in which the sex offender registers shall ensure that the following information is included in the registry for that sex offender:
   - **(1)** A physical description of the sex offender.
   - **(2)** The text of the provision of law defining the criminal offense for which the sex offender is registered.
   - **(3)** The criminal history of the sex offender, including the date of all arrests and convictions; the status of parole, probation, or supervised release; registration status; and the existence of any outstanding arrest warrants for the sex offender.
@@ -29,8 +29,14 @@ status: "active"
   - **(6)** A DNA sample of the sex offender.
   - **(7)** A photocopy of a valid driver’s license or identification card issued to the sex offender by a jurisdiction.
   - **(8)** Any other information required by the Attorney General.
-- **(c)** A sex offender shall provide and update information required under subsection (a), including information relating to intended travel outside the United States required under paragraph (7) of that subsection, in conformity with any time and manner requirements prescribed by the Attorney General.
+- **(c)** Time and manner A sex offender shall provide and update information required under subsection (a), including information relating to intended travel outside the United States required under paragraph (7) of that subsection, in conformity with any time and manner requirements prescribed by the Attorney General.
 
 ## Source Credit
 
 *([Pub. L. 109–248, title I, § 114](https://www.govinfo.gov/link/plaw/109/public/248), July 27, 2006, [120 Stat. 594](https://www.govinfo.gov/link/statute/120/594); [Pub. L. 114–119, § 6(a)](https://www.govinfo.gov/link/plaw/114/public/119), Feb. 8, 2016, [130 Stat. 22](https://www.govinfo.gov/link/statute/130/22).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 16914 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Amendments 2016—Subsec. (a)(7), (8). Pub. L. 114–119, § 6(a)(1), added par. (7) and redesignated former par. (7) as (8). Subsec. (c). Pub. L. 114–119, § 6(a)(2), added subsec. (c).

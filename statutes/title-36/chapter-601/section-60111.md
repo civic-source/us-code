@@ -3,9 +3,9 @@ title: "Section 60111 - Liability for acts of officers and agents"
 usc_title: 36
 usc_section: "60111"
 chapter: 601
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 60111"
-generated_at: "2026-11-23T21:26:13.583Z"
+generated_at: "2026-11-29T16:08:09.364Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The corporation is liable for the acts of its officers and agents acting within 
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 60111 | 36:4809. | Nov. 5, 1990 , Pub. L. 101–510, title XVI, § 1609 , 104 Stat. 1737 . |
+| 60111 | 36:4809. | Nov. 5, 1990, Pub. L. 101–510, title XVI, § 1609, 104 Stat. 1737. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Pub. L. 101–510, title XVI, § 1609
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1347](https://www.govinfo.gov/link/statute/112/1347).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 60111 36:4809. Nov. 5, 1990, Pub. L. 101–510, title XVI, § 1609, 104 Stat. 1737.

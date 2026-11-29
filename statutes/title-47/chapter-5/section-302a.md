@@ -3,28 +3,28 @@ title: "Section 302a - Devices which interfere with radio reception"
 usc_title: 47
 usc_section: "302a"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 302a"
-generated_at: "2026-11-23T21:26:35.976Z"
+generated_at: "2026-11-29T16:08:27.622Z"
 status: "active"
 ---
 
 # § 302a. Devices which interfere with radio reception
 
-- **(a)** The Commission may, consistent with the public interest, convenience, and necessity, make reasonable regulations (1) governing the interference potential of devices which in their operation are capable of emitting radio frequency energy by radiation, conduction, or other means in sufficient degree to cause harmful interference to radio communications; and (2) establishing minimum performance standards for home electronic equipment and systems to reduce their susceptibility to interference from radio frequency energy. Such regulations shall be applicable to the manufacture, import, sale, offer for sale, or shipment of such devices and home electronic equipment and systems, and to the use of such devices.
-- **(b)** No person shall manufacture, import, sell, offer for sale, or ship devices or home electronic equipment and systems, or use devices, which fail to comply with regulations promulgated pursuant to this section.
-- **(c)** The provisions of this section shall not be applicable to carriers transporting such devices or home electronic equipment and systems without trading in them, to devices or home electronic equipment and systems manufactured solely for export, to the manufacture, assembly, or installation of devices or home electronic equipment and systems for its own use by a public utility engaged in providing electric service, or to devices or home electronic equipment and systems for use by the Government of the United States or any agency thereof. Devices and home electronic equipment and systems for use by the Government of the United States or any agency thereof shall be developed, procured, or otherwise acquired, including offshore procurement, under United States Government criteria, standards, or specifications designed to achieve the objectives of reducing interference to radio reception and to home electronic equipment and systems, taking into account the unique needs of national defense and security.
-- **(d)**
-  - **(1)** Within 180 days after October 28, 1992 , the Commission shall prescribe and make effective regulations denying equipment authorization (under part 15 of title 47, Code of Federal Regulations, or any other part of that title) for any scanning receiver that is capable of—
+- **(a)** Regulations The Commission may, consistent with the public interest, convenience, and necessity, make reasonable regulations (1) governing the interference potential of devices which in their operation are capable of emitting radio frequency energy by radiation, conduction, or other means in sufficient degree to cause harmful interference to radio communications; and (2) establishing minimum performance standards for home electronic equipment and systems to reduce their susceptibility to interference from radio frequency energy. Such regulations shall be applicable to the manufacture, import, sale, offer for sale, or shipment of such devices and home electronic equipment and systems, and to the use of such devices.
+- **(b)** Restrictions No person shall manufacture, import, sell, offer for sale, or ship devices or home electronic equipment and systems, or use devices, which fail to comply with regulations promulgated pursuant to this section.
+- **(c)** Exceptions The provisions of this section shall not be applicable to carriers transporting such devices or home electronic equipment and systems without trading in them, to devices or home electronic equipment and systems manufactured solely for export, to the manufacture, assembly, or installation of devices or home electronic equipment and systems for its own use by a public utility engaged in providing electric service, or to devices or home electronic equipment and systems for use by the Government of the United States or any agency thereof. Devices and home electronic equipment and systems for use by the Government of the United States or any agency thereof shall be developed, procured, or otherwise acquired, including offshore procurement, under United States Government criteria, standards, or specifications designed to achieve the objectives of reducing interference to radio reception and to home electronic equipment and systems, taking into account the unique needs of national defense and security.
+- **(d)** Cellular telecommunications receivers
+  - **(1)** Within 180 days after October 28, 1992, the Commission shall prescribe and make effective regulations denying equipment authorization (under part 15 of title 47, Code of Federal Regulations, or any other part of that title) for any scanning receiver that is capable of—
     - **(A)** receiving transmissions in the frequencies allocated to the domestic cellular radio telecommunications service,
     - **(B)** readily being altered by the user to receive transmissions in such frequencies, or
     - **(C)** being equipped with decoders that convert digital cellular transmissions to analog voice audio.
   - **(2)** Beginning 1 year after the effective date of the regulations adopted pursuant to paragraph (1), no receiver having the capabilities described in subparagraph (A), (B), or (C) of paragraph (1), as such capabilities are defined in such regulations, shall be manufactured in the United States or imported for use in the United States.
-- **(e)** The Commission may—
+- **(e)** Delegation of equipment testing and certification to private laboratories The Commission may—
   - **(1)** authorize the use of private organizations for testing and certifying the compliance of devices or home electronic equipment and systems with regulations promulgated under this section;
   - **(2)** accept as prima facie evidence of such compliance the certification by any such organization; and
   - **(3)** establish such qualifications and standards as it deems appropriate for such private organizations, testing, and certification.
-- **(f)**
+- **(f)** State and local enforcement of FCC regulations on use of citizens band radio equipment
   - **(1)** Except as provided in paragraph (2), a State or local government may enact a statute or ordinance that prohibits a violation of the following regulations of the Commission under this section:
     - **(A)** A regulation that prohibits a use of citizens band radio equipment not authorized by the Commission.
     - **(B)** A regulation that prohibits the unauthorized operation of citizens band radio equipment on a frequency between 24 MHz and 35 MHz.
@@ -37,8 +37,16 @@ status: "active"
     - **(D)** If the Commission determines under subparagraph (C) that a State or local government agency has acted outside its authority in enforcing a statute or ordinance, the Commission shall preempt the decision enforcing the statute or ordinance.
   - **(5)** The enforcement of statute or ordinance that prohibits a violation of a regulation by a State or local government under paragraph (1) in a particular case shall not preclude the Commission from enforcing the regulation in that case concurrently.
   - **(6)** Nothing in this subsection shall be construed to diminish or otherwise affect the jurisdiction of the Commission under this section over devices capable of interfering with radio communications.
-  - **(7)** The enforcement of a statute or ordinance by a State or local government under paragraph (1) with regard to citizens band radio equipment on board a “commercial motor vehicle”, as defined in section 31101 of title 49 , shall require probable cause to find that the commercial motor vehicle or the individual operating the vehicle is in violation of the regulations described in paragraph (1).
+  - **(7)** The enforcement of a statute or ordinance by a State or local government under paragraph (1) with regard to citizens band radio equipment on board a “commercial motor vehicle”, as defined in section 31101 of title 49, shall require probable cause to find that the commercial motor vehicle or the individual operating the vehicle is in violation of the regulations described in paragraph (1).
 
 ## Source Credit
 
 *(June 19, 1934, ch. 652, title III, § 302, as added [Pub. L. 90–379](https://www.govinfo.gov/link/plaw/90/public/379), July 5, 1968, [82 Stat. 290](https://www.govinfo.gov/link/statute/82/290); amended [Pub. L. 97–259, title I, § 108(a)](https://www.govinfo.gov/link/plaw/97/public/259), Sept. 13, 1982, [96 Stat. 1091](https://www.govinfo.gov/link/statute/96/1091); [Pub. L. 102–556, title IV, § 403(a)](https://www.govinfo.gov/link/plaw/102/public/556), Oct. 28, 1992, [106 Stat. 4195](https://www.govinfo.gov/link/statute/106/4195); [Pub. L. 104–104, title IV, § 403(f)](https://www.govinfo.gov/link/plaw/104/public/104), Feb. 8, 1996, [110 Stat. 131](https://www.govinfo.gov/link/statute/110/131); [Pub. L. 106–521, § 1](https://www.govinfo.gov/link/plaw/106/public/521), Nov. 22, 2000, [114 Stat. 2438](https://www.govinfo.gov/link/statute/114/2438).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2000—Subsec. (f). Pub. L. 106–521 added subsec. (f). 1996—Subsec. (e). Pub. L. 104–104 added subsec. (e). 1992—Subsec. (d). Pub. L. 102–556 added subsec. (d). 1982—Subsec. (a). Pub. L. 97–259, § 108(a)(1), (2), inserted “(1)” after “regulations” and “; and (2) establishing minimum performance standards for home electronic equipment and systems to reduce their susceptibility to interference from radio frequency energy” after “radio communications”, and substituted “or shipment of such devices and home electronic equipment and systems, and to the use of such devices” for “shipment, or use of such devices”. Subsec. (b). Pub. L. 97–259, § 108(a)(3), substituted “or ship devices or home electronic equipment and systems, or use devices,” for “ship, or use devices”. Subsec. (c). Pub. L. 97–259, § 108(a)(4), inserted “or home electronic equipment and systems” after “devices” wherever appearing, inserted “and home electronic equipment and systems” after “Devices”, substituted “objectives” for “common objective”, and inserted “and to home electronic equipment and systems” after “reception”.
+Statutory Notes and Related Subsidiaries
+Effect on Other Laws Pub. L. 102–556, title IV, § 403(c), Oct. 28, 1992, 106 Stat. 4195, provided that: “This section [amending this section] shall not affect section 2512(2) of title 18, United States Code.”
+Minimum Performance Standards; Home Electronic Equipment and Systems Manufactured Before September 13, 1982 Pub. L. 97–259, title I, § 108(b), Sept. 13, 1982, 96 Stat. 1092, provided that any minimum performance standard established by the Federal Communications Commission under subsec. (a)(2) of this section would not apply to any home electronic equipment or systems manufactured before Sept. 13, 1982.

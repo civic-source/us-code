@@ -1,13 +1,17 @@
 ---
-title: "Section 133 - Repealed. July 13, 1949, ch. 307 , 63 Stat. 410"
+title: "Section 133 - Repealed. July 13, 1949, ch. 307, 63 Stat. 410"
 usc_title: 21
 usc_section: "133"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 133"
-generated_at: "2026-11-23T21:25:55.959Z"
+generated_at: "2026-11-29T16:07:51.118Z"
 status: "repealed"
 ---
 
-# § 133. Repealed. July 13, 1949, ch. 307 , 63 Stat. 410
+# § 133. Repealed. July 13, 1949, ch. 307, 63 Stat. 410
 
+
+## Notes
+
+Section, act July 24, 1946, ch. 592, 60 Stat. 633, related to establishment of a quarantine station on Swan Island.

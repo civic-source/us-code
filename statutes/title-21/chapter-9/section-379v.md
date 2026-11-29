@@ -3,9 +3,9 @@ title: "Section 379v - Safety report disclaimers"
 usc_title: 21
 usc_section: "379v"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 379v"
-generated_at: "2026-11-23T21:25:56.166Z"
+generated_at: "2026-11-29T16:07:51.302Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ With respect to any entity that submits or is required to submit a safety report
 ## Source Credit
 
 *(June 25, 1938, ch. 675, § 756, as added [Pub. L. 105–115, title IV, § 420](https://www.govinfo.gov/link/plaw/105/public/115), Nov. 21, 1997, [111 Stat. 2379](https://www.govinfo.gov/link/statute/111/2379).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 90 days after Nov. 21, 1997, except as otherwise provided, see section 501 of Pub. L. 105–115, set out as an Effective Date of 1997 Amendment note under section 321 of this title.

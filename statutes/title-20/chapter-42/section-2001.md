@@ -3,9 +3,9 @@ title: "Section 2001 - Congressional statement of findings"
 usc_title: 20
 usc_section: "2001"
 chapter: 42
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 2001"
-generated_at: "2026-11-23T21:25:47.364Z"
+generated_at: "2026-11-29T16:07:44.505Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Congress finds that— because a high regard for the public trust and a live
 ## Source Credit
 
 *([Pub. L. 93–642, § 2](https://www.govinfo.gov/link/plaw/93/public/642), Jan. 4, 1975, [88 Stat. 2276](https://www.govinfo.gov/link/statute/88/2276).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 93–642, § 1, Jan. 4, 1975, 88 Stat. 2276, provided: “That this Act [enacting this chapter] may be cited as the ‘Harry S Truman Memorial Scholarship Act’.”

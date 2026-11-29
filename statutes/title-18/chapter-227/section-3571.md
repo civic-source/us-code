@@ -3,16 +3,16 @@ title: "Section 3571 - Sentence of fine"
 usc_title: 18
 usc_section: "3571"
 chapter: 227
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3571"
-generated_at: "2026-11-23T21:25:44.209Z"
+generated_at: "2026-11-29T16:07:41.353Z"
 status: "active"
 ---
 
 # § 3571. Sentence of fine
 
-- **(a)** A defendant who has been found guilty of an offense may be sentenced to pay a fine.
-- **(b)** Except as provided in subsection (e) of this section, an individual who has been found guilty of an offense may be fined not more than the greatest of—
+- **(a)** In General.— A defendant who has been found guilty of an offense may be sentenced to pay a fine.
+- **(b)** Fines for Individuals.— Except as provided in subsection (e) of this section, an individual who has been found guilty of an offense may be fined not more than the greatest of—
   - **(1)** the amount specified in the law setting forth the offense;
   - **(2)** the applicable amount under subsection (d) of this section;
   - **(3)** for a felony, not more than $250,000;
@@ -20,7 +20,7 @@ status: "active"
   - **(5)** for a Class A misdemeanor that does not result in death, not more than $100,000;
   - **(6)** for a Class B or C misdemeanor that does not result in death, not more than $5,000; or
   - **(7)** for an infraction, not more than $5,000.
-- **(c)** Except as provided in subsection (e) of this section, an organization that has been found guilty of an offense may be fined not more than the greatest of—
+- **(c)** Fines for Organizations.— Except as provided in subsection (e) of this section, an organization that has been found guilty of an offense may be fined not more than the greatest of—
   - **(1)** the amount specified in the law setting forth the offense;
   - **(2)** the applicable amount under subsection (d) of this section;
   - **(3)** for a felony, not more than $500,000;
@@ -28,19 +28,17 @@ status: "active"
   - **(5)** for a Class A misdemeanor that does not result in death, not more than $200,000;
   - **(6)** for a Class B or C misdemeanor that does not result in death, not more than $10,000; and
   - **(7)** for an infraction, not more than $10,000.
-- **(d)** If any person derives pecuniary gain from the offense, or if the offense results in pecuniary loss to a person other than the defendant, the defendant may be fined not more than the greater of twice the gross gain or twice the gross loss, unless imposition of a fine under this subsection would unduly complicate or prolong the sentencing process.
-- **(e)** If a law setting forth an offense specifies no fine or a fine that is lower than the fine otherwise applicable under this section and such law, by specific reference, exempts the offense from the applicability of the fine otherwise applicable under this section, the defendant may not be fined more than the amount specified in the law setting forth the offense.
-
-In General
-
-Fines for Individuals
-
-Fines for Organizations
-
-Alternative Fine Based on Gain or Loss
-
-Special Rule for Lower Fine Specified in Substantive Provision
+- **(d)** Alternative Fine Based on Gain or Loss.— If any person derives pecuniary gain from the offense, or if the offense results in pecuniary loss to a person other than the defendant, the defendant may be fined not more than the greater of twice the gross gain or twice the gross loss, unless imposition of a fine under this subsection would unduly complicate or prolong the sentencing process.
+- **(e)** Special Rule for Lower Fine Specified in Substantive Provision.— If a law setting forth an offense specifies no fine or a fine that is lower than the fine otherwise applicable under this section and such law, by specific reference, exempts the offense from the applicability of the fine otherwise applicable under this section, the defendant may not be fined more than the amount specified in the law setting forth the offense.
 
 ## Source Credit
 
 *(Added [Pub. L. 98–473, title II, § 212(a)(2)](https://www.govinfo.gov/link/plaw/98/public/473), Oct. 12, 1984, [98 Stat. 1995](https://www.govinfo.gov/link/statute/98/1995); amended [Pub. L. 100–185, § 6](https://www.govinfo.gov/link/plaw/100/public/185), Dec. 11, 1987, [101 Stat. 1280](https://www.govinfo.gov/link/statute/101/1280).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions For a prior section 3571, applicable to offenses committed prior to Nov. 1, 1987, see note set out preceding section 3551 of this title.
+Amendments 1987—Pub. L. 100–185 amended section generally, revising and restating as subsecs. (a) to (e) provisions formerly contained in subsecs. (a) and (b).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Nov. 1, 1987, and applicable only to offenses committed after the taking effect of this section, see section 235(a)(1) of Pub. L. 98–473, set out as a note under section 3551 of this title.

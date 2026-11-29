@@ -3,9 +3,9 @@ title: "Section 454 - Advisers to counsel with Secretary of Agriculture; expense
 usc_title: 7
 usc_section: "454"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 454"
-generated_at: "2026-11-23T21:25:27.960Z"
+generated_at: "2026-11-29T16:07:26.044Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Secretary of Agriculture is authorized, in his discretion, to call advisers 
 ## Source Credit
 
 *(July 2, 1926, ch. 725, § 4, [44 Stat. 803](https://www.govinfo.gov/link/statute/44/803).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer to Secretary of Agriculture Transfer of Division of Cooperative Marketing “(by whatever name now called)” from Farm Credit Administration to Secretary of Agriculture, by act Aug. 6, 1953, ch. 335, § 9, 67 Stat. 394, see note set out under section 452 of this title.
+Executive Documents
+Transfer of Functions Farmer Cooperative Service in Department of Agriculture as successor to functions of Cooperative Research and Service Division, Farm Credit Administration, see note set out under section 452 of this title. For prior transfers of functions, see notes set out under section 452 of this title.
+Exceptions From Transfer of Functions Functions of Corporations of Department of Agriculture, boards of directors and officers of such corporations; Advisory Board of Commodity Credit Corporation; and Farm Credit Administration or any agency, officer, or entity of, under, or subject to supervision of said Administration excepted from functions of officers, agencies, and employees transferred to Secretary of Agriculture by 1953 Reorg. Plan No. 2, § 1, eff. June 4, 1953, 18 F.R. 3219, 67 Stat. 633, set out as a note under section 2201 of this title.

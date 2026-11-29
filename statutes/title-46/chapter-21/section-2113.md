@@ -3,9 +3,9 @@ title: "Section 2113 - Authority to exempt certain vessels"
 usc_title: 46
 usc_section: "2113"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 2113"
-generated_at: "2026-11-23T21:26:37.032Z"
+generated_at: "2026-11-29T16:08:26.940Z"
 status: "active"
 ---
 
@@ -13,10 +13,10 @@ status: "active"
 
 If the Secretary decides that the application of a provision of part B, C, F, or G of this subtitle is not necessary in performing the mission of the vessel engaged in excursions or an oceanographic research vessel, or not necessary for the safe operation of certain vessels carrying passengers, the Secretary by regulation may—
 
-  - **(1)** for a vessel, issue a special permit specifying the conditions of operation and equipment;
-  - **(2)** exempt an oceanographic research vessel from that provision under conditions the Secretary may specify;
-  - **(3)** establish different operating and equipment requirements for vessels defined in section 2101(55)(A) of this title ; and
-  - **(4)** maintain different structural fire protection, manning, operating, and equipment requirements for vessels that satisfied requirements set forth in the Passenger Vessel Safety Act of 1993 ( Public Law 103–206 ) before June 21, 1994 .
+- **(1)** for a vessel, issue a special permit specifying the conditions of operation and equipment;
+- **(2)** exempt an oceanographic research vessel from that provision under conditions the Secretary may specify;
+- **(3)** establish different operating and equipment requirements for vessels defined in section 2101(55)(A) of this title; and
+- **(4)** maintain different structural fire protection, manning, operating, and equipment requirements for vessels that satisfied requirements set forth in the Passenger Vessel Safety Act of 1993 (Public Law 103–206) before June 21, 1994.
 
 | Historical and Revision Notes | Col 2 |
 | --- | --- |
@@ -30,3 +30,12 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 508](https://www.govinfo.gov/link/statute/97/508); [Pub. L. 103–206, title V, § 511(a)](https://www.govinfo.gov/link/plaw/103/public/206), Dec. 20, 1993, [107 Stat. 2441](https://www.govinfo.gov/link/statute/107/2441); [Pub. L. 104–324, title VII, § 710](https://www.govinfo.gov/link/plaw/104/public/324), Oct. 19, 1996, [110 Stat. 3935](https://www.govinfo.gov/link/statute/110/3935); [Pub. L. 115–232, div. C, title XXXV](https://www.govinfo.gov/link/plaw/115/public/232), §§ 3541(b)(6), 3542(a), Aug. 13, 2018, [132 Stat. 2323](https://www.govinfo.gov/link/statute/132/2323), 2324; [Pub. L. 117–263, div. K, title CXVI, § 11601(c)(1)](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 4146](https://www.govinfo.gov/link/statute/136/4146); [Pub. L. 119–60, div. G, title LXXIII, § 7301(k)(1)(B)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1759](https://www.govinfo.gov/link/statute/139/1759).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 2113 46:445 46:453 Section 2113 provides the Secretary with the authority to exempt certain vessels from the inspection and manning requirements of law when vessels are engaged in excursions or oceanographic research. This is the authority of the issuance of excursion permits when special circumstances justify the waiver of certain maritime safety and seamen’s welfare laws for a short period of time. It also contains flexible exemption authority for regulation of oceanographic research vessels.
+Editorial Notes
+References in Text The Passenger Vessel Safety Act of 1993, referred to in par. (4), is Pub. L. 103–206, title V, Dec. 20, 1993, 107 Stat. 2439. For complete classification of this Act to the Code, see Short Title of 1993 Amendment note set out under section 101 of this title and Tables.
+Amendments 2025—Par. (3). Pub. L. 119–60 substituted “section 2101(55)(A)” for “section 2101(53)(A)”. 2022—Par. (3). Pub. L. 117–263 substituted “section 2101(53)(A)” for “section 2101(51)(A)”. 2018—Par. (3). Pub. L. 115–232, § 3541(b)(6), substituted “section 2101(51)(A)” for “section 2101(42)(A)”. Par. (4). Pub. L. 115–232, § 3542(a), added par. (4) and struck out former par. (4) which related to establishing different structural fire protection, manning, operating, and equipment requirements for vessels between 100 gross tons and 300 gross tons. Par. (5). Pub. L. 115–232, § 3542(a)(2), struck out par. (5) which related to establishing different structural fire protection, manning, operating, and equipment requirements for former public vessels of the United States between 100 gross tons and 500 gross tons. 1996—Par. (4). Pub. L. 104–324, § 710(1), inserted “as measured under section 14502 of this title, or an alternate tonnage measured under section 14302 of this title as prescribed by the Secretary under section 14104 of this title” after “less than 300 gross tons”. Par. (5). Pub. L. 104–324, § 710(2), inserted “as measured under section 14502 of this title, or an alternate tonnage measured under section 14302 of this title as prescribed by the Secretary under section 14104 of this title” after “less than 500 gross tons”. 1993—Pub. L. 103–206 amended section catchline and text generally. Prior to amendment, text read as follows: “If the Secretary decides that the application of a provision of part B or F of this subtitle is not necessary in performing the mission of a vessel engaged in excursions or an oceanographic research vessel, the Secretary by regulation may— “(1) for an excursion vessel, issue a special permit specifying the conditions of operation and equipment; and “(2) exempt the oceanographic research vessel from that provision under conditions the Secretary may specify.”
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of authorities, functions, personnel, and assets of the Coast Guard, including the authorities and functions of the Secretary of Transportation relating thereto, to the Department of Homeland Security, and for treatment of related references, see sections 468(b), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.

@@ -3,17 +3,25 @@ title: "Section 753 - Cooperative work"
 usc_title: 16
 usc_section: "753"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 753"
-generated_at: "2026-11-23T21:25:51.745Z"
+generated_at: "2026-11-29T16:07:46.998Z"
 status: "active"
 ---
 
 # § 753. Cooperative work
 
-On and after July 2, 1942 , cooperative work conducted by the United States Fish and Wildlife Service shall be subject to the provisions of the Act of July 24, 1919 [ 7 U.S.C. 2220 , 2279i].
+On and after July 2, 1942, cooperative work conducted by the United States Fish and Wildlife Service shall be subject to the provisions of the Act of July 24, 1919 [7 U.S.C. 2220, 2279i].
 
 
 ## Source Credit
 
 *(July 2, 1942, ch. 473, § 1, [56 Stat. 558](https://www.govinfo.gov/link/statute/56/558); Aug. 8, 1956, ch. 1036, § 3, [70 Stat. 1120](https://www.govinfo.gov/link/statute/70/1120).)*
+
+## Notes
+
+Editorial Notes
+References in Text Act of July 24, 1919, referred to in text, was formerly classified to sections 563 and 564 of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 6, 1966, 80 Stat. 378.
+Prior Provisions Provisions similar to those in this section were contained in act June 28, 1941, ch. 259, § 1, 55 Stat. 357.
+Executive Documents
+Transfer of Functions Fish and Wildlife Service, created by Reorg. Plan No. III of 1940, eff. June 30, 1940, 5 F.R. 2107, 54 Stat. 1231, succeeded by United States Fish and Wildlife Service established by act Aug. 8, 1956, ch. 1036, § 3, 70 Stat. 1120. See section 742b of this title. For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out in the Appendix to Title 5, Government Organization and Employees.

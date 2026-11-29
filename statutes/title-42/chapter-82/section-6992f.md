@@ -3,20 +3,24 @@ title: "Section 6992f - Relationship to State law"
 usc_title: 42
 usc_section: "6992f"
 chapter: 82
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6992f"
-generated_at: "2026-11-23T21:26:33.042Z"
+generated_at: "2026-11-29T16:08:23.434Z"
 status: "active"
 ---
 
 # § 6992f. Relationship to State law
 
-- **(a)** A State may conduct inspections under 1 1 So in original. Probably should be “under section”. 6992c of this title and take enforcement actions under section 6992d of this title against any person, including any person who has imported medical waste into a State in violation of the requirements of, or regulations under, this subchapter, to the same extent as the Administrator. At the time a State initiates an enforcement action under section 6992d of this title against any person, the State shall notify the Administrator in writing.
-- **(b)** Nothing in this subchapter shall—
+- **(a)** State inspections and enforcement A State may conduct inspections under 1 1 So in original. Probably should be “under section”. 6992c of this title and take enforcement actions under section 6992d of this title against any person, including any person who has imported medical waste into a State in violation of the requirements of, or regulations under, this subchapter, to the same extent as the Administrator. At the time a State initiates an enforcement action under section 6992d of this title against any person, the State shall notify the Administrator in writing.
+- **(b)** Retention of State authority Nothing in this subchapter shall—
   - **(1)** preempt any State or local law; or
   - **(2)** except as provided in subsection (c), otherwise affect any State or local law or the authority of any State or local government to adopt or enforce any State or local law.
-- **(c)** Any State or local law which requires submission of a tracking form from any person subject to this subchapter shall require that the form be identical in content and format to the form required under section 6992b of this title , except that a State may require the submission of other tracking information which is supplemental to the information required on the form required under section 6992b of this title through additional sheets or such other means as the State deems appropriate.
+- **(c)** State forms Any State or local law which requires submission of a tracking form from any person subject to this subchapter shall require that the form be identical in content and format to the form required under section 6992b of this title, except that a State may require the submission of other tracking information which is supplemental to the information required on the form required under section 6992b of this title through additional sheets or such other means as the State deems appropriate.
 
 ## Source Credit
 
 *([Pub. L. 89–272, title II, § 11007](https://www.govinfo.gov/link/plaw/89/public/272), as added [Pub. L. 100–582, § 2(a)](https://www.govinfo.gov/link/plaw/100/public/582), Nov. 1, 1988, [102 Stat. 2955](https://www.govinfo.gov/link/statute/102/2955).)*
+
+## Notes
+
+1 So in original. Probably should be “under section”.

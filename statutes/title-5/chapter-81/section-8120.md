@@ -3,9 +3,9 @@ title: "Section 8120 - Report of injury"
 usc_title: 5
 usc_section: "8120"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8120"
-generated_at: "2026-11-23T21:25:23.353Z"
+generated_at: "2026-11-29T16:07:21.486Z"
 status: "active"
 ---
 
@@ -13,15 +13,15 @@ status: "active"
 
 Immediately after an injury to an employee which results in his death or probable disability, his immediate superior shall report to the Secretary of Labor. The Secretary may—
 
-  - **(1)** prescribe the information that the report shall contain;
-  - **(2)** require the immediate superior to make supplemental reports; and
-  - **(3)** obtain such additional reports and information from employees as are agreed on by the Secretary and the head of the employing agency.
+- **(1)** prescribe the information that the report shall contain;
+- **(2)** require the immediate superior to make supplemental reports; and
+- **(3)** obtain such additional reports and information from employees as are agreed on by the Secretary and the head of the employing agency.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 774(a) . | Sept. 7, 1916, ch. 458, § 24 , 39 Stat. 747 . |
-|  | 5 U.S.C. 779 . | Sept. 7, 1916, ch. 458, § 28a , 39 Stat. 748 . |
-|  |  | Oct. 14, 1949, ch. 691, § 205(b) , 63 Stat. 864 . |
+|  | 5 U.S.C. 774(a). | Sept. 7, 1916, ch. 458, § 24, 39 Stat. 747. |
+|  | 5 U.S.C. 779. | Sept. 7, 1916, ch. 458, § 28a, 39 Stat. 748. |
+|  |  | Oct. 14, 1949, ch. 691, § 205(b), 63 Stat. 864. |
 
 
 Historical and Revision Notes
@@ -45,3 +45,7 @@ Oct. 14, 1949, ch. 691, § 205(b)
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 543](https://www.govinfo.gov/link/statute/80/543).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 774(a). Sept. 7, 1916, ch. 458, § 24, 39 Stat. 747. 5 U.S.C. 779. Sept. 7, 1916, ch. 458, § 28a, 39 Stat. 748. Oct. 14, 1949, ch. 691, § 205(b), 63 Stat. 864. Administration of this subchapter was transferred to the Secretary of Labor by section 1 of 1950 Reorg. Plan No. 19, 64 Stat. 1271 (see section 8145). Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.

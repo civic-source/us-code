@@ -3,15 +3,15 @@ title: "Section 7268 - Leasing report"
 usc_title: 42
 usc_section: "7268"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 7268"
-generated_at: "2026-11-23T21:26:33.058Z"
+generated_at: "2026-11-29T16:08:23.454Z"
 status: "active"
 ---
 
 # § 7268. Leasing report
 
-The Secretary of the Interior shall submit to the Congress not later than one year after August 4, 1977 , a report on the organization of the leasing operations of the Federal Government, together with any recommendations for reorganizing such functions may deem necessary or appropriate.
+The Secretary of the Interior shall submit to the Congress not later than one year after August 4, 1977, a report on the organization of the leasing operations of the Federal Government, together with any recommendations for reorganizing such functions may deem necessary or appropriate.
 
 
 ## Source Credit

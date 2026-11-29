@@ -3,9 +3,9 @@ title: "Section 47e - Certification of award; approval; payment"
 usc_title: 50
 usc_section: "47e"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 47e"
-generated_at: "2026-11-23T21:26:38.892Z"
+generated_at: "2026-11-29T16:08:28.698Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Any awards granted under section 47b of this title shall be certified by the Att
 ## Source Credit
 
 *(July 15, 1955, ch. 372, § 6, [69 Stat. 366](https://www.govinfo.gov/link/statute/69/366); [Pub. L. 93–377, § 1(c)](https://www.govinfo.gov/link/plaw/93/public/377), Aug. 17, 1974, [88 Stat. 473](https://www.govinfo.gov/link/statute/88/473).)*
+
+## Notes
+
+Editorial Notes
+References in Text The National Security Act of 1947, as amended, referred to in text, is act July 26, 1947, ch. 343, 61 Stat. 495, which is classified principally to chapter 44 (§ 3001 et seq.) of this title. For complete classification of this Act to the Code, see Tables.
+Amendments 1974—Pub. L. 93–377 substituted “Attorney General” for “Awards Board”.
+Statutory Notes and Related Subsidiaries
+Change of Name Reference to the Director of Central Intelligence or the Director of the Central Intelligence Agency in the Director’s capacity as the head of the intelligence community deemed to be a reference to the Director of National Intelligence. Reference to the Director of Central Intelligence or the Director of the Central Intelligence Agency in the Director’s capacity as the head of the Central Intelligence Agency deemed to be a reference to the Director of the Central Intelligence Agency. See section 1081(a), (b) of Pub. L. 108–458, set out as a note under section 3001 of this title.

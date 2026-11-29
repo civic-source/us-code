@@ -3,11 +3,16 @@ title: "Section 5505 - Omitted"
 usc_title: 42
 usc_section: "5505"
 chapter: 71
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5505"
-generated_at: "2026-11-23T21:26:32.813Z"
+generated_at: "2026-11-29T16:08:23.284Z"
 status: "omitted"
 ---
 
 # § 5505. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 93–409, § 7, Sept. 3, 1974, 88 Stat. 1073, authorized and directed Administrator and Secretary to prepare a comprehensive plan for conduct of development and demonstration activities under section 5503 and 5504, such plan to be transmitted to President and Congress within 120 days after Sept. 3, 1974.

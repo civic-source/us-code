@@ -3,21 +3,33 @@ title: "Section 4601 - Effect of termination of USMCA country status"
 usc_title: 19
 usc_section: "4601"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 4601"
-generated_at: "2026-11-23T21:25:42.895Z"
+generated_at: "2026-11-29T16:07:42.720Z"
 status: "active"
 ---
 
 # § 4601. Effect of termination of USMCA country status
 
-- **(a)** Except as provided in subsection (b), on the date on which a country ceases to be a USMCA country, the provisions of this title 1 1 See References in Text note below. (other than this section) and the amendments made by this title 1 shall cease to have effect with respect to that country.
-- **(b)**
-  - **(1)** If on the date on which a country ceases to be a USMCA country an investigation or enforcement proceeding concerning the violation of a protective order issued under section 1677f(f) of this title (as amended by this title 1 ) or an undertaking of the government of that country is pending, the investigation or proceeding shall continue, and sanctions may continue to be imposed, in accordance with the provisions of such section 1677f(f) of this title (as so amended).
-  - **(2)** If on the date on which a country ceases to be a USMCA country—
+- **(a)** In general Except as provided in subsection (b), on the date on which a country ceases to be a USMCA country, the provisions of this title 1 1 See References in Text note below. (other than this section) and the amendments made by this title 1 shall cease to have effect with respect to that country.
+- **(b)** Transition provisions
+  - **(1)** Proceedings regarding protective orders and undertakings If on the date on which a country ceases to be a USMCA country an investigation or enforcement proceeding concerning the violation of a protective order issued under section 1677f(f) of this title (as amended by this title 1 ) or an undertaking of the government of that country is pending, the investigation or proceeding shall continue, and sanctions may continue to be imposed, in accordance with the provisions of such section 1677f(f) of this title (as so amended).
+  - **(2)** Binational panel and extraordinary challenge committee reviews If on the date on which a country ceases to be a USMCA country—
     - **(A)** a binational panel review under article 10.12 of the USMCA is pending, or has been requested, or
     - **(B)** an extraordinary challenge committee review under that article is pending, or has been requested,
+
+    with respect to a determination which involves a class or kind of merchandise and to which subsection (g)(2) of section 1516a of this title applies, such determination shall be reviewable under subsection (a) of that section. In the case of a determination to which the provisions of this paragraph apply, the time limits for commencing an action under 1516a(a) 2 2 So in original. Probably should be preceded by “section”. of this title shall not begin to run until the date on which the USMCA ceases to be in force with respect to that country.
+
 
 ## Source Credit
 
 *([Pub. L. 116–113, title IV, § 431](https://www.govinfo.gov/link/plaw/116/public/113), Jan. 29, 2020, [134 Stat. 66](https://www.govinfo.gov/link/statute/134/66).)*
+
+## Notes
+
+1 See References in Text note below.
+2 So in original. Probably should be preceded by “section”.
+Editorial Notes
+References in Text This title, referred to in subsecs. (a) and (b)(1), means title IV of Pub. L. 116–113, Jan. 29, 2020, 134 Stat. 61, which enacted this section, amended sections 1516a, 1677, 1677f, and 4374 of this title and sections 1581, 1584, 2201, and 2643 of Title 28, Judiciary and Judicial Procedure, and enacted provisions set out as a note under section 1516a of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the date on which the USMCA enters into force (July 1, 2020), but not applicable to certain determinations under section 1516a of this title or binational panel reviews under NAFTA, see section 432 of Pub. L. 116–113, set out as an Effective Date of 2020 Amendment note under section 1516a of this title.

@@ -3,9 +3,9 @@ title: "Section 572 - Warrant officers: original appointment; service credit"
 usc_title: 10
 usc_section: "572"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 572"
-generated_at: "2026-11-23T21:25:32.288Z"
+generated_at: "2026-11-29T16:07:30.382Z"
 status: "active"
 ---
 
@@ -19,3 +19,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 102–190, div. A, title XI, § 1112(a)](https://www.govinfo.gov/link/plaw/102/public/190), Dec. 5, 1991, [105 Stat. 1493](https://www.govinfo.gov/link/statute/105/1493); amended [Pub. L. 117–263, div. A, title V, § 507(a)](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 2558](https://www.govinfo.gov/link/statute/136/2558).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 556 of this title prior to repeal by Pub. L. 102–190, § 1112(a).
+Amendments 2022—Pub. L. 117–263 designated existing provisions as subsec. (a) and added subsec. (b).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Feb. 1, 1992, see section 1132 of Pub. L. 102–190, set out as an Effective Date of 1991 Amendment note under section 521 of this title.

@@ -3,9 +3,9 @@ title: "Section 233 - Penalty for violations"
 usc_title: 15
 usc_section: "233"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 233"
-generated_at: "2026-11-23T21:25:39.614Z"
+generated_at: "2026-11-29T16:07:37.991Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Any person, firm, or corporation, or association who shall knowingly pack or cau
 ## Source Credit
 
 *(Aug. 3, 1912, ch. 273, § 6, [37 Stat. 251](https://www.govinfo.gov/link/statute/37/251).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is act Aug. 3, 1912, ch. 273, §§ 1–6, 37 Stat. 250, 251, which is classified to sections 231 to 233 of this title and to sections 20 to 23 of Title 21, Food and Drugs.
+Codification This section is also set out as section 23 of Title 21, Food and Drugs.

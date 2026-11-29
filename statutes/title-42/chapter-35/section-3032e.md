@@ -3,18 +3,18 @@ title: "Section 3032e - Technical assistance and innovation to improve transport
 usc_title: 42
 usc_section: "3032e"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3032e"
-generated_at: "2026-11-23T21:26:32.504Z"
+generated_at: "2026-11-29T16:08:22.997Z"
 status: "active"
 ---
 
 # § 3032e. Technical assistance and innovation to improve transportation for older individuals
 
-- **(a)** The Secretary may award grants or contracts to nonprofit organizations to improve transportation services for older individuals.
-- **(b)**
-  - **(1)** A nonprofit organization receiving a grant or contract under subsection (a) shall use the funds received through such grant or contract to carry out a demonstration project, or to provide technical assistance to assist local transit providers, area agencies on aging, senior centers, and local senior support groups, to encourage and facilitate coordination of Federal, State, and local transportation services and resources for older individuals. The organization may use the funds to develop and carry out an innovative transportation demonstration project to create transportation services for older individuals.
-  - **(2)** In carrying out a demonstration project or providing technical assistance under paragraph (1) the organization may carry out activities that include—
+- **(a)** In general The Secretary may award grants or contracts to nonprofit organizations to improve transportation services for older individuals.
+- **(b)** Use of funds
+  - **(1)** In general A nonprofit organization receiving a grant or contract under subsection (a) shall use the funds received through such grant or contract to carry out a demonstration project, or to provide technical assistance to assist local transit providers, area agencies on aging, senior centers, and local senior support groups, to encourage and facilitate coordination of Federal, State, and local transportation services and resources for older individuals. The organization may use the funds to develop and carry out an innovative transportation demonstration project to create transportation services for older individuals.
+  - **(2)** Specific activities In carrying out a demonstration project or providing technical assistance under paragraph (1) the organization may carry out activities that include—
     - **(A)** developing innovative approaches for improving access by older individuals to transportation services, including volunteer driver programs, economically sustainable transportation programs, and programs that allow older individuals to transfer their automobiles to a provider of transportation services in exchange for the services;
     - **(B)** preparing information on transportation options and resources for older individuals and organizations serving such individuals, and disseminating the information by establishing and operating a toll-free telephone number, call center, website or Internet-based portal, mobile application, or other technological tools;
     - **(C)** developing models and best practices for providing comprehensive integrated transportation services for older individuals, including services administered by the Secretary of Transportation, by providing ongoing technical assistance to agencies providing services under subchapter III and by assisting in coordination of public and community transportation services;
@@ -24,10 +24,15 @@ status: "active"
     - **(E)** identifying opportunities to share resources and reduce costs of transportation services for older individuals;
     - **(F)** coordinating individualized trip planning responses to requests from older individuals for transportation services; and
     - **(G)** providing special services to link older individuals to transportation services not provided under subchapter III.
-- **(c)** In this section, the term “economically sustainable transportation” means demand responsive transportation for older individuals—
+- **(c)** Economically sustainable transportation In this section, the term “economically sustainable transportation” means demand responsive transportation for older individuals—
   - **(1)** that may be provided through volunteers; and
   - **(2)** that the provider will provide without receiving Federal or other public financial assistance, after a period of not more than 5 years of providing the services under this section.
 
 ## Source Credit
 
 *([Pub. L. 89–73, title IV, § 416](https://www.govinfo.gov/link/plaw/89/public/73), as added [Pub. L. 106–501, title IV, § 401](https://www.govinfo.gov/link/plaw/106/public/501), Nov. 13, 2000, [114 Stat. 2261](https://www.govinfo.gov/link/statute/114/2261); amended [Pub. L. 109–365, title IV, § 405](https://www.govinfo.gov/link/plaw/109/public/365), Oct. 17, 2006, [120 Stat. 2554](https://www.govinfo.gov/link/statute/120/2554); [Pub. L. 116–131, title III, § 305](https://www.govinfo.gov/link/plaw/116/public/131), Mar. 25, 2020, [134 Stat. 263](https://www.govinfo.gov/link/statute/134/263).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2020—Subsec. (b)(2)(B). Pub. L. 116–131, § 305(1), inserted “, call center, website or Internet-based portal, mobile application, or other technological tools” before semicolon at end. Subsec. (b)(2)(D) to (G). Pub. L. 116–131, § 305(2)–(4), added subpars. (D) to (F) and redesignated former subpar. (D) as (G). 2006—Pub. L. 109–365 amended section generally. Prior to amendment, text consisted of subsecs. (a) and (b) relating to grants and contracts to provide technical assistance to improve transportation for seniors.

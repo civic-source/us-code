@@ -1,13 +1,19 @@
 ---
-title: "Section 12605 - Repealed. Pub. L. 111–13, title I, § 1406(b) , Apr. 21, 2009 , 123 Stat. 1521"
+title: "Section 12605 - Repealed. Pub. L. 111–13, title I, § 1406(b), Apr. 21, 2009, 123 Stat. 1521"
 usc_title: 42
 usc_section: "12605"
 chapter: 129
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 12605"
-generated_at: "2026-11-23T21:26:33.501Z"
+generated_at: "2026-11-29T16:08:23.831Z"
 status: "repealed"
 ---
 
-# § 12605. Repealed. Pub. L. 111–13, title I, § 1406(b) , Apr. 21, 2009 , 123 Stat. 1521
+# § 12605. Repealed. Pub. L. 111–13, title I, § 1406(b), Apr. 21, 2009, 123 Stat. 1521
 
+
+## Notes
+
+Section, Pub. L. 108–45, § 2, July 3, 2003, 117 Stat. 844, related to the process of approval of national service positions.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Oct. 1, 2009, see section 6101(a) of Pub. L. 111–13, set out as an Effective Date of 2009 Amendment note under section 4950 of this title.

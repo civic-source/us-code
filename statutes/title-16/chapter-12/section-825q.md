@@ -1,13 +1,19 @@
 ---
-title: "Section 825q - Repealed. Pub. L. 109–58, title XII, § 1277(a) , Aug. 8, 2005 , 119 Stat. 978"
+title: "Section 825q - Repealed. Pub. L. 109–58, title XII, § 1277(a), Aug. 8, 2005, 119 Stat. 978"
 usc_title: 16
 usc_section: "825q"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 825q"
-generated_at: "2026-11-23T21:25:51.770Z"
+generated_at: "2026-11-29T16:07:47.038Z"
 status: "repealed"
 ---
 
-# § 825q. Repealed. Pub. L. 109–58, title XII, § 1277(a) , Aug. 8, 2005 , 119 Stat. 978
+# § 825q. Repealed. Pub. L. 109–58, title XII, § 1277(a), Aug. 8, 2005, 119 Stat. 978
 
+
+## Notes
+
+Section, act June 10, 1920, ch. 285, pt. III, § 318, as added Aug. 26, 1935, ch. 687, title II, § 213, 49 Stat. 863, related to conflict of jurisdiction.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective 6 months after Aug. 8, 2005, with provisions relating to effect of compliance with certain regulations approved and made effective prior to such date, see section 1274 of Pub. L. 109–58, set out as an Effective Date note under section 16451 of Title 42, The Public Health and Welfare.

@@ -3,16 +3,15 @@ title: "Section 135 - Air ambulance services"
 usc_title: 42
 usc_section: "135"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 135"
-generated_at: "2026-11-23T21:26:30.923Z"
+generated_at: "2026-11-29T16:08:21.632Z"
 status: "active"
 ---
 
 # § 300gg–135. Air ambulance services
 
-  - **(1)** and
-  - **(2)** of section 300gg–112(a) of this title , section 1185f(a) of title 29 , or section 9817(a) of title 26 , as applicable).
+In the case of a participant, beneficiary, or enrollee with benefits under a group health plan or group or individual health insurance coverage offered by a health insurance issuer and who is furnished in a plan year beginning on or after January 1, 2022, air ambulance services (for which benefits are available under such plan or coverage) from a nonparticipating provider (as defined in section 300gg–111(a)(3)(G) of this title) with respect to such plan or coverage, such provider shall not bill, and shall not hold liable, such participant, beneficiary, or enrollee for a payment amount for such service furnished by such provider that is more than the cost-sharing amount for such service (as determined in accordance with paragraphs (1) and (2) of section 300gg–112(a) of this title, section 1185f(a) of title 29, or section 9817(a) of title 26, as applicable).
 
 
 ## Source Credit

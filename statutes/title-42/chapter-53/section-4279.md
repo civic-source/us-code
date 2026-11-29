@@ -3,9 +3,9 @@ title: "Section 4279 - Receipt of funds; consideration by Congress"
 usc_title: 42
 usc_section: "4279"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4279"
-generated_at: "2026-11-23T21:26:32.644Z"
+generated_at: "2026-11-29T16:08:23.111Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Commission is authorized to receive funds through grants, contracts, and con
 ## Source Credit
 
 *([Pub. L. 86–380, § 9](https://www.govinfo.gov/link/plaw/86/public/380), as added [Pub. L. 89–733, § 6](https://www.govinfo.gov/link/plaw/89/public/733), Nov. 2, 1966, [80 Stat. 1162](https://www.govinfo.gov/link/statute/80/1162).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 2379 of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 6, 1966, 80 Stat. 378.

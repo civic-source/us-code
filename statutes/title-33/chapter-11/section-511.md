@@ -3,9 +3,9 @@ title: "Section 511 - Definitions"
 usc_title: 33
 usc_section: "511"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 511"
-generated_at: "2026-11-23T21:26:11.310Z"
+generated_at: "2026-11-29T16:08:06.530Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ When used in this subchapter, unless the context indicates otherwise— The term
 ## Source Credit
 
 *(June 21, 1940, ch. 409, § 1, [54 Stat. 497](https://www.govinfo.gov/link/statute/54/497); July 16, 1952, ch. 889, § 1, [66 Stat. 732](https://www.govinfo.gov/link/statute/66/732); [Pub. L. 95–598, title III, § 323](https://www.govinfo.gov/link/plaw/95/public/598), Nov. 6, 1978, [92 Stat. 2679](https://www.govinfo.gov/link/statute/92/2679); [Pub. L. 97–449, § 2(d)(2)](https://www.govinfo.gov/link/plaw/97/public/449), Jan. 12, 1983, [96 Stat. 2440](https://www.govinfo.gov/link/statute/96/2440); [Pub. L. 114–120, title III, § 306(b)(4)(A)](https://www.govinfo.gov/link/plaw/114/public/120), Feb. 8, 2016, [130 Stat. 55](https://www.govinfo.gov/link/statute/130/55).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2016—Pub. L. 114–120 substituted “Secretary of the department in which the Coast Guard is operating” for “Secretary of Transportation”. 1983—Pub. L. 97–449 substituted provision that the term “Secretary” means the Secretary of Transportation for provision that it meant the Secretary of War acting directly or through the Chief of Engineers. 1978—Pub. L. 95–598 substituted in definition of “bridge owner” the phrase “trustee in a case under title 11” for “trustee in bankruptcy”. 1952—Act of July 16, 1952, redefined “bridge” and “bridge owner”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1978 Amendment Amendment by Pub. L. 95–598 effective Oct. 1, 1979, see section 402(a) of Pub. L. 95–598, set out as an Effective Dates note preceding section 101 of Title 11, Bankruptcy.
+Short Title Sections 511 to 523 of this title are popularly known as the “Hobbs Bridge Act” and also as the “Truman-Hobbs Act”.
+Transfer of Functions Section 6(g)(3) of Pub. L. 89–670 transferred functions, powers, and duties of Secretary of the Army [formerly War] and other officers and offices of Department of the Army [formerly War] relating to obstructive bridges under this subchapter to Secretary of Transportation. Pub. L. 97–449 amended this section to reflect transfer made by section 6(g)(3) of Pub. L. 89–670, and repealed section 6(g)(3).

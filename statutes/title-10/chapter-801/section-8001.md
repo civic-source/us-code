@@ -3,9 +3,9 @@ title: "Section 8001 - Definitions"
 usc_title: 10
 usc_section: "8001"
 chapter: 801
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8001"
-generated_at: "2026-11-23T21:25:32.881Z"
+generated_at: "2026-11-29T16:07:31.594Z"
 status: "active"
 ---
 
@@ -25,3 +25,12 @@ status: "active"
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 276, § 5001; [Pub. L. 87–123, § 5(1)](https://www.govinfo.gov/link/plaw/87/public/123), Aug. 3, 1961, [75 Stat. 264](https://www.govinfo.gov/link/statute/75/264); [Pub. L. 96–513, title III, § 371](https://www.govinfo.gov/link/plaw/96/public/513), title V, § 513(2), Dec. 12, 1980, [94 Stat. 2903](https://www.govinfo.gov/link/statute/94/2903), 2931; [Pub. L. 100–26, § 7(k)(2)](https://www.govinfo.gov/link/plaw/100/public/26), Apr. 21, 1987, [101 Stat. 284](https://www.govinfo.gov/link/statute/101/284); [Pub. L. 109–163, div. A, title V, § 515(b)(1)(E)](https://www.govinfo.gov/link/plaw/109/public/163), Jan. 6, 2006, [119 Stat. 3233](https://www.govinfo.gov/link/statute/119/3233); renumbered § 8001, [Pub. L. 115–232, div. A, title VIII, § 807(a)(1)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1834](https://www.govinfo.gov/link/statute/132/1834).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 8010 was renumbered section 8011 of this title.
+Amendments 2018—Pub. L. 115–232 renumbered section 5001 of this title as this section. 2006—Subsec. (a)(1). Pub. L. 109–163 substituted “Navy Reserve” for “Naval Reserve”. 1987—Subsec. (a). Pub. L. 100–26 inserted “The term” after each par. designation and struck out uppercase letter of first word after first quotation marks in pars. (3) to (8) and substituted lowercase letter. 1980—Subsec. (a)(3). Pub. L. 96–513, § 513(2), struck out “, male or female,” after “person”. Subsec. (a)(9), (10). Pub. L. 96–513, § 371, struck out pars. (9) and (10) which defined the active lists of the Navy and the Marine Corps, respectively. See section 101 of this title. 1961—Subsec. (a)(8). Pub. L. 87–123 struck out provisions which related to Marine Corps officers designated for supply duty.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Effective Date of 1980 Amendment Amendment by section 371 of Pub. L. 96–513 effective Sept. 15, 1981, but the authority to prescribe regulations under the amendment by Pub. L. 96–513 effective on Dec. 12, 1980, see section 701 of Pub. L. 96–513, set out as a note under section 101 of this title. Amendment by section 513(2) of Pub. L. 96–513 effective Dec. 12, 1980, see section 701(b)(3) of Pub. L. 96–513.

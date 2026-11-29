@@ -3,9 +3,9 @@ title: "Section 1655 - Lien enforcement; absent defendants"
 usc_title: 28
 usc_section: "1655"
 chapter: 111
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1655"
-generated_at: "2026-11-23T21:26:01.099Z"
+generated_at: "2026-11-29T16:07:57.724Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ In an action in a district court to enforce any lien upon or claim to, or to rem
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 944](https://www.govinfo.gov/link/statute/62/944).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 118 (Mar. 3, 1911, ch. 231, § 57, 36 Stat. 1102). Word “action” was substituted for “suit,” in view of Rule 2 of the Federal Rules of Civil Procedure. In view of Rule 4(f) of the Federal Rules of Civil Procedure permitting service of process anywhere within the territorial limits of the States, the word “State” was substituted for “district” in the first and third paragraphs. Changes were made in phraseology.

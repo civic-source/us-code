@@ -3,9 +3,9 @@ title: "Section 2223 - Details of employees from and to library and bureaus and 
 usc_title: 7
 usc_section: "2223"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2223"
-generated_at: "2026-11-23T21:25:28.285Z"
+generated_at: "2026-11-29T16:07:26.410Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Employees of the library may be temporarily detailed by the Secretary of Agricul
 ## Source Credit
 
 *(Mar. 4, 1911, ch. 238, [36 Stat. 1261](https://www.govinfo.gov/link/statute/36/1261).)*
+
+## Notes
+
+Editorial Notes
+References in Text The library, referred to in text, is the library of the Department of Agriculture, known as the National Agricultural Library.
+Codification Section was formerly classified to section 532 of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 6, 1966, 80 Stat. 378.
+Executive Documents
+Transfer of Functions Functions of all officers, agencies, and employees of Department of Agriculture transferred, with certain exceptions, to Secretary of Agriculture by 1953 Reorg. Plan No. 2, § 1, eff. June 4, 1953, 18 F.R. 3219, 67 Stat. 633, set out as a note under section 2201 of this title.

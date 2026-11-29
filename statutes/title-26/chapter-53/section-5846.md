@@ -3,9 +3,9 @@ title: "Section 5846 - Other laws applicable"
 usc_title: 26
 usc_section: "5846"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 5846"
-generated_at: "2026-11-23T21:26:06.747Z"
+generated_at: "2026-11-29T16:08:02.315Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ All provisions of law relating to special taxes imposed by chapter 51 and to eng
 ## Source Credit
 
 *(Added [Pub. L. 90–618, title II, § 201](https://www.govinfo.gov/link/plaw/90/public/618), Oct. 22, 1968, [82 Stat. 1232](https://www.govinfo.gov/link/statute/82/1232).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 5846, act Aug. 16, 1954, ch. 736, 68A Stat. 726, consisted of provisions similar to those comprising this section, prior to the general revision of this chapter by Pub. L. 90–618.

@@ -3,21 +3,21 @@ title: "Section 70125 - Port security training for facility security officers"
 usc_title: 46
 usc_section: "70125"
 chapter: 701
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 70125"
-generated_at: "2026-11-23T21:26:37.360Z"
+generated_at: "2026-11-29T16:08:27.218Z"
 status: "active"
 ---
 
 # § 70125. Port security training for facility security officers
 
-- **(a)** The Secretary shall establish comprehensive facility security officer training requirements designed to provide full security training that would lead to certification of such officers. In establishing the requirements, the Secretary shall—
+- **(a)** Facility Security Officers.— The Secretary shall establish comprehensive facility security officer training requirements designed to provide full security training that would lead to certification of such officers. In establishing the requirements, the Secretary shall—
   - **(1)** work with affected industry stakeholders; and
   - **(2)** evaluate—
     - **(A)** the requirements of subsection (b);
     - **(B)** existing security training programs employed at marine terminal facilities; and
     - **(C)** existing port security training programs developed by the Federal Government.
-- **(b)** The training program shall provide validated training that—
+- **(b)** Requirements.— The training program shall provide validated training that—
   - **(1)** provides training at the awareness, performance, management, and planning levels;
   - **(2)** utilizes multiple training mediums and methods;
   - **(3)** establishes a validated provisional on-line certification methodology;
@@ -38,23 +38,21 @@ status: "active"
   - **(8)** addresses security requirements under facility security plans;
   - **(9)** addresses requirements under the International Code for the Security of Ships and Port Facilities to address shore leave for mariners and access to visitors, representatives of seafarers’ welfare organizations, and labor organizations; and
   - **(10)** such other subject matters as may be prescribed by the Secretary.
-- **(c)** The Secretary, in coordination with the Secretary of Transportation, shall work with State and local law enforcement agencies and industry stakeholders to develop and certify the following additional security training requirements for Federal, State, and local officials with security responsibilities at United States seaports:
-  - **(1)** A program to familiarize them with port and shipping operations, requirements of the Maritime Transportation Security Act of 2002 ( Public Law 107–295 ), and other port and cargo security programs that educates and trains them with respect to their roles and responsibilities.
+- **(c)** Continuing Security Training.— The Secretary, in coordination with the Secretary of Transportation, shall work with State and local law enforcement agencies and industry stakeholders to develop and certify the following additional security training requirements for Federal, State, and local officials with security responsibilities at United States seaports:
+  - **(1)** A program to familiarize them with port and shipping operations, requirements of the Maritime Transportation Security Act of 2002 (Public Law 107–295), and other port and cargo security programs that educates and trains them with respect to their roles and responsibilities.
   - **(2)** A program to familiarize them with dangers and potential issues with respect to shipments of hazardous and especially hazardous cargoes.
   - **(3)** A program of continuing education as deemed necessary by the Secretary.
-- **(d)** In developing curriculum and delivering training established pursuant to subsections (a) and (c), the Secretary, in coordination with the Maritime Administrator of the Department of Transportation and consistent with section 109 of the Maritime Transportation Security Act of 2002 ( 46 U.S.C. 70101 note), shall work with institutions with maritime expertise and with industry stakeholders with security expertise to develop appropriate training capacity to ensure that training can be provided in a geographically balanced manner to personnel seeking certification under subsection (a) or education and training under subsection (c).
-- **(e)** The Secretary shall issue regulations or grant solicitations for grants for homeland security or port security to ensure that activities surrounding the development of curriculum and the provision of training and these activities are eligible grant activities under both grant programs.
-
-Facility Security Officers
-
-Requirements
-
-Continuing Security Training
-
-Training Partners
-
-Established Grant Program
+- **(d)** Training Partners.— In developing curriculum and delivering training established pursuant to subsections (a) and (c), the Secretary, in coordination with the Maritime Administrator of the Department of Transportation and consistent with section 109 of the Maritime Transportation Security Act of 2002 (46 U.S.C. 70101 note), shall work with institutions with maritime expertise and with industry stakeholders with security expertise to develop appropriate training capacity to ensure that training can be provided in a geographically balanced manner to personnel seeking certification under subsection (a) or education and training under subsection (c).
+- **(e)** Established Grant Program.— The Secretary shall issue regulations or grant solicitations for grants for homeland security or port security to ensure that activities surrounding the development of curriculum and the provision of training and these activities are eligible grant activities under both grant programs.
 
 ## Source Credit
 
 *(Added [Pub. L. 111–281, title VIII, § 821(a)](https://www.govinfo.gov/link/plaw/111/public/281), Oct. 15, 2010, [124 Stat. 3001](https://www.govinfo.gov/link/statute/124/3001); amended [Pub. L. 111–330, § 1(14)](https://www.govinfo.gov/link/plaw/111/public/330), Dec. 22, 2010, [124 Stat. 3570](https://www.govinfo.gov/link/statute/124/3570).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Maritime Transportation Security Act of 2002, referred to in subsec. (c)(1), is Pub. L. 107–295, Nov. 25, 2002, 116 Stat. 2064. For complete classification of this Act to the Code, see Tables.
+Amendments 2010—Pub. L. 111–330 amended Pub. L. 111–281, § 821(a), which enacted this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2010 Amendment Pub. L. 111–330, § 1, Dec. 22, 2010, 124 Stat. 3569, provided that the amendment made by section 1(12) is effective with the enactment of Pub. L. 111–281.

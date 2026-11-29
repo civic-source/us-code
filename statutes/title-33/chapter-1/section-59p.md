@@ -3,9 +3,9 @@ title: "Section 59p - Kenduskeag Stream, Penobscot County, Maine"
 usc_title: 33
 usc_section: "59p"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 59p"
-generated_at: "2026-11-23T21:26:11.284Z"
+generated_at: "2026-11-29T16:08:06.496Z"
 status: "active"
 ---
 

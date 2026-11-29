@@ -3,18 +3,18 @@ title: "Section 8235i - Authorization of appropriations"
 usc_title: 42
 usc_section: "8235i"
 chapter: 91
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 8235i"
-generated_at: "2026-11-23T21:26:33.186Z"
+generated_at: "2026-11-29T16:08:23.587Z"
 status: "active"
 ---
 
 # § 8235i. Authorization of appropriations
 
-- **(a)** There is authorized to be appropriated to carry out this part—
-  - **(1)** the sum of $10,000,000 for the fiscal year ending on September 30, 1981 ; and
-  - **(2)** the sum equal to $10,000,000 minus the amount appropriated for the fiscal year ending on September 30, 1981 , under the authorization contained in this section, for the fiscal year ending on September 30, 1982 .
-- **(b)** Any funds appropriated under the authorization contained in this section shall remain available until expended.
+- **(a)** Authorization of appropriations There is authorized to be appropriated to carry out this part—
+  - **(1)** the sum of $10,000,000 for the fiscal year ending on September 30, 1981; and
+  - **(2)** the sum equal to $10,000,000 minus the amount appropriated for the fiscal year ending on September 30, 1981, under the authorization contained in this section, for the fiscal year ending on September 30, 1982.
+- **(b)** Availability Any funds appropriated under the authorization contained in this section shall remain available until expended.
 
 ## Source Credit
 

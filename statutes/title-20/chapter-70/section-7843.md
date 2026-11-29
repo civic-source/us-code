@@ -3,17 +3,17 @@ title: "Section 7843 - Consolidated reporting"
 usc_title: 20
 usc_section: "7843"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 7843"
-generated_at: "2026-11-23T21:25:47.615Z"
+generated_at: "2026-11-29T16:07:44.702Z"
 status: "active"
 ---
 
 # § 7843. Consolidated reporting
 
-- **(a)** In order to simplify reporting requirements and reduce reporting burdens, the Secretary shall establish procedures and criteria under which a State educational agency, in consultation with the Governor of the State, may submit a consolidated State annual report.
-- **(b)** The report shall contain information about the programs included in the report, including the performance of the State under those programs, and other matters as the Secretary determines are necessary, such as monitoring activities.
-- **(c)** The report shall replace separate individual annual reports for the programs included in the consolidated State annual report.
+- **(a)** In general In order to simplify reporting requirements and reduce reporting burdens, the Secretary shall establish procedures and criteria under which a State educational agency, in consultation with the Governor of the State, may submit a consolidated State annual report.
+- **(b)** Contents The report shall contain information about the programs included in the report, including the performance of the State under those programs, and other matters as the Secretary determines are necessary, such as monitoring activities.
+- **(c)** Replacement The report shall replace separate individual annual reports for the programs included in the consolidated State annual report.
 
 ## Source Credit
 

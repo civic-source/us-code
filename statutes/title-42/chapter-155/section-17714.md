@@ -1,13 +1,17 @@
 ---
-title: "Section 17714 - Repealed. Pub. L. 111–314, § 6 , Dec. 18, 2010 , 124 Stat. 3444"
+title: "Section 17714 - Repealed. Pub. L. 111–314, § 6, Dec. 18, 2010, 124 Stat. 3444"
 usc_title: 42
 usc_section: "17714"
 chapter: 155
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 17714"
-generated_at: "2026-11-23T21:26:33.796Z"
+generated_at: "2026-11-29T16:08:24.067Z"
 status: "repealed"
 ---
 
-# § 17714. Repealed. Pub. L. 111–314, § 6 , Dec. 18, 2010 , 124 Stat. 3444
+# § 17714. Repealed. Pub. L. 111–314, § 6, Dec. 18, 2010, 124 Stat. 3444
 
+
+## Notes
+
+Section, Pub. L. 110–422, title II, § 208, Oct. 15, 2008, 122 Stat. 4786, related to cooperative activities with NOAA to study tornadoes and other severe storms. See section 60504 of Title 51, National and Commercial Space Programs.

@@ -3,16 +3,16 @@ title: "Section 4603a - Study and report by Semiconductor Technology Council"
 usc_title: 15
 usc_section: "4603a"
 chapter: 72
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 4603a"
-generated_at: "2026-11-23T21:25:39.996Z"
+generated_at: "2026-11-29T16:07:38.454Z"
 status: "active"
 ---
 
 # § 4603a. Study and report by Semiconductor Technology Council
 
-- **(a)** Not later than February 1, 1989 , and annually thereafter for each fiscal year in which appropriated funds are expended for Sematech the Semiconductor Technology Council established under section 4603(a) of this title shall conduct a study and submit a report to the Governmental Affairs Committee and the Armed Services Committee of the Senate and to appropriate committees of the House of Representatives concerning Federal participation in Sematech. The study and report shall be conducted under the direction of the Under Secretary of Commerce for Technology.
-- **(b)** The Council shall include in the report submitted under subsection (a) the following:
+- **(a)** Study and report Not later than February 1, 1989, and annually thereafter for each fiscal year in which appropriated funds are expended for Sematech the Semiconductor Technology Council established under section 4603(a) of this title shall conduct a study and submit a report to the Governmental Affairs Committee and the Armed Services Committee of the Senate and to appropriate committees of the House of Representatives concerning Federal participation in Sematech. The study and report shall be conducted under the direction of the Under Secretary of Commerce for Technology.
+- **(b)** Council recommendations and report The Council shall include in the report submitted under subsection (a) the following:
   - **(1)** identification of potential sources of Federal funding from department and agency budgets for Sematech and recommendations concerning methods and terms of Federal financial participation in Sematech, including grants, loans, loan guarantees, and contributions in kind. The feasibility of methods of Federal recoupment shall also be considered;
   - **(2)** definition and assessment of continued Federal participation in Sematech including, but not limited to, issues of technology research and development, civilian and defense industrial base objectives and initiatives, and commercialization. The report shall include a summary of the most recent plans, milestones, and cost estimates for Sematech, including any changes and alterations, and shall comment on Sematech’s accomplishments and shortfalls in the preceding fiscal year;
   - **(3)** coordination of inter-agency participation, including all matters pertaining to Federal funding and decisionmaking, and other issues regarding Federal participation in Sematech; and
@@ -21,3 +21,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 100–418, title V, § 5422](https://www.govinfo.gov/link/plaw/100/public/418), Aug. 23, 1988, [102 Stat. 1468](https://www.govinfo.gov/link/statute/102/1468); [Pub. L. 102–245, title I, § 103(e)](https://www.govinfo.gov/link/plaw/102/public/245), Feb. 14, 1992, [106 Stat. 9](https://www.govinfo.gov/link/statute/106/9); [Pub. L. 103–160, div. A, title II, § 263(g)](https://www.govinfo.gov/link/plaw/103/public/160), Nov. 30, 1993, [107 Stat. 1610](https://www.govinfo.gov/link/statute/107/1610).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Omnibus Trade and Competitiveness Act of 1988, and not as part of part F of title II of division A of Pub. L. 100–180 which comprises this subchapter.
+Amendments 1993—Pub. L. 103–160 substituted “Semiconductor Technology Council” for “Advisory Council on Federal Participation in Sematech” in section catchline and subsec. (a). 1992—Subsec. (a). Pub. L. 102–245 substituted “Technology” for “Economic Affairs”.
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Governmental Affairs of Senate changed to Committee on Homeland Security and Governmental Affairs of Senate, effective Jan. 4, 2005, by Senate Resolution No. 445, One Hundred Eighth Congress, Oct. 9, 2004.

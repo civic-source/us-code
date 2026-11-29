@@ -3,9 +3,9 @@ title: "Section 1691 - Laws governing postal savings"
 usc_title: 18
 usc_section: "1691"
 chapter: 83
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1691"
-generated_at: "2026-11-23T21:25:44.083Z"
+generated_at: "2026-11-29T16:07:41.201Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ All the safeguards provided by law for the protection of public moneys, and all 
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 776](https://www.govinfo.gov/link/statute/62/776).)*
+
+## Notes
+
+Historical and Revision Notes Based on section 765 of title 39, U.S.C., 1940 ed., The Postal Service (June 25, 1910, ch. 386, § 15, 36 Stat. 818). Changes of phraseology were made without change of substance.

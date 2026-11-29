@@ -3,9 +3,9 @@ title: "Section 749 - Voidable transfers"
 usc_title: 11
 usc_section: "749"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 749"
-generated_at: "2026-11-23T21:25:34.940Z"
+generated_at: "2026-11-29T16:07:33.569Z"
 status: "active"
 ---
 
@@ -19,3 +19,12 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 95–598](https://www.govinfo.gov/link/plaw/95/public/598), Nov. 6, 1978, [92 Stat. 2614](https://www.govinfo.gov/link/statute/92/2614); [Pub. L. 97–222, § 14](https://www.govinfo.gov/link/plaw/97/public/222), July 27, 1982, [96 Stat. 238](https://www.govinfo.gov/link/statute/96/238); [Pub. L. 111–16, § 2(8)](https://www.govinfo.gov/link/plaw/111/public/16), May 7, 2009, [123 Stat. 1607](https://www.govinfo.gov/link/statute/123/1607).)*
+
+## Notes
+
+Historical and Revision Notes
+senate report no. 95–989 Section 749 indicates that if the trustee avoids a transfer, property recovered is customer property to any extent it would have been customer property but for the transfer. The section clarifies that a customer who receives a transfer of property of the debtor is a creditor and that property in a customer’s account is property of a creditor for purposes of the avoiding powers.
+Editorial Notes
+Amendments 2009—Subsec. (b). Pub. L. 111–16 substituted “seven days” for “five days” in introductory provisions. 1982—Pub. L. 97–222 substituted “(a) Except as otherwise provided in this section, any” for “Any”, and “but” for “except”, inserted “such property”, substituted “or 549” for “549, or 724(a)”, and added subsec. (b).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2009 Amendment Amendment by Pub. L. 111–16 effective Dec. 1, 2009, see section 7 of Pub. L. 111–16, set out as a note under section 109 of this title.

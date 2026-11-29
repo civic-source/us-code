@@ -1,13 +1,17 @@
 ---
-title: "Section 455a - Repealed. Pub. L. 113–287, § 7 , Dec. 19, 2014 , 128 Stat. 3272"
+title: "Section 455a - Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
 usc_title: 16
 usc_section: "455a"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 455a"
-generated_at: "2026-11-23T21:25:51.543Z"
+generated_at: "2026-11-29T16:07:46.748Z"
 status: "repealed"
 ---
 
-# § 455a. Repealed. Pub. L. 113–287, § 7 , Dec. 19, 2014 , 128 Stat. 3272
+# § 455a. Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272
 
+
+## Notes
+
+Section, acts June 11, 1926, ch. 555, § 2, 44 Stat. 727; July 26, 1947, ch. 343, title II, § 205(a), 61 Stat. 501, required annual report to Congress. See section 103306(d) of Title 54, National Park Service and Related Programs.

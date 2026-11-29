@@ -3,9 +3,9 @@ title: "Section 4842 - Joint Defense Manufacturing Technology Panel"
 usc_title: 10
 usc_section: "4842"
 chapter: 384
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 4842"
-generated_at: "2026-11-23T21:25:32.793Z"
+generated_at: "2026-11-29T16:07:31.449Z"
 status: "active"
 ---
 
@@ -30,3 +30,12 @@ status: "active"
 ## Source Credit
 
 *(Added and amended [Pub. L. 116–283, div. A, title XVIII, § 1869(c)(1)(B)](https://www.govinfo.gov/link/plaw/116/public/283), (2), Jan. 1, 2021, [134 Stat. 4283](https://www.govinfo.gov/link/statute/134/4283), 4284; [Pub. L. 119–60, div. A, title XVIII, § 1846(a)(1)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1261](https://www.govinfo.gov/link/statute/139/1261).)*
+
+## Notes
+
+Editorial Notes
+Codification The text of subsec. (e), related to Joint Defense Manufacturing Technology Panel, of section 4841 of this title, which was transferred to this section by Pub. L. 116–283, § 1869(c)(1)(B), was based on Pub. L. 111–84, div. A, title II, § 212(2), Oct. 28, 2009, 123 Stat. 2225; Pub. L. 112–239, div. A, title X, § 1076(c)(2)(A)(i), Jan. 2, 2013, 126 Stat. 1949; Pub. L. 113–291, div. A, title II, § 212(a), Dec. 19, 2014, 128 Stat. 3325; Pub. L. 116–92, div. A, title IX, § 902(76)(B), (C), Dec. 20, 2019, 133 Stat. 1552.
+Prior Provisions A prior section 4842 was renumbered section 7842 of this title.
+Amendments 2025—Subsec. (b)(1). Pub. L. 119–60 substituted “The Panel shall be cochaired by the Under Secretary of Defense for Acquisition and Sustainment and the Under Secretary of Defense for Research and Engineering.” for “The Chair of the Joint Defense Manufacturing Technology Panel shall be the head of the Panel. The Chair shall be appointed, on a rotating basis, from among the appropriate personnel of the military departments and Defense Agencies with manufacturing technology programs.” 2021—Pub. L. 116–283, § 1869(c)(2)(A), (B), struck out subsec. (e) designation and heading and redesignated pars. (1) to (6) as subsecs. (a) to (f), respectively. Pub. L. 116–283, § 1869(c)(1)(B), transferred subsec. (e), related to Joint Defense Manufacturing Technology Panel, of section 4841 of this title to this section and added section catchline. Subsec. (b). Pub. L. 116–283, § 1869(c)(2)(C), redesignated subpars. (A) and (B) as pars. (1) and (2), respectively. Subsec. (c). Pub. L. 116–283, § 1869(c)(2)(D), redesignated subpars. (A) to (C) as pars. (1) to (3), respectively. Subsec. (d). Pub. L. 116–283, § 1869(c)(2)(E), substituted “subsection (c)” for “paragraph (3)” in introductory provisions and redesignated subpars. (A) to (D) as pars. (1) to (4), respectively. Subsec. (e). Pub. L. 116–283, § 1869(c)(2)(F), substituted “this subsection” for “this paragraph”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section and amendment by Pub. L. 116–283 effective Jan. 1, 2022, with additional provisions for delayed implementation and applicability of existing law, see section 1801(d) of Pub. L. 116–283, set out as an Effective Date of 2021 Amendment note preceding section 3001 of this title.

@@ -3,34 +3,28 @@ title: "Section 50103 - Purposes"
 usc_title: 36
 usc_section: "50103"
 chapter: 501
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 50103"
-generated_at: "2026-11-23T21:26:13.576Z"
+generated_at: "2026-11-29T16:08:09.355Z"
 status: "active"
 ---
 
 # § 50103. Purposes
 
-- **(a)** The purposes of the corporation are as provided in the articles of incorporation.
-- **(b)** To perpetuate the memories of the fathers of the Daughters of Union Veterans of the Civil War 1861–1865, their loyalty to the Union, and their unselfish sacrifices for the preservation of the Union, the purposes of the corporation also include—
+- **(a)** Provided in Articles of Incorporation.— The purposes of the corporation are as provided in the articles of incorporation.
+- **(b)** Perpetuating Memories.— To perpetuate the memories of the fathers of the Daughters of Union Veterans of the Civil War 1861–1865, their loyalty to the Union, and their unselfish sacrifices for the preservation of the Union, the purposes of the corporation also include—
   - **(1)** encouraging the preservation of historic sites and the construction and preservation of monuments commemorating any aspect of the Civil War;
   - **(2)** building and maintaining a Museum of Civil War History, admission to which shall be free and open to the public, in the city of Springfield, Illinois, as a repository of Civil War documents, artifacts, and cultural relics;
   - **(3)** maintaining a library in connection with the Civil War museum, admission to which shall be open to the public, containing the official volumes of the War of the Rebellion Records, Civil War genealogical files, Adjutant General reports of the various States, military and biographical records and accounts of the individual service of Union soldiers, sailors, and marines, diaries, letters, relics, and other records;
   - **(4)** promulgating and teaching American history, particularly the history of the Civil War period, through the establishment of scholarship programs at the national and State levels, the presentation of American flags to youth groups and newly naturalized citizens, and the sponsorship of contests of educational merit;
   - **(5)** caring for veterans of all wars through volunteer programs in Department of Veterans Affairs medical centers and in homes and other institutions maintained by the States for the welfare of American veterans; and
   - **(6)** participating, in a spirit of cooperation and reciprocity, in programs with other societies devoted to American history, veterans’ affairs, or community interests.
-- **(c)** The corporation shall function as a veterans’ and patriotic organization as authorized by the laws of each State in which it is incorporated.
+- **(c)** Veterans’ and Patriotic Organization.— The corporation shall function as a veterans’ and patriotic organization as authorized by the laws of each State in which it is incorporated.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 50103 | 36:3703. | Dec. 9, 1985 , Pub. L. 99–172, § 3 , 99 Stat. 1020 ; June 13, 1991 , Pub. L. 102–54, § 13(n)(8) , 105 Stat. 278 . |
+| 50103 | 36:3703. | Dec. 9, 1985, Pub. L. 99–172, § 3, 99 Stat. 1020; June 13, 1991, Pub. L. 102–54, § 13(n)(8), 105 Stat. 278. |
 
-
-Provided in Articles of Incorporation
-
-Perpetuating Memories
-
-Veterans’ and Patriotic Organization
 
 Historical and Revision Notes
 
@@ -51,3 +45,7 @@ Pub. L. 102–54, § 13(n)(8)
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1341](https://www.govinfo.gov/link/statute/112/1341).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 50103 36:3703. Dec. 9, 1985, Pub. L. 99–172, § 3, 99 Stat. 1020; June 13, 1991, Pub. L. 102–54, § 13(n)(8), 105 Stat. 278. The word “objects” is omitted as included in “purposes” and for consistency in the revised title.

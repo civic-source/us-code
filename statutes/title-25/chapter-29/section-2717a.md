@@ -3,9 +3,9 @@ title: "Section 2717a - Availability of class II gaming activity fees to carry o
 usc_title: 25
 usc_section: "2717a"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 2717a"
-generated_at: "2026-11-23T21:25:54.676Z"
+generated_at: "2026-11-29T16:07:50.278Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In fiscal year 1990 and thereafter, fees collected pursuant to and as limited by
 ## Source Credit
 
 *([Pub. L. 101–121, title I](https://www.govinfo.gov/link/plaw/101/public/121), Oct. 23, 1989, [103 Stat. 718](https://www.govinfo.gov/link/statute/103/718).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Department of the Interior and Related Agencies Appropriations Act, 1990, and not as part of the Indian Gaming Regulatory Act which comprises this chapter.

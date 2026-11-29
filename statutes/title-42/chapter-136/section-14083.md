@@ -3,11 +3,16 @@ title: "Section 14083 - Omitted"
 usc_title: 42
 usc_section: "14083"
 chapter: 136
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 14083"
-generated_at: "2026-11-23T21:26:33.632Z"
+generated_at: "2026-11-29T16:08:23.926Z"
 status: "omitted"
 ---
 
 # § 14083. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 103–322, title XVIII, § 180104, Sept. 13, 1994, 108 Stat. 2046, which authorized appropriations for the hiring of additional Drug Enforcement Administration agents for fiscal years 1996 to 2000, was omitted as obsolete.

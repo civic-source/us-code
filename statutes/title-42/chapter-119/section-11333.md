@@ -3,16 +3,16 @@ title: "Section 11333 - Role of Federal Emergency Management Agency"
 usc_title: 42
 usc_section: "11333"
 chapter: 119
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 11333"
-generated_at: "2026-11-23T21:26:33.410Z"
+generated_at: "2026-11-29T16:08:23.766Z"
 status: "active"
 ---
 
 # § 11333. Role of Federal Emergency Management Agency
 
-- **(a)** The Director shall provide the National Board with administrative support and act as Federal liaison to the National Board.
-- **(b)** The Director shall—
+- **(a)** In general The Director shall provide the National Board with administrative support and act as Federal liaison to the National Board.
+- **(b)** Specific support activities The Director shall—
   - **(1)** make available to the National Board, upon request, the services of the legal counsel and Inspector General of the Federal Emergency Management Agency;
   - **(2)** assign clerical personnel to the National Board on a temporary basis; and
   - **(3)** conduct audits of the National Board annually and at such other times as may be appropriate.
@@ -20,3 +20,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 100–77, title III, § 303](https://www.govinfo.gov/link/plaw/100/public/77), July 22, 1987, [101 Stat. 490](https://www.govinfo.gov/link/statute/101/490).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of all functions, personnel, assets, components, authorities, grant programs, and liabilities of the Federal Emergency Management Agency, including the functions of the Under Secretary for Federal Emergency Management relating thereto, to the Federal Emergency Management Agency, see section 315(a)(1) of Title 6, Domestic Security. For transfer of functions, personnel, assets, and liabilities of the Federal Emergency Management Agency, including the functions of the Director of the Federal Emergency Management Agency relating thereto, to the Secretary of Homeland Security, and for treatment of related references, see former section 313(1) and sections 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.

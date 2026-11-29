@@ -3,9 +3,9 @@ title: "Section 2877 - Differential lease payments"
 usc_title: 10
 usc_section: "2877"
 chapter: 169
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2877"
-generated_at: "2026-11-23T21:25:32.697Z"
+generated_at: "2026-11-29T16:07:31.259Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Pursuant to an agreement entered into by the Secretary concerned and a lessor of
 ## Source Credit
 
 *(Added [Pub. L. 104–106, div. B, title XXVIII, § 2801(a)(1)](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 547](https://www.govinfo.gov/link/statute/110/547); amended [Pub. L. 106–65, div. B, title XXVIII, § 2803(f)](https://www.govinfo.gov/link/plaw/106/public/65), Oct. 5, 1999, [113 Stat. 849](https://www.govinfo.gov/link/statute/113/849).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1999—Pub. L. 106–65 substituted “a lessor” for “a private lessor”.

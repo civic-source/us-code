@@ -3,16 +3,16 @@ title: "Section 7c - Tuberculosis"
 usc_title: 42
 usc_section: "7c"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 7c"
-generated_at: "2026-11-23T21:26:30.491Z"
+generated_at: "2026-11-29T16:08:21.311Z"
 status: "active"
 ---
 
 # § 285b–7c. Tuberculosis
 
-- **(a)** The Director of the National Institutes of Health may expand, intensify, and coordinate research and development and related activities of the Institutes with respect to tuberculosis including activities toward the goal of eliminating such disease.
-- **(b)** Activities under subsection (a) may include—
+- **(a)** In general The Director of the National Institutes of Health may expand, intensify, and coordinate research and development and related activities of the Institutes with respect to tuberculosis including activities toward the goal of eliminating such disease.
+- **(b)** Certain activities Activities under subsection (a) may include—
   - **(1)** enhancing basic and clinical research on tuberculosis, including drug resistant tuberculosis;
   - **(2)** expanding research on the relationship between such disease and the human immunodeficiency virus; and
   - **(3)** developing new tools for the elimination of tuberculosis, including public health interventions and methods to enhance detection and response to outbreaks of tuberculosis, including multidrug resistant tuberculosis.

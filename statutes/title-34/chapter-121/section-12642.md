@@ -3,9 +3,9 @@ title: "Section 12642 - Coordination of substance abuse treatment and prevention
 usc_title: 34
 usc_section: "12642"
 chapter: 121
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 12642"
-generated_at: "2026-11-23T21:26:09.765Z"
+generated_at: "2026-11-29T16:08:05.712Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Attorney General shall consult with the Secretary of the Department of Healt
 ## Source Credit
 
 *([Pub. L. 103–322, title XXXII, § 320401](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2114](https://www.govinfo.gov/link/statute/108/2114).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is Pub. L. 103–322, Sept. 13, 1994, 108 Stat. 1796, known as the Violent Crime Control and Law Enforcement Act of 1994. For complete classification of this Act to the Code, see Short Title of 1994 Act note set out under section 10101 of this title and Tables.
+Codification Section was formerly classified to section 14222 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

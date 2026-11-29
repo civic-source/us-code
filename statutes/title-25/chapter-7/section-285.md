@@ -1,13 +1,17 @@
 ---
-title: "Section 285 - Repealed. Pub. L. 117–317, § 2(10) , Dec. 27, 2022 , 136 Stat. 4419"
+title: "Section 285 - Repealed. Pub. L. 117–317, § 2(10), Dec. 27, 2022, 136 Stat. 4419"
 usc_title: 25
 usc_section: "285"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 285"
-generated_at: "2026-11-23T21:25:54.553Z"
+generated_at: "2026-11-29T16:07:50.104Z"
 status: "repealed"
 ---
 
-# § 285. Repealed. Pub. L. 117–317, § 2(10) , Dec. 27, 2022 , 136 Stat. 4419
+# § 285. Repealed. Pub. L. 117–317, § 2(10), Dec. 27, 2022, 136 Stat. 4419
 
+
+## Notes
+
+Section, act June 30, 1913, ch. 4, § 18, 38 Stat. 96, related to withholding annuities from Osage Indians for nonattendance at schools.

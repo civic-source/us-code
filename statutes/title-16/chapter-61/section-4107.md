@@ -1,13 +1,17 @@
 ---
-title: "Section 4107 - Repealed. Pub. L. 117–328, div. S, title II, § 204(a) , Dec. 29, 2022 , 136 Stat. 5270"
+title: "Section 4107 - Repealed. Pub. L. 117–328, div. S, title II, § 204(a), Dec. 29, 2022, 136 Stat. 5270"
 usc_title: 16
 usc_section: "4107"
 chapter: 61
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 4107"
-generated_at: "2026-11-23T21:25:52.011Z"
+generated_at: "2026-11-29T16:07:47.416Z"
 status: "repealed"
 ---
 
-# § 4107. Repealed. Pub. L. 117–328, div. S, title II, § 204(a) , Dec. 29, 2022 , 136 Stat. 5270
+# § 4107. Repealed. Pub. L. 117–328, div. S, title II, § 204(a), Dec. 29, 2022, 136 Stat. 5270
 
+
+## Notes
+
+Section, Pub. L. 99–659, title III, § 308, Nov. 14, 1986, 100 Stat. 3736; Pub. L. 101–627, title V, §§ 502, 503, Nov. 28, 1990, 104 Stat. 4463; Pub. L. 102–396, title IX, § 9135, Oct. 6, 1992, 106 Stat. 1937; Pub. L. 103–206, title VIII, § 811, Dec. 20, 1993, 107 Stat. 2454; Pub. L. 103–238, § 21, Apr. 30, 1994, 108 Stat. 561; Pub. L. 104–134, title I, § 101[(a)] [title II, § 211], Apr. 26, 1996, 110 Stat. 1321, 1321–31; renumbered title I, Pub. L. 104–140, § 1(a), May 2, 1996, 110 Stat. 1327; Pub. L. 104–297, title IV, § 402, Oct. 11, 1996, 110 Stat. 3618; Pub. L. 107–372, title III, § 302(a), Dec. 19, 2002, 116 Stat. 3094; Pub. L. 109–479, title III, § 302(g), Jan. 12, 2007, 120 Stat. 3624; Pub. L. 111–348, title I, § 104, Jan. 4, 2011, 124 Stat. 3671, authorized appropriations, with certain conditions, to the Secretary of Commerce for fiscal years 2007 through 2012.

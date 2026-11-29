@@ -3,9 +3,9 @@ title: "Section 5702 - Furnishing of records"
 usc_title: 38
 usc_section: "5702"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 5702"
-generated_at: "2026-11-23T21:26:16.824Z"
+generated_at: "2026-11-29T16:08:11.043Z"
 status: "active"
 ---
 
@@ -25,3 +25,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 85–857](https://www.govinfo.gov/link/plaw/85/public/857), Sept. 2, 1958, [72 Stat. 1236](https://www.govinfo.gov/link/statute/72/1236), § 3302; renumbered § 5702 and amended [Pub. L. 102–40, title IV, § 402(b)(1)](https://www.govinfo.gov/link/plaw/102/public/40), (d)(1), May 7, 1991, [105 Stat. 238](https://www.govinfo.gov/link/statute/105/238), 239; [Pub. L. 102–83, § 4(a)(2)(A)(xii)](https://www.govinfo.gov/link/plaw/102/public/83), (b)(1), (2)(E), Aug. 6, 1991, [105 Stat. 403–405](https://www.govinfo.gov/link/statute/105/403); [Pub. L. 103–446, title XII, § 1201(e)(16)](https://www.govinfo.gov/link/plaw/103/public/446), Nov. 2, 1994, [108 Stat. 4686](https://www.govinfo.gov/link/statute/108/4686); [Pub. L. 118–21, § 2(a)](https://www.govinfo.gov/link/plaw/118/public/21),(b), Nov. 13, 2023, [137 Stat. 109](https://www.govinfo.gov/link/statute/137/109).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2023—Subsec. (a). Pub. L. 118–21, § 2(b)(1), substituted “in writing, including an electronic request submitted through the website or online tool established under subsection (b),” for “in writing” in introductory provisions. Subsec. (a)(3). Pub. L. 118–21, § 2(b)(2)–(4), added par. (3). Subsecs. (b), (c). Pub. L. 118–21, § 2(a), added subsec. (b) and redesignated former subsec. (b) as (c). 1994—Pub. L. 103–446, § 1201(e)(16)(A), (B), inserted “(a)” before “Any person desiring” and substituted “custody of the Secretary that may be disclosed under section 5701 of this title must submit to the Secretary an application in writing for such copy. The application shall state” for “custody of the Secretary, which may be disclosed under section 5701 of this title, must make written application therefor to the Secretary, stating”. Subsec. (b). Pub. L. 103–446, § 1201(e)(16)(C), which directed amendment of subsec. (c) by substituting “may establish” for “is authorized to fix”, was executed to subsec. (b) to reflect the probable intent of Congress, because the language sought to be amended appears in subsec. (b) and this section does not contain a subsec. (c). 1991—Pub. L. 102–40, § 402(b)(1), renumbered section 3302 of this title as this section. Pub. L. 102–83, § 4(a)(2)(A)(xii), which directed amendment of subsec. (a) of this section by substituting “Secretary” for “Veterans’ Administration” in two places, was executed to the undesignated first par., to reflect the probable intent of Congress. Pub. L. 102–40, § 402(d)(1), substituted “5701” for “3301” in undesignated first par. Subsec. (b). Pub. L. 102–83, § 4(b)(1), (2)(E), substituted “Secretary” for “Administrator”.
+Statutory Notes and Related Subsidiaries
+Deadline; Establishment of Website or Online Tool Pub. L. 118–21, § 2(c), Nov. 13, 2023, 137 Stat. 109, provided that: “Not later than one year after the date of the enactment of this Act [Nov. 13, 2023], the Secretary of Veterans Affairs shall establish the website or online tool required under section 5702(b)(1) of title 38, United States Code, as added by this Act, and, to the extent practicable, the Secretary shall utilize existing online resources of the Department of Veterans Affairs for the purposes of such establishment.”

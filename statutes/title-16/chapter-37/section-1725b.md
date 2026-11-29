@@ -3,21 +3,28 @@ title: "Section 1725b - Forest Service hire authority"
 usc_title: 16
 usc_section: "1725b"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1725b"
-generated_at: "2026-11-23T21:25:51.911Z"
+generated_at: "2026-11-29T16:07:47.222Z"
 status: "active"
 ---
 
 # § 1725b. Forest Service hire authority
 
-- **(a)** The Secretary of Agriculture may appoint, without regard to the provisions of subchapter I of chapter 33 of title 5, other than sections 3303 and 3328 of such title, a qualified candidate described in subsection (b) directly to a position with the Department of Agriculture, Forest Service for which the candidate meets Office of Personnel Management qualification standards.
-- **(b)** Subsection (a) applies to a former resource assistant (as defined in section 203 of the Public Land Corps Act 1 1 See References in Text note below. ( 16 U.S.C. 1722 )) who—
+- **(a)** In general The Secretary of Agriculture may appoint, without regard to the provisions of subchapter I of chapter 33 of title 5, other than sections 3303 and 3328 of such title, a qualified candidate described in subsection (b) directly to a position with the Department of Agriculture, Forest Service for which the candidate meets Office of Personnel Management qualification standards.
+- **(b)** Qualifications Subsection (a) applies to a former resource assistant (as defined in section 203 of the Public Land Corps Act 1 1 See References in Text note below. (16 U.S.C. 1722)) who—
   - **(1)** completed a rigorous internship with a land managing agency, such as the Forest Service Resource Assistant Program;
   - **(2)** successfully fulfilled the requirements of the internship program; and
-  - **(3)** earned an undergraduate or graduate degree from an accredited institution of higher education (as defined in section 1001 of title 20 ).
-- **(c)** The direct hire authority under this section may not be exercised with respect to a specific qualified candidate after the end of the 2-year period beginning on the date on which the candidate completed the undergraduate or graduate degree, as the case may be, or has successfully fulfilled the requirements of the internship program, whichever is later.
+  - **(3)** earned an undergraduate or graduate degree from an accredited institution of higher education (as defined in section 1001 of title 20).
+- **(c)** Limitation The direct hire authority under this section may not be exercised with respect to a specific qualified candidate after the end of the 2-year period beginning on the date on which the candidate completed the undergraduate or graduate degree, as the case may be, or has successfully fulfilled the requirements of the internship program, whichever is later.
 
 ## Source Credit
 
 *([Pub. L. 115–334, title XII, § 12518](https://www.govinfo.gov/link/plaw/115/public/334), Dec. 20, 2018, [132 Stat. 5001](https://www.govinfo.gov/link/statute/132/5001).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 203 of the Public Land Corps Act, referred to in subsec. (b), probably means section 203 of the Public Lands Corps Act of 1993, title II of Pub. L. 91–378, which is classified to section 1722 of this title.
+Codification Section was enacted as part of the Agriculture Improvement Act of 2018 and not as part of the Public Lands Corps Act of 1993 which comprises this subchapter.

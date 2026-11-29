@@ -3,9 +3,9 @@ title: "Section 813 - Power entering into interstate commerce; regulation of rat
 usc_title: 16
 usc_section: "813"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 813"
-generated_at: "2026-11-23T21:25:51.758Z"
+generated_at: "2026-11-29T16:07:47.022Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ When said power or any part thereof shall enter into interstate or foreign comme
 ## Source Credit
 
 *(June 10, 1920, ch. 285, pt. I, § 20, [41 Stat. 1073](https://www.govinfo.gov/link/statute/41/1073); renumbered pt. I, Aug. 26, 1935, ch. 687, title II, § 212, [49 Stat. 847](https://www.govinfo.gov/link/statute/49/847).)*
+
+## Notes
+
+Editorial Notes
+Codification “Subtitle IV of title 49” substituted in text for “the Act to regulate commerce, approved February 4, 1887, as amended” on authority of Pub. L. 95–473, § 3(b), Oct. 17, 1978, 92 Stat. 1466, the first section of which enacted subtitle IV of Title 49, Transportation.

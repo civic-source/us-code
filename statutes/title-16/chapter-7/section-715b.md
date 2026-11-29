@@ -3,9 +3,9 @@ title: "Section 715b - Annual report"
 usc_title: 16
 usc_section: "715b"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 715b"
-generated_at: "2026-11-23T21:25:51.733Z"
+generated_at: "2026-11-29T16:07:46.980Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The commission created by section 715a of this title shall, through its chairman
 ## Source Credit
 
 *(Feb. 18, 1929, ch. 257, § 3, [45 Stat. 1223](https://www.govinfo.gov/link/statute/45/1223).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Termination of Reporting Requirements For termination, effective May 15, 2000, of provisions of law requiring submittal to Congress of any annual, semiannual, or other regular periodic report listed in House Document No. 103–7 (in which a report required under this section is listed on page 177), see section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance.

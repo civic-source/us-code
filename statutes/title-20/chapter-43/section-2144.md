@@ -3,9 +3,9 @@ title: "Section 2144 - Authorization of appropriations"
 usc_title: 20
 usc_section: "2144"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 2144"
-generated_at: "2026-11-23T21:25:47.369Z"
+generated_at: "2026-11-29T16:07:44.509Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 There are authorized to be appropriated to carry out this subchapter—
 
-  - **(1)** $250,000 for fiscal year 2001; and
-  - **(2)** such sums as may be necessary for each succeeding fiscal year.
+- **(1)** $250,000 for fiscal year 2001; and
+- **(2)** such sums as may be necessary for each succeeding fiscal year.
 
 ## Source Credit
 

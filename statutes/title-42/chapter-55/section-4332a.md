@@ -1,13 +1,19 @@
 ---
-title: "Section 4332a - Repealed. Pub. L. 114–94, div. A, title I, § 1304(j)(2) , Dec. 4, 2015 , 129 Stat. 1386"
+title: "Section 4332a - Repealed. Pub. L. 114–94, div. A, title I, § 1304(j)(2), Dec. 4, 2015, 129 Stat. 1386"
 usc_title: 42
 usc_section: "4332a"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4332a"
-generated_at: "2026-11-23T21:26:32.647Z"
+generated_at: "2026-11-29T16:08:23.120Z"
 status: "repealed"
 ---
 
-# § 4332a. Repealed. Pub. L. 114–94, div. A, title I, § 1304(j)(2) , Dec. 4, 2015 , 129 Stat. 1386
+# § 4332a. Repealed. Pub. L. 114–94, div. A, title I, § 1304(j)(2), Dec. 4, 2015, 129 Stat. 1386
 
+
+## Notes
+
+Section, Pub. L. 112–141, div. A, title I, § 1319, July 6, 2012, 126 Stat. 551, related to accelerated decisionmaking in environmental reviews.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Oct. 1, 2015, see section 1003 of Pub. L. 114–94, set out as an Effective Date of 2015 Amendment note under section 5313 of Title 5, Government Organization and Employees.

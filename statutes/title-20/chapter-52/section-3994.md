@@ -3,21 +3,21 @@ title: "Section 3994 - Eligible programs"
 usc_title: 20
 usc_section: "3994"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 3994"
-generated_at: "2026-11-23T21:25:47.428Z"
+generated_at: "2026-11-29T16:07:44.566Z"
 status: "active"
 ---
 
 # § 3994. Eligible programs
 
-- **(a)** A State may use funds from grants received in any fiscal year under this part for elementary and secondary programs described in this section. The State educational agency shall administer such funds, which shall be awarded to such programs on a competitive basis.
-- **(b)** Funds from grants received under this part may be used for the following:
-  - **(1)** Such funds may be used for acquisition of equipment, instructional and reference materials, and partnership in education programs designed to—
+- **(a)** In general A State may use funds from grants received in any fiscal year under this part for elementary and secondary programs described in this section. The State educational agency shall administer such funds, which shall be awarded to such programs on a competitive basis.
+- **(b)** Use of funds Funds from grants received under this part may be used for the following:
+  - **(1)** Improvement of elementary and secondary resources Such funds may be used for acquisition of equipment, instructional and reference materials, and partnership in education programs designed to—
     - **(A)** improve instruction in mathematics and science education at the elementary and secondary level;
     - **(B)** improve laboratory facilities, classroom and library resources in elementary and secondary mathematics and science education; and
     - **(C)** attract matching dollars and in kind contributions of equipment, learning resources or shared time from business concerns, libraries, museums, nonprofit private organizations, professional mathematics and scientific associations, and appropriate State agencies.
-  - **(2)**
+  - **(2)** Advanced placement programs
     - **(A)** Such funds may be used for advanced placement programs operated by local educational agencies that are designed to allow qualified secondary students to attend college preparatory schools, colleges, or universities on a part-time or full-time basis with respect to science and mathematics instruction.
     - **(B)** A local educational agency that receives funds from a grant under this part for an advanced placement program described in subparagraph (A) shall allocate to such program a percentage of funds received from the State on a per student basis according to—
       - **(i)** the number of students participating in the program; and

@@ -3,53 +3,60 @@ title: "Section 16534 - Department of Energy early career awards for science, en
 usc_title: 42
 usc_section: "16534"
 chapter: 149
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 16534"
-generated_at: "2026-11-23T21:26:33.749Z"
+generated_at: "2026-11-29T16:08:24.022Z"
 status: "active"
 ---
 
 # § 16534. Department of Energy early career awards for science, engineering, and mathematics researchers
 
-- **(a)** The Director of the Office of Science of the Department (referred to in this section as the “Director”) shall carry out a program to award grants to scientists and engineers at an early career stage at institutions of higher education and organizations described in subsection (c) to conduct research in fields relevant to the mission of the Department.
-- **(b)**
-  - **(1)** The amount of a grant awarded under this section shall be—
+- **(a)** Grant awards The Director of the Office of Science of the Department (referred to in this section as the “Director”) shall carry out a program to award grants to scientists and engineers at an early career stage at institutions of higher education and organizations described in subsection (c) to conduct research in fields relevant to the mission of the Department.
+- **(b)** Amount and duration
+  - **(1)** Amount The amount of a grant awarded under this section shall be—
     - **(A)** not less than $80,000; and
     - **(B)** not more than $125,000.
-  - **(2)** The term of a grant awarded under this section shall be not more than 5 years.
-- **(c)**
-  - **(1)** To be eligible to receive a grant under this section, an individual shall, as determined by the Director—
+  - **(2)** Duration The term of a grant awarded under this section shall be not more than 5 years.
+- **(c)** Eligibility
+  - **(1)** In general To be eligible to receive a grant under this section, an individual shall, as determined by the Director—
     - **(A)** subject to paragraph (2), have completed a doctorate or other terminal degree not more than 10 years before the date on which the proposal for a grant is submitted under subsection (e)(1);
     - **(B)** have demonstrated promise in a science, engineering, or mathematics field relevant to the missions of the Department; and
     - **(C)** be employed—
       - **(i)** in a tenure track-position as an assistant professor or equivalent title at an institution of higher education in the United States;
       - **(ii)** at an organization in the United States that is a nonprofit, nondegree-granting research organization such as a museum, observatory, or research laboratory; or
       - **(iii)** as a scientist at a National Laboratory.
-  - **(2)** Notwithstanding paragraph (1)(A), the Director may determine that an individual who has completed a doctorate more than 10 years before the date of submission of a proposal under subsection (e)(1) is eligible to receive a grant under this section if the individual was unable to conduct research for a period of time because of extenuating circumstances, including military service or family responsibilities, as determined by the Director.
-- **(d)** Grant recipients shall be selected on a competitive, merit-reviewed basis.
-- **(e)**
-  - **(1)** To be eligible to receive a grant under this section, an individual shall submit to the Director a proposal at such time, in such manner, and containing such information as the Director may require.
-  - **(2)** In evaluating the proposals submitted under paragraph (1), the Director shall take into consideration, at a minimum—
+  - **(2)** Waiver Notwithstanding paragraph (1)(A), the Director may determine that an individual who has completed a doctorate more than 10 years before the date of submission of a proposal under subsection (e)(1) is eligible to receive a grant under this section if the individual was unable to conduct research for a period of time because of extenuating circumstances, including military service or family responsibilities, as determined by the Director.
+- **(d)** Selection Grant recipients shall be selected on a competitive, merit-reviewed basis.
+- **(e)** Selection process and criteria
+  - **(1)** Proposal To be eligible to receive a grant under this section, an individual shall submit to the Director a proposal at such time, in such manner, and containing such information as the Director may require.
+  - **(2)** Evaluation In evaluating the proposals submitted under paragraph (1), the Director shall take into consideration, at a minimum—
     - **(A)** the intellectual merit of the proposed project;
     - **(B)** the innovative or transformative nature of the proposed research;
     - **(C)** the extent to which the proposal integrates research and education, including undergraduate education in science and engineering disciplines; and
     - **(D)** the potential of the applicant for leadership at the frontiers of knowledge.
-- **(f)**
-  - **(1)** In awarding grants under this section, the Director shall endeavor to ensure that the grant recipients represent a variety of types of institutions of higher education and nonprofit, nondegree-granting research organizations.
-  - **(2)** In support of the goal described in paragraph (1), the Director shall broadly disseminate information regarding the deadlines applicable to, and manner in which to submit, proposals for grants under this section, including by conducting outreach activities for—
-    - **(A)** part B institutions, as defined in section 1061 of title 20 ; and
-    - **(B)** minority institutions, as defined in section 1067k of title 20 .
-- **(g)**
-  - **(1)** Not later than 90 days after August 9, 2007 , the Director shall submit to the Committee on Science and Technology of the House of Representatives and the Committee on Energy and Natural Resources of the Senate a report describing efforts of the Director to recruit and retain young scientists and engineers at early career stages at the National Laboratories.
-  - **(2)** The report under paragraph (1) shall include—
+- **(f)** Diversity requirement
+  - **(1)** In general In awarding grants under this section, the Director shall endeavor to ensure that the grant recipients represent a variety of types of institutions of higher education and nonprofit, nondegree-granting research organizations.
+  - **(2)** Requirement In support of the goal described in paragraph (1), the Director shall broadly disseminate information regarding the deadlines applicable to, and manner in which to submit, proposals for grants under this section, including by conducting outreach activities for—
+    - **(A)** part B institutions, as defined in section 1061 of title 20; and
+    - **(B)** minority institutions, as defined in section 1067k of title 20.
+- **(g)** Report on recruiting and retaining early career science and engineering researchers at National Laboratories
+  - **(1)** In general Not later than 90 days after August 9, 2007, the Director shall submit to the Committee on Science and Technology of the House of Representatives and the Committee on Energy and Natural Resources of the Senate a report describing efforts of the Director to recruit and retain young scientists and engineers at early career stages at the National Laboratories.
+  - **(2)** Inclusions The report under paragraph (1) shall include—
     - **(A)** a description of applicable Department and National Laboratory policies and procedures, including policies and procedures relating to financial incentives, awards, promotions, time reserved for independent research, access to equipment or facilities, and other forms of recognition, designed to attract and retain young scientists and engineers;
     - **(B)** an evaluation of the impact of the incentives described in subparagraph (A) on—
       - **(i)** the careers of young scientists and engineers at the National Laboratories; and
       - **(ii)** the quality of the research at the National Laboratories and in Department programs;
     - **(C)** a description of barriers, if any, that exist with respect to efforts to recruit and retain young scientists and engineers, including the limited availability of full-time equivalent positions, legal and procedural requirements, and pay grading systems; and
     - **(D)** the amount of funding devoted to efforts to recruit and retain young researchers, and the source of the funds.
-- **(h)** There is authorized to be appropriated to the Secretary, acting through the Director, to carry out this section $25,000,000 for each of fiscal years 2008 through 2013.
+- **(h)** Authorization of appropriations There is authorized to be appropriated to the Secretary, acting through the Director, to carry out this section $25,000,000 for each of fiscal years 2008 through 2013.
 
 ## Source Credit
 
 *([Pub. L. 110–69, title V, § 5006](https://www.govinfo.gov/link/plaw/110/public/69), Aug. 9, 2007, [121 Stat. 615](https://www.govinfo.gov/link/statute/121/615); [Pub. L. 111–358, title IX, § 902(c)](https://www.govinfo.gov/link/plaw/111/public/358), Jan. 4, 2011, [124 Stat. 4045](https://www.govinfo.gov/link/statute/124/4045).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2011—Subsec. (h). Pub. L. 111–358 substituted “2013” for “2010”.
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Science and Technology of House of Representatives changed to Committee on Science, Space, and Technology of House of Representatives by House Resolution No. 5, One Hundred Twelfth Congress, Jan. 5, 2011.

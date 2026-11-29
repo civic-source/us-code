@@ -3,9 +3,9 @@ title: "Section 1637 - Purpose"
 usc_title: 7
 usc_section: "1637"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1637"
-generated_at: "2026-11-23T21:25:28.143Z"
+generated_at: "2026-11-29T16:07:26.227Z"
 status: "active"
 ---
 
@@ -13,9 +13,9 @@ status: "active"
 
 The purpose of this subchapter is to establish a program of information regarding the marketing of dairy products that—
 
-  - **(1)** provides information that can be readily understood by producers and other market participants, including information with respect to prices, quantities sold, and inventories of dairy products;
-  - **(2)** improves the price and supply reporting services of the Department of Agriculture; and
-  - **(3)** encourages competition in the marketplace for dairy products.
+- **(1)** provides information that can be readily understood by producers and other market participants, including information with respect to prices, quantities sold, and inventories of dairy products;
+- **(2)** improves the price and supply reporting services of the Department of Agriculture; and
+- **(3)** encourages competition in the marketplace for dairy products.
 
 ## Source Credit
 

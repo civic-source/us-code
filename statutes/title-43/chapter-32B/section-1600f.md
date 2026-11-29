@@ -3,17 +3,22 @@ title: "Section 1600f - Certification of compliance"
 usc_title: 43
 usc_section: "1600f"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 1600f"
-generated_at: "2026-11-23T21:26:19.850Z"
+generated_at: "2026-11-29T16:08:13.791Z"
 status: "active"
 ---
 
 # § 1600f. Certification of compliance
 
-The Secretary of the Interior shall, on behalf of each Federal agency concerned, make written certification that each agency has complied with the provisions of this chapter during each fiscal year beginning after September 30, 1985 . Such certification shall be submitted on an annual basis to the United States House of Representatives and the United States Senate on or before January 15 of each fiscal year.
+The Secretary of the Interior shall, on behalf of each Federal agency concerned, make written certification that each agency has complied with the provisions of this chapter during each fiscal year beginning after September 30, 1985. Such certification shall be submitted on an annual basis to the United States House of Representatives and the United States Senate on or before January 15 of each fiscal year.
 
 
 ## Source Credit
 
 *([Pub. L. 99–450, § 8](https://www.govinfo.gov/link/plaw/99/public/450), Oct. 8, 1986, [100 Stat. 1134](https://www.govinfo.gov/link/statute/100/1134).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Termination of Reporting Requirements For termination, effective May 15, 2000, of provisions in this section relating to the requirement that the Secretary submit written certifications on an annual basis to the United States House of Representatives and the United States Senate, see section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance, and the 6th item on page 113 of House Document No. 103–7.

@@ -3,9 +3,9 @@ title: "Section 5968 - Coordination of Federal assistance"
 usc_title: 20
 usc_section: "5968"
 chapter: 68
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 5968"
-generated_at: "2026-11-23T21:25:47.478Z"
+generated_at: "2026-11-29T16:07:44.601Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3617 - Interference, coercion, or intimidation"
 usc_title: 42
 usc_section: "3617"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3617"
-generated_at: "2026-11-23T21:26:32.590Z"
+generated_at: "2026-11-29T16:08:23.062Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ It shall be unlawful to coerce, intimidate, threaten, or interfere with any pers
 ## Source Credit
 
 *([Pub. L. 90–284, title VIII, § 818](https://www.govinfo.gov/link/plaw/90/public/284), formerly § 817, Apr. 11, 1968, [82 Stat. 89](https://www.govinfo.gov/link/statute/82/89); renumbered § 818 and amended [Pub. L. 100–430](https://www.govinfo.gov/link/plaw/100/public/430), §§ 8(1), 10, Sept. 13, 1988, [102 Stat. 1625](https://www.govinfo.gov/link/statute/102/1625), 1635.)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 818 of Pub. L. 90–284 was renumbered section 819 and is classified to section 3618 of this title.
+Amendments 1988—Pub. L. 100–430 struck out at end “This section may be enforced by appropriate civil action.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 1988 Amendment Amendment by Pub. L. 100–430 effective on the 180th day beginning after Sept. 13, 1988, see section 13(a) of Pub. L. 100–430, set out as a note under section 3601 of this title.

@@ -3,9 +3,9 @@ title: "Section 8906a - Temporary employees"
 usc_title: 5
 usc_section: "8906a"
 chapter: 89
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8906a"
-generated_at: "2026-11-23T21:25:23.454Z"
+generated_at: "2026-11-29T16:07:21.620Z"
 status: "active"
 ---
 
@@ -23,3 +23,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 100–654, title III, § 301(a)](https://www.govinfo.gov/link/plaw/100/public/654), Nov. 14, 1988, [102 Stat. 3846](https://www.govinfo.gov/link/statute/102/3846).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 100–654, title III, § 301(d), Nov. 14, 1988, 102 Stat. 3847, provided that: “The amendments made by this section [enacting this section and amending section 8913 of this title] shall be effective 120 days after the date of enactment of this section [Nov. 14, 1988].”

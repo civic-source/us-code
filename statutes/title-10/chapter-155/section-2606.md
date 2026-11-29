@@ -3,9 +3,9 @@ title: "Section 2606 - Scouting: cooperation and assistance in foreign areas"
 usc_title: 10
 usc_section: "2606"
 chapter: 155
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2606"
-generated_at: "2026-11-23T21:25:32.635Z"
+generated_at: "2026-11-29T16:07:31.131Z"
 status: "active"
 ---
 
@@ -26,3 +26,8 @@ George Bush.
 ## Source Credit
 
 *(Added [Pub. L. 100–456, div. A, title III, § 323(a)](https://www.govinfo.gov/link/plaw/100/public/456), Sept. 29, 1988, [102 Stat. 1953](https://www.govinfo.gov/link/statute/102/1953).)*
+
+## Notes
+
+Executive Documents
+Ex. Ord. No. 12715. Determination for Support of Scouting Activities Overseas Ex. Ord. No. 12715, May 3, 1990, 55 F.R. 19051, provided: By the authority vested in me as President by the Constitution and laws of the United States of America, and pursuant to section 2606(b) of title 10, United States Code, with regard to support of scouting activities overseas, I hereby determine that the cooperation and assistance authorized by section 2606(a) of that title is necessary in the interest of the morale, welfare, and recreation of members of the armed forces. The Secretary of Defense, or his designee, shall issue regulations concerning such cooperation and support. George Bush.

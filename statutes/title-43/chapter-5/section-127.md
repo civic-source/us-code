@@ -3,9 +3,9 @@ title: "Section 127 - Change of boundaries of land districts"
 usc_title: 43
 usc_section: "127"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 127"
-generated_at: "2026-11-23T21:26:19.746Z"
+generated_at: "2026-11-29T16:08:13.645Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The President is authorized to change and reestablish the boundaries of land dis
 ## Source Credit
 
 *(R.S. § 2253.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 2253 derived from act June 29, 1870, ch. 171, 16 Stat. 171.
+Executive Documents
+Delegation of Functions For delegation to Secretary of the Interior of authority vested in President by this section, see Ex. Ord. No. 10250, June 5, 1951, 16 F.R. 5385, set out as a note under section 301 of Title 3, The President.

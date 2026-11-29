@@ -3,9 +3,9 @@ title: "Section 2279 - Boarding vessels before arrival"
 usc_title: 18
 usc_section: "2279"
 chapter: 111
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 2279"
-generated_at: "2026-11-23T21:25:44.132Z"
+generated_at: "2026-11-29T16:07:41.253Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, not being in the United States service, and not being duly authorized b
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 805](https://www.govinfo.gov/link/statute/62/805); [Pub. L. 103–322, title XXXIII, § 330016(1)(D)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2146](https://www.govinfo.gov/link/statute/108/2146).)*
+
+## Notes
+
+Historical and Revision Notes Based on section 708 of title 46, U.S.C., 1940 ed., Shipping (R.S. § 4606). “Law enforcement officer” was substituted for “constable or police officer” and “committing magistrate” for “justice of the peace.” The phraseology used in the statute was archaic. It originated when the government had few law enforcement officers and magistrates of its own. References to specific sections were made to read: “according to law” to achieve brevity. Mandatory punishment provision was rephrased in the alternative. The words “without permission of the master” were deleted to remove an inconsistency with the provisions of section 163 of title 46, U.S.C., 1940 ed., and customs regulations. Customs regulations, 1943, section 4.1c, prohibit any person “with or without consent of the master” from boarding vessel, with specific enumerated exceptions. Said section 163 prescribes a “penalty of not more than $100 or imprisonment not to exceed six months, or both” for violating regulations. The revised section increases the fine from $100 to $200 for boarding the vessel “with the consent of the master.” Minor changes were made in phraseology.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $200” in first par.

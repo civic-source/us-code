@@ -3,9 +3,9 @@ title: "Section 3292 - Suspension of limitations to permit United States to obta
 usc_title: 18
 usc_section: "3292"
 chapter: 213
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3292"
-generated_at: "2026-11-23T21:25:44.195Z"
+generated_at: "2026-11-29T16:07:41.333Z"
 status: "active"
 ---
 
@@ -23,3 +23,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 98–473, title II, § 1218(a)](https://www.govinfo.gov/link/plaw/98/public/473), Oct. 12, 1984, [98 Stat. 2167](https://www.govinfo.gov/link/statute/98/2167).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 30 days after Oct. 12, 1984, see section 1220 of Pub. L. 98–473, set out as a note under section 3505 of this title.

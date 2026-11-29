@@ -3,9 +3,9 @@ title: "Section 905 - Procurement authority for family housing"
 usc_title: 14
 usc_section: "905"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 905"
-generated_at: "2026-11-23T21:25:35.386Z"
+generated_at: "2026-11-29T16:07:33.894Z"
 status: "active"
 ---
 
@@ -24,3 +24,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 103–206, title III, § 302(a)](https://www.govinfo.gov/link/plaw/103/public/206), Dec. 20, 1993, [107 Stat. 2423](https://www.govinfo.gov/link/statute/107/2423), § 670; renumbered § 905, [Pub. L. 115–282, title I, § 107(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4205](https://www.govinfo.gov/link/statute/132/4205).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Pub. L. 115–282 renumbered section 670 of this title as this section.

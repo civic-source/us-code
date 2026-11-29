@@ -3,17 +3,26 @@ title: "Section 930 - Congressional declaration of policy"
 usc_title: 7
 usc_section: "930"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 930"
-generated_at: "2026-11-23T21:25:28.001Z"
+generated_at: "2026-11-29T16:07:26.087Z"
 status: "active"
 ---
 
 # § 930. Congressional declaration of policy
 
-It is hereby declared to be the policy of the Congress that adequate funds should be made available to rural electric and telephone systems through direct, insured and guaranteed loans at interest rates which will allow them to achieve the objectives of the Rural Electrification Act of 1936, as amended [ 7 U.S.C. 901 et seq.], and that such rural electric and telephone systems should be encouraged and assisted to develop their resources and ability to achieve the financial strength needed to enable them to satisfy their credit needs from their own financial organizations and other sources at reasonable rates and terms consistent with the loan applicant’s ability to pay and achievement of the Act’s objectives.
+It is hereby declared to be the policy of the Congress that adequate funds should be made available to rural electric and telephone systems through direct, insured and guaranteed loans at interest rates which will allow them to achieve the objectives of the Rural Electrification Act of 1936, as amended [7 U.S.C. 901 et seq.], and that such rural electric and telephone systems should be encouraged and assisted to develop their resources and ability to achieve the financial strength needed to enable them to satisfy their credit needs from their own financial organizations and other sources at reasonable rates and terms consistent with the loan applicant’s ability to pay and achievement of the Act’s objectives.
 
 
 ## Source Credit
 
 *([Pub. L. 93–32, § 1](https://www.govinfo.gov/link/plaw/93/public/32), May 11, 1973, [87 Stat. 65](https://www.govinfo.gov/link/statute/87/65).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Rural Electrification Act of 1936 and the Act, referred to in text, are act May 20, 1936, ch. 432, 49 Stat. 1363, which is classified generally to this chapter. For complete classification of this Act to the Code, see section 901 of this title and Tables.
+Codification Section is comprised of the first sentence of section 1 of Pub. L. 93–32. The last sentence of section 1 of Pub. L. 93–32 provided that: “The Rural Electrification Act of 1936, as amended (7 U.S.C. 901–950(b)), is therefore further amended as hereinafter provided.” Section was not enacted as part of the Rural Electrification Act of 1936 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 93–32, § 12, May 14, 1973, 87 Stat. 71, provided that: “This Act [enacting sections 906a, 930, and 933 to 940 of this title, amending sections 903, 931, 932, 945, 946, 947, and 948 of this title, and enacting provisions set out as notes under this section] shall take effect upon enactment [May 11, 1973].”
+Reservation of Right To Repeal, Alter, or Amend Pub. L. 93–32 Pub. L. 93–32, § 11, May 14, 1973, 87 Stat. 71, provided that: “The right to repeal, alter, or amend, this Act [enacting sections 906a, 930, and 933 to 940 of this title, amending sections 903, 931, 932, 945, 946, 947, and 948 of this title, and enacting provisions set out as notes under this section] is expressly reserved.”

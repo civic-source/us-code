@@ -1,13 +1,21 @@
 ---
-title: "Section 211b - Repealed. Pub. L. 98–621, § 10(a) , Nov. 8, 1984 , 98 Stat. 3379"
+title: "Section 211b - Repealed. Pub. L. 98–621, § 10(a), Nov. 8, 1984, 98 Stat. 3379"
 usc_title: 24
 usc_section: "211b"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "24 U.S.C. § 211b"
-generated_at: "2026-11-23T21:25:53.408Z"
+generated_at: "2026-11-29T16:07:48.806Z"
 status: "repealed"
 ---
 
-# §§ 211 to 211b. Repealed. Pub. L. 98–621, § 10(a) , Nov. 8, 1984 , 98 Stat. 3379
+# §§ 211 to 211b. Repealed. Pub. L. 98–621, § 10(a), Nov. 8, 1984, 98 Stat. 3379
 
+
+## Notes
+
+Section 211, R.S. § 4851; July 1, 1916, ch. 209, 39 Stat. 309; 1940 Reorg. Plan No. IV, § 11(a), eff. June 30, 1940, 5 F.R. 2422, 54 Stat. 1236; 1953 Reorg. Plan No. 1, § 5, eff. Apr. 11, 1953, 18 F.R. 2053, 67 Stat. 631; Oct. 17, 1979, Pub. L. 96–88, title V, § 509(b), 93 Stat. 695, related to admission to Saint Elizabeths Hospital of insane persons accused of crimes.
+Section 211a, R.S. § 4852; July 1, 1916, ch. 209, 39 Stat. 309, related to admission to Saint Elizabeths Hospital of insane convicts.
+Section 211b, R.S. § 4855; July 1, 1916, ch. 209, 39 Stat. 309, related to insane persons in Saint Elizabeths Hospital who are accused of crimes and their delivery to court upon restoration of sanity.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Oct. 1, 1987, see section 12(b) of Pub. L. 98–621, set out as an Effective Date note under section 225 of this title.

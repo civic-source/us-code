@@ -3,20 +3,22 @@ title: "Section 388 - Withdrawn or abandoned international design application"
 usc_title: 35
 usc_section: "388"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "35 U.S.C. § 388"
-generated_at: "2026-11-23T21:26:08.642Z"
+generated_at: "2026-11-29T16:08:04.328Z"
 status: "active"
 ---
 
 # § 388. Withdrawn or abandoned international design application
 
-- **(a)** and
-- **(b)** of section 386, or under subsection
-- **(a)** or
-- **(b)** of section 365, if it designated a country other than the United States.
+Subject to sections 384 and 387, if an international design application designating the United States is withdrawn, renounced or canceled or considered withdrawn or abandoned, either generally or as to the United States, under the conditions of the treaty and the Regulations, the designation of the United States shall have no effect after the date of withdrawal, renunciation, cancellation, or abandonment and shall be considered as not having been made, unless a claim for benefit of a prior filing date under section 386(c) was made in a national application, or an international design application designating the United States, or a claim for benefit under section 365(c) was made in an international application designating the United States, filed before the date of such withdrawal, renunciation, cancellation, or abandonment. However, such withdrawn, renounced, canceled, or abandoned international design application may serve as the basis for a claim of priority under subsections (a) and (b) of section 386, or under subsection (a) or (b) of section 365, if it designated a country other than the United States.
 
 
 ## Source Credit
 
 *(Added [Pub. L. 112–211, title I, § 101(a)](https://www.govinfo.gov/link/plaw/112/public/211), Dec. 18, 2012, [126 Stat. 1530](https://www.govinfo.gov/link/statute/126/1530).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the later of the date that is 1 year after Dec. 18, 2012, or the date that the Geneva Act of the Hague Agreement Concerning the International Registration of Industrial Designs enters into force with respect to the United States (May 13, 2015), and applicable only to certain applications filed on and after that effective date and patents issuing thereon, see section 103 of Pub. L. 112–211, set out as an Effective Date of 2012 Amendment note under section 100 of this title.

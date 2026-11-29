@@ -3,9 +3,9 @@ title: "Section 62 - List of shareholders"
 usc_title: 12
 usc_section: "62"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 62"
-generated_at: "2026-11-23T21:25:36.767Z"
+generated_at: "2026-11-29T16:07:35.401Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ The president and cashier of every national banking association shall cause to b
 ## Source Credit
 
 *(R.S. § 5210; May 18, 1953, ch. 59, § 1, [67 Stat. 27](https://www.govinfo.gov/link/statute/67/27).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 5210 derived from act June 3, 1864, ch. 106, § 40, 13 Stat. 111, which was the National Bank Act. See section 38 of this title.
+Amendments 1953—Act May 18, 1953, changed the requirement for annual transmission of a copy of the shareholders list to the Comptroller of the Currency by authorizing the Comptroller to acquire such copy at any time on 10 days’ notice.
+Statutory Notes and Related Subsidiaries
+Application to District of Columbia Provisions of this section were made applicable to banks, etc., in the District of Columbia by act Mar. 4, 1933, ch. 274, § 4, 47 Stat. 1567.
+Executive Documents
+Exception as to Transfer of Functions Functions vested by any provision of law in Comptroller of the Currency, referred to in this section, not included in transfer of functions to Secretary of the Treasury, see note set out under section 1 of this title.

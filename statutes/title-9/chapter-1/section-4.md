@@ -3,9 +3,9 @@ title: "Section 4 - Failure to arbitrate under agreement; petition to United Sta
 usc_title: 9
 usc_section: "4"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "9 U.S.C. § 4"
-generated_at: "2026-11-23T21:25:24.635Z"
+generated_at: "2026-11-29T16:07:22.794Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ A party aggrieved by the alleged failure, neglect, or refusal of another to arbi
 ## Source Credit
 
 *(July 30, 1947, ch. 392, [61 Stat. 671](https://www.govinfo.gov/link/statute/61/671); Sept. 3, 1954, ch. 1263, § 19, [68 Stat. 1233](https://www.govinfo.gov/link/statute/68/1233).)*
+
+## Notes
+
+Derivation Act Feb. 12, 1925, ch. 213, § 4, 43 Stat. 883.
+Editorial Notes
+References in Text Federal Rules of Civil Procedure, referred to in text, are set out in Appendix to Title 28, Judiciary and Judicial Procedure.
+Amendments 1954—Act Sept. 3, 1954, brought section into conformity with present terms and practice.

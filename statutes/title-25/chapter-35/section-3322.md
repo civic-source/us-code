@@ -3,9 +3,9 @@ title: "Section 3322 - Definitions"
 usc_title: 25
 usc_section: "3322"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 3322"
-generated_at: "2026-11-23T21:25:54.690Z"
+generated_at: "2026-11-29T16:07:50.299Z"
 status: "active"
 ---
 
@@ -13,10 +13,15 @@ status: "active"
 
 As used in this subchapter:
 
-  - **(1)** The term “federally funded higher education assistance” means any grant assistance provided to an Indian student from funds made available for such purpose by contract or grant to an Indian tribe from amounts appropriated under the authority of section 13 of this title .
-  - **(2)** The term “eligible Indian tribe or tribal organization” means any Indian tribe or tribal organization that qualifies to administer federally funded higher education assistance under a contract pursuant to the Indian Self-Determination and Education Assistance Act [ 25 U.S.C. 5301 et seq.] or under a grant pursuant to subchapter I of this chapter.
-  - **(3)** The term “Indian” has the meaning given such term in section 4(d) of the Indian Self Determination and Education Assistance Act [ 25 U.S.C. 5304(d) ].
+- **(1)** The term “federally funded higher education assistance” means any grant assistance provided to an Indian student from funds made available for such purpose by contract or grant to an Indian tribe from amounts appropriated under the authority of section 13 of this title.
+- **(2)** The term “eligible Indian tribe or tribal organization” means any Indian tribe or tribal organization that qualifies to administer federally funded higher education assistance under a contract pursuant to the Indian Self-Determination and Education Assistance Act [25 U.S.C. 5301 et seq.] or under a grant pursuant to subchapter I of this chapter.
+- **(3)** The term “Indian” has the meaning given such term in section 4(d) of the Indian Self Determination and Education Assistance Act [25 U.S.C. 5304(d)].
 
 ## Source Credit
 
 *([Pub. L. 102–325, title XIII, § 1322](https://www.govinfo.gov/link/plaw/102/public/325), July 23, 1992, [106 Stat. 803](https://www.govinfo.gov/link/statute/106/803).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Indian Self-Determination and Education Assistance Act, referred to in par. (2), is Pub. L. 93–638, Jan. 4, 1975, 88 Stat. 2203, which is classified principally to chapter 46 (§ 5301 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 5301 of this title and Tables.

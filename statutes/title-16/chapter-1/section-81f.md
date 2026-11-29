@@ -3,9 +3,9 @@ title: "Section 81f - Authorization of appropriation"
 usc_title: 16
 usc_section: "81f"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 81f"
-generated_at: "2026-11-23T21:25:51.376Z"
+generated_at: "2026-11-29T16:07:46.570Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ There is authorized to be appropriated, out of any money in the Treasury not oth
 ## Source Credit
 
 *(July 3, 1930, ch. 837, § 4, [46 Stat. 856](https://www.govinfo.gov/link/statute/46/856); Mar. 3, 1931, ch. 405, [46 Stat. 1490](https://www.govinfo.gov/link/statute/46/1490); June 5, 1936, ch. 525, § 2, [49 Stat. 1483](https://www.govinfo.gov/link/statute/49/1483); [Pub. L. 90–74](https://www.govinfo.gov/link/plaw/90/public/74), Aug. 29, 1967, [81 Stat. 176](https://www.govinfo.gov/link/statute/81/176); [Pub. L. 93–477, title I, § 101(2)](https://www.govinfo.gov/link/plaw/93/public/477), Oct. 26, 1974, [88 Stat. 1445](https://www.govinfo.gov/link/statute/88/1445); [Pub. L. 109–418, § 3](https://www.govinfo.gov/link/plaw/109/public/418), Dec. 19, 2006, [120 Stat. 2883](https://www.govinfo.gov/link/statute/120/2883).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 443c of this title.
+Amendments 2006—Pub. L. 109–418 substituted “$8,572,000” for “$10,472,000”. 1974—Pub. L. 93–477 substituted “$10,472,000” for “$2,777,000”. 1967—Pub. L. 90–74 substituted “$2,777,000” for “$2,000,000”. 1931—Act Mar. 3, 1931, changed amount of appropriation and inserted last sentence extending the area of Yorktown battlefield.
+Statutory Notes and Related Subsidiaries
+Change of Name Act June 5, 1936, changed “Colonial National Monument” to “Colonial National Historical Park”.
+George Waller Blow Estate; Use of 1967 Increase in Authorization of Appropriations To Purchase Pub. L. 90–74 provided in part that the limit on the authorized appropriation was increased from $2,000,000 to $2,777,000 in order to permit acquisition of the Thomas Nelson House, the Edmund Smith House, the John Ballard House, and the Thomas Pate House, all of which are located within the boundaries of the Colonial National Historical Park on lots numbered 42A, 44 through 55, 84, 85, and 120 through 129, and known as the George Waller Blow Estate.

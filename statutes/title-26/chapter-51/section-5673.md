@@ -3,9 +3,9 @@ title: "Section 5673 - Forfeiture for flagrant and willful removal of beer witho
 usc_title: 26
 usc_section: "5673"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 5673"
-generated_at: "2026-11-23T21:26:06.734Z"
+generated_at: "2026-11-29T16:08:02.301Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ For flagrant and willful removal of taxable beer for consumption or sale, with i
 ## Source Credit
 
 *(Added [Pub. L. 85–859, title II, § 201](https://www.govinfo.gov/link/plaw/85/public/859), Sept. 2, 1958, [72 Stat. 1408](https://www.govinfo.gov/link/statute/72/1408).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 5673, act Aug. 16, 1954, ch. 736, 68A Stat. 696, consisted of provisions similar to those comprising this section, prior to the general revision of this chapter by Pub. L. 85–859.

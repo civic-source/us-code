@@ -3,9 +3,9 @@ title: "Section 745 - Powers of Secretary"
 usc_title: 16
 usc_section: "745"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 745"
-generated_at: "2026-11-23T21:25:51.744Z"
+generated_at: "2026-11-29T16:07:46.997Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary of the Interior or the Secretary of Commerce, as appropriate, may 
 ## Source Credit
 
 *(R.S. § 4398; 1940 Reorg. Plan No. III, § 3, eff. June 30, 1940, 5 F.R. 2108, [54 Stat. 1232](https://www.govinfo.gov/link/statute/54/1232); 1970 Reorg. Plan No. 4, eff. Oct. 3, 1970, 35 F.R. 15627, [84 Stat. 2090](https://www.govinfo.gov/link/statute/84/2090).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 4398 derived from Res. Feb. 9, 1871, No. 22, § 4, 16 Stat. 594.
+Executive Documents
+Transfer of Functions Secretary of the Interior or Secretary of Commerce, as appropriate, substituted for Director of Fish and Wildlife Service in view of transfer of functions by Reorg. Plan No. 4 of 1970, see note set out under section 744 of this title. For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out in the Appendix to Title 5, Government Organization and Employees. Transfer and consolidation of bureaus and functions, see note set out under section 742 of this title.

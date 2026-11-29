@@ -3,9 +3,9 @@ title: "Section 296 - Duties of Secretary of State with respect to commission an
 usc_title: 22
 usc_section: "296"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 296"
-generated_at: "2026-11-23T21:25:58.381Z"
+generated_at: "2026-11-29T16:07:53.289Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ For the purposes of this chapter the Secretary of State is authorized to supervi
 ## Source Credit
 
 *(May 7, 1926, ch. 250, § 5, [44 Stat. 404](https://www.govinfo.gov/link/statute/44/404); June 19, 1952, ch. 446, § 3, [66 Stat. 140](https://www.govinfo.gov/link/statute/66/140).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 295a of this title, referred to in text, was omitted from the Code.
+Amendments 1952—Act June 19, 1952, amended section generally to authorize Secretary of State to supervise, preserve, maintain, operate, and insure Foreign Service property in foreign countries.

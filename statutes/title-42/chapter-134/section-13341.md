@@ -3,16 +3,16 @@ title: "Section 13341 - Magnetohydrodynamics"
 usc_title: 42
 usc_section: "13341"
 chapter: 134
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 13341"
-generated_at: "2026-11-23T21:26:33.595Z"
+generated_at: "2026-11-29T16:08:23.901Z"
 status: "active"
 ---
 
 # § 13341. Magnetohydrodynamics
 
-- **(a)** The Secretary shall carry out a research, development, demonstration, and commercial application program in magnetohydrodynamics. The purpose of this program shall be to determine the adequacy of the engineering and design information completed to date under Department of Energy contracts related to magnetohydrodynamics retrofit systems and to determine whether any further Federal investment in this technology is warranted.
-- **(b)** In order to carry out the program authorized in subsection (a), the Secretary may solicit proposals from the private sector and seek to enter into an agreement with appropriate parties.
+- **(a)** Program The Secretary shall carry out a research, development, demonstration, and commercial application program in magnetohydrodynamics. The purpose of this program shall be to determine the adequacy of the engineering and design information completed to date under Department of Energy contracts related to magnetohydrodynamics retrofit systems and to determine whether any further Federal investment in this technology is warranted.
+- **(b)** Solicitation of proposals In order to carry out the program authorized in subsection (a), the Secretary may solicit proposals from the private sector and seek to enter into an agreement with appropriate parties.
 
 ## Source Credit
 

@@ -1,13 +1,17 @@
 ---
-title: "Section 9836 - Repealed. Pub. L. 110–181, div. A, title III, § 375(c)(1)(D) , Jan. 28, 2008 , 122 Stat. 84 ]"
+title: "Section 9836 - Repealed. Pub. L. 110–181, div. A, title III, § 375(c)(1)(D), Jan. 28, 2008, 122 Stat. 84]"
 usc_title: 10
 usc_section: "9836"
 chapter: 983
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 9836"
-generated_at: "2026-11-23T21:25:33.019Z"
+generated_at: "2026-11-29T16:07:31.821Z"
 status: "repealed"
 ---
 
-# [§ 9836. Repealed. Pub. L. 110–181, div. A, title III, § 375(c)(1)(D) , Jan. 28, 2008 , 122 Stat. 84 ]
+# [§ 9836. Repealed. Pub. L. 110–181, div. A, title III, § 375(c)(1)(D), Jan. 28, 2008, 122 Stat. 84]
 
+
+## Notes
+
+Section, act Aug. 10, 1956, ch. 1041, 70A Stat. 594, prohibited unauthorized disposition of individual equipment by enlisted members of the Air Force.

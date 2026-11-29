@@ -3,9 +3,9 @@ title: "Section 1308 - Disposition of unfit horses and mules"
 usc_title: 40
 usc_section: "1308"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 1308"
-generated_at: "2026-11-23T21:26:14.844Z"
+generated_at: "2026-11-29T16:08:08.560Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Subject to applicable regulations under this subtitle and division C (except sec
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1308 | 40:311b. | June 15, 1938, ch. 400 , 52 Stat. 693 ; June 3, 1939, ch. 176 , 53 Stat. 808 ; Oct. 31, 1951, ch. 654, § 2(24) , 65 Stat. 707 . |
+| 1308 | 40:311b. | June 15, 1938, ch. 400, 52 Stat. 693; June 3, 1939, ch. 176, 53 Stat. 808; Oct. 31, 1951, ch. 654, § 2(24), 65 Stat. 707. |
 
 
 Historical and Revision Notes
@@ -37,4 +37,10 @@ Oct. 31, 1951, ch. 654, § 2(24)
 
 ## Source Credit
 
-*([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1137](https://www.govinfo.gov/link/statute/116/1137); [Pub. L. 111–350, § 5](https://www.govinfo.gov/link/plaw/111/public/350) (l)(13), Jan. 4, 2011, [124 Stat. 3852](https://www.govinfo.gov/link/statute/124/3852).)*
+*([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1137](https://www.govinfo.gov/link/statute/116/1137); [Pub. L. 111–350, § 5](https://www.govinfo.gov/link/plaw/111/public/350)(l)(13), Jan. 4, 2011, [124 Stat. 3852](https://www.govinfo.gov/link/statute/124/3852).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 1308 40:311b. June 15, 1938, ch. 400, 52 Stat. 693; June 3, 1939, ch. 176, 53 Stat. 808; Oct. 31, 1951, ch. 654, § 2(24), 65 Stat. 707. The words “and title III of the Federal Property and Administrative Services Act of 1949 (41 U.S.C. 251 et seq.)” are added to provide an accurate literal translation of the word “this Act”, meaning the Federal Property and Administrative Services Act of 1949. See the revision note under section 111 of this title.
+Editorial Notes
+Amendments 2011—Pub. L. 111–350 substituted “division C (except sections 3302, 3501(b), 3509, 3906, 4710, and 4711) of subtitle I of title 41” for “title III of the Federal Property and Administrative Services Act of 1949 (41 U.S.C. 251 et seq.)”.

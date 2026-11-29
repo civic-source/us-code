@@ -3,16 +3,16 @@ title: "Section 12633 - Supplementation"
 usc_title: 42
 usc_section: "12633"
 chapter: 129
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 12633"
-generated_at: "2026-11-23T21:26:33.508Z"
+generated_at: "2026-11-29T16:08:23.839Z"
 status: "active"
 ---
 
 # § 12633. Supplementation
 
-- **(a)** Assistance provided under this subchapter shall be used to supplement the level of State and local public funds expended for services of the type assisted under this subchapter in the previous fiscal year.
-- **(b)** Subsection (a) shall be satisfied, with respect to a particular program, if the aggregate expenditure for such program for the fiscal year in which services are to be provided will not be less than the aggregate expenditure for such program in the previous fiscal year, excluding the amount of Federal assistance provided and any other amounts used to pay the remainder of the costs of programs assisted under this subchapter.
+- **(a)** In general Assistance provided under this subchapter shall be used to supplement the level of State and local public funds expended for services of the type assisted under this subchapter in the previous fiscal year.
+- **(b)** Aggregate expenditure Subsection (a) shall be satisfied, with respect to a particular program, if the aggregate expenditure for such program for the fiscal year in which services are to be provided will not be less than the aggregate expenditure for such program in the previous fiscal year, excluding the amount of Federal assistance provided and any other amounts used to pay the remainder of the costs of programs assisted under this subchapter.
 
 ## Source Credit
 

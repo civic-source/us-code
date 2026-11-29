@@ -3,9 +3,9 @@ title: "Section 12005 - Strength in grade: commissioned officers in grades below
 usc_title: 10
 usc_section: "12005"
 chapter: 1201
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 12005"
-generated_at: "2026-11-23T21:25:33.030Z"
+generated_at: "2026-11-29T16:07:31.844Z"
 status: "active"
 ---
 
@@ -21,7 +21,7 @@ status: "active"
 | Lieutenant colonel | 6 | 4.6 |
 | Major | 13 | 14.0 |
 | Captain | 35 | 32.0 |
-| First lieutenant and second lieutenant (when combined with the number authorized for general officer grades under section 12004 of this title ) | 44 | 47.6 |
+| First lieutenant and second lieutenant (when combined with the number authorized for general officer grades under section 12004 of this title) | 44 | 47.6 |
 
   - **(3)** Medical officers and dental officers shall not be counted for the purposes of this subsection.
 - **(b)**
@@ -33,7 +33,7 @@ status: "active"
 | Commander | 7 percent |
 | Lieutenant commander | 22 percent |
 | Lieutenant | 37 percent |
-| Lieutenant (junior grade) and ensign (when combined with the number authorized for flag officer grades under section 12004 of this title ) | 32.5 percent. |
+| Lieutenant (junior grade) and ensign (when combined with the number authorized for flag officer grades under section 12004 of this title) | 32.5 percent. |
 
   - **(2)** When the actual number of line officers in an active status in any grade is less than the number authorized by paragraph (1) for that grade, the difference may be applied to increase the number authorized by that paragraph for any lower grade or grades.
 - **(c)**
@@ -45,7 +45,7 @@ status: "active"
 | Lieutenant colonel | 8 percent |
 | Major | 16 percent |
 | Captain | 39 percent |
-| First lieutenant and second lieutenant (when combined with the number authorized for general officer grades under section 12004 of this title ) | 35 percent. |
+| First lieutenant and second lieutenant (when combined with the number authorized for general officer grades under section 12004 of this title) | 35 percent. |
 
   - **(2)** When the actual number of officers in an active status in any grade is less than the number authorized by paragraph (1) for that grade, the difference may be applied to increase the number authorized by that paragraph for any lower grade or grades.
 - **(d)**
@@ -60,7 +60,7 @@ Major
 
 Captain
 
-First lieutenant and second lieutenant (when combined with the number authorized for general officer grades under section 12004 of this title )
+First lieutenant and second lieutenant (when combined with the number authorized for general officer grades under section 12004 of this title)
 
 Captain
 
@@ -70,7 +70,7 @@ Lieutenant commander
 
 Lieutenant
 
-Lieutenant (junior grade) and ensign (when combined with the number authorized for flag officer grades under section 12004 of this title )
+Lieutenant (junior grade) and ensign (when combined with the number authorized for flag officer grades under section 12004 of this title)
 
 Colonel
 
@@ -80,8 +80,16 @@ Major
 
 Captain
 
-First lieutenant and second lieutenant (when combined with the number authorized for general officer grades under section 12004 of this title )
+First lieutenant and second lieutenant (when combined with the number authorized for general officer grades under section 12004 of this title)
 
 ## Source Credit
 
-*(Added [Pub. L. 103–337, div. A, title XVI, § 1662(a)(1)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2985](https://www.govinfo.gov/link/statute/108/2985); amended [Pub. L. 106–398, § 1 [[div. A]](https://www.govinfo.gov/link/plaw/106/public/398), title IV, § 423], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–96; [Pub. L. 108–375, div. A, title V, § 504](https://www.govinfo.gov/link/plaw/108/public/375), Oct. 28, 2004, [118 Stat. 1875](https://www.govinfo.gov/link/statute/118/1875); [Pub. L. 109–163, div. A, title V, § 515(b)(1)(FF)](https://www.govinfo.gov/link/plaw/109/public/163), Jan. 6, 2006, [119 Stat. 3233](https://www.govinfo.gov/link/statute/119/3233).)*
+*(Added [Pub. L. 103–337, div. A, title XVI, § 1662(a)(1)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2985](https://www.govinfo.gov/link/statute/108/2985); amended [Pub. L. 106–398, § 1 \[\[div. A\]](https://www.govinfo.gov/link/plaw/106/public/398), title IV, § 423], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–96; [Pub. L. 108–375, div. A, title V, § 504](https://www.govinfo.gov/link/plaw/108/public/375), Oct. 28, 2004, [118 Stat. 1875](https://www.govinfo.gov/link/statute/118/1875); [Pub. L. 109–163, div. A, title V, § 515(b)(1)(FF)](https://www.govinfo.gov/link/plaw/109/public/163), Jan. 6, 2006, [119 Stat. 3233](https://www.govinfo.gov/link/statute/119/3233).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in sections 3219, 5457(b)–(d), 5458(b)–(d), and 8219 of this title, prior to repeal by Pub. L. 103–337, § 1662(a)(3).
+Amendments 2006—Subsec. (b)(1). Pub. L. 109–163 substituted “Navy Reserve” for “Naval Reserve” in introductory provisions. Subsec. (d)(2). Pub. L. 109–163 substituted “Navy Reserve” for “Naval Reserve”. 2004—Subsec. (c)(1). Pub. L. 108–375 amended table generally, increasing percentages of authorized number of officers in grades other than colonel. 2000—Subsec. (a)(3). Pub. L. 106–398 added par. (3).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Dec. 1, 1994, except as otherwise provided, see section 1691 of Pub. L. 103–337, set out as a note under section 10001 of this title.

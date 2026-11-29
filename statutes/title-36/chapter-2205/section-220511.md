@@ -3,17 +3,17 @@ title: "Section 220511 - Reports and audits"
 usc_title: 36
 usc_section: "220511"
 chapter: 2205
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 220511"
-generated_at: "2026-11-23T21:26:13.748Z"
+generated_at: "2026-11-29T16:08:09.478Z"
 status: "active"
 ---
 
 # § 220511. Reports and audits
 
-- **(a)**
-  - **(1)** Not less frequently than annually, the corporation shall submit simultaneously to the President and to each House of Congress a detailed report on the operations of the corporation for the preceding calendar year.
-  - **(2)** Each report required by paragraph (1) shall include the following:
+- **(a)** Report.—
+  - **(1)** Submission to president and congress.— Not less frequently than annually, the corporation shall submit simultaneously to the President and to each House of Congress a detailed report on the operations of the corporation for the preceding calendar year.
+  - **(2)** Matters to be included.— Each report required by paragraph (1) shall include the following:
     - **(A)** A comprehensive description of the activities and accomplishments of the corporation during such calendar year.
     - **(B)** Data concerning the participation of women, disabled individuals, and racial and ethnic minorities in the amateur athletic activities and administration of the corporation and national governing bodies.
     - **(C)** A description of the steps taken to encourage the participation of women, disabled individuals, and racial minorities in amateur athletic activities.
@@ -25,18 +25,18 @@ status: "active"
         - **(II)** the areas in which the corporation has not met compliance standards; and
       - **(ii)** assesses the compliance of each member of the corporation and provides a plan for improvement, as necessary.
     - **(G)** A detailed description of any complaint of retaliation made during such calendar year, including the entity involved, the number of allegations of retaliation, and the outcome of such allegations.
-  - **(3)** The corporation shall make each report under this subsection available to the public on an easily accessible internet website of the corporation.
-- **(b)**
-  - **(1)** Not less frequently than annually, the financial statements of the corporation for the preceding fiscal year shall be audited in accordance with generally accepted auditing standards by—
+  - **(3)** Public availability.— The corporation shall make each report under this subsection available to the public on an easily accessible internet website of the corporation.
+- **(b)** Audit.—
+  - **(1)** In general.— Not less frequently than annually, the financial statements of the corporation for the preceding fiscal year shall be audited in accordance with generally accepted auditing standards by—
     - **(A)** an independent certified public accountant; or
     - **(B)** an independent licensed public accountant who is certified or licensed by the regulatory authority of a State or a political subdivision of a State.
-  - **(2)** An audit under paragraph (1) shall be conducted at the location at which the financial statements of the corporation normally are kept.
-  - **(3)** An individual conducting an audit under paragraph (1) shall be given full access to—
+  - **(2)** Location.— An audit under paragraph (1) shall be conducted at the location at which the financial statements of the corporation normally are kept.
+  - **(3)** Access.— An individual conducting an audit under paragraph (1) shall be given full access to—
     - **(A)** all records and property owned or used by the corporation, as necessary to facilitate the audit; and
     - **(B)** any facility under audit for the purpose of verifying transactions, including any balance or security held by a depository, fiscal agent, or custodian.
-  - **(4)**
-    - **(A)** Not later than 180 days after the end of the fiscal year for which an audit is carried out, the auditor shall submit a report on the audit to the Committee on Commerce, Science, and Transportation of the Senate, the Committee on the Judiciary of the House of Representatives, and the chair of the Athletes’ Advisory Council.
-    - **(B)** Each report under subparagraph (A) shall include the following for the applicable fiscal year:
+  - **(4)** Report.—
+    - **(A)** In general.— Not later than 180 days after the end of the fiscal year for which an audit is carried out, the auditor shall submit a report on the audit to the Committee on Commerce, Science, and Transportation of the Senate, the Committee on the Judiciary of the House of Representatives, and the chair of the Athletes’ Advisory Council.
+    - **(B)** Matters to be included.— Each report under subparagraph (A) shall include the following for the applicable fiscal year:
       - **(i)** Any statement necessary to present fairly the assets, liabilities, and surplus or deficit of the corporation.
       - **(ii)** An analysis of the changes in the amounts of such assets, liabilities, and surplus or deficit.
       - **(iii)** A detailed statement of the income and expenses of the corporation, including the results of any trading, manufacturing, publishing, or other commercial endeavor.
@@ -48,42 +48,14 @@ status: "active"
       - **(ix)** A description of any financial conflict of interest (including a description of any recusal or other mitigating action taken), evaluated in a manner consistent with the policies of the corporation, of—
         - **(I)** a member of the board of directors of the corporation; or
         - **(II)** any senior management personnel of the corporation.
-    - **(C)**
-      - **(i)** The corporation shall make each report under this paragraph available to the public on an easily accessible internet website of the corporation.
-      - **(ii)** A report made available under clause (i) shall not include the personally identifiable information of any individual.
+    - **(C)** Public availability.—
+      - **(i)** In general.— The corporation shall make each report under this paragraph available to the public on an easily accessible internet website of the corporation.
+      - **(ii)** Personally identifiable information.— A report made available under clause (i) shall not include the personally identifiable information of any individual.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 220511 | 36:382a(a). | Sept. 21, 1950, ch. 975 , title I, § 113(a), as added Nov. 8, 1978 , Pub. L. 95–606, § 1(b) , 92 Stat. 3049 . |
+| 220511 | 36:382a(a). | Sept. 21, 1950, ch. 975, title I, § 113(a), as added Nov. 8, 1978, Pub. L. 95–606, § 1(b), 92 Stat. 3049. |
 
-
-Report
-
-Submission to president and congress
-
-Matters to be included
-
-Public availability
-
-Audit.—
-
-In general
-
-Location
-
-Access
-
-Report.—
-
-In general
-
-Matters to be included
-
-Public availability.—
-
-In general
-
-Personally identifiable information
 
 Historical and Revision Notes
 
@@ -100,3 +72,9 @@ Pub. L. 95–606, § 1(b)
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1471](https://www.govinfo.gov/link/statute/112/1471); [Pub. L. 105–277, div. C, title I, § 142(j)(1)](https://www.govinfo.gov/link/plaw/105/public/277), Oct. 21, 1998, [112 Stat. 2681–606](https://www.govinfo.gov/link/statute/112/2681); [Pub. L. 109–284, § 5(18)](https://www.govinfo.gov/link/plaw/109/public/284), Sept. 27, 2006, [120 Stat. 1212](https://www.govinfo.gov/link/statute/120/1212); [Pub. L. 116–189, § 6(f)(1)](https://www.govinfo.gov/link/plaw/116/public/189), Oct. 30, 2020, [134 Stat. 953](https://www.govinfo.gov/link/statute/134/953).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 220511 36:382a(a). Sept. 21, 1950, ch. 975, title I, § 113(a), as added Nov. 8, 1978, Pub. L. 95–606, § 1(b), 92 Stat. 3049. In subsection (a)(1), the words “full and” are omitted as unnecessary.
+Editorial Notes
+Amendments 2020—Pub. L. 116–189 amended section generally. Prior to amendment, section related to reports to be submitted by the United States Olympic Committee. 2006—Pub. L. 109–284 substituted “Report” for “Annual report” in section catchline. 1998—Subsec. (a). Pub. L. 105–277 amended heading and text of subsec. (a) generally. Prior to amendment, text read as follows: “Not later than June 1 of each year, the corporation shall submit simultaneously to the President and to each House of Congress a detailed report of its operations during the prior calendar year, including— “(1) a complete statement of the corporation’s receipts and expenditures; and “(2) a comprehensive description of the activities and accomplishments of the corporation during the prior year.”

@@ -3,17 +3,23 @@ title: "Section 9924 - References"
 usc_title: 42
 usc_section: "9924"
 chapter: 106
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 9924"
-generated_at: "2026-11-23T21:26:33.330Z"
+generated_at: "2026-11-29T16:08:23.710Z"
 status: "active"
 ---
 
 # § 9924. References
 
-Any reference in any provision of law to the poverty line set forth in section 624 or 625 of the Economic Opportunity Act of 1964 shall be construed to be a reference to the poverty line defined in section 9902 of this title . Except as otherwise provided, any reference in any provision of law to any community action agency designated under title II of the Economic Opportunity Act of 1964 shall be construed to be a reference to an entity eligible to receive funds under the community services block grant program.
+Any reference in any provision of law to the poverty line set forth in section 624 or 625 of the Economic Opportunity Act of 1964 shall be construed to be a reference to the poverty line defined in section 9902 of this title. Except as otherwise provided, any reference in any provision of law to any community action agency designated under title II of the Economic Opportunity Act of 1964 shall be construed to be a reference to an entity eligible to receive funds under the community services block grant program.
 
 
 ## Source Credit
 
 *([Pub. L. 97–35, title VI, § 683](https://www.govinfo.gov/link/plaw/97/public/35), as added [Pub. L. 105–285, title II, § 201](https://www.govinfo.gov/link/plaw/105/public/285), Oct. 27, 1998, [112 Stat. 2755](https://www.govinfo.gov/link/statute/112/2755).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Economic Opportunity Act of 1964, referred to in text, is Pub. L. 88–452, Aug. 20, 1964, 78 Stat. 508. Title II of the Act was classified generally to subchapter II (§ 2781 et seq.) of chapter 34 of this title prior to repeal by Pub. L. 97–35, title VI, § 683(a), Aug. 13, 1981, 95 Stat. 519. Section 625 of the Act, which was subsequently renumbered section 624 of the Act and related to the poverty line, was classified to section 2971d of this title, prior to repeal by section 683(a) of Pub. L. 97–35. For complete classification of this Act to the Code, see Tables.
+Prior Provisions A prior section 683 of Pub. L. 97–35 was classified to section 9911 of this title, prior to the general amendment of this chapter by Pub. L. 105–285. Another prior section 683 of Pub. L. 97–35 was renumbered section 684, and was classified to section 9912 of this title, prior to the general amendment of this chapter by Pub. L. 105–285.

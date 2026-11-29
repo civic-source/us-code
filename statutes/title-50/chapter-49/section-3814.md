@@ -3,9 +3,9 @@ title: "Section 3814 - Definitions"
 usc_title: 50
 usc_section: "3814"
 chapter: 49
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3814"
-generated_at: "2026-11-23T21:26:39.075Z"
+generated_at: "2026-11-29T16:08:29.036Z"
 status: "active"
 ---
 
@@ -29,3 +29,14 @@ When used in this chapter—
 ## Source Credit
 
 *(June 24, 1948, ch. 625, title I, § 16, [62 Stat. 624](https://www.govinfo.gov/link/statute/62/624); Sept. 27, 1950, ch. 1059, § 1(12), (13), [64 Stat. 1074](https://www.govinfo.gov/link/statute/64/1074); June 19, 1951, ch. 144, title I, § 1(v), [65 Stat. 87](https://www.govinfo.gov/link/statute/65/87); [Pub. L. 86–70, § 36](https://www.govinfo.gov/link/plaw/86/public/70), June 25, 1959, [73 Stat. 150](https://www.govinfo.gov/link/statute/73/150); [Pub. L. 86–624, § 39](https://www.govinfo.gov/link/plaw/86/public/624), July 12, 1960, [74 Stat. 422](https://www.govinfo.gov/link/statute/74/422); [Pub. L. 92–129, title I, § 101(a)(34)](https://www.govinfo.gov/link/plaw/92/public/129), Sept. 28, 1971, [85 Stat. 353](https://www.govinfo.gov/link/statute/85/353); [Pub. L. 109–163, div. A, title V, § 515(g)(3)(B)](https://www.govinfo.gov/link/plaw/109/public/163), Jan. 6, 2006, [119 Stat. 3236](https://www.govinfo.gov/link/statute/119/3236).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in introductory provisions, was in the original “this title”, meaning title I of act June 24, 1948, ch. 625, 62 Stat. 604, which is classified principally to this chapter. For complete classification of title I to the Code, see Tables.
+Codification Section was formerly classified to section 466 of the former Appendix to this title prior to editorial reclassification and renumbering as this section.
+Amendments 2006—Subsec. (i). Pub. L. 109–163 substituted “Navy Reserve” for “Naval Reserve”. 1971—Subsec. (g)(3). Pub. L. 92–129 inserted “bona fide” before “vocation”. 1960—Subsec. (b). Pub. L. 86–624 struck out “Hawaii,” before “Puerto Rico”. 1959—Subsec. (b). Pub. L. 86–70 struck out “Alaska,” after “District of Columbia,”. 1951—Subsec. (b). Act June 19, 1951, brought “Guam” within definition of “United States”. 1950—Subsec. (c). Act Sept. 27, 1950, § 1(12), struck out “and” after “Corps” and inserted “, and the Coast Guard” before the period. Subsec. (i). Act Sept. 27, 1950, § 1(13), struck out “and” after “Naval Reserve” and “, the Coast Guard Reserve” after “foregoing” and inserted “and the Coast Guard Reserve” after “Marine Corps Reserve”.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of authorities, functions, personnel, and assets of the Coast Guard, including the authorities and functions of the Secretary of Transportation relating thereto, to the Department of Homeland Security, and for treatment of related references, see sections 468(b), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6. Coast Guard transferred to Department of Transportation, and functions, powers, and duties relating to Coast Guard of Secretary of the Treasury and of all other officers and offices of Department of the Treasury transferred to Secretary of Transportation by Pub. L. 89–670, § 6(b)(1), Oct. 15, 1966, 80 Stat. 938. Section 6(b)(2) of Pub. L. 89–670, however, provided that notwithstanding such transfer of functions, Coast Guard shall operate as part of Navy in time of war or when President directs as provided in former section 3 (now 103) of Title 14, Coast Guard.
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Treasury, with certain exceptions, to Secretary of the Treasury with power to delegate, see Reorg. Plan No. 26 of 1950, §§ 1, 2, eff. July 31, 1950, 15 F.R. 4935, 64 Stat. 1280, 1281, set out in the Appendix to Title 5, Government Organization and Employees. Functions of Coast Guard, and Commandant of Coast Guard, excepted from transfer when Coast Guard is operating as part of Navy under former sections 1 and 3 (now 101 and 103) of Title 14, Coast Guard. Functions of Public Health Service, Surgeon General of Public Health Service, and all other officers and employees of Public Health Service, and functions of all agencies of or in Public Health Service transferred to Secretary of Health, Education, and Welfare by Reorg. Plan No. 3 of 1966, eff. June 25, 1966, 31 F.R. 8855, 80 Stat. 1610, set out in the Appendix to Title 5, Government Organization and Employees. Secretary of Health, Education, and Welfare redesignated Secretary of Health and Human Services by section 3508(b) of Title 20, Education.

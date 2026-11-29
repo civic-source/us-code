@@ -3,24 +3,29 @@ title: "Section 15973 - Western integrated coal gasification demonstration proje
 usc_title: 42
 usc_section: "15973"
 chapter: 149
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 15973"
-generated_at: "2026-11-23T21:26:33.689Z"
+generated_at: "2026-11-29T16:08:23.964Z"
 status: "active"
 ---
 
 # § 15973. Western integrated coal gasification demonstration project
 
-- **(a)** Subject to the availability of appropriations, the Secretary shall carry out a project to demonstrate production of energy from coal mined in the western United States using integrated gasification combined cycle technology (referred to in this section as the “demonstration project”).
-- **(b)** The demonstration project—
+- **(a)** In general Subject to the availability of appropriations, the Secretary shall carry out a project to demonstrate production of energy from coal mined in the western United States using integrated gasification combined cycle technology (referred to in this section as the “demonstration project”).
+- **(b)** Components The demonstration project—
   - **(1)** may include repowering of existing facilities;
   - **(2)** shall be designed to demonstrate the ability to use coal with an energy content of not more than 9,000 Btu/lb.; and
   - **(3)** shall be capable of removing and sequestering carbon dioxide emissions.
-- **(c)** Notwithstanding the foregoing, and to the extent economically feasible, the demonstration project shall also be designed to demonstrate the ability to use a variety of types of coal (including subbituminous and bituminous coal with an energy content of up to 13,000 Btu/lb.) mined in the western United States.
-- **(d)** The demonstration project shall be located in a western State at an altitude of greater than 4,000 feet above sea level.
-- **(e)** The Federal share of the cost of the demonstration project shall be determined in accordance with section 16352 of this title .
-- **(f)** Notwithstanding subchapter XIII, the demonstration project shall not be eligible for Federal loan guarantees.
+- **(c)** All types of western coals Notwithstanding the foregoing, and to the extent economically feasible, the demonstration project shall also be designed to demonstrate the ability to use a variety of types of coal (including subbituminous and bituminous coal with an energy content of up to 13,000 Btu/lb.) mined in the western United States.
+- **(d)** Location The demonstration project shall be located in a western State at an altitude of greater than 4,000 feet above sea level.
+- **(e)** Cost sharing The Federal share of the cost of the demonstration project shall be determined in accordance with section 16352 of this title.
+- **(f)** Loan guarantees Notwithstanding subchapter XIII, the demonstration project shall not be eligible for Federal loan guarantees.
 
 ## Source Credit
 
 *([Pub. L. 109–58, title IV, § 413](https://www.govinfo.gov/link/plaw/109/public/58), Aug. 8, 2005, [119 Stat. 755](https://www.govinfo.gov/link/statute/119/755).)*
+
+## Notes
+
+Editorial Notes
+References in Text Subchapter XIII, referred to in subsec. (f), was in the original “title XIV”, meaning title XIV of Pub. L. 109–58, Aug. 8, 2005, 119 Stat. 1061, which enacted subchapter XIII of this chapter and section 13557 of this title. For complete classification of title XIV to the Code, see Tables.

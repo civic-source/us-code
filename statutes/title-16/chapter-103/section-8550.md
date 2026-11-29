@@ -3,9 +3,9 @@ title: "Section 8550 - Savings provision"
 usc_title: 16
 usc_section: "8550"
 chapter: 103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 8550"
-generated_at: "2026-11-23T21:25:52.083Z"
+generated_at: "2026-11-29T16:07:47.516Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Nothing in this part, or in any amendment made by this part, shall be construed 
 ## Source Credit
 
 *([Pub. L. 118–234, title III, § 323](https://www.govinfo.gov/link/plaw/118/public/234), Jan. 4, 2025, [138 Stat. 2911](https://www.govinfo.gov/link/statute/138/2911).)*
+
+## Notes
+
+Editorial Notes
+References in Text This part, referred to in text, was in the original “this subtitle” meaning subtitle A (§§ 311–323) of title III of Pub. L. 118–234, Jan. 4, 2025, 138 Stat. 2891, which enacted sections 6804a and 8541 to 8550 of this title, amended sections 6801 to 6804, 6807, and 6809 of this title, and repealed section 1703 of Title 43, Public Lands. The National Park Service Concessions Management Improvement Act of 1998, referred to in text, is title IV of Pub. L. 105–391, Nov. 13, 1998, 112 Stat. 3503. For complete classification of this Act to the Code, see Short Title of 1998 Act note set out under section 100101 of Title 54, National Park Service and Related Programs, and Tables.

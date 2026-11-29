@@ -3,9 +3,9 @@ title: "Section 8038 - Director for Expeditionary Warfare"
 usc_title: 10
 usc_section: "8038"
 chapter: 805
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8038"
-generated_at: "2026-11-23T21:25:32.886Z"
+generated_at: "2026-11-29T16:07:31.603Z"
 status: "active"
 ---
 
@@ -18,3 +18,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 102–484, div. A, title IX, § 935(b)(1)](https://www.govinfo.gov/link/plaw/102/public/484), Oct. 23, 1992, [106 Stat. 2478](https://www.govinfo.gov/link/statute/106/2478), § 5038; amended [Pub. L. 103–35, title II, § 201(c)(10)](https://www.govinfo.gov/link/plaw/103/public/35), May 31, 1993, [107 Stat. 98](https://www.govinfo.gov/link/statute/107/98); [Pub. L. 103–160, div. A, title IX, § 944](https://www.govinfo.gov/link/plaw/103/public/160), Nov. 30, 1993, [107 Stat. 1737](https://www.govinfo.gov/link/statute/107/1737); [Pub. L. 107–107, div. A, title IX, § 932](https://www.govinfo.gov/link/plaw/107/public/107), Dec. 28, 2001, [115 Stat. 1200](https://www.govinfo.gov/link/statute/115/1200); [Pub. L. 114–328, div. A, title V, § 502(w)](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2104](https://www.govinfo.gov/link/statute/130/2104); renumbered § 8038, [Pub. L. 115–232, div. A, title VIII, § 807(a)(1)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1834](https://www.govinfo.gov/link/statute/132/1834).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Prior sections 8038 to 8040 were renumbered sections 9038 to 9040 of this title.
+Amendments 2018—Pub. L. 115–232 renumbered section 5038 of this title as this section. 2016—Subsecs. (b) to (d). Pub. L. 114–328 redesignated subsecs. (c) and (d) as (b) and (c), respectively, and struck out former subsec. (b) which read as follows: “An officer assigned to the position of Director for Expeditionary Warfare, while so serving, has the grade of major general.” 2001—Subsec. (a). Pub. L. 107–107 substituted “office of the Deputy Chief of Naval Operations with responsibility for warfare requirements and programs” for “Office of the Deputy Chief of Naval Operations for Resources, Warfare Requirements, and Assessments”. 1993—Subsec. (e). Pub. L. 103–160 struck out subsec. (e) which read as follows: “This section shall cease to apply on November 1, 1997.” Pub. L. 103–35 substituted “section” for “subsection”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

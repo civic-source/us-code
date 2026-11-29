@@ -3,9 +3,9 @@ title: "Section 4708 - Payment of reimbursable indirect costs in cost-type resea
 usc_title: 41
 usc_section: "4708"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "41 U.S.C. § 4708"
-generated_at: "2026-11-23T21:26:18.821Z"
+generated_at: "2026-11-29T16:08:13.117Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ A cost-type research and development contract (including a grant) with a univers
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 4708 | 41:254a. | Pub. L. 87–638 , Sept. 5, 1962 , 76 Stat. 437 . |
+| 4708 | 41:254a. | Pub. L. 87–638, Sept. 5, 1962, 76 Stat. 437. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Sept. 5, 1962
 ## Source Credit
 
 *([Pub. L. 111–350, § 3](https://www.govinfo.gov/link/plaw/111/public/350), Jan. 4, 2011, [124 Stat. 3799](https://www.govinfo.gov/link/statute/124/3799).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 4708 41:254a. Pub. L. 87–638, Sept. 5, 1962, 76 Stat. 437. The words “On and after September 5, 1962” are omitted as obsolete.

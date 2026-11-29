@@ -3,9 +3,9 @@ title: "Section 8165 - Staff corps officers: limitation on power to command"
 usc_title: 10
 usc_section: "8165"
 chapter: 821
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8165"
-generated_at: "2026-11-23T21:25:32.895Z"
+generated_at: "2026-11-29T16:07:31.618Z"
 status: "active"
 ---
 
@@ -16,9 +16,9 @@ An officer in a staff corps may command only such activities as are appropriate 
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 5945 | 34 U.S.C. 253 . | R.S. 1488; Mar. 3, 1899, ch. 413, § 7 (3d proviso of 2d sentence, and 3d sentence), 30 Stat. 1006 ; June 24, 1910, ch. 378 , 36 Stat. 614 (3d proviso). |
-|  | 34 U.S.C. 30h (1st 23 words). | Aug. 4, 1947, ch. 459, § 207 (1st 23 words), 61 Stat. 738 ; renumbered § 206, Aug. 7, 1947, ch. 512, § 433(b) , 61 Stat. 881 . |
-|  | 34 U.S.C. 43d (proviso). | Apr. 16, 1947, ch. 38, § 205 (proviso), 61 Stat. 48 . |
+| 5945 | 34 U.S.C. 253. | R.S. 1488; Mar. 3, 1899, ch. 413, § 7 (3d proviso of 2d sentence, and 3d sentence), 30 Stat. 1006; June 24, 1910, ch. 378, 36 Stat. 614 (3d proviso). |
+|  | 34 U.S.C. 30h (1st 23 words). | Aug. 4, 1947, ch. 459, § 207 (1st 23 words), 61 Stat. 738; renumbered § 206, Aug. 7, 1947, ch. 512, § 433(b), 61 Stat. 881. |
+|  | 34 U.S.C. 43d (proviso). | Apr. 16, 1947, ch. 38, § 205 (proviso), 61 Stat. 48. |
 
 
 Historical and Revision Notes
@@ -54,3 +54,11 @@ Apr. 16, 1947, ch. 38, § 205
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 371, § 5945; [Pub. L. 90–130, § 1(21)](https://www.govinfo.gov/link/plaw/90/public/130), Nov. 8, 1967, [81 Stat. 380](https://www.govinfo.gov/link/statute/81/380); renumbered § 8165, [Pub. L. 115–232, div. A, title VIII, § 807(b)(5)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1834](https://www.govinfo.gov/link/statute/132/1834).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 5945 34 U.S.C. 253. R.S. 1488; Mar. 3, 1899, ch. 413, § 7 (3d proviso of 2d sentence, and 3d sentence), 30 Stat. 1006; June 24, 1910, ch. 378, 36 Stat. 614 (3d proviso). 34 U.S.C. 30h (1st 23 words). Aug. 4, 1947, ch. 459, § 207 (1st 23 words), 61 Stat. 738; renumbered § 206, Aug. 7, 1947, ch. 512, § 433(b), 61 Stat. 881. 34 U.S.C. 43d (proviso). Apr. 16, 1947, ch. 38, § 205 (proviso), 61 Stat. 48. The provision of § 7 of the Act of March 3, 1899 (supra), relating to relative rank is omitted as executed. The provision that the rank conferred upon staff corps officers shall not change their titles is omitted because these titles were abolished by § 405 of the Officer Personnel Act of 1947 (34 U.S.C. 10a) and the corresponding line grades substituted. The cited proviso in the Act of June 24, 1910 (34 U.S.C. 253 (proviso)) is omitted as obsolete because the officers referred to were officers of the Construction Corps which has been abolished. The first sentence of this section is phrased so as to reflect the accepted meaning of the cited provision. 34 U.S.C. 253, as worded, if interpreted literally, could be held to prohibit, for example, the assignment of members of the Medical Service Corps, Nurse Corps, and Hospital Corps to duty under officers of the Medical Corps, despite the fact that all of these corps were established by law within the Medical Department of the Navy. The provision is not so interpreted. It is understood to restrict only the types of activities that staff corps officers may command, and not to restrict to a single corps the personnel who may be assigned to an activity commanded by a staff corps officer.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 5945 of this title as this section. 1967—Pub. L. 90–130 struck out provision that an officer in the Nurse Corps may not exercise command.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

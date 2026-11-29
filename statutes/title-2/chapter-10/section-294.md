@@ -3,21 +3,21 @@ title: "Section 294 - Position standards and descriptions"
 usc_title: 2
 usc_section: "294"
 chapter: 10
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 294"
-generated_at: "2026-11-23T21:25:21.156Z"
+generated_at: "2026-11-29T16:07:19.741Z"
 status: "active"
 ---
 
 # § 294. Position standards and descriptions
 
 - **(a)**
-  - **(1)** It shall be the duty of the committee to prescribe, revise, and (on a current basis) maintain position standards which shall apply to positions (in existence on, or established after, January 1, 1965 ) under the House of Representatives to which this chapter applies.
+  - **(1)** It shall be the duty of the committee to prescribe, revise, and (on a current basis) maintain position standards which shall apply to positions (in existence on, or established after, January 1, 1965) under the House of Representatives to which this chapter applies.
   - **(2)** The position standards shall—
     - **(A)** provide for the separation of such positions into appropriate classes for pay and personnel purposes on the basis of reasonable similarity with respect to types of positions, qualification requirements of positions, and levels of difficulty and responsibility of work, and
     - **(B)** govern the placement of such positions in their respective appropriate compensation levels of the appropriate compensation schedule.
 - **(b)**
-  - **(1)** Subject to review and approval by the committee, the Clerk, the Sergeant at Arms, the Chief Administrative Officer, and the Inspector General of the House of Representatives, shall prepare, revise, and (on a current basis) maintain, at such times and in such form as the committee deems appropriate, position descriptions of the respective positions (in existence on, or established after, January 1, 1965 ) under the House of Representatives to which this chapter applies which are under their respective jurisdictions, including—
+  - **(1)** Subject to review and approval by the committee, the Clerk, the Sergeant at Arms, the Chief Administrative Officer, and the Inspector General of the House of Representatives, shall prepare, revise, and (on a current basis) maintain, at such times and in such form as the committee deems appropriate, position descriptions of the respective positions (in existence on, or established after, January 1, 1965) under the House of Representatives to which this chapter applies which are under their respective jurisdictions, including—
     - **(A)** with respect to the Clerk, positions under the House Recording Studio,
     - **(B)** with respect to the Sergeant at Arms, the position of minority pair clerk in the House, and
     - **(C)** with respect to the Chief Administrative Officer, positions under the House Radio and Television Correspondents’ Gallery and the House Periodical Press Gallery.
@@ -35,6 +35,18 @@ status: "active"
   - **(6)** change any such position from one class or compensation level to any other class or compensation level whenever the facts warrant; and
   - **(7)** prescribe such organization and position titles as may be appropriate to carry out the purposes of this chapter.
 
+  All such actions of the committee shall be binding on the House officer and organization unit concerned and shall be the basis for payment of compensation and for other personnel benefits and transactions until otherwise changed by the committee.
+
+
 ## Source Credit
 
 *([Pub. L. 88–652, § 5](https://www.govinfo.gov/link/plaw/88/public/652), Oct. 13, 1964, [78 Stat. 1080](https://www.govinfo.gov/link/statute/78/1080); [Pub. L. 104–53, title I, § 108(3)](https://www.govinfo.gov/link/plaw/104/public/53), (4), Nov. 19, 1995, [109 Stat. 522](https://www.govinfo.gov/link/statute/109/522); [Pub. L. 104–186, title II, § 209(2)](https://www.govinfo.gov/link/plaw/104/public/186), Aug. 20, 1996, [110 Stat. 1743](https://www.govinfo.gov/link/statute/110/1743).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 88–652, Oct. 13, 1964, 78 Stat. 1079, known as the House Employees Position Classification Act, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 291 of this title and Tables.
+Amendments 1996—Subsec. (b)(1)(C). Pub. L. 104–186 substituted “Chief Administrative Officer” for “Doorkeeper”. 1995—Subsec. (b)(1). Pub. L. 104–53 substituted “Chief Administrative Officer, and the Inspector General” for “Doorkeeper, and the Postmaster”. Subsec. (c). Pub. L. 104–53 substituted “Chief Administrative Officer, and the Inspector General” for “Doorkeeper, and the Postmaster,”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1965, see section 17 of Pub. L. 88–652, set out as a note under section 291 of this title.
+Transfer of Functions Certain functions of Recording Studio and Officers of House of Representatives transferred to Director of Non-legislative and Financial Services by section 7 of House Resolution No. 423, One Hundred Second Congress, Apr. 9, 1992. Director of Non-legislative and Financial Services replaced by Chief Administrative Officer of House of Representatives by House Resolution No. 6, One Hundred Fourth Congress, Jan. 4, 1995.

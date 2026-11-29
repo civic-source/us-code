@@ -3,9 +3,9 @@ title: "Section 354 - Transactions involving gold coin, bullion, and certificate
 usc_title: 12
 usc_section: "354"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 354"
-generated_at: "2026-11-23T21:25:36.787Z"
+generated_at: "2026-11-29T16:07:35.438Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Every Federal reserve bank shall have power to deal in gold coin and bullion at 
 ## Source Credit
 
 *(Dec. 23, 1913, ch. 6, § 14(a), [38 Stat. 264](https://www.govinfo.gov/link/statute/38/264).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of subsec. (a) of section 14 of act Dec. 23, 1913. For classification to this title of remainder of section 14, see Codification note set out under section 353 of this title.

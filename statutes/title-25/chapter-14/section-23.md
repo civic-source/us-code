@@ -3,11 +3,16 @@ title: "Section 23 - Omitted"
 usc_title: 25
 usc_section: "23"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 23"
-generated_at: "2026-11-23T21:25:54.598Z"
+generated_at: "2026-11-29T16:07:50.168Z"
 status: "omitted"
 ---
 
 # § 1300d–23. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 105–387, § 4, Nov. 13, 1998, 112 Stat. 3471, which related to amount of distribution and allocation of funds to accounts established for the benefit of the tribal governing bodies, was omitted from the Code as being of special and not general application.

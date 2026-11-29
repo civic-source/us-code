@@ -3,9 +3,9 @@ title: "Section 328 - Accounts and payments of former disbursing officials"
 usc_title: 31
 usc_section: "328"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 328"
-generated_at: "2026-11-23T21:26:10.521Z"
+generated_at: "2026-11-29T16:08:04.853Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 328(a) | 31:1014(1st, 2d sentences). | Dec. 24, 1942, ch. 821 , 56 Stat. 1086 ; restated Aug. 1, 1947, ch. 438 , 61 Stat. 717 ; June 6, 1972 , Pub. L. 92–310, § 231(dd) , 86 Stat. 213 . |
+| 328(a) | 31:1014(1st, 2d sentences). | Dec. 24, 1942, ch. 821, 56 Stat. 1086; restated Aug. 1, 1947, ch. 438, 61 Stat. 717; June 6, 1972, Pub. L. 92–310, § 231(dd), 86 Stat. 213. |
 | 328(b) | 31:1014(last sentence). |  |
 
 
@@ -43,3 +43,7 @@ Pub. L. 92–310, § 231(dd)
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 883](https://www.govinfo.gov/link/statute/96/883).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code Source (Statutes at Large) 328(a) 31:1014(1st, 2d sentences). Dec. 24, 1942, ch. 821, 56 Stat. 1086; restated Aug. 1, 1947, ch. 438, 61 Stat. 717; June 6, 1972, Pub. L. 92–310, § 231(dd), 86 Stat. 213. 328(b) 31:1014(last sentence). In subsection (a), the words “director of a disbursing center” are substituted for “any regional disbursing officer of the Fiscal Service, Treasury Department” to reflect the title of the position now presently authorized. The words “dies, resigns, or leaves office” are substituted for “In case of the death or of the resignation or separation from office” for consistency with other titles of the United States Code. The words “designated by an official of the Treasury Department authorized by the Secretary of the Treasury to make such designation” are omitted as unnecessary because of the source provisions restated in section 321 of the revised title. The word “through” is substituted for “for a period of time not to extend beyond” to eliminate unnecessary words. The words “as provided by law” are substituted for “in the General Accounting Office”, for consistency with other titles of the Code. The word “Secretary” is substituted for “Treasurer of the United States” because of the source provisions restated in section 321 of the revised title. Subsection (b) is substituted for 31:1014(last sentence) for clarity and to eliminate unnecessary words.

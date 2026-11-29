@@ -3,9 +3,9 @@ title: "Section 3554 - Order of criminal forfeiture"
 usc_title: 18
 usc_section: "3554"
 chapter: 227
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3554"
-generated_at: "2026-11-23T21:25:44.207Z"
+generated_at: "2026-11-29T16:07:41.349Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The court, in imposing a sentence on a defendant who has been found guilty of an
 ## Source Credit
 
 *(Added [Pub. L. 98–473, title II, § 212(a)(2)](https://www.govinfo.gov/link/plaw/98/public/473), Oct. 12, 1984, [98 Stat. 1990](https://www.govinfo.gov/link/statute/98/1990).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Comprehensive Drug Abuse Prevention and Control Act of 1970, referred to in text, is Pub. L. 91–513, Oct. 27, 1970, 84 Stat. 1236. Title II of this Act, known as the Controlled Substances Act, is classified principally to subchapter I (§ 801 et seq.) of chapter 13 of Title 21, Food and Drugs. Title III of this Act, known as the Controlled Substances Import and Export Act, is classified principally to subchapter II (§ 951 et seq.) of chapter 13 of Title 21. Section 413 of this Act is classified to section 853 of Title 21. For complete classification of this Act to the Code, see Short Title note set out under sections 801 and 951 of Title 21 and Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Nov. 1, 1987, and applicable only to offenses committed after the taking effect of this section, see section 235(a)(1) of Pub. L. 98–473, set out as a note under section 3551 of this title.

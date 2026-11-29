@@ -3,9 +3,9 @@ title: "Section 4310 - Privileges and immunities"
 usc_title: 22
 usc_section: "4310"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4310"
-generated_at: "2026-11-23T21:25:58.642Z"
+generated_at: "2026-11-29T16:07:53.783Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Nothing in this chapter shall be construed to limit the authority of the United 
 ## Source Credit
 
 *(Aug. 1, 1956, ch. 841, title II, § 210, as added [Pub. L. 97–241, title II, § 202(b)](https://www.govinfo.gov/link/plaw/97/public/241), Aug. 24, 1982, [96 Stat. 290](https://www.govinfo.gov/link/statute/96/290).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1982, see section 204 of Pub. L. 97–241, set out as a note under section 4301 of this title.

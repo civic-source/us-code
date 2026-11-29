@@ -3,9 +3,9 @@ title: "Section 501 - Disposition of profits of project taken over by water user
 usc_title: 43
 usc_section: "501"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 501"
-generated_at: "2026-11-23T21:26:19.786Z"
+generated_at: "2026-11-29T16:08:13.698Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Whenever the water users take over the care, operation, and maintenance of a pro
 ## Source Credit
 
 *(Dec. 5, 1924, ch. 4, § 4, subsec. I, [43 Stat. 703](https://www.govinfo.gov/link/statute/43/703).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Definitions The definitions in section 371 of this title apply to this section.

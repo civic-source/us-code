@@ -3,17 +3,25 @@ title: "Section 1623 - Financial assistance to certain employees in acquisition 
 usc_title: 10
 usc_section: "1623"
 chapter: 83
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1623"
-generated_at: "2026-11-23T21:25:32.527Z"
+generated_at: "2026-11-29T16:07:30.891Z"
 status: "active"
 ---
 
 # § 1623. Financial assistance to certain employees in acquisition of critical skills
 
-- **(a)** The Secretary of Defense shall establish an undergraduate training program with respect to civilian employees of the Defense Intelligence Agency that is similar in purpose, conditions, content, and administration to the program which the Secretary of Defense is authorized to establish under section 16 of the National Security Agency Act of 1959 ( 50 U.S.C. 3614 ) for civilian employees of the National Security Agency.
+- **(a)** The Secretary of Defense shall establish an undergraduate training program with respect to civilian employees of the Defense Intelligence Agency that is similar in purpose, conditions, content, and administration to the program which the Secretary of Defense is authorized to establish under section 16 of the National Security Agency Act of 1959 (50 U.S.C. 3614) for civilian employees of the National Security Agency.
 - **(b)** Any payments made by the Secretary to carry out the program required to be established by subsection (a) may be made in any fiscal year only to the extent that appropriated funds are available for that purpose.
 
 ## Source Credit
 
 *(Added [Pub. L. 101–193, title V, § 507(a)(1)](https://www.govinfo.gov/link/plaw/101/public/193), Nov. 30, 1989, [103 Stat. 1709](https://www.govinfo.gov/link/statute/103/1709), § 1608; renumbered § 1623, [Pub. L. 104–201, div. A, title XVI, § 1632(a)(2)](https://www.govinfo.gov/link/plaw/104/public/201), Sept. 23, 1996, [110 Stat. 2745](https://www.govinfo.gov/link/statute/110/2745); amended [Pub. L. 113–291, div. A, title X, § 1071(c)(9)](https://www.govinfo.gov/link/plaw/113/public/291), Dec. 19, 2014, [128 Stat. 3509](https://www.govinfo.gov/link/statute/128/3509).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 1623, added Pub. L. 99–145, title IX, § 924(a)(1), Nov. 8, 1985, 99 Stat. 698; amended Pub. L. 99–661, div. A, title XIII, § 1343(a)(10), Nov. 14, 1986, 100 Stat. 3993; Pub. L. 100–26, § 7(j)(4), Apr. 21, 1987, 101 Stat. 283; Pub. L. 101–189, div. A, title VIII, § 853(c)(3), Nov. 29, 1989, 103 Stat. 1519, related to education, training, and experience requirements for general and flag officers assigned to a procurement command, prior to repeal by Pub. L. 101–510, div. A, title XII, § 1207(c)(3), Nov. 5, 1990, 104 Stat. 1665, effective Oct. 1, 1992. A prior section 1624, added Pub. L. 99–145, title IX, § 924(a)(1), Nov. 8, 1985, 99 Stat. 698, required a training program for quality assurance personnel, prior to repeal by Pub. L. 101–510, div. A, title XII, § 1207(c)(4), Nov. 5, 1990, 104 Stat. 1665; Pub. L. 102–190, div. A, title X, § 1061(a)(26)(C)(i), Dec. 5, 1991, 105 Stat. 1474, effective Oct. 1, 1993.
+Amendments 2014—Subsec. (a). Pub. L. 113–291 substituted “(50 U.S.C. 3614)” for “(50 U.S.C. 402 note)”. 1996—Pub. L. 104–201 renumbered section 1608 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 101–193, title V, § 507(b), Nov. 30, 1989, 103 Stat. 1710, provided that: “Section 1608 [now 1623] of title 10, United States Code, as added by subsection (a), shall take effect on the date of enactment of this Act [Nov. 30, 1989].”

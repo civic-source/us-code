@@ -3,9 +3,9 @@ title: "Section 9a - Credit of receipts"
 usc_title: 29
 usc_section: "9a"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 9a"
-generated_at: "2026-11-23T21:26:02.159Z"
+generated_at: "2026-11-29T16:07:56.568Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ All moneys hereinafter 1 1 So in original. Probably should be “hereafter”. r
 ## Source Credit
 
 *(Apr. 13, 1934, ch. 118, § 2, [48 Stat. 582](https://www.govinfo.gov/link/statute/48/582); Apr. 11, 1935, ch. 59, [49 Stat. 154](https://www.govinfo.gov/link/statute/49/154); June 15, 1937, ch. 349, [50 Stat. 259](https://www.govinfo.gov/link/statute/50/259); Apr. 15, 1939, ch. 71, [53 Stat. 581](https://www.govinfo.gov/link/statute/53/581).)*
+
+## Notes
+
+1 So in original. Probably should be “hereafter”.
+Editorial Notes
+Codification This section and sections 9 and 9b of this title comprised sections 1 to 3 of act Apr. 13, 1934, which were to terminate one year after Apr. 13, 1934, pursuant to section 4 of act Apr. 13, 1934, set out as a Codification note under section 9 of this title. Such sections were temporarily extended by acts Apr. 11, 1935, and June 15, 1937, and were made permanent by act Apr. 15, 1939.

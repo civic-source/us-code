@@ -3,9 +3,9 @@ title: "Section 459i - Cumberland Island National Seashore; establishment; bound
 usc_title: 16
 usc_section: "459i"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 459i"
-generated_at: "2026-11-23T21:25:51.553Z"
+generated_at: "2026-11-29T16:07:46.758Z"
 status: "active"
 ---
 
@@ -16,4 +16,11 @@ In order to provide for public outdoor recreation use and enjoyment of certain s
 
 ## Source Credit
 
-*([Pub. L. 92–536, § 1](https://www.govinfo.gov/link/plaw/92/public/536), Oct. 23, 1972, [86 Stat. 1066](https://www.govinfo.gov/link/statute/86/1066); [Pub. L. 95–625, title III, § 323](https://www.govinfo.gov/link/plaw/95/public/625), Nov. 10, 1978, [92 Stat. 3489](https://www.govinfo.gov/link/statute/92/3489); [Pub. L. 98–170](https://www.govinfo.gov/link/plaw/98/public/170), Nov. 29, 1983, [97 Stat. 1116](https://www.govinfo.gov/link/statute/97/1116); [Pub. L. 103–437, § 6](https://www.govinfo.gov/link/plaw/103/public/437) (l), Nov. 2, 1994, [108 Stat. 4586](https://www.govinfo.gov/link/statute/108/4586).)*
+*([Pub. L. 92–536, § 1](https://www.govinfo.gov/link/plaw/92/public/536), Oct. 23, 1972, [86 Stat. 1066](https://www.govinfo.gov/link/statute/86/1066); [Pub. L. 95–625, title III, § 323](https://www.govinfo.gov/link/plaw/95/public/625), Nov. 10, 1978, [92 Stat. 3489](https://www.govinfo.gov/link/statute/92/3489); [Pub. L. 98–170](https://www.govinfo.gov/link/plaw/98/public/170), Nov. 29, 1983, [97 Stat. 1116](https://www.govinfo.gov/link/statute/97/1116); [Pub. L. 103–437, § 6](https://www.govinfo.gov/link/plaw/103/public/437)(l), Nov. 2, 1994, [108 Stat. 4586](https://www.govinfo.gov/link/statute/108/4586).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Pub. L. 103–437 substituted “Committee on Energy and Natural Resources of the Senate and the Committee on Natural Resources of the House of Representatives” for “Committees on Interior and Insular Affairs of the United States House of Representatives and United States Senate”. 1983—Pub. L. 98–170 substituted “CUIS 40,000E” for “CUIS 40,000D”. 1978—Pub. L. 95–625 substituted reference to Boundary Map “numbered CUIS 40,000D, and dated January 1978” for “numbered CUIS—40,000B, and dated June 1971”.
+Statutory Notes and Related Subsidiaries
+Short Title of 2004 Amendment Pub. L. 108–447, div. E, title I, § 145(c), Dec. 8, 2004, 118 Stat. 3074, provided that: “This section [amending section 459i–5 of this title and provisions listed in a table of Wilderness Areas set out under section 1132 of this title] may be cited as the ‘Cumberland Island Wilderness Boundary Adjustment Act of 2004’.”

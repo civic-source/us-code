@@ -3,11 +3,16 @@ title: "Section 758 - Omitted"
 usc_title: 20
 usc_section: "758"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 758"
-generated_at: "2026-11-23T21:25:46.964Z"
+generated_at: "2026-11-29T16:07:44.199Z"
 status: "omitted"
 ---
 
 # § 758. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 88–204, title IV, § 408, as added Pub. L. 89–769, § 7(a), Nov. 6, 1966, 80 Stat. 1318; amended Pub. L. 90–21, title I, § 101, May 29, 1967, 81 Stat. 36; Pub. L. 90–575, title IV, § 404, Oct. 16, 1968, 82 Stat. 1061; Pub. L. 91–606, title III, § 301(g), Dec. 31, 1970, 84 Stat. 1759; Pub. L. 93–288, title VII, § 702(g), formerly title VI, § 602(g), May 22, 1974, 88 Stat. 164, renumbered title VII, § 702(g), Pub. L. 103–337, div. C, title XXXIV, § 3411(a)(1), (2), Oct. 5, 1994, 108 Stat. 3100, related to assistance for higher education construction in major disaster areas.

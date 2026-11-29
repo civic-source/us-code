@@ -3,17 +3,22 @@ title: "Section 2292 - Authorization of appropriations for research and developm
 usc_title: 42
 usc_section: "2292"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2292"
-generated_at: "2026-11-23T21:26:32.397Z"
+generated_at: "2026-11-29T16:08:22.915Z"
 status: "active"
 ---
 
 # § 2292. Authorization of appropriations for research and development program; authority to enter into contracts; period of contracts; equivalent amounts for research and development program
 
-There is authorized to be appropriated to the Commission, in accordance with the provisions of section 2017(a)(2) of this title , the sum of $3,000,000 as an initial authorization for fiscal year 1959 for use in a cooperative program of research and development in connection with the types of reactors selected by the Commission and the Community under the joint program. The Commission may enter into contracts for such periods as it deems necessary, but in no event to exceed five years, for the purpose of conducting the research and development program authorized by this section: Provided , That the Community authorizes an equivalent amount for use in the cooperative program of research and development.
+There is authorized to be appropriated to the Commission, in accordance with the provisions of section 2017(a)(2) of this title, the sum of $3,000,000 as an initial authorization for fiscal year 1959 for use in a cooperative program of research and development in connection with the types of reactors selected by the Commission and the Community under the joint program. The Commission may enter into contracts for such periods as it deems necessary, but in no event to exceed five years, for the purpose of conducting the research and development program authorized by this section: Provided, That the Community authorizes an equivalent amount for use in the cooperative program of research and development.
 
 
 ## Source Credit
 
 *([Pub. L. 85–846, § 3](https://www.govinfo.gov/link/plaw/85/public/846), Aug. 28, 1958, [72 Stat. 1084](https://www.govinfo.gov/link/statute/72/1084).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the EURATOM Cooperation Act of 1958 which comprises this subchapter, and not as part of the Atomic Energy Act of 1954 which comprises this chapter.

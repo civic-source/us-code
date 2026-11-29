@@ -3,21 +3,21 @@ title: "Section 31110 - Authorization of appropriations"
 usc_title: 49
 usc_section: "31110"
 chapter: 311
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 31110"
-generated_at: "2026-11-23T21:26:40.776Z"
+generated_at: "2026-11-29T16:08:31.059Z"
 status: "active"
 ---
 
 # § 31110. Authorization of appropriations
 
-- **(a)** There are authorized to be appropriated from the Highway Trust Fund (other than the Mass Transit Account) for the Secretary of Transportation to pay administrative expenses of the Federal Motor Carrier Safety Administration—
+- **(a)** Administrative Expenses.— There are authorized to be appropriated from the Highway Trust Fund (other than the Mass Transit Account) for the Secretary of Transportation to pay administrative expenses of the Federal Motor Carrier Safety Administration—
   - **(1)** $360,000,000 for fiscal year 2022;
   - **(2)** $367,500,000 for fiscal year 2023;
   - **(3)** $375,000,000 for fiscal year 2024;
   - **(4)** $382,500,000 for fiscal year 2025; and
   - **(5)** $390,000,000 for fiscal year 2026.
-- **(b)** The funds authorized by this section shall be used for—
+- **(b)** Use of Funds.— The funds authorized by this section shall be used for—
   - **(1)** personnel costs;
   - **(2)** administrative infrastructure;
   - **(3)** rent;
@@ -27,32 +27,21 @@ status: "active"
   - **(7)** other operating expenses;
   - **(8)** conducting safety reviews of new operators; and
   - **(9)** such other expenses as may from time to time become necessary to implement statutory mandates of the Federal Motor Carrier Safety Administration not funded from other sources.
-- **(c)**
-  - **(1)** The Secretary may conduct, through any combination of grants, contracts, cooperative agreements, and other activities, an internal and external outreach and education program to be administered by the Administrator of the Federal Motor Carrier Safety Administration. The program authorized under this subsection may support, in addition to funds otherwise available for such purposes, the recognition, prevention, and reporting of human trafficking, while deferring to existing resources, as practicable.
-  - **(2)** The Federal share of an outreach and education project for which a grant, contract, or cooperative agreement is made under this subsection may be up to 100 percent of the cost of the project.
-  - **(3)** From amounts made available under subsection (a), the Secretary shall make available not more than $4,000,000 each fiscal year to carry out this subsection.
-- **(d)** Amounts authorized from the Highway Trust Fund (other than the Mass Transit Account) by this section shall be available for obligation on the date of their apportionment or allocation or on October 1 of the fiscal year for which they are authorized, whichever occurs first.
-- **(e)** Amounts made available under this section shall remain available until expended.
-- **(f)** The approval of funds by the Secretary under this section is a contractual obligation of the Federal Government for payment of the Federal Government’s share of costs.
-
-Administrative Expenses
-
-Use of Funds
-
-Outreach and Education Program.—
-
-In general
-
-Federal share
-
-Funding
-
-Contract Authority; Initial Date of Availability
-
-Funding Availability
-
-Contractual Obligation
+- **(c)** Outreach and Education Program.—
+  - **(1)** In general.— The Secretary may conduct, through any combination of grants, contracts, cooperative agreements, and other activities, an internal and external outreach and education program to be administered by the Administrator of the Federal Motor Carrier Safety Administration. The program authorized under this subsection may support, in addition to funds otherwise available for such purposes, the recognition, prevention, and reporting of human trafficking, while deferring to existing resources, as practicable.
+  - **(2)** Federal share.— The Federal share of an outreach and education project for which a grant, contract, or cooperative agreement is made under this subsection may be up to 100 percent of the cost of the project.
+  - **(3)** Funding.— From amounts made available under subsection (a), the Secretary shall make available not more than $4,000,000 each fiscal year to carry out this subsection.
+- **(d)** Contract Authority; Initial Date of Availability.— Amounts authorized from the Highway Trust Fund (other than the Mass Transit Account) by this section shall be available for obligation on the date of their apportionment or allocation or on October 1 of the fiscal year for which they are authorized, whichever occurs first.
+- **(e)** Funding Availability.— Amounts made available under this section shall remain available until expended.
+- **(f)** Contractual Obligation.— The approval of funds by the Secretary under this section is a contractual obligation of the Federal Government for payment of the Federal Government’s share of costs.
 
 ## Source Credit
 
 *(Added [Pub. L. 114–94, div. A, title V, § 5103(a)](https://www.govinfo.gov/link/plaw/114/public/94), Dec. 4, 2015, [129 Stat. 1526](https://www.govinfo.gov/link/statute/129/1526); amended [Pub. L. 115–99, § 3](https://www.govinfo.gov/link/plaw/115/public/99), Jan. 3, 2018, [131 Stat. 2242](https://www.govinfo.gov/link/statute/131/2242); [Pub. L. 117–58, div. B, title III, § 23001(a)](https://www.govinfo.gov/link/plaw/117/public/58), Nov. 15, 2021, [135 Stat. 756](https://www.govinfo.gov/link/statute/135/756).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Subsec. (a). Pub. L. 117–58 added subsec. (a) and struck out former subsec. (a) which authorized appropriations for administrative expenses of the Federal Motor Carrier Safety Administration for fiscal years 2016 to 2020. 2018—Subsec. (c)(1). Pub. L. 115–99 inserted at end “The program authorized under this subsection may support, in addition to funds otherwise available for such purposes, the recognition, prevention, and reporting of human trafficking, while deferring to existing resources, as practicable.”
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 2015, see section 1003 of Pub. L. 114–94, set out as an Effective Date of 2015 Amendment note under section 5313 of Title 5, Government Organization and Employees.

@@ -3,9 +3,9 @@ title: "Section 1305 - Renewal or extension of agreement; participation of subse
 usc_title: 16
 usc_section: "1305"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1305"
-generated_at: "2026-11-23T21:25:51.858Z"
+generated_at: "2026-11-29T16:07:47.153Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any agreement may be renewed or extended at the end of the agreement period for 
 ## Source Credit
 
 *([Pub. L. 91–559, § 6](https://www.govinfo.gov/link/plaw/91/public/559), Dec. 19, 1970, [84 Stat. 1471](https://www.govinfo.gov/link/statute/84/1471).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+One-Year Extension of Agreements Pub. L. 103–393, Oct. 22, 1994, 108 Stat. 4105, provided that: “SECTION 1. SHORT TITLE. “This Act may be cited as the ‘Water Bank Extension Act of 1994’. “SEC. 2. SPECIAL AUTHORITY TO EXTEND WATER BANK ACT AGREEMENTS. “(a) Subject to subsection (b), any agreement entered into under the Water Bank Act (16 U.S.C. 1301 et seq.) and due to expire on December 31, 1994, may be extended for 1 year under section 6 of the Water Bank Act (16 U.S.C. 1305). “(b) The authority to extend Water Bank Act agreements under this Act may only be exercised to the extent that the amount available for obligation under the Wetlands Reserve Program (16 U.S.C. 1637 et seq.) [probably meant former 16 U.S.C. 3837 et seq.], and the amount used for the extension of Water Bank Act agreements under subsection (a), does not exceed $93,200,000 as provided for the Wetlands Reserve Program under the Agricultural, Rural Development, Food and Drug Administration, and Related Agencies Appropriations Act, 1995 [Pub. L. 103–330, 108 Stat. 2453].”

@@ -3,9 +3,9 @@ title: "Section 53718 - Annual report to Congress"
 usc_title: 46
 usc_section: "53718"
 chapter: 537
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 53718"
-generated_at: "2026-11-23T21:26:37.287Z"
+generated_at: "2026-11-29T16:08:27.151Z"
 status: "active"
 ---
 
@@ -13,17 +13,17 @@ status: "active"
 
 The Administrator shall report to Congress annually on the loan guarantee program under this chapter. Each report shall include—
 
-  - **(1)** the size, in dollars, of the portfolio of loans guaranteed;
-  - **(2)** the size, in dollars, of projects in the portfolio facing financial difficulties;
-  - **(3)** the number and type of projects covered;
-  - **(4)** a profile of pending loan applications;
-  - **(5)** the amount of appropriations available for new guarantees;
-  - **(6)** a profile of each project approved since the last report; and
-  - **(7)** a profile of any defaults since the last report.
+- **(1)** the size, in dollars, of the portfolio of loans guaranteed;
+- **(2)** the size, in dollars, of projects in the portfolio facing financial difficulties;
+- **(3)** the number and type of projects covered;
+- **(4)** a profile of pending loan applications;
+- **(5)** the amount of appropriations available for new guarantees;
+- **(6)** a profile of each project approved since the last report; and
+- **(7)** a profile of any defaults since the last report.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 53718 | 46 App.:1280b. | Pub. L. 108–136, title XXXV, § 3527 , Nov. 24, 2003 , 117 Stat. 1802 . |
+| 53718 | 46 App.:1280b. | Pub. L. 108–136, title XXXV, § 3527, Nov. 24, 2003, 117 Stat. 1802. |
 
 
 Historical and Revision Notes
@@ -39,3 +39,9 @@ Nov. 24, 2003
 ## Source Credit
 
 *([Pub. L. 109–304, § 8(c)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1617](https://www.govinfo.gov/link/statute/120/1617); [Pub. L. 109–163, div. C, title XXXV, § 3507(c)(3)](https://www.govinfo.gov/link/plaw/109/public/163), Jan. 6, 2006, [119 Stat. 3556](https://www.govinfo.gov/link/statute/119/3556); [Pub. L. 110–181, div. C, title XXXV, § 3522(a)(9)(C)](https://www.govinfo.gov/link/plaw/110/public/181), (b), Jan. 28, 2008, [122 Stat. 598](https://www.govinfo.gov/link/statute/122/598).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 53718 46 App.:1280b. Pub. L. 108–136, title XXXV, § 3527, Nov. 24, 2003, 117 Stat. 1802.
+Editorial Notes
+Amendments 2008—Pub. L. 110–181, § 3522(b), repealed Pub. L. 109–163, § 3507(c)(3). See 2006 Amendment note below. Pub. L. 110–181, § 3522(a)(9)(C), incorporated the substance of the amendment by Pub. L. 109–163, § 3507(c)(3), into this section by substituting “Administrator” for “Secretary of Transportation” in introductory provisions. See 2006 Amendment note below and section 18(a) of Pub. L. 109–304, set out as a Legislative Purpose and Construction note preceding section 101 of this title. 2006—Pub. L. 109–163, § 3507(c)(3), which directed the amendment of section 1280b of the former Appendix to this title from which this section was derived, was repealed by Pub. L. 110–181, § 3522(b). See 2008 Amendment notes and Historical and Revision notes above.

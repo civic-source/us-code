@@ -3,17 +3,17 @@ title: "Section 47534 - Prohibition on operating certain aircraft weighing 75,00
 usc_title: 49
 usc_section: "47534"
 chapter: 475
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 47534"
-generated_at: "2026-11-23T21:26:40.998Z"
+generated_at: "2026-11-29T16:08:31.436Z"
 status: "active"
 ---
 
 # § 47534. Prohibition on operating certain aircraft weighing 75,000 pounds or less not complying with stage 3 noise levels
 
-- **(a)** Except as otherwise provided by this section, after December 31, 2015 , a person may not operate a civil subsonic jet airplane with a maximum weight of 75,000 pounds or less, and for which an airworthiness certificate (other than an experimental certificate) has been issued, to or from an airport in the United States unless the Secretary of Transportation finds that the aircraft complies with stage 3 noise levels.
-- **(b)** Subsection (a) shall not apply to aircraft operated only outside the 48 contiguous States.
-- **(c)** The Secretary may allow temporary operation of an aircraft otherwise prohibited from operation under subsection (a) to or from an airport in the contiguous United States by granting a special flight authorization for one or more of the following circumstances:
+- **(a)** Prohibition.— Except as otherwise provided by this section, after December 31, 2015, a person may not operate a civil subsonic jet airplane with a maximum weight of 75,000 pounds or less, and for which an airworthiness certificate (other than an experimental certificate) has been issued, to or from an airport in the United States unless the Secretary of Transportation finds that the aircraft complies with stage 3 noise levels.
+- **(b)** Aircraft Operations Outside 48 Contiguous States.— Subsection (a) shall not apply to aircraft operated only outside the 48 contiguous States.
+- **(c)** Temporary Operations.— The Secretary may allow temporary operation of an aircraft otherwise prohibited from operation under subsection (a) to or from an airport in the contiguous United States by granting a special flight authorization for one or more of the following circumstances:
   - **(1)** To sell, lease, or use the aircraft outside the 48 contiguous States.
   - **(2)** To scrap the aircraft.
   - **(3)** To obtain modifications to the aircraft to meet stage 3 noise levels.
@@ -22,25 +22,16 @@ status: "active"
   - **(6)** To prepare, park, or store the aircraft in anticipation of any of the activities described in paragraphs (1) through (5).
   - **(7)** To provide transport of persons and goods in the relief of an emergency situation.
   - **(8)** To divert the aircraft to an alternative airport in the 48 contiguous States on account of weather, mechanical, fuel, air traffic control, or other safety reasons while conducting a flight in order to perform any of the activities described in paragraphs (1) through (7).
-- **(d)** The Secretary may prescribe such regulations or other guidance as may be necessary for the implementation of this section.
-- **(e)**
-  - **(1)** Noncompliance with subsection (a) shall not be construed as a violation of section 47107 or any regulations prescribed thereunder.
-  - **(2)** Nothing in this section may be construed as interfering with, nullifying, or otherwise affecting determinations made by the Federal Aviation Administration, or to be made by the Administration, with respect to applications under part 161 of title 14, Code of Federal Regulations, that were pending on the date of enactment of this section.
-
-Prohibition
-
-Aircraft Operations Outside 48 Contiguous States
-
-Temporary Operations
-
-Regulations
-
-Statutory Construction.—
-
-AIP grant assurances
-
-Pending applications
+- **(d)** Regulations.— The Secretary may prescribe such regulations or other guidance as may be necessary for the implementation of this section.
+- **(e)** Statutory Construction.—
+  - **(1)** AIP grant assurances.— Noncompliance with subsection (a) shall not be construed as a violation of section 47107 or any regulations prescribed thereunder.
+  - **(2)** Pending applications.— Nothing in this section may be construed as interfering with, nullifying, or otherwise affecting determinations made by the Federal Aviation Administration, or to be made by the Administration, with respect to applications under part 161 of title 14, Code of Federal Regulations, that were pending on the date of enactment of this section.
 
 ## Source Credit
 
 *(Added [Pub. L. 112–95, title V, § 506(a)](https://www.govinfo.gov/link/plaw/112/public/95), Feb. 14, 2012, [126 Stat. 105](https://www.govinfo.gov/link/statute/126/105).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of enactment of this section, referred to in subsec. (e)(2), is the date of enactment of Pub. L. 112–95, which was approved Feb. 14, 2012.

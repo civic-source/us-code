@@ -1,13 +1,20 @@
 ---
-title: "Section 681 - Repealed. Pub. L. 94–579, title VII, § 704(a) , Oct. 21, 1976 , 90 Stat. 2792"
+title: "Section 681 - Repealed. Pub. L. 94–579, title VII, § 704(a), Oct. 21, 1976, 90 Stat. 2792"
 usc_title: 33
 usc_section: "681"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 681"
-generated_at: "2026-11-23T21:26:11.326Z"
+generated_at: "2026-11-29T16:08:06.556Z"
 status: "repealed"
 ---
 
-# § 681. Repealed. Pub. L. 94–579, title VII, § 704(a) , Oct. 21, 1976 , 90 Stat. 2792
+# § 681. Repealed. Pub. L. 94–579, title VII, § 704(a), Oct. 21, 1976, 90 Stat. 2792
 
+
+## Notes
+
+Section, act Mar. 1, 1893, ch. 183, § 21, 27 Stat. 510; 1946 Reorg. Plan No. 3, § 403, eff. July 16, 1946, 11 F.R. 7876, 60 Stat. 1100, authorized the commission to use any of the public lands, etc., of the United States, and the withdrawal of lands, etc., required from sale or entry.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Pub. L. 94–579, title VII, § 704(a), Oct. 21, 1976, 90 Stat. 2792, provided that the repeal is effective on and after Oct. 21, 1976.
+Savings Provision Repeal by Pub. L. 94–579 not to be construed as terminating any valid lease, permit, patent, etc., existing on Oct. 21, 1976, see section 701(a) of Pub. L. 94–579, set out as a note under section 1701 of Title 43, Public Lands.

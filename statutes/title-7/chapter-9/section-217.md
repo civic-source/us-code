@@ -3,9 +3,9 @@ title: "Section 217 - Proceedings for suspension of orders"
 usc_title: 7
 usc_section: "217"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 217"
-generated_at: "2026-11-23T21:25:27.932Z"
+generated_at: "2026-11-29T16:07:26.017Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ For the purposes of this subchapter, the provisions of all laws relating to the 
 ## Source Credit
 
 *(Aug. 15, 1921, ch. 64, title III, § 316, [42 Stat. 168](https://www.govinfo.gov/link/statute/42/168).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Abolition of Interstate Commerce Commission and Transfer of Functions Interstate Commerce Commission abolished and functions of Commission transferred, except as otherwise provided in Pub. L. 104–88, to Surface Transportation Board effective Jan. 1, 1996, by section 1302 of Title 49, Transportation, and section 101 of Pub. L. 104–88, set out as a note under section 1301 of Title 49. References to Interstate Commerce Commission deemed to refer to Surface Transportation Board, a member or employee of the Board, or Secretary of Transportation, as appropriate, see section 205 of Pub. L. 104–88, set out as a note under section 1301 of Title 49.

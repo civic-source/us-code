@@ -3,9 +3,9 @@ title: "Section 8838 - Jurisdiction of Department of Energy and Environmental Pr
 usc_title: 42
 usc_section: "8838"
 chapter: 96
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 8838"
-generated_at: "2026-11-23T21:26:33.221Z"
+generated_at: "2026-11-29T16:08:23.624Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The provisions of section 5920(c) 1 1 See References in Text note below. of this
 ## Source Credit
 
 *([Pub. L. 96–294, title II, § 238](https://www.govinfo.gov/link/plaw/96/public/294), June 30, 1980, [94 Stat. 704](https://www.govinfo.gov/link/statute/94/704).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 5920 of this title, referred to in text, was repealed by Pub. L. 109–58, title X, § 1009(b)(12), Aug. 8, 2005, 119 Stat. 936.

@@ -3,9 +3,9 @@ title: "Section 142 - Definitions"
 usc_title: 15
 usc_section: "142"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 142"
-generated_at: "2026-11-23T21:25:39.606Z"
+generated_at: "2026-11-29T16:07:37.979Z"
 status: "active"
 ---
 
@@ -18,8 +18,15 @@ When used in this chapter, unless the context otherwise indicates—
 - **(c)** The terms “China Trade Act corporation” and “corporation” mean a corporation chartered under the provisions of this chapter;
 - **(d)** The term “Federal district court” means any Federal district court, and the United States District Court for the District of Columbia;
 - **(e)** The term “Secretary” means the Secretary of Commerce; and
-- **(f)** The term “registrar” means the China Trade Act registrar appointed under section 143 of this title .
+- **(f)** The term “registrar” means the China Trade Act registrar appointed under section 143 of this title.
 
 ## Source Credit
 
 *(Sept. 19, 1922, ch. 346, § 2, [42 Stat. 849](https://www.govinfo.gov/link/statute/42/849); June 25, 1936, ch. 804, [49 Stat. 1921](https://www.govinfo.gov/link/statute/49/1921); Treaty Jan. 11, 1943, [57 Stat. 767](https://www.govinfo.gov/link/statute/57/767); June 25, 1948, ch. 646, § 32(a), [62 Stat. 991](https://www.govinfo.gov/link/statute/62/991); May 24, 1949, ch. 139, § 127, [63 Stat. 107](https://www.govinfo.gov/link/statute/63/107).)*
+
+## Notes
+
+Editorial Notes
+Codification Words “the United States Court for China” deleted from definition of “Federal district court” under the authority of Treaty between the United States and the Republic of China, 57 Stat. 767, which was signed in Washington, Jan. 11, 1943, ratified by the United States Senate on Feb. 11, 1943, ratified by the President on May 4, 1943, and ratified by the Republic of China on Feb. 4, 1943, by which the United States relinquished all extraterritorial jurisdiction and rights in China. Congress by private act Dec. 22, 1944, ch. 691, 58 Stat. 1086, provided for the relief of certain former employees of the United States Court for China for the period of July 1, 1942 to May 20, 1943, on which date the Court ceased to exist.
+Statutory Notes and Related Subsidiaries
+Change of Name Act June 25, 1948, eff. Sept. 1, 1948, as amended by act May 24, 1949, substituted “United States District Court for the District of Columbia” for “district court of the United States for the District of Columbia”. Act June 25, 1936, substituted “district court of the United States for the District of Columbia” for “Supreme Court of the District of Columbia”.

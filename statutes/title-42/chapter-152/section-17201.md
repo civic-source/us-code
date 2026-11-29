@@ -3,9 +3,9 @@ title: "Section 17201 - Applicability of other laws"
 usc_title: 42
 usc_section: "17201"
 chapter: 152
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 17201"
-generated_at: "2026-11-23T21:26:33.774Z"
+generated_at: "2026-11-29T16:08:24.047Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Nothing in this part shall be construed as waiving, modifying, or superseding th
 ## Source Credit
 
 *([Pub. L. 110–140, title VI, § 622](https://www.govinfo.gov/link/plaw/110/public/140), Dec. 19, 2007, [121 Stat. 1684](https://www.govinfo.gov/link/statute/121/1684).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the date that is 1 day after Dec. 19, 2007, see section 1601 of Pub. L. 110–140, set out as a note under section 1824 of Title 2, The Congress.

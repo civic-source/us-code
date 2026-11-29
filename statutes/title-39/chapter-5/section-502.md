@@ -3,9 +3,9 @@ title: "Section 502 - Commissioners"
 usc_title: 39
 usc_section: "502"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "39 U.S.C. § 502"
-generated_at: "2026-11-23T21:26:12.771Z"
+generated_at: "2026-11-29T16:08:08.116Z"
 status: "active"
 ---
 
@@ -21,3 +21,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 109–435, title VI, § 601(a)(1)](https://www.govinfo.gov/link/plaw/109/public/435), Dec. 20, 2006, [120 Stat. 3238](https://www.govinfo.gov/link/statute/120/3238).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Postal Accountability and Enhancement Act, referred to in subsec. (a), is Pub. L. 109–435, Dec. 20, 2006, 120 Stat. 3198. For complete classification of this Act to the Code, see Short Title of 2006 Amendment note set out under section 101 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Section not to affect the appointment or tenure of any person serving as a Commissioner on the Postal Regulatory Commission under an appointment made before Dec. 20, 2006, or any nomination made before that date, but when any such office becomes vacant, the appointment to fill that office to be made in accordance with this section, see section 601(b) of Pub. L. 109–435, set out as an Effective Date of 2006 Amendment note under section 501 of this title.

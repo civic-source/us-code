@@ -3,9 +3,9 @@ title: "Section 8302 - Definitions"
 usc_title: 22
 usc_section: "8302"
 chapter: 90
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 8302"
-generated_at: "2026-11-23T21:25:58.737Z"
+generated_at: "2026-11-29T16:07:53.936Z"
 status: "active"
 ---
 
@@ -13,10 +13,17 @@ status: "active"
 
 In this chapter:
 
-  - **(1)** The term “VfP Office” means the Office of Volunteers for Prosperity of the United States Agency for International Development.
-  - **(2)** The term “VfP Program” means the Volunteers for Prosperity Program established through Executive Order 13317.
-  - **(3)** The term “VfPServe” means a program established by the VfP Office, in cooperation with the USA Freedom Corps, to provide eligible skilled professionals with fixed amount stipends to offset the travel and living costs of volunteering abroad.
+- **(1)** VfP Office The term “VfP Office” means the Office of Volunteers for Prosperity of the United States Agency for International Development.
+- **(2)** VfP Program The term “VfP Program” means the Volunteers for Prosperity Program established through Executive Order 13317.
+- **(3)** VfPServe The term “VfPServe” means a program established by the VfP Office, in cooperation with the USA Freedom Corps, to provide eligible skilled professionals with fixed amount stipends to offset the travel and living costs of volunteering abroad.
 
 ## Source Credit
 
 *([Pub. L. 111–13, title V, § 5102](https://www.govinfo.gov/link/plaw/111/public/13), Apr. 21, 2009, [123 Stat. 1598](https://www.govinfo.gov/link/statute/123/1598).)*
+
+## Notes
+
+Editorial Notes
+References in Text Executive Order 13317, referred to in par. (2), is set out as a note under section 8301 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 2009, see section 6101(a) of Pub. L. 111–13, set out as an Effective Date of 2009 Amendment note under section 4950 of Title 42, The Public Health and Welfare.

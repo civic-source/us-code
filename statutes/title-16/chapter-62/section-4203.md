@@ -3,9 +3,9 @@ title: "Section 4203 - Statement of policy"
 usc_title: 16
 usc_section: "4203"
 chapter: 62
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 4203"
-generated_at: "2026-11-23T21:25:52.011Z"
+generated_at: "2026-11-29T16:07:47.416Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 It is the policy of the United States—
 
-  - **(1)** to assist in the conservation and protection of the African elephant by supporting the conservation programs of African countries and the CITES Secretariat; and
-  - **(2)** to provide financial resources for those programs.
+- **(1)** to assist in the conservation and protection of the African elephant by supporting the conservation programs of African countries and the CITES Secretariat; and
+- **(2)** to provide financial resources for those programs.
 
 ## Source Credit
 

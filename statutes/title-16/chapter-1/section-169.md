@@ -1,13 +1,17 @@
 ---
-title: "Section 169 - Repealed. June 25, 1948, ch. 646, § 39 , 62 Stat. 992 , eff. Sept. 1, 1948"
+title: "Section 169 - Repealed. June 25, 1948, ch. 646, § 39, 62 Stat. 992, eff. Sept. 1, 1948"
 usc_title: 16
 usc_section: "169"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 169"
-generated_at: "2026-11-23T21:25:51.386Z"
+generated_at: "2026-11-29T16:07:46.582Z"
 status: "repealed"
 ---
 
-# § 169. Repealed. June 25, 1948, ch. 646, § 39 , 62 Stat. 992 , eff. Sept. 1, 1948
+# § 169. Repealed. June 25, 1948, ch. 646, § 39, 62 Stat. 992, eff. Sept. 1, 1948
 
+
+## Notes
+
+Section, act Aug. 22, 1914, ch. 264, § 3, 38 Stat. 699, related to applicability of criminal laws. See section 13 of Title 18, Crimes and Criminal Procedure.

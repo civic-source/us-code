@@ -3,9 +3,9 @@ title: "Section 1403 - Disability retired pay: treatment under Internal Revenue 
 usc_title: 10
 usc_section: "1403"
 chapter: 71
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1403"
-generated_at: "2026-11-23T21:25:32.466Z"
+generated_at: "2026-11-29T16:07:30.782Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ That part of the retired pay of a member of an armed force, computed under formu
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1403 | 37:272(h). | Oct. 12, 1949, ch. 681, § 402(h) , 63 Stat. 820 . |
+| 1403 | 37:272(h). | Oct. 12, 1949, ch. 681, § 402(h), 63 Stat. 820. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,12 @@ Oct. 12, 1949, ch. 681, § 402(h)
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 108; [Pub. L. 96–342, title VIII, § 813(b)(3)(C)](https://www.govinfo.gov/link/plaw/96/public/342), Sept. 8, 1980, [94 Stat. 1104](https://www.govinfo.gov/link/statute/94/1104); [Pub. L. 96–513, title V, § 511(52)(A)](https://www.govinfo.gov/link/plaw/96/public/513), (B), Dec. 12, 1980, [94 Stat. 2925](https://www.govinfo.gov/link/statute/94/2925); [Pub. L. 100–26, § 7(h)(1)](https://www.govinfo.gov/link/plaw/100/public/26), (2)(A), Apr. 21, 1987, [101 Stat. 282](https://www.govinfo.gov/link/statute/101/282).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 1403 37:272(h). Oct. 12, 1949, ch. 681, § 402(h), 63 Stat. 820.
+Editorial Notes
+References in Text The Internal Revenue Code of 1986, referred to in text, is set out in Title 26, Internal Revenue Code.
+Amendments 1987—Pub. L. 100–26 substituted “Internal Revenue Code of 1986” for “Internal Revenue Code of 1954” in section catchline and text. 1980—Pub. L. 96–513 substituted “the Internal Revenue Code of 1954” for “title 26” in section catchline and text. Pub. L. 96–342 inserted reference to section 1402a(d) of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–513 effective Dec. 12, 1980, see section 701(b)(3) of Pub. L. 96–513, set out as a note under section 101 of this title.

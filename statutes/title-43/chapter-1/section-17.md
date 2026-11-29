@@ -3,9 +3,9 @@ title: "Section 17 - Plats of land surveyed"
 usc_title: 43
 usc_section: "17"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 17"
-generated_at: "2026-11-23T21:26:19.738Z"
+generated_at: "2026-11-29T16:08:13.632Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary of the Interior or such officer as he may designate shall, when re
 ## Source Credit
 
 *(R.S. § 455; 1946 Reorg. Plan No. 3, § 403, eff. July 16, 1946, 11 F.R. 7876, [60 Stat. 1100](https://www.govinfo.gov/link/statute/60/1100).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 455 derived from act Apr. 25, 1812, ch. 68, § 6, 2 Stat. 717.
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out under section 1451 of this title. “Secretary of the Interior or such officer as he may designate” substituted for “Commissioner of the General Land Office” and “Bureau of Land Management” for “his office” on authority of section 403 of Reorg. Plan No. 3 of 1946. See note set out under section 1 of this title.

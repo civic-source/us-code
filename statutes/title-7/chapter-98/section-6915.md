@@ -3,16 +3,16 @@ title: "Section 6915 - Combination of field offices"
 usc_title: 7
 usc_section: "6915"
 chapter: 98
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 6915"
-generated_at: "2026-11-23T21:25:28.402Z"
+generated_at: "2026-11-29T16:07:26.572Z"
 status: "active"
 ---
 
 # § 6915. Combination of field offices
 
-- **(a)** Where practicable and to the extent consistent with efficient, effective, and improved service, the Secretary shall combine field offices of agencies within the Department to reduce personnel and duplicative overhead expenses.
-- **(b)** When two or more agencies of the Department share a common field office, the Secretary shall require the agencies to jointly use office space, equipment, office supplies, administrative personnel, and clerical personnel associated with that field office.
+- **(a)** Combination of offices required Where practicable and to the extent consistent with efficient, effective, and improved service, the Secretary shall combine field offices of agencies within the Department to reduce personnel and duplicative overhead expenses.
+- **(b)** Joint use of resources and offices required When two or more agencies of the Department share a common field office, the Secretary shall require the agencies to jointly use office space, equipment, office supplies, administrative personnel, and clerical personnel associated with that field office.
 
 ## Source Credit
 

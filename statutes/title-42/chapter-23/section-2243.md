@@ -3,30 +3,30 @@ title: "Section 2243 - Licensing of uranium enrichment facilities"
 usc_title: 42
 usc_section: "2243"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2243"
-generated_at: "2026-11-23T21:26:32.385Z"
+generated_at: "2026-11-29T16:08:22.907Z"
 status: "active"
 ---
 
 # § 2243. Licensing of uranium enrichment facilities
 
-- **(a)**
-  - **(1)** The issuance of a license under sections 2073 and 2093 of this title for the construction and operation of any uranium enrichment facility shall be considered a major Federal action significantly affecting the quality of the human environment for purposes of the National Environmental Policy Act of 1969 ( 42 U.S.C. 4321 et seq.).
-  - **(2)** An environmental impact statement prepared under paragraph (1) shall be prepared before the hearing on the issuance of a license for the construction and operation of a uranium enrichment facility is completed.
-- **(b)**
-  - **(1)** The Commission shall conduct a single adjudicatory hearing on the record with regard to the licensing of the construction and operation of a uranium enrichment facility under sections 2073 and 2093 of this title.
-  - **(2)** Such hearing shall be completed and a decision issued before the issuance of a license for such construction and operation.
-  - **(3)** No further Commission licensing action shall be required to authorize operation.
-- **(c)** Prior to commencement of operation of a uranium enrichment facility licensed hereunder, the Commission shall verify through inspection that the facility has been constructed in accordance with the requirements of the license for construction and operation. The Commission shall publish notice of the inspection results in the Federal Register.
-- **(d)**
+- **(a)** Environmental impact statement
+  - **(1)** Major Federal action The issuance of a license under sections 2073 and 2093 of this title for the construction and operation of any uranium enrichment facility shall be considered a major Federal action significantly affecting the quality of the human environment for purposes of the National Environmental Policy Act of 1969 (42 U.S.C. 4321 et seq.).
+  - **(2)** Timing An environmental impact statement prepared under paragraph (1) shall be prepared before the hearing on the issuance of a license for the construction and operation of a uranium enrichment facility is completed.
+- **(b)** Adjudicatory hearing
+  - **(1)** In general The Commission shall conduct a single adjudicatory hearing on the record with regard to the licensing of the construction and operation of a uranium enrichment facility under sections 2073 and 2093 of this title.
+  - **(2)** Timing Such hearing shall be completed and a decision issued before the issuance of a license for such construction and operation.
+  - **(3)** Single proceeding No further Commission licensing action shall be required to authorize operation.
+- **(c)** Inspection and operation Prior to commencement of operation of a uranium enrichment facility licensed hereunder, the Commission shall verify through inspection that the facility has been constructed in accordance with the requirements of the license for construction and operation. The Commission shall publish notice of the inspection results in the Federal Register.
+- **(d)** Insurance and decommissioning
   - **(1)** The Commission shall require, as a condition of the issuance of a license under sections 2073 and 2093 of this title for a uranium enrichment facility, that the licensee have and maintain liability insurance of such type and in such amounts as the Commission judges appropriate to cover liability claims arising out of any occurrence within the United States, causing, within or outside the United States, bodily injury, sickness, disease, or death, or loss of or damage to property, or loss of use of property, arising out of or resulting from the radioactive, toxic, explosive, or other hazardous properties of chemical compounds containing source or special nuclear material.
   - **(2)** The Commission shall require, as a condition for the issuance of a license under sections 2073 and 2093 of this title for a uranium enrichment facility, that the licensee provide adequate assurance of the availability of funds for the decommissioning (including decontamination) of such facility using funding mechanisms that may include, but are not necessarily limited to, the following:
     - **(A)** Prepayment (in the form of a trust, escrow account, government fund, certificate of deposit, or deposit of government securities).
     - **(B)** Surety (in the form of a surety or performance bond, letter of credit, or line of credit), insurance, or other guarantee (including parent company guarantee) method.
     - **(C)** External sinking fund in which deposits are made at least annually.
-- **(e)** Section 2210 of this title shall not apply to any license under section 2073 or 2093 of this title for a uranium enrichment facility constructed after November 15, 1990 .
-- **(f)** No license or certificate of compliance may be issued to the United States Enrichment Corporation or its successor under this section or sections 1 1 So in original. Probably should be “section”. 2073, 2093, or 2297f of this title, if the Commission determines that—
+- **(e)** No Price-Anderson coverage Section 2210 of this title shall not apply to any license under section 2073 or 2093 of this title for a uranium enrichment facility constructed after November 15, 1990.
+- **(f)** Limitation No license or certificate of compliance may be issued to the United States Enrichment Corporation or its successor under this section or sections 1 1 So in original. Probably should be “section”. 2073, 2093, or 2297f of this title, if the Commission determines that—
   - **(1)** the Corporation is owned, controlled, or dominated by an alien, a foreign corporation, or a foreign government; or
   - **(2)** the issuance of such a license or certificate of compliance would be inimical to—
     - **(A)** the common defense and security of the United States; or
@@ -35,3 +35,12 @@ status: "active"
 ## Source Credit
 
 *(Aug. 1, 1946, ch. 724, title I, § 193, as added [Pub. L. 101–575, § 5(e)](https://www.govinfo.gov/link/plaw/101/public/575), Nov. 15, 1990, [104 Stat. 2835](https://www.govinfo.gov/link/statute/104/2835); renumbered title I, [Pub. L. 102–486, title IX, § 902(a)(8)](https://www.govinfo.gov/link/plaw/102/public/486), Oct. 24, 1992, [106 Stat. 2944](https://www.govinfo.gov/link/statute/106/2944); amended [Pub. L. 104–134, title III, § 3116(b)(2)](https://www.govinfo.gov/link/plaw/104/public/134), Apr. 26, 1996, [110 Stat. 1321–349](https://www.govinfo.gov/link/statute/110/1321).)*
+
+## Notes
+
+1 So in original. Probably should be “section”.
+Editorial Notes
+References in Text The National Environmental Policy Act of 1969, referred to in subsec. (a)(1), is Pub. L. 91–190, Jan. 1, 1970, 83 Stat. 852, which is classified generally to chapter 55 (§ 4321 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 4321 of this title and Tables.
+Amendments 1996—Subsec. (f). Pub. L. 104–134 added subsec. (f).
+Statutory Notes and Related Subsidiaries
+References to United States Enrichment Corporation References to the United States Enrichment Corporation deemed, as of the privatization date (July 28, 1998), to be references to the private corporation, see section 3116(e) of Pub. L. 104–134, set out as a note under former section 2297 of this title.

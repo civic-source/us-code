@@ -3,17 +3,25 @@ title: "Section 6572 - Purchases of stationery and materials for folding"
 usc_title: 2
 usc_section: "6572"
 chapter: 65
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 6572"
-generated_at: "2026-11-23T21:25:21.362Z"
+generated_at: "2026-11-29T16:07:19.951Z"
 status: "active"
 ---
 
 # § 6572. Purchases of stationery and materials for folding
 
-Purchases of stationery and materials for folding shall be made in accordance with section 4104 of this title . All contracts and bonds for purchases made under the authority of this section shall be filed with the Committee on Rules and Administration of the Senate.
+Purchases of stationery and materials for folding shall be made in accordance with section 4104 of this title. All contracts and bonds for purchases made under the authority of this section shall be filed with the Committee on Rules and Administration of the Senate.
 
 
 ## Source Credit
 
 *(Mar. 3, 1887, ch. 392, § 1, [24 Stat. 596](https://www.govinfo.gov/link/statute/24/596); Aug. 2, 1946, ch. 753, title I, § 102, [60 Stat. 814](https://www.govinfo.gov/link/statute/60/814); [Pub. L. 104–186, title II, § 204(58)](https://www.govinfo.gov/link/plaw/104/public/186), Aug. 20, 1996, [110 Stat. 1738](https://www.govinfo.gov/link/statute/110/1738); [Pub. L. 113–235, div. H, title I, § 1(b)](https://www.govinfo.gov/link/plaw/113/public/235), Dec. 16, 2014, [128 Stat. 2525](https://www.govinfo.gov/link/statute/128/2525).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 112 of this title prior to editorial reclassification and renumbering as this section.
+Amendments 2014—Pub. L. 113–235 substituted “section 4104 of this title” for “sections 4104 and 6569 to 6571 of this title”. 1996—Pub. L. 104–186 struck out “or the Committee on Accounts of the House of Representatives respectively” before period at end. 1946—Act Aug. 2, 1946, substituted “Committee on Rules and Administration” for “Committee to Audit and Control the Contingent Expenses”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1946 Amendment Act Aug. 2, 1946, ch. 753, title I, § 142, 60 Stat. 834, provided that the amendment made by that act is effective Jan. 2, 1947.

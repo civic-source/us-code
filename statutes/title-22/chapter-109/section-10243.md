@@ -3,9 +3,9 @@ title: "Section 10243 - Appropriate congressional committees defined"
 usc_title: 22
 usc_section: "10243"
 chapter: 109
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 10243"
-generated_at: "2026-11-23T21:25:58.795Z"
+generated_at: "2026-11-29T16:07:54.023Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 In this subchapter, the term “appropriate congressional committees” means—
 
-  - **(1)** the Committee on Foreign Relations, the Committee on Armed Services, and the Committee on Appropriations of the Senate; and
-  - **(2)** the Committee on Foreign Affairs, the Committee on Armed Services, and the Committee on Appropriations of the House of Representatives.
+- **(1)** the Committee on Foreign Relations, the Committee on Armed Services, and the Committee on Appropriations of the Senate; and
+- **(2)** the Committee on Foreign Affairs, the Committee on Armed Services, and the Committee on Appropriations of the House of Representatives.
 
 ## Source Credit
 

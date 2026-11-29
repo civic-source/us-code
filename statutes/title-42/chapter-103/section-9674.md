@@ -3,15 +3,15 @@ title: "Section 9674 - Purchasing groups"
 usc_title: 42
 usc_section: "9674"
 chapter: 103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 9674"
-generated_at: "2026-11-23T21:26:33.274Z"
+generated_at: "2026-11-29T16:08:23.666Z"
 status: "active"
 ---
 
 # § 9674. Purchasing groups
 
-- **(a)** Except as provided in this section, a purchasing group is exempt from the following:
+- **(a)** Exemption Except as provided in this section, a purchasing group is exempt from the following:
   - **(1)** A State law, rule, or order which prohibits the establishment of a purchasing group.
   - **(2)** A State law, rule, or order which makes it unlawful for an insurer to provide or offer to provide insurance on a basis providing, to a purchasing group or its member, advantages, based on their loss and expense experience, not afforded to other persons with respect to rates, policy forms, coverages, or other matters.
   - **(3)** A State law, rule, or order which prohibits a purchasing group or its members from purchasing insurance on the group basis described in paragraph (2) of this subsection.
@@ -20,7 +20,7 @@ status: "active"
   - **(6)** A State law, rule, or order which requires that a certain percentage of a purchasing group must obtain insurance on a group basis.
   - **(7)** A State law, rule, or order which requires that any insurance policy issued to a purchasing group or any members of the group be countersigned by an insurance agent or broker residing in that State.
   - **(8)** A State law, rule, or order which otherwise discriminate 1 1 So in original. Probably should be “discriminates”. against a purchasing group or any of its members.
-- **(b)** The exemptions specified in subsection (a) apply to the following:
+- **(b)** Application of exemptions The exemptions specified in subsection (a) apply to the following:
   - **(1)** Pollution liability insurance, and comprehensive general liability insurance which includes this coverage, provided to—
     - **(A)** a purchasing group; or
     - **(B)** any person who is a member of a purchasing group.
@@ -28,8 +28,12 @@ status: "active"
     - **(A)** Pollution liability insurance and comprehensive general liability coverage.
     - **(B)** Insurance related services.
     - **(C)** Management services.
-- **(c)** A State may require that a person acting, or offering to act, as an agent or broker for a purchasing group obtain a license from that State, except that a State may not impose any qualification or requirement which discriminates against a nonresident agent or broker.
+- **(c)** Agents or brokers A State may require that a person acting, or offering to act, as an agent or broker for a purchasing group obtain a license from that State, except that a State may not impose any qualification or requirement which discriminates against a nonresident agent or broker.
 
 ## Source Credit
 
 *([Pub. L. 96–510, title IV, § 404](https://www.govinfo.gov/link/plaw/96/public/510), as added [Pub. L. 99–499, title II, § 210(a)](https://www.govinfo.gov/link/plaw/99/public/499), formerly § 210, Oct. 17, 1986, [100 Stat. 1718](https://www.govinfo.gov/link/statute/100/1718); renumbered § 210(a), [Pub. L. 99–563, § 11(c)(1)](https://www.govinfo.gov/link/plaw/99/public/563), Oct. 27, 1986, [100 Stat. 3177](https://www.govinfo.gov/link/statute/100/3177).)*
+
+## Notes
+
+1 So in original. Probably should be “discriminates”.

@@ -3,11 +3,16 @@ title: "Section 788 - Omitted"
 usc_title: 25
 usc_section: "788"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 788"
-generated_at: "2026-11-23T21:25:54.590Z"
+generated_at: "2026-11-29T16:07:50.154Z"
 status: "omitted"
 ---
 
 # § 788. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 90–76, § 3, Aug. 29, 1967, 81 Stat. 177, which provided for estates of members dying intestate without heirs to escheat to the tribe and be held thereafter in trust for the tribe by the United States, was omitted from the Code as being of special and not general application.

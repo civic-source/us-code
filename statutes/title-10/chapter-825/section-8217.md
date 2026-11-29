@@ -3,9 +3,9 @@ title: "Section 8217 - Aviation training facilities"
 usc_title: 10
 usc_section: "8217"
 chapter: 825
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8217"
-generated_at: "2026-11-23T21:25:32.897Z"
+generated_at: "2026-11-29T16:07:31.623Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The President may maintain facilities to provide flight training for 16,000 memb
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 6022 | 34 U.S.C. 736 . | June 15, 1940, ch. 375, § 1 (2d sentence), 54 Stat. 400 . |
+| 6022 | 34 U.S.C. 736. | June 15, 1940, ch. 375, § 1 (2d sentence), 54 Stat. 400. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,12 @@ June 15, 1940, ch. 375, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 376, § 6022; renumbered § 8217, [Pub. L. 115–232, div. A, title VIII, § 807(b)(7)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1834](https://www.govinfo.gov/link/statute/132/1834).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 6022 34 U.S.C. 736. June 15, 1940, ch. 375, § 1 (2d sentence), 54 Stat. 400. The proviso to the effect that the section does not affect the responsibility of the Secretary of the Navy under 34 U.S.C. 732 is omitted as unnecessary. The words “as may, in his judgment, be necessary” are omitted as surplusage. The words “members of the naval service” are substituted for “naval aviators” to avoid the implication that trainees are naval aviators while undergoing the training. The designation depends on successful completion of flight training.
+Editorial Notes
+Prior Provisions A prior section 8217, added Pub. L. 85–861, § 1(164)(A), Sept. 2, 1958, 72 Stat. 1515, related to authorized strength of Air Force in reserve commissioned officers in active status, prior to repeal by Pub. L. 103–337, div. A, title XVI, § 1662(a)(3), Oct. 5, 1994, 108 Stat. 2988. See section 12003 of this title.
+Amendments 2018—Pub. L. 115–232 renumbered section 6022 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

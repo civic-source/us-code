@@ -3,9 +3,9 @@ title: "Section 8420 - Insurable interest reductions"
 usc_title: 5
 usc_section: "8420"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8420"
-generated_at: "2026-11-23T21:25:23.415Z"
+generated_at: "2026-11-29T16:07:21.567Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6508 - Transfers from appropriations account for expenses of Off
 usc_title: 2
 usc_section: "6508"
 chapter: 65
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 6508"
-generated_at: "2026-11-23T21:25:21.356Z"
+generated_at: "2026-11-29T16:07:19.944Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 100–458, title I, § 3](https://www.govinfo.gov/link/plaw/100/public/458), Oct. 1, 1988, [102 Stat. 2161](https://www.govinfo.gov/link/statute/102/2161); [Pub. L. 101–302, title III, § 317](https://www.govinfo.gov/link/plaw/101/public/302), May 25, 1990, [104 Stat. 247](https://www.govinfo.gov/link/statute/104/247).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 68–6 of this title prior to editorial reclassification and renumbering as this section. Section is from the Congressional Operations Appropriations Act, 1989, which is title I of the Legislative Branch Appropriations Act, 1989.
+Prior Provisions Provisions similar to those in this section were contained in the following prior appropriation act: Pub. L. 100–202, § 101(i) [title I, § 8], Dec. 22, 1987, 101 Stat. 1329–290, 1329–295.
+Amendments 1990—Subsec. (a). Pub. L. 101–302 designated existing provisions as cl. (1) and added cl. (2).

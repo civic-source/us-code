@@ -3,11 +3,16 @@ title: "Section 603a - Transferred"
 usc_title: 42
 usc_section: "603a"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 603a"
-generated_at: "2026-11-23T21:26:31.075Z"
+generated_at: "2026-11-29T16:08:21.779Z"
 status: "transferred"
 ---
 
 # § 603a. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 94–566, title V, § 508(b), Oct. 20, 1976, 90 Stat. 2689; Pub. L. 104–193, title I, § 110(a), Aug. 22, 1996, 110 Stat. 2171, which related to reimbursement to State employment offices for expenses incurred for furnishing information requested of such offices by State or local agency administering this part, was transferred to section 655a of this title.

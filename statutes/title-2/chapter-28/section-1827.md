@@ -3,9 +3,9 @@ title: "Section 1827 - Support and maintenance during emergencies"
 usc_title: 2
 usc_section: "1827"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 1827"
-generated_at: "2026-11-23T21:25:21.246Z"
+generated_at: "2026-11-29T16:07:19.845Z"
 status: "active"
 ---
 
@@ -19,3 +19,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 111–68, div. A, title I, § 1305](https://www.govinfo.gov/link/plaw/111/public/68), Oct. 1, 2009, [123 Stat. 2035](https://www.govinfo.gov/link/statute/123/2035).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is from the Legislative Branch Appropriations Act, 2010, which is div. A of Pub. L. 111–68.

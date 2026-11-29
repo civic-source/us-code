@@ -3,9 +3,9 @@ title: "Section 1381 - Retention by United States of title to real and personal 
 usc_title: 22
 usc_section: "1381"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1381"
-generated_at: "2026-11-23T21:25:58.394Z"
+generated_at: "2026-11-29T16:07:53.313Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ There shall remain vested in the Government of the United States or its agencies
 ## Source Credit
 
 *(July 3, 1946, ch. 536, § 2, [60 Stat. 418](https://www.govinfo.gov/link/statute/60/418).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Act July 3, 1946, ch. 536, § 1, 60 Stat. 418, provided that: “This Act [enacting this subchapter] may be cited as the ‘Philippine Property Act of 1946’.”

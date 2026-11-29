@@ -3,9 +3,9 @@ title: "Section 577 - Public lands in northern Minnesota; withdrawal from entry 
 usc_title: 16
 usc_section: "577"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 577"
-generated_at: "2026-11-23T21:25:51.678Z"
+generated_at: "2026-11-29T16:07:46.909Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ All public lands of the United States situated north of township 60 north in the
 ## Source Credit
 
 *(July 10, 1930, ch. 881, § 1, [46 Stat. 1020](https://www.govinfo.gov/link/statute/46/1020).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title The act of July 10, 1930, ch. 881, 46 Stat. 1020, which is classified to sections 577 to 577b of this title, is popularly known as the “Shipstead-Nolan Act”.
+Executive Documents
+Transfer of Functions Functions of all officers, agencies, and employees of Department of Agriculture transferred, with certain exceptions, to Secretary of Agriculture by Reorg. Plan No. 2 of 1953, § 1, eff. June 4, 1953, 18 F.R. 3219, 67 Stat. 633, set out in the Appendix to Title 5, Government Organization and Employees.

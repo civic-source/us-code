@@ -3,15 +3,15 @@ title: "Section 2105 - Urban and community forestry assistance"
 usc_title: 16
 usc_section: "2105"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 2105"
-generated_at: "2026-11-23T21:25:51.941Z"
+generated_at: "2026-11-29T16:07:47.317Z"
 status: "active"
 ---
 
 # § 2105. Urban and community forestry assistance
 
-- **(a)** The Congress finds that—
+- **(a)** Findings The Congress finds that—
   - **(1)** the health of forests in urban areas and communities, including cities, their suburbs, and towns, in the United States is on the decline;
   - **(2)** forest lands, shade trees, and open spaces in urban areas and communities improve the quality of life for residents;
   - **(3)** forest lands and associated natural resources enhance the economic value of residential and commercial property in urban and community settings;
@@ -19,11 +19,11 @@ status: "active"
   - **(5)** tree plantings and ground covers such as low growing dense perennial turfgrass sod in urban areas and communities can aid in reducing carbon dioxide emissions, mitigating the heat island effect, and reducing energy consumption, thus contributing to efforts to reduce global warming trends;
   - **(6)** efforts to encourage tree plantings and protect existing open spaces in urban areas and communities can contribute to the social well-being and promote a sense of community in these areas; and
   - **(7)** strengthened research, education, technical assistance, and public information and participation in tree planting and maintenance programs for trees and complementary ground covers for urban and community forests are needed to provide for the protection and expansion of tree cover and open space in urban areas and communities.
-- **(b)** The purposes of this section are to—
+- **(b)** Purposes The purposes of this section are to—
   - **(1)** improve understanding of the benefits of preserving existing tree cover in urban areas and communities;
   - **(2)** encourage owners of private residences and commercial properties to maintain trees and expand forest cover on their properties;
   - **(3)** provide education programs and technical assistance to State and local organizations (including community associations and schools) in maintaining forested lands and individual trees in urban and community settings and identifying appropriate tree species and sites for expanding forest cover;
-  - **(4)** provide assistance through competitive matching grants awarded to local units of government, approved organizations that meet the requirements of section 501(c)(3) of title 26 , or other local community tree volunteer groups, for urban and community forestry projects;
+  - **(4)** provide assistance through competitive matching grants awarded to local units of government, approved organizations that meet the requirements of section 501(c)(3) of title 26, or other local community tree volunteer groups, for urban and community forestry projects;
   - **(5)** implement a tree planting program to complement urban and community tree maintenance and open space programs and to reduce carbon dioxide emissions, conserve energy, and improve air quality in addition to providing other environmental benefits;
   - **(6)** promote the establishment of demonstration projects in selected urban and community settings to illustrate the benefits of maintaining and creating forest cover and trees;
   - **(7)** enhance the technical skills and understanding of sound tree maintenance and arboricultural practices including practices involving the cultivation of trees, shrubs and complementary ground covers, of individuals involved in the planning, development, and maintenance of urban and community forests and trees; and
@@ -32,8 +32,8 @@ status: "active"
     - **(B)** the value of integrating trees and ground covers,
     - **(C)** the economic, environmental, social, and psychological benefits of trees and forest cover in urban and community environments, and
     - **(D)** the role of urban trees in conserving energy and mitigating the urban heat island.
-- **(c)** The Secretary is authorized to provide financial, technical, and related assistance to State foresters or equivalent State officials for the purpose of encouraging States to provide information and technical assistance to units of local government and others that will encourage cooperative efforts to plan urban forestry programs and to plant, protect, and maintain, and utilize wood from, trees in open spaces, greenbelts, roadside screens, parks, woodlands, curb areas, and residential developments in urban areas. In providing such assistance, the Secretary is authorized to cooperate with interested members of the public, including nonprofit private organizations. The Secretary is also authorized to cooperate directly with units of local government and others in implementing this section whenever the Secretary and the affected State forester or equivalent State official agree that direct cooperation would better achieve the purposes of this section.
-- **(d)** The Secretary, in cooperation with State foresters and State extension directors or equivalent State officials and interested members of the public, including nonprofit private organizations, shall implement a program of education and technical assistance for urban and community forest resources. The program shall be designed to—
+- **(c)** General authority The Secretary is authorized to provide financial, technical, and related assistance to State foresters or equivalent State officials for the purpose of encouraging States to provide information and technical assistance to units of local government and others that will encourage cooperative efforts to plan urban forestry programs and to plant, protect, and maintain, and utilize wood from, trees in open spaces, greenbelts, roadside screens, parks, woodlands, curb areas, and residential developments in urban areas. In providing such assistance, the Secretary is authorized to cooperate with interested members of the public, including nonprofit private organizations. The Secretary is also authorized to cooperate directly with units of local government and others in implementing this section whenever the Secretary and the affected State forester or equivalent State official agree that direct cooperation would better achieve the purposes of this section.
+- **(d)** Program of education and technical assistance The Secretary, in cooperation with State foresters and State extension directors or equivalent State officials and interested members of the public, including nonprofit private organizations, shall implement a program of education and technical assistance for urban and community forest resources. The program shall be designed to—
   - **(1)** assist urban areas and communities in conducting inventories of their forest resources, including inventories of the species, number, location, and health of trees in urban areas and communities, identifying opportunities for the establishment of plantings for the purposes of conserving energy, and determining the status of related resources (including fish and wildlife habitat, water resources, and trails);
   - **(2)** assist State and local organizations (including community associations and schools) in organizing and conducting urban and community forestry projects and programs;
   - **(3)** improve education and technical support in—
@@ -43,17 +43,17 @@ status: "active"
     - **(D)** identifying opportunities for expanding tree cover in urban areas and communities;
   - **(4)** assist in the development of State and local management plans for trees and associated resources in urban areas and communities; and
   - **(5)** increase public understanding of the energy conservation, economic, social, environmental, and psychological values of trees and open space in urban and community environments and expand knowledge of the ecological relationships and benefits of trees and related resources in these environments.
-- **(e)** The Secretary, in cooperation with State foresters or equivalent State officials, shall assist in identifying sources of plant materials and may procure or otherwise obtain such plant materials from public or private sources and may make such plant materials available to urban areas and communities for the purpose of reforesting open spaces, replacing dead and dying urban trees, promoting energy conservation, and providing other environmental benefits through expanding tree cover in urban areas and communities.
-- **(f)**
-  - **(1)** The Secretary shall establish an urban and community forestry challenge cost-share program. Funds or other support shall be provided under such program to eligible communities and organizations, on a competitive basis, for urban and community forestry projects. The Secretary shall annually make awards under the program in accordance with criteria developed in consultation with, and after consideration of recommendations received from, the National Urban and Community Forestry Advisory Council established under subsection (g). Each State forester or equivalent State official may make recommendations to the Secretary for awards under the program for project proposals in their State which meet such criteria. Awards shall be consistent with the cost-share requirements of this section.
-  - **(2)** The Federal share of support for a project provided under this subsection may not exceed 50 percent of the support for that project and shall be provided on a matching basis. The non-Federal share of such support may be in the form of cash, services, or in-kind contributions.
-- **(g)**
-  - **(1)** The Secretary shall establish a National Urban and Community Forestry Advisory Council (hereafter in this section referred to as the “Council”) for the purpose of—
+- **(e)** Procurement of plant materials The Secretary, in cooperation with State foresters or equivalent State officials, shall assist in identifying sources of plant materials and may procure or otherwise obtain such plant materials from public or private sources and may make such plant materials available to urban areas and communities for the purpose of reforesting open spaces, replacing dead and dying urban trees, promoting energy conservation, and providing other environmental benefits through expanding tree cover in urban areas and communities.
+- **(f)** Challenge cost-share program
+  - **(1)** In general The Secretary shall establish an urban and community forestry challenge cost-share program. Funds or other support shall be provided under such program to eligible communities and organizations, on a competitive basis, for urban and community forestry projects. The Secretary shall annually make awards under the program in accordance with criteria developed in consultation with, and after consideration of recommendations received from, the National Urban and Community Forestry Advisory Council established under subsection (g). Each State forester or equivalent State official may make recommendations to the Secretary for awards under the program for project proposals in their State which meet such criteria. Awards shall be consistent with the cost-share requirements of this section.
+  - **(2)** Cost-sharing The Federal share of support for a project provided under this subsection may not exceed 50 percent of the support for that project and shall be provided on a matching basis. The non-Federal share of such support may be in the form of cash, services, or in-kind contributions.
+- **(g)** Forestry Advisory Council
+  - **(1)** Establishment and purpose The Secretary shall establish a National Urban and Community Forestry Advisory Council (hereafter in this section referred to as the “Council”) for the purpose of—
     - **(A)** developing a national urban and community forestry action plan;
     - **(B)** evaluating the implementation of that plan; and
     - **(C)** developing criteria for, and submitting recommendations with respect to, the urban and community forestry challenge cost-share program under subsection (f).
-  - **(2)**
-    - **(A)** The Council shall be composed of 15 members appointed by the Secretary, as follows:
+  - **(2)** Composition and operation
+    - **(A)** Composition The Council shall be composed of 15 members appointed by the Secretary, as follows:
       - **(i)** 2 members representing national nonprofit forestry and conservation citizen organizations,
       - **(ii)** 3 members, 1 each representing State, county, and city and town governments,
       - **(iii)** 1 member representing the forest products, nursery, or related industries,
@@ -64,20 +64,20 @@ status: "active"
       - **(viii)** 1 member from the National Institute of Food and Agriculture,
       - **(ix)** 1 member from the Forest Service, and
       - **(x)** 2 members who are not officers or employees of any governmental body, 1 of whom is a resident of a community with a population of less than 50,000 as of the most recent census and both of whom have expertise and have been active in urban and community forestry.
-    - **(B)** A vacancy in the Council shall be filled in the manner in which the original appointment was made.
-    - **(C)** The Secretary shall select 1 member, from members appointed to the Council, who is not an officer or employee of the United States nor any State, county, city, or town government, who shall serve as the chairperson of the Council.
-    - **(D)**
-      - **(i)** Except as provided in clauses (ii) and (iii) of this paragraph, members shall be appointed for terms of 3 years, and no member may serve more than 2 consecutive terms on the Council.
-      - **(ii)** Of the members first appointed—
+    - **(B)** Vacancy A vacancy in the Council shall be filled in the manner in which the original appointment was made.
+    - **(C)** Chairperson The Secretary shall select 1 member, from members appointed to the Council, who is not an officer or employee of the United States nor any State, county, city, or town government, who shall serve as the chairperson of the Council.
+    - **(D)** Terms
+      - **(i)** In general Except as provided in clauses (ii) and (iii) of this paragraph, members shall be appointed for terms of 3 years, and no member may serve more than 2 consecutive terms on the Council.
+      - **(ii)** Staggered terms Of the members first appointed—
         - **(I)** 5, including the chairperson and 2 governmental employees, shall be appointed for a term of 3 years,
         - **(II)** 5, including 2 governmental employees, shall be appointed for a term of 2 years, and
         - **(III)** 5, including 2 governmental employees, shall be appointed for a term of 1 year, as designated by the Secretary at the time of appointment.
-      - **(iii)** Any member appointed to fill a vacancy occurring before the expiration of the term of the member’s predecessor shall be appointed only for the remainder of such term. A member may serve after the expiration of the member’s term until the member’s successor has taken office.
-    - **(E)**
-      - **(i)** Except as provided in clause (ii), members of the Council shall serve without pay, but may be reimbursed for reasonable costs incurred while in the actual performance of duties vested in the Council.
-      - **(ii)** Members of the Council who are full-time officers or employees of the United States shall receive no additional pay, allowances, or benefits by reason of their service on the Council.
-      - **(iii)** The Secretary shall provide financial and administrative support for the Council.
-  - **(3)** Within 1 year after November 28, 1990 , and every 10 years thereafter, the Council shall prepare a National Urban and Community Forestry Action Plan. The plan shall include (but not be limited to) the following:
+      - **(iii)** Continuation Any member appointed to fill a vacancy occurring before the expiration of the term of the member’s predecessor shall be appointed only for the remainder of such term. A member may serve after the expiration of the member’s term until the member’s successor has taken office.
+    - **(E)** Compensation
+      - **(i)** In general Except as provided in clause (ii), members of the Council shall serve without pay, but may be reimbursed for reasonable costs incurred while in the actual performance of duties vested in the Council.
+      - **(ii)** Federal officers and employees Members of the Council who are full-time officers or employees of the United States shall receive no additional pay, allowances, or benefits by reason of their service on the Council.
+      - **(iii)** Financial and administrative support The Secretary shall provide financial and administrative support for the Council.
+  - **(3)** Urban and Community Forestry Action Plan Within 1 year after November 28, 1990, and every 10 years thereafter, the Council shall prepare a National Urban and Community Forestry Action Plan. The plan shall include (but not be limited to) the following:
     - **(A)** An assessment of the current status of urban forest resources in the United States.
     - **(B)** A review of urban and community forestry programs and activities in the United States, including education and technical assistance activities conducted by the Department of Agriculture, and other Federal agencies, the State forestry organizations, private industry, private nonprofit organizations, community and civic organizations and interested others.
     - **(C)** Recommendations for improving the status of the Nation’s urban and community forest resources, including education and technical assistance and modifications required in existing programs and policies of relevant Federal agencies.
@@ -87,18 +87,30 @@ status: "active"
       - **(iii)** a summary of research priorities and an estimate of the funds needed to implement such research, on an annual basis, for the next 10 years.
     - **(E)** Proposed criteria for evaluating proposed projects under the urban and community forestry challenge cost share program under subsection (f), with special emphasis given to projects that would demonstrate the benefits of improved forest management (including the maintenance and establishment of forest cover and trees) in urban areas and communities.
     - **(F)** An estimate of the resources needed to implement the National Urban and Community Forestry Action Plan for the succeeding 10 fiscal years.
-  - **(4)** The plan may be amended by a majority of the Council members. Such amendments shall be incorporated into the Council’s annual review of the plan submitted to the Secretary pursuant to paragraph (5) of this subsection.
-  - **(5)** The Council shall submit the plan to the Secretary and the Committee on Agriculture of the House of Representatives and the Committee on Agriculture, Nutrition, and Forestry of the Senate upon its completion. Beginning no later than one year after the plan is submitted and annually thereafter, the Council shall submit a review of the plan to the Secretary no later than December 31. The review shall consist of—
+  - **(4)** Amendment of plan The plan may be amended by a majority of the Council members. Such amendments shall be incorporated into the Council’s annual review of the plan submitted to the Secretary pursuant to paragraph (5) of this subsection.
+  - **(5)** Review of plan The Council shall submit the plan to the Secretary and the Committee on Agriculture of the House of Representatives and the Committee on Agriculture, Nutrition, and Forestry of the Senate upon its completion. Beginning no later than one year after the plan is submitted and annually thereafter, the Council shall submit a review of the plan to the Secretary no later than December 31. The review shall consist of—
     - **(A)** the Council’s assessment of prior year accomplishments in research, education, technical assistance, and related activities in urban and community forestry;
     - **(B)** the Council’s recommendations for research, education, technical assistance, and related activities in the succeeding year; and
     - **(C)** the Council’s recommendations for the urban and community forestry challenge cost share projects to be funded during the succeeding year.
-  - **(6)** Upon request of the Council, the Secretary is authorized to detail, on a reimbursable basis, any of the personnel of the Department of Agriculture to the Council to assist the Council in carrying out its duties under this chapter.
-- **(h)** For the purposes of this section—
+
+    The review submitted to the Secretary shall be incorporated into the annual report required under subsection (e) of section 1601 of this title.
+
+  - **(6)** Detail of personnel Upon request of the Council, the Secretary is authorized to detail, on a reimbursable basis, any of the personnel of the Department of Agriculture to the Council to assist the Council in carrying out its duties under this chapter.
+- **(h)** Definitions For the purposes of this section—
   - **(1)** the term “Council” means the National Urban and Community Forestry Advisory Council established under subsection (g);
   - **(2)** the term “plan” means the National Urban and Community Forestry Action Plan developed under subsection (g)(3); and
   - **(3)** the term “urban and community area” includes cities, their suburbs, and towns.
-- **(i)** There are hereby authorized to be appropriated $30,000,000 for each of the fiscal years 1991 through 1995, and such sums as may be necessary for each fiscal year thereafter, for the implementation of this section.
+- **(i)** Authorization of appropriations There are hereby authorized to be appropriated $30,000,000 for each of the fiscal years 1991 through 1995, and such sums as may be necessary for each fiscal year thereafter, for the implementation of this section.
 
 ## Source Credit
 
 *([Pub. L. 95–313, § 9](https://www.govinfo.gov/link/plaw/95/public/313), formerly § 6, July 1, 1978, [92 Stat. 369](https://www.govinfo.gov/link/statute/92/369); renumbered § 9 and amended [Pub. L. 101–624, title XII](https://www.govinfo.gov/link/plaw/101/public/624), §§ 1215(1), 1219(a), Nov. 28, 1990, [104 Stat. 3525](https://www.govinfo.gov/link/statute/104/3525), 3533; [Pub. L. 102–237, title X, § 1018(a)(3)](https://www.govinfo.gov/link/plaw/102/public/237), Dec. 13, 1991, [105 Stat. 1905](https://www.govinfo.gov/link/statute/105/1905); [Pub. L. 110–234, title VII, § 7511(c)(36)](https://www.govinfo.gov/link/plaw/110/public/234), May 22, 2008, [122 Stat. 1271](https://www.govinfo.gov/link/statute/122/1271); [Pub. L. 110–246, § 4(a)](https://www.govinfo.gov/link/plaw/110/public/246), title VII, § 7511(c)(36), June 18, 2008, [122 Stat. 1664](https://www.govinfo.gov/link/statute/122/1664), 2032; [Pub. L. 117–58, div. G, title III, § 70302(a)(1)(B)](https://www.govinfo.gov/link/plaw/117/public/58), Nov. 15, 2021, [135 Stat. 1260](https://www.govinfo.gov/link/statute/135/1260).)*
+
+## Notes
+
+Editorial Notes
+Codification November 28, 1990, referred to in subsec. (g)(3), was in the original “the date of enactment of this subsection”, which was translated as meaning the date of enactment of Pub. L. 101–624, which amended this section generally, to reflect the probable intent of Congress. Pub. L. 110–234 and Pub. L. 110–246 made identical amendments to this section. The amendments by Pub. L. 110–234 were repealed by section 4(a) of Pub. L. 110–246.
+Amendments 2021—Subsec. (g). Pub. L. 117–58, in concluding provisions, substituted “subsection (e) of section 1601” for “section 1601(d)” and made technical amendment to reference in original act which appears in text as reference to section 1601 of this title. 2008—Subsec. (g)(2)(A)(viii). Pub. L. 110–246, § 7511(c)(36), substituted “National Institute of Food and Agriculture” for “Extension Service”. 1991—Subsec. (g)(1)(C), (3)(E). Pub. L. 102–237, § 1018(a)(3)(A), (B), substituted “subsection (f)” for “subsection (e)”. Subsec. (h)(1). Pub. L. 102–237, § 1018(a)(3)(C), substituted “subsection (g)” for “subsection (f)”. Subsec. (h)(2). Pub. L. 102–237, § 1018(a)(3)(D), substituted “subsection (g)(3)” for “subsection (f)(3)”. 1990—Pub. L. 101–624 amended section generally, substituting present provisions for provisions relating to Congressional findings concerning urban forestry assistance, financial, technical, and related assistance to State foresters or equivalent State officials to encourage planning of urban forestry programs, and authorization of appropriations.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2008 Amendment Amendment of this section and repeal of Pub. L. 110–234 by Pub. L. 110–246 effective May 22, 2008, the date of enactment of Pub. L. 110–234, except as otherwise provided, see section 4 of Pub. L. 110–246, set out as an Effective Date note under section 8701 of Title 7, Agriculture. Amendment by section 7511(c)(36) of Pub. L. 110–246 effective Oct. 1, 2009, see section 7511(c) of Pub. L. 110–246, set out as a note under section 1522 of Title 7, Agriculture.
+Termination of Advisory Councils Advisory councils established after Jan. 5, 1973, to terminate not later than the expiration of the 2-year period beginning on the date of their establishment, unless, in the case of a council established by the President or an officer of the Federal Government, such council is renewed by appropriate action prior to the expiration of such 2-year period, or in the case of a council established by the Congress, its duration is otherwise provided by law. See sections 1001(2) and 1013 of Title 5, Government Organization and Employees.

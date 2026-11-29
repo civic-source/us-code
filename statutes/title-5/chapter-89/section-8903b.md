@@ -3,9 +3,9 @@ title: "Section 8903b - Authority to readmit an employee organization plan"
 usc_title: 5
 usc_section: "8903b"
 chapter: 89
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8903b"
-generated_at: "2026-11-23T21:25:23.450Z"
+generated_at: "2026-11-29T16:07:21.614Z"
 status: "active"
 ---
 
@@ -16,10 +16,11 @@ status: "active"
   - **(1)** to demonstrate experience in service delivery within a managed care system (including provider networks) throughout the United States; and
   - **(2)** if the carrier involved would not otherwise be subject to the requirement set forth in section 8903a(c)(1), to satisfy such requirement.
 
-In general
-
-Transition rule
-
 ## Source Credit
 
 *(Added [Pub. L. 105–266, § 6(a)(1)](https://www.govinfo.gov/link/plaw/105/public/266), Oct. 19, 1998, [112 Stat. 2368](https://www.govinfo.gov/link/statute/112/2368).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 105–266, § 6(a)(3), Oct. 19, 1998, 112 Stat. 2369, provided that: “(A) In general.— The amendments made by this subsection [enacting this section] shall apply as of the date of the enactment of this Act [Oct. 19, 1998], including with respect to any plan which has been discontinued as of such date. “(B) Transition rule.— For purposes of applying section 8903b(a) of title 5, United States Code (as amended by this subsection) with respect to any plan seeking to be readmitted for purposes of any contract year beginning before January 1, 2000, such section shall be applied by substituting ‘second contract year’ for ‘third contract year’.”

@@ -3,9 +3,9 @@ title: "Section 31304 - Liability for noncompliance"
 usc_title: 46
 usc_section: "31304"
 chapter: 313
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 31304"
-generated_at: "2026-11-23T21:26:37.171Z"
+generated_at: "2026-11-29T16:08:27.059Z"
 status: "active"
 ---
 
@@ -26,3 +26,9 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 100–710, title I, § 102(c)](https://www.govinfo.gov/link/plaw/100/public/710), Nov. 23, 1988, [102 Stat. 4740](https://www.govinfo.gov/link/statute/102/4740).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 31304 46:941(c) Section 31304 imposes liability on the mortgagor if the mortgagor, master, or other individual in charge of the vessel does not comply with the statutory requirements. A civil action may be brought in a district court of the United States for losses incurred. If the plaintiff prevails, the court shall award costs and attorneys fees to the plaintiff. This section makes two substantive changes to law. First, is the broadening of its coverage from documented vessels covered by a preferred mortgage to any vessel covered by a mortgage that is filed or recorded under the chapter. The second substantive change repeals the liability on the United States Government for losses caused because the Secretary did not comply with statutory requirements. This is covered by the Federal Tort Claims Act due to the nondiscretionary responsibility of the Secretary.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1989, with certain exceptions and qualifications, see section 107 of Pub. L. 100–710, set out as a note under section 31301 of this title.

@@ -3,9 +3,9 @@ title: "Section 1862a - Findings and purpose"
 usc_title: 42
 usc_section: "1862a"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1862a"
-generated_at: "2026-11-23T21:26:32.200Z"
+generated_at: "2026-11-29T16:08:22.765Z"
 status: "active"
 ---
 
@@ -22,3 +22,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 100–570, title II, § 202](https://www.govinfo.gov/link/plaw/100/public/570), Oct. 31, 1988, [102 Stat. 2873](https://www.govinfo.gov/link/statute/102/2873).)*
+
+## Notes
+
+Editorial Notes
+References in Text Sections 1862a to 1862d of this title, referred to in subsec. (b), was in the original “this title”, meaning title II of Pub. L. 100–570, Oct. 31, 1988, 102 Stat. 2873, known as the Academic Research Facilities Modernization Act of 1988, which enacted sections 1862a to 1862d of this title, repealed former sections 1862a and 1862b of this title, and repealed provisions set out as a note under section 1861 of this title. For complete classification of this Act to the Code, see Short Title of 1988 Amendments note set out under section 1861 of this title and Tables.
+Codification Section was enacted as part of the Academic Research Facilities Modernization Act of 1988, and also as part of the National Science Foundation Authorization Act of 1988, and not as part of the National Science Foundation Act of 1950 which comprises this chapter.
+Prior Provisions A prior section 1862a, Pub. L. 100–418, title VI, § 6402, Aug. 23, 1988, 102 Stat. 1542, related to establishment of National Science Foundation Academic Research Facilities Modernization Program, prior to repeal by Pub. L. 100–570, § 206.

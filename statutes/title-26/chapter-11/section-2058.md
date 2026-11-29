@@ -3,16 +3,16 @@ title: "Section 2058 - State death taxes"
 usc_title: 26
 usc_section: "2058"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 2058"
-generated_at: "2026-11-23T21:26:06.532Z"
+generated_at: "2026-11-29T16:08:02.070Z"
 status: "active"
 ---
 
 # § 2058. State death taxes
 
-- **(a)** For purposes of the tax imposed by section 2001, the value of the taxable estate shall be determined by deducting from the value of the gross estate the amount of any estate, inheritance, legacy, or succession taxes actually paid to any State or the District of Columbia, in respect of any property included in the gross estate (not including any such taxes paid with respect to the estate of a person other than the decedent).
-- **(b)** The deduction allowed by this section shall include only such taxes as were actually paid and deduction therefor claimed before the later of—
+- **(a)** Allowance of deduction For purposes of the tax imposed by section 2001, the value of the taxable estate shall be determined by deducting from the value of the gross estate the amount of any estate, inheritance, legacy, or succession taxes actually paid to any State or the District of Columbia, in respect of any property included in the gross estate (not including any such taxes paid with respect to the estate of a person other than the decedent).
+- **(b)** Period of limitations The deduction allowed by this section shall include only such taxes as were actually paid and deduction therefor claimed before the later of—
   - **(1)** 4 years after the filing of the return required by section 6018, or
   - **(2)** if—
     - **(A)** a petition for redetermination of a deficiency has been filed with the Tax Court within the time prescribed in section 6213(a), the expiration of 60 days after the decision of the Tax Court becomes final,
@@ -22,6 +22,14 @@ status: "active"
       - **(ii)** 60 days after a decision by any court of competent jurisdiction becomes final with respect to a timely suit instituted upon such claim, or
       - **(iii)** 2 years after a notice of the waiver of disallowance is filed under section 6532(a)(3).
 
+  Notwithstanding sections 6511 and 6512, refund based on the deduction may be made if the claim for refund is filed within the period provided in the preceding sentence. Any such refund shall be made without interest.
+
+
 ## Source Credit
 
 *(Added [Pub. L. 107–16, title V, § 532(b)](https://www.govinfo.gov/link/plaw/107/public/16), June 7, 2001, [115 Stat. 73](https://www.govinfo.gov/link/statute/115/73).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section applicable to estates of decedents dying, and generation-skipping transfers, after Dec. 31, 2004, see section 532(d) of Pub. L. 107–16, set out as an Effective Date of 2001 Amendment note under section 2012 of this title.

@@ -3,9 +3,9 @@ title: "Section 1768 - Foreign Operations Administration unaffected"
 usc_title: 7
 usc_section: "1768"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1768"
-generated_at: "2026-11-23T21:25:28.184Z"
+generated_at: "2026-11-29T16:07:26.266Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Nothing in this chapter shall be construed to affect personnel employed by or fu
 ## Source Credit
 
 *(Aug. 28, 1954, ch. 1041, title VI, § 608, [68 Stat. 910](https://www.govinfo.gov/link/statute/68/910).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions The Foreign Operations Administration was abolished by Ex. Ord. No. 10610 of May 9, 1955, and its functions and offices were transferred to the Department of State and to the Department of Defense, effective June 30, 1955.

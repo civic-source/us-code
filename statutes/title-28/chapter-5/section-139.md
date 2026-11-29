@@ -3,9 +3,9 @@ title: "Section 139 - Times for holding regular sessions"
 usc_title: 28
 usc_section: "139"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 139"
-generated_at: "2026-11-23T21:26:01.022Z"
+generated_at: "2026-11-29T16:07:57.580Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The times for commencing regular sessions of the district court for transacting 
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 897](https://www.govinfo.gov/link/statute/62/897); [Pub. L. 88–139, § 1](https://www.govinfo.gov/link/plaw/88/public/139), Oct. 16, 1963, [77 Stat. 248](https://www.govinfo.gov/link/statute/77/248).)*
+
+## Notes
+
+Historical and Revision Notes The purpose of this section is to remove all doubt as to whether the mere beginning of a new term at one place ends a prior term begun at another place. As revised, it conforms to a uniform course of judicial decisions. See U.S. v. Perlstein, 39 F.Supp. 965, 968 (D.C.N.J. 1941), and cases cited.
+Editorial Notes
+Amendments 1963—Pub. L. 88–139 substituted provisions requiring the times for commencing regular sessions of the district court to be determined by the rules or orders of the court, authorizing such rules or orders to provide that at one or more of the places fixed by this chapter, the court shall be in continuous session on all business days throughout the year, and that at other places, a session continues until terminated by order of final adjournment or by commencement of the next regular session at the same place, for provisions that a term continues until terminated by order of final adjournment or by commencement of the next term at the same place, in the text, and “Times for holding regular sessions” for “Term continued until terminated” in section catchline.

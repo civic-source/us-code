@@ -3,17 +3,22 @@ title: "Section 42 - Construction, operation, and maintenance of flood control w
 usc_title: 22
 usc_section: "42"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 42"
-generated_at: "2026-11-23T21:25:58.348Z"
+generated_at: "2026-11-29T16:07:53.228Z"
 status: "active"
 ---
 
 # § 277d–42. Construction, operation, and maintenance of flood control works; authorization of appropriations; restrictions
 
-If an agreement is concluded pursuant to section 277d–41 of this title , the Commissioner is authorized to construct, operate, and maintain flood control works located in the United States having substantially the characteristics described in “Report on the Flood Control Project Rio Grande, Presidio Valley, Texas”, prepared by the United States section, International Boundary and Water Commission, United States and Mexico; and there are hereby authorized to be appropriated to the Department of State for the use of the United States section of the Commission such sums as may be necessary to carry out the provisions of title II of this Act. No part of any appropriation under this section shall be expended for flood control works on any land, site, or easement unless such land, site, or easement has been acquired under the treaty for other purposes or by donation and, in the case of a donation, the title thereto has been approved in accordance with existing rules and regulations of the Attorney General of the United States.
+If an agreement is concluded pursuant to section 277d–41 of this title, the Commissioner is authorized to construct, operate, and maintain flood control works located in the United States having substantially the characteristics described in “Report on the Flood Control Project Rio Grande, Presidio Valley, Texas”, prepared by the United States section, International Boundary and Water Commission, United States and Mexico; and there are hereby authorized to be appropriated to the Department of State for the use of the United States section of the Commission such sums as may be necessary to carry out the provisions of title II of this Act. No part of any appropriation under this section shall be expended for flood control works on any land, site, or easement unless such land, site, or easement has been acquired under the treaty for other purposes or by donation and, in the case of a donation, the title thereto has been approved in accordance with existing rules and regulations of the Attorney General of the United States.
 
 
 ## Source Credit
 
 *([Pub. L. 92–549, title II, § 202](https://www.govinfo.gov/link/plaw/92/public/549), Oct. 25, 1972, [86 Stat. 1163](https://www.govinfo.gov/link/statute/86/1163).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is Pub. L. 92–549, Oct. 25, 1972, 86 Stat. 1161, known as the “American-Mexican Boundary Treaty Act of 1972”. Title II of this Act enacted sections 277d–41 and 277d–42 of this title. For complete classification of this Act to the Code, see Short Title note set out under section 277d–34 of this title and Tables.

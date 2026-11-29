@@ -3,9 +3,9 @@ title: "Section 8703 - Tankermen on tank vessels"
 usc_title: 46
 usc_section: "8703"
 chapter: 87
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 8703"
-generated_at: "2026-11-23T21:26:37.101Z"
+generated_at: "2026-11-29T16:08:27.002Z"
 status: "active"
 ---
 
@@ -32,3 +32,9 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 555](https://www.govinfo.gov/link/statute/97/555); [Pub. L. 98–557, § 18](https://www.govinfo.gov/link/plaw/98/public/557), Oct. 30, 1984, [98 Stat. 2869](https://www.govinfo.gov/link/statute/98/2869); [Pub. L. 115–232, div. C, title XXXV, § 3546(h)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 2326](https://www.govinfo.gov/link/statute/132/2326).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 8703(a) 46:391a(10)(A) 8703(b) 46:391a(10)(C) 8703(c) 46:391a(4)(B) Section 8703 sets requirements for tankermen on board vessels carrying oil or hazardous material in bulk as cargo or cargo residue. Subsection (a) requires a specified number of the crew certified as tankermen on board these vessels and a notation be made to that effect on the vessel’s certificate of inspection. A tankerman is an individual who is experienced and trained in the procedures for transferring oil or hazardous material to or from a vessel and is responsible for carrying out these duties and responsibilities. Subsection (b) authorizes the Secretary to regulate tankermen and restrict the types of oil or hazardous materials on the basis of safety to the vessel and the marine environment. Subsection (c) requires a tankerman or licensed master, pilot, engineer, or operator to be present and in charge of a transfer of oil or hazardous material on certain vessels in the service of oil exploitation. If this individual is not on board, then the tank vessel requirements of chapter 37 apply to the vessel.
+Editorial Notes
+Amendments 2018—Subsecs. (b), (c). Pub. L. 115–232 redesignated subsec. (c) as (b). 1984—Subsec. (b). Pub. L. 98–557 struck out subsec. (b) which contained duplicate tankerman manning requirements. See section 7317(a) of this title.

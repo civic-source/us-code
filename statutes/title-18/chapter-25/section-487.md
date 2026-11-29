@@ -3,9 +3,9 @@ title: "Section 487 - Making or possessing counterfeit dies for coins"
 usc_title: 18
 usc_section: "487"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 487"
-generated_at: "2026-11-23T21:25:43.965Z"
+generated_at: "2026-11-29T16:07:41.091Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, without lawful authority, makes any die, hub, or mold, or any part ther
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 709](https://www.govinfo.gov/link/statute/62/709); [Pub. L. 103–322, title XXXIII, § 330016(1)(K)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 283 (Mar. 4, 1909, ch. 321, § 169, 35 Stat. 1120). Reference to persons causing, procuring, aiding or assisting was omitted as unnecessary as such persons are made principals by section 2 of this title. Mandatory punishment provision was rephrased in the alternative. The provision for imprisonment for 10 years was changed to 15 years to conform to section 471 of this title. Changes in phraseology were made.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $5,000”.

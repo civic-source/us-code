@@ -3,20 +3,26 @@ title: "Section 20986 - Children’s safety online awareness campaigns"
 usc_title: 34
 usc_section: "20986"
 chapter: 209
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 20986"
-generated_at: "2026-11-23T21:26:09.805Z"
+generated_at: "2026-11-29T16:08:05.746Z"
 status: "active"
 ---
 
 # § 20986. Children’s safety online awareness campaigns
 
-- **(a)**
-  - **(1)** The Attorney General, in consultation with the National Center for Missing and Exploited Children, is authorized to develop and carry out a public awareness campaign to demonstrate, explain, and encourage children, parents, and community leaders to better protect children when such children are on the Internet.
-  - **(2)** The public awareness campaign described under paragraph (1) shall include components that compliment 1 1 So in original. Probably should be “complement”. and reinforce the campaign message in a variety of media, including the Internet, television, radio, and billboards.
-- **(b)** The Attorney General, in consultation with the National Center for Missing and Exploited Children, is authorized to develop and carry out a public awareness campaign to demonstrate, explain, and encourage parents and community leaders to better access and utilize the Federal and State sex offender registries.
-- **(c)** There are authorized to be appropriated to carry out this section such sums as are necessary for fiscal years 2007 through 2011.
+- **(a)** Awareness campaign for children’s safety online
+  - **(1)** In general The Attorney General, in consultation with the National Center for Missing and Exploited Children, is authorized to develop and carry out a public awareness campaign to demonstrate, explain, and encourage children, parents, and community leaders to better protect children when such children are on the Internet.
+  - **(2)** Required components The public awareness campaign described under paragraph (1) shall include components that compliment 1 1 So in original. Probably should be “complement”. and reinforce the campaign message in a variety of media, including the Internet, television, radio, and billboards.
+- **(b)** Awareness campaign regarding the accessibility and utilization of sex offender registries The Attorney General, in consultation with the National Center for Missing and Exploited Children, is authorized to develop and carry out a public awareness campaign to demonstrate, explain, and encourage parents and community leaders to better access and utilize the Federal and State sex offender registries.
+- **(c)** Authorization of appropriations There are authorized to be appropriated to carry out this section such sums as are necessary for fiscal years 2007 through 2011.
 
 ## Source Credit
 
 *([Pub. L. 109–248, title VI, § 629](https://www.govinfo.gov/link/plaw/109/public/248), July 27, 2006, [120 Stat. 640](https://www.govinfo.gov/link/statute/120/640).)*
+
+## Notes
+
+1 So in original. Probably should be “complement”.
+Editorial Notes
+Codification Section was formerly classified to section 16986 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

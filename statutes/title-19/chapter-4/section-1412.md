@@ -3,9 +3,9 @@ title: "Section 1412 - Program goals"
 usc_title: 19
 usc_section: "1412"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1412"
-generated_at: "2026-11-23T21:25:42.701Z"
+generated_at: "2026-11-29T16:07:42.358Z"
 status: "active"
 ---
 
@@ -13,10 +13,15 @@ status: "active"
 
 The goals of the Program are to ensure that all regulations and rulings that are administered or enforced by the Customs Service are administered and enforced in a manner that—
 
-  - **(1)** is uniform and consistent;
-  - **(2)** is as minimally intrusive upon the normal flow of business activity as practicable; and
-  - **(3)** improves compliance.
+- **(1)** is uniform and consistent;
+- **(2)** is as minimally intrusive upon the normal flow of business activity as practicable; and
+- **(3)** improves compliance.
 
 ## Source Credit
 
 *(June 17, 1930, ch. 497, title IV, § 412, as added [Pub. L. 103–182, title VI, § 631(2)](https://www.govinfo.gov/link/plaw/103/public/182), Dec. 8, 1993, [107 Stat. 2189](https://www.govinfo.gov/link/statute/107/2189).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of functions, personnel, assets, and liabilities of the United States Customs Service of the Department of the Treasury, including functions of the Secretary of the Treasury relating thereto, to the Secretary of Homeland Security, and for treatment of related references, see sections 203(1), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6. For establishment of U.S. Customs and Border Protection in the Department of Homeland Security, treated as if included in Pub. L. 107–296 as of Nov. 25, 2002, see section 211 of Title 6, as amended generally by Pub. L. 114–125, and section 802(b) of Pub. L. 114–125, set out as a note under section 211 of Title 6.

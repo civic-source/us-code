@@ -3,16 +3,16 @@ title: "Section 940i - Cybersecurity and grid security improvements"
 usc_title: 7
 usc_section: "940i"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 940i"
-generated_at: "2026-11-23T21:25:28.011Z"
+generated_at: "2026-11-29T16:07:26.095Z"
 status: "active"
 ---
 
 # § 940i. Cybersecurity and grid security improvements
 
-- **(a)** In this section, the term “cybersecurity and grid security improvements” means investment in the development, expansion, and modernization of rural utility infrastructure that addresses known cybersecurity and grid security risks.
-- **(b)** The Secretary may make or guarantee loans under this subchapter and subchapter I for cybersecurity and grid security improvements.
+- **(a)** Definition of cybersecurity and grid security improvements In this section, the term “cybersecurity and grid security improvements” means investment in the development, expansion, and modernization of rural utility infrastructure that addresses known cybersecurity and grid security risks.
+- **(b)** Loans and loan guarantees The Secretary may make or guarantee loans under this subchapter and subchapter I for cybersecurity and grid security improvements.
 
 ## Source Credit
 

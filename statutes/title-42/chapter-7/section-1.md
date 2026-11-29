@@ -3,16 +3,16 @@ title: "Section 1 - Social impact partnership application"
 usc_title: 42
 usc_section: "1"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1"
-generated_at: "2026-11-23T21:26:31.937Z"
+generated_at: "2026-11-29T16:08:22.552Z"
 status: "active"
 ---
 
 # § 1397n–1. Social impact partnership application
 
-- **(a)** Not later than 1 year after February 9, 2018 , the Secretary of the Treasury, in consultation with the Federal Interagency Council on Social Impact Partnerships, shall publish in the Federal Register a request for proposals from States or local governments for social impact partnership projects in accordance with this section.
-- **(b)** To qualify as a social impact partnership project under this division, a project must produce one or more measurable, clearly defined outcomes that result in social benefit and Federal, State, or local savings through any of the following:
+- **(a)** Notice Not later than 1 year after February 9, 2018, the Secretary of the Treasury, in consultation with the Federal Interagency Council on Social Impact Partnerships, shall publish in the Federal Register a request for proposals from States or local governments for social impact partnership projects in accordance with this section.
+- **(b)** Required outcomes for social impact partnership project To qualify as a social impact partnership project under this division, a project must produce one or more measurable, clearly defined outcomes that result in social benefit and Federal, State, or local savings through any of the following:
   - **(1)** Increasing work and earnings by individuals in the United States who are unemployed for more than 6 consecutive months.
   - **(2)** Increasing employment and earnings of individuals who have attained 16 years of age but not 25 years of age.
   - **(3)** Increasing employment among individuals receiving Federal disability benefits.
@@ -34,7 +34,7 @@ status: "active"
   - **(19)** Increasing the financial stability of low-income families.
   - **(20)** Increasing the independence and employability of individuals who are physically or mentally disabled.
   - **(21)** Other measurable outcomes defined by the State or local government that result in positive social outcomes and Federal savings.
-- **(c)** The notice described in subsection (a) shall require a State or local government to submit an application for the social impact partnership project that addresses the following:
+- **(c)** Application required The notice described in subsection (a) shall require a State or local government to submit an application for the social impact partnership project that addresses the following:
   - **(1)** The outcome goals of the project.
   - **(2)** A description of each intervention in the project and anticipated outcomes of the intervention.
   - **(3)** Rigorous evidence demonstrating that the intervention can be expected to produce the desired outcomes.
@@ -59,7 +59,7 @@ status: "active"
   - **(22)** A summary explaining the independence of the evaluator from the other entities involved in the project and the evaluator’s experience in conducting rigorous evaluations of program effectiveness including, where available, well-implemented randomized controlled trials on the intervention or similar interventions.
   - **(23)** The capacity of the service provider to deliver the intervention to the number of participants the State or local government proposes to serve in the project.
   - **(24)** A description of whether and how the State or local government and service providers plan to sustain the intervention, if it is timely and appropriate to do so, to ensure that successful interventions continue to operate after the period of the social impact partnership.
-- **(d)** The application described in subsection (c) shall also contain the following information about any intermediary for the social impact partnership project (whether an intermediary is a service provider or other entity):
+- **(d)** Project intermediary information required The application described in subsection (c) shall also contain the following information about any intermediary for the social impact partnership project (whether an intermediary is a service provider or other entity):
   - **(1)** Experience and capacity for providing or facilitating the provision of the type of intervention proposed.
   - **(2)** The mission and goals.
   - **(3)** Information on whether the intermediary is already working with service providers that provide this intervention or an explanation of the capacity of the intermediary to begin working with service providers to provide the intervention.
@@ -71,7 +71,7 @@ status: "active"
     - **(B)** experience with performance-based awards or performance-based contracting and achieving project milestones and targets.
   - **(8)** Role in delivering the intervention.
   - **(9)** How the intermediary would monitor program success, including a description of the interim benchmarks and outcome measures.
-- **(e)** The notice described in subsection (a) shall permit a State or local government to submit an application for social impact partnership funding that contains information from a feasibility study developed for purposes other than applying for funding under this division.
+- **(e)** Feasibility studies funded through other sources The notice described in subsection (a) shall permit a State or local government to submit an application for social impact partnership funding that contains information from a feasibility study developed for purposes other than applying for funding under this division.
 
 ## Source Credit
 

@@ -3,9 +3,9 @@ title: "Section 1924 - Verification of bill of costs"
 usc_title: 28
 usc_section: "1924"
 chapter: 123
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1924"
-generated_at: "2026-11-23T21:26:01.115Z"
+generated_at: "2026-11-29T16:07:57.740Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Before any bill of costs is taxed, the party claiming any item of cost or disbur
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 957](https://www.govinfo.gov/link/statute/62/957).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 831 (R.S. § 984; June 10, 1921, ch. 18, § 304, 42 Stat. 24). Section as revised conforms to existing Federal Practice. See note to subdivision (d) of Rule 54 of the Federal Rules of Civil Procedure. For discussion as to verification of bill of costs under existing practice, see—8 Hughes, Federal Practice, Jurisdiction and Procedure—Civil and Criminal, § 6441. Words “or allowed by the General Accounting Office” were omitted as unnecessary. That office will not allow items in a tax bill for costs against the United States unless such bill has been taxed by the court, and the court, under this section, cannot tax as costs items in an unverified bill. Changes were made in phraseology.

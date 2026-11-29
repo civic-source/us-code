@@ -3,19 +3,22 @@ title: "Section 1432 - Political affiliation and place of residence"
 usc_title: 2
 usc_section: "1432"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 1432"
-generated_at: "2026-11-23T21:25:21.231Z"
+generated_at: "2026-11-29T16:07:19.830Z"
 status: "active"
 ---
 
 # § 1432. Political affiliation and place of residence
 
-- **(a)** It shall not be a violation of any provision of section 1311 of this title to consider the—
+- **(a)** In general It shall not be a violation of any provision of section 1311 of this title to consider the—
   - **(1)** party affiliation;
   - **(2)** domicile; or
   - **(3)** political compatibility with the employing office;
-- **(b)** For purposes of subsection (a), the term “employee” means—
+
+  of an employee referred to in subsection (b) with respect to employment decisions.
+
+- **(b)** “Employee” defined For purposes of subsection (a), the term “employee” means—
   - **(1)** an employee on the staff of the leadership of the House of Representatives or the leadership of the Senate;
   - **(2)** an employee on the staff of a committee or subcommittee of—
     - **(A)** the House of Representatives;

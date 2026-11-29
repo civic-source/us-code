@@ -3,15 +3,15 @@ title: "Section 6687 - Critical technology strategies"
 usc_title: 42
 usc_section: "6687"
 chapter: 79
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6687"
-generated_at: "2026-11-23T21:26:32.972Z"
+generated_at: "2026-11-29T16:08:23.387Z"
 status: "active"
 ---
 
 # § 6687. Critical technology strategies
 
-- **(a)**
+- **(a)** Requirement for critical technology strategies
   - **(1)** The President shall develop and revise as needed a multiyear strategy for federally supported research and development for each critical technology designated by the President. In designating critical technologies for the purpose of this section, the President shall begin with the national critical technologies listed in a biennial report on national critical technologies submitted to Congress by the President pursuant to section 6683(d) 1 1 See References in Text note below. of this title. A critical technology strategy may cover more than one critical technology.
   - **(2)** The President shall assign responsibilities and develop procedures for conducting executive branch activities to carry out this section.
   - **(3)** During the development of a critical technology strategy, the President shall provide for the following:
@@ -20,7 +20,7 @@ status: "active"
     - **(C)** The development of an organizational structure within the Federal Government that is appropriate for coordinating, managing, and reviewing the Federal Government’s role in the implementation of the strategy, including allocating roles among Federal departments and agencies.
     - **(D)** The development of policies and procedures for synergistic government, industrial, and university participation in the implementation of the strategy.
     - **(E)** The development of Federal budget estimates for research and development regarding the critical technology or technologies covered by the strategy for the first five fiscal years covered by that strategy.
-- **(b)** Not later than February 15 of each year, beginning in 1993, the President shall submit to Congress an annual report describing the implementation of subsection (a). The annual report shall include the following:
+- **(b)** Report Not later than February 15 of each year, beginning in 1993, the President shall submit to Congress an annual report describing the implementation of subsection (a). The annual report shall include the following:
   - **(1)** For each critical technology designated by the President for the purpose of subsection (a), a description of the progress made in implementing subsection (a) during the fiscal year preceding the fiscal year in which the report is submitted.
   - **(2)** A description of each proposed program, if any, for further implementing subsection (a) with respect to a critical technology through the date for the submission of the next annual report.
   - **(3)** A copy of each strategy, if any, completed or revised pursuant to subsection (a) during the fiscal year covered by the report.
@@ -28,3 +28,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 102–190, div. A, title VIII, § 822(a)](https://www.govinfo.gov/link/plaw/102/public/190), (b), Dec. 5, 1991, [105 Stat. 1432](https://www.govinfo.gov/link/statute/105/1432), 1433.)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 6683 of this title, referred to in subsec. (a)(1), was omitted from the Code.
+Codification Section was enacted as part of the National Defense Authorization Act for Fiscal Years 1992 and 1993, and not as part of the National Science and Technology Policy, Organization, and Priorities Act of 1976 which comprises this chapter.

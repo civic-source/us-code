@@ -3,16 +3,16 @@ title: "Section 5393 - Ban on certain activities by senior executives and direct
 usc_title: 12
 usc_section: "5393"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 5393"
-generated_at: "2026-11-23T21:25:37.261Z"
+generated_at: "2026-11-29T16:07:35.999Z"
 status: "active"
 ---
 
 # § 5393. Ban on certain activities by senior executives and directors
 
-- **(a)** The Board of Governors or, if the covered financial company was not supervised by the Board of Governors, the Corporation, may exercise the authority provided by this section.
-- **(b)** The appropriate agency described in subsection (a) may take any action authorized by subsection (c), if the agency determines that—
+- **(a)** Prohibition authority The Board of Governors or, if the covered financial company was not supervised by the Board of Governors, the Corporation, may exercise the authority provided by this section.
+- **(b)** Authority to issue order The appropriate agency described in subsection (a) may take any action authorized by subsection (c), if the agency determines that—
   - **(1)** a senior executive or a director of the covered financial company, prior to the appointment of the Corporation as receiver, has, directly or indirectly—
     - **(A)** violated—
       - **(i)** any law or regulation;
@@ -25,11 +25,18 @@ status: "active"
   - **(3)** such violation, practice, or breach—
     - **(A)** involves personal dishonesty on the part of such senior executive or director; or
     - **(B)** demonstrates willful or continuing disregard by such senior executive or director for the safety or soundness of such company.
-- **(c)**
-  - **(1)** The appropriate agency for a financial company, as described in subsection (a), may serve upon a senior executive or director described in subsection (b) a written notice of the intention of the agency to prohibit any further participation by such person, in any manner, in the conduct of the affairs of any financial company for a period of time determined by the appropriate agency to be commensurate with such violation, practice, or breach, provided such period shall be not less than 2 years.
-  - **(2)** The due process requirements and other procedures under section 8(e) of the Federal Deposit Insurance Act ( 12 U.S.C. 1818(e) ) shall apply to actions under this section as if the covered financial company were an insured depository institution and the senior executive or director were an institution-affiliated party, as those terms are defined in that Act [ 12 U.S.C. 1811 et seq.].
-- **(d)** The Corporation and the Board of Governors, in consultation with the Council, shall jointly prescribe rules or regulations to administer and carry out this section, including rules, regulations, or guidelines to further define the term senior executive for the purposes of this section.
+- **(c)** Authorized actions
+  - **(1)** In general The appropriate agency for a financial company, as described in subsection (a), may serve upon a senior executive or director described in subsection (b) a written notice of the intention of the agency to prohibit any further participation by such person, in any manner, in the conduct of the affairs of any financial company for a period of time determined by the appropriate agency to be commensurate with such violation, practice, or breach, provided such period shall be not less than 2 years.
+  - **(2)** Procedures The due process requirements and other procedures under section 8(e) of the Federal Deposit Insurance Act (12 U.S.C. 1818(e)) shall apply to actions under this section as if the covered financial company were an insured depository institution and the senior executive or director were an institution-affiliated party, as those terms are defined in that Act [12 U.S.C. 1811 et seq.].
+- **(d)** Regulations The Corporation and the Board of Governors, in consultation with the Council, shall jointly prescribe rules or regulations to administer and carry out this section, including rules, regulations, or guidelines to further define the term senior executive for the purposes of this section.
 
 ## Source Credit
 
 *([Pub. L. 111–203, title II, § 213](https://www.govinfo.gov/link/plaw/111/public/203), July 21, 2010, [124 Stat. 1517](https://www.govinfo.gov/link/statute/124/1517).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Federal Deposit Insurance Act, referred to in subsec. (c)(2), is act Sept. 21, 1950, ch. 967, § 2, 64 Stat. 873, which is classified generally to chapter 16 (§ 1811 et seq.) of this title. The terms “insured depository institution” and “institution-affiliated party” are defined in section 3 of the Act, which is classified to section 1813 of this title. For complete classification of this Act to the Code, see Short Title note set out under section 1811 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 1 day after July 21, 2010, except as otherwise provided, see section 4 of Pub. L. 111–203, set out as a note under section 5301 of this title.

@@ -3,23 +3,30 @@ title: "Section 3106a - Compliance with State and Federal laws"
 usc_title: 12
 usc_section: "3106a"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 3106a"
-generated_at: "2026-11-23T21:25:37.124Z"
+generated_at: "2026-11-29T16:07:35.880Z"
 status: "active"
 ---
 
 # § 3106a. Compliance with State and Federal laws
 
-  - **(1)** Every branch or agency of a foreign bank and every commercial lending company controlled by one or more foreign banks or by one or more foreign companies that control a foreign bank shall conduct its operations in the United States in full compliance with provisions of any law of the United States or any State thereof which—
-    - **(A)** impose requirements that protect the rights of consumers in financial transactions, to the extent that the branch, agency, or commercial lending company engages in activities that are subject to such laws;
-    - **(B)** prohibit discrimination against any individual or other person on the basis of the race, color, religion, sex, marital status, age, or national origin of (i) such individual or other person or (ii) any officer, director, employee, or creditor of, or any owner of any interest in, such individual or other person; and
-    - **(C)** apply to national banks or State-chartered banks doing business in the State in which such branch or agency or commercial lending company, as the case may be, is doing business.
-  - **(2)** No application for a branch or agency shall be approved by the Comptroller or by a State bank supervisory authority, as the case may be, unless the entity making the application has agreed to conduct all of its operations in the United States in full compliance with provisions of any law of the United States or any State thereof which—
-    - **(A)** impose requirements that protect the rights of consumers in financial transactions, to the extent that the branch, agency, or commercial lending company engages in activities that are subject to such laws;
-    - **(B)** prohibit discrimination against individuals or other persons on the basis of the race, color, religion, sex, marital status, age, or national origin of (i) such individual or other person or (ii) any officer, director, employee, or creditor of, or any owner of any interest in, such individual or other person; and
-    - **(C)** apply to national banks or State-chartered banks doing business in the State in which the entity to be established is to do business.
+- **(1)** Every branch or agency of a foreign bank and every commercial lending company controlled by one or more foreign banks or by one or more foreign companies that control a foreign bank shall conduct its operations in the United States in full compliance with provisions of any law of the United States or any State thereof which—
+  - **(A)** impose requirements that protect the rights of consumers in financial transactions, to the extent that the branch, agency, or commercial lending company engages in activities that are subject to such laws;
+  - **(B)** prohibit discrimination against any individual or other person on the basis of the race, color, religion, sex, marital status, age, or national origin of (i) such individual or other person or (ii) any officer, director, employee, or creditor of, or any owner of any interest in, such individual or other person; and
+  - **(C)** apply to national banks or State-chartered banks doing business in the State in which such branch or agency or commercial lending company, as the case may be, is doing business.
+- **(2)** No application for a branch or agency shall be approved by the Comptroller or by a State bank supervisory authority, as the case may be, unless the entity making the application has agreed to conduct all of its operations in the United States in full compliance with provisions of any law of the United States or any State thereof which—
+  - **(A)** impose requirements that protect the rights of consumers in financial transactions, to the extent that the branch, agency, or commercial lending company engages in activities that are subject to such laws;
+  - **(B)** prohibit discrimination against individuals or other persons on the basis of the race, color, religion, sex, marital status, age, or national origin of (i) such individual or other person or (ii) any officer, director, employee, or creditor of, or any owner of any interest in, such individual or other person; and
+  - **(C)** apply to national banks or State-chartered banks doing business in the State in which the entity to be established is to do business.
 
 ## Source Credit
 
 *([Pub. L. 95–369, § 9(b)](https://www.govinfo.gov/link/plaw/95/public/369), as added [Pub. L. 95–630, title III, § 311](https://www.govinfo.gov/link/plaw/95/public/630), Nov. 10, 1978, [92 Stat. 3678](https://www.govinfo.gov/link/statute/92/3678); amended [Pub. L. 103–328, title I, § 107(c)](https://www.govinfo.gov/link/plaw/103/public/328), Sept. 29, 1994, [108 Stat. 2360](https://www.govinfo.gov/link/statute/108/2360).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Par. (1). Pub. L. 103–328, § 107(c)(1), added subpar. (A) and redesignated former subpars. (A) and (B) as (B) and (C), respectively. Par. (2). Pub. L. 103–328, § 107(c)(2), added subpar. (A) and redesignated former subpars. (A) and (B) as (B) and (C), respectively.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective upon the expiration of 120 days after Nov. 10, 1978, see section 2101 of Pub. L. 95–630, set out as a note under section 375b of this title.

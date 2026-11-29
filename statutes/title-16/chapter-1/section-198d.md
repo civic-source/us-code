@@ -3,9 +3,9 @@ title: "Section 198d - Forfeiture of property used in commission of offenses"
 usc_title: 16
 usc_section: "198d"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 198d"
-generated_at: "2026-11-23T21:25:51.389Z"
+generated_at: "2026-11-29T16:07:46.585Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ All guns, traps, teams, horses, or means of transportation of every nature or de
 ## Source Credit
 
 *(Mar. 2, 1929, ch. 583, § 5, [45 Stat. 1538](https://www.govinfo.gov/link/statute/45/1538).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is act Mar. 2, 1929, which is classified to sections 198 to 198j of this title. For complete classification of this Act to the Code, see Tables.

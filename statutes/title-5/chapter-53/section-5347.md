@@ -3,9 +3,9 @@ title: "Section 5347 - Federal Prevailing Rate Advisory Committee"
 usc_title: 5
 usc_section: "5347"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 5347"
-generated_at: "2026-11-23T21:25:23.248Z"
+generated_at: "2026-11-29T16:07:21.343Z"
 status: "active"
 ---
 
@@ -31,3 +31,12 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 92–392, § 1(a)](https://www.govinfo.gov/link/plaw/92/public/392), Aug. 19, 1972, [86 Stat. 571](https://www.govinfo.gov/link/statute/86/571); amended [Pub. L. 95–454, title IX, § 906(a)(1)](https://www.govinfo.gov/link/plaw/95/public/454), (2), Oct. 13, 1978, [92 Stat. 1224](https://www.govinfo.gov/link/statute/92/1224); [Pub. L. 96–54, § 2(a)(15)](https://www.govinfo.gov/link/plaw/96/public/54), Aug. 14, 1979, [93 Stat. 382](https://www.govinfo.gov/link/statute/93/382); [Pub. L. 102–378, § 2(30)](https://www.govinfo.gov/link/plaw/102/public/378), Oct. 2, 1992, [106 Stat. 1350](https://www.govinfo.gov/link/statute/106/1350); [Pub. L. 104–66, title II, § 2181(d)](https://www.govinfo.gov/link/plaw/104/public/66), Dec. 21, 1995, [109 Stat. 732](https://www.govinfo.gov/link/statute/109/732).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1995—Subsec. (e). Pub. L. 104–66 struck out at end “The Committee shall make an annual report to the Office and the President for transmittal to Congress, including recommendations and other matters considered appropriate. Any member of the Committee may include in the annual report recommendations and other matters he considers appropriate.” 1992—Subsec. (g). Pub. L. 102–378 designated existing provisions as par. (1), substituted “Except as provided in paragraph (2), members” for “Members”, struck out second sentence which read as follows: “The Chairman is entitled to a rate of pay equal to the maximum rate currently paid, from time to time, under the General Schedule.”, and added par. (2). 1979—Subsec. (e). Pub. L. 96–54 substituted “Office” for “Commission”. 1978—Subsecs. (a) to (e), (h). Pub. L. 95–454 substituted “Director of the Office of Personnel Management” for “Chairman of the Civil Service Commission” and “Office of Personnel Management” for “Civil Service Commission”, wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1979 Amendment Amendment by Pub. L. 96–54 effective July 12, 1979, see section 2(b) of Pub. L. 96–54, set out as a note under section 305 of this title.
+Effective Date of 1978 Amendment Amendment by Pub. L. 95–454 effective 90 days after Oct. 13, 1978, see section 907 of Pub. L. 95–454, set out as a note under section 1101 of this title.
+Effective Date Section effective on first day of first applicable pay period beginning on or after 90th day after Aug. 19, 1972, see section 15(a) of Pub. L. 92–392, set out as a note under section 5341 of this title.

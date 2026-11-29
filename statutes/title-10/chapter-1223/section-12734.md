@@ -3,9 +3,9 @@ title: "Section 12734 - Time not creditable toward years of service"
 usc_title: 10
 usc_section: "12734"
 chapter: 1223
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 12734"
-generated_at: "2026-11-23T21:25:33.054Z"
+generated_at: "2026-11-29T16:07:31.885Z"
 status: "active"
 ---
 
@@ -16,8 +16,8 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1334(a) | 10:1036c (last sentence, as applicable to inactive status). 10:1036g (last 41 words of 2d sentence). 34:440k (last sentence, as applicable to inactive status). | June 29, 1948, ch. 708 , §§ 304 (last sentence), 308 (last 41 words of 2d sentence), 62 Stat. 1088 , 1090. July 9, 1952, ch. 608, § 211(b) (less 1st 16 words), 66 Stat. 485 . |
-|  | 34:440 o (last 41 words of 2d sentence). |  |
+| 1334(a) | 10:1036c (last sentence, as applicable to inactive status). 10:1036g (last 41 words of 2d sentence). 34:440k (last sentence, as applicable to inactive status). | June 29, 1948, ch. 708, §§ 304 (last sentence), 308 (last 41 words of 2d sentence), 62 Stat. 1088, 1090. July 9, 1952, ch. 608, § 211(b) (less 1st 16 words), 66 Stat. 485. |
+|  | 34:440o (last 41 words of 2d sentence). |  |
 |  | 50:931(b) (less 1st 16 words). |  |
 | 1334(b) | 10:1036c (last sentence, less applicability to inactive status). 34:440k (last sentence, less applicability to inactive status). |  |
 
@@ -38,8 +38,16 @@ July 9, 1952, ch. 608, § 211(b)
 
 1334(b)
 
-Act
-
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 104, § 1334; [Pub. L. 87–651, title I, § 108](https://www.govinfo.gov/link/plaw/87/public/651), Sept. 7, 1962, [76 Stat. 509](https://www.govinfo.gov/link/statute/76/509); renumbered § 12734 and amended [Pub. L. 103–337, div. A, title XVI, § 1662(j)(1)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2998](https://www.govinfo.gov/link/statute/108/2998), 3003.)*
+
+## Notes
+
+Historical and Revision Notes 1956 Act Revised section Source (U.S. Code) Source (Statutes at Large) 1334(a) 10:1036c (last sentence, as applicable to inactive status). 10:1036g (last 41 words of 2d sentence). 34:440k (last sentence, as applicable to inactive status). June 29, 1948, ch. 708, §§ 304 (last sentence), 308 (last 41 words of 2d sentence), 62 Stat. 1088, 1090. July 9, 1952, ch. 608, § 211(b) (less 1st 16 words), 66 Stat. 485. 34:440o (last 41 words of 2d sentence). 50:931(b) (less 1st 16 words). 1334(b) 10:1036c (last sentence, less applicability to inactive status). 34:440k (last sentence, less applicability to inactive status). Subsection (a) is substituted for 10:1036c (1st 17 words of last sentence, as applicable to inactive status), 10:1036g (last 41 words of 2d sentence), 34:440k (last 17 words of last sentence, as applicable to inactive status), and 34:440o (last 41 words of 2d sentence). 10:1036c (proviso of last sentence, as applicable to inactive status) and 34:440k (proviso of last sentence, as applicable to inactive status) are omitted as executed. 10:1036c (last sentence, less 1st 17 words and less proviso, as applicable to inactive status) and 34:440k (last sentence, less 1st 17 words and less proviso, as applicable to inactive status) are omitted as surplusage. In subsection (b), 10:1036c (proviso of last sentence, less applicability to inactive status) and 34:440k (proviso of last sentence, less applicability to inactive status) are omitted as executed. 10:1036c (last sentence, less 1st 17 words and less proviso, less applicability to inactive status) and 34:440k (last sentence, less 1st 17 words and less proviso, less applicability to inactive status) are omitted as surplusage.
+1962 Act The change conforms section 1334(b) of title 10 to the source law, the last sentence of section 304 of the Army and Air Force Vitalization and Retirement Equalization Act of 1948 (62 Stat. 1089). Section 305 makes the change retroactive to August 10, 1956, the date of repeal of the source law by the original military codification act of that date.
+Editorial Notes
+Amendments 1994—Pub. L. 103–337 renumbered section 1334 of this title as this section and amended text generally, changing one section reference. 1962—Subsec. (b). Pub. L. 87–651 substituted “retirement (without pay) for failure to conform to standards and qualifications prescribed under section 1001 of this title may not be credited in a computation” for “retirement or transfer to the Retired Reserve may not be credited in any computation.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–337 effective Dec. 1, 1994, except as otherwise provided, see section 1691 of Pub. L. 103–337, set out as an Effective Date note under section 10001 of this title.
+Effective Date of 1962 Amendment Section 305 of Pub. L. 87–651 provided that: “Section 108 of this Act [amending this section] is effective as of August 10, 1956, for all purposes. Section 304 of this Act is effective as of February 6, 1959.”

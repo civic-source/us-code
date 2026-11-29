@@ -3,9 +3,9 @@ title: "Section 1905 - Renewal"
 usc_title: 38
 usc_section: "1905"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 1905"
-generated_at: "2026-11-23T21:26:16.670Z"
+generated_at: "2026-11-29T16:08:10.821Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ All level premium term policies, except as otherwise provided in this section, s
 ## Source Credit
 
 *([Pub. L. 85–857](https://www.govinfo.gov/link/plaw/85/public/857), Sept. 2, 1958, [72 Stat. 1148](https://www.govinfo.gov/link/statute/72/1148), § 705; [Pub. L. 91–291, § 8](https://www.govinfo.gov/link/plaw/91/public/291), June 25, 1970, [84 Stat. 331](https://www.govinfo.gov/link/statute/84/331); [Pub. L. 99–576, title VII, § 701(22)](https://www.govinfo.gov/link/plaw/99/public/576), Oct. 28, 1986, [100 Stat. 3292](https://www.govinfo.gov/link/statute/100/3292); renumbered § 1905 and amended [Pub. L. 102–83](https://www.govinfo.gov/link/plaw/102/public/83), §§ 4(b)(1), (2)(E), 5(a), Aug. 6, 1991, [105 Stat. 404–406](https://www.govinfo.gov/link/statute/105/404).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Prior section 1905, Pub. L. 85–857, Sept. 2, 1958, 72 Stat. 1216; Pub. L. 90–77, title II, § 204(b), Aug. 31, 1967, 81 Stat. 184, related to applications, prior to the general revision of chapter 39 of this title by Pub. L. 91–666, § 2(a), Jan. 11, 1971, 84 Stat. 1998.
+Amendments 1991—Pub. L. 102–83 renumbered section 705 of this title as this section and substituted “Secretary” for “Administrator” in two places. 1986—Pub. L. 99–576 substituted “the” for “his” in three places and “the insured” for “him”. 1970—Pub. L. 91–291 made it a requirement for renewal of lapsed policies that the insured make application for reinstatement and renewal of his term policy within five years after the date of lapse and struck out provision that the lapse occur within two months before the expiration of the term period.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1970 Amendment Amendment by Pub. L. 91–291 effective June 25, 1970, see section 14(a) of Pub. L. 91–291, set out as a note under section 1317 of this title.

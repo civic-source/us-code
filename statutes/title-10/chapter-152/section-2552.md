@@ -3,9 +3,9 @@ title: "Section 2552 - Equipment for instruction and practice: American National
 usc_title: 10
 usc_section: "2552"
 chapter: 152
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2552"
-generated_at: "2026-11-23T21:25:32.624Z"
+generated_at: "2026-11-29T16:07:31.112Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Secretary of a military department, under regulations to be prescribed by hi
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 2542 | 10:1255. 10:1256. 34:549. 34:550. | May 8, 1914 , J. Res. 15, 38 Stat. 771 . |
+| 2542 | 10:1255. 10:1256. 34:549. 34:550. | May 8, 1914, J. Res. 15, 38 Stat. 771. |
 
 
 Historical and Revision Notes
@@ -29,4 +29,11 @@ May 8, 1914
 
 ## Source Credit
 
-*(Aug. 10, 1956, ch. 1041, 70A Stat. 142, § 2542; renumbered § 2552, [Pub. L. 106–398, § 1 [[div. A]](https://www.govinfo.gov/link/plaw/106/public/398), title X, § 1033(b)(1)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–260.)*
+*(Aug. 10, 1956, ch. 1041, 70A Stat. 142, § 2542; renumbered § 2552, [Pub. L. 106–398, § 1 \[\[div. A\]](https://www.govinfo.gov/link/plaw/106/public/398), title X, § 1033(b)(1)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–260.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 2542 10:1255. 10:1256. 34:549. 34:550. May 8, 1914, J. Res. 15, 38 Stat. 771. The word “may” is substituted for the words “is authorized * * * at his discretion”, in 10:1255 and 34:549. The word “lend” is substituted for the word “issue”, in 10:1255 and 34:549. The words “proper”, “to be”, “out of equipment for medical or other establishments”, and “belonging to the Government”, in 10:1255 and 34:549, are omitted as surplusage. The words “that needs it” are substituted for the words “as may appear to be required”. The words “under the jurisdiction of that department” are inserted for clarity. The words “upon request” are substituted for the words “when called for by the authority which issued them”.
+Editorial Notes
+Prior Provisions A prior section 2552 was renumbered section 2562 of this title and was subsequently repealed.
+Amendments 2000—Pub. L. 106–398 renumbered section 2542 of this title as this section.

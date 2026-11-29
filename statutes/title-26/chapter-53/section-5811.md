@@ -3,20 +3,29 @@ title: "Section 5811 - Transfer tax"
 usc_title: 26
 usc_section: "5811"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 5811"
-generated_at: "2026-11-23T21:26:06.745Z"
+generated_at: "2026-11-29T16:08:02.314Z"
 status: "active"
 ---
 
 # § 5811. Transfer tax
 
-- **(a)** There shall be levied, collected, and paid on firearms transferred a tax at the rate of—
+- **(a)** Rate There shall be levied, collected, and paid on firearms transferred a tax at the rate of—
   - **(1)** $200 for each firearm transferred in the case of a machinegun or a destructive device, and
   - **(2)** $0 for any firearm transferred which is not described in paragraph (1).
-- **(b)** The tax imposed by subsection (a) of this section shall be paid by the transferor.
-- **(c)** The tax imposed by subsection (a) of this section shall be payable by the appropriate stamps prescribed for payment by the Secretary.
+- **(b)** By whom paid The tax imposed by subsection (a) of this section shall be paid by the transferor.
+- **(c)** Payment The tax imposed by subsection (a) of this section shall be payable by the appropriate stamps prescribed for payment by the Secretary.
 
 ## Source Credit
 
 *(Added [Pub. L. 90–618, title II, § 201](https://www.govinfo.gov/link/plaw/90/public/618), Oct. 22, 1968, [82 Stat. 1228](https://www.govinfo.gov/link/statute/82/1228); amended [Pub. L. 94–455, title XIX, § 1906(b)(13)(A)](https://www.govinfo.gov/link/plaw/94/public/455), Oct. 4, 1976, [90 Stat. 1834](https://www.govinfo.gov/link/statute/90/1834); [Pub. L. 119–21, title VII, § 70436(a)](https://www.govinfo.gov/link/plaw/119/public/21), July 4, 2025, [139 Stat. 247](https://www.govinfo.gov/link/statute/139/247).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 5811, acts Aug. 16, 1954, ch. 736, 68A Stat. 722; Sept. 2, 1958, Pub. L. 85–859, title II, § 203(b), 72 Stat. 1427; June 1, 1960, Pub. L. 86–478, § 2, 74 Stat. 149, consisted of provisions similar to those comprising this section, prior to the general revision of this chapter by Pub. L. 90–618.
+Amendments 2025—Subsec. (a). Pub. L. 119–21 amended subsec. (a) generally. Prior to amendment, text read as follows: “There shall be levied, collected, and paid on firearms transferred a tax at the rate of $200 for each firearm transferred, except, the transfer tax on any firearm classified as any other weapon under section 5845(e) shall be at the rate of $5 for each such firearm transferred.” 1976—Subsec. (c). Pub. L. 94–455 struck out “or his delegate” after “Secretary”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2025 Amendment Amendment by Pub. L. 119–21 applicable to calendar quarters beginning more than 90 days after July 4, 2025, see section 70436(d) of Pub. L. 119–21, set out as a note under section 4182 of this title.
+Effective Date Section effective on first day of first month following October 1968, see section 207 of Pub. L. 90–618, set out as a note under section 5801 of this title.

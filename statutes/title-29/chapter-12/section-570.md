@@ -3,16 +3,16 @@ title: "Section 570 - Training for Department personnel to identify human traffi
 usc_title: 29
 usc_section: "570"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 570"
-generated_at: "2026-11-23T21:26:02.185Z"
+generated_at: "2026-11-29T16:07:56.618Z"
 status: "active"
 ---
 
 # § 570. Training for Department personnel to identify human trafficking
 
-- **(a)** Not later than 180 days after October 20, 2026 , the Secretary of Labor shall implement a program to provide the training and periodic continuing education described in subsection (b) to employees of the Department of Labor whom the Secretary determines should receive such training or education based on their official duties. In making such determination with respect to employees of the Wage and Hour Division, the Secretary shall consider the training and education needs of such employees operating in a State with a significant increase in oppressive child labor (as defined in section 203( l ) of this title.
-- **(b)** The training and continuing education provided under the program referred to in subsection (a)—
+- **(a)** In general Not later than 180 days after October 20, 2026, the Secretary of Labor shall implement a program to provide the training and periodic continuing education described in subsection (b) to employees of the Department of Labor whom the Secretary determines should receive such training or education based on their official duties. In making such determination with respect to employees of the Wage and Hour Division, the Secretary shall consider the training and education needs of such employees operating in a State with a significant increase in oppressive child labor (as defined in section 203(l) of this title.
+- **(b)** Training and continuing education described The training and continuing education provided under the program referred to in subsection (a)—
   - **(1)** may be conducted through in-class or virtual learning capabilities; and
   - **(2)** shall include—
     - **(A)** training or continuing education that—
@@ -27,3 +27,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 119–131, § 3](https://www.govinfo.gov/link/plaw/119/public/131), Oct. 20, 2026, [140 Stat. 1091](https://www.govinfo.gov/link/statute/140/1091).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Reports to Congress Pub. L. 119–131, § 4, Oct. 20, 2026, 140 Stat. 1092, provided that: “Not later than 1 year after the Secretary of Labor first implements the program under section 3(a) [29 U.S.C. 570], and each year thereafter, the Secretary of Labor shall submit to the Committee on Education and Workforce of the House of Representatives and the Committee on Health, Education, Labor, and Pensions of the Senate, a report on— “(1) the training and continuing education provided under the program for the preceding year, including— “(A) an evaluation (including the overall effectiveness) of such training and continuing education; and “(B) the number of individuals who have completed such training or continuing education; and “(2) the number of cases related to the detection of human trafficking, which were referred to the Department of Justice and other appropriate authorities during the preceding year by the Department of Labor, and the processes used by the Department of Labor to accurately measure and track the response of the Department of Justice and other appropriate authorities to such cases.”
+Definition of Human Trafficking Pub. L. 119–131, § 2, Oct. 20, 2026, 140 Stat. 1091, provided that: “In this Act [enacting this section and provisions set out as a note under this section], the term ‘human trafficking’ means any act or practice described in paragraph (11) of section 103 of the Trafficking Victims Protection Act of 2000 (22 U.S.C. 7102).”

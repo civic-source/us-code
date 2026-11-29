@@ -3,18 +3,18 @@ title: "Section 710 - Assistance to foreign governments and maritime authorities
 usc_title: 14
 usc_section: "710"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 710"
-generated_at: "2026-11-23T21:25:35.381Z"
+generated_at: "2026-11-29T16:07:33.891Z"
 status: "active"
 ---
 
 # § 710. Assistance to foreign governments and maritime authorities
 
-- **(a)** The President may upon application from the foreign governments concerned, and whenever in his discretion the public interests render such a course advisable, detail members of the Coast Guard to assist foreign governments in matters concerning which the Coast Guard may be of assistance.
-- **(b)** The Commandant, in coordination with the Secretary of State, may provide, in conjunction with regular Coast Guard operations, technical assistance (including law enforcement and maritime safety and security training) to foreign navies, coast guards, and other maritime authorities.
-- **(c)** After consultation with the Secretary of State, the Commandant may make grants to, or enter into cooperative agreements, contracts, or other agreements with, international maritime organizations for the purpose of acquiring information or data about merchant vessel inspections, security, safety, environmental protection, classification, and port state or flag state law enforcement or oversight.
-- **(d)**
+- **(a)** Detail of Members to Assist Foreign Governments.— The President may upon application from the foreign governments concerned, and whenever in his discretion the public interests render such a course advisable, detail members of the Coast Guard to assist foreign governments in matters concerning which the Coast Guard may be of assistance.
+- **(b)** Technical Assistance to Foreign Maritime Authorities.— The Commandant, in coordination with the Secretary of State, may provide, in conjunction with regular Coast Guard operations, technical assistance (including law enforcement and maritime safety and security training) to foreign navies, coast guards, and other maritime authorities.
+- **(c)** Grants to International Maritime Organizations.— After consultation with the Secretary of State, the Commandant may make grants to, or enter into cooperative agreements, contracts, or other agreements with, international maritime organizations for the purpose of acquiring information or data about merchant vessel inspections, security, safety, environmental protection, classification, and port state or flag state law enforcement or oversight.
+- **(d)** Authorized Activities.—
   - **(1)** The Commandant may use funds for—
     - **(A)** the activities of traveling contact teams, including any transportation expense, translation services expense, or administrative expense that is related to such activities;
     - **(B)** the activities of maritime authority liaison teams of foreign governments making reciprocal visits to Coast Guard units, including any transportation expense, translation services expense, or administrative expense that is related to such activities;
@@ -24,14 +24,15 @@ status: "active"
   - **(2)** An activity may not be conducted under this subsection with a foreign country unless the Secretary of State approves the conduct of such activity in that foreign country.
   - **(3)** The amount of funds used under this subsection may not exceed $100,000 in any fiscal year.
 
-Detail of Members to Assist Foreign Governments
-
-Technical Assistance to Foreign Maritime Authorities
-
-Grants to International Maritime Organizations
-
-Authorized Activities.—
-
 ## Source Credit
 
 *(Aug. 4, 1949, ch. 393, [63 Stat. 507](https://www.govinfo.gov/link/statute/63/507), § 149; [Pub. L. 98–557, § 15(a)(3)(D)](https://www.govinfo.gov/link/plaw/98/public/557), (E), (4)(A)(i), Oct. 30, 1984, [98 Stat. 2865](https://www.govinfo.gov/link/statute/98/2865); [Pub. L. 109–241, title II, § 202(a)](https://www.govinfo.gov/link/plaw/109/public/241), July 11, 2006, [120 Stat. 520](https://www.govinfo.gov/link/statute/120/520); [Pub. L. 111–281, title II](https://www.govinfo.gov/link/plaw/111/public/281), §§ 206, 220, Oct. 15, 2010, [124 Stat. 2911](https://www.govinfo.gov/link/statute/124/2911), 2918; [Pub. L. 112–213, title II](https://www.govinfo.gov/link/plaw/112/public/213), §§ 203, 216(d), Dec. 20, 2012, [126 Stat. 1543](https://www.govinfo.gov/link/statute/126/1543), 1555; renumbered § 710, [Pub. L. 115–282, title I, § 106(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4203](https://www.govinfo.gov/link/statute/132/4203).)*
+
+## Notes
+
+Historical and Revision Notes Derived from title 34, U.S.C., 1946 ed., § 441a (May 19, 1926, ch. 334, 44 Stat. 565; May 14, 1935, ch. 109, 49 Stat. 218; Oct. 1, 1942, ch. 571, 56 Stat. 763; 1946 Proc. No. 2695, July 4, 1946, 11 F.R. 7517, 60 Stat. 1352). Experience has indicated that it will be advantageous for the Government to include the Coast Guard along with the other armed forces for the purpose of detailing personnel for service with foreign governments. It seems probable that the increased collaboration with foreign governments after the war and the vital nature of the Coast Guard’s activities in relation to such collaboration will result in requests from time to time by foreign governments for assistance which the Coast Guard is in the best position to render. This section, which confers broad authority in the President to detail Coast Guard officers and enlisted men to assist foreign governments, is patterned after the act of October 1, 1942, 56 Stat. 763 (title 34, U.S.C., 1946 ed., § 441–a), which authorizes the President to detail Army, Navy, and Marine Corps officers and men to certain foreign governments and, in times of war or national emergency, to any foreign government in the interests of national defense. 81st Congress, House Report No. 557.
+Editorial Notes
+Prior Provisions A prior section 710 was renumbered section 3711 of this title.
+Amendments 2018—Pub. L. 115–282 renumbered section 149 of this title as this section. 2012—Subsec. (a). Pub. L. 112–213, § 216(d), struck out at end “Members so detailed may accept, from the government to which detailed, offices and such compensation and emoluments thereunder appertaining as may be first approved by the Secretary. While so detailed such members shall receive, in addition to the compensation and emoluments allowed them by such governments, the pay and allowances to which they are entitled in the Coast Guard and shall be allowed the same credit for longevity, retirement, and for all other purposes that they would receive if they were serving with the Coast Guard.” Subsec. (d)(3). Pub. L. 112–213, § 203, added par. (3). 2010—Subsec. (c). Pub. L. 111–281, § 206, added subsec. (c). Subsec. (d). Pub. L. 111–281, § 220, added subsec. (d). 2006—Pub. L. 109–241 substituted “Assistance to foreign governments and maritime authorities” for “Detail of members to assist foreign governments” in section catchline, designated existing provisions as subsec. (a), inserted heading, and added subsec. (b). 1984—Pub. L. 98–557 substituted reference to members for reference to officers and enlisted men in three places in text, and in catchline substituted “members” for “officers and men”.
+Executive Documents
+Delegation of Authority Authority of President under this section as invoked by section 2 of Ex. Ord. No. 13223, Sept. 14, 2001, 66 F.R. 48201, as amended, delegated to Secretary of Homeland Security by section 5 of Ex. Ord. No. 13223, set out as a note under section 12302 of Title 10, Armed Forces.

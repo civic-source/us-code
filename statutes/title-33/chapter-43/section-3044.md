@@ -3,9 +3,9 @@ title: "Section 3044 - Retirement for length of service"
 usc_title: 33
 usc_section: "3044"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 3044"
-generated_at: "2026-11-23T21:26:11.477Z"
+generated_at: "2026-11-29T16:08:06.805Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ An officer who has completed 20 years of service, of which at least 10 years was
 ## Source Credit
 
 *([Pub. L. 107–372, title II, § 244](https://www.govinfo.gov/link/plaw/107/public/372), Dec. 19, 2002, [116 Stat. 3089](https://www.govinfo.gov/link/statute/116/3089).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 853l of this title prior to repeal by Pub. L. 107–372.
+Executive Documents
+Delegation of Functions Functions of President under this section delegated to Secretary of Commerce by section 1(f) of Ex. Ord. No. 11023, May 28, 1962, 27 F.R. 5131, as amended, set out as a note under section 301 of Title 3, The President.

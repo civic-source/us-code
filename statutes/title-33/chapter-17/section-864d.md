@@ -1,13 +1,17 @@
 ---
-title: "Section 864d - Repealed. Oct. 12, 1949, ch. 681 , title V, § 531(b)(31), 63 Stat. 839 , eff. Oct. 1, 1949"
+title: "Section 864d - Repealed. Oct. 12, 1949, ch. 681, title V, § 531(b)(31), 63 Stat. 839, eff. Oct. 1, 1949"
 usc_title: 33
 usc_section: "864d"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 864d"
-generated_at: "2026-11-23T21:26:11.343Z"
+generated_at: "2026-11-29T16:08:06.585Z"
 status: "repealed"
 ---
 
-# § 864d. Repealed. Oct. 12, 1949, ch. 681 , title V, § 531(b)(31), 63 Stat. 839 , eff. Oct. 1, 1949
+# § 864d. Repealed. Oct. 12, 1949, ch. 681, title V, § 531(b)(31), 63 Stat. 839, eff. Oct. 1, 1949
 
+
+## Notes
+
+Section, acts Jan. 19, 1942, ch. 6, § 7, 56 Stat. 8; June 3, 1948, ch. 390, § 22(b), formerly § 21(b), 62 Stat. 300; renumbered § 22(b), Sept. 14, 1961, Pub. L. 87–233, § 1(f), 75 Stat. 506, related to rank or pay of officers retired for duty incurred disability. See sections 1201 et seq., 1371 et seq., and 1401 et seq. of Title 10, Armed Forces.

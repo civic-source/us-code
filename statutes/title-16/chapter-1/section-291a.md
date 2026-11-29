@@ -3,9 +3,9 @@ title: "Section 291a - Cooperative agreements with property owners of non-Federa
 usc_title: 16
 usc_section: "291a"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 291a"
-generated_at: "2026-11-23T21:25:51.408Z"
+generated_at: "2026-11-29T16:07:46.606Z"
 status: "active"
 ---
 

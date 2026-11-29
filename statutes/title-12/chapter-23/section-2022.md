@@ -3,9 +3,9 @@ title: "Section 2022 - Liens on stock"
 usc_title: 12
 usc_section: "2022"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 2022"
-generated_at: "2026-11-23T21:25:37.052Z"
+generated_at: "2026-11-29T16:07:35.811Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Farm Credit Banks shall have a first lien on the stock or participation cert
 ## Source Credit
 
 *([Pub. L. 92–181, title I, § 1](https://www.govinfo.gov/link/plaw/92/public/181).14, as added [Pub. L. 100–233, title IV, § 401](https://www.govinfo.gov/link/plaw/100/public/233), Jan. 6, 1988, [101 Stat. 1629](https://www.govinfo.gov/link/statute/101/1629).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 1.14 of Pub. L. 92–181 was classified to section 2032 of this title prior to the general amendment of this subchapter by Pub. L. 100–233, § 401.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 100–233, title IV, § 401, Jan. 6, 1988, 101 Stat. 1622, provided that this section is effective 6 months after Jan. 6, 1988.

@@ -3,9 +3,9 @@ title: "Section 2364 - Community employment and population"
 usc_title: 42
 usc_section: "2364"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2364"
-generated_at: "2026-11-23T21:26:32.418Z"
+generated_at: "2026-11-29T16:08:22.927Z"
 status: "active"
 ---
 
@@ -16,6 +16,16 @@ The indemnity obligation specified in section 2363 of this title shall arise onl
 - **(a)** the total number of operating, maintenance, and administrative employees in the project area, as determined by the Commission, has been less than fourteen thousand three hundred and thirty-seven in the case of Oak Ridge or seven thousand six hundred and twenty-two in the case of Richland or four thousand six hundred and twenty in the case of Los Alamos; and
 - **(b)** the population in the community has been less than twenty-nine thousand two hundred and fifty in the case of Oak Ridge or twenty-five thousand two hundred in the case of Richland or eleven thousand seven hundred and sixty-nine in the case of Los Alamos.
 
+For purposes of this section employment shall be determined on the basis of the pay period or periods ending nearest the 15th of each month.
+
+
 ## Source Credit
 
 *(Aug. 4, 1955, ch. 543, ch. 6, § 64, [69 Stat. 479](https://www.govinfo.gov/link/statute/69/479); [Pub. L. 87–719](https://www.govinfo.gov/link/plaw/87/public/719), §§ 18, 19, Sept. 28, 1962, [76 Stat. 666](https://www.govinfo.gov/link/statute/76/666).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1962—Subsec. (a). Pub. L. 87–719, § 18, inserted “or four thousand six hundred and twenty in the case of Los Alamos” after “Richland”. Subsec. (b). Pub. L. 87–719, § 19, inserted “or eleven thousand seven hundred and sixty-nine in the case of Los Alamos” after “Richland”.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Atomic Energy Commission abolished and functions transferred by sections 5814 and 5841 of this title. See also Transfer of Functions notes set out under those sections.

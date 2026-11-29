@@ -3,9 +3,9 @@ title: "Section 1005 - Benefit amount"
 usc_title: 42
 usc_section: "1005"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1005"
-generated_at: "2026-11-23T21:26:31.205Z"
+generated_at: "2026-11-29T16:08:21.889Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The benefit under this subchapter payable to a qualified individual for any mont
 ## Source Credit
 
 *(Aug. 14, 1935, ch. 531, title VIII, § 805, as added [Pub. L. 106–169, title II, § 251(a)](https://www.govinfo.gov/link/plaw/106/public/169), Dec. 14, 1999, [113 Stat. 1845](https://www.govinfo.gov/link/statute/113/1845).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions For prior provisions, see note set out under section 1001 of this title.

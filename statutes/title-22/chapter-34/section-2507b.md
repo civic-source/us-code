@@ -3,15 +3,15 @@ title: "Section 2507b - Sexual assault policy"
 usc_title: 22
 usc_section: "2507b"
 chapter: 34
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2507b"
-generated_at: "2026-11-23T21:25:58.503Z"
+generated_at: "2026-11-29T16:07:53.553Z"
 status: "active"
 ---
 
 # § 2507b. Sexual assault policy
 
-- **(a)** The President shall develop and implement a comprehensive sexual assault policy that—
+- **(a)** In general The President shall develop and implement a comprehensive sexual assault policy that—
   - **(1)** includes a system for restricted and unrestricted reporting of sexual assault;
   - **(2)** mandates, for each Peace Corps country program, the designation of a Sexual Assault Response Liaison (SARL), who shall receive comprehensive training on procedures to respond to reports of sexual assault, with duties including ensuring that volunteers who are victims of sexual assault are moved to a safe environment and accompanying victims through the in-country response at the request of the victim;
   - **(3)** requires any employee of the Peace Corps to immediately contact a Victim’s Advocate upon receiving a report of sexual assault in accordance with the restricted and unrestricted reporting guidelines promulgated by the Peace Corps and require the Peace Corps to designate the staff at each post who shall be responsible for providing the services described in subsection (c);
@@ -24,10 +24,10 @@ status: "active"
     - **(A)** Peace Corps-selected host families; and
     - **(B)** a designated person of authority at the volunteer’s initial workplace; and
   - **(10)** ensures, to the extent practicable and appropriate, that any assault on, or any harm or injury to, a volunteer that is committed by any member of a host family or any national of a host country that was assigned by the Peace Corps to facilitate volunteer work is—
-    - **(A)** documented in an appropriate site history file and in the global tracking and recording system established pursuant to section 2507h(c) of this title ; and
+    - **(A)** documented in an appropriate site history file and in the global tracking and recording system established pursuant to section 2507h(c) of this title; and
     - **(B)** taken into account with respect to determinations regarding placements of future volunteers at such post and the provision of any funds or other benefit by the Peace Corps.
-- **(b)** In developing the sexual assault policy under subsection (a), the President shall consult with and incorporate, as appropriate, the recommendations and views of experts in the sexual assault field, including experts with international experience.
-- **(c)** The sexual assault policy developed under subsection (a) shall include, at a minimum, the following services with respect to a volunteer who has been a victim of sexual assault:
+- **(b)** Development and consultation with experts In developing the sexual assault policy under subsection (a), the President shall consult with and incorporate, as appropriate, the recommendations and views of experts in the sexual assault field, including experts with international experience.
+- **(c)** Elements The sexual assault policy developed under subsection (a) shall include, at a minimum, the following services with respect to a volunteer who has been a victim of sexual assault:
   - **(1)** The option of pursuing either restricted or unrestricted reporting of an assault.
   - **(2)** Provision of a SARL and Victim’s Advocate to the volunteer.
   - **(3)** At a volunteer’s discretion, provision of a sexual assault forensic exam in accordance with applicable host country law.
@@ -36,8 +36,13 @@ status: "active"
   - **(6)** Completion of a safety and treatment plan with the volunteer, if necessary.
   - **(7)** Evacuation of such volunteer for medical treatment, accompanied by a Peace Corps staffer at the request of such volunteer. When evacuated to the United States, such volunteer shall be provided, to the extent practicable, a choice of medical providers including a mechanism for such volunteers to evaluate the provider.
   - **(8)** An explanation to the volunteer of available law enforcement and prosecutorial options, and legal representation.
-- **(d)** The President shall train all staff outside the United States regarding the sexual assault policy developed under subsection (a).
+- **(d)** Training The President shall train all staff outside the United States regarding the sexual assault policy developed under subsection (a).
 
 ## Source Credit
 
 *([Pub. L. 87–293, title I, § 8B](https://www.govinfo.gov/link/plaw/87/public/293), as added [Pub. L. 112–57, § 2](https://www.govinfo.gov/link/plaw/112/public/57), Nov. 21, 2011, [125 Stat. 738](https://www.govinfo.gov/link/statute/125/738); amended [Pub. L. 115–256, title III, § 303](https://www.govinfo.gov/link/plaw/115/public/256), Oct. 9, 2018, [132 Stat. 3657](https://www.govinfo.gov/link/statute/132/3657).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Subsec. (a)(3). Pub. L. 115–256, § 303(1), substituted “any employee of the Peace Corps” for “SARLs” and “Victim’s Advocate” for “Victim Advocate” and inserted “and require the Peace Corps to designate the staff at each post who shall be responsible for providing the services described in subsection (c)” before semicolon at end. Subsec. (a)(7) to (10). Pub. L. 115–256, § 303(2)–(4), added pars. (7) to (10).

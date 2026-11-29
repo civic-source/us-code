@@ -3,9 +3,9 @@ title: "Section 3793 - Copyrights, patents, designs, etc.; acquisition"
 usc_title: 10
 usc_section: "3793"
 chapter: 275
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 3793"
-generated_at: "2026-11-23T21:25:32.741Z"
+generated_at: "2026-11-29T16:07:31.341Z"
 status: "active"
 ---
 
@@ -13,14 +13,14 @@ status: "active"
 
 Funds appropriated for a military department available for making or procuring supplies may be used to acquire any of the following if the acquisition relates to supplies or processes produced or used by or for, or useful to, that department:
 
-  - **(1)** Copyrights, patents, and applications for patents.
-  - **(2)** Licenses under copyrights, patents, and applications for patents.
-  - **(3)** Design and process data, technical data, and computer software.
-  - **(4)** Releases for past infringement of patents or copyrights or for unauthorized use of technical data or computer software.
+- **(1)** Copyrights, patents, and applications for patents.
+- **(2)** Licenses under copyrights, patents, and applications for patents.
+- **(3)** Design and process data, technical data, and computer software.
+- **(4)** Releases for past infringement of patents or copyrights or for unauthorized use of technical data or computer software.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 2386 | 31:649b. | Aug. 1, 1953, ch. 305, § 609 , 67 Stat. 350 . |
+| 2386 | 31:649b. | Aug. 1, 1953, ch. 305, § 609, 67 Stat. 350. |
 
 
 Historical and Revision Notes
@@ -33,4 +33,13 @@ Aug. 1, 1953, ch. 305, § 609
 
 ## Source Credit
 
-*(Aug. 10, 1956, ch. 1041, 70A Stat. 137, § 2386; [Pub. L. 86–726, § 3](https://www.govinfo.gov/link/plaw/86/public/726), Sept. 8, 1960, [74 Stat. 855](https://www.govinfo.gov/link/statute/74/855); [Pub. L. 103–355, title III, § 3063](https://www.govinfo.gov/link/plaw/103/public/355), Oct. 13, 1994, [108 Stat. 3337](https://www.govinfo.gov/link/statute/108/3337); [Pub. L. 104–106, div. A, title VIII, § 813](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 395](https://www.govinfo.gov/link/statute/110/395); renumbered § 3793, [Pub. L. 116–283, div. A, title XVIII, § 1833](https://www.govinfo.gov/link/plaw/116/public/283) (o)(2), Jan. 1, 2021, [134 Stat. 4234](https://www.govinfo.gov/link/statute/134/4234); [Pub. L. 117–81, div. A, title XVII, § 1701(b)(12)(B)](https://www.govinfo.gov/link/plaw/117/public/81), Dec. 27, 2021, [135 Stat. 2134](https://www.govinfo.gov/link/statute/135/2134).)*
+*(Aug. 10, 1956, ch. 1041, 70A Stat. 137, § 2386; [Pub. L. 86–726, § 3](https://www.govinfo.gov/link/plaw/86/public/726), Sept. 8, 1960, [74 Stat. 855](https://www.govinfo.gov/link/statute/74/855); [Pub. L. 103–355, title III, § 3063](https://www.govinfo.gov/link/plaw/103/public/355), Oct. 13, 1994, [108 Stat. 3337](https://www.govinfo.gov/link/statute/108/3337); [Pub. L. 104–106, div. A, title VIII, § 813](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 395](https://www.govinfo.gov/link/statute/110/395); renumbered § 3793, [Pub. L. 116–283, div. A, title XVIII, § 1833](https://www.govinfo.gov/link/plaw/116/public/283)(o)(2), Jan. 1, 2021, [134 Stat. 4234](https://www.govinfo.gov/link/statute/134/4234); [Pub. L. 117–81, div. A, title XVII, § 1701(b)(12)(B)](https://www.govinfo.gov/link/plaw/117/public/81), Dec. 27, 2021, [135 Stat. 2134](https://www.govinfo.gov/link/statute/135/2134).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 2386 31:649b. Aug. 1, 1953, ch. 305, § 609, 67 Stat. 350. The words “equipment, and materials” are omitted as covered by the word “supplies”. The word “hereafter” is omitted as executed. The words “may be used” are substituted for the words “shall * * * be available”. The words “if the acquisition relates to” are substituted for 31:649b (1st 8 words of last sentence). In clauses (1), (2), and (4), the word “patents” is substituted for the words “letters patent”.
+Editorial Notes
+Prior Provisions A prior section 3793, added Pub. L. 86–616, § 3(a), July 12, 1960, 74 Stat. 389, provided for boards of review, composed of three or more general officers, to be convened by Secretary of the Army, at such places as he prescribes, to review records of cases of officers recommended by boards of inquiry for removal from active list of Regular Army, prior to repeal by Pub. L. 96–513, title II, § 213, title VII, § 701, Dec. 12, 1980, 94 Stat. 2885, 2955, effective Sept. 15, 1981.
+Amendments 2021—Pub. L. 116–283, § 1833(o)(2), as amended by Pub. L. 117–81, § 1701(b)(12)(B), renumbered section 2386 of this title as this section. 1996—Par. (3). Pub. L. 104–106 amended par. (3) generally, substituting “Design and process data, technical data, and computer software” for “Technical data and computer software”. 1994—Pars. (3), (4). Pub. L. 103–355 added pars. (3) and (4) and struck out former pars. (3) and (4) which read as follows: “(3) Designs, processes, and manufacturing data. “(4) Releases, before suit is brought, for past infringement of patents or copyrights.” 1960—Pub. L. 86–726 inserted “or copyrights” after “patents” in cl. (4).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2021 Amendment Amendment by Pub. L. 117–81 applicable as if included in the enactment of title XVIII of Pub. L. 116–283 as enacted, see section 1701(a)(2) of Pub. L. 117–81, set out in a note preceding section 3001 of this title and note below. Amendment by Pub. L. 116–283 effective Jan. 1, 2022, with additional provisions for delayed implementation and applicability of existing law, see section 1801(d) of Pub. L. 116–283, set out as a note preceding section 3001 of this title.

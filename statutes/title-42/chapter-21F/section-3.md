@@ -3,19 +3,19 @@ title: "Section 3 - Labor organization practices"
 usc_title: 42
 usc_section: "3"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3"
-generated_at: "2026-11-23T21:26:32.305Z"
+generated_at: "2026-11-29T16:08:22.845Z"
 status: "active"
 ---
 
 # § 2000ff–3. Labor organization practices
 
-- **(a)** It shall be an unlawful employment practice for a labor organization—
+- **(a)** Discrimination based on genetic information It shall be an unlawful employment practice for a labor organization—
   - **(1)** to exclude or to expel from the membership of the organization, or otherwise to discriminate against, any member because of genetic information with respect to the member;
   - **(2)** to limit, segregate, or classify the members of the organization, or fail or refuse to refer for employment any member, in any way that would deprive or tend to deprive any member of employment opportunities, or otherwise adversely affect the status of the member as an employee, because of genetic information with respect to the member; or
   - **(3)** to cause or attempt to cause an employer to discriminate against a member in violation of this chapter.
-- **(b)** It shall be an unlawful employment practice for a labor organization to request, require, or purchase genetic information with respect to a member or a family member of the member except—
+- **(b)** Acquisition of genetic information It shall be an unlawful employment practice for a labor organization to request, require, or purchase genetic information with respect to a member or a family member of the member except—
   - **(1)** where a labor organization inadvertently requests or requires family medical history of the member or family member of the member;
   - **(2)** where—
     - **(A)** health or genetic services are offered by the labor organization, including such services offered as part of a wellness program;
@@ -31,11 +31,18 @@ status: "active"
       - **(ii)** the genetic monitoring is required by Federal or State law;
     - **(C)** the member is informed of individual monitoring results;
     - **(D)** the monitoring is in compliance with—
-      - **(i)** any Federal genetic monitoring regulations, including any such regulations that may be promulgated by the Secretary of Labor pursuant to the Occupational Safety and Health Act of 1970 ( 29 U.S.C. 651 et seq.), the Federal Mine Safety and Health Act of 1977 ( 30 U.S.C. 801 et seq.), or the Atomic Energy Act of 1954 ( 42 U.S.C. 2011 et seq.); or
-      - **(ii)** State genetic monitoring regulations, in the case of a State that is implementing genetic monitoring regulations under the authority of the Occupational Safety and Health Act of 1970 ( 29 U.S.C. 651 et seq.); and
+      - **(i)** any Federal genetic monitoring regulations, including any such regulations that may be promulgated by the Secretary of Labor pursuant to the Occupational Safety and Health Act of 1970 (29 U.S.C. 651 et seq.), the Federal Mine Safety and Health Act of 1977 (30 U.S.C. 801 et seq.), or the Atomic Energy Act of 1954 (42 U.S.C. 2011 et seq.); or
+      - **(ii)** State genetic monitoring regulations, in the case of a State that is implementing genetic monitoring regulations under the authority of the Occupational Safety and Health Act of 1970 (29 U.S.C. 651 et seq.); and
     - **(E)** the labor organization, excluding any licensed health care professional or board certified genetic counselor that is involved in the genetic monitoring program, receives the results of the monitoring only in aggregate terms that do not disclose the identity of specific members.
-- **(c)** In the case of information to which any of paragraphs (1) through (5) of subsection (b) applies, such information may not be used in violation of paragraph (1), (2), or (3) of subsection (a) or treated or disclosed in a manner that violates section 2000ff–5 of this title .
+- **(c)** Preservation of protections In the case of information to which any of paragraphs (1) through (5) of subsection (b) applies, such information may not be used in violation of paragraph (1), (2), or (3) of subsection (a) or treated or disclosed in a manner that violates section 2000ff–5 of this title.
 
 ## Source Credit
 
 *([Pub. L. 110–233, title II, § 204](https://www.govinfo.gov/link/plaw/110/public/233), May 21, 2008, [122 Stat. 910](https://www.govinfo.gov/link/statute/122/910).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Occupational Safety and Health Act of 1970, referred to in subsec. (b)(5)(D), is Pub. L. 91–596, Dec. 29, 1970, 84 Stat. 1590, which is classified principally to chapter 15 (§ 651 et seq.) of Title 29, Labor. For complete classification of this Act to the Code, see Short Title note set out under section 651 of Title 29 and Tables. The Federal Mine Safety and Health Act of 1977, referred to in subsec. (b)(5)(D)(i), is Pub. L. 91–173, Dec. 30, 1969, 83 Stat. 742, which is classified principally to chapter 22 (§ 801 et seq.) of Title 30, Mineral Lands and Mining. For complete classification of this Act to the Code, see Short Title note set out under section 801 of Title 30 and Tables. The Atomic Energy Act of 1954, referred to in subsec. (b)(5)(D)(i), is act Aug. 1, 1946, ch. 724, as added by act Aug. 30, 1954, ch. 1073, § 1, 68 Stat. 919, which is classified principally to chapter 23 (§ 2011 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 2011 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 18 months after May 21, 2008, see section 213 of Pub. L. 110–233, set out as a note under section 2000ff of this title.

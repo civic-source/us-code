@@ -3,9 +3,9 @@ title: "Section 3754 - Rear admiral and rear admiral (lower half); maximum servi
 usc_title: 14
 usc_section: "3754"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 3754"
-generated_at: "2026-11-23T21:25:35.459Z"
+generated_at: "2026-11-29T16:07:33.958Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 96–322, § 1](https://www.govinfo.gov/link/plaw/96/public/322), Aug. 4, 1980, [94 Stat. 1015](https://www.govinfo.gov/link/statute/94/1015), § 743; amended [Pub. L. 97–417, § 2(17)(A)](https://www.govinfo.gov/link/plaw/97/public/417), Jan. 4, 1983, [96 Stat. 2086](https://www.govinfo.gov/link/statute/96/2086); [Pub. L. 99–145, title V, § 514(c)(1)](https://www.govinfo.gov/link/plaw/99/public/145), (3)(A), Nov. 8, 1985, [99 Stat. 629](https://www.govinfo.gov/link/statute/99/629); [Pub. L. 108–293, title II, § 220(d)](https://www.govinfo.gov/link/plaw/108/public/293), Aug. 9, 2004, [118 Stat. 1039](https://www.govinfo.gov/link/statute/118/1039); renumbered § 3754, [Pub. L. 115–282, title I, § 118(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4233](https://www.govinfo.gov/link/statute/132/4233).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Pub. L. 115–282 renumbered section 743 of this title as this section. 2004—Pub. L. 108–293 reenacted section catchline without change and amended text generally. Prior to amendment, text read as follows: “Unless retained in or removed from an active status under any other law, a Reserve rear admiral or rear admiral (lower half) shall be removed from an active status on the day that officer completes four years combined service in the grades of rear admiral and rear admiral (lower half).” 1985—Pub. L. 99–145 substituted references to “rear admiral (lower half)” for “commodore” in section catchline and two places in text. 1983—Pub. L. 97–417 inserted reference to “commodore” in section catchline and text.

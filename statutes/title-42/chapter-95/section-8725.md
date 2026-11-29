@@ -3,11 +3,16 @@ title: "Section 8725 - Omitted"
 usc_title: 42
 usc_section: "8725"
 chapter: 95
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 8725"
-generated_at: "2026-11-23T21:26:33.214Z"
+generated_at: "2026-11-29T16:08:23.617Z"
 status: "omitted"
 ---
 
 # §§ 8721 to 8725. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Sections 8721 to 8725 were omitted from the Code in view of termination of United States Synthetic Fuels Corporation. See note set out under section 8791 of this title. Section 8721, Pub. L. 96–294, title I, § 125, June 30, 1980, 94 Stat. 644, established a national synthetic fuel production goal. Section 8722, Pub. L. 96–294, title I, § 126, June 30, 1980, 94 Stat. 644, related to production strategy. Section 8723, Pub. L. 96–294, title I, § 127, June 30, 1980, 94 Stat. 649, related to solicitation of proposals. Section 8724, Pub. L. 96–294, title I, § 128, June 30, 1980, 94 Stat. 650, related to Congressional disapproval procedure. Section 8725, Pub. L. 96–294, title I, § 129, June 30, 1980, 94 Stat. 652, related to Congressional approval procedure.

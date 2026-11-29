@@ -3,15 +3,15 @@ title: "Section 4108 - Verification of consent of offender to transfer to the Un
 usc_title: 18
 usc_section: "4108"
 chapter: 306
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 4108"
-generated_at: "2026-11-23T21:25:44.239Z"
+generated_at: "2026-11-29T16:07:41.389Z"
 status: "active"
 ---
 
 # § 4108. Verification of consent of offender to transfer to the United States
 
-- **(a)** Prior to the transfer of an offender to the United States, the fact that the offender consents to such transfer and that such consent is voluntary and with full knowledge of the consequences thereof, shall be verified in the country in which the sentence was imposed by a United States magistrate judge, or by a citizen specifically designated by a judge of the United States as defined in section 451 of title 28 , United States Code. The designation of a citizen who is an employee or officer of a department or agency of the United States shall be with the approval of the head of that department or agency.
+- **(a)** Prior to the transfer of an offender to the United States, the fact that the offender consents to such transfer and that such consent is voluntary and with full knowledge of the consequences thereof, shall be verified in the country in which the sentence was imposed by a United States magistrate judge, or by a citizen specifically designated by a judge of the United States as defined in section 451 of title 28, United States Code. The designation of a citizen who is an employee or officer of a department or agency of the United States shall be with the approval of the head of that department or agency.
 - **(b)** The verifying officer shall inquire of the offender whether he understands and agrees that the transfer will be subject to the following conditions:
   - **(1)** only the country in which he was convicted and sentenced can modify or set aside the conviction or sentence, and any proceedings seeking such action may only be brought in that country;
   - **(2)** the sentence shall be carried out according to the laws of the United States and that those laws are subject to change;
@@ -24,3 +24,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 95–144, § 1](https://www.govinfo.gov/link/plaw/95/public/144), Oct. 28, 1977, [91 Stat. 1217](https://www.govinfo.gov/link/statute/91/1217); amended [Pub. L. 98–473, title II, § 223(m)(4)](https://www.govinfo.gov/link/plaw/98/public/473), Oct. 12, 1984, [98 Stat. 2030](https://www.govinfo.gov/link/statute/98/2030); [Pub. L. 100–690, title VII, § 7101(b)](https://www.govinfo.gov/link/plaw/100/public/690), Nov. 18, 1988, [102 Stat. 4415](https://www.govinfo.gov/link/statute/102/4415); [Pub. L. 101–650, title III, § 321](https://www.govinfo.gov/link/plaw/101/public/650), Dec. 1, 1990, [104 Stat. 5117](https://www.govinfo.gov/link/statute/104/5117).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1988—Subsec. (a). Pub. L. 100–690 struck out “including any term of imprisonment or term of supervised release specified in the applicable sentencing guideline promulgated pursuant to 28 U.S.C. 944(a)(1),” after “consequences thereof,”. 1984—Subsec. (a). Pub. L. 98–473 inserted “, including any term of imprisonment or term of supervised release specified in the applicable sentencing guideline promulgated pursuant to 28 U.S.C. 994(a)(1),” after “consequences thereof”.
+Statutory Notes and Related Subsidiaries
+Change of Name “United States magistrate judge” substituted for “United States magistrate” in subsec. (a) pursuant to section 321 of Pub. L. 101–650, set out as a note under section 631 of Title 28, Judiciary and Judicial Procedure.
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–473 effective Nov. 1, 1987, and applicable only to offenses committed after the taking effect of such amendment, see section 235(a)(1) of Pub. L. 98–473, set out as an Effective Date note under section 3551 of this title.

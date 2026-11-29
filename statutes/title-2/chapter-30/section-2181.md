@@ -3,9 +3,9 @@ title: "Section 2181 - Assignment of space for meetings of joint committees, con
 usc_title: 2
 usc_section: "2181"
 chapter: 30
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 2181"
-generated_at: "2026-11-23T21:25:21.288Z"
+generated_at: "2026-11-29T16:07:19.882Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The President pro tempore of the Senate and the Speaker of the House of Represen
 ## Source Credit
 
 *(Aug. 2, 1946, ch. 753, title II, § 242, [60 Stat. 839](https://www.govinfo.gov/link/statute/60/839).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was classified to section 174d–1 of former Title 40, prior to the enactment of Title 40, Public Buildings, Property, and Works, by Pub. L. 107–217, § 1, Aug. 21, 2002, 116 Stat. 1062.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Aug. 2, 1946, see section 245 of act Aug. 2, 1946, set out as a note under section 4301 of this title.

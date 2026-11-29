@@ -3,16 +3,15 @@ title: "Section 976 - Authorization of appropriations"
 usc_title: 20
 usc_section: "976"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 976"
-generated_at: "2026-11-23T21:25:46.987Z"
+generated_at: "2026-11-29T16:07:44.224Z"
 status: "active"
 ---
 
 # § 976. Authorization of appropriations
 
-  - **(1)** to enable the Council to carry out its functions under this chapter, and
-  - **(2)** to pay claims certified pursuant to section 975(b) of this title .
+There are hereby authorized to be appropriated such sums as may be necessary (1) to enable the Council to carry out its functions under this chapter, and (2) to pay claims certified pursuant to section 975(b) of this title.
 
 
 ## Source Credit

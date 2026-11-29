@@ -3,9 +3,9 @@ title: "Section 3195 - Payment of fees and costs"
 usc_title: 18
 usc_section: "3195"
 chapter: 209
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3195"
-generated_at: "2026-11-23T21:25:44.191Z"
+generated_at: "2026-11-29T16:07:41.328Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ All costs or expenses incurred in any extradition proceeding in apprehending, se
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 825](https://www.govinfo.gov/link/statute/62/825); [Pub. L. 90–578, title III, § 301(a)(3)](https://www.govinfo.gov/link/plaw/90/public/578), Oct. 17, 1968, [82 Stat. 1115](https://www.govinfo.gov/link/statute/82/1115); [Pub. L. 101–650, title III, § 321](https://www.govinfo.gov/link/plaw/101/public/650), Dec. 1, 1990, [104 Stat. 5117](https://www.govinfo.gov/link/statute/104/5117).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., §§ 662, 662c, 662d, 668 (R.S. § 5278; Aug. 3, 1882, ch. 378, § 4, 22 Stat. 216; June 28, 1902, ch. 1301, § 1, 32 Stat. 475; Mar. 22, 1934, ch. 73, §§ 2, 3, 48 Stat. 455). First paragraph of this section consolidates provisions as to costs and expenses from said sections 662, 662c, and 662d. Minor changes were made in phraseology and surplusage was omitted. Remaining provisions of said sections 662, 662c, and 662d of title 18, U.S.C., 1940 ed., are incorporated in sections 752, 3182, 3183, and 3187 of this title. The words “or the Department of Justice as the case may be” were added at the end of the second paragraph in conformity with the appropriation acts of recent years. See for example act July 5, 1946, ch. 541, title II, 60 Stat. 460.
+Editorial Notes
+Amendments 1968—Pub. L. 90–578 substituted “magistrate” for “commissioner” in two places.
+Statutory Notes and Related Subsidiaries
+Change of Name Words “magistrate judge” substituted for “magistrate” wherever appearing in text pursuant to section 321 of Pub. L. 101–650, set out as a note under section 631 of Title 28, Judiciary and Judicial Procedure.
+Effective Date of 1968 Amendment Amendment by Pub. L. 90–578 effective Oct. 17, 1968, except when a later effective date is applicable, which is the earlier of a date when implementation of amendment by appointment of magistrates [now United States magistrate judges] and assumption of office takes place or third anniversary of enactment of Pub. L. 90–578 on Oct. 17, 1968, see section 403 of Pub. L. 90–578, set out as a note under section 631 of Title 28, Judiciary and Judicial Procedure.

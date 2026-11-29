@@ -3,16 +3,16 @@ title: "Section 3193 - Authorization to Secretary of Agriculture"
 usc_title: 7
 usc_section: "3193"
 chapter: 64
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 3193"
-generated_at: "2026-11-23T21:25:28.322Z"
+generated_at: "2026-11-29T16:07:26.464Z"
 status: "active"
 ---
 
 # § 3193. Authorization to Secretary of Agriculture
 
-- **(a)** In order to carry out the purpose of this subchapter, the Secretary is authorized to cooperate with, encourage, and assist the States in carrying out programs of animal health and disease research at eligible institutions under sections 3195(a) and 3196 of this title in the manner hereinafter described in this subchapter.
-- **(b)**
+- **(a)** Authority to cooperate with, encourage, and assist States In order to carry out the purpose of this subchapter, the Secretary is authorized to cooperate with, encourage, and assist the States in carrying out programs of animal health and disease research at eligible institutions under sections 3195(a) and 3196 of this title in the manner hereinafter described in this subchapter.
+- **(b)** Study of animal care delivery system
   - **(1)** The Secretary shall commission the National Academy of Sciences, working through the Board on Agriculture of the National Research Council, to conduct a study of the delivery system utilized to provide farmers, including small and limited resource farmers, and ranchers with animal care and veterinary medical services, including animal drugs.
   - **(2)** The study required by this subsection shall assess opportunities to—
     - **(A)** improve the flow of information to producers regarding animal husbandry practices, and diagnostic and treatment methods, including the costs and conditions necessary for the effective use of such practices and methods;
@@ -23,3 +23,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 95–113, title XIV, § 1431](https://www.govinfo.gov/link/plaw/95/public/113), Sept. 29, 1977, [91 Stat. 1002](https://www.govinfo.gov/link/statute/91/1002); [Pub. L. 101–624, title XVI, § 1611(a)](https://www.govinfo.gov/link/plaw/101/public/624), Nov. 28, 1990, [104 Stat. 3720](https://www.govinfo.gov/link/statute/104/3720); [Pub. L. 113–79, title VII, § 7111(b)(3)(A)](https://www.govinfo.gov/link/plaw/113/public/79), Feb. 7, 2014, [128 Stat. 874](https://www.govinfo.gov/link/statute/128/874).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2014—Subsec. (a). Pub. L. 113–79 inserted “under sections 3195(a) and 3196 of this title” after “eligible institutions”. 1990—Pub. L. 101–624 amended section catchline generally, designated existing provisions as subsec. (a), inserted heading, and added subsec. (b).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1977, see section 1901 of Pub. L. 95–113, set out as an Effective Date of 1977 Amendment note under section 1307 of this title.

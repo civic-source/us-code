@@ -3,16 +3,16 @@ title: "Section 128 - Control and physical protection of special nuclear materia
 usc_title: 10
 usc_section: "128"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 128"
-generated_at: "2026-11-23T21:25:32.212Z"
+generated_at: "2026-11-29T16:07:30.206Z"
 status: "active"
 ---
 
 # § 128. Control and physical protection of special nuclear material: limitation on dissemination of unclassified information
 
 - **(a)**
-  - **(1)** In addition to any other authority or requirement regarding protection from dissemination of information, and subject to section 552(b)(3) of title 5 , the Secretary of Defense, with respect to special nuclear materials, shall prescribe such regulations, after notice and opportunity for public comment thereon, or issue such orders as may be necessary to prohibit the unauthorized dissemination of unclassified information pertaining to security measures, including security plans, procedures, and equipment for the physical protection of special nuclear material.
+  - **(1)** In addition to any other authority or requirement regarding protection from dissemination of information, and subject to section 552(b)(3) of title 5, the Secretary of Defense, with respect to special nuclear materials, shall prescribe such regulations, after notice and opportunity for public comment thereon, or issue such orders as may be necessary to prohibit the unauthorized dissemination of unclassified information pertaining to security measures, including security plans, procedures, and equipment for the physical protection of special nuclear material.
   - **(2)** The Secretary may prescribe regulations or issue orders under paragraph (1) to prohibit the dissemination of any information described in such paragraph only if and to the extent that the Secretary determines that the unauthorized dissemination of such information could reasonably be expected to have a significant adverse effect on the health and safety of the public or the common defense and security by significantly increasing the likelihood of—
     - **(A)** illegal production of nuclear weapons, or
     - **(B)** theft, diversion, or sabotage of special nuclear materials, equipment, or facilities.
@@ -23,9 +23,15 @@ status: "active"
       - **(i)** illegal production of nuclear weapons, or
       - **(ii)** theft, diversion, or sabotage of nuclear materials, equipment, or facilities.
 - **(b)** Nothing in this section shall be construed to authorize the Secretary to withhold, or to authorize the withholding of, information from the appropriate committees of the Congress.
-- **(c)** Any determination by the Secretary concerning the applicability of this section shall be subject to judicial review pursuant to section 552(a)(4)(B) of title 5 .
+- **(c)** Any determination by the Secretary concerning the applicability of this section shall be subject to judicial review pursuant to section 552(a)(4)(B) of title 5.
 - **(d)** Information that the Secretary prohibits to be disseminated pursuant to subsection (a) that is provided to a State or local government shall remain under the control of the Department of Defense, and a State or local law authorizing or requiring a State or local government to disclose such information shall not apply to such information.
 
 ## Source Credit
 
 *(Added [Pub. L. 100–180, div. A, title XI, § 1123(a)](https://www.govinfo.gov/link/plaw/100/public/180), Dec. 4, 1987, [101 Stat. 1149](https://www.govinfo.gov/link/statute/101/1149); amended [Pub. L. 101–510, div. A, title XIII, § 1311(1)](https://www.govinfo.gov/link/plaw/101/public/510), Nov. 5, 1990, [104 Stat. 1669](https://www.govinfo.gov/link/statute/104/1669); [Pub. L. 108–136, div. A, title X, § 1031(a)(4)](https://www.govinfo.gov/link/plaw/108/public/136), Nov. 24, 2003, [117 Stat. 1596](https://www.govinfo.gov/link/statute/117/1596); [Pub. L. 114–328, div. A, title XVI, § 1662(a)(1)](https://www.govinfo.gov/link/plaw/114/public/328), (2), Dec. 23, 2016, [130 Stat. 2614](https://www.govinfo.gov/link/statute/130/2614).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 128 was renumbered section 421 of this title.
+Amendments 2016—Pub. L. 114–328, § 1662(a)(2), substituted “Control and physical protection” for “Physical protection” in section catchline. Subsec. (d). Pub. L. 114–328, § 1662(a)(1), added subsec. (d). 2003—Subsec. (d). Pub. L. 108–136 struck out subsec. (d) which required the Secretary to prepare an annual report detailing the Secretary’s application during the year of each regulation or order prescribed or issued under this section. 1990—Subsec. (d). Pub. L. 101–510 substituted “on an annual basis” for “on a quarterly basis”.

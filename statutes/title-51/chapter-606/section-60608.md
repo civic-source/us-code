@@ -3,9 +3,9 @@ title: "Section 60608 - Space weather benchmarks"
 usc_title: 51
 usc_section: "60608"
 chapter: 606
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "51 U.S.C. § 60608"
-generated_at: "2026-11-23T21:26:42.565Z"
+generated_at: "2026-11-29T16:08:33.387Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 The interagency working group established under section 60601(c) shall periodically review and update the benchmarks described in the report of the National Science and Technology Council entitled “Space Weather Phase 1 Benchmarks” and dated June 2018, as necessary, based on—
 
-  - **(1)** any significant new data or advances in scientific understanding that become available; or
-  - **(2)** the evolving needs of entities impacted by space weather phenomena.
+- **(1)** any significant new data or advances in scientific understanding that become available; or
+- **(2)** the evolving needs of entities impacted by space weather phenomena.
 
 ## Source Credit
 

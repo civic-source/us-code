@@ -3,9 +3,9 @@ title: "Section 1992 - Speedy trial"
 usc_title: 42
 usc_section: "1992"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1992"
-generated_at: "2026-11-23T21:26:32.275Z"
+generated_at: "2026-11-29T16:08:22.819Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Whenever the President has reason to believe that offenses have been, or are lik
 ## Source Credit
 
 *(R.S. § 1988; June 25, 1948, ch. 646, § 1, [62 Stat. 909](https://www.govinfo.gov/link/statute/62/909).)*
+
+## Notes
+
+Editorial Notes
+References in Text Sections 5506 to 5510, 5516 to 5519 and 5524 to 5535 of the Revised Statutes, referred to in text, were repealed by act Mar. 4, 1909, ch. 321, § 341, 35 Stat. 1153; section 5506, 5511 to 5515, and 5520 to 5523, also referred to in text, were repealed by act Feb. 8, 1894, ch. 25, § 1, 28 Stat. 37. The provisions of sections 5508, 5510, 5516, 5518 and 5524 to 5532 of the Revised Statutes were reenacted by act Mar. 4, 1909, and classified to sections 51, 52, 54 to 59, 246, 428 and 443 to 445 of former Title 18, Criminal Code and Criminal Procedure. Those sections were repealed and reenacted as sections 241, 242, 372, 592, 593, 752, 1071, 1581, 1583 and 1588 of Title 18, Crimes and Criminal Procedure, in the general revision of Title 18 by act June 25, 1948, ch. 645, 62 Stat. 683.
+Codification R.S. § 1988 derived from act Apr. 9, 1866, ch. 31, § 8, 14 Stat. 29. Section was formerly classified to section 54 of Title 8, Aliens and Nationality.
+Statutory Notes and Related Subsidiaries
+Change of Name Act June 25, 1948, effective Sept. 1, 1948, substituted “United States attorney” for “district attorney”. See section 541 of Title 28, Judiciary and Judicial Procedure, and Historical and Revision Notes thereunder.

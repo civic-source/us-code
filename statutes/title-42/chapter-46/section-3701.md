@@ -1,13 +1,20 @@
 ---
-title: "Section 3701 - Repealed. Pub. L. 98–473, title II, § 602 , Oct. 12, 1984 , 98 Stat. 2077"
+title: "Section 3701 - Repealed. Pub. L. 98–473, title II, § 602, Oct. 12, 1984, 98 Stat. 2077"
 usc_title: 42
 usc_section: "3701"
 chapter: 46
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3701"
-generated_at: "2026-11-23T21:26:32.591Z"
+generated_at: "2026-11-29T16:08:23.062Z"
 status: "repealed"
 ---
 
-# § 3701. Repealed. Pub. L. 98–473, title II, § 602 , Oct. 12, 1984 , 98 Stat. 2077
+# § 3701. Repealed. Pub. L. 98–473, title II, § 602, Oct. 12, 1984, 98 Stat. 2077
 
+
+## Notes
+
+Section, Pub. L. 90–351, title I, § 100, as added Pub. L. 96–157, § 2, Dec. 27, 1979, 93 Stat. 1169, set out the Congressional findings, declaration of policy, and statement of purpose for this chapter.
+A prior section 3701, Pub. L. 90–351, title I, § 100, June 19, 1968, 82 Stat. 197; Pub. L. 93–83, § 2, Aug. 6, 1973, 87 Stat. 197; Pub. L. 93–415, title V, § 541, Sept. 7, 1974, 88 Stat. 1142; Pub. L. 94–503, title I, § 101, Oct. 15, 1976, 90 Stat. 2407, set out the Congressional findings, declaration of policy, and statement of purpose in enacting this chapter, prior to the general amendment of this chapter by Pub. L. 96–157.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Oct. 12, 1984, see section 609AA(a) of Pub. L. 98–473, set out as an Effective Date note under section 10101 of Title 34, Crime Control and Law Enforcement.

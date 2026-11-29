@@ -3,9 +3,9 @@ title: "Section 7111 - Exclusive recognition of labor organizations"
 usc_title: 5
 usc_section: "7111"
 chapter: 71
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 7111"
-generated_at: "2026-11-23T21:25:23.334Z"
+generated_at: "2026-11-29T16:07:21.453Z"
 status: "active"
 ---
 
@@ -17,13 +17,22 @@ status: "active"
     - **(A)** in the case of an appropriate unit for which there is no exclusive representative, that 30 percent of the employees in the appropriate unit wish to be represented for the purpose of collective bargaining by an exclusive representative, or
     - **(B)** in the case of an appropriate unit for which there is an exclusive representative, that 30 percent of the employees in the unit allege that the exclusive representative is no longer the representative of the majority of the employees in the unit; or
   - **(2)** by any person seeking clarification of, or an amendment to, a certification then in effect or a matter relating to representation;
+
+  the Authority shall investigate the petition, and if it has reasonable cause to believe that a question of representation exists, it shall provide an opportunity for a hearing (for which a transcript shall be kept) after reasonable notice. If the Authority finds on the record of the hearing that a question of representation exists, the Authority shall supervise or conduct an election on the question by secret ballot and shall certify the results thereof. An election under this subsection shall not be conducted in any appropriate unit or in any subdivision thereof within which, in the preceding 12 calendar months, a valid election under this subsection has been held.
+
 - **(c)** A labor organization which—
   - **(1)** has been designated by at least 10 percent of the employees in the unit specified in any petition filed pursuant to subsection (b) of this section;
   - **(2)** has submitted a valid copy of a current or recently expired collective bargaining agreement for the unit; or
   - **(3)** has submitted other evidence that it is the exclusive representative of the employees involved;
+
+  may intervene with respect to a petition filed pursuant to subsection (b) of this section and shall be placed on the ballot of any election under such subsection (b) with respect to the petition.
+
 - **(d)** The Authority shall determine who is eligible to vote in any election under this section and shall establish rules governing any such election, which shall include rules allowing employees eligible to vote the opportunity to choose—
   - **(1)** from labor organizations on the ballot, that labor organization which the employees wish to have represent them; or
   - **(2)** not to be represented by a labor organization.
+
+  In any election in which no choice on the ballot receives a majority of the votes cast, a runoff election shall be conducted between the two choices receiving the highest number of votes. A labor organization which receives the majority of the votes cast in an election shall be certified by the Authority as the exclusive representative.
+
 - **(e)** A labor organization seeking exclusive recognition shall submit to the Authority and the agency involved a roster of its officers and representatives, a copy of its constitution and bylaws, and a statement of its objectives.
 - **(f)** Exclusive recognition shall not be accorded to a labor organization—
   - **(1)** if the Authority determines that the labor organization is subject to corrupt influences or influences opposed to democratic principles;
@@ -37,3 +46,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 95–454, title VII, § 701](https://www.govinfo.gov/link/plaw/95/public/454), Oct. 13, 1978, [92 Stat. 1199](https://www.govinfo.gov/link/statute/92/1199).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 90 days after Oct. 13, 1978, see section 907 of Pub. L. 95–454, set out as an Effective Date of 1978 Amendment note under section 1101 of this title.

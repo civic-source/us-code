@@ -3,18 +3,26 @@ title: "Section 3 - Personnel oversight"
 usc_title: 42
 usc_section: "3"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3"
-generated_at: "2026-11-23T21:26:32.223Z"
+generated_at: "2026-11-29T16:08:22.783Z"
 status: "active"
 ---
 
 # § 1862s–3. Personnel oversight
 
-- **(a)** The Director of the Foundation shall update the policy and procedure of the Foundation relating to conflicts of interest to improve documentation and management of any known conflict of interest of an individual on temporary assignment at the Foundation, including an individual on assignment under the Intergovernmental Personnel Act of 1970 ( 42 U.S.C. 4701 et seq.).
-- **(b)** The Deputy Director of the Foundation shall submit annually to the appropriate committees of Congress written justification for each rotator employed under the Intergovernmental Personnel Act of 1970 ( 42 U.S.C. 4701 et seq.), or other rotator employed, by the Foundation that year that is paid at a rate that exceeds the maximum rate of pay for the Senior Executive Service, including, if applicable, the level of adjustment for the certified Senior Executive Service Performance Appraisal System.
-- **(c)** Not later than 1 year after January 6, 2017 , the Director of the Foundation shall submit to the appropriate committees of Congress a report on the Foundation’s efforts to control costs associated with employing rotators, including the results of and participation in the Foundation’s cost-sharing pilot program and the Foundation’s progress in responding to the findings and implementing the recommendations of the Office of Inspector General of the Foundation related to the employment of rotators.
+- **(a)** Conflicts of interest The Director of the Foundation shall update the policy and procedure of the Foundation relating to conflicts of interest to improve documentation and management of any known conflict of interest of an individual on temporary assignment at the Foundation, including an individual on assignment under the Intergovernmental Personnel Act of 1970 (42 U.S.C. 4701 et seq.).
+- **(b)** Justifications The Deputy Director of the Foundation shall submit annually to the appropriate committees of Congress written justification for each rotator employed under the Intergovernmental Personnel Act of 1970 (42 U.S.C. 4701 et seq.), or other rotator employed, by the Foundation that year that is paid at a rate that exceeds the maximum rate of pay for the Senior Executive Service, including, if applicable, the level of adjustment for the certified Senior Executive Service Performance Appraisal System.
+- **(c)** Report Not later than 1 year after January 6, 2017, the Director of the Foundation shall submit to the appropriate committees of Congress a report on the Foundation’s efforts to control costs associated with employing rotators, including the results of and participation in the Foundation’s cost-sharing pilot program and the Foundation’s progress in responding to the findings and implementing the recommendations of the Office of Inspector General of the Foundation related to the employment of rotators.
 
 ## Source Credit
 
 *([Pub. L. 114–329, title I, § 111](https://www.govinfo.gov/link/plaw/114/public/329), Jan. 6, 2017, [130 Stat. 2992](https://www.govinfo.gov/link/statute/130/2992).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Intergovernmental Personnel Act of 1970, referred to in subsecs. (a) and (b), is Pub. L. 91–648, Jan. 5, 1971, 84 Stat. 1909, which is classified principally to chapter 62 (§ 4701 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 4701 of this title and Tables.
+Codification Section was enacted as part of the American Innovation and Competitiveness Act, and not as part of the National Science Foundation Act of 1950 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Definitions For definitions of terms used in this section, see section 2 of Pub. L. 114–329, set out as a note under section 1862s of this title.

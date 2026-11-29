@@ -3,16 +3,16 @@ title: "Section 9402 - Regional strategy for countering conventional and asymmet
 usc_title: 22
 usc_section: "9402"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 9402"
-generated_at: "2026-11-23T21:25:58.771Z"
+generated_at: "2026-11-29T16:07:53.992Z"
 status: "active"
 ---
 
 # § 9402. Regional strategy for countering conventional and asymmetric Iranian threats in the Middle East and North Africa
 
-- **(a)** Not later than 180 days after August 2, 2017 , and every 2 years thereafter, the Secretary of State, the Secretary of Defense, the Secretary of the Treasury, and the Director of National Intelligence shall jointly develop and submit to the appropriate congressional committees and leadership a strategy for deterring conventional and asymmetric Iranian activities and threats that directly threaten the United States and key allies in the Middle East, North Africa, and beyond.
-- **(b)** The strategy required by subsection (a) shall include at a minimum the following:
+- **(a)** In general Not later than 180 days after August 2, 2017, and every 2 years thereafter, the Secretary of State, the Secretary of Defense, the Secretary of the Treasury, and the Director of National Intelligence shall jointly develop and submit to the appropriate congressional committees and leadership a strategy for deterring conventional and asymmetric Iranian activities and threats that directly threaten the United States and key allies in the Middle East, North Africa, and beyond.
+- **(b)** Elements The strategy required by subsection (a) shall include at a minimum the following:
   - **(1)** A summary of the near- and long-term United States objectives, plans, and means for countering Iran’s destabilizing activities, including identification of countries that share the objective of countering Iran’s destabilizing activities.
   - **(2)** A summary of the capabilities and contributions of individual countries to shared efforts to counter Iran’s destabilizing activities, and a summary of additional actions or contributions that each country could take to further contribute.
   - **(3)** An assessment of Iran’s conventional force capabilities and an assessment of Iran’s plans to upgrade its conventional force capabilities, including its acquisition, development, and deployment of ballistic and cruise missile capabilities, unmanned aerial vehicles, and maritime offensive and anti-access or area denial capabilities.
@@ -23,14 +23,14 @@ status: "active"
     - **(C)** the types and amount of support, including funding, lethal and nonlethal contributions, and training, provided to Hezbollah, Hamas, special groups in Iraq, the regime of Bashar al-Assad in Syria, Houthi fighters in Yemen, and other violent groups across the Middle East; and
     - **(D)** the scope and objectives of Iran’s information operations and use of propaganda.
   - **(6)** A summary of United States actions, unilaterally and in cooperation with foreign governments, to counter destabilizing Iranian activities, including—
-    - **(A)** interdiction of Iranian lethal arms bound for groups designated as foreign terrorist organizations under section 1189 of title 8 ;
+    - **(A)** interdiction of Iranian lethal arms bound for groups designated as foreign terrorist organizations under section 1189 of title 8;
     - **(B)** Iran’s interference in international commercial shipping lanes;
     - **(C)** attempts by Iran to undermine or subvert internationally recognized governments in the Middle East region; and
     - **(D)** Iran’s support for the regime of Bashar al-Assad in Syria, including—
       - **(i)** financial assistance, military equipment and personnel, and other support provided to that regime; and
       - **(ii)** support and direction to other armed actors that are not Syrian or Iranian and are acting on behalf of that regime.
-- **(c)** The strategy required by subsection (a) shall be submitted in unclassified form, but may include a classified annex.
-- **(d)** In this section, the term “appropriate congressional committees and leadership” means—
+- **(c)** Form of strategy The strategy required by subsection (a) shall be submitted in unclassified form, but may include a classified annex.
+- **(d)** Appropriate congressional committees and leadership defined In this section, the term “appropriate congressional committees and leadership” means—
   - **(1)** the Committee on Finance, the Committee on Banking, Housing, and Urban Affairs, the Committee on Foreign Relations, and the majority and minority leaders of the Senate; and
   - **(2)** the Committee on Ways and Means, the Committee on Financial Services, the Committee on Foreign Affairs, and the Speaker, the majority leader, and the minority leader of the House of Representatives.
 

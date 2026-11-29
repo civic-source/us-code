@@ -3,9 +3,9 @@ title: "Section 149 - Bylaws"
 usc_title: 15
 usc_section: "149"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 149"
-generated_at: "2026-11-23T21:25:39.607Z"
+generated_at: "2026-11-29T16:07:37.980Z"
 status: "active"
 ---
 
@@ -20,3 +20,8 @@ The bylaws may provide—
 ## Source Credit
 
 *(Sept. 19, 1922, ch. 346, § 9, [42 Stat. 852](https://www.govinfo.gov/link/statute/42/852); Feb. 26, 1925, ch. 345, § 8, [43 Stat. 996](https://www.govinfo.gov/link/statute/43/996).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1925—Par. (b). Act Feb. 26, 1925, amended par. (b) generally.

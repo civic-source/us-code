@@ -3,20 +3,25 @@ title: "Section 1015c - Database of student information prohibited"
 usc_title: 20
 usc_section: "1015c"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1015c"
-generated_at: "2026-11-23T21:25:47.009Z"
+generated_at: "2026-11-29T16:07:44.239Z"
 status: "active"
 ---
 
 # § 1015c. Database of student information prohibited
 
-- **(a)** Except as described in subsection (b), nothing in this chapter shall be construed to authorize the development, implementation, or maintenance of a Federal database of personally identifiable information on individuals receiving assistance under this chapter, attending institutions receiving assistance under this chapter, or otherwise involved in any studies or other collections of data under this chapter, including a student unit record system, an education bar code system, or any other system that tracks individual students over time.
-- **(b)** The provisions of subsection (a) shall not apply to a system (or a successor system) that—
+- **(a)** Prohibition Except as described in subsection (b), nothing in this chapter shall be construed to authorize the development, implementation, or maintenance of a Federal database of personally identifiable information on individuals receiving assistance under this chapter, attending institutions receiving assistance under this chapter, or otherwise involved in any studies or other collections of data under this chapter, including a student unit record system, an education bar code system, or any other system that tracks individual students over time.
+- **(b)** Exception The provisions of subsection (a) shall not apply to a system (or a successor system) that—
   - **(1)** is necessary for the operation of programs authorized by subchapter II, IV, or VII; and
-  - **(2)** was in use by the Secretary, directly or through a contractor, as of the day before August 14, 2008 .
-- **(c)** Nothing in this chapter shall prohibit a State or a consortium of States from developing, implementing, or maintaining State-developed databases that track individuals over time, including student unit record systems that contain information related to enrollment, attendance, graduation and retention rates, student financial assistance, and graduate employment outcomes.
+  - **(2)** was in use by the Secretary, directly or through a contractor, as of the day before August 14, 2008.
+- **(c)** State databases Nothing in this chapter shall prohibit a State or a consortium of States from developing, implementing, or maintaining State-developed databases that track individuals over time, including student unit record systems that contain information related to enrollment, attendance, graduation and retention rates, student financial assistance, and graduate employment outcomes.
 
 ## Source Credit
 
 *([Pub. L. 89–329, title I, § 134](https://www.govinfo.gov/link/plaw/89/public/329), as added [Pub. L. 110–315, title I, § 113](https://www.govinfo.gov/link/plaw/110/public/315), Aug. 14, 2008, [122 Stat. 3110](https://www.govinfo.gov/link/statute/122/3110).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 1015c, Pub. L. 89–329, title I, § 134, as added Pub. L. 102–325, title I, § 101, July 23, 1992, 106 Stat. 466, defined “public broadcasting entity” for purposes of former part C of this subchapter, prior to the general amendment of this subchapter by Pub. L. 105–244. Another prior section 1015c, Pub. L. 89–329, title I, § 134, as added Pub. L. 94–482, title I, § 101(g)(3), Oct. 12, 1976, 90 Stat. 2089, related to annual reports by Assistant Secretary and content of these reports, prior to the general amendment of this subchapter by Pub. L. 96–374.

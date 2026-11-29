@@ -3,9 +3,9 @@ title: "Section 883h - Employment of public vessels"
 usc_title: 33
 usc_section: "883h"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 883h"
-generated_at: "2026-11-23T21:26:11.344Z"
+generated_at: "2026-11-29T16:08:06.589Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The President is authorized to cause to be employed such of the public vessels a
 ## Source Credit
 
 *(Aug. 6, 1947, ch. 504, § 8, [61 Stat. 788](https://www.govinfo.gov/link/statute/61/788).)*
+
+## Notes
+
+Executive Documents
+Delegation of Functions Functions of President under this section delegated to Secretary of Commerce, see section 1(l) of Ex. Ord. No. 11023, May 28, 1962, 27 F.R. 5131, as amended, set out as a note under section 301 of Title 3, The President.

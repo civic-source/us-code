@@ -3,9 +3,9 @@ title: "Section 3151 - Refund of forfeited bail"
 usc_title: 18
 usc_section: "3151"
 chapter: 207
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3151"
-generated_at: "2026-11-23T21:25:44.182Z"
+generated_at: "2026-11-29T16:07:41.316Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Appropriations available to refund money erroneously received and deposited in t
 ## Source Credit
 
 *(Added [Pub. L. 100–690, title VII, § 7084(a)](https://www.govinfo.gov/link/plaw/100/public/690), Nov. 18, 1988, [102 Stat. 4408](https://www.govinfo.gov/link/statute/102/4408).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Federal Rules of Criminal Procedure, referred to in text, are set out in the Appendix to this title.
+Prior Provisions A prior section 3151, added Pub. L. 89–465, § 3(a), June 22, 1966, 80 Stat. 216, related to contempt power of courts, prior to repeal by Pub. L. 98–473, title II, § 203(a), Oct. 12, 1984, 98 Stat. 1976.

@@ -3,17 +3,17 @@ title: "Section 918c - Rural and remote communities electrification grants"
 usc_title: 7
 usc_section: "918c"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 918c"
-generated_at: "2026-11-23T21:25:28.000Z"
+generated_at: "2026-11-29T16:07:26.086Z"
 status: "active"
 ---
 
 # § 918c. Rural and remote communities electrification grants
 
-- **(a)** In this section:
+- **(a)** Definitions In this section:
   - **(1)** The term “eligible grantee” means a local government or municipality, peoples’ utility district, irrigation district, and cooperative, nonprofit, or limited-dividend association in a rural area.
-  - **(2)** The term “incremental hydropower” means additional generation achieved from increased efficiency after January 1, 2005 , at a hydroelectric dam that was placed in service before January 1, 2005 .
+  - **(2)** The term “incremental hydropower” means additional generation achieved from increased efficiency after January 1, 2005, at a hydroelectric dam that was placed in service before January 1, 2005.
   - **(3)** The term “renewable energy” means electricity generated from—
     - **(A)** a renewable energy source; or
     - **(B)** hydrogen, other than hydrogen produced from a fossil fuel, that is produced from a renewable energy source.
@@ -27,15 +27,22 @@ status: "active"
     - **(G)** livestock methane; or
     - **(H)** geothermal energy.
   - **(5)** The term “rural area” means a city, town, or unincorporated area that has a population of not more than 10,000 inhabitants.
-- **(b)** The Secretary, in consultation with the Secretary of Agriculture and the Secretary of the Interior, may provide grants under this section to eligible grantees for the purpose of—
+- **(b)** Grants The Secretary, in consultation with the Secretary of Agriculture and the Secretary of the Interior, may provide grants under this section to eligible grantees for the purpose of—
   - **(1)** increasing energy efficiency, siting or upgrading transmission and distribution lines serving rural areas; or
   - **(2)** providing or modernizing electric generation facilities that serve rural areas.
-- **(c)**
+- **(c)** Grant administration
   - **(1)** The Secretary shall make grants under this section based on a determination of cost-effectiveness and the most effective use of the funds to achieve the purposes described in subsection (b).
   - **(2)** For each fiscal year, the Secretary shall allocate grant funds under this section equally between the purposes described in paragraphs (1) and (2) of subsection (b).
   - **(3)** In making grants for the purposes described in subsection (b)(2), the Secretary shall give preference to renewable energy facilities.
-- **(d)** There is authorized to be appropriated to the Secretary to carry out this section $20,000,000 for each of fiscal years 2006 through 2012.
+- **(d)** Authorization of appropriations There is authorized to be appropriated to the Secretary to carry out this section $20,000,000 for each of fiscal years 2006 through 2012.
 
 ## Source Credit
 
 *([Pub. L. 95–617, title VI, § 609](https://www.govinfo.gov/link/plaw/95/public/617), as added [Pub. L. 109–58, title II, § 209](https://www.govinfo.gov/link/plaw/109/public/58), Aug. 8, 2005, [119 Stat. 657](https://www.govinfo.gov/link/statute/119/657).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Public Utility Regulatory Policies Act of 1978, and not as part of the Rural Electrification Act of 1936 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Definitions Secretary means the Secretary of Energy, see section 2602(14) of Title 16, Conservation.

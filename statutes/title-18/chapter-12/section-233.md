@@ -3,9 +3,9 @@ title: "Section 233 - Preemption"
 usc_title: 18
 usc_section: "233"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 233"
-generated_at: "2026-11-23T21:25:43.956Z"
+generated_at: "2026-11-29T16:07:41.080Z"
 status: "active"
 ---
 

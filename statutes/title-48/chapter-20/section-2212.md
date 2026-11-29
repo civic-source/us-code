@@ -3,30 +3,35 @@ title: "Section 2212 - Position of Revitalization Coordinator"
 usc_title: 48
 usc_section: "2212"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 2212"
-generated_at: "2026-11-23T21:26:38.144Z"
+generated_at: "2026-11-29T16:08:26.313Z"
 status: "active"
 ---
 
 # § 2212. Position of Revitalization Coordinator
 
-- **(a)** There is established, under the Oversight Board, the position of the Revitalization Coordinator.
-- **(b)**
-  - **(1)** The Revitalization Coordinator shall be appointed by the Governor as follows:
+- **(a)** Establishment There is established, under the Oversight Board, the position of the Revitalization Coordinator.
+- **(b)** Appointment
+  - **(1)** In general The Revitalization Coordinator shall be appointed by the Governor as follows:
     - **(A)** Prior to the appointment of the Revitalization Coordinator and within 60 days of the appointment of the full membership of the Oversight Board, the Oversight Board shall submit to the Governor no less than three nominees for appointment.
     - **(B)** In consultation with the Oversight Board, not later than 10 days after receiving the nominations under subparagraph (A), the Governor shall appoint one of the nominees as the Revitalization Coordinator. Such appointment shall be effective immediately.
     - **(C)** If the Governor fails to select a Revitalization Coordinator, the Oversight Board shall, by majority vote, appoint a Revitalization Coordinator from the list of nominees provided under paragraph (A).
-  - **(2)** In selecting nominees under paragraph (1)(A), the Oversight Board shall only nominate persons who—
+  - **(2)** Qualifications In selecting nominees under paragraph (1)(A), the Oversight Board shall only nominate persons who—
     - **(A)** have substantial knowledge and expertise in the planning, predevelopment, financing, development, operations, engineering, or market participation of infrastructure projects, provided that stronger consideration may be given to candidates who have experience with Energy Projects and the laws and regulations of Puerto Rico that may be subject to an Expedited Permitting Process;
     - **(B)** does 1 1 So in original. Probably should be “do”. not currently provide goods or services to the government of Puerto Rico (and, as applicable, is 2 2 So in original. Probably should be “are”. not the spouse, parent, child, or sibling of a person who provides or has provided goods and services to the government of Puerto Rico in the preceding 3 calendar years); and
     - **(C)** shall not be an officer, employee of, or former officer or employee of the government of Puerto Rico in the preceding 3 calendar years.
-  - **(3)** The Revitalization Coordinator shall be compensated at an annual rate determined by the Oversight Board sufficient in the judgment of the Oversight Board to obtain the services of a person with the skills and experience required to discharge the duties of the position, but such compensation shall not exceed the annual salary of the Executive Director.
-- **(c)** The Executive Director of the Oversight Board may assign Oversight Board personnel to assist the Revitalization Coordinator.
-- **(d)**
-  - **(1)** The Revitalization Coordinator may be removed for any reason, in the Oversight Board’s discretion.
-  - **(2)** Upon the termination of the Oversight Board pursuant to section 2149 of this title , the position of the Revitalization Coordinator shall terminate.
+  - **(3)** Compensation The Revitalization Coordinator shall be compensated at an annual rate determined by the Oversight Board sufficient in the judgment of the Oversight Board to obtain the services of a person with the skills and experience required to discharge the duties of the position, but such compensation shall not exceed the annual salary of the Executive Director.
+- **(c)** Assignment of personnel The Executive Director of the Oversight Board may assign Oversight Board personnel to assist the Revitalization Coordinator.
+- **(d)** Removal
+  - **(1)** In general The Revitalization Coordinator may be removed for any reason, in the Oversight Board’s discretion.
+  - **(2)** Termination of position Upon the termination of the Oversight Board pursuant to section 2149 of this title, the position of the Revitalization Coordinator shall terminate.
 
 ## Source Credit
 
 *([Pub. L. 114–187, title V, § 502](https://www.govinfo.gov/link/plaw/114/public/187), June 30, 2016, [130 Stat. 597](https://www.govinfo.gov/link/statute/130/597).)*
+
+## Notes
+
+1 So in original. Probably should be “do”.
+2 So in original. Probably should be “are”.

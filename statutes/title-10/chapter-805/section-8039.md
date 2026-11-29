@@ -3,24 +3,24 @@ title: "Section 8039 - Deputy Commander of the Naval Sea Systems Command for the
 usc_title: 10
 usc_section: "8039"
 chapter: 805
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8039"
-generated_at: "2026-11-23T21:25:32.886Z"
+generated_at: "2026-11-29T16:07:31.603Z"
 status: "active"
 ---
 
 # § 8039. Deputy Commander of the Naval Sea Systems Command for the Supervision of Shipbuilding, Conversion, and Repair
 
-- **(a)** The Secretary of the Navy shall establish and appoint an individual to the position of Deputy Commander of the Naval Sea Systems Command for the Supervision of Shipbuilding, Conversion, and Repair (in this section referred to as the “Deputy Commander”).
-- **(b)** The Deputy Commander shall be a flag officer of the Navy or an employee of the Navy in a Senior Executive Service position who possesses the expertise required to carry out the responsibilities specified in this section.
-- **(c)** The Deputy Commander shall report directly to the Commander of the Naval Sea Systems Command.
-- **(d)** The Deputy Commander shall oversee—
+- **(a)** In General.— The Secretary of the Navy shall establish and appoint an individual to the position of Deputy Commander of the Naval Sea Systems Command for the Supervision of Shipbuilding, Conversion, and Repair (in this section referred to as the “Deputy Commander”).
+- **(b)** Qualifications.— The Deputy Commander shall be a flag officer of the Navy or an employee of the Navy in a Senior Executive Service position who possesses the expertise required to carry out the responsibilities specified in this section.
+- **(c)** Reporting.— The Deputy Commander shall report directly to the Commander of the Naval Sea Systems Command.
+- **(d)** General Responsibilities.— The Deputy Commander shall oversee—
   - **(1)** the independent administration and management of the execution of Department of Defense contracts awarded to commercial entities for shipbuilding, conversion, and repair at the facilities of such entities;
   - **(2)** the designated contract administration office of the Department responsible for performing contract administration services for such contracts;
   - **(3)** enforcement of requirements of such contracts to ensure satisfaction of all contractual obligations;
   - **(4)** the work performed on such contracts to facilitate greater quality and economy in the products and services being procured; and
   - **(5)** on-site quality assurance by the Government for such contracts, including inspections.
-- **(e)** The Deputy Commander shall manage the complexities and unique demands of shipbuilding, conversion, and repair by overseeing the performance of the following non-contract administration services functions for Navy Program Executives Offices, fleet commanders, and the Naval Sea Systems Command headquarters:
+- **(e)** Non-Contract Administration Services Functions.— The Deputy Commander shall manage the complexities and unique demands of shipbuilding, conversion, and repair by overseeing the performance of the following non-contract administration services functions for Navy Program Executives Offices, fleet commanders, and the Naval Sea Systems Command headquarters:
   - **(1)** Project oversight, including the following:
     - **(A)** Coordinating responses to non-contractual emergent problems, as assigned by the Commander of Naval Sea Systems Command.
     - **(B)** Jointly coordinating activities of precommissioning crews and ship’s force, and other Government activities.
@@ -29,11 +29,11 @@ status: "active"
   - **(2)** Technical authority, including the following:
     - **(A)** Execution of the technical authority responsibilities by the Waterfront Chief Engineer.
     - **(B)** Execution of the waterfront technical authority responsibilities of the Naval Sea Systems Command for providing Government direction and coordination in the resolution of technical issues.
-- **(f)** The Deputy Commander shall maintain direct relationships with the Director of the Defense Contract Management Agency and the Director of the Defense Contract Audit Agency to facilitate comprehensive contract management and oversight of commercial entities awarded a contract described in subsection (d)(1) and subcontractors (at any tier).
-- **(g)** The Deputy Commander shall request that the Director of the Defense Contract Audit Agency perform periodic audits of subcontractors that perform cost-type subcontracts or incentive subcontracts—
+- **(f)** Comprehensive Contract Management.— The Deputy Commander shall maintain direct relationships with the Director of the Defense Contract Management Agency and the Director of the Defense Contract Audit Agency to facilitate comprehensive contract management and oversight of commercial entities awarded a contract described in subsection (d)(1) and subcontractors (at any tier).
+- **(g)** Subcontractor Audits.— The Deputy Commander shall request that the Director of the Defense Contract Audit Agency perform periodic audits of subcontractors that perform cost-type subcontracts or incentive subcontracts—
   - **(1)** that are valued at $50,000,000 or more; and
   - **(2)** for which the Deputy Commander oversees the designated contract administration office of the Department pursuant to subsection (d)(2).
-- **(h)**
+- **(h)** Annual Written Assessment.—
   - **(1)** Not later than March 1 of each year, the Deputy Commander shall submit to the congressional defense committees a written assessment summarizing the activities and results associated with the contracts for which the Deputy Commander oversees the designated contract administration office of the Department.
   - **(2)** Each written assessment required by paragraph (1) shall include the following:
     - **(A)** A summary of shipbuilding performance that—
@@ -47,24 +47,11 @@ status: "active"
       - **(i)** includes key findings, recommendations, and implementation plans; and
       - **(ii)** indicates any additional support needed from other organizations of the Department, such as the Defense Contract Audit Agency and the Defense Contract Management Agency, for implementation.
 
-In General
-
-Qualifications
-
-Reporting
-
-General Responsibilities
-
-Non-Contract Administration Services Functions
-
-Comprehensive Contract Management
-
-Subcontractor Audits
-
-Annual Written Assessment
-
-“On the date that is 30 days after the date of enactment of the [James M. Inhofe] National Defense Authorization Act for Fiscal Year 2023 [ Dec. 23, 2022 ]—
-
 ## Source Credit
 
 *(Added [Pub. L. 117–81, div. A, title X, § 1012(a)](https://www.govinfo.gov/link/plaw/117/public/81), Dec. 27, 2021, [135 Stat. 1890](https://www.govinfo.gov/link/statute/135/1890).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 117–81, div. A, title X, § 1012(c), Dec. 27, 2021, 135 Stat. 1892, provided that: “On the date that is 30 days after the date of enactment of the [James M. Inhofe] National Defense Authorization Act for Fiscal Year 2023 [Dec. 23, 2022]— “(1) this section [enacting this section] and the amendments made by this section shall take effect; and “(2) the Secretary of the Navy shall appoint an individual to the position of Deputy Commander of the Naval Sea Systems Command for the Supervision of Shipbuilding, Conversion, and Repair and notify the congressional defense committees [Committee on Armed Services and Committee on Appropriations of the Senate and House of Representatives] of such appointment.”

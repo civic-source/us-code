@@ -3,9 +3,9 @@ title: "Section 9809 - Science and technology scholarship program"
 usc_title: 5
 usc_section: "9809"
 chapter: 98
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 9809"
-generated_at: "2026-11-23T21:25:23.464Z"
+generated_at: "2026-11-29T16:07:21.633Z"
 status: "active"
 ---
 
@@ -13,7 +13,7 @@ status: "active"
 
 - **(a)**
   - **(1)** The Administrator shall establish a National Aeronautics and Space Administration Science and Technology Scholarship Program to award scholarships to individuals that is designed to recruit and prepare students for careers in the Administration.
-  - **(2)** Individuals shall be selected to receive scholarships under this section through a competitive process primarily on the basis of academic merit, with consideration given to financial need and the goal of promoting the participation of individuals identified in section 33 or 34 of the Science and Engineering Equal Opportunities Act ( 42 U.S.C. 1885a or 1885b).
+  - **(2)** Individuals shall be selected to receive scholarships under this section through a competitive process primarily on the basis of academic merit, with consideration given to financial need and the goal of promoting the participation of individuals identified in section 33 or 34 of the Science and Engineering Equal Opportunities Act (42 U.S.C. 1885a or 1885b).
   - **(3)** To carry out the Program the Administrator shall enter into contractual agreements with individuals selected under paragraph (2) under which the individuals agree to serve as full-time employees of the Administration, for the period described in subsection (f)(1), in positions needed by the Administration and for which the individuals are qualified, in exchange for receiving a scholarship.
 - **(b)** In order to be eligible to participate in the Program, an individual must—
   - **(1)** be enrolled or accepted for enrollment as a full-time student at an institution of higher education in an academic field or discipline described in the list made available under subsection (d);
@@ -51,3 +51,9 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 108–201, § 3(a)](https://www.govinfo.gov/link/plaw/108/public/201), Feb. 24, 2004, [118 Stat. 468](https://www.govinfo.gov/link/statute/118/468); amended [Pub. L. 109–155, title VII, § 703(a)](https://www.govinfo.gov/link/plaw/109/public/155), Dec. 30, 2005, [119 Stat. 2936](https://www.govinfo.gov/link/statute/119/2936).)*
+
+## Notes
+
+Editorial Notes
+References in Text Sections 101(a) and 472 of the Higher Education Act of 1965, referred to in subsec. (i), are classified to sections 1001(a) and 1087ll, respectively, of Title 20, Education.
+Amendments 2005—Subsec. (a)(2). Pub. L. 109–155, § 703(a)(1), substituted “Act (42 U.S.C. 1885a or 1885b).” for “Act.” Subsec. (c). Pub. L. 109–155, § 703(a)(2), substituted “require to carry out this section.” for “require.” Subsec. (f)(1). Pub. L. 109–155, § 703(a)(3), struck out at end “Under no circumstances shall the total period of obligated service be more than 4 years.” Subsec. (g)(2). Pub. L. 109–155, § 703(a)(4), substituted a period for a comma at end of subpar. (B) and struck out concluding provisions which read: “multiplied by 3.”

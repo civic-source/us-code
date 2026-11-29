@@ -3,9 +3,9 @@ title: "Section 1541 - Competent management and technical assistance for economi
 usc_title: 25
 usc_section: "1541"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 1541"
-generated_at: "2026-11-23T21:25:54.610Z"
+generated_at: "2026-11-29T16:07:50.180Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Prior to and concurrent with the making or guaranteeing of any loan under subcha
 ## Source Credit
 
 *([Pub. L. 93–262, title V, § 501](https://www.govinfo.gov/link/plaw/93/public/262), Apr. 12, 1974, [88 Stat. 83](https://www.govinfo.gov/link/statute/88/83); [Pub. L. 98–449, § 12](https://www.govinfo.gov/link/plaw/98/public/449), Oct. 4, 1984, [98 Stat. 1726](https://www.govinfo.gov/link/statute/98/1726).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1984—Pub. L. 98–449 amended section generally, inserting “Prior to and” and “for preparation of the application and/or administration of funds granted”.

@@ -3,20 +3,16 @@ title: "Section 1315 - Publication of announcements and indexes"
 usc_title: 17
 usc_section: "1315"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "17 U.S.C. § 1315"
-generated_at: "2026-11-23T21:25:41.740Z"
+generated_at: "2026-11-29T16:07:40.271Z"
 status: "active"
 ---
 
 # § 1315. Publication of announcements and indexes
 
-- **(a)** The Administrator shall publish lists and indexes of registered designs and cancellations of designs and may also publish the drawings or other pictorial representations of registered designs for sale or other distribution.
-- **(b)** The Administrator shall establish and maintain a file of the drawings or other pictorial representations of registered designs. The file shall be available for use by the public under such conditions as the Administrator may prescribe.
-
-Publications of the Administrator
-
-File of Representatives of Registered Designs
+- **(a)** Publications of the Administrator.— The Administrator shall publish lists and indexes of registered designs and cancellations of designs and may also publish the drawings or other pictorial representations of registered designs for sale or other distribution.
+- **(b)** File of Representatives of Registered Designs.— The Administrator shall establish and maintain a file of the drawings or other pictorial representations of registered designs. The file shall be available for use by the public under such conditions as the Administrator may prescribe.
 
 ## Source Credit
 

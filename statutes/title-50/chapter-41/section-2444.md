@@ -3,22 +3,22 @@ title: "Section 2444 - Nonproliferation and national security scholarship and fe
 usc_title: 50
 usc_section: "2444"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 2444"
-generated_at: "2026-11-23T21:26:38.977Z"
+generated_at: "2026-11-29T16:08:28.870Z"
 status: "active"
 ---
 
 # § 2444. Nonproliferation and national security scholarship and fellowship program
 
-- **(a)** The Administrator for Nuclear Security shall carry out a program to provide scholarships and fellowships for the purpose of enabling individuals to qualify for employment in the nonproliferation and national security programs of the National Nuclear Security Administration.
-- **(b)** An individual shall be eligible for a scholarship or fellowship under the program established under this section if the individual—
+- **(a)** Establishment The Administrator for Nuclear Security shall carry out a program to provide scholarships and fellowships for the purpose of enabling individuals to qualify for employment in the nonproliferation and national security programs of the National Nuclear Security Administration.
+- **(b)** Eligible individuals An individual shall be eligible for a scholarship or fellowship under the program established under this section if the individual—
   - **(1)** is a citizen or national of the United States or an alien lawfully admitted to the United States for permanent residence;
-  - **(2)** has been accepted for enrollment or is currently enrolled as a full-time student at an institution of higher education (as defined in section 102(a) of the Higher Education Act of 1965 ( 20 U.S.C. 1002(a) ));
+  - **(2)** has been accepted for enrollment or is currently enrolled as a full-time student at an institution of higher education (as defined in section 102(a) of the Higher Education Act of 1965 (20 U.S.C. 1002(a)));
   - **(3)** is pursuing a program of education that leads to an appropriate higher education degree in a qualifying field of study, as determined by the Administrator;
   - **(4)** enters into an agreement described in subsection (c); and
   - **(5)** meets such other requirements as the Administrator prescribes.
-- **(c)** An individual seeking a scholarship or fellowship under the program established under this section shall enter into an agreement, in writing, with the Administrator that includes the following:
+- **(c)** Agreement An individual seeking a scholarship or fellowship under the program established under this section shall enter into an agreement, in writing, with the Administrator that includes the following:
   - **(1)** The agreement of the Administrator to provide such individual with a scholarship or fellowship in the form of educational assistance for a specified number of school years (not to exceed five school years) during which such individual is pursuing a program of education in a qualifying field of study, which educational assistance may include payment of tuition, fees, books, laboratory expenses, and a stipend.
   - **(2)** The agreement of such individual—
     - **(A)** to accept such educational assistance;
@@ -26,21 +26,31 @@ status: "active"
     - **(C)** while enrolled in such program, to maintain satisfactory academic progress in such program, as determined by the institution of higher education in which such individual is enrolled; and
     - **(D)** after completion of such program, to serve as a full-time employee in a nonproliferation or national security position in the National Nuclear Security Administration or at a laboratory of the Administration for a period of not less than 12 months for each school year or part of a school year for which such individual receives a scholarship or fellowship under the program established under this section.
   - **(3)** The agreement of such individual with respect to the repayment requirements specified in subsection (d).
-- **(d)**
-  - **(1)** An individual receiving a scholarship or fellowship under the program established under this section shall agree to pay to the United States the total amount of educational assistance provided to such individual under such program, plus interest at the rate prescribed by paragraph (4), if such individual—
+- **(d)** Repayment
+  - **(1)** In general An individual receiving a scholarship or fellowship under the program established under this section shall agree to pay to the United States the total amount of educational assistance provided to such individual under such program, plus interest at the rate prescribed by paragraph (4), if such individual—
     - **(A)** does not complete the program of education agreed to pursuant to subsection (c)(2)(B);
     - **(B)** completes such program of education but declines to serve in a position in the National Nuclear Security Administration or at a laboratory of the Administration as agreed to pursuant to subsection (c)(2)(D); or
     - **(C)** is voluntarily separated from service or involuntarily separated for cause from the National Nuclear Security Administration or a laboratory of the Administration before the end of the period for which such individual agreed to continue in the service of the Administration pursuant to subsection (c)(2)(D).
-  - **(2)** If an individual who received a scholarship or fellowship under the program established under this section is required to repay, pursuant to an agreement under paragraph (1), the total amount of educational assistance provided to such individual under such program, plus interest at the rate prescribed by paragraph (4), and fails to repay such amount, a sum equal to such amount (plus such interest) is recoverable by the United States Government from such individual or the estate of such individual by—
+  - **(2)** Failure to repay If an individual who received a scholarship or fellowship under the program established under this section is required to repay, pursuant to an agreement under paragraph (1), the total amount of educational assistance provided to such individual under such program, plus interest at the rate prescribed by paragraph (4), and fails to repay such amount, a sum equal to such amount (plus such interest) is recoverable by the United States Government from such individual or the estate of such individual by—
     - **(A)** in the case of an individual who is an employee of the United States Government, setoff against accrued pay, compensation, amount of retirement credit, or other amount due the employee from the Government; or
     - **(B)** such other method as is provided by law for the recovery of amounts owed to the Government.
-  - **(3)** The Administrator may waive, in whole or in part, repayment by an individual under this subsection if the Administrator determines that seeking recovery under paragraph (2) would be against equity and good conscience or would be contrary to the best interests of the United States.
-  - **(4)** For purposes of repayment under this subsection, the total amount of educational assistance provided to an individual under the program established under this section shall bear interest at the applicable rate of interest under section 427A(c) of the Higher Education Act of 1965 ( 20 U.S.C. 1077a(c) ).
-- **(e)** In evaluating individuals for the award of a scholarship or fellowship under the program established under this section, the Administrator may give a preference to an individual who is enrolled in, or accepted for enrollment in, an institution of higher education that has a cooperative education program with the National Nuclear Security Administration.
-- **(f)** A scholarship or fellowship awarded under the program established under this section shall be taken into account in determining the eligibility of an individual receiving such scholarship or fellowship for Federal student financial assistance provided under title IV of the Higher Education Act of 1965 ( 20 U.S.C. 1070 et seq.).
-- **(g)** Not later than January 1, 2010 , the Administrator shall submit to the congressional defense committees a report on the activities carried out under the program established under this section, including any recommendations for future activities under such program.
-- **(h)** Of the amounts authorized to be appropriated by section 3101(a)(2) 1 1 See References in Text note below. for defense nuclear nonproliferation activities, $3,000,000 shall be available to carry out the program established under this section.
+  - **(3)** Waiver of repayment The Administrator may waive, in whole or in part, repayment by an individual under this subsection if the Administrator determines that seeking recovery under paragraph (2) would be against equity and good conscience or would be contrary to the best interests of the United States.
+  - **(4)** Rate of interest For purposes of repayment under this subsection, the total amount of educational assistance provided to an individual under the program established under this section shall bear interest at the applicable rate of interest under section 427A(c) of the Higher Education Act of 1965 (20 U.S.C. 1077a(c)).
+- **(e)** Preference for cooperative education students In evaluating individuals for the award of a scholarship or fellowship under the program established under this section, the Administrator may give a preference to an individual who is enrolled in, or accepted for enrollment in, an institution of higher education that has a cooperative education program with the National Nuclear Security Administration.
+- **(f)** Coordination of benefits A scholarship or fellowship awarded under the program established under this section shall be taken into account in determining the eligibility of an individual receiving such scholarship or fellowship for Federal student financial assistance provided under title IV of the Higher Education Act of 1965 (20 U.S.C. 1070 et seq.).
+- **(g)** Report to Congress Not later than January 1, 2010, the Administrator shall submit to the congressional defense committees a report on the activities carried out under the program established under this section, including any recommendations for future activities under such program.
+- **(h)** Funding Of the amounts authorized to be appropriated by section 3101(a)(2) 1 1 See References in Text note below. for defense nuclear nonproliferation activities, $3,000,000 shall be available to carry out the program established under this section.
 
 ## Source Credit
 
 *([Pub. L. 110–417, div. C, title XXXI, § 3113](https://www.govinfo.gov/link/plaw/110/public/417), Oct. 14, 2008, [122 Stat. 4754](https://www.govinfo.gov/link/statute/122/4754); [Pub. L. 111–383, div. A, title X, § 1075(e)(19)](https://www.govinfo.gov/link/plaw/111/public/383), Jan. 7, 2011, [124 Stat. 4375](https://www.govinfo.gov/link/statute/124/4375); [Pub. L. 118–159, div. C, title XXXI, § 3111(b)](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 2293](https://www.govinfo.gov/link/statute/138/2293).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text The Higher Education Act of 1965, referred to in subsec. (f), is Pub. L. 89–329, Nov. 8, 1965, 79 Stat. 1219. Title IV of the Act is classified generally to subchapter IV (§ 1070 et seq.) of chapter 28 of Title 20, Education. For complete classification of this Act to the Code, see Short Title note set out under section 1001 of Title 20 and Tables. Section 3101(a)(2), referred to in subsec. (h), is section 3101(a)(2) of Pub. L. 110–417, div. C, title XXXI, Oct. 14, 2008, 122 Stat. 4752, which is not classified to the Code.
+Codification Section was enacted as part of the Duncan Hunter National Defense Authorization Act for Fiscal Year 2009, and not as part of the National Nuclear Security Administration Act which comprises this chapter.
+Amendments 2024—Pub. L. 118–159 substituted “National Nuclear Security Administration” for “Department of Energy” and “of the Administration” for “of the Department” wherever appearing. 2011—Subsec. (b)(2). Pub. L. 111–383, § 1075(e)(19)(A), inserted closing parenthesis before semicolon. Subsec. (d)(2). Pub. L. 111–383, § 1075(e)(19)(B), substituted “fails to repay” for “fails repay”.
+Statutory Notes and Related Subsidiaries
+“Congressional Defense Committees” Defined Congressional defense committees has the meaning given that term in section 101(a)(16) of Title 10, Armed Forces, see section 3 of Pub. L. 110–417, Oct. 14, 2008, 122 Stat. 4372. See note under section 101 of Title 10.

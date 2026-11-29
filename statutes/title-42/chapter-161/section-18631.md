@@ -3,19 +3,19 @@ title: "Section 18631 - Crosscutting research and development"
 usc_title: 42
 usc_section: "18631"
 chapter: 161
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 18631"
-generated_at: "2026-11-23T21:26:33.825Z"
+generated_at: "2026-11-29T16:08:24.097Z"
 status: "active"
 ---
 
 # § 18631. Crosscutting research and development
 
-- **(a)** The Secretary shall use the capabilities of the Department to identify strategic opportunities for collaborative research, development, demonstration, and commercial application of innovative science and technologies.
-- **(b)** To the maximum extent practicable, the Secretary shall seek—
+- **(a)** In general The Secretary shall use the capabilities of the Department to identify strategic opportunities for collaborative research, development, demonstration, and commercial application of innovative science and technologies.
+- **(b)** Existing programs; coordination of activities To the maximum extent practicable, the Secretary shall seek—
   - **(1)** to leverage existing programs of the Department; and
   - **(2)** to consolidate and coordinate activities throughout the Department to promote collaboration and crosscutting approaches within programs of the Department.
-- **(c)** The Secretary shall—
+- **(c)** Additional actions The Secretary shall—
   - **(1)** prioritize activities that use all affordable domestic resources;
   - **(2)** develop a planning, evaluation, and technical assessment framework for setting objective long-term strategic goals and evaluating progress that—
     - **(A)** ensures integrity and independence; and

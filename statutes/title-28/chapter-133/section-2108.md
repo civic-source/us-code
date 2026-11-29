@@ -3,9 +3,9 @@ title: "Section 2108 - Proof of amount in controversy"
 usc_title: 28
 usc_section: "2108"
 chapter: 133
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 2108"
-generated_at: "2026-11-23T21:26:01.119Z"
+generated_at: "2026-11-29T16:07:57.750Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Where the power of any court of appeals to review a case depends upon the amount
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 963](https://www.govinfo.gov/link/statute/62/963).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 231 (Feb. 13, 1925, ch. 229, § 9, 43 Stat. 941). Words “or in the Supreme Court” were omitted. Section 7 of the 1925 act containing such words related to review by the Supreme Court of the United States of decisions of the Supreme Court of the Philippine Islands and designated a certain jurisdictional amount. Such section 7 has now become obsolete, in view of the recognition of the independence of the Philippines, title 48 U.S.C., 1940 ed., § 1240, Territories and Insular Possessions, and there is no other case wherein the power of the Supreme Court to review depends on the amount or value in controversy.

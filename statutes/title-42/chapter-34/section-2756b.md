@@ -3,11 +3,16 @@ title: "Section 2756b - Transferred"
 usc_title: 42
 usc_section: "2756b"
 chapter: 34
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2756b"
-generated_at: "2026-11-23T21:26:32.433Z"
+generated_at: "2026-11-29T16:08:22.942Z"
 status: "transferred"
 ---
 
 # § 2756b. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 2756b, originally enacted as section 448 of Pub. L. 89–329, was transferred to section 1087–58 of Title 20, Education.

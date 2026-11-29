@@ -3,9 +3,9 @@ title: "Section 433 - Character and capital qualification of entrymen"
 usc_title: 43
 usc_section: "433"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 433"
-generated_at: "2026-11-23T21:26:19.780Z"
+generated_at: "2026-11-29T16:08:13.691Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Secretary is authorized, under regulations to be promulgated by him, to requ
 ## Source Credit
 
 *(Dec. 5, 1924, ch. 4, § 4, subsec. C, [43 Stat. 702](https://www.govinfo.gov/link/statute/43/702).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Advances by Farm Security Administration as Capital Act Aug. 7, 1939, ch. 509, 53 Stat. 1238, as amended June 17, 1940, ch. 390, 54 Stat. 402; May 28, 1941, ch. 136, 55 Stat. 206; Aug. 1, 1942, ch. 540, 56 Stat. 732, authorized Secretary of the Interior during fiscal years 1940 to 1943 to consider money made available to settlers by the former Farm Security Administration to be all or part of the capital required under this section.
+Definitions The definitions in section 371 of this title apply to this section.

@@ -3,21 +3,26 @@ title: "Section 9567 - Establishment"
 usc_title: 20
 usc_section: "9567"
 chapter: 76
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 9567"
-generated_at: "2026-11-23T21:25:47.665Z"
+generated_at: "2026-11-29T16:07:44.734Z"
 status: "active"
 ---
 
 # § 9567. Establishment
 
-- **(a)** There is established in the Institute a National Center for Special Education Research (in this part referred to as the “Special Education Research Center”).
-- **(b)** The mission of the Special Education Research Center is—
+- **(a)** Establishment There is established in the Institute a National Center for Special Education Research (in this part referred to as the “Special Education Research Center”).
+- **(b)** Mission The mission of the Special Education Research Center is—
   - **(1)** to sponsor research to expand knowledge and understanding of the needs of infants, toddlers, and children with disabilities in order to improve the developmental, educational, and transitional results of such individuals;
-  - **(2)** to sponsor research to improve services provided under, and support the implementation of, the Individuals with Disabilities Education Act ( 20 U.S.C. 1400 et seq.); and
+  - **(2)** to sponsor research to improve services provided under, and support the implementation of, the Individuals with Disabilities Education Act (20 U.S.C. 1400 et seq.); and
   - **(3)** to evaluate the implementation and effectiveness of the Individuals with Disabilities Education Act in coordination with the National Center for Education Evaluation and Regional Assistance.
-- **(c)** Parts A and F, and the standards for peer review of applications and for the conduct and evaluation of research under sections 9533(a) and 9534 of this title, respectively, shall apply to the Secretary, the Director, and the Commissioner in carrying out this part.
+- **(c)** Applicability of this subchapter Parts A and F, and the standards for peer review of applications and for the conduct and evaluation of research under sections 9533(a) and 9534 of this title, respectively, shall apply to the Secretary, the Director, and the Commissioner in carrying out this part.
 
 ## Source Credit
 
 *([Pub. L. 107–279, title I, § 175](https://www.govinfo.gov/link/plaw/107/public/279), as added [Pub. L. 108–446, title II, § 201(a)(2)](https://www.govinfo.gov/link/plaw/108/public/446), Dec. 3, 2004, [118 Stat. 2799](https://www.govinfo.gov/link/statute/118/2799).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Individuals with Disabilities Education Act, referred to in subsec. (b)(2), (3), is title VI of Pub. L. 91–230, Apr. 13, 1970, 84 Stat. 175, which is classified generally to chapter 33 (§ 1400 et seq.) of this title. For complete classification of this Act to the Code, see section 1400 of this title and Tables.

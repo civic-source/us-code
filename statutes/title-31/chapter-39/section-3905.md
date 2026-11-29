@@ -3,24 +3,24 @@ title: "Section 3905 - Payment provisions relating to construction contracts"
 usc_title: 31
 usc_section: "3905"
 chapter: 39
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 3905"
-generated_at: "2026-11-23T21:26:10.602Z"
+generated_at: "2026-11-29T16:08:04.996Z"
 status: "active"
 ---
 
 # § 3905. Payment provisions relating to construction contracts
 
-- **(a)** In the event that a contractor, after making a certified payment request to an agency pursuant to section 3903(b) of this title , discovers that a portion or all of such payment request constitutes a payment for performance by such contractor that fails to conform to the specifications, terms, and conditions of its contract (hereafter in this subsection referred to as the “unearned amount”), then the contractor shall—
+- **(a)** In the event that a contractor, after making a certified payment request to an agency pursuant to section 3903(b) of this title, discovers that a portion or all of such payment request constitutes a payment for performance by such contractor that fails to conform to the specifications, terms, and conditions of its contract (hereafter in this subsection referred to as the “unearned amount”), then the contractor shall—
   - **(1)** notify the agency of such performance deficiency; and
-  - **(2)** be obligated to pay the Government an amount equal to interest on the unearned amount (computed in the manner provided in section 3903(c) of this title ), from the date of the contractor’s receipt of such unearned amount until—
+  - **(2)** be obligated to pay the Government an amount equal to interest on the unearned amount (computed in the manner provided in section 3903(c) of this title), from the date of the contractor’s receipt of such unearned amount until—
     - **(A)** the date the contractor notifies the agency that the performance deficiency has been corrected; or
     - **(B)** the date the contractor reduces the amount of any subsequent certified application for payment to such agency by an amount equal to the unearned amount.
 - **(b)** Each construction contract awarded by an agency shall include a clause that requires the prime contractor to include in each subcontract for property or services entered into by the prime contractor and a subcontractor (including a material supplier) for the purpose of performing such construction contract—
   - **(1)** a payment clause which obligates the prime contractor to pay the subcontractor for satisfactory performance under its subcontract within 7 days out of such amounts as are paid to the prime contractor by the agency under such contract; and
   - **(2)** an interest penalty clause which obligates the prime contractor to pay to the subcontractor an interest penalty on amounts due in the case of each payment not made in accordance with the payment clause included in the subcontract pursuant to paragraph (1) of this subsection—
     - **(A)** for the period beginning on the day after the required payment date and ending on the date on which payment of the amount due is made; and
-    - **(B)** computed at the rate specified by section 3902(a) of this title .
+    - **(B)** computed at the rate specified by section 3902(a) of this title.
 - **(c)** The construction contract awarded by the agency shall further require the prime contractor to include in each of its subcontracts (for the purpose of performance of such construction contract) a provision requiring the subcontractor to include a payment clause and an interest penalty clause conforming to the standards of subsection (b) of this section in each of its subcontracts and to require each of its subcontractors to include such clauses in their subcontracts with each lower-tier subcontractor or supplier.
 - **(d)** The clauses required by subsections (b) and (c) of this section shall not be construed to impair the right of a prime contractor or a subcontractor at any tier to negotiate, and to include in their subcontract, provisions which—
   - **(1)** permit the prime contractor or a subcontractor to retain (without cause) a specified percentage of each progress payment otherwise due to a subcontractor for satisfactory performance under the subcontract, without incurring any obligation to pay a late payment interest penalty, in accordance with terms and conditions agreed to by the parties to the subcontract, giving such recognition as the parties deem appropriate to the ability of a subcontractor to furnish a performance bond and a payment bond;
@@ -36,20 +36,20 @@ status: "active"
     - **(A)** make such payment within—
       - **(i)** 7 days after correction of the identified subcontract performance deficiency (unless the funds therefor must be recovered from the Government because of a reduction under paragraph (5)(A)); or
       - **(ii)** 7 days after the contractor recovers such funds from the Government; or
-    - **(B)** incur an obligation to pay a late payment interest penalty computed at the rate specified by section 3902(a) of this title ;
+    - **(B)** incur an obligation to pay a late payment interest penalty computed at the rate specified by section 3902(a) of this title;
   - **(5)** notify the Government, upon—
     - **(A)** reduction of the amount of any subsequent certified application for payment; or
     - **(B)** payment to the subcontractor of any withheld amounts of a progress payment, specifying—
       - **(i)** the amounts of the progress payments withheld under paragraph (1) of this subsection; and
       - **(ii)** the dates that such withholding began and ended; and
-  - **(6)** be obligated to pay to the Government an amount equal to interest on the withheld payments (computed in the manner provided in section 3903(c) of this title ), from the 8th day after receipt of the withheld amounts from the Government until—
+  - **(6)** be obligated to pay to the Government an amount equal to interest on the withheld payments (computed in the manner provided in section 3903(c) of this title), from the 8th day after receipt of the withheld amounts from the Government until—
     - **(A)** the day the identified subcontractor performance deficiency is corrected; or
     - **(B)** the date that any subsequent payment is reduced under paragraph (5)(A).
 - **(f)**
-  - **(1)** If a prime contractor, after making payment to a first-tier subcontractor, receives from a supplier or subcontractor of the first-tier subcontractor (hereafter referred to as a “second-tier subcontractor”) a written notice in accordance with section 3133(b) of title 40 , asserting a deficiency in such first-tier subcontractor’s performance under the contract for which the prime contractor may be ultimately liable, and the prime contractor determines that all or a portion of future payments otherwise due such first-tier subcontractor is subject to withholding in accordance with the subcontract agreement, then the prime contractor may, without incurring an obligation to pay an interest penalty under subsection (e)(6) of this section—
+  - **(1)** If a prime contractor, after making payment to a first-tier subcontractor, receives from a supplier or subcontractor of the first-tier subcontractor (hereafter referred to as a “second-tier subcontractor”) a written notice in accordance with section 3133(b) of title 40, asserting a deficiency in such first-tier subcontractor’s performance under the contract for which the prime contractor may be ultimately liable, and the prime contractor determines that all or a portion of future payments otherwise due such first-tier subcontractor is subject to withholding in accordance with the subcontract agreement, then the prime contractor may, without incurring an obligation to pay an interest penalty under subsection (e)(6) of this section—
     - **(A)** furnish to the first-tier subcontractor a notice conforming to the standards of subsection (g) of this section as soon as practicable upon making such determination; and
     - **(B)** withhold from the first-tier subcontractor’s next available progress payment or payments an amount not to exceed the amount specified in the notice of withholding furnished under subparagraph (A) of this paragraph.
-  - **(2)** As soon as practicable, but not later than 7 days after receipt of satisfactory written notification that the identified subcontract performance deficiency has been corrected, the prime contractor shall pay the amount withheld under paragraph (1)(B) of this subsection to such first-tier subcontractor, or shall incur an obligation to pay a late payment interest penalty to such first-tier subcontractor computed at the rate specified by section 3902(a) of this title .
+  - **(2)** As soon as practicable, but not later than 7 days after receipt of satisfactory written notification that the identified subcontract performance deficiency has been corrected, the prime contractor shall pay the amount withheld under paragraph (1)(B) of this subsection to such first-tier subcontractor, or shall incur an obligation to pay a late payment interest penalty to such first-tier subcontractor computed at the rate specified by section 3902(a) of this title.
 - **(g)** A written notice of any withholding shall be issued to a subcontractor (with a copy to the Government of any such notice issued by a prime contractor), specifying—
   - **(1)** the amount to be withheld;
   - **(2)** the specific causes for the withholding under the terms of the subcontract; and
@@ -62,3 +62,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 100–496, § 9(a)(2)](https://www.govinfo.gov/link/plaw/100/public/496), Oct. 17, 1988, [102 Stat. 2460](https://www.govinfo.gov/link/statute/102/2460); amended [Pub. L. 107–217, § 3(h)(7)](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1300](https://www.govinfo.gov/link/statute/116/1300).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3905 was renumbered section 3906 of this title.
+Amendments 2002—Subsec. (f)(1). Pub. L. 107–217 substituted “section 3133(b) of title 40” for “section 2 of the Act of August 24, 1935 (40 U.S.C. 270b)”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section applicable to payments under contracts awarded, contracts renewed, and contract options exercised during or after the first fiscal quarter which begins more than 90 days after Oct. 17, 1988, see section 14(a) of Pub. L. 100–496, set out as an Effective Date of 1988 Amendment note under section 3902 of this title.

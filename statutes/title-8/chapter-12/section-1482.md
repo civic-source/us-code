@@ -1,13 +1,19 @@
 ---
-title: "Section 1482 - Repealed. Pub. L. 95–432, § 1 , Oct. 10, 1978 , 92 Stat. 1046"
+title: "Section 1482 - Repealed. Pub. L. 95–432, § 1, Oct. 10, 1978, 92 Stat. 1046"
 usc_title: 8
 usc_section: "1482"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 1482"
-generated_at: "2026-11-23T21:25:25.199Z"
+generated_at: "2026-11-29T16:07:23.476Z"
 status: "repealed"
 ---
 
-# § 1482. Repealed. Pub. L. 95–432, § 1 , Oct. 10, 1978 , 92 Stat. 1046
+# § 1482. Repealed. Pub. L. 95–432, § 1, Oct. 10, 1978, 92 Stat. 1046
 
+
+## Notes
+
+Section, act June 27, 1952, ch. 477, title III, ch. 3, § 350, 66 Stat. 269, provided that an individual with dual nationality who voluntarily claims the benefits of the foreign state nationality loses his United States nationality by having continuous residence in the foreign state for 3 years after having attained 22 years of age unless prior to the 3 year period he takes an oath of allegiance to the United States, or his residence in the foreign state was for a reason specified in section 1485(1), (2), (4), (5), (6), (7), or (8) of this title or section 1486(1) or (2) of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Pub. L. 95–432, § 1, Oct. 10, 1978, 92 Stat. 1046, provided that repeal of this section is effective Oct. 10, 1978.

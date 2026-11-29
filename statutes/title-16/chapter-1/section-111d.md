@@ -3,15 +3,15 @@ title: "Section 111d - Acquisition of lands within boundaries of park"
 usc_title: 16
 usc_section: "111d"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 111d"
-generated_at: "2026-11-23T21:25:51.380Z"
+generated_at: "2026-11-29T16:07:46.576Z"
 status: "active"
 ---
 
 # § 111d. Acquisition of lands within boundaries of park
 
-The Secretary of the Interior may acquire by purchase, with donated or appropriated funds, lands and interests in lands within the boundaries of Mesa Verde National Park as revised by section 111c of this title .
+The Secretary of the Interior may acquire by purchase, with donated or appropriated funds, lands and interests in lands within the boundaries of Mesa Verde National Park as revised by section 111c of this title.
 
 
 ## Source Credit

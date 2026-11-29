@@ -3,9 +3,9 @@ title: "Section 11364 - Authorization of appropriations"
 usc_title: 42
 usc_section: "11364"
 chapter: 119
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 11364"
-generated_at: "2026-11-23T21:26:33.415Z"
+generated_at: "2026-11-29T16:08:23.769Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ There are authorized to be appropriated to carry out this subchapter $2,200,000,
 ## Source Credit
 
 *([Pub. L. 100–77, title IV, § 408](https://www.govinfo.gov/link/plaw/100/public/77), as added [Pub. L. 111–22, div. B, title I, § 1105](https://www.govinfo.gov/link/plaw/111/public/22), May 20, 2009, [123 Stat. 1678](https://www.govinfo.gov/link/statute/123/1678).)*
+
+## Notes
+
+Editorial Notes
+Codification Section 1105 of Pub. L. 111–22, which directed amendment of subtitle A of the McKinney-Vento Homeless Assistance Act by adding this section at the end, was executed by adding this section at the end of subtitle A of title IV of Pub. L. 100–77 (this part), to reflect the probable intent of Congress.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the earlier of 18 months after May 20, 2009, or 3 months after publication of certain final regulations by Secretary of Housing and Urban Development, see section 1503 of Pub. L. 111–22, set out as an Effective Date of 2009 Amendment note under section 11302 of this title.

@@ -3,18 +3,18 @@ title: "Section 50901 - Confidentiality of peer support communications"
 usc_title: 34
 usc_section: "50901"
 chapter: 509
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 50901"
-generated_at: "2026-11-23T21:26:09.855Z"
+generated_at: "2026-11-29T16:08:05.793Z"
 status: "active"
 ---
 
 # § 50901. Confidentiality of peer support communications
 
-- **(a)** In this section:
-  - **(1)** The term “law enforcement agency” means a Federal agency that employs a law enforcement officer.
-  - **(2)** The term “law enforcement officer” has the meaning given the term “Federal law enforcement officer” in section 115 of title 18 .
-  - **(3)** The term “peer support communication” includes—
+- **(a)** Definitions In this section:
+  - **(1)** Law enforcement agency The term “law enforcement agency” means a Federal agency that employs a law enforcement officer.
+  - **(2)** Law enforcement officer The term “law enforcement officer” has the meaning given the term “Federal law enforcement officer” in section 115 of title 18.
+  - **(3)** Peer support communication The term “peer support communication” includes—
     - **(A)** an oral or written communication made in the course of a peer support counseling session;
     - **(B)** a note or report arising out of a peer support counseling session;
     - **(C)** a record of a peer support counseling session; or
@@ -22,16 +22,16 @@ status: "active"
       - **(i)** another peer support specialist;
       - **(ii)** a staff member of a peer support counseling program; or
       - **(iii)** a supervisor of the peer support specialist.
-  - **(4)** The term “peer support counseling program” means a program provided by a law enforcement agency that provides counseling services from a peer support specialist to a law enforcement officer of the agency.
-  - **(5)** The term “peer support counseling session” means any counseling formally provided through a peer support counseling program between a peer support specialist and 1 or more law enforcement officers.
-  - **(6)** The term “peer support participant” means a law enforcement officer who receives counseling services from a peer support specialist.
-  - **(7)** The term “peer support specialist” means a law enforcement officer who—
+  - **(4)** Peer support counseling program The term “peer support counseling program” means a program provided by a law enforcement agency that provides counseling services from a peer support specialist to a law enforcement officer of the agency.
+  - **(5)** Peer support counseling session The term “peer support counseling session” means any counseling formally provided through a peer support counseling program between a peer support specialist and 1 or more law enforcement officers.
+  - **(6)** Peer support participant The term “peer support participant” means a law enforcement officer who receives counseling services from a peer support specialist.
+  - **(7)** Peer support specialist The term “peer support specialist” means a law enforcement officer who—
     - **(A)** has received training in—
       - **(i)** peer support counseling; and
       - **(ii)** providing emotional and moral support to law enforcement officers who have been involved in or exposed to an emotionally traumatic experience in the course of employment; and
     - **(B)** is designated by a law enforcement agency to provide the services described in subparagraph (A).
-- **(b)** Except as provided in subsection (c), a peer support specialist or a peer support participant may not disclose the contents of a peer support communication to an individual who was not a party to the peer support communication.
-- **(c)** Subsection (b) shall not apply to a peer support communication if—
+- **(b)** Prohibition Except as provided in subsection (c), a peer support specialist or a peer support participant may not disclose the contents of a peer support communication to an individual who was not a party to the peer support communication.
+- **(c)** Exceptions Subsection (b) shall not apply to a peer support communication if—
   - **(1)** the peer support communication contains—
     - **(A)** an explicit threat of suicide by an individual in which the individual—
       - **(i)** shares—
@@ -52,11 +52,16 @@ status: "active"
     - **(D)** the communication made in the course of a peer support counseling session that the peer support communication is regarding;
   - **(3)** a court of competent jurisdiction issues an order or subpoena requiring the disclosure of the peer support communication; or
   - **(4)** the peer support communication contains information that is required by law to be disclosed.
-- **(d)** Nothing in subsection (b) shall be construed to prohibit the disclosure of—
+- **(d)** Rule of construction Nothing in subsection (b) shall be construed to prohibit the disclosure of—
   - **(1)** an observation made by a law enforcement officer of a peer support participant outside of a peer support counseling session; or
   - **(2)** knowledge of a law enforcement officer about a peer support participant not gained from a peer support communication.
-- **(e)** Before the initial peer support counseling session of a peer support participant, a peer support specialist shall inform the peer support participant in writing of the confidentiality requirement under subsection (b) and the exceptions to the requirement under subsection (c).
+- **(e)** Disclosure of rights Before the initial peer support counseling session of a peer support participant, a peer support specialist shall inform the peer support participant in writing of the confidentiality requirement under subsection (b) and the exceptions to the requirement under subsection (c).
 
 ## Source Credit
 
 *([Pub. L. 117–60, § 2](https://www.govinfo.gov/link/plaw/117/public/60), Nov. 18, 2021, [135 Stat. 1470](https://www.govinfo.gov/link/statute/135/1470).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title For short title of Pub. L. 117–60, which is classified to this chapter, as the “Confidentiality Opportunities for Peer Support Counseling Act” and also as the “COPS Counseling Act”, see section 1 of Pub. L. 117–60, set out as a Short Title of 2021 Amendment note under section 10101 of this title.

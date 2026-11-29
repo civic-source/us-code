@@ -3,9 +3,9 @@ title: "Section 544a - Purposes"
 usc_title: 16
 usc_section: "544a"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 544a"
-generated_at: "2026-11-23T21:25:51.666Z"
+generated_at: "2026-11-29T16:07:46.891Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 The purposes of sections 544 to 544p of this title are—
 
-  - **(1)** to establish a national scenic area to protect and provide for the enhancement of the scenic, cultural, recreational, and natural resources of the Columbia River Gorge; and
-  - **(2)** to protect and support the economy of the Columbia River Gorge area by encouraging growth to occur in existing urban areas and by allowing future economic development in a manner that is consistent with paragraph (1).
+- **(1)** to establish a national scenic area to protect and provide for the enhancement of the scenic, cultural, recreational, and natural resources of the Columbia River Gorge; and
+- **(2)** to protect and support the economy of the Columbia River Gorge area by encouraging growth to occur in existing urban areas and by allowing future economic development in a manner that is consistent with paragraph (1).
 
 ## Source Credit
 

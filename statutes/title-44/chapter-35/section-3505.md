@@ -3,9 +3,9 @@ title: "Section 3505 - Assignment of tasks and deadlines"
 usc_title: 44
 usc_section: "3505"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 3505"
-generated_at: "2026-11-23T21:26:18.425Z"
+generated_at: "2026-11-29T16:08:14.162Z"
 status: "active"
 ---
 
@@ -26,7 +26,7 @@ status: "active"
       - **(iii)** meeting the information technology needs of the Federal Government in accordance with the purposes of this subchapter; and
     - **(C)** a description of progress in applying information resources management to improve agency performance and the accomplishment of missions.
 - **(b)** For purposes of any pilot project conducted under subsection (a)(2), the Director may, after consultation with the agency head, waive the application of any administrative directive issued by an agency with which the project is conducted, including any directive requiring a collection of information, after giving timely notice to the public and the Congress regarding the need for such waiver.
-- **(c)**
+- **(c)** 1 1 So in original. Two subsecs. (c) have been enacted. Inventory of Major Information Systems.—
   - **(1)** The head of each agency shall develop and maintain an inventory of major information systems (including major national security systems) operated by or under the control of such agency.
   - **(2)** The identification of information systems in an inventory under this subsection shall include an identification of the interfaces between each such system and all other systems or networks, including those not operated by or under the control of the agency.
   - **(3)** Such inventory shall be—
@@ -36,10 +36,10 @@ status: "active"
       - **(i)** preparation and maintenance of the inventory of information resources under section 3506(b)(4);
       - **(ii)** information technology planning, budgeting, acquisition, and management under section 3506(h), subtitle III of title 40, and related laws and guidance;
       - **(iii)** monitoring, testing, and evaluation of information security controls under subchapter II;
-      - **(iv)** preparation of the index of major information systems required under section 552(g) of title 5 , United States Code; and
+      - **(iv)** preparation of the index of major information systems required under section 552(g) of title 5, United States Code; and
       - **(v)** preparation of information system inventories required for records management under chapters 21, 29, 31, and 33.
   - **(4)** The Director shall issue guidance for and oversee the implementation of the requirements of this subsection.
-- **(c)**
+- **(c)** 1 Inventory of Information Systems.—
   - **(1)** The head of each agency shall develop and maintain an inventory of the information systems (including national security systems) operated by or under the control of such agency;
   - **(2)** The identification of information systems in an inventory under this subsection shall include an identification of the interfaces between each such system and all other systems or networks, including those not operated by or under the control of the agency;
   - **(3)** Such inventory shall be—
@@ -49,14 +49,21 @@ status: "active"
       - **(i)** preparation and maintenance of the inventory of information resources under section 3506(b)(4);
       - **(ii)** information technology planning, budgeting, acquisition, and management under section 3506(h), subtitle III of title 40, and related laws and guidance;
       - **(iii)** monitoring, testing, and evaluation of information security controls under subchapter II;
-      - **(iv)** preparation of the index of major information systems required under section 552(g) of title 5 , United States Code; and
+      - **(iv)** preparation of the index of major information systems required under section 552(g) of title 5, United States Code; and
       - **(v)** preparation of information system inventories required for records management under chapters 21, 29, 31, and 33.
   - **(4)** The Director shall issue guidance for and oversee the implementation of the requirements of this subsection.
 
-Inventory of Major Information Systems
-
-Inventory of Information Systems
-
 ## Source Credit
 
-*(Added [Pub. L. 104–13, § 2](https://www.govinfo.gov/link/plaw/104/public/13), May 22, 1995, [109 Stat. 170](https://www.govinfo.gov/link/statute/109/170); amended [Pub. L. 106–398, § 1 [[div. A]](https://www.govinfo.gov/link/plaw/106/public/398), title X, § 1064(b)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–275; [Pub. L. 107–296, title X, § 1005(c)(2)](https://www.govinfo.gov/link/plaw/107/public/296), Nov. 25, 2002, [116 Stat. 2272](https://www.govinfo.gov/link/statute/116/2272); [Pub. L. 107–347, title III, § 305(c)(2)](https://www.govinfo.gov/link/plaw/107/public/347), Dec. 17, 2002, [116 Stat. 2961](https://www.govinfo.gov/link/statute/116/2961).)*
+*(Added [Pub. L. 104–13, § 2](https://www.govinfo.gov/link/plaw/104/public/13), May 22, 1995, [109 Stat. 170](https://www.govinfo.gov/link/statute/109/170); amended [Pub. L. 106–398, § 1 \[\[div. A\]](https://www.govinfo.gov/link/plaw/106/public/398), title X, § 1064(b)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–275; [Pub. L. 107–296, title X, § 1005(c)(2)](https://www.govinfo.gov/link/plaw/107/public/296), Nov. 25, 2002, [116 Stat. 2272](https://www.govinfo.gov/link/statute/116/2272); [Pub. L. 107–347, title III, § 305(c)(2)](https://www.govinfo.gov/link/plaw/107/public/347), Dec. 17, 2002, [116 Stat. 2961](https://www.govinfo.gov/link/statute/116/2961).)*
+
+## Notes
+
+1 So in original. Two subsecs. (c) have been enacted.
+Editorial Notes
+Prior Provisions A prior section 3505, added Pub. L. 96–511, § 2(a), Dec. 11, 1980, 94 Stat. 2818; amended Pub. L. 99–500, § 101(m) [title VIII, § 815], Oct. 18, 1986, 100 Stat. 1783–308, 1783–337, and Pub. L. 99–591, § 101(m) [title VIII, § 815], Oct. 30, 1986, 100 Stat. 3341–308, 3341–337, related to assignment of tasks and deadlines prior to the general amendment of this chapter by Pub. L. 104–13. Another prior section 3505, Pub. L. 90–620, Oct. 22, 1968, 82 Stat. 1303, prohibited independent collection by an agency, prior to the general amendment of this chapter by Pub. L. 96–511. See section 3509 of this title.
+Amendments 2002—Subsec. (c). Pub. L. 107–347, added subsec. (c) relating to inventory of major information systems. Pub. L. 107–296 added subsec. (c) relating to inventory of information systems. 2000—Subsec. (a). Pub. L. 106–398 substituted “subchapter” for “chapter” in introductory provisions and pars. (2) and (3)(B)(iii).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2002 Amendment Amendment by Pub. L. 107–347 effective Dec. 17, 2002, see section 402(b) of Pub. L. 107–347, set out as a note under section 3504 of this title. Amendment by Pub. L. 107–296 effective 60 days after Nov. 25, 2002, see section 4 of Pub. L. 107–296, set out as an Effective Date note under section 101 of Title 6, Domestic Security.
+Effective Date of 2000 Amendment Amendment by Pub. L. 106–398 effective 30 days after Oct. 30, 2000, see section 1 [[div. A], title X, § 1065] of Pub. L. 106–398, Oct. 30, 2000, 114 Stat. 1654, formerly set out as an Effective Date note under former section 3531 of this title.
+Effective Date Section effective Oct. 1, 1995, except as otherwise provided, see section 4(a) of Pub. L. 104–13, set out as a note under section 3501 of this title.

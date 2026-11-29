@@ -3,9 +3,9 @@ title: "Section 4071k - Spousal agreements"
 usc_title: 22
 usc_section: "4071k"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4071k"
-generated_at: "2026-11-23T21:25:58.623Z"
+generated_at: "2026-11-29T16:07:53.764Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ A spousal agreement is any written agreement (properly authenticated as determin
 ## Source Credit
 
 *([Pub. L. 96–465, title I, § 862](https://www.govinfo.gov/link/plaw/96/public/465), as added [Pub. L. 99–335, title IV, § 415](https://www.govinfo.gov/link/plaw/99/public/335), June 6, 1986, [100 Stat. 621](https://www.govinfo.gov/link/statute/100/621).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 96–465, Oct. 17, 1980, 94 Stat. 2071, known as the Foreign Service Act of 1980, which is classified principally to this chapter (§ 3901 et seq.). For complete classification of this Act to the Code, see Short Title note set out under section 3901 of this title and Tables.

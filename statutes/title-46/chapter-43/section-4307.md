@@ -3,9 +3,9 @@ title: "Section 4307 - Prohibited acts"
 usc_title: 46
 usc_section: "4307"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 4307"
-generated_at: "2026-11-23T21:26:37.063Z"
+generated_at: "2026-11-29T16:08:26.968Z"
 status: "active"
 ---
 
@@ -36,3 +36,9 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 531](https://www.govinfo.gov/link/statute/97/531); [Pub. L. 98–557, § 8(a)](https://www.govinfo.gov/link/plaw/98/public/557), Oct. 30, 1984, [98 Stat. 2862](https://www.govinfo.gov/link/statute/98/2862).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 4307(a) 46:1461(a) 4307(b) 46:1461(c) Section 4307 prohibits certain acts in the manufacture and operation of recreational vessels.
+Editorial Notes
+Amendments 1984—Subsec. (a)(1)(A). Pub. L. 98–557 designated existing provisions as cl. (i), substituted “and” for “or”, and added cl. (ii).

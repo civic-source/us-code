@@ -3,17 +3,17 @@ title: "Section 7410 - Cross references"
 usc_title: 26
 usc_section: "7410"
 chapter: 76
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 7410"
-generated_at: "2026-11-23T21:26:06.953Z"
+generated_at: "2026-11-29T16:08:02.523Z"
 status: "active"
 ---
 
 # § 7410. Cross references
 
-  - **(1)** For provisions for collecting taxes in general, see chapter 64.
-  - **(2)** For venue in a civil action for the collection of any tax, see section 1396 of Title 28 of the United States Code.
-  - **(3)** For venue of a proceeding for the recovery of any fine, penalty, or forfeiture, see section 1395 of Title 28 of the United States Code.
+- **(1)** For provisions for collecting taxes in general, see chapter 64.
+- **(2)** For venue in a civil action for the collection of any tax, see section 1396 of Title 28 of the United States Code.
+- **(3)** For venue of a proceeding for the recovery of any fine, penalty, or forfeiture, see section 1395 of Title 28 of the United States Code.
 
 ## Source Credit
 

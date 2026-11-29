@@ -3,9 +3,9 @@ title: "Section 1771 - Congressional declaration of purpose"
 usc_title: 42
 usc_section: "1771"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1771"
-generated_at: "2026-11-23T21:26:32.167Z"
+generated_at: "2026-11-29T16:08:22.737Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ In recognition of the demonstrated relationship between food and good nutrition 
 ## Source Credit
 
 *([Pub. L. 89–642, § 2](https://www.govinfo.gov/link/plaw/89/public/642), Oct. 11, 1966, [80 Stat. 885](https://www.govinfo.gov/link/statute/80/885).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title of 2022 Amendment Pub. L. 117–129, § 1, May 21, 2022, 136 Stat. 1225, provided that: “This Act [amending section 1786 of this title] may be cited as the ‘Access to Baby Formula Act of 2022’.”
+Short Title of 2008 Amendment Pub. L. 110–247, § 1, June 20, 2008, 122 Stat. 2314, provided that: “This Act [enacting section 1792 of this title and provisions set out as notes under section 1792 of this title] may be cited as the ‘Federal Food Donation Act of 2008’.”
+Short Title of 1992 Amendments Pub. L. 102–512, § 1, Oct. 24, 1992, 106 Stat. 3363, provided that: “This Act [amending sections 1769, 1776, and 1786 of this title and enacting provisions set out as notes under this section and sections 1769 and 1786 of this title] may be cited as the ‘Children’s Nutrition Assistance Act of 1992’.” Pub. L. 102–512, title I, § 101, Oct. 24, 1992, 106 Stat. 3363, provided that: “This title [amending sections 1769 and 1776 of this title and enacting provisions set out as a note under section 1769 of this title] may be cited as the ‘Homeless Children’s Assistance Act of 1992’.” Pub. L. 102–512, title II, § 201, Oct. 24, 1992, 106 Stat. 3364, provided that: “This title [amending section 1786 of this title and enacting provisions set out as notes under section 1786 of this title] may be cited as the ‘WIC Infant Formula Procurement Act of 1992’.” Pub. L. 102–314, § 1, July 2, 1992, 106 Stat. 280, provided that: “This Act [amending section 1786 of this title and enacting provisions set out as notes under section 1786 of this title] may be cited as the ‘WIC Farmers’ Market Nutrition Act of 1992’.”
+Short Title Pub. L. 89–642, § 1, Oct. 11, 1966, 80 Stat. 885, provided: “That this Act [enacting this chapter] may be cited as the ‘Child Nutrition Act of 1966’.”

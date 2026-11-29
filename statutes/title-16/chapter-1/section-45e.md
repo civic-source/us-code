@@ -3,9 +3,9 @@ title: "Section 45e - Violations of park regulations; penalty"
 usc_title: 16
 usc_section: "45e"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 45e"
-generated_at: "2026-11-23T21:25:51.368Z"
+generated_at: "2026-11-29T16:07:46.562Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any person found guilty of violating any of the provisions of this Act or any ru
 ## Source Credit
 
 *(July 3, 1926, ch. 744, § 5, [44 Stat. 820](https://www.govinfo.gov/link/statute/44/820).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is act July 3, 1926, which is classified to sections 45a, 45b to 45e, and 688 of this title. For complete classification of this Act to the Code, see Tables.

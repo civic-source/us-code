@@ -3,9 +3,9 @@ title: "Section 796j - “Older individual who is blind” defined"
 usc_title: 29
 usc_section: "796j"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 796j"
-generated_at: "2026-11-23T21:26:02.220Z"
+generated_at: "2026-11-29T16:07:56.669Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ For purposes of this part, the term “older individual who is blind” means an
 ## Source Credit
 
 *([Pub. L. 93–112, title VII, § 751](https://www.govinfo.gov/link/plaw/93/public/112), as added [Pub. L. 105–220, title IV, § 410](https://www.govinfo.gov/link/plaw/105/public/220), Aug. 7, 1998, [112 Stat. 1237](https://www.govinfo.gov/link/statute/112/1237).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 796j, Pub. L. 93–112, title VII, § 751, as added Pub. L. 102–569, title VII, § 703(a), Oct. 29, 1992, 106 Stat. 4464, defined “older individual who is blind”, prior to the general amendment of this subchapter by Pub. L. 105–220.

@@ -1,13 +1,17 @@
 ---
-title: "Section 219 - Repealed. Pub. L. 100–17, title I, § 133(e)(1) , Apr. 2, 1987 , 101 Stat. 173 ]"
+title: "Section 219 - Repealed. Pub. L. 100–17, title I, § 133(e)(1), Apr. 2, 1987, 101 Stat. 173]"
 usc_title: 23
 usc_section: "219"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "23 U.S.C. § 219"
-generated_at: "2026-11-23T21:25:53.918Z"
+generated_at: "2026-11-29T16:07:49.429Z"
 status: "repealed"
 ---
 
-# [§ 219. Repealed. Pub. L. 100–17, title I, § 133(e)(1) , Apr. 2, 1987 , 101 Stat. 173 ]
+# [§ 219. Repealed. Pub. L. 100–17, title I, § 133(e)(1), Apr. 2, 1987, 101 Stat. 173]
 
+
+## Notes
+
+Section, added Pub. L. 93–643, § 122(a), Jan. 4, 1975, 88 Stat. 2289; amended Pub. L. 94–280, title I, § 135(a), May 5, 1976, 90 Stat. 441; Pub. L. 95–599, title I, § 168(d), Nov. 6, 1978, 92 Stat. 2723; Pub. L. 96–106, § 10(a), Nov. 9, 1979, 93 Stat. 798, related to projects for safer off-system roads.

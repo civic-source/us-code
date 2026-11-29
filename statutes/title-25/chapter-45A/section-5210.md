@@ -3,9 +3,9 @@ title: "Section 5210 - Payment of gross production taxes; method"
 usc_title: 25
 usc_section: "5210"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 5210"
-generated_at: "2026-11-23T21:25:54.721Z"
+generated_at: "2026-11-29T16:07:50.346Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Whenever restricted Indian lands in the State of Oklahoma are subject to gross p
 ## Source Credit
 
 *(Aug. 25, 1937, ch. 772, [50 Stat. 806](https://www.govinfo.gov/link/statute/50/806).)*
+
+## Notes
+
+Editorial Notes
+Codification This section was not enacted as part of act June 26, 1936, ch. 831, 49 Stat. 1967, which comprises this chapter. Section was formerly classified to section 510 of this title prior to editorial reclassification and renumbering as this section.

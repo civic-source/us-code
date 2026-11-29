@@ -3,9 +3,9 @@ title: "Section 123 - Continuance of land offices when required by public conven
 usc_title: 43
 usc_section: "123"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 123"
-generated_at: "2026-11-23T21:26:19.745Z"
+generated_at: "2026-11-29T16:08:13.645Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary of the Interior may continue any land district in which is situate
 ## Source Credit
 
 *(R.S. § 2249.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 2249 derived from act Sept. 4, 1841, ch. 16, § 7, 5 Stat. 455.
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out under section 1451 of this title.

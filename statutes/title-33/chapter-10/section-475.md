@@ -3,9 +3,9 @@ title: "Section 475 - Regulations for Pearl Harbor, Hawaii"
 usc_title: 33
 usc_section: "475"
 chapter: 10
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 475"
-generated_at: "2026-11-23T21:26:11.308Z"
+generated_at: "2026-11-29T16:08:06.528Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ For the proper control, protection, and defense of the naval station, harbor, an
 ## Source Credit
 
 *(Aug. 22, 1912, ch. 335, [37 Stat. 341](https://www.govinfo.gov/link/statute/37/341).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is from the Naval Appropriation Act for 1913.
+Executive Documents
+Admission of Hawaii as State Admission of Hawaii into the Union was accomplished Aug. 21, 1959, on issuance of Proc. No. 3309, Aug. 21, 1959, 24 F.R. 6868, 73 Stat. c74, as required by sections 1 and 7(c) of Pub. L. 86–3, Mar. 18, 1959, 73 Stat. 4, set out as notes preceding section 491 of Title 48, Territories and Insular Possessions.

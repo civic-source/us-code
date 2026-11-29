@@ -1,13 +1,17 @@
 ---
-title: "Section 3 - Repealed. Pub. L. 104–127, title I, § 171(b)(2)(E) , Apr. 4, 1996 , 110 Stat. 938"
+title: "Section 3 - Repealed. Pub. L. 104–127, title I, § 171(b)(2)(E), Apr. 4, 1996, 110 Stat. 938"
 usc_title: 7
 usc_section: "3"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 3"
-generated_at: "2026-11-23T21:25:28.079Z"
+generated_at: "2026-11-29T16:07:26.170Z"
 status: "repealed"
 ---
 
-# § 1445c–3. Repealed. Pub. L. 104–127, title I, § 171(b)(2)(E) , Apr. 4, 1996 , 110 Stat. 938
+# § 1445c–3. Repealed. Pub. L. 104–127, title I, § 171(b)(2)(E), Apr. 4, 1996, 110 Stat. 938
 
+
+## Notes
+
+Section, act Oct. 31, 1949, ch. 792, title I, § 108B, as added Nov. 28, 1990, Pub. L. 101–624, title VIII, § 806(3), 104 Stat. 3475; amended Nov. 5, 1990, Pub. L. 101–508, title I, § 1105(b), 104 Stat. 1388–3; Dec. 13, 1991, Pub. L. 102–237, title I, § 117(b)(1)(B), 105 Stat. 1841; Aug. 10, 1993, Pub. L. 103–66, title I, § 1109(a), 107 Stat. 325, related to price support program for 1991 through 1997 crops of peanuts.

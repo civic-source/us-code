@@ -3,9 +3,9 @@ title: "Section 20101 - Members in Space Force active status: amount of annual t
 usc_title: 10
 usc_section: "20101"
 chapter: 2003
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 20101"
-generated_at: "2026-11-23T21:25:33.082Z"
+generated_at: "2026-11-29T16:07:31.919Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 Except as specifically provided in regulations prescribed by the Secretary of Defense, a member of the Space Force in a space force active status who is not serving on sustained duty shall be required to—
 
-  - **(1)** participate in at least 48 scheduled drills or training periods during each year and serve on active duty for not less than 14 days (exclusive of travel time) during each year; or
-  - **(2)** serve on active duty for training for not more than 30 days during each year.
+- **(1)** participate in at least 48 scheduled drills or training periods during each year and serve on active duty for not less than 14 days (exclusive of travel time) during each year; or
+- **(2)** serve on active duty for training for not more than 30 days during each year.
 
 ## Source Credit
 

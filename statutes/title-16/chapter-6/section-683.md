@@ -3,9 +3,9 @@ title: "Section 683 - Areas set aside for protection of game and fish; unlawfull
 usc_title: 16
 usc_section: "683"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 683"
-generated_at: "2026-11-23T21:25:51.722Z"
+generated_at: "2026-11-29T16:07:46.965Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ The President of the United States is authorized to designate such areas on any 
 ## Source Credit
 
 *(Aug. 11, 1916, ch. 313, [39 Stat. 476](https://www.govinfo.gov/link/statute/39/476); June 25, 1948, ch. 645, § 10, [62 Stat. 860](https://www.govinfo.gov/link/statute/62/860).)*
+
+## Notes
+
+Editorial Notes
+References in Text Act of March first, nineteen hundred and eleven, referred to in text, was in the original “Act of March first, nineteen hundred and eleven (Thirty-six Statutes at Large, page nine hundred and sixty-one), entitled ‘An Act to enable any State to cooperate with any other State or States, or with the United States, for the protection of watersheds of navigable streams, and to appoint a commission for the acquisition of lands for the purpose of conserving the navigability of navigable streams’ ”, which is popularly known as the Weeks Law, and which enacted former sections 513 and 514 and sections 515 to 519, 521, 552, and 563 of this title and amended sections 480 and 500 of this title. For complete classification of this Act to the Code, see Short Title note set out under section 552 of this title and Tables.
+Amendments 1948—Act June 25, 1948, struck out penal provisions (see section 41 of Title 18, Crimes and Criminal Procedure), and inserted provision relating to the unlawfulness in hunting, catching, etc. game animals, etc. under rules and regulations of Secretary of Agriculture.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1948 Amendment Section 20 of act June 25, 1948, provided that the amendment made by that act is effective Sept. 1, 1948.
+Executive Documents
+Presidential Designation The following areas have been designated by the President: Big Levels Game Refuge. Proclamation of July 6, 1935 (49 Stat. 3448). Cherokee National Game Refuges. Proclamation of Aug. 5, 1924 (43 Stat. 1964), and Oct. 22, 1934 (49 Stat. 3423). National Catahoula Wildlife Management Preserve. Proclamation of Sept. 27, 1941 (55 Stat. 1689). National Red Dirt Wildlife Management Preserve. Proclamation of Sept. 27, 1941 (55 Stat. 1688). Noontootly National Game Refuge. Proclamation of July 6, 1938 (52 Stat. 1549). Pisgah National Game Preserve. Proclamation of Oct. 17, 1916 (39 Stat. 1811).

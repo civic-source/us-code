@@ -3,9 +3,9 @@ title: "Section 2183 - Educational assistance: former captives"
 usc_title: 10
 usc_section: "2183"
 chapter: 110
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2183"
-generated_at: "2026-11-23T21:25:32.566Z"
+generated_at: "2026-11-29T16:07:30.976Z"
 status: "active"
 ---
 
@@ -19,7 +19,7 @@ status: "active"
   - **(5)** books;
   - **(6)** equipment; and
   - **(7)** other educational expenses.
-- **(b)** Except as provided in section 2184 of this title , payments shall be available under this section for a person who is a former captive for education or training that occurs—
+- **(b)** Except as provided in section 2184 of this title, payments shall be available under this section for a person who is a former captive for education or training that occurs—
   - **(1)** after the termination of the status of that person as a captive; and
   - **(2)** on or before—
     - **(A)** the end of any semester or quarter (as appropriate) that begins before the end of the 10-year period beginning on the date on which the status of that person as a captive terminates; or
@@ -29,3 +29,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 99–399, title VIII, § 806(d)(1)](https://www.govinfo.gov/link/plaw/99/public/399), Aug. 27, 1986, [100 Stat. 888](https://www.govinfo.gov/link/statute/100/888).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section applicable with respect to persons whose captive status begins after Jan. 21, 1981, see section 806(d)(3) of Pub. L. 99–399, set out as a note under 2181 of this title.

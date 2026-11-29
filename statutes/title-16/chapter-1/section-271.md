@@ -3,9 +3,9 @@ title: "Section 271 - Establishment; description of area"
 usc_title: 16
 usc_section: "271"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 271"
-generated_at: "2026-11-23T21:25:51.403Z"
+generated_at: "2026-11-29T16:07:46.598Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In order to preserve an area in the State of Utah possessing superlative scenic,
 ## Source Credit
 
 *([Pub. L. 88–590, § 1](https://www.govinfo.gov/link/plaw/88/public/590), Sept. 12, 1964, [78 Stat. 934](https://www.govinfo.gov/link/statute/78/934); [Pub. L. 92–154, § 1(a)](https://www.govinfo.gov/link/plaw/92/public/154), Nov. 12, 1971, [85 Stat. 421](https://www.govinfo.gov/link/statute/85/421).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1971—Pub. L. 92–154 substituted provision respecting revision of boundaries of the park and referring to Boundary Map on file and available for public inspection for depiction of the park area on the drawing, for prior specific detailed description of the area.

@@ -3,9 +3,9 @@ title: "Section 2 - Advisory commission"
 usc_title: 50
 usc_section: "2"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 2"
-generated_at: "2026-11-23T21:26:38.891Z"
+generated_at: "2026-11-29T16:08:28.695Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Council of National Defense shall nominate to the President, and the Preside
 ## Source Credit
 
 *(Aug. 29, 1916, ch. 418, § 2, [39 Stat. 649](https://www.govinfo.gov/link/statute/39/649).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Termination of Advisory Commissions Advisory commissions in existence on Jan. 5, 1973, to terminate not later than the expiration of the 2-year period following Jan. 5, 1973, unless, in the case of a commission established by the President or an officer of the Federal Government, such commission is renewed by appropriate action prior to the expiration of such 2-year period, or in the case of a commission established by the Congress, its duration is otherwise provided by law. Advisory commissions established after Jan. 5, 1973, to terminate not later than the expiration of the 2-year period beginning on the date of their establishment, unless, in the case of a commission established by the President or an officer of the Federal Government, such commission is renewed by appropriate action prior to the expiration of such 2-year period, or in the case of a commission established by the Congress, its duration is otherwise provided by law. See sections 1001(2) and 1013 of Title 5, Government Organization and Employees.

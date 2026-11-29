@@ -3,22 +3,22 @@ title: "Section 3720 - Office of Innovation and Entrepreneurship"
 usc_title: 15
 usc_section: "3720"
 chapter: 63
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 3720"
-generated_at: "2026-11-23T21:25:39.980Z"
+generated_at: "2026-11-29T16:07:38.435Z"
 status: "active"
 ---
 
 # § 3720. Office of Innovation and Entrepreneurship
 
-- **(a)** The Secretary shall establish an Office of Innovation and Entrepreneurship to foster innovation and the commercialization of new technologies, products, processes, and services with the goal of promoting productivity and economic growth in the United States.
-- **(b)** The Office of Innovation and Entrepreneurship shall be responsible for—
+- **(a)** In general The Secretary shall establish an Office of Innovation and Entrepreneurship to foster innovation and the commercialization of new technologies, products, processes, and services with the goal of promoting productivity and economic growth in the United States.
+- **(b)** Duties The Office of Innovation and Entrepreneurship shall be responsible for—
   - **(1)** developing policies to accelerate innovation and advance the commercialization of research and development, including federally funded research and development;
   - **(2)** identifying existing barriers to innovation and commercialization, including access to capital and other resources, and ways to overcome those barriers, particularly in States participating in the Experimental Program to Stimulate Competitive Research;
   - **(3)** providing access to relevant data, research, and technical assistance on innovation and commercialization;
   - **(4)** strengthening collaboration on and coordination of policies relating to innovation and commercialization, including those focused on the needs of small businesses and rural communities, within the Department of Commerce, between the Department of Commerce and other Federal agencies, and between the Department of Commerce and appropriate State government agencies and institutions, as appropriate; and
   - **(5)** any other duties as determined by the Secretary.
-- **(c)** The Secretary shall establish an Advisory Council on Innovation and Entrepreneurship to provide advice to the Secretary on carrying out subsection (b).
+- **(c)** Advisory committee The Secretary shall establish an Advisory Council on Innovation and Entrepreneurship to provide advice to the Secretary on carrying out subsection (b).
 
 ## Source Credit
 

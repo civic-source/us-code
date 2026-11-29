@@ -3,9 +3,9 @@ title: "Section 3749 - Burden of proof on contractor"
 usc_title: 10
 usc_section: "3749"
 chapter: 273
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 3749"
-generated_at: "2026-11-23T21:25:32.738Z"
+generated_at: "2026-11-29T16:07:31.335Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ In a proceeding before the Armed Services Board of Contract Appeals, the United 
 ## Source Credit
 
 *(Added and amended [Pub. L. 116–283, div. A, title XVIII, § 1832(a)](https://www.govinfo.gov/link/plaw/116/public/283), (h), Jan. 1, 2021, [134 Stat. 4218](https://www.govinfo.gov/link/statute/134/4218), 4222.)*
+
+## Notes
+
+Editorial Notes
+Codification The text of subsec. (j) of section 2324 of this title, which was transferred to this section and amended by Pub. L. 116–283, § 1832(h), was based on Pub. L. 100–370, § 1(f)(3)(A), July 19, 1988, 102 Stat. 846; Pub. L. 103–355, title II, § 2101(a)(10), Oct. 13, 1994, 108 Stat. 3308.
+Prior Provisions A prior section 3749 was renumbered section 7279 of this title.
+Amendments 2021—Pub. L. 116–283, § 1832(h), transferred subsec. (j) of section 2324 of this title to this section and struck out subsec. (j) designation and heading “Contractor To Have Burden of Proof” at beginning.
+Statutory Notes and Related Subsidiaries
+Effective Date Section and amendment by Pub. L. 116–283 effective Jan. 1, 2022, with additional provisions for delayed implementation and applicability of existing law, see section 1801(d) of Pub. L. 116–283, set out as an Effective Date of 2021 Amendment note preceding section 3001 of this title.

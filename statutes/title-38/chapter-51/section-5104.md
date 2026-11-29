@@ -3,9 +3,9 @@ title: "Section 5104 - Decisions and notices of decisions"
 usc_title: 38
 usc_section: "5104"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 5104"
-generated_at: "2026-11-23T21:26:16.813Z"
+generated_at: "2026-11-29T16:08:11.023Z"
 status: "active"
 ---
 
@@ -28,3 +28,13 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 101–237, title I, § 115(a)(1)](https://www.govinfo.gov/link/plaw/101/public/237), Dec. 18, 1989, [103 Stat. 2065](https://www.govinfo.gov/link/statute/103/2065), § 3004; renumbered § 5104, [Pub. L. 102–40, title IV, § 402(b)(1)](https://www.govinfo.gov/link/plaw/102/public/40), May 7, 1991, [105 Stat. 238](https://www.govinfo.gov/link/statute/105/238); amended [Pub. L. 102–54, § 14(d)(1)](https://www.govinfo.gov/link/plaw/102/public/54), June 13, 1991, [105 Stat. 285](https://www.govinfo.gov/link/statute/105/285); [Pub. L. 103–446, title XII, § 1201(d)(15)](https://www.govinfo.gov/link/plaw/103/public/446), Nov. 2, 1994, [108 Stat. 4684](https://www.govinfo.gov/link/statute/108/4684); [Pub. L. 115–55, § 2(e)](https://www.govinfo.gov/link/plaw/115/public/55), Aug. 23, 2017, [131 Stat. 1106](https://www.govinfo.gov/link/statute/131/1106); [Pub. L. 117–168, title VIII, § 807(a)(2)](https://www.govinfo.gov/link/plaw/117/public/168), Aug. 10, 2022, [136 Stat. 1806](https://www.govinfo.gov/link/statute/136/1806).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Prior section 5104 was renumbered section 8304 of this title.
+Amendments 2022—Subsecs. (c), (d). Pub. L. 117–168 added subsecs. (c) and (d). 2017—Subsec. (b). Pub. L. 115–55 amended subsec. (b) generally. Prior to amendment, subsec. (b) read as follows: “In any case where the Secretary denies a benefit sought, the notice required by subsection (a) shall also include (1) a statement of the reasons for the decision, and (2) a summary of the evidence considered by the Secretary.” 1994—Subsec. (a). Pub. L. 103–446 substituted “section 511” for “section 211(a)”. 1991—Pub. L. 102–40 renumbered section 3004 of this title as this section. Pub. L. 102–54 amended section as in effect immediately before enactment of Pub. L. 102–40 by striking out “(1)” after “(a)” and substituting “(b)” for “(2)”, “subsection (a)” for “paragraph (1) of this subsection”, “(1)” for “(A)”, and “(2)” for “(B)”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2017 Amendment Amendment by Pub. L. 115–55 applicable to all claims for which the Secretary of Veterans Affairs provides notice of a decision under this section on or after the later of 540 days after Aug. 23, 2017, or 30 days after the date on which the Secretary submits to Congress a certification of certain capabilities of the Department of Veterans Affairs to carry out the new appeals system established by Pub. L. 115–55 and to address appeals of decisions on legacy claims, with provision for early applicability of the new appeals system to certain claims, see section 2(x) of Pub. L. 115–55, set out as a note under section 101 of this title, and bracketed note thereunder.
+Effective Date Pub. L. 101–237, title I, § 115(b), Dec. 18, 1989, 103 Stat. 2066, provided that: “Section 3004 [now 5104] of title 38, United States Code, as added by subsection (a), shall apply with respect to decisions by the Secretary of Veterans Affairs made after January 31, 1990.”
+Rule of Construction Amendment by Pub. L. 117–168 not to be construed to apply subsec. (a) of this section to decisions of the Board of Veterans’ Appeals under chapter 71 of this title, see section 807(b) of Pub. L. 117–168, set out as a note under section 5100 of this title.

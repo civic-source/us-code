@@ -3,17 +3,24 @@ title: "Section 3057f - Surplus educational facilities"
 usc_title: 42
 usc_section: "3057f"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3057f"
-generated_at: "2026-11-23T21:26:32.520Z"
+generated_at: "2026-11-29T16:08:23.008Z"
 status: "active"
 ---
 
 # § 3057f. Surplus educational facilities
 
-- **(a)** Notwithstanding any other provision of law, the Secretary of the Interior through the Bureau of Indian Affairs shall make available surplus Indian educational facilities to tribal organizations, and nonprofit organizations with tribal approval, for use as multipurpose senior centers. Such centers may be altered so as to provide extended care facilities, community center facilities, nutrition services, child care services, and other supportive services.
-- **(b)** Each eligible tribal organization desiring to take advantage of such surplus facilities shall submit an application to the Secretary of the Interior at such time and in such manner, and containing or accompanied by such information, as the Secretary of the Interior determines to be necessary to carry out the provisions of this section.
+- **(a)** Multipurpose senior centers Notwithstanding any other provision of law, the Secretary of the Interior through the Bureau of Indian Affairs shall make available surplus Indian educational facilities to tribal organizations, and nonprofit organizations with tribal approval, for use as multipurpose senior centers. Such centers may be altered so as to provide extended care facilities, community center facilities, nutrition services, child care services, and other supportive services.
+- **(b)** Applications; submission; contents Each eligible tribal organization desiring to take advantage of such surplus facilities shall submit an application to the Secretary of the Interior at such time and in such manner, and containing or accompanied by such information, as the Secretary of the Interior determines to be necessary to carry out the provisions of this section.
 
 ## Source Credit
 
 *([Pub. L. 89–73, title VI, § 615](https://www.govinfo.gov/link/plaw/89/public/73), as added [Pub. L. 100–175, title I, § 171](https://www.govinfo.gov/link/plaw/100/public/175), Nov. 29, 1987, [101 Stat. 961](https://www.govinfo.gov/link/statute/101/961).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3057f, Pub. L. 89–73, title VI, § 607, as added Pub. L. 95–478, title I, § 106, Oct. 18, 1978, 92 Stat. 1551, related to payments, prior to the general amendment of this subchapter by Pub. L. 100–175. See section 3057m of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1987, except not applicable with respect to any area plan submitted under section 3026(a) of this title or any State plan submitted under section 3027(a) of this title and approved for any fiscal year beginning before Nov. 29, 1987, see section 701(a), (b) of Pub. L. 100–175, set out as an Effective Date of 1987 Amendment note under section 3001 of this title.

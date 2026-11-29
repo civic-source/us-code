@@ -3,15 +3,15 @@ title: "Section 677f - Authorization of appropriations"
 usc_title: 6
 usc_section: "677f"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 677f"
-generated_at: "2026-11-23T21:25:25.836Z"
+generated_at: "2026-11-29T16:07:24.088Z"
 status: "active"
 ---
 
 # § 677f. Authorization of appropriations
 
-There are authorized to be appropriated to the Fund $20,000,000 for fiscal year 2022 and each fiscal year thereafter until September 30, 2028 , which shall remain available until September 30, 2028 .
+There are authorized to be appropriated to the Fund $20,000,000 for fiscal year 2022 and each fiscal year thereafter until September 30, 2028, which shall remain available until September 30, 2028.
 
 
 ## Source Credit

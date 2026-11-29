@@ -3,9 +3,9 @@ title: "Section 4118 - Consultations with other interested parties"
 usc_title: 12
 usc_section: "4118"
 chapter: 42
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 4118"
-generated_at: "2026-11-23T21:25:37.166Z"
+generated_at: "2026-11-29T16:07:35.913Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Secretary shall confer with any appropriate State or local government agency
 ## Source Credit
 
 *([Pub. L. 100–242, title II, § 228](https://www.govinfo.gov/link/plaw/100/public/242), as added [Pub. L. 101–625, title VI, § 601(a)](https://www.govinfo.gov/link/plaw/101/public/625), Nov. 28, 1990, [104 Stat. 4271](https://www.govinfo.gov/link/statute/104/4271).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text This title, referred to in text, means title II of Pub. L. 100–242, as amended by Pub. L. 101–625, title VI, § 601(a), Nov. 28, 1990, 104 Stat. 4249, known as the Low-Income Housing Preservation and Resident Homeownership Act of 1990, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 4101 of this title and Tables.

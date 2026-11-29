@@ -1,13 +1,17 @@
 ---
-title: "Section 2791b - Repealed. Pub. L. 119–60, div. C, title XXXI, § 3111(b)(3) , Dec. 18, 2025 , 139 Stat. 1458"
+title: "Section 2791b - Repealed. Pub. L. 119–60, div. C, title XXXI, § 3111(b)(3), Dec. 18, 2025, 139 Stat. 1458"
 usc_title: 50
 usc_section: "2791b"
 chapter: 42
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 2791b"
-generated_at: "2026-11-23T21:26:38.982Z"
+generated_at: "2026-11-29T16:08:28.881Z"
 status: "repealed"
 ---
 
-# § 2791b. Repealed. Pub. L. 119–60, div. C, title XXXI, § 3111(b)(3) , Dec. 18, 2025 , 139 Stat. 1458
+# § 2791b. Repealed. Pub. L. 119–60, div. C, title XXXI, § 3111(b)(3), Dec. 18, 2025, 139 Stat. 1458
 
+
+## Notes
+
+Section, Pub. L. 113–235, div. D, title III, § 311, Dec. 16, 2014, 128 Stat. 2326, capped charges to individual programs, projects, or activities at the statutory maximum authorized for such activities. See section 6334 of Title 10, Armed Forces.

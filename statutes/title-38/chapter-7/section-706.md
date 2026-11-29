@@ -3,20 +3,20 @@ title: "Section 706 - Additional authority relating to recruitment and retention
 usc_title: 38
 usc_section: "706"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 706"
-generated_at: "2026-11-23T21:26:16.561Z"
+generated_at: "2026-11-29T16:08:10.672Z"
 status: "active"
 ---
 
 # § 706. Additional authority relating to recruitment and retention of personnel
 
-- **(a)** The Secretary may pay a recruitment or relocation bonus under section 5753(e) of title 5 without regard to any requirements for certification or approval under that section.
-- **(b)**
+- **(a)** Recruitment and Relocation Bonuses.— The Secretary may pay a recruitment or relocation bonus under section 5753(e) of title 5 without regard to any requirements for certification or approval under that section.
+- **(b)** Retention Bonuses.—
   - **(1)** The Secretary may pay a retention bonus under section 5754(f) of title 5 without regard to any requirement for certification or approval under that subsection.
   - **(2)** The Secretary may pay a retention bonus as specified in subsection (e)(2) of section 5754 of title 5 and may pay the bonus as a single lump-sum payment at the beginning of the full period of service required by an agreement under subsection (d) of such section.
-- **(c)** The Secretary may grant a cash award under section 4502(b) of title 5 without regard to any requirement for certification or approval under that section.
-- **(d)**
+- **(c)** Merit Awards.— The Secretary may grant a cash award under section 4502(b) of title 5 without regard to any requirement for certification or approval under that section.
+- **(d)** Incentives for Critical Skills.—
   - **(1)** Subject to the provisions of this paragraph, the Secretary may provide a critical skill incentive to an employee in a case in which the Secretary determines—
     - **(A)** the employee possesses a high-demand skill or skill that is at a shortage;
     - **(B)** such skill is directly related to the duties and responsibilities of the employee’s position; and
@@ -25,7 +25,7 @@ status: "active"
   - **(3)** Provision of an incentive under paragraph (1) shall be contingent on the employee entering into a written agreement to complete a period of employment with the Department.
   - **(4)** An incentive provided under paragraph (1) shall not be considered basic pay for any purpose.
   - **(5)** The Secretary may prescribe conditions, including with respect to eligibility, and limitations on provision of incentive 2 2 So in original. Probably should be preceded by “an”. under paragraph (1).
-  - **(6)** Incentive 3 3 So in original. Probably should be “An incentive”. provided under paragraph (1) shall not be included in the calculation of total amount of compensation under section 7431(e)(4) of this title .
+  - **(6)** Incentive 3 3 So in original. Probably should be “An incentive”. provided under paragraph (1) shall not be included in the calculation of total amount of compensation under section 7431(e)(4) of this title.
   - **(7)**
     - **(A)** Subject to subparagraph (B)(ii), a critical skill incentive may not be provided under paragraph (1) to an employee of the Department employed in a Senior Executive Service position, or a position in another comparable system for senior-level Government employees, as defined by the Secretary, whose position is at the Central Office of the Department, including the Veterans Health Administration, the Veterans Benefits Administration, and the National Cemetery Administration, regardless of the actual location where the employee performs the functions of the position.
     - **(B)**
@@ -38,39 +38,31 @@ status: "active"
     - **(C)**
       - **(i)** Not later than one year after the date of the enactment of the Protecting Regular Order for Veterans Act of 2025, and not less frequently than once each year thereafter, the Secretary shall submit to the Committee on Veterans’ Affairs of the Senate and the Committee on Veterans’ Affairs of the House of Representatives an annual report on the employees of the Department employed in a Senior Executive Service position, or a position in another comparable system for senior-level Government employees, as defined by the Secretary, who were provided a critical skill incentive under paragraph (1).
       - **(ii)** Reports submitted pursuant to clause (i) may be submitted by incorporating their contents into other congressionally mandated reports to the committees described in such clause.
-    - **(D)** In this paragraph, the term “Senior Executive Service position” has the meaning given such term in section 3132(a) of title 5 .
-- **(e)**
-  - **(1)** Subject to the provisions of this subsection, the Secretary may repay a student loan pursuant to section 5379(b) of title 5 .
+    - **(D)** In this paragraph, the term “Senior Executive Service position” has the meaning given such term in section 3132(a) of title 5.
+- **(e)** Student Loan Repayments.—
+  - **(1)** Subject to the provisions of this subsection, the Secretary may repay a student loan pursuant to section 5379(b) of title 5.
   - **(2)** Paragraph (2) of such section shall not apply to payment under this subsection.
   - **(3)** Payment under this subsection shall be made subject to such terms, limitations, or conditions as may be mutually agreed to by the Secretary and the employee concerned, except that the amount paid by the Secretary under this subsection may not exceed—
     - **(A)** $40,000 for any employee in any calendar year; or
     - **(B)** a total of $100,000 in the case of any employee.
-- **(f)**
+- **(f)** Expedited Hiring Authority for College Graduates; Competitive Service.—
   - **(1)** Subject to paragraph (2) of this subsection, the Secretary may expedite hiring for college graduates under section 3115 of title 5 without regard to subsection (e) of such section or any regulations prescribed by the Office of Personnel Management for administration of such subsection.
   - **(2)** The number of employees the Secretary may appoint under section 3115 of title 5 may not exceed the number equal to 25 percent of individuals that the Secretary appointed during the previous fiscal year to a position in the competitive service classified in a professional or administrative occupational category, at the GS–11 level, or an equivalent level, or below, under a competitive examining procedure.
-- **(g)**
-  - **(1)** Subject to paragraph (2) of this subsection, the Secretary may expedite hiring of post-secondary students under section 3116 of title 5 , without regard to subsection (d) of such section or any regulations prescribed by the Office of Personnel Management for administration of such subsection.
+- **(g)** Expedited Hiring Authority for Post-secondary Students; Competitive Service.—
+  - **(1)** Subject to paragraph (2) of this subsection, the Secretary may expedite hiring of post-secondary students under section 3116 of title 5, without regard to subsection (d) of such section or any regulations prescribed by the Office of Personnel Management for administration of such subsection.
   - **(2)** The number of employees the Secretary may appoint under section 3116 of title 5 may not exceed the number equal to 25 percent of the number of students that the Secretary appointed during the previous fiscal year to a position at the GS–11 level, or an equivalent level, or below.
-- **(h)**
+- **(h)** Pay Authority for Critical Positions.—
   - **(1)** Subject to the provisions of this subsection, the Secretary may authorize the fixing of the rate of pay for a critical position in the Department consistent with the authorities and requirements of section 5377 of title 5 that apply to the Office of Personnel Management.
   - **(2)** The Secretary may fix the rate of pay for a critical position under this subsection in excess of the limitation set forth by section 5377(d)(2) of such title.
-  - **(3)** Basic pay may not be fixed under this subsection at a rate greater than the rate payable for the Vice President of the United States established under section 104 of title 3 , except upon written approval of the President.
-  - **(4)** Notwithstanding section 5377(f) of title 5 , the Secretary may authorize the exercise of authority under this subsection with respect to up to 200 positions at any time.
-- **(i)**
-  - **(1)** The Secretary may establish a rate for special pay under section 5305(a)(1) of title 5 .
+  - **(3)** Basic pay may not be fixed under this subsection at a rate greater than the rate payable for the Vice President of the United States established under section 104 of title 3, except upon written approval of the President.
+  - **(4)** Notwithstanding section 5377(f) of title 5, the Secretary may authorize the exercise of authority under this subsection with respect to up to 200 positions at any time.
+- **(i)** Rates of Special Pay.—
+  - **(1)** The Secretary may establish a rate for special pay under section 5305(a)(1) of title 5.
   - **(2)** In applying such section to the Secretary’s authority under paragraph (1)—
     - **(A)** “50 percent” shall be substituted for “30 percent”; and
     - **(B)** “level II of the Executive Schedule” shall be substituted for “level IV of the Executive Schedule”.
-- **(j)** The Secretary may waive the limitation in section 5307 of title 5 for an employee or a payment.
-- **(k)** The authorities under this section shall terminate on September 30, 2027 .
-
-Recruitment and Relocation Bonuses
-
-Retention Bonuses
-
-Merit Awards
-
-Incentives for Critical Skills
+- **(j)** Waiver of Limitations on Certain Payments Under Pay Comparability System.— The Secretary may waive the limitation in section 5307 of title 5 for an employee or a payment.
+- **(k)** Termination.— The authorities under this section shall terminate on September 30, 2027.
 
 (aa) The Under Secretary for Benefits, the Under Secretary for Health, or the Under Secretary for Memorial Affairs.
 
@@ -84,44 +76,19 @@ Incentives for Critical Skills
 
 (ff) Such other officers as the Secretary determines appropriate.
 
-Student Loan Repayments
-
-Expedited Hiring Authority for College Graduates; Competitive Service
-
-Expedited Hiring Authority for Post-secondary Students; Competitive Service
-
-Pay Authority for Critical Positions
-
-Rates of Special Pay
-
-Waiver of Limitations on Certain Payments Under Pay Comparability System
-
-Termination
-
-Establishment
-
-Benefits: Student Loan Repayment; Reimbursements.—
-
-In general
-
-Agreement
-
-Professional Development Activities.—
-
-Mentorship
-
-Assignments
-
-Other rotational assignments
-
-Periodic Reports.—
-
-Reports required
-
-Elements
-
-Definitions
-
 ## Source Credit
 
 *(Added [Pub. L. 117–168, title IX, § 909](https://www.govinfo.gov/link/plaw/117/public/168), Aug. 10, 2022, [136 Stat. 1815](https://www.govinfo.gov/link/statute/136/1815); amended [Pub. L. 119–33, § 1(c)](https://www.govinfo.gov/link/plaw/119/public/33), Aug. 14, 2025, [139 Stat. 484](https://www.govinfo.gov/link/statute/139/484).)*
+
+## Notes
+
+1 So in original. The word “to” probably should not appear.
+2 So in original. Probably should be preceded by “an”.
+3 So in original. Probably should be “An incentive”.
+4 So in original. Probably should be preceded by “the”.
+Editorial Notes
+References in Text The date of the enactment of the Protecting Regular Order for Veterans Act of 2025, referred to in subsec. (d)(7)(C)(i), is the date of enactment of Pub. L. 119–33, which was approved Aug. 14, 2025. GS–11, referred to in subsecs. (f)(2) and (g)(2), is contained in the General Schedule, which is set out under section 5332 of Title 5, Government Organization and Employees. Levels II and IV of the Executive Schedule, referred to in subsec. (i)(2)(B), are set out in sections 5313 and 5315, respectively, of Title 5, Government Organization and Employees.
+Prior Provisions A prior section 706 was renumbered section 1906 of this title.
+Amendments 2025—Subsec. (d)(7). Pub. L. 119–33 added par. (7).
+Statutory Notes and Related Subsidiaries
+Benefits for Participants in Certain Programs of the Department of Veterans Affairs Pub. L. 118–196, § 6, Dec. 23, 2024, 138 Stat. 2674, provided that: “(a) Establishment.— Not later than one year after the date of the enactment of this Act [Dec. 23, 2024], the Secretary of Veterans Affairs shall carry out a program to furnish certain benefits to covered participants. “(b) Benefits: Student Loan Repayment; Reimbursements.— “(1) In general.— Subject to an agreement under paragraph (2), the Secretary shall provide to each covered attorney— “(A) student loan repayment benefits under section 5379 of title 5, United States Code, in the case of a covered attorney who is eligible for such benefits; and “(B) reimbursement for the cost of— “(i) enrollment in a course designed to prepare an individual for licensure to practice law in a State; “(ii) sitting for a bar examination in a State; and “(iii) annual dues required to maintain membership in the bar of any State. “(2) Agreement.— The Secretary shall enter into an agreement with a covered attorney who will receive benefits under paragraph (1). Each such agreement shall specify that— “(A) the covered attorney agrees to remain in the service of the Department for a period of not less than three years, unless involuntarily separated; and “(B) if separated involuntarily on account of misconduct, or voluntarily, before the end of the period specified in the agreement, the covered attorney shall repay to the United States the amount of any benefits received by the covered participant under paragraph (1). “(c) Professional Development Activities.— “(1) Mentorship.— Not later than 90 days after the date on which an individual becomes a covered participant, the Secretary shall assign the covered participant a mentor who is an employee of the Department who is— “(A) to the extent practicable, a managerial employee; and “(B) outside the participant’s chain of command. “(2) Assignments.— At the election of a covered participant who has completed at least two years of service to the Department, the Secretary shall assign such covered participant to: “(A) The Office of General Counsel, in a position— “(i) that includes full-time legal responsibilities in order to further the professional development of the covered participant; and “(ii) for a period of not less than 120 days and not more than 180 days, or longer at the discretion of the Secretary. “(B) In the case of a covered participant who has already held a position described in subparagraph (A), an assignment described in clauses (i) and (ii) of such subparagraph with the Board of Veterans’ Appeals. “(3) Other rotational assignments.— The Secretary may provide a covered participant one or more other short-term rotational assignments. Such an assignment shall be for a period of not less than 30 days and not more than 180 days, at the discretion of the Secretary. “(d) Periodic Reports.— “(1) Reports required.— Not later than three years after the date on which the Secretary begins to carry out the program under this section, and not less frequently than once every three years thereafter, the Secretary shall submit to the Committee on Veterans’ Affairs of the Senate and the Committee on Veterans’ Affairs of the House of Representatives regarding such program. “(2) Elements.— Each report submitted under paragraph (1) shall include the following elements: “(A) Costs to the United States to provide benefits under subsection (b). “(B) The rates of retention of covered participants compared to other employees of the Department. “(C) Recommendations of the Secretary regarding legislative or administrative action to improve such program. “(e) Definitions.— In this section: “(1) The term ‘covered attorney’ means an individual who— “(A) is a covered participant; “(B) has graduated from a law school accredited by the American Bar Association; and “(C) is a member in good standing of the bar of a State. “(2) The term ‘covered participant’ means an individual who participates in— “(A) the Honors Attorney Program (or successor program) of the Office of General Counsel of the Department of Veterans Affairs; or “(B) the Law Clerk Program (or successor program) of the Board of Veterans’ Appeals. “(3) The term ‘State’ has the meaning given such term in section 101 of title 38, United States Code.”

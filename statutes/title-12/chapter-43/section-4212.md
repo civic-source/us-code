@@ -3,9 +3,9 @@ title: "Section 4212 - Protection for declarants"
 usc_title: 12
 usc_section: "4212"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 4212"
-generated_at: "2026-11-23T21:25:37.171Z"
+generated_at: "2026-11-29T16:07:35.918Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ A declarant under this subchapter shall enjoy the protections of section 3059A(e
 ## Source Credit
 
 *([Pub. L. 101–647, title XXV, § 2572](https://www.govinfo.gov/link/plaw/101/public/647), Nov. 29, 1990, [104 Stat. 4899](https://www.govinfo.gov/link/statute/104/4899).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 3059A(e) of title 18, referred to in text, was repealed by Pub. L. 107–273, div. A, title III, § 301(c)(2), Nov. 2, 2002, 116 Stat. 1781.

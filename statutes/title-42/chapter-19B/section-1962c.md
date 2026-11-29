@@ -3,9 +3,9 @@ title: "Section 1962c - Authorization of appropriations; coordination of related
 usc_title: 42
 usc_section: "1962c"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1962c"
-generated_at: "2026-11-23T21:26:32.245Z"
+generated_at: "2026-11-29T16:08:22.802Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 89–80, title III, § 301](https://www.govinfo.gov/link/plaw/89/public/80), July 22, 1965, [79 Stat. 251](https://www.govinfo.gov/link/statute/79/251); [Pub. L. 94–112, § 1(d)](https://www.govinfo.gov/link/plaw/94/public/112), Oct. 16, 1975, [89 Stat. 575](https://www.govinfo.gov/link/statute/89/575); [Pub. L. 95–404, § 1(d)](https://www.govinfo.gov/link/plaw/95/public/404), Sept. 30, 1978, [92 Stat. 864](https://www.govinfo.gov/link/statute/92/864).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 701 of the Housing Act of 1954, referred to in subsec. (b), is section 701 of act Aug. 2, 1954, ch. 649, 68 Stat. 640, which was classified to section 461 of former Title 40, Public Buildings, Property, and Works, and was repealed by Pub. L. 97–35, title III, § 313(b), Aug. 13, 1981, 95 Stat. 398.
+Amendments 1978—Subsec. (a). Pub. L. 95–404 substituted “$3,000,000 for fiscal year 1979” for “for fiscal years 1977 and 1978, $5,000,000 in each such year”. 1975—Subsec. (a). Pub. L. 94–112 substituted “for fiscal years 1977 and 1978,” for “for the next fiscal year beginning after July 22, 1965, and for the nine succeeding fiscal years thereafter,”.
+Statutory Notes and Related Subsidiaries
+Increases in Salary, Pay, Retirement, or Other Benefits for Federal Employees For authority for payment of increases in salary and other Federal employee benefits, see section 1(e) of Pub. L. 95–404, set out as a note under section 1962d of this title.

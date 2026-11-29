@@ -3,9 +3,9 @@ title: "Section 1001 - Definitions"
 usc_title: 30
 usc_section: "1001"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 1001"
-generated_at: "2026-11-23T21:26:00.411Z"
+generated_at: "2026-11-29T16:07:55.846Z"
 status: "active"
 ---
 
@@ -22,9 +22,20 @@ As used in this chapter, the term—
   - **(1)** Thermal features within units of the National Park System listed in Section 1 1026(a)(1) of this title and designated as significant in the Federal Register notice of August 3, 1987 (Vol. 52, No. 148 Fed. Reg. 28790).
   - **(2)** Crater Lake National Park.
   - **(3)** Thermal features within Big Bend National Park and Lake Mead National Recreation Area proposed as significant in the Federal Register notice of February 13, 1987 (Vol. 52, No. 30 Fed. Reg. 4700).
-  - **(4)** Thermal features within units of the National Park System added to the significant thermal features list pursuant to section 1026(a)(2) of this title .
+  - **(4)** Thermal features within units of the National Park System added to the significant thermal features list pursuant to section 1026(a)(2) of this title.
 - **(g)** “direct use” means utilization of geothermal resources for commercial, residential, agricultural, public facilities, or other energy needs other than the commercial production of electricity; and 2 2 So in original. Probably should end with a period instead of “; and”.
 
 ## Source Credit
 
 *([Pub. L. 91–581, § 2](https://www.govinfo.gov/link/plaw/91/public/581), Dec. 24, 1970, [84 Stat. 1566](https://www.govinfo.gov/link/statute/84/1566); [Pub. L. 100–443, § 2(a)](https://www.govinfo.gov/link/plaw/100/public/443), Sept. 22, 1988, [102 Stat. 1766](https://www.govinfo.gov/link/statute/102/1766); [Pub. L. 109–58, title II, § 236(1)](https://www.govinfo.gov/link/plaw/109/public/58), (2), (5), Aug. 8, 2005, [119 Stat. 671](https://www.govinfo.gov/link/statute/119/671).)*
+
+## Notes
+
+1 So in original. Probably should not be capitalized.
+2 So in original. Probably should end with a period instead of “; and”.
+Editorial Notes
+Amendments 2005—Pub. L. 109–58, § 236(5), inserted section catchline. Par. (c). Pub. L. 109–58, § 236(1), substituted “geothermal resources” for “geothermal steam and associated geothermal resources”. Par. (g). Pub. L. 109–58, § 236(2), added par. (g). 1988—Par. (f). Pub. L. 100–443 added par. (f).
+Statutory Notes and Related Subsidiaries
+Short Title of 2005 Amendment Pub. L. 109–58, title II, § 221, Aug. 8, 2005, 119 Stat. 660, provided that: “This subtitle [subtitle B (§§ 221–237) of title II of Pub. L. 109–58, enacting part B (§ 15871 et seq.) of subchapter II of chapter 149 of Title 42, The Public Health and Welfare, amending this section and sections 530 and 1002 to 1027 of this title, enacting provisions set out as notes under section 1004 of this title, and amending provisions set out as a note under this section] may be cited as the ‘John Rishel Geothermal Steam Act Amendments of 2005’.”
+Short Title of 1988 Amendment Pub. L. 100–443, § 1, Sept. 22, 1988, 102 Stat. 1766, provided that: “This Act [enacting sections 1026 and 1027 of this title, amending this section and sections 191, 226–3, 1005, 1017, and 1019 of this title, and enacting provisions set out as notes under sections 1005 and 1026 of this title] may be known as the ‘Geothermal Steam Act Amendments of 1988’.”
+Short Title Pub. L. 91–581, § 1, Dec. 24, 1970, 84 Stat. 1566, as amended by Pub. L. 109–58, title II, § 236(4), Aug. 8, 2005, 119 Stat. 671, provided that: “This Act [enacting this chapter and amending section 530 of this title] may be cited as the ‘Geothermal Steam Act of 1970’.”

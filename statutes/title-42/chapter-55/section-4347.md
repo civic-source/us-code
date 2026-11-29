@@ -3,9 +3,9 @@ title: "Section 4347 - Authorization of appropriations"
 usc_title: 42
 usc_section: "4347"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4347"
-generated_at: "2026-11-23T21:26:32.657Z"
+generated_at: "2026-11-29T16:08:23.122Z"
 status: "active"
 ---
 

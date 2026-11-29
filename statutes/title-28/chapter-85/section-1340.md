@@ -3,9 +3,9 @@ title: "Section 1340 - Internal revenue; customs duties"
 usc_title: 28
 usc_section: "1340"
 chapter: 85
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1340"
-generated_at: "2026-11-23T21:26:01.085Z"
+generated_at: "2026-11-29T16:07:57.696Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The district courts shall have original jurisdiction of any civil action arising
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 932](https://www.govinfo.gov/link/statute/62/932); [Pub. L. 96–417, title V, § 501(21)](https://www.govinfo.gov/link/plaw/96/public/417), Oct. 10, 1980, [94 Stat. 1742](https://www.govinfo.gov/link/statute/94/1742).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 41(5) (Mar. 3, 1911, ch. 231, § 24, par. 5, 36 Stat. 1092; Mar. 2, 1929, ch. 488, § 1, 45 Stat. 1475). Words “Customs Court” were substituted for “Court of Customs and Patent Appeals.” Section 41(5) of title 28, U.S.C., 1940 ed., is based on the Judicial Code of 1911. At that time the only court, other than the district courts, having jurisdiction of customs cases, was the Court of Customs Appeals which became the Court of Customs and Patent Appeals in 1929. The Customs Court was created in 1926 as a court of original jurisdiction over customs cases. (See reviser’s note preceding section 251 of this title.) Words “any civil action” were substituted for “all cases” in view of Rule 2 of the Federal Rules of Civil Procedure. Changes were made in phraseology.
+Editorial Notes
+Amendments 1980—Pub. L. 96–417 redesignated the Customs Court as the Court of International Trade.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–417 effective Nov. 1, 1980, and applicable with respect to civil actions pending on or commenced on or after such date, see section 701(a) of Pub. L. 96–417, set out as a note under section 251 of this title.

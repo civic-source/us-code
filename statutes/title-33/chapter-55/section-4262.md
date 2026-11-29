@@ -3,16 +3,16 @@ title: "Section 4262 - Prioritization of efforts and assistance to combat marine
 usc_title: 33
 usc_section: "4262"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 4262"
-generated_at: "2026-11-23T21:26:11.497Z"
+generated_at: "2026-11-29T16:08:06.836Z"
 status: "active"
 ---
 
 # § 4262. Prioritization of efforts and assistance to combat marine debris and improve plastic waste management
 
-- **(a)** The Secretary of State shall, in coordination with the Administrator of the United States Agency for International Development, as appropriate, and the officials specified in subsection (b)—
-  - **(1)** lead and coordinate efforts to implement the policy described in section 4261 of this title ; and
+- **(a)** In general The Secretary of State shall, in coordination with the Administrator of the United States Agency for International Development, as appropriate, and the officials specified in subsection (b)—
+  - **(1)** lead and coordinate efforts to implement the policy described in section 4261 of this title; and
   - **(2)** develop strategies and implement programs that prioritize engagement and cooperation with foreign governments, subnational and local stakeholders, and the private sector to expedite efforts and assistance in foreign countries—
     - **(A)** to partner with, encourage, advise and facilitate national and subnational governments on the development and execution, where practicable, of national projects, programs and initiatives to—
       - **(i)** improve the capacity, security, and standards of operations of post-consumer materials management systems;
@@ -32,7 +32,7 @@ status: "active"
         - **(III)** to encourage private investment, grow opportunities, and develop markets for recyclable, reusable, and repurposed plastic waste and post-consumer materials, and products with high levels of recycled plastic content, at both national and local levels; and
       - **(vi)** promoting safe and affordable reusable alternatives to disposable plastic products, to the extent practicable; and
     - **(D)** to research, identify, and facilitate opportunities to promote collection and proper disposal of damaged or derelict fishing gear.
-- **(b)** The officials specified in this subsection are the following:
+- **(b)** Officials specified The officials specified in this subsection are the following:
   - **(1)** The United States Trade Representative.
   - **(2)** The Under Secretary.
   - **(3)** The EPA Administrator.
@@ -41,11 +41,11 @@ status: "active"
   - **(6)** The Chief Executive Officer and the Board of Directors of the Millennium Challenge Corporation.
   - **(7)** The Commandant of the Coast Guard, with respect to pollution from ships.
   - **(8)** The heads of such other agencies as the Secretary of State considers appropriate.
-- **(c)** In carrying out subsection (a), the officials specified in subsection (b) shall prioritize assistance to countries with, and regional organizations in regions with—
+- **(c)** Prioritization In carrying out subsection (a), the officials specified in subsection (b) shall prioritize assistance to countries with, and regional organizations in regions with—
   - **(1)** rapidly developing economies; and
   - **(2)** rivers and coastal areas that are the most severe sources of marine debris, as identified by the best available science.
-- **(d)** In prioritizing and expediting efforts and assistance under this section, the officials specified in subsection (b) shall use clear, accountable, and metric-based targets to measure the effectiveness of guarantees and assistance in achieving the policy described in section 4261 of this title .
-- **(e)** Nothing in this section may be construed to authorize the modification of or the imposition of limits on the portfolios of any agency or institution led by an official specified in subsection (b).
+- **(d)** Effectiveness measurement In prioritizing and expediting efforts and assistance under this section, the officials specified in subsection (b) shall use clear, accountable, and metric-based targets to measure the effectiveness of guarantees and assistance in achieving the policy described in section 4261 of this title.
+- **(e)** Rule of construction Nothing in this section may be construed to authorize the modification of or the imposition of limits on the portfolios of any agency or institution led by an official specified in subsection (b).
 
 ## Source Credit
 

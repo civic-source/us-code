@@ -3,9 +3,9 @@ title: "Section 1445i - Multiyear set-aside contracts for 1986 through 1990 crop
 usc_title: 7
 usc_section: "1445i"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1445i"
-generated_at: "2026-11-23T21:25:28.080Z"
+generated_at: "2026-11-29T16:07:26.171Z"
 status: "active"
 ---
 
@@ -13,11 +13,16 @@ status: "active"
 
 Notwithstanding any other provision of law:
 
-  - **(1)** The Secretary of Agriculture may enter into multiyear set-aside contracts for a period not to extend beyond the 1990 crops. Such contracts may be entered into only as a part of the programs in effect for the 1986 through 1990 crops of wheat, feed grains, upland cotton, and rice, and only producers participating in one or more of such programs shall be eligible to contract with the Secretary under this section. Producers agreeing to a multiyear set-aside agreement shall be required to devote the set-aside acreage to vegetative cover capable of maintaining itself through such period to provide soil protection, water quality enhancement, wildlife production, and natural beauty. Grazing of livestock under this section shall be prohibited, except in areas of a major disaster, as determined by the President, if the Secretary finds there is a need for such grazing as a result of such disaster. Producers entering into agreements under this section shall also agree to comply with all applicable State and local laws and regulations governing noxious weed control.
-  - **(2)** The Secretary shall provide cost-sharing incentives to farm operators for the establishment of vegetative cover, whenever a multiyear set-aside contract is entered into under this section.
-  - **(3)** The Secretary may issue such regulations as the Secretary determines necessary to carry out this section.
-  - **(4)** The Secretary shall carry out the program authorized by this section through the Commodity Credit Corporation.
+- **(1)** The Secretary of Agriculture may enter into multiyear set-aside contracts for a period not to extend beyond the 1990 crops. Such contracts may be entered into only as a part of the programs in effect for the 1986 through 1990 crops of wheat, feed grains, upland cotton, and rice, and only producers participating in one or more of such programs shall be eligible to contract with the Secretary under this section. Producers agreeing to a multiyear set-aside agreement shall be required to devote the set-aside acreage to vegetative cover capable of maintaining itself through such period to provide soil protection, water quality enhancement, wildlife production, and natural beauty. Grazing of livestock under this section shall be prohibited, except in areas of a major disaster, as determined by the President, if the Secretary finds there is a need for such grazing as a result of such disaster. Producers entering into agreements under this section shall also agree to comply with all applicable State and local laws and regulations governing noxious weed control.
+- **(2)** The Secretary shall provide cost-sharing incentives to farm operators for the establishment of vegetative cover, whenever a multiyear set-aside contract is entered into under this section.
+- **(3)** The Secretary may issue such regulations as the Secretary determines necessary to carry out this section.
+- **(4)** The Secretary shall carry out the program authorized by this section through the Commodity Credit Corporation.
 
 ## Source Credit
 
 *([Pub. L. 99–198, title X, § 1010](https://www.govinfo.gov/link/plaw/99/public/198), Dec. 23, 1985, [99 Stat. 1454](https://www.govinfo.gov/link/statute/99/1454).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Food Security Act of 1985, and not as part of the Agricultural Act of 1949 which is classified principally to this chapter. For complete classification of the 1949 Act to the Code, see Short Title note set out under section 1421 of this title and Tables.

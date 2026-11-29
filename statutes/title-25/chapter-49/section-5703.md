@@ -3,23 +3,28 @@ title: "Section 5703 - Improving Tribal access to databases"
 usc_title: 25
 usc_section: "5703"
 chapter: 49
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 5703"
-generated_at: "2026-11-23T21:25:54.739Z"
+generated_at: "2026-11-29T16:07:50.373Z"
 status: "active"
 ---
 
 # § 5703. Improving Tribal access to databases
 
-- **(a)** The Attorney General shall provide training to law enforcement agencies regarding how to record the Tribal enrollment information or affiliation, as appropriate, of a victim in Federal databases.
-- **(b)**
-  - **(1)** Not later than 180 days after October 10, 2020 , the Attorney General, in cooperation with the Secretary of the Interior, shall complete a formal consultation with Indian Tribes on how to further improve Tribal data relevance and access to databases.
-  - **(2)** Not later than 180 days after October 10, 2020 , the Attorney General, in coordination with the Secretary of the Interior, shall confer with Tribal organizations and urban Indian organizations on how to further improve American Indian and Alaska Native data relevance and access to databases.
-  - **(3)**
-- **(c)** Not later than 180 days after October 10, 2020 , the Attorney General shall—
+- **(a)** Tribal Enrollment Information The Attorney General shall provide training to law enforcement agencies regarding how to record the Tribal enrollment information or affiliation, as appropriate, of a victim in Federal databases.
+- **(b)** Consultation
+  - **(1)** Consultation Not later than 180 days after October 10, 2020, the Attorney General, in cooperation with the Secretary of the Interior, shall complete a formal consultation with Indian Tribes on how to further improve Tribal data relevance and access to databases.
+  - **(2)** Initial confer Not later than 180 days after October 10, 2020, the Attorney General, in coordination with the Secretary of the Interior, shall confer with Tribal organizations and urban Indian organizations on how to further improve American Indian and Alaska Native data relevance and access to databases.
+  - **(3)** Omitted
+- **(c)** Notification Not later than 180 days after October 10, 2020, the Attorney General shall—
   - **(1)** develop and implement a dissemination strategy to educate the public of the National Missing and Unidentified Persons System; and
   - **(2)** conduct specific outreach to Indian Tribes, Tribal organizations, and urban Indian organizations regarding the ability to publicly enter information, through the National Missing and Unidentified Persons System or other non-law enforcement sensitive portal, regarding missing persons, which may include family members and other known acquaintances.
 
 ## Source Credit
 
 *([Pub. L. 116–165, § 4](https://www.govinfo.gov/link/plaw/116/public/165), Oct. 10, 2020, [134 Stat. 761](https://www.govinfo.gov/link/statute/134/761).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of section 4 of Pub. L. 116–165. Subsec. (b)(3) of section 4 of Pub. L. 116–165 is classified to section 20126 of Title 34, Crime Control and Law Enforcement.

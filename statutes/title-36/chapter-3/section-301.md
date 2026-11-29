@@ -3,16 +3,16 @@ title: "Section 301 - National anthem"
 usc_title: 36
 usc_section: "301"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 301"
-generated_at: "2026-11-23T21:26:13.480Z"
+generated_at: "2026-11-29T16:08:09.276Z"
 status: "active"
 ---
 
 # § 301. National anthem
 
-- **(a)** The composition consisting of the words and music known as the Star-Spangled Banner is the national anthem.
-- **(b)** During a rendition of the national anthem—
+- **(a)** Designation.— The composition consisting of the words and music known as the Star-Spangled Banner is the national anthem.
+- **(b)** Conduct During Playing.— During a rendition of the national anthem—
   - **(1)** when the flag is displayed—
     - **(A)** individuals in uniform should give the military salute at the first note of the anthem and maintain that position until the last note;
     - **(B)** members of the Armed Forces and veterans who are present but not in uniform may render the military salute in the manner provided for individuals in uniform; and
@@ -21,13 +21,9 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 301(a) | 36:170. | Mar. 3, 1931, ch. 436 , 46 Stat. 1508 . |
-| 301(b) | 36:171. | June 22, 1942, ch. 435, § 6 , 56 Stat. 380 ; Dec. 22, 1942, ch. 806, § 6 , 56 Stat. 1077 ; July 7, 1976 , Pub. L. 94–344, § 1(18) , 90 Stat. 812 . |
+| 301(a) | 36:170. | Mar. 3, 1931, ch. 436, 46 Stat. 1508. |
+| 301(b) | 36:171. | June 22, 1942, ch. 435, § 6, 56 Stat. 380; Dec. 22, 1942, ch. 806, § 6, 56 Stat. 1077; July 7, 1976, Pub. L. 94–344, § 1(18), 90 Stat. 812. |
 
-
-Designation
-
-Conduct During Playing
 
 Historical and Revision Notes
 
@@ -56,3 +52,9 @@ Pub. L. 94–344, § 1(18)
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1263](https://www.govinfo.gov/link/statute/112/1263); [Pub. L. 110–417](https://www.govinfo.gov/link/plaw/110/public/417), [div. A], title V, § 595, Oct. 14, 2008, [122 Stat. 4475](https://www.govinfo.gov/link/statute/122/4475).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 301(a) 36:170. Mar. 3, 1931, ch. 436, 46 Stat. 1508. 301(b) 36:171. June 22, 1942, ch. 435, § 6, 56 Stat. 380; Dec. 22, 1942, ch. 806, § 6, 56 Stat. 1077; July 7, 1976, Pub. L. 94–344, § 1(18), 90 Stat. 812.
+Editorial Notes
+Amendments 2008—Subsec. (b)(1)(A) to (C). Pub. L. 110–417 added subpars. (A) to (C) and struck out former subpars. (A) to (C) which read as follows: “(A) all present except those in uniform should stand at attention facing the flag with the right hand over the heart; “(B) men not in uniform should remove their headdress with their right hand and hold the headdress at the left shoulder, the hand being over the heart; and “(C) individuals in uniform should give the military salute at the first note of the anthem and maintain that position until the last note; and”.

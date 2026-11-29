@@ -1,13 +1,17 @@
 ---
-title: "Section 1703 - Repealed. Pub. L. 108–136, div. A, title VIII, § 831(a) , Nov. 24, 2003 , 117 Stat. 1549 ]"
+title: "Section 1703 - Repealed. Pub. L. 108–136, div. A, title VIII, § 831(a), Nov. 24, 2003, 117 Stat. 1549]"
 usc_title: 10
 usc_section: "1703"
 chapter: 87
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1703"
-generated_at: "2026-11-23T21:25:32.529Z"
+generated_at: "2026-11-29T16:07:30.896Z"
 status: "repealed"
 ---
 
-# [§ 1703. Repealed. Pub. L. 108–136, div. A, title VIII, § 831(a) , Nov. 24, 2003 , 117 Stat. 1549 ]
+# [§ 1703. Repealed. Pub. L. 108–136, div. A, title VIII, § 831(a), Nov. 24, 2003, 117 Stat. 1549]
 
+
+## Notes
+
+Section, added Pub. L. 101–510, div. A, title XII, § 1202(a), Nov. 5, 1990, 104 Stat. 1639; amended Pub. L. 103–160, div. A, title IX, § 904(d)(1), Nov. 30, 1993, 107 Stat. 1728; Pub. L. 107–107, div. A, title X, § 1048(b)(2), Dec. 28, 2001, 115 Stat. 1225, related to Director of Acquisition Education, Training, and Career Development.

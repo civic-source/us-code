@@ -3,9 +3,9 @@ title: "Section 341 - Power to grant rights-of-way not affected"
 usc_title: 25
 usc_section: "341"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 341"
-generated_at: "2026-11-23T21:25:54.563Z"
+generated_at: "2026-11-29T16:07:50.116Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Nothing in this act shall be so construed as to affect the right and power of Co
 ## Source Credit
 
 *(Feb. 8, 1887, ch. 119, § 10, [24 Stat. 391](https://www.govinfo.gov/link/statute/24/391).)*
+
+## Notes
+
+Editorial Notes
+References in Text This act, referred to in text, is act Feb. 8, 1887, ch. 119, 24 Stat. 388, and is popularly known as the Indian General Allotment Act. For classification of this act to the Code, see Short Title note set out under section 331 of this title and Tables.

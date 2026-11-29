@@ -3,22 +3,22 @@ title: "Section 553 - Unauthorized reception of cable service"
 usc_title: 47
 usc_section: "553"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 553"
-generated_at: "2026-11-23T21:26:36.040Z"
+generated_at: "2026-11-29T16:08:27.678Z"
 status: "active"
 ---
 
 # § 553. Unauthorized reception of cable service
 
-- **(a)**
+- **(a)** Unauthorized interception or receipt or assistance in intercepting or receiving service; “assist in intercepting or receiving” defined
   - **(1)** No person shall intercept or receive or assist in intercepting or receiving any communications service offered over a cable system, unless specifically authorized to do so by a cable operator or as may otherwise be specifically authorized by law.
   - **(2)** For the purpose of this section, the term “assist in intercepting or receiving” shall include the manufacture or distribution of equipment intended by the manufacturer or distributor (as the case may be) for unauthorized reception of any communications service offered over a cable system in violation of subparagraph (1).
-- **(b)**
+- **(b)** Penalties for willful violation
   - **(1)** Any person who willfully violates subsection (a)(1) shall be fined not more than $1,000 or imprisoned for not more than 6 months, or both.
   - **(2)** Any person who violates subsection (a)(1) willfully and for purposes of commercial advantage or private financial gain shall be fined not more than $50,000 or imprisoned for not more than 2 years, or both, for the first such offense and shall be fined not more than $100,000 or imprisoned for not more than 5 years, or both, for any subsequent offense.
   - **(3)** For purposes of all penalties and remedies established for violations of subsection (a)(1), the prohibited activity established herein as it applies to each such device shall be deemed a separate violation.
-- **(c)**
+- **(c)** Civil action in district court; injunctions; damages; attorney’s fees and costs; regulation by States or franchising authorities
   - **(1)** Any person aggrieved by any violation of subsection (a)(1) may bring a civil action in a United States district court or in any other court of competent jurisdiction.
   - **(2)** The court may—
     - **(A)** grant temporary and final injunctions on such terms as it may deem reasonable to prevent or restrain violations of subsection (a)(1);
@@ -35,3 +35,11 @@ status: "active"
 ## Source Credit
 
 *(June 19, 1934, ch. 652, title VI, § 633, as added [Pub. L. 98–549, § 2](https://www.govinfo.gov/link/plaw/98/public/549), Oct. 30, 1984, [98 Stat. 2796](https://www.govinfo.gov/link/statute/98/2796); amended [Pub. L. 102–385, § 21](https://www.govinfo.gov/link/plaw/102/public/385), Oct. 5, 1992, [106 Stat. 1498](https://www.govinfo.gov/link/statute/106/1498).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1992—Subsec. (b)(2). Pub. L. 102–385, § 21(1), substituted “$50,000” for “$25,000”, “2 years” for “1 year”, “$100,000” for “$50,000”, and “5 years” for “2 years”. Subsec. (b)(3). Pub. L. 102–385, § 21(2), added par. (3).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1992 Amendment Amendment by Pub. L. 102–385 effective 60 days after Oct. 5, 1992, see section 28 of Pub. L. 102–385, set out as a note under section 325 of this title.
+Effective Date Section effective 60 days after Oct. 30, 1984, except where otherwise expressly provided, see section 9(a) of Pub. L. 98–549, set out as a note under section 521 of this title.

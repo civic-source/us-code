@@ -3,9 +3,9 @@ title: "Section 1448 - Process after removal"
 usc_title: 28
 usc_section: "1448"
 chapter: 89
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1448"
-generated_at: "2026-11-23T21:26:01.090Z"
+generated_at: "2026-11-29T16:07:57.708Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ In all cases removed from any State court to any district court of the United St
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 940](https://www.govinfo.gov/link/statute/62/940).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 83 (Apr. 16, 1920, ch. 146, 41 Stat. 554). Words “district court of the United States” were substituted for “United States Court,” because only the district courts now possess jurisdiction over removed civil and criminal cases. Changes were made in phraseology.

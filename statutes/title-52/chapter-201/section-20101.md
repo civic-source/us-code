@@ -3,9 +3,9 @@ title: "Section 20101 - Congressional declaration of purpose"
 usc_title: 52
 usc_section: "20101"
 chapter: 201
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "52 U.S.C. § 20101"
-generated_at: "2026-11-23T21:26:42.323Z"
+generated_at: "2026-11-29T16:08:32.806Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ It is the intention of Congress in enacting this chapter to promote the fundamen
 ## Source Credit
 
 *([Pub. L. 98–435, § 2](https://www.govinfo.gov/link/plaw/98/public/435), Sept. 28, 1984, [98 Stat. 1678](https://www.govinfo.gov/link/statute/98/1678).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 1973ee of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 98–435, § 9, Sept. 28, 1984, 98 Stat. 1680, provided that: “This Act [enacting this chapter] shall apply with respect to elections taking place after December 31, 1985.”

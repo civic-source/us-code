@@ -3,17 +3,17 @@ title: "Section 3603 - Integrated Coastal and Ocean Observing System"
 usc_title: 33
 usc_section: "3603"
 chapter: 49
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 3603"
-generated_at: "2026-11-23T21:26:11.486Z"
+generated_at: "2026-11-29T16:08:06.819Z"
 status: "active"
 ---
 
 # § 3603. Integrated Coastal and Ocean Observing System
 
-- **(a)** The President, acting through the Council, shall establish a National Integrated Coastal and Ocean Observation System to fulfill the purposes set forth in section 3601 of this title and the System Plan and to fulfill the Nation’s international obligations to contribute to the Global Earth Observation System of Systems and the Global Ocean Observing System.
-- **(b)**
-  - **(1)** In order to fulfill the purposes of this chapter, the System shall be national in scope and consist of—
+- **(a)** Establishment The President, acting through the Council, shall establish a National Integrated Coastal and Ocean Observation System to fulfill the purposes set forth in section 3601 of this title and the System Plan and to fulfill the Nation’s international obligations to contribute to the Global Earth Observation System of Systems and the Global Ocean Observing System.
+- **(b)** System elements
+  - **(1)** In general In order to fulfill the purposes of this chapter, the System shall be national in scope and consist of—
     - **(A)** Federal assets to fulfill national and international observation missions and priorities;
     - **(B)** non-Federal assets, including a network of regional coastal observing systems identified under subsection (c)(4), to fulfill regional and national observation missions and priorities;
     - **(C)** observing, modeling, data management, and communication systems for the timely integration and dissemination of data and information products from the System, including reviews of data collection procedures across regions and programs to make recommendations for data collection standards across the System to meet national ocean, coastal, and Great Lakes observation, applied research, and weather forecasting needs;
@@ -26,19 +26,19 @@ status: "active"
       - **(iii)** large scale computing resources and research to advance modeling of ocean, coastal, and Great Lakes processes;
       - **(iv)** models to improve regional weather forecasting capabilities and regional weather forecasting products; and
       - **(v)** reviews of data collection procedures across regions and programs to make recommendations for data collection standards across the System to meet national ocean, coastal, and Great Lakes observation, applied research, and weather forecasting needs.
-  - **(2)** The head of each Federal agency that has administrative jurisdiction over a Federal asset shall support the purposes of this chapter and may take appropriate actions to enhance internal agency administration and management to better support, integrate, finance, and utilize observation data, products, and services developed under this section to further its own agency mission and responsibilities.
-  - **(3)** The head of each Federal agency that has administrative jurisdiction over a Federal asset shall make available data that are produced by that asset and that are not otherwise restricted for integration, management, and dissemination by the System for research and for use in the development of products to address societal needs.
-  - **(4)** Non-Federal assets shall be coordinated, as appropriate, by the Interagency Ocean Observing Committee or by regional coastal observing systems.
-- **(c)**
-  - **(1)** The Council shall serve as the policy and coordination oversight body for all aspects of the System. In carrying out its responsibilities under this chapter, the Council shall—
+  - **(2)** Enhancing administration and management The head of each Federal agency that has administrative jurisdiction over a Federal asset shall support the purposes of this chapter and may take appropriate actions to enhance internal agency administration and management to better support, integrate, finance, and utilize observation data, products, and services developed under this section to further its own agency mission and responsibilities.
+  - **(3)** Availability of data The head of each Federal agency that has administrative jurisdiction over a Federal asset shall make available data that are produced by that asset and that are not otherwise restricted for integration, management, and dissemination by the System for research and for use in the development of products to address societal needs.
+  - **(4)** Non-Federal assets Non-Federal assets shall be coordinated, as appropriate, by the Interagency Ocean Observing Committee or by regional coastal observing systems.
+- **(c)** Policy oversight, administration, and regional coordination
+  - **(1)** Council functions The Council shall serve as the policy and coordination oversight body for all aspects of the System. In carrying out its responsibilities under this chapter, the Council shall—
     - **(A)** approve and adopt comprehensive System budgets developed and maintained by the Interagency Ocean Observation Committee to support System operations, including operations of both Federal and non-Federal assets;
     - **(B)** ensure coordination of the System with other domestic and international earth observing activities including the Global Ocean Observing System and the Global Earth Observing System of Systems, and provide, as appropriate, support for and representation on United States delegations to international meetings on coastal and ocean observing programs; and
     - **(C)** encourage coordinated intramural and extramural research and technology development, and a process to transition developing technology and methods into operations of the System.
-  - **(2)**
-    - **(A)** The Council shall establish or designate a committee, which shall be known as the “Interagency Ocean Observation Committee”.
-    - **(B)** The Interagency Ocean Observation Committee shall—
+  - **(2)** Interagency Ocean Observation Committee
+    - **(A)** Establishment The Council shall establish or designate a committee, which shall be known as the “Interagency Ocean Observation Committee”.
+    - **(B)** Duties The Interagency Ocean Observation Committee shall—
       - **(i)** prepare annual and long-term plans for consideration and approval by the Council for the integrated design, operation, maintenance, enhancement, and expansion of the System to meet the objectives of this chapter and the System Plan;
-      - **(ii)** develop and transmit to Congress, along with the budget submitted by the President to Congress pursuant to section 1105(a) of title 31 , an annual coordinated, comprehensive budget—
+      - **(ii)** develop and transmit to Congress, along with the budget submitted by the President to Congress pursuant to section 1105(a) of title 31, an annual coordinated, comprehensive budget—
         - **(I)** to operate all elements of the System identified in subsection (b); and
         - **(II)** to ensure continuity of data streams from Federal and non-Federal assets;
       - **(iii)** establish requirements for observation data variables to be gathered by both Federal and non-Federal assets and identify, in consultation with regional coastal observing systems, priorities for System observations;
@@ -56,10 +56,10 @@ status: "active"
         - **(II)** submit to the Council such recommendations as the Interagency Ocean Observation Committee may have for improvements to the System Plan;
       - **(ix)** ensure collaboration among Federal agencies participating in the Interagency Ocean Observation Committee; and
       - **(x)** perform such additional duties as the Council may delegate.
-  - **(3)**
-    - **(A)** The National Oceanic and Atmospheric Administration shall function as the lead Federal agency for the implementation and administration of the System.
-    - **(B)** In carrying out this paragraph, the Administrator shall consult with the Council, the Interagency Ocean Observation Committee, other Federal agencies that maintain portions of the System, and the regional coastal observing systems.
-    - **(C)** In carrying out this paragraph, the Administrator shall—
+  - **(3)** Lead Federal agency
+    - **(A)** In general The National Oceanic and Atmospheric Administration shall function as the lead Federal agency for the implementation and administration of the System.
+    - **(B)** Consultation required In carrying out this paragraph, the Administrator shall consult with the Council, the Interagency Ocean Observation Committee, other Federal agencies that maintain portions of the System, and the regional coastal observing systems.
+    - **(C)** Requirements In carrying out this paragraph, the Administrator shall—
       - **(i)** establish and operate an Integrated Ocean Observing System Program Office within the National Oceanic and Atmospheric Administration that—
         - **(I)** utilizes, to the extent necessary, personnel from Federal agencies participating in the Interagency Ocean Observation Committee; and
         - **(II)** oversees daily operations and coordination of the System;
@@ -79,8 +79,8 @@ status: "active"
       - **(xi)** not less frequently than once each year, submit to the Interagency Ocean Observation Committee a report on the accomplishments, operational needs, and performance of the System to contribute to the annual and long-term plans prepared pursuant to paragraph (2)(B)(i);
       - **(xii)** develop and periodically update a plan to efficiently integrate into the System new, innovative, or emerging technologies that have been demonstrated to be useful to the System and which will fulfill the purposes of this chapter and the System Plan; and
       - **(xiii)** work with users and regional associations to develop products to enable real-time data sharing for decision makers, including with respect to weather forecasting and modeling, search and rescue operations, corrosive seawater forecasts, water quality monitoring and communication, and harmful algal bloom forecasting.
-  - **(4)**
-    - **(A)** A regional coastal observing system described in the System Plan as a regional association may not be certified or established under this chapter unless it—
+  - **(4)** Regional coastal observing systems
+    - **(A)** In general A regional coastal observing system described in the System Plan as a regional association may not be certified or established under this chapter unless it—
       - **(i)** has been or shall be certified or established by contract or agreement by the Administrator;
       - **(ii)** meets—
         - **(I)** the certification standards and compliance procedure guidelines issued by the Administrator; and
@@ -95,11 +95,11 @@ status: "active"
       - **(v)** develops and operates under a strategic plan that will ensure the efficient and effective administration of programs and assets to support daily data observations for integration into the System, pursuant to the standards approved by the Council;
       - **(vi)** works cooperatively with governmental and nongovernmental entities at all levels to identify and provide information products of the System for multiple users within the service area of the regional coastal observing system; and
       - **(vii)** complies with all financial oversight requirements established by the Administrator, including requirements relating to audits.
-    - **(B)** For the purposes of this chapter, employees of Federal agencies are permitted to be members of the governing body for the regional coastal observing systems and may participate in the functions of the regional coastal observing systems.
-- **(d)**
-  - **(1)** The Administrator shall establish or designate a System advisory committee, which shall provide advice as may be requested by the Administrator or the Council under this chapter 1 1 So in original. Probably should be followed by a period.
-  - **(2)** The purpose of the System advisory committee is to advise the Administrator and the Interagency Ocean Observing Committee on—
-    - **(A)** administration, operation, management, and maintenance of the System, including integration of Federal and non-Federal assets and data management, data sharing, and communication aspects of the System, and fulfillment of the purposes set forth in section 3601 of this title ;
+    - **(B)** Participation For the purposes of this chapter, employees of Federal agencies are permitted to be members of the governing body for the regional coastal observing systems and may participate in the functions of the regional coastal observing systems.
+- **(d)** System advisory committee
+  - **(1)** In general The Administrator shall establish or designate a System advisory committee, which shall provide advice as may be requested by the Administrator or the Council under this chapter 1 1 So in original. Probably should be followed by a period.
+  - **(2)** Purpose The purpose of the System advisory committee is to advise the Administrator and the Interagency Ocean Observing Committee on—
+    - **(A)** administration, operation, management, and maintenance of the System, including integration of Federal and non-Federal assets and data management, data sharing, and communication aspects of the System, and fulfillment of the purposes set forth in section 3601 of this title;
     - **(B)** expansion and periodic modernization and upgrade of technology components of the System;
     - **(C)** identification of end-user communities, their needs for information provided by the System, and the System’s effectiveness in disseminating information to end-user communities and the general public;
     - **(D)** additional priorities, including—
@@ -115,20 +115,26 @@ status: "active"
         - **(I)** planned in consultation with the Interagency Ocean Observation Committee, the National Oceanic and Atmospheric Administration, the Department of the Navy, and academic research institutions; and
         - **(II)** developed, installed, and operated in coordination with the National Oceanic and Atmospheric Administration, the Department of the Navy, and academic research institutions; and
     - **(E)** any other purpose identified by the Administrator or the Council.
-  - **(3)**
-    - **(A)** The System advisory committee shall be composed of members appointed by the Administrator. Members shall be qualified by education, training, and experience to evaluate scientific and technical information related to the design, operation, maintenance, or use of the System, or use of data products provided through the System.
-    - **(B)** The Administrator may stagger the terms of the System advisory committee members. Members shall be appointed for 3-year terms, renewable once. A vacancy appointment shall be for the remainder of the unexpired term of the vacancy, and an individual so appointed may subsequently be appointed for 2 full 3-year terms if the remainder of the unexpired term is less than 1 year.
-    - **(C)** The Administrator shall designate a chairperson from among the members of the System advisory committee.
-    - **(D)** Members of the System advisory committee shall be appointed as special Government employees for purposes of section 202(a) of title 18 .
-  - **(4)**
-    - **(A)** The System advisory committee shall report to the Administrator, as appropriate.
-    - **(B)** The Administrator shall provide administrative support to the System advisory committee.
-    - **(C)** The System advisory committee shall meet at least once each year, and at other times at the call of the Administrator, the Interagency Ocean Observation Committee, or the chairperson.
-    - **(D)** Members of the System advisory committee shall not be compensated for service on that Committee, but may be allowed travel expenses, including per diem in lieu of subsistence, in accordance with subchapter I of chapter 57 of title 5.
-    - **(E)** Section 1013 of title 5 shall not apply to the System advisory committee.
-- **(e)** For purposes of determining liability arising from the dissemination and use of observation data gathered pursuant to this section, any non-Federal asset or regional coastal observing system incorporated into the System by a memorandum of agreement of certification under subsection (c)(3)(C)(iii) that is participating in the System shall be considered to be part of the National Oceanic and Atmospheric Administration. Any employee of such a non-Federal asset or regional coastal observing system, while operating within the scope of his or her employment in carrying out the purposes of this chapter, with respect to tort liability, is deemed to be an employee of the Federal Government.
-- **(f)** Nothing in this chapter shall be construed to invalidate existing certifications, contracts, or agreements between regional coastal observing systems and other elements of the System.
+  - **(3)** Members
+    - **(A)** In general The System advisory committee shall be composed of members appointed by the Administrator. Members shall be qualified by education, training, and experience to evaluate scientific and technical information related to the design, operation, maintenance, or use of the System, or use of data products provided through the System.
+    - **(B)** Terms of service The Administrator may stagger the terms of the System advisory committee members. Members shall be appointed for 3-year terms, renewable once. A vacancy appointment shall be for the remainder of the unexpired term of the vacancy, and an individual so appointed may subsequently be appointed for 2 full 3-year terms if the remainder of the unexpired term is less than 1 year.
+    - **(C)** Chairperson The Administrator shall designate a chairperson from among the members of the System advisory committee.
+    - **(D)** Appointment Members of the System advisory committee shall be appointed as special Government employees for purposes of section 202(a) of title 18.
+  - **(4)** Administrative provisions
+    - **(A)** Reporting The System advisory committee shall report to the Administrator, as appropriate.
+    - **(B)** Administrative support The Administrator shall provide administrative support to the System advisory committee.
+    - **(C)** Meetings The System advisory committee shall meet at least once each year, and at other times at the call of the Administrator, the Interagency Ocean Observation Committee, or the chairperson.
+    - **(D)** Compensation and expenses Members of the System advisory committee shall not be compensated for service on that Committee, but may be allowed travel expenses, including per diem in lieu of subsistence, in accordance with subchapter I of chapter 57 of title 5.
+    - **(E)** Expiration Section 1013 of title 5 shall not apply to the System advisory committee.
+- **(e)** Civil liability For purposes of determining liability arising from the dissemination and use of observation data gathered pursuant to this section, any non-Federal asset or regional coastal observing system incorporated into the System by a memorandum of agreement of certification under subsection (c)(3)(C)(iii) that is participating in the System shall be considered to be part of the National Oceanic and Atmospheric Administration. Any employee of such a non-Federal asset or regional coastal observing system, while operating within the scope of his or her employment in carrying out the purposes of this chapter, with respect to tort liability, is deemed to be an employee of the Federal Government.
+- **(f)** Limitation Nothing in this chapter shall be construed to invalidate existing certifications, contracts, or agreements between regional coastal observing systems and other elements of the System.
 
 ## Source Credit
 
 *([Pub. L. 111–11, title XII, § 12304](https://www.govinfo.gov/link/plaw/111/public/11), Mar. 30, 2009, [123 Stat. 1429](https://www.govinfo.gov/link/statute/123/1429); [Pub. L. 116–271, title I, § 103](https://www.govinfo.gov/link/plaw/116/public/271), Dec. 31, 2020, [134 Stat. 3333](https://www.govinfo.gov/link/statute/134/3333); [Pub. L. 117–286, § 4(a)(209)](https://www.govinfo.gov/link/plaw/117/public/286), Dec. 27, 2022, [136 Stat. 4329](https://www.govinfo.gov/link/statute/136/4329).)*
+
+## Notes
+
+1 So in original. Probably should be followed by a period.
+Editorial Notes
+Amendments 2022—Subsec. (d)(4)(E). Pub. L. 117–286 substituted “Section 1013 of title 5” for “Section 14 of the Federal Advisory Committee Act (5 U.S.C. App.)”. 2020—Subsec. (b)(1). Pub. L. 116–271, § 103(a)(1), added par. (1) and struck out former par. (1) which related to the general elements of the System. Subsec. (b)(3). Pub. L. 116–271, § 103(a)(2), inserted “for research and for use in the development of products to address societal needs” before period at end. Subsec. (b)(4). Pub. L. 116–271, § 103(e), substituted “regional coastal observing systems” for “regional information coordination entities”. Subsec. (c)(2) to (4). Pub. L. 116–271, § 103(b), added pars. (2) to (4) and struck out former pars. (2) to (4) which related, respectively, to the Interagency Ocean Observation Committee, the National Oceanic and Atmospheric Administration as the lead agency, and regional information coordination entities. Subsec. (d)(1). Pub. L. 116–271, § 103(c)(1), substituted “or the Council under this chapter” for “or the Interagency Ocean Observing Committee.” Subsec. (d)(2)(A). Pub. L. 116–271, § 103(c)(2)(A), inserted “, data sharing,” after “data management”. Subsec. (d)(2)(D), (E). Pub. L. 116–271, § 103(c)(2)(B), (C), added subpars. (D) and (E) and struck out former subpar. (D) which read as follows: “any other purpose identified by the Administrator or the Interagency Ocean Observing Committee.” Subsec. (d)(3)(B). Pub. L. 116–271, § 103(c)(2)(D), inserted “The Administrator may stagger the terms of the System advisory committee members.” before “Members”. Subsec. (d)(4)(A). Pub. L. 116–271, § 103(c)(2)(E)(i), struck out “and the Interagency Ocean Observing Committee” after “Administrator”. Subsec. (d)(4)(C). Pub. L. 116–271, § 103(c)(2)(E)(ii), substituted “Observation” for “Observing”. Subsec. (e). Pub. L. 116–271, § 103(d), substituted “coastal observing system” for “information coordination entity” in two places and “a memorandum of agreement of certification under subsection (c)(3)(C)(iii)” for “contract, lease, grant, or cooperative agreement under subsection (c)(3)(D)”. Subsec. (f). Pub. L. 116–271, § 103(e), substituted “regional coastal observing systems” for “regional information coordination entities”.

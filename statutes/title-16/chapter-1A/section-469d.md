@@ -3,9 +3,9 @@ title: "Section 469d - Ice Age National Scientific Reserve; statement of purpose
 usc_title: 16
 usc_section: "469d"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 469d"
-generated_at: "2026-11-23T21:25:51.637Z"
+generated_at: "2026-11-29T16:07:46.850Z"
 status: "active"
 ---
 

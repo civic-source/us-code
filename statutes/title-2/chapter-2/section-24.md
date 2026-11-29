@@ -3,9 +3,9 @@ title: "Section 24 - Secretary of Senate or assistant secretary may administer o
 usc_title: 2
 usc_section: "24"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 24"
-generated_at: "2026-11-23T21:25:21.108Z"
+generated_at: "2026-11-29T16:07:19.670Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of the Senate, and the assistant secretary thereof, shall, respect
 ## Source Credit
 
 *(Apr. 18, 1876, ch. 66, § 2, [19 Stat. 34](https://www.govinfo.gov/link/statute/19/34); [Pub. L. 92–51](https://www.govinfo.gov/link/plaw/92/public/51), July 9, 1971, [85 Stat. 125](https://www.govinfo.gov/link/statute/85/125).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name Assistant secretary of the Senate deemed successor in references to chief clerk of the Senate in all laws, rules, resolutions, and orders, effective July 1, 1971, under provisions of Pub. L. 92–51, July 9, 1971, 85 Stat. 125.

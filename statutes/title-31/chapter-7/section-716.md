@@ -3,9 +3,9 @@ title: "Section 716 - Availability of information and inspection of records"
 usc_title: 31
 usc_section: "716"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 716"
-generated_at: "2026-11-23T21:26:10.528Z"
+generated_at: "2026-11-29T16:08:04.873Z"
 status: "active"
 ---
 
@@ -39,8 +39,8 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 716(a) | 31:54(a). | June 10, 1921, ch. 18, § 313(a) , 42 Stat. 26 ; Apr. 3, 1980 , Pub. L. 96–226, § 102 , 94 Stat. 312 . |
-| 716(b) | 31:54(b). | June 10, 1921, ch. 18 , 42 Stat. 20 , § 313(b)–(f); added Apr. 3, 1980 , Pub. L. 96–226, § 102 , 94 Stat. 312 . |
+| 716(a) | 31:54(a). | June 10, 1921, ch. 18, § 313(a), 42 Stat. 26; Apr. 3, 1980, Pub. L. 96–226, § 102, 94 Stat. 312. |
+| 716(b) | 31:54(b). | June 10, 1921, ch. 18, 42 Stat. 20, § 313(b)–(f); added Apr. 3, 1980, Pub. L. 96–226, § 102, 94 Stat. 312. |
 | 716(c) | 31:54(c). |  |
 | 716(d) | 31:54(d). |  |
 | 716(e) | 31:54(e), (f). |  |
@@ -81,3 +81,9 @@ Pub. L. 96–226, § 102
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 892](https://www.govinfo.gov/link/statute/96/892); [Pub. L. 108–271, § 8(b)](https://www.govinfo.gov/link/plaw/108/public/271), July 7, 2004, [118 Stat. 814](https://www.govinfo.gov/link/statute/118/814); [Pub. L. 115–3, § 2(c)](https://www.govinfo.gov/link/plaw/115/public/3), Jan. 31, 2017, [131 Stat. 7](https://www.govinfo.gov/link/statute/131/7).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 716(a) 31:54(a). June 10, 1921, ch. 18, § 313(a), 42 Stat. 26; Apr. 3, 1980, Pub. L. 96–226, § 102, 94 Stat. 312. 716(b) 31:54(b). June 10, 1921, ch. 18, 42 Stat. 20, § 313(b)–(f); added Apr. 3, 1980, Pub. L. 96–226, § 102, 94 Stat. 312. 716(c) 31:54(c). 716(d) 31:54(d). 716(e) 31:54(e), (f). In the section, the word “records” is substituted for “books, documents, papers, or records”, “books, records, correspondence, memoranda, papers, and documents”, and “written information, books, documents, papers, or records” for consistency in the revised title and with other titles of the United States Code. The word “Congress” is substituted for “Speaker of the House of Representatives, and the President of the Senate” for consistency in the revised title. In subsections (a) and (b), the word “agency” is substituted for “departments and establishments” because of section 701 of the revised title. In subsection (a), the words “methods of business” are omitted as surplus. The words “or any of his assistants or employees, when duly authorized by him” are omitted because of sections 702(b) and 711 of the revised title. The word “inspect” is substituted for “shall . . . have access to and the right to examine” for consistency. The cross reference to section 3524 is added for clarity. In subsection (b)(1), the words “to the Comptroller General” are substituted for “access to” for clarity and consistency. The words “in his discretion”, “in addition to subsection (a)”, “a period of”, and “to the written request of the Comptroller General” are omitted as surplus. The words “or any of his designated assistants or employees” are omitted because of sections 702(b) and 711 of the revised title. In subsection (b)(2), before clause (A), the words “bring a civil action” are substituted for “apply” to conform to rule 2 of the Federal Rules of Civil Procedure (28 App. U.S.C.). In clause (A), the words “calendar” and “written” are omitted as surplus. In subsection (b)(3), the words “head of the agency” are substituted for “defendant official” for consistency. In subsection (c)(1), the words “require by . . . the production of” are omitted as surplus. The words “person not in the United States Government” are substituted for “contractors, subcontractors, or other non-Federal persons” for consistency and to eliminate unnecessary words. The words “from whom access is sought”, “in the case of service by certified or registered mail”, and “post office” are omitted as surplus. In subsection (c)(2), the words “judicial district” are substituted for “jurisdiction of any district court of the United States” for consistency and to eliminate unnecessary words. The words “contumacy or” are omitted as surplus. The words “may bring a civil action” are substituted for “upon application made by” to conform to rule 2 of the Federal Rules of Civil Procedure (28 App. U.S.C.). In subsection (d)(1), before clause (A), the words “requiring the production of material” are omitted as surplus. In clause (C), the words “in writing”, “consists of matters which . . . from disclosure”, “United States Code”, “of such material to the Comptroller General”, and “Federal” are omitted as surplus. In subsection (e)(1), the words “the head of” are added for consistency. The words “from which such material was obtained” are omitted as surplus.
+Editorial Notes
+Amendments 2017—Subsec. (a). Pub. L. 115–3 added par. (1) and redesignated existing provisions as par. (2). 2004—Subsec. (e)(1). Pub. L. 108–271 substituted “Government Accountability Office” for “General Accounting Office”.

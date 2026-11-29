@@ -3,9 +3,9 @@ title: "Section 546 - Deposit of damage payments"
 usc_title: 14
 usc_section: "546"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 546"
-generated_at: "2026-11-23T21:25:35.376Z"
+generated_at: "2026-11-29T16:07:33.886Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whenever an aid to navigation or other property belonging to the Coast Guard is 
 ## Source Credit
 
 *(Aug. 4, 1949, ch. 393, [63 Stat. 547](https://www.govinfo.gov/link/statute/63/547), § 642; renumbered § 546, [Pub. L. 115–282, title I, § 105(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4200](https://www.govinfo.gov/link/statute/132/4200).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 33, U.S.C., 1946 ed., § 721a (Aug. 16, 1937, ch. 665, § 2, 50 Stat. 667). Changes were made in phraseology. 81st Congress, House Report No. 557.
+Editorial Notes
+Amendments 2018—Pub. L. 115–282 renumbered section 642 of this title as this section.

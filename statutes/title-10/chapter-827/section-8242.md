@@ -3,9 +3,9 @@ title: "Section 8242 - Rations"
 usc_title: 10
 usc_section: "8242"
 chapter: 827
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8242"
-generated_at: "2026-11-23T21:25:32.898Z"
+generated_at: "2026-11-29T16:07:31.627Z"
 status: "active"
 ---
 
@@ -18,9 +18,9 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 6082(a) | 34 U.S.C. 902a . | Mar. 2, 1933, ch. 184, § 1 (2d sentence), 47 Stat. 1423 ; Feb. 21, 1942, ch. 106 , 56 Stat. 97 . |
-| 6082(b) | 34 U.S.C. 902b . | Mar. 2, 1933, ch. 184, § 2 , 47 Stat. 1423 . |
-| 6082(c) | 34 U.S.C. 902c . | Mar. 2, 1933, ch. 184, § 3 , 47 Stat. 1423 . |
+| 6082(a) | 34 U.S.C. 902a. | Mar. 2, 1933, ch. 184, § 1 (2d sentence), 47 Stat. 1423; Feb. 21, 1942, ch. 106, 56 Stat. 97. |
+| 6082(b) | 34 U.S.C. 902b. | Mar. 2, 1933, ch. 184, § 2, 47 Stat. 1423. |
+| 6082(c) | 34 U.S.C. 902c. | Mar. 2, 1933, ch. 184, § 3, 47 Stat. 1423. |
 
 
 Historical and Revision Notes
@@ -56,3 +56,13 @@ Mar. 2, 1933, ch. 184, § 3
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 379, § 6082; [Pub. L. 101–510, div. A, title V, § 557(a)](https://www.govinfo.gov/link/plaw/101/public/510), Nov. 5, 1990, [104 Stat. 1570](https://www.govinfo.gov/link/statute/104/1570); renumbered § 8242, [Pub. L. 115–232, div. A, title VIII, § 807(b)(8)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1835](https://www.govinfo.gov/link/statute/132/1835).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 6082(a) 34 U.S.C. 902a. Mar. 2, 1933, ch. 184, § 1 (2d sentence), 47 Stat. 1423; Feb. 21, 1942, ch. 106, 56 Stat. 97. 6082(b) 34 U.S.C. 902b. Mar. 2, 1933, ch. 184, § 2, 47 Stat. 1423. 6082(c) 34 U.S.C. 902c. Mar. 2, 1933, ch. 184, § 3, 47 Stat. 1423. In subsection (a) the words “issued to each person entitled thereto” are omitted as surplusage. In clause (2) the words “or fresh” and in clause (6) the words “together with” are omitted as surplusage.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 6082 of this title as this section. 1990—Pub. L. 101–510 substituted “Rations” for “Navy ration: composition” in section catchline and amended text generally, substituting subsecs. (a) to (d) for former subsecs. (a) to (c) which specified the contents and quantities of the Navy ration in detail, authorized issuance of articles in addition to the authorized quantities, and provided for increases in the daily allowance of provisions on certain vessels or at certain stations.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Executive Documents
+Delegation of Authority Authority of President under subsecs. (a) and (d) of this section to prescribe uniform military ration applicable to Navy delegated to Secretary of Defense by section 3(a) of Ex. Ord. No. 12781, Nov. 20, 1991, 56 F.R. 59203, set out as a note under section 301 of Title 3, The President.

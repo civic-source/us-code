@@ -3,9 +3,9 @@ title: "Section 2868 - Utility services: furnishing for certain buildings"
 usc_title: 10
 usc_section: "2868"
 chapter: 169
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2868"
-generated_at: "2026-11-23T21:25:32.695Z"
+generated_at: "2026-11-29T16:07:31.255Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Appropriations for the Department of Defense may be used for utility services fo
 ## Source Credit
 
 *(Added [Pub. L. 100–370, § 1(j)(1)](https://www.govinfo.gov/link/plaw/100/public/370), July 19, 1988, [102 Stat. 848](https://www.govinfo.gov/link/statute/102/848), § 2490; renumbered § 2868, [Pub. L. 105–85, div. A, title III, § 371(b)(2)](https://www.govinfo.gov/link/plaw/105/public/85), Nov. 18, 1997, [111 Stat. 1705](https://www.govinfo.gov/link/statute/111/1705); amended [Pub. L. 108–375, div. A, title VI, § 651(e)(2)](https://www.govinfo.gov/link/plaw/108/public/375), Oct. 28, 2004, [118 Stat. 1972](https://www.govinfo.gov/link/statute/118/1972).)*
+
+## Notes
+
+Historical and Revision Notes Section is based on Pub. L. 99–190, § 101(b) [title VIII, § 8006(b)], Dec. 19, 1985, 99 Stat. 1185. In two instances, the source section for provisions to be codified provides that defense appropriations may be used for “welfare and recreation” or “welfare and recreational” purposes. (Section 735 of Public Law 98–212 and section 8006(b) of Public Law 99–190, to be codified as 10 U.S.C. 2241(a)(1) and 2490(2), respectively). The committee added the term “morale” in both of these two instances to conform to the usual “MWR” usage for morale, welfare, and recreation activities.
+Editorial Notes
+Amendments 2004—Pub. L. 108–375 substituted “for buildings constructed at private cost, as authorized by law.” for “for— “(1) buildings constructed at private cost, as authorized by law; and “(2) buildings on military reservations authorized by regulation to be used for morale, welfare, and recreational purposes.” 1997—Pub. L. 105–85 renumbered section 2490 of this title as this section.

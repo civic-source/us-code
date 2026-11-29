@@ -3,56 +3,40 @@ title: "Section 2772 - Education loan repayment program for members on active du
 usc_title: 14
 usc_section: "2772"
 chapter: 27
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 2772"
-generated_at: "2026-11-23T21:25:35.445Z"
+generated_at: "2026-11-29T16:07:33.946Z"
 status: "active"
 ---
 
 # § 2772. Education loan repayment program for members on active duty in specified military specialties
 
-- **(a)**
-  - **(1)** Subject to the provisions of this section, the Secretary may repay—
-    - **(A)** any loan made, insured, or guaranteed under part B of title IV of the Higher Education Act of 1965 ( 20 U.S.C. 1071 et seq.);
+- **(a)** In General.—
+  - **(1)** Repayment.— Subject to the provisions of this section, the Secretary may repay—
+    - **(A)** any loan made, insured, or guaranteed under part B of title IV of the Higher Education Act of 1965 (20 U.S.C. 1071 et seq.);
     - **(B)** any loan made under part D of such title (the William D. Ford Federal Direct Loan Program, 20 U.S.C. 1087a et seq.);
-    - **(C)** any loan made under part E of such title ( 20 U.S.C. 1087aa et seq.); or
+    - **(C)** any loan made under part E of such title (20 U.S.C. 1087aa et seq.); or
     - **(D)** any loan incurred for educational purposes made by a lender that is—
       - **(i)** an agency or instrumentality of a State;
       - **(ii)** a financial or credit institution (including an insurance company) that is subject to examination and supervision by an agency of the United States or any State;
       - **(iii)** a pension fund approved by the Secretary for purposes of this section; or
       - **(iv)** a nonprofit private entity designated by a State, regulated by such State, and approved by the Secretary for purposes of this section.
-  - **(2)** Repayment of any such loan shall be made on the basis of each complete year of service performed by the borrower.
-  - **(3)** The Secretary may repay loans described in paragraph (1) in the case of any person for service performed on active duty as a member in an officer program or military specialty specified by the Secretary.
-- **(b)** The portion or amount of a loan that may be repaid under subsection (a) is 33⅓ percent or $1,500, whichever is greater, for each year of service.
-- **(c)** If a portion of a loan is repaid under this section for any year, interest on the remainder of such loan shall accrue and be paid in the same manner as is otherwise required.
-- **(d)** Nothing in this section shall be construed to authorize refunding any repayment of a loan.
-- **(e)** An individual who transfers from service making the individual eligible for repayment of loans under this section (as described in subsection (a)(3)) to service making the individual eligible for repayment of loans under section 16301 of title 10 (as described in subsection (a)(2) or (g) of that section) during a year shall be eligible to have repaid a portion of such loan determined by giving appropriate fractional credit for each portion of the year so served, in accordance with regulations of the Secretary concerned.
-- **(f)** The Secretary shall prescribe a schedule for the allocation of funds made available to carry out the provisions of this section and section 16301 of title 10 during any year for which funds are not sufficient to pay the sum of the amounts eligible for repayment under subsection (a) and section 16301(a) of title 10 .
-- **(g)** Except an individual described in subsection (e) who transfers to service making the individual eligible for repayment of loans under section 16301 of title 10 , a member of the Coast Guard who fails to complete the period of service required to qualify for loan repayment under this section shall be subject to the repayment provisions of section 303a(e) or 373 of title 37.
-- **(h)** The Secretary may prescribe procedures for implementing this section, including standards for qualified loans and authorized payees and other terms and conditions for making loan repayments. Such regulations may include exceptions that would allow for the payment as a lump sum of any loan repayment due to a member under a written agreement that existed at the time of a member’s death or disability.
-
-In General.—
-
-Repayment
-
-Requirement
-
-Eligibility
-
-Amount
-
-Interest Accrual
-
-Rule of Construction
-
-Fractional Credit for Transfer
-
-Schedule for Allocation
-
-Failure to Complete Period of Service
-
-Authority to Issue Regulations
+  - **(2)** Requirement.— Repayment of any such loan shall be made on the basis of each complete year of service performed by the borrower.
+  - **(3)** Eligibility.— The Secretary may repay loans described in paragraph (1) in the case of any person for service performed on active duty as a member in an officer program or military specialty specified by the Secretary.
+- **(b)** Amount.— The portion or amount of a loan that may be repaid under subsection (a) is 33⅓ percent or $1,500, whichever is greater, for each year of service.
+- **(c)** Interest Accrual.— If a portion of a loan is repaid under this section for any year, interest on the remainder of such loan shall accrue and be paid in the same manner as is otherwise required.
+- **(d)** Rule of Construction.— Nothing in this section shall be construed to authorize refunding any repayment of a loan.
+- **(e)** Fractional Credit for Transfer.— An individual who transfers from service making the individual eligible for repayment of loans under this section (as described in subsection (a)(3)) to service making the individual eligible for repayment of loans under section 16301 of title 10 (as described in subsection (a)(2) or (g) of that section) during a year shall be eligible to have repaid a portion of such loan determined by giving appropriate fractional credit for each portion of the year so served, in accordance with regulations of the Secretary concerned.
+- **(f)** Schedule for Allocation.— The Secretary shall prescribe a schedule for the allocation of funds made available to carry out the provisions of this section and section 16301 of title 10 during any year for which funds are not sufficient to pay the sum of the amounts eligible for repayment under subsection (a) and section 16301(a) of title 10.
+- **(g)** Failure to Complete Period of Service.— Except an individual described in subsection (e) who transfers to service making the individual eligible for repayment of loans under section 16301 of title 10, a member of the Coast Guard who fails to complete the period of service required to qualify for loan repayment under this section shall be subject to the repayment provisions of section 303a(e) or 373 of title 37.
+- **(h)** Authority to Issue Regulations.— The Secretary may prescribe procedures for implementing this section, including standards for qualified loans and authorized payees and other terms and conditions for making loan repayments. Such regulations may include exceptions that would allow for the payment as a lump sum of any loan repayment due to a member under a written agreement that existed at the time of a member’s death or disability.
 
 ## Source Credit
 
 *(Added [Pub. L. 108–293, title II, § 218(a)](https://www.govinfo.gov/link/plaw/108/public/293), Aug. 9, 2004, [118 Stat. 1038](https://www.govinfo.gov/link/statute/118/1038), § 472; renumbered § 2772, [Pub. L. 115–282, title I, § 116(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4226](https://www.govinfo.gov/link/statute/132/4226); amended [Pub. L. 116–283, div. G, title LVXXXV](https://www.govinfo.gov/link/plaw/116/public/283) [LXXXV], § 8505(a)(41), Jan. 1, 2021, [134 Stat. 4750](https://www.govinfo.gov/link/statute/134/4750); [Pub. L. 117–263, div. K, title CXII, § 11239(a)](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 4037](https://www.govinfo.gov/link/statute/136/4037).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Higher Education Act of 1965, referred to in subsec. (a)(1)(A) to (C), is Pub. L. 89–329, Nov. 8, 1965, 79 Stat. 1219. Parts B, D, and E of title IV of the Act are classified generally to parts B (§ 1071 et seq.), D (§ 1087a et seq.), and E (§ 1087aa et seq.), respectively, of subchapter IV of chapter 28 of Title 20, Education. For complete classification of this Act to the Code, see Short Title note set out under section 1001 of Title 20 and Tables.
+Amendments 2022—Pub. L. 117–263 amended section generally. Prior to amendment, section related to education loan repayment program. 2021—Subsec. (a)(2). Pub. L. 116–283 substituted “individual” for “person”. 2018—Pub. L. 115–282 renumbered section 472 of this title as this section.

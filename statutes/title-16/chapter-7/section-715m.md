@@ -1,13 +1,17 @@
 ---
-title: "Section 715m - Repealed. Pub. L. 89–669, § 7(d) , Oct. 15, 1966 , 80 Stat. 930"
+title: "Section 715m - Repealed. Pub. L. 89–669, § 7(d), Oct. 15, 1966, 80 Stat. 930"
 usc_title: 16
 usc_section: "715m"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 715m"
-generated_at: "2026-11-23T21:25:51.734Z"
+generated_at: "2026-11-29T16:07:46.982Z"
 status: "repealed"
 ---
 
-# §§ 715l, 715m. Repealed. Pub. L. 89–669, § 7(d) , Oct. 15, 1966 , 80 Stat. 930
+# §§ 715l, 715m. Repealed. Pub. L. 89–669, § 7(d), Oct. 15, 1966, 80 Stat. 930
 
+
+## Notes
+
+Sections, act Feb. 18, 1929, ch. 257, §§ 13, 14, 45 Stat. 1225, related to: execution of provisions, powers and duties of United States judges, commissioners and employees of Department of the Interior; and penalty for violation of provisions. See section 668dd(f) and (e) of this title, respectively.

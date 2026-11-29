@@ -3,9 +3,9 @@ title: "Section 3330 - Government-wide list of vacant positions"
 usc_title: 5
 usc_section: "3330"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 3330"
-generated_at: "2026-11-23T21:25:23.154Z"
+generated_at: "2026-11-29T16:07:21.245Z"
 status: "active"
 ---
 
@@ -24,3 +24,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 102–484, div. D, title XLIV, § 4431(a)](https://www.govinfo.gov/link/plaw/102/public/484), Oct. 23, 1992, [106 Stat. 2719](https://www.govinfo.gov/link/statute/106/2719), § 3329; renumbered § 3330 and amended [Pub. L. 104–52, title IV, § 4(1)](https://www.govinfo.gov/link/plaw/104/public/52), Nov. 19, 1995, [109 Stat. 490](https://www.govinfo.gov/link/statute/109/490); [Pub. L. 104–106, div. A, title X, § 1037(b)(1)](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 432](https://www.govinfo.gov/link/statute/110/432); [Pub. L. 108–271, § 8(b)](https://www.govinfo.gov/link/plaw/108/public/271), July 7, 2004, [118 Stat. 814](https://www.govinfo.gov/link/statute/118/814).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2004—Subsec. (a). Pub. L. 108–271 substituted “Government Accountability Office” for “General Accounting Office”. 1996—Pub. L. 104–106, which directed renumbering of the section 3329 of this title that was added by Pub. L. 102–484, § 4431, as section 3330 of this title, could not be executed because of the intervening renumbering of that section by Pub. L. 104–52, § 4(1)(A). See 1995 Amendment note below. 1995—Pub. L. 104–52, § 4(1)(A), renumbered section 3329 of this title, relating to government-wide list of vacant positions, as this section. Subsec. (f). Pub. L. 104–52, § 4(1)(B), added subsec. (f).

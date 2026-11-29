@@ -3,16 +3,16 @@ title: "Section 10455 - Senior Policy Advisor for Culturally Specific Communitie
 usc_title: 34
 usc_section: "10455"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 10455"
-generated_at: "2026-11-23T21:26:09.664Z"
+generated_at: "2026-11-29T16:08:05.624Z"
 status: "active"
 ---
 
 # § 10455. Senior Policy Advisor for Culturally Specific Communities
 
-- **(a)** There is established in the Office on Violence Against Women a Senior Policy Advisor for Culturally Specific Communities.
-- **(b)** The Senior Policy Advisor for Culturally Specific Communities, under the guidance and authority of the Director, shall—
+- **(a)** Establishment There is established in the Office on Violence Against Women a Senior Policy Advisor for Culturally Specific Communities.
+- **(b)** Duties The Senior Policy Advisor for Culturally Specific Communities, under the guidance and authority of the Director, shall—
   - **(1)** advise on the administration of grants related to culturally specific services and contracts with culturally specific organizations;
   - **(2)** coordinate development of Federal policy, protocols, and guidelines on matters relating to domestic violence, dating violence, sexual assault, and stalking in culturally specific communities;
   - **(3)** advise the Director on policies, legislation, implementation of laws, and other issues relating to domestic violence, dating violence, sexual assault, and stalking in culturally specific communities;
@@ -20,8 +20,13 @@ status: "active"
   - **(5)** ensure that appropriate technical assistance, developed and provided by entities with expertise in culturally specific communities, is made available to grantees and potential grantees proposing to serve culturally specific communities;
   - **(6)** ensure access to grants and technical assistance for culturally specific organizations; and
   - **(7)** analyze the distribution of grant funding in order to identify barriers for culturally specific organizations.
-- **(c)** Not later than 120 days after March 15, 2022 , the Director shall hire for the position established under subsection (a) an individual with personal, lived, and work experience from a culturally specific community, and a demonstrated history and expertise addressing domestic violence or sexual assault in a nongovernmental agency.
+- **(c)** Qualifications Not later than 120 days after March 15, 2022, the Director shall hire for the position established under subsection (a) an individual with personal, lived, and work experience from a culturally specific community, and a demonstrated history and expertise addressing domestic violence or sexual assault in a nongovernmental agency.
 
 ## Source Credit
 
 *([Pub. L. 90–351, title I, § 2018](https://www.govinfo.gov/link/plaw/90/public/351), as added [Pub. L. 117–103, div. W, title IX, § 902](https://www.govinfo.gov/link/plaw/117/public/103), Mar. 15, 2022, [136 Stat. 911](https://www.govinfo.gov/link/statute/136/911).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section not effective until Oct. 1 of the first fiscal year beginning after Mar. 15, 2022, see section 4(a) of div. W of Pub. L. 117–103, set out as a note under section 6851 of Title 15, Commerce and Trade.

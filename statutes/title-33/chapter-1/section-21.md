@@ -3,9 +3,9 @@ title: "Section 21 - Bayou Cocodrie, Louisiana"
 usc_title: 33
 usc_section: "21"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 21"
-generated_at: "2026-11-23T21:26:11.280Z"
+generated_at: "2026-11-29T16:08:06.491Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Bayou Cocodrie, from its source to its junction with Bayou Chicot, in the State 
 ## Source Credit
 
 *(Feb. 25, 1921, ch. 71, §§ 1, 2, [41 Stat. 1145](https://www.govinfo.gov/link/statute/41/1145).)*
+
+## Notes
+
+Editorial Notes
+Codification The first sentence hereof is section 1 and the second sentence section 2 of act Feb. 25, 1921, entitled “An Act to declare Bayou Cocodrie nonnavigable from its source to its junction with Bayou Chicot”.

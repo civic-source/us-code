@@ -3,20 +3,20 @@ title: "Section 9626 - Aircraft supplies and services: foreign military or other
 usc_title: 10
 usc_section: "9626"
 chapter: 969
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 9626"
-generated_at: "2026-11-23T21:25:33.011Z"
+generated_at: "2026-11-29T16:07:31.813Z"
 status: "active"
 ---
 
 # § 9626. Aircraft supplies and services: foreign military or other state aircraft
 
-- **(a)**
+- **(a)** Provision of Supplies and Services on Reimbursable Basis.—
   - **(1)** The Secretary of the Air Force may, under such regulations as the Secretary may prescribe and when in the best interests of the United States, provide any of the supplies or services described in paragraph (2) to military and other state aircraft of a foreign country, on a reimbursable basis without an advance of funds, if similar supplies and services are furnished on a like basis to military aircraft and other state aircraft of the United States by the foreign country concerned.
   - **(2)** The supplies and services described in this paragraph are supplies and services as follows:
     - **(A)** Routine airport services, including landing and takeoff assistance, servicing aircraft with fuel, use of runways, parking and servicing, and loading and unloading of baggage and cargo.
     - **(B)** Miscellaneous supplies, including Air Force-owned fuel, provisions, spare parts, and general stores, but not including ammunition.
-- **(b)**
+- **(b)** Provision of Routine Airport Services on Non-Reimbursable Basis.—
   - **(1)** Routine airport services may be provided under this section at no cost to a foreign country—
     - **(A)** if such services are provided by Air Force personnel and equipment without direct cost to the Air Force; or
     - **(B)** if such services are provided under an agreement with the foreign country that provides for the reciprocal furnishing by the foreign country of routine airport services, as defined in that agreement, to military and other state aircraft of the United States without reimbursement.
@@ -24,12 +24,8 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 9626 | 22:259 (less last sentence). | May 31, 1939, ch. 161 (less last sentence), 53 Stat. 795 . |
+| 9626 | 22:259 (less last sentence). | May 31, 1939, ch. 161 (less last sentence), 53 Stat. 795. |
 
-
-Provision of Supplies and Services on Reimbursable Basis
-
-Provision of Routine Airport Services on Non-Reimbursable Basis
 
 Historical and Revision Notes
 
@@ -42,3 +38,9 @@ May 31, 1939, ch. 161
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 581; [Pub. L. 110–181, div. A, title X, § 1031(a)(1)](https://www.govinfo.gov/link/plaw/110/public/181), Jan. 28, 2008, [122 Stat. 305](https://www.govinfo.gov/link/statute/122/305).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 9626 22:259 (less last sentence). May 31, 1939, ch. 161 (less last sentence), 53 Stat. 795. The last sentence is substituted for the words “except for shelter for which no charge shall be made”. The words “and equipment” are omitted as covered by the word “supplies”. 22:259 (last 22 words of 2d sentence) is omitted to reflect Title IV of the National Security Act of 1947, as amended (63 Stat. 585), which authorized the Secretary of Defense to prescribe regulations governing the use and sale of certain inventories at cost, including applicable administrative expenses. (See opinion of the Assistant General Counsel (Fiscal Matters) of the Office of the Secretary of Defense, January 4, 1955.)
+Editorial Notes
+Amendments 2008—Pub. L. 110–181 amended section generally. Prior to amendment, text read as follows: “Under such conditions as he may prescribe, the Secretary of the Air Force may provide for the sale of fuel, oil, and other supplies for use in aircraft operated by a foreign military or air attaché accredited to the United States, and for the furnishing of mechanical service and other assistance to such aircraft. Shelter may be furnished to such aircraft, but only without charge.”

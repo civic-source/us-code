@@ -3,9 +3,9 @@ title: "Section 552 - Officers aiding importation of obscene or treasonous books
 usc_title: 18
 usc_section: "552"
 chapter: 27
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 552"
-generated_at: "2026-11-23T21:25:43.971Z"
+generated_at: "2026-11-29T16:07:41.098Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Whoever, being an officer, agent, or employee of the United States, knowingly ai
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 718](https://www.govinfo.gov/link/statute/62/718); [Pub. L. 91–662, § 2](https://www.govinfo.gov/link/plaw/91/public/662), Jan. 8, 1971, [84 Stat. 1973](https://www.govinfo.gov/link/statute/84/1973); [Pub. L. 103–322, title XXXIII, § 330016(1)(K)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on section 1305(b) of title 19, U.S.C., 1940 ed., Customs Duties (June 17, 1930, ch. 497, title III, § 305(b), 46 Stat. 688). In view of definition of misdemeanor in section 1 of this title words “shall be deemed guilty of a misdemeanor, and” were omitted. Words “at hard labor” after “imprisonment” were omitted. (See reviser’s note under section 1 of this title.) Changes were made in phraseology.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $5,000”. 1971—Pub. L. 91–662 struck out “preventing conception or” before “procuring abortion”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1971 Amendment Pub. L. 91–662, § 7, Jan. 8, 1971, 84 Stat. 1974, provided that: “The amendments made by this Act (other than by section 6) [amending this section, sections 1461 and 1462 of this title, and section 1305 of Title 19, Customs Duties] shall take effect on the day after the date of the enactment of this Act [Jan. 8, 1971].”

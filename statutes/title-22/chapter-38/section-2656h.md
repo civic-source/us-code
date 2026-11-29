@@ -3,20 +3,25 @@ title: "Section 2656h - International credit reports"
 usc_title: 22
 usc_section: "2656h"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2656h"
-generated_at: "2026-11-23T21:25:58.521Z"
+generated_at: "2026-11-29T16:07:53.615Z"
 status: "active"
 ---
 
 # § 2656h. International credit reports
 
-- **(a)** Not later than 90 days after October 28, 1991 , the Assistant Secretary of State for Economic and Business Affairs, in consultation with the Secretary of the Treasury, shall submit to the Chairman of the Foreign Relations Committee of the Senate and the Speaker of the House of Representatives a report setting forth clear criteria for bilateral loans by which the United States can determine the likelihood of repayment by a country seeking to receive United States loans. The report should include the criteria used for—
+- **(a)** Report on loan criteria Not later than 90 days after October 28, 1991, the Assistant Secretary of State for Economic and Business Affairs, in consultation with the Secretary of the Treasury, shall submit to the Chairman of the Foreign Relations Committee of the Senate and the Speaker of the House of Representatives a report setting forth clear criteria for bilateral loans by which the United States can determine the likelihood of repayment by a country seeking to receive United States loans. The report should include the criteria used for—
   - **(1)** assessing country risk;
   - **(2)** projecting loan repayments; and
   - **(3)** estimating subsidy levels.
-- **(b)** Beginning 180 days after the submission of the report in subsection (a) and annually thereafter, the Secretary of State, in consultation with the Secretary of the Treasury, shall submit a report to the Chairman of the Foreign Relations Committee of the Senate and the Speaker of the House of Representatives showing actual repayments by country and by program to the United States Government for the previous 5 years and the scheduled repayments to the United States Government for the next 5 years.
+- **(b)** Reports on loans Beginning 180 days after the submission of the report in subsection (a) and annually thereafter, the Secretary of State, in consultation with the Secretary of the Treasury, shall submit a report to the Chairman of the Foreign Relations Committee of the Senate and the Speaker of the House of Representatives showing actual repayments by country and by program to the United States Government for the previous 5 years and the scheduled repayments to the United States Government for the next 5 years.
 
 ## Source Credit
 
 *([Pub. L. 102–138, title I, § 197](https://www.govinfo.gov/link/plaw/102/public/138), Oct. 28, 1991, [105 Stat. 684](https://www.govinfo.gov/link/statute/105/684).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Authority of Secretary of State Except as otherwise provided, Secretary of State to have and exercise any authority vested by law in any official or office of Department of State and references to such officials or offices deemed to refer to Secretary of State or Department of State, as appropriate, see section 2651a of this title and section 161(d) of Pub. L. 103–236, set out as a note under section 2651a of this title.

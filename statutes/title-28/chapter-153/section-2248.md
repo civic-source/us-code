@@ -3,9 +3,9 @@ title: "Section 2248 - Return or answer; conclusiveness"
 usc_title: 28
 usc_section: "2248"
 chapter: 153
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 2248"
-generated_at: "2026-11-23T21:26:01.121Z"
+generated_at: "2026-11-29T16:07:57.752Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ The allegations of a return to the writ of habeas corpus or of an answer to an o
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 966](https://www.govinfo.gov/link/statute/62/966).)*
+
+## Notes
+
+Historical and Revision Notes Derived from H.R. 4232, Seventy-ninth Congress, first session. At common law the return was conclusive and could not be controverted but it is now almost universally held that the return is not conclusive of the facts alleged therein. 39 C.J.S. pp. 664–666, §§ 98, 99.

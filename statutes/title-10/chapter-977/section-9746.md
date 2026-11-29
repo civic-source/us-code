@@ -1,13 +1,17 @@
 ---
-title: "Section 9746 - Repealed. Pub. L. 108–375, div. A, title X, § 1072(c) , Oct. 28, 2004 , 118 Stat. 2058 ]"
+title: "Section 9746 - Repealed. Pub. L. 108–375, div. A, title X, § 1072(c), Oct. 28, 2004, 118 Stat. 2058]"
 usc_title: 10
 usc_section: "9746"
 chapter: 977
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 9746"
-generated_at: "2026-11-23T21:25:33.016Z"
+generated_at: "2026-11-29T16:07:31.817Z"
 status: "repealed"
 ---
 
-# [§ 9746. Repealed. Pub. L. 108–375, div. A, title X, § 1072(c) , Oct. 28, 2004 , 118 Stat. 2058 ]
+# [§ 9746. Repealed. Pub. L. 108–375, div. A, title X, § 1072(c), Oct. 28, 2004, 118 Stat. 2058]
 
+
+## Notes
+
+Section, acts Aug. 10, 1956, ch. 1041, 70A Stat. 587; Pub. L. 98–443, § 9(k), Oct. 4, 1984, 98 Stat. 1708, related to civilian personnel in Alaska.

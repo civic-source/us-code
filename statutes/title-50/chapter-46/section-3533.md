@@ -3,17 +3,17 @@ title: "Section 3533 - Special Victim Investigator"
 usc_title: 50
 usc_section: "3533"
 chapter: 46
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3533"
-generated_at: "2026-11-23T21:26:39.062Z"
+generated_at: "2026-11-29T16:08:29.019Z"
 status: "active"
 ---
 
 # § 3533. Special Victim Investigator
 
-- **(a)** The Director shall establish in the Office of Security a Special Victim Investigator, who shall be authorized to investigate or facilitate the investigation of unrestricted reports containing allegations of sexual assault and sexual harassment. The person appointed as the Special Victim Investigator shall be an appropriately credentialed Federal law enforcement officer and may be detailed or assigned from a Federal law enforcement entity. No individual appointed as the Special Victim Investigator may, at the time of such appointment, be a current employee of the Central Intelligence Agency.
-- **(b)** The Investigator shall—
-  - **(1)** at the election of a victim (as defined in section 3532(k) of this title ), be authorized to conduct internal Agency inquiries, investigations, and other fact-finding activities related to allegations of sexual harassment, which may be separate and in addition to any inquiry or investigation conducted by the Office of Equal Employment Opportunity;
+- **(a)** Establishment The Director shall establish in the Office of Security a Special Victim Investigator, who shall be authorized to investigate or facilitate the investigation of unrestricted reports containing allegations of sexual assault and sexual harassment. The person appointed as the Special Victim Investigator shall be an appropriately credentialed Federal law enforcement officer and may be detailed or assigned from a Federal law enforcement entity. No individual appointed as the Special Victim Investigator may, at the time of such appointment, be a current employee of the Central Intelligence Agency.
+- **(b)** Responsibilities The Investigator shall—
+  - **(1)** at the election of a victim (as defined in section 3532(k) of this title), be authorized to conduct internal Agency inquiries, investigations, and other fact-finding activities related to allegations of sexual harassment, which may be separate and in addition to any inquiry or investigation conducted by the Office of Equal Employment Opportunity;
   - **(2)** conduct and manage internal Agency inquiries, investigations, and other fact-finding activities related to specific allegations of sexual assault;
   - **(3)** testify in a criminal prosecution in any venue, where appropriate;
   - **(4)** serve as the case agent for a criminal investigation in any venue, where appropriate;
@@ -22,7 +22,7 @@ status: "active"
   - **(7)** serve as the primary internal investigative body in the Agency for allegations of sexual assault, except that, in the case of an allegation of a sexual assault involving an employee of the Office of Security, the Special Victim Investigator shall coordinate with the Inspector General or appropriate criminal investigators employed by a Federal, State, local, or Tribal law enforcement entity, as necessary, to maintain the integrity of the investigation and mitigate potential conflicts of interest;
   - **(8)** establish and coordinate clear policies regarding which agency should take the lead on conducting, or be the lead in coordinating with local law enforcement when applicable, investigations of sexual assault and sexual harassment overseas; and
   - **(9)** sharing information with the Sexual Harassment/Assault Response and Prevention Office, including providing a copy of materials related to investigations with such redactions as deemed necessary, to facilitate the support and advocacy of such Office for victims of alleged sexual assault or sexual harassment.
-- **(c)** The Special Victim Investigator shall—
+- **(c)** Timeframe for investigations The Special Victim Investigator shall—
   - **(1)** ensure that any Special Victim Investigator investigation into an allegation of a sexual assault or sexual harassment contained in an unrestricted report submitted under section 3532 of this title is completed by not later than 60 days after the date on which the report is referred to the Special Victim Investigator; and
   - **(2)** if the Special Victim Investigator determines that the completion of an investigation will take longer than 60 days—
     - **(A)** not later than 60 days after the date on which the report is referred to the Special Victim Investigator, submit to the Director a request for an extension that contains a summary of the progress of the investigation, the reasons why the completion of the investigation requires additional time, and a plan for the completion of the investigation; and
@@ -31,3 +31,8 @@ status: "active"
 ## Source Credit
 
 *(June 20, 1949, ch. 227, § 32, as added [Pub. L. 118–31, div. G, title III, § 7339(d)](https://www.govinfo.gov/link/plaw/118/public/31), Dec. 22, 2023, [137 Stat. 1060](https://www.govinfo.gov/link/statute/137/1060); amended [Pub. L. 118–159, div. F, title LXIII, § 6311](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 2478](https://www.govinfo.gov/link/statute/138/2478).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2024—Subsec. (a). Pub. L. 118–159 inserted at end “No individual appointed as the Special Victim Investigator may, at the time of such appointment, be a current employee of the Central Intelligence Agency.”

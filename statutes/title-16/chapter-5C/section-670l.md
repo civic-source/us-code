@@ -3,9 +3,9 @@ title: "Section 670l - Stamp requirements not applicable to Forest Service and B
 usc_title: 16
 usc_section: "670l"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 670l"
-generated_at: "2026-11-23T21:25:51.720Z"
+generated_at: "2026-11-29T16:07:46.960Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Notwithstanding any other provision in this subchapter, section 670i of this tit
 ## Source Credit
 
 *([Pub. L. 86–797, title II, § 206](https://www.govinfo.gov/link/plaw/86/public/797), as added [Pub. L. 93–452, § 2](https://www.govinfo.gov/link/plaw/93/public/452), Oct. 18, 1974, [88 Stat. 1374](https://www.govinfo.gov/link/statute/88/1374); amended [Pub. L. 112–81, div. A, title III, § 312(b)(12)](https://www.govinfo.gov/link/plaw/112/public/81), Dec. 31, 2011, [125 Stat. 1355](https://www.govinfo.gov/link/statute/125/1355).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2011—Pub. L. 112–81 inserted section catchline.

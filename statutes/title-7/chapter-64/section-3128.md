@@ -3,18 +3,27 @@ title: "Section 3128 - General provisions"
 usc_title: 7
 usc_section: "3128"
 chapter: 64
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 3128"
-generated_at: "2026-11-23T21:25:28.314Z"
+generated_at: "2026-11-29T16:07:26.454Z"
 status: "active"
 ---
 
 # § 3128. General provisions
 
-- **(a)** Any vacancy in the Advisory Board shall not affect its duties under this title and shall be filled in the same manner as the original position.
-- **(b)** Members of the Advisory Board shall serve without compensation, if not otherwise officers or employees of the United States, except that they shall, while away from their homes or regular places of business in the performance of services under this chapter, be allowed travel expenses, including per diem in lieu of subsistence, in the same manner as persons employed intermittently in the Government service are allowed expenses under sections 5701 through 5707 of title 5.
-- **(c)** There are authorized to be appropriated annually such sums as Congress may determine necessary to carry out the provisions of section 3127 of this title and subsection (b) of this section.
+- **(a)** Vacancies in Advisory Board Any vacancy in the Advisory Board shall not affect its duties under this title and shall be filled in the same manner as the original position.
+- **(b)** Compensation and expenses of members of Advisory Board Members of the Advisory Board shall serve without compensation, if not otherwise officers or employees of the United States, except that they shall, while away from their homes or regular places of business in the performance of services under this chapter, be allowed travel expenses, including per diem in lieu of subsistence, in the same manner as persons employed intermittently in the Government service are allowed expenses under sections 5701 through 5707 of title 5.
+- **(c)** Authorization of appropriations There are authorized to be appropriated annually such sums as Congress may determine necessary to carry out the provisions of section 3127 of this title and subsection (b) of this section.
 
 ## Source Credit
 
 *([Pub. L. 95–113, title XIV, § 1413](https://www.govinfo.gov/link/plaw/95/public/113), Sept. 29, 1977, [91 Stat. 991](https://www.govinfo.gov/link/statute/91/991); [Pub. L. 97–98, title XIV, § 1414(a)](https://www.govinfo.gov/link/plaw/97/public/98), Dec. 22, 1981, [95 Stat. 1303](https://www.govinfo.gov/link/statute/95/1303); [Pub. L. 101–624, title XVI, § 1605(b)(2)](https://www.govinfo.gov/link/plaw/101/public/624), Nov. 28, 1990, [104 Stat. 3713](https://www.govinfo.gov/link/statute/104/3713); [Pub. L. 103–354, title II, § 218(e)(7)](https://www.govinfo.gov/link/plaw/103/public/354), Oct. 13, 1994, [108 Stat. 3213](https://www.govinfo.gov/link/statute/108/3213); [Pub. L. 104–127, title VIII](https://www.govinfo.gov/link/plaw/104/public/127), §§ 852(b)(4), 853(b)(5), Apr. 4, 1996, [110 Stat. 1171](https://www.govinfo.gov/link/statute/110/1171), 1172; [Pub. L. 105–185, title VI, § 606(b)](https://www.govinfo.gov/link/plaw/105/public/185), (c)(2), June 23, 1998, [112 Stat. 603](https://www.govinfo.gov/link/statute/112/603), 604.)*
+
+## Notes
+
+Editorial Notes
+References in Text For definition of “this chapter”, referred to in subsec. (b), see note set out under section 3102 of this title.
+Amendments 1998—Subsec. (a). Pub. L. 105–185, § 606(c)(2), substituted “its duties” for “their powers”. Subsec. (b). Pub. L. 105–185, § 606(b), substituted “Advisory Board” for “Joint Council, the Advisory Board,”. 1996—Subsec. (a). Pub. L. 104–127, §§ 852(b)(4)(A), 853(b)(5)(A), substituted “the Advisory Board” for “the Joint Council, the Advisory Board, or the Technology Board”. Subsec. (b). Pub. L. 104–127, § 853(b)(5)(B), struck out “and the Technology Board” before “shall serve without”. Pub. L. 104–127, § 852(b)(4)(B), which directed substitution of “Advisory Board” for “Joint Council, Advisory Board,” could not be executed because those words did not appear in text. 1994—Subsec. (d). Pub. L. 103–354 struck out subsec. (d) which read as follows: “The President shall appoint, by and with the advice and consent of the Senate, an Assistant Secretary of Agriculture who shall perform such duties as are necessary to carry out this chapter and who shall receive compensation at the rate now or hereafter prescribed by law for Assistant Secretaries of Agriculture.” 1990—Subsec. (a). Pub. L. 101–624, § 1605(b)(2)(A), substituted “, the Advisory Board, or the Technology Board” for “or the Advisory Board”. Subsec. (b). Pub. L. 101–624, § 1605(b)(2)(B), substituted “, the Advisory Board, and the Technology Board” for “and Advisory Board”. Subsecs. (d), (e). Pub. L. 101–624, § 1605(b)(2)(C), redesignated subsec. (e) as (d) and struck out former subsec. (d) which read as follows: “The Subcommittee on Food, Agricultural, and Forestry Research, the Joint Council, and the Advisory Board shall improve communication and interaction among themselves and with others in the agricultural science and education system through such mechanisms as the exchange of reports, joint meetings, and the use of liaison representatives.” 1981—Subsecs. (c) to (e). Pub. L. 97–98 added subsecs. (c) to (e).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1981 Amendment Amendment by Pub. L. 97–98 effective Dec. 22, 1981, see section 1801 of Pub. L. 97–98, set out as an Effective Date note under section 4301 of this title.
+Effective Date Section effective Oct. 1, 1977, see section 1901 of Pub. L. 95–113, set out as an Effective Date of 1977 Amendment note under section 1307 of this title.

@@ -3,17 +3,17 @@ title: "Section 6294a - Energy Star program"
 usc_title: 42
 usc_section: "6294a"
 chapter: 77
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6294a"
-generated_at: "2026-11-23T21:26:32.872Z"
+generated_at: "2026-11-29T16:08:23.334Z"
 status: "active"
 ---
 
 # § 6294a. Energy Star program
 
-- **(a)** There is established within the Department of Energy and the Environmental Protection Agency a voluntary program to identify and promote energy-efficient products and buildings in order to reduce energy consumption, improve energy security, and reduce pollution through voluntary labeling of, or other forms of communication about, products and buildings that meet the highest energy conservation standards.
-- **(b)** Responsibilities under the program shall be divided between the Department of Energy and the Environmental Protection Agency in accordance with the terms of applicable agreements between those agencies.
-- **(c)** The Administrator and the Secretary shall—
+- **(a)** In general There is established within the Department of Energy and the Environmental Protection Agency a voluntary program to identify and promote energy-efficient products and buildings in order to reduce energy consumption, improve energy security, and reduce pollution through voluntary labeling of, or other forms of communication about, products and buildings that meet the highest energy conservation standards.
+- **(b)** Division of responsibilities Responsibilities under the program shall be divided between the Department of Energy and the Environmental Protection Agency in accordance with the terms of applicable agreements between those agencies.
+- **(c)** Duties The Administrator and the Secretary shall—
   - **(1)** promote Energy Star compliant technologies as the preferred technologies in the marketplace for—
     - **(A)** achieving energy efficiency; and
     - **(B)** reducing pollution;
@@ -25,10 +25,17 @@ status: "active"
     - **(A)** an explanation of the changes; and
     - **(B)** as appropriate, responses to comments submitted by interested parties; and
   - **(7)** provide appropriate lead time (which shall be 270 days, unless the Agency or Department specifies otherwise) prior to the applicable effective date for a new or a significant revision to a product category, specification, or criterion, taking into account the timing requirements of the manufacturing, product marketing, and distribution process for the specific product addressed.
-- **(d)** The Secretary shall establish new qualifying levels—
-  - **(1)** not later than January 1, 2006 , for clothes washers and dishwashers, effective beginning January 1, 2007 ; and
-  - **(2)** not later than January 1, 2008 , for clothes washers, effective beginning July 1, 2009 .
+- **(d)** Deadlines The Secretary shall establish new qualifying levels—
+  - **(1)** not later than January 1, 2006, for clothes washers and dishwashers, effective beginning January 1, 2007; and
+  - **(2)** not later than January 1, 2008, for clothes washers, effective beginning July 1, 2009.
 
 ## Source Credit
 
 *([Pub. L. 94–163, title III, § 324A](https://www.govinfo.gov/link/plaw/94/public/163), as added [Pub. L. 109–58, title I, § 131(a)](https://www.govinfo.gov/link/plaw/109/public/58), Aug. 8, 2005, [119 Stat. 620](https://www.govinfo.gov/link/statute/119/620); amended [Pub. L. 110–140, title III, § 311(b)](https://www.govinfo.gov/link/plaw/110/public/140), Dec. 19, 2007, [121 Stat. 1564](https://www.govinfo.gov/link/statute/121/1564).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2007—Subsec. (d)(2). Pub. L. 110–140 substituted “July 1, 2009” for “January 1, 2010”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2007 Amendment Amendment by Pub. L. 110–140 effective on the date that is 1 day after Dec. 19, 2007, see section 1601 of Pub. L. 110–140, set out as an Effective Date note under section 1824 of Title 2, The Congress.

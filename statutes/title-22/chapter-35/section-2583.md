@@ -1,13 +1,20 @@
 ---
-title: "Section 2583 - Repealed. Pub. L. 105–277, div. G , subdiv. A, title XII, § 1222, Oct. 21, 1998 , 112 Stat. 2681–768"
+title: "Section 2583 - Repealed. Pub. L. 105–277, div. G, subdiv. A, title XII, § 1222, Oct. 21, 1998, 112 Stat. 2681–768"
 usc_title: 22
 usc_section: "2583"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2583"
-generated_at: "2026-11-23T21:25:58.510Z"
+generated_at: "2026-11-29T16:07:53.566Z"
 status: "repealed"
 ---
 
-# §§ 2582, 2583. Repealed. Pub. L. 105–277, div. G , subdiv. A, title XII, § 1222, Oct. 21, 1998 , 112 Stat. 2681–768
+# §§ 2582, 2583. Repealed. Pub. L. 105–277, div. G, subdiv. A, title XII, § 1222, Oct. 21, 1998, 112 Stat. 2681–768
 
+
+## Notes
+
+Section 2582, Pub. L. 87–297, title IV, § 42, Sept. 26, 1961, 75 Stat. 636; Pub. L. 96–465, title II, § 2204(a), Oct. 17, 1980, 94 Stat. 2159, related to appointment or employment of Foreign Service personnel.
+Section 2583, Pub. L. 87–297, title IV, § 43, Sept. 26, 1961, 75 Stat. 636, related to exemption from provisions of law relating to contracts or expenditures of Government funds.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Apr. 1, 1999, see section 1201 of Pub. L. 105–277, set out as an Effective Date note under section 6511 of this title.

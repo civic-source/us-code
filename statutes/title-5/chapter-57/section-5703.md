@@ -3,9 +3,9 @@ title: "Section 5703 - Per diem, travel, and transportation expenses; experts an
 usc_title: 5
 usc_section: "5703"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 5703"
-generated_at: "2026-11-23T21:25:23.292Z"
+generated_at: "2026-11-29T16:07:21.397Z"
 status: "active"
 ---
 
@@ -16,9 +16,9 @@ An employee serving intermittently in the Government service as an expert or con
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 73b–2 . | Aug. 2, 1946, ch. 744, § 5 , 60 Stat. 808 . |
-|  |  | July 28, 1955, ch. 424, § 2 , 69 Stat. 394 . |
-|  |  | Aug. 14, 1961 , Pub. L. 87–139 , §§ 2, 8(b), 75 Stat. 339 , 340. |
+|  | 5 U.S.C. 73b–2. | Aug. 2, 1946, ch. 744, § 5, 60 Stat. 808. |
+|  |  | July 28, 1955, ch. 424, § 2, 69 Stat. 394. |
+|  |  | Aug. 14, 1961, Pub. L. 87–139, §§ 2, 8(b), 75 Stat. 339, 340. |
 
 
 Historical and Revision Notes
@@ -42,3 +42,9 @@ Pub. L. 87–139
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 499](https://www.govinfo.gov/link/statute/80/499); [Pub. L. 91–114, § 2](https://www.govinfo.gov/link/plaw/91/public/114), Nov. 10, 1969, [83 Stat. 190](https://www.govinfo.gov/link/statute/83/190); [Pub. L. 94–22, § 4](https://www.govinfo.gov/link/plaw/94/public/22), May 19, 1975, [89 Stat. 85](https://www.govinfo.gov/link/statute/89/85).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 73b–2. Aug. 2, 1946, ch. 744, § 5, 60 Stat. 808. July 28, 1955, ch. 424, § 2, 69 Stat. 394. Aug. 14, 1961, Pub. L. 87–139, §§ 2, 8(b), 75 Stat. 339, 340. Subsection (a) is added on authority of section 18 of the Act of Aug. 2, 1946, ch. 744, 60 Stat. 811. In subsection (b), the words “in lieu of subsistence” are omitted as unnecessary in view of the definition of “per diem allowance” in section 5701(4). The words “this subchapter” are substituted for “the Standardized Government Travel Regulations, Subsistence Expense Act of 1926, as amended (5 U.S.C. 821–833) and the Act of February 14, 1931, as amended by this Act” as the Subsistence Expense Act of 1926 and the Act of February 14, 1931, were repealed by section 9(a) of the Travel Expense Act of 1949, 63 Stat. 167, part of which appeared in former section 842 and is carried into section 5708, and as the authority for the Standardized Government Travel Regulations in former section 840 is carried into section 5707. In subsection (c), the words “this subchapter” are substituted for “said regulations and said Act of February 14, 1931, as so amended” as the Act of February 14, 1931, was repealed by section 9(a) of the Travel Expense Act of 1949, 63 Stat. 167, part of which appeared in former section 842 and is carried into section 5708, and as the authority for the Standardized Government Travel Regulations in former section 840 is carried into section 5707. The words “in lieu of subsistence” are omitted as unnecessary in view of the definition of “per diem allowance” in section 5701(4). In subsection (d), the words “Under regulations prescribed under section 5707 of this title” are substituted for “in accordance with regulations promulgated by the Director, Bureau of the Budget, pursuant to section 840 of this title”. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+Amendments 1975—Pub. L. 94–22 struck out separate provisions for per diem allowances of employees serving as experts, consultants, or serving without pay or at $1 a year. 1969—Subsec. (c)(1). Pub. L. 91–114 increased the per diem allowance for travel inside continental United States from not to exceed the rate of $16 to not to exceed the rate of $25. Subsec. (d). Pub. L. 91–114 in cl. (1) increased amount authorized to be named in travel authorization for each day in a travel status inside continental United States from not to exceed $30 to not to exceed $40, and in cl. (2) increased amount authorized to be named in travel authorization for each day in a travel status outside continental United States from not to exceed maximum per diem allowance plus $10 to not to exceed the maximum per diem allowance plus $18.

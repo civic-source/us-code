@@ -3,9 +3,9 @@ title: "Section 5756 - Home marketing incentive payment"
 usc_title: 5
 usc_section: "5756"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 5756"
-generated_at: "2026-11-23T21:25:23.300Z"
+generated_at: "2026-11-29T16:07:21.411Z"
 status: "active"
 ---
 
@@ -22,3 +22,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 104–201, div. A, title XVII, § 1717](https://www.govinfo.gov/link/plaw/104/public/201), Sept. 23, 1996, [110 Stat. 2757](https://www.govinfo.gov/link/statute/110/2757).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 180 days after Sept. 23, 1996, see section 1725(a) of Pub. L. 104–201, set out as an Effective Date of 1996 Amendment note under section 5722 of this title.

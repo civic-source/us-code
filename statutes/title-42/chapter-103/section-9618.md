@@ -3,9 +3,9 @@ title: "Section 9618 - High priority for drinking water supplies"
 usc_title: 42
 usc_section: "9618"
 chapter: 103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 9618"
-generated_at: "2026-11-23T21:26:33.259Z"
+generated_at: "2026-11-29T16:08:23.653Z"
 status: "active"
 ---
 

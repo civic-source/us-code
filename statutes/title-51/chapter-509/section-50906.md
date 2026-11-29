@@ -3,9 +3,9 @@ title: "Section 50906 - Experimental permits"
 usc_title: 51
 usc_section: "50906"
 chapter: 509
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "51 U.S.C. § 50906"
-generated_at: "2026-11-23T21:26:42.551Z"
+generated_at: "2026-11-29T16:08:33.366Z"
 status: "active"
 ---
 
@@ -30,6 +30,16 @@ status: "active"
   - **(3)** a vehicle operating under a permit shall be considered to be licensed; and
   - **(4)** the issuance of a permit shall be considered licensing.
 
+  This subsection shall not be construed to allow the transfer of a permit.
+
+
 ## Source Credit
 
 *(Added [Pub. L. 108–492, § 2(c)(16)](https://www.govinfo.gov/link/plaw/108/public/492), Dec. 23, 2004, [118 Stat. 3979](https://www.govinfo.gov/link/statute/118/3979), § 70105a of title 49; renumbered § 70105a then § 50906 of title 51 and amended [Pub. L. 111–314, § 4(d)(2)](https://www.govinfo.gov/link/plaw/111/public/314), (3)(F), (5)(G), (H), Dec. 18, 2010, [124 Stat. 3440–3442](https://www.govinfo.gov/link/statute/124/3440); [Pub. L. 114–90, title I, § 104](https://www.govinfo.gov/link/plaw/114/public/90), Nov. 25, 2015, [129 Stat. 706](https://www.govinfo.gov/link/statute/129/706).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2015—Subsec. (d). Pub. L. 114–90, § 104(1)(A), substituted “or reusable launch vehicles that will be launched into a suborbital trajectory or reentered under that permit” for “that will be launched or reentered” in introductory provisions. Subsec. (d)(1). Pub. L. 114–90, § 104(1)(B), amended par. (1) generally. Prior to amendment, par. (1) read as follows: “research and development to test new design concepts, new equipment, or new operating techniques;”. Subsec. (d)(3). Pub. L. 114–90, § 104(1)(C), struck out “prior to obtaining a license” after “crew training” and inserted “or vehicle” after “design of the rocket”. Subsec. (e)(1). Pub. L. 114–90, § 104(2)(A), substituted “suborbital rocket or suborbital rocket design, or for a particular reusable launch vehicle or reusable launch vehicle design,” for “suborbital rocket design”. Subsec. (e)(2). Pub. L. 114–90, § 104(2)(B), inserted “or launch vehicle” after “the suborbital rocket”. Subsec. (g). Pub. L. 114–90, § 104(3), amended subsec. (g) generally. Prior to amendment, subsec. (g) read as follows: “A permit may not be issued for, and a permit that has already been issued shall cease to be valid for, a particular design for a reusable suborbital rocket after a license has been issued for the launch or reentry of a rocket of that design.” Subsec. (h). Pub. L. 114–90, § 104(4), inserted “or reusable launch vehicle” after “suborbital rocket”. 2010—Pub. L. 111–314, § 4(d)(2), (3)(F), successively renumbered section 70105a of title 49 and section 70105a of this title as this section. Subsec. (c). Pub. L. 111–314, § 4(d)(5)(G), substituted “section 50905(b)(2)(C)” for “section 70105(b)(2)(C)”. Subsec. (i). Pub. L. 111–314, § 4(d)(5)(H), substituted “sections 50907, 50908, 50909, 50910, 50912, 50914, 50917, 50918, 50919, and 50923” for “sections 70106, 70107, 70108, 70109, 70110, 70112, 70115, 70116, 70117, and 70121” in introductory provisions.
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Science of House of Representatives changed to Committee on Science and Technology of House of Representatives by House Resolution No. 6, One Hundred Tenth Congress, Jan. 5, 2007. Committee on Science and Technology of House of Representatives changed to Committee on Science, Space, and Technology of House of Representatives by House Resolution No. 5, One Hundred Twelfth Congress, Jan. 5, 2011.

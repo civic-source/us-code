@@ -3,11 +3,16 @@ title: "Section 1545 - Omitted"
 usc_title: 42
 usc_section: "1545"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1545"
-generated_at: "2026-11-23T21:26:32.088Z"
+generated_at: "2026-11-29T16:08:22.677Z"
 status: "omitted"
 ---
 
 # § 1545. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, acts Oct. 14, 1940, ch. 862, title III, § 305, formerly § 8, 54 Stat. 1127; renumbered title III, § 305, June 28, 1941, ch. 260, § 4(b), 55 Stat. 363; amended Jan. 21, 1942, ch. 14, § 7, 56 Stat. 12; Ex. Ord. No. 9070, § 1, eff. Feb. 24, 1942, 7 F.R. 1529; Apr. 20, 1950, ch. 94, title II, § 204, 64 Stat. 73, which related to utilization of Federal and local agencies and private services, was omitted in view of the omission of section 1541 of this title.

@@ -3,19 +3,24 @@ title: "Section 8161 - Protection of certain information"
 usc_title: 22
 usc_section: "8161"
 chapter: 88
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 8161"
-generated_at: "2026-11-23T21:25:58.734Z"
+generated_at: "2026-11-29T16:07:53.933Z"
 status: "active"
 ---
 
 # § 8161. Protection of certain information
 
-- **(a)** No current or former Department of Defense or Department of Energy location, site, or facility of direct national security significance shall be declared or be subject to IAEA inspection under the Additional Protocol.
-- **(b)** No information of direct national security significance regarding any location, site, or facility associated with activities of the Department of Defense or the Department of Energy shall be provided under the Additional Protocol.
-- **(c)** Nothing in this chapter shall be construed to permit the communication or disclosure to the IAEA or IAEA employees of restricted data controlled by the provisions of the Atomic Energy Act of 1954 ( 42 U.S.C. 2011 et seq.), including in particular “Restricted Data” as defined under paragraph (1) of section 11 y. of such Act ( 42 U.S.C. 2014(y) ).
-- **(d)** Nothing in this Act shall be construed to permit the communication or disclosure to the IAEA or IAEA employees of national security information and other classified information.
+- **(a)** Locations and facilities of direct national security significance No current or former Department of Defense or Department of Energy location, site, or facility of direct national security significance shall be declared or be subject to IAEA inspection under the Additional Protocol.
+- **(b)** Information of direct national security significance No information of direct national security significance regarding any location, site, or facility associated with activities of the Department of Defense or the Department of Energy shall be provided under the Additional Protocol.
+- **(c)** Restricted data Nothing in this chapter shall be construed to permit the communication or disclosure to the IAEA or IAEA employees of restricted data controlled by the provisions of the Atomic Energy Act of 1954 (42 U.S.C. 2011 et seq.), including in particular “Restricted Data” as defined under paragraph (1) of section 11 y. of such Act (42 U.S.C. 2014(y)).
+- **(d)** Classified information Nothing in this Act shall be construed to permit the communication or disclosure to the IAEA or IAEA employees of national security information and other classified information.
 
 ## Source Credit
 
 *([Pub. L. 109–401, title II, § 261](https://www.govinfo.gov/link/plaw/109/public/401), Dec. 18, 2006, [120 Stat. 2751](https://www.govinfo.gov/link/statute/120/2751).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Atomic Energy Act of 1954, referred to in subsec. (c), is act Aug. 1, 1946, ch. 724, as added by act Aug. 30, 1954, ch. 1073, § 1, 68 Stat. 919, which is classified principally to chapter 23 (§ 2011 et seq.) of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see Short Title note set out under section 2011 of Title 42 and Tables. This Act, referred to in subsec. (d), is Pub. L. 109–401, Dec. 18, 2006, 120 Stat. 2726, which enacted this chapter and chapter 87 (§ 8001 et seq.) of this title and amended section 2652c of this title and section 2153 of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see Tables.

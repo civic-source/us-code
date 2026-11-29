@@ -3,9 +3,9 @@ title: "Section 1885d - Biennial reports"
 usc_title: 42
 usc_section: "1885d"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1885d"
-generated_at: "2026-11-23T21:26:32.238Z"
+generated_at: "2026-11-29T16:08:22.796Z"
 status: "active"
 ---
 
@@ -25,3 +25,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 96–516, § 37](https://www.govinfo.gov/link/plaw/96/public/516), Dec. 12, 1980, [94 Stat. 3013](https://www.govinfo.gov/link/statute/94/3013); [Pub. L. 99–159, title I, § 111(b)(9)](https://www.govinfo.gov/link/plaw/99/public/159), Nov. 22, 1985, [99 Stat. 893](https://www.govinfo.gov/link/statute/99/893); [Pub. L. 108–360, title II, § 208](https://www.govinfo.gov/link/plaw/108/public/360), Oct. 25, 2004, [118 Stat. 1679](https://www.govinfo.gov/link/statute/118/1679).)*
+
+## Notes
+
+Editorial Notes
+References in Text Sections 1885 to 1885d of this title, referred to in subsec. (b)(3), was in the original “this Act”, meaning sections 31 et seq. of Pub. L. 96–516, known as the Science and Engineering Equal Opportunities Act, which enacted sections 1885 to 1885d of this title and provisions set out as notes under sections 1861 and 1885 of this title. For complete classification of this Act to the Code, see Short Title of 1980 Amendment note set out under section 1861 of this title and Tables.
+Codification Section was enacted as part of the Science and Engineering Equal Opportunities Act, and not as part of the National Science Foundation Act of 1950 which comprises this chapter.
+Amendments 2004—Subsec. (a). Pub. L. 108–360 substituted “By January 30 of each odd-numbered year” for “By January 30, 1982, and biennially thereafter”. 1985—Subsec. (b)(1), (2). Pub. L. 99–159, § 111(b)(9)(A), substituted “engineering” for “technical” wherever appearing. Subsec. (b)(3). Pub. L. 99–159, § 111(b)(9)(B), substituted “Engineering” for “Technology”.

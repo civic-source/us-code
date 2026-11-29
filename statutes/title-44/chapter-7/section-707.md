@@ -3,9 +3,9 @@ title: "Section 707 - Bills and resolutions: style and form"
 usc_title: 44
 usc_section: "707"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 707"
-generated_at: "2026-11-23T21:26:18.380Z"
+generated_at: "2026-11-29T16:08:14.104Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Subject to sections 205 and 206 of Title 1, the Joint Committee on Printing may 
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1248](https://www.govinfo.gov/link/statute/82/1248).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 189a (June 13, 1934, ch. 483, § 3, 48 Stat. 948).

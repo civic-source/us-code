@@ -3,9 +3,9 @@ title: "Section 2261 - Territories development study"
 usc_title: 33
 usc_section: "2261"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 2261"
-generated_at: "2026-11-23T21:26:11.430Z"
+generated_at: "2026-11-29T16:08:06.743Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary is hereby authorized and directed to make studies in cooperation w
 ## Source Credit
 
 *([Pub. L. 99–662, title VII, § 702](https://www.govinfo.gov/link/plaw/99/public/662), Nov. 17, 1986, [100 Stat. 4156](https://www.govinfo.gov/link/statute/100/4156).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is Pub. L. 99–662, Nov. 17, 1986, 100 Stat. 4082, known as the Water Resources Development Act of 1986. For complete classification of this Act to the Code, see Short Title note set out under section 2201 of this title and Tables.
+Executive Documents
+Termination of Trust Territory of the Pacific Islands For termination of Trust Territory of the Pacific Islands, see note set out preceding section 1681 of Title 48, Territories and Insular Possessions.

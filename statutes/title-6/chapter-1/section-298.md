@@ -3,17 +3,17 @@ title: "Section 298 - Immigration functions"
 usc_title: 6
 usc_section: "298"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 298"
-generated_at: "2026-11-23T21:25:25.775Z"
+generated_at: "2026-11-29T16:07:24.012Z"
 status: "active"
 ---
 
 # § 298. Immigration functions
 
-- **(a)**
-  - **(1)** One year after November 25, 2002 , and each year thereafter, the Secretary shall submit a report to the President, to the Committees on the Judiciary and Government Reform of the House of Representatives, and to the Committees on the Judiciary and Government Affairs of the Senate, on the impact the transfers made by this part has had on immigration functions.
-  - **(2)** The report shall address the following with respect to the period covered by the report:
+- **(a)** Annual report
+  - **(1)** In general One year after November 25, 2002, and each year thereafter, the Secretary shall submit a report to the President, to the Committees on the Judiciary and Government Reform of the House of Representatives, and to the Committees on the Judiciary and Government Affairs of the Senate, on the impact the transfers made by this part has had on immigration functions.
+  - **(2)** Matter included The report shall address the following with respect to the period covered by the report:
     - **(A)** The aggregate number of all immigration applications and petitions received, and processed, by the Department.
     - **(B)** Region-by-region statistics on the aggregate number of immigration applications and petitions filed by an alien (or filed on behalf of an alien) and denied, disaggregated by category of denial and application or petition type.
     - **(C)** The quantity of backlogged immigration applications and petitions that have been processed, the aggregate number awaiting processing, and a detailed plan for eliminating the backlog.
@@ -22,10 +22,15 @@ status: "active"
     - **(F)** Plans to address grievances and improve immigration services.
     - **(G)** Whether immigration-related fees were used consistent with legal requirements regarding such use.
     - **(H)** Whether immigration-related questions conveyed by customers to the Department (whether conveyed in person, by telephone, or by means of the Internet) were answered effectively and efficiently.
-- **(b)** It is the sense of Congress that—
+- **(b)** Sense of Congress regarding immigration services It is the sense of Congress that—
   - **(1)** the quality and efficiency of immigration services rendered by the Federal Government should be improved after the transfers made by this part take effect; and
   - **(2)** the Secretary should undertake efforts to guarantee that concerns regarding the quality and efficiency of immigration services are addressed after such effective date.
 
 ## Source Credit
 
 *([Pub. L. 107–296, title IV, § 478](https://www.govinfo.gov/link/plaw/107/public/296), Nov. 25, 2002, [116 Stat. 2211](https://www.govinfo.gov/link/statute/116/2211).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Government Reform of House of Representatives changed to Committee on Oversight and Government Reform of House of Representatives by House Resolution No. 6, One Hundred Tenth Congress, Jan. 5, 2007. Committee on Oversight and Government Reform of House of Representatives changed to Committee on Oversight and Reform of House of Representatives by House Resolution No. 6, One Hundred Sixteenth Congress, Jan. 9, 2019. Committee on Oversight and Reform of House of Representatives changed to Committee on Oversight and Accountability of House of Representatives by House Resolution No. 5, One Hundred Eighteenth Congress, Jan. 9, 2023. Committee on Oversight and Accountability of House of Representatives changed to Committee on Oversight and Government Reform of House of Representatives by House Resolution No. 5, One Hundred Nineteenth Congress, Jan. 3, 2025. Committee on Governmental Affairs of Senate changed to Committee on Homeland Security and Governmental Affairs of Senate, effective Jan. 4, 2005, by Senate Resolution No. 445, One Hundred Eighth Congress, Oct. 9, 2004.

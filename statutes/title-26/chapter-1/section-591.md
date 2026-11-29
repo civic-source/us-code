@@ -3,19 +3,26 @@ title: "Section 591 - Deduction for dividends paid on deposits"
 usc_title: 26
 usc_section: "591"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 591"
-generated_at: "2026-11-23T21:26:06.344Z"
+generated_at: "2026-11-29T16:08:01.770Z"
 status: "active"
 ---
 
 # § 591. Deduction for dividends paid on deposits
 
-- **(a)** In the case of mutual savings banks, cooperative banks, domestic building and loan associations, and other savings institutions chartered and supervised as savings and loan or similar associations under Federal or State law, there shall be allowed as deductions in computing taxable income amounts paid to, or credited to the accounts of, depositors or holders of accounts as dividends or interest on their deposits or withdrawable accounts, if such amounts paid or credited are withdrawable on demand subject only to customary notice of intention to withdraw.
-- **(b)** For purposes of this part, the term “mutual savings bank” includes any bank—
+- **(a)** In general In the case of mutual savings banks, cooperative banks, domestic building and loan associations, and other savings institutions chartered and supervised as savings and loan or similar associations under Federal or State law, there shall be allowed as deductions in computing taxable income amounts paid to, or credited to the accounts of, depositors or holders of accounts as dividends or interest on their deposits or withdrawable accounts, if such amounts paid or credited are withdrawable on demand subject only to customary notice of intention to withdraw.
+- **(b)** Mutual savings bank to include certain banks with capital stock For purposes of this part, the term “mutual savings bank” includes any bank—
   - **(1)** which has capital stock represented by shares, and
   - **(2)** which is subject to, and operates under, Federal or State laws relating to mutual savings bank.
 
 ## Source Credit
 
 *(Aug. 16, 1954, ch. 736, 68A Stat. 204; [Pub. L. 87–834, § 6(f)](https://www.govinfo.gov/link/plaw/87/public/834), Oct. 16, 1962, [76 Stat. 984](https://www.govinfo.gov/link/statute/76/984); [Pub. L. 97–34, title II, § 245(a)](https://www.govinfo.gov/link/plaw/97/public/34), Aug. 13, 1981, [95 Stat. 255](https://www.govinfo.gov/link/statute/95/255).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1981—Pub. L. 97–34 designated existing provisions as subsec. (a), inserted heading “In general”, and added subsec. (b). 1962—Pub. L. 87–834 included other savings institutions chartered and supervised as savings and loan or similar associations under Federal or State law, and authorized amounts paid as interest as a deduction.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1981 Amendment Pub. L. 97–34, title II, § 246(d), Aug. 13, 1981, 95 Stat. 256, provided that: “The amendments made by section 245 [amending this section and section 593 of this title] shall apply with respect to taxable years ending after the date of the enactment of this Act [Aug. 13, 1981].”

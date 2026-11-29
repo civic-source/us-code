@@ -3,9 +3,9 @@ title: "Section 646 - Liens"
 usc_title: 15
 usc_section: "646"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 646"
-generated_at: "2026-11-23T21:25:39.684Z"
+generated_at: "2026-11-29T16:07:38.106Z"
 status: "active"
 ---
 
@@ -16,4 +16,9 @@ Any interest held by the Administration in property, as security for a loan, sha
 
 ## Source Credit
 
-*([Pub. L. 85–536, § 2[17]](https://www.govinfo.gov/link/plaw/85/public/536), July 18, 1958, [72 Stat. 396](https://www.govinfo.gov/link/statute/72/396).)*
+*([Pub. L. 85–536, § 2\[17\]](https://www.govinfo.gov/link/plaw/85/public/536), July 18, 1958, [72 Stat. 396](https://www.govinfo.gov/link/statute/72/396).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Section 217 of act July 30, 1953, ch. 282, title II, 67 Stat. 239, was previously classified to this section. See section 640 of this title, and Codification note set out under section 631 of this title.

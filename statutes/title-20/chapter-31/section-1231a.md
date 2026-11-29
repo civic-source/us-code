@@ -3,9 +3,9 @@ title: "Section 1231a - Collection and dissemination of information"
 usc_title: 20
 usc_section: "1231a"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1231a"
-generated_at: "2026-11-23T21:25:47.298Z"
+generated_at: "2026-11-29T16:07:44.462Z"
 status: "active"
 ---
 
@@ -13,10 +13,20 @@ status: "active"
 
 The Secretary shall—
 
-  - **(1)** prepare and disseminate to State and local educational agencies and institutions information concerning applicable programs, and cooperate with other Federal officials who administer programs affecting education in disseminating information concerning such programs;
-  - **(2)** inform the public regarding federally supported education programs; and
-  - **(3)** collect data and information on applicable programs for the purpose of obtaining objective measurements of the effectiveness of such programs in achieving the intended purposes of such programs.
+- **(1)** prepare and disseminate to State and local educational agencies and institutions information concerning applicable programs, and cooperate with other Federal officials who administer programs affecting education in disseminating information concerning such programs;
+- **(2)** inform the public regarding federally supported education programs; and
+- **(3)** collect data and information on applicable programs for the purpose of obtaining objective measurements of the effectiveness of such programs in achieving the intended purposes of such programs.
 
 ## Source Credit
 
 *([Pub. L. 90–247, title IV, § 431](https://www.govinfo.gov/link/plaw/90/public/247), formerly § 412, as added [Pub. L. 91–230, title IV, § 401(a)(10)](https://www.govinfo.gov/link/plaw/91/public/230), Apr. 13, 1970, [84 Stat. 166](https://www.govinfo.gov/link/statute/84/166); renumbered § 422 and amended [Pub. L. 92–318, title III, § 301(a)(1)](https://www.govinfo.gov/link/plaw/92/public/318), (b)(2)(B), June 23, 1972, [86 Stat. 326](https://www.govinfo.gov/link/statute/86/326), 332; [Pub. L. 94–482, title IV, § 409(b)](https://www.govinfo.gov/link/plaw/94/public/482), Oct. 12, 1976, [90 Stat. 2233](https://www.govinfo.gov/link/statute/90/2233); renumbered § 431, renumbered § 422, and amended [Pub. L. 103–382, title II](https://www.govinfo.gov/link/plaw/103/public/382), §§ 212(b)(1), 242, Oct. 20, 1994, [108 Stat. 3913](https://www.govinfo.gov/link/statute/108/3913), 3922; renumbered § 431, [Pub. L. 107–110, title X, § 1062(1)](https://www.govinfo.gov/link/plaw/107/public/110), Jan. 8, 2002, [115 Stat. 2087](https://www.govinfo.gov/link/statute/115/2087).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 431 of Pub. L. 90–247 was renumbered section 437, and is classified to section 1232 of this title. Another prior section 431 of Pub. L. 90–247 was renumbered section 441, and was classified to section 1233 of this title prior to repeal by Pub. L. 103–382.
+Amendments 1994—Pub. L. 103–382, § 242, amended section generally. Prior to amendment, section consisted of subsecs. (a) to (c) relating to duty to collect and disseminate information about applicable programs and to submit an annual report to Congress and authorizing use of contract to carry out this section. 1976—Subsec. (b). Pub. L. 94–482 substituted “June 30” for “March 31”. 1972—Subsec. (a)(4). Pub. L. 92–318, § 301(b)(2)(B), substituted “(as set forth in section 1221c(a) of this title)” for “(as set forth in section 1 of this title)”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1976 Amendment Amendment by Pub. L. 94–482 effective 30 days after Oct. 12, 1976, except either as specifically otherwise provided or, if not so specifically otherwise provided, effective July 1, 1976, for those amendments providing for authorization of appropriations, see section 532 of Pub. L. 94–482, set out as a note under section 1001 of this title.
+Effective Date of 1972 Amendment Pub. L. 92–318, title III, § 301(b)(2)(B), June 23, 1972, 86 Stat. 332, provided that the amendment made by Pub. L. 92–318 is effective July 1, 1972.
+Evaluation Practices and Procedures at National, State, and Local Levels for Federally Funded Elementary and Secondary Educational Programs; Report to Congress Pub. L. 95–561, title XV, § 1526, Nov. 1, 1978, 92 Stat. 2379, as amended by Pub. L. 96–46, § 2(a)(9), Aug. 6, 1979, 93 Stat. 340; Pub. L. 96–88, title III, § 301(a)(1), title V, § 507, Oct. 17, 1979, 93 Stat. 677, 692, directed Secretary of Education to conduct a study of evaluation practices and procedures at the national, State, and local levels with respect to federally funded elementary and secondary educational programs and include in the first annual report to Congress submitted more than eighteen months after Nov. 1, 1978, proposals and recommendations for the revision or modification of any part or all of such practices and procedures.

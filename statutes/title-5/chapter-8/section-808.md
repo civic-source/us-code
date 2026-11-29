@@ -3,9 +3,9 @@ title: "Section 808 - Effective date of certain rules"
 usc_title: 5
 usc_section: "808"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 808"
-generated_at: "2026-11-23T21:25:23.087Z"
+generated_at: "2026-11-29T16:07:21.156Z"
 status: "active"
 ---
 
@@ -13,8 +13,11 @@ status: "active"
 
 Notwithstanding section 801—
 
-  - **(1)** any rule that establishes, modifies, opens, closes, or conducts a regulatory program for a commercial, recreational, or subsistence activity related to hunting, fishing, or camping, or
-  - **(2)** any rule which an agency for good cause finds (and incorporates the finding and a brief statement of reasons therefor in the rule issued) that notice and public procedure thereon are impracticable, unnecessary, or contrary to the public interest,
+- **(1)** any rule that establishes, modifies, opens, closes, or conducts a regulatory program for a commercial, recreational, or subsistence activity related to hunting, fishing, or camping, or
+- **(2)** any rule which an agency for good cause finds (and incorporates the finding and a brief statement of reasons therefor in the rule issued) that notice and public procedure thereon are impracticable, unnecessary, or contrary to the public interest,
+
+shall take effect at such time as the Federal agency promulgating the rule determines.
+
 
 ## Source Credit
 

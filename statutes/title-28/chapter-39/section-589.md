@@ -3,9 +3,9 @@ title: "Section 589 - Staff and other employees"
 usc_title: 28
 usc_section: "589"
 chapter: 39
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 589"
-generated_at: "2026-11-23T21:26:01.060Z"
+generated_at: "2026-11-29T16:07:57.651Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The United States trustee may employ staff and other employees on approval of th
 ## Source Credit
 
 *(Added [Pub. L. 95–598, title II, § 224(a)](https://www.govinfo.gov/link/plaw/95/public/598), Nov. 6, 1978, [92 Stat. 2664](https://www.govinfo.gov/link/statute/92/2664).)*
+
+## Notes
+
+Editorial Notes
+Codification Section 408(c) of Pub. L. 95–598, as amended, which provided for the repeal of this section and the deletion of any references to United States Trustees in this title at a prospective date, was repealed by section 307(b) of Pub. L. 99–554. See note set out preceding section 581 of this title.
+Statutory Notes and Related Subsidiaries
+Temporary Suspension of Limitation on Appointments Pub. L. 99–554, title I, § 114(b), Oct. 27, 1986, 100 Stat. 3093, provided that: “During the period beginning on the effective date of this Act [see section 302 of Pub. L. 99–554, set out in an Effective Date of 1986 Amendment; Transition and Administrative Provisions note under section 581 of this title] and ending on October 1, 1989, the provisions of title 5 of the United States Code governing appointments in the competitive service shall not apply with respect to appointments under section 589 of title 28, United States Code.”

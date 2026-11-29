@@ -3,9 +3,9 @@ title: "Section 89 - Quarantine warehouses; erection"
 usc_title: 42
 usc_section: "89"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 89"
-generated_at: "2026-11-23T21:26:30.177Z"
+generated_at: "2026-11-29T16:08:21.077Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ There shall be purchased or erected, under the orders of the President, suitable
 ## Source Credit
 
 *(R.S. § 4794.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 4794 derived from act Feb. 23, 1799, ch. 12, § 3, 1 Stat. 620.

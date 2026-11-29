@@ -3,9 +3,9 @@ title: "Section 204 - Metric system authorized"
 usc_title: 15
 usc_section: "204"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 204"
-generated_at: "2026-11-23T21:25:39.610Z"
+generated_at: "2026-11-29T16:07:37.984Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ It shall be lawful throughout the United States of America to employ the weights
 ## Source Credit
 
 *(R.S. § 3569.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 3569 derived from act July 28, 1866, ch. 301, § 1, 14 Stat. 339.
+Statutory Notes and Related Subsidiaries
+Study of Metric System by the Secretary of Commerce Pub. L. 90–472, Aug. 9, 1968, 82 Stat. 693, authorized the Secretary of Commerce to conduct a program of investigation, research, and survey to determine the impact of increasing worldwide use of the metric system on the United States; to appraise the desirability and practicability of increasing the use of metric weights and measures in the United States; to study the feasibility of retaining and promoting by international use of dimensional and other engineering standards based on the customary measurement units of the United States; and to evaluate the costs and benefits of alternative courses of action which might be feasible for the United States. The Secretary was directed to submit to the Congress such interim reports as he deemed desirable, and within three years after Aug. 9, 1968, a full and complete report of the findings made under the study, together with such recommendations as he considered to be appropriate and in the best interests of the United States. By its own terms, the Act expired thirty days after the submission of the final report.

@@ -3,15 +3,15 @@ title: "Section 5018 - Depositary services efficiency and cost reduction"
 usc_title: 12
 usc_section: "5018"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 5018"
-generated_at: "2026-11-23T21:25:37.227Z"
+generated_at: "2026-11-29T16:07:35.967Z"
 status: "active"
 ---
 
 # § 5018. Depositary services efficiency and cost reduction
 
-- **(a)** The Congress finds as follows:
+- **(a)** Findings The Congress finds as follows:
   - **(1)** The Secretary of the Treasury has long compensated financial institutions for various critical depositary and financial agency services provided for or on behalf of the United States by—
     - **(A)** placing large balances, commonly referred to as “compensating balances”, on deposit at such institutions; and
     - **(B)** using imputed interest on such funds to offset charges for the various depositary and financial agency services provided to or on behalf of the Government.
@@ -22,28 +22,37 @@ status: "active"
   - **(6)** An alternative to the use of compensating balances, such as direct payments to financial institutions, would ensure that payments to financial institutions for the services they provide would be made in a more predictable manner and could result in cost savings.
   - **(7)** Limiting the use of compensating balances could result in a more direct and cost-efficient method of obtaining those services currently provided under compensating balance arrangements.
   - **(8)** A transition from the use of compensating balances to another compensation method must be carefully managed to prevent higher-than-necessary transitional costs and enable participating financial institutions to modify their planned investment of cash and securities.
-- **(b)** There are authorized to be appropriated for fiscal years beginning after fiscal year 2003 to the Secretary of the Treasury such sums as may be necessary for reimbursing financial institutions in their capacity as depositaries and financial agents of the United States for all services required or directed by the Secretary of the Treasury, or a designee of the Secretary, to be performed by such financial institutions on behalf of the Secretary of the Treasury or another Federal agency, including services rendered before fiscal year 2004.
-- **(c)**
-  - **(1)** As appropriations authorized in subsection (b) become available, the Secretary of the Treasury shall promptly begin the process of phasing in the use of the appropriations to pay financial institutions serving as depositaries and financial agents of the United States, and transitioning from the use of compensating balances to fund these services.
-  - **(2)**
-    - **(A)** Following the transition to the use of the appropriations authorized in subsection (b), the Secretary of the Treasury may use the compensating balances to pay financial institutions serving as depositaries and financial agents of the United States only in extraordinary situations where the Secretary determines that they are needed to ensure the fiscal operations of the Government continue to function in an efficient and effective manner.
-    - **(B)** Any use of compensating balances pursuant to subparagraph (A) shall promptly be reported by the Secretary of the Treasury to the Committee on Financial Services of the House of Representatives and the Committee on Banking, Housing, and Urban Affairs of the Senate.
-  - **(3)** In transitioning to the use of the appropriations authorized in subsection (b), the Secretary of the Treasury shall take such steps as may be appropriate to—
+- **(b)** Authorization of appropriations for services rendered by depositaries and financial agencies of the United States There are authorized to be appropriated for fiscal years beginning after fiscal year 2003 to the Secretary of the Treasury such sums as may be necessary for reimbursing financial institutions in their capacity as depositaries and financial agents of the United States for all services required or directed by the Secretary of the Treasury, or a designee of the Secretary, to be performed by such financial institutions on behalf of the Secretary of the Treasury or another Federal agency, including services rendered before fiscal year 2004.
+- **(c)** Orderly transition
+  - **(1)** In general As appropriations authorized in subsection (b) become available, the Secretary of the Treasury shall promptly begin the process of phasing in the use of the appropriations to pay financial institutions serving as depositaries and financial agents of the United States, and transitioning from the use of compensating balances to fund these services.
+  - **(2)** Post-transition use limited to extraordinary circumstances
+    - **(A)** In general Following the transition to the use of the appropriations authorized in subsection (b), the Secretary of the Treasury may use the compensating balances to pay financial institutions serving as depositaries and financial agents of the United States only in extraordinary situations where the Secretary determines that they are needed to ensure the fiscal operations of the Government continue to function in an efficient and effective manner.
+    - **(B)** Report Any use of compensating balances pursuant to subparagraph (A) shall promptly be reported by the Secretary of the Treasury to the Committee on Financial Services of the House of Representatives and the Committee on Banking, Housing, and Urban Affairs of the Senate.
+  - **(3)** Requirements for orderly transition In transitioning to the use of the appropriations authorized in subsection (b), the Secretary of the Treasury shall take such steps as may be appropriate to—
     - **(A)** prevent abrupt financial disruption to the functions of the Department of the Treasury or to the participating financial institutions; and
     - **(B)** maintain adequate accounting and management controls to ensure that payments to financial institutions for their banking services provided to the Government as depositaries and financial agents are accurate and that the arrangements last no longer than is necessary.
-  - **(4)**
-    - **(A)**
-      - **(i)** For each fiscal year, the Secretary of the Treasury shall submit a report to the Congress on the use of compensating balances and on the use of appropriations authorized in subsection (b) during that fiscal year.
-      - **(ii)** The report required under clause (i) may be submitted as part of the budget submitted by the President under section 1105 of title 31 for the following fiscal year and if so, the report shall be submitted concurrently to the Committee on Financial Services of the House of Representatives and the Committee on Banking, Housing, and Urban Affairs of the Senate.
-    - **(B)**
-      - **(i)** Following completion of the transition from the use of compensating balances to the use of the appropriations authorized in subsection (b) to pay financial institutions for their services as depositaries and financial agents of the United States, the Secretary of the Treasury shall submit a report on the transition to the Committee on Financial Services of the House of Representatives and the Committee on Banking, Housing, and Urban Affairs of the Senate.
-      - **(ii)** The report submitted under clause (i) shall include a detailed analysis of—
+  - **(4)** Reports required
+    - **(A)** Annual report
+      - **(i)** In general For each fiscal year, the Secretary of the Treasury shall submit a report to the Congress on the use of compensating balances and on the use of appropriations authorized in subsection (b) during that fiscal year.
+      - **(ii)** Inclusion in budget The report required under clause (i) may be submitted as part of the budget submitted by the President under section 1105 of title 31 for the following fiscal year and if so, the report shall be submitted concurrently to the Committee on Financial Services of the House of Representatives and the Committee on Banking, Housing, and Urban Affairs of the Senate.
+    - **(B)** Final report following transition
+      - **(i)** In general Following completion of the transition from the use of compensating balances to the use of the appropriations authorized in subsection (b) to pay financial institutions for their services as depositaries and financial agents of the United States, the Secretary of the Treasury shall submit a report on the transition to the Committee on Financial Services of the House of Representatives and the Committee on Banking, Housing, and Urban Affairs of the Senate.
+      - **(ii)** Contents of report The report submitted under clause (i) shall include a detailed analysis of—
         - **(I)** the cost of transition;
         - **(II)** the direct costs of the services being paid from the appropriations authorized in subsection (b); and
         - **(III)** the benefits realized from the use of direct payment for such services, rather than the use of compensating balance arrangements.
-- **(d)**
-- **(e)** Notwithstanding section 20, 1 1 See References in Text note below. this section shall take effect on October 28, 2003 .
+- **(d)** Omitted
+- **(e)** Effective date Notwithstanding section 20,1 1 See References in Text note below. this section shall take effect on October 28, 2003.
 
 ## Source Credit
 
 *([Pub. L. 108–100, § 19](https://www.govinfo.gov/link/plaw/108/public/100), Oct. 28, 2003, [117 Stat. 1191](https://www.govinfo.gov/link/statute/117/1191).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 20, referred to in subsec. (e), means section 20 of Pub. L. 108–100, which is set out as an Effective Date note under section 5001 of this title.
+Codification Section is comprised of section 19 of Pub. L. 108–100. Subsec. (d) of section 19 of Pub. L. 108–100 amended section 412 of this title.
+Statutory Notes and Related Subsidiaries
+Funds for Reimbursement for Depositary and Financial Agency Services Pub. L. 108–199, div. F, title II, § 218, Jan. 23, 2004, 118 Stat. 321, provided that: “For fiscal year 2004 and each fiscal year thereafter, there are appropriated to the Secretary of the Treasury such sums as may be necessary to reimburse financial institutions in their capacity as depositaries and financial agents of the United States for all services required or directed by the Secretary of the Treasury, or the Secretary’s designee, to be performed by such financial institutions on behalf of the Department of the Treasury or other Federal agencies, including services rendered prior to fiscal year 2004.”

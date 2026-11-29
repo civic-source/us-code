@@ -3,9 +3,9 @@ title: "Section 2234 - Purchases for bureaus from appropriations for contingent 
 usc_title: 7
 usc_section: "2234"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2234"
-generated_at: "2026-11-23T21:25:28.286Z"
+generated_at: "2026-11-29T16:07:26.412Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of Agriculture may purchase stationery, supplies, furniture, and m
 ## Source Credit
 
 *(Aug. 10, 1912, ch. 284, [37 Stat. 296](https://www.govinfo.gov/link/statute/37/296).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 542 of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 6, 1966, 80 Stat. 378.

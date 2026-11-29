@@ -3,9 +3,9 @@ title: "Section 1473e - Acceptance of donations and bequests for Natural Resourc
 usc_title: 43
 usc_section: "1473e"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 1473e"
-generated_at: "2026-11-23T21:26:19.841Z"
+generated_at: "2026-11-29T16:08:13.778Z"
 status: "active"
 ---
 
@@ -16,4 +16,4 @@ In fiscal year 1999 and thereafter, the Secretary may accept donations and beque
 
 ## Source Credit
 
-*([Pub. L. 105–277, div. A, § 101(e) [title I, § 113]](https://www.govinfo.gov/link/plaw/105/public/277), Oct. 21, 1998, [112 Stat. 2681–231](https://www.govinfo.gov/link/statute/112/2681), 2681–255.)*
+*([Pub. L. 105–277, div. A, § 101(e) \[title I, § 113\]](https://www.govinfo.gov/link/plaw/105/public/277), Oct. 21, 1998, [112 Stat. 2681–231](https://www.govinfo.gov/link/statute/112/2681), 2681–255.)*

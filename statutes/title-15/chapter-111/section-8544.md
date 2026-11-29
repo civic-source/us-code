@@ -3,17 +3,17 @@ title: "Section 8544 - Visiting fellows at National Weather Service"
 usc_title: 15
 usc_section: "8544"
 chapter: 111
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 8544"
-generated_at: "2026-11-23T21:25:40.088Z"
+generated_at: "2026-11-29T16:07:38.549Z"
 status: "active"
 ---
 
 # § 8544. Visiting fellows at National Weather Service
 
-- **(a)** The Director of the National Weather Service may establish a program to host postdoctoral fellows and academic researchers at any of the National Centers for Environmental Prediction.
-- **(b)** This program shall be designed to provide direct interaction between forecasters and talented academic and private sector researchers in an effort to bring innovation to forecasting tools and techniques to the National Weather Service.
-- **(c)** Such fellows shall be competitively selected and appointed for a term not to exceed 1 year.
+- **(a)** In general The Director of the National Weather Service may establish a program to host postdoctoral fellows and academic researchers at any of the National Centers for Environmental Prediction.
+- **(b)** Goal This program shall be designed to provide direct interaction between forecasters and talented academic and private sector researchers in an effort to bring innovation to forecasting tools and techniques to the National Weather Service.
+- **(c)** Selection and appointment Such fellows shall be competitively selected and appointed for a term not to exceed 1 year.
 
 ## Source Credit
 

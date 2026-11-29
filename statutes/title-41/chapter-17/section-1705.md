@@ -3,21 +3,21 @@ title: "Section 1705 - Advocates for competition"
 usc_title: 41
 usc_section: "1705"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "41 U.S.C. § 1705"
-generated_at: "2026-11-23T21:26:18.790Z"
+generated_at: "2026-11-29T16:08:13.070Z"
 status: "active"
 ---
 
 # § 1705. Advocates for competition
 
-- **(a)**
-  - **(1)** Each executive agency has an advocate for competition.
-  - **(2)** The head of each executive agency shall—
-    - **(A)** designate for the executive agency and for each procuring activity of the executive agency one officer or employee serving in a position authorized for the executive agency on July 18, 1984 (other than the senior procurement executive designated pursuant to section 1702(c) of this title ) to serve as the advocate for competition;
+- **(a)** Establishment and Designation.—
+  - **(1)** Establishment.— Each executive agency has an advocate for competition.
+  - **(2)** Designation.— The head of each executive agency shall—
+    - **(A)** designate for the executive agency and for each procuring activity of the executive agency one officer or employee serving in a position authorized for the executive agency on July 18, 1984 (other than the senior procurement executive designated pursuant to section 1702(c) of this title) to serve as the advocate for competition;
     - **(B)** not assign those officers or employees duties or responsibilities that are inconsistent with the duties and responsibilities of the advocates for competition; and
     - **(C)** provide those officers or employees with the staff or assistance necessary to carry out the duties and responsibilities of the advocate for competition, such as individuals who are specialists in engineering, technical operations, contract administration, financial management, supply management, and utilization of small and disadvantaged business concerns.
-- **(b)** The advocate for competition of an executive agency shall—
+- **(b)** Duties and Functions.— The advocate for competition of an executive agency shall—
   - **(1)** be responsible for challenging barriers to, and promoting full and open competition in, the procurement of property and services by the executive agency;
   - **(2)** review the procurement activities of the executive agency;
   - **(3)** identify and report to the senior procurement executive of the executive agency—
@@ -31,22 +31,12 @@ status: "active"
     - **(A)** goals and the plans for increasing competition on a fiscal year basis; and
     - **(B)** a system of personal and organizational accountability for competition, which may include the use of recognition and awards to motivate program managers, contracting officers, and others in authority to promote competition in procurement programs; and
   - **(6)** describe other ways in which the executive agency has emphasized competition in programs for procurement training and research.
-- **(c)** The advocate for competition for each procuring activity is responsible for promoting full and open competition, promoting the acquisition of commercial products and commercial services, and challenging barriers to acquisition, including unnecessarily restrictive statements of need, unnecessarily detailed specifications, and unnecessarily burdensome contract clauses.
+- **(c)** Responsibilities.— The advocate for competition for each procuring activity is responsible for promoting full and open competition, promoting the acquisition of commercial products and commercial services, and challenging barriers to acquisition, including unnecessarily restrictive statements of need, unnecessarily detailed specifications, and unnecessarily burdensome contract clauses.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1705 | 41:418. | Pub. L. 93–400, § 20 , as added Pub. L. 98–369, title VII, § 2732(a) , July 18, 1984 , 98 Stat. 1197 ; Pub. L. 103–355, title VIII, § 8303(a) , Oct. 13, 1994 , 108 Stat. 3398 . |
+| 1705 | 41:418. | Pub. L. 93–400, § 20, as added Pub. L. 98–369, title VII, § 2732(a), July 18, 1984, 98 Stat. 1197; Pub. L. 103–355, title VIII, § 8303(a), Oct. 13, 1994, 108 Stat. 3398. |
 
-
-Establishment and Designation.—
-
-Establishment
-
-Designation
-
-Duties and Functions
-
-Responsibilities
 
 Historical and Revision Notes
 
@@ -69,3 +59,11 @@ Oct. 13, 1994
 ## Source Credit
 
 *([Pub. L. 111–350, § 3](https://www.govinfo.gov/link/plaw/111/public/350), Jan. 4, 2011, [124 Stat. 3709](https://www.govinfo.gov/link/statute/124/3709); [Pub. L. 115–232, div. A, title VIII, § 836(b)(2)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1861](https://www.govinfo.gov/link/statute/132/1861).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 1705 41:418. Pub. L. 93–400, § 20, as added Pub. L. 98–369, title VII, § 2732(a), July 18, 1984, 98 Stat. 1197; Pub. L. 103–355, title VIII, § 8303(a), Oct. 13, 1994, 108 Stat. 3398.
+Editorial Notes
+Amendments 2018—Subsec. (c). Pub. L. 115–232 substituted “commercial products and commercial services” for “commercial items”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Jan. 1, 2020, subject to a savings provision, see section 836(h) of Pub. L. 115–232, set out as an Effective Date of 2018 Amendment; Savings Provision note under section 453b of Title 6, Domestic Security.

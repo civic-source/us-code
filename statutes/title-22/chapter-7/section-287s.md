@@ -3,9 +3,9 @@ title: "Section 287s - Amendments to constitution of Organization involving new 
 usc_title: 22
 usc_section: "287s"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 287s"
-generated_at: "2026-11-23T21:25:58.371Z"
+generated_at: "2026-11-29T16:07:53.270Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Unless Congress by law authorizes such action, neither the President nor any per
 ## Source Credit
 
 *(July 30, 1946, ch. 700, § 7, [60 Stat. 714](https://www.govinfo.gov/link/statute/60/714).)*
+
+## Notes
+
+Editorial Notes
+References in Text Article XIII of the constitution of the Organization, referred to in text, is article XIII of the constitution of the United Nations Educational, Scientific, and Cultural Organization, which is set out as a note under section 287m of this title.

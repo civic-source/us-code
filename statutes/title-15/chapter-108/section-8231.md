@@ -3,9 +3,9 @@ title: "Section 8231 - Rule of construction"
 usc_title: 15
 usc_section: "8231"
 chapter: 108
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 8231"
-generated_at: "2026-11-23T21:25:40.077Z"
+generated_at: "2026-11-29T16:07:38.541Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Nothing in this chapter or the amendments made by this subtitle 1 1 See Referenc
 ## Source Credit
 
 *([Pub. L. 111–203, title V, § 541](https://www.govinfo.gov/link/plaw/111/public/203), July 21, 2010, [124 Stat. 1596](https://www.govinfo.gov/link/statute/124/1596).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text This subtitle, referred to in text, is subtitle B (§§ 511–542) of title V of Pub. L. 111–203, which enacted this chapter and provisions set out as notes under section 8201 of this title. Subtitle B did not make any amendments.

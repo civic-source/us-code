@@ -3,17 +3,22 @@ title: "Section 12831 - Equal opportunity"
 usc_title: 42
 usc_section: "12831"
 chapter: 130
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 12831"
-generated_at: "2026-11-23T21:26:33.557Z"
+generated_at: "2026-11-29T16:08:23.875Z"
 status: "active"
 ---
 
 # § 12831. Equal opportunity
 
-- **(a)** Each participating jurisdiction shall prescribe procedures acceptable to the Secretary to establish and oversee a minority outreach program within each such jurisdiction to ensure the inclusion, to the maximum extent possible, of minorities and women, and entities owned by minorities and women, including, without limitation, real estate firms, construction firms, appraisal firms, management firms, financial institutions, investment banking firms, underwriters, accountants, and providers of legal services, in all contracts, entered into by the participating jurisdiction with such persons or entities, public and private, in order to facilitate the activities of the participating jurisdiction to provide affordable housing authorized under this Act or any other Federal housing law applicable to such jurisdiction.
-- **(b)** Before the end of the 180-day period beginning on the date the first allocation of funds is made under section 12747 of this title , the Secretary shall submit to the Congress a report containing a description of the actions taken by each participating jurisdiction pursuant to subsection (a) and such recommendations for administrative and legislative action as the Secretary may determine to be appropriate to carry out the purposes of such subsection.
+- **(a)** Solicitation of contracts Each participating jurisdiction shall prescribe procedures acceptable to the Secretary to establish and oversee a minority outreach program within each such jurisdiction to ensure the inclusion, to the maximum extent possible, of minorities and women, and entities owned by minorities and women, including, without limitation, real estate firms, construction firms, appraisal firms, management firms, financial institutions, investment banking firms, underwriters, accountants, and providers of legal services, in all contracts, entered into by the participating jurisdiction with such persons or entities, public and private, in order to facilitate the activities of the participating jurisdiction to provide affordable housing authorized under this Act or any other Federal housing law applicable to such jurisdiction.
+- **(b)** Report to Congress Before the end of the 180-day period beginning on the date the first allocation of funds is made under section 12747 of this title, the Secretary shall submit to the Congress a report containing a description of the actions taken by each participating jurisdiction pursuant to subsection (a) and such recommendations for administrative and legislative action as the Secretary may determine to be appropriate to carry out the purposes of such subsection.
 
 ## Source Credit
 
 *([Pub. L. 101–625, title II, § 281](https://www.govinfo.gov/link/plaw/101/public/625), Nov. 28, 1990, [104 Stat. 4125](https://www.govinfo.gov/link/statute/104/4125).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in subsec. (a), is Pub. L. 101–625, Nov. 28, 1990, 104 Stat. 4079, known as the Cranston-Gonzalez National Affordable Housing Act. For complete classification of this Act to the Code, see Short Title note set out under section 12701 of this title and Tables.

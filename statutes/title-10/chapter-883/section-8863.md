@@ -3,9 +3,9 @@ title: "Section 8863 - Prize property appropriated for the use of the United Sta
 usc_title: 10
 usc_section: "8863"
 chapter: 883
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8863"
-generated_at: "2026-11-23T21:25:32.960Z"
+generated_at: "2026-11-29T16:07:31.735Z"
 status: "active"
 ---
 
@@ -17,8 +17,8 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 7663 | 34 U.S.C. 1162 . | Aug. 18, 1942, ch. 553, § 4 , 56 Stat. 746 ; July 1, 1944, ch. 370, § 2 , 58 Stat. 678 . |
-|  | 34 U.S.C. 1140 . | R.S. 4624; Nov. 14, 1945, ch. 472, § 3 , 59 Stat. 581 . |
+| 7663 | 34 U.S.C. 1162. | Aug. 18, 1942, ch. 553, § 4, 56 Stat. 746; July 1, 1944, ch. 370, § 2, 58 Stat. 678. |
+|  | 34 U.S.C. 1140. | R.S. 4624; Nov. 14, 1945, ch. 472, § 3, 59 Stat. 581. |
 
 
 Historical and Revision Notes
@@ -44,3 +44,11 @@ Nov. 14, 1945, ch. 472, § 3
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 478, § 7663; renumbered § 8863, [Pub. L. 115–232, div. A, title VIII, § 807(d)(9)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1837](https://www.govinfo.gov/link/statute/132/1837).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 7663 34 U.S.C. 1162. Aug. 18, 1942, ch. 553, § 4, 56 Stat. 746; July 1, 1944, ch. 370, § 2, 58 Stat. 678. 34 U.S.C. 1140. R.S. 4624; Nov. 14, 1945, ch. 472, § 3, 59 Stat. 581. In subsection (a) the words “may appropriate” are substituted for the words “the power to take or appropriate * * * may be exercised”, in 34 U.S.C. 1162, for clarity and uniformity of statement. Under the Revised Statutes it was implied and understood that the Navy could appropriate prizes on behalf of the United States for use by the Navy. Use by other government agencies was not contemplated. The 1942 Act enabled the Navy to turn prize vessels over to the War Shipping Administration without bringing them back to United States ports. Reference to that Administration in subsection (a) is omitted since the Administration has been abolished and these functions have not been specifically vested in its successors. It is surplusage as well, because the authority to appropriate is given to any officer or agency designated by the President. The proviso added to R.S. 4624 (34 U.S.C. 1140) by the 1945 amendment is identical with the proviso added to the 1942 Act (34 U.S.C. 1162) by the 1944 amendment. The 1945 Act completed the process of making the procedure under the Revised Statutes the same as that in effect for causes over which the courts were given jurisdiction by the World War II legislation, and its single statement in subsection (c) is therefore justified. 34 U.S.C. 1140 and the revised section reflect the Act of March 3, 1899, ch. 413, § 13, 30 Stat. 1007, which repealed laws authorizing distribution of prize proceeds to captors, and the Act of May 29, 1920, ch. 214, 41 Stat. 654, which requires substitution of “Treasurer of the United States or public depositary” for “assistant treasurer”.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 7663 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

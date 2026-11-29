@@ -3,9 +3,9 @@ title: "Section 1607 - Cooperation with other governmental agencies"
 usc_title: 7
 usc_section: "1607"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1607"
-generated_at: "2026-11-23T21:25:28.126Z"
+generated_at: "2026-11-29T16:07:26.212Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of Agriculture is authorized to cooperate with any other departmen
 ## Source Credit
 
 *(Aug. 9, 1939, ch. 615, title IV, § 417, [53 Stat. 1289](https://www.govinfo.gov/link/statute/53/1289).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date See section 1610 of this title.

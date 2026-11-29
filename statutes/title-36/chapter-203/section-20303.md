@@ -3,9 +3,9 @@ title: "Section 20303 - Membership"
 usc_title: 36
 usc_section: "20303"
 chapter: 203
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 20303"
-generated_at: "2026-11-23T21:26:13.504Z"
+generated_at: "2026-11-29T16:08:09.301Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The corporation may have not more than 50 regular members.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 20303 | 36:4203 (words before 1st comma). | Apr. 17, 1916, ch. 77, § 3 (words before 1st comma), 39 Stat. 51 . |
+| 20303 | 36:4203 (words before 1st comma). | Apr. 17, 1916, ch. 77, § 3 (words before 1st comma), 39 Stat. 51. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ Apr. 17, 1916, ch. 77, § 3
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1286](https://www.govinfo.gov/link/statute/112/1286).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 20303 36:4203 (words before 1st comma). Apr. 17, 1916, ch. 77, § 3 (words before 1st comma), 39 Stat. 51. The words “may have not more than” are substituted for “shall consist of not more than” for clarity and consistency.

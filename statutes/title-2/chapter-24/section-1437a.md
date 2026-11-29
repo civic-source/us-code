@@ -3,20 +3,28 @@ title: "Section 1437a - Training and education programs of employing offices"
 usc_title: 2
 usc_section: "1437a"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 1437a"
-generated_at: "2026-11-23T21:25:21.232Z"
+generated_at: "2026-11-29T16:07:19.831Z"
 status: "active"
 ---
 
 # § 1437a. Training and education programs of employing offices
 
-- **(a)** Each employing office shall develop and implement a program to train and educate covered employees of the office in the rights and protections provided under this chapter, including the procedures available under subchapter IV to consider alleged violations of this chapter.
-- **(b)**
-  - **(1)** Not later than 45 days after the beginning of each Congress (beginning with the One Hundred Seventeenth Congress), each employing office shall submit a report to the Committee on House Administration of the House of Representatives and the Committee on Rules and Administration of the Senate on the implementation of the program required under subsection (a).
-  - **(2)** Not later than 180 days after December 21, 2018 , each employing office shall submit the report described in paragraph (1) to the Committees described in such paragraph.
-- **(c)** This section does not apply to an employing office of the House of Representatives or an employing office of the Senate.
+- **(a)** Requiring offices to develop and implement programs Each employing office shall develop and implement a program to train and educate covered employees of the office in the rights and protections provided under this chapter, including the procedures available under subchapter IV to consider alleged violations of this chapter.
+- **(b)** Report to committees
+  - **(1)** In general Not later than 45 days after the beginning of each Congress (beginning with the One Hundred Seventeenth Congress), each employing office shall submit a report to the Committee on House Administration of the House of Representatives and the Committee on Rules and Administration of the Senate on the implementation of the program required under subsection (a).
+  - **(2)** Special rule for first report Not later than 180 days after December 21, 2018, each employing office shall submit the report described in paragraph (1) to the Committees described in such paragraph.
+- **(c)** Exception for offices of Congress This section does not apply to an employing office of the House of Representatives or an employing office of the Senate.
 
 ## Source Credit
 
 *([Pub. L. 104–1, title V, § 509](https://www.govinfo.gov/link/plaw/104/public/1), as added [Pub. L. 115–397, title III, § 306(a)(2)](https://www.govinfo.gov/link/plaw/115/public/397), Dec. 21, 2018, [132 Stat. 5324](https://www.govinfo.gov/link/statute/132/5324).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsec. (a), was in the original “this Act”, meaning Pub. L. 104–1, Jan. 23, 1995, 109 Stat. 3, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 1301 of this title and Tables.
+Prior Provisions A prior section 509 of Pub. L. 104–1 was renumbered section 511 and is classified to section 1438 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective upon expiration of the 180-day period beginning on Dec. 21, 2018, with provisions for effect on pending proceedings, see section 401 of Pub. L. 115–397, set out as an Effective Date of 2018 Amendment note under section 1301 of this title.

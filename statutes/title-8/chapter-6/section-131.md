@@ -3,11 +3,16 @@ title: "Section 131 - Omitted"
 usc_title: 8
 usc_section: "131"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 131"
-generated_at: "2026-11-23T21:25:25.097Z"
+generated_at: "2026-11-29T16:07:23.274Z"
 status: "omitted"
 ---
 
 # § 131. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, acts Feb. 14, 1903, ch. 552, § 7, 32 Stat. 828; Mar. 4, 1913, ch. 141, § 3, 37 Stat. 737; 1940 Reorg. Plan No. V, eff. June 14, 1940, 5 F.R. 2423, 54 Stat. 1238, which related to control of immigration, was transferred to section 342a of former Title 5, Executive Departments and Government Officers and Employees, and subsequently eliminated from the Code on enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, Sept. 6, 1966, 80 Stat. 378.

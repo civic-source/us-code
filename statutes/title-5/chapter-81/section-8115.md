@@ -3,9 +3,9 @@ title: "Section 8115 - Determination of wage-earning capacity"
 usc_title: 5
 usc_section: "8115"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8115"
-generated_at: "2026-11-23T21:25:23.351Z"
+generated_at: "2026-11-29T16:07:21.484Z"
 status: "active"
 ---
 
@@ -23,9 +23,9 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 763 . | Sept. 7, 1916, ch. 458, § 13 , 39 Stat. 746 . |
-|  |  | Oct. 14, 1949, ch. 691, § 204 , 63 Stat. 864 . |
-|  |  | Sept. 13, 1960 , Pub. L. 86–767, § 204 , 74 Stat. 908 . |
+|  | 5 U.S.C. 763. | Sept. 7, 1916, ch. 458, § 13, 39 Stat. 746. |
+|  |  | Oct. 14, 1949, ch. 691, § 204, 63 Stat. 864. |
+|  |  | Sept. 13, 1960, Pub. L. 86–767, § 204, 74 Stat. 908. |
 
 
 Historical and Revision Notes
@@ -49,3 +49,7 @@ Pub. L. 86–767, § 204
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 542](https://www.govinfo.gov/link/statute/80/542).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 763. Sept. 7, 1916, ch. 458, § 13, 39 Stat. 746. Oct. 14, 1949, ch. 691, § 204, 63 Stat. 864. Sept. 13, 1960, Pub. L. 86–767, § 204, 74 Stat. 908. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.

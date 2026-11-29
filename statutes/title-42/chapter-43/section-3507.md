@@ -3,17 +3,27 @@ title: "Section 3507 - Transfer of personnel and household goods; delegation of 
 usc_title: 42
 usc_section: "3507"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3507"
-generated_at: "2026-11-23T21:26:32.565Z"
+generated_at: "2026-11-29T16:08:23.044Z"
 status: "active"
 ---
 
 # § 3507. Transfer of personnel and household goods; delegation of Secretary’s authority
 
-The Secretary of Health and Human Services may on and after July 12, 1943 , delegate to such officers and employees as he may designate for the purpose all his authority in connection with the transfer of personnel and household goods and effects from one official station to another.
+The Secretary of Health and Human Services may on and after July 12, 1943, delegate to such officers and employees as he may designate for the purpose all his authority in connection with the transfer of personnel and household goods and effects from one official station to another.
 
 
 ## Source Credit
 
 *(July 12, 1943, ch. 221, title II, [57 Stat. 513](https://www.govinfo.gov/link/statute/57/513); 1953 Reorg. Plan No. I, § 5, eff. Apr. 11, 1953, 18 F.R. 2053, [67 Stat. 631](https://www.govinfo.gov/link/statute/67/631); [Pub. L. 96–88, title V, § 509(b)](https://www.govinfo.gov/link/plaw/96/public/88), Oct. 17, 1979, [93 Stat. 695](https://www.govinfo.gov/link/statute/93/695).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 623e of former Title 5, Executive Departments and Government Officers and Employees, prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 1, 1966, 80 Stat. 378. Section is from the Labor-Federal Security Appropriation Act, 1944.
+Prior Provisions Provisions similar to those in this section were contained in the following prior appropriation acts: July 2, 1942, ch. 475, title II, 56 Stat. 587. Apr. 28, 1942, ch. 247, title III, 56 Stat. 235.
+Statutory Notes and Related Subsidiaries
+Change of Name “Secretary of Health and Human Services” substituted in text for “Secretary of Health, Education, and Welfare” pursuant to section 509(b) of Pub. L. 96–88, which is classified to section 3508(b) of Title 20, Education.
+Executive Documents
+Transfer of Functions Functions of Federal Security Administrator transferred to Secretary of Health, Education, and Welfare and all agencies of Federal Security Agency transferred to Department of Health, Education, and Welfare by section 5 of Reorg. Plan No. 1 of 1953 set out as a note under section 202 of this title. Federal Security Agency and office of Administrator abolished by section 8 of said Reorg. Plan No. 1 of 1953.

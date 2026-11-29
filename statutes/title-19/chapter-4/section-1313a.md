@@ -3,9 +3,9 @@ title: "Section 1313a - Appropriations for refunds, drawbacks, bounties, etc."
 usc_title: 19
 usc_section: "1313a"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1313a"
-generated_at: "2026-11-23T21:25:42.692Z"
+generated_at: "2026-11-29T16:07:42.340Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ There are appropriated such amounts as hereafter may be necessary for refund or 
 ## Source Credit
 
 *(June 30, 1949, ch. 286, title I, [63 Stat. 360](https://www.govinfo.gov/link/statute/63/360).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of the Tariff Act of 1930 which comprises this chapter.

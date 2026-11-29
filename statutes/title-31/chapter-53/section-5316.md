@@ -3,9 +3,9 @@ title: "Section 5316 - Reports on exporting and importing monetary instruments"
 usc_title: 31
 usc_section: "5316"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 5316"
-generated_at: "2026-11-23T21:26:10.619Z"
+generated_at: "2026-11-29T16:08:05.031Z"
 status: "active"
 ---
 
@@ -23,16 +23,14 @@ status: "active"
   - **(4)** the amount and kind of monetary instruments transported.
   - **(5)** additional information.
 - **(c)** This section or a regulation under this section does not apply to a common carrier of passengers when a passenger possesses a monetary instrument, or to a common carrier of goods if the shipper does not declare the instrument.
-- **(d)** The Secretary of the Treasury may prescribe regulations under this section defining the term “at one time” for purposes of subsection (a). Such regulations may permit the cumulation of closely related events in order that such events may collectively be considered to occur at one time for the purposes of subsection (a).
+- **(d)** Cumulation of Closely Related Events.— The Secretary of the Treasury may prescribe regulations under this section defining the term “at one time” for purposes of subsection (a). Such regulations may permit the cumulation of closely related events in order that such events may collectively be considered to occur at one time for the purposes of subsection (a).
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 5316(a) | 31:1101(a). | Oct. 26, 1970 , Pub. L. 91–508, § 231 , 84 Stat. 1122 . |
+| 5316(a) | 31:1101(a). | Oct. 26, 1970, Pub. L. 91–508, § 231, 84 Stat. 1122. |
 | 5316(b) | 31:1101(b). |  |
 | 5316(c) | 31:1101(c). |  |
 
-
-Cumulation of Closely Related Events
 
 Historical and Revision Notes
 
@@ -51,3 +49,11 @@ Pub. L. 91–508, § 231
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 998](https://www.govinfo.gov/link/statute/96/998); [Pub. L. 98–473, title II, § 901(c)](https://www.govinfo.gov/link/plaw/98/public/473), Oct. 12, 1984, [98 Stat. 2135](https://www.govinfo.gov/link/statute/98/2135); [Pub. L. 99–570, title I, § 1358](https://www.govinfo.gov/link/plaw/99/public/570), title III, § 3153, Oct. 27, 1986, [100 Stat. 3207–26](https://www.govinfo.gov/link/statute/100/3207), 3207–94.)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 5316(a) 31:1101(a). Oct. 26, 1970, Pub. L. 91–508, § 231, 84 Stat. 1122. 5316(b) 31:1101(b). 5316(c) 31:1101(c). In subsection (a), before clause (1), the words “a person or an agent or bailee of the person shall” are substituted for “whoever, whether as principal, agent, or bailee, or by an agent or bailee” for consistency. The words “or reports” are omitted as unnecessary because of 1:1. In clause (2), the words “transported into the United States” are substituted for “at the termination of their transportation to the United States” for consistency and to eliminate unnecessary words. In subsection (b), before clause (1), the word “required” is omitted as surplus. The word “prescribes” is substituted for “require” for consistency in the revised title and with other titles of the United States Code. The words “to the extent” are substituted for “in such detail” for clarity. In clause (1), the words “with respect to the monetary instruments transported” are omitted as surplus. In clause (3), the words “or if the person transporting the instruments personally is not going to use them” are substituted for “or are transported for any purpose other than the use in his own behalf of the person transporting the same” for clarity. In subsection (c), the words “or a regulation under this section” are added because of the restatement.
+Editorial Notes
+Amendments 1986—Subsec. (a)(1). Pub. L. 99–570, § 1358(b), substituted “transports, is about to transport, or has transported” for “transports or has transported, or attempts to transport or have transported”. Subsec. (a)(2). Pub. L. 99–570, §§ 1358(c), 3153, made identical amendments substituting “$10,000” for “$5,000”. Subsec. (d). Pub. L. 99–570, § 1358(a), added subsec. (d). 1984—Subsec. (a)(1). Pub. L. 98–473 inserted “, or attempts to transport or have transported,” after “transports or has transported” and substituted “$10,000” for “$5,000”.
+Statutory Notes and Related Subsidiaries
+Effective Date of Regulations Prescribed Under 1986 Amendment Pub. L. 99–570, title I, § 1364(d), Oct. 27, 1986, 100 Stat. 3207–34, provided that: “Any regulation prescribed under the amendments made by section 1358 [amending this section] shall apply with respect to transactions completed after the effective date of such regulation.”

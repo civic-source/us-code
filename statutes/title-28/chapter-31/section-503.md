@@ -3,9 +3,9 @@ title: "Section 503 - Attorney General"
 usc_title: 28
 usc_section: "503"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 503"
-generated_at: "2026-11-23T21:26:01.044Z"
+generated_at: "2026-11-29T16:07:57.614Z"
 status: "active"
 ---
 
@@ -26,3 +26,11 @@ Historical and Revision Notes
 ## Source Credit
 
 *(Added [Pub. L. 89–554, § 4(c)](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 612](https://www.govinfo.gov/link/statute/80/612).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 291 (last 10 words). R.S. § 346 (last 10 words). The words “The President shall appoint, by and with the advice and consent of the Senate” have been added to conform the section with the Constitution. See article II, section 2, clause 2.
+Editorial Notes
+Prior Provisions A prior section 503, act June 25, 1948, ch. 646, 62 Stat. 909, related to appointment of attorneys to assist United States attorneys, prior to repeal by Pub. L. 89–554, § 8(a), and reenactment in section 543 of this title by section 4(c) of Pub. L. 89–554.
+Statutory Notes and Related Subsidiaries
+Actions Challenging Appointment of Attorney General on Grounds of Violation of Constitutional Provisions Governing Compensation and Other Emoluments Pub. L. 93–178, § 2, Dec. 10, 1973, 87 Stat. 697, provided that: “(a) Any person aggrieved by an action of the Attorney General may bring a civil action in the appropriate district court to contest the constitutionality of the appointment and continuance in office of the Attorney General on the ground that such appointment and continuance in office is in violation of article I, section 6, clause 2, of the Constitution. The United States district courts shall have exclusive jurisdiction, without regard to the sum or value of the matter in controversy, to determine the validity of such appointment and continuance in office. “(b) Any action brought under this section shall be heard and determined by a panel of three judges in accordance with the provisions of section 2284 of title 28, United States Code. Any appeal from the action of a court convened pursuant to such section shall lie to the Supreme Court. “(c) Any judge designated to hear any action brought under this section shall cause such action to be in every way expedited.”

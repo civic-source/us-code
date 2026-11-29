@@ -3,49 +3,49 @@ title: "Section 3865b - Agricultural land easements"
 usc_title: 16
 usc_section: "3865b"
 chapter: 58
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 3865b"
-generated_at: "2026-11-23T21:25:52.002Z"
+generated_at: "2026-11-29T16:07:47.405Z"
 status: "active"
 ---
 
 # § 3865b. Agricultural land easements
 
-- **(a)** The Secretary shall facilitate and provide funding for—
+- **(a)** Availability of assistance The Secretary shall facilitate and provide funding for—
   - **(1)** the purchase by eligible entities of agricultural land easements in eligible land;
   - **(2)** technical assistance to implement the program, including technical assistance for the development of a conservation plan under subsection (b)(4)(C)(iv); and
   - **(3)** buy-protect-sell transactions.
-- **(b)**
-  - **(1)** The Secretary shall protect the agricultural use, including grazing, and related conservation values of eligible land through cost-share assistance to eligible entities for purchasing agricultural land easements.
-  - **(2)**
-    - **(A)** An agreement described in paragraph (4) shall provide for a Federal share determined by the Secretary of an amount not to exceed 50 percent of the fair market value of the agricultural land easement, as determined by the Secretary using—
+- **(b)** Cost-share assistance
+  - **(1)** In general The Secretary shall protect the agricultural use, including grazing, and related conservation values of eligible land through cost-share assistance to eligible entities for purchasing agricultural land easements.
+  - **(2)** Scope of assistance available
+    - **(A)** Federal share An agreement described in paragraph (4) shall provide for a Federal share determined by the Secretary of an amount not to exceed 50 percent of the fair market value of the agricultural land easement, as determined by the Secretary using—
       - **(i)** the Uniform Standards of Professional Appraisal Practice;
       - **(ii)** an areawide market analysis or survey; or
       - **(iii)** another industry-approved method.
-    - **(B)**
-      - **(i)** Under the agreement, the eligible entity shall provide a share that is at least equivalent to that provided by the Secretary.
-      - **(ii)** In the case of grassland of special environmental significance, as determined by the Secretary, the Secretary may provide an amount not to exceed 75 percent of the fair market value of the agricultural land easement.
-      - **(iii)** The non-Federal share provided by an eligible entity under this subparagraph may comprise—
+    - **(B)** Non-federal share
+      - **(i)** In general Under the agreement, the eligible entity shall provide a share that is at least equivalent to that provided by the Secretary.
+      - **(ii)** Grasslands exception In the case of grassland of special environmental significance, as determined by the Secretary, the Secretary may provide an amount not to exceed 75 percent of the fair market value of the agricultural land easement.
+      - **(iii)** Permissible forms The non-Federal share provided by an eligible entity under this subparagraph may comprise—
         - **(I)** cash resources;
-        - **(II)** a charitable donation or qualified conservation contribution (as defined in section 170(h) of title 26 ) from the private landowner from which the agricultural land easement will be purchased;
+        - **(II)** a charitable donation or qualified conservation contribution (as defined in section 170(h) of title 26) from the private landowner from which the agricultural land easement will be purchased;
         - **(III)** costs associated with securing a deed to the agricultural land easement, including the cost of appraisal, survey, inspection, and title; and
         - **(IV)** other costs, as determined by the Secretary.
-  - **(3)**
-    - **(A)** The Secretary shall establish evaluation and ranking criteria to maximize the benefit of Federal investment under the program.
-    - **(B)** In establishing the criteria, the Secretary shall emphasize support for—
+  - **(3)** Evaluation and ranking of applications
+    - **(A)** Criteria The Secretary shall establish evaluation and ranking criteria to maximize the benefit of Federal investment under the program.
+    - **(B)** Considerations In establishing the criteria, the Secretary shall emphasize support for—
       - **(i)** protecting agricultural uses and related conservation values of the land; and
       - **(ii)** maximizing the protection of areas devoted to agricultural use.
-    - **(C)** The Secretary may adjust the criteria established under subparagraph (A) to account for geographic differences, if the adjustments—
+    - **(C)** Accounting for geographic differences The Secretary may adjust the criteria established under subparagraph (A) to account for geographic differences, if the adjustments—
       - **(i)** meet the purposes of the program; and
       - **(ii)** continue to maximize the benefit of the Federal investment under the program.
-    - **(D)** In evaluating applications under the program, the Secretary may give priority to an application for the purchase of an agricultural land easement that, as determined by the Secretary, maintains agricultural viability.
-    - **(E)** If the Secretary determines that 2 or more applications for cost-share assistance are comparable in achieving the purpose of the program, the Secretary shall not assign a higher priority to any of those applications solely on the basis of lesser cost to the program.
-  - **(4)**
-    - **(A)** The Secretary shall enter into agreements with eligible entities to stipulate the terms and conditions under which the eligible entity is permitted to use cost-share assistance provided under this section.
-    - **(B)** An agreement shall be for a term that is—
+    - **(D)** Priority In evaluating applications under the program, the Secretary may give priority to an application for the purchase of an agricultural land easement that, as determined by the Secretary, maintains agricultural viability.
+    - **(E)** Bidding down If the Secretary determines that 2 or more applications for cost-share assistance are comparable in achieving the purpose of the program, the Secretary shall not assign a higher priority to any of those applications solely on the basis of lesser cost to the program.
+  - **(4)** Agreements with eligible entities
+    - **(A)** In general The Secretary shall enter into agreements with eligible entities to stipulate the terms and conditions under which the eligible entity is permitted to use cost-share assistance provided under this section.
+    - **(B)** Length of agreements An agreement shall be for a term that is—
       - **(i)** in the case of an eligible entity certified under the process described in paragraph (5), a minimum of five years; and
       - **(ii)** for all other eligible entities, at least three, but not more than five years.
-    - **(C)** An eligible entity shall be authorized to use its own terms and conditions for agricultural land easements so long as the Secretary determines such terms and conditions—
+    - **(C)** Minimum terms and conditions An eligible entity shall be authorized to use its own terms and conditions for agricultural land easements so long as the Secretary determines such terms and conditions—
       - **(i)** are consistent with the purposes of the program;
       - **(ii)** permit effective enforcement of the conservation purposes of such easements;
       - **(iii)** include a right of enforcement for the Secretary that—
@@ -53,23 +53,23 @@ status: "active"
         - **(II)** does not extend to a right of inspection unless—
       - **(iv)** include a conservation plan only for any portion of the land subject to the agricultural land easement that is highly erodible cropland; and
       - **(v)** include a limit on the impervious surfaces to be allowed that is consistent with the agricultural activities to be conducted.
-    - **(D)** An eligible entity may include terms and conditions for an agricultural land easement that—
+    - **(D)** Additional permitted terms and conditions An eligible entity may include terms and conditions for an agricultural land easement that—
       - **(i)** are intended to keep the land subject to the agricultural land easement under the ownership of a farmer or rancher, as determined by the Secretary;
       - **(ii)** allow subsurface mineral development on the land subject to the agricultural land easement and in accordance with applicable State law if, as determined by the Secretary—
         - **(I)** the subsurface mineral development—
         - **(II)** each area impacted by the subsurface mineral development shall be reclaimed and restored by the holder of the mineral rights at cessation of operation; and
       - **(iii)** include other relevant activities relating to the agricultural land easement, as determined by the Secretary.
-    - **(E)** An agreement shall allow, upon mutual agreement of the parties, substitution of qualified projects that are identified at the time of the proposed substitution.
-    - **(F)** If a violation occurs of a term or condition of an agreement under this subsection—
+    - **(E)** Substitution of qualified projects An agreement shall allow, upon mutual agreement of the parties, substitution of qualified projects that are identified at the time of the proposed substitution.
+    - **(F)** Effect of violation If a violation occurs of a term or condition of an agreement under this subsection—
       - **(i)** the Secretary may terminate the agreement; and
       - **(ii)** the Secretary may require the eligible entity to refund all or part of any payments received by the entity under the program, with interest on the payments as determined appropriate by the Secretary.
-  - **(5)**
-    - **(A)** The Secretary shall establish a process under which the Secretary may—
+  - **(5)** Certification of eligible entities
+    - **(A)** Certification process The Secretary shall establish a process under which the Secretary may—
       - **(i)** directly certify eligible entities that meet established criteria;
       - **(ii)** enter into long-term agreements with certified eligible entities;
       - **(iii)** accept proposals for cost-share assistance for the purchase of agricultural land easements throughout the duration of such agreements; and
       - **(iv)** allow a certified eligible entity to use its own terms and conditions, notwithstanding paragraph (4)(C), as long as the terms and conditions are consistent with the purposes of the program.
-    - **(B)** In order to be certified, an eligible entity shall demonstrate to the Secretary that the eligible entity—
+    - **(B)** Certification criteria In order to be certified, an eligible entity shall demonstrate to the Secretary that the eligible entity—
       - **(i)** will maintain, at a minimum, for the duration of the agreement—
         - **(I)** a plan for administering easements that is consistent with the purpose of the program;
         - **(II)** the capacity and resources to monitor and enforce agricultural land easements; and
@@ -81,15 +81,15 @@ status: "active"
       - **(iii)** is a State department of agriculture or other State agency with statutory authority for farm and ranchland protection that has—
         - **(I)** acquired not fewer than 10 agricultural land easements under the program or any predecessor program; and
         - **(II)** successfully met the responsibilities of the eligible entity under the applicable agreements with the Secretary, as determined by the Secretary, relating to agricultural land easements that the eligible entity has acquired under the program or any predecessor program.
-    - **(C)**
-      - **(i)** The Secretary shall conduct a review of eligible entities certified under subparagraph (A) every three years to ensure that such entities are meeting the criteria established under subparagraph (B).
-      - **(ii)** If the Secretary finds that a certified eligible entity no longer meets the criteria established under subparagraph (B), the Secretary may—
+    - **(C)** Review and revision
+      - **(i)** Review The Secretary shall conduct a review of eligible entities certified under subparagraph (A) every three years to ensure that such entities are meeting the criteria established under subparagraph (B).
+      - **(ii)** Revocation If the Secretary finds that a certified eligible entity no longer meets the criteria established under subparagraph (B), the Secretary may—
         - **(I)** allow the certified eligible entity a specified period of time, at a minimum 180 days, in which to take such actions as may be necessary to meet the criteria; and
         - **(II)** revoke the certification of the eligible entity, if, after the specified period of time, the certified eligible entity does not meet such criteria.
-- **(c)** The Secretary shall enroll eligible land under this section through the use of—
+- **(c)** Method of enrollment The Secretary shall enroll eligible land under this section through the use of—
   - **(1)** permanent easements; or
   - **(2)** easements for the maximum duration allowed under applicable State laws.
-- **(d)** The Secretary may provide technical assistance, if requested, to assist in compliance with the terms and conditions of easements.
+- **(d)** Technical assistance The Secretary may provide technical assistance, if requested, to assist in compliance with the terms and conditions of easements.
 
 (aa) (AA) the holder of the easement fails to provide monitoring reports in a timely manner; or (BB) the Secretary has a reasonable and articulable belief that the terms and conditions of the easement have been violated; and
 
@@ -118,3 +118,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 99–198, title XII, § 1265B](https://www.govinfo.gov/link/plaw/99/public/198), as added [Pub. L. 113–79, title II, § 2301(a)](https://www.govinfo.gov/link/plaw/113/public/79), Feb. 7, 2014, [128 Stat. 734](https://www.govinfo.gov/link/statute/128/734); amended [Pub. L. 115–334, title II, § 2603](https://www.govinfo.gov/link/plaw/115/public/334), Dec. 20, 2018, [132 Stat. 4586](https://www.govinfo.gov/link/statute/132/4586).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Subsec. (a)(2). Pub. L. 115–334, § 2603(a)(2), substituted “technical assistance to implement the program, including technical assistance for the development of a conservation plan under subsection (b)(4)(C)(iv); and” for “technical assistance to provide for the conservation of natural resources pursuant to an agricultural land easement plan.” Subsec. (a)(3). Pub. L. 115–334, § 2603(a)(1), (3), added par. (3). Subsec. (b)(2)(B)(ii), (iii). Pub. L. 115–334, § 2603(b)(1)(A), added cls. (ii) and (iii) and struck out former cl. (ii). Prior to amendment, text of cl. (ii) read as follows: “An eligible entity may include as part of its share under clause (i) a charitable donation or qualified conservation contribution (as defined by section 170(h) of title 26) from the private landowner if the eligible entity contributes its own cash resources in an amount that is at least 50 percent of the amount contributed by the Secretary.” Subsec. (b)(2)(C). Pub. L. 115–334, § 2603(b)(1)(B), struck out subpar. (C) which related to exception to Federal and non-Federal share requirements in the case of grassland of special environmental significance and for projects of special significance. Subsec. (b)(3)(C) to (E). Pub. L. 115–334, § 2603(b)(2), added subpars. (C) and (D) and redesignated former subpar. (C) as (E). Subsec. (b)(4)(C)(iii), (iv). Pub. L. 115–334, § 2603(b)(3)(A), added cls. (iii) and (iv) and struck out former cls. (iii) and (iv) which read as follows: “(iii) include a right of enforcement for the Secretary, that may be used only if the terms of the easement are not enforced by the holder of the easement; “(iv) subject the land in which an interest is purchased to an agricultural land easement plan that— “(I) describes the activities which promote the long-term viability of the land to meet the purposes for which the easement was acquired; “(II) requires the management of grasslands according to a grasslands management plan; and “(III) includes a conservation plan, where appropriate, and requires, at the option of the Secretary, the conversion of highly erodible cropland to less intensive uses; and”. Subsec. (b)(4)(D) to (F). Pub. L. 115–334, § 2603(b)(3)(B), (C), added subpar. (D) and redesignated former subpars. (D) and (E) as (E) and (F), respectively. Subsec. (b)(5)(A)(iv). Pub. L. 115–334, § 2603(b)(4)(A), added cl. (iv). Subsec. (b)(5)(B). Pub. L. 115–334, § 2603(b)(4)(B), substituted “eligible entity—” for “entity”, inserted cl. (i) designation before “will maintain”, redesignated former cls. (i) to (iii) as subcls. (I) to (III), respectively, of cl. (i) and subcls. (I) to (III) of former cl. (iii) as items (aa) to (cc), respectively, of subcl. (III), realigned margins, and added cl. (ii). Subsec. (d). Pub. L. 115–334, § 2603(b)(5), added subsec. (d) and struck out former subsec. (d). Prior to amendment, text read as follows: “The Secretary may provide technical assistance, if requested, to assist in— “(1) compliance with the terms and conditions of easements; and “(2) implementation of an agricultural land easement plan.”

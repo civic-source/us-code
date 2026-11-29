@@ -3,16 +3,16 @@ title: "Section 5165g - National veterinary emergency teams"
 usc_title: 42
 usc_section: "5165g"
 chapter: 68
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5165g"
-generated_at: "2026-11-23T21:26:32.753Z"
+generated_at: "2026-11-29T16:08:23.219Z"
 status: "active"
 ---
 
 # § 5165g. National veterinary emergency teams
 
-- **(a)** The Administrator of the Federal Emergency Management Agency may establish one or more national veterinary emergency teams at accredited colleges of veterinary medicine.
-- **(b)** A national veterinary emergency team shall—
+- **(a)** In general The Administrator of the Federal Emergency Management Agency may establish one or more national veterinary emergency teams at accredited colleges of veterinary medicine.
+- **(b)** Responsibilities A national veterinary emergency team shall—
   - **(1)** deploy with a team of the National Urban Search and Rescue Response System to assist with—
     - **(A)** veterinary care of canine search teams;
     - **(B)** locating and treating companion animals, service animals, livestock, and other animals; and
@@ -24,3 +24,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 115–254, div. D, § 1218](https://www.govinfo.gov/link/plaw/115/public/254), Oct. 5, 2018, [132 Stat. 3452](https://www.govinfo.gov/link/statute/132/3452).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Disaster Recovery Reform Act of 2018 and as part of the FAA Reauthorization Act of 2018, and not as part of the Robert T. Stafford Disaster Relief and Emergency Assistance Act which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Effective Date Authorities provided under div. D of Pub. L. 115–254, which enacted this section, applicable to each major disaster and emergency declared by the President under Pub. L. 93–288 on or after Jan. 1, 2016, except as otherwise provided, see section 1202(b) of Pub. L. 115–254, set out in an Effective Date of 2018 Amendment note under section 5121 of this title.
+Definitions For definition of “State” as used in this section, see section 1203 of Pub. L. 115–254, set out as a note under section 5122 of this title.

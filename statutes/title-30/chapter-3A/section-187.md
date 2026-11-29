@@ -3,9 +3,9 @@ title: "Section 187 - Assignment or subletting of leases; relinquishment of righ
 usc_title: 30
 usc_section: "187"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 187"
-generated_at: "2026-11-23T21:26:00.369Z"
+generated_at: "2026-11-29T16:07:55.790Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ No lease issued under the authority of this chapter shall be assigned or sublet,
 ## Source Credit
 
 *(Feb. 25, 1920, ch. 85, § 30, [41 Stat. 449](https://www.govinfo.gov/link/statute/41/449); [Pub. L. 95–554, § 5](https://www.govinfo.gov/link/plaw/95/public/554), Oct. 30, 1978, [92 Stat. 2074](https://www.govinfo.gov/link/statute/92/2074).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1978—Pub. L. 95–554 substituted “provisions prohibiting the employment of any child under the age of sixteen in any mine below the surface” for “provisions prohibiting the employment of any boy under the age of sixteen or the employment of any girl or woman, without regard to age, in any mine below the surface”.

@@ -3,9 +3,9 @@ title: "Section 485 - Exchange of lands in national forests; cutting timber in n
 usc_title: 16
 usc_section: "485"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 485"
-generated_at: "2026-11-23T21:25:51.649Z"
+generated_at: "2026-11-29T16:07:46.864Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ When the public interests will be benefited thereby, the Secretary of Agricultur
 ## Source Credit
 
 *(Mar. 20, 1922, ch. 105, § 1, [42 Stat. 465](https://www.govinfo.gov/link/statute/42/465); [Pub. L. 86–509, § 1(a)](https://www.govinfo.gov/link/plaw/86/public/509), June 11, 1960, [74 Stat. 205](https://www.govinfo.gov/link/statute/74/205).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Functions of Secretary of the Interior under this section and section 486 of this title, with respect to exchanges of non-Federal lands for national forest lands or timber, transferred to Secretary of Agriculture, see Pub. L. 86–509, June 11, 1960, 74 Stat. 205, set out as a note under section 2201 of Title 7, Agriculture. “Secretary of Agriculture is authorized”, “in his opinion”, “he may authorize” and “the values in each case to be determined by him” substituted in text for “Secretary of the Interior is authorized”, “in the opinion of the Secretary of Agriculture”, “the Secretary of Agriculture may authorize” and “the values in each case to be determined by the Secretary of Agriculture”, respectively, in view of transfer of functions under this section to Secretary of Agriculture from Secretary of the Interior by section 1(a) of Pub. L. 86–509, set out as a note under section 2201 of Title 7.

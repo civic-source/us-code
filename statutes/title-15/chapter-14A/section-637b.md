@@ -3,22 +3,27 @@ title: "Section 637b - Availability of information"
 usc_title: 15
 usc_section: "637b"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 637b"
-generated_at: "2026-11-23T21:25:39.668Z"
+generated_at: "2026-11-29T16:07:38.082Z"
 status: "active"
 ---
 
 # § 637b. Availability of information
 
-- **(a)** For any contract to be let by any Federal agency, such agency shall provide to any small business concern upon its request—
+- **(a)** Requests for information For any contract to be let by any Federal agency, such agency shall provide to any small business concern upon its request—
   - **(1)** a copy of bid sets and specifications with respect to such contract;
   - **(2)** the name and telephone number of an employee of such agency to answer questions with respect to such contract; and
   - **(3)** adequate citations to each major Federal law or agency rule with which such business concern must comply in performing such contract.
-- **(b)** Subsection (a) shall not apply to any contract or subcontract under such contract which—
+- **(b)** Exempt contracts Subsection (a) shall not apply to any contract or subcontract under such contract which—
   - **(1)** will be performed entirely outside any State, territory, or possession of the United States, the District of Columbia, or the Commonwealth of Puerto Rico; or
   - **(2)** is for services which are personal in nature.
 
 ## Source Credit
 
 *([Pub. L. 95–507, title II, § 223](https://www.govinfo.gov/link/plaw/95/public/507), Oct. 24, 1978, [92 Stat. 1772](https://www.govinfo.gov/link/statute/92/1772).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of the Small Business Act which comprises this chapter.

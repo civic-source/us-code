@@ -1,13 +1,19 @@
 ---
-title: "Section 191 - Repealed. Pub. L. 98–621, § 10(a) , Nov. 8, 1984 , 98 Stat. 3379"
+title: "Section 191 - Repealed. Pub. L. 98–621, § 10(a), Nov. 8, 1984, 98 Stat. 3379"
 usc_title: 24
 usc_section: "191"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "24 U.S.C. § 191"
-generated_at: "2026-11-23T21:25:53.407Z"
+generated_at: "2026-11-29T16:07:48.804Z"
 status: "repealed"
 ---
 
-# § 191. Repealed. Pub. L. 98–621, § 10(a) , Nov. 8, 1984 , 98 Stat. 3379
+# § 191. Repealed. Pub. L. 98–621, § 10(a), Nov. 8, 1984, 98 Stat. 3379
 
+
+## Notes
+
+Section, R.S. § 4843; Feb. 9, 1900, ch. 13, 31 Stat. 7; Aug. 24, 1912, ch. 391, § 3, 37 Stat. 591; Oct. 15, 1966, Pub. L. 89–670, § 6(b), 80 Stat. 938, related to admission to Saint Elizabeths Hospital of insane persons from the Army, Navy, Air Force, Marine Corps, and Coast Guard.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Oct. 1, 1987, see section 12(b) of Pub. L. 98–621, set out as an Effective Date note under section 225 of this title.

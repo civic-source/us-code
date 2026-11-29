@@ -3,19 +3,19 @@ title: "Section 1104 - Purposes and authority of Center"
 usc_title: 2
 usc_section: "1104"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 1104"
-generated_at: "2026-11-23T21:25:21.212Z"
+generated_at: "2026-11-29T16:07:19.812Z"
 status: "active"
 ---
 
 # § 1104. Purposes and authority of Center
 
-- **(a)** The purposes of the Center shall be—
+- **(a)** Purposes of Center The purposes of the Center shall be—
   - **(1)** to increase awareness of the importance of public service, to foster among the youth of the United States greater recognition and understanding of the role of public service in the development of the United States, and to promote public service as a career choice;
   - **(2)** to provide training and development opportunities for State and local elected government officials and employees of State and local governments in order to assist such officials and employees to become more effective and more efficient in performing their public duties and develop their potential for accepting increased public service opportunities; and
   - **(3)** to provide training and development opportunities for those employees of Members of the Congress who perform key roles in helping Members of Congress serve the people of the United States.
-- **(b)** The Center is authorized, consistent with this chapter, to develop such programs, activities, and services as it considers appropriate to carry out the purpose of this chapter. Such authority shall include the following:
+- **(b)** Authority of Center The Center is authorized, consistent with this chapter, to develop such programs, activities, and services as it considers appropriate to carry out the purpose of this chapter. Such authority shall include the following:
   - **(1)** The development and implementation of educational programs for secondary and post-secondary schools and colleges designed—
     - **(A)** to improve the attitude of students toward public service;
     - **(B)** to encourage students to consider public service as a career goal;
@@ -28,7 +28,7 @@ status: "active"
   - **(3)** The development and implementation of congressional staff training programs designed to equip congressional staff personnel to perform their duties more effectively and efficiently.
   - **(4)** The development and implementation of media and telecommunications production capabilities to assist the Center in expanding the reach of its programs throughout the United States.
   - **(5)** The establishment of library and research facilities for the collection and compilation of research materials for use in carrying out the programs of the Center.
-- **(c)** The Board of Trustees shall determine the priority of the programs to be carried out under this chapter and the amount of funds to be allocated for such programs.
+- **(c)** Program priorities The Board of Trustees shall determine the priority of the programs to be carried out under this chapter and the amount of funds to be allocated for such programs.
 
 ## Source Credit
 

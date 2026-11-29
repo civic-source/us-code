@@ -3,9 +3,9 @@ title: "Section 5205 - Amendment or revocation of charters; suits by and against
 usc_title: 25
 usc_section: "5205"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 5205"
-generated_at: "2026-11-23T21:25:54.720Z"
+generated_at: "2026-11-29T16:07:50.345Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The charters of any cooperative association organized pursuant to section 5204 o
 ## Source Credit
 
 *(June 26, 1936, ch. 831, § 5, [49 Stat. 1968](https://www.govinfo.gov/link/statute/49/1968); June 25, 1948, ch. 646, § 29, [62 Stat. 991](https://www.govinfo.gov/link/statute/62/991).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 505 of this title prior to editorial reclassification and renumbering as this section.
+Amendments 1948—Act June 25, 1948, struck out provisions relating to procedure for removal.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1948 Amendment Act June 25, 1948, ch. 646, § 38, 62 Stat. 992, provided that the amendment made by that act is effective Sept 1, 1948.

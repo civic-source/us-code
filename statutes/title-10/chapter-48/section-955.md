@@ -3,9 +3,9 @@ title: "Section 955 - Prisoners transferred to or from foreign countries"
 usc_title: 10
 usc_section: "955"
 chapter: 48
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 955"
-generated_at: "2026-11-23T21:25:32.365Z"
+generated_at: "2026-11-29T16:07:30.552Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 95–144, § 4](https://www.govinfo.gov/link/plaw/95/public/144), Oct. 28, 1977, [91 Stat. 1221](https://www.govinfo.gov/link/statute/91/1221); amended [Pub. L. 96–513, title V, § 511(28)](https://www.govinfo.gov/link/plaw/96/public/513), Dec. 12, 1980, [94 Stat. 2922](https://www.govinfo.gov/link/statute/94/2922).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1980—Subsec. (a). Pub. L. 96–513 substituted “such” for “said” in two places, “Such” for “Said”, and struck out “, United States Code” after “18”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–513 effective Dec. 12, 1980, see section 701(b)(3) of Pub. L. 96–513, set out as a note under section 101 of this title.

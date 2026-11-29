@@ -3,9 +3,9 @@ title: "Section 12640 - Engagement of participants"
 usc_title: 42
 usc_section: "12640"
 chapter: 129
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 12640"
-generated_at: "2026-11-23T21:26:33.514Z"
+generated_at: "2026-11-29T16:08:23.843Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ A State shall not engage a participant to serve in any program that receives ass
 ## Source Credit
 
 *([Pub. L. 101–610, title I, § 180](https://www.govinfo.gov/link/plaw/101/public/610), Nov. 16, 1990, [104 Stat. 3166](https://www.govinfo.gov/link/statute/104/3166); [Pub. L. 103–82, title I, § 119](https://www.govinfo.gov/link/plaw/103/public/82), Sept. 21, 1993, [107 Stat. 866](https://www.govinfo.gov/link/statute/107/866).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1993—Pub. L. 103–82 substituted “national service educational awards” for “post-service benefits”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1993 Amendment Amendment by Pub. L. 103–82 effective Oct. 1, 1993, see section 123 of Pub. L. 103–82, set out as a note under section 1701 of Title 16, Conservation.

@@ -3,9 +3,9 @@ title: "Section 3304 - Costs and expenses of Council"
 usc_title: 12
 usc_section: "3304"
 chapter: 34
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 3304"
-generated_at: "2026-11-23T21:25:37.129Z"
+generated_at: "2026-11-29T16:07:35.884Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ One-fifth of the costs and expenses of the Council, including the salaries of it
 ## Source Credit
 
 *([Pub. L. 95–630, title X, § 1005](https://www.govinfo.gov/link/plaw/95/public/630), Nov. 10, 1978, [92 Stat. 3695](https://www.govinfo.gov/link/statute/92/3695).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective upon the expiration of 120 days after Nov. 10, 1978, see section 2101 of Pub. L. 95–630, set out as a note under section 375b of this title.

@@ -3,24 +3,24 @@ title: "Section 3715 - Leasing of Indian agricultural lands"
 usc_title: 25
 usc_section: "3715"
 chapter: 39
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 3715"
-generated_at: "2026-11-23T21:25:54.697Z"
+generated_at: "2026-11-29T16:07:50.310Z"
 status: "active"
 ---
 
 # § 3715. Leasing of Indian agricultural lands
 
-- **(a)** The Secretary is authorized to—
+- **(a)** Authority of Secretary The Secretary is authorized to—
   - **(1)** approve any agricultural lease or permit with (A) a tenure of up to 10 years, or (B) a tenure longer than 10 years but not to exceed 25 years unless authorized by other Federal law, when such longer tenure is determined by the Secretary to be in the best interest of the Indian landowners and when such lease or permit requires substantial investment in the development of the lands or crops by the lessee; and
   - **(2)** lease or permit agricultural lands to the highest responsible bidder at rates less than the Federal appraisal after satisfactorily advertising such lands for lease, when, in the opinion of the Secretary, such action would be in the best interest of the Indian landowner.
-- **(b)** When authorized by an appropriate tribal resolution establishing a general policy for leasing of Indian agricultural lands, the Secretary—
+- **(b)** Authority of tribe When authorized by an appropriate tribal resolution establishing a general policy for leasing of Indian agricultural lands, the Secretary—
   - **(1)** shall provide a preference to Indian operators in the issuance and renewal of agricultural leases and permits so long as the lessor receives fair market value for his property;
   - **(2)** shall waive or modify the requirement that a lessee post a surety or performance bond on agricultural leases and permits issued by the Secretary;
   - **(3)** shall provide for posting of other collateral or security in lieu of surety or other bonds;
   - **(4)** when such tribal resolution sets forth a tribal definition of what constitutes “highly fractionated undivided heirship lands” and adopts an alternative plan for providing notice to owners, may waive or modify any general notice requirement of Federal law and proceed to negotiate and lease or permit such highly fractionated undivided interest heirship lands in conformity with tribal law in order to prevent waste, reduce idle land acreage, and ensure income; and
   - **(5)** shall approve leases and permits of tribally owned agricultural lands at rates determined by the tribal governing body.
-- **(c)**
+- **(c)** Rights of individual landowners
   - **(1)** Nothing in this section shall be construed as limiting or altering the authority or right of an individual allottee or Indian tribe in the legal or beneficial use of his, her, or its own land or to enter into an agricultural lease of the surface interest of his, her, or its allotment or land under any other provision of law.
   - **(2)**
     - **(A)** The owners of a majority interest in any trust or restricted land are authorized to enter into an agricultural lease of the surface interest of a trust or restricted allotment, and such lease shall be binding upon the owners of the minority interests in such land if the terms of the lease provide such minority interests with not less than fair market value for such land.
@@ -30,3 +30,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 103–177, title I, § 105](https://www.govinfo.gov/link/plaw/103/public/177), Dec. 3, 1993, [107 Stat. 2017](https://www.govinfo.gov/link/statute/107/2017); [Pub. L. 103–435, § 12(a)](https://www.govinfo.gov/link/plaw/103/public/435), Nov. 2, 1994, [108 Stat. 4572](https://www.govinfo.gov/link/statute/108/4572).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Subsec. (b)(5). Pub. L. 103–435, § 12(a)(1), added par. (5). Subsec. (c)(1). Pub. L. 103–435, § 12(a)(2), amended par. (1) generally. Prior to amendment, par. (1) read as follows: “Nothing in this section shall be construed as limiting or altering the authority or right of an individual allottee in the legal or beneficial use of his or her own land or to enter into an agricultural lease of the surface interest of his or her allotment under any other provision of law.”

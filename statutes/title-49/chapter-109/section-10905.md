@@ -3,9 +3,9 @@ title: "Section 10905 - Offering abandoned rail properties for sale for public p
 usc_title: 49
 usc_section: "10905"
 chapter: 109
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 10905"
-generated_at: "2026-11-23T21:26:40.676Z"
+generated_at: "2026-11-29T16:08:30.888Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ When the Board approves an application to abandon or discontinue under section 1
 ## Source Credit
 
 *(Added [Pub. L. 104–88, title I, § 102(a)](https://www.govinfo.gov/link/plaw/104/public/88), Dec. 29, 1995, [109 Stat. 827](https://www.govinfo.gov/link/statute/109/827).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 10906 of this title prior to the general amendment of this subtitle by Pub. L. 104–88, § 102(a). A prior section 10905, Pub. L. 95–473, Oct. 17, 1978, 92 Stat. 1405; Pub. L. 96–448, title IV, § 402(c), Oct. 14, 1980, 94 Stat. 1942; Pub. L. 103–272, § 4(j)(26), July 5, 1994, 108 Stat. 1369, related to offers of financial assistance to avoid abandonment and discontinuance, prior to the general amendment of this subtitle by Pub. L. 104–88, § 102(a). See section 10904 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1996, except as otherwise provided in Pub. L. 104–88, see section 2 of Pub. L. 104–88, set out as a note under section 1301 of this title.

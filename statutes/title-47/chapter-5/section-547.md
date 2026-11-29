@@ -3,9 +3,9 @@ title: "Section 547 - Conditions of sale"
 usc_title: 47
 usc_section: "547"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 547"
-generated_at: "2026-11-23T21:26:36.038Z"
+generated_at: "2026-11-29T16:08:27.676Z"
 status: "active"
 ---
 
@@ -21,3 +21,10 @@ status: "active"
 ## Source Credit
 
 *(June 19, 1934, ch. 652, title VI, § 627, as added [Pub. L. 98–549, § 2](https://www.govinfo.gov/link/plaw/98/public/549), Oct. 30, 1984, [98 Stat. 2793](https://www.govinfo.gov/link/statute/98/2793).)*
+
+## Notes
+
+Editorial Notes
+References in Text For “the effective date of this subchapter”, referred to in subsecs. (a)(2) and (b)(2), as 60 days after Oct. 30, 1984, except where otherwise expressly provided, see section 9(a) of Pub. L. 98–549, set out as an Effective Date note under section 521 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 60 days after Oct. 30, 1984, except where otherwise expressly provided, see section 9(a) of Pub. L. 98–549, set out as a note under section 521 of this title.

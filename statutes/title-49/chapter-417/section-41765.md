@@ -3,9 +3,9 @@ title: "Section 41765 - Administrative expenses"
 usc_title: 49
 usc_section: "41765"
 chapter: 417
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 41765"
-generated_at: "2026-11-23T21:26:40.870Z"
+generated_at: "2026-11-29T16:08:31.219Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In carrying out this subchapter, the Secretary shall use funds made available by
 ## Source Credit
 
 *(Added [Pub. L. 106–181, title II, § 210(a)](https://www.govinfo.gov/link/plaw/106/public/181), Apr. 5, 2000, [114 Stat. 101](https://www.govinfo.gov/link/statute/114/101).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section applicable only to fiscal years beginning after Sept. 30, 1999, see section 3 of Pub. L. 106–181, set out as an Effective Date of 2000 Amendments note under section 106 of this title.

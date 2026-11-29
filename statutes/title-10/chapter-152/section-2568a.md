@@ -3,16 +3,16 @@ title: "Section 2568a - Damaged personal protective equipment: award to members 
 usc_title: 10
 usc_section: "2568a"
 chapter: 152
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2568a"
-generated_at: "2026-11-23T21:25:32.627Z"
+generated_at: "2026-11-29T16:07:31.119Z"
 status: "active"
 ---
 
 # § 2568a. Damaged personal protective equipment: award to members separating from the Armed Forces and veterans
 
-- **(a)** The Secretary of a military department, acting through a disposition service distribution center of the Defense Logistics Agency, may award to a covered individual the demilitarized PPE of that covered individual. The award of PPE under this section shall be without cost to the covered individual.
-- **(b)** In this section:
+- **(a)** In General.— The Secretary of a military department, acting through a disposition service distribution center of the Defense Logistics Agency, may award to a covered individual the demilitarized PPE of that covered individual. The award of PPE under this section shall be without cost to the covered individual.
+- **(b)** Definitions.— In this section:
   - **(1)** The term “covered individual” means—
     - **(A)** a member of the armed forces—
       - **(i)** under the jurisdiction of the Secretary concerned; and
@@ -20,11 +20,7 @@ status: "active"
     - **(B)** a veteran who was under the jurisdiction of the Secretary concerned while a member of the armed forces.
   - **(2)** The term “PPE” means personal protective equipment that was damaged in combat or otherwise—
     - **(A)** during the deployment of a covered individual; and
-    - **(B)** after September 11, 2001 .
-
-In General
-
-Definitions
+    - **(B)** after September 11, 2001.
 
 ## Source Credit
 

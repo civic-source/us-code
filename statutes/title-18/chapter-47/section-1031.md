@@ -3,9 +3,9 @@ title: "Section 1031 - Major fraud against the United States"
 usc_title: 18
 usc_section: "1031"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1031"
-generated_at: "2026-11-23T21:25:44.038Z"
+generated_at: "2026-11-29T16:07:41.164Z"
 status: "active"
 ---
 
@@ -14,6 +14,9 @@ status: "active"
 - **(a)** Whoever knowingly executes, or attempts to execute, any scheme or artifice with the intent—
   - **(1)** to defraud the United States; or
   - **(2)** to obtain money or property by means of false or fraudulent pretenses, representations, or promises,
+
+  in any grant, contract, subcontract, subsidy, loan, guarantee, insurance, or other form of Federal assistance, including through the Troubled Asset Relief Program, an economic stimulus, recovery or rescue plan provided by the Government, or the Government’s purchase of any troubled asset as defined in the Emergency Economic Stabilization Act of 2008, or in any procurement of property or services as a prime contractor with the United States or as a subcontractor or supplier on a contract in which there is a prime contract with the United States, if the value of such grant, contract, subcontract, subsidy, loan, guarantee, insurance, or other form of Federal assistance, or any constituent part thereof, is $1,000,000 or more shall, subject to the applicability of subsection (c) of this section, be fined not more than $1,000,000, or imprisoned not more than 10 years, or both.
+
 - **(b)** The fine imposed for an offense under this section may exceed the maximum otherwise provided by law, if such fine does not exceed $5,000,000 and—
   - **(1)** the gross loss to the Government or the gross gain to a defendant is $500,000 or greater; or
   - **(2)** the offense involves a conscious or reckless risk of serious personal injury.
@@ -39,3 +42,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 100–700, § 2(a)](https://www.govinfo.gov/link/plaw/100/public/700), Nov. 19, 1988, [102 Stat. 4631](https://www.govinfo.gov/link/statute/102/4631); amended [Pub. L. 101–123, § 2(a)](https://www.govinfo.gov/link/plaw/101/public/123), Oct. 23, 1989, [103 Stat. 759](https://www.govinfo.gov/link/statute/103/759); [Pub. L. 103–322, title XXXIII, § 330002(a)](https://www.govinfo.gov/link/plaw/103/public/322), (f), Sept. 13, 1994, [108 Stat. 2140](https://www.govinfo.gov/link/statute/108/2140); [Pub. L. 111–21, § 2(d)](https://www.govinfo.gov/link/plaw/111/public/21), May 20, 2009, [123 Stat. 1618](https://www.govinfo.gov/link/statute/123/1618).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Emergency Economic Stabilization Act of 2008, referred to in subsec. (a), is div. A of Pub. L. 110–343, Oct. 3, 2008, 122 Stat. 3765, which is classified principally to chapter 52 (§ 5201 et seq.) of Title 12, Banks and Banking. For complete classification of this Act to the Code, see Short Title note set out under section 5201 of Title 12 and Tables.
+Amendments 2009—Subsec. (a). Pub. L. 111–21, in concluding provisions, inserted “any grant, contract, subcontract, subsidy, loan, guarantee, insurance, or other form of Federal assistance, including through the Troubled Asset Relief Program, an economic stimulus, recovery or rescue plan provided by the Government, or the Government’s purchase of any troubled asset as defined in the Emergency Economic Stabilization Act of 2008, or in” before “any procurement”, substituted “such grant, contract, subcontract, subsidy, loan, guarantee, insurance, or other form of Federal assistance” for “the contract, subcontract”, and struck out “for such property or services” before “is $1,000,000”. 1994—Subsec. (g). Pub. L. 103–322, § 330002(f), redesignated second subsec. (g) as (h). Subsec. (g)(2)(A). Pub. L. 103–322, § 330002(a), substituted “a Government” for “a government”. Subsec. (h). Pub. L. 103–322, § 330002(f), redesignated second subsec. (g) as (h). 1989—Subsec. (g). Pub. L. 101–123 added, after subsec. (f), subsec. (g) relating to payments by the Attorney General.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1989 Amendment Pub. L. 101–123, § 2(b), Oct. 23, 1989, 103 Stat. 759, provided that: “The amendment made by this section [amending this section] shall apply to contracts entered into on or after the date of the enactment of this Act [Oct. 23, 1989].”

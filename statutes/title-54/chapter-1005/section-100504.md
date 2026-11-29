@@ -3,44 +3,32 @@ title: "Section 100504 - Study and planning of park, parkway, and recreational-a
 usc_title: 54
 usc_section: "100504"
 chapter: 1005
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "54 U.S.C. § 100504"
-generated_at: "2026-11-23T21:26:42.755Z"
+generated_at: "2026-11-29T16:08:33.060Z"
 status: "active"
 ---
 
 # § 100504. Study and planning of park, parkway, and recreational-area facilities
 
-- **(a)**
-  - **(1)** In this subsection, the term “State” means a State, the District of Columbia, Puerto Rico, Guam, and the Virgin Islands.
-  - **(2)** The Secretary shall cause the Service to make a comprehensive study, other than on land under the jurisdiction of the Secretary of Agriculture, of the public park, parkway, and recreational area programs of the United States, States, and political subdivisions of States and of areas of land throughout the United States that are or may be chiefly valuable as public park, parkway, or recreational areas. A study shall not be made in any State without the consent and approval of the State officials, boards, or departments having jurisdiction over the land. The study shall be such as, in the judgment of the Secretary, will provide data helpful in developing a plan for coordinated and adequate public park, parkway, and recreational-area facilities for the people of the United States.
-  - **(3)** In making the study and to accomplish the purposes of this section, the Secretary, acting through the Director—
+- **(a)** In General.—
+  - **(1)** Definition.— In this subsection, the term “State” means a State, the District of Columbia, Puerto Rico, Guam, and the Virgin Islands.
+  - **(2)** Study.— The Secretary shall cause the Service to make a comprehensive study, other than on land under the jurisdiction of the Secretary of Agriculture, of the public park, parkway, and recreational area programs of the United States, States, and political subdivisions of States and of areas of land throughout the United States that are or may be chiefly valuable as public park, parkway, or recreational areas. A study shall not be made in any State without the consent and approval of the State officials, boards, or departments having jurisdiction over the land. The study shall be such as, in the judgment of the Secretary, will provide data helpful in developing a plan for coordinated and adequate public park, parkway, and recreational-area facilities for the people of the United States.
+  - **(3)** Cooperation and agreements with other entities.— In making the study and to accomplish the purposes of this section, the Secretary, acting through the Director—
     - **(A)** shall seek and accept the cooperation and assistance of Federal departments or agencies having jurisdiction of land belonging to the United States; and
     - **(B)** may cooperate and make agreements with and seek and accept the assistance of—
       - **(i)** other Federal agencies and instrumentalities; and
       - **(ii)** States, political subdivisions of States, and agencies and instrumentalities of either of them.
-  - **(4)** For the purpose of developing coordinated and adequate public park, parkway, and recreational-area facilities for the people of the United States, the Secretary may aid States and political subdivisions of States in planning public park, parkway, and recreational areas and in cooperating with one another to accomplish these ends. Aid shall be made available through the Service acting in cooperation with such State agencies or agencies of political subdivisions of States as the Secretary considers best.
-- **(b)** The consent of Congress is given to any 2 or more States to negotiate and enter into compacts or agreements with one another with reference to planning, establishing, developing, improving, and maintaining any park, parkway, or recreational area. No compact or agreement shall be effective until approved by the legislatures of the States that are parties to the compact or agreement and by Congress.
+  - **(4)** State planning.— For the purpose of developing coordinated and adequate public park, parkway, and recreational-area facilities for the people of the United States, the Secretary may aid States and political subdivisions of States in planning public park, parkway, and recreational areas and in cooperating with one another to accomplish these ends. Aid shall be made available through the Service acting in cooperation with such State agencies or agencies of political subdivisions of States as the Secretary considers best.
+- **(b)** Consent of Congress to Agreements Between States.— The consent of Congress is given to any 2 or more States to negotiate and enter into compacts or agreements with one another with reference to planning, establishing, developing, improving, and maintaining any park, parkway, or recreational area. No compact or agreement shall be effective until approved by the legislatures of the States that are parties to the compact or agreement and by Congress.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 100504(a)(1) | 16 U.S.C. 17n . | June 23, 1936, ch. 735 , 49 Stat. 1894 ; Aug. 1, 1956, ch. 852, § 6 , 70 Stat. 908 . |
-| 100504(a)(2), (3) | 16 U.S.C. 17k . |  |
-| 100504(a)(4) | 16 U.S.C. 17 l . |  |
-| 100504(b) | 16 U.S.C. 17m . |  |
+| 100504(a)(1) | 16 U.S.C. 17n. | June 23, 1936, ch. 735, 49 Stat. 1894; Aug. 1, 1956, ch. 852, § 6, 70 Stat. 908. |
+| 100504(a)(2), (3) | 16 U.S.C. 17k. |  |
+| 100504(a)(4) | 16 U.S.C. 17l. |  |
+| 100504(b) | 16 U.S.C. 17m. |  |
 
-
-In General.—
-
-Definition
-
-Study
-
-Cooperation and agreements with other entities
-
-State planning
-
-Consent of Congress to Agreements Between States
 
 Historical and Revision Notes
 
@@ -69,3 +57,7 @@ Aug. 1, 1956, ch. 852, § 6
 ## Source Credit
 
 *([Pub. L. 113–287, § 3](https://www.govinfo.gov/link/plaw/113/public/287), Dec. 19, 2014, [128 Stat. 3099](https://www.govinfo.gov/link/statute/128/3099).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 100504(a)(1) 16 U.S.C. 17n. June 23, 1936, ch. 735, 49 Stat. 1894; Aug. 1, 1956, ch. 852, § 6, 70 Stat. 908. 100504(a)(2), (3) 16 U.S.C. 17k. 100504(a)(4) 16 U.S.C. 17l. 100504(b) 16 U.S.C. 17m.

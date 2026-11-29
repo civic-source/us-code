@@ -3,9 +3,9 @@ title: "Section 8082 - Chaplain Corps and Chief of Chaplains"
 usc_title: 10
 usc_section: "8082"
 chapter: 809
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8082"
-generated_at: "2026-11-23T21:25:32.889Z"
+generated_at: "2026-11-29T16:07:31.609Z"
 status: "active"
 ---
 
@@ -22,3 +22,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 96–343, § 11(a)](https://www.govinfo.gov/link/plaw/96/public/343), Sept. 8, 1980, [94 Stat. 1130](https://www.govinfo.gov/link/statute/94/1130), § 5142; amended [Pub. L. 105–85, div. A, title V, § 504(c)(1)](https://www.govinfo.gov/link/plaw/105/public/85), Nov. 18, 1997, [111 Stat. 1725](https://www.govinfo.gov/link/statute/111/1725); [Pub. L. 114–328, div. A, title V, § 502(cc)](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2105](https://www.govinfo.gov/link/statute/130/2105); renumbered § 8082 and amended [Pub. L. 115–232, div. A, title V, § 510(b)](https://www.govinfo.gov/link/plaw/115/public/232), title VIII, § 807(a)(2), Aug. 13, 2018, [132 Stat. 1751](https://www.govinfo.gov/link/statute/132/1751), 1834.)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Pub. L. 115–232, § 807(a)(2), renumbered section 5142 of this title as this section. Subsec. (e). Pub. L. 115–232, § 510(b), added subsec. (e). 2016—Subsec. (e). Pub. L. 114–328 struck out subsec. (e) which read as follows: “The Chief of Chaplains of the Navy is entitled to the same rank and privileges of retirement as provided for chiefs of bureaus in section 5133 of this title.” 1997—Subsec. (b). Pub. L. 105–85 struck out “, who are not on the retired list,” after “serving on active duty”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by section 807(a)(2) of Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

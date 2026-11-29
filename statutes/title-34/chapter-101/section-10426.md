@@ -3,20 +3,25 @@ title: "Section 10426 - National training center for prison drug rehabilitation 
 usc_title: 34
 usc_section: "10426"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 10426"
-generated_at: "2026-11-23T21:26:09.658Z"
+generated_at: "2026-11-29T16:08:05.617Z"
 status: "active"
 ---
 
 # § 10426. National training center for prison drug rehabilitation program personnel
 
-- **(a)** The Director of the National Institute of Corrections, in consultation with persons with expertise in the field of community-based drug rehabilitation, shall establish and operate, at any suitable location, a national training center (hereinafter in this section referred to as the “center”) for training Federal, State, and local prison or jail officials to conduct drug rehabilitation programs for criminals convicted of drug-related crimes and for drug-dependent criminals. Programs conducted at the center shall include training for correctional officers, administrative staff, and correctional mental health professionals (including subcontracting agency personnel).
-- **(b)** The Director of the National Institute of Corrections shall design and construct facilities for the center.
-- **(c)** In addition to amounts otherwise authorized to be appropriated with respect to the National Institute of Corrections, there are authorized to be appropriated to the Director of the National Institute of Corrections—
+- **(a)** In general The Director of the National Institute of Corrections, in consultation with persons with expertise in the field of community-based drug rehabilitation, shall establish and operate, at any suitable location, a national training center (hereinafter in this section referred to as the “center”) for training Federal, State, and local prison or jail officials to conduct drug rehabilitation programs for criminals convicted of drug-related crimes and for drug-dependent criminals. Programs conducted at the center shall include training for correctional officers, administrative staff, and correctional mental health professionals (including subcontracting agency personnel).
+- **(b)** Design and construction of facilities The Director of the National Institute of Corrections shall design and construct facilities for the center.
+- **(c)** Authorization of appropriations In addition to amounts otherwise authorized to be appropriated with respect to the National Institute of Corrections, there are authorized to be appropriated to the Director of the National Institute of Corrections—
   - **(1)** for establishment and operation of the center, for curriculum development for the center, and for salaries and expenses of personnel at the center, not more than $4,000,000 for each of fiscal years 1989, 1990, and 1991; and
   - **(2)** for design and construction of facilities for the center, not more than $10,000,000 for fiscal years 1989, 1990, and 1991.
 
 ## Source Credit
 
 *([Pub. L. 100–690, title VI, § 6292](https://www.govinfo.gov/link/plaw/100/public/690), Nov. 18, 1988, [102 Stat. 4369](https://www.govinfo.gov/link/statute/102/4369).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified as a note under section 4352 of Title 18, Crimes and Criminal Procedure, prior to editorial reclassification as this section.

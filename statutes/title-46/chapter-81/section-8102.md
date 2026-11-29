@@ -3,16 +3,16 @@ title: "Section 8102 - Watchmen"
 usc_title: 46
 usc_section: "8102"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 8102"
-generated_at: "2026-11-23T21:26:37.093Z"
+generated_at: "2026-11-29T16:08:26.996Z"
 status: "active"
 ---
 
 # § 8102. Watchmen
 
 - **(a)** The owner, charterer, or managing operator of a vessel carrying passengers during the nighttime shall keep a suitable number of watchmen in the vicinity of the cabins or staterooms and on each deck to guard against and give alarm in case of a fire or other danger. An owner, charterer, or managing operator failing to provide watchmen required by this section is liable to the United States Government for a civil penalty of $1,000.
-- **(b)** The owner, charterer, managing operator, agent, master, or individual in charge of a fish processing vessel of more than 100 gross tons as measured under section 14502 of this title , or an alternate tonnage measured under section 14302 of this title as prescribed by the Secretary under section 14104 of this title shall keep a suitable number of watchmen trained in firefighting on board when hotwork is being done to guard against and give alarm in case of a fire.
+- **(b)** The owner, charterer, managing operator, agent, master, or individual in charge of a fish processing vessel of more than 100 gross tons as measured under section 14502 of this title, or an alternate tonnage measured under section 14302 of this title as prescribed by the Secretary under section 14104 of this title shall keep a suitable number of watchmen trained in firefighting on board when hotwork is being done to guard against and give alarm in case of a fire.
 
 | Historical and Revision Notes | Col 2 |
 | --- | --- |
@@ -26,3 +26,9 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 548](https://www.govinfo.gov/link/statute/97/548); [Pub. L. 98–364, title IV, § 402(10)](https://www.govinfo.gov/link/plaw/98/public/364), July 17, 1984, [98 Stat. 448](https://www.govinfo.gov/link/statute/98/448); [Pub. L. 104–324, title VII, § 726](https://www.govinfo.gov/link/plaw/104/public/324), Oct. 19, 1996, [110 Stat. 3939](https://www.govinfo.gov/link/statute/110/3939).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 8102 46:470 46:471 Section 8102 requires the person responsible for the management of a vessel carrying passengers to have a suitable watch at night to guard against, and to sound an alarm in case of fire or other danger, or be liable for a civil penalty.
+Editorial Notes
+Amendments 1996—Subsec. (b). Pub. L. 104–324 inserted “as measured under section 14502 of this title, or an alternate tonnage measured under section 14302 of this title as prescribed by the Secretary under section 14104 of this title” after “100 gross tons”. 1984—Pub. L. 98–364 designated existing provisions as subsec. (a) and added subsec. (b).

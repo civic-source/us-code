@@ -3,9 +3,9 @@ title: "Section 6625 - Receipts from sales of items by Sergeant at Arms and Door
 usc_title: 2
 usc_section: "6625"
 chapter: 65
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 6625"
-generated_at: "2026-11-23T21:25:21.367Z"
+generated_at: "2026-11-29T16:07:19.955Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In any case in which appropriated funds are used by a Senator or a committee or 
 ## Source Credit
 
 *([Pub. L. 96–214](https://www.govinfo.gov/link/plaw/96/public/214), Mar. 24, 1980, [94 Stat. 122](https://www.govinfo.gov/link/statute/94/122).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 111a of this title prior to editorial reclassification and renumbering as this section.

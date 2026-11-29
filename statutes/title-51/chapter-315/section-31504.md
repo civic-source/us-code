@@ -3,9 +3,9 @@ title: "Section 31504 - Cooperative unmanned aerial vehicle activities"
 usc_title: 51
 usc_section: "31504"
 chapter: 315
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "51 U.S.C. § 31504"
-generated_at: "2026-11-23T21:26:42.539Z"
+generated_at: "2026-11-29T16:08:33.345Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Administrator, in cooperation with the Administrator of the National Oceanic
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 31504 | 42 U.S.C. 17828 . | Pub. L. 110–422, title XI, § 1116 , Oct. 15, 2008 , 122 Stat. 4813 . |
+| 31504 | 42 U.S.C. 17828. | Pub. L. 110–422, title XI, § 1116, Oct. 15, 2008, 122 Stat. 4813. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,7 @@ Oct. 15, 2008
 ## Source Credit
 
 *([Pub. L. 111–314, § 3](https://www.govinfo.gov/link/plaw/111/public/314), Dec. 18, 2010, [124 Stat. 3377](https://www.govinfo.gov/link/statute/124/3377).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 31504 42 U.S.C. 17828. Pub. L. 110–422, title XI, § 1116, Oct. 15, 2008, 122 Stat. 4813.

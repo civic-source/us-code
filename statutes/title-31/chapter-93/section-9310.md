@@ -3,9 +3,9 @@ title: "Section 9310 - Individual sureties"
 usc_title: 31
 usc_section: "9310"
 chapter: 93
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 9310"
-generated_at: "2026-11-23T21:26:10.659Z"
+generated_at: "2026-11-29T16:08:05.084Z"
 status: "active"
 ---
 
@@ -13,9 +13,14 @@ status: "active"
 
 If another applicable Federal law or regulation permits the acceptance of a bond from a surety that is not subject to sections 9305 and 9306 and is based on a pledge of assets by the surety, the assets pledged by such surety shall—
 
-  - **(1)** consist of eligible obligations described under section 9303(a); and
-  - **(2)** be submitted to the official of the Government required to approve or accept the bond, who shall deposit the obligations as described under section 9303(b).
+- **(1)** consist of eligible obligations described under section 9303(a); and
+- **(2)** be submitted to the official of the Government required to approve or accept the bond, who shall deposit the obligations as described under section 9303(b).
 
 ## Source Credit
 
 *(Added [Pub. L. 114–92, div. A, title VIII, § 874(a)(1)](https://www.govinfo.gov/link/plaw/114/public/92), Nov. 25, 2015, [129 Stat. 940](https://www.govinfo.gov/link/statute/129/940).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 1 year after Nov. 25, 2015, see section 874(c) of Pub. L. 114–92, set out as an Effective Date of 2015 Amendment note under section 694b of Title 15, Commerce and Trade.

@@ -3,27 +3,28 @@ title: "Section 8942 - Rifles and ammunition for target practice: educational in
 usc_title: 10
 usc_section: "8942"
 chapter: 895
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8942"
-generated_at: "2026-11-23T21:25:32.969Z"
+generated_at: "2026-11-29T16:07:31.748Z"
 status: "active"
 ---
 
 # § 8942. Rifles and ammunition for target practice: educational institutions having corps of midshipmen
 
-- **(a)** The Secretary of the Navy may lend, without expense to the United States, magazine rifles and appendages that are not of the existing service models in use at the time and that are not necessary for a proper reserve supply, to any educational institution having a uniformed corps of midshipmen of sufficient number for target practice. The Secretary may also issue 40 rounds of ball cartridges for each midshipman for each range at which target practice is held, but not more than 120 rounds each year for each midshipman participating in target practice.
-- **(b)** The institutions to which property is lent under subsection (a) shall—
+- **(a)** Authority To Lend.— The Secretary of the Navy may lend, without expense to the United States, magazine rifles and appendages that are not of the existing service models in use at the time and that are not necessary for a proper reserve supply, to any educational institution having a uniformed corps of midshipmen of sufficient number for target practice. The Secretary may also issue 40 rounds of ball cartridges for each midshipman for each range at which target practice is held, but not more than 120 rounds each year for each midshipman participating in target practice.
+- **(b)** Responsibilities of Institutions.— The institutions to which property is lent under subsection (a) shall—
   - **(1)** use the property for target practice;
   - **(2)** take proper care of the property; and
   - **(3)** return the property when required.
-- **(c)** The Secretary of the Navy shall prescribe regulations to carry out this section, containing such other requirements as he considers necessary to safeguard the interests of the United States.
-
-Authority To Lend
-
-Responsibilities of Institutions
-
-Regulations
+- **(c)** Regulations.— The Secretary of the Navy shall prescribe regulations to carry out this section, containing such other requirements as he considers necessary to safeguard the interests of the United States.
 
 ## Source Credit
 
 *(Added [Pub. L. 110–181, div. A, title III, § 377(a)](https://www.govinfo.gov/link/plaw/110/public/181), Jan. 28, 2008, [122 Stat. 85](https://www.govinfo.gov/link/statute/122/85), § 7912; renumbered § 8942, [Pub. L. 115–232, div. A, title VIII, § 807(d)(15)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1837](https://www.govinfo.gov/link/statute/132/1837).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 7912 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

@@ -3,9 +3,9 @@ title: "Section 212 - Right to amend; separability"
 usc_title: 12
 usc_section: "212"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 212"
-generated_at: "2026-11-23T21:25:36.774Z"
+generated_at: "2026-11-29T16:07:35.414Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The right to alter, amend, or repeal this Act is expressly reserved. If any prov
 ## Source Credit
 
 *(Mar. 9, 1933, ch. 1, title V, § 502, [48 Stat. 7](https://www.govinfo.gov/link/statute/48/7).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is act Mar. 9, 1933, ch. 1, 48 Stat. 1, popularly known as the Emergency Banking and Bank Conservation Act, which is classified to sections 51a, 51b, 51c, 51d, 95, 201 to 212, 248, 347b, 347c, 347d, and 445 of this title and section 4305 of Title 50, War and National Defense, and classified as a note under section 4305 of Title 50. Section 51d of this title was repealed by act June 30, 1947, ch. 166, title II, § 206(b), (o), 61 Stat. 208. For effect of the repeal on outstanding debentures held by banks, see References in Text note set out under section 51b–1 of this title.
+Codification This section was not enacted as part of title II of act Mar. 9, 1933, ch. 1, 48 Stat. 2, which comprises this subchapter.

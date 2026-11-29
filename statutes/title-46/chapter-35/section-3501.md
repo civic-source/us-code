@@ -3,9 +3,9 @@ title: "Section 3501 - Number of passengers"
 usc_title: 46
 usc_section: "3501"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 3501"
-generated_at: "2026-11-23T21:26:37.048Z"
+generated_at: "2026-11-29T16:08:26.956Z"
 status: "active"
 ---
 
@@ -31,3 +31,11 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 519](https://www.govinfo.gov/link/statute/97/519); [Pub. L. 99–36, § 1(a)(2)](https://www.govinfo.gov/link/plaw/99/public/36), May 15, 1985, [99 Stat. 67](https://www.govinfo.gov/link/statute/99/67).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 3501 46:404–1 46:451 46:452 46:462 Section 3501 requires that a vessel carrying passengers, including a passenger vessel as well as a small passenger vessel (except a ferry), shall have on the certificate of inspection a statement as to the number of passengers the vessel is permitted to carry. It also provides penalties for carrying passengers in excess of the number permitted.
+Editorial Notes
+Amendments 1985—Subsec. (a). Pub. L. 99–36, § 1(a)(2)(A), struck out the comma after “(except a ferry)”. Subsec. (c). Pub. L. 99–36, § 1(a)(2)(B), substituted “carries more passengers than the number of passengers permitted by the certificate of inspection” for “violates subsection (b) of this section”.
+Statutory Notes and Related Subsidiaries
+Effective Date Chapter effective Apr. 15, 1984, see section 2(g)(1) of Pub. L. 98–89, set out as a note under section 3101 of this title.

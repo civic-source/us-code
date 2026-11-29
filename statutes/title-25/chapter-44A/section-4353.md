@@ -3,18 +3,18 @@ title: "Section 4353 - Integrating Federal tourism assets to strengthen Native t
 usc_title: 25
 usc_section: "4353"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 4353"
-generated_at: "2026-11-23T21:25:54.716Z"
+generated_at: "2026-11-29T16:07:50.338Z"
 status: "active"
 ---
 
 # § 4353. Integrating Federal tourism assets to strengthen Native tourism opportunities
 
-- **(a)** The Secretary of Commerce and the Secretary of the Interior shall update the respective management plans and tourism initiatives of the Department of Commerce and the Department of the Interior to include Indian tribes, tribal organizations, and Native Hawaiian organizations.
-- **(b)** The head of each agency that has recreational travel or tourism functions or complementary programs shall update the respective management plans and tourism strategies of the agency to include Indian tribes, tribal organizations, and Native Hawaiian organizations.
-- **(c)**
-  - **(1)** The plans shall outline policy proposals—
+- **(a)** Secretary of Commerce and Secretary of the Interior The Secretary of Commerce and the Secretary of the Interior shall update the respective management plans and tourism initiatives of the Department of Commerce and the Department of the Interior to include Indian tribes, tribal organizations, and Native Hawaiian organizations.
+- **(b)** Other agencies The head of each agency that has recreational travel or tourism functions or complementary programs shall update the respective management plans and tourism strategies of the agency to include Indian tribes, tribal organizations, and Native Hawaiian organizations.
+- **(c)** Native American tourism plans
+  - **(1)** In general The plans shall outline policy proposals—
     - **(A)** to improve travel and tourism data collection and analysis;
     - **(B)** to increase the integration, alignment, and utility of public records, publications, and Web sites maintained by Federal agencies;
     - **(C)** to create a better user experience for domestic travelers and international visitors;
@@ -24,15 +24,15 @@ status: "active"
     - **(G)** to develop innovative visitor portals for parks, landmarks, heritage and cultural sites, and assets that showcase and respect the diversity of the indigenous peoples of the United States;
     - **(H)** to share local Native American heritage through the development of bilingual interpretive and directional signage that could include or incorporate English and the local Native American language or languages; and
     - **(I)** to improve access to transportation programs related to Native American community capacity building for tourism and trade, including transportation planning for programs related to visitor enhancement and safety.
-  - **(2)** In developing the plan under paragraph (1), the head of each agency shall consult with Indian tribes and the Native American community to identify appropriate levels of inclusion of the Indian tribes and Native Americans in Federal tourism activities, public records and publications, including Native American tourism information available on Web sites.
-- **(d)**
-  - **(1)** The Secretary of the Interior, in consultation with the Secretary of Commerce, shall enter into a memorandum of understanding or cooperative agreement with an entity or organization with a demonstrated record in tribal communities of defining, introducing, developing, and sustaining American Indian, Alaska Native, and Native Hawaiian tourism and related activities in a manner that respects and honors native traditions and values.
-  - **(2)** The memorandum of understanding or cooperative agreement described in paragraph (1) shall formalize a role for the organization or entity to serve as a facilitator between the Secretary of the Interior and the Secretary of Commerce and the Indian tribes, tribal organizations, and Native Hawaiian organizations—
+  - **(2)** Consultation with Indian tribes and Native Americans In developing the plan under paragraph (1), the head of each agency shall consult with Indian tribes and the Native American community to identify appropriate levels of inclusion of the Indian tribes and Native Americans in Federal tourism activities, public records and publications, including Native American tourism information available on Web sites.
+- **(d)** Technical assistance
+  - **(1)** In general The Secretary of the Interior, in consultation with the Secretary of Commerce, shall enter into a memorandum of understanding or cooperative agreement with an entity or organization with a demonstrated record in tribal communities of defining, introducing, developing, and sustaining American Indian, Alaska Native, and Native Hawaiian tourism and related activities in a manner that respects and honors native traditions and values.
+  - **(2)** Coordination The memorandum of understanding or cooperative agreement described in paragraph (1) shall formalize a role for the organization or entity to serve as a facilitator between the Secretary of the Interior and the Secretary of Commerce and the Indian tribes, tribal organizations, and Native Hawaiian organizations—
     - **(A)** to identify areas where technical assistance is needed through consultations with Indian tribes, tribal organizations, and Native Hawaiian organizations to empower the Indian tribes, tribal organizations, and Native Hawaiian organizations to participate fully in the tourism industry; and
     - **(B)** to provide a means for the delivery of technical assistance and coordinate the delivery of the assistance to Indian tribes, tribal organizations, and Native Hawaiian organizations in collaboration with the Secretary of the Interior, the Secretary of Commerce, and other entities with distinctive experience, as appropriate.
-  - **(3)** Subject to the availability of appropriations, the head of each Federal agency, including the Secretary of the Interior, the Secretary of Commerce, the Secretary of Transportation, the Secretary of Agriculture, the Secretary of Health and Human Services, and the Secretary of Labor shall obligate any funds made available to the head of the agency to cover any administrative expenses incurred by the organization or entity described in paragraph (1) in carrying out programs or activities of the agency.
-  - **(4)** The Secretary of the Interior and the Secretary of Commerce shall coordinate with the organization or entity described in paragraph (1) to develop metrics to measure the effectiveness of the entity or organization in strengthening tourism opportunities for Indian tribes, tribal organizations, and Native Hawaiian organizations.
-- **(e)** Not later than 1 year after September 23, 2016 , and occasionally thereafter, the Secretary of the Interior and the Secretary of Commerce shall each submit to the Committee on Indian Affairs of the Senate and the Committee on Natural Resources of the House of Representatives a report that describes—
+  - **(3)** Funding Subject to the availability of appropriations, the head of each Federal agency, including the Secretary of the Interior, the Secretary of Commerce, the Secretary of Transportation, the Secretary of Agriculture, the Secretary of Health and Human Services, and the Secretary of Labor shall obligate any funds made available to the head of the agency to cover any administrative expenses incurred by the organization or entity described in paragraph (1) in carrying out programs or activities of the agency.
+  - **(4)** Metrics The Secretary of the Interior and the Secretary of Commerce shall coordinate with the organization or entity described in paragraph (1) to develop metrics to measure the effectiveness of the entity or organization in strengthening tourism opportunities for Indian tribes, tribal organizations, and Native Hawaiian organizations.
+- **(e)** Reports Not later than 1 year after September 23, 2016, and occasionally thereafter, the Secretary of the Interior and the Secretary of Commerce shall each submit to the Committee on Indian Affairs of the Senate and the Committee on Natural Resources of the House of Representatives a report that describes—
   - **(1)** the manner in which the Secretary of the Interior or the Secretary of Commerce, as applicable, is including Indian tribes, tribal organizations, and Native Hawaiian organizations in management plans;
   - **(2)** the efforts of the Secretary of the Interior or the Secretary of Commerce, as applicable, to develop departmental and agency tourism plans to support tourism programs of Indian tribes, tribal organizations, and Native Hawaiian organizations;
   - **(3)** the manner in which the entity or organization described in subsection (d)(1) is working to promote tourism to empower Indian tribes, tribal organizations, and Native Hawaiian organizations to participate fully in the tourism industry; and

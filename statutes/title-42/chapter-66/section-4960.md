@@ -3,9 +3,9 @@ title: "Section 4960 - Applications for assistance"
 usc_title: 42
 usc_section: "4960"
 chapter: 66
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4960"
-generated_at: "2026-11-23T21:26:32.706Z"
+generated_at: "2026-11-29T16:08:23.171Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ In reviewing an application for assistance under this part, the Director shall n
 ## Source Credit
 
 *([Pub. L. 93–113, title I, § 109](https://www.govinfo.gov/link/plaw/93/public/113), formerly § 110, as added [Pub. L. 101–204, title I, § 103](https://www.govinfo.gov/link/plaw/101/public/204), Dec. 7, 1989, [103 Stat. 1812](https://www.govinfo.gov/link/statute/103/1812); amended [Pub. L. 103–82, title III, § 328](https://www.govinfo.gov/link/plaw/103/public/82), Sept. 21, 1993, [107 Stat. 902](https://www.govinfo.gov/link/statute/107/902); renumbered § 109, [Pub. L. 111–13, title II, § 2105](https://www.govinfo.gov/link/plaw/111/public/13), Apr. 21, 2009, [123 Stat. 1583](https://www.govinfo.gov/link/statute/123/1583).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 109 of Pub. L. 93–113 was classified to section 4959 of this title, prior to repeal by Pub. L. 111–13, title II, § 2104, Apr. 21, 2009, 123 Stat. 1583, effective Oct. 1, 2009.
+Amendments 1993—Pub. L. 103–82 amended section generally, substituting present provisions for provisions which related to: in subsec. (a), duration; in subsec. (b), consideration of application; in subsec. (c), new project or program; in subsec. (d), renewal of assistance; in subsec. (e), eligibility; and in subsec. (f), notice.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1993 Amendment Amendment by Pub. L. 103–82 effective Oct. 1, 1993, see section 392 of Pub. L. 103–82, set out as a note under section 4951 of this title.

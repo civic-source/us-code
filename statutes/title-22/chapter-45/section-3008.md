@@ -3,24 +3,36 @@ title: "Section 3008 - Commission staff"
 usc_title: 22
 usc_section: "3008"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 3008"
-generated_at: "2026-11-23T21:25:58.575Z"
+generated_at: "2026-11-29T16:07:53.690Z"
 status: "active"
 ---
 
 # § 3008. Commission staff
 
-- **(a)** The Commission shall have a personnel and administration committee composed of the Chairman, the Cochairman, the senior Commission member from the minority party in the House of Representatives, and the senior Commission member from the minority party in the Senate.
-- **(b)** All decisions pertaining to the hiring, firing, and fixing of pay of Commission staff personnel shall be by a majority vote of the personnel and administration committee, except that—
+- **(a)** Personnel and administration committee The Commission shall have a personnel and administration committee composed of the Chairman, the Cochairman, the senior Commission member from the minority party in the House of Representatives, and the senior Commission member from the minority party in the Senate.
+- **(b)** Committee functions All decisions pertaining to the hiring, firing, and fixing of pay of Commission staff personnel shall be by a majority vote of the personnel and administration committee, except that—
   - **(1)** the Chairman shall be entitled to appoint and fix the pay of the staff director, and the Cochairman shall be entitled to appoint and fix the pay of his senior staff person; and
   - **(2)** the Chairman and Cochairman each shall have the authority to appoint, with the approval of the personnel and administration committee, at least four professional staff members who shall be responsible to the Chairman or the Cochairman (as the case may be) who appointed them.
-- **(c)** All staff appointments shall be made without regard to the provisions of title 5 governing appointments in the competitive service, and without regard to the provisions of chapter 51 and subchapter III of chapter 53 of such title relating to classification and general schedule pay rates.
-- **(d)**
-  - **(1)** For purposes of pay and other employment benefits, rights, and privileges and for all other purposes, any employee of the Commission shall be considered to be a congressional employee as defined in section 2107 of title 5 .
+
+  The personnel and administration committee may appoint and fix the pay of such other staff personnel as it deems desirable.
+
+- **(c)** Staff appointments All staff appointments shall be made without regard to the provisions of title 5 governing appointments in the competitive service, and without regard to the provisions of chapter 51 and subchapter III of chapter 53 of such title relating to classification and general schedule pay rates.
+- **(d)** Commission employees as congressional employees
+  - **(1)** For purposes of pay and other employment benefits, rights, and privileges and for all other purposes, any employee of the Commission shall be considered to be a congressional employee as defined in section 2107 of title 5.
   - **(2)** For purposes of section 3304(i)(1) 1 1 See References in Text note below. of title 5, staff personnel of the Commission shall be considered as if they are in positions in which they are paid by the Secretary of the Senate or the Chief Administrative Officer of the House of Representatives.
-  - **(3)** The provisions of paragraphs (1) and (2) of this subsection shall be effective as of June 3, 1976 .
+  - **(3)** The provisions of paragraphs (1) and (2) of this subsection shall be effective as of June 3, 1976.
 
 ## Source Credit
 
 *([Pub. L. 94–304, § 8](https://www.govinfo.gov/link/plaw/94/public/304), June 3, 1976, [90 Stat. 662](https://www.govinfo.gov/link/statute/90/662); [Pub. L. 99–7, § 5](https://www.govinfo.gov/link/plaw/99/public/7), Mar. 27, 1985, [99 Stat. 19](https://www.govinfo.gov/link/statute/99/19); [Pub. L. 104–186, title II, § 218(3)](https://www.govinfo.gov/link/plaw/104/public/186), Aug. 20, 1996, [110 Stat. 1747](https://www.govinfo.gov/link/statute/110/1747); [Pub. L. 118–188, § 2(a)(2)(B)](https://www.govinfo.gov/link/plaw/118/public/188), Dec. 23, 2024, [138 Stat. 2645](https://www.govinfo.gov/link/statute/138/2645).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 3304(i)(1) of title 5, referred to in subsec. (d)(2), probably means section 3304(c)(1) of title 5 prior to the amendments made by Pub. L. 104–65, § 16(a), (b), Dec. 19, 1995, 109 Stat. 703, which struck out section 3304(c) of title 5 and redesignated section 3304(d) of title 5 as section 3304(c), and by Pub. L. 118–188, § 2(a)(1)(A), Dec. 23, 2024, 138 Stat. 2644, which redesignated section 3304(c) of title 5 as section 3304(i). Prior to these amendments, section 3304(c)(1) related to acquisition of competitive status by an individual who served for at least 3 years in the legislative branch in a position in which he was paid by the Secretary of the Senate or the Clerk of the House of Representatives. After amendment, section 3304(i)(1) of title 5 defines “technician”.
+Amendments 2024—Subsec. (d)(2). Pub. L. 118–188 substituted “3304(i)(1)” for “3304(c)(1)”. 1996—Subsec. (d)(2). Pub. L. 104–186 substituted “Chief Administrative Officer” for “Clerk”. 1985—Subsecs. (a), (b). Pub. L. 99–7, in amending section generally, added subsecs. (a) and (b). Subsec. (c). Pub. L. 99–7, in amending section generally, designated existing provisions as subsec. (c) and substituted “All staff appointments shall be made” for “The Commission may appoint and fix the pay of such staff personnel as it deems desirable,”. Subsec. (d). Pub. L. 99–7, in amending section generally, added subsec. (d).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1985 Amendment Amendment by Pub. L. 99–7 effective Apr. 15, 1985, except for enactment of subsec. (d) which was effective June 3, 1976, see section 6(a), (b)(2) of Pub. L. 99–7, set out as a note under section 3002 of this title.

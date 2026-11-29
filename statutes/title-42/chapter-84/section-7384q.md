@@ -3,29 +3,35 @@ title: "Section 7384q - Designation of additional members of special exposure co
 usc_title: 42
 usc_section: "7384q"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 7384q"
-generated_at: "2026-11-23T21:26:33.070Z"
+generated_at: "2026-11-29T16:08:23.469Z"
 status: "active"
 ---
 
 # § 7384q. Designation of additional members of special exposure cohort
 
-- **(a)**
-  - **(1)** The Advisory Board on Radiation and Worker Health under section 7384 o of this title shall advise the President whether there is a class of employees at any Department of Energy facility who likely were exposed to radiation at that facility but for whom it is not feasible to estimate with sufficient accuracy the radiation dose they received.
+- **(a)** Advice on additional members
+  - **(1)** The Advisory Board on Radiation and Worker Health under section 7384o of this title shall advise the President whether there is a class of employees at any Department of Energy facility who likely were exposed to radiation at that facility but for whom it is not feasible to estimate with sufficient accuracy the radiation dose they received.
   - **(2)** The advice of the Advisory Board on Radiation and Worker Health under paragraph (1) shall be based on exposure assessments by radiation health professionals, information provided by the Department of Energy, and such other information as the Advisory Board considers appropriate.
   - **(3)** The President shall request advice under paragraph (1) after consideration of petitions by classes of employees described in that paragraph for such advice. The President shall consider such petitions pursuant to procedures established by the President.
-- **(b)** Subject to the provisions of section 7384 l (14)(C) of this title, the members of a class of employees at a Department of Energy facility, or at an atomic weapons employer facility, may be treated as members of the Special Exposure Cohort for purposes of the compensation program if the President, upon recommendation of the Advisory Board on Radiation and Worker Health, determines that—
+- **(b)** Designation of additional members Subject to the provisions of section 7384l(14)(C) of this title, the members of a class of employees at a Department of Energy facility, or at an atomic weapons employer facility, may be treated as members of the Special Exposure Cohort for purposes of the compensation program if the President, upon recommendation of the Advisory Board on Radiation and Worker Health, determines that—
   - **(1)** it is not feasible to estimate with sufficient accuracy the radiation dose that the class received; and
   - **(2)** there is a reasonable likelihood that such radiation dose may have endangered the health of members of the class.
-- **(c)**
+- **(c)** Deadlines
   - **(1)** Not later than 180 days after the date on which the President receives a petition for designation as members of the Special Exposure Cohort, the Director of the National Institute for Occupational Safety and Health shall submit to the Advisory Board on Radiation and Worker Health a recommendation on that petition, including all supporting documentation.
   - **(2)**
     - **(A)** Upon receipt by the President of a recommendation of the Advisory Board on Radiation and Worker Health that the President should determine in the affirmative that paragraphs (1) and (2) of subsection (b) apply to a class, the President shall have a period of 30 days in which to determine whether such paragraphs apply to the class and to submit that determination (whether affirmative or negative) to Congress.
-    - **(B)** If the determination submitted by the President under subparagraph (A) is in the affirmative, the President shall also submit a report meeting the requirements of section 7384 l (14)(C)(ii) of this title.
-    - **(C)** If the President does not submit a determination required by subparagraph (A) within the period required by subparagraph (A), then upon the day following the expiration of that period, it shall be deemed for purposes of section 7384 l (14)(C)(ii) of this title that the President submitted the report under that provision on that day.
-- **(d)** The Secretary of Energy shall provide, in accordance with law, the Secretary of Health and Human Services and the members and staff of the Advisory Board on Radiation and Worker Health access to relevant information on worker exposures, including access to Restricted Data (as defined in section 2014(y) of this title . 1 1 So in original. A closing parenthesis should probably follow “title”.
+    - **(B)** If the determination submitted by the President under subparagraph (A) is in the affirmative, the President shall also submit a report meeting the requirements of section 7384l(14)(C)(ii) of this title.
+    - **(C)** If the President does not submit a determination required by subparagraph (A) within the period required by subparagraph (A), then upon the day following the expiration of that period, it shall be deemed for purposes of section 7384l(14)(C)(ii) of this title that the President submitted the report under that provision on that day.
+- **(d)** Access to information The Secretary of Energy shall provide, in accordance with law, the Secretary of Health and Human Services and the members and staff of the Advisory Board on Radiation and Worker Health access to relevant information on worker exposures, including access to Restricted Data (as defined in section 2014(y) of this title.1 1 So in original. A closing parenthesis should probably follow “title”.
 
 ## Source Credit
 
-*([Pub. L. 106–398, § 1 [div. C, title XXXVI, § 3626]](https://www.govinfo.gov/link/plaw/106/public/398), Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–504; [Pub. L. 107–107, div. C, title XXXI, § 3151(a)(2)](https://www.govinfo.gov/link/plaw/107/public/107), Dec. 28, 2001, [115 Stat. 1372](https://www.govinfo.gov/link/statute/115/1372); [Pub. L. 108–375, div. C, title XXXI, § 3166(b)(1)](https://www.govinfo.gov/link/plaw/108/public/375), Oct. 28, 2004, [118 Stat. 2188](https://www.govinfo.gov/link/statute/118/2188).)*
+*([Pub. L. 106–398, § 1 \[div. C, title XXXVI, § 3626\]](https://www.govinfo.gov/link/plaw/106/public/398), Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–504; [Pub. L. 107–107, div. C, title XXXI, § 3151(a)(2)](https://www.govinfo.gov/link/plaw/107/public/107), Dec. 28, 2001, [115 Stat. 1372](https://www.govinfo.gov/link/statute/115/1372); [Pub. L. 108–375, div. C, title XXXI, § 3166(b)(1)](https://www.govinfo.gov/link/plaw/108/public/375), Oct. 28, 2004, [118 Stat. 2188](https://www.govinfo.gov/link/statute/118/2188).)*
+
+## Notes
+
+1 So in original. A closing parenthesis should probably follow “title”.
+Editorial Notes
+Amendments 2004—Subsecs. (c), (d). Pub. L. 108–375 added subsec. (c) and redesignated former subsec. (c) as (d). 2001—Subsec. (b). Pub. L. 107–107 inserted “, or at an atomic weapons employer facility,” after “Department of Energy facility” in introductory provisions.

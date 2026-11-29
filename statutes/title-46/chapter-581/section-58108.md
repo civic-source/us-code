@@ -3,28 +3,22 @@ title: "Section 58108 - Charges for transportation subject to subtitle IV of tit
 usc_title: 46
 usc_section: "58108"
 chapter: 581
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 58108"
-generated_at: "2026-11-23T21:26:37.333Z"
+generated_at: "2026-11-29T16:08:27.191Z"
 status: "active"
 ---
 
 # § 58108. Charges for transportation subject to subtitle IV of title 49
 
-- **(a)** A carrier may not charge, collect, or receive for transportation subject to subtitle IV of title 49 of persons or property, under any joint rate, fare, or charge, or under any export, import, or other proportional rate, fare, or charge, that is based in whole or in part on the fact that the persons or property affected are to be transported to, or have been transported from, a port in a territory or possession of the United States or in a foreign country, by a carrier by water in foreign commerce, any lower rate, fare, or charge than the carrier charges, collects, or receives for the transportation of persons or similar property for the same distance, in the same direction, and over the same route, in commerce wholly within the United States, unless the vessel used for the transportation is or was at the time of the transportation documented under the laws of the United States.
-- **(b)** Whenever the Secretary of Transportation believes that adequate shipping facilities to or from any port in a territory or possession of the United States or a foreign country are not being provided by vessels documented under the laws of the United States, the Secretary shall certify this fact to the Surface Transportation Board. On receiving the certification, the Board may by order suspend the operation of subsection (a) with respect to the rates, fares, and charges for the transportation by rail of persons and property transported from or to be transported to those ports, for such time and under such terms and conditions as the Secretary may specify in the order or in any supplemental order.
-- **(c)** Whenever the Secretary believes that adequate shipping facilities are being provided to those ports by vessels documented under the laws of the United States, and certifies that fact to the Board, the Board may order the termination of the suspension.
+- **(a)** Prohibition.— A carrier may not charge, collect, or receive for transportation subject to subtitle IV of title 49 of persons or property, under any joint rate, fare, or charge, or under any export, import, or other proportional rate, fare, or charge, that is based in whole or in part on the fact that the persons or property affected are to be transported to, or have been transported from, a port in a territory or possession of the United States or in a foreign country, by a carrier by water in foreign commerce, any lower rate, fare, or charge than the carrier charges, collects, or receives for the transportation of persons or similar property for the same distance, in the same direction, and over the same route, in commerce wholly within the United States, unless the vessel used for the transportation is or was at the time of the transportation documented under the laws of the United States.
+- **(b)** Suspension of Prohibition.— Whenever the Secretary of Transportation believes that adequate shipping facilities to or from any port in a territory or possession of the United States or a foreign country are not being provided by vessels documented under the laws of the United States, the Secretary shall certify this fact to the Surface Transportation Board. On receiving the certification, the Board may by order suspend the operation of subsection (a) with respect to the rates, fares, and charges for the transportation by rail of persons and property transported from or to be transported to those ports, for such time and under such terms and conditions as the Secretary may specify in the order or in any supplemental order.
+- **(c)** Termination of Suspension.— Whenever the Secretary believes that adequate shipping facilities are being provided to those ports by vessels documented under the laws of the United States, and certifies that fact to the Board, the Board may order the termination of the suspension.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 58108 | 46 App.:884. | June 5, 1920, ch. 250, § 28 , 41 Stat. 999 ; Ex. Ord. No. 6166, § 12, eff. June 10, 1933 ; June 29, 1936, ch. 858 , §§ 204, 904, 49 Stat. 1987 , 2016; Pub. L. 97–31, § 12(50) , Aug. 6, 1981 , 95 Stat. 157 ; Pub. L. 104–88, title III, § 321(3) , Dec. 29, 1995 , 109 Stat. 950 . |
+| 58108 | 46 App.:884. | June 5, 1920, ch. 250, § 28, 41 Stat. 999; Ex. Ord. No. 6166, § 12, eff. June 10, 1933; June 29, 1936, ch. 858, §§ 204, 904, 49 Stat. 1987, 2016; Pub. L. 97–31, § 12(50), Aug. 6, 1981, 95 Stat. 157; Pub. L. 104–88, title III, § 321(3), Dec. 29, 1995, 109 Stat. 950. |
 
-
-Prohibition
-
-Suspension of Prohibition
-
-Termination of Suspension
 
 Historical and Revision Notes
 
@@ -55,3 +49,7 @@ Dec. 29, 1995
 ## Source Credit
 
 *([Pub. L. 109–304, § 8(c)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1673](https://www.govinfo.gov/link/statute/120/1673).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 58108 46 App.:884. June 5, 1920, ch. 250, § 28, 41 Stat. 999; Ex. Ord. No. 6166, § 12, eff. June 10, 1933; June 29, 1936, ch. 858, §§ 204, 904, 49 Stat. 1987, 2016; Pub. L. 97–31, § 12(50), Aug. 6, 1981, 95 Stat. 157; Pub. L. 104–88, title III, § 321(3), Dec. 29, 1995, 109 Stat. 950. The words “territory or possession” are substituted for “possession or dependency” for consistency in the revised title.

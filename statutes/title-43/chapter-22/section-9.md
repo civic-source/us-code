@@ -3,9 +3,9 @@ title: "Section 9 - Map location of road"
 usc_title: 43
 usc_section: "9"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 9"
-generated_at: "2026-11-23T21:26:19.816Z"
+generated_at: "2026-11-29T16:08:13.742Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The map and profile of definite location of such railroad, wagon road, or tramwa
 ## Source Credit
 
 *(May 14, 1898, ch. 299, § 9, [30 Stat. 413](https://www.govinfo.gov/link/statute/30/413).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 419 of Title 48, Territories and Insular Possessions.
+Statutory Notes and Related Subsidiaries
+Repeal; Savings Provision Section repealed by Pub. L. 94–579, title VII, § 706(a), Oct. 21, 1976, 90 Stat. 2793, effective on and after Oct. 21, 1976, insofar as applicable to the issuance of rights-of-way over, upon, under, and through the public lands and lands in the National Forest System. Such repeal not to be construed as terminating any valid lease, permit, patent, etc., existing on Oct. 21, 1976, see section 701 of Pub. L. 94–579, set out as a note under section 1701 of this title.

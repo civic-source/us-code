@@ -3,9 +3,9 @@ title: "Section 390nn - Trusts"
 usc_title: 43
 usc_section: "390nn"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 390nn"
-generated_at: "2026-11-23T21:26:19.773Z"
+generated_at: "2026-11-29T16:08:13.681Z"
 status: "active"
 ---
 
@@ -19,3 +19,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 97–293, title II, § 214](https://www.govinfo.gov/link/plaw/97/public/293), Oct. 12, 1982, [96 Stat. 1270](https://www.govinfo.gov/link/statute/96/1270); [Pub. L. 100–203, title V, § 5302(b)](https://www.govinfo.gov/link/plaw/100/public/203), Dec. 22, 1987, [101 Stat. 1330–269](https://www.govinfo.gov/link/statute/101/1330).)*
+
+## Notes
+
+Editorial Notes
+References in Text Federal reclamation law, referred to in subsec. (a), is defined in section 390aa of this title.
+Amendments 1987—Pub. L. 100–203 designated existing provisions as subsec. (a) and added subsec. (b).

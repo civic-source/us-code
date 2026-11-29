@@ -3,15 +3,15 @@ title: "Section 16161 - Solar and wind technologies"
 usc_title: 42
 usc_section: "16161"
 chapter: 149
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 16161"
-generated_at: "2026-11-23T21:26:33.702Z"
+generated_at: "2026-11-29T16:08:23.978Z"
 status: "active"
 ---
 
 # § 16161. Solar and wind technologies
 
-- **(a)** The Secretary shall—
+- **(a)** Solar energy technologies The Secretary shall—
   - **(1)** prepare a detailed roadmap for carrying out the provisions in this subchapter related to solar energy technologies and for implementing the recommendations related to solar energy technologies that are included in the report transmitted under subsection (e);
   - **(2)** provide for the establishment of 5 projects in geographic areas that are regionally and climatically diverse to demonstrate the production of hydrogen at solar energy facilities, including one demonstration project at a National Laboratory or institution of higher education;
   - **(3)** establish a program—
@@ -24,10 +24,10 @@ status: "active"
     - **(A)** to develop methods that use electricity from photovoltaic devices for the onsite production of hydrogen, such that no intermediate transmission or distribution infrastructure is required or used and future demand growth may be accommodated;
     - **(B)** to evaluate the economics of small-scale electrolysis for hydrogen production; and
     - **(C)** to study the potential of modular photovoltaic devices for the development of a hydrogen infrastructure, the security implications of a hydrogen infrastructure, and the benefits potentially derived from a hydrogen infrastructure.
-- **(b)** The Secretary shall—
+- **(b)** Wind energy technologies The Secretary shall—
   - **(1)** prepare a detailed roadmap for carrying out the provisions in this subchapter related to wind energy technologies and for implementing the recommendations related to wind energy technologies that are included in the report transmitted under subsection (e); and
   - **(2)** provide for the establishment of 5 projects in geographic areas that are regionally and climatically diverse to demonstrate the production of hydrogen at existing wind energy facilities, including one demonstration project at a National Laboratory or institution of higher education.
-- **(c)** The Secretary shall support programs at institutions of higher education for the development of solar energy technologies and wind energy technologies for the production of hydrogen. The programs supported under this subsection shall—
+- **(c)** Program support The Secretary shall support programs at institutions of higher education for the development of solar energy technologies and wind energy technologies for the production of hydrogen. The programs supported under this subsection shall—
   - **(1)** enhance fellowship and faculty assistance programs;
   - **(2)** provide support for fundamental research;
   - **(3)** encourage collaborative research among industry, National Laboratories, and institutions of higher education;
@@ -35,14 +35,14 @@ status: "active"
   - **(5)** to the greatest extent possible—
     - **(A)** be located in geographic areas that are regionally and climatically diverse; and
     - **(B)** be located at part B institutions, minority institutions, and institutions of higher education located in States participating in the Experimental Program to Stimulate Competitive Research of the Department.
-- **(d)** In conjunction with the programs supported under this section, the Secretary shall develop sabbatical, fellowship, and visiting scientist programs to encourage National Laboratories and institutions of higher education to share and exchange personnel.
-- **(e)** The Secretary shall transmit to the Congress not later than 120 days after August 8, 2005 , a report containing detailed summaries of the roadmaps prepared under subsections (a)(1) and (b)(1), descriptions of the Secretary’s progress in establishing the projects and other programs required under this section, and recommendations for promoting the availability of advanced solar and wind energy technologies for the production of hydrogen.
-- **(f)** For purposes of this section—
+- **(d)** Institutions of higher education and National Laboratory interactions In conjunction with the programs supported under this section, the Secretary shall develop sabbatical, fellowship, and visiting scientist programs to encourage National Laboratories and institutions of higher education to share and exchange personnel.
+- **(e)** Report The Secretary shall transmit to the Congress not later than 120 days after August 8, 2005, a report containing detailed summaries of the roadmaps prepared under subsections (a)(1) and (b)(1), descriptions of the Secretary’s progress in establishing the projects and other programs required under this section, and recommendations for promoting the availability of advanced solar and wind energy technologies for the production of hydrogen.
+- **(f)** Definitions For purposes of this section—
   - **(1)** the term “concentrating solar power devices” means devices that concentrate the power of the sun by reflection or refraction to improve the efficiency of a photovoltaic or thermal generation process;
-  - **(2)** the term “minority institution” has the meaning given to that term in section 1067k of title 20 ;
-  - **(3)** the term “part B institution” has the meaning given to that term in section 1061 of title 20 ; and
+  - **(2)** the term “minority institution” has the meaning given to that term in section 1067k of title 20;
+  - **(3)** the term “part B institution” has the meaning given to that term in section 1061 of title 20; and
   - **(4)** the term “photovoltaic devices” means devices that convert light directly into electricity through a solid-state, semiconductor process.
-- **(g)** There is authorized to be appropriated such sums as are necessary for carrying out the activities under this section for each of fiscal years 2006 through 2020.
+- **(g)** Authorization of appropriations There is authorized to be appropriated such sums as are necessary for carrying out the activities under this section for each of fiscal years 2006 through 2020.
 
 ## Source Credit
 

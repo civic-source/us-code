@@ -3,9 +3,9 @@ title: "Section 3947 - Entry levels for Foreign Service officer candidates"
 usc_title: 22
 usc_section: "3947"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 3947"
-generated_at: "2026-11-23T21:25:58.603Z"
+generated_at: "2026-11-29T16:07:53.735Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 A career candidate for appointment as a Foreign Service officer may not be initially assigned under section 3964 of this title to a salary class higher than class 4 in the Foreign Service Schedule unless—
 
-  - **(1)** the Secretary determines in an individual case that assignment to a higher salary class is warranted because of the qualifications (including foreign language competence) and experience of the candidate and the needs of the Service; or
-  - **(2)** at the time such initial assignment is made, the candidate is serving under a career appointment in the Service and is receiving a salary at a rate equal to or higher than the minimum rate payable for class 4 in the Foreign Service Schedule.
+- **(1)** the Secretary determines in an individual case that assignment to a higher salary class is warranted because of the qualifications (including foreign language competence) and experience of the candidate and the needs of the Service; or
+- **(2)** at the time such initial assignment is made, the candidate is serving under a career appointment in the Service and is receiving a salary at a rate equal to or higher than the minimum rate payable for class 4 in the Foreign Service Schedule.
 
 ## Source Credit
 

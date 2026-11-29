@@ -3,9 +3,9 @@ title: "Section 10708 - Rail cost adjustment factor"
 usc_title: 49
 usc_section: "10708"
 chapter: 107
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 10708"
-generated_at: "2026-11-23T21:26:40.674Z"
+generated_at: "2026-11-29T16:08:30.885Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 104–88, title I, § 102(a)](https://www.govinfo.gov/link/plaw/104/public/88), Dec. 29, 1995, [109 Stat. 816](https://www.govinfo.gov/link/statute/109/816).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 10712 of this title prior to the general amendment of this subtitle by Pub. L. 104–88, § 102(a). A prior section 10708, Pub. L. 95–473, Oct. 17, 1978, 92 Stat. 1382; Pub. L. 96–296, § 11, July 1, 1980, 94 Stat. 801; Pub. L. 97–261, §§ 11, 12(a), Sept. 20, 1982, 96 Stat. 1112, 1113; Pub. L. 99–521, § 7(d), Oct. 22, 1986, 100 Stat. 2995, related to investigation and suspension of new nonrail carrier rates, classifications, rules, and practices, prior to the general amendment of this subtitle by Pub. L. 104–88, § 102(a).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1996, except as otherwise provided in Pub. L. 104–88, see section 2 of Pub. L. 104–88, set out as a note under section 1301 of this title.

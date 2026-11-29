@@ -3,33 +3,29 @@ title: "Section 3121 - General prohibition on pen register and trap and trace de
 usc_title: 18
 usc_section: "3121"
 chapter: 206
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3121"
-generated_at: "2026-11-23T21:25:44.179Z"
+generated_at: "2026-11-29T16:07:41.311Z"
 status: "active"
 ---
 
 # § 3121. General prohibition on pen register and trap and trace device use; exception
 
-- **(a)** Except as provided in this section, no person may install or use a pen register or a trap and trace device without first obtaining a court order under section 3123 of this title or under the Foreign Intelligence Surveillance Act of 1978 ( 50 U.S.C. 1801 et seq.) or an order from a foreign government that is subject to an executive agreement that the Attorney General has determined and certified to Congress satisfies section 2523.
-- **(b)** The prohibition of subsection (a) does not apply with respect to the use of a pen register or a trap and trace device by a provider of electronic or wire communication service—
+- **(a)** In General.— Except as provided in this section, no person may install or use a pen register or a trap and trace device without first obtaining a court order under section 3123 of this title or under the Foreign Intelligence Surveillance Act of 1978 (50 U.S.C. 1801 et seq.) or an order from a foreign government that is subject to an executive agreement that the Attorney General has determined and certified to Congress satisfies section 2523.
+- **(b)** Exception.— The prohibition of subsection (a) does not apply with respect to the use of a pen register or a trap and trace device by a provider of electronic or wire communication service—
   - **(1)** relating to the operation, maintenance, and testing of a wire or electronic communication service or to the protection of the rights or property of such provider, or to the protection of users of that service from abuse of service or unlawful use of service; or
   - **(2)** to record the fact that a wire or electronic communication was initiated or completed in order to protect such provider, another provider furnishing service toward the completion of the wire communication, or a user of that service, from fraudulent, unlawful or abusive use of service; or (3) where the consent of the user of that service has been obtained.
-- **(c)** A government agency authorized to install and use a pen register or trap and trace device under this chapter or under State law shall use technology reasonably available to it that restricts the recording or decoding of electronic or other impulses to the dialing, routing, addressing, and signaling information utilized in the processing and transmitting of wire or electronic communications so as not to include the contents of any wire or electronic communications.
-- **(d)** Whoever knowingly violates subsection (a) shall be fined under this title or imprisoned not more than one year, or both.
-
-In General
-
-Exception
-
-Limitation
-
-Penalty
-
-In General
-
-Special Rule for State Authorizations of Interceptions
+- **(c)** Limitation.— A government agency authorized to install and use a pen register or trap and trace device under this chapter or under State law shall use technology reasonably available to it that restricts the recording or decoding of electronic or other impulses to the dialing, routing, addressing, and signaling information utilized in the processing and transmitting of wire or electronic communications so as not to include the contents of any wire or electronic communications.
+- **(d)** Penalty.— Whoever knowingly violates subsection (a) shall be fined under this title or imprisoned not more than one year, or both.
 
 ## Source Credit
 
 *(Added [Pub. L. 99–508, title III, § 301(a)](https://www.govinfo.gov/link/plaw/99/public/508), Oct. 21, 1986, [100 Stat. 1868](https://www.govinfo.gov/link/statute/100/1868); amended [Pub. L. 103–414, title II, § 207(b)](https://www.govinfo.gov/link/plaw/103/public/414), Oct. 25, 1994, [108 Stat. 4292](https://www.govinfo.gov/link/statute/108/4292); [Pub. L. 107–56, title II, § 216(a)](https://www.govinfo.gov/link/plaw/107/public/56), Oct. 26, 2001, [115 Stat. 288](https://www.govinfo.gov/link/statute/115/288); [Pub. L. 115–141, div. V, § 104(3)(A)](https://www.govinfo.gov/link/plaw/115/public/141), Mar. 23, 2018, [132 Stat. 1217](https://www.govinfo.gov/link/statute/132/1217).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Foreign Intelligence Surveillance Act of 1978, referred to in subsec. (a), is Pub. L. 95–511, Oct. 25, 1978, 92 Stat. 1783, which is classified principally to chapter 36 (§ 1801 et seq.) of Title 50, War and National Defense. For complete classification of this Act to the Code, see Short Title note set out under section 1801 of Title 50 and Tables.
+Amendments 2018—Subsec. (a). Pub. L. 115–141 inserted before period at end “or an order from a foreign government that is subject to an executive agreement that the Attorney General has determined and certified to Congress satisfies section 2523”. 2001—Subsec. (c). Pub. L. 107–56 inserted “or trap and trace device” after “pen register” and “, routing, addressing,” after “dialing” and substituted “the processing and transmitting of wire or electronic communications so as not to include the contents of any wire or electronic communications” for “call processing”. 1994—Subsecs. (c), (d). Pub. L. 103–414 added subsec. (c) and redesignated former subsec. (c) as (d).
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 99–508, title III, § 302, Oct. 21, 1986, 100 Stat. 1872, provided that: “(a) In General.— Except as provided in subsection (b), this title and the amendments made by this title [enacting this chapter and section 1367 of this title] shall take effect ninety days after the date of the enactment of this Act [Oct. 21, 1986] and shall, in the case of conduct pursuant to a court order or extension, apply only with respect to court orders or extensions made after this title takes effect. “(b) Special Rule for State Authorizations of Interceptions.— Any pen register or trap and trace device order or installation which would be valid and lawful without regard to the amendments made by this title shall be valid and lawful notwithstanding such amendments if such order or installation occurs during the period beginning on the date such amendments take effect and ending on the earlier of— “(1) the day before the date of the taking effect of changes in State law required in order to make orders or installations under Federal law as amended by this title; or “(2) the date two years after the date of the enactment of this Act [Oct. 21, 1986].”

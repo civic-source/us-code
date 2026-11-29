@@ -3,15 +3,15 @@ title: "Section 1054 - Annual report to Congressional committees"
 usc_title: 21
 usc_section: "1054"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 1054"
-generated_at: "2026-11-23T21:25:56.271Z"
+generated_at: "2026-11-29T16:07:51.394Z"
 status: "active"
 ---
 
 # § 1054. Annual report to Congressional committees
 
-- **(a)** 1 1 So in original. No subsec. (b) has been enacted. Not later than March 1 of each year following December 29, 1970 , the Secretary shall submit to the Committee on Agriculture of the House of Representatives and the Committee on Agriculture, Nutrition, and Forestry of the Senate a comprehensive and detailed written report with respect to—
+- **(a)** 1 1 So in original. No subsec. (b) has been enacted. Not later than March 1 of each year following December 29, 1970, the Secretary shall submit to the Committee on Agriculture of the House of Representatives and the Committee on Agriculture, Nutrition, and Forestry of the Senate a comprehensive and detailed written report with respect to—
   - **(1)** the processing, storage, handling, and distribution of eggs and egg products subject to the provisions of this chapter; the inspection of establishments operated in connection therewith; the effectiveness of the operation of the inspection, including the effectiveness of the operations of State egg inspection programs; and recommendations for legislation to improve such program; and
   - **(2)** the administration of section 1046 of this title (relating to imports) during the immediately preceding calendar year, including but not limited to—
     - **(A)** a certification by the Secretary that foreign plants exporting eggs or egg products to the United States have complied with requirements of this chapter and regulations issued thereunder;
@@ -24,3 +24,12 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 91–597, § 26](https://www.govinfo.gov/link/plaw/91/public/597), Dec. 29, 1970, [84 Stat. 1634](https://www.govinfo.gov/link/statute/84/1634); [Pub. L. 103–437, § 8(4)](https://www.govinfo.gov/link/plaw/103/public/437), Nov. 2, 1994, [108 Stat. 4588](https://www.govinfo.gov/link/statute/108/4588).)*
+
+## Notes
+
+1 So in original. No subsec. (b) has been enacted.
+Editorial Notes
+References in Text This chapter, referred to in subsec. (a)(1), (2)(A), (E), was in the original “this Act”, meaning Pub. L. 91–597, Dec. 29, 1970, 84 Stat. 1620, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 1031 of this title and Tables.
+Amendments 1994—Pub. L. 103–437 substituted “Agriculture, Nutrition, and Forestry” for “Agriculture and Forestry” in introductory provisions.
+Statutory Notes and Related Subsidiaries
+Effective Date For effective date of this section, see section 29 of Pub. L. 91–597, set out as a note under section 1031 of this title.

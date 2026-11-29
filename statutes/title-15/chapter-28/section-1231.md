@@ -3,9 +3,9 @@ title: "Section 1231 - Definitions"
 usc_title: 15
 usc_section: "1231"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1231"
-generated_at: "2026-11-23T21:25:39.803Z"
+generated_at: "2026-11-29T16:07:38.220Z"
 status: "active"
 ---
 
@@ -27,3 +27,14 @@ For purposes of this chapter—
 ## Source Credit
 
 *([Pub. L. 85–506, § 2](https://www.govinfo.gov/link/plaw/85/public/506), July 7, 1958, [72 Stat. 325](https://www.govinfo.gov/link/statute/72/325); [Pub. L. 92–359](https://www.govinfo.gov/link/plaw/92/public/359), July 28, 1972, [86 Stat. 502](https://www.govinfo.gov/link/statute/86/502).)*
+
+## Notes
+
+Editorial Notes
+References in Text For definition of Canal Zone, referred to in subsec. (h), see section 3602(b) of Title 22, Foreign Relations and Intercourse.
+Amendments 1972—Subsec. (h). Pub. L. 92–359 inserted provision that new automobiles delivered to ultimate purchasers within the United States and other enumerated areas shall be deemed to have been distributed in commerce.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 85–506, § 5, July 7, 1958, 72 Stat. 327, provided that: “This Act [enacting this chapter] shall take effect on the first day of October 1958 or on the first day of the introduction of any new model of automobile in any line of automobile beginning after the date of enactment of this Act [July 7, 1958], whichever date shall last occur.”
+Short Title Pub. L. 85–506, § 1, July 7, 1958, 72 Stat. 325, provided: “This Act [enacting this chapter] may be cited as the ‘Automobile Information Disclosure Act’.”
+Executive Documents
+Termination of Trust Territory of the Pacific Islands For termination of Trust Territory of the Pacific Islands, see note set out preceding section 1681 of Title 48, Territories and Insular Possessions.

@@ -1,13 +1,17 @@
 ---
-title: "Section 452 - Repealed. Pub. L. 113–287, § 7 , Dec. 19, 2014 , 128 Stat. 3272"
+title: "Section 452 - Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
 usc_title: 16
 usc_section: "452"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 452"
-generated_at: "2026-11-23T21:25:51.543Z"
+generated_at: "2026-11-29T16:07:46.747Z"
 status: "repealed"
 ---
 
-# § 452. Repealed. Pub. L. 113–287, § 7 , Dec. 19, 2014 , 128 Stat. 3272
+# § 452. Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272
 
+
+## Notes
+
+Section, acts June 12, 1917, ch. 27, § 1, 40 Stat. 153; May 24, 1922, ch. 199, 42 Stat. 590; Sept. 12, 1950, ch. 946, title III, § 301(95), 64 Stat. 844, related to revenues of national parks covered into Treasury.

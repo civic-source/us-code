@@ -3,9 +3,9 @@ title: "Section 1372 - Payment, collection, and refund of penalties"
 usc_title: 7
 usc_section: "1372"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1372"
-generated_at: "2026-11-23T21:25:28.052Z"
+generated_at: "2026-11-29T16:07:26.138Z"
 status: "active"
 ---
 
@@ -19,3 +19,13 @@ status: "active"
 ## Source Credit
 
 *(Feb. 16, 1938, ch. 30, title III, § 372, [52 Stat. 65](https://www.govinfo.gov/link/statute/52/65); Apr. 7, 1938, ch. 107, § 11, [52 Stat. 204](https://www.govinfo.gov/link/statute/52/204); July 2, 1940, ch. 521, § 6, [54 Stat. 728](https://www.govinfo.gov/link/statute/54/728); [Pub. L. 96–113](https://www.govinfo.gov/link/plaw/96/public/113), Nov. 16, 1979, [93 Stat. 850](https://www.govinfo.gov/link/statute/93/850); [Pub. L. 99–272, title I, § 1106(b)](https://www.govinfo.gov/link/plaw/99/public/272), Apr. 7, 1986, [100 Stat. 91](https://www.govinfo.gov/link/statute/100/91).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 1314h of this title, referred to in subsec. (b), was repealed by Pub. L. 108–357, title VI, § 611(a), Oct. 22, 2004, 118 Stat. 1522.
+Amendments 1986—Subsec. (b). Pub. L. 99–272 substituted “Except as provided in section 1314h of this title, the” for “The”. 1979—Subsec. (d). Pub. L. 96–113 inserted provisions respecting exemption from marketing quota penalties for State prison farms. 1940—Subsec. (c). Act July 2, 1940, substituted “within two years” for “within one year” and inserted “and the claimant bore the burden of the payment of such penalty” after “wrongfully collected” in first par. and inserted second par. authorizing regulations for farm identification, etc. 1938—Subsecs. (c), (d). Act Apr. 7, 1938, added subsecs. (c) and (d).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1986 Amendment Pub. L. 99–272, title I, § 1106(b), Apr. 7, 1986, 100 Stat. 91, provided that the amendment made by that section is effective for the 1986 and subsequent crops of tobacco.
+Rulemaking Procedures Secretary of Agriculture to implement amendments by Pub. L. 99–272 without regard to provisions requiring notice and other procedures for public participation in rulemaking contained in section 553 of Title 5, Government Organization and Employees, or in any other directive of the Secretary, see section 1108(c) of Pub. L. 99–272, set out as a note under section 1301 of this title.

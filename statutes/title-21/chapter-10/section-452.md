@@ -3,9 +3,9 @@ title: "Section 452 - Congressional declaration of policy"
 usc_title: 21
 usc_section: "452"
 chapter: 10
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 452"
-generated_at: "2026-11-23T21:25:56.199Z"
+generated_at: "2026-11-29T16:07:51.326Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ It is hereby declared to be the policy of the Congress to provide for the inspec
 ## Source Credit
 
 *([Pub. L. 85–172, § 3](https://www.govinfo.gov/link/plaw/85/public/172), Aug. 28, 1957, [71 Stat. 441](https://www.govinfo.gov/link/statute/71/441); [Pub. L. 90–492, § 3](https://www.govinfo.gov/link/plaw/90/public/492), Aug. 18, 1968, [82 Stat. 792](https://www.govinfo.gov/link/statute/82/792).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1968—Pub. L. 90–492 inserted provisions declaring the policy of Congress to be to otherwise regulate the processing and distribution of poultry and poultry products as hereinafter prescribed so as to prevent the movement or sale in interstate commerce of, or the burdening of such commerce by poultry products which are adulterated or misbranded, and provisions that declared the policy of Congress to be that condemnation of diseased poultry and poultry products shall be achieved through uniform inspection standards and supported by scientific fact or criteria, and struck out provisions that declared the policy of Congress to be to provide for inspection by the inspection service to prevent the movement in interstate commerce or foreign commerce or in a designated major consuming area of poultry products which are un­wholesome, adulterated, or otherwise unfit for human food.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1968 Amendment Amendment by Pub. L. 90–492 effective Aug. 18, 1968, see section 20 of Pub. L. 90–492, set out as a note under section 451 of this title.

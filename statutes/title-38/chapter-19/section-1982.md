@@ -3,9 +3,9 @@ title: "Section 1982 - Administrative cost"
 usc_title: 38
 usc_section: "1982"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 1982"
-generated_at: "2026-11-23T21:26:16.685Z"
+generated_at: "2026-11-29T16:08:10.841Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Except as provided in sections 1920(c), 1923(d), and 1955(c) of this title, the 
 ## Source Credit
 
 *([Pub. L. 85–857](https://www.govinfo.gov/link/plaw/85/public/857), Sept. 2, 1958, [72 Stat. 1165](https://www.govinfo.gov/link/statute/72/1165), § 782; renumbered § 1982 and amended [Pub. L. 102–83](https://www.govinfo.gov/link/plaw/102/public/83), §§ 4(b)(1), (2)(E), 5(a), Aug. 6, 1991, [105 Stat. 404–406](https://www.govinfo.gov/link/statute/105/404); [Pub. L. 104–99, title II, § 201(b)](https://www.govinfo.gov/link/plaw/104/public/99), Jan. 26, 1996, [110 Stat. 36](https://www.govinfo.gov/link/statute/110/36).)*
+
+## Notes
+
+Editorial Notes
+Codification Amendment by Pub. L. 104–99 is based on section 107(4) of H.R. 2099, One Hundred Fourth Congress, as passed by the House of Representatives on Dec. 7, 1995, which was enacted into law by Pub. L. 104–99.
+Amendments 1996—Pub. L. 104–99 substituted “Except as provided in sections 1920(c), 1923(d), and 1955(c) of this title, the United States” for “The United States”. 1991—Pub. L. 102–83 renumbered section 782 of this title as this section and substituted “Secretary” for “Administrator”.

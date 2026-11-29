@@ -3,11 +3,16 @@ title: "Section 2359a - Renumbered § 4061]"
 usc_title: 10
 usc_section: "2359a"
 chapter: 139
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2359a"
-generated_at: "2026-11-23T21:25:32.606Z"
+generated_at: "2026-11-29T16:07:31.069Z"
 status: "renumbered"
 ---
 
 # [§ 2359a. Renumbered § 4061]
 
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 2359a, added Pub. L. 107–314, div. A, title II, § 242(a)(1), Dec. 2, 2002, 116 Stat. 2494; amended Pub. L. 109–163, div. A, title II, § 255(a), Jan. 6, 2006, 119 Stat. 3180; Pub. L. 109–364, div. A, title X, § 1071(a)(2), Oct. 17, 2006, 120 Stat. 2398; Pub. L. 110–181, div. A, title II, § 233, Jan. 28, 2008, 122 Stat. 46; Pub. L. 110–417, [div. A], title II, § 253(b), Oct. 14, 2008, 122 Stat. 4402, related to Technology Transition Initiative, prior to repeal by Pub. L. 112–81, div. A, title II, § 251(a)(1), Dec. 31, 2011, 125 Stat. 1347.

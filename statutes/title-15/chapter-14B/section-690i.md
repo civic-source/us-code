@@ -3,16 +3,16 @@ title: "Section 690i - Bank participation"
 usc_title: 15
 usc_section: "690i"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 690i"
-generated_at: "2026-11-23T21:25:39.723Z"
+generated_at: "2026-11-29T16:07:38.143Z"
 status: "active"
 ---
 
 # § 690i. Bank participation
 
-- **(a)** Except as provided in subsection (b), any national bank, any member bank of the Federal Reserve System, and (to the extent permitted under applicable State law) any insured bank that is not a member of such system, may invest in any Renewable Fuel Capital Investment company, or in any entity established to invest solely in Renewable Fuel Capital Investment companies.
-- **(b)** No bank described in subsection (a) may make investments described in such subsection that are greater than 5 percent of the capital and surplus of the bank.
+- **(a)** In general Except as provided in subsection (b), any national bank, any member bank of the Federal Reserve System, and (to the extent permitted under applicable State law) any insured bank that is not a member of such system, may invest in any Renewable Fuel Capital Investment company, or in any entity established to invest solely in Renewable Fuel Capital Investment companies.
+- **(b)** Limitation No bank described in subsection (a) may make investments described in such subsection that are greater than 5 percent of the capital and surplus of the bank.
 
 ## Source Credit
 

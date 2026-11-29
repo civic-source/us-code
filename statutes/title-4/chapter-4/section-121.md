@@ -3,15 +3,15 @@ title: "Section 121 - Correction of erroneous data for place of primary use"
 usc_title: 4
 usc_section: "121"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "4 U.S.C. § 121"
-generated_at: "2026-11-23T21:25:19.976Z"
+generated_at: "2026-11-29T16:07:18.943Z"
 status: "active"
 ---
 
 # § 121. Correction of erroneous data for place of primary use
 
-- **(a)** A taxing jurisdiction, or a State on behalf of any taxing jurisdiction or taxing jurisdictions within such State, may—
+- **(a)** 1 1 So in original. No subsec. (b) was enacted. In General.— A taxing jurisdiction, or a State on behalf of any taxing jurisdiction or taxing jurisdictions within such State, may—
   - **(1)** determine that the address used for purposes of determining the taxing jurisdictions to which taxes, charges, or fees for mobile telecommunications services are remitted does not meet the definition of place of primary use in section 124(8) and give binding notice to the home service provider to change the place of primary use on a prospective basis from the date of notice of determination if—
     - **(A)** if the taxing jurisdiction making such determination is not a State, such taxing jurisdiction obtains the consent of all affected taxing jurisdictions within the State before giving such notice of determination; and
     - **(B)** before the taxing jurisdiction gives such notice of determination, the customer is given an opportunity to demonstrate in accordance with applicable State or local tax, charge, or fee administrative procedures that the address is the customer’s place of primary use;
@@ -19,8 +19,12 @@ status: "active"
     - **(A)** if the taxing jurisdiction making such determination is not a State, such taxing jurisdiction obtains the consent of all affected taxing jurisdictions within the State before giving such notice of determination; and
     - **(B)** the home service provider is given an opportunity to demonstrate in accordance with applicable State or local tax, charge, or fee administrative procedures that the assignment reflects the correct taxing jurisdiction.
 
-In General
-
 ## Source Credit
 
 *(Added [Pub. L. 106–252, § 2(a)](https://www.govinfo.gov/link/plaw/106/public/252), July 28, 2000, [114 Stat. 629](https://www.govinfo.gov/link/statute/114/629).)*
+
+## Notes
+
+1 So in original. No subsec. (b) was enacted.
+Statutory Notes and Related Subsidiaries
+Effective Date; Application of Amendment Section effective July 28, 2000, and applicable only to customer bills issued after the first day of the first month beginning more than 2 years after July 28, 2000, see section 3 of Pub. L. 106–252, set out as a note under section 116 of this title.

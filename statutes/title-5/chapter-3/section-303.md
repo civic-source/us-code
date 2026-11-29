@@ -3,9 +3,9 @@ title: "Section 303 - Oaths to witnesses"
 usc_title: 5
 usc_section: "303"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 303"
-generated_at: "2026-11-23T21:25:23.022Z"
+generated_at: "2026-11-29T16:07:21.075Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 93 . | R.S. § 183. Mar. 2, 1901, ch. 809, § 3 , 31 Stat. 951 . Feb. 13, 1911, ch. 43 , 36 Stat. 898 . |
+|  | 5 U.S.C. 93. | R.S. § 183. Mar. 2, 1901, ch. 809, § 3, 31 Stat. 951. Feb. 13, 1911, ch. 43, 36 Stat. 898. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,9 @@ Feb. 13, 1911, ch. 43
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 379](https://www.govinfo.gov/link/statute/80/379); [Pub. L. 94–213](https://www.govinfo.gov/link/plaw/94/public/213), Feb. 13, 1976, [90 Stat. 179](https://www.govinfo.gov/link/statute/90/179).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 93. R.S. § 183. Mar. 2, 1901, ch. 809, § 3, 31 Stat. 951. Feb. 13, 1911, ch. 43, 36 Stat. 898. The word “employee” is substituted for “officer or clerk” in view of the definition in section 2105. The words “Executive department” are substituted for “departments” as the definition of “department” applicable to this section is coextensive with the definition of “Executive department” in section 101. So much as related to the Armed Forces is omitted as superseded by section 636 of title 14 and section 936(b) of title 10. This section was part of title IV of the Revised Statutes. The Act of July 26, 1947, ch. 343, § 201(d), as added Aug. 10, 1949, ch. 412, § 4, 63 Stat. 579 (formerly 5 U.S.C. 171–1), which provides “Except to the extent inconsistent with the provisions of this Act [National Security Act of 1947], the provisions of title IV of the Revised Statutes as now or hereafter amended shall be applicable to the Department of Defense” is omitted from this title but is not repealed. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+Amendments 1976—Pub. L. 94–213 designated existing provisions as subsec. (a) and added subsec. (b).

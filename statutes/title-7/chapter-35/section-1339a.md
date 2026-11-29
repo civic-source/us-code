@@ -1,13 +1,17 @@
 ---
-title: "Section 1339a - Repealed. Pub. L. 107–171, title I, § 1613(j)(1) , May 13, 2002 , 116 Stat. 221"
+title: "Section 1339a - Repealed. Pub. L. 107–171, title I, § 1613(j)(1), May 13, 2002, 116 Stat. 221"
 usc_title: 7
 usc_section: "1339a"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1339a"
-generated_at: "2026-11-23T21:25:28.038Z"
+generated_at: "2026-11-29T16:07:26.125Z"
 status: "repealed"
 ---
 
-# § 1339a. Repealed. Pub. L. 107–171, title I, § 1613(j)(1) , May 13, 2002 , 116 Stat. 221
+# § 1339a. Repealed. Pub. L. 107–171, title I, § 1613(j)(1), May 13, 2002, 116 Stat. 221
 
+
+## Notes
+
+Section, Pub. L. 87–703, title III, § 326, Sept. 27, 1962, 76 Stat. 631; Pub. L. 88–26, § 4, May 20, 1963, 77 Stat. 47; Pub. L. 89–321, title III, § 303, Nov. 3, 1965, 79 Stat. 1192; Pub. L. 101–624, title XI, § 1132(c), Nov. 28, 1990, 104 Stat. 3515; Pub. L. 102–237, title I, § 118(d), Dec. 13, 1991, 105 Stat. 1842, related to good faith reliance.

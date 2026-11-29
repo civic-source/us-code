@@ -3,16 +3,16 @@ title: "Section 4608 - Authorization of appropriations"
 usc_title: 16
 usc_section: "4608"
 chapter: 66
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 4608"
-generated_at: "2026-11-23T21:25:52.019Z"
+generated_at: "2026-11-29T16:07:47.426Z"
 status: "active"
 ---
 
 # § 4608. Authorization of appropriations
 
-- **(a)** There are authorized to be appropriated to the Secretary such sums as may be necessary to carry out the purposes of this chapter, not to exceed the amount expended for such purposes for fiscal year 1990.
-- **(b)** There are authorized to be appropriated to other Federal departments and agencies such sums as may be necessary to carry out the provisions of any other Take Pride in America programs established by such departments or agencies.
+- **(a)** Department of the Interior There are authorized to be appropriated to the Secretary such sums as may be necessary to carry out the purposes of this chapter, not to exceed the amount expended for such purposes for fiscal year 1990.
+- **(b)** Other Federal agencies There are authorized to be appropriated to other Federal departments and agencies such sums as may be necessary to carry out the provisions of any other Take Pride in America programs established by such departments or agencies.
 
 ## Source Credit
 

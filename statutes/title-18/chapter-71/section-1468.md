@@ -3,9 +3,9 @@ title: "Section 1468 - Distributing obscene material by cable or subscription te
 usc_title: 18
 usc_section: "1468"
 chapter: 71
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1468"
-generated_at: "2026-11-23T21:25:44.069Z"
+generated_at: "2026-11-29T16:07:41.187Z"
 status: "active"
 ---
 
@@ -18,3 +18,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 100–690, title VII, § 7523(a)](https://www.govinfo.gov/link/plaw/100/public/690), Nov. 18, 1988, [102 Stat. 4501](https://www.govinfo.gov/link/statute/102/4501).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Cable Communications Policy Act of 1984, referred to in subsec. (c), is Pub. L. 98–549, Oct. 30, 1984, 98 Stat. 2779, which is classified principally to subchapter V–A (§ 521 et seq.) of chapter 5 of Title 47, Telecommunications. For complete classification of this Act to the Code, see Short Title of 1984 Amendment note set out under section 609 of Title 47 and Tables.

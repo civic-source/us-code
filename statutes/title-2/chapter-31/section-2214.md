@@ -3,21 +3,28 @@ title: "Section 2214 - Assistant to the Chief Executive Officer"
 usc_title: 2
 usc_section: "2214"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 2214"
-generated_at: "2026-11-23T21:25:21.290Z"
+generated_at: "2026-11-29T16:07:19.883Z"
 status: "active"
 ---
 
 # § 2214. Assistant to the Chief Executive Officer
 
-- **(a)** The Architect of the Capitol shall—
+- **(a)** In general The Architect of the Capitol shall—
   - **(1)** upon recommendation of the Chief Executive Officer, appoint an assistant who shall perform the responsibilities of the Chief Executive Officer during the absence or disability of the Chief Executive Officer, or during a vacancy in the position of the Chief Executive Officer; and
-  - **(2)** notwithstanding section 2213(b)(1) of this title , fix the rate of basic pay for the position of the assistant appointed under subparagraph (A) 1 1 So in original. Probably should be a reference to paragraph (1). at a rate not to exceed the highest total rate of pay for the Senior Executive Service under subchapter VIII of chapter 53 of title 5 for the locality involved.
-- **(b)**
-  - **(1)** The individual who serves as the assistant under section 1807 of this title as of October 20, 2008 , shall be the first Assistant Chief Executive Officer for Visitor Services appointed by the Architect under this section.
-  - **(2)**
+  - **(2)** notwithstanding section 2213(b)(1) of this title, fix the rate of basic pay for the position of the assistant appointed under subparagraph (A) 1 1 So in original. Probably should be a reference to paragraph (1). at a rate not to exceed the highest total rate of pay for the Senior Executive Service under subchapter VIII of chapter 53 of title 5 for the locality involved.
+- **(b)** Transition for current Assistant Chief Executive Officer
+  - **(1)** Appointment The individual who serves as the assistant under section 1807 of this title as of October 20, 2008, shall be the first Assistant Chief Executive Officer for Visitor Services appointed by the Architect under this section.
+  - **(2)** Omitted
 
 ## Source Credit
 
 *([Pub. L. 110–437, title II, § 204](https://www.govinfo.gov/link/plaw/110/public/437), Oct. 20, 2008, [122 Stat. 4988](https://www.govinfo.gov/link/statute/122/4988).)*
+
+## Notes
+
+1 So in original. Probably should be a reference to paragraph (1).
+Editorial Notes
+References in Text Section 1807 of this title, referred to in subsec. (b)(1), was repealed by Pub. L. 110–437, title II, § 204(b)(2), Oct. 20, 2008, 122 Stat. 4988.
+Codification Section is comprised of section 204 of Pub. L. 110–437. Subsec. (b)(2) of section 204 of Pub. L. 110–437 repealed section 1807 of this title.

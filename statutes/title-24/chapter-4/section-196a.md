@@ -1,13 +1,19 @@
 ---
-title: "Section 196a - Repealed. Pub. L. 86–571, § 10(b) , July 5, 1960 , 74 Stat. 310"
+title: "Section 196a - Repealed. Pub. L. 86–571, § 10(b), July 5, 1960, 74 Stat. 310"
 usc_title: 24
 usc_section: "196a"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "24 U.S.C. § 196a"
-generated_at: "2026-11-23T21:25:53.407Z"
+generated_at: "2026-11-29T16:07:48.805Z"
 status: "repealed"
 ---
 
-# § 196a. Repealed. Pub. L. 86–571, § 10(b) , July 5, 1960 , 74 Stat. 310
+# § 196a. Repealed. Pub. L. 86–571, § 10(b), July 5, 1960, 74 Stat. 310
 
+
+## Notes
+
+Section, acts Mar. 2, 1929, ch. 509, 45 Stat. 1495; June 25, 1936, ch. 804, 49 Stat. 1921, authorized transfer to Saint Elizabeths Hospital of American citizens adjudged insane in Canada. See section 321 et seq. of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective upon the date of enactment of legislation appropriating funds for carrying out section 321 et seq. of this title, see Effective Date of Repeal note set out under section 191a of this title.

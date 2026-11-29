@@ -3,24 +3,24 @@ title: "Section 16357 - Strategy for facilities and infrastructure"
 usc_title: 42
 usc_section: "16357"
 chapter: 149
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 16357"
-generated_at: "2026-11-23T21:26:33.736Z"
+generated_at: "2026-11-29T16:08:24.006Z"
 status: "active"
 ---
 
 # § 16357. Strategy for facilities and infrastructure
 
-- **(a)**
-  - **(1)** The Secretary shall develop and implement a strategy for facilities and infrastructure supported primarily from the Office of Science, the Office of Energy Efficiency and Renewable Energy, the Office of Fossil Energy, or the Office of Nuclear Energy, Science and Technology Programs at all National Laboratories and single-purpose research facilities.
-  - **(2)** The strategy shall provide cost-effective means for—
+- **(a)** Facility and infrastructure policy
+  - **(1)** In general The Secretary shall develop and implement a strategy for facilities and infrastructure supported primarily from the Office of Science, the Office of Energy Efficiency and Renewable Energy, the Office of Fossil Energy, or the Office of Nuclear Energy, Science and Technology Programs at all National Laboratories and single-purpose research facilities.
+  - **(2)** Strategy The strategy shall provide cost-effective means for—
     - **(A)** maintaining existing facilities and infrastructure;
     - **(B)** closing unneeded facilities;
     - **(C)** making facility modifications; and
     - **(D)** building new facilities.
-- **(b)**
-  - **(1)** The Secretary shall prepare and submit, along with the budget request of the President submitted to Congress for fiscal year 2018, a report describing the strategy developed under subsection (a).
-  - **(2)** For each National Laboratory and single-purpose research facility that is primarily used for science and energy research, the report shall contain—
+- **(b)** Report
+  - **(1)** In general The Secretary shall prepare and submit, along with the budget request of the President submitted to Congress for fiscal year 2018, a report describing the strategy developed under subsection (a).
+  - **(2)** Contents For each National Laboratory and single-purpose research facility that is primarily used for science and energy research, the report shall contain—
     - **(A)** the current priority list of proposed facilities and infrastructure projects, including cost and schedule requirements;
     - **(B)** a current 10-year plan that demonstrates the reconfiguration of its facilities and infrastructure to meet its missions and to address its long-term operational costs and return on investment;
     - **(C)** the total current budget for all facilities and infrastructure funding; and
@@ -29,3 +29,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 109–58, title IX, § 993](https://www.govinfo.gov/link/plaw/109/public/58), Aug. 8, 2005, [119 Stat. 913](https://www.govinfo.gov/link/statute/119/913); [Pub. L. 115–246, title II, § 205(a)](https://www.govinfo.gov/link/plaw/115/public/246), Sept. 28, 2018, [132 Stat. 3137](https://www.govinfo.gov/link/statute/132/3137).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Pub. L. 115–246, § 205(a)(1), substituted “Strategy for facilities and infrastructure” for “Strategy and plan for science and energy facilities and infrastructure” in section catchline. Subsec. (b)(1). Pub. L. 115–246, § 205(a)(2), substituted “2018” for “2008”.

@@ -3,9 +3,9 @@ title: "Section 7318 - Radiotelegraph operators on Great Lakes"
 usc_title: 46
 usc_section: "7318"
 chapter: 73
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 7318"
-generated_at: "2026-11-23T21:26:37.083Z"
+generated_at: "2026-11-29T16:08:26.991Z"
 status: "active"
 ---
 
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 545](https://www.govinfo.gov/link/statute/97/545).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 7318 46:229c 46:229g 46:643(a) Section 7318 specifies that radiotelegraph operators on the Great Lakes shall have a first-class or second-class radiotelegraph operator’s license issued by the FCC and need not be licensed as a radio operator by the Coast Guard. However, an endorsement as radio telegraph operator has to be noted on his merchant mariners’ document. If the holder ceases to have a valid FCC license, then the endorsement is terminated automatically without recourse to suspension and revocation proceedings.

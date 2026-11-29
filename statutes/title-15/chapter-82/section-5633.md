@@ -1,13 +1,19 @@
 ---
-title: "Section 5633 - Repealed. Pub. L. 111–314, § 6 , Dec. 18, 2010 , 124 Stat. 3444"
+title: "Section 5633 - Repealed. Pub. L. 111–314, § 6, Dec. 18, 2010, 124 Stat. 3444"
 usc_title: 15
 usc_section: "5633"
 chapter: 82
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 5633"
-generated_at: "2026-11-23T21:25:40.014Z"
+generated_at: "2026-11-29T16:07:38.480Z"
 status: "repealed"
 ---
 
-# §§ 5631 to 5633. Repealed. Pub. L. 111–314, § 6 , Dec. 18, 2010 , 124 Stat. 3444
+# §§ 5631 to 5633. Repealed. Pub. L. 111–314, § 6, Dec. 18, 2010, 124 Stat. 3444
 
+
+## Notes
+
+Section 5631, Pub. L. 102–555, title III, § 301, Oct. 28, 1992, 106 Stat. 4174, related to continued Federal research and development. See section 60131 of Title 51, National and Commercial Space Programs.
+Section 5632, Pub. L. 102–555, title III, § 302, Oct. 28, 1992, 106 Stat. 4174, related to availability of federally gathered unenhanced data. See section 60132 of Title 51.
+Section 5633, Pub. L. 102–555, title III, § 303, Oct. 28, 1992, 106 Stat. 4174, related to technology demonstration program. See section 60133 of Title 51.

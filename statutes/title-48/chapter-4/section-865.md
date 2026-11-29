@@ -1,13 +1,19 @@
 ---
-title: "Section 865 - Repealed. June 25, 1948, ch. 646, § 39 , 62 Stat. 992"
+title: "Section 865 - Repealed. June 25, 1948, ch. 646, § 39, 62 Stat. 992"
 usc_title: 48
 usc_section: "865"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 865"
-generated_at: "2026-11-23T21:26:37.975Z"
+generated_at: "2026-11-29T16:08:26.181Z"
 status: "repealed"
 ---
 
-# § 865. Repealed. June 25, 1948, ch. 646, § 39 , 62 Stat. 992
+# § 865. Repealed. June 25, 1948, ch. 646, § 39, 62 Stat. 992
 
+
+## Notes
+
+Section, acts Mar. 2, 1917, ch. 145, § 43, 39 Stat. 966; Feb. 13, 1925, ch. 229, § 13, 43 Stat. 942; Jan. 31, 1928, ch. 14, § 1, 45 Stat. 54, related to writs of error and appeals. See section 1294 of Title 28, Judiciary and Judicial Procedure.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Sept. 1, 1948, see section 38 of act June 25, 1948, set out as an Effective Date note preceding section 1 of Title 28, Judiciary and Judicial Procedure.

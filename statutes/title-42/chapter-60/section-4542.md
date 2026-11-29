@@ -3,17 +3,23 @@ title: "Section 4542 - Congressional declaration for utilization of programs und
 usc_title: 42
 usc_section: "4542"
 chapter: 60
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4542"
-generated_at: "2026-11-23T21:26:32.676Z"
+generated_at: "2026-11-29T16:08:23.143Z"
 status: "active"
 ---
 
 # § 4542. Congressional declaration for utilization of programs under other Federal laws in fields of health and social services
 
-The Congress declares that, in addition to the programs under the Comprehensive Alcohol Abuse and Alcoholism Prevention, Treatment, and Rehabilitation Act of 1970 [ 42 U.S.C. 4541 et seq.], programs under other Federal laws which provide Federal or federally assisted research, prevention, treatment, or rehabilitation in the fields of health and social services should be appropriately utilized to help eradicate alcohol abuse and alcoholism as a major problem.
+The Congress declares that, in addition to the programs under the Comprehensive Alcohol Abuse and Alcoholism Prevention, Treatment, and Rehabilitation Act of 1970 [42 U.S.C. 4541 et seq.], programs under other Federal laws which provide Federal or federally assisted research, prevention, treatment, or rehabilitation in the fields of health and social services should be appropriately utilized to help eradicate alcohol abuse and alcoholism as a major problem.
 
 
 ## Source Credit
 
 *([Pub. L. 93–282, title I, § 102(b)](https://www.govinfo.gov/link/plaw/93/public/282), May 14, 1974, [88 Stat. 126](https://www.govinfo.gov/link/statute/88/126).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Comprehensive Alcohol Abuse and Alcoholism Prevention, Treatment, and Rehabilitation Act of 1970, referred to in text, is Pub. L. 91–616, Dec. 31, 1970, 84 Stat. 1848, which is classified principally to this chapter (§ 4541 et seq.). For complete classification of this Act to the Code, see Short Title note set out under section 4541 of this title and Tables.
+Codification Section was not enacted as part of the Comprehensive Alcohol Abuse and Alcoholism Prevention, Treatment, and Rehabilitation Act of 1970 which comprises this chapter.

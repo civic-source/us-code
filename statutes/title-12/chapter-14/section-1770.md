@@ -3,9 +3,9 @@ title: "Section 1770 - Allotment of space in Federal buildings or Federal land"
 usc_title: 12
 usc_section: "1770"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1770"
-generated_at: "2026-11-23T21:25:36.938Z"
+generated_at: "2026-11-29T16:07:35.676Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Notwithstanding any other provision of law, upon application by any credit union
 ## Source Credit
 
 *(June 26, 1934, ch. 750, title I, § 124, formerly § 25, as added [Pub. L. 86–354, § 1](https://www.govinfo.gov/link/plaw/86/public/354), Sept. 22, 1959, [73 Stat. 638](https://www.govinfo.gov/link/statute/73/638); renumbered title I, § 124, [Pub. L. 91–468, § 1(2)](https://www.govinfo.gov/link/plaw/91/public/468), Oct. 19, 1970, [84 Stat. 994](https://www.govinfo.gov/link/statute/84/994); amended [Pub. L. 97–320, title V, § 515](https://www.govinfo.gov/link/plaw/97/public/320), Oct. 15, 1982, [96 Stat. 1530](https://www.govinfo.gov/link/statute/96/1530); [Pub. L. 97–457, § 27](https://www.govinfo.gov/link/plaw/97/public/457), Jan. 12, 1983, [96 Stat. 2510](https://www.govinfo.gov/link/statute/96/2510); [Pub. L. 103–160, div. B, title XXVIII, § 2854](https://www.govinfo.gov/link/plaw/103/public/160), Nov. 30, 1993, [107 Stat. 1908](https://www.govinfo.gov/link/statute/107/1908); [Pub. L. 103–337, div. A, title X, § 1070(b)(12)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2857](https://www.govinfo.gov/link/statute/108/2857); [Pub. L. 109–351, title V, § 501](https://www.govinfo.gov/link/plaw/109/public/351), Oct. 13, 2006, [120 Stat. 1974](https://www.govinfo.gov/link/statute/120/1974).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 1770, act June 26, 1934, ch. 750, § 20, 48 Stat. 1222, related to separability of provisions and right to alter, amend, or repeal chapter, prior to the amendment of act June 26, 1934, by Pub. L. 86–354. See section 1769 of this title. Provisions similar to those comprising this section were contained in section 21 of act June 26, 1934, ch. 750, as added July 9, 1937, ch. 471, 50 Stat. 487 (formerly classified to section 1771 of this title), prior to the amendment and renumbering of act June 26, 1934, by Pub. L. 86–354.
+Amendments 2006—Pub. L. 109–351, in section catchline, inserted “or Federal land” after “buildings” and, in text, substituted “Notwithstanding any other provision of law, upon application by any credit union” for “Upon application by any credit union” and inserted “on lands reserved for the use of, and under the exclusive or concurrent jurisdiction of, the United States or” after “officer or agency of the United States charged with the allotment of space”, “lease land or” after “such officer or agency may in his or its discretion”, and “or the facility built on the lease land” after “credit union to be served by the allotment of space”. 1994—Pub. L. 103–337 made technical correction to Pub. L. 103–160, § 2854(1). See 1993 Amendment note below. 1993—Pub. L. 103–160, § 2854(2), substituted “allot space to such credit union without charge for rent or services if at least 95 percent of the membership of the credit union to be served by the allotment of space is composed of persons who either are presently Federal employees or were Federal employees at the time of admission into the credit union, and members of their families, and if space is available.” for “allot space to such credit union if space is available without charge for rent or services.” Pub. L. 103–160, § 2854(1), as amended by Pub. L. 103–337, struck out “at least 95 per centum of the membership of which is composed of persons who either are presently Federal employees or were Federal employees at the time of admission into the credit union, and members of their families,” after “terms of this chapter”. 1983—Pub. L. 97–457 inserted “of” after “including installation”. 1982—Pub. L. 97–320 inserted definition of “services”, and provided that where there is an agreement for the payment of costs associated with the provision of space or services, nothing in title 31 or any other provision of law shall be construed to prohibit or restrict payment by reimbursement to the miscellaneous receipts or other appropriate account of the Treasury.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1994 Amendment Pub. L. 103–337, div. A, title X, § 1070(b), Oct. 5, 1994, 108 Stat. 2856, provided that the amendment made by that section is effective as of Nov. 30, 1993, and as if included in the National Defense Authorization Act for Fiscal Year 1994, Pub. L. 103–160, as enacted.

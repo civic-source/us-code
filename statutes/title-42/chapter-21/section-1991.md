@@ -3,9 +3,9 @@ title: "Section 1991 - Fees; persons appointed to execute process"
 usc_title: 42
 usc_section: "1991"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1991"
-generated_at: "2026-11-23T21:26:32.274Z"
+generated_at: "2026-11-29T16:08:22.819Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Every person appointed to execute process under section 1989 of this title shall
 ## Source Credit
 
 *(R.S. § 1987; [Pub. L. 90–578, title IV, § 402(b)(2)](https://www.govinfo.gov/link/plaw/90/public/578), Oct. 17, 1968, [82 Stat. 1118](https://www.govinfo.gov/link/statute/82/1118); [Pub. L. 101–650, title III, § 321](https://www.govinfo.gov/link/plaw/101/public/650), Dec. 1, 1990, [104 Stat. 5117](https://www.govinfo.gov/link/statute/104/5117).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 1987 derived from acts Apr. 9, 1866, ch. 31, § 7, 14 Stat. 29; May 31, 1870, ch. 114, § 12, 16 Stat. 143. Section was formerly classified to section 53 of Title 8, Aliens and Nationality.
+Statutory Notes and Related Subsidiaries
+Change of Name “United States magistrate judge” and “magistrate judge” substituted in text for “magistrate” wherever appearing pursuant to section 321 of Pub. L. 101–650, set out as a note under section 631 of Title 28, Judiciary and Judicial Procedure. Previously, “magistrate” substituted for “commissioner” pursuant to Pub. L. 90–578. See chapter 43 (§ 631 et seq.) of Title 28.

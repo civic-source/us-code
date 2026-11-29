@@ -3,17 +3,17 @@ title: "Section 11225 - The National Alzheimer’s Project"
 usc_title: 42
 usc_section: "11225"
 chapter: 118
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 11225"
-generated_at: "2026-11-23T21:26:33.402Z"
+generated_at: "2026-11-29T16:08:23.758Z"
 status: "active"
 ---
 
 # § 11225. The National Alzheimer’s Project
 
-- **(a)** In this Act, the term “Alzheimer’s” means Alzheimer’s disease and related dementias.
-- **(b)** There is established in the Office of the Secretary of Health and Human Services the National Alzheimer’s Project (referred to in this Act as the “Project”).
-- **(c)** The Secretary of Health and Human Services, or the Secretary’s designee, shall—
+- **(a)** Definition of Alzheimer’s In this Act, the term “Alzheimer’s” means Alzheimer’s disease and related dementias.
+- **(b)** Establishment There is established in the Office of the Secretary of Health and Human Services the National Alzheimer’s Project (referred to in this Act as the “Project”).
+- **(c)** Purpose of the Project The Secretary of Health and Human Services, or the Secretary’s designee, shall—
   - **(1)** be responsible for the creation and maintenance of an integrated national plan to overcome Alzheimer’s;
   - **(2)** provide information on, and coordination of, Alzheimer’s research and services across all Federal agencies;
   - **(3)** accelerate the development of treatments that would prevent, halt, or reverse the course of Alzheimer’s;
@@ -24,15 +24,15 @@ status: "active"
   - **(5)** ensure the inclusion of ethnic and racial populations and other underserved populations, including individuals with developmental disabilities such as Down syndrome, at higher risk for Alzheimer’s or least likely to receive care, in clinical, research, and service efforts with the purpose of decreasing health disparities in Alzheimer’s;
   - **(6)** provide information on, and promote the adoption of, healthy behaviors that may reduce the risk of cognitive decline and promote and protect cognitive health; and
   - **(7)** coordinate with international bodies to integrate and inform the fight against Alzheimer’s globally.
-- **(d)**
-  - **(1)** The Secretary of Health and Human Services, or the Secretary’s designee, shall—
+- **(d)** Duties of the Secretary
+  - **(1)** In general The Secretary of Health and Human Services, or the Secretary’s designee, shall—
     - **(A)** oversee the creation and updating of the national plan described in paragraph (2); and
     - **(B)** use discretionary authority to evaluate all Federal programs around Alzheimer’s, including budget requests and approvals.
-  - **(2)** The Secretary of Health and Human Services, or the Secretary’s designee, shall carry out an annual assessment of the Nation’s progress, across public and private sectors, in preparing for the escalating burden of Alzheimer’s, including both implementation steps and recommendations for priority actions based on the assessment, including consideration of public-private collaborations, as appropriate.
-- **(e)**
-  - **(1)** There is established an Advisory Council on Alzheimer’s Research, Care, and Services (referred to in this Act as the “Advisory Council”).
-  - **(2)**
-    - **(A)** The Advisory Council shall be comprised of the following experts:
+  - **(2)** National plan The Secretary of Health and Human Services, or the Secretary’s designee, shall carry out an annual assessment of the Nation’s progress, across public and private sectors, in preparing for the escalating burden of Alzheimer’s, including both implementation steps and recommendations for priority actions based on the assessment, including consideration of public-private collaborations, as appropriate.
+- **(e)** Advisory Council
+  - **(1)** In general There is established an Advisory Council on Alzheimer’s Research, Care, and Services (referred to in this Act as the “Advisory Council”).
+  - **(2)** Membership
+    - **(A)** Federal members The Advisory Council shall be comprised of the following experts:
       - **(i)** A designee of the Centers for Disease Control and Prevention.
       - **(ii)** A designee of the Administration on Aging.
       - **(iii)** A designee of the Centers for Medicare & Medicaid Services.
@@ -47,7 +47,7 @@ status: "active"
       - **(xii)** A designee of the Federal Emergency Management Agency.
       - **(xiii)** A designee of the Social Security Administration.
       - **(xiv)** 2 or more other designees, as determined by the Secretary of Health and Human Services, at least one of whom has expertise in risk factors associated with the development or the progression of Alzheimer’s.
-    - **(B)** In addition to the members outlined in subparagraph (A), the Advisory Council shall include 15 expert members from outside the Federal Government, which shall include—
+    - **(B)** Non-Federal members In addition to the members outlined in subparagraph (A), the Advisory Council shall include 15 expert members from outside the Federal Government, which shall include—
       - **(i)** 2 Alzheimer’s patient advocates;
       - **(ii)** 2 Alzheimer’s caregivers;
       - **(iii)** 2 health care providers;
@@ -56,9 +56,9 @@ status: "active"
       - **(vi)** 2 voluntary health association representatives, including a national Alzheimer’s disease organization that has demonstrated experience in research, care, and patient services, and a State-based advocacy organization that provides services to families and professionals, including information and referral, support groups, care consultation, education, and safety services;
       - **(vii)** 1 individual with a diagnosis of Alzheimer’s disease; and
       - **(viii)** 1 representative from a historically underserved population whose lifetime risk for developing Alzheimer’s is markedly higher than that of other populations.
-  - **(3)** The Advisory Council shall meet quarterly and such meetings shall be open to the public.
-  - **(4)** The Advisory Council shall advise the Secretary of Health and Human Services, or the Secretary’s designee.
-  - **(5)** The Advisory Council shall provide to the Secretary of Health and Human Services, or the Secretary’s designee and Congress—
+  - **(3)** Meetings The Advisory Council shall meet quarterly and such meetings shall be open to the public.
+  - **(4)** Advice The Advisory Council shall advise the Secretary of Health and Human Services, or the Secretary’s designee.
+  - **(5)** Annual report The Advisory Council shall provide to the Secretary of Health and Human Services, or the Secretary’s designee and Congress—
     - **(A)** annual evaluations of all federally funded efforts in Alzheimer’s research, risk reduction, public health, clinical care, and institutional-, home-, and community-based programs and their outcomes;
     - **(B)** recommendations for priority actions to expand, eliminate, coordinate, or condense programs based on the program’s performance, mission, and purpose;
     - **(C)** recommendations to—
@@ -67,9 +67,9 @@ status: "active"
         - **(II)** families living with Alzheimer’s disease; and
       - **(ii)** improve health outcomes and reduce disparities; and
     - **(D)** annual evaluations of the implementation, including outcomes, of the recommendations, including priorities if necessary, through an updated national plan under subsection (d)(2).
-  - **(6)** The Advisory Council shall terminate on December 31, 2035 .
-- **(f)** Agencies both within the Department of Health and Human Services and outside of the Department that have data relating to Alzheimer’s shall share such data with the Secretary of Health and Human Services, or the Secretary’s designee, to enable the Secretary, or the Secretary’s designee, to complete the report described in subsection (g).
-- **(g)** The Secretary of Health and Human Services, or the Secretary’s designee, shall submit to Congress—
+  - **(6)** Termination The Advisory Council shall terminate on December 31, 2035.
+- **(f)** Data sharing Agencies both within the Department of Health and Human Services and outside of the Department that have data relating to Alzheimer’s shall share such data with the Secretary of Health and Human Services, or the Secretary’s designee, to enable the Secretary, or the Secretary’s designee, to complete the report described in subsection (g).
+- **(g)** Annual report The Secretary of Health and Human Services, or the Secretary’s designee, shall submit to Congress—
   - **(1)** an annual report that includes—
     - **(A)** an evaluation; 1 1 So in original. The semicolon probably should not appear. of all federally funded efforts in Alzheimer’s research, clinical care, and institutional-, home-, and community-based programs and their outcomes; and
     - **(B)** a summary of the Secretary’s process for identifying and updating what conditions constitute Alzheimer’s disease;
@@ -83,9 +83,19 @@ status: "active"
     - **(B)** implementation steps; and
     - **(C)** priority actions to improve the prevention, diagnosis, treatment, care, institutional-, home-, and community-based programs of Alzheimer’s disease for individuals with Alzheimer’s disease and their caregivers; and
   - **(4)** an annually updated national plan.
-- **(h)** For fiscal year 2024 and each subsequent fiscal year, the Director of the National Institutes of Health shall prepare and submit, directly to the President for review and transmittal to Congress, after reasonable opportunity for comment, but without change, by the Secretary of Health and Human Services and the Advisory Council, an annual budget estimate for the initiatives of the National Institutes of Health pursuant to the reports and recommendations made under this Act, including an estimate of the number and type of personnel needs for the National Institutes of Health.
-- **(i)** The Project shall expire on December 31, 2035 .
+- **(h)** Professional judgment budget For fiscal year 2024 and each subsequent fiscal year, the Director of the National Institutes of Health shall prepare and submit, directly to the President for review and transmittal to Congress, after reasonable opportunity for comment, but without change, by the Secretary of Health and Human Services and the Advisory Council, an annual budget estimate for the initiatives of the National Institutes of Health pursuant to the reports and recommendations made under this Act, including an estimate of the number and type of personnel needs for the National Institutes of Health.
+- **(i)** Sunset The Project shall expire on December 31, 2035.
 
 ## Source Credit
 
 *([Pub. L. 111–375, § 2](https://www.govinfo.gov/link/plaw/111/public/375), Jan. 4, 2011, [124 Stat. 4100](https://www.govinfo.gov/link/statute/124/4100); [Pub. L. 118–92, § 2](https://www.govinfo.gov/link/plaw/118/public/92), Oct. 1, 2024, [138 Stat. 1562](https://www.govinfo.gov/link/statute/138/1562); [Pub. L. 118–93, § 2](https://www.govinfo.gov/link/plaw/118/public/93), Oct. 1, 2024, [138 Stat. 1565](https://www.govinfo.gov/link/statute/138/1565).)*
+
+## Notes
+
+1 So in original. The semicolon probably should not appear.
+Editorial Notes
+References in Text This Act, referred to in subsecs. (a), (b), (e)(1), and (h), is Pub. L. 111–375, Jan. 4, 2011, 124 Stat. 4100, known as the National Alzheimer’s Project Act, which enacted this subchapter and provisions set out as a note under section 11201 of this title. For complete classification of this Act to the Code, see Short Title of 2010 Amendment note set out under section 11201 of this title and Tables.
+Codification Section was enacted as part of the National Alzheimer’s Project Act, and not as part of the Alzheimer’s Disease and Related Dementias Research Act of 1992 which comprises this chapter.
+Amendments 2024—Subsec. (c)(2). Pub. L. 118–92, § 2(1)(A), substituted “on, and coordination of,” for “and coordination of”. Subsec. (c)(4). Pub. L. 118–92, § 2(1)(B), added subpar. (A) and redesignated former subpars. (A) and (B) as (B) and (C), respectively. Subsec. (c)(5). Pub. L. 118–92, § 2(1)(C), inserted “and other underserved populations, including individuals with developmental disabilities such as Down syndrome,” after “populations” and substituted semicolon at end for “; and”. Subsec. (c)(6), (7). Pub. L. 118–92, § 2(1)(D), (E), added par. (6) and redesignated former par. (6) as (7). Subsec. (d)(2). Pub. L. 118–92, § 2(2), inserted “, across public and private sectors,” after “Nation’s progress” and “, including consideration of public-private collaborations, as appropriate” before period at end. Subsec. (e)(2)(A)(xi) to (xiv). Pub. L. 118–92, § 2(3)(A)(i), added cls. (xi) to (xiv). Subsec. (e)(2)(B). Pub. L. 118–92, § 2(3)(A)(ii)(I), substituted “15” for “12” in introductory provisions. Subsec. (e)(2)(B)(v). Pub. L. 118–92, § 2(3)(A)(ii)(II), substituted “3 researchers” for “2 researchers” and “, including at least one researcher with demonstrated experience in recruitment and retention of underrepresented groups into research or clinical trials related to dementia;” for “; and”. Subsec. (e)(2)(B)(vii), (viii). Pub. L. 118–92, § 2(3)(A)(ii)(III), (IV), added cls. (vii) and (viii). Subsec. (e)(5)(A). Pub. L. 118–92, § 2(3)(B)(i), substituted “annual evaluations” for “an initial evaluation” and “research, risk reduction, public health, clinical” for “research, clinical”. Subsec. (e)(5)(B). Pub. L. 118–92, § 2(3)(B)(ii), struck out “initial” before “recommendations”. Subsec. (e)(5)(C). Pub. L. 118–92, § 2(3)(B)(iii)(I), struck out “initial” before “recommendations” in introductory provisions. Subsec. (e)(5)(C)(ii). Pub. L. 118–92, § 2(3)(B)(iii)(II), inserted “and reduce disparities” before semicolon. Subsec. (e)(5)(D). Pub. L. 118–92, § 2(3)(B)(iv), substituted “annual evaluations” for “annually thereafter, an evaluation”. Subsec. (e)(6). Pub. L. 118–92, § 2(3)(C), substituted “2035” for “2025”. Subsec. (g)(1). Pub. L. 118–92, § 2(4)(A), substituted “that includes—” for “that includes”, designated remainder of existing provisions as subpar. (A), inserted semicolon after “an evaluation” and “and” after “their outcomes;”, and added subpar. (B). Subsec. (g)(3)(A)(ii). Pub. L. 118–92, § 2(4)(B), inserted “and reduce disparities” before semicolon at end. Subsec. (h). Pub. L. 118–93, § 2(2), added subsec. (h). Former subsec. (h) redesignated (i). Pub. L. 118–92, § 2(5), substituted “2035” for “2025”. Subsec. (i). Pub. L. 118–93, § 2(1), redesignated subsec. (h) as (i).
+Statutory Notes and Related Subsidiaries
+Annual Budget Estimate Pub. L. 113–235, div. G, title II, § 230, Dec. 16, 2014, 128 Stat. 2492, provided that: “Hereafter, for each fiscal year through fiscal year 2025, the Director of the National Institutes of Health shall prepare and submit directly to the President for review and transmittal to Congress, after reasonable opportunity for comment, but without change, by the Secretary of Health and Human Services and the Advisory Council on Alzheimer’s Research, Care, and Services, an annual budget estimate (including an estimate of the number and type of personnel needs for the Institutes) for the initiatives of the National Institutes of Health pursuant to the National Alzheimer’s Plan, as required under section 2(d)(2) of Public Law 111–375 [42 U.S.C. 11225(d)(2)].”

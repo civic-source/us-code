@@ -3,9 +3,9 @@ title: "Section 1243 - Interagency cooperation"
 usc_title: 30
 usc_section: "1243"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 1243"
-generated_at: "2026-11-23T21:26:00.423Z"
+generated_at: "2026-11-29T16:07:55.861Z"
 status: "active"
 ---
 

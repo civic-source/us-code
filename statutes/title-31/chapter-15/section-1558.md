@@ -3,9 +3,9 @@ title: "Section 1558 - Availability of funds following resolution of a formal pr
 usc_title: 31
 usc_section: "1558"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 1558"
-generated_at: "2026-11-23T21:26:10.560Z"
+generated_at: "2026-11-29T16:08:04.930Z"
 status: "active"
 ---
 
@@ -25,3 +25,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 101–189, div. A, title VIII, § 813(a)](https://www.govinfo.gov/link/plaw/101/public/189), Nov. 29, 1989, [103 Stat. 1494](https://www.govinfo.gov/link/statute/103/1494); amended [Pub. L. 104–106, div. E, title LV, § 5502(a)](https://www.govinfo.gov/link/plaw/104/public/106), (b), Feb. 10, 1996, [110 Stat. 698](https://www.govinfo.gov/link/statute/110/698), 699.)*
+
+## Notes
+
+Editorial Notes
+Amendments 1996—Pub. L. 104–106, § 5502(b), substituted “of a formal protest or other challenge” for “of a protest” in section catchline. Subsec. (a). Pub. L. 104–106, § 5502(a)(1), inserted “or other action referred to in subsection (b)” after “time a protest”, substituted “100 days” for “90 working days”, and inserted “or other action” after “on the protest”. Subsec. (b). Pub. L. 104–106, § 5502(a)(2), added subsec. (b) and struck out former subsec. (b) which read as follows: “Subsection (a) applies with respect to any protest filed under subchapter V of chapter 35 of this title or under section 111(f) of the Federal Property and Administrative Services Act of 1949 (40 U.S.C. 759(f)).”
+Statutory Notes and Related Subsidiaries
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–106 effective 180 days after Feb. 10, 1996, see section 5701 of Pub. L. 104–106, div. E, title LVII, Feb. 10, 1996, 110 Stat. 702.

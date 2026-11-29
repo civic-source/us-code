@@ -3,9 +3,9 @@ title: "Section 40101 - Purposes"
 usc_title: 46
 usc_section: "40101"
 chapter: 401
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 40101"
-generated_at: "2026-11-23T21:26:37.177Z"
+generated_at: "2026-11-29T16:08:27.066Z"
 status: "active"
 ---
 
@@ -13,14 +13,14 @@ status: "active"
 
 The purposes of this part are to—
 
-  - **(1)** establish a nondiscriminatory regulatory process for the common carriage of goods by water in the foreign commerce of the United States with a minimum of government intervention and regulatory costs;
-  - **(2)** ensure an efficient, competitive, and economical transportation system in the ocean commerce of the United States;
-  - **(3)** encourage the development of an economically sound and efficient liner fleet of vessels of the United States capable of meeting national security needs and supporting commerce; and
-  - **(4)** promote the growth and development of United States exports through a competitive and efficient system for the carriage of goods by water in the foreign commerce of the United States, and by placing a greater reliance on the marketplace.
+- **(1)** establish a nondiscriminatory regulatory process for the common carriage of goods by water in the foreign commerce of the United States with a minimum of government intervention and regulatory costs;
+- **(2)** ensure an efficient, competitive, and economical transportation system in the ocean commerce of the United States;
+- **(3)** encourage the development of an economically sound and efficient liner fleet of vessels of the United States capable of meeting national security needs and supporting commerce; and
+- **(4)** promote the growth and development of United States exports through a competitive and efficient system for the carriage of goods by water in the foreign commerce of the United States, and by placing a greater reliance on the marketplace.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 40101 | 46 App.:1701. | Pub. L. 98–237, § 2 , Mar. 20, 1984 , 98 Stat. 67 ; Pub. L. 105–258, title I, § 101 , Oct. 14, 1998 , 112 Stat. 1902 . |
+| 40101 | 46 App.:1701. | Pub. L. 98–237, § 2, Mar. 20, 1984, 98 Stat. 67; Pub. L. 105–258, title I, § 101, Oct. 14, 1998, 112 Stat. 1902. |
 
 
 Historical and Revision Notes
@@ -42,3 +42,11 @@ Oct. 14, 1998
 ## Source Credit
 
 *([Pub. L. 109–304, § 7](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1523](https://www.govinfo.gov/link/statute/120/1523); [Pub. L. 117–146, § 2](https://www.govinfo.gov/link/plaw/117/public/146), June 16, 2022, [136 Stat. 1272](https://www.govinfo.gov/link/statute/136/1272).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 40101 46 App.:1701. Pub. L. 98–237, § 2, Mar. 20, 1984, 98 Stat. 67; Pub. L. 105–258, title I, § 101, Oct. 14, 1998, 112 Stat. 1902.
+Editorial Notes
+Amendments 2022—Par. (2). Pub. L. 117–146, § 2(1), added par. (2) and struck out former par. (2) which read as follows: “provide an efficient and economic transportation system in the ocean commerce of the United States that is, insofar as possible, in harmony with, and responsive to, international shipping practices;”. Par. (3). Pub. L. 117–146, § 2(2), inserted “and supporting commerce” after “needs”. Par. (4). Pub. L. 117–146, § 2(3), added par. (4) and struck out former par. (4) which read as follows: “promote the growth and development of United States exports through competitive and efficient ocean transportation and by placing a greater reliance on the marketplace.”
+Statutory Notes and Related Subsidiaries
+Effects on Certain Agreements and Contracts Pub. L. 98–237, § 20(d), Mar. 20, 1984, 98 Stat. 90; Pub. L. 105–258, title I, § 117(1), Oct. 14, 1998, 112 Stat. 1914, provided that: “All agreements, contracts, modifications, licenses, and exemptions previously issued, approved, or effective under the Shipping Act, 1916 [former 46 U.S.C. App. 801 et seq., see Disposition Table preceding section 101 of this title], or the Shipping Act of 1984 [former 46 U.S.C. App. 1701 et seq., see Disposition Table preceding section 101 of this title], shall continue in force and effect as if issued or effective under this Act, as amended by the Ocean Shipping Reform Act of 1998 [Pub. L. 105–258, Oct. 14, 1998, 112 Stat. 1902], and all new agreements, contracts, and modifications to existing, pending, or new contracts or agreements shall be considered under this Act, as amended by the Ocean Shipping Reform Act of 1998.”

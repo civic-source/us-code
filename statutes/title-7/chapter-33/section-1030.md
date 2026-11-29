@@ -3,9 +3,9 @@ title: "Section 1030 - Consolidation of agricultural credit and service offices"
 usc_title: 7
 usc_section: "1030"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1030"
-generated_at: "2026-11-23T21:25:28.021Z"
+generated_at: "2026-11-29T16:07:26.106Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary of Agriculture and the Governor of the Farm Credit Administration 
 ## Source Credit
 
 *(Aug. 14, 1946, ch. 964, § 7, [60 Stat. 1079](https://www.govinfo.gov/link/statute/60/1079).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Farmers’ Home Administration Act of 1946, and not as part of the Bankhead-Jones Farm Tenant Act which constitutes a major part of this chapter.
+Executive Documents
+Exceptions From Transfer of Functions Functions of Corporations of Department of Agriculture, boards of directors and officers of such corporations; Advisory Board of the Commodity Credit Corporation; and Farm Credit Administration or any agency, officer, or entity of, under, or subject to supervision of the said Administration were excepted from functions of officers, agencies, and employees transferred to Secretary of Agriculture by 1953 Reorg. Plan No. 2, § 1, eff. June 4, 1953, 18 F.R. 3219, 67 Stat. 633, set out as a note under section 2201 of this title.

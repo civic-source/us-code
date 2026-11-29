@@ -3,9 +3,9 @@ title: "Section 2551 - Equipment and barracks: national veterans’ organization
 usc_title: 10
 usc_section: "2551"
 chapter: 152
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2551"
-generated_at: "2026-11-23T21:25:32.624Z"
+generated_at: "2026-11-29T16:07:31.111Z"
 status: "active"
 ---
 
@@ -17,8 +17,8 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 2541(a) 2541(b) | 5:150m. 5:150n. | Aug. 1, 1949, ch. 372 , 63 Stat. 483 . |
-| 2541(c) | 5:150 o. |  |
+| 2541(a) 2541(b) | 5:150m. 5:150n. | Aug. 1, 1949, ch. 372, 63 Stat. 483. |
+| 2541(c) | 5:150o. |  |
 
 
 Historical and Revision Notes
@@ -35,4 +35,11 @@ Aug. 1, 1949, ch. 372
 
 ## Source Credit
 
-*(Aug. 10, 1956, ch. 1041, 70A Stat. 142, § 2541; renumbered § 2551, [Pub. L. 106–398, § 1 [[div. A]](https://www.govinfo.gov/link/plaw/106/public/398), title X, § 1033(b)(1)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–260.)*
+*(Aug. 10, 1956, ch. 1041, 70A Stat. 142, § 2541; renumbered § 2551, [Pub. L. 106–398, § 1 \[\[div. A\]](https://www.govinfo.gov/link/plaw/106/public/398), title X, § 1033(b)(1)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–260.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 2541(a) 2541(b) 5:150m. 5:150n. Aug. 1, 1949, ch. 372, 63 Stat. 483. 2541(c) 5:150o. In subsection (a), the word “may” is substituted for the words “are authorized to * * * at their discretion”. The word “supplies” is substituted for the words “articles or equipment”. The words “available” and “as may be needed” are omitted as surplusage. The words “under the jurisdiction of that department” are substituted for the words “of the Army, Navy, or Air Force” and “under their respective jurisdictions”. In subsection (b), the words “prior to any such conventions or national youth athletic or recreation tournaments” are omitted as surplusage. In subsection (c), the words “require of” are substituted for the words “take from”.
+Editorial Notes
+Prior Provisions A prior section 2551 was renumbered section 2561 of this title.
+Amendments 2000—Pub. L. 106–398 renumbered section 2541 of this title as this section.

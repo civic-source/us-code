@@ -1,13 +1,18 @@
 ---
-title: "Section 1141i - Repealed. Pub. L. 115–334, title V, § 5411(57) , Dec. 20, 2018 , 132 Stat. 4685"
+title: "Section 1141i - Repealed. Pub. L. 115–334, title V, § 5411(57), Dec. 20, 2018, 132 Stat. 4685"
 usc_title: 12
 usc_section: "1141i"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1141i"
-generated_at: "2026-11-23T21:25:36.817Z"
+generated_at: "2026-11-29T16:07:35.484Z"
 status: "repealed"
 ---
 
-# § 1141i. Repealed. Pub. L. 115–334, title V, § 5411(57) , Dec. 20, 2018 , 132 Stat. 4685
+# § 1141i. Repealed. Pub. L. 115–334, title V, § 5411(57), Dec. 20, 2018, 132 Stat. 4685
 
+
+## Notes
+
+Section, act June 15, 1929, ch. 24, § 14, 46 Stat. 18; Ex. Ord. No. 6084, Mar. 27, 1933; Aug. 30, 1954, ch. 1076, § 1(30), 68 Stat. 968; Pub. L. 108–271, § 8(b), July 7, 2004, 118 Stat. 814, related to finality of certain vouchers approved for expenditures and examination of financial transactions.
+Section was formerly classified to section 534 of Title 7, Agriculture.

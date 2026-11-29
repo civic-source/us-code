@@ -3,9 +3,9 @@ title: "Section 4503 - Fellowship recipients"
 usc_title: 20
 usc_section: "4503"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 4503"
-generated_at: "2026-11-23T21:25:47.453Z"
+generated_at: "2026-11-29T16:07:44.583Z"
 status: "active"
 ---
 
@@ -19,4 +19,9 @@ status: "active"
 
 ## Source Credit
 
-*([Pub. L. 99–500, § 101(b) [title VIII, § 804]](https://www.govinfo.gov/link/plaw/99/public/500), Oct. 18, 1986, [100 Stat. 1783–39](https://www.govinfo.gov/link/statute/100/1783), 1783–77, and [Pub. L. 99–591, § 101(b) [title VIII, § 804]](https://www.govinfo.gov/link/plaw/99/public/591), Oct. 30, 1986, [100 Stat. 3341–39](https://www.govinfo.gov/link/statute/100/3341), 3341–77.)*
+*([Pub. L. 99–500, § 101(b) \[title VIII, § 804\]](https://www.govinfo.gov/link/plaw/99/public/500), Oct. 18, 1986, [100 Stat. 1783–39](https://www.govinfo.gov/link/statute/100/1783), 1783–77, and [Pub. L. 99–591, § 101(b) \[title VIII, § 804\]](https://www.govinfo.gov/link/plaw/99/public/591), Oct. 30, 1986, [100 Stat. 3341–39](https://www.govinfo.gov/link/statute/100/3341), 3341–77.)*
+
+## Notes
+
+Editorial Notes
+Codification Pub. L. 99–591 is a corrected version of Pub. L. 99–500.

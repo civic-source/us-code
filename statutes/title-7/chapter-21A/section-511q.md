@@ -3,9 +3,9 @@ title: "Section 511q - Short title"
 usc_title: 7
 usc_section: "511q"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 511q"
-generated_at: "2026-11-23T21:25:27.971Z"
+generated_at: "2026-11-29T16:07:26.056Z"
 status: "active"
 ---
 

@@ -3,16 +3,16 @@ title: "Section 3613 - Base support funding for tribal justice systems"
 usc_title: 25
 usc_section: "3613"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 3613"
-generated_at: "2026-11-23T21:25:54.695Z"
+generated_at: "2026-11-29T16:07:50.307Z"
 status: "active"
 ---
 
 # § 3613. Base support funding for tribal justice systems
 
-- **(a)** Pursuant to the Indian Self-Determination and Education Assistance Act [ 25 U.S.C. 5301 et seq.], the Secretary is authorized (to the extent provided in advance in appropriations Acts) to enter into contracts, grants, or agreements with Indian tribes for the performance of any function of the Office and for the development, enhancement, and continuing operation of tribal justice systems and traditional tribal judicial practices by Indian tribal governments.
-- **(b)** Financial assistance provided through contracts, grants, or agreements entered into pursuant to this section may be used for—
+- **(a)** In general Pursuant to the Indian Self-Determination and Education Assistance Act [25 U.S.C. 5301 et seq.], the Secretary is authorized (to the extent provided in advance in appropriations Acts) to enter into contracts, grants, or agreements with Indian tribes for the performance of any function of the Office and for the development, enhancement, and continuing operation of tribal justice systems and traditional tribal judicial practices by Indian tribal governments.
+- **(b)** Purposes for which financial assistance may be used Financial assistance provided through contracts, grants, or agreements entered into pursuant to this section may be used for—
   - **(1)** planning for the development, enhancement, and operation of tribal justice systems;
   - **(2)** the employment of tribal court personnel, including tribal court judges, prosecutors, public defenders, appointed defense counsel, guardians ad litem, and court-appointed special advocates for children and juveniles;
   - **(3)** training programs and continuing education for tribal judicial personnel;
@@ -27,8 +27,8 @@ status: "active"
     - **(C)** tribal probation services or diversion programs;
     - **(D)** juvenile services and multidisciplinary investigations of child abuse; and
     - **(E)** traditional tribal judicial practices, traditional tribal justice systems, and traditional methods of dispute resolution.
-- **(c)**
-  - **(1)** Not later than 180 days after December 3, 1993 , the Secretary, with the full participation of Indian tribes, shall establish and promulgate by regulation, a formula which establishes base support funding for tribal justice systems in carrying out this section.
+- **(c)** Formula
+  - **(1)** Not later than 180 days after December 3, 1993, the Secretary, with the full participation of Indian tribes, shall establish and promulgate by regulation, a formula which establishes base support funding for tribal justice systems in carrying out this section.
   - **(2)** The Secretary shall assess caseload and staffing needs for tribal justice systems that take into account unique geographic and demographic conditions. In the assessment of these needs, the Secretary shall work cooperatively with Indian tribes and tribal organizations and shall refer to any data developed as a result of the surveys conducted pursuant to section 3612 of this title and to relevant assessment standards developed by the Judicial Conference of the United States, the National Center for State Courts, the American Bar Association, and appropriate State bar associations.
   - **(3)** Factors to be considered in the development of the base support funding formula shall include, but are not limited to—
     - **(A)** the caseload and staffing needs identified under paragraph (2);
@@ -42,3 +42,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 103–176, title I, § 103](https://www.govinfo.gov/link/plaw/103/public/176), Dec. 3, 1993, [107 Stat. 2007](https://www.govinfo.gov/link/statute/107/2007); [Pub. L. 111–211, title II, § 242(a)(1)](https://www.govinfo.gov/link/plaw/111/public/211), July 29, 2010, [124 Stat. 2292](https://www.govinfo.gov/link/statute/124/2292).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Indian Self-Determination and Education Assistance Act, referred to in subsec. (a), is Pub. L. 93–638, Jan. 4, 1975, 88 Stat. 2203, which is classified principally to chapter 46 (§ 5301 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 5301 of this title and Tables.
+Amendments 2010—Subsec. (b)(2). Pub. L. 111–211 added par. (2) and struck out former par. (2) which read as follows: “the employment of judicial personnel;”.

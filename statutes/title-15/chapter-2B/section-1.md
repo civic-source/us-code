@@ -3,22 +3,23 @@ title: "Section 1 - Effective date of certain sections"
 usc_title: 15
 usc_section: "1"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1"
-generated_at: "2026-11-23T21:25:39.573Z"
+generated_at: "2026-11-29T16:07:37.936Z"
 status: "active"
 ---
 
 # § 78hh–1. Effective date of certain sections
 
-  - **(2)** of subsection
-- **(f)** of section 78 l of this title, and subsections
-- **(a)** and
-- **(d)** of section 78 o of this title, shall become effective ninety days after May 27, 1936 , and that clause
-  - **(3)** of subsection
-- **(f)** of section 78 l of this title shall become effective six months after May 27, 1936 .
+This Act shall become effective on May 27, 1936; except that clause (2) of subsection (f) of section 78l of this title, and subsections (a) and (d) of section 78o of this title, shall become effective ninety days after May 27, 1936, and that clause (3) of subsection (f) of section 78l of this title shall become effective six months after May 27, 1936.
 
 
 ## Source Credit
 
 *(May 27, 1936, ch. 462, § 12, [49 Stat. 1380](https://www.govinfo.gov/link/statute/49/1380).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is act May 27, 1936, ch. 462, 49 Stat. 1375, popularly known as the Unlisted Securities Trading Act, which enacted sections 78l–1, 78o–1, 78o–2, and 78hh–1 of this title, and amended sections 78l, 78o, 78q, 78r, 78t, 78u, 78w, and 78ff of this title.
+Codification Section was not enacted as a part of the Securities Exchange Act of 1934 which comprises this chapter.

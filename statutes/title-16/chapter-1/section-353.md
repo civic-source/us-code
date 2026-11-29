@@ -3,9 +3,9 @@ title: "Section 353 - Leases"
 usc_title: 16
 usc_section: "353"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 353"
-generated_at: "2026-11-23T21:25:51.415Z"
+generated_at: "2026-11-29T16:07:46.610Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of the Interior may, in his discretion, execute leases to parcels 
 ## Source Credit
 
 *(Feb. 26, 1917, ch. 121, § 7, [39 Stat. 939](https://www.govinfo.gov/link/statute/39/939); May 21, 1928, ch. 654, § 1, [45 Stat. 622](https://www.govinfo.gov/link/statute/45/622).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1928—Act May 21, 1928, repealed provision that no appropriation for the maintenance of the park in excess of $10,000 annually should be made unless expressly authorized by law.

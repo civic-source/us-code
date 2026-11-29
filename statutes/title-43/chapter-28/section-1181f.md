@@ -3,11 +3,18 @@ title: "Section 1181f - Transferred"
 usc_title: 43
 usc_section: "1181f"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 1181f"
-generated_at: "2026-11-23T21:26:19.824Z"
+generated_at: "2026-11-29T16:08:13.751Z"
 status: "transferred"
 ---
 
 # § 1181f. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 1181f was editorially reclassified as section 2605 of this title.
+Statutory Notes and Related Subsidiaries
+Sharing of Bureau of Land Management Timber Sale Receipts Pub. L. 103–66, title XIII, § 13983, Aug. 10, 1993, 107 Stat. 682, as amended by Pub. L. 103–443, § 1(b), Nov. 2, 1994, 108 Stat. 4631, authorized the Secretary of the Treasury to make defined special payments in certain fiscal years to counties in Oregon and California in lieu of certain other payments under former sections 1181f and 1181f–1 et seq. of this title, prior to repeal by Pub. L. 106–393, title IV, § 404, Oct. 30, 2000, 114 Stat. 1623.

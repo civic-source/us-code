@@ -3,11 +3,16 @@ title: "Section 402a - Transferred"
 usc_title: 50
 usc_section: "402a"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 402a"
-generated_at: "2026-11-23T21:26:38.902Z"
+generated_at: "2026-11-29T16:08:28.736Z"
 status: "transferred"
 ---
 
 # § 402a. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 402a, comprising section 811 of the Counterintelligence and Security Enhancements Act of 1994, Pub. L. 103–359, title VIII, and also of the Intelligence Authorization Act for Fiscal Year 1995, Pub. L. 103–359, was editorially reclassified as section 3381 of this title.

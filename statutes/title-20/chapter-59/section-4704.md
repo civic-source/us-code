@@ -3,22 +3,22 @@ title: "Section 4704 - Barry Goldwater scholarship and excellence in education a
 usc_title: 20
 usc_section: "4704"
 chapter: 59
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 4704"
-generated_at: "2026-11-23T21:25:47.458Z"
+generated_at: "2026-11-29T16:07:44.586Z"
 status: "active"
 ---
 
 # § 4704. Barry Goldwater scholarship and excellence in education awards
 
-- **(a)**
+- **(a)** Award of scholarships, fellowships, and research internships
   - **(1)** The Foundation may award scholarships, fellowships, and research internships to eligible persons for study in the fields of the natural sciences, engineering, and mathematics. Such scholarships, fellowships, and research internships shall be awarded to persons as provided in this chapter who meet the minimum criteria established by the Foundation.
-  - **(2)** Scholarships shall be awarded to outstanding undergraduate students who intend to pursue careers in the natural sciences, engineering, and mathematics, which shall be prioritized for students attending community colleges and minority-serving institutions specified in section 1067q(a) of this title .
+  - **(2)** Scholarships shall be awarded to outstanding undergraduate students who intend to pursue careers in the natural sciences, engineering, and mathematics, which shall be prioritized for students attending community colleges and minority-serving institutions specified in section 1067q(a) of this title.
   - **(3)** Fellowships shall be awarded to outstanding graduate students who intend to pursue advanced degrees in the natural sciences, engineering, and mathematics.
-  - **(4)** Research internships shall be awarded to outstanding undergraduate students who intend to pursue careers in the natural sciences, engineering, and mathematics, which shall be prioritized for students attending community colleges and minority-serving institutions specified in section 1067q(a) of this title .
+  - **(4)** Research internships shall be awarded to outstanding undergraduate students who intend to pursue careers in the natural sciences, engineering, and mathematics, which shall be prioritized for students attending community colleges and minority-serving institutions specified in section 1067q(a) of this title.
   - **(5)** The Foundation may provide, directly or by contract, for the conduct of nationwide competition for the purpose of selecting recipients of scholarships, fellowships, and research internships awarded under this chapter.
-- **(b)** Recipients of scholarships and fellowships under this chapter shall be known as “Barry Goldwater Scholars”. Recipients of research internships under this chapter shall be known as “Barry Goldwater Interns”.
-- **(c)**
+- **(b)** Barry Goldwater Scholars and Research Interns Recipients of scholarships and fellowships under this chapter shall be known as “Barry Goldwater Scholars”. Recipients of research internships under this chapter shall be known as “Barry Goldwater Interns”.
+- **(c)** Award of honoraria to volunteers
   - **(1)** The Foundation may award honoraria to outstanding educators, teachers, and persons who have volunteered to assist in secondary schools who have made significant contributions to improve the quality of instruction in mathematics and sciences in the secondary school. To the extent the Board determines such action practicable, honoraria awarded under this subsection shall be awarded annually to persons described in the preceding sentence as follows:
     - **(A)** To two persons selected at large from each State.
     - **(B)** To one person selected from each county in each State.
@@ -29,3 +29,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 99–661, div. A, title XIV, § 1405](https://www.govinfo.gov/link/plaw/99/public/661), Nov. 14, 1986, [100 Stat. 4009](https://www.govinfo.gov/link/statute/100/4009); [Pub. L. 117–81, div. F, title LXIII, § 6303](https://www.govinfo.gov/link/plaw/117/public/81), Dec. 27, 2021, [135 Stat. 2393](https://www.govinfo.gov/link/statute/135/2393).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Subsec. (a). Pub. L. 117–81, § 6303(a)(1), substituted “Award of scholarships, fellowships, and research internships” for “Award of scholarships and fellowships” in heading. Subsec. (a)(1). Pub. L. 117–81, § 6303(a)(2)(B), substituted “the natural sciences, engineering, and mathematics” for “science and mathematics”. Pub. L. 117–81, § 6303(a)(2)(A), which directed substitution of “scholarships, fellowships, and research internships” for “scholarships and fellowships”, was executed by making the substitution in two places, to reflect the probable intent of Congress. Subsec. (a)(2). Pub. L. 117–81, § 6303(a)(3), substituted “the natural sciences, engineering, and mathematics, which shall be prioritized for students attending community colleges and minority-serving institutions specified in section 1067q(a) of this title” for “mathematics and the natural sciences”. Subsec. (a)(3). Pub. L. 117–81, § 6303(a)(4), substituted “the natural sciences, engineering, and mathematics” for “mathematics and the natural sciences”. Subsec. (a)(4), (5). Pub. L. 117–81, § 6303(a)(5)–(7), added par. (4), redesignated former par. (4) as (5), and in par. (5) substituted “scholarships, fellowships, and research internships” for “scholarships and fellowships”. Subsec. (b). Pub. L. 117–81, § 6303(b), inserted “and Research Interns” after “Scholars” in heading, and inserted “Recipients of research internships under this chapter shall be known as ‘Barry Goldwater Interns’.” at end.

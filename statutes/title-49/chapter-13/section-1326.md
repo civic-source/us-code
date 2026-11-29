@@ -3,36 +3,29 @@ title: "Section 1326 - Authority of the Inspector General"
 usc_title: 49
 usc_section: "1326"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 1326"
-generated_at: "2026-11-23T21:26:40.613Z"
+generated_at: "2026-11-29T16:08:30.783Z"
 status: "active"
 ---
 
 # § 1326. Authority of the Inspector General
 
-- **(a)** The Inspector General of the Department of Transportation, in accordance with the mission of the Inspector General to prevent and detect fraud and abuse, shall have authority to review only the financial management, property management, and business operations of the Surface Transportation Board, including internal accounting and administrative control systems, to determine the Board’s compliance with applicable Federal laws, rules, and regulations.
-- **(b)** In carrying out this section, the Inspector General shall—
+- **(a)** In General.— The Inspector General of the Department of Transportation, in accordance with the mission of the Inspector General to prevent and detect fraud and abuse, shall have authority to review only the financial management, property management, and business operations of the Surface Transportation Board, including internal accounting and administrative control systems, to determine the Board’s compliance with applicable Federal laws, rules, and regulations.
+- **(b)** Duties.— In carrying out this section, the Inspector General shall—
   - **(1)** keep the Chairman of the Board, the Committee on Commerce, Science, and Transportation of the Senate, and the Committee on Transportation and Infrastructure of the House of Representatives fully and currently informed about problems relating to administration of the internal accounting and administrative control systems of the Board;
   - **(2)** issue findings and recommendations for actions to address the problems referred to in paragraph (1); and
   - **(3)** submit periodic reports to the Committee on Commerce, Science, and Transportation of the Senate, and the Committee on Transportation and Infrastructure of the House of Representatives that describe any progress made in implementing actions to address the problems referred to in paragraph (1).
-- **(c)** In carrying out this section, the Inspector General may exercise authorities granted to the Inspector General under subsections (a) and (c) of section 406 of title 5 .
-- **(d)**
-  - **(1)** There are authorized to be appropriated to the Secretary of Transportation for use by the Inspector General of the Department of Transportation such sums as may be necessary to cover expenses associated with activities pursuant to the authority exercised under this section.
-  - **(2)** In the absence of an appropriation under this subsection for an expense referred to in paragraph (1), the Inspector General and the Board shall have a reimbursement agreement to cover such expense.
-
-In General
-
-Duties
-
-Access to Information
-
-Authorization of Appropriations.—
-
-Funding
-
-Reimbursable agreement
+- **(c)** Access to Information.— In carrying out this section, the Inspector General may exercise authorities granted to the Inspector General under subsections (a) and (c) of section 406 of title 5.
+- **(d)** Authorization of Appropriations.—
+  - **(1)** Funding.— There are authorized to be appropriated to the Secretary of Transportation for use by the Inspector General of the Department of Transportation such sums as may be necessary to cover expenses associated with activities pursuant to the authority exercised under this section.
+  - **(2)** Reimbursable agreement.— In the absence of an appropriation under this subsection for an expense referred to in paragraph (1), the Inspector General and the Board shall have a reimbursement agreement to cover such expense.
 
 ## Source Credit
 
 *(Added [Pub. L. 114–110, § 9](https://www.govinfo.gov/link/plaw/114/public/110), Dec. 18, 2015, [129 Stat. 2232](https://www.govinfo.gov/link/statute/129/2232); amended [Pub. L. 117–286, § 4(b)(97)](https://www.govinfo.gov/link/plaw/117/public/286), Dec. 27, 2022, [136 Stat. 4353](https://www.govinfo.gov/link/statute/136/4353).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2022—Subsec. (c). Pub. L. 117–286 substituted “subsections (a) and (c) of section 406 of title 5.” for “subsections (a) and (b) of section 6 of the Inspector General Act of 1978 (5 U.S.C. App.).”

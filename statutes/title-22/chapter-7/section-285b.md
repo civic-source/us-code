@@ -3,9 +3,9 @@ title: "Section 285b - Coordination of policies and operations"
 usc_title: 22
 usc_section: "285b"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 285b"
-generated_at: "2026-11-23T21:25:58.358Z"
+generated_at: "2026-11-29T16:07:53.242Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The policies and operations of the representatives of the United States on the B
 ## Source Credit
 
 *([Pub. L. 89–369, § 4](https://www.govinfo.gov/link/plaw/89/public/369), Mar. 16, 1966, [80 Stat. 71](https://www.govinfo.gov/link/statute/80/71); [Pub. L. 101–240, title V, § 541(d)(2)](https://www.govinfo.gov/link/plaw/101/public/240), (f)(3), Dec. 19, 1989, [103 Stat. 2518](https://www.govinfo.gov/link/statute/103/2518), 2519.)*
+
+## Notes
+
+Editorial Notes
+Amendments 1989—Pub. L. 101–240 struck out subsec. (a) designation and struck out subsec. (b) which read as follows: “An annual report with respect to United States participation in the Bank shall be submitted to the Congress by such agency or officer as the President shall designate.”

@@ -3,9 +3,9 @@ title: "Section 2566 - Hubert H. Humphrey Institute of Public Affairs; grants fo
 usc_title: 20
 usc_section: "2566"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 2566"
-generated_at: "2026-11-23T21:25:47.394Z"
+generated_at: "2026-11-29T16:07:44.529Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ In recognition of the public service of Senator Hubert H. Humphrey, the Secretar
 ## Source Credit
 
 *([Pub. L. 95–270, § 2(a)](https://www.govinfo.gov/link/plaw/95/public/270), Apr. 27, 1978, [92 Stat. 220](https://www.govinfo.gov/link/statute/92/220); [Pub. L. 96–88, title III, § 301(a)(1)](https://www.govinfo.gov/link/plaw/96/public/88), title V, § 507, Oct. 17, 1979, [93 Stat. 677](https://www.govinfo.gov/link/statute/93/677), 692.)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 95–270, § 4(d), Apr. 27, 1978, 92 Stat. 220, provided that: “This Act [enacting this section, sections 2567 to 2569 of this title, and provisions set out as a note below] shall take effect October 1, 1978.”
+Short Title Pub. L. 95–270, § 1, Apr. 27, 1978, 92 Stat. 220, provided: “That this Act [enacting this section, sections 2567 to 2569 of this title, and provisions set out as a note above] may be cited as the ‘Hubert H. Humphrey Institute of Public Affairs and the Everett McKinley Dirksen Congressional Leadership Research Center Assistance Act’.”
+Transfer of Functions “Secretary” substituted in text for “Commissioner” pursuant to sections 301(a)(1) and 507 of Pub. L. 96–88, which are classified to sections 3441(a)(1) and 3507 of this title and which transferred functions of Commissioner of Education to Secretary of Education.

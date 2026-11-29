@@ -3,9 +3,9 @@ title: "Section 741 - Disposition of documents stored at Capitol"
 usc_title: 44
 usc_section: "741"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 741"
-generated_at: "2026-11-23T21:26:18.382Z"
+generated_at: "2026-11-29T16:08:14.108Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Secretary and Sergeant at Arms of the Senate and the Clerk and Doorkeeper of
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1255](https://www.govinfo.gov/link/statute/82/1255).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 167 (Jan. 12, 1895, ch. 23, § 63, 28 Stat. 611; July 2, 1954, ch. 455, title I, § 101, 68 Stat. 397). “Senate Service Department and House Folding Room” was substituted for “Senate and House folding rooms,” and “superintendents of the Senate Service Department and House Folding Room” was substituted for “superintendents of the folding rooms” in view of act July 2, 1954, which redesignated the Senate Folding Room as the Senate Service Department. Act July 2, 1954, provided in part that “hereafter” the Senate Folding Room should be known as the Senate Service Department. “House of Representatives Publications Distribution Service” is substituted for “House Folding Room” because of the change of name under authority of Public Law 88–652.
+Statutory Notes and Related Subsidiaries
+Abolition of Office of Doorkeeper Office of Doorkeeper of House of Representatives abolished and functions transferred generally to Sergeant-at-Arms of House of Representatives by House Resolution No. 6, One Hundred Fourth Congress, Jan. 4, 1995.

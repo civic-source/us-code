@@ -3,11 +3,16 @@ title: "Section 6962 - Transferred"
 usc_title: 7
 usc_section: "6962"
 chapter: 98
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 6962"
-generated_at: "2026-11-23T21:25:28.408Z"
+generated_at: "2026-11-29T16:07:26.580Z"
 status: "transferred"
 ---
 
 # § 6962. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 103–354, title II, § 228, formerly § 246, Oct. 13, 1994, 108 Stat. 3223; Pub. L. 104–127, title III, § 336(a)(2)(D), (b)(2)(B), (c)(3), (d)(2), Apr. 4, 1996, 110 Stat. 1005, 1006; Pub. L. 107–171, title VIII, § 8002(c), May 13, 2002, 116 Stat. 473; Pub. L. 115–334, title XII, §§ 12404(b)(1), 12410(a)(c)(1)(A), Dec. 20, 2018, 132 Stat. 4975, 4977, 4978, was moved so as to appear at the end of subtitle B of title II of Pub. L. 103–354 by Pub. L. 115–334, title XII, § 12410(c)(1)(B), Dec. 20, 2018, 132 Stat. 4978, and editorially reclassified as section 6936 of this title.

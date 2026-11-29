@@ -3,27 +3,32 @@ title: "Section 6409 - Assessments"
 usc_title: 7
 usc_section: "6409"
 chapter: 93
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 6409"
-generated_at: "2026-11-23T21:25:28.389Z"
+generated_at: "2026-11-29T16:07:26.557Z"
 status: "active"
 ---
 
 # § 6409. Assessments
 
-- **(a)** The order shall provide that each fluid milk processor shall pay an assessment on each unit of fluid milk product that such person processes and markets commercially in consumer-type packages in the United States.
-- **(b)** Such assessments shall not—
-  - **(1)** reduce the prices paid under the Federal milk marketing orders issued under section 608c of this title ;
+- **(a)** In general The order shall provide that each fluid milk processor shall pay an assessment on each unit of fluid milk product that such person processes and markets commercially in consumer-type packages in the United States.
+- **(b)** No effect on producer prices Such assessments shall not—
+  - **(1)** reduce the prices paid under the Federal milk marketing orders issued under section 608c of this title;
   - **(2)** otherwise be deducted from the amounts that handlers must pay to producers for fluid milk products sold to a processor; or
   - **(3)** otherwise be deducted from the price of milk paid to a producer by a handler, as determined by the Secretary.
-- **(c)**
-  - **(1)** Assessments required under subsection (a) shall be remitted by the fluid milk processor directly to the Board in accordance with the order and regulations issued by the Secretary.
-  - **(2)** Each processor who is responsible for the remittance of an assessment under paragraph (1) shall remit the assessment to the Board not later than the last day of the month following the month that the milk being assessed was marketed.
-  - **(3)** Remittances shall be verified by market administrators and State regulatory officials, and local and State Agricultural Stabilization and Conservation Service offices, as provided by the Secretary.
-- **(d)** Not more than one assessment may be assessed under this section for the purposes of this chapter on a processor for any unit of fluid milk product.
-- **(e)** Producer-handlers that are required to pay the assessment imposed under section 4504(g) of this title , and that are fluid milk processors, shall also be responsible for the additional assessment imposed by this section.
-- **(f)** Except as provided in section 6415(b) of this title , the rate of assessment prescribed by the order shall be 20 cents per hundredweight of fluid milk products marketed.
+- **(c)** Remitting assessments
+  - **(1)** In general Assessments required under subsection (a) shall be remitted by the fluid milk processor directly to the Board in accordance with the order and regulations issued by the Secretary.
+  - **(2)** Time to remit assessment Each processor who is responsible for the remittance of an assessment under paragraph (1) shall remit the assessment to the Board not later than the last day of the month following the month that the milk being assessed was marketed.
+  - **(3)** Verification Remittances shall be verified by market administrators and State regulatory officials, and local and State Agricultural Stabilization and Conservation Service offices, as provided by the Secretary.
+- **(d)** Limitation on assessments Not more than one assessment may be assessed under this section for the purposes of this chapter on a processor for any unit of fluid milk product.
+- **(e)** Producer-handlers Producer-handlers that are required to pay the assessment imposed under section 4504(g) of this title, and that are fluid milk processors, shall also be responsible for the additional assessment imposed by this section.
+- **(f)** Processor assessment rate Except as provided in section 6415(b) of this title, the rate of assessment prescribed by the order shall be 20 cents per hundredweight of fluid milk products marketed.
 
 ## Source Credit
 
 *([Pub. L. 101–624, title XIX, § 1999J](https://www.govinfo.gov/link/plaw/101/public/624), Nov. 28, 1990, [104 Stat. 3921](https://www.govinfo.gov/link/statute/104/3921); [Pub. L. 103–72, § 2(b)](https://www.govinfo.gov/link/plaw/103/public/72), Aug. 11, 1993, [107 Stat. 717](https://www.govinfo.gov/link/statute/107/717).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1993—Subsec. (e). Pub. L. 103–72 inserted “, and that are fluid milk processors,” after “section 4504(g) of this title”.

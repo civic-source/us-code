@@ -3,9 +3,9 @@ title: "Section 5611 - Definitions"
 usc_title: 25
 usc_section: "5611"
 chapter: 48
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 5611"
-generated_at: "2026-11-23T21:25:54.737Z"
+generated_at: "2026-11-29T16:07:50.371Z"
 status: "active"
 ---
 
@@ -13,10 +13,16 @@ status: "active"
 
 In this subchapter:
 
-  - **(1)** The term “Indian tribe” has the meaning given the term in the Indian Self-Determination and Education Assistance Act ( 25 U.S.C. 450b ). 1 1 See References in Text note below.
-  - **(2)** The term “Project” means the Indian trust asset management demonstration project established under section 5612(a) of this title .
-  - **(3)** The term “Secretary” means the Secretary of the Interior.
+- **(1)** Indian tribe The term “Indian tribe” has the meaning given the term in the Indian Self-Determination and Education Assistance Act (25 U.S.C. 450b).1 1 See References in Text note below.
+- **(2)** Project The term “Project” means the Indian trust asset management demonstration project established under section 5612(a) of this title.
+- **(3)** Secretary The term “Secretary” means the Secretary of the Interior.
 
 ## Source Credit
 
 *([Pub. L. 114–178, title II, § 202](https://www.govinfo.gov/link/plaw/114/public/178), June 22, 2016, [130 Stat. 433](https://www.govinfo.gov/link/statute/130/433).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text The Indian Self-Determination and Education Assistance Act, referred to in par. (1), is Pub. L. 93–638, Jan. 4, 1975, 88 Stat. 2203, which was classified principally to subchapter II (§ 450 et seq.) of chapter 14 of this title prior to editorial reclassification as chapter 46 (§ 5301 et seq.) of this title. Definitions of terms in the Act were contained in section 450b of this title, which was editorially reclassified as section 5304 of this title. For complete classification of this Act to the Code, see Short Title note set out under section 5301 of this title and Tables.

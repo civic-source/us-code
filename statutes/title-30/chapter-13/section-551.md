@@ -3,9 +3,9 @@ title: "Section 551 - Declaration of policy"
 usc_title: 30
 usc_section: "551"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 551"
-generated_at: "2026-11-23T21:26:00.384Z"
+generated_at: "2026-11-29T16:07:55.814Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ It is recognized that outcrop and underground fires in coal formations involve s
 ## Source Credit
 
 *(Aug. 31, 1954, ch. 1156, § 1, [68 Stat. 1009](https://www.govinfo.gov/link/statute/68/1009).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Coal Formations Pub. L. 102–486, title XXV, § 2504(d)(1), (2), Oct. 24, 1992, 106 Stat. 3105, 3106, provided that: “(1) In furtherance of the purposes of the Act of August 31, 1954 (30 U.S.C. 551–558) the Secretary of the Interior, acting through the Director of the Office of Surface Mining Reclamation and Enforcement, shall, upon application by a State, enter into a cooperative agreement with any such State that has an approved abandoned mine reclamation program pursuant to section 405 of the Surface Mining Control and Reclamation Act of 1977 [30 U.S.C. 1235] to undertake the activities referred to in section 3(b) of the Act of August 31, 1954 (30 U.S.C. 553(b)). The Secretary shall immediately enter into such cooperative agreement upon application by a State. Any such cooperative agreement shall not be subject to review or approval by the Appalachian Regional Development Commission. “(2) For the purposes of the cooperative agreements entered into pursuant to paragraph (1), the requirements of section 5 of the Act of August 31, 1954 (30 U.S.C. 555) are hereby waived.”

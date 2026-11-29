@@ -3,9 +3,9 @@ title: "Section 3161 - Congressional declaration of findings"
 usc_title: 16
 usc_section: "3161"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 3161"
-generated_at: "2026-11-23T21:25:51.961Z"
+generated_at: "2026-11-29T16:07:47.346Z"
 status: "active"
 ---
 
@@ -20,3 +20,8 @@ Congress finds that—
 ## Source Credit
 
 *([Pub. L. 96–487, title XI, § 1101](https://www.govinfo.gov/link/plaw/96/public/487), Dec. 2, 1980, [94 Stat. 2457](https://www.govinfo.gov/link/statute/94/2457).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in subsec. (c), is Pub. L 96–487, Dec. 2, 1980, 94 Stat. 2371, known as the Alaska National Interest Lands Conservation Act. For complete classification of this Act to the Code, see Short Title note set out under section 3101 of this title and Tables.

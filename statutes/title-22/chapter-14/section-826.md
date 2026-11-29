@@ -1,13 +1,22 @@
 ---
-title: "Section 826 - Repealed. Pub. L. 96–465, title II, § 2205(1) , Oct. 17, 1980 , 94 Stat. 2159"
+title: "Section 826 - Repealed. Pub. L. 96–465, title II, § 2205(1), Oct. 17, 1980, 94 Stat. 2159"
 usc_title: 22
 usc_section: "826"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 826"
-generated_at: "2026-11-23T21:25:58.390Z"
+generated_at: "2026-11-29T16:07:53.300Z"
 status: "repealed"
 ---
 
-# § 826. Repealed. Pub. L. 96–465, title II, § 2205(1) , Oct. 17, 1980 , 94 Stat. 2159
+# § 826. Repealed. Pub. L. 96–465, title II, § 2205(1), Oct. 17, 1980, 94 Stat. 2159
 
+
+## Notes
+
+Section, act Aug. 13, 1946, ch. 957, title II, § 211, 60 Stat. 1001, related to composition and duties of Board of Foreign Service.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Feb. 15, 1981, except as otherwise provided, see section 2403 of Pub. L. 96–465, set out as an Effective Date note under section 3901 of this title.
+Executive Documents
+Executive Order No. 10522 Ex. Ord. No. 10522, Mar. 26, 1954, 19 F.R. 1689, was transferred to a note set out under section 3922 of this title.
+Executive Order No. 11264 Ex. Ord. No. 11264, Dec. 31, 1965, 31 F.R. 67, as amended, was transferred to a note set out under section 3930 of this title.

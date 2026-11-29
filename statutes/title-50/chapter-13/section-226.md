@@ -3,9 +3,9 @@ title: "Section 226 - Protection of liens on condemned vessels"
 usc_title: 50
 usc_section: "226"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 226"
-generated_at: "2026-11-23T21:26:38.901Z"
+generated_at: "2026-11-29T16:08:28.735Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In all cases wherein any vessel, or other property, is condemned in any proceedi
 ## Source Credit
 
 *(R.S. § 5322.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 5322 derived from act Mar. 3, 1863, ch. 90, 12 Stat. 762.

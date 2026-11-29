@@ -3,17 +3,24 @@ title: "Section 2154 - International atomic pool"
 usc_title: 42
 usc_section: "2154"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2154"
-generated_at: "2026-11-23T21:26:32.345Z"
+generated_at: "2026-11-29T16:08:22.878Z"
 status: "active"
 ---
 
 # § 2154. International atomic pool
 
-The President is authorized to enter into an international arrangement with a group of nations providing for international cooperation in the nonmilitary applications of atomic energy and he may thereafter cooperate with that group of nations pursuant to sections 2074(a), 2077, 2094, 2112, 2133, 2134, or 2164(a) of this title: Provided, however , That the cooperation is undertaken pursuant to an agreement for cooperation entered into in accordance with section 2153 of this title .
+The President is authorized to enter into an international arrangement with a group of nations providing for international cooperation in the nonmilitary applications of atomic energy and he may thereafter cooperate with that group of nations pursuant to sections 2074(a), 2077, 2094, 2112, 2133, 2134, or 2164(a) of this title: Provided, however, That the cooperation is undertaken pursuant to an agreement for cooperation entered into in accordance with section 2153 of this title.
 
 
 ## Source Credit
 
 *(Aug. 1, 1946, ch. 724, title I, § 124, as added Aug. 30, 1954, ch. 1073, § 1, [68 Stat. 940](https://www.govinfo.gov/link/statute/68/940); amended [Pub. L. 93–377, § 5](https://www.govinfo.gov/link/plaw/93/public/377), Aug. 17, 1974, [88 Stat. 475](https://www.govinfo.gov/link/statute/88/475); renumbered title I, [Pub. L. 102–486, title IX, § 902(a)(8)](https://www.govinfo.gov/link/plaw/102/public/486), Oct. 24, 1992, [106 Stat. 2944](https://www.govinfo.gov/link/statute/106/2944).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1974—Pub. L. 93–377 substituted reference to section 2074(a) of this title for reference to section 2074 of this title.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Atomic Energy Commission abolished and functions transferred by sections 5814 and 5841 of this title. See also Transfer of Functions notes set out under those sections.

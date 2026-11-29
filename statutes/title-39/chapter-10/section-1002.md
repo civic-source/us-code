@@ -3,9 +3,9 @@ title: "Section 1002 - Political recommendations"
 usc_title: 39
 usc_section: "1002"
 chapter: 10
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "39 U.S.C. § 1002"
-generated_at: "2026-11-23T21:26:12.772Z"
+generated_at: "2026-11-29T16:08:08.117Z"
 status: "active"
 ---
 
@@ -27,8 +27,16 @@ status: "active"
   - **(3)** the statement is furnished pursuant to a request made by an authorized representative of the Government of the United States solely in order to determine whether such person meets the loyalty, suitability, and character requirements for employment with the Government of the United States; or
   - **(4)** the statement is furnished by a former employer of such person pursuant to a request of the Postal Service, and consists solely of an evaluation of the work performance, ability, aptitude, and general qualifications of such person during his employment with such former employer.
 - **(f)** The Postal Service shall take any action it determines necessary and proper, including but not limited to suspension, removal from office, or disqualification from the Postal Service, to enforce the provisions of this section.
-- **(g)** The provisions of this section shall not affect the right of an officer or employee of the Postal Service to petition Congress as authorized by section 7211 of title 5 .
+- **(g)** The provisions of this section shall not affect the right of an officer or employee of the Postal Service to petition Congress as authorized by section 7211 of title 5.
 
 ## Source Credit
 
 *([Pub. L. 91–375](https://www.govinfo.gov/link/plaw/91/public/375), Aug. 12, 1970, [84 Stat. 729](https://www.govinfo.gov/link/statute/84/729); [Pub. L. 95–454, title VII, § 703(c)(5)](https://www.govinfo.gov/link/plaw/95/public/454), Oct. 13, 1978, [92 Stat. 1217](https://www.govinfo.gov/link/statute/92/1217); [Pub. L. 109–435, title VI, § 604(a)](https://www.govinfo.gov/link/plaw/109/public/435), Dec. 20, 2006, [120 Stat. 3241](https://www.govinfo.gov/link/statute/120/3241).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2006—Subsec. (a). Pub. L. 109–435 substituted “Postal Regulatory Commission” for “Postal Rate Commission”. 1978—Subsec. (g). Pub. L. 95–454 substituted “section 7211” for “section 7102”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1978 Amendment Amendment by Pub. L. 95–454 effective 90 days after Oct. 13, 1978, see section 907 of Pub. L. 95–454, set out as a note under section 1101 of Title 5, Government Organization and Employees.
+Effective Date Section effective Mar. 1, 1971, pursuant to Resolution No. 71–13 of the Board of Governors. See section 15(a) of Pub. L. 91–375, set out as a note preceding section 101 of this title.

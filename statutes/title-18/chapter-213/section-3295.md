@@ -3,9 +3,9 @@ title: "Section 3295 - Arson offenses"
 usc_title: 18
 usc_section: "3295"
 chapter: 213
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3295"
-generated_at: "2026-11-23T21:25:44.198Z"
+generated_at: "2026-11-29T16:07:41.333Z"
 status: "active"
 ---
 

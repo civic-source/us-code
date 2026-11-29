@@ -3,9 +3,9 @@ title: "Section 243 - Exclusion of jurors on account of race or color"
 usc_title: 18
 usc_section: "243"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 243"
-generated_at: "2026-11-23T21:25:43.956Z"
+generated_at: "2026-11-29T16:07:41.080Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ No citizen possessing all other qualifications which are or may be prescribed by
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 696](https://www.govinfo.gov/link/statute/62/696).)*
+
+## Notes
+
+Historical and Revision Notes Based on section 44 of title 8, U.S.C., 1940 ed., Aliens and Nationality (Mar. 1, 1875, ch. 114, § 4, 18 Stat. 336). Words “be deemed guilty of a misdemeanor, and” were deleted as unnecessary in view of definition of misdemeanor in section 1 of this title. Words “on conviction thereof” were omitted as unnecessary, since punishment follows only after conviction. Minimum punishment provisions were omitted. (See reviser’s note under section 203 of this title.) Minor changes in phraseology were made.

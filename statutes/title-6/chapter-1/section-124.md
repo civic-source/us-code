@@ -3,16 +3,16 @@ title: "Section 124 - Homeland Security Advisory System"
 usc_title: 6
 usc_section: "124"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 124"
-generated_at: "2026-11-23T21:25:25.748Z"
+generated_at: "2026-11-29T16:07:23.968Z"
 status: "active"
 ---
 
 # § 124. Homeland Security Advisory System
 
-- **(a)** The Secretary shall administer the Homeland Security Advisory System in accordance with this section to provide advisories or warnings regarding the threat or risk that acts of terrorism will be committed on the homeland to Federal, State, local, and tribal government authorities and to the people of the United States, as appropriate. The Secretary shall exercise primary responsibility for providing such advisories or warnings.
-- **(b)** In administering the Homeland Security Advisory System, the Secretary shall—
+- **(a)** Requirement The Secretary shall administer the Homeland Security Advisory System in accordance with this section to provide advisories or warnings regarding the threat or risk that acts of terrorism will be committed on the homeland to Federal, State, local, and tribal government authorities and to the people of the United States, as appropriate. The Secretary shall exercise primary responsibility for providing such advisories or warnings.
+- **(b)** Required elements In administering the Homeland Security Advisory System, the Secretary shall—
   - **(1)** establish criteria for the issuance and revocation of such advisories or warnings;
   - **(2)** develop a methodology, relying on the criteria established under paragraph (1), for the issuance and revocation of such advisories or warnings;
   - **(3)** provide, in each such advisory or warning, specific information and advice regarding appropriate protective measures and countermeasures that may be taken in response to the threat or risk, at the maximum level of detail practicable to enable individuals, government entities, emergency response providers, and the private sector to act appropriately;

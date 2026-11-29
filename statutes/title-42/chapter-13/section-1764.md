@@ -1,13 +1,17 @@
 ---
-title: "Section 1764 - Repealed. Pub. L. 94–105, § 22 , Oct. 7, 1975 , 89 Stat. 528"
+title: "Section 1764 - Repealed. Pub. L. 94–105, § 22, Oct. 7, 1975, 89 Stat. 528"
 usc_title: 42
 usc_section: "1764"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1764"
-generated_at: "2026-11-23T21:26:32.142Z"
+generated_at: "2026-11-29T16:08:22.721Z"
 status: "repealed"
 ---
 
-# § 1764. Repealed. Pub. L. 94–105, § 22 , Oct. 7, 1975 , 89 Stat. 528
+# § 1764. Repealed. Pub. L. 94–105, § 22, Oct. 7, 1975, 89 Stat. 528
 
+
+## Notes
+
+Section, act June 4, 1946, ch. 281, § 15, as added June 30, 1971, Pub. L. 92–32, § 1, 85 Stat. 85, authorized use, during fiscal 1971, of not to exceed $35,000,000 from section 612c of Title 7, and not to exceed $100,000,000 during fiscal 1972 to carry out provisions of this chapter, with unexpended funds to remain available in accordance with last sentence of section 1752 of this title.

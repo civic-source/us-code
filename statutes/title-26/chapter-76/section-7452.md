@@ -3,9 +3,9 @@ title: "Section 7452 - Representation of parties"
 usc_title: 26
 usc_section: "7452"
 chapter: 76
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 7452"
-generated_at: "2026-11-23T21:26:06.967Z"
+generated_at: "2026-11-29T16:08:02.538Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary shall be represented by the Chief Counsel for the Internal Revenue
 ## Source Credit
 
 *(Aug. 16, 1954, ch. 736, 68A Stat. 884; [Pub. L. 86–368, § 2(a)](https://www.govinfo.gov/link/plaw/86/public/368), Sept. 22, 1959, [73 Stat. 648](https://www.govinfo.gov/link/statute/73/648); [Pub. L. 94–455, title XIX, § 1906(b)(13)(A)](https://www.govinfo.gov/link/plaw/94/public/455), Oct. 4, 1976, [90 Stat. 1834](https://www.govinfo.gov/link/statute/90/1834).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1976—Pub. L. 94–455 struck out “or his delegate” after “Secretary”. 1959—Pub. L. 86–368 substituted “Chief Counsel for the Internal Revenue Service or his delegate” for “Assistant General Counsel of the Treasury Department serving as Chief Counsel of the Internal Revenue Service, or the delegate of such Chief Counsel,”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1959 Amendment Amendment by Pub. L. 86–368 effective when Chief Counsel for Internal Revenue Service first appointed pursuant to amendment of section 7801 of this title by Pub. L. 86–368 qualifies and takes office, see section 3 of Pub. L. 86–368, set out as a note under section 7801 of this title.

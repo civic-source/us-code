@@ -3,9 +3,9 @@ title: "Section 1212 - Violations; misdemeanor; penalties"
 usc_title: 15
 usc_section: "1212"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1212"
-generated_at: "2026-11-23T21:25:39.802Z"
+generated_at: "2026-11-29T16:07:38.219Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any person who violates section 1211 of this title shall be guilty of a misdemea
 ## Source Credit
 
 *(Aug. 2, 1956, ch. 890, § 2, [70 Stat. 953](https://www.govinfo.gov/link/statute/70/953).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Functions of Secretary of Commerce and Federal Trade Commission under this chapter transferred to Consumer Product Safety Commission, see section 2079 of this title.

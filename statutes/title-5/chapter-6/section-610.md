@@ -3,9 +3,9 @@ title: "Section 610 - Periodic review of rules"
 usc_title: 5
 usc_section: "610"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 610"
-generated_at: "2026-11-23T21:25:23.083Z"
+generated_at: "2026-11-29T16:07:21.153Z"
 status: "active"
 ---
 
@@ -23,3 +23,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 96–354, § 3(a)](https://www.govinfo.gov/link/plaw/96/public/354), Sept. 19, 1980, [94 Stat. 1169](https://www.govinfo.gov/link/statute/94/1169).)*
+
+## Notes
+
+Editorial Notes
+References in Text The effective date of this chapter, referred to in subsec. (a), is Jan. 1, 1981. See Effective Date note set out under section 601 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1981, see section 4 of Pub. L. 96–354, set out as a note under section 601 of this title.

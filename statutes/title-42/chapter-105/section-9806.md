@@ -3,9 +3,9 @@ title: "Section 9806 - Establishment and scope of programs"
 usc_title: 42
 usc_section: "9806"
 chapter: 105
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 9806"
-generated_at: "2026-11-23T21:26:33.277Z"
+generated_at: "2026-11-29T16:08:23.668Z"
 status: "active"
 ---
 
@@ -20,4 +20,13 @@ status: "active"
 
 ## Source Credit
 
-*([Pub. L. 97–35, title VI, § 617](https://www.govinfo.gov/link/plaw/97/public/35), Aug. 13, 1981, [95 Stat. 491](https://www.govinfo.gov/link/statute/95/491); [Pub. L. 105–277, div. A, § 101(f) [title VIII, § 405(d)(40), (f)(31)]](https://www.govinfo.gov/link/plaw/105/public/277), Oct. 21, 1998, [112 Stat. 2681–337](https://www.govinfo.gov/link/statute/112/2681), 2681–427, 2681–434.)*
+*([Pub. L. 97–35, title VI, § 617](https://www.govinfo.gov/link/plaw/97/public/35), Aug. 13, 1981, [95 Stat. 491](https://www.govinfo.gov/link/statute/95/491); [Pub. L. 105–277, div. A, § 101(f) \[title VIII, § 405(d)(40), (f)(31)\]](https://www.govinfo.gov/link/plaw/105/public/277), Oct. 21, 1998, [112 Stat. 2681–337](https://www.govinfo.gov/link/statute/112/2681), 2681–427, 2681–434.)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text The Workforce Investment Act of 1998, referred to in subsec. (a)(3), is Pub. L. 105–220, Aug. 7, 1998, 112 Stat. 936, and was repealed by Pub. L. 113–128, title V, §§ 506, 511(a), July 22, 2014, 128 Stat. 1703, 1705, effective July 1, 2015. Title I of the Act was classified principally to former chapter 30 (former § 2801 et seq.) of Title 29, Labor. Pursuant to section 3361(a) of Title 29, references to a provision of the Workforce Investment Act of 1998 are deemed to refer to the corresponding provision of the Workforce Innovation and Opportunity Act, Pub. L. 113–128, July 22, 2014, 128 Stat. 1425, effective July 1, 2015. For complete classification of the Workforce Investment Act of 1998 to the Code, see Tables. For complete classification of the Workforce Innovation and Opportunity Act to the Code, see Short Title note set out under section 3101 of this title and Tables.
+Amendments 1998—Subsec. (a)(3). Pub. L. 105–277, § 101(f) [title VIII, § 405(f)(31)], struck out “the Job Training Partnership Act or” after “activities described in”. Pub. L. 105–277, § 101(f) [title VIII, § 405(d)(40)], substituted “activities such as the activities described in the Job Training Partnership Act or title I of the Workforce Investment Act of 1998” for “activities such as those described in the Comprehensive Employment and Training Act”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1998 Amendment Amendment by section 101(f) [title VIII, § 405(d)(40)] of Pub. L. 105–277 effective Oct. 21, 1998, and amendment by section 101(f) [title VIII, § 405(f)(31)] of Pub. L. 105–277 effective July 1, 2000, see section 101(f) [title VIII, § 405(g)(1), (2)(B)] of Pub. L. 105–277, set out as a note under section 3502 of Title 5, Government Organization and Employees.

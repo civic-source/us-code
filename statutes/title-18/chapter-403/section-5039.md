@@ -3,9 +3,9 @@ title: "Section 5039 - Commitment"
 usc_title: 18
 usc_section: "5039"
 chapter: 403
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 5039"
-generated_at: "2026-11-23T21:25:44.249Z"
+generated_at: "2026-11-29T16:07:41.402Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ No juvenile committed, whether pursuant to an adjudication of delinquency or con
 ## Source Credit
 
 *(Added [Pub. L. 93–415, title V, § 509](https://www.govinfo.gov/link/plaw/93/public/415), Sept. 7, 1974, [88 Stat. 1138](https://www.govinfo.gov/link/statute/88/1138); amended [Pub. L. 103–322, title XIV, § 140003](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2032](https://www.govinfo.gov/link/statute/108/2032).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 inserted “, whether pursuant to an adjudication of delinquency or conviction for an offense,” after “committed” in first par.
+Statutory Notes and Related Subsidiaries
+Repeals Pub. L. 93–415, title V, § 509, Sept. 7, 1974, 88 Stat. 1138, cited as a credit to this section, was repealed by Pub. L. 115–385, title III, § 307, Dec. 21, 2018, 132 Stat. 5152.

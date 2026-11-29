@@ -3,9 +3,9 @@ title: "Section 685 - Construction by commission of restraining works, etc.; use
 usc_title: 33
 usc_section: "685"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 685"
-generated_at: "2026-11-23T21:26:11.326Z"
+generated_at: "2026-11-29T16:08:06.556Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Said commission, in order that such material as is now or may hereafter be lodge
 ## Source Credit
 
 *(Mar. 1, 1893, ch. 183, § 25, [27 Stat. 511](https://www.govinfo.gov/link/statute/27/511).)*
+
+## Notes
+
+Editorial Notes
+References in Text Executive Document Numbered 267, referred to in text, contained a report by a board of engineers created by act Oct. 1, 1888, ch. 1057, 25 Stat. 498. Executive Document Numbered 98, referred to in text, contained a report of Lieut. Col. G. H. Mendell, Corps of Engineers, U.S.A., dated Jan. 26, 1882, prepared pursuant to a provision in act June 14, 1880, ch. 211, 21 Stat. 196.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions California Debris Commission abolished and functions transferred to Secretary of the Army by Pub. L. 99–662, title XI, § 1106, Nov. 17, 1986, 100 Stat. 4229, set out as a note under section 661 of this title.

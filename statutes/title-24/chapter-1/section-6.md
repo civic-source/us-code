@@ -3,9 +3,9 @@ title: "Section 6 - Pension paid to fund for benefit of naval hospital"
 usc_title: 24
 usc_section: "6"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "24 U.S.C. § 6"
-generated_at: "2026-11-23T21:25:53.403Z"
+generated_at: "2026-11-29T16:07:48.797Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Whenever any officer, seaman, or marine entitled to a pension is admitted to a n
 ## Source Credit
 
 *(R.S. § 4813; May 4, 1898, ch. 234, [30 Stat. 377](https://www.govinfo.gov/link/statute/30/377); Mar. 3, 1899, ch. 421, [30 Stat. 1027](https://www.govinfo.gov/link/statute/30/1027); June 30, 1914, ch. 130, [38 Stat. 398](https://www.govinfo.gov/link/statute/38/398).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 4813 derived from act Feb. 26, 1811, ch. 26, § 5, 2 Stat. 650.

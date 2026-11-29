@@ -3,9 +3,9 @@ title: "Section 4638 - Transfers of surplus property"
 usc_title: 42
 usc_section: "4638"
 chapter: 61
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4638"
-generated_at: "2026-11-23T21:26:32.683Z"
+generated_at: "2026-11-29T16:08:23.153Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Administrator of General Services is authorized to transfer to a State agenc
 ## Source Credit
 
 *([Pub. L. 91–646, title II, § 218](https://www.govinfo.gov/link/plaw/91/public/646), Jan. 2, 1971, [84 Stat. 1902](https://www.govinfo.gov/link/statute/84/1902); [Pub. L. 100–17, title IV, § 414](https://www.govinfo.gov/link/plaw/100/public/17), Apr. 2, 1987, [101 Stat. 255](https://www.govinfo.gov/link/statute/101/255).)*
+
+## Notes
+
+Editorial Notes
+Codification In text, “chapters 1 to 11 of title 40 and division C (except sections 3302, 3307(e), 3501(b), 3509, 3906, 4710, and 4711) of subtitle I of title 41” substituted for “the Federal Property and Administrative Services Act of 1949, as amended” on authority of Pub. L. 107–217, § 5(c), Aug. 21, 2002, 116 Stat. 1303, which Act enacted Title 40, Public Buildings, Property, and Works, and Pub. L. 111–350, § 6(c), Jan. 4, 2011, 124 Stat. 3854, which Act enacted Title 41, Public Contracts.
+Amendments 1987—Pub. L. 100–17 inserted “net” after “all”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1987 Amendment Amendment by Pub. L. 100–17 effective on effective date provided in regulations promulgated under section 4633 of this title (as amended by section 412 of Pub. L. 100–17), but not later than 2 years after Apr. 2, 1987, see section 418 of Pub. L. 100–17, set out as a note under section 4601 of this title.

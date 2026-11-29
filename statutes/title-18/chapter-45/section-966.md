@@ -3,9 +3,9 @@ title: "Section 966 - Departure of vessel forbidden for false statements"
 usc_title: 18
 usc_section: "966"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 966"
-generated_at: "2026-11-23T21:25:44.021Z"
+generated_at: "2026-11-29T16:07:41.147Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ status: "active"
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 747](https://www.govinfo.gov/link/statute/62/747); [Pub. L. 103–322, title XXXIII, § 330016(1)(L)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., §§ 35, 36 (June 15, 1917, ch. 30, title V, §§ 5, 6, 40 Stat. 222; Mar. 28, 1940, ch. 72, § 5, 54 Stat. 79). Section consolidates said sections of title 18, U.S.C., 1940 ed. Mandatory punishment provision was rephrased in the alternative. The phrase “by the head of the department or agency charged with the administration of laws relating to clearance of vessels,” was substituted for “by the Secretary of Commerce” in view of Executive Order No. 9083 (F.R. 1609) transferring functions to the Commissioner of Customs. The conspiracy provision of said section 36 was omitted as covered by section 371 of this title. See reviser’s note under that section. Minor changes of phraseology were made.
+Editorial Notes
+Amendments 1994—Subsec. (b). Pub. L. 103–322 substituted “fined under this title” for “fined not more than $10,000”.
+Executive Documents
+Transfer of Functions All offices of collector of customs, comptroller of customs, surveyor of customs, and appraiser of merchandise in Bureau of Customs of Department of the Treasury to which appointments were required to be made by President with advice and consent of Senate ordered abolished, with such offices to be terminated not later than Dec. 31, 1966, by Reorg. Plan No. 1 of 1965, eff. May 25, 1965, 30 F.R. 7035, 79 Stat. 1317, set out in the Appendix to Title 5, Government Organization and Employees. All functions of offices eliminated were already vested in Secretary of the Treasury by Reorg. Plan No. 26 of 1950, eff. July 31, 1950, 15 F.R. 4935, 64 Stat. 1280, set out in the Appendix to Title 5.

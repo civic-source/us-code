@@ -3,16 +3,16 @@ title: "Section 6946 - Rural Health Liaison"
 usc_title: 7
 usc_section: "6946"
 chapter: 98
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 6946"
-generated_at: "2026-11-23T21:25:28.407Z"
+generated_at: "2026-11-29T16:07:26.579Z"
 status: "active"
 ---
 
 # § 6946. Rural Health Liaison
 
-- **(a)** The Secretary shall establish in the Department the position of Rural Health Liaison.
-- **(b)** The Rural Health Liaison shall—
+- **(a)** Authorization The Secretary shall establish in the Department the position of Rural Health Liaison.
+- **(b)** Duties The Rural Health Liaison shall—
   - **(1)** in consultation with the Secretary of Health and Human Services, coordinate the role of the Department with respect to rural health;
   - **(2)** integrate across the Department the strategic planning and activities relating to rural health;
   - **(3)** improve communication relating to rural health within the Department and between Federal agencies;

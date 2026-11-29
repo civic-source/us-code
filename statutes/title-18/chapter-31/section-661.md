@@ -3,9 +3,9 @@ title: "Section 661 - Within special maritime and territorial jurisdiction"
 usc_title: 18
 usc_section: "661"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 661"
-generated_at: "2026-11-23T21:25:43.985Z"
+generated_at: "2026-11-29T16:07:41.107Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, within the special maritime and territorial jurisdiction of the United 
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 731](https://www.govinfo.gov/link/statute/62/731); [Pub. L. 103–322, title XXXIII, § 330016(1)(H)](https://www.govinfo.gov/link/plaw/103/public/322), (K), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147); [Pub. L. 104–294, title VI](https://www.govinfo.gov/link/plaw/104/public/294), §§ 601(a)(3), 606(a), Oct. 11, 1996, [110 Stat. 3498](https://www.govinfo.gov/link/statute/110/3498), 3511.)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 466 (Mar. 4, 1909, ch. 321, § 287, 35 Stat. 1144). Words “within the special maritime and territorial jurisdiction of the United States” were inserted to conform with section 7 of this title. (See reviser’s note under that section.) The maximum fine and imprisonment provisions were modified and “five years” and “$5,000” substituted for “ten years” and “$10,000” and the sum of $100 was substituted for $50 as more in accord with other sections of this chapter. (See section 641 of this title.) Minor changes were made in phraseology.
+Editorial Notes
+Amendments 1996—Pub. L. 104–294, in second par., substituted “$1,000” for “$100” and substituted “fine under this title” for “fine of under this title” in two places. 1994—Pub. L. 103–322, in second par., substituted “under this title” for “not more than $5,000” after “another, by a fine of” and for “not more than $1,000” after “cases, by a fine of”.

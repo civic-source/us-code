@@ -3,9 +3,9 @@ title: "Section 2207 - Reports"
 usc_title: 7
 usc_section: "2207"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2207"
-generated_at: "2026-11-23T21:25:28.283Z"
+generated_at: "2026-11-29T16:07:26.405Z"
 status: "active"
 ---
 
@@ -17,3 +17,14 @@ The Secretary of Agriculture shall annually make a general report in writing of 
 ## Source Credit
 
 *(R.S. §§ 528, 529; Feb. 9, 1889, ch. 122, §§ 1, 4, [25 Stat. 659](https://www.govinfo.gov/link/statute/25/659); May 29, 1928, ch. 901, § 1(101), [45 Stat. 993](https://www.govinfo.gov/link/statute/45/993); Aug. 30, 1954, ch. 1076, § 1(6), [68 Stat. 966](https://www.govinfo.gov/link/statute/68/966).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. §§ 528 and 529 derived from the following acts: May 15, 1862, ch. 72, § 3, 12 Stat. 387; Mar. 2, 1867, § 1, 14 Stat. 440, 445. Section was formerly classified to section 557 of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 6, 1966, 80 Stat. 378.
+Amendments 1954—Act Aug. 30, 1954, struck out provision in first sentence which required that the annual report should contain an account of all moneys received and expended by the Secretary. 1928—Act May 29, 1928, struck out requirement that there be included a statement of expenditures from contingent appropriations.
+Statutory Notes and Related Subsidiaries
+Change of Name “Secretary of Agriculture” substituted in text for “Commissioner of Agriculture” pursuant to sections 1 and 4 of act Feb. 9, 1889, which are classified to section 2202 of this title. See, also, section 2205 of this title.
+Unavailability of Department Funds To Produce Part 2 of Annual Report Pub. L. 103–111, title I, Oct. 21, 1993, 107 Stat. 1048, provided in part: “That hereafter, none of the funds available to the Department of Agriculture may be used to produce part 2 of the annual report of the Secretary (known as the Yearbook of Agriculture).”
+Executive Documents
+Transfer of Functions Functions of all officers, agencies, and employees of Department of Agriculture transferred, with certain exceptions, to Secretary of Agriculture by 1953 Reorg. Plan No. 2, § 1, eff. June 4, 1953, 18 F.R. 3219, 67 Stat. 633, set out as a note under section 2201 of this title.

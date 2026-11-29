@@ -3,9 +3,9 @@ title: "Section 939 - Authorization of appropriations"
 usc_title: 30
 usc_section: "939"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 939"
-generated_at: "2026-11-23T21:26:00.408Z"
+generated_at: "2026-11-29T16:07:55.841Z"
 status: "active"
 ---
 

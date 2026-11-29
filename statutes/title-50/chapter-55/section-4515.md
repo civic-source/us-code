@@ -3,9 +3,9 @@ title: "Section 4515 - Presidential power to ration gasoline among classes of en
 usc_title: 50
 usc_section: "4515"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 4515"
-generated_at: "2026-11-23T21:26:39.101Z"
+generated_at: "2026-11-29T16:08:29.080Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Nothing in this chapter shall be construed to authorize the President to institu
 ## Source Credit
 
 *(Sept. 8, 1950, ch. 932, title I, § 105, as added [Pub. L. 96–294, title I, § 103](https://www.govinfo.gov/link/plaw/96/public/294), June 30, 1980, [94 Stat. 617](https://www.govinfo.gov/link/statute/94/617).)*
+
+## Notes
+
+Termination of Section For termination of section, see section 4564(a) of this title.
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning act Sept. 8, 1950, ch. 932, 64 Stat. 798, known as the Defense Production Act of 1950, which is classified principally to this chapter. For complete classification of this Act to the Code, see section 4501 of this title and Tables.
+Codification Section was formerly classified to section 2075 of the former Appendix to this title prior to editorial reclassification and renumbering as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective June 30, 1980, see section 107 of Pub. L. 96–294, set out as an Effective Date of 1980 Amendment note under section 4502 of this title.

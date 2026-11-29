@@ -3,9 +3,9 @@ title: "Section 312 - Appointment oath"
 usc_title: 32
 usc_section: "312"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "32 U.S.C. § 312"
-generated_at: "2026-11-23T21:26:08.287Z"
+generated_at: "2026-11-29T16:08:04.086Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Each person who is appointed as an officer of the National Guard shall subscribe
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 312 | 32:112. | June 3, 1916, ch. 134, § 73 (1st par.); restated June 15, 1933, ch. 87, § 11 (1st par.), 48 Stat. 157 ; July 9, 1952, ch. 608, § 806(c) , 66 Stat. 507 . |
+| 312 | 32:112. | June 3, 1916, ch. 134, § 73 (1st par.); restated June 15, 1933, ch. 87, § 11 (1st par.), 48 Stat. 157; July 9, 1952, ch. 608, § 806(c), 66 Stat. 507. |
 
 
 Historical and Revision Notes
@@ -36,3 +36,7 @@ July 9, 1952, ch. 608, § 806(c)
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 603.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 312 32:112. June 3, 1916, ch. 134, § 73 (1st par.); restated June 15, 1933, ch. 87, § 11 (1st par.), 48 Stat. 157; July 9, 1952, ch. 608, § 806(c), 66 Stat. 507. The words “Each person who is appointed as an” are inserted for clarity.

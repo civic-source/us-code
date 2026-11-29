@@ -3,9 +3,9 @@ title: "Section 2312 - Comments on certain changes in operations of reservoirs"
 usc_title: 33
 usc_section: "2312"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 2312"
-generated_at: "2026-11-23T21:26:11.441Z"
+generated_at: "2026-11-29T16:08:06.759Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Before the Secretary may make changes in the operation of any reservoir which wi
 ## Source Credit
 
 *([Pub. L. 100–676, § 5](https://www.govinfo.gov/link/plaw/100/public/676), Nov. 17, 1988, [102 Stat. 4022](https://www.govinfo.gov/link/statute/102/4022).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Water Resources Development Act of 1988, and not as part of the Water Resources Development Act of 1986 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+“Secretary” Defined Secretary means the Secretary of the Army, see section 2 of Pub. L. 100–676, set out as a note under section 2201 of this title.

@@ -3,9 +3,9 @@ title: "Section 1396 - Internal revenue taxes"
 usc_title: 28
 usc_section: "1396"
 chapter: 87
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1396"
-generated_at: "2026-11-23T21:26:01.088Z"
+generated_at: "2026-11-29T16:07:57.702Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any civil action for the collection of internal revenue taxes may be brought in 
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 936](https://www.govinfo.gov/link/statute/62/936).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 105, and section 3744 of title 26, U.S.C., 1940 ed., Internal Revenue Code (Mar. 3, 1911, ch. 231, § 44, 36 Stat. 1100; Feb. 10, 1939, ch. 2, § 3744, 53 Stat. 460). Section consolidates section 3744 of title 26, U.S.C., 1940 ed., Internal Revenue Code, with section 105 of title 28, U.S.C., 1940 ed. Words “or in the district where the return was filed” are new. This extension of venue will permit of an action in a district easily determinable for collection of revenue earned in several districts, or States, but the return for which is filed with one collector. Changes were made in phraseology.
+Senate Revision Amendment While section 3744 of Title 26, U.S.C., Internal Revenue Code [1939], is one of the sources of this section, it was eliminated from the schedule of repeals by Senate amendment. Therefore, it remains in Title 26 [I.R.C. 1939]. See 80th Congress Senate Report No. 1559.

@@ -1,13 +1,17 @@
 ---
-title: "Section 1712 - Repealed. Pub. L. 115–271, title VIII, § 8202(b)(2) , Oct. 24, 2018 , 132 Stat. 4110"
+title: "Section 1712 - Repealed. Pub. L. 115–271, title VIII, § 8202(b)(2), Oct. 24, 2018, 132 Stat. 4110"
 usc_title: 21
 usc_section: "1712"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 1712"
-generated_at: "2026-11-23T21:25:56.292Z"
+generated_at: "2026-11-29T16:07:51.415Z"
 status: "repealed"
 ---
 
-# § 1712. Repealed. Pub. L. 115–271, title VIII, § 8202(b)(2) , Oct. 24, 2018 , 132 Stat. 4110
+# § 1712. Repealed. Pub. L. 115–271, title VIII, § 8202(b)(2), Oct. 24, 2018, 132 Stat. 4110
 
+
+## Notes
+
+Section, Pub. L. 105–277, div. C, title VII, § 715, Oct. 21, 1998, 112 Stat. 2681–693; Pub. L. 109–469, title VI, § 602, Dec. 29, 2006, 120 Stat. 3533; Pub. L. 115–271, title VIII, § 8202(a), Oct. 24, 2018, 132 Stat. 4110, provided for the termination of Office of National Drug Control Policy and repealed this chapter effective Sept. 30, 2010.

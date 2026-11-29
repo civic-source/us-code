@@ -3,23 +3,23 @@ title: "Section 1377a - Green infrastructure promotion"
 usc_title: 33
 usc_section: "1377a"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 1377a"
-generated_at: "2026-11-23T21:26:11.400Z"
+generated_at: "2026-11-29T16:08:06.689Z"
 status: "active"
 ---
 
 # § 1377a. Green infrastructure promotion
 
-- **(a)** The Administrator shall promote the use of green infrastructure in, and coordinate the integration of green infrastructure into, permitting and enforcement under this chapter, planning efforts, research, technical assistance, and funding guidance of the Environmental Protection Agency.
-- **(b)** The Administrator shall ensure that the Office of Water coordinates efforts to increase the use of green infrastructure with—
+- **(a)** In general The Administrator shall promote the use of green infrastructure in, and coordinate the integration of green infrastructure into, permitting and enforcement under this chapter, planning efforts, research, technical assistance, and funding guidance of the Environmental Protection Agency.
+- **(b)** Coordination of efforts The Administrator shall ensure that the Office of Water coordinates efforts to increase the use of green infrastructure with—
   - **(1)** other Federal departments and agencies;
   - **(2)** State, tribal, and local governments; and
   - **(3)** the private sector.
-- **(c)** The Administrator shall direct each regional office of the Environmental Protection Agency, as appropriate based on local factors, and consistent with the requirements of this chapter, to promote and integrate the use of green infrastructure within the region, including through—
+- **(c)** Regional green infrastructure promotion The Administrator shall direct each regional office of the Environmental Protection Agency, as appropriate based on local factors, and consistent with the requirements of this chapter, to promote and integrate the use of green infrastructure within the region, including through—
   - **(1)** outreach and training regarding green infrastructure implementation for State, tribal, and local governments, tribal communities, and the private sector; and
   - **(2)** the incorporation of green infrastructure into permitting and other regulatory programs, codes, and ordinance development, including the requirements under consent decrees and settlement agreements in enforcement actions.
-- **(d)** The Administrator shall promote green infrastructure information-sharing, including through an internet website, to share information with, and provide technical assistance to, State, tribal, and local governments, tribal communities, the private sector, and the public, regarding green infrastructure approaches for—
+- **(d)** Green infrastructure information-sharing The Administrator shall promote green infrastructure information-sharing, including through an internet website, to share information with, and provide technical assistance to, State, tribal, and local governments, tribal communities, the private sector, and the public, regarding green infrastructure approaches for—
   - **(1)** reducing water pollution;
   - **(2)** protecting water resources;
   - **(3)** complying with regulatory requirements; and
@@ -28,3 +28,8 @@ status: "active"
 ## Source Credit
 
 *(June 30, 1948, ch. 758, title V, § 519, as added [Pub. L. 115–436, § 5(b)(2)](https://www.govinfo.gov/link/plaw/115/public/436), Jan. 14, 2019, [132 Stat. 5561](https://www.govinfo.gov/link/statute/132/5561).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 519 of act June 30, 1948, was renumbered section 520 and is set out as a note under section 1251 of this title.

@@ -3,9 +3,9 @@ title: "Section 7276d - Property protection program for power marketing administ
 usc_title: 42
 usc_section: "7276d"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 7276d"
-generated_at: "2026-11-23T21:26:33.061Z"
+generated_at: "2026-11-29T16:08:23.458Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Administrators of the Western Area Power Administration, the Southwestern Po
 ## Source Credit
 
 *([Pub. L. 107–78, § 1](https://www.govinfo.gov/link/plaw/107/public/78), Nov. 28, 2001, [115 Stat. 808](https://www.govinfo.gov/link/statute/115/808).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of the Department of Energy Organization Act which comprises this chapter.

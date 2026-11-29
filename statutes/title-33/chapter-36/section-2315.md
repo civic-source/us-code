@@ -3,9 +3,9 @@ title: "Section 2315 - Periodic statements"
 usc_title: 33
 usc_section: "2315"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 2315"
-generated_at: "2026-11-23T21:26:11.442Z"
+generated_at: "2026-11-29T16:08:06.760Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Upon receipt of a request from a non-Federal sponsor of a water resources develo
 ## Source Credit
 
 *([Pub. L. 100–676, § 10](https://www.govinfo.gov/link/plaw/100/public/676), Nov. 17, 1988, [102 Stat. 4024](https://www.govinfo.gov/link/statute/102/4024).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Water Resources Development Act of 1988, and not as part of the Water Resources Development Act of 1986 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+“Secretary” Defined Secretary means the Secretary of the Army, see section 2 of Pub. L. 100–676, set out as a note under section 2201 of this title.

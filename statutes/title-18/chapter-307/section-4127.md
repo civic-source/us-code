@@ -3,9 +3,9 @@ title: "Section 4127 - Prison Industries report to Congress"
 usc_title: 18
 usc_section: "4127"
 chapter: 307
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 4127"
-generated_at: "2026-11-23T21:25:44.242Z"
+generated_at: "2026-11-29T16:07:41.391Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The board of directors of Federal Prison Industries shall submit an annual repor
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 852](https://www.govinfo.gov/link/statute/62/852); [Pub. L. 100–690, title VII, § 7095](https://www.govinfo.gov/link/plaw/100/public/690), Nov. 18, 1988, [102 Stat. 4413](https://www.govinfo.gov/link/statute/102/4413).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 744m (June 23, 1934, ch. 736, § 5, 48 Stat. 1212). Words “of Federal Prison Industries” were inserted after “board of directors”. Minor changes were made in phraseology.
+Editorial Notes
+Amendments 1988—Pub. L. 100–690 amended section generally. Prior to amendment, section read as follows: “The board of directors of Federal Prison Industries shall make annual reports to Congress on the conduct of the business of the corporation and on the condition of its funds.”
+Statutory Notes and Related Subsidiaries
+Termination of Reporting Requirements For termination, effective May 15, 2000, of reporting provisions in this section, see section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance, and page 117 of House Document No. 103–7.

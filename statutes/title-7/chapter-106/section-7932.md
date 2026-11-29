@@ -3,15 +3,15 @@ title: "Section 7932 - Loan rates for nonrecourse marketing assistance loans"
 usc_title: 7
 usc_section: "7932"
 chapter: 106
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 7932"
-generated_at: "2026-11-23T21:25:28.455Z"
+generated_at: "2026-11-29T16:07:26.641Z"
 status: "active"
 ---
 
 # § 7932. Loan rates for nonrecourse marketing assistance loans
 
-- **(a)** For purposes of the 2002 and 2003 crop years, the loan rate for a marketing assistance loan under section 7931 of this title for a loan commodity shall be equal to the following:
+- **(a)** 2002 and 2003 crop years For purposes of the 2002 and 2003 crop years, the loan rate for a marketing assistance loan under section 7931 of this title for a loan commodity shall be equal to the following:
   - **(1)** In the case of wheat, $2.80 per bushel.
   - **(2)** In the case of corn, $1.98 per bushel.
   - **(3)** In the case of grain sorghum, $1.98 per bushel.
@@ -38,7 +38,7 @@ status: "active"
   - **(15)** In the case of dry peas, $6.33 per hundredweight.
   - **(16)** In the case of lentils, $11.94 per hundredweight.
   - **(17)** In the case of small chickpeas, $7.56 per hundredweight.
-- **(b)** For purposes of the 2004 through 2007 crop years, the loan rate for a marketing assistance loan under section 7931 of this title for a loan commodity shall be equal to the following:
+- **(b)** 2004 through 2007 crop years For purposes of the 2004 through 2007 crop years, the loan rate for a marketing assistance loan under section 7931 of this title for a loan commodity shall be equal to the following:
   - **(1)** In the case of wheat, $2.75 per bushel.
   - **(2)** In the case of corn, $1.95 per bushel.
   - **(3)** In the case of grain sorghum, $1.95 per bushel.
@@ -65,8 +65,8 @@ status: "active"
   - **(15)** In the case of dry peas, $6.22 per hundredweight.
   - **(16)** In the case of lentils, $11.72 per hundredweight.
   - **(17)** In the case of small chickpeas, $7.43 per hundredweight.
-- **(c)** The Secretary shall establish a single loan rate in each county for each kind of other oilseeds described in subsections (a)(10) and (b)(10).
-- **(d)** The loan rate for dry peas, lentils, and small chickpeas shall be based on—
+- **(c)** Single county loan rate for other oilseeds The Secretary shall establish a single loan rate in each county for each kind of other oilseeds described in subsections (a)(10) and (b)(10).
+- **(d)** Quality grades for dry peas, lentils, and small chickpeas The loan rate for dry peas, lentils, and small chickpeas shall be based on—
   - **(1)** in the case of dry peas, United States feed peas;
   - **(2)** in the case of lentils, United States number 3 lentils; and
   - **(3)** in the case of small chickpeas, United States number 3 small chickpeas that drop below a 20/64 screen.
@@ -74,3 +74,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 107–171, title I, § 1202](https://www.govinfo.gov/link/plaw/107/public/171), May 13, 2002, [116 Stat. 155](https://www.govinfo.gov/link/statute/116/155); [Pub. L. 108–7, div. A, title VII, § 763(b)](https://www.govinfo.gov/link/plaw/108/public/7), Feb. 20, 2003, [117 Stat. 46](https://www.govinfo.gov/link/statute/117/46).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2003—Subsec. (a)(10). Pub. L. 108–7, § 763(b)(1), added par. (10) and struck out former par. (10) which read as follows: “In the case of other oilseeds, $0.0960 per pound.” Subsec. (b)(10). Pub. L. 108–7, § 763(b)(2), added par. (10) and struck out former par. (10) which read as follows: “In the case of other oilseeds, $0.0930 per pound.” Subsecs. (c), (d). Pub. L. 108–7, § 763(b)(3), added subsecs. (c) and (d).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2003 Amendment Amendment by Pub. L. 108–7 applicable beginning with the 2003 crop of other oilseeds, dry peas, lentils, and small chickpeas, see section 763(d) of Pub. L. 108–7, set out as a note under section 7901 of this title.

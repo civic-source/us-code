@@ -3,9 +3,9 @@ title: "Section 1708 - Temporary lodging"
 usc_title: 38
 usc_section: "1708"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 1708"
-generated_at: "2026-11-23T21:26:16.624Z"
+generated_at: "2026-11-29T16:08:10.758Z"
 status: "active"
 ---
 
@@ -30,3 +30,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 106–419, title II, § 221(a)](https://www.govinfo.gov/link/plaw/106/public/419), Nov. 1, 2000, [114 Stat. 1844](https://www.govinfo.gov/link/statute/114/1844); amended [Pub. L. 110–387, title IX, § 901(a)(8)](https://www.govinfo.gov/link/plaw/110/public/387), Oct. 10, 2008, [122 Stat. 4142](https://www.govinfo.gov/link/statute/122/4142).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2008—Subsec. (d). Pub. L. 110–387 substituted “medical services account” for “medical care account”.

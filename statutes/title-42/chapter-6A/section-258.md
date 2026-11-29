@@ -1,13 +1,19 @@
 ---
-title: "Section 258 - Repealed. Pub. L. 106–310, div. B, title XXXIV, § 3405(a) , Oct. 17, 2000 , 114 Stat. 1221 , as amended by Pub. L. 114–198, title I, § 110(b) , July 22, 2016 , 130 Stat. 710"
+title: "Section 258 - Repealed. Pub. L. 106–310, div. B, title XXXIV, § 3405(a), Oct. 17, 2000, 114 Stat. 1221, as amended by Pub. L. 114–198, title I, § 110(b), July 22, 2016, 130 Stat. 710"
 usc_title: 42
 usc_section: "258"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 258"
-generated_at: "2026-11-23T21:26:30.375Z"
+generated_at: "2026-11-29T16:08:21.231Z"
 status: "repealed"
 ---
 
-# § 258. Repealed. Pub. L. 106–310, div. B, title XXXIV, § 3405(a) , Oct. 17, 2000 , 114 Stat. 1221 , as amended by Pub. L. 114–198, title I, § 110(b) , July 22, 2016 , 130 Stat. 710
+# § 258. Repealed. Pub. L. 106–310, div. B, title XXXIV, § 3405(a), Oct. 17, 2000, 114 Stat. 1221, as amended by Pub. L. 114–198, title I, § 110(b), July 22, 2016, 130 Stat. 710
 
+
+## Notes
+
+Section, acts July 1, 1944, ch. 373, title III, § 342, 58 Stat. 699; 1953 Reorg. Plan No. 1, §§ 5, 8, eff. Apr. 11, 1953, 18 F.R. 2053, 67 Stat. 631; Pub. L. 91–513, title I, § 2(a)(2)(A), Oct. 27, 1970, 84 Stat. 1240; Pub. L. 96–88, title V, § 509(b), Oct. 17, 1979, 93 Stat. 695, related to employment, establishment of industries, plants, etc., sale of commodities, and disposition of proceeds.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2016 Amendment Pub. L. 114–198, title I, § 110(b), July 22, 2016, 130 Stat. 710, provided that the amendment made by section 110(b) (amending directory language of section 3405(a) of Pub. L. 106–310, which repealed this section) is effective as if included in the enactment of Pub. L. 106–310.

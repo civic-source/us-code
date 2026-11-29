@@ -3,9 +3,9 @@ title: "Section 1592h - Conditions and requirements as to contracts; utilization
 usc_title: 42
 usc_section: "1592h"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1592h"
-generated_at: "2026-11-23T21:26:32.102Z"
+generated_at: "2026-11-29T16:08:22.689Z"
 status: "active"
 ---
 
@@ -13,11 +13,16 @@ status: "active"
 
 In carrying out this subchapter—
 
-- **(a)** notwithstanding any other provisions of this subchapter, so far as is consistent with emergency needs, contracts shall be subject to section 6101 of title 41 ;
-- **(b)** the cost-plus-a-percentage-of-cost system of contracting shall not be used, but contracts may be made on a cost-plus-a-fixed-fee basis: Provided , That the fixed fee shall not exceed 6 per centum of the estimated cost;
+- **(a)** notwithstanding any other provisions of this subchapter, so far as is consistent with emergency needs, contracts shall be subject to section 6101 of title 41;
+- **(b)** the cost-plus-a-percentage-of-cost system of contracting shall not be used, but contracts may be made on a cost-plus-a-fixed-fee basis: Provided, That the fixed fee shall not exceed 6 per centum of the estimated cost;
 - **(c)** wherever practicable, existing private and public community facilities shall be utilized or such facilities shall be extended, enlarged, or equipped in lieu of constructing new facilities; and
-- **(d)** all right, title, and interest of the United States in and to any community facilities constructed by the United States pursuant to the authority contained in this subchapter shall (if such agency is willing to accept such facility and operate the same for the purpose for which it was constructed) be disposed of to the appropriate State, city, or other local agency having responsibility for such type of facility in the area not later than one year after June 30, 1953 , and subject to the conditions and requirements hereafter prescribed by the Congress.
+- **(d)** all right, title, and interest of the United States in and to any community facilities constructed by the United States pursuant to the authority contained in this subchapter shall (if such agency is willing to accept such facility and operate the same for the purpose for which it was constructed) be disposed of to the appropriate State, city, or other local agency having responsibility for such type of facility in the area not later than one year after June 30, 1953, and subject to the conditions and requirements hereafter prescribed by the Congress.
 
 ## Source Credit
 
 *(Sept. 1, 1951, ch. 378, title III, § 309, [65 Stat. 307](https://www.govinfo.gov/link/statute/65/307).)*
+
+## Notes
+
+Editorial Notes
+Codification In subsec. (a), “section 6101 of title 41” substituted for “section 3709 of the Revised Statutes” on authority of Pub. L. 111–350, § 6(c), Jan. 4, 2011, 124 Stat. 3854, which Act enacted Title 41, Public Contracts.

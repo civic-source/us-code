@@ -1,13 +1,20 @@
 ---
-title: "Section 181 - Repealed. Pub. L. 87–826, § 3 , Oct. 15, 1962 , 76 Stat. 953"
+title: "Section 181 - Repealed. Pub. L. 87–826, § 3, Oct. 15, 1962, 76 Stat. 953"
 usc_title: 15
 usc_section: "181"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 181"
-generated_at: "2026-11-23T21:25:39.609Z"
+generated_at: "2026-11-29T16:07:37.982Z"
 status: "repealed"
 ---
 
-# § 181. Repealed. Pub. L. 87–826, § 3 , Oct. 15, 1962 , 76 Stat. 953
+# § 181. Repealed. Pub. L. 87–826, § 3, Oct. 15, 1962, 76 Stat. 953
 
+
+## Notes
+
+Section, R.S. § 341; acts Aug. 23, 1912, ch. 350, § 1, 37 Stat. 407; Mar. 1, 1919, ch. 86, 40 Stat. 1256, required preparation of an annual statement of merchandise. See section 301 et seq. of Title 13, Census.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective 180 days after Oct. 15, 1962, see section 4 of Pub. L. 87–826, set out as a note under section 301 of Title 13, Census.
+Savings Provision See section 3 of Pub. L. 87–826, set out as a note under sections 173 and 174 of this title.

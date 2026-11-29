@@ -3,9 +3,9 @@ title: "Section 192 - Unlawful practices enumerated"
 usc_title: 7
 usc_section: "192"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 192"
-generated_at: "2026-11-23T21:25:27.924Z"
+generated_at: "2026-11-29T16:07:26.013Z"
 status: "active"
 ---
 
@@ -24,3 +24,12 @@ It shall be unlawful for any packer or swine contractor with respect to livestoc
 ## Source Credit
 
 *(Aug. 15, 1921, ch. 64, title II, § 202, [42 Stat. 161](https://www.govinfo.gov/link/statute/42/161); Aug. 15, 1921, ch. 64, title V, § 503, as added Aug. 14, 1935, ch. 532, [49 Stat. 649](https://www.govinfo.gov/link/statute/49/649); [Pub. L. 85–909, § 1(1)](https://www.govinfo.gov/link/plaw/85/public/909), Sept. 2, 1958, [72 Stat. 1749](https://www.govinfo.gov/link/statute/72/1749); [Pub. L. 94–410, § 3(a)](https://www.govinfo.gov/link/plaw/94/public/410), Sept. 13, 1976, [90 Stat. 1249](https://www.govinfo.gov/link/statute/90/1249); [Pub. L. 100–173, § 3](https://www.govinfo.gov/link/plaw/100/public/173), Nov. 23, 1987, [101 Stat. 917](https://www.govinfo.gov/link/statute/101/917); [Pub. L. 102–237, title X, § 1008(1)](https://www.govinfo.gov/link/plaw/102/public/237), Dec. 13, 1991, [105 Stat. 1898](https://www.govinfo.gov/link/statute/105/1898); [Pub. L. 106–78, title IX, § 912](https://www.govinfo.gov/link/plaw/106/public/78), Oct. 22, 1999, [113 Stat. 1205](https://www.govinfo.gov/link/statute/113/1205); [Pub. L. 107–171, title X, § 10502(b)(1)](https://www.govinfo.gov/link/plaw/107/public/171), (2)(A), May 13, 2002, [116 Stat. 509](https://www.govinfo.gov/link/statute/116/509), 510.)*
+
+## Notes
+
+Amendment of Section For termination of authority provided by amendment by section 942 of Pub. L. 106–78, see Termination Date of 1999 Amendment note below.
+Editorial Notes
+Amendments 2002—Pub. L. 107–171, § 10502(b)(1), substituted “packer or swine contractor” for “packer” in introductory provisions. Subsec. (c). Pub. L. 107–171, § 10502(b)(2)(A), inserted “, swine contractor,” after “other packer” in two places. 1999—Subsec. (b). Pub. L. 106–78, §§ 912, 942, temporarily struck out “whatsoever” after “locality in any respect” and after “disadvantage in any respect”. See Termination Date of 1999 Amendment note below. 1991—Subsec. (c). Pub. L. 102–237 substituted a comma for period after second reference to “dealer”. 1987—Pub. L. 100–173, § 3(1), substituted “for any packer with respect to livestock, meats, meat food products, or livestock products in unmanufactured form, or for any live poultry dealer with respect to live poultry, to” for “with respect to livestock, meats, meat food products, livestock products in unmanufactured form, poultry, or poultry products for any packer or any live poultry dealer or handler to” in introductory provisions. Par. (c). Pub. L. 100–173, § 3(2), struck out reference to poultry handlers wherever appearing and substituted “such persons” for “such packers”. 1976—Pub. L. 94–410 struck out “in commerce” wherever appearing. 1958—Pub. L. 85–909 inserted “with respect to livestock, meats, meat food products, livestock products in unmanufactured form, poultry, or poultry products” after “unlawful”. 1935—Act Aug. 15, 1921, title V, § 503, as added Aug. 14, 1935, inserted “or any live poultry dealer or handler” after “packer” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Termination Date of 1999 Amendment Authority provided by amendment by Pub. L. 106–78 to terminate Sept. 30, 2026, see section 942 of Pub. L. 106–78, set out in a Livestock Mandatory Reporting note under section 1635 of this title.
+Effective Date of 1987 Amendment Amendment by Pub. L. 100–173 effective 90 days after Nov. 23, 1987, see section 12 of Pub. L. 100–173, set out as a note under section 182 of this title.

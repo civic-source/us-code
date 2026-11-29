@@ -3,9 +3,9 @@ title: "Section 244 - Principal offices of Board; chairman of Board; obligations
 usc_title: 12
 usc_section: "244"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 244"
-generated_at: "2026-11-23T21:25:36.778Z"
+generated_at: "2026-11-29T16:07:35.419Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ The principal offices of the Board shall be in the District of Columbia. At meet
 ## Source Credit
 
 *(Dec. 23, 1913, ch. 6, § 10 (par.), [38 Stat. 261](https://www.govinfo.gov/link/statute/38/261); June 3, 1922, ch. 205, [42 Stat. 621](https://www.govinfo.gov/link/statute/42/621); June 16, 1933, ch. 89, § 6(b), [48 Stat. 167](https://www.govinfo.gov/link/statute/48/167); Aug. 23, 1935, ch. 614, title II, § 203(a)–(c), [49 Stat. 704](https://www.govinfo.gov/link/statute/49/704), 705.)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act, specific amendments thereof”, meaning act Dec. 23, 1913, ch. 6, 38 Stat. 251, known as the Federal Reserve Act. For complete classification of this Act to the Code, see References in Text note set out under section 226 of this title and Tables.
+Codification Section is comprised of fourth par. of section 10 of act Dec. 23, 1913. For classification to this title of other pars. of section 10, see Codification note set out under section 241 of this title. Word “seven” was substituted for “six” in last sentence on authority of section 203(b) of act Aug. 23, 1935, which increased membership of the Board of Governors.
+Amendments 1935—Act Aug. 23, 1935, § 203(c), substituted second and third sentences for former related provisions. 1933—Act June 16, 1933, fixed the principal offices of the Board, made the Secretary of the Treasury chairman, provided for chairman pro tempore, and referred to disbursements, obligations, salaries and leaves.
+Statutory Notes and Related Subsidiaries
+Change of Name Section 203(a) of act Aug. 23, 1935, changed name of Federal Reserve Board to Board of Governors of the Federal Reserve System.

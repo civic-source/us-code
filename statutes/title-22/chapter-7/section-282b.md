@@ -3,17 +3,24 @@ title: "Section 282b - Applicability of National Advisory Council on Internation
 usc_title: 22
 usc_section: "282b"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 282b"
-generated_at: "2026-11-23T21:25:58.351Z"
+generated_at: "2026-11-29T16:07:53.233Z"
 status: "active"
 ---
 
 # § 282b. Applicability of National Advisory Council on International Monetary and Financial Problems
 
-The provisions of section 286b of this title , shall apply with respect to the Corporation to the same extent as with respect to the International Bank for Reconstruction and Development.
+The provisions of section 286b of this title, shall apply with respect to the Corporation to the same extent as with respect to the International Bank for Reconstruction and Development.
 
 
 ## Source Credit
 
 *(Aug. 11, 1955, ch. 788, § 4, [69 Stat. 669](https://www.govinfo.gov/link/statute/69/669); [Pub. L. 101–240, title V, § 541(e)(1)](https://www.govinfo.gov/link/plaw/101/public/240), Dec. 19, 1989, [103 Stat. 2518](https://www.govinfo.gov/link/statute/103/2518).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1989—Pub. L. 101–240 struck out at end “Reports with respect to the Corporation under paragraphs 5 and 6 of subsection (b) of section 286b of this title, shall be included in the first report made thereunder after the establishment of the Corporation and in each succeeding report.”
+Executive Documents
+Delegation of Functions Functions of National Advisory Council on International Monetary and Financial Problems under this section delegated to National Advisory Council on International Monetary and Financial Policies, see section 2(a) of Ex. Ord. No. 11269, Feb. 14, 1966, 31 F.R. 2813, set out as a note under section 286b of this title.

@@ -3,9 +3,9 @@ title: "Section 290 - Congressional declaration of policy"
 usc_title: 15
 usc_section: "290"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 290"
-generated_at: "2026-11-23T21:25:39.627Z"
+generated_at: "2026-11-29T16:07:38.011Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Congress hereby finds and declares that reliable standardized scientific and
 ## Source Credit
 
 *([Pub. L. 90–396, § 1](https://www.govinfo.gov/link/plaw/90/public/396), July 11, 1968, [82 Stat. 339](https://www.govinfo.gov/link/statute/82/339).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 90–396, § 8, July 11, 1968, 82 Stat. 340, provided that: “This Act [enacting this chapter] may be cited as the ‘Standard Reference Data Act’.”

@@ -3,21 +3,24 @@ title: "Section 4521 - Annual reports by Director"
 usc_title: 12
 usc_section: "4521"
 chapter: 46
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 4521"
-generated_at: "2026-11-23T21:25:37.184Z"
+generated_at: "2026-11-29T16:07:35.930Z"
 status: "active"
 ---
 
 # § 4521. Annual reports by Director
 
-- **(a)** The Director shall submit to the Committee on Financial Services of the House of Representatives and the Committee on Banking, Housing, and Urban Affairs of the Senate, not later than June 15 of each year, a written report, which shall include—
+- **(a)** General report The Director shall submit to the Committee on Financial Services of the House of Representatives and the Committee on Banking, Housing, and Urban Affairs of the Senate, not later than June 15 of each year, a written report, which shall include—
   - **(1)** a description of the actions taken, and being undertaken, by the Director to carry out this chapter;
-  - **(2)** a description of the financial safety and soundness of each regulated entity, including the results and conclusions of the annual examinations of the regulated entities conducted under section 4517(a) of this title ;
+  - **(2)** a description of the financial safety and soundness of each regulated entity, including the results and conclusions of the annual examinations of the regulated entities conducted under section 4517(a) of this title;
   - **(3)** any recommendations for legislation to enhance the financial safety and soundness of the regulated entities;
   - **(4)** a description of—
     - **(A)** whether the procedures established by each regulated entity pursuant to section 4012a(b)(3) of title 42 are adequate and being complied with, and
-    - **(B)** the results and conclusions of any examination, as determined necessary by the Director, to determine the compliance of the regulated entities with the requirements of section 4012a(b)(3) of title 42 , which shall include a description of the methods used to determine compliance and the types and sources of deficiencies (if any), and identify any corrective measures that have been taken to remedy any such deficiencies,
+    - **(B)** the results and conclusions of any examination, as determined necessary by the Director, to determine the compliance of the regulated entities with the requirements of section 4012a(b)(3) of title 42, which shall include a description of the methods used to determine compliance and the types and sources of deficiencies (if any), and identify any corrective measures that have been taken to remedy any such deficiencies,
+
+    except that the information described in this paragraph shall be included only in each of the first, third, and fifth annual reports under this subsection required to be submitted after the expiration of the 1-year period beginning on September 23, 1994; and 1 1 So in original. The word “and” probably should not appear.
+
   - **(5)** the assessment of the Board or any of its members with respect to—
     - **(A)** the safety and soundness of the regulated entities;
     - **(B)** any material deficiencies in the conduct of the operations of the regulated entities;
@@ -25,7 +28,7 @@ status: "active"
     - **(D)** an evaluation of the performance of the regulated entities in carrying out their respective missions;
   - **(6)** operations, resources, and performance of the Agency; and
   - **(7)** such other matters relating to the Agency and the fulfillment of its mission.
-- **(b)** Not later than March 15 of each year, the Director shall submit to the Committee on Financial Services of the House of Representatives and the Committee on Banking, Housing, and Urban Affairs of the Senate a written report describing, for the preceding calendar year, the requests by the Director to the Attorney General for enforcement actions under subchapter III and describing the disposition of each request, which shall include statements of—
+- **(b)** Report on enforcement actions Not later than March 15 of each year, the Director shall submit to the Committee on Financial Services of the House of Representatives and the Committee on Banking, Housing, and Urban Affairs of the Senate a written report describing, for the preceding calendar year, the requests by the Director to the Attorney General for enforcement actions under subchapter III and describing the disposition of each request, which shall include statements of—
   - **(1)** the total number of requests made by the Director;
   - **(2)** the number of requests that resulted in the commencement of litigation by the Department of Justice;
   - **(3)** the number of requests that did not result in the commencement of litigation by the Department of Justice;
@@ -37,3 +40,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 102–550, title XIII, § 1319B](https://www.govinfo.gov/link/plaw/102/public/550), Oct. 28, 1992, [106 Stat. 3950](https://www.govinfo.gov/link/statute/106/3950); [Pub. L. 103–325, title V, § 529(c)](https://www.govinfo.gov/link/plaw/103/public/325), Sept. 23, 1994, [108 Stat. 2267](https://www.govinfo.gov/link/statute/108/2267); [Pub. L. 110–289, div. A, title I](https://www.govinfo.gov/link/plaw/110/public/289), §§ 1103(b), 1161(a)(6), July 30, 2008, [122 Stat. 2665](https://www.govinfo.gov/link/statute/122/2665), 2779.)*
+
+## Notes
+
+1 So in original. The word “and” probably should not appear.
+Editorial Notes
+References in Text This chapter, referred to in subsec. (a)(1), was in the original “this title”, meaning title XIII of Pub. L. 102–550, Oct. 28, 1992, 106 Stat. 3941, which is classified principally to this chapter. For complete classification of title XIII to the Code, see Short Title note set out under section 4501 of this title and Tables.
+Amendments 2008—Subsec. (a). Pub. L. 110–289, § 1161(a)(6), substituted “Committee on Financial Services” for “Committee on Banking, Finance and Urban Affairs” in introductory provisions. Subsec. (a)(2) to (4). Pub. L. 110–289, § 1103(b)(1)–(4), substituted “regulated entity” for “enterprise” and “regulated entities” for “enterprises” wherever appearing and substituted a semicolon for “; and” at end of par. (3) and “1994; and” for “1994.” at end of par. (4). Subsec. (a)(5) to (7). Pub. L. 110–289, § 1103(b)(5), added pars. (5) to (7). Subsec. (b). Pub. L. 110–289, § 1161(a)(6), substituted “Committee on Financial Services” for “Committee on Banking, Finance and Urban Affairs” in introductory provisions. 1994—Subsec. (a)(4). Pub. L. 103–325 added par. (4).

@@ -3,9 +3,9 @@ title: "Section 10319 - Costs of a criminal conviction"
 usc_title: 46
 usc_section: "10319"
 chapter: 103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 10319"
-generated_at: "2026-11-23T21:26:37.113Z"
+generated_at: "2026-11-29T16:08:27.011Z"
 status: "active"
 ---
 
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 569](https://www.govinfo.gov/link/statute/97/569).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 10319 46:707 Section 10319 provides that if a seaman was convicted during a voyage by a tribunal, that the court may direct that up to $15 of the seaman’s wages be used to reimburse the master for the costs incurred.

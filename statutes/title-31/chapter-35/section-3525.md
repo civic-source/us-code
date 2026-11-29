@@ -3,9 +3,9 @@ title: "Section 3525 - Auditing nonappropriated fund activities"
 usc_title: 31
 usc_section: "3525"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 3525"
-generated_at: "2026-11-23T21:26:10.579Z"
+generated_at: "2026-11-29T16:08:04.963Z"
 status: "active"
 ---
 
@@ -24,7 +24,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 3525(a) | 31:135(a)(1st sentence). | Jan. 2, 1975 , Pub. L. 93–604, § 301 , 88 Stat. 1961 . |
+| 3525(a) | 31:135(a)(1st sentence). | Jan. 2, 1975, Pub. L. 93–604, § 301, 88 Stat. 1961. |
 | 3525(b) | 31:135(b). |  |
 | 3525(c) | 31:135(a)(last sentence). |  |
 
@@ -46,3 +46,7 @@ Pub. L. 93–604, § 301
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 963](https://www.govinfo.gov/link/statute/96/963).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 3525(a) 31:135(a)(1st sentence). Jan. 2, 1975, Pub. L. 93–604, § 301, 88 Stat. 1961. 3525(b) 31:135(b). 3525(c) 31:135(a)(last sentence). In the section, the words “the head of” are added for consistency. In subsection (a), before clause (1), the words “unless otherwise provided by law” are omitted as surplus. The words “may audit” are substituted for “shall . . . be subject to review” for consistency. The words “in accordance with such principles and procedures and under such rules and regulations as he may prescribe” are omitted as unnecessary because of section 711 of the revised title. In clause (1), the words “(including central funds)” and “military or other . . . such as the Army and Air Force Exchange Service, Navy Exchanges, Marine Corps Exchanges, Coast Guard Exchanges, Exchange Councils of the National Aeronautics and Space Administration, commissaries, clubs, and theaters” are omitted as surplus. In subsection (b), before clause (1), the words “the Comptroller General” are added for clarity. In clause (1)(B), the words “for another fund and related activities” are substituted for “in any other case” for clarity. In subsection (c), the words “and his duly authorized representatives” are omitted as unnecessary. The words “Records . . . shall be made available” are substituted for “shall have access to those books, accounts, records, documents, reports, files, and other papers, things” for consistency in the revised title and with other titles of the United States Code.

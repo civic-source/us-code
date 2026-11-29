@@ -3,15 +3,15 @@ title: "Section 6609 - Application of existing impossibility or commercial impra
 usc_title: 15
 usc_section: "6609"
 chapter: 92
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 6609"
-generated_at: "2026-11-23T21:25:40.027Z"
+generated_at: "2026-11-29T16:07:38.495Z"
 status: "active"
 ---
 
 # § 6609. Application of existing impossibility or commercial impracticability doctrines
 
-In any Y2K action for breach or repudiation of contract, the applicability of the doctrines of impossibility and commercial impracticability shall be determined by the law in existence on January 1, 1999 . Nothing in this chapter shall be construed as limiting or impairing a party’s right to assert defenses based upon such doctrines.
+In any Y2K action for breach or repudiation of contract, the applicability of the doctrines of impossibility and commercial impracticability shall be determined by the law in existence on January 1, 1999. Nothing in this chapter shall be construed as limiting or impairing a party’s right to assert defenses based upon such doctrines.
 
 
 ## Source Credit

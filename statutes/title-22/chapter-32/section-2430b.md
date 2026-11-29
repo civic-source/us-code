@@ -3,15 +3,15 @@ title: "Section 2430b - Eligibility for benefits"
 usc_title: 22
 usc_section: "2430b"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2430b"
-generated_at: "2026-11-23T21:25:58.493Z"
+generated_at: "2026-11-29T16:07:53.529Z"
 status: "active"
 ---
 
 # § 2430b. Eligibility for benefits
 
-- **(a)** To be eligible for benefits from the Facility under this subchapter, a country must be a Latin American or Caribbean country—
+- **(a)** Requirements To be eligible for benefits from the Facility under this subchapter, a country must be a Latin American or Caribbean country—
   - **(1)** whose government is democratically elected;
   - **(2)** whose government has not repeatedly provided support for acts of international terrorism;
   - **(3)** whose government is not failing to cooperate on international narcotics control matters;
@@ -21,8 +21,15 @@ status: "active"
     - **(B)** as appropriate, structural or sectoral adjustment loans from the International Bank for Reconstruction and Development or the International Development Association, unless the President determines (after consultation with the Enterprise for the Americas Board) that the resulting adjustment requirements could reasonably be expected to have significant adverse social or environmental effects;
   - **(6)** has put in place major investment reforms in conjunction with an Inter-American Development Bank loan or otherwise is implementing, or is making significant progress toward, an open investment regime; and
   - **(7)** if appropriate, has agreed with its commercial bank lenders on a satisfactory financing program, including, as appropriate, debt or debt service reduction.
-- **(b)** Consistent with subsection (a), the President shall determine whether a country is eligible to receive benefits under this subchapter. The President shall notify the appropriate congressional committees of his intention to designate a country as an eligible country at least 15 days in advance of any formal determination.
+- **(b)** Eligibility determinations Consistent with subsection (a), the President shall determine whether a country is eligible to receive benefits under this subchapter. The President shall notify the appropriate congressional committees of his intention to designate a country as an eligible country at least 15 days in advance of any formal determination.
 
 ## Source Credit
 
 *([Pub. L. 87–195](https://www.govinfo.gov/link/plaw/87/public/195), pt. IV, § 703, as added [Pub. L. 102–549, title VI, § 602(a)](https://www.govinfo.gov/link/plaw/102/public/549), Oct. 28, 1992, [106 Stat. 3664](https://www.govinfo.gov/link/statute/106/3664).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 703 of Pub. L. 87–195, pt. IV, Sept. 4, 1961, 75 Stat. 463, amended section 1613d of this title and enacted provisions set out as a note under section 1613d of this title, prior to repeal by Pub. L. 87–565, pt. IV, § 401, Aug. 1, 1962, 76 Stat. 263, except insofar as section 703 affected section 1613d.
+Executive Documents
+Delegation of Functions For delegation of functions of President under this section, see Ex. Ord. No. 12163, Sept. 29, 1979, 44 F.R. 56673, as amended, set out as a note under section 2381 of this title. For delegation of functions of President under this section, see section 1 of Ex. Ord. No. 13345, July 8, 2004, 69 F.R. 41901, set out as a note under section 1738 of Title 7, Agriculture.

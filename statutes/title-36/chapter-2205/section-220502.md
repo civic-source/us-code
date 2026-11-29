@@ -3,31 +3,25 @@ title: "Section 220502 - Organization"
 usc_title: 36
 usc_section: "220502"
 chapter: 2205
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 220502"
-generated_at: "2026-11-23T21:26:13.743Z"
+generated_at: "2026-11-29T16:08:09.474Z"
 status: "active"
 ---
 
 # § 220502. Organization
 
-- **(a)** The corporation is a federally chartered corporation.
-- **(b)** Except as otherwise provided, the corporation has perpetual existence.
-- **(c)** Any reference to the United States Olympic Association or the United States Olympic Committee is deemed to refer to the United States Olympic and Paralympic Committee.
+- **(a)** Federal Charter.— The corporation is a federally chartered corporation.
+- **(b)** Perpetual Existence.— Except as otherwise provided, the corporation has perpetual existence.
+- **(c)** References to United States Olympic Association and United States Olympic Committee.— Any reference to the United States Olympic Association or the United States Olympic Committee is deemed to refer to the United States Olympic and Paralympic Committee.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 220502(a) | 36:371 (1st sentence). | Sept. 21, 1950, ch. 975 , title I, § 101 (1st sentence), formerly § 1(1st sentence), 64 Stat. 899 ; Nov. 8, 1978 , Pub. L. 95–606, § 1(a)(1) , (2), 92 Stat. 3045 . |
-|  | 36:372. | Sept. 21, 1950, ch. 975 , title I, §§ 102, 105(a) (words before cl. (1) related to perpetual succession), as added Nov. 8, 1978 , Pub. L. 95–606, § 1(b) , 92 Stat. 3045 , 3047. |
+| 220502(a) | 36:371 (1st sentence). | Sept. 21, 1950, ch. 975, title I, § 101 (1st sentence), formerly § 1(1st sentence), 64 Stat. 899; Nov. 8, 1978, Pub. L. 95–606, § 1(a)(1), (2), 92 Stat. 3045. |
+|  | 36:372. | Sept. 21, 1950, ch. 975, title I, §§ 102, 105(a) (words before cl. (1) related to perpetual succession), as added Nov. 8, 1978, Pub. L. 95–606, § 1(b), 92 Stat. 3045, 3047. |
 | 220502(b) | 36:375(a) (words before cl. (1) related to perpetual succession). |  |
-| 220502(c) | 36:383. | Aug. 10, 1964 , Pub. L. 88–407 , 78 Stat. 383 . |
+| 220502(c) | 36:383. | Aug. 10, 1964, Pub. L. 88–407, 78 Stat. 383. |
 
-
-Federal Charter
-
-Perpetual Existence
-
-References to United States Olympic Association and United States Olympic Committee
 
 Historical and Revision Notes
 
@@ -64,3 +58,9 @@ Pub. L. 88–407
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1466](https://www.govinfo.gov/link/statute/112/1466); [Pub. L. 116–189, § 4(a)(2)](https://www.govinfo.gov/link/plaw/116/public/189), Oct. 30, 2020, [134 Stat. 944](https://www.govinfo.gov/link/statute/134/944).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 220502(a) 36:371 (1st sentence). Sept. 21, 1950, ch. 975, title I, § 101 (1st sentence), formerly § 1(1st sentence), 64 Stat. 899; Nov. 8, 1978, Pub. L. 95–606, § 1(a)(1), (2), 92 Stat. 3045. 36:372. Sept. 21, 1950, ch. 975, title I, §§ 102, 105(a) (words before cl. (1) related to perpetual succession), as added Nov. 8, 1978, Pub. L. 95–606, § 1(b), 92 Stat. 3045, 3047. 220502(b) 36:375(a) (words before cl. (1) related to perpetual succession). 220502(c) 36:383. Aug. 10, 1964, Pub. L. 88–407, 78 Stat. 383. Subsection (a) is substituted for the source provisions for consistency in the revised title and to eliminate unnecessary and executed words. In subsection (b), the words “Except as otherwise provided” are added, the word “has” is substituted for “shall have”, and the word “existence” is substituted for “succession”, for consistency in the revised title. In subsection (c), the words “The corporation known as the United States Olympic Association, which was incorporated by this chapter, shall be known and designated on and after August 10, 1964, as the United States Olympic Committee and” are omitted as executed. The words “such corporation under the name of” are omitted as unnecessary. The words “is deemed to” are substituted for “shall be held to” for clarity. The words “such corporation under and by the name of” are omitted as unnecessary.
+Editorial Notes
+Amendments 2020—Subsec. (c). Pub. L. 116–189 amended subsec. (c) generally. Prior to amendment, text read as follows: “Any reference to the United States Olympic Association is deemed to refer to the United States Olympic Committee.”

@@ -3,9 +3,9 @@ title: "Section 12645 - Commissioned officers: retention until completion of req
 usc_title: 10
 usc_section: "12645"
 chapter: 1219
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 12645"
-generated_at: "2026-11-23T21:25:33.050Z"
+generated_at: "2026-11-29T16:07:31.875Z"
 status: "active"
 ---
 
@@ -20,7 +20,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1005 | 50:1181(1) (as applicable to 50: 1194). 50:1194. | Sept. 3, 1954, ch. 1257 , §§ 102(1) (as applicable to § 204), 204, 68 Stat. 1149 , 1151. |
+| 1005 | 50:1181(1) (as applicable to 50: 1194). 50:1194. | Sept. 3, 1954, ch. 1257, §§ 102(1) (as applicable to § 204), 204, 68 Stat. 1149, 1151. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,15 @@ Sept. 3, 1954, ch. 1257
 ## Source Credit
 
 *(Added [Pub. L. 85–861, § 1(22)(B)](https://www.govinfo.gov/link/plaw/85/public/861), Sept. 2, 1958, [72 Stat. 1444](https://www.govinfo.gov/link/statute/72/1444), § 1005; amended [Pub. L. 93–586, § 2](https://www.govinfo.gov/link/plaw/93/public/586), Jan. 2, 1975, [88 Stat. 1920](https://www.govinfo.gov/link/statute/88/1920); [Pub. L. 98–525, title V, § 528(a)](https://www.govinfo.gov/link/plaw/98/public/525), Oct. 19, 1984, [98 Stat. 2525](https://www.govinfo.gov/link/statute/98/2525); renumbered § 12645 and amended [Pub. L. 103–337, div. A, title XVI](https://www.govinfo.gov/link/plaw/103/public/337), §§ 1627, 1662(h)(2), 1675(d)(2), Oct. 5, 1994, [108 Stat. 2962](https://www.govinfo.gov/link/statute/108/2962), 2996, 3018; [Pub. L. 104–106, div. A, title XV, § 1501(a)(4)](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 495](https://www.govinfo.gov/link/statute/110/495); [Pub. L. 104–201, div. A, title V, § 544(b)](https://www.govinfo.gov/link/plaw/104/public/201), Sept. 23, 1996, [110 Stat. 2523](https://www.govinfo.gov/link/statute/110/2523); [Pub. L. 115–232, div. A, title VIII, § 809(a)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1840](https://www.govinfo.gov/link/statute/132/1840).)*
+
+## Notes
+
+1 See References in Text note below.
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 1005 50:1181(1) (as applicable to 50: 1194). 50:1194. Sept. 3, 1954, ch. 1257, §§ 102(1) (as applicable to § 204), 204, 68 Stat. 1149, 1151. The word “subsequently” is omitted as surplusage.
+Editorial Notes
+References in Text Chapter 21 of title 14, referred to in text, was comprised of sections 701 to 713 and 720 to 746, prior to the renumbering of such sections as sections 3701 to 3714 and 3731 to 3757, respectively, of title 14 by Pub. L. 115–282, title I, § 118(b), Dec. 4, 2018, 132 Stat. 4233. After renumbering, such sections now comprise chapter 37 (designated as chapter “1” in chapter analysis) of title 14.
+Amendments 2018—Subsec. (a). Pub. L. 115–232 substituted “under chapter 843,” for “under chapter 573,”. 1996—Subsec. (b)(2). Pub. L. 104–201 inserted “or a reserve active-status list” after “active-duty list”. Subsec. (b)(3), (4). Pub. L. 104–106 made technical correction to directory language of Pub. L. 103–337, § 1627. See 1994 Amendment note below. 1994—Pub. L. 103–337, § 1662(h)(2), renumbered section 1005 of this title as this section. Subsec. (a). Pub. L. 103–337, § 1675(d)(2), substituted “573, 1407, 1409, or 1411” for “337, 361, 363, 573, 837, 861, or 863”. Subsec. (b)(3), (4). Pub. L. 103–337, § 1627, as amended by Pub. L. 104–106, added pars. (3) and (4). 1984—Pub. L. 98–525 substituted “(a) Except as provided in subsection (b), a reserve commissioned officer” for “A reserve commissioned officer, other than a commissioned warrant officer,”, struck out the comma before “may”, and added subsec. (b). 1975—Pub. L. 93–586 inserted reference to chapter 21 of title 14.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–106 effective as if included in the Reserve Officer Personnel Management Act, title XVI of Pub. L. 103–337, as enacted on Oct. 5, 1994, see section 1501(f)(3) of Pub. L. 104–106, set out as a note under section 113 of this title.
+Effective Date of 1994 Amendment Amendment by sections 1627 and 1675(d)(2) of Pub. L. 103–337 effective Oct. 1, 1996, see section 1691(b)(1) of Pub. L. 103–337, set out as an Effective Date note under section 10001 of this title.

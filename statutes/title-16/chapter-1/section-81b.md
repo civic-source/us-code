@@ -3,20 +3,20 @@ title: "Section 81b - Wildlife corridors"
 usc_title: 16
 usc_section: "81b"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 81b"
-generated_at: "2026-11-23T21:25:51.464Z"
+generated_at: "2026-11-29T16:07:46.671Z"
 status: "active"
 ---
 
 # § 410aaa–81b. Wildlife corridors
 
-- **(a)** The Secretary shall—
+- **(a)** In general The Secretary shall—
   - **(1)** assess the impacts of habitat fragmentation on wildlife in the California Desert Conservation Area; and
   - **(2)** establish policies and procedures to ensure the preservation of wildlife corridors and facilitate species migration.
-- **(b)**
-  - **(1)** As soon as practicable, but not later than 2 years, after March 12, 2019 , the Secretary shall complete a study regarding the impact of habitat fragmentation on wildlife in the California Desert Conservation Area.
-  - **(2)** The study under paragraph (1) shall—
+- **(b)** Study
+  - **(1)** In general As soon as practicable, but not later than 2 years, after March 12, 2019, the Secretary shall complete a study regarding the impact of habitat fragmentation on wildlife in the California Desert Conservation Area.
+  - **(2)** Components The study under paragraph (1) shall—
     - **(A)** identify the species migrating, or likely to migrate 1 1 So in original. Probably should be followed by a comma. in the California Desert Conservation Area;
     - **(B)** examine the impacts and potential impacts of habitat fragmentation on—
       - **(i)** plants, insects, and animals;
@@ -26,12 +26,20 @@ status: "active"
       - **(v)** species migration and survival;
     - **(C)** identify critical wildlife and species migration corridors recommended for preservation; and
     - **(D)** include recommendations for ensuring the biological connectivity of public land managed by the Secretary and the Secretary of Defense throughout the California Desert Conservation Area.
-  - **(3)** The Secretary shall consider the information and recommendations of the study under paragraph (1) to determine the individual and cumulative impacts of rights-of-way for projects in the California Desert Conservation Area, in accordance with—
-    - **(A)** the National Environmental Policy Act of 1969 ( 42 U.S.C. 4321 et seq.);
-    - **(B)** the Endangered Species Act of 1973 ( 16 U.S.C. 1531 et seq.); and
+  - **(3)** Rights-of-way The Secretary shall consider the information and recommendations of the study under paragraph (1) to determine the individual and cumulative impacts of rights-of-way for projects in the California Desert Conservation Area, in accordance with—
+    - **(A)** the National Environmental Policy Act of 1969 (42 U.S.C. 4321 et seq.);
+    - **(B)** the Endangered Species Act of 1973 (16 U.S.C. 1531 et seq.); and
     - **(C)** any other applicable law.
-- **(c)** The Secretary shall incorporate into all land management plans applicable to the California Desert Conservation Area the findings and recommendations of the study completed under subsection (b).
+- **(c)** Land management plans The Secretary shall incorporate into all land management plans applicable to the California Desert Conservation Area the findings and recommendations of the study completed under subsection (b).
 
 ## Source Credit
 
 *([Pub. L. 103–433, title VII, § 713](https://www.govinfo.gov/link/plaw/103/public/433), as added [Pub. L. 116–9, title I, § 1452](https://www.govinfo.gov/link/plaw/116/public/9), Mar. 12, 2019, [133 Stat. 711](https://www.govinfo.gov/link/statute/133/711).)*
+
+## Notes
+
+1 So in original. Probably should be followed by a comma.
+Editorial Notes
+References in Text The National Environmental Policy Act of 1969, referred to in subsec. (b)(3)(A), is Pub. L. 91–190, Jan. 1, 1970, 83 Stat. 852, which is classified generally to chapter 55 (§ 4321 et seq.) of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see Short Title note set out under section 4321 of Title 42 and Tables. The Endangered Species Act of 1973, referred to in subsec. (b)(3)(B), is Pub. L. 93–205, Dec. 28, 1973, 87 Stat. 884, which is classified generally to chapter 35 (§ 1531 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 1531 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+“Secretary” Defined Section 103 of Pub. L. 103–433 provided in part that in this subchapter “Secretary” means the Secretary of the Interior.

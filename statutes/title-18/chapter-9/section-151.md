@@ -3,9 +3,9 @@ title: "Section 151 - Definition"
 usc_title: 18
 usc_section: "151"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 151"
-generated_at: "2026-11-23T21:25:43.943Z"
+generated_at: "2026-11-29T16:07:41.058Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ As used in this chapter, the term “debtor” means a debtor concerning whom a 
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 689](https://www.govinfo.gov/link/statute/62/689); [Pub. L. 95–598, title III, § 314(b)(1)](https://www.govinfo.gov/link/plaw/95/public/598), Nov. 6, 1978, [92 Stat. 2676](https://www.govinfo.gov/link/statute/92/2676); [Pub. L. 103–322, title XXXIII, § 330008(5)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2143](https://www.govinfo.gov/link/statute/108/2143).)*
+
+## Notes
+
+Historical and Revision Notes Based on section 52(f) of title 11, U.S.C., 1940 ed., Bankruptcy (July 1, 1898, ch. 541, § 29f as added June 22, 1938, ch. 575, § 1, 52 Stat. 857). Definition of “bankruptcy” was added to avoid repetitious references to said title 11. Minor changes in phraseology was made.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “means” for “mean”. 1978—Pub. L. 95–598 substituted “Definition” for “Definitions” in section catchline, substituted definition of “debtor” as a debtor concerning whom a petition has been filed under title 11 for definition of “bankrupt” as a debtor by or against whom a petition has been filed under title 11, and struck out definition of “bankruptcy” as including any proceeding, arrangement, or plan pursuant to title 11.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1978 Amendment Amendment by Pub. L. 95–598 effective Oct. 1, 1979, see section 402(a) of Pub. L. 95–598, set out as an Effective Date note preceding section 101 of Title 11, Bankruptcy.
+Savings Provision Amendment by section 314 of Pub. L. 95–598 not to affect the application of chapter 9 (§ 151 et seq.), chapter 96 (§ 1961 et seq.), or section 2516, 3057, or 3284 of this title to any act of any person (1) committed before Oct. 1, 1979, or (2) committed after Oct. 1, 1979, in connection with a case commenced before such date, see section 403(d) of Pub. L. 95–598, set out as a note preceding section 101 of Title 11, Bankruptcy.

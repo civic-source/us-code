@@ -3,9 +3,9 @@ title: "Section 284 - Establishment; statement of purposes; description; acquisi
 usc_title: 16
 usc_section: "284"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 284"
-generated_at: "2026-11-23T21:25:51.406Z"
+generated_at: "2026-11-29T16:07:46.604Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ For the purpose of establishing in the National Capital area a park for the perf
 ## Source Credit
 
 *([Pub. L. 89–671, § 1](https://www.govinfo.gov/link/plaw/89/public/671), Oct. 15, 1966, [80 Stat. 950](https://www.govinfo.gov/link/statute/80/950); [Pub. L. 107–219, § 1(a)(1)](https://www.govinfo.gov/link/plaw/107/public/219), Aug. 21, 2002, [116 Stat. 1330](https://www.govinfo.gov/link/statute/116/1330).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2002—Pub. L. 107–219 substituted “Wolf Trap National Park for the Performing Arts” for “Wolf Trap Farm Park”.
+Statutory Notes and Related Subsidiaries
+Short Title Section 12 of Pub. L. 89–671, as added by Pub. L. 97–310, Oct. 14, 1982, 96 Stat. 1458, and amended by Pub. L. 107–219, § 1(a)(1), Aug. 21, 2002, 116 Stat. 1330, provided that: “This Act [enacting this subchapter] may be referred to as the ‘Wolf Trap National Park for the Performing Arts Act’.”
+Study of Park Future; Report to Congress Pub. L. 89–671, § 13, as added by Pub. L. 101–636, § 3, Nov. 28, 1990, 104 Stat. 4587, directed Secretary, acting jointly with the Foundation, to conduct a study and analysis of the operations and management practices being used to carry out the purposes of this subchapter and to submit, not later than 2 years after Nov. 28, 1990, a report of such study and analysis to Congress.

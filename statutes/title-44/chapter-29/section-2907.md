@@ -3,9 +3,9 @@ title: "Section 2907 - Records centers and centralized microfilming or digitizat
 usc_title: 44
 usc_section: "2907"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 2907"
-generated_at: "2026-11-23T21:26:18.417Z"
+generated_at: "2026-11-29T16:08:14.148Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Archivist may establish, maintain, and operate records centers and centraliz
 ## Source Credit
 
 *(Added [Pub. L. 94–575, § 2(a)(3)](https://www.govinfo.gov/link/plaw/94/public/575), Oct. 21, 1976, [90 Stat. 2726](https://www.govinfo.gov/link/statute/90/2726); amended [Pub. L. 98–497, title I, § 107(b)(15)(A)](https://www.govinfo.gov/link/plaw/98/public/497), Oct. 19, 1984, [98 Stat. 2288](https://www.govinfo.gov/link/statute/98/2288); [Pub. L. 113–187, § 9(b)(1)](https://www.govinfo.gov/link/plaw/113/public/187), Nov. 26, 2014, [128 Stat. 2013](https://www.govinfo.gov/link/statute/128/2013).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 2907, Pub. L. 90–620, Oct. 22, 1968, 82 Stat. 1297, contained provisions similar to those comprising this section, prior to repeal by Pub. L. 94–575, § 2(a)(3).
+Amendments 2014—Pub. L. 113–187 inserted “or digitization” after “microfilming” in section catchline and text. 1984—Pub. L. 98–497 substituted “Archivist” for “Administrator”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–497 effective Apr. 1, 1985, see section 301 of Pub. L. 98–497, set out as a note under section 2102 of this title.

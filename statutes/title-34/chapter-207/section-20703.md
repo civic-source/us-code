@@ -3,16 +3,16 @@ title: "Section 20703 - Victim-centered child human trafficking deterrence block
 usc_title: 34
 usc_section: "20703"
 chapter: 207
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 20703"
-generated_at: "2026-11-23T21:26:09.789Z"
+generated_at: "2026-11-29T16:08:05.733Z"
 status: "active"
 ---
 
 # § 20703. Victim-centered child human trafficking deterrence block grant program
 
-- **(a)** The Attorney General may award block grants to an eligible entity to develop, improve, or expand domestic child human trafficking deterrence programs that assist law enforcement officers, prosecutors, judicial officials, and qualified victims’ services organizations in collaborating to rescue and restore the lives of victims, while investigating and prosecuting offenses involving child human trafficking.
-- **(b)** Grants awarded under subsection (a) may be used for—
+- **(a)** Grants authorized The Attorney General may award block grants to an eligible entity to develop, improve, or expand domestic child human trafficking deterrence programs that assist law enforcement officers, prosecutors, judicial officials, and qualified victims’ services organizations in collaborating to rescue and restore the lives of victims, while investigating and prosecuting offenses involving child human trafficking.
+- **(b)** Authorized activities Grants awarded under subsection (a) may be used for—
   - **(1)** the establishment or enhancement of specialized training programs for law enforcement officers, first responders, health care officials, child welfare officials, juvenile justice personnel, prosecutors, and judicial personnel to—
     - **(A)** identify victims and acts of child human trafficking;
     - **(B)** address the unique needs of child victims of human trafficking;
@@ -51,40 +51,40 @@ status: "active"
     - **(E)** regular and mandatory court appearances by the victim during the duration of the treatment program for purposes of ensuring compliance and effectiveness;
     - **(F)** the ultimate dismissal of relevant non-violent criminal charges against the victim, where such victim successfully complies with the terms of the court-ordered treatment program; and
     - **(G)** collaborative efforts with child advocacy centers, child welfare agencies, shelters, and nongovernmental organizations with substantial experience in delivering wrap-around services to victims of child human trafficking to provide services to victims and encourage cooperation with law enforcement.
-- **(c)**
-  - **(1)** An eligible entity shall submit an application to the Attorney General for a grant under this section in such form and manner as the Attorney General may require.
-  - **(2)** An application submitted under this subsection shall—
+- **(c)** Application
+  - **(1)** In general An eligible entity shall submit an application to the Attorney General for a grant under this section in such form and manner as the Attorney General may require.
+  - **(2)** Required information An application submitted under this subsection shall—
     - **(A)** describe the activities for which assistance under this section is sought;
     - **(B)** include a detailed plan for the use of funds awarded under the grant;
     - **(C)** provide such additional information and assurances as the Attorney General determines to be necessary to ensure compliance with the requirements of this section; and
     - **(D)** disclose—
       - **(i)** any other grant funding from the Department of Justice or from any other Federal department or agency for purposes similar to those described in subsection (b) for which the eligible entity has applied, and which application is pending on the date of the submission of an application under this section; and
       - **(ii)** any other such grant funding that the eligible entity has received during the 5-year period ending on the date of the submission of an application under this section.
-  - **(3)** In reviewing applications submitted in accordance with paragraphs (1) and (2), the Attorney General shall give preference to grant applications if—
+  - **(3)** Preference In reviewing applications submitted in accordance with paragraphs (1) and (2), the Attorney General shall give preference to grant applications if—
     - **(A)** the application includes a plan to use awarded funds to engage in all activities described under paragraphs (1) through (3) of subsection (b); or
     - **(B)** the application includes a plan by the State or unit of local government to continue funding of all activities funded by the award after the expiration of the award.
-  - **(4)** No eligible entity shall be disadvantaged in being awarded a grant under subsection (a) on the grounds that the eligible entity has only recently begun soliciting data on child human trafficking.
-- **(d)**
-  - **(1)** A grant under this section shall expire 3 years after the date of award of the grant.
-  - **(2)** A grant under this section shall be renewable not more than 2 times and for a period of not greater than 2 years.
-- **(e)** The Attorney General shall—
+  - **(4)** Eligible entities soliciting data on child human trafficking No eligible entity shall be disadvantaged in being awarded a grant under subsection (a) on the grounds that the eligible entity has only recently begun soliciting data on child human trafficking.
+- **(d)** Duration and renewal of award
+  - **(1)** In general A grant under this section shall expire 3 years after the date of award of the grant.
+  - **(2)** Renewal A grant under this section shall be renewable not more than 2 times and for a period of not greater than 2 years.
+- **(e)** Evaluation The Attorney General shall—
   - **(1)** enter into a contract with a nongovernmental organization, including an academic or nonprofit organization, that has experience with issues related to child human trafficking and evaluation of grant programs to conduct periodic evaluations of grants made under this section to determine the impact and effectiveness of programs funded with grants awarded under this section;
   - **(2)** instruct the Inspector General of the Department of Justice to review evaluations issued under paragraph (1) to determine the methodological and statistical validity of the evaluations; and
   - **(3)** submit the results of any evaluation conducted pursuant to paragraph (1) to—
     - **(A)** the Committee on the Judiciary of the Senate; and
     - **(B)** the Committee on the Judiciary of the House of Representatives.
-- **(f)** An eligible entity awarded funds under this section that is found to have used grant funds for any unauthorized expenditure or otherwise unallowable cost shall not be eligible for any grant funds awarded under the block grant for 2 fiscal years following the year in which the unauthorized expenditure or unallowable cost is reported.
-- **(g)** An eligible entity shall not be eligible to receive a grant under this section if within the 5 fiscal years before submitting an application for a grant under this section, the grantee has been found to have violated the terms or conditions of a Government grant program by utilizing grant funds for unauthorized expenditures or otherwise unallowable costs.
-- **(h)** The cost of administering the grants authorized by this section shall not exceed 5 percent of the total amount expended to carry out this section.
-- **(i)** The Federal share of the cost of a program funded by a grant awarded under this section shall be—
+- **(f)** Mandatory exclusion An eligible entity awarded funds under this section that is found to have used grant funds for any unauthorized expenditure or otherwise unallowable cost shall not be eligible for any grant funds awarded under the block grant for 2 fiscal years following the year in which the unauthorized expenditure or unallowable cost is reported.
+- **(g)** Compliance requirement An eligible entity shall not be eligible to receive a grant under this section if within the 5 fiscal years before submitting an application for a grant under this section, the grantee has been found to have violated the terms or conditions of a Government grant program by utilizing grant funds for unauthorized expenditures or otherwise unallowable costs.
+- **(h)** Administrative cap The cost of administering the grants authorized by this section shall not exceed 5 percent of the total amount expended to carry out this section.
+- **(i)** Federal share The Federal share of the cost of a program funded by a grant awarded under this section shall be—
   - **(1)** 70 percent in the first year;
   - **(2)** 60 percent in the second year; and
   - **(3)** 50 percent in the third year, and in all subsequent years.
-- **(j)** For purposes of carrying out this section, the Attorney General, in consultation with the Secretary of Health and Human Services, is authorized to award not more than $7,000,000 of the funds available in the Domestic Trafficking Victims’ Fund, established under section 3014 of title 18 , for each of fiscal years 2016 through 2020.
-- **(k)** In this section—
+- **(j)** Authorization of funding; fully offset For purposes of carrying out this section, the Attorney General, in consultation with the Secretary of Health and Human Services, is authorized to award not more than $7,000,000 of the funds available in the Domestic Trafficking Victims’ Fund, established under section 3014 of title 18, for each of fiscal years 2016 through 2020.
+- **(k)** Definitions In this section—
   - **(1)** the term “child” means a person under the age of 18;
-  - **(2)** the term “child advocacy center” means a center created under subtitle A of the Victims of Child Abuse Act of 1990 ( 42 U.S.C. 13001 et seq.); 1 1 See References in Text note below.
-  - **(3)** the term “child human trafficking” means 1 or more severe forms of trafficking in persons (as defined in section 7102 of title 22 ) involving a victim who is a child; and
+  - **(2)** the term “child advocacy center” means a center created under subtitle A of the Victims of Child Abuse Act of 1990 (42 U.S.C. 13001 et seq.); 1 1 See References in Text note below.
+  - **(3)** the term “child human trafficking” means 1 or more severe forms of trafficking in persons (as defined in section 7102 of title 22) involving a victim who is a child; and
   - **(4)** the term “eligible entity” means a State or unit of local government that—
     - **(A)** has significant criminal activity involving child human trafficking;
     - **(B)** has demonstrated cooperation between Federal, State, local, and, where applicable, tribal law enforcement agencies, prosecutors, and social service providers in addressing child human trafficking;
@@ -97,8 +97,16 @@ status: "active"
       - **(vi)** law enforcement protocols or procedures to screen all individuals arrested for prostitution, whether adult or child, for victimization by sex trafficking and by other crimes, such as sexual assault and domestic violence; and
       - **(vii)** cooperation or referral agreements with State child welfare agencies and child advocacy centers; and
     - **(D)** provides an assurance that, under the plan under subparagraph (C), a victim of child human trafficking shall not be required to collaborate with law enforcement officers to have access to any shelter or services provided with a grant under this section.
-- **(l)** No grant funds under this section may be awarded or transferred to any entity unless such entity has demonstrated substantial experience providing services to victims of human trafficking or related populations (such as runaway and homeless youth), or employs staff specialized in the treatment of human trafficking victims.
+- **(l)** Grant accountability; specialized victims’ service requirement No grant funds under this section may be awarded or transferred to any entity unless such entity has demonstrated substantial experience providing services to victims of human trafficking or related populations (such as runaway and homeless youth), or employs staff specialized in the treatment of human trafficking victims.
 
 ## Source Credit
 
 *([Pub. L. 109–164, title II, § 203](https://www.govinfo.gov/link/plaw/109/public/164), Jan. 10, 2006, [119 Stat. 3570](https://www.govinfo.gov/link/statute/119/3570); [Pub. L. 110–457, title III, § 302(4)](https://www.govinfo.gov/link/plaw/110/public/457), Dec. 23, 2008, [122 Stat. 5087](https://www.govinfo.gov/link/statute/122/5087); [Pub. L. 114–22, title I, § 103(a)](https://www.govinfo.gov/link/plaw/114/public/22), May 29, 2015, [129 Stat. 231](https://www.govinfo.gov/link/statute/129/231).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text The Victims of Child Abuse Act of 1990, referred to in subsec. (k)(2), is Pub. L. 101–647, title II, Nov. 29, 1990, 104 Stat. 4792. Subtitle A of the Act was classified generally to subchapter I (§ 13001 et seq.) of chapter 132 of Title 42, The Public Health and Welfare, prior to editorial reclassification as subchapter I (§ 20301 et seq.) of chapter 203 of this title. For complete classification of this Act to the Code, see Short Title of 1990 Act note set out under section 10101 of this title and Tables.
+Codification Section was formerly classified to section 14044b of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Amendments 2015—Pub. L. 114–22 amended section generally. Prior to amendment, section related to pilot program for protection of juvenile victims of trafficking in persons. 2008—Subsec. (g). Pub. L. 110–457 substituted “2008 through 2011” for “2006 and 2007”.

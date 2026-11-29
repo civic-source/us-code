@@ -3,15 +3,15 @@ title: "Section 16155 - Hydrogen and Fuel Cell Technical Task Force"
 usc_title: 42
 usc_section: "16155"
 chapter: 149
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 16155"
-generated_at: "2026-11-23T21:26:33.701Z"
+generated_at: "2026-11-29T16:08:23.977Z"
 status: "active"
 ---
 
 # § 16155. Hydrogen and Fuel Cell Technical Task Force
 
-- **(a)** Not later than 120 days after August 8, 2005 , the President shall establish an interagency task force chaired by the Secretary with representatives from each of the following:
+- **(a)** Establishment Not later than 120 days after August 8, 2005, the President shall establish an interagency task force chaired by the Secretary with representatives from each of the following:
   - **(1)** The Office of Science and Technology Policy within the Executive Office of the President.
   - **(2)** The Department of Transportation.
   - **(3)** The Department of Defense.
@@ -20,20 +20,20 @@ status: "active"
   - **(6)** The Environmental Protection Agency.
   - **(7)** The National Aeronautics and Space Administration.
   - **(8)** Other Federal agencies as the Secretary determines appropriate.
-- **(b)**
-  - **(1)** The Task Force shall work toward—
+- **(b)** Duties
+  - **(1)** Planning The Task Force shall work toward—
     - **(A)** a safe, economical, and environmentally sound fuel infrastructure for hydrogen and hydrogen-carrier fuels, including an infrastructure that supports buses and other fleet transportation;
     - **(B)** fuel cells in government and other applications, including portable, stationary, and transportation applications;
     - **(C)** distributed power generation, including the generation of combined heat, power, and clean fuels including hydrogen;
     - **(D)** uniform hydrogen codes, standards, and safety protocols; and
     - **(E)** vehicle hydrogen fuel system integrity safety performance.
-  - **(2)** The Task Force may organize workshops and conferences, may issue publications, and may create databases to carry out its duties. The Task Force shall—
+  - **(2)** Activities The Task Force may organize workshops and conferences, may issue publications, and may create databases to carry out its duties. The Task Force shall—
     - **(A)** foster the exchange of generic, nonproprietary information and technology among industry, academia, and government;
     - **(B)** develop and maintain an inventory and assessment of hydrogen, fuel cells, and other advanced technologies, including the commercial capability of each technology for the economic and environmentally safe production, distribution, delivery, storage, and use of hydrogen;
     - **(C)** integrate technical and other information made available as a result of the programs and activities under this subchapter;
     - **(D)** promote the marketplace introduction of infrastructure for hydrogen fuel vehicles; and
     - **(E)** conduct an education program to provide hydrogen and fuel cell information to potential end-users.
-- **(c)** The heads of all agencies, including those whose agencies are not represented on the Task Force, shall cooperate with and furnish information to the Task Force, the Technical Advisory Committee, and the Department.
+- **(c)** Agency cooperation The heads of all agencies, including those whose agencies are not represented on the Task Force, shall cooperate with and furnish information to the Task Force, the Technical Advisory Committee, and the Department.
 
 ## Source Credit
 

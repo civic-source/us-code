@@ -3,9 +3,9 @@ title: "Section 1i - Increase in United States quota; consultations with Congres
 usc_title: 22
 usc_section: "1i"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1i"
-generated_at: "2026-11-23T21:25:58.361Z"
+generated_at: "2026-11-29T16:07:53.246Z"
 status: "active"
 ---
 
@@ -16,6 +16,9 @@ status: "active"
   - **(1)** The Secretary of the Treasury shall consult with the chairman and the ranking minority member of—
     - **(A)** the Committee on Banking, Finance and Urban Affairs and the Committee on Appropriations of the House of Representatives, and any appropriate subcommittee of each such committee; and
     - **(B)** the committee on Foreign Relations, the Committee on Appropriations, and the Committee on Banking, Housing, and Urban Affairs of the Senate, and any appropriate subcommittee of each such committee,
+
+    for purposes of discussing the position of the executive branch and the views of the Congress with respect to any international negotiations being held to consider any future quota increase for the International Monetary Fund which may involve an increased contribution, subscription, or loan by the United States.
+
   - **(2)** Such consultation shall be made—
     - **(A)** not later than thirty days before the initiation of such international negotiations;
     - **(B)** during the period in which such negotiations are being held, in a frequent and timely manner; and
@@ -24,3 +27,8 @@ status: "active"
 ## Source Credit
 
 *(July 31, 1945, ch. 339, § 41, as added [Pub. L. 98–181, title I](https://www.govinfo.gov/link/plaw/98/public/181) [title VIII, § 802(a)(4)], Nov. 30, 1983, [97 Stat. 1268](https://www.govinfo.gov/link/statute/97/1268).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Banking, Finance and Urban Affairs of House of Representatives treated as referring to Committee on Banking and Financial Services of House of Representatives by section 1(a) of Pub. L. 104–14, set out as a note preceding section 21 of Title 2, The Congress. Committee on Banking and Financial Services of House of Representatives abolished and replaced by Committee on Financial Services of House of Representatives, and jurisdiction over matters relating to securities and exchanges and insurance generally transferred from Committee on Energy and Commerce of House of Representatives by House Resolution No. 5, One Hundred Seventh Congress, Jan. 3, 2001.

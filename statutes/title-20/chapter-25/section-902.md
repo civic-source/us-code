@@ -3,15 +3,15 @@ title: "Section 902 - Regulations of Secretary of Defense"
 usc_title: 20
 usc_section: "902"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 902"
-generated_at: "2026-11-23T21:25:46.969Z"
+generated_at: "2026-11-29T16:07:44.205Z"
 status: "active"
 ---
 
 # § 902. Regulations of Secretary of Defense
 
-- **(a)** Not later than the ninetieth day following July 17, 1959 , the Secretary of Defense shall prescribe and issue regulations to carry out the purposes of this chapter. Such regulations shall govern—
+- **(a)** Employment, compensation, etc., of teachers Not later than the ninetieth day following July 17, 1959, the Secretary of Defense shall prescribe and issue regulations to carry out the purposes of this chapter. Such regulations shall govern—
   - **(1)** the establishment of teaching positions;
   - **(2)** the fixing of basic compensation for teachers and teaching positions at rates equal to the average of the range of rates of basic compensation for similar positions of a comparable level of duties and responsibilities in urban school jurisdictions in the United States of 100,000 or more population;
   - **(3)** the entitlement of teachers to compensation;
@@ -22,8 +22,16 @@ status: "active"
   - **(8)** the leave system for teachers;
   - **(9)** quarters, allowances, and additional compensation for teachers; and
   - **(10)** such other matters as may be relevant and appropriate to the purposes of this chapter.
-- **(b)** The regulations prescribed and issued by the Secretary of Defense under subsection (a) of this section shall become effective on such date as the Secretary of Defense shall prescribe but not later than the ninetieth day following the date of issuance of such regulations.
+- **(b)** Effective date of regulations The regulations prescribed and issued by the Secretary of Defense under subsection (a) of this section shall become effective on such date as the Secretary of Defense shall prescribe but not later than the ninetieth day following the date of issuance of such regulations.
 
 ## Source Credit
 
 *([Pub. L. 86–91, § 4](https://www.govinfo.gov/link/plaw/86/public/91), July 17, 1959, [73 Stat. 214](https://www.govinfo.gov/link/statute/73/214); [Pub. L. 89–391, § 1(a)](https://www.govinfo.gov/link/plaw/89/public/391), Apr. 14, 1966, [80 Stat. 117](https://www.govinfo.gov/link/statute/80/117).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 2352 of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 6, 1966, 80 Stat. 378.
+Amendments 1966—Subsec. (a)(2). Pub. L. 89–391 substituted provisions for issuance of regulations to fix basic compensation for teachers and teaching positions at rates equal to the average of the range of rates of basic compensation for similar positions of a comparable level of duties and responsibilities in urban school jurisdictions in the United States of 100,000 or more population for former provisions fixing basic compensation for teaching positions in relation to rates of basic compensation for similar positions in the United States.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1966 Amendment Pub. L. 89–391, § 2, Apr. 14, 1966, 80 Stat. 118, provided that: “The amendments made by the first section of this Act [amending this section and section 903 of this title] shall become effective on the first day of the first pay period which begins after the date of enactment of this Act [Apr. 14, 1966].”

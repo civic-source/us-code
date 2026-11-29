@@ -3,9 +3,9 @@ title: "Section 8292 - Navy cross"
 usc_title: 10
 usc_section: "8292"
 chapter: 837
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8292"
-generated_at: "2026-11-23T21:25:32.902Z"
+generated_at: "2026-11-29T16:07:31.647Z"
 status: "active"
 ---
 
@@ -13,13 +13,13 @@ status: "active"
 
 The President may award a Navy cross of appropriate design, with ribbons and appurtenances, to a person who, while serving in any capacity with the Navy or Marine Corps, distinguishes himself by extraordinary heroism not justifying the award of a medal of honor—
 
-  - **(1)** while engaged in an action against an enemy of the United States;
-  - **(2)** while engaged in military operations involving conflict with an opposing foreign force; or
-  - **(3)** while serving with friendly foreign forces engaged in an armed conflict against an opposing armed force in which the United States is not a belligerent party.
+- **(1)** while engaged in an action against an enemy of the United States;
+- **(2)** while engaged in military operations involving conflict with an opposing foreign force; or
+- **(3)** while serving with friendly foreign forces engaged in an armed conflict against an opposing armed force in which the United States is not a belligerent party.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 6242 | 34 U.S.C. 356 . | Feb. 4, 1919, ch. 14, § 3 , 40 Stat. 1056 ; renumbered § 2 and amended Aug. 7, 1942, ch. 551, § 1 , 56 Stat. 743 . |
+| 6242 | 34 U.S.C. 356. | Feb. 4, 1919, ch. 14, § 3, 40 Stat. 1056; renumbered § 2 and amended Aug. 7, 1942, ch. 551, § 1, 56 Stat. 743. |
 
 
 Historical and Revision Notes
@@ -39,3 +39,11 @@ Aug. 7, 1942, ch. 551, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 389, § 6242; [Pub. L. 88–77, § 2(2)](https://www.govinfo.gov/link/plaw/88/public/77), July 25, 1963, [77 Stat. 94](https://www.govinfo.gov/link/statute/77/94); renumbered § 8292, [Pub. L. 115–232, div. A, title VIII, § 807(b)(13)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1836](https://www.govinfo.gov/link/statute/132/1836).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 6242 34 U.S.C. 356. Feb. 4, 1919, ch. 14, § 3, 40 Stat. 1056; renumbered § 2 and amended Aug. 7, 1942, ch. 551, § 1, 56 Stat. 743. The word “award” is substituted for the word “present” to cover the determination of the recipient as well as the actual presenting of the decoration. The words “but not in the name of Congress” are omitted, since a decoration is presented in the name of Congress only if the law so directs. The words “Navy or the Marine Corps” are substituted for the words “naval service of the United States” for clarity. To be eligible for the award, a person need not be a member of the naval service, but only serving in some capacity either with the Navy or with the Marine Corps.
+Executive Documents
+Amendments 2018—Pub. L. 115–232 renumbered section 6242 of this title as this section. 1963—Pub. L. 88–77 enlarged the authority to award the Navy cross, which was limited to those cases in which persons distinguished themselves in connection with military operations against an armed enemy, to permit its award for extraordinary heroism not justifying the award of a medal of honor, while engaged in an action against an enemy of the United States, while engaged in military operations involving conflict with an opposing foreign force, or while serving with friendly foreign forces engaged in an armed conflict against an opposing armed force in which the United States is not a belligerent party.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

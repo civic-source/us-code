@@ -3,18 +3,27 @@ title: "Section 936 - Regulations and reports"
 usc_title: 30
 usc_section: "936"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 936"
-generated_at: "2026-11-23T21:26:00.407Z"
+generated_at: "2026-11-29T16:07:55.841Z"
 status: "active"
 ---
 
 # § 936. Regulations and reports
 
-- **(a)** The Secretary of Labor and the Secretary of Health and Human Services are authorized to issue such regulations as each deems appropriate to carry out the provisions of this subchapter. Such regulations shall be issued in conformity with section 553 of title 5 , notwithstanding subsection (a) thereof.
-- **(b)** At the end of fiscal year 2003 and each succeeding fiscal year, the Secretary of Labor shall submit to the Congress an annual report on the subject matter of this part and part B of this subchapter. Each such report shall be prepared and submitted to Congress in accordance with the requirement with respect to submission under section 942 of title 33 .
-- **(c)** Nothing in this subchapter shall relieve any operator of the duty to comply with any State workmen’s compensation law, except insofar as such State law is in conflict with the provisions of this subchapter and the Secretary by regulation, so prescribes. The provisions of any State workmen’s compensation law which provide greater benefits than the benefits payable under this subchapter shall not thereby be construed or held to be in conflict with the provisions of this subchapter.
+- **(a)** Promulgation; applicability of section 553 of title 5 The Secretary of Labor and the Secretary of Health and Human Services are authorized to issue such regulations as each deems appropriate to carry out the provisions of this subchapter. Such regulations shall be issued in conformity with section 553 of title 5, notwithstanding subsection (a) thereof.
+- **(b)** Annual reports to Congress At the end of fiscal year 2003 and each succeeding fiscal year, the Secretary of Labor shall submit to the Congress an annual report on the subject matter of this part and part B of this subchapter. Each such report shall be prepared and submitted to Congress in accordance with the requirement with respect to submission under section 942 of title 33.
+- **(c)** Compliance with State workmen’s compensation laws; conflicts between State and Federal provisions Nothing in this subchapter shall relieve any operator of the duty to comply with any State workmen’s compensation law, except insofar as such State law is in conflict with the provisions of this subchapter and the Secretary by regulation, so prescribes. The provisions of any State workmen’s compensation law which provide greater benefits than the benefits payable under this subchapter shall not thereby be construed or held to be in conflict with the provisions of this subchapter.
 
 ## Source Credit
 
 *([Pub. L. 91–173, title IV, § 426](https://www.govinfo.gov/link/plaw/91/public/173), Dec. 30, 1969, [83 Stat. 798](https://www.govinfo.gov/link/statute/83/798); [Pub. L. 92–303, § 5(3)](https://www.govinfo.gov/link/plaw/92/public/303), May 19, 1972, [86 Stat. 155](https://www.govinfo.gov/link/statute/86/155); [Pub. L. 103–296, title I, § 108(i)(3)](https://www.govinfo.gov/link/plaw/103/public/296), Aug. 15, 1994, [108 Stat. 1488](https://www.govinfo.gov/link/statute/108/1488); [Pub. L. 104–66, title I, § 1102(b)(2)](https://www.govinfo.gov/link/plaw/104/public/66), Dec. 21, 1995, [109 Stat. 723](https://www.govinfo.gov/link/statute/109/723); [Pub. L. 107–275, § 2(b)(4)](https://www.govinfo.gov/link/plaw/107/public/275), Nov. 2, 2002, [116 Stat. 1926](https://www.govinfo.gov/link/statute/116/1926).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 942 of title 33, referred to in subsec. (b), was in the original “section 42 of the Longshore Harbor Worker’s Compensation Act” and was translated as reading “section 42 of the Longshore and Harbor Workers’ Compensation Act” to reflect the probable intent of Congress.
+Amendments 2002—Subsec. (a). Pub. L. 107–275, § 2(b)(4)(A), struck out “, the Commissioner of Social Security,” after “The Secretary of Labor”. Subsec. (b). Pub. L. 107–275, § 2(b)(4)(B), amended first sentence generally. Prior to amendment, first sentence read as follows: “At the end of each fiscal year, the Commissioner of Social Security shall submit to the Congress an annual report upon the subject matter of part B of this subchapter, and, after January 1, 1974, the Secretary of Labor shall also submit such a report upon the subject matter of this part.” 1995—Subsec. (b). Pub. L. 104–66 substituted “At the end of each fiscal year, the” for “Within 120 days following the convening of each session of Congress the” and inserted at end “Each such report shall be prepared and submitted to Congress in accordance with the requirement with respect to submission under section 942 of title 33.” 1994—Subsec. (a). Pub. L. 103–296, § 108(i)(3)(A), substituted “, the Commissioner of Social Security, and the Secretary of Health and Human Services” for “and the Secretary of Health, Education, and Welfare”. Subsec. (b). Pub. L. 103–296, § 108(i)(3)(B), substituted “Commissioner of Social Security” for “Secretary of Health, Education, and Welfare”. 1972—Subsec. (b). Pub. L. 92–303 substituted “January 1, 1974” for “January 1, 1973”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2002 Amendment Amendment by Pub. L. 107–275 effective 90 days after Nov. 2, 2002, see section 4 of Pub. L. 107–275, set out as a note under section 902 of this title.
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–296 effective Mar. 31, 1995, see section 110(a) of Pub. L. 103–296, set out as a note under section 401 of Title 42, The Public Health and Welfare.

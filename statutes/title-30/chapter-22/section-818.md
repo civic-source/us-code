@@ -3,15 +3,15 @@ title: "Section 818 - Injunctions"
 usc_title: 30
 usc_section: "818"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 818"
-generated_at: "2026-11-23T21:26:00.392Z"
+generated_at: "2026-11-29T16:07:55.823Z"
 status: "active"
 ---
 
 # § 818. Injunctions
 
-- **(a)**
+- **(a)** Civil action by Secretary
   - **(1)** The Secretary may institute a civil action for relief, including a permanent or temporary injunction, restraining order, or any other appropriate order in the district court of the United States for the district in which a coal or other mine is located or in which the operator of such mine has his principal office, whenever such operator or his agent—
     - **(A)** violates or fails or refuses to comply with any order or decision issued under this chapter, or fails or refuses to comply with any order or decision, including a civil penalty assessment order, that is issued under this chapter,
     - **(B)** interferes with, hinders, or delays the Secretary or his authorized representative, or the Secretary of Health and Human Services or his authorized representative, in carrying out the provisions of this chapter,
@@ -20,8 +20,18 @@ status: "active"
     - **(E)** refuses to furnish any information or report requested by the Secretary or the Secretary of Health and Human Services in furtherance of the provisions of this chapter, or
     - **(F)** refuses to permit access to, and copying of, such records as the Secretary or the Secretary of Health and Human Services determines necessary in carrying out the provisions of this chapter.
   - **(2)** The Secretary may institute a civil action for relief, including permanent or temporary injunction, restraining order, or any other appropriate order in the district court of the United States for the district in which the coal or other mine is located or in which the operator of such mine has his principal office whenever the Secretary believes that the operator of a coal or other mine is engaged in a pattern of violation of the mandatory health or safety standards of this chapter, which in the judgment of the Secretary constitutes a continuing hazard to the health or safety of miners.
-- **(b)** In any action brought under subsection (a), the court shall have jurisdiction to provide such relief as may be appropriate. In the case of an action under subsection (a)(2), the court shall in its order require such assurance or affirmative steps as it deems necessary to assure itself that the protection afforded to miners under this chapter shall be provided by the operator. Temporary restraining orders shall be issued in accordance with rule 65 of the Federal Rules of Civil Procedure, as amended, except that the time limit in such orders, when issued without notice, shall be seven days from the date of entry. Except as otherwise provided herein, any relief granted by the court to enforce any order under paragraph (1) of subsection (a) shall continue in effect until the completion or final termination of all proceedings for review of such order under this subchapter, unless prior thereto, the district court granting such relief sets it aside or modifies it. In any action instituted under this section to enforce an order or decision issued by the Commission or the Secretary after a public hearing in accordance with section 554 of title 5 , the findings of the Commission or the Secretary, as the case may be, if supported by substantial evidence on the record considered as a whole, shall be conclusive.
+- **(b)** Jurisdiction; relief; findings of Commission or Secretary In any action brought under subsection (a), the court shall have jurisdiction to provide such relief as may be appropriate. In the case of an action under subsection (a)(2), the court shall in its order require such assurance or affirmative steps as it deems necessary to assure itself that the protection afforded to miners under this chapter shall be provided by the operator. Temporary restraining orders shall be issued in accordance with rule 65 of the Federal Rules of Civil Procedure, as amended, except that the time limit in such orders, when issued without notice, shall be seven days from the date of entry. Except as otherwise provided herein, any relief granted by the court to enforce any order under paragraph (1) of subsection (a) shall continue in effect until the completion or final termination of all proceedings for review of such order under this subchapter, unless prior thereto, the district court granting such relief sets it aside or modifies it. In any action instituted under this section to enforce an order or decision issued by the Commission or the Secretary after a public hearing in accordance with section 554 of title 5, the findings of the Commission or the Secretary, as the case may be, if supported by substantial evidence on the record considered as a whole, shall be conclusive.
 
 ## Source Credit
 
 *([Pub. L. 91–173, title I, § 108](https://www.govinfo.gov/link/plaw/91/public/173), Dec. 30, 1969, [83 Stat. 756](https://www.govinfo.gov/link/statute/83/756); [Pub. L. 95–164, title II, § 201](https://www.govinfo.gov/link/plaw/95/public/164), Nov. 9, 1977, [91 Stat. 1309](https://www.govinfo.gov/link/statute/91/1309); [Pub. L. 96–88, title V, § 509(b)](https://www.govinfo.gov/link/plaw/96/public/88), Oct. 17, 1979, [93 Stat. 695](https://www.govinfo.gov/link/statute/93/695); [Pub. L. 109–236, § 9](https://www.govinfo.gov/link/plaw/109/public/236), June 15, 2006, [120 Stat. 501](https://www.govinfo.gov/link/statute/120/501).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsecs. (a)(1)(A), (B), (E), (F), (2) and (b), was in the original “this Act”, meaning Pub. L. 91–173, Dec. 30, 1969, 83 Stat. 742, known as the Federal Mine Safety and Health Act of 1977, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 801 of this title and Tables. Rule 65 of the Federal Rules of Civil Procedure, referred to in subsec. (b), is set out in the Appendix to Title 28, Judiciary and Judicial Procedure.
+Amendments 2006—Subsec. (a)(1)(A). Pub. L. 109–236 inserted before comma at end “, or fails or refuses to comply with any order or decision, including a civil penalty assessment order, that is issued under this chapter”. 1977—Pub. L. 95–164 redesignated existing provisions as subsecs. (a)(1) and (b), added subsec. (a)(2), and in the redesignated provisions inserted references to findings of the Commission, inserted requirement that in actions brought under subsec. (a)(2) the courts require such assurances or affirmative action as they deem necessary to assure that the protections offered by this chapter to the miners be provided by the operator, and struck out provisions relating to the appointment of attorneys by the Secretary to represent him in actions under this section.
+Statutory Notes and Related Subsidiaries
+Change of Name “Secretary of Health and Human Services” substituted for “Secretary of Health, Education, and Welfare” in subsec. (a)(1)(B), (F) pursuant to section 509(b) of Pub. L. 96–88 which is classified to section 3508(b) of Title 20, Education.
+Effective Date of 1977 Amendment Amendment by Pub. L. 95–164 effective 120 days after Nov. 9, 1977, except as otherwise provided, see section 307 of Pub. L. 95–164, set out as a note under section 801 of this title.
+Effective Date Section operative 90 days after Dec. 30, 1969, except to the extent an earlier date is specifically provided for in Pub. L. 91–173, see section 509 of Pub. L. 91–173, set out as a note under section 801 of this title.

@@ -3,18 +3,18 @@ title: "Section 7612 - HIV/AIDS response Coordinator"
 usc_title: 22
 usc_section: "7612"
 chapter: 83
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 7612"
-generated_at: "2026-11-23T21:25:58.721Z"
+generated_at: "2026-11-29T16:07:53.914Z"
 status: "active"
 ---
 
 # § 7612. HIV/AIDS response Coordinator
 
-- **(a)**
-- **(b)** Not later than 90 days after May 27, 2003 , the President shall specify the necessary financial and personnel resources, from funds appropriated pursuant to the authorization of appropriations under section 7671 of this title for HIV/AIDS assistance, that shall be assigned to and under the direct control of the Coordinator of United States Government Activities to Combat HIV/AIDS Globally to establish and maintain the duties and supporting activities assigned to the Coordinator by this chapter and the amendments made by this chapter.
-- **(c)** There is established in the general fund of the Treasury a separate account which shall be known as the “Activities to Combat HIV/AIDS Globally Fund” and which shall be administered by the Coordinator of United States Government Activities to Combat HIV/AIDS Globally. There shall be deposited into the Fund all amounts appropriated pursuant to the authorization of appropriations under section 7671 of this title for HIV/AIDS assistance, except for amounts appropriated for United States contributions to the Global Fund.
-- **(d)** It is the sense of Congress that—
+- **(a)** Omitted
+- **(b)** Resources Not later than 90 days after May 27, 2003, the President shall specify the necessary financial and personnel resources, from funds appropriated pursuant to the authorization of appropriations under section 7671 of this title for HIV/AIDS assistance, that shall be assigned to and under the direct control of the Coordinator of United States Government Activities to Combat HIV/AIDS Globally to establish and maintain the duties and supporting activities assigned to the Coordinator by this chapter and the amendments made by this chapter.
+- **(c)** Establishment of separate account There is established in the general fund of the Treasury a separate account which shall be known as the “Activities to Combat HIV/AIDS Globally Fund” and which shall be administered by the Coordinator of United States Government Activities to Combat HIV/AIDS Globally. There shall be deposited into the Fund all amounts appropriated pursuant to the authorization of appropriations under section 7671 of this title for HIV/AIDS assistance, except for amounts appropriated for United States contributions to the Global Fund.
+- **(d)** Sense of Congress It is the sense of Congress that—
   - **(1)** full-time country level coordinators, preferably with management experience, should head each HIV/AIDS country team for United States missions overseeing significant HIV/AIDS programs;
   - **(2)** foreign service nationals provide critically important services in the design and implementation of United States country-level HIV/AIDS programs and their skills and experience as public health professionals should be recognized within hiring and compensation practices; and
   - **(3)** staffing levels for United States country-level HIV/AIDS teams should be adequately maintained to fulfill oversight and other obligations of the positions.
@@ -22,3 +22,12 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 108–25, title I, § 102](https://www.govinfo.gov/link/plaw/108/public/25), May 27, 2003, [117 Stat. 721](https://www.govinfo.gov/link/statute/117/721); [Pub. L. 110–293, title I, § 103](https://www.govinfo.gov/link/plaw/110/public/293), July 30, 2008, [122 Stat. 2935](https://www.govinfo.gov/link/statute/122/2935).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsec. (b), was in the original “this Act”, meaning Pub. L. 108–25, May 27, 2003, 117 Stat. 711, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 7601 of this title and Tables.
+Codification Section is comprised of section 102 of Pub. L. 108–25. Subsec. (a) of section 102 of Pub. L. 108–25 amended section 2651a of this title.
+Amendments 2008—Subsec. (d). Pub. L. 110–293 added subsec. (d).
+Executive Documents
+Delegation of Functions For delegation of functions of President under this section, see Ex. Ord. No. 12163, Sept. 29, 1979, 44 F.R. 56673, as amended, set out as a note under section 2381 of this title.

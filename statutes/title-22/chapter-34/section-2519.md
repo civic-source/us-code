@@ -3,9 +3,9 @@ title: "Section 2519 - Security investigations"
 usc_title: 22
 usc_section: "2519"
 chapter: 34
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2519"
-generated_at: "2026-11-23T21:25:58.508Z"
+generated_at: "2026-11-29T16:07:53.561Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ All persons employed or assigned to duties under this chapter shall be investiga
 ## Source Credit
 
 *([Pub. L. 87–293, title I, § 22](https://www.govinfo.gov/link/plaw/87/public/293), Sept. 22, 1961, [75 Stat. 624](https://www.govinfo.gov/link/statute/75/624).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 87–293, Sept. 22, 1961, 75 Stat. 612, known as the Peace Corps Act. For complete classification of this Act to the Code, see Short Title note set out under section 2501 of this title and Tables.
+Executive Documents
+Delegation of Functions Functions of President under this section delegated to Director of Peace Corps by section 1–103 of Ex. Ord. No. 12137, May 16, 1979, 44 F.R. 29023, eff. May 16, 1979, set out as a note under section 2501 of this title.

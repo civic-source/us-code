@@ -3,15 +3,15 @@ title: "Section 1506 - Administrative Committee of the Federal Register; establi
 usc_title: 44
 usc_section: "1506"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 1506"
-generated_at: "2026-11-23T21:26:18.394Z"
+generated_at: "2026-11-29T16:08:14.118Z"
 status: "active"
 ---
 
 # § 1506. Administrative Committee of the Federal Register; establishment and composition; powers and duties
 
-- **(a)** The Administrative Committee of the Federal Register shall consist of the Archivist of the United States or Acting Archivist, who shall chair the committee, an officer of the Department of Justice designated by the Attorney General, and the Director of the Government Publishing Office or Acting Director of the Government Publishing Office. The Director of the Federal Register shall act as secretary of the committee. The committee shall prescribe, with the approval of the President or their designee, regulations for carrying out this chapter. The regulations shall provide for, among other things, the following:
+- **(a)** Composition; Duties.— The Administrative Committee of the Federal Register shall consist of the Archivist of the United States or Acting Archivist, who shall chair the committee, an officer of the Department of Justice designated by the Attorney General, and the Director of the Government Publishing Office or Acting Director of the Government Publishing Office. The Director of the Federal Register shall act as secretary of the committee. The committee shall prescribe, with the approval of the President or their designee, regulations for carrying out this chapter. The regulations shall provide for, among other things, the following:
   - **(1)** The documents which shall be authorized under section 1505(b) to be published in the Federal Register.
   - **(2)** The manner and form in which the Federal Register shall be published.
   - **(3)** The manner and form in which agencies submit documents for publication in the Federal Register and special editions of the Federal Register.
@@ -19,23 +19,26 @@ status: "active"
   - **(5)** The prices to be charged for individual copies of, and subscriptions to, the Federal Register and any reprints and bound volumes of it.
   - **(6)** The manner and form by which the Federal Register may receive information and comments from the public, if practicable and efficient.
   - **(7)** Special editions of the Federal Register.
-- **(b)**
-  - **(1)** Under the regulations prescribed to carry out subsection (a)(4), the Director of the Government Publishing Office may not provide a printed copy of the Federal Register without charge to any Member of Congress or any other office of the United States during a year unless—
+- **(b)** Restrictions on Distribution of Free Printed Copies to Members of Congress and Officers and Employees of the United States.—
+  - **(1)** Prohibiting subscription to printed copies without request.— Under the regulations prescribed to carry out subsection (a)(4), the Director of the Government Publishing Office may not provide a printed copy of the Federal Register without charge to any Member of Congress or any other office of the United States during a year unless—
     - **(A)** the Member or office requests a printed copy of a specific issue of the Federal Register; or
     - **(B)** during that year or during the previous year, the Member or office requested a subscription to printed copies of the Federal Register for that year, as described in paragraph (2).
-  - **(2)** The regulations prescribed to carry out subsection (a)(4) shall include—
+  - **(2)** Administration of subscriptions.— The regulations prescribed to carry out subsection (a)(4) shall include—
     - **(A)** provisions regarding notifications to offices of Members of Congress and other offices of the United States of the restrictions of paragraph (1);
     - **(B)** provisions describing the process by which Members and other offices may request a specific issue of the Federal Register for purposes of paragraph (1)(A); and
     - **(C)** provisions describing the process by which Members and other offices may request a subscription to the Federal Register for purposes of paragraph (1)(B), except that such regulations shall limit the period for such a subscription to not longer than 1 year.
 
-Composition; Duties
-
-Restrictions on Distribution of Free Printed Copies to Members of Congress and Officers and Employees of the United States.—
-
-Prohibiting subscription to printed copies without request
-
-Administration of subscriptions
-
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1275](https://www.govinfo.gov/link/statute/82/1275); [Pub. L. 98–497, title I, § 107(b)(5)](https://www.govinfo.gov/link/plaw/98/public/497), Oct. 19, 1984, [98 Stat. 2287](https://www.govinfo.gov/link/statute/98/2287); [Pub. L. 113–235, div. H, title I, § 1301(c)(1)](https://www.govinfo.gov/link/plaw/113/public/235), Dec. 16, 2014, [128 Stat. 2537](https://www.govinfo.gov/link/statute/128/2537); [Pub. L. 115–120, div. A, § 2(a)](https://www.govinfo.gov/link/plaw/115/public/120), Jan. 22, 2018, [132 Stat. 28](https://www.govinfo.gov/link/statute/132/28); [Pub. L. 118–267, § 2(f)](https://www.govinfo.gov/link/plaw/118/public/267), Jan. 4, 2025, [138 Stat. 2985](https://www.govinfo.gov/link/statute/138/2985).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., §§ 306, 391 (part) (July 26, 1935, ch. 417, § 6, 49 Stat. 501; June 30, 1949, ch. 288, title I, § 104, 63 Stat. 381). This section incorporates only the last sentence from former section 391(b). The remainder of that section will be found in sections 2102, 2301, 2501, and 2902 of the revision.
+Editorial Notes
+Amendments 2025—Subsec. (a). Pub. L. 118–267 amended subsec. (a) generally. Prior to amendment, subsec. (a) related to the composition and duties of the Administrative Committee of the Federal Register. 2018—Pub. L. 115–120, § 2(a)(1), designated existing provisions as subsec. (a) and inserted heading. Subsec. (a)(4). Pub. L. 115–120, § 2(a)(2), substituted “subject to subsection (b), the number of copies” for “the number of copies”. Subsec. (b). Pub. L. 115–120, § 2(a)(3), added subsec. (b). 2014—Pub. L. 113–235 substituted “Director of the Government Publishing Office” for “Public Printer” in two places in introductory provisions. 1984—Pub. L. 98–497 struck out “The authority of the Administrator of General Services, under section 754 of title 40, to regroup, transfer, and distribute functions within the General Services Administration, does not extend to the Committee or its functions.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Pub. L. 115–120, div. A, § 2(b), Jan. 22, 2018, 132 Stat. 29, provided that: “The amendment made by subsection (a) [amending this section] shall take effect January 1, 2018.”
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–497 effective Apr. 1, 1985, see section 301 of Pub. L. 98–497, set out as a note under section 2102 of this title.
+Executive Documents
+Delegation of Functions For delegations of functions vested in President by section 6 of Federal Register Act [now this section], to Attorney General and Archivist of United States, see section 6(b) of Ex. Ord. No. 10530, May 10, 1954, 19 F.R. 2709, as amended, set out as a note under section 301 of Title 3, The President. See, also, section 103(b)(1) of Pub. L. 98–497, set out as a note under section 2102 of this title.

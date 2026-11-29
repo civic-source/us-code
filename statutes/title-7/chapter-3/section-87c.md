@@ -3,9 +3,9 @@ title: "Section 87c - Criminal penalties"
 usc_title: 7
 usc_section: "87c"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 87c"
-generated_at: "2026-11-23T21:25:27.880Z"
+generated_at: "2026-11-29T16:07:25.966Z"
 status: "active"
 ---
 
@@ -18,3 +18,11 @@ status: "active"
 ## Source Credit
 
 *(Aug. 11, 1916, ch. 313, pt. B, § 14, as added [Pub. L. 90–487, § 1](https://www.govinfo.gov/link/plaw/90/public/487), Aug. 15, 1968, [82 Stat. 767](https://www.govinfo.gov/link/statute/82/767); amended [Pub. L. 94–582, § 17](https://www.govinfo.gov/link/plaw/94/public/582), Oct. 21, 1976, [90 Stat. 2884](https://www.govinfo.gov/link/statute/90/2884); [Pub. L. 103–156](https://www.govinfo.gov/link/plaw/103/public/156), §§ 8, 12(m), Nov. 24, 1993, [107 Stat. 1527](https://www.govinfo.gov/link/statute/107/1527), 1529; [Pub. L. 103–354, title II, § 293(a)(7)](https://www.govinfo.gov/link/plaw/103/public/354), Oct. 13, 1994, [108 Stat. 3237](https://www.govinfo.gov/link/statute/108/3237).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Subsec. (b). Pub. L. 103–354 substituted “Secretary” for “Administrator” wherever appearing. 1993—Pub. L. 103–156, § 12(m), which directed amendment of “Section 14”, without specifying the name of the Act being amended, was executed to this section, which is section 14 of the United States Grain Standards Act, to reflect the probable intent of Congress. Subsec. (a). Pub. L. 103–156, §§ 8, 12(m)(1), substituted “the person” for “he”, and struck out “shall be guilty of a misdemeanor and shall, on conviction thereof, be subject to imprisonment for not more than twelve months, or a fine of not more than $10,000, or both such imprisonment and fine; but, for each subsequent offense subject to this subsection, such person” before “shall be guilty of a felony”. Subsec. (b). Pub. L. 103–156, § 12(m)(2), substituted “the Administrator” for “he” in three places. 1976—Subsec. (a). Pub. L. 94–582 inserted “(except an offense prohibited by paragraphs (a)(7), (a)(8), and (b)(4) in which case he shall be subject to the general penal statutes in Title 18 relating to crimes and offenses against the United States)”, increased the punishment for misdemeanors from six months to twelve months and the fine from $3,000 to $10,000, and denominated subsequent offenses as felonies, substituting “but, for each subsequent offense subject to this subsection, such person shall be guilty of a felony and shall, on conviction thereof, be subject to imprisonment for not more than five years, or a fine of not more than $20,000, or both such imprisonment and fine” for “but if such offense is committed after one conviction of such person under this section has become final, such person shall be subject to imprisonment for not more than one year, or a fine of not more than $5,000, or both such imprisonment and fine”. Subsec. (b). Pub. L. 94–582 substituted “Administrator” for “Secretary” and inserted provision that nothing in this chapter shall be construed as requiring the Administrator to report any violation of this chapter for prosecution when he believes that institution of a proceeding under section 86 of this title will obtain compliance with this chapter and he institutes such a proceeding. Subsec. (c). Pub. L. 94–582 added subsec. (c).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1976 Amendment Amendment by Pub. L. 94–582 effective 30 days after Oct. 21, 1976, see section 27 of Pub. L. 94–582, as amended, set out as a note under section 74 of this title.
+Effective Date For effective date of section, see section 2 of Pub. L. 90–487, set out as an Effective Date of 1968 Amendment note under section 78 of this title.

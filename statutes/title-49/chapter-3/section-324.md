@@ -3,9 +3,9 @@ title: "Section 324 - Members of the armed forces"
 usc_title: 49
 usc_section: "324"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 324"
-generated_at: "2026-11-23T21:26:40.591Z"
+generated_at: "2026-11-29T16:08:30.749Z"
 status: "active"
 ---
 
@@ -20,9 +20,9 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 324(a)(1) | 49:1343(a)(1) (1st sentence). | Aug. 23, 1958 , Pub. L. 85–726, § 302(c)(1) , (2) (related to cooperative agreements), 72 Stat. 745 . |
-| 324(a)(2) | 49:1657(c) (1st sentence). | Oct. 15, 1966 , Pub. L. 89–670, § 9(c) , (d), 80 Stat. 944 . |
-| 324(b) | 49:1657(p). | Oct. 15, 1966 , Pub. L. 89–670, § 9(p) , 80 Stat. 947 ; Oct. 28, 1974 , Pub. L. 93–496, § 16(b) , 88 Stat. 1533 . |
+| 324(a)(1) | 49:1343(a)(1) (1st sentence). | Aug. 23, 1958, Pub. L. 85–726, § 302(c)(1), (2) (related to cooperative agreements), 72 Stat. 745. |
+| 324(a)(2) | 49:1657(c) (1st sentence). | Oct. 15, 1966, Pub. L. 89–670, § 9(c), (d), 80 Stat. 944. |
+| 324(b) | 49:1657(p). | Oct. 15, 1966, Pub. L. 89–670, § 9(p), 80 Stat. 947; Oct. 28, 1974, Pub. L. 93–496, § 16(b), 88 Stat. 1533. |
 | 324(c) | 49:1343(a)(1) (less 1st sentence). |  |
 |  | 49:1657(c) (less 1st sentence), (d)(2). |  |
 | 324(d) | 49:1343(a)(2) (related to cooperative agreements). |  |
@@ -68,3 +68,10 @@ Pub. L. 93–496, § 16(b)
 ## Source Credit
 
 *([Pub. L. 97–449, § 1(b)](https://www.govinfo.gov/link/plaw/97/public/449), Jan. 12, 1983, [96 Stat. 2423](https://www.govinfo.gov/link/statute/96/2423).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 324(a)(1) 49:1343(a)(1) (1st sentence). Aug. 23, 1958, Pub. L. 85–726, § 302(c)(1), (2) (related to cooperative agreements), 72 Stat. 745. 324(a)(2) 49:1657(c) (1st sentence). Oct. 15, 1966, Pub. L. 89–670, § 9(c), (d), 80 Stat. 944. 324(b) 49:1657(p). Oct. 15, 1966, Pub. L. 89–670, § 9(p), 80 Stat. 947; Oct. 28, 1974, Pub. L. 93–496, § 16(b), 88 Stat. 1533. 324(c) 49:1343(a)(1) (less 1st sentence). 49:1657(c) (less 1st sentence), (d)(2). 324(d) 49:1343(a)(2) (related to cooperative agreements). 49:1657(d)(1). In the section, the words “members of the armed forces” are substituted for “military personnel”, “Members of the Army, the Navy, the Air Force, or the Marine Corps”, and “members of the armed services” for clarity and to conform to title 10. In subsection (a)(2), the words “other duties and powers of the Secretary” are substituted for “the functions of the Department” for clarity and consistency. In subsection (b), the words “Notwithstanding any provision of this chapter or other law” before “a member” and “Subject to the provisions of title 5” before “a retired” are omitted as unnecessary. In subsection (c), the words “The Secretary of Transportation and the Secretary of a military department may make cooperative agreements under which” are substituted for “by the appropriate Secretary, pursuant to cooperative agreements with the Secretary of Transportation” in 49:1343(a)(1) and 49:1657(c) for clarity. The words “or the Coast Guard” before “may be detailed” in 49:1343(a)(1) (2d sentence) are omitted because of the transfer of the Coast Guard to the Secretary under 49:1655(b) and the transfer of aviation functions to the Secretary under 49:1655(c)(1). The words “may be appointed, detailed, or assigned” are substituted for “may be detailed” for clarity and consistency in 49:1343(a)(1) and 49:1657(c). The words “to the Department of Transportation” are substituted for “for service in the Administration to effect such participation” in 49:1343(a)(1) because of the transfer of aviation functions to the Secretary under 49:1655(c)(1) and to eliminate unnecessary words. The words “in writing” after “annually” in 49:1657(d)(2) are omitted as unnecessary. The words “each member appointed, detailed, or assigned” are substituted for “personnel appointed” and “members of the armed services detailed” in 49:1657(d)(2) for clarity and consistency. In subsection (d), the words “The Secretary of a military department” are substituted for “his armed force or any officer thereof” in 49:1657(d)(1) and “the department from which detailed or appointed or by any agency or officer thereof” in 49:1343(a)(2) for clarity and consistency. The words “directly or indirectly” before “with respect to” are omitted as surplus. The words “the duties and powers of . . . when those duties and powers pertain to the Department of Transportation” are substituted for “with respect to his responsibilities under this chapter or within the Administration” in 49:1343(a)(2) and “with respect to the responsibilities exercised in the position to which appointed, detailed, or assigned” in 49:1657(d)(1) for consistency and because of the transfer of aviation functions to the Secretary under 49:1655(c)(1). The words “does not control” are substituted for “No … shall be subject to direction or control by” in 49:1343(a)(2) and “shall not be subject to direction by or control by” 49:1657(d)(1) for clarity. The words “the acceptance of” before “and service” and “any appointive or other” before “position” in 49:1657(d)(1) are omitted as unnecessary. The words “a member” are added because of the restatement of the section. The words “that member” are substituted for “commissioned officers or enlisted men” in 49:1343(a)(2) and “officers and enlisted men” in 49:1657(d)(1) because of the restatement of the section and to eliminate unnecessary words. The word “held” is substituted for “may occupy or hold” to eliminate unnecessary words. The words “right or benefit” are substituted for “emolument, perquisite, right, privilege, or benefit” to eliminate unnecessary words. The words “incident to or” before “arising” are omitted as surplus.
+Statutory Notes and Related Subsidiaries
+Termination of Reporting Requirements For termination, effective May 15, 2000, of provisions of law requiring submittal to Congress of any annual, semiannual, or other regular periodic report listed in House Document No. 103–7 (in which a report required under subsec. (c) of this section is listed as the 5th item on page 132), see section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance.
+Transfer of Functions For transfer of authorities, functions, personnel, and assets of the Coast Guard, including the authorities and functions of the Secretary of Transportation relating thereto, to the Department of Homeland Security, and for treatment of related references, see sections 468(b), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.

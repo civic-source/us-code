@@ -3,16 +3,16 @@ title: "Section 2231 - Change of name"
 usc_title: 19
 usc_section: "2231"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 2231"
-generated_at: "2026-11-23T21:25:42.778Z"
+generated_at: "2026-11-29T16:07:42.497Z"
 status: "active"
 ---
 
 # § 2231. Change of name
 
-- **(a)** The United States Tariff Commission (established by section 1330 of this title ) is renamed as the United States International Trade Commission.
-- **(b)** Any reference in any law of the United States, or in any order, rule, regulation, or other document, to the United States Tariff Commission (or the Tariff Commission) shall be considered to refer to the United States International Trade Commission.
+- **(a)** Former United States Tariff Commission The United States Tariff Commission (established by section 1330 of this title) is renamed as the United States International Trade Commission.
+- **(b)** References in law and other documents Any reference in any law of the United States, or in any order, rule, regulation, or other document, to the United States Tariff Commission (or the Tariff Commission) shall be considered to refer to the United States International Trade Commission.
 
 ## Source Credit
 

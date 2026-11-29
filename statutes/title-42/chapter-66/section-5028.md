@@ -3,16 +3,16 @@ title: "Section 5028 - Authority of Director"
 usc_title: 42
 usc_section: "5028"
 chapter: 66
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5028"
-generated_at: "2026-11-23T21:26:32.712Z"
+generated_at: "2026-11-29T16:08:23.176Z"
 status: "active"
 ---
 
 # § 5028. Authority of Director
 
-- **(a)** The Director is authorized to make grants to or enter into contracts with public or nonprofit organizations, including organizations funded under part A, B, or C, for the purposes of demonstrating innovative activities involving older Americans as volunteers. The Director may support under this part both volunteers receiving stipends and volunteers not receiving stipends.
-- **(b)** An organization that receives a grant or enters into a contract under subsection (a) may use funds made available through the grant or contract for activities such as—
+- **(a)** In general The Director is authorized to make grants to or enter into contracts with public or nonprofit organizations, including organizations funded under part A, B, or C, for the purposes of demonstrating innovative activities involving older Americans as volunteers. The Director may support under this part both volunteers receiving stipends and volunteers not receiving stipends.
+- **(b)** Activities An organization that receives a grant or enters into a contract under subsection (a) may use funds made available through the grant or contract for activities such as—
   - **(1)** linking youth groups and older American organizations in volunteer activities;
   - **(2)** involving older volunteers in programs and activities different from programs and activities supported in the community; and
   - **(3)** testing whether older American volunteer programs may contribute to new objectives or certain national priorities.
@@ -20,3 +20,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 93–113, title II, § 231](https://www.govinfo.gov/link/plaw/93/public/113), as added [Pub. L. 103–82, title III, § 351](https://www.govinfo.gov/link/plaw/103/public/82), Sept. 21, 1993, [107 Stat. 906](https://www.govinfo.gov/link/statute/107/906).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1993, see section 392 of Pub. L. 103–82, set out as an Effective Date of 1993 Amendment note under section 4951 of this title.

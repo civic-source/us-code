@@ -3,9 +3,9 @@ title: "Section 394 - Challenge to jurors"
 usc_title: 33
 usc_section: "394"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 394"
-generated_at: "2026-11-23T21:26:11.296Z"
+generated_at: "2026-11-29T16:08:06.504Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ At the trial in summary cases, if by jury, the United States and the accused sha
 ## Source Credit
 
 *(R.S. § 4303.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 4303 derived from act June 11, 1864, ch. 121, § 7, 13 Stat. 125.

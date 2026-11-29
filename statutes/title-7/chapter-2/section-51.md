@@ -3,9 +3,9 @@ title: "Section 51 - Short title"
 usc_title: 7
 usc_section: "51"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 51"
-generated_at: "2026-11-23T21:25:27.870Z"
+generated_at: "2026-11-29T16:07:25.953Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ This chapter shall be known by the short title of “United States Cotton Standa
 ## Source Credit
 
 *(Mar. 4, 1923, ch. 288, § 1, [42 Stat. 1517](https://www.govinfo.gov/link/statute/42/1517).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Act Mar. 4, 1923, ch. 288, § 14, 42 Stat. 1520, provided: “That this Act [enacting this chapter] shall become effective on and after August 1, 1923.”

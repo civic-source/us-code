@@ -3,15 +3,15 @@ title: "Section 13472 - High efficiency heat engines"
 usc_title: 42
 usc_section: "13472"
 chapter: 134
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 13472"
-generated_at: "2026-11-23T21:26:33.609Z"
+generated_at: "2026-11-29T16:08:23.908Z"
 status: "active"
 ---
 
 # § 13472. High efficiency heat engines
 
-- **(a)** The Secretary shall conduct a 5-year program, in accordance with sections 13541 and 13542 of this title, to improve the efficiency of heat engines. Such program shall—
+- **(a)** Program direction The Secretary shall conduct a 5-year program, in accordance with sections 13541 and 13542 of this title, to improve the efficiency of heat engines. Such program shall—
   - **(1)** include field demonstrations of sufficient scale and number so as to demonstrate technical and economic feasibility;
   - **(2)** incorporate materials that increase engine efficiency; and
   - **(3)** cover advanced engine designs for electric and industrial power generation for a range of small-, mid-, and large-scale applications, including—
@@ -19,10 +19,10 @@ status: "active"
     - **(B)** intercooled gas turbines with steam injection or recuperation;
     - **(C)** gas turbines utilizing reformed fuels or hydrogen; and
     - **(D)** high efficiency, simple cycle gas turbines.
-- **(b)** The goal of the program established under subsection (a) shall be to develop heat engines that can achieve over 50 percent efficiency in the mid-term.
-- **(c)** Within 180 days after October 24, 1992 , the Secretary shall prepare and submit to the Congress a 5-year program plan, to be included in the plan required under section 13451(c) of this title , to guide the activities under this section. In preparing the program plan, the Secretary shall consult with appropriate representatives of industry, institutions of higher education, Federal agencies, including the Environmental Protection Agency and national laboratories, and professional and technical societies.
-- **(d)** Within 1 year after October 24, 1992 , the Secretary shall solicit proposals for conducting activities under this section.
-- **(e)** There are authorized to be appropriated to the Secretary for carrying out this section such sums as may be necessary to be derived from sums authorized under section 13451(e) of this title .
+- **(b)** Program goal The goal of the program established under subsection (a) shall be to develop heat engines that can achieve over 50 percent efficiency in the mid-term.
+- **(c)** Program plan Within 180 days after October 24, 1992, the Secretary shall prepare and submit to the Congress a 5-year program plan, to be included in the plan required under section 13451(c) of this title, to guide the activities under this section. In preparing the program plan, the Secretary shall consult with appropriate representatives of industry, institutions of higher education, Federal agencies, including the Environmental Protection Agency and national laboratories, and professional and technical societies.
+- **(d)** Proposals Within 1 year after October 24, 1992, the Secretary shall solicit proposals for conducting activities under this section.
+- **(e)** Authorization of appropriations There are authorized to be appropriated to the Secretary for carrying out this section such sums as may be necessary to be derived from sums authorized under section 13451(e) of this title.
 
 ## Source Credit
 

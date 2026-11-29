@@ -3,18 +3,23 @@ title: "Section 50314 - Presentation of Federal Law Enforcement Badges"
 usc_title: 34
 usc_section: "50314"
 chapter: 503
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 50314"
-generated_at: "2026-11-23T21:26:09.853Z"
+generated_at: "2026-11-29T16:08:05.789Z"
 status: "active"
 ---
 
 # § 50314. Presentation of Federal Law Enforcement Badges
 
-- **(a)** A Member of Congress may present a Federal Law Enforcement Badge to any Federal Law Enforcement Badge recipient who resides in such Member’s congressional district. If both a Senator and Representative choose to present a Federal Law Enforcement Badge, such Senator and Representative shall make a joint presentation.
-- **(b)** If no Member of Congress chooses to present the Federal Law Enforcement Badge as described in subsection (a), the Attorney General, or a designee of the Attorney General, shall present such Federal Law Enforcement Badge.
-- **(c)** The office of the Member of Congress presenting each Federal Law Enforcement Badge may make arrangements for the presentation of such Federal Law Enforcement Badge, and if a Senator and Representative choose to participate jointly as described in subsection (a), the Members shall make joint arrangements. The Federal Board shall facilitate any such presentation arrangements as requested by the congressional office presenting the Federal Law Enforcement Badge and shall make arrangements in cases not undertaken by Members of Congress.
+- **(a)** Presentation by Member of Congress A Member of Congress may present a Federal Law Enforcement Badge to any Federal Law Enforcement Badge recipient who resides in such Member’s congressional district. If both a Senator and Representative choose to present a Federal Law Enforcement Badge, such Senator and Representative shall make a joint presentation.
+- **(b)** Presentation by Attorney General If no Member of Congress chooses to present the Federal Law Enforcement Badge as described in subsection (a), the Attorney General, or a designee of the Attorney General, shall present such Federal Law Enforcement Badge.
+- **(c)** Presentation arrangements The office of the Member of Congress presenting each Federal Law Enforcement Badge may make arrangements for the presentation of such Federal Law Enforcement Badge, and if a Senator and Representative choose to participate jointly as described in subsection (a), the Members shall make joint arrangements. The Federal Board shall facilitate any such presentation arrangements as requested by the congressional office presenting the Federal Law Enforcement Badge and shall make arrangements in cases not undertaken by Members of Congress.
 
 ## Source Credit
 
 *([Pub. L. 110–298, title I, § 104](https://www.govinfo.gov/link/plaw/110/public/298), July 31, 2008, [122 Stat. 2989](https://www.govinfo.gov/link/statute/122/2989).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 15244 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

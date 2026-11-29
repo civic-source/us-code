@@ -3,25 +3,25 @@ title: "Section 753 - Federal preparedness"
 usc_title: 6
 usc_section: "753"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 753"
-generated_at: "2026-11-23T21:25:25.845Z"
+generated_at: "2026-11-29T16:07:24.094Z"
 status: "active"
 ---
 
 # § 753. Federal preparedness
 
-- **(a)** In support of the national preparedness system, the President shall ensure that each Federal agency with responsibilities under the National Response Plan—
+- **(a)** Agency responsibility In support of the national preparedness system, the President shall ensure that each Federal agency with responsibilities under the National Response Plan—
   - **(1)** has the operational capability to meet the national preparedness goal, including—
     - **(A)** the personnel to make and communicate decisions;
     - **(B)** organizational structures that are assigned, trained, and exercised for the missions of the agency;
     - **(C)** sufficient physical resources; and
     - **(D)** the command, control, and communication channels to make, monitor, and communicate decisions;
-  - **(2)** complies with the National Incident Management System, including credentialing of personnel and typing of resources likely needed to respond to a natural disaster, act of terrorism, or other man-made disaster in accordance with section 320 of this title ;
+  - **(2)** complies with the National Incident Management System, including credentialing of personnel and typing of resources likely needed to respond to a natural disaster, act of terrorism, or other man-made disaster in accordance with section 320 of this title;
   - **(3)** develops, trains, and exercises rosters of response personnel to be deployed when the agency is called upon to support a Federal response;
   - **(4)** develops deliberate operational plans and the corresponding capabilities, including crisis planning, to respond effectively to natural disasters, acts of terrorism, and other man-made disasters in support of the National Response Plan to ensure a coordinated Federal response; and
-  - **(5)** regularly updates, verifies the accuracy of, and provides to the Administrator the information in the inventory required under section 751 of this title .
-- **(b)** An operations plan developed under subsection (a)(4) shall meet the following requirements:
+  - **(5)** regularly updates, verifies the accuracy of, and provides to the Administrator the information in the inventory required under section 751 of this title.
+- **(b)** Operational plans An operations plan developed under subsection (a)(4) shall meet the following requirements:
   - **(1)** The operations plan shall be coordinated under a unified system with a common terminology, approach, and framework.
   - **(2)** The operations plan shall be developed, in coordination with State, local, and tribal government officials, to address both regional and national risks.
   - **(3)** The operations plan shall contain, as appropriate, the following elements:
@@ -46,12 +46,17 @@ status: "active"
     - **(J)** The safe disposal of debris, including hazardous materials, and, when practicable, the recycling of debris.
     - **(K)** The identification of the required surge capacity.
     - **(L)** Specific provisions for the recovery of affected geographic areas.
-- **(c)** To expedite the provision of assistance under the National Response Plan, the President shall ensure that the Administrator, in coordination with Federal agencies with responsibilities under the National Response Plan, develops prescripted mission assignments, including logistics, communications, mass care, health services, and public safety.
-- **(d)** The President shall certify to the Committee on Homeland Security and Governmental Affairs of the Senate and the Committee on Homeland Security and the Committee on Transportation and Infrastructure of the House of Representatives on an annual basis that each Federal agency with responsibilities under the National Response Plan complies with subsections (a) and (b).
-- **(e)** Nothing in this section shall be construed to limit the authority of the Secretary of Defense with regard to—
+- **(c)** Mission assignments To expedite the provision of assistance under the National Response Plan, the President shall ensure that the Administrator, in coordination with Federal agencies with responsibilities under the National Response Plan, develops prescripted mission assignments, including logistics, communications, mass care, health services, and public safety.
+- **(d)** Certification The President shall certify to the Committee on Homeland Security and Governmental Affairs of the Senate and the Committee on Homeland Security and the Committee on Transportation and Infrastructure of the House of Representatives on an annual basis that each Federal agency with responsibilities under the National Response Plan complies with subsections (a) and (b).
+- **(e)** Construction Nothing in this section shall be construed to limit the authority of the Secretary of Defense with regard to—
   - **(1)** the command, control, training, planning, equipment, exercises, or employment of Department of Defense forces; or
   - **(2)** the allocation of Department of Defense resources.
 
 ## Source Credit
 
 *([Pub. L. 109–295, title VI, § 653](https://www.govinfo.gov/link/plaw/109/public/295), Oct. 4, 2006, [120 Stat. 1430](https://www.govinfo.gov/link/statute/120/1430); [Pub. L. 110–53, title IV, § 407](https://www.govinfo.gov/link/plaw/110/public/53), Aug. 3, 2007, [121 Stat. 304](https://www.govinfo.gov/link/statute/121/304).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2007—Subsec. (a). Pub. L. 110–53, § 407(1)(A), struck out “coordinating, primary, or supporting” before “responsibilities” in introductory provisions. Subsec. (a)(2). Pub. L. 110–53, § 407(1)(B), inserted “, including credentialing of personnel and typing of resources likely needed to respond to a natural disaster, act of terrorism, or other man-made disaster in accordance with section 320 of this title” before semicolon at end. Subsec. (a)(5). Pub. L. 110–53, § 407(1)(C)–(E), added par. (5). Subsec. (d). Pub. L. 110–53, § 407(2), inserted “to the Committee on Homeland Security and Governmental Affairs of the Senate and the Committee on Homeland Security and the Committee on Transportation and Infrastructure of the House of Representatives” after “certify” and struck out “coordinating, primary, or supporting” before “responsibilities”.

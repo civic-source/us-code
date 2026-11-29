@@ -3,11 +3,16 @@ title: "Section 1858a - Transferred"
 usc_title: 42
 usc_section: "1858a"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1858a"
-generated_at: "2026-11-23T21:26:32.198Z"
+generated_at: "2026-11-29T16:08:22.761Z"
 status: "transferred"
 ---
 
 # §§ 1858, 1858a. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 1858, act July 14, 1955, ch. 360, title IV, § 402, as added Dec. 31, 1970, Pub. L. 91–604, § 14, 84 Stat. 1709, which established Office of Noise Abatement and Control and authorized investigation of noise and its effects on public health and welfare and a report to Congress on results of this investigation, was transferred to section 7641 of this title. Section 1858a, act July 14, 1955, ch. 360, title IV, § 403, as added Dec. 31, 1970, Pub. L. 91–604, § 14, 84 Stat. 1710, which authorized appropriations concerning noise pollution, was transferred to section 7642 of this title.

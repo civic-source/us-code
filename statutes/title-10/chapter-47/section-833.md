@@ -3,9 +3,9 @@ title: "Section 833 - Art. 33. Disposition guidance"
 usc_title: 10
 usc_section: "833"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 833"
-generated_at: "2026-11-23T21:25:32.333Z"
+generated_at: "2026-11-29T16:07:30.484Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The President shall direct the Secretary of Defense to issue, in consultation wi
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 833 | 50:604. | May 5, 1950, ch. 169, § 1 (Art. 33), 64 Stat. 119 . |
+| 833 | 50:604. | May 5, 1950, ch. 169, § 1 (Art. 33), 64 Stat. 119. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,11 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 49; [Pub. L. 114–328, div. E, title LVI, § 5204](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2906](https://www.govinfo.gov/link/statute/130/2906).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 833 50:604. May 5, 1950, ch. 169, § 1 (Art. 33), 64 Stat. 119.
+Editorial Notes
+Amendments 2016—Pub. L. 114–328 amended section generally. Prior to amendment, text read as follows: “When a person is held for trial by general court-martial the commanding officer shall, within eight days after the accused is ordered into arrest or confinement, if practicable, forward the charges, together with the investigation and allied papers, to the officer exercising general court-martial jurisdiction. If that is not practicable, he shall report in writing to that officer the reasons for delay.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 2016 Amendment Amendment by Pub. L. 114–328 effective on Jan. 1, 2019, as designated by the President, with implementing regulations and provisions relating to applicability to various situations, see section 5542 of Pub. L. 114–328 and Ex. Ord. No. 13825, set out as notes under section 801 of this title.

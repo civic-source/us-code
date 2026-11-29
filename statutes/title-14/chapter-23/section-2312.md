@@ -3,9 +3,9 @@ title: "Section 2312 - Extension of enlistments"
 usc_title: 14
 usc_section: "2312"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 2312"
-generated_at: "2026-11-23T21:25:35.427Z"
+generated_at: "2026-11-29T16:07:33.930Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Under regulations prescribed by the Secretary, the term of enlistment of any enl
 ## Source Credit
 
 *(Aug. 4, 1949, ch. 393, [63 Stat. 523](https://www.govinfo.gov/link/statute/63/523), § 365; [Pub. L. 86–474, § 1(18)](https://www.govinfo.gov/link/plaw/86/public/474), May 14, 1960, [74 Stat. 146](https://www.govinfo.gov/link/statute/74/146); [Pub. L. 98–557, § 15(a)(3)(A)](https://www.govinfo.gov/link/plaw/98/public/557), Oct. 30, 1984, [98 Stat. 2865](https://www.govinfo.gov/link/statute/98/2865); renumbered § 2312, [Pub. L. 115–282, title I, § 113(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4221](https://www.govinfo.gov/link/statute/132/4221).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 14, U.S.C., 1946 ed., § 35 (May 26, 1906, ch. 2556, § 1, 34 Stat. 200; Jan. 28, 1915, ch. 20, § 1, 38 Stat. 800; July 30, 1937, ch. 545, § 1, 50 Stat. 547; July 11, 1941, ch. 290, § 8, 55 Stat. 586). Said section has been divided. Subsection (b) is placed in this section. The provisions of the first sentence of subsection (a) are placed in section 351 of this title. The proviso of subsection (a) is covered in section 367(b) of this title. Subsections (c) and (d) are placed in section 367(a) of this title, except that part (3) of subsection (c) is covered in section 366 of this title. Changes were made in phraseology. 81st Congress, House Report No. 557.
+Editorial Notes
+Amendments 2018—Pub. L. 115–282 renumbered section 365 of this title as this section. 1984—Pub. L. 98–557 substituted reference to enlisted member for reference to enlisted man in three places. 1960—Pub. L. 86–474 increased maximum term for extension of a reenlistment period from four to six years.

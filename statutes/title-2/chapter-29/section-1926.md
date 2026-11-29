@@ -3,25 +3,33 @@ title: "Section 1926 - Educational assistance program for employees"
 usc_title: 2
 usc_section: "1926"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 1926"
-generated_at: "2026-11-23T21:25:21.259Z"
+generated_at: "2026-11-29T16:07:19.859Z"
 status: "active"
 ---
 
 # § 1926. Educational assistance program for employees
 
-- **(a)** In order to recruit or retain qualified personnel, the Chief of the Capitol Police may establish an educational assistance program for employees of the Capitol Police under which the Capitol Police may agree—
+- **(a)** Establishment In order to recruit or retain qualified personnel, the Chief of the Capitol Police may establish an educational assistance program for employees of the Capitol Police under which the Capitol Police may agree—
   - **(1)** to repay (by direct payments on behalf of the participating employee) all or any portion of a student loan previously taken out by the employee;
   - **(2)** to make direct payments to an educational institution on behalf of a participating employee or to reimburse a participating employee for all or any portion of any tuition or related educational expenses paid by the employee.
-- **(b)**
-  - **(1)** In carrying out subsection (a)(1), the Chief of the Capitol Police may, by regulation, make applicable such provisions of section 5379 of title 5 as the Chief determines necessary to provide for such program.
-  - **(2)** The Capitol Police may not reimburse any individual under subsection (a)(1) for any repayments made by the individual prior to entering into an agreement with the Capitol Police to participate in the program under this section.
-  - **(3)** Any amount repaid by, or recovered from, an individual under subsection (a)(1) and its implementing regulations shall be credited to the appropriation account available for salaries or general expenses of the Capitol Police at the time of repayment or recovery. Such credited amount may be used for any authorized purpose of the account and shall remain available until expended.
-- **(c)** The total amount paid by the Capitol Police with respect to any individual under the program under this section may not exceed $80,000.
-- **(d)** Any determination made under the program under this section shall not be reviewable or appealable in any manner.
-- **(e)** This section shall apply with respect to fiscal year 2003 and each succeeding fiscal year.
+- **(b)** Special rules for student loan repayments
+  - **(1)** Application of regulations under executive branch program In carrying out subsection (a)(1), the Chief of the Capitol Police may, by regulation, make applicable such provisions of section 5379 of title 5 as the Chief determines necessary to provide for such program.
+  - **(2)** Restrictions on prior reimbursements The Capitol Police may not reimburse any individual under subsection (a)(1) for any repayments made by the individual prior to entering into an agreement with the Capitol Police to participate in the program under this section.
+  - **(3)** Use of recovered amounts Any amount repaid by, or recovered from, an individual under subsection (a)(1) and its implementing regulations shall be credited to the appropriation account available for salaries or general expenses of the Capitol Police at the time of repayment or recovery. Such credited amount may be used for any authorized purpose of the account and shall remain available until expended.
+- **(c)** Limit on amount of payments The total amount paid by the Capitol Police with respect to any individual under the program under this section may not exceed $80,000.
+- **(d)** No review of determinations Any determination made under the program under this section shall not be reviewable or appealable in any manner.
+- **(e)** Effective date This section shall apply with respect to fiscal year 2003 and each succeeding fiscal year.
 
 ## Source Credit
 
 *([Pub. L. 107–117, div. B, § 908](https://www.govinfo.gov/link/plaw/107/public/117), Jan. 10, 2002, [115 Stat. 2319](https://www.govinfo.gov/link/statute/115/2319); [Pub. L. 108–7, div. H, title I, § 1007](https://www.govinfo.gov/link/plaw/108/public/7), Feb. 20, 2003, [117 Stat. 358](https://www.govinfo.gov/link/statute/117/358); [Pub. L. 116–94, div. E, title I, § 120](https://www.govinfo.gov/link/plaw/116/public/94), Dec. 20, 2019, [133 Stat. 2763](https://www.govinfo.gov/link/statute/133/2763); [Pub. L. 116–260, div. I, title I, § 120](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 1643](https://www.govinfo.gov/link/statute/134/1643).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was classified to section 207b–1 of former Title 40, prior to the enactment of Title 40, Public Buildings, Property, and Works, by Pub. L. 107–217, § 1, Aug. 21, 2002, 116 Stat. 1062.
+Amendments 2020—Subsec. (c). Pub. L. 116–260 substituted “$80,000” for “$60,000”. 2019—Subsec. (c). Pub. L. 116–94 substituted “$60,000” for “$40,000”. 2003—Pub. L. 108–7 amended section generally. Prior to amendment, section consisted of subsecs. (a) to (f) relating to student loan repayment program.
+Statutory Notes and Related Subsidiaries
+Deadline for Regulations Pub. L. 108–7, div. H, title I, § 1020, Feb. 20, 2003, 117 Stat. 370, provided that: “Not later than 60 days after the date of the enactment of this Act [Feb. 20, 2003], the Chief of the Capitol Police shall promulgate any regulations required by sections 1004, 1006, 1007, and 1011 of this Act [enacting section 1931 of this title and amending this section and section 1927 of this title].”

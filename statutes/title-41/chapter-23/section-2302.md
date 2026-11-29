@@ -3,33 +3,33 @@ title: "Section 2302 - Rights in technical data"
 usc_title: 41
 usc_section: "2302"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "41 U.S.C. § 2302"
-generated_at: "2026-11-23T21:26:18.798Z"
+generated_at: "2026-11-29T16:08:13.089Z"
 status: "active"
 ---
 
 # § 2302. Rights in technical data
 
-- **(a)** The legitimate proprietary interest of the Federal Government and of a contractor in technical or other data shall be defined in regulations prescribed as part of the Federal Acquisition Regulation.
-- **(b)**
-  - **(1)** Regulations prescribed under subsection (a) may not impair a right of the Federal Government or of a contractor with respect to a patent or copyright or another right in technical data otherwise established by law.
-  - **(2)** With respect to executive agencies subject to division C, regulations prescribed under subsection (a) shall provide that the Federal Government may not require a person that has developed a product (or process offered or to be offered for sale to the public) to provide to the Federal Government technical data relating to the design (or development or manufacture of the product or process) as a condition of procurement by the Federal Government of the product or process. This paragraph does not apply to data that may be necessary for the Federal Government to operate and maintain the product or use the process if the Federal Government obtains it as an element of performance under the contract.
-- **(c)**
-  - **(1)** Except as otherwise expressly provided by Federal statute, with respect to executive agencies subject to division C, regulations prescribed under subsection (a) shall provide that—
+- **(a)** Where Defined.— The legitimate proprietary interest of the Federal Government and of a contractor in technical or other data shall be defined in regulations prescribed as part of the Federal Acquisition Regulation.
+- **(b)** General Extent of Regulations.—
+  - **(1)** Other rights not impaired.— Regulations prescribed under subsection (a) may not impair a right of the Federal Government or of a contractor with respect to a patent or copyright or another right in technical data otherwise established by law.
+  - **(2)** Limitation on requiring data be provided to the government.— With respect to executive agencies subject to division C, regulations prescribed under subsection (a) shall provide that the Federal Government may not require a person that has developed a product (or process offered or to be offered for sale to the public) to provide to the Federal Government technical data relating to the design (or development or manufacture of the product or process) as a condition of procurement by the Federal Government of the product or process. This paragraph does not apply to data that may be necessary for the Federal Government to operate and maintain the product or use the process if the Federal Government obtains it as an element of performance under the contract.
+- **(c)** Technical Data Developed With Federal Funds.—
+  - **(1)** Use by government and agencies.— Except as otherwise expressly provided by Federal statute, with respect to executive agencies subject to division C, regulations prescribed under subsection (a) shall provide that—
     - **(A)** the Federal Government has unlimited rights in technical data developed exclusively with Federal funds if delivery of the data—
       - **(i)** was required as an element of performance under a contract; and
       - **(ii)** is needed to ensure the competitive acquisition of supplies or services that will be required in substantial quantities in the future; and
     - **(B)** the Federal Government and each agency of the Federal Government has an unrestricted, royalty-free right to use, or to have its contractors use, for governmental purposes (excluding publication outside the Federal Government) technical data developed exclusively with Federal funds.
-  - **(2)** The requirements of paragraph (1) are in addition to and not in lieu of any other rights the Federal Government may have pursuant to law.
-- **(d)** The following factors shall be considered in prescribing regulations under subsection (a):
+  - **(2)** Requirements in addition to other rights of the government.— The requirements of paragraph (1) are in addition to and not in lieu of any other rights the Federal Government may have pursuant to law.
+- **(d)** Factors To Be Considered in Prescribing Regulations.— The following factors shall be considered in prescribing regulations under subsection (a):
   - **(1)** Whether the item or process to which the technical data pertains was developed—
     - **(A)** exclusively with Federal funds;
     - **(B)** exclusively at private expense; or
     - **(C)** in part with Federal funds and in part at private expense.
-  - **(2)** The statement of congressional policy and objectives in section 200 of title 35 , the statement of purposes in section 2(b) of the Small Business Innovation Development Act of 1982 ( Public Law 97–219 , 15 U.S.C. 638 note), and the declaration of policy in section 2 of the Small Business Act ( 15 U.S.C. 631 ).
+  - **(2)** The statement of congressional policy and objectives in section 200 of title 35, the statement of purposes in section 2(b) of the Small Business Innovation Development Act of 1982 (Public Law 97–219, 15 U.S.C. 638 note), and the declaration of policy in section 2 of the Small Business Act (15 U.S.C. 631).
   - **(3)** The interest of the Federal Government in increasing competition and lowering costs by developing and locating alternative sources of supply and manufacture.
-- **(e)** Regulations prescribed under subsection (a) shall require that a contract for property or services entered into by an executive agency contain appropriate provisions relating to technical data, including provisions—
+- **(e)** Provisions Required in Contracts.— Regulations prescribed under subsection (a) shall require that a contract for property or services entered into by an executive agency contain appropriate provisions relating to technical data, including provisions—
   - **(1)** defining the respective rights of the Federal Government and the contractor or subcontractor (at any tier) regarding technical data to be delivered under the contract;
   - **(2)** specifying technical data to be delivered under the contract and schedules for delivery;
   - **(3)** establishing or referencing procedures for determining the acceptability of technical data to be delivered under the contract;
@@ -42,30 +42,12 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 2302(a) | 41:418a(a) (1st sentence). | Pub. L. 93–400, § 21 , as added Pub. L. 98–577, title III, § 301(a) , Oct. 30, 1984 , 98 Stat. 3074 ; Pub. L. 99–145, title IX, § 961(d)(2) , Nov. 8, 1985 , 99 Stat. 704 . |
+| 2302(a) | 41:418a(a) (1st sentence). | Pub. L. 93–400, § 21, as added Pub. L. 98–577, title III, § 301(a), Oct. 30, 1984, 98 Stat. 3074; Pub. L. 99–145, title IX, § 961(d)(2), Nov. 8, 1985, 99 Stat. 704. |
 | 2302(b) | 41:418a(a) (2d, last sentences). |  |
 | 2302(c) | 41:418a(b). |  |
 | 2302(d) | 41:418a(c). |  |
 | 2302(e) | 41:418a(d). |  |
 
-
-Where Defined
-
-General Extent of Regulations.—
-
-Other rights not impaired
-
-Limitation on requiring data be provided to the government
-
-Technical Data Developed With Federal Funds.—
-
-Use by government and agencies
-
-Requirements in addition to other rights of the government
-
-Factors To Be Considered in Prescribing Regulations
-
-Provisions Required in Contracts
 
 Historical and Revision Notes
 
@@ -96,3 +78,7 @@ Nov. 8, 1985
 ## Source Credit
 
 *([Pub. L. 111–350, § 3](https://www.govinfo.gov/link/plaw/111/public/350), Jan. 4, 2011, [124 Stat. 3733](https://www.govinfo.gov/link/statute/124/3733).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 2302(a) 41:418a(a) (1st sentence). Pub. L. 93–400, § 21, as added Pub. L. 98–577, title III, § 301(a), Oct. 30, 1984, 98 Stat. 3074; Pub. L. 99–145, title IX, § 961(d)(2), Nov. 8, 1985, 99 Stat. 704. 2302(b) 41:418a(a) (2d, last sentences). 2302(c) 41:418a(b). 2302(d) 41:418a(c). 2302(e) 41:418a(d). In subsection (a), the words “Federal Acquisition Regulation” are substituted for “single system of Government-wide procurement regulations as defined in section 403(4) of this title” because section 3(a)(1) of the Office of Federal Procurement Policy Act Amendments of 1988 (Public Law 100–679, 102 Stat. 4055) substituted “Federal Acquisition Regulation” for “single system of Government-wide procurement regulations” in section 6 of the Office of Federal Procurement Policy Act (Public Law 93–400, 88 Stat. 797, 41:406) and because section 3(c) of the Office of Federal Procurement Policy Act Amendments of 1988 (102 Stat. 4056) struck section 4(4) of the Office of Federal Procurement Policy Act (88 Stat. 797, 41:403(4)), as amended by section 4 of the Office of Federal Procurement Policy Act Amendments of 1983 (Public Law 98–191, 97 Stat. 1326), which had defined “single system of Government-wide procurement regulations”.

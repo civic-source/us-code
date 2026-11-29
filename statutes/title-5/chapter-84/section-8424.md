@@ -3,9 +3,9 @@ title: "Section 8424 - Lump-sum benefits; designation of beneficiary; order of p
 usc_title: 5
 usc_section: "8424"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8424"
-generated_at: "2026-11-23T21:25:23.419Z"
+generated_at: "2026-11-29T16:07:21.571Z"
 status: "active"
 ---
 
@@ -18,6 +18,9 @@ status: "active"
   - **(2)** files an application with the Office for payment of the lump-sum credit;
   - **(3)** is not reemployed in a position in which the individual is subject to this chapter at the time of filing the application; and
   - **(4)** will not become eligible to receive an annuity within 31 days after filing the application;
+
+  is entitled to be paid the lump-sum credit. Except as provided in section 8420a, payment of the lump-sum credit to an employee or Member voids all annuity rights under this subchapter, and subchapters IV and V of this chapter, based on the service on which the lump-sum credit is based, until the employee or Member is reemployed in the service subject to this chapter.
+
 - **(b)**
   - **(1)**
     - **(A)** Payment of the lump-sum credit under subsection (a) may be made only if the spouse, if any, and any former spouse of the employee or Member are notified of the employee or Member’s application.
@@ -33,6 +36,9 @@ status: "active"
 - **(e)** If an employee or Member, or former employee or Member, dies—
   - **(1)** without a survivor, or
   - **(2)** with a survivor or survivors and the right of all survivors under subchapter IV terminates before a claim for survivor annuity under such subchapter is filed,
+
+  the lump-sum credit shall be paid.
+
 - **(f)** If all annuity rights under this chapter (other than under subchapter III of this chapter) based on the service of a deceased employee or Member terminate before the total annuity paid equals the lump-sum credit, the difference shall be paid.
 - **(g)** If an annuitant dies, annuity accrued and unpaid shall be paid.
 - **(h)** Annuity accrued and unpaid on the termination, except by death, of the annuity of an annuitant or survivor shall be paid to that individual. Annuity accrued and unpaid on the death of a survivor shall be paid in the following order of precedence, and the payment bars recovery by any other person: First, to the duly appointed executor or administrator of the estate of the survivor. Second, if there is no executor or administrator, payment may be made, after 30 days from the date of death of the survivor, to such next of kin of the survivor as the Office determines to be entitled under the laws of the domicile of the survivor at the date of death.
@@ -40,3 +46,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 99–335, title I, § 101(a)](https://www.govinfo.gov/link/plaw/99/public/335), June 6, 1986, [100 Stat. 539](https://www.govinfo.gov/link/statute/100/539); amended [Pub. L. 106–361, § 3(b)](https://www.govinfo.gov/link/plaw/106/public/361), Oct. 27, 2000, [114 Stat. 1402](https://www.govinfo.gov/link/statute/114/1402); [Pub. L. 111–84, div. A, title XIX, § 1904(b)(4)](https://www.govinfo.gov/link/plaw/111/public/84), Oct. 28, 2009, [123 Stat. 2617](https://www.govinfo.gov/link/statute/123/2617).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2009—Subsec. (a). Pub. L. 111–84 substituted “based, until the employee or Member is reemployed in the service subject to this chapter.” for “based.” in concluding provisions. 2000—Subsec. (b)(1). Pub. L. 106–361 amended par. (1) generally. Prior to amendment, par. (1) read as follows: “Payment of the lump-sum credit under subsection (a)— “(A) may be made only if any current spouse and any former spouse of the employee or Member are notified of the application by the employee or Member; and “(B) in any case in which there is a former spouse, shall be subject to the terms of a court decree of divorce, annulment, or legal separation issued with respect to such former spouse if— “(i) the decree expressly relates to any portion of the lump-sum credit involved; and “(ii) payment of the lump-sum credit would affect any right or interest of the former spouse with respect to a survivor annuity under section 8445, or to any portion of an annuity under section 8467.”

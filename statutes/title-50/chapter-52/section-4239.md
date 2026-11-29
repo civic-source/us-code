@@ -3,9 +3,9 @@ title: "Section 4239 - Severability"
 usc_title: 50
 usc_section: "4239"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 4239"
-generated_at: "2026-11-23T21:26:39.092Z"
+generated_at: "2026-11-29T16:08:29.064Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ If any provision of this subchapter, or the application of such provision to any
 ## Source Credit
 
 *([Pub. L. 100–383, title II, § 209](https://www.govinfo.gov/link/plaw/100/public/383), Aug. 10, 1988, [102 Stat. 916](https://www.govinfo.gov/link/statute/102/916).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 1989c–8 of the former Appendix to this title prior to editorial reclassification and renumbering as this section.

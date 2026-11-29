@@ -3,9 +3,9 @@ title: "Section 12408 - National Guard in Federal service: physical examination"
 usc_title: 10
 usc_section: "12408"
 chapter: 1211
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 12408"
-generated_at: "2026-11-23T21:25:33.046Z"
+generated_at: "2026-11-29T16:07:31.871Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 103–337, div. A, title XVI, § 1662(f)(1)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2994](https://www.govinfo.gov/link/statute/108/2994); amended [Pub. L. 104–201, div. A, title V, § 523](https://www.govinfo.gov/link/plaw/104/public/201), Sept. 23, 1996, [110 Stat. 2517](https://www.govinfo.gov/link/statute/110/2517).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in sections 3502 and 8502 of this title, prior to repeal by Pub. L. 103–337, § 1662(f)(2).
+Amendments 1996—Subsec. (a). Pub. L. 104–201 inserted “under section 12301(a), 12302, or 12304 of this title” after “called into Federal service”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Dec. 1, 1994, except as otherwise provided, see section 1691 of Pub. L. 103–337, set out as a note under section 10001 of this title.

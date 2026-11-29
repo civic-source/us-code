@@ -3,9 +3,9 @@ title: "Section 360ss - State standards"
 usc_title: 21
 usc_section: "360ss"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 360ss"
-generated_at: "2026-11-23T21:25:56.096Z"
+generated_at: "2026-11-29T16:07:51.240Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Whenever any standard prescribed pursuant to section 360kk of this title with re
 ## Source Credit
 
 *(June 25, 1938, ch. 675, § 542, formerly act July 1, 1944, ch. 373, title III, § 542, formerly § 360F, as added [Pub. L. 90–602, § 2(3)](https://www.govinfo.gov/link/plaw/90/public/602), Oct. 18, 1968, [82 Stat. 1186](https://www.govinfo.gov/link/statute/82/1186); renumbered § 542 and amended [Pub. L. 101–629, § 19(a)(1)(B)](https://www.govinfo.gov/link/plaw/101/public/629), (2)(H), (3), (4), Nov. 28, 1990, [104 Stat. 4529](https://www.govinfo.gov/link/statute/104/4529), 4530; [Pub. L. 103–80, § 4(a)(2)](https://www.govinfo.gov/link/plaw/103/public/80), Aug. 13, 1993, [107 Stat. 779](https://www.govinfo.gov/link/statute/107/779).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was classified to section 263n of Title 42, The Public Health and Welfare, prior to renumbering by Pub. L. 101–629.
+Amendments 1993—Pub. L. 103–80 amended directory language of Pub. L. 101–629, § 19(a)(4), which renumbered section 263n of Title 42, The Public Health and Welfare, as this section. 1990—Pub. L. 101–629, § 19(a)(1)(B), (2)(H), substituted “section 360kk” for “section 263f” and “this part” for “this subpart”.
+Statutory Notes and Related Subsidiaries
+Noninterference With Other Federal Agencies Enactment of this section not to be construed to supersede or limit the functions under any other provision of law of any officer or agency of the United States, see section 4 of Pub. L. 90–602, set out as a note under section 360hh of this title.

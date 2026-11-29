@@ -3,15 +3,15 @@ title: "Section 60124 - Biennial reports"
 usc_title: 49
 usc_section: "60124"
 chapter: 601
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 60124"
-generated_at: "2026-11-23T21:26:41.030Z"
+generated_at: "2026-11-29T16:08:31.479Z"
 status: "active"
 ---
 
 # § 60124. Biennial reports
 
-- **(a)** Not later than August 15, 1997 , and every 2 years thereafter, the Secretary of Transportation shall submit to Congress a report on carrying out this chapter for the 2 immediately preceding calendar years for gas and a report on carrying out this chapter for such period for hazardous liquid. Each report shall include the following information about the prior year for gas or hazardous liquid, as appropriate:
+- **(a)** Submission and Contents.— Not later than August 15, 1997, and every 2 years thereafter, the Secretary of Transportation shall submit to Congress a report on carrying out this chapter for the 2 immediately preceding calendar years for gas and a report on carrying out this chapter for such period for hazardous liquid. Each report shall include the following information about the prior year for gas or hazardous liquid, as appropriate:
   - **(1)** a thorough compilation of the leak repairs, accidents, and casualties and a statement of cause when investigated and established by the National Transportation Safety Board.
   - **(2)** a list of applicable pipeline safety standards prescribed under this chapter including identification of standards prescribed during the year.
   - **(3)** a summary of the reasons for each waiver granted under section 60118(c) and (d) of this title.
@@ -35,20 +35,16 @@ status: "active"
       - **(i)** gas pipeline safety; or
       - **(ii)** hazardous liquid pipeline safety programs; and
     - **(B)** to strengthen the national gas pipeline safety program.
-- **(b)** The Secretary may submit one report to carry out subsection (a) of this section.
+- **(b)** Submission of One Report.— The Secretary may submit one report to carry out subsection (a) of this section.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 60124(a) | 49 App.:1683(a). | Aug. 12, 1968 , Pub. L. 90–481, § 16(a) , 82 Stat. 728 ; Oct. 11, 1976 , Pub. L. 94–477, § 7 , 90 Stat. 2075 ; Nov. 30, 1979 , Pub. L. 96–129 , §§ 104(b), 107, 109( l ), (m), 93 Stat. 992 , 995, 997; Oct. 11, 1984 , Pub. L. 98–464, § 3(a) , 98 Stat. 1821 ; Oct. 24, 1992 , Pub. L. 102–508, § 110(b) , 106 Stat. 3295 . |
-|  | 49 App.:1683(b). | Aug. 12, 1968 , Pub. L. 90–481, § 16(b) , 82 Stat. 728 ; Nov. 30, 1979 , Pub. L. 96–129, § 104(b) , 93 Stat. 992 . |
-|  | 49 App.:2012(a). | Nov. 30, 1979 , Pub. L. 96–129, § 213(a) , 93 Stat. 1013 ; Oct. 11, 1984 , Pub. L. 98–464, § 3(b) , 98 Stat. 1821 ; Oct. 24, 1992 , Pub. L. 102–508, § 209(b) , 106 Stat. 3304 . |
-|  | 49 App.:2012(b). | Nov. 30, 1979 , Pub. L. 96–129, § 213(b) , (c), 93 Stat. 1014 . |
+| 60124(a) | 49 App.:1683(a). | Aug. 12, 1968, Pub. L. 90–481, § 16(a), 82 Stat. 728; Oct. 11, 1976, Pub. L. 94–477, § 7, 90 Stat. 2075; Nov. 30, 1979, Pub. L. 96–129, §§ 104(b), 107, 109(l), (m), 93 Stat. 992, 995, 997; Oct. 11, 1984, Pub. L. 98–464, § 3(a), 98 Stat. 1821; Oct. 24, 1992, Pub. L. 102–508, § 110(b), 106 Stat. 3295. |
+|  | 49 App.:1683(b). | Aug. 12, 1968, Pub. L. 90–481, § 16(b), 82 Stat. 728; Nov. 30, 1979, Pub. L. 96–129, § 104(b), 93 Stat. 992. |
+|  | 49 App.:2012(a). | Nov. 30, 1979, Pub. L. 96–129, § 213(a), 93 Stat. 1013; Oct. 11, 1984, Pub. L. 98–464, § 3(b), 98 Stat. 1821; Oct. 24, 1992, Pub. L. 102–508, § 209(b), 106 Stat. 3304. |
+|  | 49 App.:2012(b). | Nov. 30, 1979, Pub. L. 96–129, § 213(b), (c), 93 Stat. 1014. |
 | 60124(b) | 49 App.:2012(c). |  |
 
-
-Submission and Contents
-
-Submission of One Report
 
 Historical and Revision Notes
 
@@ -124,4 +120,13 @@ Pub. L. 96–129, § 213(b)
 
 ## Source Credit
 
-*([Pub. L. 103–272, § 1(e)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1326](https://www.govinfo.gov/link/statute/108/1326); [Pub. L. 104–66, title I, § 1121](https://www.govinfo.gov/link/plaw/104/public/66) (l), Dec. 21, 1995, [109 Stat. 724](https://www.govinfo.gov/link/statute/109/724); [Pub. L. 104–304, § 15(a)](https://www.govinfo.gov/link/plaw/104/public/304), Oct. 12, 1996, [110 Stat. 3803](https://www.govinfo.gov/link/statute/110/3803); [Pub. L. 114–183, § 22(b)(1)](https://www.govinfo.gov/link/plaw/114/public/183), June 22, 2016, [130 Stat. 529](https://www.govinfo.gov/link/statute/130/529).)*
+*([Pub. L. 103–272, § 1(e)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1326](https://www.govinfo.gov/link/statute/108/1326); [Pub. L. 104–66, title I, § 1121](https://www.govinfo.gov/link/plaw/104/public/66)(l), Dec. 21, 1995, [109 Stat. 724](https://www.govinfo.gov/link/statute/109/724); [Pub. L. 104–304, § 15(a)](https://www.govinfo.gov/link/plaw/104/public/304), Oct. 12, 1996, [110 Stat. 3803](https://www.govinfo.gov/link/statute/110/3803); [Pub. L. 114–183, § 22(b)(1)](https://www.govinfo.gov/link/plaw/114/public/183), June 22, 2016, [130 Stat. 529](https://www.govinfo.gov/link/statute/130/529).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 60124(a) 49 App.:1683(a). Aug. 12, 1968, Pub. L. 90–481, § 16(a), 82 Stat. 728; Oct. 11, 1976, Pub. L. 94–477, § 7, 90 Stat. 2075; Nov. 30, 1979, Pub. L. 96–129, §§ 104(b), 107, 109(l), (m), 93 Stat. 992, 995, 997; Oct. 11, 1984, Pub. L. 98–464, § 3(a), 98 Stat. 1821; Oct. 24, 1992, Pub. L. 102–508, § 110(b), 106 Stat. 3295. 49 App.:1683(b). Aug. 12, 1968, Pub. L. 90–481, § 16(b), 82 Stat. 728; Nov. 30, 1979, Pub. L. 96–129, § 104(b), 93 Stat. 992. 49 App.:2012(a). Nov. 30, 1979, Pub. L. 96–129, § 213(a), 93 Stat. 1013; Oct. 11, 1984, Pub. L. 98–464, § 3(b), 98 Stat. 1821; Oct. 24, 1992, Pub. L. 102–508, § 209(b), 106 Stat. 3304. 49 App.:2012(b). Nov. 30, 1979, Pub. L. 96–129, § 213(b), (c), 93 Stat. 1014. 60124(b) 49 App.:2012(c). In subsection (a), before clause (1), the words “prepare and” and “comprehensive” are omitted as surplus. The words “the following information” are added for clarity. The words “about the prior year” are substituted for “occurring in such year”, “established or in effect in such year”, “during such year”, and “during the preceding calendar year” to eliminate unnecessary words. In clause (2), the word “Federal” is omitted as surplus. The word “prescribed” is substituted for “established or in effect” and “established” for consistency in the revised title and with other titles of the United States Code and to eliminate unnecessary words. The word “newly” is omitted as surplus. In clause (4), the words “for the transportation of gas and pipeline facilities” in 49 App.:1683(a)(4) and “for the transportation of hazardous liquids and pipeline facilities” in 49 App.:2012(a)(4) are omitted because of the restatement. In clause (5), the words “in carrying out” are substituted for “confronting the administration of” for consistency. In clause (9), before subclause (A), the words “by State agencies (including municipalities)” are omitted as surplus. In clauses (9)(B) and (10)(B), the words “in any part” are added for clarity. In clause (10), before subclause (A), the words “with State agencies (including municipalities)” are omitted as surplus. In clause (12), before subclause (A), the word “additional” is omitted as surplus. In subclause (A), the word “several” is omitted as surplus. In subsection (b), the words “annual” and “the report requirements of” are omitted as surplus.
+Editorial Notes
+References in Text Section 12 of the Pipeline Safety Improvement Act of 2002, referred to in subsec. (a)(6)(C), is section 12 of Pub. L. 107–355, which is set out as a note under section 60101 of this title.
+Amendments 2016—Subsec. (a)(6)(C). Pub. L. 114–183 added subpar. (C). 1996—Pub. L. 104–304, § 15(a)(1), substituted “Biennial” for “Annual” in section catchline. Subsec. (a). Pub. L. 104–304, § 15(a)(2), inserted first sentence and struck out former first sentence which read as follows: “The Secretary of Transportation shall submit to Congress not later than August 15 of each odd-numbered year a report on carrying out this chapter for the prior calendar year for gas and a report on carrying out this chapter for the prior calendar year for hazardous liquid.” 1995—Subsec. (a). Pub. L. 104–66 substituted “of each odd-numbered year” for “of each year” in first sentence of introductory provisions.
+Statutory Notes and Related Subsidiaries
+Termination of Reporting Requirements For termination, effective May 15, 2000, of provisions of law requiring submittal to Congress of any annual, semiannual, or other regular periodic report listed in House Document No. 103–7 (in which the 7th and 9th items on page 135 identify reporting provisions which, as subsequently amended, are contained in this section), see section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance.

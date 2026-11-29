@@ -3,30 +3,30 @@ title: "Section 710 - Career flexibility to enhance retention of members"
 usc_title: 10
 usc_section: "710"
 chapter: 40
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 710"
-generated_at: "2026-11-23T21:25:32.314Z"
+generated_at: "2026-11-29T16:07:30.443Z"
 status: "active"
 ---
 
 # § 710. Career flexibility to enhance retention of members
 
-- **(a)**
+- **(a)** Programs Authorized.—
   - **(1)** Each Secretary of a military department may carry out programs under which members of the regular components or of the Space Force and members on Active Guard and Reserve duty of the armed forces under the jurisdiction of such Secretary may be inactivated from active service in order to meet personal or professional needs and returned to active service at the end of such period of inactivation from active service.
   - **(2)** Notwithstanding subsection (b)(1), if the Secretary of a military department carries out a program under paragraph (1), such Secretary shall, pursuant to this section, inactivate a member who completes a detail under section 2004c of this title upon the completion of such detail for such period of time as the Secretary determines appropriate so such member may perform religious ministry that meets professional requirements for appointment as a chaplain in the military department concerned.
-- **(b)**
+- **(b)** Period of Inactivation From Active Service; Effect of Inactivation.—
   - **(1)** The period of inactivation from active service under a program under this section of a member participating in the program shall be such period as the Secretary of the military department concerned shall specify in the agreement of the member under subsection (c), except that such period may not exceed three years.
-  - **(2)** Any service by a Reserve officer, or a Space Force officer in a space force active status not on active duty under section 20105(b) of this title , while participating in a program under this section shall be excluded from computation of the total years of service of that officer pursuant to section 14706(a) of this title .
+  - **(2)** Any service by a Reserve officer, or a Space Force officer in a space force active status not on active duty under section 20105(b) of this title, while participating in a program under this section shall be excluded from computation of the total years of service of that officer pursuant to section 14706(a) of this title.
   - **(3)** Any period of participation of a member in a program under this section shall not count toward—
     - **(A)** eligibility for retirement or transfer to the Ready Reserve under either chapter 571 or 1223 of this title; or
     - **(B)** computation of retired or retainer pay under chapter 71 or 1223 of this title.
-- **(c)** Each member of the armed forces who participates in a program under this section shall enter into a written agreement with the Secretary of the military department concerned under which agreement that member shall agree as follows:
+- **(c)** Agreement.— Each member of the armed forces who participates in a program under this section shall enter into a written agreement with the Secretary of the military department concerned under which agreement that member shall agree as follows:
   - **(1)** To accept an appointment or enlist, as applicable, and serve in the Ready Reserve of an armed force during the period of the inactivation of the member from active service under the program or, in the case of a member of the Space Force on sustained duty, to accept release from sustained duty orders and to serve in a space force active status.
   - **(2)** To undergo during the period of the inactivation of the member from active service under the program such inactive service training as the Secretary concerned shall require in order to ensure that the member retains proficiency, at a level determined by the Secretary concerned to be sufficient, in the military skills, professional qualifications, and physical readiness of the member during the inactivation of the member from active service.
   - **(3)** Following completion of the period of the inactivation of the member from active service under the program, to serve one month as a member of the armed forces on active service for each month of the period of the inactivation of the member from active service under the program.
-- **(d)** The Secretary of Defense shall prescribe regulations specifying the guidelines regarding the conditions of release that must be considered and addressed in the agreement required by subsection (c). At a minimum, the Secretary shall prescribe the procedures and standards to be used to instruct a member on the obligations to be assumed by the member under paragraph (2) of such subsection while the member is released from active service.
-- **(e)** Under regulations prescribed by the Secretary of the military department concerned, a member of the armed forces participating in a program under this section may, in the discretion of such Secretary, be required to terminate participation in the program and be ordered to active service.
-- **(f)**
+- **(d)** Conditions of Release.— The Secretary of Defense shall prescribe regulations specifying the guidelines regarding the conditions of release that must be considered and addressed in the agreement required by subsection (c). At a minimum, the Secretary shall prescribe the procedures and standards to be used to instruct a member on the obligations to be assumed by the member under paragraph (2) of such subsection while the member is released from active service.
+- **(e)** Order to Active Service.— Under regulations prescribed by the Secretary of the military department concerned, a member of the armed forces participating in a program under this section may, in the discretion of such Secretary, be required to terminate participation in the program and be ordered to active service.
+- **(f)** Pay and Allowances.—
   - **(1)** During each month of participation in a program under this section, a member who participates in the program shall be paid basic pay in an amount equal to two-thirtieths of the amount of monthly basic pay to which the member would otherwise be entitled under section 204 of title 37 as a member of the uniformed services on active service in the grade and years of service of the member when the member commences participation in the program.
   - **(2)**
     - **(A)** A member who participates in a program shall not, while participating in the program, be paid any special or incentive pay or bonus to which the member is otherwise entitled under an agreement under chapter 5 of title 37 that is in force when the member commences participation in the program.
@@ -47,8 +47,8 @@ status: "active"
       - **(i)** travel performed from the residence of the member, at the time of release from active service to participate in the program, to the location in the United States designated by the member as his residence during the period of participation in the program; and
       - **(ii)** travel performed to the residence of the member upon return to active service at the end of the participation of the member in the program.
     - **(B)** An allowance is payable under this paragraph only with respect to travel of a member to and from a single residence.
-  - **(5)** A member who participates in a program is entitled to carry forward the leave balance existing as of the day on which the member begins participation and accumulated in accordance with section 701 of this title , but not to exceed 60 days.
-- **(g)**
+  - **(5)** A member who participates in a program is entitled to carry forward the leave balance existing as of the day on which the member begins participation and accumulated in accordance with section 701 of this title, but not to exceed 60 days.
+- **(g)** Promotion.—
   - **(1)**
     - **(A)** An officer participating in a program under this section shall not, while participating in the program, be eligible for consideration for promotion under chapter 36, 1405, or 2005 of this title.
     - **(B)** Upon the return of an officer to active service after completion by the officer of participation in a program—
@@ -57,29 +57,18 @@ status: "active"
   - **(2)** An enlisted member participating in a program shall not be eligible for consideration for promotion during the period that—
     - **(A)** begins on the date of the inactivation of the member from active service under the program; and
     - **(B)** ends at such time after the return of the member to active service under the program that the member is treatable as eligible for promotion by reason of time in grade and such other requirements as the Secretary of the military department concerned shall prescribe in regulations for purposes of the program.
-- **(h)** A member participating in a program under this section shall, while participating in the program, be treated as a member of the armed forces on active duty for a period of more than 30 days for purposes of—
+- **(h)** Continued Entitlements.— A member participating in a program under this section shall, while participating in the program, be treated as a member of the armed forces on active duty for a period of more than 30 days for purposes of—
   - **(1)** the entitlement of the member and of the dependents of the member to medical and dental care under the provisions of chapter 55 of this title;
   - **(2)** retirement or separation for physical disability under the provisions of chapters 55 and 61 of this title;
   - **(3)** the entitlement of the member and of the survivors of the member to all death benefits under the provisions of chapter 75 of this title;
-  - **(4)** the provision of all travel and transportation allowances for the survivors of deceased members to attend burial ceremonies under section 453(f) of title 37 ; and
+  - **(4)** the provision of all travel and transportation allowances for the survivors of deceased members to attend burial ceremonies under section 453(f) of title 37; and
   - **(5)** the eligibility of the member for general benefits as provided in part II of title 38.
-
-Programs Authorized
-
-Period of Inactivation From Active Service; Effect of Inactivation
-
-Agreement
-
-Conditions of Release
-
-Order to Active Service
-
-Pay and Allowances
-
-Promotion
-
-Continued Entitlements
 
 ## Source Credit
 
 *(Added [Pub. L. 115–232, div. A, title V, § 551(a)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1766](https://www.govinfo.gov/link/statute/132/1766); amended [Pub. L. 116–92, div. A, title VI, § 602](https://www.govinfo.gov/link/plaw/116/public/92), Dec. 20, 2019, [133 Stat. 1423](https://www.govinfo.gov/link/statute/133/1423); [Pub. L. 116–283, div. A, title IX, § 924(b)(18)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3823](https://www.govinfo.gov/link/statute/134/3823); [Pub. L. 117–81, div. A, title V, § 521](https://www.govinfo.gov/link/plaw/117/public/81), Dec. 27, 2021, [135 Stat. 1686](https://www.govinfo.gov/link/statute/135/1686); [Pub. L. 117–263, div. A, title VI, § 626(c)(1)](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 2628](https://www.govinfo.gov/link/statute/136/2628); [Pub. L. 118–31, div. A, title XVII, § 1722(d)(3)](https://www.govinfo.gov/link/plaw/118/public/31), Dec. 22, 2023, [137 Stat. 670](https://www.govinfo.gov/link/statute/137/670); [Pub. L. 119–60, div. A, title V, § 504(a)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 855](https://www.govinfo.gov/link/statute/139/855).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2025—Subsec. (a). Pub. L. 119–60 designated existing provisions as par. (1) and added par. (2). 2023—Subsec. (a). Pub. L. 118–31, § 1722(d)(3)(A), inserted “or of the Space Force” after “regular components”. Subsec. (b)(2). Pub. L. 118–31, § 1722(d)(3)(B), which directed amendment of par. (2) by inserting “, or a Space Force officer in a space force active status not on active duty under section 20105(b) of this title,” after “officer”, was executed by making the insertion after “officer” the first place appearing, to reflect the probable intent of Congress. Subsec. (c)(1). Pub. L. 118–31, § 1722(d)(3)(C), inserted before period at end “or, in the case of a member of the Space Force on sustained duty, to accept release from sustained duty orders and to serve in a space force active status”. Subsec. (g)(1)(A). Pub. L. 118–31, § 1722(d)(3)(D), substituted “chapter 36, 1405, or 2005” for “chapter 36 or 1405”. 2022—Subsec. (f)(4)(A). Pub. L. 117–263, § 626(c)(1)(A), substituted “section 452” for “section 474”. Subsec. (h)(4). Pub. L. 117–263, § 626(c)(1)(B), substituted “section 453(f)” for “section 481f”. 2021—Subsec. (c)(1). Pub. L. 116–283 substituted “an armed force” for “the armed force concerned”. Subsec. (c)(3). Pub. L. 117–81 substituted “one month” for “two months”. 2019—Subsec. (h)(3) to (5). Pub. L. 116–92 added pars. (3) to (5).

@@ -3,19 +3,19 @@ title: "Section 1103 - National Transportation Security Center of Excellence"
 usc_title: 6
 usc_section: "1103"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 1103"
-generated_at: "2026-11-23T21:25:25.861Z"
+generated_at: "2026-11-29T16:07:24.108Z"
 status: "active"
 ---
 
 # § 1103. National Transportation Security Center of Excellence
 
-- **(a)** The Secretary shall establish a National Transportation Security Center of Excellence to conduct research and education activities, and to develop or provide professional security training, including the training of transportation employees and transportation professionals.
-- **(b)** The Secretary shall select one of the institutions identified in subsection (c) as the lead institution responsible for coordinating the National Transportation Security Center of Excellence.
-- **(c)**
-  - **(1)** The institution of higher education selected under subsection (b) shall execute agreements with the other institutions of higher education identified in this subsection and other institutions designated by the Secretary to develop a consortium to assist in accomplishing the goals of the Center.
-  - **(2)** The National Transportation Security Center of Excellence shall consist of—
+- **(a)** Establishment The Secretary shall establish a National Transportation Security Center of Excellence to conduct research and education activities, and to develop or provide professional security training, including the training of transportation employees and transportation professionals.
+- **(b)** Designation The Secretary shall select one of the institutions identified in subsection (c) as the lead institution responsible for coordinating the National Transportation Security Center of Excellence.
+- **(c)** Member institutions
+  - **(1)** Consortium The institution of higher education selected under subsection (b) shall execute agreements with the other institutions of higher education identified in this subsection and other institutions designated by the Secretary to develop a consortium to assist in accomplishing the goals of the Center.
+  - **(2)** Members The National Transportation Security Center of Excellence shall consist of—
     - **(A)** Texas Southern University in Houston, Texas;
     - **(B)** the National Transit Institute at Rutgers, The State University of New Jersey;
     - **(C)** Tougaloo College;
@@ -23,8 +23,8 @@ status: "active"
     - **(E)** the Homeland Security Management Institute, Long Island University;
     - **(F)** the Mack-Blackwell National Rural Transportation Study Center at the University of Arkansas; and
     - **(G)** any additional institutions or facilities designated by the Secretary.
-  - **(3)** To the extent practicable, the Secretary shall ensure that an appropriate number of any additional consortium colleges or universities designated by the Secretary under this subsection are Historically Black Colleges and Universities, Hispanic Serving Institutions, and Indian Tribally Controlled Colleges and Universities.
-- **(d)** There are authorized to be appropriated to carry out this section—
+  - **(3)** Certain inclusions To the extent practicable, the Secretary shall ensure that an appropriate number of any additional consortium colleges or universities designated by the Secretary under this subsection are Historically Black Colleges and Universities, Hispanic Serving Institutions, and Indian Tribally Controlled Colleges and Universities.
+- **(d)** Authorization of appropriations There are authorized to be appropriated to carry out this section—
   - **(1)** $18,000,000 for fiscal year 2008;
   - **(2)** $18,000,000 for fiscal year 2009;
   - **(3)** $18,000,000 for fiscal year 2010; and

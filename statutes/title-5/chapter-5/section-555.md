@@ -3,9 +3,9 @@ title: "Section 555 - Ancillary matters"
 usc_title: 5
 usc_section: "555"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 555"
-generated_at: "2026-11-23T21:25:23.068Z"
+generated_at: "2026-11-29T16:07:21.124Z"
 status: "active"
 ---
 
@@ -19,7 +19,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 1005 . | June 11, 1946, ch. 324, § 6 , 60 Stat. 240 . |
+|  | 5 U.S.C. 1005. | June 11, 1946, ch. 324, § 6, 60 Stat. 240. |
 
 
 Historical and Revision Notes
@@ -33,3 +33,9 @@ June 11, 1946, ch. 324, § 6
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 385](https://www.govinfo.gov/link/statute/80/385).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 1005. June 11, 1946, ch. 324, § 6, 60 Stat. 240. In subsection (b), the words “is entitled” are substituted for “shall be accorded the right”. The word “officers” is omitted as included in “employees” in view of the definition of “employee” in section 2105. The words “With due regard for the convenience and necessity of the parties or their representatives and within a reasonable time” are substituted for “with reasonable dispatch” and “except that due regard shall be had for the convenience and necessity of the parties or their representatives”. The prohibition in the last sentence is restated in positive form and the words “This subsection does not” are substituted for “Nothing herein shall be construed either to”. In subsection (c), the words “in any manner or for any purpose” are omitted as surplusage. In subsection (e), the word “brief” is substituted for “simple”. The words “of the grounds for denial” are substituted for “of procedural or other grounds” for clarity. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+Codification Section 555 of former Title 5, Executive Departments and Government Officers and Employees, was transferred to section 2247 of Title 7, Agriculture.

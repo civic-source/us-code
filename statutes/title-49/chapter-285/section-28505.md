@@ -3,9 +3,9 @@ title: "Section 28505 - Rules and regulations"
 usc_title: 49
 usc_section: "28505"
 chapter: 285
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 28505"
-generated_at: "2026-11-23T21:26:40.753Z"
+generated_at: "2026-11-29T16:08:31.014Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Within 1 year after the date of enactment of this section, the Board shall issue
 ## Source Credit
 
 *(Added [Pub. L. 110–432, div. B, title IV, § 401(a)](https://www.govinfo.gov/link/plaw/110/public/432), Oct. 16, 2008, [122 Stat. 4956](https://www.govinfo.gov/link/statute/122/4956).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of enactment of this section, referred to in text, is the date of enactment of Pub. L. 110–432, which was approved Oct. 16, 2008.

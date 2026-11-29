@@ -3,9 +3,9 @@ title: "Section 10229 - Report to President and Congress"
 usc_title: 34
 usc_section: "10229"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 10229"
-generated_at: "2026-11-23T21:26:09.630Z"
+generated_at: "2026-11-29T16:08:05.594Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ Not later than April 1 of each year, the Assistant Attorney General, the Directo
 ## Source Credit
 
 *([Pub. L. 90–351, title I, § 810](https://www.govinfo.gov/link/plaw/90/public/351), formerly § 816, as added [Pub. L. 96–157, § 2](https://www.govinfo.gov/link/plaw/96/public/157), Dec. 27, 1979, [93 Stat. 1209](https://www.govinfo.gov/link/statute/93/1209); renumbered § 810 and amended [Pub. L. 98–473, title II, § 609B(f)](https://www.govinfo.gov/link/plaw/98/public/473), (i), Oct. 12, 1984, [98 Stat. 2093](https://www.govinfo.gov/link/statute/98/2093), 2095.)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 3789e of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Prior Provisions A prior section 810 of Pub. L. 90–351 was classified to section 3788 of Title 42, The Public Health and Welfare, prior to repeal by section 609B(e) of Pub. L. 98–473.
+Amendments 1984—Pub. L. 98–473, § 609B(i), substituted requirement of individual reports by certain officials of listed agencies to the President and the Speaker of the House and President of the Senate for former subsec. (a) through (e) provisions which included requirement of an annual report on or before March 31 of each year to the President and Committees on the Judiciary of the Senate and the House, including description of scope of coverage; report covering receipt and compilation of evaluations, statistics, and performance reports, comprehensive statistics, analyses, and findings respecting attainment of described objectives; plan for collection, analysis, and evaluation of data for measurement of progress in prescribed and additional areas, definition of “comprehensive statistics” and “reasonably expected contribution”; attainment of reasonably expected contribution in prescribed and added areas; and data collection, including minimum duplication.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by section 609B(i) of Pub. L. 98–473 effective Oct. 12, 1984, see section 609AA(a) of Pub. L. 98–473, set out as an Effective Date note under section 10101 of this title.
+Transfer of Functions Effective Aug. 1, 2000, all functions of Director of Bureau of Justice Assistance, other than those enumerated in section 10142(3) to (6) of this title, transferred to Assistant Attorney General for Office of Justice Programs, see section 1000(a)(1) [title I, § 108(b)] of Pub. L. 106–113, set out as a note under section 10141 of this title.

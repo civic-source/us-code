@@ -3,17 +3,23 @@ title: "Section 114 - General pay limitation"
 usc_title: 3
 usc_section: "114"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "3 U.S.C. § 114"
-generated_at: "2026-11-23T21:25:20.107Z"
+generated_at: "2026-11-29T16:07:19.057Z"
 status: "active"
 ---
 
 # § 114. General pay limitation
 
-Notwithstanding any provision of law, other than the provisions of this chapter, no employee of the White House Office, the Executive Residence at the White House, the Domestic Policy Staff, or the Office of Administration, nor any employee under the Vice President appointed under section 106 of this title , may be paid at a rate of basic pay in excess of the minimum rate of basic pay then currently paid for GS–16 of the General Schedule of section 5332 of title 5 .
+Notwithstanding any provision of law, other than the provisions of this chapter, no employee of the White House Office, the Executive Residence at the White House, the Domestic Policy Staff, or the Office of Administration, nor any employee under the Vice President appointed under section 106 of this title, may be paid at a rate of basic pay in excess of the minimum rate of basic pay then currently paid for GS–16 of the General Schedule of section 5332 of title 5.
 
 
 ## Source Credit
 
 *(Added [Pub. L. 95–570, § 3(a)](https://www.govinfo.gov/link/plaw/95/public/570), Nov. 2, 1978, [92 Stat. 2450](https://www.govinfo.gov/link/statute/92/2450).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section applicable to any fiscal year beginning on or after Oct. 1, 1978, see section 6(a) of Pub. L. 95–570, set out as an Effective Date of 1978 Amendment note under section 102 of this title.
+References in Other Laws to GS–16, 17, or 18 Pay Rates References in laws to the rates of pay for GS–16, 17, or 18, or to maximum rates of pay under the General Schedule, to be considered references to rates payable under specified sections of Title 5, Government Organization and Employees, see section 529 [title I, § 101(c)(1)] of Pub. L. 101–509, set out in a note under section 5376 of Title 5.

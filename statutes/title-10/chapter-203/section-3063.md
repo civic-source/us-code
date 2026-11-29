@@ -3,9 +3,9 @@ title: "Section 3063 - Covered agencies"
 usc_title: 10
 usc_section: "3063"
 chapter: 203
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 3063"
-generated_at: "2026-11-23T21:25:32.712Z"
+generated_at: "2026-11-29T16:07:31.286Z"
 status: "active"
 ---
 
@@ -13,13 +13,22 @@ status: "active"
 
 For purposes of any provision of law referring to this section, the agencies named in this section are the following:
 
-  - **(1)** The Department of Defense.
-  - **(2)** The Department of the Army.
-  - **(3)** The Department of the Navy.
-  - **(4)** The Department of the Air Force.
-  - **(5)** The Coast Guard.
-  - **(6)** The National Aeronautics and Space Administration.
+- **(1)** The Department of Defense.
+- **(2)** The Department of the Army.
+- **(3)** The Department of the Navy.
+- **(4)** The Department of the Air Force.
+- **(5)** The Coast Guard.
+- **(6)** The National Aeronautics and Space Administration.
 
 ## Source Credit
 
 *(Added and amended [Pub. L. 116–283, div. A, title XVIII, § 1807(c)(1)](https://www.govinfo.gov/link/plaw/116/public/283), (2), Jan. 1, 2021, [134 Stat. 4157](https://www.govinfo.gov/link/statute/134/4157).)*
+
+## Notes
+
+Editorial Notes
+Codification The text of pars. (1) to (6) of section 2303(a) of this title, which were transferred to this section by Pub. L. 116–283, § 1807(c)(2), was based on act Aug. 10, 1956, ch. 1041, 70A Stat. 128; Pub. L. 85–568, title III, § 301(b), July 29, 1958, 72 Stat. 432; Pub. L. 98–369, div. B, title VII, § 2722(b)(1)(C), (D), July 18, 1984, 98 Stat. 1187.
+Prior Provisions A prior section 3063 was renumbered section 7063 of this title.
+Amendments 2021—Pars. (1) to (6). Pub. L. 116–283, § 1807(c)(2), transferred pars. (1) to (6) of section 2303(a) of this title to this section.
+Statutory Notes and Related Subsidiaries
+Effective Date Section and amendment by Pub. L. 116–283 effective Jan. 1, 2022, with additional provisions for delayed implementation and applicability of existing law, see section 1801(d) of Pub. L. 116–283, set out as an Effective Date of 2021 Amendment note preceding section 3001 of this title.

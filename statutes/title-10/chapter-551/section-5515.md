@@ -3,16 +3,16 @@ title: "Section 5515 - Missile defense and defeat programs: major force program 
 usc_title: 10
 usc_section: "5515"
 chapter: 551
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 5515"
-generated_at: "2026-11-23T21:25:32.807Z"
+generated_at: "2026-11-29T16:07:31.476Z"
 status: "active"
 ---
 
 # § 5515. Missile defense and defeat programs: major force program and budget assessment
 
-- **(a)** The Secretary of Defense shall establish a unified major force program for missile defense and defeat programs pursuant to section 222(b) of this title to prioritize missile defense and defeat programs in accordance with the requirements of the Department of Defense and national security.
-- **(b)**
+- **(a)** Establishment of Major Force Program.— The Secretary of Defense shall establish a unified major force program for missile defense and defeat programs pursuant to section 222(b) of this title to prioritize missile defense and defeat programs in accordance with the requirements of the Department of Defense and national security.
+- **(b)** Budget Assessment.—
   - **(1)** The Secretary shall include with the defense budget materials for each of fiscal years 2019 through 2030 a report on the budget for missile defense and defeat programs of the Department of Defense.
   - **(2)** Each report on the budget for missile defense and defeat programs of the Department under paragraph (1) shall include the following:
     - **(A)** An overview of the budget, including—
@@ -21,17 +21,16 @@ status: "active"
     - **(B)** An assessment of the budget, including significant changes, priorities, challenges, and risks.
     - **(C)** Any additional matters the Secretary determines appropriate.
   - **(3)** Each report under paragraph (1) shall be submitted in unclassified form, but may include a classified annex.
-- **(c)** In this section:
-  - **(1)** The term “budget”, with respect to a fiscal year, means the budget for that fiscal year that is submitted to Congress by the President under section 1105(a) of title 31 .
+- **(c)** Definitions.— In this section:
+  - **(1)** The term “budget”, with respect to a fiscal year, means the budget for that fiscal year that is submitted to Congress by the President under section 1105(a) of title 31.
   - **(2)** The term “defense budget materials”, with respect to a fiscal year, means the materials submitted to Congress by the Secretary of Defense in support of the budget for that fiscal year.
   - **(3)** The term “missile defense and defeat programs” means active and passive ballistic missile defense programs, cruise missile defense programs for the homeland, and missile defeat programs.
-
-Establishment of Major Force Program
-
-Budget Assessment
-
-Definitions
 
 ## Source Credit
 
 *(Added [Pub. L. 118–159, div. A, title XVI, § 1649(a)](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 2193](https://www.govinfo.gov/link/statute/138/2193).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 239a of this title prior to repeal by Pub. L. 118–159, div. A, title XVI, § 1649(b)(1), Dec. 23, 2024, 138 Stat. 2199.

@@ -3,9 +3,9 @@ title: "Section 153 - Penalty for use of unlawful towline"
 usc_title: 33
 usc_section: "153"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 153"
-generated_at: "2026-11-23T21:26:11.290Z"
+generated_at: "2026-11-29T16:08:06.501Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The master of the towing vessel shall be liable to the suspension or revocation 
 ## Source Credit
 
 *(May 28, 1908, ch. 212, § 15, [35 Stat. 429](https://www.govinfo.gov/link/statute/35/429).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of act June 7, 1897, ch. 4, 30 Stat. 96, which comprises a major part of this chapter.

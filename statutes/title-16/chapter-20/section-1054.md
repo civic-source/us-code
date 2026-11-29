@@ -3,9 +3,9 @@ title: "Section 1054 - Advisory Board; establishment; meetings; functions; quoru
 usc_title: 16
 usc_section: "1054"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1054"
-generated_at: "2026-11-23T21:25:51.806Z"
+generated_at: "2026-11-29T16:07:47.088Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ There is established a nonpartisan Advisory Board to be known as the National Fi
 ## Source Credit
 
 *([Pub. L. 87–758, § 4](https://www.govinfo.gov/link/plaw/87/public/758), Oct. 9, 1962, [76 Stat. 753](https://www.govinfo.gov/link/statute/76/753).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Termination of Advisory Boards Advisory boards in existence on Jan. 5, 1973, to terminate not later than the expiration of the 2-year period following Jan. 5, 1973, unless, in the case of a board established by the President or an officer of the Federal Government, such board is renewed by appropriate action prior to the expiration of such 2-year period, or in the case of a board established by the Congress, its duration is otherwise provided for by law. See sections 1001(2) and 1013 of Title 5, Government Officers and Employees.

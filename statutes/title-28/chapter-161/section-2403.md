@@ -3,9 +3,9 @@ title: "Section 2403 - Intervention by United States or a State; constitutional 
 usc_title: 28
 usc_section: "2403"
 chapter: 161
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 2403"
-generated_at: "2026-11-23T21:26:01.129Z"
+generated_at: "2026-11-29T16:07:57.771Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ status: "active"
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 971](https://www.govinfo.gov/link/statute/62/971); [Pub. L. 94–381, § 5](https://www.govinfo.gov/link/plaw/94/public/381), Aug. 12, 1976, [90 Stat. 1120](https://www.govinfo.gov/link/statute/90/1120).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 401 (Aug. 24, 1937, ch. 754, § 1, 50 Stat. 751). Word “action” was added before “suit or proceeding”, in view of Rule 2 of the Federal Rules of Civil Procedure. Since this section applies to all Federal courts, the word “suit” was not required to be deleted by such rule. “Court of the United States” is defined in section 451 of this title. Direct appeal from decisions invalidating Acts of Congress is provided by section 1252 of this title. Changes were made in phraseology.
+Editorial Notes
+Amendments 1976—Pub. L. 94–381, § 5(b), inserted “or a State” after “United States” in section catchline. Subsecs. (a), (b). Pub. L. 94–381, § 5(a), designated existing provisions as subsec. (a) and added subsec. (b).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1976 Amendment Amendment by Pub. L. 94–381 not applicable to any action commenced on or before Aug. 12, 1976, see section 7 of Pub. L. 94–381, set out as a note under section 2284 of this title.

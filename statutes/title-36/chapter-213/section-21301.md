@@ -3,9 +3,9 @@ title: "Section 21301 - Organization"
 usc_title: 36
 usc_section: "21301"
 chapter: 213
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 21301"
-generated_at: "2026-11-23T21:26:13.517Z"
+generated_at: "2026-11-29T16:08:09.315Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ American Historical Association (in this chapter, the “corporation”) is a bo
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 21301 | 36:20 (1st sentence words before “for the promotion”). | Jan. 4, 1889, ch. 20 , (1st sentence words before “for the promotion”), 25 Stat. 640 . |
+| 21301 | 36:20 (1st sentence words before “for the promotion”). | Jan. 4, 1889, ch. 20, (1st sentence words before “for the promotion”), 25 Stat. 640. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ Jan. 4, 1889, ch. 20
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1294](https://www.govinfo.gov/link/statute/112/1294).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 21301 36:20 (1st sentence words before “for the promotion”). Jan. 4, 1889, ch. 20, (1st sentence words before “for the promotion”), 25 Stat. 640. This section is substituted for the source provisions for consistency in the revised title and to eliminate executed and unnecessary words.

@@ -3,9 +3,9 @@ title: "Section 2624 - Amount available for administration of Coos Bay Wagon Roa
 usc_title: 43
 usc_section: "2624"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 2624"
-generated_at: "2026-11-23T21:26:19.898Z"
+generated_at: "2026-11-29T16:08:13.858Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Not to exceed 25 per centum of the annual receipts shall be available, in such a
 ## Source Credit
 
 *(May 24, 1939, ch. 144, § 4, [53 Stat. 754](https://www.govinfo.gov/link/statute/53/754).)*
+
+## Notes
+
+Editorial Notes
+References in Text Subchapter I, referred to in text, was in the original a reference to act Aug. 28, 1937, ch. 876, 50 Stat. 874, which is classified principally to subchapter I (§ 2601 et seq.) of this chapter. For complete classification of this Act to the Code, see Tables.
+Codification Section was formerly classified to section 1181f–4 of this title prior to editorial reclassification and renumbering as this section.

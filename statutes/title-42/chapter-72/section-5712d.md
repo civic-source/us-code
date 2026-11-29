@@ -1,13 +1,20 @@
 ---
-title: "Section 5712d - Repealed. Pub. L. 109–162, title XI, § 1172(b) , Jan. 5, 2006 , 119 Stat. 3123"
+title: "Section 5712d - Repealed. Pub. L. 109–162, title XI, § 1172(b), Jan. 5, 2006, 119 Stat. 3123"
 usc_title: 42
 usc_section: "5712d"
 chapter: 72
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5712d"
-generated_at: "2026-11-23T21:26:32.819Z"
+generated_at: "2026-11-29T16:08:23.289Z"
 status: "repealed"
 ---
 
-# § 5712d. Repealed. Pub. L. 109–162, title XI, § 1172(b) , Jan. 5, 2006 , 119 Stat. 3123
+# § 5712d. Repealed. Pub. L. 109–162, title XI, § 1172(b), Jan. 5, 2006, 119 Stat. 3123
 
+
+## Notes
+
+Section, Pub. L. 93–415, title III, § 316, as added Pub. L. 103–322, title IV, § 40155, Sept. 13, 1994, 108 Stat. 1922, related to grants for prevention of sexual abuse and exploitation.
+A prior section 316 of Pub. L. 93–415 was renumbered section 313 of Pub. L. 93–415 and is classified to section 11213 of Title 34, Crime Control and Law Enforcement.
+Another prior section 316 of Pub. L. 93–415 was renumbered section 372 of Pub. L. 93–415 and is classified to section 11272 of Title 34, Crime Control and Law Enforcement.
+Another prior section 316 of Pub. L. 93–415 was renumbered section 382 of Pub. L. 93–415 and is classified to section 11274 of Title 34, Crime Control and Law Enforcement.

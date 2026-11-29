@@ -3,9 +3,9 @@ title: "Section 831x - Condemnation proceedings; institution by Corporation; ven
 usc_title: 16
 usc_section: "831x"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 831x"
-generated_at: "2026-11-23T21:25:51.776Z"
+generated_at: "2026-11-29T16:07:47.046Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Corporation may cause proceedings to be instituted for the acquisition by co
 ## Source Credit
 
 *(May 18, 1933, ch. 32, § 25, [48 Stat. 70](https://www.govinfo.gov/link/statute/48/70); July 12, 1952, ch. 700, [66 Stat. 591](https://www.govinfo.gov/link/statute/66/591); [Pub. L. 90–536, § 1](https://www.govinfo.gov/link/plaw/90/public/536), Sept. 28, 1968, [82 Stat. 885](https://www.govinfo.gov/link/statute/82/885).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1968—Pub. L. 90–536 repealed six paragraphs following initial paragraph which provided as follows: appointment of three commissioners, oath as to absence of interest, and per diem for services and subsistence, and transportation expenses; duties of commissioners as to valuation of lands, conduct of hearings, taking of evidence, administration of oaths, subpoena of witnesses, submission of report as to value of land, and notice of award to parties; hearing de novo of exceptions to award by three Federal district judges and judicial award; disposition upon record after appeal from decision of judges; passage of title and possession to property and enforcement by writ of dispossession; and legal representatives for minors, insane or incompetents, and estates of deceased, or guardians ad litem for wards. 1952—Act July 12, 1952, increased the commissioners’ per diem from $15 to $30, their sustenance from $5 to $10 a day, and allowed them 7 cents mileage.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1968 Amendment Pub. L. 90–536, § 2, Sept. 28, 1968, 82 Stat. 885, provided that: “The amendment made by this Act [amending this section] shall be effective only with respect to condemnation proceedings initiated after thirty days following the date of enactment of this Act [Sept. 28, 1968].”

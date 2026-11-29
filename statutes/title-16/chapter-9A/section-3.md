@@ -3,9 +3,9 @@ title: "Section 3 - Establishment of trout hatchery in Pisgah National Forest"
 usc_title: 16
 usc_section: "3"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 3"
-generated_at: "2026-11-23T21:25:51.747Z"
+generated_at: "2026-11-29T16:07:47.002Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of the Interior, after consulting with the Secretary of Agricultur
 ## Source Credit
 
 *(June 18, 1956, ch. 404, § 1, [70 Stat. 292](https://www.govinfo.gov/link/statute/70/292).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Appropriations Section 2 of act June 18, 1956, authorized the appropriation of $375,000 to carry out the purposes of this section.

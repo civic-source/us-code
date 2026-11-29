@@ -3,16 +3,16 @@ title: "Section 13285 - Reports to Congress"
 usc_title: 42
 usc_section: "13285"
 chapter: 134
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 13285"
-generated_at: "2026-11-23T21:26:33.590Z"
+generated_at: "2026-11-29T16:08:23.898Z"
 status: "active"
 ---
 
 # § 13285. Reports to Congress
 
-- **(a)** The Secretary shall report annually to Congress on the progress being made, through demonstration projects supported under this part, to accelerate the development and use of electric motor vehicles.
-- **(b)** Within 18 months after October 24, 1992 , the Secretary shall submit to the Congress a report on methods for encouraging the purchase and use of electric motor vehicles. Such report shall—
+- **(a)** Progress reports The Secretary shall report annually to Congress on the progress being made, through demonstration projects supported under this part, to accelerate the development and use of electric motor vehicles.
+- **(b)** Report on encouraging purchase and use of electric motor vehicles Within 18 months after October 24, 1992, the Secretary shall submit to the Congress a report on methods for encouraging the purchase and use of electric motor vehicles. Such report shall—
   - **(1)** address the potential cost of purchasing and maintaining electric motor vehicles, including the initial cost of the batteries and the cost of replacement batteries;
   - **(2)** identify methods for reducing, subsidizing, or sharing such costs; and
   - **(3)** include recommendations for legislative and administrative measures to encourage the purchase and use of electric motor vehicles.

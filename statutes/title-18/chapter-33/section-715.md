@@ -1,13 +1,17 @@
 ---
-title: "Section 715 - Repealed. Pub. L. 116–260, div. O, title X, § 1002(7) , Dec. 27, 2020 , 134 Stat. 2155 ]"
+title: "Section 715 - Repealed. Pub. L. 116–260, div. O, title X, § 1002(7), Dec. 27, 2020, 134 Stat. 2155]"
 usc_title: 18
 usc_section: "715"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 715"
-generated_at: "2026-11-23T21:25:43.991Z"
+generated_at: "2026-11-29T16:07:41.116Z"
 status: "repealed"
 ---
 
-# [§ 715. Repealed. Pub. L. 116–260, div. O, title X, § 1002(7) , Dec. 27, 2020 , 134 Stat. 2155 ]
+# [§ 715. Repealed. Pub. L. 116–260, div. O, title X, § 1002(7), Dec. 27, 2020, 134 Stat. 2155]
 
+
+## Notes
+
+Section, added Pub. L. 92–347, § 3(b), July 11, 1972, 86 Stat. 461; amended Pub. L. 103–322, title XXXIII, § 330016(1)(E), Sept. 13, 1994, 108 Stat. 2146, penalized unauthorized use of “The Golden Eagle Insignia”.

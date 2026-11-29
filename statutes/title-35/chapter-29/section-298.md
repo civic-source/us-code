@@ -3,9 +3,9 @@ title: "Section 298 - Advice of counsel"
 usc_title: 35
 usc_section: "298"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "35 U.S.C. § 298"
-generated_at: "2026-11-23T21:26:08.627Z"
+generated_at: "2026-11-29T16:08:04.318Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The failure of an infringer to obtain the advice of counsel with respect to any 
 ## Source Credit
 
 *(Added [Pub. L. 112–29, § 17(a)](https://www.govinfo.gov/link/plaw/112/public/29), Sept. 16, 2011, [125 Stat. 329](https://www.govinfo.gov/link/statute/125/329).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 112–274, § 1(a), Jan. 14, 2013, 126 Stat. 2456, provided that: “Notwithstanding section 35 of the Leahy-Smith America Invents Act [Pub. L. 112–29] (35 U.S.C. 1 note), section 298 of title 35, United States Code, shall apply to any civil action commenced on or after the date of the enactment of this Act [Jan. 14, 2013].” Except as otherwise provided in Pub. L. 112–29, section effective upon the expiration of the 1-year period beginning on Sept. 16, 2011, and applicable to any patent issued on or after that effective date, see section 35 of Pub. L. 112–29, set out as an Effective Date of 2011 Amendment note under section 1 of this title.

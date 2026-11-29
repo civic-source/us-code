@@ -3,9 +3,9 @@ title: "Section 333 - Responsibility for rail transportation unification and coo
 usc_title: 49
 usc_section: "333"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 333"
-generated_at: "2026-11-23T21:26:40.593Z"
+generated_at: "2026-11-29T16:08:30.753Z"
 status: "active"
 ---
 
@@ -23,7 +23,7 @@ status: "active"
     - **(F)** upgrading tracks and other facilities used by at least 2 rail carriers;
     - **(G)** reducing administrative and other expenses; and
     - **(H)** other measures likely to reduce costs and improve rail transportation.
-  - **(2)** When the Secretary requests information for a study under this section, a rail carrier shall provide the information requested. In carrying out this section, the Secretary may designate an officer or employee to get from a rail carrier information on the kind, quality, origin, destination, consignor, consignee, and routing of property. This information may be obtained without the consent of the consignor or consignee notwithstanding section 11904 of this title . When appropriate, the designated officer or employee has the powers described in section 203(c) of the Regional Rail Reorganization Act of 1973 to carry out this section, but a subpena must be issued under the signature of the Secretary.
+  - **(2)** When the Secretary requests information for a study under this section, a rail carrier shall provide the information requested. In carrying out this section, the Secretary may designate an officer or employee to get from a rail carrier information on the kind, quality, origin, destination, consignor, consignee, and routing of property. This information may be obtained without the consent of the consignor or consignee notwithstanding section 11904 of this title. When appropriate, the designated officer or employee has the powers described in section 203(c) of the Regional Rail Reorganization Act of 1973 to carry out this section, but a subpena must be issued under the signature of the Secretary.
 - **(d)**
   - **(1)** When requested by a rail carrier, the Secretary may hold conferences on and mediate disputes resulting from a proposed unification or coordination project. The Secretary may invite to a conference—
     - **(A)** officers and directors of an affected rail carrier;
@@ -32,11 +32,11 @@ status: "active"
     - **(D)** State and local government officials, shippers, and consumer representatives; and
     - **(E)** representatives of the Federal Trade Commission and the Attorney General.
   - **(2)** A person attending or represented at a conference on a proposed unification or coordination project is not liable under the antitrust laws of the United States for any discussion at the conference and for any agreements reached at the conference, that are entered into with the approval of the Secretary to achieve or determine a plan of action to carry out the unification or coordination project.
-- **(e)** When the approval of a proposal submitted by a rail carrier for a merger or other action is subject to the jurisdiction of the Surface Transportation Board under section 11323(a) of this title , the Secretary may study the proposal to decide whether it satisfies section 11324(b) of this title . When the proposal is the subject of an application and proceeding before the Board, the Secretary may appear in any proceeding related to the application.
+- **(e)** When the approval of a proposal submitted by a rail carrier for a merger or other action is subject to the jurisdiction of the Surface Transportation Board under section 11323(a) of this title, the Secretary may study the proposal to decide whether it satisfies section 11324(b) of this title. When the proposal is the subject of an application and proceeding before the Board, the Secretary may appear in any proceeding related to the application.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 333(a) | 49:1654(a). | Oct. 15, 1966 , Pub. L. 89–670 , 80 Stat. 931 , § 5(a)–(e); added Feb. 5, 1976 , Pub. L. 94–210, § 401 , 90 Stat. 61 . |
+| 333(a) | 49:1654(a). | Oct. 15, 1966, Pub. L. 89–670, 80 Stat. 931, § 5(a)–(e); added Feb. 5, 1976, Pub. L. 94–210, § 401, 90 Stat. 61. |
 | 333(b) | 49:1654(b). |  |
 | 333(c) | 49:1654(c). |  |
 | 333(d) | 49:1654(d). |  |
@@ -70,3 +70,13 @@ Pub. L. 94–210, § 401
 ## Source Credit
 
 *([Pub. L. 97–449, § 1(b)](https://www.govinfo.gov/link/plaw/97/public/449), Jan. 12, 1983, [96 Stat. 2429](https://www.govinfo.gov/link/statute/96/2429); [Pub. L. 104–88, title III, § 308(b)](https://www.govinfo.gov/link/plaw/104/public/88), Dec. 29, 1995, [109 Stat. 946](https://www.govinfo.gov/link/statute/109/946); [Pub. L. 112–141, div. C, title II, § 32932(a)(3)](https://www.govinfo.gov/link/plaw/112/public/141), (4), July 6, 2012, [126 Stat. 829](https://www.govinfo.gov/link/statute/126/829).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 333(a) 49:1654(a). Oct. 15, 1966, Pub. L. 89–670, 80 Stat. 931, § 5(a)–(e); added Feb. 5, 1976, Pub. L. 94–210, § 401, 90 Stat. 61. 333(b) 49:1654(b). 333(c) 49:1654(c). 333(d) 49:1654(d). 333(e) 49:1654(e). In the section, the word “transportation” is substituted for “services” for consistency. In subsection (a), the words “feasible” and “but not limited to” are omitted as surplus. In subsection (b), the words “In order” are omitted as surplus. The words “at least 2” are substituted for “two or more” for consistency. In subsection (c)(1), the words “as are deemed” are omitted as unnecessary. In subsection (c)(2), the words “and the study described in section 901 of the Railroad Revitalization and Regulatory Reform Act of 1976” and “or such section 901” are omitted as executed. The word “nature” is omitted as covered by “kind”. The word “When” is substituted for “to the extent” for consistency. The word “necessary” is omitted as being included in “appropriate”. A cross-reference to section 203(c) of the Regional Rail Reorganization Act of 1973 is included even though the law is unclear because section 1149 of the Omnibus Reconciliation Act of 1981 (Pub. L. 97–35, 95 Stat. 675) amended section 203 to repeal the powers referred to in the source provisions. No position is taken as to whether the powers described in section 203(c) are still in existence. In subsection (d)(1)(A), the word “appropriate” is omitted as surplus. In subsection (d)(1)(C), the words “representatives of” are added for consistency in the section. In subsection (e), the words “in his judgment” are omitted as unnecessary and covered by “decide”. The word “satisfies” is substituted for “is in accordance with the standards set forth in” to eliminate unnecessary words.
+Editorial Notes
+References in Text Section 203 of the Regional Rail Reorganization Act of 1973, referred to in subsec. (c)(2), which is classified to section 713 of Title 45, Railroads, was amended generally by Pub. L. 97–35, title XI, § 1149, Aug. 13, 1981, 95 Stat. 675, and as so amended does not contain a subsec. (c). For further details, see the fifth par. of Historical and Revision Notes above.
+Amendments 2012–Subsec. (d)(1)(C). Pub. L. 112–141, § 32932(a)(3), substituted “Surface Transportation Board” for “Interstate Commerce Commission”. Subsec. (e). Pub. L. 112–141, § 32932(a)(4), substituted “Surface Transportation Board” for “Interstate Commerce Commission” and “Board” for “Commission”. 1995—Subsec. (c)(2). Pub. L. 104–88, § 308(b)(1), substituted “11904” for “11910(a)(1)”. Subsec. (e). Pub. L. 104–88, § 308(b)(2), substituted “11323(a)” for “11343(a)” and “11324(b)” for “11344(b)”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2012 Amendment Amendment by Pub. L. 112–141 effective Oct. 1, 2012, see section 3(a) of Pub. L. 112–141, set out as an Effective and Termination Dates of 2012 Amendment note under section 101 of Title 23, Highways.
+Effective Date of 1995 Amendment Amendment by Pub. L. 104–88 effective Jan. 1, 1996, see section 2 of Pub. L. 104–88, set out as an Effective Date note under section 1301 of this title.

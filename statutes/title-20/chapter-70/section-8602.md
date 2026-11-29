@@ -1,13 +1,18 @@
 ---
-title: "Section 8602 - Repealed. Pub. L. 107–110, title X, § 1011(5)(B) , Jan. 8, 2002 , 115 Stat. 1986"
+title: "Section 8602 - Repealed. Pub. L. 107–110, title X, § 1011(5)(B), Jan. 8, 2002, 115 Stat. 1986"
 usc_title: 20
 usc_section: "8602"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 8602"
-generated_at: "2026-11-23T21:25:47.634Z"
+generated_at: "2026-11-29T16:07:44.716Z"
 status: "repealed"
 ---
 
-# §§ 8601, 8602. Repealed. Pub. L. 107–110, title X, § 1011(5)(B) , Jan. 8, 2002 , 115 Stat. 1986
+# §§ 8601, 8602. Repealed. Pub. L. 107–110, title X, § 1011(5)(B), Jan. 8, 2002, 115 Stat. 1986
 
+
+## Notes
+
+Section 8601, Pub. L. 89–10, title XIII, § 13001, as added Pub. L. 103–382, title I, § 101, Oct. 20, 1994, 108 Stat. 3876, set forth findings.
+Section 8602, Pub. L. 89–10, title XIII, § 13002, as added Pub. L. 103–382, title I, § 101, Oct. 20, 1994, 108 Stat. 3876, set forth purpose of subchapter.

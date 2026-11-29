@@ -3,9 +3,9 @@ title: "Section 1852 - Timber removed or transported"
 usc_title: 18
 usc_section: "1852"
 chapter: 91
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1852"
-generated_at: "2026-11-23T21:25:44.098Z"
+generated_at: "2026-11-29T16:07:41.214Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever cuts, or wantonly destroys any timber growing on the public lands of the
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 787](https://www.govinfo.gov/link/statute/62/787); [Pub. L. 104–294, title VI, § 601(a)(8)](https://www.govinfo.gov/link/plaw/104/public/294), Oct. 11, 1996, [110 Stat. 3498](https://www.govinfo.gov/link/statute/110/3498).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 103 (Mar. 4, 1909, ch. 321, § 49, 35 Stat. 1098). Reference to persons causing or procuring was omitted as unnecessary in view of definition of “principal” in section 2 of this title. Words “motor vehicle or aircraft” were inserted in third paragraph to remove any doubt as to scope of section in view of rapidly advancing methods of transportation. Minor changes were made in phraseology.
+Editorial Notes
+Amendments 1996—Pub. L. 104–294 substituted “fined under this title” for “fined not more than $1,000” in fourth par.

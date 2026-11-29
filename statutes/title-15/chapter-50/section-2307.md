@@ -3,15 +3,15 @@ title: "Section 2307 - Designation of representatives by warrantor to perform du
 usc_title: 15
 usc_section: "2307"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 2307"
-generated_at: "2026-11-23T21:25:39.926Z"
+generated_at: "2026-11-29T16:07:38.367Z"
 status: "active"
 ---
 
 # § 2307. Designation of representatives by warrantor to perform duties under written or implied warranty
 
-Nothing in this chapter shall be construed to prevent any warrantor from designating representatives to perform duties under the written or implied warranty: Provided , That such warrantor shall make reasonable arrangements for compensation of such designated representatives, but no such designation shall relieve the warrantor of his direct responsibilities to the consumer or make the representative a cowarrantor.
+Nothing in this chapter shall be construed to prevent any warrantor from designating representatives to perform duties under the written or implied warranty: Provided, That such warrantor shall make reasonable arrangements for compensation of such designated representatives, but no such designation shall relieve the warrantor of his direct responsibilities to the consumer or make the representative a cowarrantor.
 
 
 ## Source Credit
