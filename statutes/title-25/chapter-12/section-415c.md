@@ -3,9 +3,9 @@ title: "Section 415c - Approval of leases"
 usc_title: 25
 usc_section: "415c"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 415c"
-generated_at: "2026-11-23T21:25:54.578Z"
+generated_at: "2026-11-29T16:07:50.128Z"
 status: "active"
 ---
 

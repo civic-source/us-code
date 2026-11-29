@@ -1,13 +1,20 @@
 ---
-title: "Section 1339 - Repealed. Pub. L. 104–185, § 8(b) , Aug. 13, 1996 , 110 Stat. 1717"
+title: "Section 1339 - Repealed. Pub. L. 104–185, § 8(b), Aug. 13, 1996, 110 Stat. 1717"
 usc_title: 43
 usc_section: "1339"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 1339"
-generated_at: "2026-11-23T21:26:19.831Z"
+generated_at: "2026-11-29T16:08:13.763Z"
 status: "repealed"
 ---
 
-# § 1339. Repealed. Pub. L. 104–185, § 8(b) , Aug. 13, 1996 , 110 Stat. 1717
+# § 1339. Repealed. Pub. L. 104–185, § 8(b), Aug. 13, 1996, 110 Stat. 1717
 
+
+## Notes
+
+Section, act Aug. 7, 1953, ch. 345, § 10, 67 Stat. 469, related to requirements for refund of excess payments.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Pub. L. 104–185, § 8(b), Aug. 13, 1996, 110 Stat. 1717, provided in part that the repeal of this section is effective Aug. 13, 1996.
+Applicability of Repeal Repeal of section not applicable to any privately owned minerals or with respect to Indian lands, see sections 9 and 10 of Pub. L. 104–185, set out as an Applicability of 1996 Amendment note under section 1701 of Title 30, Mineral Lands and Mining.

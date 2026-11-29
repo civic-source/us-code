@@ -3,9 +3,9 @@ title: "Section 5004 - Substitute check warranties"
 usc_title: 12
 usc_section: "5004"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 5004"
-generated_at: "2026-11-23T21:25:37.225Z"
+generated_at: "2026-11-29T16:07:35.964Z"
 status: "active"
 ---
 
@@ -13,9 +13,14 @@ status: "active"
 
 A bank that transfers, presents, or returns a substitute check and receives consideration for the check warrants, as a matter of law, to the transferee, any subsequent collecting or returning bank, the depositary bank, the drawee, the drawer, the payee, the depositor, and any endorser (regardless of whether the warrantee receives the substitute check or another paper or electronic form of the substitute check or original check) that—
 
-  - **(1)** the substitute check meets all the requirements for legal equivalence under section 5003(b) of this title ; and
-  - **(2)** no depositary bank, drawee, drawer, or endorser will receive presentment or return of the substitute check, the original check, or a copy or other paper or electronic version of the substitute check or original check such that the bank, drawee, drawer, or endorser will be asked to make a payment based on a check that the bank, drawee, drawer, or endorser has already paid.
+- **(1)** the substitute check meets all the requirements for legal equivalence under section 5003(b) of this title; and
+- **(2)** no depositary bank, drawee, drawer, or endorser will receive presentment or return of the substitute check, the original check, or a copy or other paper or electronic version of the substitute check or original check such that the bank, drawee, drawer, or endorser will be asked to make a payment based on a check that the bank, drawee, drawer, or endorser has already paid.
 
 ## Source Credit
 
 *([Pub. L. 108–100, § 5](https://www.govinfo.gov/link/plaw/108/public/100), Oct. 28, 2003, [117 Stat. 1181](https://www.govinfo.gov/link/statute/117/1181).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective at the end of the 12-month period beginning on Oct. 28, 2003, see section 20 of Pub. L. 108–100, set out as a note under section 5001 of this title.

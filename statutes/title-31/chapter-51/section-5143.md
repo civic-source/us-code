@@ -3,9 +3,9 @@ title: "Section 5143 - Payment for services"
 usc_title: 31
 usc_section: "5143"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 5143"
-generated_at: "2026-11-23T21:26:10.615Z"
+generated_at: "2026-11-29T16:08:05.021Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Secretary of the Treasury shall impose charges for Bureau of Engraving and P
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 5143 | 31:181. | Aug. 4, 1950, ch. 558, § 1 , 64 Stat. 408 . |
+| 5143 | 31:181. | Aug. 4, 1950, ch. 558, § 1, 64 Stat. 408. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,9 @@ Aug. 4, 1950, ch. 558, § 1
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 991](https://www.govinfo.gov/link/statute/96/991); [Pub. L. 108–458, title VI, § 6301(b)](https://www.govinfo.gov/link/plaw/108/public/458), Dec. 17, 2004, [118 Stat. 3748](https://www.govinfo.gov/link/statute/118/3748).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 5143 31:181. Aug. 4, 1950, ch. 558, § 1, 64 Stat. 408. The word “costs” is substituted for “direct and indirect costs” to eliminate unnecessary words. The words “shall make payment therefor” are omitted as unnecessary because of the restatement. The words “from funds available to it for such purposes” are omitted as surplus.
+Editorial Notes
+Amendments 2004—Pub. L. 108–458 inserted “or to a foreign government under section 5114” after “provides to an agency”, “and other” after “including administrative”, and “, and the Secretary shall take such action, in coordination with the Secretary of State, as may be appropriate to ensure prompt payment by a foreign government of any invoice or statement of account submitted by the Secretary with respect to services rendered under section 5114” before period at end.

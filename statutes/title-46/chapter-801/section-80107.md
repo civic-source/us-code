@@ -3,34 +3,26 @@ title: "Section 80107 - Salvors of life to share in remuneration"
 usc_title: 46
 usc_section: "80107"
 chapter: 801
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 80107"
-generated_at: "2026-11-23T21:26:37.367Z"
+generated_at: "2026-11-29T16:08:27.224Z"
 status: "active"
 ---
 
 # § 80107. Salvors of life to share in remuneration
 
-- **(a)** A salvor of human life, who gave aid following an accident giving rise to salvage, is entitled to a fair share of the payment awarded to the salvor for salvaging the vessel or other property or preventing or minimizing damage to the environment.
-- **(b)** The right to remuneration for aid or salvage services is not affected by common ownership of the vessels giving and receiving the aid or salvage services.
-- **(c)** A civil action to recover remuneration for giving aid or salvage services must be brought within 2 years after the date the aid or salvage services were given, unless the court in which the action is brought is satisfied that during that 2-year period there had not been a reasonable opportunity to seize the aided or salvaged vessel within the jurisdiction of the court or within the territorial waters of the country of the plaintiff’s residence or principal place of business.
-- **(d)** This section does not apply to a vessel of war or a vessel owned by the United States Government appropriated only to a public service.
+- **(a)** Entitlement of Salvors.— A salvor of human life, who gave aid following an accident giving rise to salvage, is entitled to a fair share of the payment awarded to the salvor for salvaging the vessel or other property or preventing or minimizing damage to the environment.
+- **(b)** Common Ownership of Vessels.— The right to remuneration for aid or salvage services is not affected by common ownership of the vessels giving and receiving the aid or salvage services.
+- **(c)** Time Limit on Bringing Actions.— A civil action to recover remuneration for giving aid or salvage services must be brought within 2 years after the date the aid or salvage services were given, unless the court in which the action is brought is satisfied that during that 2-year period there had not been a reasonable opportunity to seize the aided or salvaged vessel within the jurisdiction of the court or within the territorial waters of the country of the plaintiff’s residence or principal place of business.
+- **(d)** Nonapplication.— This section does not apply to a vessel of war or a vessel owned by the United States Government appropriated only to a public service.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 80107(a) | 46 App.:729. | Aug. 1, 1912, ch. 268 , §§ 1, 3–5, 37 Stat. 242 ; Pub. L. 102–241, § 40 , Dec. 19, 1991 , 105 Stat. 2225 . |
+| 80107(a) | 46 App.:729. | Aug. 1, 1912, ch. 268, §§ 1, 3–5, 37 Stat. 242; Pub. L. 102–241, § 40, Dec. 19, 1991, 105 Stat. 2225. |
 | 80107(b) | 46 App.:727. |  |
 | 80107(c) | 46 App.:730. |  |
 | 80107(d) | 46 App.:731. |  |
 
-
-Entitlement of Salvors
-
-Common Ownership of Vessels
-
-Time Limit on Bringing Actions
-
-Nonapplication
 
 Historical and Revision Notes
 
@@ -55,3 +47,7 @@ Dec. 19, 1991
 ## Source Credit
 
 *([Pub. L. 109–304, § 11](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1691](https://www.govinfo.gov/link/statute/120/1691).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 80107(a) 46 App.:729. Aug. 1, 1912, ch. 268, §§ 1, 3–5, 37 Stat. 242; Pub. L. 102–241, § 40, Dec. 19, 1991, 105 Stat. 2225. 80107(b) 46 App.:727. 80107(c) 46 App.:730. 80107(d) 46 App.:731. In subsection (c), the words “civil action” are substituted for “suit”, the words “must be brought within 2 years after” are substituted for “shall not be maintainable if brought later than two years from”, and the word “seize” is substituted for “arresting”, for consistency in the revised title. The words “of the plaintiff’s residence or principal place of business” are substituted for “in which the libelant resides or has his principal place of business” for consistency and to eliminate unnecessary words. In subsectoin [sic] (d), the reference to section 2304 of title 46 is omitted because of the amendment to section 2304 in section 14(8) of the bill.

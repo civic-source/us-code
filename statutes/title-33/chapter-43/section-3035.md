@@ -3,9 +3,9 @@ title: "Section 3035 - Procurement of personnel"
 usc_title: 33
 usc_section: "3035"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 3035"
-generated_at: "2026-11-23T21:26:11.476Z"
+generated_at: "2026-11-29T16:08:06.804Z"
 status: "active"
 ---
 

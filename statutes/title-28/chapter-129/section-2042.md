@@ -3,9 +3,9 @@ title: "Section 2042 - Withdrawal"
 usc_title: 28
 usc_section: "2042"
 chapter: 129
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 2042"
-generated_at: "2026-11-23T21:26:01.117Z"
+generated_at: "2026-11-29T16:07:57.745Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ No money deposited under section 2041 of this title shall be withdrawn except by
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 960](https://www.govinfo.gov/link/statute/62/960); [Pub. L. 97–258, § 2(g)(4)(D)](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 1061](https://www.govinfo.gov/link/statute/96/1061).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 852 (R.S. § 996; Feb. 19, 1897, ch. 265, § 3, 29 Stat. 578; Mar. 3, 1911, ch. 224, 36 Stat. 1083). Words “and the money deposited as aforesaid shall constitute and be a permanent appropriation for payments in obedience to such orders” were omitted, in view of section 725p(b)(14), of title 31, U.S.C., 1940 ed., which repealed permanent appropriations of unclaimed money accounts and substituted authorization for annual appropriations effective July 1, 1935. Changes were made in phraseology. In U. S. Law Week, Nov. 7, 1939, Rep. Walter Chandler (Author of Chandler Act, Bankruptcy) observed as to the Judicial Code: “Among the major subjects needing study and revision are—Numerous procedural changes which have been brought about through adoption of the Federal Rules of Civil Procedure should be codified.” * * *
+Editorial Notes
+Amendments 1982—Pub. L. 97–258 inserted references to section 2041 in two places.

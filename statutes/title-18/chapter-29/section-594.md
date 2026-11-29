@@ -3,9 +3,9 @@ title: "Section 594 - Intimidation of voters"
 usc_title: 18
 usc_section: "594"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 594"
-generated_at: "2026-11-23T21:25:43.972Z"
+generated_at: "2026-11-29T16:07:41.099Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Whoever intimidates, threatens, coerces, or attempts to intimidate, threaten, or
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 720](https://www.govinfo.gov/link/statute/62/720); [Pub. L. 91–405, title II, § 204(d)(5)](https://www.govinfo.gov/link/plaw/91/public/405), Sept. 22, 1970, [84 Stat. 853](https://www.govinfo.gov/link/statute/84/853); [Pub. L. 103–322, title XXXIII, § 330016(1)(H)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., §§ 61, 61g (Aug. 2, 1939, 11:50 a.m. E.S.T., ch. 410, §§ 1, 8, 53 Stat. 1147, 1148). This section consolidates sections 61 and 61g of title 18, U.S.C., 1940 ed., with changes in phraseology only.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $1,000”. 1970—Pub. L. 91–405 substituted “Delegate from the District of Columbia, or Resident Commissioner” for “Delegates or Commissioners from the Territories and possessions”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1970 Amendment Amendment by Pub. L. 91–405 effective Sept. 22, 1970, see section 206(b) of Pub. L. 91–405, set out as an Effective Date note under section 25a of Title 2, The Congress.

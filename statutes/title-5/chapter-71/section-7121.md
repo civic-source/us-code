@@ -3,9 +3,9 @@ title: "Section 7121 - Grievance procedures"
 usc_title: 5
 usc_section: "7121"
 chapter: 71
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 7121"
-generated_at: "2026-11-23T21:25:23.335Z"
+generated_at: "2026-11-29T16:07:21.455Z"
 status: "active"
 ---
 
@@ -30,13 +30,13 @@ status: "active"
 - **(c)** The preceding subsections of this section shall not apply with respect to any grievance concerning—
   - **(1)** any claimed violation of subchapter III of chapter 73 of this title (relating to prohibited political activities);
   - **(2)** retirement, life insurance, or health insurance;
-  - **(3)** a suspension or removal under section 7532 of this title ;
+  - **(3)** a suspension or removal under section 7532 of this title;
   - **(4)** any examination, certification, or appointment; or
   - **(5)** the classification of any position which does not result in the reduction in grade or pay of an employee.
 - **(d)** An aggrieved employee affected by a prohibited personnel practice under section 2302(b)(1) of this title which also falls under the coverage of the negotiated grievance procedure may raise the matter under a statutory procedure or the negotiated procedure, but not both. An employee shall be deemed to have exercised his option under this subsection to raise the matter under either a statutory procedure or the negotiated procedure at such time as the employee timely initiates an action under the applicable statutory procedure or timely files a grievance in writing, in accordance with the provisions of the parties’ negotiated procedure, whichever event occurs first. Selection of the negotiated procedure in no manner prejudices the right of an aggrieved employee to request the Merit Systems Protection Board to review the final decision pursuant to section 7702 of this title in the case of any personnel action that could have been appealed to the Board, or, where applicable, to request the Equal Employment Opportunity Commission to review a final decision in any other matter involving a complaint of discrimination of the type prohibited by any law administered by the Equal Employment Opportunity Commission.
 - **(e)**
   - **(1)** Matters covered under sections 4303 and 7512 of this title which also fall within the coverage of the negotiated grievance procedure may, in the discretion of the aggrieved employee, be raised either under the appellate procedures of section 7701 of this title or under the negotiated grievance procedure, but not both. Similar matters which arise under other personnel systems applicable to employees covered by this chapter may, in the discretion of the aggrieved employee, be raised either under the appellate procedures, if any, applicable to those matters, or under the negotiated grievance procedure, but not both. An employee shall be deemed to have exercised his option under this subsection to raise a matter either under the applicable appellate procedures or under the negotiated grievance procedure at such time as the employee timely files a notice of appeal under the applicable appellate procedures or timely files a grievance in writing in accordance with the provisions of the parties’ negotiated grievance procedure, whichever event occurs first.
-  - **(2)** In matters covered under sections 4303 and 7512 of this title which have been raised under the negotiated grievance procedure in accordance with this section, an arbitrator shall be governed by section 7701(c)(1) of this title , as applicable.
+  - **(2)** In matters covered under sections 4303 and 7512 of this title which have been raised under the negotiated grievance procedure in accordance with this section, an arbitrator shall be governed by section 7701(c)(1) of this title, as applicable.
 - **(f)** In matters covered under sections 4303 and 7512 of this title which have been raised under the negotiated grievance procedure in accordance with this section, section 7703 of this title pertaining to judicial review shall apply to the award of an arbitrator in the same manner and under the same conditions as if the matter had been decided by the Board. In matters similar to those covered under sections 4303 and 7512 of this title which arise under other personnel systems and which an aggrieved employee has raised under the negotiated grievance procedure, judicial review of an arbitrator’s award may be obtained in the same manner and on the same basis as could be obtained of a final decision in such matters raised under applicable appellate procedures.
 - **(g)**
   - **(1)** This subsection applies with respect to a prohibited personnel practice other than a prohibited personnel practice to which subsection (d) applies.
@@ -49,8 +49,16 @@ status: "active"
     - **(A)** the remedy described in paragraph (3)(A) if such person has timely filed a notice of appeal under the applicable appellate procedures;
     - **(B)** the remedy described in paragraph (3)(B) if such person has timely filed a grievance in writing, in accordance with the provisions of the parties’ negotiated procedure; or
     - **(C)** the remedy described in paragraph (3)(C) if such person has sought corrective action from the Office of Special Counsel by making an allegation under section 1214(a)(1).
-- **(h)** Settlements and awards under this chapter shall be subject to the limitations in section 5596(b)(4) of this title .
+- **(h)** Settlements and awards under this chapter shall be subject to the limitations in section 5596(b)(4) of this title.
 
 ## Source Credit
 
 *(Added [Pub. L. 95–454, title VII, § 701](https://www.govinfo.gov/link/plaw/95/public/454), Oct. 13, 1978, [92 Stat. 1211](https://www.govinfo.gov/link/statute/92/1211); amended [Pub. L. 103–424, § 9](https://www.govinfo.gov/link/plaw/103/public/424), Oct. 29, 1994, [108 Stat. 4365](https://www.govinfo.gov/link/statute/108/4365); [Pub. L. 105–261, div. A, title XI, § 1104(b)](https://www.govinfo.gov/link/plaw/105/public/261), Oct. 17, 1998, [112 Stat. 2142](https://www.govinfo.gov/link/statute/112/2142).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1998—Subsec. (h). Pub. L. 105–261 added subsec. (h). 1994—Subsec. (a)(1). Pub. L. 103–424, § 9(c), substituted “(d), (e), and (g)” for “(d) and (e)” and inserted “administrative” after “exclusive”. Subsec. (b). Pub. L. 103–424, § 9(a), designated existing provisions as par. (1) and redesignated former pars. (1) to (3) as subpars. (A) to (C), respectively, and subpars. (A) to (C) of former par. (3) as cls. (i) to (iii) of subpar. (a)(1)(C), respectively, and added par. (2). Subsec. (g). Pub. L. 103–424, § 9(b), added subsec. (g).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 90 days after Oct. 13, 1978, see section 907 of Pub. L. 95–454, set out as an Effective Date of 1978 Amendment note under section 1101 of this title.
+Partial Suspension of Federal Service Labor-Management Relations Subsec. (b)(3)(C) of this section suspended with respect to any grievance involving the implementation by the United States Forces of any treaty or agreement, including any minutes or understandings thereto, between the United States and the Government of the host nation, see section 1(d) of Ex. Ord. No. 12391, Nov. 4, 1982, 47 F.R. 50457, set out as a note under section 7103 of this title.

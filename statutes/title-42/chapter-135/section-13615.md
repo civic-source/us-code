@@ -3,17 +3,24 @@ title: "Section 13615 - Preference within groups"
 usc_title: 42
 usc_section: "13615"
 chapter: 135
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 13615"
-generated_at: "2026-11-23T21:26:33.621Z"
+generated_at: "2026-11-29T16:08:23.915Z"
 status: "active"
 ---
 
 # § 13615. Preference within groups
 
-Among disabled families qualifying for occupancy in units reserved under section 13612 of this title , and among elderly families and near-elderly families qualifying for preference for occupancy pursuant to section 13611 or 13613 of this title, preference for occupancy in units that are assisted under section 1437f of this title shall be given to disabled families according to any preferences established under any system established under section 1437f(d)(1)(A) of this title by the public housing agency.
+Among disabled families qualifying for occupancy in units reserved under section 13612 of this title, and among elderly families and near-elderly families qualifying for preference for occupancy pursuant to section 13611 or 13613 of this title, preference for occupancy in units that are assisted under section 1437f of this title shall be given to disabled families according to any preferences established under any system established under section 1437f(d)(1)(A) of this title by the public housing agency.
 
 
 ## Source Credit
 
 *([Pub. L. 102–550, title VI, § 655](https://www.govinfo.gov/link/plaw/102/public/550), Oct. 28, 1992, [106 Stat. 3824](https://www.govinfo.gov/link/statute/106/3824); [Pub. L. 104–99, title IV, § 402(d)(6)(C)](https://www.govinfo.gov/link/plaw/104/public/99), Jan. 26, 1996, [110 Stat. 43](https://www.govinfo.gov/link/statute/110/43); [Pub. L. 105–276, title V, § 514(b)(2)(B)](https://www.govinfo.gov/link/plaw/105/public/276), Oct. 21, 1998, [112 Stat. 2548](https://www.govinfo.gov/link/statute/112/2548).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1998—Pub. L. 105–276 substituted “shall be given to disabled families according to any preferences established under any system established under section 1437f(d)(1)(A) of this title by the public housing agency.” for “shall be given to disabled families according to the preferences for occupancy referred to in section 1437f(d)(1)(A)(i) of this title and the first sentence of section 1437f(o)(3)(B) of this title, to elderly families according to such preferences, and to near-elderly families according to such preferences, respectively.” 1996—Pub. L. 104–99, § 402(d)(6)(C), (f), temporarily substituted “any preferences” for “the preferences for occupancy referred to in section 1437f(d)(1)(A)(i) of this title and the first sentence of section 1437f(o)(3)(B) of this title, to elderly families according to such preferences, and to near-elderly families according to such preferences, respectively”. See Effective and Termination Dates of 1996 Amendment note below.
+Statutory Notes and Related Subsidiaries
+Effective and Termination Dates of 1996 Amendment Amendment by Pub. L. 104–99 effective Jan. 26, 1996, only for fiscal years 1996, 1997, and 1998, and to cease to be effective Oct. 21, 1998, see section 402(f) of Pub. L. 104–99, as amended, and section 514(f) of Pub. L. 105–276, set out as notes under section 1437a of this title.

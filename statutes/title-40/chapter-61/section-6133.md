@@ -3,9 +3,9 @@ title: "Section 6133 - Property in the Supreme Court Building and grounds"
 usc_title: 40
 usc_section: "6133"
 chapter: 61
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 6133"
-generated_at: "2026-11-23T21:26:14.882Z"
+generated_at: "2026-11-29T16:08:08.594Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ It is unlawful to step or climb on, remove, or in any way injure any statue, sea
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 6133 | 40:13i. | Aug. 18, 1949, ch. 479, § 4 , 63 Stat. 617 . |
+| 6133 | 40:13i. | Aug. 18, 1949, ch. 479, § 4, 63 Stat. 617. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ Aug. 18, 1949, ch. 479, § 4
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1183](https://www.govinfo.gov/link/statute/116/1183).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 6133 40:13i. Aug. 18, 1949, ch. 479, § 4, 63 Stat. 617. The word “fountain” conforms to the original text as signed into law by the President. A typographical error was made in printing the source law in the Statutes-at-Large (63 Stat. 617) where the word appears as “foundation”.

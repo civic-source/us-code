@@ -3,16 +3,16 @@ title: "Section 31e - Geologic mapping program 5-year plan"
 usc_title: 43
 usc_section: "31e"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 31e"
-generated_at: "2026-11-23T21:26:19.739Z"
+generated_at: "2026-11-29T16:08:13.635Z"
 status: "active"
 ---
 
 # § 31e. Geologic mapping program 5-year plan
 
-- **(a)** The Secretary, acting through the Director, shall, with the advice and review of the advisory committee, prepare a 5-year plan for the geologic mapping program.
-- **(b)** The 5-year plan shall identify—
+- **(a)** In general The Secretary, acting through the Director, shall, with the advice and review of the advisory committee, prepare a 5-year plan for the geologic mapping program.
+- **(b)** Requirements The 5-year plan shall identify—
   - **(1)** overall priorities for the geologic mapping program; and
   - **(2)** implementation of the overall management structure and operation of the geologic mapping program, including—
     - **(A)** the role of the Survey in the capacity of overall management lead, including the responsibility for developing the national geologic mapping program that meets Federal needs while fostering State needs;
@@ -34,3 +34,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 102–285, § 6](https://www.govinfo.gov/link/plaw/102/public/285), as added [Pub. L. 106–148, § 6](https://www.govinfo.gov/link/plaw/106/public/148), Dec. 9, 1999, [113 Stat. 1722](https://www.govinfo.gov/link/statute/113/1722).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 31e, Pub. L. 102–285, § 6, May 18, 1992, 106 Stat. 170; Pub. L. 105–36, § 3(d), Aug. 5, 1997, 111 Stat. 1110, provided for the preparation of a geologic mapping program implementation plan, prior to repeal by Pub. L. 106–148, § 6, Dec. 9, 1999, 113 Stat. 1722.

@@ -3,9 +3,9 @@ title: "Section 4713 - Reporting payments made to witnesses before Committee on 
 usc_title: 2
 usc_section: "4713"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 4713"
-generated_at: "2026-11-23T21:25:21.318Z"
+generated_at: "2026-11-29T16:07:19.915Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Notwithstanding any other provision of law or any other rule or regulation, any 
 ## Source Credit
 
 *([Pub. L. 105–275, title I, § 105](https://www.govinfo.gov/link/plaw/105/public/275), Oct. 21, 1998, [112 Stat. 2439](https://www.govinfo.gov/link/statute/112/2439).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified as a note under section 104b of this title prior to editorial reclassification and renumbering as this section.
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Standards of Official Conduct of House of Representatives changed to Committee on Ethics of House of Representatives by House Resolution No. 5, One Hundred Twelfth Congress, Jan. 5, 2011.

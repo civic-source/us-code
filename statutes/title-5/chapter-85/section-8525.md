@@ -3,9 +3,9 @@ title: "Section 8525 - Effect on other statutes"
 usc_title: 5
 usc_section: "8525"
 chapter: 85
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8525"
-generated_at: "2026-11-23T21:25:23.440Z"
+generated_at: "2026-11-29T16:07:21.596Z"
 status: "active"
 ---
 
@@ -13,7 +13,7 @@ status: "active"
 
 - **(a)** Subsection (b)(2) does not apply to an individual who—
   - **(1)** is otherwise entitled to compensation under this subchapter;
-  - **(2)** is described in section 3311(b) of title 38 ;
+  - **(2)** is described in section 3311(b) of title 38;
   - **(3)** is not receiving retired pay under title 10; and
   - **(4)** was discharged or released from service in the Armed Forces or the Commissioned Corps of the National Oceanic and Atmospheric Administration (including through a reduction in force) under honorable conditions, but did not voluntarily separate from such service.
 - **(b)** An individual is not entitled to compensation under this subchapter for any period with respect to which the individual receives—
@@ -23,7 +23,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 42 U.S.C. 1371(g) –(i). | Aug. 28, 1958 , Pub. L. 85–848, § 3 “Sec. 1511 (g)–(i)”, 72 Stat. 1089 . Sept. 2, 1958 , Pub. L. 85–857, § 13(i)(3) , 72 Stat. 1265 . |
+|  | 42 U.S.C. 1371(g)–(i). | Aug. 28, 1958, Pub. L. 85–848, § 3 “Sec. 1511 (g)–(i)”, 72 Stat. 1089. Sept. 2, 1958, Pub. L. 85–857, § 13(i)(3), 72 Stat. 1265. |
 
 
 Historical and Revision Notes
@@ -44,8 +44,13 @@ Pub. L. 85–857, § 13(i)(3)
 
 72 Stat. 1265
 
-Act
-
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 591](https://www.govinfo.gov/link/statute/80/591); [Pub. L. 90–83, § 1(90)](https://www.govinfo.gov/link/plaw/90/public/83), Sept. 11, 1967, [81 Stat. 219](https://www.govinfo.gov/link/statute/81/219); [Pub. L. 114–92, div. A, title V, § 560](https://www.govinfo.gov/link/plaw/114/public/92), Nov. 25, 2015, [129 Stat. 828](https://www.govinfo.gov/link/statute/129/828).)*
+
+## Notes
+
+Historical and Revision Notes 1966 Act Derivation U.S. Code Revised Statutes and Statutes at Large 42 U.S.C. 1371(g)–(i). Aug. 28, 1958, Pub. L. 85–848, § 3 “Sec. 1511 (g)–(i)”, 72 Stat. 1089. Sept. 2, 1958, Pub. L. 85–857, § 13(i)(3), 72 Stat. 1265. In subsection (b), the words “an education and training allowance under subsection (a), (b), (c), or (d) of section 1632 of title 38” are omitted as obsolete. The authority to pay an education and training allowance under section 1632 of title 38 terminated on January 31, 1965, pursuant to section 1613(a) of title 38. Section 1371(i) of title 42, providing that certain individuals are not entitled to unemployment compensation under the provisions of subchapter I of chapter 41 of title 38, is omitted as obsolete. Subchapter I of chapter 41 of title 38, which related to unemployment compensation for Korean conflict veterans, was repealed by the Act of Sept. 19, 1962, Pub. L. 87–675, 76 Stat. 558. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+1967 Act This section deletes subsection (a) of 5 U.S.C. 8525. That subsection is now obsolete in view of the repeal, effective July 1, 1966, of chapter 43 of title 38, U.S.C., by Public Law 89–50, section 1(a) (79 Stat. 173).
+Editorial Notes
+Amendments 2015—Subsec. (a). Pub. L. 114–92, § 560(b), added subsec. (a). Subsec. (b). Pub. L. 114–92, § 560(a)(1), substituted “the individual receives” for “he receives” in introductory provisions. Subsec. (b)(2), (3). Pub. L. 114–92, § 560(a)(2)–(4), added par. (2) and redesignated former par. (2) as (3).

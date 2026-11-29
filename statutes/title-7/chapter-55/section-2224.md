@@ -3,9 +3,9 @@ title: "Section 2224 - Details of employees from and to Division of Accounts and
 usc_title: 7
 usc_section: "2224"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2224"
-generated_at: "2026-11-23T21:25:28.285Z"
+generated_at: "2026-11-29T16:07:26.410Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Employees of the Division of Accounts and Disbursements may be detailed by the S
 ## Source Credit
 
 *(Aug. 10, 1912, ch. 284, [37 Stat. 294](https://www.govinfo.gov/link/statute/37/294).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Division of Accounts and Disbursements, referred to in text, was a division of the Department of Agriculture at the time of enactment of this section. The activities of that Division are now performed by the various departmental offices in the Department of Agriculture under the Assistant Secretary of Agriculture for Administration. In a similar consolidation of operations, but one carried out in a different department, the Division of Disbursement and certain other offices and agencies and their functions in the Treasury Department were consolidated into the Fiscal Service of the Treasury Department by 1940 Reorg. Plan No. III, § 1(a), eff. June 30, 1940, 5 F.R. 2107, 54 Stat. 1231, set out in the Appendix to Title 5, Government Organization and Employees.
+Codification Section was formerly classified to section 533 of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 6, 1966, 80 Stat. 378.
+Executive Documents
+Transfer of Functions Functions of all officers, agencies, and employees of Department of Agriculture transferred, with certain exceptions, to Secretary of Agriculture by 1953 Reorg. Plan No. 2, § 1, eff. June 4, 1953, 18 F.R. 3219, 67 Stat. 633, set out as a note under section 2201 of this title.

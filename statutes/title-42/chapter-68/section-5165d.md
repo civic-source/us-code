@@ -3,18 +3,18 @@ title: "Section 5165d - Designation of Small State and Rural Advocate"
 usc_title: 42
 usc_section: "5165d"
 chapter: 68
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5165d"
-generated_at: "2026-11-23T21:26:32.752Z"
+generated_at: "2026-11-29T16:08:23.218Z"
 status: "active"
 ---
 
 # § 5165d. Designation of Small State and Rural Advocate
 
-- **(a)** The President shall designate in the Federal Emergency Management Agency a Small State and Rural Advocate.
-- **(b)** The Small State and Rural Advocate shall be an advocate for the fair treatment of small States and rural communities in the provision of assistance under this chapter.
-- **(c)** The Small State and Rural Advocate shall—
-  - **(1)** participate in the disaster declaration process under section 5170 of this title and the emergency declaration process under section 5191 of this title , to ensure that the needs of rural communities are being addressed;
+- **(a)** In general The President shall designate in the Federal Emergency Management Agency a Small State and Rural Advocate.
+- **(b)** Responsibilities The Small State and Rural Advocate shall be an advocate for the fair treatment of small States and rural communities in the provision of assistance under this chapter.
+- **(c)** Duties The Small State and Rural Advocate shall—
+  - **(1)** participate in the disaster declaration process under section 5170 of this title and the emergency declaration process under section 5191 of this title, to ensure that the needs of rural communities are being addressed;
   - **(2)** assist small population States in the preparation of requests for major disaster or emergency declarations;
   - **(3)** assist States in the collection and presentation of material in the disaster or emergency declaration request relevant to demonstrate severe localized impacts within the State for a specific incident, including—
     - **(A)** the per capita personal income by local area, as calculated by the Bureau of Economic Analysis;
@@ -37,3 +37,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 93–288, title III, § 326](https://www.govinfo.gov/link/plaw/93/public/288), as added [Pub. L. 109–295, title VI, § 689g(a)](https://www.govinfo.gov/link/plaw/109/public/295), Oct. 4, 2006, [120 Stat. 1453](https://www.govinfo.gov/link/statute/120/1453); amended [Pub. L. 111–351, § 3(c)(2)](https://www.govinfo.gov/link/plaw/111/public/351), Jan. 4, 2011, [124 Stat. 3864](https://www.govinfo.gov/link/statute/124/3864); [Pub. L. 117–263, div. E, title LVI, § 5601(a)](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 3402](https://www.govinfo.gov/link/statute/136/3402).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsec. (b), was in the original “this Act”, meaning Pub. L. 93–288, May 22, 1974, 88 Stat. 143. For complete classification of this Act to the Code, see Short Title note set out under section 5121 of this title and Tables.
+Amendments 2022—Subsec. (c)(3), (4). Pub. L. 117–263 added par. (3) and redesignated former par. (3) as (4). 2011—Subsec. (c)(3). Pub. L. 111–351 substituted “Administrator” for “Director”.
+Statutory Notes and Related Subsidiaries
+Construction Pub. L. 109–295, title VI, § 689g(c), Oct. 4, 2006, 120 Stat. 1453, provided that: “Nothing in this section [enacting this section] or the amendments made by this section shall be construed to authorize major disaster or emergency assistance that is not authorized as of the date of enactment of this Act [Oct. 4, 2006].”

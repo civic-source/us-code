@@ -3,17 +3,17 @@ title: "Section 6328 - Cost-benefit analyses for competition of management and o
 usc_title: 10
 usc_section: "6328"
 chapter: 608
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 6328"
-generated_at: "2026-11-23T21:25:32.829Z"
+generated_at: "2026-11-29T16:07:31.506Z"
 status: "active"
 ---
 
 # § 6328. Cost-benefit analyses for competition of management and operating contracts
 
-- **(a)** Not later than 7 days after issuing a request for proposals for a contract to manage and operate a facility of the Administration, the Administrator shall brief the congressional defense committees on the preliminary assessment of the Administrator of the costs and benefits of the competition for the contract, including a preliminary assessment of the matters described in subsection (c) with respect to the contract.
-- **(b)** If the Administrator awards a new contract to manage and operate a facility of the Administration, the Administrator shall submit to the congressional defense committees a report that includes the matters described in subsection (c) with respect to the contract by not later than 30 days after the completion of the period required to transition to the contract.
-- **(c)** The matters described in this subsection, with respect to a contract, are the following:
+- **(a)** Briefings on Requests for Proposals.— Not later than 7 days after issuing a request for proposals for a contract to manage and operate a facility of the Administration, the Administrator shall brief the congressional defense committees on the preliminary assessment of the Administrator of the costs and benefits of the competition for the contract, including a preliminary assessment of the matters described in subsection (c) with respect to the contract.
+- **(b)** Reports After Transition to New Contracts.— If the Administrator awards a new contract to manage and operate a facility of the Administration, the Administrator shall submit to the congressional defense committees a report that includes the matters described in subsection (c) with respect to the contract by not later than 30 days after the completion of the period required to transition to the contract.
+- **(c)** Matters Described.— The matters described in this subsection, with respect to a contract, are the following:
   - **(1)** A clear and complete description of the cost savings the Administrator expects to result from the competition for the contract over the life of the contract, including associated analyses, assumptions, and information sources used to determine such expected cost savings.
   - **(2)** A description of any key limitations or uncertainties that could affect such costs savings, including costs savings that are anticipated but not fully known.
   - **(3)** The costs of the competition for the contract, including the immediate costs of conducting the competition, the costs of the transition to the contract from the previous contract, and any increased costs over the life of the contract.
@@ -25,10 +25,10 @@ status: "active"
     - **(B)** which activities at the facility should be covered under the contract rather than under a different contract.
   - **(8)** With respect to the matters included under paragraphs (1) through (7), a detailed description of the analyses conducted by the Administrator to reach the conclusions presented in the report, including any assumptions, limitations, and uncertainties relating to such conclusions.
   - **(9)** Any other matters the Administrator considers appropriate.
-- **(d)** Each briefing required by subsection (a) and report required by subsection (b) shall be prepared in accordance with—
+- **(d)** Information Quality.— Each briefing required by subsection (a) and report required by subsection (b) shall be prepared in accordance with—
   - **(1)** the information quality guidelines of the Department of Energy that are relevant to the clear and complete presentation of the matters described in subsection (c); and
   - **(2)** best practices of the Government Accountability Office and relevant industries for cost estimating, if appropriate.
-- **(e)**
+- **(e)** Review of Reports by Comptroller General of the United States.—
   - **(1)** The Comptroller General of the United States shall determine, in consultation with the congressional defense committees, whether to conduct an initial review, a comprehensive review, or both, of a report required by subsection (b).
   - **(2)** The Comptroller General shall provide any initial review of a report required by subsection (b) as a briefing to the congressional defense committees not later than 180 days after that report is submitted to the congressional defense committees.
   - **(3)**
@@ -38,32 +38,16 @@ status: "active"
       - **(ii)** Any disruptions or delays in mission activities or deliverables resulting from the competition for the contract compared to the disruptions and delays estimated under subsection (c)(4).
       - **(iii)** Whether expected benefits of the competition with respect to mission performance or operations have been achieved.
       - **(iv)** Such other matters as the Comptroller General considers appropriate.
-- **(f)**
+- **(f)** Applicability.—
   - **(1)** The requirements for briefings under subsection (a) and reports under subsection (b) shall apply with respect to requests for proposals issued or contracts awarded, as applicable, by the Administrator during fiscal years 2019 through 2032.
   - **(2)** The requirements for briefings under subsection (a) and reports under subsection (b) shall not apply with respect to a management and operations contract for a Naval Reactor facility.
-
-Briefings on Requests for Proposals
-
-Reports After Transition to New Contracts
-
-Matters Described
-
-Information Quality
-
-Review of Reports by Comptroller General of the United States
-
-Applicability
-
-“Determination”, “Initial review”
-
-“Submission”
-
-“Elements”
-
-“In general”
-
-“Naval reactors”
 
 ## Source Credit
 
 *(Added and amended [Pub. L. 119–60, div. C, title XXXI, § 3111(a)](https://www.govinfo.gov/link/plaw/119/public/60), (d)(2), Dec. 18, 2025, [139 Stat. 1446](https://www.govinfo.gov/link/statute/139/1446), 1462.)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 6328 was renumbered section 8328 of this title. Another prior section 6328, acts Aug. 10, 1956, ch. 1041, 70A Stat. 396; Sept. 24, 1983, Pub. L. 98–94, title IX, § 923(c)(2), 97 Stat. 643, related to treatment of fractions of years of service in computing retired pay, prior to repeal by Pub. L. 99–348, title II, § 203(b)(5), July 1, 1986, 100 Stat. 696. Provisions similar to those in this section were contained in section 2787 of Title 50, War and National Defense, prior to repeal by Pub. L. 119–60, § 3111(b)(1). Prior sections 6329 and 6330 were renumbered sections 8329 and 8330 of this title, respectively.
+Amendments 2025—Pub. L. 119–60, § 3111(d)(2)(B), realigned margins. Subsec. (e). Pub. L. 119–60, § 3111(d)(2)(A), struck out pars. (1) to (3) headings which read as follows: “Determination”, “Initial review”, and “Comprehensive review” and struck out subpars. (A) and (B) headings in par. (3) which read as follows: “Submission” and “Elements”, respectively. Subsec. (f). Pub. L. 119–60, § 3111(d)(2)(A), struck out pars. (1) and (2) headings which read as follows: “In general” and “Naval reactors”, respectively.

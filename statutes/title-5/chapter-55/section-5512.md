@@ -3,9 +3,9 @@ title: "Section 5512 - Withholding pay; individuals in arrears"
 usc_title: 5
 usc_section: "5512"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 5512"
-generated_at: "2026-11-23T21:25:23.265Z"
+generated_at: "2026-11-29T16:07:21.357Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 82 . | R.S. § 1766. |
+|  | 5 U.S.C. 82. | R.S. § 1766. |
 
 
 Historical and Revision Notes
@@ -26,3 +26,9 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 477](https://www.govinfo.gov/link/statute/80/477); [Pub. L. 92–310, title II, § 202](https://www.govinfo.gov/link/plaw/92/public/310), June 6, 1972, [86 Stat. 202](https://www.govinfo.gov/link/statute/86/202); [Pub. L. 104–316, title I, § 103(b)](https://www.govinfo.gov/link/plaw/104/public/316), Oct. 19, 1996, [110 Stat. 3828](https://www.govinfo.gov/link/statute/110/3828).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 82. R.S. § 1766. In subsection (b), reference to the “General Accounting Office” is substituted for “accounting officers of the Treasury” on authority of the Act of June 10, 1921, ch. 18, title III, 42 Stat. 23. The words “on request of” are substituted for “if required to do so by” as more accurately reflecting the intent. Reference to the “Attorney General” is substituted for “Solicitor of the Treasury” and “Solicitor” on authority of section 16 of the Act of March 3, 1933, ch. 212, 47 Stat. 1517; section 5 of E.O. 6166, June 10, 1933; and section 1 of 1950 Reorg. Plan No. 2, 64 Stat. 1261. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+Amendments 1996—Subsec. (b). Pub. L. 104–316 substituted “employing agency” for “General Accounting Office”. 1972—Subsec. (b). Pub. L. 92–310 struck out “and his sureties” after “against the individual”.

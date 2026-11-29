@@ -3,16 +3,16 @@ title: "Section 44811 - Beyond visual line of sight operations for unmanned airc
 usc_title: 49
 usc_section: "44811"
 chapter: 448
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 44811"
-generated_at: "2026-11-23T21:26:40.917Z"
+generated_at: "2026-11-29T16:08:31.318Z"
 status: "active"
 ---
 
 # § 44811. Beyond visual line of sight operations for unmanned aircraft systems
 
-- **(a)** Not later than 4 months after the date of enactment of the FAA Reauthorization Act of 2024, the Administrator shall issue a notice of proposed rulemaking establishing a performance-based regulatory pathway for unmanned aircraft systems (in this section referred to as “UAS”) to operate beyond visual line of sight (in this section referred to as “BVLOS”).
-- **(b)** The proposed rule required under subsection (a) shall, at a minimum, establish the following:
+- **(a)** Proposed Rule.— Not later than 4 months after the date of enactment of the FAA Reauthorization Act of 2024, the Administrator shall issue a notice of proposed rulemaking establishing a performance-based regulatory pathway for unmanned aircraft systems (in this section referred to as “UAS”) to operate beyond visual line of sight (in this section referred to as “BVLOS”).
+- **(b)** Requirements.— The proposed rule required under subsection (a) shall, at a minimum, establish the following:
   - **(1)** Acceptable levels of risk for BVLOS UAS operations, including the levels developed pursuant to section 931 of the FAA Reauthorization Act of 2024.
   - **(2)** Standards for remote pilots or UAS operators for BVLOS operations, taking into account varying levels of automated control and management of UAS flights.
   - **(3)** An approval or acceptance process for UAS and associated elements (as defined by the Administrator), which may leverage the creation of a special airworthiness certificate or a manufacturer’s declaration of compliance to a Federal Aviation Administration accepted means of compliance. Such process—
@@ -25,17 +25,14 @@ status: "active"
   - **(4)** Operating rules for UAS that have been approved or accepted as described in paragraph (3).
   - **(5)** Protocols, if appropriate, for networked information exchange, such as network-based remote identification, in support of BVLOS operations.
   - **(6)** The safety of manned aircraft operating in the national airspace system and consider the maneuverability and technology limitations of certain aircraft, including hot air balloons.
-- **(c)** Not later than 16 months after publishing the proposed rule under subsection (a), the Administrator shall issue a final rule based on such proposed rule.
-- **(d)** Nothing in this section shall be construed to require the agency to rescope any rulemaking efforts related to UAS BVLOS operations that are ongoing as of the date of enactment of the FAA Reauthorization Act of 2024.
-
-Proposed Rule
-
-Requirements
-
-Final Rule
-
-Savings Clause
+- **(c)** Final Rule.— Not later than 16 months after publishing the proposed rule under subsection (a), the Administrator shall issue a final rule based on such proposed rule.
+- **(d)** Savings Clause.— Nothing in this section shall be construed to require the agency to rescope any rulemaking efforts related to UAS BVLOS operations that are ongoing as of the date of enactment of the FAA Reauthorization Act of 2024.
 
 ## Source Credit
 
 *(Added [Pub. L. 118–63, title IX, § 930(a)](https://www.govinfo.gov/link/plaw/118/public/63), May 16, 2024, [138 Stat. 1366](https://www.govinfo.gov/link/statute/138/1366).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of enactment of the FAA Reauthorization Act of 2024, referred to in subsecs. (a) and (d), is the date of enactment of Pub. L. 118–63, which was approved May 16, 2024. Section 931 of the FAA Reauthorization Act of 2024, referred to in subsec. (b)(1), is section 931 of Pub. L. 118–63, which is set out as a note under section 44801 of this title.

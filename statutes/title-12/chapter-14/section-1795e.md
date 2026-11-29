@@ -3,9 +3,9 @@ title: "Section 1795e - Extensions of credit"
 usc_title: 12
 usc_section: "1795e"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1795e"
-generated_at: "2026-11-23T21:25:36.961Z"
+generated_at: "2026-11-29T16:07:35.698Z"
 status: "active"
 ---
 
@@ -20,3 +20,13 @@ status: "active"
 ## Source Credit
 
 *(June 26, 1934, ch. 750, title III, formerly subch. III, § 306, as added and amended [Pub. L. 95–630, title V, § 502(b)](https://www.govinfo.gov/link/plaw/95/public/630), title XVIII, § 1802, Nov. 10, 1978, [92 Stat. 3681](https://www.govinfo.gov/link/statute/92/3681), 3721; [Pub. L. 96–221, title III, § 309(a)(4)](https://www.govinfo.gov/link/plaw/96/public/221), (b)(1), Mar. 31, 1980, [94 Stat. 149](https://www.govinfo.gov/link/statute/94/149); [Pub. L. 116–136, div. A, title IV, § 4016(a)(3)](https://www.govinfo.gov/link/plaw/116/public/136), (b)(1)(C), Mar. 27, 2020, [134 Stat. 482](https://www.govinfo.gov/link/statute/134/482).)*
+
+## Notes
+
+Editorial Notes
+Codification Section 309(b)(1) of Pub. L. 96–221 redesignated subch. III as title III of act June 26, 1934, ch. 750, cited as a credit to this section.
+Amendments 2020—Subsec. (a)(1). Pub. L. 116–136, § 4016(b)(1)(C), which directed substitution of “the intent of which is to expand credit union portfolios” for “without first having obtained evidence from the applicant that the applicant has made reasonable efforts to first use primary sources of liquidity of the applicant, including balance sheet and market funding sources, to address the liquidity needs of the applicant” in the second sentence, was executed by making the substitution in the third sentence, to reflect the probable intent of Congress. Pub. L. 116–136, § 4016(a)(3), which directed substitution of “without first having obtained evidence from the applicant that the applicant has made reasonable efforts to first use primary sources of liquidity of the applicant, including balance sheet and market funding sources, to address the liquidity needs of the applicant” for “the intent of which is to expand credit union portfolios” in the second sentence, was executed by making the substitution in the third sentence, to reflect the probable intent of Congress. 1980—Subsecs. (a), (b). Pub. L. 96–221, § 309(a)(4), substituted “Board” for “Administrator” wherever appearing, such change having been previously made by Pub. L. 95–630. 1978—Pub. L. 95–630, § 502(b), substituted “Board” for “Administrator” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2020 Amendment Amendment by section 4016(b)(1)(C) of Pub. L. 116–136, effective Dec. 31, 2020, see section 4016(b)(2) of Pub. L. 116–136, set out as a note under section 1795a of this title.
+Effective Date of 1978 Amendment Amendment effective on expiration of 120 days after Nov. 10, 1978, and transitional provisions, see section 509 of Pub. L. 95–630, set out as a note under section 1752 of this title.
+Effective Date Section effective Oct. 1, 1979, see section 1806 of Pub. L. 95–630, set out as a note under section 1795 of this title.

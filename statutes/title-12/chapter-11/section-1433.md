@@ -3,9 +3,9 @@ title: "Section 1433 - Exemption from taxation; obligations acceptable as credit
 usc_title: 12
 usc_section: "1433"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1433"
-generated_at: "2026-11-23T21:25:36.824Z"
+generated_at: "2026-11-29T16:07:35.494Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Any and all notes, debentures, bonds, and other such obligations issued by any b
 ## Source Credit
 
 *(July 22, 1932, ch. 522, § 13, [47 Stat. 735](https://www.govinfo.gov/link/statute/47/735); May 28, 1935, ch. 150, § 8, [49 Stat. 295](https://www.govinfo.gov/link/statute/49/295).)*
+
+## Notes
+
+1 So in original. Word “in” probably should not appear.
+Editorial Notes
+Amendments 1935—Act May 28, 1935, inserted “and consolidated Federal Home Loan Bank bonds and debentures” in first sentence.

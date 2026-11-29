@@ -3,19 +3,24 @@ title: "Section 1910 - Funding"
 usc_title: 50
 usc_section: "1910"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 1910"
-generated_at: "2026-11-23T21:26:38.950Z"
+generated_at: "2026-11-29T16:08:28.838Z"
 status: "active"
 ---
 
 # § 1910. Funding
 
-- **(a)** Amounts appropriated to carry out this chapter for fiscal years 1993 and 1994 shall remain available until expended.
-- **(b)** There is authorized to be appropriated from, and may be obligated from, the Fund for each of the fiscal years 1995 and 1996 not more than the amount credited to the Fund in interest only for the preceding fiscal year under section 1904(e) of this title .
-- **(c)** In addition to amounts that may be made available to the Secretary under the Fund for a fiscal year, the Director of National Intelligence shall transfer to the Secretary from amounts appropriated for the Intelligence Community Management Account for each of fiscal years 2005 through 2021 $8,000,000 to carry out the scholarship, fellowship, and grant programs under subparagraphs (A), (B), and (C), respectively, of section 1902(a)(1) of this title .
-- **(d)** In addition to amounts that may be made available to the Secretary under the Fund for a fiscal year, there is authorized to be appropriated to the Secretary for each fiscal year, beginning with fiscal year 2022, $8,000,000, to carry out the scholarship, fellowship, and grant programs under subparagraphs (A), (B), and (C), respectively, of section 1902(a)(1) of this title .
+- **(a)** Fiscal years 1993 and 1994 Amounts appropriated to carry out this chapter for fiscal years 1993 and 1994 shall remain available until expended.
+- **(b)** Fiscal years 1995 and 1996 There is authorized to be appropriated from, and may be obligated from, the Fund for each of the fiscal years 1995 and 1996 not more than the amount credited to the Fund in interest only for the preceding fiscal year under section 1904(e) of this title.
+- **(c)** Funding from Intelligence Community Management Account for fiscal years beginning with fiscal year 2005 In addition to amounts that may be made available to the Secretary under the Fund for a fiscal year, the Director of National Intelligence shall transfer to the Secretary from amounts appropriated for the Intelligence Community Management Account for each of fiscal years 2005 through 2021 $8,000,000 to carry out the scholarship, fellowship, and grant programs under subparagraphs (A), (B), and (C), respectively, of section 1902(a)(1) of this title.
+- **(d)** Fiscal years beginning with fiscal year 2022 In addition to amounts that may be made available to the Secretary under the Fund for a fiscal year, there is authorized to be appropriated to the Secretary for each fiscal year, beginning with fiscal year 2022, $8,000,000, to carry out the scholarship, fellowship, and grant programs under subparagraphs (A), (B), and (C), respectively, of section 1902(a)(1) of this title.
 
 ## Source Credit
 
 *([Pub. L. 102–183, title VIII, § 810](https://www.govinfo.gov/link/plaw/102/public/183), as added [Pub. L. 103–178, title III, § 311(c)](https://www.govinfo.gov/link/plaw/103/public/178), Dec. 3, 1993, [107 Stat. 2037](https://www.govinfo.gov/link/statute/107/2037); amended [Pub. L. 108–487, title VI, § 601(a)](https://www.govinfo.gov/link/plaw/108/public/487), Dec. 23, 2004, [118 Stat. 3951](https://www.govinfo.gov/link/statute/118/3951); [Pub. L. 116–260, div. W, title VI, § 619(a)](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 2401](https://www.govinfo.gov/link/statute/134/2401).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2020—Subsec. (c). Pub. L. 116–260, § 619(a)(1), substituted “for each of fiscal years 2005 through 2021” for “for each fiscal year, beginning with fiscal year 2005,”. Subsec. (d). Pub. L. 116–260, § 619(a)(2), added subsec. (d). 2004—Subsec. (c). Pub. L. 108–487 added subsec. (c).

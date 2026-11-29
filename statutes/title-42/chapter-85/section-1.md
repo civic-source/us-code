@@ -3,21 +3,31 @@ title: "Section 1 - Exemptions for certain territories"
 usc_title: 42
 usc_section: "1"
 chapter: 85
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1"
-generated_at: "2026-11-23T21:26:33.139Z"
+generated_at: "2026-11-29T16:08:23.545Z"
 status: "active"
 ---
 
 # § 7625–1. Exemptions for certain territories
 
 - **(a)**
-  - **(1)** Upon petition by the governor 1 1 So in original. Probably should be capitalized. of Guam, American Samoa, the Virgin Islands, or the Commonwealth of the Northern Mariana Islands, the Administrator is authorized to exempt any person or source or class of persons or sources in such territory from any requirement under this chapter other than section 7412 of this title or any requirement under section 7410 of this title or part D 2 2 So in original. Probably should refer to part D of subchapter I. necessary to attain or maintain a national primary ambient air quality standard. Such exemption may be granted if the Administrator finds that compliance with such requirement is not feasible or is unreasonable due to unique geographical, meteorological, or economic factors of such territory, or such other local factors as the Administrator deems significant. Any such petition shall be considered in accordance with section 7607(d) of this title and any exemption under this subsection shall be considered final action by the Administrator for the purposes of section 7607(b) of this title .
+  - **(1)** Upon petition by the governor 1 1 So in original. Probably should be capitalized. of Guam, American Samoa, the Virgin Islands, or the Commonwealth of the Northern Mariana Islands, the Administrator is authorized to exempt any person or source or class of persons or sources in such territory from any requirement under this chapter other than section 7412 of this title or any requirement under section 7410 of this title or part D 2 2 So in original. Probably should refer to part D of subchapter I. necessary to attain or maintain a national primary ambient air quality standard. Such exemption may be granted if the Administrator finds that compliance with such requirement is not feasible or is unreasonable due to unique geographical, meteorological, or economic factors of such territory, or such other local factors as the Administrator deems significant. Any such petition shall be considered in accordance with section 7607(d) of this title and any exemption under this subsection shall be considered final action by the Administrator for the purposes of section 7607(b) of this title.
   - **(2)** The Administrator shall promptly notify the Committees on Energy and Commerce and on Natural Resources of the House of Representatives and the Committees on Environment and Public Works and on Energy and Natural Resources of the Senate upon receipt of any petition under this subsection and of the approval or rejection of such petition and the basis for such action.
-- **(b)** Notwithstanding any other provision of this chapter, any fossil fuel fired steam electric power plant operating within Guam as of December 8, 1983 , is hereby exempted from:
-  - **(1)** any requirement of the new source performance standards relating to sulfur dioxide promulgated under section 7411 of this title as of December 8, 1983 ; and
-  - **(2)** any regulation relating to sulfur dioxide standards or limitations contained in a State implementation plan approved under section 7410 of this title as of December 8, 1983 : Provided , That such exemption shall expire eighteen months after December 8, 1983 , unless the Administrator determines that such plant is making all emissions reductions practicable to prevent exceedances of the national ambient air quality standards for sulfur dioxide.
+- **(b)** Notwithstanding any other provision of this chapter, any fossil fuel fired steam electric power plant operating within Guam as of December 8, 1983, is hereby exempted from:
+  - **(1)** any requirement of the new source performance standards relating to sulfur dioxide promulgated under section 7411 of this title as of December 8, 1983; and
+  - **(2)** any regulation relating to sulfur dioxide standards or limitations contained in a State implementation plan approved under section 7410 of this title as of December 8, 1983: Provided, That such exemption shall expire eighteen months after December 8, 1983, unless the Administrator determines that such plant is making all emissions reductions practicable to prevent exceedances of the national ambient air quality standards for sulfur dioxide.
 
 ## Source Credit
 
 *(July 14, 1955, ch. 360, title III, § 325, as added [Pub. L. 98–213, § 11](https://www.govinfo.gov/link/plaw/98/public/213), Dec. 8, 1983, [97 Stat. 1461](https://www.govinfo.gov/link/statute/97/1461); amended [Pub. L. 101–549, title VIII, § 806](https://www.govinfo.gov/link/plaw/101/public/549), Nov. 15, 1990, [104 Stat. 2689](https://www.govinfo.gov/link/statute/104/2689); [Pub. L. 103–437, § 15(s)](https://www.govinfo.gov/link/plaw/103/public/437), Nov. 2, 1994, [108 Stat. 4594](https://www.govinfo.gov/link/statute/108/4594).)*
+
+## Notes
+
+1 So in original. Probably should be capitalized.
+2 So in original. Probably should refer to part D of subchapter I.
+Editorial Notes
+Prior Provisions A prior section 325 of act July 14, 1955, was renumbered section 326 by Pub. L. 98–213 and is classified to section 7625a of this title. Another prior section 325 of act July 14, 1955, was renumbered section 324 by Pub. L. 96–300 and is classified to section 7625 of this title.
+Amendments 1994—Subsec. (a)(2). Pub. L. 103–437 substituted “Natural Resources” for “Interior and Insular Affairs” before “of the House”. 1990—Subsec. (a)(1). Pub. L. 101–549, which directed the insertion of “the Virgin Islands,” after “American Samoa,” in “[s]ection 324(a)(1) of the Clean Air Act (42 U.S.C. 7625–1(a)(1))”, was executed by making the insertion in subsec. (a)(1) of this section to reflect the probable intent of Congress.
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Energy and Commerce of House of Representatives treated as referring to Committee on Commerce of House of Representatives by section 1(a) of Pub. L. 104–14, set out as a note preceding section 21 of Title 2, The Congress. Committee on Commerce of House of Representatives changed to Committee on Energy and Commerce of House of Representatives, and jurisdiction over matters relating to securities and exchanges and insurance generally transferred to Committee on Financial Services of House of Representatives by House Resolution No. 5, One Hundred Seventh Congress, Jan. 3, 2001.

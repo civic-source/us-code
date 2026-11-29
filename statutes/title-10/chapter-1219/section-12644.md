@@ -3,9 +3,9 @@ title: "Section 12644 - Members physically not qualified for active duty: discha
 usc_title: 10
 usc_section: "12644"
 chapter: 1219
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 12644"
-generated_at: "2026-11-23T21:25:33.049Z"
+generated_at: "2026-11-29T16:07:31.874Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Except as otherwise provided by law, the Secretary concerned may provide for the
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1004(a) 1004(b) 1004(c) | 50:949. 50:950 (last sentence). 50:950 (less last sentence). | July 9, 1952, ch. 608 , §§ 225, 226, 66 Stat. 488 . |
+| 1004(a) 1004(b) 1004(c) | 50:949. 50:950 (last sentence). 50:950 (less last sentence). | July 9, 1952, ch. 608, §§ 225, 226, 66 Stat. 488. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,11 @@ July 9, 1952, ch. 608
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 79, § 1004; [Pub. L. 86–603, § 1(1)](https://www.govinfo.gov/link/plaw/86/public/603), July 7, 1960, [74 Stat. 357](https://www.govinfo.gov/link/statute/74/357); [Pub. L. 103–160, div. A, title V, § 519](https://www.govinfo.gov/link/plaw/103/public/160), Nov. 30, 1993, [107 Stat. 1651](https://www.govinfo.gov/link/statute/107/1651); renumbered § 12644 and amended [Pub. L. 103–337, div. A, title XVI](https://www.govinfo.gov/link/plaw/103/public/337), §§ 1661(a)(4), 1662(h)(2), (4)(B), Oct. 5, 1994, [108 Stat. 2980](https://www.govinfo.gov/link/statute/108/2980), 2996, 2997.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 1004(a) 1004(b) 1004(c) 50:949. 50:950 (last sentence). 50:950 (less last sentence). July 9, 1952, ch. 608, §§ 225, 226, 66 Stat. 488. In subsection (a), the words “Each * * * who is not on active duty” are substituted for the words “when not on active duty all”. The words “examined as to his physical fitness” are substituted for the words “given physical examinations”. The words “be required to” are omitted as surplusage. The words “execute and” are inserted for clarity. In subsection (c), the words “under his jurisdiction” are inserted for clarity.
+Editorial Notes
+Amendments 1994—Pub. L. 103–337, § 1662(h)(2), (4)(B), renumbered section 1004 of this title as this section and substituted “Members physically not qualified for active duty: discharge or transfer to retired status” for “Physical examination” as section catchline. Pub. L. 103–337, § 1661(a)(4), struck out “(c)” before “Except as otherwise provided” and struck out subsecs. (a) and (b) which read as follows: “(a) Each member of the Ready Reserve who is not on active duty shall— “(1) be examined as to his physical fitness every five years, or more often as the Secretary concerned considers necessary; and “(2) execute and submit annually a certificate of physical condition. Each Reserve in an active status, or on an inactive status list, who is not on active duty shall execute and submit annually a certificate of physical condition. “(b) The kind of duty to which a Reserve ordered to active duty may be assigned shall be considered in determining physical qualifications for active duty.” 1993—Subsec. (a)(1). Pub. L. 103–160 substituted “five years” for “four years”. 1960—Subsec. (a). Pub. L. 86–603 limited the requirement for a physical examination every four years, and for the annual execution of a certificate of physical condition, to the Ready Reserve, and also required each Reserve in an active status, or on an inactive status list, who is not on active duty to execute and submit annually a certificate of physical condition.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–337 effective Dec. 1, 1994, except as otherwise provided, see section 1691 of Pub. L. 103–337, set out as an Effective Date note under section 10001 of this title.

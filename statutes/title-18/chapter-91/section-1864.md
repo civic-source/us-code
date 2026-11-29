@@ -3,9 +3,9 @@ title: "Section 1864 - Hazardous or injurious devices on Federal lands"
 usc_title: 18
 usc_section: "1864"
 chapter: 91
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1864"
-generated_at: "2026-11-23T21:25:44.100Z"
+generated_at: "2026-11-29T16:07:41.216Z"
 status: "active"
 ---
 
@@ -15,6 +15,9 @@ status: "active"
   - **(1)** with the intent to violate the Controlled Substances Act,
   - **(2)** with the intent to obstruct or harass the harvesting of timber, or
   - **(3)** with reckless disregard to the risk that another person will be placed in danger of death or bodily injury and under circumstances manifesting extreme indifference to such risk,
+
+  uses a hazardous or injurious device on Federal land, on an Indian reservation, or on an Indian allotment while the title to such allotment is held in trust by the United States or while such allotment remains inalienable by the allottee without the consent of the United States shall be punished under subsection (b).
+
 - **(b)** An individual who violates subsection (a) shall—
   - **(1)** if death of an individual results, be fined under this title or imprisoned for any term of years or for life, or both;
   - **(2)** if serious bodily injury to any individual results, be fined under this title or imprisoned for not more than 40 years, or both;
@@ -42,4 +45,10 @@ status: "active"
 
 ## Source Credit
 
-*(Added [Pub. L. 100–690, title VI, § 6254(f)](https://www.govinfo.gov/link/plaw/100/public/690), Nov. 18, 1988, [102 Stat. 4366](https://www.govinfo.gov/link/statute/102/4366); amended [Pub. L. 101–647, title XXXV, § 3555](https://www.govinfo.gov/link/plaw/101/public/647), Nov. 29, 1990, [104 Stat. 4927](https://www.govinfo.gov/link/statute/104/4927); [Pub. L. 103–322, title XXXIII, § 330007](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2142](https://www.govinfo.gov/link/statute/108/2142); [Pub. L. 104–134, title I, § 101(c) [title III, § 330]](https://www.govinfo.gov/link/plaw/104/public/134), Apr. 26, 1996, [110 Stat. 1321–156](https://www.govinfo.gov/link/statute/110/1321), 1321–208; renumbered title I, [Pub. L. 104–140, § 1(a)](https://www.govinfo.gov/link/plaw/104/public/140), May 2, 1996, [110 Stat. 1327](https://www.govinfo.gov/link/statute/110/1327).)*
+*(Added [Pub. L. 100–690, title VI, § 6254(f)](https://www.govinfo.gov/link/plaw/100/public/690), Nov. 18, 1988, [102 Stat. 4366](https://www.govinfo.gov/link/statute/102/4366); amended [Pub. L. 101–647, title XXXV, § 3555](https://www.govinfo.gov/link/plaw/101/public/647), Nov. 29, 1990, [104 Stat. 4927](https://www.govinfo.gov/link/statute/104/4927); [Pub. L. 103–322, title XXXIII, § 330007](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2142](https://www.govinfo.gov/link/statute/108/2142); [Pub. L. 104–134, title I, § 101(c) \[title III, § 330\]](https://www.govinfo.gov/link/plaw/104/public/134), Apr. 26, 1996, [110 Stat. 1321–156](https://www.govinfo.gov/link/statute/110/1321), 1321–208; renumbered title I, [Pub. L. 104–140, § 1(a)](https://www.govinfo.gov/link/plaw/104/public/140), May 2, 1996, [110 Stat. 1327](https://www.govinfo.gov/link/statute/110/1327).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Controlled Substances Act, referred to in subsec. (a)(1), is title II of Pub. L. 91–513, Oct. 27, 1970, 84 Stat. 1242, which is classified principally to subchapter I (§ 801 et seq.) of chapter 13 of Title 21, Food and Drugs. For complete classification of this Act to the Code, see Short Title note set out under section 801 of Title 21 and Tables.
+Amendments 1996—Subsec. (b)(2). Pub. L. 104–134, § 101(c) [title III, § 330(1)(A)], substituted “40” for “twenty”. Subsec. (b)(3). Pub. L. 104–134, § 101(c) [title III, § 330(1)(B)], substituted “20” for “ten”. Subsec. (b)(4). Pub. L. 104–134, § 101(c) [title III, § 330(1)(C), (D)], substituted “if damage to the property of any individual results or if avoidance costs have been incurred exceeding $10,000, in the aggregate,” for “if damage exceeding $10,000 to the property of any individual results,” and “20” for “ten”. Subsec. (c). Pub. L. 104–134, § 101(c) [title III, § 330(2)], substituted “20” for “ten”. Subsec. (d)(4). Pub. L. 104–134, § 101(c) [title III, § 330(3)], added par. (4). Subsec. (e). Pub. L. 104–134, § 101(c) [title III, § 330(4)], added subsec. (e). 1994—Subsec. (c). Pub. L. 103–322 substituted “(b)(5)” for “(b)(3), (4), or (5)”. 1990—Subsec. (d)(1)(D), (E). Pub. L. 101–647 struck out “and” at end of subpar. (D) and substituted “; and” for period at end of subpar. (E).

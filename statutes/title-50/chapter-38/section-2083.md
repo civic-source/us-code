@@ -3,17 +3,24 @@ title: "Section 2083 - Credit for service while on military leave"
 usc_title: 50
 usc_section: "2083"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 2083"
-generated_at: "2026-11-23T21:26:38.958Z"
+generated_at: "2026-11-29T16:08:28.849Z"
 status: "active"
 ---
 
 # § 2083. Credit for service while on military leave
 
-- **(a)** A participant who, during the period of any war or of any national emergency as proclaimed by the President or declared by the Congress, leaves the participant’s position in the Agency to enter military service shall not be considered, for purposes of this subchapter, as separated from the participant’s position in the Agency by reason of such military service, unless the participant applies for and receives a refund of contributions under this subchapter. Such a participant may not be considered as retaining such position in the Agency after December 31, 1956 , or upon the expiration of five years of such military service, whichever is later.
-- **(b)** Except to the extent provided under section 2082(e) or 2082(h) of this title, contributions shall not be required covering periods of leave of absence from the Agency granted a participant while performing active service in the Armed Forces.
+- **(a)** General rule A participant who, during the period of any war or of any national emergency as proclaimed by the President or declared by the Congress, leaves the participant’s position in the Agency to enter military service shall not be considered, for purposes of this subchapter, as separated from the participant’s position in the Agency by reason of such military service, unless the participant applies for and receives a refund of contributions under this subchapter. Such a participant may not be considered as retaining such position in the Agency after December 31, 1956, or upon the expiration of five years of such military service, whichever is later.
+- **(b)** Waiver of contributions Except to the extent provided under section 2082(e) or 2082(h) of this title, contributions shall not be required covering periods of leave of absence from the Agency granted a participant while performing active service in the Armed Forces.
 
 ## Source Credit
 
 *([Pub. L. 88–643, title II, § 253](https://www.govinfo.gov/link/plaw/88/public/643), as added [Pub. L. 102–496, title VIII, § 802](https://www.govinfo.gov/link/plaw/102/public/496), Oct. 24, 1992, [106 Stat. 3234](https://www.govinfo.gov/link/statute/106/3234).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 253 of Pub. L. 88–643, title II, Oct. 13, 1964, 78 Stat. 1052; Pub. L. 99–335, title V, § 501(2), June 6, 1986, 100 Stat. 622, related to credit for service while on military leave and was set out as a note under section 403 of this title prior to the general amendment of Pub. L. 88–643 by section 802 of Pub. L. 102–496.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on first day of fourth month beginning after Oct. 24, 1992, see section 805 of Pub. L. 102–496, set out as a note under section 2001 of this title.

@@ -3,9 +3,9 @@ title: "Section 3101 - Authority to suspend inspection"
 usc_title: 46
 usc_section: "3101"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 3101"
-generated_at: "2026-11-23T21:26:37.036Z"
+generated_at: "2026-11-29T16:08:26.943Z"
 status: "active"
 ---
 
@@ -26,3 +26,11 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 510](https://www.govinfo.gov/link/statute/97/510).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 3101 46:82 Section 3101 provides the President with the authority to suspend the inspection laws for a foreign-built reflagged U.S. vessel when the needs of foreign commerce require this. For example, if a foreign-flag vessel is reflagged in the U.S. but does not meet the specific Coast Guard inspection requirements, the President could suspend these requirements.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 98–89, § 2(g)(1), Aug. 26, 1983, 97 Stat. 599, provided that: “Part B [chapters 31 to 43] of subtitle II and sections 7306 (related to able seaman sail) and 7311 of title 46 (as enacted by section 1 of this Act) take effect April 15, 1984, or when regulations for sailing school vessels under part B are effective, whichever is earlier.” [Part B of subtitle II and sections 7306 (related to able seaman sail) and 7311 of title 46 effective Apr. 15, 1984, in absence of regulations for sailing school vessels under part B on that date.]
+Executive Documents
+Delegation of Functions For delegation to Secretary of the Treasury of authority vested in President by this section, see Ex. Ord. No. 10289, Sept. 17, 1951, 16 F.R. 9499, set out as a note under section 301 of Title 3, The President.

@@ -3,18 +3,18 @@ title: "Section 220507 - Restrictions"
 usc_title: 36
 usc_section: "220507"
 chapter: 2205
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 220507"
-generated_at: "2026-11-23T21:26:13.746Z"
+generated_at: "2026-11-29T16:08:09.477Z"
 status: "active"
 ---
 
 # § 220507. Restrictions
 
-- **(a)** The corporation may not engage in business for profit or issue stock.
-- **(b)** The corporation shall be nonpolitical and may not promote the candidacy of an individual seeking public office.
-- **(c)** The corporation shall develop 1 or more policies that prohibit any individual who is an employee, contractor, or agent of the corporation from assisting a member or former member in obtaining a new job (except the routine transmission of administrative and personnel files) if the individual knows that such member or former member violated the policies or procedures of the Center related to sexual misconduct or was convicted of a crime involving sexual misconduct with a minor in violation of applicable law.
-- **(d)** The corporation shall establish a policy—
+- **(a)** Profit and Stock.— The corporation may not engage in business for profit or issue stock.
+- **(b)** Political Activities.— The corporation shall be nonpolitical and may not promote the candidacy of an individual seeking public office.
+- **(c)** Policy With Respect to Assisting Members or Former Members in Obtaining Jobs.— The corporation shall develop 1 or more policies that prohibit any individual who is an employee, contractor, or agent of the corporation from assisting a member or former member in obtaining a new job (except the routine transmission of administrative and personnel files) if the individual knows that such member or former member violated the policies or procedures of the Center related to sexual misconduct or was convicted of a crime involving sexual misconduct with a minor in violation of applicable law.
+- **(d)** Policy Regarding Terms and Conditions of Employment.— The corporation shall establish a policy—
   - **(1)** not to disperse bonus or severance pay to any individual named as a subject of an ethics investigation by the ethics committee of the corporation, until such individual is cleared of wrongdoing by such investigation; and
   - **(2)** that provides that—
     - **(A)** if the ethics committee determines that an individual has violated the policies of the corporation—
@@ -24,17 +24,9 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 220507(a) | 36:378. | Sept. 21, 1950, ch. 975 , title I, §§ 107, 108, as added Nov. 8, 1978 , Pub. L. 95–606, § 1(b) , 92 Stat. 3048 . |
+| 220507(a) | 36:378. | Sept. 21, 1950, ch. 975, title I, §§ 107, 108, as added Nov. 8, 1978, Pub. L. 95–606, § 1(b), 92 Stat. 3048. |
 | 220507(b) | 36:377. |  |
 
-
-Profit and Stock
-
-Political Activities
-
-Policy With Respect to Assisting Members or Former Members in Obtaining Jobs
-
-Policy Regarding Terms and Conditions of Employment
 
 Historical and Revision Notes
 
@@ -53,3 +45,11 @@ Pub. L. 95–606, § 1(b)
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1470](https://www.govinfo.gov/link/statute/112/1470); [Pub. L. 116–189, § 6(d)(1)](https://www.govinfo.gov/link/plaw/116/public/189), (2)(A), Oct. 30, 2020, [134 Stat. 949](https://www.govinfo.gov/link/statute/134/949).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 220507(a) 36:378. Sept. 21, 1950, ch. 975, title I, §§ 107, 108, as added Nov. 8, 1978, Pub. L. 95–606, § 1(b), 92 Stat. 3048. 220507(b) 36:377. In subsection (a), the words “may not” are substituted for “shall have no power to” for consistency in the revised title. The words “capital”, “pecuniary”, and “or gain” are omitted as unnecessary. In subsection (b), the words “as an organization” are omitted as unnecessary.
+Editorial Notes
+Amendments 2020—Subsec. (c). Pub. L. 116–189, § 6(d)(1), added subsec. (c). Subsec. (d). Pub. L. 116–189, § 6(d)(2)(A), added subsec. (d).
+Statutory Notes and Related Subsidiaries
+Applicability Pub. L. 116–189, § 6(d)(2)(B), Oct. 30, 2020, 134 Stat. 950, provided that: “The amendment made by subparagraph (A) [amending this section] shall not apply to any term of employment for the disbursement of bonus or severance pay that is in effect as of the day before the date of the enactment of this Act [Oct. 30, 2020].”

@@ -3,9 +3,9 @@ title: "Section 1 - Requisition and use of grain for prevention of starvation of
 usc_title: 16
 usc_section: "1"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1"
-generated_at: "2026-11-23T21:25:51.708Z"
+generated_at: "2026-11-29T16:07:46.941Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Upon a finding by the Secretary of the Interior that migratory birds are threate
 ## Source Credit
 
 *([Pub. L. 87–152, § 2](https://www.govinfo.gov/link/plaw/87/public/152), Aug. 17, 1961, [75 Stat. 389](https://www.govinfo.gov/link/statute/75/389).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 448 of Title 7, Agriculture, prior to editorial reclassification and renumbering as this section.

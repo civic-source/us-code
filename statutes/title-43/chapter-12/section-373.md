@@ -3,9 +3,9 @@ title: "Section 373 - General authority of Secretary of the Interior"
 usc_title: 43
 usc_section: "373"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 373"
-generated_at: "2026-11-23T21:26:19.756Z"
+generated_at: "2026-11-29T16:08:13.661Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Secretary of the Interior is authorized to perform any and all acts and to m
 ## Source Credit
 
 *(June 17, 1902, ch. 1093, § 10, [32 Stat. 390](https://www.govinfo.gov/link/statute/32/390); Aug. 13, 1914, ch. 247, § 15, [38 Stat. 690](https://www.govinfo.gov/link/statute/38/690).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, refers both to act June 17, 1902, popularly known as the Reclamation Act, and to act Aug. 13, 1914. See Codification note set out below. For classification of act June 17, 1902 to the Code, see Short Title note set out under section 371 of this title and Tables. Act Aug. 13, 1914, is classified to sections 373, 414, 418, 435 to 437, 440, 443, 464, 465, 469, 471, 472, 475, 477 to 481, 492, 493, 494 to 497, and 499 of this title.
+Codification Act Aug. 13, 1914, cited as a credit to this section, did not amend act July 17, 1902, but contained identical provisions.
+Statutory Notes and Related Subsidiaries
+Section as Unaffected by Submerged Lands Act Provisions of this section as not amended, modified or repealed by the Submerged Lands Act, see section 1303 of this title.

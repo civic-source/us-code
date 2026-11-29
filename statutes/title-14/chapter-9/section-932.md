@@ -3,9 +3,9 @@ title: "Section 932 - Administration of oaths"
 usc_title: 14
 usc_section: "932"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 932"
-generated_at: "2026-11-23T21:25:35.388Z"
+generated_at: "2026-11-29T16:07:33.896Z"
 status: "active"
 ---
 
@@ -20,3 +20,9 @@ status: "active"
 ## Source Credit
 
 *(Aug. 4, 1949, ch. 393, [63 Stat. 545](https://www.govinfo.gov/link/statute/63/545), § 636; renumbered § 932, [Pub. L. 115–282, title I, § 107(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4205](https://www.govinfo.gov/link/statute/132/4205).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 14, U.S.C., 1946 ed., §§ 26, 27 (Apr. 16, 1908, ch. 145, § 12, 35 Stat. 63; June 5, 1920, ch. 235, § 1, 41 Stat. 880). Said sections are rewritten, the provisions concerning oaths being broadened to conform more closely to law applicable to officers of the Navy (see title 34, U.S.C., 1946 ed., § 217a). 81st Congress, House Report No. 557.
+Editorial Notes
+Amendments 2018—Pub. L. 115–282 renumbered section 636 of this title as this section.

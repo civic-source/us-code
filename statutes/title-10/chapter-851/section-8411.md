@@ -3,9 +3,9 @@ title: "Section 8411 - Aviation cadets: grade; procurement; transfer"
 usc_title: 10
 usc_section: "8411"
 chapter: 851
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8411"
-generated_at: "2026-11-23T21:25:32.915Z"
+generated_at: "2026-11-29T16:07:31.665Z"
 status: "active"
 ---
 
@@ -20,8 +20,8 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 6911(a), (c), (d) | 34 U.S.C. 850a , 850b. | Aug. 4, 1942, ch. 547 , §§ 2, 3, 56 Stat.737. |
-| 6911(b) | 34 U.S.C. 735b . | June 13, 1949, ch. 199, § 3 , 63 Stat. 175 . |
+| 6911(a), (c), (d) | 34 U.S.C. 850a, 850b. | Aug. 4, 1942, ch. 547, §§ 2, 3, 56 Stat.737. |
+| 6911(b) | 34 U.S.C. 735b. | June 13, 1949, ch. 199, § 3, 63 Stat. 175. |
 
 
 Historical and Revision Notes
@@ -41,3 +41,12 @@ June 13, 1949, ch. 199, § 3
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 426, § 6911; [Pub. L. 85–578](https://www.govinfo.gov/link/plaw/85/public/578), July 31, 1958, [72 Stat. 456](https://www.govinfo.gov/link/statute/72/456); [Pub. L. 96–513, title III, § 373(f)](https://www.govinfo.gov/link/plaw/96/public/513), Dec. 12, 1980, [94 Stat. 2903](https://www.govinfo.gov/link/statute/94/2903); [Pub. L. 109–163, div. A, title V, § 515(b)(1)(N)](https://www.govinfo.gov/link/plaw/109/public/163), Jan. 6, 2006, [119 Stat. 3233](https://www.govinfo.gov/link/statute/119/3233); renumbered § 8411, [Pub. L. 115–232, div. A, title VIII, § 807(c)(1)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1836](https://www.govinfo.gov/link/statute/132/1836).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 6911(a), (c), (d) 34 U.S.C. 850a, 850b. Aug. 4, 1942, ch. 547, §§ 2, 3, 56 Stat.737. 6911(b) 34 U.S.C. 735b. June 13, 1949, ch. 199, § 3, 63 Stat. 175. In subsection (a) the words “in civil life” are added to indicate that regular enlisted members, to be eligible, must be discharged as is required by subsection (b). In subsection (b) the words before the first proviso are omitted as executed. The words “after June 13, 1949” in the first proviso, relating to a declaration of emergency by Congress, are omitted as executed. The emergencies existing on June 13, 1949, have expired, as indicated in the Act of July 3, 1952, ch. 570, 66 Stat. 333. The word “Regular” is inserted before “Navy” and “Marine Corps” to preserve the meaning of this provision which distinguishes members of the reserve components from members of the Navy and the Marine Corps. The words “who are discharged for the purpose of enlisting as aviation cadets” are added. Since discharge from a regular component must precede enlistment in a reserve component, the designation language of 34 U.S.C. 735b, although appropriate to the Air Force counterpart to which it also applies, is inappropriate to this section. Subsection (c) is written as a condition precedent to enlistment or transfer, and not as a requirement, to conform with interpretation of the provision.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 6911 of this title as this section. 2006—Subsec. (c)(1). Pub. L. 109–163 substituted “Navy Reserve” for “Naval Reserve”. 1980—Subsec. (a). Pub. L. 96–513 struck out “male” before “citizens” and “enlisted”. 1958—Subsec. (a). Pub. L. 85–578 substituted “naval service” for “Naval Reserve and the Marine Corps Reserve”, made changes in phraseology including the substitution of “designated” for “transferred”, and specified consent as requisite for designation as aviation cadet. Subsec. (b). Pub. L. 85–578 struck out “at least” before “20 percent” and “who, with their consent, are discharged for the purpose of enlisting as aviation cadets” after “Regular Marine Corps”. Subsec. (c). Pub. L. 85–578 designated existing provisions as cls. (1) and (2), made phraseological changes including the substitution of “designated” for “transferred”, and prescribed consent for one under 21 years of age instead of one described as minor and active duty service with commissioned status for minimum three year period instead of maximum four year period and unspecified grade. Subsec. (d). Pub. L. 85–578 substituted “naval service” for “Naval Reserve or the Marine Corps Reserve” and struck out “as appropriate” after such term.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–513 effective Sept. 15, 1981, but the authority to prescribe regulations under the amendment by Pub. L. 96–513 effective on Dec. 12, 1980, see section 701 of Pub. L. 96–513, set out as a note under section 101 of this title.

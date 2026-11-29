@@ -3,17 +3,27 @@ title: "Section 855 - Violations; penalties; deportation"
 usc_title: 50
 usc_section: "855"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 855"
-generated_at: "2026-11-23T21:26:38.909Z"
+generated_at: "2026-11-29T16:08:28.749Z"
 status: "active"
 ---
 
 # § 855. Violations; penalties; deportation
 
 - **(a)** Whoever willfully violates any provision of this subchapter or any regulation thereunder, or in any registration statement willfully make 1 1 So in original. Probably should be “makes”. a false statement of a material fact or willfully omits any material fact, shall be fined not more than $10,000 or imprisoned for not more than five years, or both.
-- **(b)** Any alien convicted of a violation of this subchapter or any regulation thereunder is subject to deportation in the manner provided by chapter 4 of title II of the Immigration and Nationality Act [ 8 U.S.C. 1221 et seq.].
+- **(b)** Any alien convicted of a violation of this subchapter or any regulation thereunder is subject to deportation in the manner provided by chapter 4 of title II of the Immigration and Nationality Act [8 U.S.C. 1221 et seq.].
 
 ## Source Credit
 
 *(Aug. 1, 1956, ch. 849, § 6, [70 Stat. 900](https://www.govinfo.gov/link/statute/70/900); [Pub. L. 104–208, div. C, title III, § 308(g)(9)(B)](https://www.govinfo.gov/link/plaw/104/public/208), Sept. 30, 1996, [110 Stat. 3009–624](https://www.govinfo.gov/link/statute/110/3009).)*
+
+## Notes
+
+1 So in original. Probably should be “makes”.
+Editorial Notes
+References in Text The Immigration and Nationality Act, referred to in subsec. (b), is act June 27, 1952, ch. 477, 66 Stat. 163. Chapter 4 of title II of the Act is classified generally to part IV (§ 1221 et seq.) of subchapter II of chapter 12 of Title 8, Aliens and Nationality. For complete classification of this Act to the Code, see Short Title note set out under section 1101 of Title 8 and Tables.
+Codification Section was not enacted as part of the Internal Security Act of 1950 which comprises subchapters I to III of this chapter.
+Amendments 1996—Subsec. (b). Pub. L. 104–208 substituted “chapter 4 of title II of the Immigration and Nationality Act” for “chapter 5, title II, of the Immigration and Nationality Act (66 Stat. 163)”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–208 effective, with certain transitional provisions, on the first day of the first month beginning more than 180 days after Sept. 30, 1996, see section 309 of Pub. L. 104–208, set out as a note under section 1101 of Title 8, Aliens and Nationality.

@@ -3,9 +3,9 @@ title: "Section 503 - Functions of Deputy Director for Management"
 usc_title: 31
 usc_section: "503"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 503"
-generated_at: "2026-11-23T21:26:10.524Z"
+generated_at: "2026-11-29T16:08:04.866Z"
 status: "active"
 ---
 
@@ -39,7 +39,7 @@ status: "active"
     - **(H)** other management functions, including organizational studies, long-range planning, program evaluation, productivity improvement, and experimentation and demonstration programs.
   - **(3)** Provide complete, reliable, and timely information to the President, the Congress, and the public regarding the management activities of the executive branch.
   - **(4)** Facilitate actions by the Congress and the executive branch to improve the management of Federal Government operations and to remove impediments to effective administration.
-  - **(5)** Chair the Chief Information Officers Council established under section 3603 of title 44 .
+  - **(5)** Chair the Chief Information Officers Council established under section 3603 of title 44.
   - **(6)** Provide leadership in management innovation, through—
     - **(A)** experimentation, testing, and demonstration programs; and
     - **(B)** the adoption of modern management concepts and technologies.
@@ -47,8 +47,8 @@ status: "active"
   - **(8)** Review and, where appropriate, recommend to the Director changes to the budget and legislative proposals of agencies to ensure that they respond to program evaluations by, and are in accordance with general management plans of, the Office of Management and Budget.
   - **(9)** Provide advice to agencies on the qualification, recruitment, performance, and retention of managerial personnel.
   - **(10)** Perform any other functions prescribed by the Director.
-- **(c)**
-  - **(1)** Subject to the direction and approval of the Director, the Deputy Director for Management or a designee shall—
+- **(c)** Program and Project Management.—
+  - **(1)** Requirement.— Subject to the direction and approval of the Director, the Deputy Director for Management or a designee shall—
     - **(A)** adopt governmentwide standards, policies, and guidelines for program and project management for executive agencies;
     - **(B)** oversee implementation of program and project management for the standards, policies, and guidelines established under subparagraph (A);
     - **(C)** chair the Program Management Policy Council established under section 1126(b);
@@ -57,20 +57,21 @@ status: "active"
     - **(F)** conduct portfolio reviews to address programs identified as high risk by the Government Accountability Office;
     - **(G)** not less than annually, conduct portfolio reviews of agency programs in coordination with Project Management Improvement Officers designated under section 1126(a)(1) to assess the quality and effectiveness of program management; and
     - **(H)** establish a 5-year strategic plan for program and project management.
-  - **(2)** Paragraph (1) shall not apply to the Department of Defense to the extent that the provisions of that paragraph are substantially similar to or duplicative of—
+  - **(2)** Application to department of defense.— Paragraph (1) shall not apply to the Department of Defense to the extent that the provisions of that paragraph are substantially similar to or duplicative of—
     - **(A)** the provisions of chapter 87 of title 10; or
     - **(B)** policy, guidance, or instruction of the Department related to program management.
-
-Program and Project Management.—
-
-Requirement
-
-Application to department of defense
-
-Deadline for standards, policies, and guidelines
-
-Regulations
 
 ## Source Credit
 
 *(Added [Pub. L. 101–576, title II, § 202(b)](https://www.govinfo.gov/link/plaw/101/public/576), Nov. 15, 1990, [104 Stat. 2839](https://www.govinfo.gov/link/statute/104/2839); amended [Pub. L. 103–272, § 4(f)(1)(B)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1361](https://www.govinfo.gov/link/statute/108/1361); [Pub. L. 106–58, title VI, § 638(g)](https://www.govinfo.gov/link/plaw/106/public/58), Sept. 29, 1999, [113 Stat. 476](https://www.govinfo.gov/link/statute/113/476); [Pub. L. 107–347, title I, § 102(b)](https://www.govinfo.gov/link/plaw/107/public/347), Dec. 17, 2002, [116 Stat. 2910](https://www.govinfo.gov/link/statute/116/2910); [Pub. L. 114–264, § 2(a)(1)](https://www.govinfo.gov/link/plaw/114/public/264), Dec. 14, 2016, [130 Stat. 1371](https://www.govinfo.gov/link/statute/130/1371); [Pub. L. 114–328, div. A, title VIII, § 861(a)(1)](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2298](https://www.govinfo.gov/link/statute/130/2298); [Pub. L. 115–91, div. A, title VIII, § 810(a)](https://www.govinfo.gov/link/plaw/115/public/91), Dec. 12, 2017, [131 Stat. 1458](https://www.govinfo.gov/link/statute/131/1458).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 302 of the Chief Financial Officers Act of 1990 [Pub. L. 101–576], referred to in subsec. (a)(12), is set out as a note under section 901 of this title.
+Prior Provisions A prior section 503 was renumbered section 505 of this title.
+Amendments 2017—Subsec. (c). Pub. L. 115–91 repealed second subsec. (c) as added by Pub. L. 114–328. See 2016 Amendment notes below. 2016—Subsec. (c). Pub. L. 114–328 added second identical subsec. (c). Pub. L. 114–264 added subsec. (c). 2002—Subsec. (b)(5) to (10). Pub. L. 107–347 added par. (5) and redesignated former pars. (5) to (9) as (6) to (10), respectively. 1999—Subsec. (a)(7). Pub. L. 106–58, § 638(g)(1), substituted “respectively (excluding any officer designated or appointed under section 901(c)).” for “respectively.” Subsec. (a)(8). Pub. L. 106–58, § 638(g)(2), substituted “Officers (excluding any officer designated or appointed under section 901(c)).” for “Officers.” 1994—Subsec. (b)(9). Pub. L. 103–272 substituted “Perform” for “perform”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2002 Amendment Amendment by Pub. L. 107–347 effective 120 days after Dec. 17, 2002, see section 402(a)(1) of Pub. L. 107–347, set out as an Effective Date note under section 3601 of Title 44, Public Printing and Documents.
+Effective Date of 1999 Amendment Pub. L. 106–58, title VI, § 638(h), Sept. 29, 1999, 113 Stat. 476, provided that: “This section [amending this section and sections 901 and 1105 of this title and enacting provisions set out as a note under section 901 of this title] shall take effect at noon on January 20, 2001.”
+Issuance of Standards, Policies, and Guidelines for Program and Project Management; Regulations Pub. L. 114–264, § 2(a)(2), (3), Dec. 14, 2016, 130 Stat. 1372, provided that: “(2) Deadline for standards, policies, and guidelines.— Not later than 1 year after the date of enactment of this Act [Dec. 14, 2016], the Deputy Director for Management of the Office of Management and Budget shall issue the standards, policies, and guidelines required under section 503(c) of title 31, United States Code, as added by paragraph (1). “(3) Regulations.— Not later than 90 days after the date on which the standards, policies, and guidelines are issued under paragraph (2), the Deputy Director for Management of the Office of Management and Budget, in consultation with the Program Management Policy Council established under section 1126(b) of title 31, United States Code, as added by subsection (b)(1), and the Director of the Office of Management and Budget, shall issue any regulations as are necessary to implement the requirements of section 503(c) of title 31, United States Code, as added by paragraph (1).” Similar provisions were contained in Pub. L. 114–328, div. A, title VIII, § 861(a)(2), (3), Dec. 23, 2016, 130 Stat. 2299, prior to repeal by Pub. L. 115–91, div. A, title VIII, § 810(c), Dec. 12, 2017, 131 Stat. 1458.

@@ -3,9 +3,9 @@ title: "Section 40311 - Continuing emphasis"
 usc_title: 51
 usc_section: "40311"
 chapter: 403
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "51 U.S.C. § 40311"
-generated_at: "2026-11-23T21:26:42.543Z"
+generated_at: "2026-11-29T16:08:33.352Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Administration shall continue its emphasis on the importance of education to
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 40311 | 42 U.S.C. 17781(c) . | Pub. L. 110–422, title VII, § 704(c) , Oct. 15, 2008 , 122 Stat. 4803 . |
+| 40311 | 42 U.S.C. 17781(c). | Pub. L. 110–422, title VII, § 704(c), Oct. 15, 2008, 122 Stat. 4803. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,7 @@ Oct. 15, 2008
 ## Source Credit
 
 *([Pub. L. 111–314, § 3](https://www.govinfo.gov/link/plaw/111/public/314), Dec. 18, 2010, [124 Stat. 3388](https://www.govinfo.gov/link/statute/124/3388).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 40311 42 U.S.C. 17781(c). Pub. L. 110–422, title VII, § 704(c), Oct. 15, 2008, 122 Stat. 4803.

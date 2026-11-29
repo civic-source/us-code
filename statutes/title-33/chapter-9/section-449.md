@@ -3,9 +3,9 @@ title: "Section 449 - Disposition of dredged matter; persons liable; penalty"
 usc_title: 33
 usc_section: "449"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 449"
-generated_at: "2026-11-23T21:26:11.304Z"
+generated_at: "2026-11-29T16:08:06.520Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ All mud, dirt, sand, dredgings, and material of every kind and description whate
 ## Source Credit
 
 *(June 29, 1888, ch. 496, § 4, [25 Stat. 210](https://www.govinfo.gov/link/statute/25/210); [Pub. L. 85–802, § 1(5)](https://www.govinfo.gov/link/plaw/85/public/802), Aug. 28, 1958, [72 Stat. 970](https://www.govinfo.gov/link/statute/72/970).)*
+
+## Notes
+
+Editorial Notes
+References in Text Sections 443 to 448 of this title, referred to in text, were in the original “the third section of this Act”, meaning section 3 of act June 29, 1888, which enacted sections 443 to 448 of this title. The provision of section 3 relating to specification of the limits within which to discharge is classified to section 443 of this title.
+Codification Section was enacted as part of section 4 of act June 29, 1888, which enacted sections 449 and 450 of this title.
+Amendments 1958—Pub. L. 85–802 substituted “any harbor subject to this subchapter” for “the harbor of New York, or the waters adjacent or tributary thereto” and “the waters of that harbor” for “the waters of the harbor of New York”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1958 Amendment Amendment by Pub. L. 85–802 effective on sixtieth day after Aug. 28, 1958, see section 2 of Pub. L. 85–802, set out as a note under section 441 of this title.

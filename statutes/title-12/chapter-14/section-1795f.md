@@ -3,20 +3,20 @@ title: "Section 1795f - Powers of Board"
 usc_title: 12
 usc_section: "1795f"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1795f"
-generated_at: "2026-11-23T21:25:36.962Z"
+generated_at: "2026-11-29T16:07:35.698Z"
 status: "active"
 ---
 
 # § 1795f. Powers of Board
 
-- **(a)** The Board on behalf of the Facility shall have the ability to—
+- **(a)** General authorities The Board on behalf of the Facility shall have the ability to—
   - **(1)** prescribe the manner in which the general business of the Facility shall be conducted;
   - **(2)** prescribe rules and regulations to carry out this subchapter;
   - **(3)** determine the expenditures incurred by the Administration to carry out this subchapter, and the expenditures incurred by the Facility to carry out subchapters I and II of this chapter, and annually assess the Facility and the Administration accordingly;
   - **(4)** borrow from—
-    - **(A)** any source, provided that the total face value of these obligations shall not exceed twelve times the subscribed capital stock and surplus of the Facility, provided that, the total face value of such obligations shall not exceed 16 times the subscribed capital stock and surplus of the Facility for the period beginning on March 27, 2020 , and ending on December 31, 2021 ; and
+    - **(A)** any source, provided that the total face value of these obligations shall not exceed twelve times the subscribed capital stock and surplus of the Facility, provided that, the total face value of such obligations shall not exceed 16 times the subscribed capital stock and surplus of the Facility for the period beginning on March 27, 2020, and ending on December 31, 2021; and
     - **(B)** the National Credit Union Share Insurance Fund up to $500,000 to defray initial organizational and operating expenses of the Facility at such rates and terms consistent with prevailing market conditions;
   - **(5)** guarantee performance of the terms of any financial obligation of a member but only when such obligation bears a clear and conspicuous notice on its face that only the resources of the Facility underlie such guarantee;
   - **(6)** purchase any asset from a member with the member’s endorsement;
@@ -32,11 +32,20 @@ status: "active"
   - **(16)** advance funds on a fully secured basis to a State credit union share or deposit insurance corporation, guaranty credit union, or guaranty association. Such advance shall not exceed twelve months in maturity, shall be relent at an interest rate not exceeding that imposed by the Facility, and shall not be renewable;
   - **(17)** exercise such incidental powers as shall be necessary or requisite to enable it to carry out effectively the purposes for which the facility is incorporated; and
   - **(18)** advance funds to the National Credit Union Share Insurance Fund under such terms and conditions as may be established by the Board.
-- **(b)**
+- **(b)** Collection and settlement of checks, share drafts, etc.; charges; rules and regulations
   - **(1)** The Board may authorize the Central Liquidity Facility or its Agent members, subject to such rules and regulations, including definitions of terms used in this subsection, as the Board shall from time to time prescribe, to be drawees of, and to engage in, or be agents or intermediaries for, or otherwise participate or assist in, the collection and settlement of (including presentment, clearing, and payment of, and remitting for), checks, share drafts, or any other negotiable or nonnegotiable items or instruments of payment drawn on or issued by members of the Central Liquidity Facility, any of its Agent members, or any other credit union eligible to become a member of the Central Liquidity Facility, and to have such incidental powers as the Board shall find necessary for the exercise of any such authorization.
-  - **(2)** The Central Liquidity Facility or its Agent members shall make charges, to be determined and regulated by the Board consistent with the principles set forth in section 248a(c) of this title , or utilize the services of, or act as agent for, or be a member of, a Federal Reserve bank, clearinghouse, or any other public or private financial institution or other agency, in the exercise of any powers or functions pursuant to this subsection.
+  - **(2)** The Central Liquidity Facility or its Agent members shall make charges, to be determined and regulated by the Board consistent with the principles set forth in section 248a(c) of this title, or utilize the services of, or act as agent for, or be a member of, a Federal Reserve bank, clearinghouse, or any other public or private financial institution or other agency, in the exercise of any powers or functions pursuant to this subsection.
   - **(3)** The Board is authorized, with respect to participation in the collection and settlement of any items by the Central Liquidity Facility or by its Agent members, and with respect to the collection and settlement (including payment by the payor institution) of items payable by members of the Central Liquidity Facility or of any of its Agent members, to prescribe rules and regulations regarding the rights, powers, responsibilities, duties, and liabilities, including standards relating thereto, of such entities and other parties to any such items or their collection and settlement. In prescribing such rules and regulations, the Board may adopt or apply, in whole or in part, general banking usage and practices, and, in instances or respects in which they would otherwise not be applicable, Federal Reserve regulations and operating letters, the Uniform Commercial Code, and clearinghouse rules.
 
 ## Source Credit
 
 *(June 26, 1934, ch. 750, title III, formerly subch. III, § 307, as added and amended [Pub. L. 95–630, title V, § 502(b)](https://www.govinfo.gov/link/plaw/95/public/630), title XVIII, § 1802, Nov. 10, 1978, [92 Stat. 3681](https://www.govinfo.gov/link/statute/92/3681), 3722; [Pub. L. 96–221, title III](https://www.govinfo.gov/link/plaw/96/public/221), §§ 309(a)(3), (4), (b), 312, Mar. 31, 1980, [94 Stat. 149](https://www.govinfo.gov/link/statute/94/149), 150; [Pub. L. 97–320, title V, § 531](https://www.govinfo.gov/link/plaw/97/public/320), Oct. 15, 1982, [96 Stat. 1536](https://www.govinfo.gov/link/statute/96/1536); [Pub. L. 116–136, div. A, title IV, § 4016(a)(4)](https://www.govinfo.gov/link/plaw/116/public/136), Mar. 27, 2020, [134 Stat. 482](https://www.govinfo.gov/link/statute/134/482); [Pub. L. 116–260, div. N, title V, § 540(b)](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 2090](https://www.govinfo.gov/link/statute/134/2090).)*
+
+## Notes
+
+Editorial Notes
+Codification Section 309(b)(1) of Pub. L. 96–221 redesignated subch. III as title III of act June 26, 1934, ch. 750, cited as a credit to this section.
+Amendments 2020—Subsec. (a)(4)(A). Pub. L. 116–260 substituted “December 31, 2021” for “December 31, 2020”. Pub. L. 116–136 inserted before semicolon “, provided that, the total face value of such obligations shall not exceed 16 times the subscribed capital stock and surplus of the Facility for the period beginning on March 27, 2020, and ending on December 31, 2020”. 1982—Subsec. (a)(17), (18). Pub. L. 97–320 added pars. (17) and (18). 1980—Pub. L. 96–221, §§ 309(a)(3), (4), (b)(2), (3), 312, designated existing provisions as subsec. (a) substituted “Board” for “Administrator”, such change having been made previously by Pub. L. 95–630, and “title” and “titles” for “subchapter” and “subchapters”, which for purposes of codification has been editorially translated as “subchapter” or “subchapters” thereby requiring no further change in text, in par. (15) struck out requirement respecting advance appropriation of amounts, and added subsec. (b). 1978—Pub. L. 95–630, § 502(b), substituted “Board” for “Administrator”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1978 Amendment Amendment effective on expiration of 120 days after Nov. 10, 1978, and transitional provisions, see section 509 of Pub. L. 95–630, set out as a note under section 1752 of this title.
+Effective Date Section effective Oct. 1, 1979, see section 1806 of Pub. L. 95–630, set out as a note under section 1795 of this title.

@@ -3,9 +3,9 @@ title: "Section 1607 - Counterclaims"
 usc_title: 28
 usc_section: "1607"
 chapter: 97
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1607"
-generated_at: "2026-11-23T21:26:01.097Z"
+generated_at: "2026-11-29T16:07:57.721Z"
 status: "active"
 ---
 
@@ -20,3 +20,11 @@ In any action brought by a foreign state, or in which a foreign state intervenes
 ## Source Credit
 
 *(Added [Pub. L. 94–583, § 4(a)](https://www.govinfo.gov/link/plaw/94/public/583), Oct. 21, 1976, [90 Stat. 2894](https://www.govinfo.gov/link/statute/90/2894); amended [Pub. L. 110–181, div. A, title X, § 1083(b)(2)](https://www.govinfo.gov/link/plaw/110/public/181), Jan. 28, 2008, [122 Stat. 341](https://www.govinfo.gov/link/statute/122/341).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2008—Subsec. (a). Pub. L. 110–181 inserted “or 1605A” after “section 1605”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2008 Amendment For applicability of amendments by Pub. L. 110–181 to pending cases, see section 1083(c) of Pub. L. 110–181, set out as an Effective Date note under section 1605A of this title.
+Effective Date Section effective 90 days after Oct. 21, 1976, see section 8 of Pub. L. 94–583, set out as a note under section 1602 of this title.

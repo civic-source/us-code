@@ -3,11 +3,16 @@ title: "Section 493 - Omitted"
 usc_title: 16
 usc_section: "493"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 493"
-generated_at: "2026-11-23T21:25:51.650Z"
+generated_at: "2026-11-29T16:07:46.865Z"
 status: "omitted"
 ---
 
 # § 493. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, act May 11, 1926, ch. 286, 44 Stat. 514, which authorized the Secretary of Agriculture to furnish young trees free from the Nebraska National Forest to homestead settlers, was from the Department of Agriculture Appropriation Act, 1927, and was not repeated in subsequent appropriation acts. Similar provisions were contained in the following prior appropriation acts: Feb. 10, 1925, ch. 200, 43 Stat. 835. June 5, 1924, ch. 266, 43 Stat. 445. Feb. 26, 1923, ch. 119, 42 Stat. 1304. May 11, 1922, ch. 185, 42 Stat. 520. The Nebraska National Forest, Niobrara division, was redesignated the Samuel R. McKelvie National Forest by Pub. L. 92–142, Oct. 15, 1971, 85 Stat. 393.

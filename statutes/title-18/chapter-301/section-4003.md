@@ -3,9 +3,9 @@ title: "Section 4003 - Federal institutions in States without appropriate facili
 usc_title: 18
 usc_section: "4003"
 chapter: 301
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 4003"
-generated_at: "2026-11-23T21:25:44.232Z"
+generated_at: "2026-11-29T16:07:41.378Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ If by reason of the refusal or inability of the authorities having control of an
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 848](https://www.govinfo.gov/link/statute/62/848).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 753c (May 14, 1930, ch. 274, § 4, 46 Stat. 326). Words “with or without hard labor” were omitted as unnecessary in view of omission of “hard labor” as part of the punishment. (See reviser’s note under section 1 of this title.) The phrase “held under authority of any Act of Congress,” was substituted for the following “held as material witnesses, persons awaiting trial, persons sentenced to imprisonment and awaiting transfer to other institutions, persons held for violation of the immigration laws or awaiting deportation, and for the confinement of persons convicted of offenses against the United States and sentenced to imprisonment”. Minor changes in arrangement and phraseology were made.

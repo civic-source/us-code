@@ -3,9 +3,9 @@ title: "Section 2015a - Cold standby"
 usc_title: 42
 usc_section: "2015a"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2015a"
-generated_at: "2026-11-23T21:26:32.315Z"
+generated_at: "2026-11-29T16:08:22.852Z"
 status: "active"
 ---
 

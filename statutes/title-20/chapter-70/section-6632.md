@@ -3,20 +3,20 @@ title: "Section 6632 - Teacher and school leader incentive fund grants"
 usc_title: 20
 usc_section: "6632"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 6632"
-generated_at: "2026-11-23T21:25:47.526Z"
+generated_at: "2026-11-29T16:07:44.637Z"
 status: "active"
 ---
 
 # § 6632. Teacher and school leader incentive fund grants
 
-- **(a)** From the amounts reserved by the Secretary under section 6621(1) of this title , the Secretary shall award grants, on a competitive basis, to eligible entities to enable the eligible entities to develop, implement, improve, or expand performance-based compensation systems or human capital management systems, in schools served by the eligible entity.
-- **(b)**
-  - **(1)** A grant awarded under this subpart shall be for a period of not more than 3 years.
-  - **(2)** The Secretary may renew a grant awarded under this subpart for a period of not more than 2 years if the grantee demonstrates to the Secretary that the grantee is effectively using funds. Such renewal may include allowing the grantee to scale up or replicate the successful program.
-  - **(3)** A local educational agency may receive (whether individually or as part of a consortium or partnership) a grant under this subpart, as amended by the Every Student Succeeds Act, 1 1 See References in Text note below. only twice.
-- **(c)** An eligible entity desiring a grant under this subpart shall submit an application to the Secretary at such time and in such manner as the Secretary may reasonably require. The application shall include—
+- **(a)** Grants authorized From the amounts reserved by the Secretary under section 6621(1) of this title, the Secretary shall award grants, on a competitive basis, to eligible entities to enable the eligible entities to develop, implement, improve, or expand performance-based compensation systems or human capital management systems, in schools served by the eligible entity.
+- **(b)** Duration of grants
+  - **(1)** In general A grant awarded under this subpart shall be for a period of not more than 3 years.
+  - **(2)** Renewal The Secretary may renew a grant awarded under this subpart for a period of not more than 2 years if the grantee demonstrates to the Secretary that the grantee is effectively using funds. Such renewal may include allowing the grantee to scale up or replicate the successful program.
+  - **(3)** Limitation A local educational agency may receive (whether individually or as part of a consortium or partnership) a grant under this subpart, as amended by the Every Student Succeeds Act,1 1 See References in Text note below. only twice.
+- **(c)** Applications An eligible entity desiring a grant under this subpart shall submit an application to the Secretary at such time and in such manner as the Secretary may reasonably require. The application shall include—
   - **(1)** a description of the performance-based compensation system or human capital management system that the eligible entity proposes to develop, implement, improve, or expand through the grant;
   - **(2)** a description of the most significant gaps or insufficiencies in student access to effective teachers, principals, or other school leaders in high-need schools, including gaps or inequities in how effective teachers, principals, or other school leaders are distributed across the local educational agency, as identified using factors such as data on school resources, staffing patterns, school environment, educator support systems, and other school-level factors;
   - **(3)** a description and evidence of the support and commitment from teachers, principals, or other school leaders, which may include charter school leaders, in the school (including organizations representing teachers, principals, or other school leaders), the community, and the local educational agency to the activities proposed under the grant;
@@ -31,12 +31,12 @@ status: "active"
     - **(B)** how the proposed activities are evidence-based; and
     - **(C)** if applicable, the prior experience of the eligible entity in developing and implementing such activities; and
   - **(11)** a description of how activities funded under this subpart will be evaluated, monitored, and publically reported.
-- **(d)**
-  - **(1)** In awarding a grant under this subpart, the Secretary shall give priority to an eligible entity that concentrates the activities proposed to be assisted under the grant on teachers, principals, or other school leaders serving in high-need schools.
-  - **(2)** To the extent practicable, the Secretary shall ensure an equitable geographic distribution of grants under this subpart, including the distribution of such grants between rural and urban areas.
-- **(e)**
-  - **(1)** An eligible entity that receives a grant under this subpart shall use the grant funds to develop, implement, improve, or expand, in collaboration with teachers, principals, other school leaders, and members of the public, a performance-based compensation system or human capital management system consistent with this subpart.
-  - **(2)** Grant funds under this subpart may be used for one or more of the following:
+- **(d)** Award basis
+  - **(1)** Priority In awarding a grant under this subpart, the Secretary shall give priority to an eligible entity that concentrates the activities proposed to be assisted under the grant on teachers, principals, or other school leaders serving in high-need schools.
+  - **(2)** Equitable distribution To the extent practicable, the Secretary shall ensure an equitable geographic distribution of grants under this subpart, including the distribution of such grants between rural and urban areas.
+- **(e)** Use of funds
+  - **(1)** In general An eligible entity that receives a grant under this subpart shall use the grant funds to develop, implement, improve, or expand, in collaboration with teachers, principals, other school leaders, and members of the public, a performance-based compensation system or human capital management system consistent with this subpart.
+  - **(2)** Authorized activities Grant funds under this subpart may be used for one or more of the following:
     - **(A)** Developing or improving an evaluation and support system, including as part of a human capital management system as applicable, that—
       - **(i)** reflects clear and fair measures of teacher, principal, or other school leader performance, based in part on demonstrated improvement in student academic achievement; and
       - **(ii)** provides teachers, principals, or other school leaders with ongoing, differentiated, targeted, and personalized support and feedback for improvement, including professional development opportunities designed to increase effectiveness.
@@ -55,8 +55,8 @@ status: "active"
       - **(ii)** offering bonuses or higher salaries to effective educators; or
       - **(iii)** establishing or strengthening school leader residency programs and teacher residency programs.
     - **(F)** Instituting career advancement opportunities characterized by increased responsibility and pay that reward and recognize effective teachers, principals, or other school leaders in high-need schools and enable them to expand their leadership and results, such as through teacher-led professional development, mentoring, coaching, hybrid roles, administrative duties, and career ladders.
-- **(f)** Each eligible entity that receives a grant under this subpart shall provide, from non-Federal sources, an amount equal to 50 percent of the amount of the grant (which may be provided in cash or in kind) to carry out the activities supported by the grant.
-- **(g)** Grant funds provided under this subpart shall be used to supplement, not supplant, other Federal or State funds available to carry out activities described in this subpart.
+- **(f)** Matching requirement Each eligible entity that receives a grant under this subpart shall provide, from non-Federal sources, an amount equal to 50 percent of the amount of the grant (which may be provided in cash or in kind) to carry out the activities supported by the grant.
+- **(g)** Supplement, not supplant Grant funds provided under this subpart shall be used to supplement, not supplant, other Federal or State funds available to carry out activities described in this subpart.
 
 (aa) high-need schools; or
 
@@ -65,3 +65,12 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 89–10, title II, § 2212](https://www.govinfo.gov/link/plaw/89/public/10), as added [Pub. L. 114–95, title II, § 2002](https://www.govinfo.gov/link/plaw/114/public/95), Dec. 10, 2015, [129 Stat. 1932](https://www.govinfo.gov/link/statute/129/1932).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text This subpart, as amended by the Every Student Succeeds Act, referred to in subsec. (b)(3), probably means this subpart as enacted by Pub. L. 114–95, title II, § 2002, Dec. 10, 2015, 129 Stat. 1931.
+Prior Provisions A prior section 6632, Pub. L. 89–10, title II, § 2132, as added Pub. L. 107–110, title II, § 201, Jan. 8, 2002, 115 Stat. 1633, related to subgrants to eligible partnerships, prior to repeal by Pub. L. 114–95, § 5, title II, § 2002, Dec. 10, 2015, 129 Stat. 1806, 1913, effective Dec. 10, 2015, except with respect to certain noncompetitive programs and competitive programs.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Dec. 10, 2015, except with respect to certain noncompetitive programs and competitive programs, see section 5 of Pub. L. 114–95, set out as an Effective Date of 2015 Amendment note under section 6301 of this title.

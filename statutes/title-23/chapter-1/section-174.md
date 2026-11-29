@@ -3,17 +3,17 @@ title: "Section 174 - State human capital plans"
 usc_title: 23
 usc_section: "174"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "23 U.S.C. § 174"
-generated_at: "2026-11-23T21:25:53.908Z"
+generated_at: "2026-11-29T16:07:49.414Z"
 status: "active"
 ---
 
 # § 174. State human capital plans
 
-- **(a)** Not later than 18 months after the date of enactment of this section, the Secretary shall encourage each State to develop a voluntary plan, to be known as a “human capital plan”, that provides for the immediate and long-term personnel and workforce needs of the State with respect to the capacity of the State to deliver transportation and public infrastructure eligible under this title.
-- **(b)**
-  - **(1)** A human capital plan developed by a State under subsection (a) shall, to the maximum extent practicable, take into consideration—
+- **(a)** In General.— Not later than 18 months after the date of enactment of this section, the Secretary shall encourage each State to develop a voluntary plan, to be known as a “human capital plan”, that provides for the immediate and long-term personnel and workforce needs of the State with respect to the capacity of the State to deliver transportation and public infrastructure eligible under this title.
+- **(b)** Plan Contents.—
+  - **(1)** In general.— A human capital plan developed by a State under subsection (a) shall, to the maximum extent practicable, take into consideration—
     - **(A)** significant transportation workforce trends, needs, issues, and challenges with respect to the State;
     - **(B)** the human capital policies, strategies, and performance measures that will guide the transportation-related workforce investment decisions of the State;
     - **(C)** coordination with educational institutions, industry, organized labor, workforce boards, and other agencies or organizations to address the human capital transportation needs of the State;
@@ -26,36 +26,23 @@ status: "active"
       - **(ii)** to ensure that procurement methods provide the best public value;
     - **(I)** a system for analyzing and evaluating the performance of the State department of transportation with respect to all aspects of human capital management policies, programs, and activities; and
     - **(J)** the manner in which the plan will improve the ability of the State to meet the national policy in support of performance management established under section 150.
-  - **(2)** If a State develops a human capital plan under subsection (a), the plan shall address a 5-year forecast period.
-- **(c)** If a State develops a human capital plan under subsection (a), the State shall update the plan not less frequently than once every 5 years.
-- **(d)**
-  - **(1)** Subject to paragraph (2), a human capital plan developed by a State under subsection (a) may be developed separately from, or incorporated into, the long-range statewide transportation plan required under section 135.
-  - **(2)** Nothing in this section requires a State, or authorizes the Secretary to require a State, to incorporate a human capital plan into the long-range statewide transportation plan required under section 135.
-- **(e)** Each State that develops a human capital plan under subsection (a) shall make a copy of the plan available to the public in a user-friendly format on the website of the State department of transportation.
-- **(f)** Nothing in this section prevents a State from carrying out transportation workforce planning—
+  - **(2)** Planning period.— If a State develops a human capital plan under subsection (a), the plan shall address a 5-year forecast period.
+- **(c)** Plan Updates.— If a State develops a human capital plan under subsection (a), the State shall update the plan not less frequently than once every 5 years.
+- **(d)** Relationship to Long-range Plan.—
+  - **(1)** In general.— Subject to paragraph (2), a human capital plan developed by a State under subsection (a) may be developed separately from, or incorporated into, the long-range statewide transportation plan required under section 135.
+  - **(2)** Effect of section.— Nothing in this section requires a State, or authorizes the Secretary to require a State, to incorporate a human capital plan into the long-range statewide transportation plan required under section 135.
+- **(e)** Public Availability.— Each State that develops a human capital plan under subsection (a) shall make a copy of the plan available to the public in a user-friendly format on the website of the State department of transportation.
+- **(f)** Savings Provision.— Nothing in this section prevents a State from carrying out transportation workforce planning—
   - **(1)** not described in this section; or
   - **(2)** not in accordance with this section.
-
-In General
-
-Plan Contents.—
-
-In general
-
-Planning period
-
-Plan Updates
-
-Relationship to Long-range Plan.—
-
-In general
-
-Effect of section
-
-Public Availability
-
-Savings Provision
 
 ## Source Credit
 
 *(Added [Pub. L. 117–58, div. A, title I, § 11203(a)](https://www.govinfo.gov/link/plaw/117/public/58), Nov. 15, 2021, [135 Stat. 519](https://www.govinfo.gov/link/statute/135/519).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of enactment of this section, referred to in subsec. (a), is the date of enactment of Pub. L. 117–58, which was approved Nov. 15, 2021.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 2021, see section 10003 of Pub. L. 117–58, set out as an Effective Date of 2021 Amendment note under section 101 of this title.

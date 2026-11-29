@@ -3,9 +3,9 @@ title: "Section 1113 - Rejection of collective bargaining agreements"
 usc_title: 11
 usc_section: "1113"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 1113"
-generated_at: "2026-11-23T21:25:34.950Z"
+generated_at: "2026-11-29T16:07:33.581Z"
 status: "active"
 ---
 
@@ -31,3 +31,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 98–353, title III, § 541(a)](https://www.govinfo.gov/link/plaw/98/public/353), July 10, 1984, [98 Stat. 390](https://www.govinfo.gov/link/statute/98/390).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Railway Labor Act, referred to in subsec. (a), is act May 20, 1926, ch. 347, 44 Stat. 577. Title I of the Railway Labor Act is classified principally to subchapter I (§ 151 et seq.) of chapter 8 of Title 45, Railroads. For complete classification of this Act to the Code, see section 151 of Title 45 and Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 98–353, title III, § 541(c), July 10, 1984, 98 Stat. 391, provided that: “The amendments made by this section [enacting this section] shall become effective upon the date of enactment of this Act [July 10, 1984]; provided that this section shall not apply to cases filed under title 11 of the United States Code which were commenced prior to the date of enactment of this section.”

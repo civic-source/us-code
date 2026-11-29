@@ -3,11 +3,16 @@ title: "Section 52 - Omitted"
 usc_title: 22
 usc_section: "52"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 52"
-generated_at: "2026-11-23T21:25:58.315Z"
+generated_at: "2026-11-29T16:07:53.184Z"
 status: "omitted"
 ---
 
 # § 52. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, act Feb. 5, 1915, ch. 23, § 6, 38 Stat. 806, abolished offices of vice consul general, deputy consul general, and deputy consul.

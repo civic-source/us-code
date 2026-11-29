@@ -3,9 +3,9 @@ title: "Section 347 - Unclaimed property"
 usc_title: 11
 usc_section: "347"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 347"
-generated_at: "2026-11-23T21:25:34.897Z"
+generated_at: "2026-11-29T16:07:33.524Z"
 status: "active"
 ---
 
@@ -17,3 +17,15 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 95–598](https://www.govinfo.gov/link/plaw/95/public/598), Nov. 6, 1978, [92 Stat. 2568](https://www.govinfo.gov/link/statute/92/2568); [Pub. L. 99–554, title II, § 257(h)](https://www.govinfo.gov/link/plaw/99/public/554), Oct. 27, 1986, [100 Stat. 3114](https://www.govinfo.gov/link/statute/100/3114); [Pub. L. 116–54, § 4(a)(5)](https://www.govinfo.gov/link/plaw/116/public/54), Aug. 23, 2019, [133 Stat. 1086](https://www.govinfo.gov/link/statute/133/1086); [Pub. L. 116–136, div. A, title I, § 1113(a)(4)(B)](https://www.govinfo.gov/link/plaw/116/public/136), Mar. 27, 2020, [134 Stat. 311](https://www.govinfo.gov/link/statute/134/311).)*
+
+## Notes
+
+1 So in original. See 2019 Amendment note below.
+Historical and Revision Notes
+legislative statements Section 347(a) of the House amendment adopts a comparable provision contained in the Senate amendment instructing the trustee to stop payment on any check remaining unpaid more than 90 days after the final distribution in a case under Chapter 7 or 13. Technical changes are made in section 347(b) to cover distributions in a railroad reorganization.
+senate report no. 95–989 Section 347 is derived from Bankruptcy Act § 66 [section 106 of former title 11]. Subsection (a) requires the trustee to stop payment on any distribution check that is unpaid 90 days after the final distribution in a case under chapter 7 or 13. The unclaimed funds, and any other property of the estate are paid into the court and disposed of under chapter 129 [§ 2041 et seq.] of title 28, which requires the clerk of court to hold the funds for their owner for 5 years, after which they escheat to the Treasury. Subsection (b) specifies that any property remaining unclaimed at the expiration of the time allowed in a chapter 9 or 11 case for presentation (exchange) of securities or the performance of any other act as a condition to participation in the plan reverts to the debtor or the entity acquiring the assets of the debtor under the plan. Conditions to participation under a plan include such acts as cashing a check, surrendering securities for cancellation, and so on. Similar provisions are found in sections 96(d) and 205 of current law [sections 416(d) and 605 of former title 11].
+Editorial Notes
+Amendments 2020—Subsec. (b). Pub. L. 116–136 substituted “1191” for “1194”. 2019—Subsec. (a). Pub. L. 116–54, § 4(a)(5)(A), inserted “1194,” after “726,” and “subchapter V of chapter 11,” after “chapter 7,”. Subsec. (b). Pub. L. 116–54, § 4(a)(5)(B), inserted “1194,” after “1173,”. 1986—Subsec. (a). Pub. L. 99–554, § 257(h)(1), inserted references to section 1226 and chapter 12 of this title. Subsec. (b). Pub. L. 99–554, § 257(h)(2), inserted references to chapter 12 and section 1225 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2019 Amendment Amendment by Pub. L. 116–54 effective 180 days after Aug. 23, 2019, see section 5 of Pub. L. 116–54, set out as a note under section 101 of this title.
+Effective Date of 1986 Amendment Amendment by Pub. L. 99–554 effective 30 days after Oct. 27, 1986, but not applicable to cases commenced under this title before that date, see section 302(a), (c)(1) of Pub. L. 99–554, set out as a note under section 581 of Title 28, Judiciary and Judicial Procedure.

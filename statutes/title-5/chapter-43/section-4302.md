@@ -3,9 +3,9 @@ title: "Section 4302 - Establishment of performance appraisal systems"
 usc_title: 5
 usc_section: "4302"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 4302"
-generated_at: "2026-11-23T21:25:23.188Z"
+generated_at: "2026-11-29T16:07:21.277Z"
 status: "active"
 ---
 
@@ -34,7 +34,7 @@ status: "active"
     - **(D)** the term “whistleblower” means an employee who makes a disclosure described in section 2302(b)(8).
 - **(c)** Under regulations which the Office of Personnel Management shall prescribe, each performance appraisal system shall provide for—
   - **(1)** establishing performance standards which will, to the maximum extent feasible, permit the accurate evaluation of job performance on the basis of objective criteria (which may include the extent of courtesy demonstrated to the public) related to the job in question for each employee or position under the system;
-  - **(2)** as soon as practicable, but not later than October 1, 1981 , with respect to initial appraisal periods, and thereafter at the beginning of each following appraisal period, communicating to each employee the performance standards and the critical elements of the employee’s position;
+  - **(2)** as soon as practicable, but not later than October 1, 1981, with respect to initial appraisal periods, and thereafter at the beginning of each following appraisal period, communicating to each employee the performance standards and the critical elements of the employee’s position;
   - **(3)** evaluating each employee during the appraisal period on such standards;
   - **(4)** recognizing and rewarding employees whose performance so warrants;
   - **(5)** assisting employees in improving unacceptable performance; and
@@ -43,7 +43,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 2002 . | Sept. 30, 1950, ch. 1123, § 3 , 64 Stat. 1098 . |
+|  | 5 U.S.C. 2002. | Sept. 30, 1950, ch. 1123, § 3, 64 Stat. 1098. |
 
 
 Historical and Revision Notes
@@ -54,10 +54,15 @@ Sept. 30, 1950, ch. 1123, § 3
 
 64 Stat. 1098
 
-Definitions
-
-Report
-
 ## Source Credit
 
-*([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 440](https://www.govinfo.gov/link/statute/80/440); [Pub. L. 95–454, title II, § 203(a)](https://www.govinfo.gov/link/plaw/95/public/454), Oct. 13, 1978, [92 Stat. 1132](https://www.govinfo.gov/link/statute/92/1132); [Pub. L. 102–378, § 2(18)](https://www.govinfo.gov/link/plaw/102/public/378), Oct. 2, 1992, [106 Stat. 1347](https://www.govinfo.gov/link/statute/106/1347); [Pub. L. 106–398, § 1 [[div. A]](https://www.govinfo.gov/link/plaw/106/public/398), title XI, § 1104], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–311; [Pub. L. 115–91, div. A, title X, § 1097(d)(1)](https://www.govinfo.gov/link/plaw/115/public/91), Dec. 12, 2017, [131 Stat. 1619](https://www.govinfo.gov/link/statute/131/1619).)*
+*([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 440](https://www.govinfo.gov/link/statute/80/440); [Pub. L. 95–454, title II, § 203(a)](https://www.govinfo.gov/link/plaw/95/public/454), Oct. 13, 1978, [92 Stat. 1132](https://www.govinfo.gov/link/statute/92/1132); [Pub. L. 102–378, § 2(18)](https://www.govinfo.gov/link/plaw/102/public/378), Oct. 2, 1992, [106 Stat. 1347](https://www.govinfo.gov/link/statute/106/1347); [Pub. L. 106–398, § 1 \[\[div. A\]](https://www.govinfo.gov/link/plaw/106/public/398), title XI, § 1104], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–311; [Pub. L. 115–91, div. A, title X, § 1097(d)(1)](https://www.govinfo.gov/link/plaw/115/public/91), Dec. 12, 2017, [131 Stat. 1619](https://www.govinfo.gov/link/statute/131/1619).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 2002. Sept. 30, 1950, ch. 1123, § 3, 64 Stat. 1098. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+Amendments 2017—Subsecs. (b) to (d). Pub. L. 115–91 added subsec. (b) and redesignated former subsecs. (b) and (c) as (c) and (d), respectively. 2000—Subsec. (c). Pub. L. 106–398 added subsec. (c). 1992—Subsec. (a)(3). Pub. L. 102–378 substituted a period for semicolon at end. 1978—Pub. L. 95–454 substituted “Establishment of performance appraisal systems” for “Performance-rating plans; establishment of” in section catchline and in text substituted provisions relating to the establishment of a performance appraisal system, for provisions relating to the establishment of performance-rating plans.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1978 Amendment Amendment by Pub. L. 95–454 effective 90 days after Oct. 13, 1978, see section 907 of Pub. L. 95–454, set out as a note under section 1101 of this title.
+Annual Report to Congress on Unacceptable Performance in Whistleblower Protection Pub. L. 115–91, div. A, title X, § 1097(d)(3), Dec. 12, 2017, 131 Stat. 1620, provided that: “(A) Definitions.— In this paragraph, the terms ‘agency’ and ‘whistleblower’ have the meanings given the terms in section 4302(b)(3) of title 5, United States Code, as amended by paragraph (1). “(B) Report.— Each agency shall annually submit to the Committee on Homeland Security and Governmental Affairs of the Senate, the Committee on Oversight and Government Reform of the House of Representatives, and each committee of Congress with jurisdiction over the agency a report that details— “(i) the number of performance appraisals, for the year covered by the report, that determined that an employee of the agency failed to meet the standards for protecting whistleblowers that were established under section 4302(b) of title 5, United States Code, as amended by paragraph (1); “(ii) the reasons for the determinations described in clause (i); and “(iii) each performance-based or corrective action taken by the agency in response to a determination under clause (i).”

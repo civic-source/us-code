@@ -3,9 +3,9 @@ title: "Section 1585 - Seizure, detention, transportation or sale of slaves"
 usc_title: 18
 usc_section: "1585"
 chapter: 77
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1585"
-generated_at: "2026-11-23T21:25:44.078Z"
+generated_at: "2026-11-29T16:07:41.196Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, being a citizen or resident of the United States and a member of the cr
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 773](https://www.govinfo.gov/link/statute/62/773); [Pub. L. 103–322, title XXXIII, § 330016(1)(K)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., §§ 421, 422, 425 (Mar. 4, 1909, ch. 321, §§ 246, 247, 250, 35 Stat. 1138, 1139). Section consolidates and restores three basic sections (act May 25, 1820, ch. 113, §§ 4, 5, 3 Stat. 600, 601; act Apr. 20, 1818, ch. 91, § 4, 3 Stat. 451). As reenacted in the Revised Statutes, such sections were extended and broadened beyond such basic acts. The language at the beginning, “being a citizen or resident of the United States”, was inserted from said section 425 of title 18, U.S.C., 1940 ed., as enacted originally. While the basic provisions of said sections 421 and 422 are thus broadened, their application as enacted in the 1909 Criminal Code is narrowed. Designation in said section 421 of title 18, U.S.C., 1940 ed., of offender as a “pirate” was omitted as unnecessary. The punishment provision of section 1582 of this title (incorporated by reference in said section 425) has been adopted as consistent with other slave-trade statutes rather than the life-imprisonment penalty contained in said sections 421 and 422 of title 18, U.S.C., 1940 ed. However, the requirement in section 1582 of this title that one-half the fine be for the “use of the person prosecuting the indictment to effect” was omitted as meaningless. Mandatory-punishment provisions were rephrased in the alternative.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $5,000”.

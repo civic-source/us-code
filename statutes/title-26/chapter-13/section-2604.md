@@ -1,13 +1,19 @@
 ---
-title: "Section 2604 - Repealed. Pub. L. 113–295, div. A, title II, § 221(a)(95)(B)(i) , Dec. 19, 2014 , 128 Stat. 4051 ]"
+title: "Section 2604 - Repealed. Pub. L. 113–295, div. A, title II, § 221(a)(95)(B)(i), Dec. 19, 2014, 128 Stat. 4051]"
 usc_title: 26
 usc_section: "2604"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 2604"
-generated_at: "2026-11-23T21:26:06.540Z"
+generated_at: "2026-11-29T16:08:02.084Z"
 status: "repealed"
 ---
 
-# [§ 2604. Repealed. Pub. L. 113–295, div. A, title II, § 221(a)(95)(B)(i) , Dec. 19, 2014 , 128 Stat. 4051 ]
+# [§ 2604. Repealed. Pub. L. 113–295, div. A, title II, § 221(a)(95)(B)(i), Dec. 19, 2014, 128 Stat. 4051]
 
+
+## Notes
+
+Section, added Pub. L. 99–514, title XIV, § 1431(a), Oct. 22, 1986, 100 Stat. 2718; amended Pub. L. 107–16, title V, § 532(c)(10), June 7, 2001, 115 Stat. 75, related to credit for certain State generation-skipping transfer taxes.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Dec. 19, 2014, subject to a savings provision, see section 221(b) of Pub. L. 113–295, set out as an Effective Date of 2014 Amendment note under section 1 of this title.

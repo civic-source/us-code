@@ -3,9 +3,9 @@ title: "Section 13108 - Computing amounts allocated to States and State records 
 usc_title: 46
 usc_section: "13108"
 chapter: 131
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 13108"
-generated_at: "2026-11-23T21:26:37.146Z"
+generated_at: "2026-11-29T16:08:27.040Z"
 status: "active"
 ---
 
@@ -33,3 +33,11 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 596](https://www.govinfo.gov/link/statute/97/596); [Pub. L. 98–369, div. A, title X, § 1011(f)](https://www.govinfo.gov/link/plaw/98/public/369), July 18, 1984, [98 Stat. 1013](https://www.govinfo.gov/link/statute/98/1013); [Pub. L. 101–595, title III, § 312(d)](https://www.govinfo.gov/link/plaw/101/public/595), Nov. 16, 1990, [104 Stat. 2987](https://www.govinfo.gov/link/statute/104/2987); [Pub. L. 104–324, title VII, § 746(a)(3)](https://www.govinfo.gov/link/plaw/104/public/324), (4), Oct. 19, 1996, [110 Stat. 3943](https://www.govinfo.gov/link/statute/110/3943); [Pub. L. 109–304, § 16(c)(6)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1706](https://www.govinfo.gov/link/statute/120/1706).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 13108 46:1480 Section 13108 sets forth the manner that the Secretary shall compute the amounts to be allocated to the States, State record requirements, and authority for the General Accounting Office to review the records when conducting audits.
+Editorial Notes
+Amendments 2006—Subsec. (a). Pub. L. 109–304 substituted “section 13104” for “section 13103” in introductory provisions and “section 13106” for “section 13105” in par. (1). 1996—Subsec. (a)(1). Pub. L. 104–324 substituted “preceding” for “proceeding” and “Secretary” for “Secertary”. 1990—Subsec. (a)(1). Pub. L. 101–595 amended par. (1) generally. Prior to amendment, par. (1) read as follows: “During the last quarter of a fiscal year and on the basis of computations made under section 13105 of this title and submitted by the States, the Secretary shall determine the percentage of the amounts available for the next fiscal year to which each eligible State is entitled.” 1984—Subsec. (c)(1), (2). Pub. L. 98–369 struck out “and facilities improvement” after “boating safety”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–369 effective Oct. 1, 1984, to apply with respect to fiscal years beginning after Sept. 30, 1984, see section 1013 of Pub. L. 98–369, set out as a note under section 13101 of this title.

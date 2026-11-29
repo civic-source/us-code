@@ -3,9 +3,9 @@ title: "Section 955 - Practice of law restricted"
 usc_title: 28
 usc_section: "955"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 955"
-generated_at: "2026-11-23T21:26:01.078Z"
+generated_at: "2026-11-29T16:07:57.681Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ The clerk of each court and his deputies and assistants shall not practice law i
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 926](https://www.govinfo.gov/link/statute/62/926).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., §§ 395 and 396 (Mar. 3, 1911, ch. 231, §§ 273, 274, 36 Stat. 1164). Section consolidates parts of sections 395 and 396 of title 28, U.S.C., 1940 ed. The remainder, relating to United States marshals and their deputies, is incorporated in section 556 of this title. Sections 395 and 396 of title 28, U.S.C., 1940 ed., have been extended to include all clerks, deputies, and assistants. The revised section substitutes as simpler and more appropriate, the prohibition against practice of law “in any court of the United States.” (See reviser’s note under section 556 of this title.) For explanation of provisions omitted from sections 395 and 396 of title 28, U.S.C., 1940 ed., also see reviser’s note under section 556 of this title. Changes in phraseology were made.

@@ -1,13 +1,18 @@
 ---
-title: "Section 2303a - Repealed. Pub. L. 98–577, title III, § 302(c)(1) , Oct. 30, 1984 , 98 Stat. 3077 ]"
+title: "Section 2303a - Repealed. Pub. L. 98–577, title III, § 302(c)(1), Oct. 30, 1984, 98 Stat. 3077]"
 usc_title: 10
 usc_section: "2303a"
 chapter: 137
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2303a"
-generated_at: "2026-11-23T21:25:32.596Z"
+generated_at: "2026-11-29T16:07:31.046Z"
 status: "repealed"
 ---
 
-# [§ 2303a. Repealed. Pub. L. 98–577, title III, § 302(c)(1) , Oct. 30, 1984 , 98 Stat. 3077 ]
+# [§ 2303a. Repealed. Pub. L. 98–577, title III, § 302(c)(1), Oct. 30, 1984, 98 Stat. 3077]
 
+
+## Notes
+
+Section, Pub. L. 98–525, title XII, § 1212(a), Oct. 19, 1984, 98 Stat. 2590, related to publication of proposed regulations.
+Section, pursuant to section 1212(b) of Pub. L. 98–525, was to have taken effect with respect to procurement policies, regulations, procedures, or forms first proposed to be issued by an agency on or after the date which was 30 days after the date of enactment of Pub. L. 98–525. Pub. L. 98–525 was approved Oct. 19, 1984. However, before that effective date, the section was repealed by Pub. L. 98–577.

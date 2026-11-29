@@ -3,9 +3,9 @@ title: "Section 2107 - Civil penalty procedures"
 usc_title: 46
 usc_section: "2107"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 2107"
-generated_at: "2026-11-23T21:26:37.031Z"
+generated_at: "2026-11-29T16:08:26.938Z"
 status: "active"
 ---
 
@@ -17,7 +17,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 |
 | --- | --- |
-| 2107 | 33:364 46:7 46:65u 46:216e(d) 46:391a(14) 46:526 o 46:526p 46:1484(c) |
+| 2107 | 33:364 46:7 46:65u 46:216e(d) 46:391a(14) 46:526o 46:526p 46:1484(c) |
 
 
 Historical and Revision Notes
@@ -27,3 +27,9 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 506](https://www.govinfo.gov/link/statute/97/506); [Pub. L. 109–241, title III, § 306(b)](https://www.govinfo.gov/link/plaw/109/public/241), July 11, 2006, [120 Stat. 528](https://www.govinfo.gov/link/statute/120/528).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 2107 33:364 46:7 46:65u 46:216e(d) 46:391a(14) 46:526o 46:526p 46:1484(c) Section 2107 provides for standard procedures for the handling of civil penalties for infractions of law or regulation. Some changes were made to increase some antiquated and inadequate penalties. The assessment of civil penalties under this section should not require an “on the record” hearing within the meaning of the Administrative Procedures Act (APA). It is intended that these civil penalties be assessed in a fair manner. However, the Committee recognizes that statutes passed in the last decade have involved the Coast Guard in tens of thousands of civil penalty enforcement cases and that it is necessary that the penalties be assessed efficiently. The Coast Guard’s procedural regulations for assessing civil penalties ensure that the essential elements of due process, notice, and opportunity to be heard, are provided to alleged violators (see 33 CFR Subpart 1.07). The more rigid and time-consuming procedures applicable to APA adjudications are unwarranted in the case of Coast Guard civil penalty assessment procedures and would seriously hamper the orderly enforcement of these administrative penalties.
+Editorial Notes
+Amendments 2006—Pub. L. 109–241 substituted “this subtitle or subtitle VII” for “this subtitle” in two places in subsec. (a) and in one place in subsec. (b).

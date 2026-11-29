@@ -3,9 +3,9 @@ title: "Section 1335a - List of cigarette ingredients; annual submission to Secr
 usc_title: 15
 usc_section: "1335a"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1335a"
-generated_at: "2026-11-23T21:25:39.816Z"
+generated_at: "2026-11-29T16:07:38.232Z"
 status: "active"
 ---
 
@@ -24,6 +24,16 @@ status: "active"
       - **(i)** shall take physical possession of the information and, when not in use by a person authorized to have access to such information, shall store it in a locked cabinet or file, and
       - **(ii)** shall maintain a complete record of any person who inspects or uses the information.
 
+      Such procedures shall require that any person permitted access to the information shall be instructed in writing not to disclose the information to anyone who is not entitled to have access to the information.
+
+
 ## Source Credit
 
 *([Pub. L. 89–92, § 7](https://www.govinfo.gov/link/plaw/89/public/92), as added [Pub. L. 98–474, § 5(a)](https://www.govinfo.gov/link/plaw/98/public/474), Oct. 12, 1984, [98 Stat. 2203](https://www.govinfo.gov/link/statute/98/2203).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 7 of Pub. L. 89–92 was renumbered section 8 and is classified to section 1336 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Pub. L. 98–474, § 5(b), Oct. 12, 1984, 98 Stat. 2204, provided that: “Section 7 of the Federal Cigarette Labeling and Advertising Act [this section] added by subsection (a) shall take effect upon the expiration of the one-year period beginning on the date of the enactment of this Act [Oct. 12, 1984].”

@@ -3,9 +3,9 @@ title: "Section 7406 - Residencies and internships"
 usc_title: 38
 usc_section: "7406"
 chapter: 74
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7406"
-generated_at: "2026-11-23T21:26:16.869Z"
+generated_at: "2026-11-29T16:08:11.091Z"
 status: "active"
 ---
 
@@ -29,17 +29,22 @@ status: "active"
     - **(D)** an amount to cover a pro rata share of the cost of expense of such central administrative agency.
   - **(3)**
     - **(A)** Any amounts paid by the Secretary to such central administrative agency to cover the cost of hospitalization, medical care, or life insurance or other employee benefits shall be in lieu of any benefits of like nature to which such intern or resident may be entitled under the provisions of title 5, and the acceptance of stipends and employee benefits from the designated central administrative agency shall constitute a waiver by the recipient of any claim such recipient might have to any payment of stipends or employee benefits to which such recipient may be entitled under this title or title 5.
-    - **(B)** Notwithstanding subparagraph (A), any period of service of any such intern or resident in a Department facility furnishing hospital care or medical services shall be deemed creditable service for the purposes of section 8332 of title 5 .
+    - **(B)** Notwithstanding subparagraph (A), any period of service of any such intern or resident in a Department facility furnishing hospital care or medical services shall be deemed creditable service for the purposes of section 8332 of title 5.
   - **(4)** The agreement with such central administrative agency may further provide that the designated central administrative agency shall—
     - **(A)** make all appropriate deductions from the stipend of each intern and resident for local, State, and Federal taxes;
     - **(B)** maintain all records pertinent to such deductions and make proper deposits of such deductions; and
     - **(C)** maintain all records pertinent to the leave accrued by such intern and resident for the period during which such recipient serves in a participating facility, including a Department facility furnishing hospital care or medical services.
   - **(5)** Leave described in paragraph (4)(C) may be pooled, and the intern or resident may be afforded leave by the facility in which such person is serving at the time the leave is to be used to the extent of such person’s total accumulated leave, whether or not earned at the facility in which such person is serving at the time the leave is to be afforded.
 
-In general
-
-Telemedicine defined
-
 ## Source Credit
 
 *(Added [Pub. L. 102–40, title IV, § 401(b)(2)](https://www.govinfo.gov/link/plaw/102/public/40), May 7, 1991, [105 Stat. 227](https://www.govinfo.gov/link/statute/105/227); amended [Pub. L. 104–262, title III, § 345](https://www.govinfo.gov/link/plaw/104/public/262), Oct. 9, 1996, [110 Stat. 3208](https://www.govinfo.gov/link/statute/110/3208).)*
+
+## Notes
+
+Editorial Notes
+References in Text Chapter 21 of the Internal Revenue Code of 1986, referred to in subsec. (c)(2)(C), is classified to chapter 21 (§ 3101 et seq.) of Title 26, Internal Revenue Code.
+Prior Provisions Provisions similar to those in this section were contained in section 4114(b) of this title prior to the repeal of that section as part of the complete revision of chapter 73 of this title by Pub. L. 102–40.
+Amendments 1996—Subsec. (c)(2), (3)(B). Pub. L. 104–262, § 345(1), substituted “Department facility furnishing hospital care or medical services” for “Department hospital” wherever appearing. Subsec. (c)(4)(C). Pub. L. 104–262, § 345(2), substituted “participating facility” for “participating hospital”. Pub. L. 104–262, § 345(1), substituted “Department facility furnishing hospital care or medical services” for “Department hospital”. Subsec. (c)(5). Pub. L. 104–262, § 345(3), substituted “facility” for “hospital” in two places.
+Statutory Notes and Related Subsidiaries
+Training in Telemedicine Pub. L. 112–154, title I, § 108(b), Aug. 6, 2012, 126 Stat. 1174, provided that: “(1) In general.— The Secretary of Veterans Affairs shall, to the extent feasible, offer medical residents opportunities in training in telemedicine for medical residency programs. The Secretary shall consult with the Accreditation Council for Graduate Medical Education and with universities with which facilities of the Department have a major affiliation to determine the feasibility and advisability of making telehealth a mandatory component of medical residency programs. “(2) Telemedicine defined.— In this subsection, the term ‘telemedicine’ means the use by a health care provider of telecommunications to assist in the diagnosis or treatment of a patient’s medical condition.”

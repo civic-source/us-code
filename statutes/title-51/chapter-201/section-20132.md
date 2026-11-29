@@ -3,9 +3,9 @@ title: "Section 20132 - Security requirements"
 usc_title: 51
 usc_section: "20132"
 chapter: 201
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "51 U.S.C. § 20132"
-generated_at: "2026-11-23T21:26:42.526Z"
+generated_at: "2026-11-29T16:08:33.319Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Administrator shall establish such security requirements, restrictions, and 
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 20132 | 42 U.S.C. 2455(a) . | Pub. L. 85–568, title III, § 304(a) , July 29, 1958 , 72 Stat. 433 ; 1978 Reorg. Plan No. 2, § 102, eff. Jan. 1, 1979 , 43 F.R. 36037, 92 Stat. 3783 . |
+| 20132 | 42 U.S.C. 2455(a). | Pub. L. 85–568, title III, § 304(a), July 29, 1958, 72 Stat. 433; 1978 Reorg. Plan No. 2, § 102, eff. Jan. 1, 1979, 43 F.R. 36037, 92 Stat. 3783. |
 
 
 Historical and Revision Notes
@@ -38,3 +38,9 @@ Jan. 1, 1979
 ## Source Credit
 
 *([Pub. L. 111–314, § 3](https://www.govinfo.gov/link/plaw/111/public/314), Dec. 18, 2010, [124 Stat. 3338](https://www.govinfo.gov/link/statute/124/3338).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 20132 42 U.S.C. 2455(a). Pub. L. 85–568, title III, § 304(a), July 29, 1958, 72 Stat. 433; 1978 Reorg. Plan No. 2, § 102, eff. Jan. 1, 1979, 43 F.R. 36037, 92 Stat. 3783. The words “Director of the Office of Personnel Management” are substituted for “Civil Service Commission” because of section 102 of Reorganization Plan No. 2 of 1978 (5 App U.S.C.).
+Statutory Notes and Related Subsidiaries
+Access to Restricted Data Pub. L. 85–568, title III, § 304(b), July 29, 1958, 72 Stat. 434, provided that: “The Atomic Energy Commission may authorize any of its employees, or employees of any contractor, prospective contractor, licensee, or prospective licensee of the Atomic Energy Commission or any other person authorized to have access to Restricted Data by the Atomic Energy Commission under subsection 145 b. of the Atomic Energy Act of 1954 (42 U.S.C. 2165(b)), to permit any member, officer, or employee of the Council [National Aeronautics and Space Council], or the Administrator [of the National Aeronautics and Space Administration], or any officer, employee, member of an advisory committee, contractor, subcontractor, or officer or employee of a contractor or subcontractor of the Administration [National Aeronautics and Space Administration], to have access to Restricted Data relating to aeronautical and space activities which is required in the performance of his duties and so certified by the Council or the Administrator, as the case may be, but only if (1) the Council or Administrator or designee thereof has determined, in accordance with the established personnel security procedures and standards of the Council or Administration, that permitting such individual to have access to such Restricted Data will not endanger the common defense and security, and (2) the Council or Administrator or designee thereof finds that the established personnel and other security procedures and standards of the Council or Administration are adequate and in reasonable conformity to the standards established by the Atomic Energy Commission under section 145 of the Atomic Energy Act of 1954 (42 U.S.C. 2165). Any individual granted access to such Restricted Data pursuant to this subsection may exchange such Data with any individual who (A) is an officer or employee of the Department of Defense, or any department or agency thereof, or a member of the armed forces, or a contractor or subcontractor of any such department, agency, or armed force, or an officer or employee of any such contractor or subcontractor, and (B) has been authorized to have access to Restricted Data under the provisions of section 143 of the Atomic Energy Act of 1954 (42 U.S.C. 2163).” [Atomic Energy Commission abolished and functions transferred by sections 5814 and 5841 of Title 42, The Public Health and Welfare. See also Transfer of Functions notes set out under those sections.] [National Aeronautics and Space Council, together with functions of Council, abolished by section 3(a)(4) of Reorg. Plan No. 1 of 1973, effective July 1, 1973, set out in the Appendix to Title 5, Government Organization and Employees.]

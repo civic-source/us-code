@@ -3,16 +3,16 @@ title: "Section 2204i - Reports on land access and farmland ownership data colle
 usc_title: 7
 usc_section: "2204i"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2204i"
-generated_at: "2026-11-23T21:25:28.282Z"
+generated_at: "2026-11-29T16:07:26.404Z"
 status: "active"
 ---
 
 # § 2204i. Reports on land access and farmland ownership data collection
 
-- **(a)** Not later than 1 year after December 20, 2018 , the Secretary of Agriculture, in consultation with the Chief Economist, shall submit to Congress and make publicly available a report identifying—
-  - **(1)** the barriers that prevent or hinder the ability of beginning farmers and ranchers (as defined in section 2279(a) of this title ) and socially disadvantaged farmers and ranchers (as defined in such section) to acquire or access farmland;
+- **(a)** Land access Not later than 1 year after December 20, 2018, the Secretary of Agriculture, in consultation with the Chief Economist, shall submit to Congress and make publicly available a report identifying—
+  - **(1)** the barriers that prevent or hinder the ability of beginning farmers and ranchers (as defined in section 2279(a) of this title) and socially disadvantaged farmers and ranchers (as defined in such section) to acquire or access farmland;
   - **(2)** the extent to which Federal programs, including agricultural conservation easement programs, land transition programs, and financing programs, are improving—
     - **(A)** farmland access and tenure for beginning farmers and ranchers and socially disadvantaged farmers and ranchers; and
     - **(B)** farmland transition and succession; and
@@ -20,7 +20,7 @@ status: "active"
     - **(A)** the ability of beginning farmers and ranchers and socially disadvantaged farmers and ranchers to acquire or access farmland;
     - **(B)** farmland tenure for beginning farmers and ranchers and socially disadvantaged farmers and ranchers; and
     - **(C)** farmland transition and succession.
-- **(b)** The Secretary shall collect and, not less frequently than once every 3 years report, data and analysis on farmland ownership, tenure, transition, and entry of beginning farmers and ranchers and socially disadvantaged farmers and ranchers (as those terms are defined in section 2279(a) of this title ). In carrying out this subsection, the Secretary shall, at a minimum—
+- **(b)** Farmland ownership The Secretary shall collect and, not less frequently than once every 3 years report, data and analysis on farmland ownership, tenure, transition, and entry of beginning farmers and ranchers and socially disadvantaged farmers and ranchers (as those terms are defined in section 2279(a) of this title). In carrying out this subsection, the Secretary shall, at a minimum—
   - **(1)** collect and distribute comprehensive reporting of trends in farmland ownership, tenure, transition, barriers to entry, profitability, and viability of beginning farmers and ranchers and socially disadvantaged farmers and ranchers;
   - **(2)** develop surveys and report statistical and economic analysis on farmland ownership, tenure, transition, barriers to entry, profitability, and viability of beginning farmers and ranchers, including a regular follow-on survey to each Census of Agriculture with results of the follow-on survey made public not later than 3 years after the previous Census of Agriculture; and
   - **(3)** require the National Agricultural Statistics Service to include in the Tenure, Ownership, and Transition of Agricultural Land survey questions relating to—
@@ -30,8 +30,12 @@ status: "active"
     - **(D)** the impact of land tenure patterns, categorized by—
       - **(i)** race, gender, and ethnicity; and
       - **(ii)** region.
-- **(c)** There is authorized to be appropriated to carry out this section $3,000,000 for each fiscal 1 1 So in original. Probably should be preceded by “of”. years 2019 through 2023, to remain available until expended.
+- **(c)** Authorization of appropriations There is authorized to be appropriated to carry out this section $3,000,000 for each fiscal 1 1 So in original. Probably should be preceded by “of”. years 2019 through 2023, to remain available until expended.
 
 ## Source Credit
 
 *([Pub. L. 115–334, title XII, § 12607](https://www.govinfo.gov/link/plaw/115/public/334), Dec. 20, 2018, [132 Stat. 5006](https://www.govinfo.gov/link/statute/132/5006).)*
+
+## Notes
+
+1 So in original. Probably should be preceded by “of”.

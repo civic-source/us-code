@@ -3,9 +3,9 @@ title: "Section 1001 - Reference to chapter 1219"
 usc_title: 10
 usc_section: "1001"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1001"
-generated_at: "2026-11-23T21:25:32.373Z"
+generated_at: "2026-11-29T16:07:30.563Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Provisions of law relating to standards and procedures for retention and promoti
 ## Source Credit
 
 *(Added [Pub. L. 103–337, div. A, title XVI, § 1662(h)(5)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2997](https://www.govinfo.gov/link/statute/108/2997).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Prior sections 1001 and 1002 were renumbered sections 12641 and 12642 of this title, respectively. A prior section 1003, act Aug. 10, 1956, ch. 1041, 70A Stat. 79, related to age limitations for reserve officers, prior to repeal by Pub. L. 103–337, div. A, title XVI, §§ 1662(h)(3), 1691, Oct. 5, 1994, 108 Stat. 2996, 3026, eff. Dec. 1, 1994. Prior sections 1004 to 1007 were renumbered sections 12644 to 12647 of this title, respectively.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Dec. 1, 1994, except as otherwise provided, see section 1691 of Pub. L. 103–337, set out as a note under section 10001 of this title.

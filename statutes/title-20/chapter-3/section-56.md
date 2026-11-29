@@ -3,9 +3,9 @@ title: "Section 56 - Disposal of unappropriated money"
 usc_title: 20
 usc_section: "56"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 56"
-generated_at: "2026-11-23T21:25:46.914Z"
+generated_at: "2026-11-29T16:07:44.151Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Regents are authorized to make such disposal of any other moneys which have 
 ## Source Credit
 
 *(R.S. § 5592.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 5592 derived from act Aug. 10, 1846, ch. 178, § 9, 9 Stat. 105.

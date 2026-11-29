@@ -3,9 +3,9 @@ title: "Section 145 - Copies of journals and documents"
 usc_title: 2
 usc_section: "145"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 145"
-generated_at: "2026-11-23T21:25:21.137Z"
+generated_at: "2026-11-29T16:07:19.717Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Two copies of the journals and documents, and of each book printed by either Hou
 ## Source Credit
 
 *(R.S. § 97.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 97 derived from Res. Jan. 2, 1857, No. 5, § 5, 11 Stat. 253.

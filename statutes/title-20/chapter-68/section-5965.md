@@ -3,15 +3,15 @@ title: "Section 5965 - Use of funds"
 usc_title: 20
 usc_section: "5965"
 chapter: 68
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 5965"
-generated_at: "2026-11-23T21:25:47.477Z"
+generated_at: "2026-11-29T16:07:44.601Z"
 status: "active"
 ---
 
 # § 5965. Use of funds
 
-- **(a)** A local educational agency shall use grant funds received under this subchapter for one or more of the following activities:
+- **(a)** In general A local educational agency shall use grant funds received under this subchapter for one or more of the following activities:
   - **(1)** Identifying and assessing school violence and discipline problems, including coordinating needs assessment activities with education, law enforcement, judicial, health, social service, and other appropriate agencies and organizations, juvenile justice programs, and gang prevention activities.
   - **(2)** Conducting school safety reviews or violence prevention reviews of programs, policies, practices, and facilities to determine what changes are needed to reduce or prevent violence and promote safety and discipline.
   - **(3)** Planning for comprehensive, long-term strategies for addressing and preventing school violence and discipline problems through the involvement and coordination of school programs with other education, law enforcement, judicial, health, social service, and other appropriate agencies and organizations.
@@ -35,12 +35,12 @@ status: "active"
   - **(15)** Evaluating projects and activities assisted under this subchapter.
   - **(16)** The cost of administering projects or activities assisted under this subchapter.
   - **(17)** Other projects or activities that meet the purpose of this subchapter.
-- **(b)**
-  - **(1)** A local educational agency may use not more than—
+- **(b)** Limitations
+  - **(1)** In general A local educational agency may use not more than—
     - **(A)** a total of 5 percent of grant funds received under this subchapter in each fiscal year for activities described in paragraphs (11), (13), and (14) of subsection (a); and
     - **(B)** 5 percent of grant funds received under this subchapter in each fiscal year for activities described in paragraph (16) of subsection (a).
-  - **(2)** A local educational agency shall only be able to use grant funds received under this subchapter for activities described in paragraphs (11), (13), and (14) of subsection (a) if funding for such activities is not available from other Federal sources.
-  - **(3)** A local educational agency may not use grant funds received under this subchapter for construction.
+  - **(2)** Special rule A local educational agency shall only be able to use grant funds received under this subchapter for activities described in paragraphs (11), (13), and (14) of subsection (a) if funding for such activities is not available from other Federal sources.
+  - **(3)** Prohibition A local educational agency may not use grant funds received under this subchapter for construction.
 
 ## Source Credit
 

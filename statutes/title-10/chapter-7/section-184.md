@@ -3,18 +3,18 @@ title: "Section 184 - Civilian Protection Center of Excellence"
 usc_title: 10
 usc_section: "184"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 184"
-generated_at: "2026-11-23T21:25:32.235Z"
+generated_at: "2026-11-29T16:07:30.256Z"
 status: "active"
 ---
 
 # § 184. Civilian Protection Center of Excellence
 
-- **(a)** The Secretary of Defense shall operate the Civilian Protection Center of Excellence. The purpose of the Center shall be to—
+- **(a)** Establishment.— The Secretary of Defense shall operate the Civilian Protection Center of Excellence. The purpose of the Center shall be to—
   - **(1)** serve as the focal point for matters related to civilian casualties and other forms of civilian harm resulting from military operations involving the United States Armed Forces; and
   - **(2)** institutionalize and advance knowledge, practices, and tools for preventing, mitigating, and responding to civilian harm.
-- **(b)** The Center shall be used to—
+- **(b)** Purpose.— The Center shall be used to—
   - **(1)** develop standardized civilian-harm operational reporting and data management processes to improve data collection, sharing, and learning across the Department of Defense;
   - **(2)** develop, recommend, and review guidance, and the implementation of guidance, on how the Department responds to civilian harm;
   - **(3)** develop recommended guidance for addressing civilian harm across the full spectrum of armed conflict and for use in doctrine and operational plans;
@@ -24,14 +24,16 @@ status: "active"
   - **(7)** support the coordination and synchronization of efforts across combatant commands, the Department of State, and other relevant United States Government departments and agencies to prevent, mitigate, and respond to incidents of civilian harm;
   - **(8)** engage with nongovernmental organizations and civilian casualty experts; and
   - **(9)** perform such other functions as the Secretary of Defense may specify.
-- **(c)** The Secretary of Defense shall submit to the congressional defense committees, and make publicly available on an appropriate website of the Department, an annual report on the activities of the Center.
-
-Establishment
-
-Purpose
-
-Annual Report
+- **(c)** Annual Report.— The Secretary of Defense shall submit to the congressional defense committees, and make publicly available on an appropriate website of the Department, an annual report on the activities of the Center.
 
 ## Source Credit
 
 *(Added [Pub. L. 117–263, div. A, title X, § 1082(a)(1)](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 2799](https://www.govinfo.gov/link/statute/136/2799).)*
+
+## Notes
+
+Editorial Notes
+Codification Another section 184 was renumbered section 185 of this title.
+Prior Provisions A prior section 184 was renumbered section 342 of this title.
+Statutory Notes and Related Subsidiaries
+Deadline for Establishment Pub. L. 117–263, div. A, title X, § 1082(b), Dec. 23, 2022, 136 Stat. 2799, provided that: “The Civilian Protection Center of Excellence, as required under section 184 of title 10, United States Code, as added by subsection (a), shall be established by not later than 90 days after the date of the enactment of this Act [Dec. 23, 2022].”

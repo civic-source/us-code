@@ -3,9 +3,9 @@ title: "Section 2921 - Definitions"
 usc_title: 15
 usc_section: "2921"
 chapter: 56
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 2921"
-generated_at: "2026-11-23T21:25:39.958Z"
+generated_at: "2026-11-29T16:07:38.404Z"
 status: "active"
 ---
 
@@ -13,17 +13,22 @@ status: "active"
 
 As used in this chapter, the term—
 
-  - **(1)** “Committee” means the Committee on Earth and Environmental Sciences established under section 2932 of this title ;
-  - **(2)** “Council” means the Federal Coordinating Council on Science, Engineering, and Technology;
-  - **(3)** “global change” means changes in the global environment (including alterations in climate, land productivity, oceans or other water resources, atmospheric chemistry, and ecological systems) that may alter the capacity of the Earth to sustain life;
-  - **(4)** “global change research” means study, monitoring, assessment, prediction, and information management activities to describe and understand—
-    - **(A)** the interactive physical, chemical, and biological processes that regulate the total Earth system;
-    - **(B)** the unique environment that the Earth provides for life;
-    - **(C)** changes that are occurring in the Earth system; and
-    - **(D)** the manner in which such system, environment, and changes are influenced by human actions;
-  - **(5)** “Plan” means the National Global Change Research Plan developed under section 2934 of this title , or any revision thereof; and
-  - **(6)** “Program” means the United States Global Change Research Program established under section 2933 of this title .
+- **(1)** “Committee” means the Committee on Earth and Environmental Sciences established under section 2932 of this title;
+- **(2)** “Council” means the Federal Coordinating Council on Science, Engineering, and Technology;
+- **(3)** “global change” means changes in the global environment (including alterations in climate, land productivity, oceans or other water resources, atmospheric chemistry, and ecological systems) that may alter the capacity of the Earth to sustain life;
+- **(4)** “global change research” means study, monitoring, assessment, prediction, and information management activities to describe and understand—
+  - **(A)** the interactive physical, chemical, and biological processes that regulate the total Earth system;
+  - **(B)** the unique environment that the Earth provides for life;
+  - **(C)** changes that are occurring in the Earth system; and
+  - **(D)** the manner in which such system, environment, and changes are influenced by human actions;
+- **(5)** “Plan” means the National Global Change Research Plan developed under section 2934 of this title, or any revision thereof; and
+- **(6)** “Program” means the United States Global Change Research Program established under section 2933 of this title.
 
 ## Source Credit
 
 *([Pub. L. 101–606, § 2](https://www.govinfo.gov/link/plaw/101/public/606), Nov. 16, 1990, [104 Stat. 3096](https://www.govinfo.gov/link/statute/104/3096).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 101–606, § 1, Nov. 16, 1990, 104 Stat. 3096, provided that: “This Act [enacting this chapter] may be cited as the ‘Global Change Research Act of 1990’.” Pub. L. 101–606, title II, § 201, Nov. 16, 1990, 104 Stat. 3102, provided that: “This title [enacting subchapter II of this chapter] may be cited as the ‘International Cooperation in Global Change Research Act of 1990’.”

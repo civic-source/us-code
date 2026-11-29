@@ -3,9 +3,9 @@ title: "Section 74 - Congressional findings and declaration of policy"
 usc_title: 7
 usc_section: "74"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 74"
-generated_at: "2026-11-23T21:25:27.871Z"
+generated_at: "2026-11-29T16:07:25.955Z"
 status: "active"
 ---
 
@@ -26,3 +26,11 @@ status: "active"
 ## Source Credit
 
 *(Aug. 11, 1916, ch. 313, pt. B, § 2, [39 Stat. 482](https://www.govinfo.gov/link/statute/39/482); July 18, 1940, ch. 636, [54 Stat. 765](https://www.govinfo.gov/link/statute/54/765); [Pub. L. 90–487, § 1](https://www.govinfo.gov/link/plaw/90/public/487), Aug. 15, 1968, [82 Stat. 761](https://www.govinfo.gov/link/statute/82/761); [Pub. L. 94–582, § 2](https://www.govinfo.gov/link/plaw/94/public/582), Oct. 21, 1976, [90 Stat. 2867](https://www.govinfo.gov/link/statute/90/2867); [Pub. L. 99–641, title III, § 302](https://www.govinfo.gov/link/plaw/99/public/641), Nov. 10, 1986, [100 Stat. 3564](https://www.govinfo.gov/link/statute/100/3564); [Pub. L. 101–624, title XX, § 2004](https://www.govinfo.gov/link/plaw/101/public/624), Nov. 28, 1990, [104 Stat. 3929](https://www.govinfo.gov/link/statute/104/3929).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1990—Subsec. (b)(3)(E), (F). Pub. L. 101–624 added subpars. (E) and (F). 1986—Pub. L. 99–641 designated existing provisions as subsec. (a) and added subsec. (b). 1976—Pub. L. 94–582 expressed the policy of Congress to regulate the weighing and the certification of the weight of grain shipped in interstate or foreign commerce and the finding of Congress of the necessity to regulate grain transactions to prevent or eliminate burdens on commerce and to regulate effectively such interstate or foreign commerce, and provided that the grain be marketed in a timely manner. 1968—Pub. L. 90–487 substituted a declaration of policy by the Congress for provisions authorizing promulgation and establishment of grain standards by Secretary of Agriculture. 1940—Act July 18, 1940, inserted “soybeans,” after “flaxseed,”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1976 Amendment Pub. L. 94–582, § 27, Oct. 21, 1976, 90 Stat. 2889, as amended by Pub. L. 95–113, title XVI, §§ 1602(d), 1605(b), 1607(b), 1608, Sept. 29, 1977, 91 Stat. 1025, 1030, 1031; Pub. L. 106–472, title I, § 110(c), Nov. 9, 2000, 114 Stat. 2061, provided that: “This Act [see Short Title of 1976 Amendment note set out under section 71 of this title] shall become effective thirty days after enactment hereof [Oct. 21, 1976].
+Effective Date of 1968 Amendment For effective date of amendment by Pub. L. 90–487, see section 2 of Pub. L. 90–487, set out as a note under section 78 of this title.

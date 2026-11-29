@@ -3,9 +3,9 @@ title: "Section 8866 - Mode of making sale"
 usc_title: 10
 usc_section: "8866"
 chapter: 883
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8866"
-generated_at: "2026-11-23T21:25:32.963Z"
+generated_at: "2026-11-29T16:07:31.738Z"
 status: "active"
 ---
 
@@ -20,7 +20,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 7666 | 34 U.S.C. 1144 . | R.S. 4628. |
+| 7666 | 34 U.S.C. 1144. | R.S. 4628. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,11 @@ Historical and Revision Notes
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 479, § 7666; renumbered § 8866, [Pub. L. 115–232, div. A, title VIII, § 807(d)(9)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1837](https://www.govinfo.gov/link/statute/132/1837).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 7666 34 U.S.C. 1144. R.S. 4628. The statement in subsection (b) of the responsibility of the auctioneer and agent to the marshal in the collection and deposit of proceeds is inserted to clarify the marshal’s functions. It is derived from 34 U.S.C. 1139, and appears in § 7662 of this title.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 7666 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

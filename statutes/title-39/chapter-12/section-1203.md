@@ -3,9 +3,9 @@ title: "Section 1203 - Recognition of labor organizations"
 usc_title: 39
 usc_section: "1203"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "39 U.S.C. § 1203"
-generated_at: "2026-11-23T21:26:12.773Z"
+generated_at: "2026-11-29T16:08:08.120Z"
 status: "active"
 ---
 
@@ -16,9 +16,19 @@ status: "active"
 - **(c)** When a petition has been filed, in accordance with such regulations as may be prescribed by the National Labor Relations Board—
   - **(1)** by an employee, a group of employees, or any labor organization acting in their behalf, alleging that (A) a substantial number of employees wish to be represented for collective bargaining by a labor organization and that the Postal Service declines to recognize such labor organization as the representative; or (B) the labor organization which has been certified or is being currently recognized by the Postal Service as the bargaining representative is no longer a representative; or
   - **(2)** by the Postal Service, alleging that one or more labor organizations has presented to it a claim to be recognized as the representative;
+
+  the National Labor Relations Board shall investigate such petition and, if it has reasonable cause to believe that a question of representation exists, shall provide for an appropriate hearing upon due notice. Such hearing may be conducted by an officer or employee of the National Labor Relations Board, who shall not make any recommendations with respect thereto. If the National Labor Relations Board finds upon the record of such hearing that such a question of representation exists, it shall direct an election by secret ballot and shall certify the results thereof.
+
 - **(d)** A petition filed under subsection (c)(1) of this section shall be accompanied by a statement signed by at least 30 percent of the employees in the appropriate unit stating that they desire that an election be conducted for either of the purposes set forth in such subsection.
 - **(e)** Nothing in this section shall be construed to prohibit the waiving of hearings by stipulation for the purpose of a consent election in conformity with regulations and rules of decision of the National Labor Relations Board.
 
 ## Source Credit
 
 *([Pub. L. 91–375](https://www.govinfo.gov/link/plaw/91/public/375), Aug. 12, 1970, [84 Stat. 734](https://www.govinfo.gov/link/statute/84/734).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of enactment of this section, referred to in subsec. (b), means the date of enactment of Pub. L. 91–375, which was approved Aug. 12, 1970.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective July 1, 1971, pursuant to Resolution No. 71–9 of the Board of Governors. See section 15(a) of Pub. L. 91–375, set out as a note preceding section 101 of this title.

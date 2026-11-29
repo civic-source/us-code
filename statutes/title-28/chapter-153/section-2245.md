@@ -3,9 +3,9 @@ title: "Section 2245 - Certificate of trial judge admissible in evidence"
 usc_title: 28
 usc_section: "2245"
 chapter: 153
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 2245"
-generated_at: "2026-11-23T21:26:01.121Z"
+generated_at: "2026-11-29T16:07:57.752Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ On the hearing of an application for a writ of habeas corpus to inquire into the
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 966](https://www.govinfo.gov/link/statute/62/966).)*
+
+## Notes
+
+Historical and Revision Notes This section makes no substantive change in existing law. It is derived from H.R. 4232 introduced in the first session of the Seventy-ninth Congress by Chairman Sumners of the House Committee on the Judiciary. It clarifies existing law and promotes uniform procedure.

@@ -3,9 +3,9 @@ title: "Section 5631 - Purpose"
 usc_title: 25
 usc_section: "5631"
 chapter: 48
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 5631"
-generated_at: "2026-11-23T21:25:54.738Z"
+generated_at: "2026-11-29T16:07:50.373Z"
 status: "active"
 ---
 

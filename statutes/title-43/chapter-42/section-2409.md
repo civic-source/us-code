@@ -3,15 +3,15 @@ title: "Section 2409 - Termination of authority"
 usc_title: 43
 usc_section: "2409"
 chapter: 42
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 2409"
-generated_at: "2026-11-23T21:26:19.895Z"
+generated_at: "2026-11-29T16:08:13.854Z"
 status: "active"
 ---
 
 # § 2409. Termination of authority
 
-The authority of the Secretary to carry out this subchapter terminates on September 30, 2016 .
+The authority of the Secretary to carry out this subchapter terminates on September 30, 2016.
 
 
 ## Source Credit

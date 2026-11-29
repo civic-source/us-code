@@ -3,9 +3,9 @@ title: "Section 4801 - Congressional findings and declaration of purpose"
 usc_title: 7
 usc_section: "4801"
 chapter: 79
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 4801"
-generated_at: "2026-11-23T21:25:28.352Z"
+generated_at: "2026-11-29T16:07:26.504Z"
 status: "active"
 ---
 
@@ -36,3 +36,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 99–198, title XVI, § 1612](https://www.govinfo.gov/link/plaw/99/public/198), Dec. 23, 1985, [99 Stat. 1607](https://www.govinfo.gov/link/statute/99/1607).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 99–198, title XVI, § 1631, Dec. 23, 1985, 99 Stat. 1622, provided that: “This subtitle [subtitle B (§§ 1611–1631) of title XVI of Pub. L. 99–198, enacting this chapter] shall become effective on January 1, 1986.”
+Short Title Pub. L. 99–198, title XVI, § 1611, Dec. 23, 1985, 99 Stat. 1606, provided that: “This subtitle [subtitle B (§§ 1611–1631) of title XVI of Pub. L. 99–198, enacting this chapter] may be cited as the ‘Pork Promotion, Research, and Consumer Information Act of 1985’.”

@@ -3,18 +3,23 @@ title: "Section 128 - Washington"
 usc_title: 28
 usc_section: "128"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 128"
-generated_at: "2026-11-23T21:26:01.013Z"
+generated_at: "2026-11-29T16:07:57.559Z"
 status: "active"
 ---
 
 # § 128. Washington
 
-- **(a)** The Eastern District comprises the counties of Adams, Asotin, Benton, Chelan, Columbia, Douglas, Ferry, Franklin, Garfield, Grant, Kittitas, Klickitat, Lincoln, Okanogan, Pend Oreille, Spokane, Stevens, Walla Walla, Whitman, and Yakima. Court for the Eastern District shall be held at Spokane, Yakima, Walla Walla, and Richland. Western District
-- **(b)** The Western District comprises the counties of Clallam, Clark, Cowlitz, Grays Harbor, Island, Jefferson, King, Kitsap, Lewis, Mason, Pacific, Pierce, San Juan, Skagit, Skamania, Snohomish, Thurston, Wahkiakum, and Whatcom. Court for the Western District shall be held at Bellingham, Seattle, Tacoma, Mount Vernon, and Vancouver.
+Washington is divided into two judicial districts to be known as the Eastern and Western Districts of Washington. Eastern District (a) The Eastern District comprises the counties of Adams, Asotin, Benton, Chelan, Columbia, Douglas, Ferry, Franklin, Garfield, Grant, Kittitas, Klickitat, Lincoln, Okanogan, Pend Oreille, Spokane, Stevens, Walla Walla, Whitman, and Yakima. Court for the Eastern District shall be held at Spokane, Yakima, Walla Walla, and Richland. Western District (b) The Western District comprises the counties of Clallam, Clark, Cowlitz, Grays Harbor, Island, Jefferson, King, Kitsap, Lewis, Mason, Pacific, Pierce, San Juan, Skagit, Skamania, Snohomish, Thurston, Wahkiakum, and Whatcom. Court for the Western District shall be held at Bellingham, Seattle, Tacoma, Mount Vernon, and Vancouver.
 
 
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 894](https://www.govinfo.gov/link/statute/62/894); [Pub. L. 87–699](https://www.govinfo.gov/link/plaw/87/public/699), Sept. 25, 1962, [76 Stat. 598](https://www.govinfo.gov/link/statute/76/598); [Pub. L. 91–272, § 4](https://www.govinfo.gov/link/plaw/91/public/272), June 2, 1970, [84 Stat. 297](https://www.govinfo.gov/link/statute/84/297); [Pub. L. 110–161, div. D, title III, § 308](https://www.govinfo.gov/link/plaw/110/public/161), Dec. 26, 2007, [121 Stat. 1990](https://www.govinfo.gov/link/statute/121/1990); [Pub. L. 118–73, § 2(b)](https://www.govinfo.gov/link/plaw/118/public/73), July 30, 2024, [138 Stat. 1504](https://www.govinfo.gov/link/statute/138/1504).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 193 (Mar. 3, 1911, ch. 231, § 112, 36 Stat. 1128; June 15, 1937, ch. 351, 50 Stat. 260; Dec. 28, 1945, ch. 596, 59 Stat. 661). Words “with the waters thereof,” after the list of counties in each division, were omitted as unnecessary, and in view of the absence of such words in most similar sections relating to other States. A provision relating to the maintenance of offices by the clerks were omitted as covered by section 751 of this title. Provisions that the counties in both divisions of the eastern district included all Indian reservations in such counties and that the counties in both divisions of the western district included all Indian reservations in such counties were omitted as surplusage. (See Reviser’s Note under section 114 of this title.) Pend Oreille County of the northern division of the eastern district and Grays Harbor of the southern division of the western district were created since the enactment of the Judicial Code. Changes in arrangement and phraseology were made.
+Editorial Notes
+Amendments 2024—Subsec. (b). Pub. L. 118–73 inserted “Mount Vernon,” after “Tacoma,”. 2007—Subsec. (b). Pub. L. 110–161 substituted “Bellingham, Seattle, Tacoma, and Vancouver” for “Bellingham, Seattle, and Tacoma”. 1970—Subsec. (a). Pub. L. 91–272, § 4(a), struck out provisions which had divided Eastern District into a Northern Division and a Southern Division. Subsec. (b). Pub. L. 91–272, § 4(b), struck out provisions which had divided Western District into a Northern Division and a Southern Division. 1962—Subsec. (a)(2). Pub. L. 87–699 provided for holding court at Richland.

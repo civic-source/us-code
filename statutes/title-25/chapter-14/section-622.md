@@ -3,11 +3,16 @@ title: "Section 622 - Omitted"
 usc_title: 25
 usc_section: "622"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 622"
-generated_at: "2026-11-23T21:25:54.586Z"
+generated_at: "2026-11-29T16:07:50.140Z"
 status: "omitted"
 ---
 
 # § 622. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, act Aug. 13, 1949, ch. 425, § 2, 63 Stat. 605, which related to exchange of Pueblo and Navajo tribal lands, was omitted from the Code as being of special and not general application.

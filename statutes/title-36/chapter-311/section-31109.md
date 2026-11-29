@@ -3,9 +3,9 @@ title: "Section 31109 - Service of process"
 usc_title: 36
 usc_section: "31109"
 chapter: 311
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 31109"
-generated_at: "2026-11-23T21:26:13.561Z"
+generated_at: "2026-11-29T16:08:09.344Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The corporation shall have a designated agent in the District of Columbia to rec
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 31109 | 36:695(b). | Aug. 6, 1956, ch. 976, § 5(b) , 70 Stat. 1053 . |
+| 31109 | 36:695(b). | Aug. 6, 1956, ch. 976, § 5(b), 70 Stat. 1053. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ Aug. 6, 1956, ch. 976, § 5(b)
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1328](https://www.govinfo.gov/link/statute/112/1328).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 31109 36:695(b). Aug. 6, 1956, ch. 976, § 5(b), 70 Stat. 1053. The words “at all times” are omitted as unnecessary.

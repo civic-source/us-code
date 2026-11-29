@@ -3,20 +3,20 @@ title: "Section 385 - Department of Defense support for other departments and ag
 usc_title: 10
 usc_section: "385"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 385"
-generated_at: "2026-11-23T21:25:32.259Z"
+generated_at: "2026-11-29T16:07:30.320Z"
 status: "active"
 ---
 
 # § 385. Department of Defense support for other departments and agencies of the United States Government that advance Department of Defense security cooperation objectives
 
-- **(a)** Subject to subsection (c), the Secretary of Defense is authorized to support other departments and agencies of the United States Government for the purpose of implementing or supporting foreign assistance programs and activities described in subsection (b) that advance security cooperation objectives of the Department of Defense.
-- **(b)** The foreign assistance programs and activities described in this subsection are foreign assistance programs and activities that—
+- **(a)** Support Authorized.— Subject to subsection (c), the Secretary of Defense is authorized to support other departments and agencies of the United States Government for the purpose of implementing or supporting foreign assistance programs and activities described in subsection (b) that advance security cooperation objectives of the Department of Defense.
+- **(b)** Foreign Assistance Programs and Activities.— The foreign assistance programs and activities described in this subsection are foreign assistance programs and activities that—
   - **(1)** are necessary for the effectiveness of one or more programs of the Department of Defense relating to security cooperation conducted pursuant to an authority in this chapter; and
   - **(2)** cannot be carried out by the Department.
-- **(c)** The amount of support provided pursuant to subsection (a) in any fiscal year may not exceed $75,000,000.
-- **(d)** If a determination is made to transfer funds in connection with the provision of support pursuant to subsection (a) for a program or activity, the transfer may not occur until—
+- **(c)** Annual Limitation on Amount of Support.— The amount of support provided pursuant to subsection (a) in any fiscal year may not exceed $75,000,000.
+- **(d)** Notice and Wait.— If a determination is made to transfer funds in connection with the provision of support pursuant to subsection (a) for a program or activity, the transfer may not occur until—
   - **(1)** the Secretary and the head of the department or agency to receive the funds jointly submit to the congressional defense committees a notice on the transfer, which notice shall include—
     - **(A)** a detailed description of the purpose and estimated cost of such program or activity;
     - **(B)** a detailed description of the security cooperation objectives of the Department, including the theater campaign plan of the combatant command concerned, that will be advanced;
@@ -26,14 +26,11 @@ status: "active"
     - **(F)** a timeline for the provision of such support; and
   - **(2)** a period of 30 days elapses after the date of the submittal of the notice pursuant to paragraph (1).
 
-Support Authorized
-
-Foreign Assistance Programs and Activities
-
-Annual Limitation on Amount of Support
-
-Notice and Wait
-
 ## Source Credit
 
 *(Added [Pub. L. 114–328, div. A, title XII, § 1241(m)](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2511](https://www.govinfo.gov/link/statute/130/2511); amended [Pub. L. 115–232, div. A, title XII, § 1204(c)(1)(E)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 2017](https://www.govinfo.gov/link/statute/132/2017).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Subsec. (d)(1)(B). Pub. L. 115–232 substituted “including” for “include”.

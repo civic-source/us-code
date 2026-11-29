@@ -3,9 +3,9 @@ title: "Section 9507 - Control of expenditures"
 usc_title: 40
 usc_section: "9507"
 chapter: 95
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 9507"
-generated_at: "2026-11-23T21:26:14.936Z"
+generated_at: "2026-11-29T16:08:08.622Z"
 status: "active"
 ---
 
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1235](https://www.govinfo.gov/link/statute/116/1235).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 9507 40:54. R.S. § 1802. The words “Secretary of the Army” are substituted for “Department of War” [subsequently changed to “Department of the Army” because of section 205(a) of the National Security Act of 1947 (ch. 343, 61 Stat. 501)] because of 10:3013(a)(1).

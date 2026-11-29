@@ -3,9 +3,9 @@ title: "Section 1458 - Cooperation with State authorities; transmittal of regula
 usc_title: 15
 usc_section: "1458"
 chapter: 39
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1458"
-generated_at: "2026-11-23T21:25:39.822Z"
+generated_at: "2026-11-29T16:07:38.237Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 89–755, § 9](https://www.govinfo.gov/link/plaw/89/public/755), Nov. 3, 1966, [80 Stat. 1301](https://www.govinfo.gov/link/statute/80/1301); [Pub. L. 96–88, title V, § 509(b)](https://www.govinfo.gov/link/plaw/96/public/88), Oct. 17, 1979, [93 Stat. 695](https://www.govinfo.gov/link/statute/93/695).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name “Secretary of Health and Human Services” substituted for “Secretary of Health, Education, and Welfare” in subsec. (b) pursuant to section 509(b) of Pub. L. 96–88, which is classified to section 3508(b) of Title 20, Education.

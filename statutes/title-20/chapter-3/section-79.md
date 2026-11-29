@@ -3,9 +3,9 @@ title: "Section 79 - Barro Colorado Island in Gatun Lake to be set aside"
 usc_title: 20
 usc_section: "79"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 79"
-generated_at: "2026-11-23T21:25:46.928Z"
+generated_at: "2026-11-29T16:07:44.161Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The President is authorized and directed to set aside within the Canal Zone an a
 ## Source Credit
 
 *(July 2, 1940, ch. 516, § 1, [54 Stat. 724](https://www.govinfo.gov/link/statute/54/724).)*
+
+## Notes
+
+Editorial Notes
+References in Text For definition of Canal Zone, referred to in text, see section 3602(b) of Title 22, Foreign Relations and Intercourse.
+Codification Section was formerly classified to section 1381 of Title 48, Territories and Insular Possessions.
+Statutory Notes and Related Subsidiaries
+Termination of War and Emergencies Joint Res. July 25, 1947, ch. 327, § 3, 61 Stat. 451, provided that in the interpretation of this section, the date July 25, 1947, shall be deemed to be the date of termination of any state of war theretofore declared by Congress and of the national emergencies proclaimed by the President on Sept. 8, 1939, and May 27, 1941.

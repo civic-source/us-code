@@ -3,17 +3,22 @@ title: "Section 541 - When patent or final certificate issued"
 usc_title: 43
 usc_section: "541"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 541"
-generated_at: "2026-11-23T21:26:19.790Z"
+generated_at: "2026-11-29T16:08:13.703Z"
 status: "active"
 ---
 
 # § 541. When patent or final certificate issued
 
-Any homestead entryman under the Act of June seventeenth, nineteen hundred and two, known as the reclamation Act, including entrymen on ceded Indian lands, may, at any time after having complied with the provisions of law applicable to such lands as to residence reclamation, and cultivation, submit proof of such residence, reclamation, and cultivation, which proof, if found regular and satisfactory, shall entitle the entryman to a patent, and all purchasers of water-right certificates on reclamation projects shall be entitled to a final water-right certificate upon proof of the cultivation and reclamation of the land to which the certificate applies, to the extent required by the reclamation Act for homestead entrymen: Provided , That no such patent or final water-right certificate shall issue until after the payment of all sums due the United States on account of such land or water right at the time of the submission of proof entitling the homestead or desert-land entryman to such patent or the purchaser to such final water-right certificate.
+Any homestead entryman under the Act of June seventeenth, nineteen hundred and two, known as the reclamation Act, including entrymen on ceded Indian lands, may, at any time after having complied with the provisions of law applicable to such lands as to residence reclamation, and cultivation, submit proof of such residence, reclamation, and cultivation, which proof, if found regular and satisfactory, shall entitle the entryman to a patent, and all purchasers of water-right certificates on reclamation projects shall be entitled to a final water-right certificate upon proof of the cultivation and reclamation of the land to which the certificate applies, to the extent required by the reclamation Act for homestead entrymen: Provided, That no such patent or final water-right certificate shall issue until after the payment of all sums due the United States on account of such land or water right at the time of the submission of proof entitling the homestead or desert-land entryman to such patent or the purchaser to such final water-right certificate.
 
 
 ## Source Credit
 
 *(Aug. 9, 1912, ch. 278, § 1, [37 Stat. 265](https://www.govinfo.gov/link/statute/37/265); Feb. 15, 1917, ch. 71, [39 Stat. 920](https://www.govinfo.gov/link/statute/39/920).)*
+
+## Notes
+
+Editorial Notes
+References in Text Act of June 17, 1902, known as the reclamation Act, referred to in text, is act June 17, 1902, ch. 1093, 32 Stat. 388, which is classified generally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 371 of this title and Tables.

@@ -3,9 +3,9 @@ title: "Section 5151 - Conversion of currency of foreign countries"
 usc_title: 31
 usc_section: "5151"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 5151"
-generated_at: "2026-11-23T21:26:10.615Z"
+generated_at: "2026-11-29T16:08:05.021Z"
 status: "active"
 ---
 
@@ -27,9 +27,9 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 5151(a) | 31:372(c)(2)(1st sentence), (3). | June 17, 1930, ch. 497, § 522(c) , 46 Stat. 740 ; restated Aug. 2, 1956, ch. 887, § 3 , 70 Stat. 946 . |
-| 5151(b) | 31:372(a). | Aug. 27, 1894, ch. 349, § 25 , 28 Stat. 552 ; May 27, 1921, ch. 14, § 403(a) , 42 Stat. 17 ; restated June 17, 1930, ch. 497, § 522(a) , 46 Stat. 739 . |
-| 5151(c) | 31:372(b). | June 17, 1930, ch. 497, § 522(b) , 46 Stat. 740 . |
+| 5151(a) | 31:372(c)(2)(1st sentence), (3). | June 17, 1930, ch. 497, § 522(c), 46 Stat. 740; restated Aug. 2, 1956, ch. 887, § 3, 70 Stat. 946. |
+| 5151(b) | 31:372(a). | Aug. 27, 1894, ch. 349, § 25, 28 Stat. 552; May 27, 1921, ch. 14, § 403(a), 42 Stat. 17; restated June 17, 1930, ch. 497, § 522(a), 46 Stat. 739. |
+| 5151(c) | 31:372(b). | June 17, 1930, ch. 497, § 522(b), 46 Stat. 740. |
 | 5151(d) | 31:372(c)(1). |  |
 | 5151(e) | 31:372(c)(2)(2d, last sentences). |  |
 
@@ -73,3 +73,7 @@ June 17, 1930, ch. 497, § 522(b)
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 991](https://www.govinfo.gov/link/statute/96/991).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 5151(a) 31:372(c)(2)(1st sentence), (3). June 17, 1930, ch. 497, § 522(c), 46 Stat. 740; restated Aug. 2, 1956, ch. 887, § 3, 70 Stat. 946. 5151(b) 31:372(a). Aug. 27, 1894, ch. 349, § 25, 28 Stat. 552; May 27, 1921, ch. 14, § 403(a), 42 Stat. 17; restated June 17, 1930, ch. 497, § 522(a), 46 Stat. 739. 5151(c) 31:372(b). June 17, 1930, ch. 497, § 522(b), 46 Stat. 740. 5151(d) 31:372(c)(1). 5151(e) 31:372(c)(2)(2d, last sentences). In subsection (b), the words “United States money” are substituted for “money of account” for consistency in the chapter. The words “standard coins of the country” are substituted for “values of standard coins in circulation of the various nations of the world” to eliminate unnecessary words. The words “Secretary of the Treasury” are substituted for “Director of the Mint” because of the source provisions restated in section 321(c) of the revised title. In subsection (c), the words “on or after June 17, 1930” are omitted as executed. In subsection (d)(1), the words “buying rate at noon on the day the merchandise is exported” are substituted for “such buying rate” for clarity. In subsection (d)(2), the words “that is equal to” are substituted for “at a value measured by” because of the restatement. In subsection (e)(2), the words “buying rate” are substituted for “market buying rate for such cable transfers” to eliminate unnecessary words.

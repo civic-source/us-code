@@ -3,11 +3,16 @@ title: "Section 1707d - Omitted"
 usc_title: 7
 usc_section: "1707d"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1707d"
-generated_at: "2026-11-23T21:25:28.154Z"
+generated_at: "2026-11-29T16:07:26.240Z"
 status: "omitted"
 ---
 
 # §§ 1707b to 1707d. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Sections were omitted as part of the complete revision of the Agricultural Trade Act of 1978 (Pub. L. 95–501) by Pub. L. 101–624, title XV, § 1531, Nov. 28, 1990, 104 Stat. 3668. See chapter 87 (§ 5601 et seq.) of this title. Section 1707b, Pub. L. 95–501, title II, § 201, Oct. 21, 1978, 92 Stat. 1686, provided for a program of deferred payment sales of agricultural commodities. Section 1707c, Pub. L. 95–501, title II, § 202, Oct. 21, 1978, 92 Stat. 1687, provided for a program of credit sales to People’s Republic of China. Section 1707d, Pub. L. 95–501, title II, § 203, Oct. 21, 1978, 92 Stat. 1687, defined “agricultural commodity”.

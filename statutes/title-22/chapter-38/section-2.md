@@ -3,16 +3,16 @@ title: "Section 2 - Facilitating access to Department of State"
 usc_title: 22
 usc_section: "2"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2"
-generated_at: "2026-11-23T21:25:58.526Z"
+generated_at: "2026-11-29T16:07:53.623Z"
 status: "active"
 ---
 
 # § 2680–2. Facilitating access to Department of State
 
-- **(a)** The Department of State shall maintain procedures to ensure that the members and staff of the congressional committees of jurisdiction are granted easy access to the Department of State in the conduct of their duties.
-- **(b)** The Department of State shall also make available adequate parking for members and staff of the congressional committees of jurisdiction in order to facilitate attendance of meetings at the Department of State.
+- **(a)** Procedures to facilitate access The Department of State shall maintain procedures to ensure that the members and staff of the congressional committees of jurisdiction are granted easy access to the Department of State in the conduct of their duties.
+- **(b)** Parking The Department of State shall also make available adequate parking for members and staff of the congressional committees of jurisdiction in order to facilitate attendance of meetings at the Department of State.
 
 ## Source Credit
 

@@ -3,9 +3,9 @@ title: "Section 145 - Sale of lands withdrawn"
 usc_title: 43
 usc_section: "145"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 145"
-generated_at: "2026-11-23T21:26:19.746Z"
+generated_at: "2026-11-29T16:08:13.646Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whenever in the opinion of the Secretary of the Interior any lands which have be
 ## Source Credit
 
 *(Jan. 26, 1921, ch. 27, § 1, [41 Stat. 1089](https://www.govinfo.gov/link/statute/41/1089).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 141 of this title, referred to in text, was repealed by Pub. L. 94–579, title VII, § 704(a), Oct. 21, 1976, 90 Stat. 2792.

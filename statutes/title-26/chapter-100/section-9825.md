@@ -3,15 +3,15 @@ title: "Section 9825 - Reporting on pharmacy benefits and drug costs"
 usc_title: 26
 usc_section: "9825"
 chapter: 100
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 9825"
-generated_at: "2026-11-23T21:26:07.050Z"
+generated_at: "2026-11-29T16:08:02.634Z"
 status: "active"
 ---
 
 # § 9825. Reporting on pharmacy benefits and drug costs
 
-- **(a)** Not later than 1 year after the date of enactment of the Consolidated Appropriations Act, 2021, and not later than June 1 of each year thereafter, a group health plan shall submit to the Secretary, the Secretary of Health and Human Services, and the Secretary of Labor the following information with respect to the health plan in the previous plan year:
+- **(a)** In general Not later than 1 year after the date of enactment of the Consolidated Appropriations Act, 2021, and not later than June 1 of each year thereafter, a group health plan shall submit to the Secretary, the Secretary of Health and Human Services, and the Secretary of Labor the following information with respect to the health plan in the previous plan year:
   - **(1)** The beginning and end dates of the plan year.
   - **(2)** The number of participants and beneficiaries.
   - **(3)** Each State in which the plan is offered.
@@ -34,9 +34,14 @@ status: "active"
     - **(A)** the amounts so paid for each therapeutic class of drugs; and
     - **(B)** the amounts so paid for each of the 25 drugs that yielded the highest amount of rebates and other remuneration under the plan from drug manufacturers during the plan year.
   - **(10)** Any reduction in premiums and out-of-pocket costs associated with rebates, fees, or other remuneration described in paragraph (9).
-- **(b)** Not later than 18 months after the date on which the first report is required under subsection (a) and biannually thereafter, the Secretary, acting in coordination with the Inspector General of the Department of the Treasury, shall make available on the internet website of the Department of the Treasury a report on prescription drug reimbursements under group health plans, prescription drug pricing trends, and the role of prescription drug costs in contributing to premium increases or decreases under such plans, aggregated in such a way as no drug or plan specific information will be made public.
-- **(c)** No confidential or trade secret information submitted to the Secretary under subsection (a) shall be included in the report under subsection (b).
+- **(b)** Report Not later than 18 months after the date on which the first report is required under subsection (a) and biannually thereafter, the Secretary, acting in coordination with the Inspector General of the Department of the Treasury, shall make available on the internet website of the Department of the Treasury a report on prescription drug reimbursements under group health plans, prescription drug pricing trends, and the role of prescription drug costs in contributing to premium increases or decreases under such plans, aggregated in such a way as no drug or plan specific information will be made public.
+- **(c)** Privacy protections No confidential or trade secret information submitted to the Secretary under subsection (a) shall be included in the report under subsection (b).
 
 ## Source Credit
 
 *(Added [Pub. L. 116–260, div. BB, title II, § 204(c)](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 2920](https://www.govinfo.gov/link/statute/134/2920).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of enactment of the Consolidated Appropriations Act, 2021, referred to in subsec. (a), is the date of enactment of Pub. L. 116–260, which was approved Dec. 27, 2020.

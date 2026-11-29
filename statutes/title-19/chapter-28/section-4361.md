@@ -3,9 +3,9 @@ title: "Section 4361 - Definitions"
 usc_title: 19
 usc_section: "4361"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 4361"
-generated_at: "2026-11-23T21:25:42.882Z"
+generated_at: "2026-11-29T16:07:42.705Z"
 status: "active"
 ---
 
@@ -13,20 +13,25 @@ status: "active"
 
 In this subchapter:
 
-  - **(1)** The term “appropriate congressional committees” means—
-    - **(A)** the Committee on Finance and the Committee on Appropriations of the Senate; and
-    - **(B)** the Committee on Ways and Means and the Committee on Appropriations of the House of Representatives.
-  - **(2)** The term “covered merchandise” means merchandise that is subject to—
-    - **(A)** a countervailing duty order issued under section 706 of the Tariff Act of 1930 ( 19 U.S.C. 1671e ); or
-    - **(B)** an antidumping duty order issued under section 736 of the Tariff Act of 1930 ( 19 U.S.C. 1673e ).
-  - **(3)**
-    - **(A)** The term “eligible small business” means any business concern that, in the judgment of the Commissioner, due to its small size, has neither adequate internal resources nor financial ability to obtain qualified outside assistance in preparing and submitting for consideration allegations of evasion.
-    - **(B)** Any agency decision regarding whether a business concern is an eligible small business for purposes of section 4371(b)(4)(E) of this title is not reviewable by any other agency or by any court.
-  - **(4)** The terms “enter” and “entry” refer to the entry, or withdrawal from warehouse for consumption, of merchandise in the customs territory of the United States.
-  - **(5)** The terms “evade” and “evasion” refer to entering covered merchandise into the customs territory of the United States by means of any document or electronically transmitted data or information, written or oral statement, or act that is material and false, or any omission that is material, and that results in any cash deposit or other security or any amount of applicable antidumping or countervailing duties being reduced or not being applied with respect to the merchandise.
-  - **(6)** The term “Secretary” means the Secretary of the Treasury.
-  - **(7)** The term “trade remedy laws” means title VII of the Tariff Act of 1930 ( 19 U.S.C. 1671 et seq.).
+- **(1)** Appropriate congressional committees The term “appropriate congressional committees” means—
+  - **(A)** the Committee on Finance and the Committee on Appropriations of the Senate; and
+  - **(B)** the Committee on Ways and Means and the Committee on Appropriations of the House of Representatives.
+- **(2)** Covered merchandise The term “covered merchandise” means merchandise that is subject to—
+  - **(A)** a countervailing duty order issued under section 706 of the Tariff Act of 1930 (19 U.S.C. 1671e); or
+  - **(B)** an antidumping duty order issued under section 736 of the Tariff Act of 1930 (19 U.S.C. 1673e).
+- **(3)** Eligible small business
+  - **(A)** In general The term “eligible small business” means any business concern that, in the judgment of the Commissioner, due to its small size, has neither adequate internal resources nor financial ability to obtain qualified outside assistance in preparing and submitting for consideration allegations of evasion.
+  - **(B)** Nonreviewability Any agency decision regarding whether a business concern is an eligible small business for purposes of section 4371(b)(4)(E) of this title is not reviewable by any other agency or by any court.
+- **(4)** Enter; entry The terms “enter” and “entry” refer to the entry, or withdrawal from warehouse for consumption, of merchandise in the customs territory of the United States.
+- **(5)** Evade; evasion The terms “evade” and “evasion” refer to entering covered merchandise into the customs territory of the United States by means of any document or electronically transmitted data or information, written or oral statement, or act that is material and false, or any omission that is material, and that results in any cash deposit or other security or any amount of applicable antidumping or countervailing duties being reduced or not being applied with respect to the merchandise.
+- **(6)** Secretary The term “Secretary” means the Secretary of the Treasury.
+- **(7)** Trade remedy laws The term “trade remedy laws” means title VII of the Tariff Act of 1930 (19 U.S.C. 1671 et seq.).
 
 ## Source Credit
 
 *([Pub. L. 114–125, title IV, § 402](https://www.govinfo.gov/link/plaw/114/public/125), Feb. 24, 2016, [130 Stat. 155](https://www.govinfo.gov/link/statute/130/155).)*
+
+## Notes
+
+Editorial Notes
+References in Text This subchapter, referred to in text, was in the original “this title”, meaning title IV of Pub. L. 114–125, Feb. 24, 2016, 130 Stat. 155, which is classified principally to this subchapter. For complete classification of title IV to the Code, see section 401 of Pub. L. 114–125, set out as a Short Title note under section 4301 of this title and Tables. The Tariff Act of 1930, referred to in par. (7), is act June 17, 1930, ch. 497, 46 Stat. 590. Title VII of the Act is classified generally to subtitle IV (§ 1671 et seq.) of chapter 4 of this title. For complete classification of this Act to the Code, see section 1654 of this title and Tables.

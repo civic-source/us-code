@@ -1,13 +1,17 @@
 ---
-title: "Section 14151 - Repealed. Pub. L. 109–162, title XI, § 1154(b)(3) , Jan. 5, 2006 , 119 Stat. 3113"
+title: "Section 14151 - Repealed. Pub. L. 109–162, title XI, § 1154(b)(3), Jan. 5, 2006, 119 Stat. 3113"
 usc_title: 42
 usc_section: "14151"
 chapter: 136
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 14151"
-generated_at: "2026-11-23T21:26:33.634Z"
+generated_at: "2026-11-29T16:08:23.927Z"
 status: "repealed"
 ---
 
-# § 14151. Repealed. Pub. L. 109–162, title XI, § 1154(b)(3) , Jan. 5, 2006 , 119 Stat. 3113
+# § 14151. Repealed. Pub. L. 109–162, title XI, § 1154(b)(3), Jan. 5, 2006, 119 Stat. 3113
 
+
+## Notes
+
+Section, Pub. L. 103–322, title XXI, § 210501, Sept. 13, 1994, 108 Stat. 2072, related to grants for the purposes of improving criminal justice agency efficiency through computerized automation and technological improvements, directed the expansion and improvement of training and investigative assistance, authorized appropriations, and defined terms.

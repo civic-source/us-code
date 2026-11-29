@@ -3,15 +3,15 @@ title: "Section 326 - Conduct of post-grant review"
 usc_title: 35
 usc_section: "326"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "35 U.S.C. § 326"
-generated_at: "2026-11-23T21:26:08.632Z"
+generated_at: "2026-11-29T16:08:04.323Z"
 status: "active"
 ---
 
 # § 326. Conduct of post-grant review
 
-- **(a)** The Director shall prescribe regulations—
+- **(a)** Regulations.— The Director shall prescribe regulations—
   - **(1)** providing that the file of any proceeding under this chapter shall be made available to the public, except that any petition or document filed with the intent that it be sealed shall, if accompanied by a motion to seal, be treated as sealed pending the outcome of the ruling on the motion;
   - **(2)** setting forth the standards for the showing of sufficient grounds to institute a review under subsections (a) and (b) of section 324;
   - **(3)** establishing procedures for the submission of supplemental information after the petition is filed;
@@ -24,32 +24,21 @@ status: "active"
   - **(10)** providing either party with the right to an oral hearing as part of the proceeding;
   - **(11)** requiring that the final determination in any post-grant review be issued not later than 1 year after the date on which the Director notices the institution of a proceeding under this chapter, except that the Director may, for good cause shown, extend the 1-year period by not more than 6 months, and may adjust the time periods in this paragraph in the case of joinder under section 325(c); and
   - **(12)** providing the petitioner with at least 1 opportunity to file written comments within a time period established by the Director.
-- **(b)** In prescribing regulations under this section, the Director shall consider the effect of any such regulation on the economy, the integrity of the patent system, the efficient administration of the Office, and the ability of the Office to timely complete proceedings instituted under this chapter.
-- **(c)** The Patent Trial and Appeal Board shall, in accordance with section 6, conduct each post-grant review instituted under this chapter.
-- **(d)**
-  - **(1)** During a post-grant review instituted under this chapter, the patent owner may file 1 motion to amend the patent in 1 or more of the following ways:
+- **(b)** Considerations.— In prescribing regulations under this section, the Director shall consider the effect of any such regulation on the economy, the integrity of the patent system, the efficient administration of the Office, and the ability of the Office to timely complete proceedings instituted under this chapter.
+- **(c)** Patent Trial and Appeal Board.— The Patent Trial and Appeal Board shall, in accordance with section 6, conduct each post-grant review instituted under this chapter.
+- **(d)** Amendment of the Patent.—
+  - **(1)** In general.— During a post-grant review instituted under this chapter, the patent owner may file 1 motion to amend the patent in 1 or more of the following ways:
     - **(A)** Cancel any challenged patent claim.
     - **(B)** For each challenged claim, propose a reasonable number of substitute claims.
-  - **(2)** Additional motions to amend may be permitted upon the joint request of the petitioner and the patent owner to materially advance the settlement of a proceeding under section 327, or upon the request of the patent owner for good cause shown.
-  - **(3)** An amendment under this subsection may not enlarge the scope of the claims of the patent or introduce new matter.
-- **(e)** In a post-grant review instituted under this chapter, the petitioner shall have the burden of proving a proposition of unpatentability by a preponderance of the evidence.
-
-Regulations
-
-Considerations
-
-Patent Trial and Appeal Board
-
-Amendment of the Patent.—
-
-In general
-
-Additional motions
-
-Scope of claims
-
-Evidentiary Standards
+  - **(2)** Additional motions.— Additional motions to amend may be permitted upon the joint request of the petitioner and the patent owner to materially advance the settlement of a proceeding under section 327, or upon the request of the patent owner for good cause shown.
+  - **(3)** Scope of claims.— An amendment under this subsection may not enlarge the scope of the claims of the patent or introduce new matter.
+- **(e)** Evidentiary Standards.— In a post-grant review instituted under this chapter, the petitioner shall have the burden of proving a proposition of unpatentability by a preponderance of the evidence.
 
 ## Source Credit
 
 *(Added [Pub. L. 112–29, § 6(d)](https://www.govinfo.gov/link/plaw/112/public/29), Sept. 16, 2011, [125 Stat. 308](https://www.govinfo.gov/link/statute/125/308).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective upon the expiration of the 1-year period beginning Sept. 16, 2011, and applicable only to patents described in section 3(n)(1) of Pub. L. 112–29 (35 U.S.C. 100 note), with certain exceptions and limitations, see section 6(f)(2), (3) of Pub. L. 112–29, set out as a note under section 321 of this title.

@@ -3,9 +3,9 @@ title: "Section 410p - Authorization of appropriations"
 usc_title: 16
 usc_section: "410p"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 410p"
-generated_at: "2026-11-23T21:25:51.434Z"
+generated_at: "2026-11-29T16:07:46.634Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 85–482, § 8](https://www.govinfo.gov/link/plaw/85/public/482), July 2, 1958, [72 Stat. 286](https://www.govinfo.gov/link/statute/72/286); [Pub. L. 91–88](https://www.govinfo.gov/link/plaw/91/public/88), Oct. 17, 1969, [83 Stat. 134](https://www.govinfo.gov/link/statute/83/134); [Pub. L. 91–428, § 1](https://www.govinfo.gov/link/plaw/91/public/428), Sept. 26, 1970, [84 Stat. 885](https://www.govinfo.gov/link/statute/84/885).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1970—Subsec. (a). Pub. L. 91–428 substituted “$22,000,000” for “$2,000,000”. 1969—Pub. L. 91–88 designated existing provisions as subsec. (a) and added subsec. (b).

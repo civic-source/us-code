@@ -3,19 +3,26 @@ title: "Section 14952 - Special rules for certain cases"
 usc_title: 42
 usc_section: "14952"
 chapter: 143
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 14952"
-generated_at: "2026-11-23T21:26:33.647Z"
+generated_at: "2026-11-29T16:08:23.937Z"
 status: "active"
 ---
 
 # § 14952. Special rules for certain cases
 
-- **(a)** To the extent consistent with the Convention, the Secretary may establish by regulation alternative procedures for the adoption of children by individuals related to them by blood, marriage, or adoption, in cases subject to the Convention.
-- **(b)**
-  - **(1)** Notwithstanding any other provision of this chapter, to the extent consistent with the Convention, the Secretary may, on a case-by-case basis, waive applicable requirements of this chapter or regulations issued under this chapter, in the interests of justice or to prevent grave physical harm to the child.
-  - **(2)** The authority provided by paragraph (1) may not be delegated.
+- **(a)** Authority to establish alternative procedures for adoption of children by relatives To the extent consistent with the Convention, the Secretary may establish by regulation alternative procedures for the adoption of children by individuals related to them by blood, marriage, or adoption, in cases subject to the Convention.
+- **(b)** Waiver authority
+  - **(1)** In general Notwithstanding any other provision of this chapter, to the extent consistent with the Convention, the Secretary may, on a case-by-case basis, waive applicable requirements of this chapter or regulations issued under this chapter, in the interests of justice or to prevent grave physical harm to the child.
+  - **(2)** Nondelegation The authority provided by paragraph (1) may not be delegated.
 
 ## Source Credit
 
 *([Pub. L. 106–279, title V, § 502](https://www.govinfo.gov/link/plaw/106/public/279), Oct. 6, 2000, [114 Stat. 843](https://www.govinfo.gov/link/statute/114/843).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsec. (b)(1), was in the original “this Act”, meaning Pub. L. 106–279, Oct. 6, 2000, 114 Stat. 825, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 14901 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective upon entry into force for the United States of the Convention on Protection of Children and Co-operation in Respect of Intercountry Adoption, pursuant to Article 46(2)(a) of the Convention, with transition rule, see section 505(a)(2), (b) of Pub. L. 106–279, set out as an Effective Dates; Transition Rule note under section 14901 of this title.

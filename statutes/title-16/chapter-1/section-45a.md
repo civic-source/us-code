@@ -3,9 +3,9 @@ title: "Section 45a - Sequoia National Park; revision of boundaries"
 usc_title: 16
 usc_section: "45a"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 45a"
-generated_at: "2026-11-23T21:25:51.367Z"
+generated_at: "2026-11-29T16:07:46.561Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The boundaries of the Sequoia National Park, California, are changed as follows:
 ## Source Credit
 
 *(July 3, 1926, ch. 744, § 1, [44 Stat. 818](https://www.govinfo.gov/link/statute/44/818).)*
+
+## Notes
+
+1 So in original. Probably should be “Fork”.
+Statutory Notes and Related Subsidiaries
+Exclusion and Addition of Lands Certain lands excluded from Kings Canyon National Park and added to Sequoia National Forest, see section 80a–1 of this title. Certain lands excluded from Sequoia National Forest and added to Kings Canyon National Park, see section 80a–2 of this title.

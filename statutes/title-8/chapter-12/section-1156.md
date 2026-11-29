@@ -3,9 +3,9 @@ title: "Section 1156 - Unused immigrant visas"
 usc_title: 8
 usc_section: "1156"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 1156"
-generated_at: "2026-11-23T21:25:25.126Z"
+generated_at: "2026-11-29T16:07:23.321Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ If an immigrant having an immigrant visa is denied admission to the United State
 ## Source Credit
 
 *(June 27, 1952, ch. 477, title II, ch. 1, § 206, [66 Stat. 181](https://www.govinfo.gov/link/statute/66/181); [Pub. L. 89–236, § 6](https://www.govinfo.gov/link/plaw/89/public/236), Oct. 3, 1965, [79 Stat. 916](https://www.govinfo.gov/link/statute/79/916); [Pub. L. 104–208, div. C, title III, § 308(d)(4)(D)](https://www.govinfo.gov/link/plaw/104/public/208), Sept. 30, 1996, [110 Stat. 3009–618](https://www.govinfo.gov/link/statute/110/3009).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1996—Pub. L. 104–208 substituted “denied admission to the United States and removed” for “excluded from admission to the United States and deported”. 1965—Pub. L. 89–236 substituted provisions allowing immigrant visas or preference immigrant visas to be issued to another qualified alien in lieu of immigrants excluded or deported, immigrants failing to apply for admission, or immigrants found not to be preference immigrants, for provisions relating to revocation of approval of petitions which, with minor amendments, were transferred to section 1155 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–208 effective, with certain transitional provisions, on the first day of the first month beginning more than 180 days after Sept. 30, 1996, see section 309 of Pub. L. 104–208, set out as a note under section 1101 of this title.
+Effective Date of 1965 Amendment For effective date of amendment by Pub. L. 89–236, see section 20 of Pub. L. 89–236, set out as a note under section 1151 of this title.

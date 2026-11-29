@@ -3,9 +3,9 @@ title: "Section 1294 - Penalty"
 usc_title: 30
 usc_section: "1294"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 1294"
-generated_at: "2026-11-23T21:26:00.432Z"
+generated_at: "2026-11-29T16:07:55.875Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any person who shall, except as permitted by law, willfully resist, prevent, imp
 ## Source Credit
 
 *([Pub. L. 95–87, title VII, § 704](https://www.govinfo.gov/link/plaw/95/public/87), Aug. 3, 1977, [91 Stat. 520](https://www.govinfo.gov/link/statute/91/520).)*
+
+## Notes
+
+Editorial Notes
+Codification Section 704 of Pub. L. 95–87 also amended section 1114 of Title 18, Crimes and Criminal Procedure.

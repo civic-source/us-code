@@ -3,9 +3,9 @@ title: "Section 1 - Regulation of plastic ring carriers"
 usc_title: 42
 usc_section: "1"
 chapter: 82
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1"
-generated_at: "2026-11-23T21:26:32.995Z"
+generated_at: "2026-11-29T16:08:23.406Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Not later than 24 months after October 28, 1988 (unless the Administrator of the
 ## Source Credit
 
 *([Pub. L. 100–556, title I, § 103](https://www.govinfo.gov/link/plaw/100/public/556), Oct. 28, 1988, [102 Stat. 2779](https://www.govinfo.gov/link/statute/102/2779).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of the Solid Waste Disposal Act which comprises this chapter.

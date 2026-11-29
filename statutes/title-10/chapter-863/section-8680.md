@@ -3,15 +3,15 @@ title: "Section 8680 - Overhaul, repair, etc. of vessels in foreign shipyards: r
 usc_title: 10
 usc_section: "8680"
 chapter: 863
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8680"
-generated_at: "2026-11-23T21:25:32.940Z"
+generated_at: "2026-11-29T16:07:31.704Z"
 status: "active"
 ---
 
 # § 8680. Overhaul, repair, etc. of vessels in foreign shipyards: restrictions
 
-- **(a)**
+- **(a)** Vessels Under Jurisdiction of the Secretary of the Navy With Homeport in United States, Guam, or Commonwealth of the Northern Mariana Islands.—
   - **(1)** A naval vessel the homeport of which is in the United States, Guam, or the Commonwealth of the Northern Mariana Islands may not be overhauled, repaired, or maintained in a shipyard outside the United States, Guam, or the Commonwealth of the Northern Mariana Islands.
   - **(2)**
     - **(A)** Notwithstanding paragraph (1) and subject to subparagraph (B), in the case of a naval vessel classified as a Littoral Combat Ship and operating on deployment, corrective and preventive maintenance or repair (whether intermediate or depot level) and facilities maintenance may be performed on the vessel—
@@ -38,12 +38,12 @@ status: "active"
       - **(ii)** necessary to correct damage sustained due to hostile actions or interventions; or
       - **(iii)** corrective and preventive maintenance of a deployed naval vessel planned to last not more than 21 days.
     - **(B)** During any fiscal year, the cumulative work carried out under this paragraph for ships at any particular homeport may not exceed two percent of the average annual total workload of that homeport over the preceding three-year period, as measured in shipyard labor hours.
-- **(b)**
+- **(b)** Vessel Changing Homeports.—
   - **(1)** In the case of a naval vessel the homeport of which is not in the United States (or a territory of the United States), the Secretary of the Navy may not during the 15-month period preceding the planned reassignment of the vessel to a homeport in the United States (or a territory of the United States) begin any work for the overhaul, repair, or maintenance of the vessel that is scheduled to be for a period of more than six months.
   - **(2)** In the case of a naval vessel the homeport of which is in the United States (or a territory of the United States), the Secretary of the Navy shall during the 15-month period preceding the planned reassignment of the vessel to a homeport not in the United States (or a territory of the United States) perform in the United States (or a territory of the United States) any work for the overhaul, repair, or maintenance of the vessel that is scheduled—
     - **(A)** to begin during the 15-month period; and
     - **(B)** to be for a period of more than six months.
-- **(c)**
+- **(c)** Repair and Refurbishment of Certain Submarines.—
   - **(1)** Notwithstanding any other provision of this section, and subject to paragraph (2), the President shall determine the appropriate public or private shipyard in the United States, Australia, or the United Kingdom to perform any repair or refurbishment of a United States submarine involved in submarine security activities between the United States, Australia, and the United Kingdom.
   - **(2)**
     - **(A)** The President may determine under paragraph (1) that repair or refurbishment described in such paragraph may be performed in Australia or the United Kingdom only if—
@@ -55,13 +55,13 @@ status: "active"
       - **(i)** the threat that requires the use of a shipyard in Australia or the United Kingdom; and
       - **(ii)** opportunities to mitigate the future potential need to leverage foreign shipyards.
   - **(3)** Repair or refurbishment described in paragraph (1) may be carried out by personnel and contractors of the United States, the United Kingdom, or Australia in accordance with the international arrangements governing the submarine security activities described in such paragraph.
-- **(d)**
-  - **(1)** The Secretary of the Navy shall submit to Congress each year, at the time that the President’s budget is submitted to Congress that year under section 1105(a) of title 31 , a report listing all repairs and maintenance performed on any covered naval vessel that has undergone work for the repair of the vessel in any shipyard outside the United States, Guam, or the Commonwealth of the Northern Mariana Islands (in this section referred to as a “foreign shipyard”) during the fiscal year preceding the fiscal year in which the report is submitted.
+- **(d)** Report.—
+  - **(1)** The Secretary of the Navy shall submit to Congress each year, at the time that the President’s budget is submitted to Congress that year under section 1105(a) of title 31, a report listing all repairs and maintenance performed on any covered naval vessel that has undergone work for the repair of the vessel in any shipyard outside the United States, Guam, or the Commonwealth of the Northern Mariana Islands (in this section referred to as a “foreign shipyard”) during the fiscal year preceding the fiscal year in which the report is submitted.
   - **(2)** The report shall include the percentage of the annual ship repair budget of the Navy that was spent on repair of covered naval vessels in foreign shipyards during the fiscal year covered by the report.
   - **(3)** Except as provided in paragraph (4), the report also shall include the following with respect to each covered naval vessel:
     - **(A)** The justification under law and operational justification for the repair in a foreign shipyard.
     - **(B)** The name and class of vessel repaired.
-    - **(C)** The category of repair and whether the repair qualified as voyage repair as defined in Commander Military Sealift Command Instruction 4700.15C ( September 13, 2007 ) or Joint Fleet Maintenance Manual (Commander Fleet Forces Command Instruction 4790.3 Revision A, Change 7), Volume III. Scheduled availabilities are to be considered as a composite and reported as a single entity without individual repair and maintenance items listed separately.
+    - **(C)** The category of repair and whether the repair qualified as voyage repair as defined in Commander Military Sealift Command Instruction 4700.15C (September 13, 2007) or Joint Fleet Maintenance Manual (Commander Fleet Forces Command Instruction 4790.3 Revision A, Change 7), Volume III. Scheduled availabilities are to be considered as a composite and reported as a single entity without individual repair and maintenance items listed separately.
     - **(D)** The shipyard where the repair work was carried out.
     - **(E)** The number of days the vessel was in port for repair.
     - **(F)** The cost of the repair and the amount (if any) that the cost of the repair was less than or greater than the cost of the repair provided for in the contract.
@@ -74,14 +74,14 @@ status: "active"
     - **(B)** Any other vessel under the jurisdiction of the Secretary of the Navy.
     - **(C)** A vessel not described in subparagraph (A) or (B) that is operated pursuant to a contract entered into by the Secretary of the Navy and the Maritime Administration or the United States Transportation Command in support of Department of Defense operations.
 
-Vessels Under Jurisdiction of the Secretary of the Navy With Homeport in United States, Guam, or Commonwealth of the Northern Mariana Islands
-
-Vessel Changing Homeports
-
-Repair and Refurbishment of Certain Submarines
-
-Report
-
 ## Source Credit
 
 *(Added and amended [Pub. L. 103–160, div. A, title III, § 367](https://www.govinfo.gov/link/plaw/103/public/160), title VIII, § 824(b), Nov. 30, 1993, [107 Stat. 1632](https://www.govinfo.gov/link/statute/107/1632), 1710, § 7310; [Pub. L. 104–106, div. A, title X, § 1017](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 425](https://www.govinfo.gov/link/statute/110/425); [Pub. L. 109–364, div. A, title X, § 1014](https://www.govinfo.gov/link/plaw/109/public/364), Oct. 17, 2006, [120 Stat. 2376](https://www.govinfo.gov/link/statute/120/2376); [Pub. L. 110–417](https://www.govinfo.gov/link/plaw/110/public/417), [div. A], title X, § 1012, Oct. 14, 2008, [122 Stat. 4584](https://www.govinfo.gov/link/statute/122/4584); [Pub. L. 112–239, div. A, title III, § 344](https://www.govinfo.gov/link/plaw/112/public/239), Jan. 2, 2013, [126 Stat. 1700](https://www.govinfo.gov/link/statute/126/1700); [Pub. L. 115–91, div. A, title X, § 1023](https://www.govinfo.gov/link/plaw/115/public/91), Dec. 12, 2017, [131 Stat. 1548](https://www.govinfo.gov/link/statute/131/1548); renumbered § 8680, [Pub. L. 115–232, div. A, title VIII, § 807(d)(2)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1836](https://www.govinfo.gov/link/statute/132/1836); [Pub. L. 116–92, div. A, title X, § 1035](https://www.govinfo.gov/link/plaw/116/public/92), Dec. 20, 2019, [133 Stat. 1583](https://www.govinfo.gov/link/statute/133/1583); [Pub. L. 116–283, div. A, title X](https://www.govinfo.gov/link/plaw/116/public/283), §§ 1025, 1081(a)(45), Jan. 1, 2021, [134 Stat. 3843](https://www.govinfo.gov/link/statute/134/3843), 3873; [Pub. L. 118–31, div. A, title XIII, § 1352(g)](https://www.govinfo.gov/link/plaw/118/public/31), Dec. 22, 2023, [137 Stat. 517](https://www.govinfo.gov/link/statute/137/517); [Pub. L. 118–159, div. A, title X, § 1026](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 2055](https://www.govinfo.gov/link/statute/138/2055); [Pub. L. 119–60, div. A, title X, § 1014](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1031](https://www.govinfo.gov/link/statute/139/1031).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2025—Subsec. (a). Pub. L. 119–60, § 1014(1), substituted “United States, Guam, or Commonwealth of the Northern Mariana Islands” for “United States or Guam” in heading and “the United States, Guam, or the Commonwealth of the Northern Mariana Islands” for “the United States or Guam” wherever appearing in text. Subsec. (d). Pub. L. 119–60, § 1014(2), substituted “the United States, Guam, or the Commonwealth of the Northern Mariana Islands” for “the United States or Guam”. 2024—Subsec. (a)(3). Pub. L. 118–159 designated existing provisions as subpar. (A), redesignated former subpars. (A) and (B) as cls. (i) and (ii), respectively, of subpar. (A), inserted “and subject to subparagraph (B)” after “paragraph (1)” in introductory provisions of subpar. (A), and added cl. (iii) of subpar. (A) and subpar. (B). 2023—Subsecs. (c), (d). Pub. L. 118–31 added subsec. (c) and redesignated former subsec. (c) as (d). 2021—Subsec. (a)(1). Pub. L. 116–283, § 1025(a)(1), struck out “, other than in the case of voyage repairs” after “outside the United States or Guam”. Subsec. (a)(2)(B)(i). Pub. L. 116–283, § 1025(b), designated existing provisions as subcl. (I) and added subcls. (II) and (III). Subsec. (a)(2)(C)(ii). Pub. L. 116–283, §§ 1025(c), 1081(a)(45), amended introductory provisions identically, striking out period after “means—”. Subsec. (a)(3). Pub. L. 116–283, § 1025(a)(2), added par. (3). 2019—Subsec. (a)(2)(C)(ii). Pub. L. 116–92, § 1035(1), substituted “means—” for “means preservation or corrosion control efforts and cleaning services” and added subcls. (I) to (III). Subsec. (a)(2)(D). Pub. L. 116–92, § 1035(2), struck out subpar. (D) which read as follows: “This paragraph shall expire on September 30, 2020.” 2018—Pub. L. 115–232 renumbered section 7310 of this title as this section. 2017—Subsec. (a). Pub. L. 115–91 inserted “Under Jurisdiction of the Secretary of the Navy” after “Vessels” in heading, designated existing provisions as par. (1), substituted “A naval vessel” for “A naval vessel (or any other vessel under the jurisdiction of the Secretary of the Navy)”, and added par. (2). 2013—Subsec. (c)(3). Pub. L. 112–239, § 344(1)(A), substituted “Except as provided in paragraph (4), the report” for “The report” in introductory provisions. Subsec. (c)(3)(A). Pub. L. 112–239, § 344(1)(B), inserted “and operational justification” after “justification under law”. Subsec. (c)(4). Pub. L. 112–239, § 344(3), added par. (4). Former par. (4) redesignated (5). Subsec. (c)(5). Pub. L. 112–239, § 344(2), redesignated par. (4) as (5). Subsec. (c)(5)(C). Pub. L. 112–239, § 344(4), added subpar. (C). 2008—Subsec. (c). Pub. L. 110–417 added subsec. (c). 2006—Subsec. (a). Pub. L. 109–364 inserted “or Guam” after “United States” in heading and after “in the United States” in text. 1996—Subsec. (a). Pub. L. 104–106 inserted “or Guam” after “outside the United States”. 1993—Subsec. (b). Pub. L. 103–160, § 367, amended subsec. (b) generally, designating existing provisions as par. (1) and adding par. (2).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Termination of Reporting Requirements For termination, effective Dec. 31, 2021, of provisions in subsec. (c) of this section requiring submittal of annual report to Congress, see section 1061 of Pub. L. 114–328, set out as a note under section 111 of this title.

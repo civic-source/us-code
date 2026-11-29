@@ -3,16 +3,16 @@ title: "Section 1268a - Great Lakes restoration activities report"
 usc_title: 33
 usc_section: "1268a"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 1268a"
-generated_at: "2026-11-23T21:26:11.365Z"
+generated_at: "2026-11-29T16:08:06.632Z"
 status: "active"
 ---
 
 # § 1268a. Great Lakes restoration activities report
 
 - **(a)** For purposes of this section the following definitions apply:
-  - **(1)** The terms “Great Lakes” and “Great Lakes State” have the same meanings as such terms have in section 1962d–22 of title 42 .
+  - **(1)** The terms “Great Lakes” and “Great Lakes State” have the same meanings as such terms have in section 1962d–22 of title 42.
   - **(2)** The term “Great Lakes restoration activities” means any Federal or State activity primarily or entirely within the Great Lakes watershed that seeks to improve the overall health of the Great Lakes ecosystem.
 - **(b)** Hereafter, not later than 45 days after submission of the budget of the President to Congress, the Director of the Office of Management and Budget, in coordination with the Governor of each Great Lakes State and the Great Lakes Interagency Task Force, shall submit to the appropriate authorizing and appropriating committees of the Senate and the House of Representatives a financial report, certified by the Secretary of each agency that has budget authority for Great Lakes restoration activities, containing—
   - **(1)** an interagency budget crosscut report that—
@@ -25,3 +25,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 113–76, div. E, title VII, § 738](https://www.govinfo.gov/link/plaw/113/public/76), Jan. 17, 2014, [128 Stat. 238](https://www.govinfo.gov/link/statute/128/238).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Financial Services and General Government Appropriations Act, 2014, and also as part of the Consolidated Appropriations Act, 2014, and not as part of the Federal Water Pollution Control Act which comprises this chapter.

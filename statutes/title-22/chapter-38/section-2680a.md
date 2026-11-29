@@ -3,9 +3,9 @@ title: "Section 2680a - Compensation for disability or death"
 usc_title: 22
 usc_section: "2680a"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2680a"
-generated_at: "2026-11-23T21:25:58.527Z"
+generated_at: "2026-11-29T16:07:53.623Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Section 1651 of title 42 shall not apply with respect to such contracts as the S
 ## Source Credit
 
 *(Aug. 1, 1956, ch. 841, title I, § 16, as added and renumbered title I, [Pub. L. 97–241, title I, § 122](https://www.govinfo.gov/link/plaw/97/public/241), title II, § 202(a), Aug. 24, 1982, [96 Stat. 281](https://www.govinfo.gov/link/statute/96/281), 282.)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 2680a, acts Aug. 1, 1956, ch. 841, § 16, as added Oct. 26, 1974, Pub. L. 93–475, § 12, 88 Stat. 1442; amended Oct. 7, 1978, Pub. L. 95–426, title I, § 117, 92 Stat. 969, related to authority and responsibility of chiefs of mission, prior to repeal by Pub. L. 96–465, title II, § 2205(10), Oct. 17, 1980, 94 Stat. 2160. Repeal effective Feb. 15, 1981, except as otherwise provided, see section 2403 of Pub. L. 96–465, set out as an Effective Date note under section 3901 of this title. See section 3927 of this title.

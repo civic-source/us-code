@@ -3,9 +3,9 @@ title: "Section 253 - Wines for sacramental purposes"
 usc_title: 25
 usc_section: "253"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 253"
-generated_at: "2026-11-23T21:25:54.551Z"
+generated_at: "2026-11-29T16:07:50.102Z"
 status: "active"
 ---
 

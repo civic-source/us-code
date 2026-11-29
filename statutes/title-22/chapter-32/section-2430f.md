@@ -3,19 +3,24 @@ title: "Section 2430f - Enterprise for the Americas Funds"
 usc_title: 22
 usc_section: "2430f"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2430f"
-generated_at: "2026-11-23T21:25:58.494Z"
+generated_at: "2026-11-29T16:07:53.530Z"
 status: "active"
 ---
 
 # § 2430f. Enterprise for the Americas Funds
 
-- **(a)** Each beneficiary country that enters into an Americas Framework Agreement shall be required to establish an Enterprise for the Americas Fund to receive payments in local currency pursuant to section 2430e(b)(1) of this title .
-- **(b)** Local currencies deposited in an Americas Fund shall not be considered assistance for purposes of any provision of law limiting assistance to a country.
-- **(c)** Deposits made in an Americas Fund shall be invested until disbursed. Any return on such investment may be retained by the Americas Fund, without deposit in the Treasury of the United States and without further appropriation by the Congress.
-- **(d)** Funds in an Americas Fund shall be disbursed only pursuant to an Americas Framework Agreement.
+- **(a)** Establishment Each beneficiary country that enters into an Americas Framework Agreement shall be required to establish an Enterprise for the Americas Fund to receive payments in local currency pursuant to section 2430e(b)(1) of this title.
+- **(b)** Deposits Local currencies deposited in an Americas Fund shall not be considered assistance for purposes of any provision of law limiting assistance to a country.
+- **(c)** Investment Deposits made in an Americas Fund shall be invested until disbursed. Any return on such investment may be retained by the Americas Fund, without deposit in the Treasury of the United States and without further appropriation by the Congress.
+- **(d)** Disbursements Funds in an Americas Fund shall be disbursed only pursuant to an Americas Framework Agreement.
 
 ## Source Credit
 
 *([Pub. L. 87–195](https://www.govinfo.gov/link/plaw/87/public/195), pt. IV, § 707, as added [Pub. L. 102–549, title VI, § 602(a)](https://www.govinfo.gov/link/plaw/102/public/549), Oct. 28, 1992, [106 Stat. 3666](https://www.govinfo.gov/link/statute/106/3666).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 707 of Pub. L. 87–195, pt. IV, Sept. 4, 1961, 75 Stat. 464, amended section 1783 of this title, prior to repeal by Pub. L. 87–565, pt. IV, § 401, Aug. 1, 1962, 76 Stat. 263, except insofar as section 707 affected section 1783.

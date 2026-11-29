@@ -3,9 +3,9 @@ title: "Section 30505 - Severability"
 usc_title: 34
 usc_section: "30505"
 chapter: 305
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 30505"
-generated_at: "2026-11-23T21:26:09.826Z"
+generated_at: "2026-11-29T16:08:05.767Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ If any provision of this division, an amendment made by this division, or the ap
 ## Source Credit
 
 *([Pub. L. 111–84, div. E, § 4709](https://www.govinfo.gov/link/plaw/111/public/84), Oct. 28, 2009, [123 Stat. 2841](https://www.govinfo.gov/link/statute/123/2841).)*
+
+## Notes
+
+Editorial Notes
+References in Text This division, referred to in text, is division E of Pub. L. 111–84, Oct. 28, 2009, 123 Stat. 2835, known as the Matthew Shepard and James Byrd, Jr. Hate Crimes Prevention Act. For complete classification of division E to the Code, see Short Title of 2009 Act note set out under section 10101 of this title and Tables.
+Codification Section was formerly classified as a note under section 249 of Title 18, Crimes and Criminal Procedure, prior to editorial reclassification and renumbering as this section.

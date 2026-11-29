@@ -3,9 +3,9 @@ title: "Section 3125 - Annual report of Secretary of Agriculture to President an
 usc_title: 7
 usc_section: "3125"
 chapter: 64
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 3125"
-generated_at: "2026-11-23T21:25:28.313Z"
+generated_at: "2026-11-29T16:07:26.452Z"
 status: "active"
 ---
 
@@ -13,13 +13,22 @@ status: "active"
 
 The Secretary shall submit to the President and Congress by January 1 of each year a report on the Nation’s agricultural research, extension, and teaching activities, and such report shall include—
 
-  - **(1)** a review covering the following three categories of activities of the Department of Agriculture with respect to agricultural research, extension, and teaching activities and the relationship of these activities to similar activities of other departments and agencies of the Federal Government, the States, colleges and universities, and the private sector—
-    - **(A)** a current inventory of such activities organized by statutory authorization and budget outlay;
-    - **(B)** a current inventory of such activities organized by field of basic and applied science; and
-    - **(C)** a current inventory of such activities organized by commodity and product category;
-  - **(2)** any recommendations of the Advisory Board; and
-  - **(3)** in the second and succeeding years, a five-year projection of national priorities with respect to agricultural research, extension, and teaching, taking into account both domestic and international needs.
+- **(1)** a review covering the following three categories of activities of the Department of Agriculture with respect to agricultural research, extension, and teaching activities and the relationship of these activities to similar activities of other departments and agencies of the Federal Government, the States, colleges and universities, and the private sector—
+  - **(A)** a current inventory of such activities organized by statutory authorization and budget outlay;
+  - **(B)** a current inventory of such activities organized by field of basic and applied science; and
+  - **(C)** a current inventory of such activities organized by commodity and product category;
+- **(2)** any recommendations of the Advisory Board; and
+- **(3)** in the second and succeeding years, a five-year projection of national priorities with respect to agricultural research, extension, and teaching, taking into account both domestic and international needs.
 
 ## Source Credit
 
 *([Pub. L. 95–113, title XIV, § 1410](https://www.govinfo.gov/link/plaw/95/public/113), Sept. 29, 1977, [91 Stat. 989](https://www.govinfo.gov/link/statute/91/989); [Pub. L. 97–98, title XIV, § 1411](https://www.govinfo.gov/link/plaw/97/public/98), Dec. 22, 1981, [95 Stat. 1302](https://www.govinfo.gov/link/statute/95/1302); [Pub. L. 99–198, title XIV, § 1408](https://www.govinfo.gov/link/plaw/99/public/198), Dec. 23, 1985, [99 Stat. 1546](https://www.govinfo.gov/link/statute/99/1546); [Pub. L. 101–624, title XVI, § 1605(b)(4)](https://www.govinfo.gov/link/plaw/101/public/624), Nov. 28, 1990, [104 Stat. 3714](https://www.govinfo.gov/link/statute/104/3714); [Pub. L. 104–127, title VIII](https://www.govinfo.gov/link/plaw/104/public/127), §§ 802(b)(2), 852(b)(2), 853(b)(3), Apr. 4, 1996, [110 Stat. 1159](https://www.govinfo.gov/link/statute/110/1159), 1171, 1172.)*
+
+## Notes
+
+Editorial Notes
+Amendments 1996—Par. (2). Pub. L. 104–127 substituted “any recommendations of the Advisory Board” for “the recommendations of the Joint Council developed under section 3122(f) of this title, the recommendations of the Advisory Board developed under section 3123(g) of this title, and the recommendations of the Technology Board developed under section 3123a(d) of this title”. 1990—Par. (2). Pub. L. 101–624 amended par. (2) generally. Prior to amendment, par. (2) read as follows: “the statements of recommendations of the Joint Council developed pursuant to the provisions of section 3122(d)(2)(G) of this title and the statement of recommendations of the Advisory Board developed pursuant to the provisions of section 3123(f)(2)(E) of this title; and”. 1985—Par. (4). Pub. L. 99–198 struck out par. (4) which provided for inclusion “in the report of January 1, 1984, the Secretary’s needs assessment developed pursuant to the provisions of section 3121(11) of this title”. 1981—Pub. L. 97–98 substituted in provision preceding par. (1) “January 1” for “February 1” and added par. (4).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1981 Amendment Amendment by Pub. L. 97–98 effective Dec. 22, 1981, see section 1801 of Pub. L. 97–98, set out as an Effective Date note under section 4301 of this title.
+Effective Date Section effective Oct. 1, 1977, see section 1901 of Pub. L. 95–113, set out as an Effective Date of 1977 Amendment note under section 1307 of this title.
+Termination of Reporting Requirements For termination, effective May 15, 2000, of provisions of this section relating to submittal to Congress of annual report on agricultural research, extension, and teaching activities, see section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance, and page 44 of House Document No. 103–7.

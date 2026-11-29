@@ -3,21 +3,26 @@ title: "Section 20961 - Access to national crime information databases"
 usc_title: 34
 usc_section: "20961"
 chapter: 209
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 20961"
-generated_at: "2026-11-23T21:26:09.803Z"
+generated_at: "2026-11-29T16:08:05.744Z"
 status: "active"
 ---
 
 # § 20961. Access to national crime information databases
 
-- **(a)** Notwithstanding any other provision of law, the Attorney General shall ensure access to the national crime information databases (as defined in section 534 of title 28 ) by—
+- **(a)** In general Notwithstanding any other provision of law, the Attorney General shall ensure access to the national crime information databases (as defined in section 534 of title 28) by—
   - **(1)** the National Center for Missing and Exploited Children, to be used only within the scope of the Center’s duties and responsibilities under Federal law to assist or support law enforcement agencies in administration of criminal justice functions; and
   - **(2)** governmental social service agencies with child protection responsibilities, to be used by such agencies only in investigating or responding to reports of child abuse, neglect, or exploitation.
-- **(b)** The access provided under this section, and associated rules of dissemination, shall be—
+- **(b)** Conditions of access The access provided under this section, and associated rules of dissemination, shall be—
   - **(1)** defined by the Attorney General; and
   - **(2)** limited to personnel of the Center or such agencies that have met all requirements set by the Attorney General, including training, certification, and background screening.
 
 ## Source Credit
 
 *([Pub. L. 109–248, title I, § 151](https://www.govinfo.gov/link/plaw/109/public/248), July 27, 2006, [120 Stat. 608](https://www.govinfo.gov/link/statute/120/608).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 16961 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

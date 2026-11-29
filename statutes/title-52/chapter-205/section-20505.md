@@ -3,29 +3,35 @@ title: "Section 20505 - Mail registration"
 usc_title: 52
 usc_section: "20505"
 chapter: 205
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "52 U.S.C. § 20505"
-generated_at: "2026-11-23T21:26:42.328Z"
+generated_at: "2026-11-29T16:08:32.812Z"
 status: "active"
 ---
 
 # § 20505. Mail registration
 
-- **(a)**
+- **(a)** Form
   - **(1)** Each State shall accept and use the mail voter registration application form prescribed by the Federal Election Commission pursuant to section 20508(a)(2) of this title for the registration of voters in elections for Federal office.
   - **(2)** In addition to accepting and using the form described in paragraph (1), a State may develop and use a mail voter registration form that meets all of the criteria stated in section 20508(b) of this title for the registration of voters in elections for Federal office.
   - **(3)** A form described in paragraph (1) or (2) shall be accepted and used for notification of a registrant’s change of address.
-- **(b)** The chief State election official of a State shall make the forms described in subsection (a) available for distribution through governmental and private entities, with particular emphasis on making them available for organized voter registration programs.
-- **(c)**
+- **(b)** Availability of forms The chief State election official of a State shall make the forms described in subsection (a) available for distribution through governmental and private entities, with particular emphasis on making them available for organized voter registration programs.
+- **(c)** First-time voters
   - **(1)** Subject to paragraph (2), a State may by law require a person to vote in person if—
     - **(A)** the person was registered to vote in a jurisdiction by mail; and
     - **(B)** the person has not previously voted in that jurisdiction.
   - **(2)** Paragraph (1) does not apply in the case of a person—
-    - **(A)** who is entitled to vote by absentee ballot under the Uniformed and Overseas Citizens Absentee Voting Act [ 52 U.S.C. 20301 et seq.];
-    - **(B)** who is provided the right to vote otherwise than in person under section 20102(b)(2)(B)(ii) of this title ; or
+    - **(A)** who is entitled to vote by absentee ballot under the Uniformed and Overseas Citizens Absentee Voting Act [52 U.S.C. 20301 et seq.];
+    - **(B)** who is provided the right to vote otherwise than in person under section 20102(b)(2)(B)(ii) of this title; or
     - **(C)** who is entitled to vote otherwise than in person under any other Federal law.
-- **(d)** If a notice of the disposition of a mail voter registration application under section 20507(a)(2) of this title is sent by nonforwardable mail and is returned undelivered, the registrar may proceed in accordance with section 20507(d) of this title .
+- **(d)** Undelivered notices If a notice of the disposition of a mail voter registration application under section 20507(a)(2) of this title is sent by nonforwardable mail and is returned undelivered, the registrar may proceed in accordance with section 20507(d) of this title.
 
 ## Source Credit
 
 *([Pub. L. 103–31, § 6](https://www.govinfo.gov/link/plaw/103/public/31), May 20, 1993, [107 Stat. 79](https://www.govinfo.gov/link/statute/107/79).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Uniformed and Overseas Citizens Absentee Voting Act, referred to in subsec. (c)(2)(A), is Pub. L. 99–410, Aug. 28, 1986, 100 Stat. 924, which is classified principally to chapter 203 (§ 20301 et seq.) of this title. For complete classification of this Act to the Code, see Tables.
+Codification Section was formerly classified to section 1973gg–4 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

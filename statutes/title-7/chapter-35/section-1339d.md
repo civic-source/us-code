@@ -3,9 +3,9 @@ title: "Section 1339d - Hay production on set-aside or diverted acreage; storage
 usc_title: 7
 usc_section: "1339d"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1339d"
-generated_at: "2026-11-23T21:25:28.038Z"
+generated_at: "2026-11-29T16:07:26.125Z"
 status: "active"
 ---
 
@@ -20,3 +20,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 91–524, title VIII, § 805](https://www.govinfo.gov/link/plaw/91/public/524), Nov. 30, 1970, [84 Stat. 1382](https://www.govinfo.gov/link/statute/84/1382).)*
+
+## Notes
+
+Editorial Notes
+References in Text The wheat program under title IV of this Act, the feed grain program under title V of this Act, and the cotton program under title VI of this Act, referred to in subsec. (a), mean the programs for such crops as set out in the Agricultural Act of 1970, Pub. L. 91–524, Nov. 30, 1970, 84 Stat. 1358. Title IV of that Act enacted section 1334a–1 of this title, amended sections 1301, 1305, 1306, 1378, 1379, 1379b, 1379c, 1379d, 1379e, 1379g, 1385, 1427, 1428, and 1445a of this title, and enacted provisions set out as notes under sections 1301, 1305, 1306, 1330 to 1334, 1335, 1336, 1338, 1339, and 1379c of this title. Title V of that Act amended section 1444b of this title and provisions set out as a note under section 1444b of this title. Title VI of that Act enacted sections 1342a, 1350a, and 2119 of this title, amended sections 1305, 1344b, 1350, 1374, 1378, 1379, 1385, 1427, 1428, 1444, and 1444a of this title, and enacted provisions set out as notes under sections 1305, 1342, 1342a, 1343, 1344, 1344b, 1345, 1346, 1377, 1378, 1379, 1385, 1427, 1428, 1444, and 1446d of this title. For complete classification of this Act to the Code, see Short Title of 1970 Amendment note set out under section 1281 of this title and Tables.
+Codification Section was enacted as part of the Agricultural Act of 1970, and not as part of the Agricultural Adjustment Act of 1938 which comprises this chapter.

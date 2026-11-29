@@ -3,17 +3,22 @@ title: "Section 5354 - Banks loan loss reserves"
 usc_title: 22
 usc_section: "5354"
 chapter: 62
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 5354"
-generated_at: "2026-11-23T21:25:58.658Z"
+generated_at: "2026-11-29T16:07:53.808Z"
 status: "active"
 ---
 
 # § 5354. Banks loan loss reserves
 
-The Federal Reserve Board shall submit to the Committee on Banking, Housing, and Urban Affairs of the Senate and the Committee on Banking, Finance and Urban Affairs of the House of Representatives a report on the issues raised by including loan loss reserves as part of banks’ primary capital for regulatory purposes by March 31, 1989 . Such report shall include a review of the treatment of loan loss reserves and the composition of primary capital of banks in other major industrialized countries, and shall include an analysis as to whether loan loss reserves should continue to be counted as primary capital for regulatory purposes.
+The Federal Reserve Board shall submit to the Committee on Banking, Housing, and Urban Affairs of the Senate and the Committee on Banking, Finance and Urban Affairs of the House of Representatives a report on the issues raised by including loan loss reserves as part of banks’ primary capital for regulatory purposes by March 31, 1989. Such report shall include a review of the treatment of loan loss reserves and the composition of primary capital of banks in other major industrialized countries, and shall include an analysis as to whether loan loss reserves should continue to be counted as primary capital for regulatory purposes.
 
 
 ## Source Credit
 
 *([Pub. L. 100–418, title III, § 3604](https://www.govinfo.gov/link/plaw/100/public/418), Aug. 23, 1988, [102 Stat. 1388](https://www.govinfo.gov/link/statute/102/1388).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Banking, Finance and Urban Affairs of House of Representatives treated as referring to Committee on Banking and Financial Services of House of Representatives by section 1(a) of Pub. L. 104–14, set out as a note preceding section 21 of Title 2, The Congress. Committee on Banking and Financial Services of House of Representatives abolished and replaced by Committee on Financial Services of House of Representatives, and jurisdiction over matters relating to securities and exchanges and insurance generally transferred from Committee on Energy and Commerce of House of Representatives by House Resolution No. 5, One Hundred Seventh Congress, Jan. 3, 2001.

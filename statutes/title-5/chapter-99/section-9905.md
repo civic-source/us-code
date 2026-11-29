@@ -3,15 +3,15 @@ title: "Section 9905 - Direct hire authority for certain personnel of the Depart
 usc_title: 5
 usc_section: "9905"
 chapter: 99
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 9905"
-generated_at: "2026-11-23T21:25:23.466Z"
+generated_at: "2026-11-29T16:07:21.637Z"
 status: "active"
 ---
 
 # § 9905. Direct hire authority for certain personnel of the Department of Defense
 
-- **(a)** The Secretary of Defense may appoint, without regard to the provisions of subchapter I of chapter 33 (other than sections 3303, 3307, and 3328 of such chapter), qualified candidates to any of the following positions in the competitive service in the Department of Defense:
+- **(a)** In General.— The Secretary of Defense may appoint, without regard to the provisions of subchapter I of chapter 33 (other than sections 3303, 3307, and 3328 of such chapter), qualified candidates to any of the following positions in the competitive service in the Department of Defense:
   - **(1)** Any position involved with Department maintenance activities, including depot-level maintenance and repair.
   - **(2)** Any cyber workforce position.
   - **(3)** Any individual in the acquisition workforce that manages any services contracts necessary to the operation and maintenance of programs of the Department.
@@ -26,25 +26,21 @@ status: "active"
   - **(12)** Any position in support of aircraft operations for which the Secretary determines there is a critical hiring need or shortage of candidates.
   - **(13)** Any position in support of the safety of the public, law enforcement, or first response for which the Secretary determines there is a critical hiring need or shortage of candidates.
   - **(14)** Any position in support of Special Inspector General for Operation Atlantic Resolve for which the Secretary determines there is a critical hiring need and shortage of candidates.
-- **(b)**
-  - **(1)** Except as provided in paragraph (2), effective on September 30, 2030 , the authority provided under subsection (a) shall expire.
-  - **(2)** Paragraph (1) shall not apply to the authority provided under subsection (a) to make appointments to positions described under paragraph (5) of such subsection.
-- **(c)** During the period beginning on the effective date of the regulations issued to carry out the hiring authority with respect to positions described in paragraphs (5) through (10) of subsection (a) and ending on the date described in subsection (b)(1), the Secretary of Defense may not exercise or otherwise use any hiring authority provided under the following provisions of law:
+- **(b)** Sunset.—
+  - **(1)** In general.— Except as provided in paragraph (2), effective on September 30, 2030, the authority provided under subsection (a) shall expire.
+  - **(2)** Exception.— Paragraph (1) shall not apply to the authority provided under subsection (a) to make appointments to positions described under paragraph (5) of such subsection.
+- **(c)** Suspension of Other Hiring Authorities.— During the period beginning on the effective date of the regulations issued to carry out the hiring authority with respect to positions described in paragraphs (5) through (10) of subsection (a) and ending on the date described in subsection (b)(1), the Secretary of Defense may not exercise or otherwise use any hiring authority provided under the following provisions of law:
   - **(1)** Sections 1599c(a)(2) and 1705(h) of title 10.
-  - **(2)** Sections 1112 and 1113 of the National Defense Authorization Act for Fiscal Year 2016 ( Public Law 114–92 ; 129 Stat. 1033 ).
-  - **(3)** Sections 1110 and 1643(a)(3) of the National Defense Authorization Act for Fiscal Year 2017 ( Public Law 114–328 ; 130 Stat. 2450 and 2602).
-  - **(4)** Sections 559 and 1101 of the National Defense Authorization Act for Fiscal Year 2018 ( Public Law 115–91 ; 131 Stat. 1406 and 1627).
-
-In General
-
-Sunset.—
-
-In general
-
-Exception
-
-Suspension of Other Hiring Authorities
+  - **(2)** Sections 1112 and 1113 of the National Defense Authorization Act for Fiscal Year 2016 (Public Law 114–92; 129 Stat. 1033).
+  - **(3)** Sections 1110 and 1643(a)(3) of the National Defense Authorization Act for Fiscal Year 2017 (Public Law 114–328; 130 Stat. 2450 and 2602).
+  - **(4)** Sections 559 and 1101 of the National Defense Authorization Act for Fiscal Year 2018 (Public Law 115–91; 131 Stat. 1406 and 1627).
 
 ## Source Credit
 
 *(Added [Pub. L. 115–232, div. A, title XI, § 1101(a)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 2000](https://www.govinfo.gov/link/statute/132/2000); amended [Pub. L. 116–92, div. A, title XI, § 1109(a)](https://www.govinfo.gov/link/plaw/116/public/92), Dec. 20, 2019, [133 Stat. 1598](https://www.govinfo.gov/link/statute/133/1598); [Pub. L. 116–283, div. A, title XI, § 1117](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3897](https://www.govinfo.gov/link/statute/134/3897); [Pub. L. 118–31, div. A, title XI, § 1104](https://www.govinfo.gov/link/plaw/118/public/31), title XII, § 1250B(i), Dec. 22, 2023, [137 Stat. 427](https://www.govinfo.gov/link/statute/137/427), 467.)*
+
+## Notes
+
+Editorial Notes
+References in Text Sections 1112 and 1113 of Pub. L. 114–92, referred to in subsec. (c)(2), are sections 1112 and 1113 of Pub. L. 114–92, div. A, title XI, Nov. 25, 2015, 129 Stat. 1033, which are set out as notes under section 1701 of Title 10, Armed Forces. Sections 1110 and 1643(a)(3) of Pub. L. 114–328, referred to in subsec. (c)(3), are section 1110 of Pub. L. 114–328, div. A, title XI, Dec. 23, 2016, 130 Stat. 2450, which is set out as a note preceding section 1580 of Title 10, Armed Forces, and section 1643(a)(3) of Pub. L. 114–328, div. A, title XVI, Dec. 23, 2016, 130 Stat. 2602, which is set out in a note under section 1599f of Title 10. Sections 559 and 1101 of Pub. L. 115–91, referred to in subsec. (c)(4), are section 559 of Pub. L. 115–91, div. A, title V, Dec. 12, 2017, 131 Stat. 1406, which is set out as a note under section 1792 of Title 10, Armed Forces, and section 1101 of Pub. L. 115–91, div. A, title XI, Dec. 12, 2017, 131 Stat. 1627, which is set out as a note preceding section 1580 of Title 10.
+Amendments 2023—Subsec. (a). Pub. L. 118–31, § 1104(1), inserted “, 3307,” after “3303”. Subsec. (a)(12), (13). Pub. L. 118–31, § 1104(2), added pars. (12) and (13). Subsec. (a)(14). Pub. L. 118–31, § 1250B(i)(1), added par. (14). Subsec. (b)(1). Pub. L. 118–31, § 1250B(i)(2), substituted “September 30, 2030” for “September 30, 2025”. 2021—Subsec. (a)(11). Pub. L. 116–283 added par. (11). 2019—Subsec. (a)(2). Pub. L. 116–92, § 1109(a)(1)(A), amended par. (2) generally. Prior to amendment, par. (2) read as follows: “Any position involved with cybersecurity.” Subsec. (a)(5) to (10). Pub. L. 116–92, § 1109(a)(1)(B), added pars. (5) to (10). Subsecs. (b), (c). Pub. L. 116–92, § 1109(a)(2), added subsecs. (b) and (c) and struck out former subsec. (b) which provided that effective on Sept. 30, 2025, the authority provided under subsec. (a) would expire.

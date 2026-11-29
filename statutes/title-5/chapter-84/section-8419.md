@@ -3,9 +3,9 @@ title: "Section 8419 - Survivor reductions; computation"
 usc_title: 5
 usc_section: "8419"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8419"
-generated_at: "2026-11-23T21:25:23.415Z"
+generated_at: "2026-11-29T16:07:21.567Z"
 status: "active"
 ---
 
@@ -28,3 +28,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 99–335, title I, § 101(a)](https://www.govinfo.gov/link/plaw/99/public/335), June 6, 1986, [100 Stat. 531](https://www.govinfo.gov/link/statute/100/531); amended [Pub. L. 100–238, title I, § 131(a)](https://www.govinfo.gov/link/plaw/100/public/238), Jan. 8, 1988, [101 Stat. 1759](https://www.govinfo.gov/link/statute/101/1759).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1988—Subsec. (a)(1), (2)(A). Pub. L. 100–238 inserted “or one-half of the annuity, if jointly designated for this purpose by the employee or Member and the spouse of the employee or Member under procedures prescribed by the Office of Personnel Management” before “, shall be reduced”.

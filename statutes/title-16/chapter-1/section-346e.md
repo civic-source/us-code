@@ -3,9 +3,9 @@ title: "Section 346e - Authorization for park facilities to be located outside t
 usc_title: 16
 usc_section: "346e"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 346e"
-generated_at: "2026-11-23T21:25:51.414Z"
+generated_at: "2026-11-29T16:07:46.610Z"
 status: "active"
 ---
 
@@ -13,10 +13,18 @@ status: "active"
 
 In order to facilitate the administration of Zion National Park and Yosemite National Park, the Secretary of the Interior is authorized, under such terms and conditions as he may deem advisable, to expend donated or appropriated funds for transportation systems or for the establishment of essential facilities for park administration and visitor use outside the boundaries, but within the vicinity, of the park. Such systems or facilities and the use thereof shall be in conformity with approved plans for the park. The Secretary shall use existing facilities wherever feasible. Such facilities may only be constructed by the Secretary upon a finding that the location of such facilities would—
 
-  - **(1)** avoid undue degradation of natural or cultural resources within the park;
-  - **(2)** enhance service to the public; or
-  - **(3)** provide a cost saving to the Federal Government.
+- **(1)** avoid undue degradation of natural or cultural resources within the park;
+- **(2)** enhance service to the public; or
+- **(3)** provide a cost saving to the Federal Government.
+
+The Secretary is authorized to enter into cooperative agreements with State or local governments or private entities to undertake the authority granted under this section. The Secretary is encouraged to identify and utilize funding sources to supplement any Federal funding used for these facilities.
+
 
 ## Source Credit
 
 *([Pub. L. 104–333, div. I, title VIII, § 814(c)](https://www.govinfo.gov/link/plaw/104/public/333), Nov. 12, 1996, [110 Stat. 4195](https://www.govinfo.gov/link/statute/110/4195); [Pub. L. 109–131, title I, § 102(a)](https://www.govinfo.gov/link/plaw/109/public/131), Dec. 20, 2005, [119 Stat. 2567](https://www.govinfo.gov/link/statute/119/2567).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2005—Pub. L. 109–131 inserted “and Yosemite National Park” after “Zion National Park” in section catchline and in introductory provisions, inserted “for transportation systems or” after “appropriated funds” in introductory provisions, and substituted “systems or facilities” for “facilities” in introductory provisions.

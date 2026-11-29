@@ -3,15 +3,15 @@ title: "Section 5723 - Responsibilities"
 usc_title: 38
 usc_section: "5723"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 5723"
-generated_at: "2026-11-23T21:26:16.825Z"
+generated_at: "2026-11-29T16:08:11.045Z"
 status: "active"
 ---
 
 # § 5723. Responsibilities
 
-- **(a)** In accordance with the provisions of subchapter III of chapter 35 of title 44, the Secretary is responsible for the following:
+- **(a)** Secretary of Veterans Affairs.— In accordance with the provisions of subchapter III of chapter 35 of title 44, the Secretary is responsible for the following:
   - **(1)** Ensuring that the Department adopts a Department-wide information security program and otherwise complies with the provisions of subchapter III of chapter 35 of title 44 and other related information security requirements.
   - **(2)** Ensuring that information security protections are commensurate with the risk and magnitude of the potential harm to Department information and information systems resulting from unauthorized access, use, disclosure, disruption, modification, or destruction.
   - **(3)** Ensuring that information security management processes are integrated with Department strategic and operational planning processes.
@@ -22,9 +22,9 @@ status: "active"
   - **(8)** Notifying officials other than officials of the Department of data breaches when required under this subchapter.
   - **(9)** Ensuring that the Assistant Secretary for Information and Technology has the authority and control necessary to develop, approve, implement, integrate, and oversee the policies, procedures, processes, activities, and systems of the Department relating to subchapter III of chapter 35 of title 44, including the management of all related mission applications, information resources, personnel, and infrastructure.
   - **(10)** Submitting to the Committees on Veterans’ Affairs of the Senate and House of Representatives, the Committee on Government Reform of the House of Representatives, and the Committee on Homeland Security and Governmental Affairs of the Senate, not later than March 1 each year, a report on the compliance of the Department with subchapter III of chapter 35 of title 44, with the information in such report displayed in the aggregate and separately for each Administration, office, and facility of the Department.
-  - **(11)** Taking appropriate action to ensure that the budget for any fiscal year, as submitted by the President to Congress under section 1105 of title 31 , sets forth separately the amounts required in the budget for such fiscal year for compliance by the Department with Federal law and regulations governing information security, including this subchapter and subchapter III of chapter 35 of title 44.
+  - **(11)** Taking appropriate action to ensure that the budget for any fiscal year, as submitted by the President to Congress under section 1105 of title 31, sets forth separately the amounts required in the budget for such fiscal year for compliance by the Department with Federal law and regulations governing information security, including this subchapter and subchapter III of chapter 35 of title 44.
   - **(12)** Providing notice to the Director of the Office of Management and Budget, the Inspector General of the Department, and such other Federal agencies as the Secretary considers appropriate of a presumptive data breach of which notice is provided the Secretary under subsection (b)(16) if, in the opinion of the Assistant Secretary for Information and Technology, the breach involves the information of twenty or more individuals.
-- **(b)** The Assistant Secretary for Information and Technology, as the Chief Information Officer of the Department, is responsible for the following:
+- **(b)** Assistant Secretary for Information and Technology.— The Assistant Secretary for Information and Technology, as the Chief Information Officer of the Department, is responsible for the following:
   - **(1)** Establishing, maintaining, and monitoring Department-wide information security policies, procedures, control techniques, training, and inspection requirements as elements of the Department information security program.
   - **(2)** Issuing policies and handbooks to provide direction for implementing the elements of the information security program to all Department organizations.
   - **(3)** Approving all policies and procedures that are related to information security for those areas of responsibility that are currently under the management and the oversight of other Department organizations.
@@ -41,14 +41,14 @@ status: "active"
   - **(14)** Submitting to the Secretary, at least once every quarter, a report on any deficiency in the compliance with subchapter III of chapter 35 of title 44 of the Department or any Administration, office, or facility of the Department.
   - **(15)** Reporting immediately to the Secretary on any significant deficiency in the compliance described by paragraph (14).
   - **(16)** Providing immediate notice to the Secretary of any presumptive data breach.
-- **(c)** In accordance with the provisions of subchapter III of chapter 35 of title 44, the Associate Deputy Assistant Secretary for Cyber and Information Security, as the Senior Information Security Officer of the Department, is responsible for carrying out the responsibilities of the Assistant Secretary for Information and Technology under the provisions of subchapter III of chapter 35 of title 44, as set forth in subsection (b).
-- **(d)** In accordance with the criteria of the Centralized IT Management System, Department information owners are responsible for the following:
+- **(c)** Associate Deputy Assistant Secretary for Cyber and Information Security.— In accordance with the provisions of subchapter III of chapter 35 of title 44, the Associate Deputy Assistant Secretary for Cyber and Information Security, as the Senior Information Security Officer of the Department, is responsible for carrying out the responsibilities of the Assistant Secretary for Information and Technology under the provisions of subchapter III of chapter 35 of title 44, as set forth in subsection (b).
+- **(d)** Department Information Owners.— In accordance with the criteria of the Centralized IT Management System, Department information owners are responsible for the following:
   - **(1)** Providing assistance to the Assistant Secretary for Information and Technology regarding the security requirements and appropriate level of security controls for the information system or systems where sensitive personal information is currently created, collected, processed, disseminated, or subject to disposal.
   - **(2)** Determining who has access to the system or systems containing sensitive personal information, including types of privileges and access rights.
   - **(3)** Ensuring the VA National Rules of Behavior is signed on an annual basis and enforced by all system users to ensure appropriate use and protection of the information which is used to support Department missions and functions.
   - **(4)** Assisting the Assistant Secretary for Information and Technology in the identification and assessment of the common security controls for systems where their information resides.
   - **(5)** Providing assistance to Administration and staff office personnel involved in the development of new systems regarding the appropriate level of security controls for their information.
-- **(e)** In accordance with the provisions of subchapter III of chapter 35 of title 44, the Under Secretaries, Assistant Secretaries, and other key officials of the Department are responsible for the following:
+- **(e)** Other Key Officials.— In accordance with the provisions of subchapter III of chapter 35 of title 44, the Under Secretaries, Assistant Secretaries, and other key officials of the Department are responsible for the following:
   - **(1)** Implementing the policies, procedures, practices, and other countermeasures identified in the Department information security program that comprise activities that are under their day-to-day operational control or supervision.
   - **(2)** Periodically testing and evaluating information security controls that comprise activities that are under their day-to-day operational control or supervision to ensure effective implementation.
   - **(3)** Providing a plan of action and milestones to the Assistant Secretary for Information and Technology on at least a quarterly basis detailing the status of actions being taken to correct any security compliance failure or policy violation.
@@ -60,31 +60,24 @@ status: "active"
       - **(iii)** implement the provisions of a bulletin or alert of the Security Operations Center; and
     - **(B)** organizational managers have all necessary authority and means to direct full compliance with such orders from the Assistant Secretary.
   - **(6)** Ensuring the VA National Rules of Behavior is signed and enforced by all system users to ensure appropriate use and protection of the information which is used to support Department missions and functions on an annual basis.
-- **(f)** Users of Department information and information systems are responsible for the following:
+- **(f)** Users of Department Information and Information Systems.— Users of Department information and information systems are responsible for the following:
   - **(1)** Complying with all Department information security program policies, procedures, and practices.
   - **(2)** Attending security awareness training on at least an annual basis.
   - **(3)** Reporting all security incidents immediately to the Information Security Officer of the system or facility and to their immediate supervisor.
   - **(4)** Complying with orders from the Assistant Secretary for Information and Technology directing specific activities when a security incident occurs.
   - **(5)** Signing an acknowledgment that they have read, understand, and agree to abide by the VA National Rules of Behavior on an annual basis.
-- **(g)** In accordance with the provisions of subchapter III of chapter 35 of title 44, the Inspector General of the Department is responsible for the following:
+- **(g)** Inspector General of Department of Veterans Affairs.— In accordance with the provisions of subchapter III of chapter 35 of title 44, the Inspector General of the Department is responsible for the following:
   - **(1)** Conducting an annual audit of the Department information security program.
   - **(2)** Submitting an independent annual report to the Office of Management and Budget on the status of the Department information security program, based on the results of the annual audit.
   - **(3)** Conducting investigations of complaints and referrals of violations as considered appropriate by the Inspector General.
 
-Secretary of Veterans Affairs
-
-Assistant Secretary for Information and Technology
-
-Associate Deputy Assistant Secretary for Cyber and Information Security
-
-Department Information Owners
-
-Other Key Officials
-
-Users of Department Information and Information Systems
-
-Inspector General of Department of Veterans Affairs
-
 ## Source Credit
 
 *(Added [Pub. L. 109–461, title IX, § 902(a)](https://www.govinfo.gov/link/plaw/109/public/461), Dec. 22, 2006, [120 Stat. 3451](https://www.govinfo.gov/link/statute/120/3451); amended [Pub. L. 111–275, title X, § 1001(m)(1)](https://www.govinfo.gov/link/plaw/111/public/275), Oct. 13, 2010, [124 Stat. 2897](https://www.govinfo.gov/link/statute/124/2897).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2010—Subsec. (g)(2). Pub. L. 111–275 inserted “the” before “Department”.
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Government Reform of House of Representatives changed to Committee on Oversight and Government Reform of House of Representatives by House Resolution No. 6, One Hundred Tenth Congress, Jan. 5, 2007. Committee on Oversight and Government Reform of House of Representatives changed to Committee on Oversight and Reform of House of Representatives by House Resolution No. 6, One Hundred Sixteenth Congress, Jan. 9, 2019. Committee on Oversight and Reform of House of Representatives changed to Committee on Oversight and Accountability of House of Representatives by House Resolution No. 5, One Hundred Eighteenth Congress, Jan. 9, 2023.

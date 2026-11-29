@@ -3,34 +3,24 @@ title: "Section 3505 - Submission of other information"
 usc_title: 41
 usc_section: "3505"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "41 U.S.C. § 3505"
-generated_at: "2026-11-23T21:26:18.808Z"
+generated_at: "2026-11-29T16:08:13.102Z"
 status: "active"
 ---
 
 # § 3505. Submission of other information
 
-- **(a)** When certified cost or pricing data are not required to be submitted under this chapter for a contract, subcontract, or modification of a contract or subcontract, the contracting officer shall require submission of data other than certified cost or pricing data to the extent necessary to determine the reasonableness of the price of the contract, subcontract, or modification of the contract or subcontract. Except in the case of a contract or subcontract covered by the exceptions in section 3503(a)(1) of this title , the contracting officer shall require that the data submitted include, at a minimum, appropriate information on the prices at which the same item or similar items have previously been sold that is adequate for evaluating the reasonableness of the price for the procurement.
-- **(b)** The Federal Acquisition Regulation shall include the following provisions regarding the types of information that contracting officers may require under subsection (a):
-  - **(1)** Reasonable limitations on requests for sales data relating to commercial products or commercial services.
-  - **(2)** A requirement that a contracting officer limit, to the maximum extent practicable, the scope of any request for information relating to commercial products or commercial services from an offeror to only that information that is in the form regularly maintained by the offeror in commercial operations.
-  - **(3)** A statement that any information received relating to commercial products or commercial services that is exempt from disclosure under section 552(b) of title 5 shall not be disclosed by the Federal Government.
+- **(a)** Authority To Require Submission.— When certified cost or pricing data are not required to be submitted under this chapter for a contract, subcontract, or modification of a contract or subcontract, the contracting officer shall require submission of data other than certified cost or pricing data to the extent necessary to determine the reasonableness of the price of the contract, subcontract, or modification of the contract or subcontract. Except in the case of a contract or subcontract covered by the exceptions in section 3503(a)(1) of this title, the contracting officer shall require that the data submitted include, at a minimum, appropriate information on the prices at which the same item or similar items have previously been sold that is adequate for evaluating the reasonableness of the price for the procurement.
+- **(b)** Limitations on Authority.— The Federal Acquisition Regulation shall include the following provisions regarding the types of information that contracting officers may require under subsection (a):
+  - **(1)** Reasonable limitations.— Reasonable limitations on requests for sales data relating to commercial products or commercial services.
+  - **(2)** Limitation on scope of request.— A requirement that a contracting officer limit, to the maximum extent practicable, the scope of any request for information relating to commercial products or commercial services from an offeror to only that information that is in the form regularly maintained by the offeror in commercial operations.
+  - **(3)** Information not to be disclosed.— A statement that any information received relating to commercial products or commercial services that is exempt from disclosure under section 552(b) of title 5 shall not be disclosed by the Federal Government.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 3505 | 41:254b(d). | June 30, 1949, ch. 288 , title III, § 304A(d), as added Pub. L. 103–355, title I, § 1251(a)(2) , Oct. 13, 1994 , 108 Stat. 3281 ; Pub. L. 104–106, title XLII , §§ 4201(b)(1), 4321(e)(4), Feb. 10, 1996 , 110 Stat. 652 , 675; Pub. L. 105–261, div. A, title VIII, § 808(b) , Oct. 17, 1998 , 112 Stat. 2085 . |
+| 3505 | 41:254b(d). | June 30, 1949, ch. 288, title III, § 304A(d), as added Pub. L. 103–355, title I, § 1251(a)(2), Oct. 13, 1994, 108 Stat. 3281; Pub. L. 104–106, title XLII, §§ 4201(b)(1), 4321(e)(4), Feb. 10, 1996, 110 Stat. 652, 675; Pub. L. 105–261, div. A, title VIII, § 808(b), Oct. 17, 1998, 112 Stat. 2085. |
 
-
-Authority To Require Submission
-
-Limitations on Authority
-
-Reasonable limitations
-
-Limitation on scope of request
-
-Information not to be disclosed
 
 Historical and Revision Notes
 
@@ -59,3 +49,11 @@ Oct. 17, 1998
 ## Source Credit
 
 *([Pub. L. 111–350, § 3](https://www.govinfo.gov/link/plaw/111/public/350), Jan. 4, 2011, [124 Stat. 3767](https://www.govinfo.gov/link/statute/124/3767); [Pub. L. 115–232, div. A, title VIII, § 836(b)(13)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1863](https://www.govinfo.gov/link/statute/132/1863).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 3505 41:254b(d). June 30, 1949, ch. 288, title III, § 304A(d), as added Pub. L. 103–355, title I, § 1251(a)(2), Oct. 13, 1994, 108 Stat. 3281; Pub. L. 104–106, title XLII, §§ 4201(b)(1), 4321(e)(4), Feb. 10, 1996, 110 Stat. 652, 675; Pub. L. 105–261, div. A, title VIII, § 808(b), Oct. 17, 1998, 112 Stat. 2085.
+Editorial Notes
+Amendments 2018—Subsec. (b). Pub. L. 115–232 substituted “commercial products or commercial services” for “commercial items” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Jan. 1, 2020, subject to a savings provision, see section 836(h) of Pub. L. 115–232, set out as an Effective Date of 2018 Amendment; Savings Provision note under section 453b of Title 6, Domestic Security.

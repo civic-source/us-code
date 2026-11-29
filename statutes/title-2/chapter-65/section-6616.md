@@ -3,21 +3,27 @@ title: "Section 6616 - Support services for Senate during emergency; memorandum 
 usc_title: 2
 usc_section: "6616"
 chapter: 65
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 6616"
-generated_at: "2026-11-23T21:25:21.365Z"
+generated_at: "2026-11-29T16:07:19.954Z"
 status: "active"
 ---
 
 # § 6616. Support services for Senate during emergency; memorandum of understanding with an executive agency
 
-- **(a)** Notwithstanding any other provision of law—
-  - **(1)** subject to paragraph (3), the Sergeant at Arms of the Senate and the head of an executive agency (as defined in section 105 of title 5 ) may enter into a memorandum of understanding under which the agency may provide facilities, equipment, supplies, personnel, and other support services for the use of the Senate during an emergency situation;
+- **(a)** Authorization Notwithstanding any other provision of law—
+  - **(1)** subject to paragraph (3), the Sergeant at Arms of the Senate and the head of an executive agency (as defined in section 105 of title 5) may enter into a memorandum of understanding under which the agency may provide facilities, equipment, supplies, personnel, and other support services for the use of the Senate during an emergency situation;
   - **(2)** the Sergeant at Arms of the Senate and the head of the agency may take any action necessary to carry out the terms of the memorandum of understanding; and
   - **(3)** the Sergeant at Arms of the Senate may enter into a memorandum of understanding described in paragraph (1) consistent with the Senate Procurement Regulations.
-- **(b)** The Sergeant at Arms of the Senate may incur obligations and make expenditures for meals, refreshments, and other support and maintenance for Members, officers, and employees of the Senate when such obligations and expenditures are necessary to respond to emergencies involving the safety of human life or the protection of property.
-- **(c)** This section shall apply with respect to fiscal year 2002 and each succeeding fiscal year.
+- **(b)** Obligations and expenditures The Sergeant at Arms of the Senate may incur obligations and make expenditures for meals, refreshments, and other support and maintenance for Members, officers, and employees of the Senate when such obligations and expenditures are necessary to respond to emergencies involving the safety of human life or the protection of property.
+- **(c)** Applicability This section shall apply with respect to fiscal year 2002 and each succeeding fiscal year.
 
 ## Source Credit
 
 *([Pub. L. 107–117, div. B, § 902](https://www.govinfo.gov/link/plaw/107/public/117), Jan. 10, 2002, [115 Stat. 2316](https://www.govinfo.gov/link/statute/115/2316); [Pub. L. 116–94, div. P, title XV, § 1502](https://www.govinfo.gov/link/plaw/116/public/94), Dec. 20, 2019, [133 Stat. 3209](https://www.govinfo.gov/link/statute/133/3209).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 130g of this title prior to editorial reclassification and renumbering as this section. Section is from the Emergency Supplemental Act, 2002, which is div. B of the Department of Defense and Emergency Supplemental Appropriations for Recovery from and Response to Terrorist Attacks on the United States Act, 2002.
+Amendments 2019—Subsec. (a)(1). Pub. L. 116–94, § 1502(1)(A)(i), substituted “paragraph (3)” for “subsection (b)”. Subsec. (a)(3). Pub. L. 116–94, § 1502(1)(A)(ii)–(C), added par. (3). Subsec. (b). Pub. L. 116–94, § 1502(2), added subsec. (b) and struck out former subsec. (b). Prior to amendment, text read as follows: “The Sergeant at Arms of the Senate may enter into a memorandum of understanding described in subsection (a)(1) consistent with the Senate Procurement Regulations.”

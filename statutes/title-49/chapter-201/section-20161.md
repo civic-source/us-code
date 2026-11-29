@@ -3,15 +3,15 @@ title: "Section 20161 - Fostering introduction of new technology to improve safe
 usc_title: 49
 usc_section: "20161"
 chapter: 201
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 20161"
-generated_at: "2026-11-23T21:26:40.710Z"
+generated_at: "2026-11-29T16:08:30.947Z"
 status: "active"
 ---
 
 # § 20161. Fostering introduction of new technology to improve safety at highway-rail grade crossings
 
-- **(a)**
+- **(a)** Findings.—
   - **(1)** Collisions between highway users and trains at highway-rail grade crossings continue to cause an unacceptable loss of life, serious personal injury, and property damage.
   - **(2)** While elimination of at-grade crossings through consolidation of crossings and grade separations offers the greatest long-term promise for optimizing the safety and efficiency of the two modes of transportation, over 140,000 public grade crossings remain on the general rail system—approximately one for each route mile on the general rail system.
   - **(3)** Conventional highway traffic control devices such as flashing lights and gates are often effective in warning motorists of a train’s approach to an equipped crossing.
@@ -19,18 +19,15 @@ status: "active"
   - **(5)** The emergence of new technologies presents opportunities for more effective and affordable warnings and safer passage of highway users and trains at remaining highway-rail grade crossings.
   - **(6)** Implementation of new crossing safety technology will require extensive cooperation between highway authorities and railroad carriers.
   - **(7)** Federal Railroad Administration regulations establishing performance standards for processor-based signal and train control systems provide a suitable framework for qualification of new or novel technology at highway-rail grade crossings, and the Federal Highway Administration’s Manual on Uniform Traffic Control Devices provides an appropriate means of determining highway user interface with such new technology.
-- **(b)** It is the policy of the United States to encourage the development of new technology that can prevent loss of life and injuries at highway-rail grade crossings. The Secretary of Transportation is designated to carry out this policy in consultation with States and necessary public and private entities.
-- **(c)** Railroad carriers and railroad suppliers may submit for review and approval to the Secretary such new technology designed to improve safety at highway-rail grade crossings. The Secretary shall approve by order the new technology designed to improve safety at highway-rail grade crossings in accordance with Federal Railroad Administration standards for the development and use of processor-based signal and train control systems and shall consider the effects on safety of highway-user interface with the new technology.
-- **(d)** If the Secretary approves by order new technology to provide warning to highway users at a highway-rail grade crossing and such technology is installed at a highway-rail grade crossing in accordance with the conditions of the approval, this determination preempts any State statute or regulation concerning the adequacy of the technology in providing warning at the crossing.
-
-Findings.—
-
-Policy
-
-Submission of New Technology Proposals
-
-Effect of Secretarial Approval
+- **(b)** Policy.— It is the policy of the United States to encourage the development of new technology that can prevent loss of life and injuries at highway-rail grade crossings. The Secretary of Transportation is designated to carry out this policy in consultation with States and necessary public and private entities.
+- **(c)** Submission of New Technology Proposals.— Railroad carriers and railroad suppliers may submit for review and approval to the Secretary such new technology designed to improve safety at highway-rail grade crossings. The Secretary shall approve by order the new technology designed to improve safety at highway-rail grade crossings in accordance with Federal Railroad Administration standards for the development and use of processor-based signal and train control systems and shall consider the effects on safety of highway-user interface with the new technology.
+- **(d)** Effect of Secretarial Approval.— If the Secretary approves by order new technology to provide warning to highway users at a highway-rail grade crossing and such technology is installed at a highway-rail grade crossing in accordance with the conditions of the approval, this determination preempts any State statute or regulation concerning the adequacy of the technology in providing warning at the crossing.
 
 ## Source Credit
 
 *(Added [Pub. L. 110–432, div. A, title II, § 210(a)](https://www.govinfo.gov/link/plaw/110/public/432), Oct. 16, 2008, [122 Stat. 4876](https://www.govinfo.gov/link/statute/122/4876).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Highway Safety Act of 1973, referred to in subsec. (a)(4), is title II of Pub. L. 93–87, Aug. 13, 1973, 87 Stat. 282. For complete classification of this Act to the Code, see Short Title of 1973 Amendment note set out under section 401 of Title 23, Highways, and Tables.

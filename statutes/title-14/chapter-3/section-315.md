@@ -3,9 +3,9 @@ title: "Section 315 - Congressional affairs; Director"
 usc_title: 14
 usc_section: "315"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 315"
-generated_at: "2026-11-23T21:25:35.357Z"
+generated_at: "2026-11-29T16:07:33.865Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Commandant shall appoint a Director of Congressional Affairs from among offi
 ## Source Credit
 
 *(Added [Pub. L. 116–283, div. G, title LVXXXII](https://www.govinfo.gov/link/plaw/116/public/283) [LXXXII], § 8211(a), Jan. 1, 2021, [134 Stat. 4649](https://www.govinfo.gov/link/statute/134/4649), § 321; renumbered § 315, [Pub. L. 119–60, div. G, title LXXII, § 7201(b)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1675](https://www.govinfo.gov/link/statute/139/1675).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 315 was renumbered section 333 of this title. Another prior section 315, act Aug. 4, 1949, ch. 393, 63 Stat. 520, related to dropping for disabilities due to vicious habits, prior to repeal by act Aug. 3, 1950, ch. 536, § 36, 64 Stat. 408. See section 1207 of Title 10.
+Amendments 2025—Pub. L. 119–60 renumbered section 321 of this title as this section.

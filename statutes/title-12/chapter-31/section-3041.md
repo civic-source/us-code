@@ -3,9 +3,9 @@ title: "Section 3041 - Establishment; appointment, etc., of Director"
 usc_title: 12
 usc_section: "3041"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 3041"
-generated_at: "2026-11-23T21:25:37.118Z"
+generated_at: "2026-11-29T16:07:35.876Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 95–351, title II, § 201](https://www.govinfo.gov/link/plaw/95/public/351), Aug. 20, 1978, [92 Stat. 511](https://www.govinfo.gov/link/statute/92/511).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Abolition of Office and Performance of Functions For abolition of the Office of Self-Help Development and Technical Assistance and performance of the functions by a nonprofit corporation upon the incorporation of the nonprofit corporation, see section 3051 of this title.

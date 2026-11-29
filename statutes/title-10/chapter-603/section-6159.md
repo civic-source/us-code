@@ -3,20 +3,20 @@ title: "Section 6159 - Defense nuclear nonproliferation management plan"
 usc_title: 10
 usc_section: "6159"
 chapter: 603
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 6159"
-generated_at: "2026-11-23T21:25:32.818Z"
+generated_at: "2026-11-29T16:07:31.490Z"
 status: "active"
 ---
 
 # § 6159. Defense nuclear nonproliferation management plan
 
-- **(a)** The Administrator shall develop and annually update a five-year management plan for activities associated with the defense nuclear nonproliferation programs of the Administration to prevent and counter the proliferation of materials, technology, equipment, and expertise related to nuclear and radiological weapons in order to minimize and address the risk of nuclear terrorism and the proliferation of such weapons.
-- **(b)**
+- **(a)** Plan Required.— The Administrator shall develop and annually update a five-year management plan for activities associated with the defense nuclear nonproliferation programs of the Administration to prevent and counter the proliferation of materials, technology, equipment, and expertise related to nuclear and radiological weapons in order to minimize and address the risk of nuclear terrorism and the proliferation of such weapons.
+- **(b)** Submission to Congress.—
   - **(1)** Not later than March 15 of each even-numbered year, the Administrator shall submit to the congressional defense committees a summary of the plan developed under subsection (a).
   - **(2)** Not later than March 15 of each odd-numbered year, the Administrator shall submit to the congressional defense committees a detailed report on the plan developed under subsection (a).
   - **(3)** Each summary submitted under paragraph (1) and each report submitted under paragraph (2) shall be submitted in unclassified form, but may include a classified annex if necessary.
-- **(c)** The plan required by subsection (a) shall include, with respect to each defense nuclear nonproliferation program of the Administration, the following:
+- **(c)** Elements.— The plan required by subsection (a) shall include, with respect to each defense nuclear nonproliferation program of the Administration, the following:
   - **(1)** A description of the policy context in which the program operates, including—
     - **(A)** a list of relevant laws, policy directives issued by the President, and international agreements; and
     - **(B)** nuclear nonproliferation activities carried out by other Federal agencies.
@@ -39,7 +39,7 @@ status: "active"
       - **(i)** crisis operations;
       - **(ii)** consequences management; and
       - **(iii)** emergency management, including international capacity building.
-  - **(10)** A threat assessment, carried out by the intelligence community (as defined in section 3(4) of the National Security Act of 1947 ( 50 U.S.C. 3003(4) )), with respect to the risk of nuclear and radiological proliferation and terrorism and a description of how each activity carried out under the program will counter the threat during the five-year period beginning on the date on which the summary required by paragraph (1) of subsection (b) or the report required by paragraph (2) of that subsection, as the case may be, is submitted and, as appropriate, in the longer term.
+  - **(10)** A threat assessment, carried out by the intelligence community (as defined in section 3(4) of the National Security Act of 1947 (50 U.S.C. 3003(4))), with respect to the risk of nuclear and radiological proliferation and terrorism and a description of how each activity carried out under the program will counter the threat during the five-year period beginning on the date on which the summary required by paragraph (1) of subsection (b) or the report required by paragraph (2) of that subsection, as the case may be, is submitted and, as appropriate, in the longer term.
   - **(11)** A plan for funding the program during that five-year period.
   - **(12)** An identification of metrics and objectives for determining the effectiveness of each activity carried out under the program during that five-year period.
   - **(13)** A description of the activities to be carried out under the program during that five-year period and a description of how the program will be prioritized relative to other defense nuclear nonproliferation programs of the Administration during that five-year period to address the highest priority risks and requirements, as informed by the threat assessment carried out under paragraph (10).
@@ -48,12 +48,12 @@ status: "active"
   - **(16)** A summary of the assessments conducted under section 6160(b)(1).
   - **(17)** Such other matters as the Administrator considers appropriate.
 
-Plan Required
-
-Submission to Congress
-
-Elements
-
 ## Source Credit
 
 *(Added and amended [Pub. L. 119–60, div. C, title XXXI, § 3111(a)](https://www.govinfo.gov/link/plaw/119/public/60), (d)(2)(B), Dec. 18, 2025, [139 Stat. 1382](https://www.govinfo.gov/link/statute/139/1382), 1462.)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 6159, added Pub. L. 85–56, title XXII, § 2201(31)(C), June 17, 1957, 71 Stat. 161, provided for a pension to disabled naval enlisted personnel serving 20 years or more, equal to one-half the pay of enlisted man’s rating at the time of his discharge, prior to repeal by Pub. L. 91–482, § 1(a), Oct. 21, 1970, 84 Stat. 1082. Provisions similar to those in this section were contained in section 2575 of Title 50, War and National Defense, prior to repeal by Pub. L. 119–60, § 3111(b)(1).
+Amendments 2025—Pub. L. 119–60, § 3111(d)(2)(B), realigned margins.

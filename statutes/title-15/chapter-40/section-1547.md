@@ -3,9 +3,9 @@ title: "Section 1547 - Rules and regulations; employees"
 usc_title: 15
 usc_section: "1547"
 chapter: 40
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1547"
-generated_at: "2026-11-23T21:25:39.833Z"
+generated_at: "2026-11-29T16:07:38.252Z"
 status: "active"
 ---
 
@@ -19,3 +19,12 @@ In the performance of his functions and duties under the provisions of sections 
 ## Source Credit
 
 *(July 19, 1940, ch. 642, § 4, [54 Stat. 774](https://www.govinfo.gov/link/statute/54/774); Oct. 28, 1949, ch. 782, title XI, § 1106(a), [63 Stat. 972](https://www.govinfo.gov/link/statute/63/972); [Pub. L. 93–193, § 2](https://www.govinfo.gov/link/plaw/93/public/193), Dec. 19, 1973, [87 Stat. 765](https://www.govinfo.gov/link/statute/87/765).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 18c of Title 16, Conservation. Provisions of par. (b) authorizing the Secretary of the Interior to employ “without regard to the civil-service laws” were omitted as such employment is subject to the civil service laws unless specifically excepted by those laws or by laws enacted subsequent to Executive Order 8743, Apr. 23, 1941, issued by the President pursuant to the Act of Nov. 26, 1940, ch. 919, title I, § 1, 54 Stat. 1211, which covered most excepted positions into the classified (competitive) civil service. The Order is set out as a note under section 3301 of Title 5, Government Organization and Employees. “Chapter 51 and subchapter III of chapter 53 of title 5” substituted in par. (b) for “the Classification Act of 1949, as amended” on authority of Pub. L. 89–554, § 7(b), Sept. 6, 1966, 80 Stat. 631, the first section of which enacted Title 5.
+Amendments 1949—Par. (b). Act Oct. 28, 1949, substituted “Classification Act of 1949” for “Classification Act of 1923”.
+Statutory Notes and Related Subsidiaries
+Repeals Act Oct. 28, 1949, ch. 782, cited as a credit to this section, was repealed (subject to a savings clause) by Pub. L. 89–554, Sept. 6, 1966, § 8, 80 Stat. 632, 655.
+Transfer of Functions Secretary of Commerce substituted for Secretary of the Interior in view of transfer of functions to Secretary of Commerce from Secretary of the Interior by section 2 of Pub. L. 93–193. See Transfer of Functions note set out under section 1544 of this title.

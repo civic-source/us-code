@@ -3,9 +3,9 @@ title: "Section 35 - Placer claims; entry and proceedings for patent under provi
 usc_title: 30
 usc_section: "35"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 35"
-generated_at: "2026-11-23T21:26:00.362Z"
+generated_at: "2026-11-29T16:07:55.769Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Claims usually called “placers,” including all forms of deposit, excepting v
 ## Source Credit
 
 *(R.S. §§ 2329, 2331; Mar. 3, 1891, ch. 561, § 4, [26 Stat. 1097](https://www.govinfo.gov/link/statute/26/1097).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 2329 derived from act July 9, 1870, ch. 235, § 12, 16 Stat. 217. R.S. § 2331 derived from act May 10, 1872, ch. 152, § 10, 17 Stat. 94.
+Statutory Notes and Related Subsidiaries
+Submerged Lands Act Provisions of this section as not amended, modified or repealed by the Submerged Lands Act, see section 1303 of Title 43, Public Lands.

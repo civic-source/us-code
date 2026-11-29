@@ -3,9 +3,9 @@ title: "Section 5603 - United States export controls"
 usc_title: 22
 usc_section: "5603"
 chapter: 65
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 5603"
-generated_at: "2026-11-23T21:25:58.665Z"
+generated_at: "2026-11-29T16:07:53.818Z"
 status: "active"
 ---
 
@@ -13,9 +13,17 @@ status: "active"
 
 The President shall—
 
-  - **(1)** use the authorities of the Arms Export Control Act [ 22 U.S.C. 2751 et seq.] to control the export of those defense articles and defense services, and
-  - **(2)** use the authorities of the Export Administration Act of 1979 to control the export of those goods and technology,
+- **(1)** use the authorities of the Arms Export Control Act [22 U.S.C. 2751 et seq.] to control the export of those defense articles and defense services, and
+- **(2)** use the authorities of the Export Administration Act of 1979 to control the export of those goods and technology,
+
+that the President determines would assist the government of any foreign country in acquiring the capability to develop, produce, stockpile, deliver, or use chemical or biological weapons.
+
 
 ## Source Credit
 
 *([Pub. L. 102–182, title III, § 304(a)](https://www.govinfo.gov/link/plaw/102/public/182), Dec. 4, 1991, [105 Stat. 1246](https://www.govinfo.gov/link/statute/105/1246).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Arms Export Control Act, referred to in par. (1), is Pub. L. 90–629, Oct. 22, 1968, 82 Stat. 1320, which is classified principally to chapter 39 (§ 2751 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 2751 of this title and Tables. The Export Administration Act of 1979, referred to in par. (2), is Pub. L. 96–72, Sept. 29, 1979, 93 Stat. 503, which was classified principally to chapter 56 (§ 4601 et seq.) of Title 50, War and National Defense, prior to repeal by Pub. L. 115–232, div. A, title XVII, § 1766(a), Aug. 13, 2018, 132 Stat. 2232, except for sections 11A, 11B, and 11C thereof (50 U.S.C. 4611, 4612, 4613).

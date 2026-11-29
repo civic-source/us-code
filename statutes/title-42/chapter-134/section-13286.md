@@ -3,15 +3,15 @@ title: "Section 13286 - Authorization of appropriations"
 usc_title: 42
 usc_section: "13286"
 chapter: 134
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 13286"
-generated_at: "2026-11-23T21:26:33.590Z"
+generated_at: "2026-11-29T16:08:23.898Z"
 status: "active"
 ---
 
 # § 13286. Authorization of appropriations
 
-There are authorized to be appropriated to the Secretary for purposes of this part $50,000,000 for the 10-year period beginning with the first full fiscal year after October 24, 1992 , to remain available until expended.
+There are authorized to be appropriated to the Secretary for purposes of this part $50,000,000 for the 10-year period beginning with the first full fiscal year after October 24, 1992, to remain available until expended.
 
 
 ## Source Credit

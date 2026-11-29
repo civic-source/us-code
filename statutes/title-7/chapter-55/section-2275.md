@@ -1,13 +1,17 @@
 ---
-title: "Section 2275 - Repealed. Pub. L. 101–624, title XV, § 1572(3) , Nov. 28, 1990 , 104 Stat. 3702"
+title: "Section 2275 - Repealed. Pub. L. 101–624, title XV, § 1572(3), Nov. 28, 1990, 104 Stat. 3702"
 usc_title: 7
 usc_section: "2275"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2275"
-generated_at: "2026-11-23T21:25:28.290Z"
+generated_at: "2026-11-29T16:07:26.418Z"
 status: "repealed"
 ---
 
-# § 2275. Repealed. Pub. L. 101–624, title XV, § 1572(3) , Nov. 28, 1990 , 104 Stat. 3702
+# § 2275. Repealed. Pub. L. 101–624, title XV, § 1572(3), Nov. 28, 1990, 104 Stat. 3702
 
+
+## Notes
+
+Section, Pub. L. 99–198, title XI, § 1151, Dec. 23, 1985, 99 Stat. 1497, provided for trade consultation between the Foreign Agricultural Service and other Federal agencies. See section 5674 of this title.

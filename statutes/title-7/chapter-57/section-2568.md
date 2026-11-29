@@ -3,15 +3,15 @@ title: "Section 2568 - False marking; cease and desist orders"
 usc_title: 7
 usc_section: "2568"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2568"
-generated_at: "2026-11-23T21:25:28.300Z"
+generated_at: "2026-11-29T16:07:26.432Z"
 status: "active"
 ---
 
 # § 2568. False marking; cease and desist orders
 
-- **(a)** Each of the following acts, if performed in connection with the sale, offering for sale, or advertising of sexually or asexually reproducible plant material or tubers or parts of tubers, is prohibited, and the Secretary may, if the Secretary determines after an opportunity for hearing that the act is being so performed, issue an order to cease and desist, said order being binding unless appealed under section 2461 of this title :
+- **(a)** Each of the following acts, if performed in connection with the sale, offering for sale, or advertising of sexually or asexually reproducible plant material or tubers or parts of tubers, is prohibited, and the Secretary may, if the Secretary determines after an opportunity for hearing that the act is being so performed, issue an order to cease and desist, said order being binding unless appealed under section 2461 of this title:
   - **(1)** Use of the words “U.S. Protected Variety” or any word or number importing that the material is a variety protected under certificate, when it is not.
   - **(2)** Use of any wording importing that the material is a variety for which an application for plant variety protection is pending, when it is not.
   - **(3)** Use of either the phrase “Unauthorized Propagation Prohibited” or “Unauthorized Seed Multiplication Prohibited” or similar phrase without reasonable basis. Any reasonable basis expires one year after the first sale of the variety except as justified thereafter by a pending application or a certificate still in force.
@@ -22,3 +22,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 91–577, title III, § 128](https://www.govinfo.gov/link/plaw/91/public/577), Dec. 24, 1970, [84 Stat. 1557](https://www.govinfo.gov/link/statute/84/1557); [Pub. L. 96–574, § 19(c)](https://www.govinfo.gov/link/plaw/96/public/574), Dec. 22, 1980, [94 Stat. 3352](https://www.govinfo.gov/link/statute/94/3352); [Pub. L. 103–349](https://www.govinfo.gov/link/plaw/103/public/349), §§ 12, 13(v), Oct. 6, 1994, [108 Stat. 3142](https://www.govinfo.gov/link/statute/108/3142), 3144; [Pub. L. 115–334, title X, § 10108(d)](https://www.govinfo.gov/link/plaw/115/public/334), Dec. 20, 2018, [132 Stat. 4906](https://www.govinfo.gov/link/statute/132/4906).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Subsec. (a). Pub. L. 115–334 inserted “or asexually” after “sexually” in introductory provisions. 1994—Subsec. (a). Pub. L. 103–349 inserted “or tubers or parts of tubers” after “plant material” and substituted “if the Secretary determines” for “if he determines” in introductory provisions, and added par. (4). 1980—Subsec. (a)(3). Pub. L. 96–574 substituted provisions respecting prohibitions for use of phrases “Unauthorized Propagation Prohibited” and “Unauthorized Seed Multiplication Prohibited” for provisions respecting prohibitions for use of phrase “propagation prohibited”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–349 effective 180 days after Oct. 6, 1994, see section 15 of Pub. L. 103–349, set out as a note under section 2401 of this title.

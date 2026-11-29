@@ -3,9 +3,9 @@ title: "Section 105 - Inspection"
 usc_title: 32
 usc_section: "105"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "32 U.S.C. § 105"
-generated_at: "2026-11-23T21:26:08.279Z"
+generated_at: "2026-11-29T16:08:04.078Z"
 status: "active"
 ---
 
@@ -25,7 +25,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 105(a) 105(b) | 32:15 (1st sentence). 32:15 (less 1st sentence). | June 3, 1916, ch. 134, § 93 , 39 Stat. 206 . |
+| 105(a) 105(b) | 32:15 (1st sentence). 32:15 (less 1st sentence). | June 3, 1916, ch. 134, § 93, 39 Stat. 206. |
 
 
 Historical and Revision Notes
@@ -41,3 +41,9 @@ June 3, 1916, ch. 134, § 93
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 598; [Pub. L. 95–79, title VIII, § 804(a)](https://www.govinfo.gov/link/plaw/95/public/79), July 30, 1977, [91 Stat. 333](https://www.govinfo.gov/link/statute/91/333); [Pub. L. 102–484, div. A, title XI, § 1122](https://www.govinfo.gov/link/plaw/102/public/484), Oct. 23, 1992, [106 Stat. 2540](https://www.govinfo.gov/link/statute/106/2540); [Pub. L. 116–92, div. A, title V, § 517](https://www.govinfo.gov/link/plaw/116/public/92), Dec. 20, 2019, [133 Stat. 1349](https://www.govinfo.gov/link/statute/133/1349); [Pub. L. 117–263, div. A, title V, § 514(a)](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 2565](https://www.govinfo.gov/link/statute/136/2565).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 105(a) 105(b) 32:15 (1st sentence). 32:15 (less 1st sentence). June 3, 1916, ch. 134, § 93, 39 Stat. 206. In subsection (a), the word “commissioned” is inserted, since 32:15 historically applied only to commissioned officers (see opinion of the Judge Advocate General of the Army (JAGA 1953/4078, 6 May 1953)). In subsection (a)(2), the words “provided in this title” are substituted for the words “hereinbefore prescribed”. In subsection (a)(4), the words “the Army National Guard and its organizations” are substituted for the words “the organization and the officers and enlisted men thereof”. The word “uniformed” is omitted as covered by the word “equipped”. In subsection (b), the words “under subsection (a)” are substituted for the word “such”. The words “units and members” are substituted for the word “parts”. The words “within the meaning of this title” are omitted as surplusage.
+Editorial Notes
+Amendments 2022—Subsec. (a)(8). Pub. L. 117–263 added par. (8). 2019—Subsec. (a). Pub. L. 116–92, § 517(a), in introductory provisions, substituted “by such Secretary, the Secretary of the Army and the Secretary of the Air Force shall each have” for “by him, the Secretary of the Army shall have” and “the Regular Army or the Regular Air Force” for “the Regular Army” and struck out “, if necessary,” after “inspectors general, or”; in pars. (1) to (5) and (7), substituted “Army National Guard or Air National Guard” for “Army National Guard”; and struck out concluding provisions which read as follows: “The Secretary of the Air Force has a similar duty with respect to the Air National Guard.” Subsec. (c). Pub. L. 116–92, § 517(b), added subsec. (c). 1992—Subsec. (a). Pub. L. 102–484, § 1122(1), substituted “shall” for “may” in introductory provisions and added par. (7). Subsec. (b). Pub. L. 102–484, § 1122(2), inserted before period at end “; and for determining which units of the National Guard meet deployability standards”. 1977—Subsec. (a). Pub. L. 95–79 substituted “Under regulations prescribed by him, the Secretary of the Army may have an inspection made” for “The Secretary of the Army shall have an inspection made at least once a year” and added cl. (6).

@@ -3,20 +3,20 @@ title: "Section 18773 - Expansion of energy consumption surveys"
 usc_title: 42
 usc_section: "18773"
 chapter: 162
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 18773"
-generated_at: "2026-11-23T21:26:33.845Z"
+generated_at: "2026-11-29T16:08:24.115Z"
 status: "active"
 ---
 
 # § 18773. Expansion of energy consumption surveys
 
-- **(a)** Not later than 2 years after November 15, 2021 , the Administrator shall implement measures to expand the Manufacturing Energy Consumption Survey, the Commercial Building Energy Consumption Survey, and the Residential Energy Consumption Survey to include data on energy end use in order to facilitate the identification of—
+- **(a)** In general Not later than 2 years after November 15, 2021, the Administrator shall implement measures to expand the Manufacturing Energy Consumption Survey, the Commercial Building Energy Consumption Survey, and the Residential Energy Consumption Survey to include data on energy end use in order to facilitate the identification of—
   - **(1)** opportunities to improve energy efficiency and energy productivity;
   - **(2)** changing patterns of energy use; and
   - **(3)** opportunities to better understand and manage miscellaneous electric loads.
-- **(b)**
-  - **(1)** In carrying out subsection (a), the Administrator shall—
+- **(b)** Requirements
+  - **(1)** In general In carrying out subsection (a), the Administrator shall—
     - **(A)** increase the scope and frequency of data collection on energy end uses and services;
     - **(B)** use new data collection methods and tools in order to obtain more comprehensive data and reduce the burden on survey respondents, including by—
       - **(i)** accessing other existing data sources; and
@@ -27,7 +27,7 @@ status: "active"
     - **(D)** improve the presentation of data, including by—
       - **(i)** enabling the presentation of data in an interactive cartographic format on a national, regional, State, and local level with the functionality of viewing various economic, energy, and demographic measures on an individual basis or in combination; and
       - **(ii)** incorporating the results of the data collection, methods, and tools described in subparagraphs (A) and (B) into existing and new digital distribution methods.
-  - **(2)** With respect to the Manufacturing Energy Consumption Survey, the Administrator shall—
+  - **(2)** Manufacturing Energy Consumption Survey With respect to the Manufacturing Energy Consumption Survey, the Administrator shall—
     - **(A)** implement measures to provide more detailed representations of data by region;
     - **(B)** for large manufacturing facilities, break out process heat use by required process temperatures in order to facilitate the identification of opportunities for cost reductions and energy efficiency or energy productivity improvements;
     - **(C)** collect information on—
@@ -37,7 +37,7 @@ status: "active"
     - **(D)** identify current and potential future industrial clusters in which multiple firms and facilities in a defined geographic area share the costs and benefits of infrastructure for clean manufacturing, such as—
       - **(i)** hydrogen generation, production, transport, use, and storage infrastructure; and
       - **(ii)** carbon dioxide capture, transport, use, and storage infrastructure.
-  - **(3)** With respect to the Residential Energy Consumption Survey, the Administrator shall—
+  - **(3)** Residential Energy Consumption Survey With respect to the Residential Energy Consumption Survey, the Administrator shall—
     - **(A)** implement measures to provide more detailed representations of data by—
       - **(i)** geographic area, including by State (for each State);
       - **(ii)** building type, including multi-family buildings;
@@ -68,3 +68,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 117–58, div. D, title IV, § 40413](https://www.govinfo.gov/link/plaw/117/public/58), Nov. 15, 2021, [135 Stat. 1042](https://www.govinfo.gov/link/statute/135/1042).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Wage Rate Requirements For provisions relating to rates of wages to be paid to laborers and mechanics on projects for construction, alteration, or repair work funded under div. D or an amendment by div. D of Pub. L. 117–58, including authority of Secretary of Labor, see section 18851 of this title.

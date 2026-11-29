@@ -3,9 +3,9 @@ title: "Section 10133 - Authority for 100 per centum grants"
 usc_title: 34
 usc_section: "10133"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 10133"
-generated_at: "2026-11-23T21:26:09.620Z"
+generated_at: "2026-11-29T16:08:05.585Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ A grant authorized under this subchapter may be up to 100 per centum of the tota
 ## Source Credit
 
 *([Pub. L. 90–351, title I, § 303](https://www.govinfo.gov/link/plaw/90/public/351), as added [Pub. L. 96–157, § 2](https://www.govinfo.gov/link/plaw/96/public/157), Dec. 27, 1979, [93 Stat. 1178](https://www.govinfo.gov/link/statute/93/1178).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 3733 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Prior Provisions A prior section 303 of Pub. L. 90–351, title I, June 19, 1968, 82 Stat. 201; Pub. L. 91–644, title I, § 4(5), (6), Jan. 2, 1971, 84 Stat. 1883; Pub. L. 93–83, § 2, Aug. 6, 1973, 87 Stat. 201; Pub. L. 93–415, title V, § 543, Sept. 7, 1974, 88 Stat. 1142; Pub. L. 94–503, title I, § 111, Oct. 15, 1976, 90 Stat. 2413; Pub. L. 96–181, § 15(b), Jan. 2, 1980, 93 Stat. 1316, set out requirements of State plans in order to qualify for grants for law enforcement and criminal justice purposes, prior to the general amendment of this chapter by Pub. L. 96–157.

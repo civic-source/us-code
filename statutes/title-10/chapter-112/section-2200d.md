@@ -3,9 +3,9 @@ title: "Section 2200d - Regulations"
 usc_title: 10
 usc_section: "2200d"
 chapter: 112
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2200d"
-generated_at: "2026-11-23T21:25:32.570Z"
+generated_at: "2026-11-29T16:07:30.981Z"
 status: "active"
 ---
 
@@ -16,4 +16,4 @@ The Secretary of Defense shall prescribe regulations for the administration of t
 
 ## Source Credit
 
-*(Added [Pub. L. 106–398, § 1 [[div. A]](https://www.govinfo.gov/link/plaw/106/public/398), title IX, § 922(a)(1)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–236.)*
+*(Added [Pub. L. 106–398, § 1 \[\[div. A\]](https://www.govinfo.gov/link/plaw/106/public/398), title IX, § 922(a)(1)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–236.)*

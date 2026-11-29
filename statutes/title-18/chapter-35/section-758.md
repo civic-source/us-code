@@ -3,9 +3,9 @@ title: "Section 758 - High speed flight from immigration checkpoint"
 usc_title: 18
 usc_section: "758"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 758"
-generated_at: "2026-11-23T21:25:43.992Z"
+generated_at: "2026-11-29T16:07:41.117Z"
 status: "active"
 ---
 
@@ -14,8 +14,12 @@ status: "active"
 Whoever flees or evades a checkpoint operated by the Immigration and Naturalization Service, or any other Federal law enforcement agency, in a motor vehicle and flees Federal, State, or local law enforcement agents in excess of the legal speed limit shall be fined under this title, imprisoned not more than five years, or both.
 
 
-“The Congress finds as follows:
-
 ## Source Credit
 
 *(Added [Pub. L. 104–208, div. C, title I, § 108(b)(1)](https://www.govinfo.gov/link/plaw/104/public/208), Sept. 30, 1996, [110 Stat. 3009–557](https://www.govinfo.gov/link/statute/110/3009).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Abolition of Immigration and Naturalization Service and Transfer of Functions For abolition of Immigration and Naturalization Service, transfer of functions, and treatment of related references, see note set out under section 1551 of Title 8, Aliens and Nationality.
+Congressional Findings Pub. L. 104–208, div. C, title I, § 108(a), Sept. 30, 1996, 110 Stat. 3009–557, provided that: “The Congress finds as follows: “(1) Immigration checkpoints are an important component of the national strategy to prevent illegal immigration. “(2) Individuals fleeing immigration checkpoints and leading law enforcement officials on high speed vehicle chases endanger law enforcement officers, innocent bystanders, and the fleeing individuals themselves. “(3) The pursuit of suspects fleeing immigration checkpoints is complicated by overlapping jurisdiction among Federal, State, and local law enforcement officers.”

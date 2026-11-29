@@ -3,42 +3,32 @@ title: "Section 39B - Unsafe operation of unmanned aircraft"
 usc_title: 18
 usc_section: "39B"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 39B"
-generated_at: "2026-11-23T21:25:43.938Z"
+generated_at: "2026-11-29T16:07:41.053Z"
 status: "active"
 ---
 
 # § 39B. Unsafe operation of unmanned aircraft
 
-- **(a)** Any person who operates an unmanned aircraft and:
+- **(a)** Offense.— Any person who operates an unmanned aircraft and:
   - **(1)** Knowingly interferes with, or disrupts the operation of, an aircraft carrying 1 or more occupants operating in the special aircraft jurisdiction of the United States, in a manner that poses an imminent safety hazard to such occupants, shall be punished as provided in subsection (c).
   - **(2)** Recklessly interferes with, or disrupts the operation of, an aircraft carrying 1 or more occupants operating in the special aircraft jurisdiction of the United States, in a manner that poses an imminent safety hazard to such occupants, shall be punished as provided in subsection (c).
-- **(b)**
-  - **(1)** Any person who, without authorization, knowingly operates an unmanned aircraft within a runway exclusion zone shall be punished as provided in subsection (c).
-  - **(2)** In this subsection, the term “runway exclusion zone” means a rectangular area—
+- **(b)** Operation of Unmanned Aircraft in Close Proximity to Airports.—
+  - **(1)** In general.— Any person who, without authorization, knowingly operates an unmanned aircraft within a runway exclusion zone shall be punished as provided in subsection (c).
+  - **(2)** Runway exclusion zone defined.— In this subsection, the term “runway exclusion zone” means a rectangular area—
     - **(A)** centered on the centerline of an active runway of an airport immediately around which the airspace is designated as class B, class C, or class D airspace at the surface under part 71 of title 14, Code of Federal Regulations; and
     - **(B)** the length of which extends parallel to the runway’s centerline to points that are 1 statute mile from each end of the runway and the width of which is ½ statute mile.
-- **(c)**
-  - **(1)** Except as provided in paragraph (2), the punishment for an offense under subsections 1 1 So in original. Probably should be “subsection”. (a) or (b) shall be a fine under this title, imprisonment for not more than 1 year, or both.
-  - **(2)** Any person who:
+- **(c)** Penalty.—
+  - **(1)** In general.— Except as provided in paragraph (2), the punishment for an offense under subsections 1 1 So in original. Probably should be “subsection”. (a) or (b) shall be a fine under this title, imprisonment for not more than 1 year, or both.
+  - **(2)** Serious bodily injury or death.— Any person who:
     - **(A)** Causes serious bodily injury or death during the commission of an offense under subsection (a)(2) shall be fined under this title, imprisoned for a term of up to 10 years, or both.
     - **(B)** Causes, or attempts or conspires to cause, serious bodily injury or death during the commission of an offense under subsections (a)(1) and (b) shall be fined under this title, imprisoned for any term of years or for life, or both.
-
-Offense
-
-Operation of Unmanned Aircraft in Close Proximity to Airports.—
-
-In general
-
-Runway exclusion zone defined
-
-Penalty.—
-
-In general
-
-Serious bodily injury or death
 
 ## Source Credit
 
 *(Added [Pub. L. 115–254, div. B, title III, § 384(a)](https://www.govinfo.gov/link/plaw/115/public/254), Oct. 5, 2018, [132 Stat. 3322](https://www.govinfo.gov/link/statute/132/3322).)*
+
+## Notes
+
+1 So in original. Probably should be “subsection”.

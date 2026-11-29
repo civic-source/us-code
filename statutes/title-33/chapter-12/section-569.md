@@ -3,9 +3,9 @@ title: "Section 569 - Personal equipment for employees; use of funds for purpose
 usc_title: 33
 usc_section: "569"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 569"
-generated_at: "2026-11-23T21:26:11.316Z"
+generated_at: "2026-11-29T16:08:06.539Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Funds heretofore or hereafter appropriated for rivers and harbors to be expended
 ## Source Credit
 
 *(Jan. 21, 1927, ch. 47, § 5(b), [44 Stat. 1021](https://www.govinfo.gov/link/statute/44/1021); July 26, 1947, ch. 343, title II, § 205(a), [61 Stat. 501](https://www.govinfo.gov/link/statute/61/501).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name Department of War designated Department of the Army and title of Secretary of War changed to Secretary of the Army by section 205(a) of act July 26, 1947, ch. 343, title II, 61 Stat. 501. Section 205(a) of act July 26, 1947, was repealed by section 53 of act Aug. 10, 1956, ch. 1041, 70A Stat. 641. Section 1 of act Aug. 10, 1956, enacted “Title 10, Armed Forces” which in sections 3010 to 3013 continued Department of the Army under administrative supervision of Secretary of the Army.
+Executive Documents
+Transfer of Functions For transfer of certain functions insofar as they pertain to Air Force, and to extent that they were not previously transferred to Secretary of the Air Force and Department of the Air Force from Secretary of the Army and Department of the Army, see Secretary of Defense Transfer Order No. 40, July 22, 1949.

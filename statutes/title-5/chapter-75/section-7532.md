@@ -3,9 +3,9 @@ title: "Section 7532 - Suspension and removal"
 usc_title: 5
 usc_section: "7532"
 chapter: 75
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 7532"
-generated_at: "2026-11-23T21:25:23.342Z"
+generated_at: "2026-11-29T16:07:21.471Z"
 status: "active"
 ---
 
@@ -17,16 +17,19 @@ status: "active"
   - **(1)** has a permanent or indefinite appointment;
   - **(2)** has completed his probationary or trial period; and
   - **(3)** is a citizen of the United States;
-    - **(A)** a written statement of the charges against him within 30 days after suspension, which may be amended within 30 days thereafter and which shall be stated as specifically as security considerations permit;
-    - **(B)** an opportunity within 30 days thereafter, plus an additional 30 days if the charges are amended, to answer the charges and submit affidavits;
-    - **(C)** a hearing, at the request of the employee, by an agency authority duly constituted for this purpose;
-    - **(D)** a review of his case by the head of the agency or his designee, before a decision adverse to the employee is made final; and
-    - **(E)** a written statement of the decision of the head of the agency.
+
+  is entitled, after suspension and before removal, to—
+
+  - **(A)** a written statement of the charges against him within 30 days after suspension, which may be amended within 30 days thereafter and which shall be stated as specifically as security considerations permit;
+  - **(B)** an opportunity within 30 days thereafter, plus an additional 30 days if the charges are amended, to answer the charges and submit affidavits;
+  - **(C)** a hearing, at the request of the employee, by an agency authority duly constituted for this purpose;
+  - **(D)** a review of his case by the head of the agency or his designee, before a decision adverse to the employee is made final; and
+  - **(E)** a written statement of the decision of the head of the agency.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 22–1 (less 3d–5th provisos). | Aug. 26, 1950, ch. 803, § 1 (less 3d–5th provisos), 64 Stat. 476 . |
-|  |  | July 29, 1958 , Pub. L. 85–568, § 301(c) , 72 Stat. 432 . |
+|  | 5 U.S.C. 22–1 (less 3d–5th provisos). | Aug. 26, 1950, ch. 803, § 1 (less 3d–5th provisos), 64 Stat. 476. |
+|  |  | July 29, 1958, Pub. L. 85–568, § 301(c), 72 Stat. 432. |
 
 
 Historical and Revision Notes
@@ -46,3 +49,7 @@ Pub. L. 85–568, § 301(c)
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 529](https://www.govinfo.gov/link/statute/80/529).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 22–1 (less 3d–5th provisos). Aug. 26, 1950, ch. 803, § 1 (less 3d–5th provisos), 64 Stat. 476. July 29, 1958, Pub. L. 85–568, § 301(c), 72 Stat. 432. The application of this section is covered by the definition in section 7531. In subsection (a), the words “Notwithstanding the provisions of section 652 of this title” are omitted but are carried into section 7501(c). The words “in his absolute discretion” are omitted as unnecessary in view of the permissive grant of authority. The word “reinstated” is omitted as it is commonly used in other statutes to denote action different from that referred to here. In subsections (b) and (c), the words “remove” and “removal” are coextensive with and substituted for “terminate the employment”, “termination”, and “employment is terminated”, as appropriate. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.

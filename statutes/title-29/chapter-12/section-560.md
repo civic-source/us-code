@@ -3,9 +3,9 @@ title: "Section 560 - Reports and investigations"
 usc_title: 29
 usc_section: "560"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 560"
-generated_at: "2026-11-23T21:26:02.184Z"
+generated_at: "2026-11-29T16:07:56.617Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Secretary of Labor shall annually, at the close of each fiscal year, prepare
 ## Source Credit
 
 *(Mar. 4, 1913, ch. 141, § 9, [37 Stat. 738](https://www.govinfo.gov/link/statute/37/738); [Pub. L. 104–66, title I, § 1102(c)](https://www.govinfo.gov/link/plaw/104/public/66), Dec. 21, 1995, [109 Stat. 723](https://www.govinfo.gov/link/statute/109/723).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 620 of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 1, 1966, 80 Stat. 378.
+Amendments 1995—Pub. L. 104–66 in first sentence substituted “prepare and submit to Congress the financial statements of the Department that have been audited” for “make a report in writing to Congress, giving an account of all moneys received and disbursed by him and his department and describing the work done by the department”.
+Statutory Notes and Related Subsidiaries
+Termination of Reporting Requirements For termination, effective May 15, 2000, of provisions of law requiring submittal to Congress of any annual, semiannual, or other regular periodic report listed in House Document No. 103–7 (in which a report required under this section is listed on page 124), see section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance.

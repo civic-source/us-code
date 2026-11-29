@@ -3,15 +3,15 @@ title: "Section 7310 - Able seamen—offshore supply vessels"
 usc_title: 46
 usc_section: "7310"
 chapter: 73
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 7310"
-generated_at: "2026-11-23T21:26:37.081Z"
+generated_at: "2026-11-29T16:08:26.989Z"
 status: "active"
 ---
 
 # § 7310. Able seamen—offshore supply vessels
 
-For service on a vessel of less than 500 gross tons as measured under section 14502 of this title , or an alternate tonnage measured under section 14302 of this title as prescribed by the Secretary under section 14104 of this title engaged in support of exploration, exploitation, or production of offshore mineral or energy resources, an individual may be rated as able seaman—offshore supply vessels if the individual has at least 6 months’ service on deck on board vessels operating on the oceans or the navigable waters of the United States (including the Great Lakes).
+For service on a vessel of less than 500 gross tons as measured under section 14502 of this title, or an alternate tonnage measured under section 14302 of this title as prescribed by the Secretary under section 14104 of this title engaged in support of exploration, exploitation, or production of offshore mineral or energy resources, an individual may be rated as able seaman—offshore supply vessels if the individual has at least 6 months’ service on deck on board vessels operating on the oceans or the navigable waters of the United States (including the Great Lakes).
 
 
 | Historical and Revision Notes | Col 2 |
@@ -26,3 +26,9 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 543](https://www.govinfo.gov/link/statute/97/543); [Pub. L. 104–324, title VII, § 722](https://www.govinfo.gov/link/plaw/104/public/324), Oct. 19, 1996, [110 Stat. 3938](https://www.govinfo.gov/link/statute/110/3938).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 7310 46:672(b)(3) Section 7310 establishes the minimum service requirements for an individual to serve as able seamen—offshore supply vessels on vessels of less than 500 gross tons engaged in the exploration, exploitation, or production of offshore mineral or energy resources.
+Editorial Notes
+Amendments 1996—Pub. L. 104–324 inserted “as measured under section 14502 of this title, or an alternate tonnage measured under section 14302 of this title as prescribed by the Secretary under section 14104 of this title” after “500 gross tons”.

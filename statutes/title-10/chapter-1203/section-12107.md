@@ -3,9 +3,9 @@ title: "Section 12107 - Army National Guard of United States; Air National Guard
 usc_title: 10
 usc_section: "12107"
 chapter: 1203
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 12107"
-generated_at: "2026-11-23T21:25:33.036Z"
+generated_at: "2026-11-29T16:07:31.852Z"
 status: "active"
 ---
 
@@ -13,7 +13,7 @@ status: "active"
 
 - **(a)** Except as provided in subsection (c), to become an enlisted member of the Army National Guard of the United States or the Air National Guard of the United States, a person must—
   - **(1)** be enlisted in the Army National Guard or the Air National Guard, as the case may be;
-  - **(2)** subscribe to the oath set forth in section 304 of title 32 ; and
+  - **(2)** subscribe to the oath set forth in section 304 of title 32; and
   - **(3)** be a member of a federally recognized unit or organization of the Army National Guard or the Air National Guard, as the case may be, in the grade in which he is to be enlisted as a Reserve.
 - **(b)**
   - **(1)** Under regulations to be prescribed by the Secretary of the Army, a person who enlists in the Army National Guard, or whose term of enlistment in the Army National Guard is extended, shall be concurrently enlisted, or his term of enlistment shall be concurrently extended, as the case may be, as a Reserve of the Army for service in the Army National Guard of the United States.
@@ -25,3 +25,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 103–337, div. A, title XVI, § 1662(b)(1)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2989](https://www.govinfo.gov/link/statute/108/2989).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in sections 3261 and 8261 of this title, prior to repeal by Pub. L. 103–337, § 1662(b)(3).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Dec. 1, 1994, except as otherwise provided, see section 1691 of Pub. L. 103–337, set out as a note under section 10001 of this title.

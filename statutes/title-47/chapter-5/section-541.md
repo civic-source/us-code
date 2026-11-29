@@ -3,15 +3,15 @@ title: "Section 541 - General franchise requirements"
 usc_title: 47
 usc_section: "541"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 541"
-generated_at: "2026-11-23T21:26:36.033Z"
+generated_at: "2026-11-29T16:08:27.673Z"
 status: "active"
 ---
 
 # § 541. General franchise requirements
 
-- **(a)**
+- **(a)** Authority to award franchises; public rights-of-way and easements; equal access to service; time for provision of service; assurances
   - **(1)** A franchising authority may award, in accordance with the provisions of this subchapter, 1 or more franchises within its jurisdiction; except that a franchising authority may not grant an exclusive franchise and may not unreasonably refuse to award an additional competitive franchise. Any applicant whose application for a second franchise has been denied by a final decision of the franchising authority may appeal such final decision pursuant to the provisions of section 555 of this title for failure to comply with this subsection.
   - **(2)** Any franchise shall be construed to authorize the construction of a cable system over public rights-of-way, and through easements, which is within the area to be served by the cable system and which have been dedicated for compatible uses, except that in using such easements the cable operator shall ensure—
     - **(A)** that the safety, functioning, and appearance of the property and the convenience and safety of other persons not be adversely affected by the installation or construction of facilities necessary for a cable system;
@@ -22,9 +22,9 @@ status: "active"
     - **(A)** shall allow the applicant’s cable system a reasonable period of time to become capable of providing cable service to all households in the franchise area;
     - **(B)** may require adequate assurance that the cable operator will provide adequate public, educational, and governmental access channel capacity, facilities, or financial support; and
     - **(C)** may require adequate assurance that the cable operator has the financial, technical, or legal qualifications to provide cable service.
-- **(b)**
+- **(b)** No cable service without franchise; exception under prior law
   - **(1)** Except to the extent provided in paragraph (2) and subsection (f), a cable operator may not provide cable service without a franchise.
-  - **(2)** Paragraph (1) shall not require any person lawfully providing cable service without a franchise on July 1, 1984 , to obtain a franchise unless the franchising authority so requires.
+  - **(2)** Paragraph (1) shall not require any person lawfully providing cable service without a franchise on July 1, 1984, to obtain a franchise unless the franchising authority so requires.
   - **(3)**
     - **(A)** If a cable operator or affiliate thereof is engaged in the provision of telecommunications services—
       - **(i)** such cable operator or affiliate shall not be required to obtain a franchise under this subchapter for the provision of telecommunications services; and
@@ -34,16 +34,25 @@ status: "active"
       - **(i)** to discontinue the provision of a telecommunications service, or
       - **(ii)** to discontinue the operation of a cable system, to the extent such cable system is used for the provision of a telecommunications service, by reason of the failure of such cable operator or affiliate thereof to obtain a franchise or franchise renewal under this subchapter with respect to the provision of such telecommunications service.
     - **(D)** Except as otherwise permitted by sections 531 and 532 of this title, a franchising authority may not require a cable operator to provide any telecommunications service or facilities, other than institutional networks, as a condition of the initial grant of a franchise, a franchise renewal, or a transfer of a franchise.
-- **(c)** Any cable system shall not be subject to regulation as a common carrier or utility by reason of providing any cable service.
-- **(d)**
+- **(c)** Status of cable system as common carrier or utility Any cable system shall not be subject to regulation as a common carrier or utility by reason of providing any cable service.
+- **(d)** Informational tariffs; regulation by States; “State” defined
   - **(1)** A State or the Commission may require the filing of informational tariffs for any intrastate communications service provided by a cable system, other than cable service, that would be subject to regulation by the Commission or any State if offered by a common carrier subject, in whole or in part, to subchapter II of this chapter. Such informational tariffs shall specify the rates, terms, and conditions for the provision of such service, including whether it is made available to all subscribers generally, and shall take effect on the date specified therein.
   - **(2)** Nothing in this subchapter shall be construed to affect the authority of any State to regulate any cable operator to the extent that such operator provides any communication service other than cable service, whether offered on a common carrier or private contract basis.
-  - **(3)** For purposes of this subsection, the term “State” has the meaning given it in section 153 of this title .
-- **(e)** Nothing in this subchapter shall be construed to affect the authority of any State to license or otherwise regulate any facility or combination of facilities which serves only subscribers in one or more multiple unit dwellings under common ownership, control, or management and which does not use any public right-of-way.
-- **(f)** No provision of this chapter shall be construed to—
+  - **(3)** For purposes of this subsection, the term “State” has the meaning given it in section 153 of this title.
+- **(e)** State regulation of facilities serving subscribers in multiple dwelling units Nothing in this subchapter shall be construed to affect the authority of any State to license or otherwise regulate any facility or combination of facilities which serves only subscribers in one or more multiple unit dwellings under common ownership, control, or management and which does not use any public right-of-way.
+- **(f)** Local or municipal authority as multichannel video programming distributor No provision of this chapter shall be construed to—
   - **(1)** prohibit a local or municipal authority that is also, or is affiliated with, a franchising authority from operating as a multichannel video programming distributor in the franchise area, notwithstanding the granting of one or more franchises by such franchising authority; or
   - **(2)** require such local or municipal authority to secure a franchise to operate as a multichannel video programming distributor.
 
 ## Source Credit
 
 *(June 19, 1934, ch. 652, title VI, § 621, as added [Pub. L. 98–549, § 2](https://www.govinfo.gov/link/plaw/98/public/549), Oct. 30, 1984, [98 Stat. 2786](https://www.govinfo.gov/link/statute/98/2786); amended [Pub. L. 102–385](https://www.govinfo.gov/link/plaw/102/public/385), §§ 7(a)(1), (b), (c), Oct. 5, 1992, [106 Stat. 1483](https://www.govinfo.gov/link/statute/106/1483); [Pub. L. 104–104, § 3(d)(3)](https://www.govinfo.gov/link/plaw/104/public/104), title III, § 303(a), Feb. 8, 1996, [110 Stat. 61](https://www.govinfo.gov/link/statute/110/61), 124.)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsec. (f), was in the original “this Act”, meaning act June 19, 1934, ch. 652, 48 Stat. 1064, known as the Communications Act of 1934, which is classified principally to this chapter. For complete classification of this Act to the Code, see section 609 of this title and Tables.
+Amendments 1996—Subsec. (b)(3). Pub. L. 104–104, § 303(a), added par. (3). Subsec. (d)(3). Pub. L. 104–104, § 3(d)(3), substituted “section 153” for “section 153(v)”. 1992—Subsec. (a)(1). Pub. L. 102–385, § 7(a)(1), inserted before period at end “; except that a franchising authority may not grant an exclusive franchise and may not unreasonably refuse to award an additional competitive franchise. Any applicant whose application for a second franchise has been denied by a final decision of the franchising authority may appeal such final decision pursuant to the provisions of section 555 of this title for failure to comply with this subsection”. Subsec. (a)(4). Pub. L. 102–385, § 7(b), added par. (4). Subsec. (b)(1). Pub. L. 102–385, § 7(c)(1), inserted “and subsection (f)” after “paragraph (2)”. Subsec. (f). Pub. L. 102–385, § 7(c)(2), added subsec. (f).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1992 Amendment Amendment by Pub. L. 102–385 effective 60 days after Oct. 5, 1992, see section 28 of Pub. L. 102–385, set out as a note under section 325 of this title.
+Effective Date Section effective 60 days after Oct. 30, 1984, except where otherwise expressly provided, see section 9(a) of Pub. L. 98–549, set out as a note under section 521 of this title.

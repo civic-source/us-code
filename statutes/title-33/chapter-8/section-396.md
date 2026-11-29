@@ -3,9 +3,9 @@ title: "Section 396 - Recovery of penalties and forfeitures generally"
 usc_title: 33
 usc_section: "396"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 396"
-generated_at: "2026-11-23T21:26:11.296Z"
+generated_at: "2026-11-29T16:08:06.505Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ All the penalties and forfeitures which may be incurred for offenses against tit
 ## Source Credit
 
 *(R.S. § 4305.)*
+
+## Notes
+
+Editorial Notes
+References in Text Title 48 of the Revised Statutes, referred to in text, was in the original “this Title”, meaning title 48 of the Revised Statutes, consisting of R.S. §§ 4131 to 4305. For complete classification of R.S. §§ 4131 to 4305 to the Code, see Tables.
+Codification R.S. § 4305 derived from act Dec. 31, 1792, ch. 1, § 29, 1 Stat. 298.

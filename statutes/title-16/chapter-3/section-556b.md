@@ -3,9 +3,9 @@ title: "Section 556b - Use of appropriations for expenses of transporting automo
 usc_title: 16
 usc_section: "556b"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 556b"
-generated_at: "2026-11-23T21:25:51.674Z"
+generated_at: "2026-11-29T16:07:46.902Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1606 - Extent of liability"
 usc_title: 28
 usc_section: "1606"
 chapter: 97
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1606"
-generated_at: "2026-11-23T21:26:01.097Z"
+generated_at: "2026-11-29T16:07:57.721Z"
 status: "active"
 ---
 
@@ -16,4 +16,12 @@ As to any claim for relief with respect to which a foreign state is not entitled
 
 ## Source Credit
 
-*(Added [Pub. L. 94–583, § 4(a)](https://www.govinfo.gov/link/plaw/94/public/583), Oct. 21, 1976, [90 Stat. 2894](https://www.govinfo.gov/link/statute/90/2894); amended [Pub. L. 105–277, div. A, § 101(h) [title I, § 117(b)]](https://www.govinfo.gov/link/plaw/105/public/277), Oct. 21, 1998, [112 Stat. 2681–480](https://www.govinfo.gov/link/statute/112/2681), 2681–491; [Pub. L. 106–386, div. C, § 2002(g)(2)](https://www.govinfo.gov/link/plaw/106/public/386), formerly § 2002(f)(2), Oct. 28, 2000, [114 Stat. 1543](https://www.govinfo.gov/link/statute/114/1543), renumbered § 2002(g)(2), [Pub. L. 107–297, title II, § 201(c)(3)](https://www.govinfo.gov/link/plaw/107/public/297), Nov. 26, 2002, [116 Stat. 2337](https://www.govinfo.gov/link/statute/116/2337).)*
+*(Added [Pub. L. 94–583, § 4(a)](https://www.govinfo.gov/link/plaw/94/public/583), Oct. 21, 1976, [90 Stat. 2894](https://www.govinfo.gov/link/statute/90/2894); amended [Pub. L. 105–277, div. A, § 101(h) \[title I, § 117(b)\]](https://www.govinfo.gov/link/plaw/105/public/277), Oct. 21, 1998, [112 Stat. 2681–480](https://www.govinfo.gov/link/statute/112/2681), 2681–491; [Pub. L. 106–386, div. C, § 2002(g)(2)](https://www.govinfo.gov/link/plaw/106/public/386), formerly § 2002(f)(2), Oct. 28, 2000, [114 Stat. 1543](https://www.govinfo.gov/link/statute/114/1543), renumbered § 2002(g)(2), [Pub. L. 107–297, title II, § 201(c)(3)](https://www.govinfo.gov/link/plaw/107/public/297), Nov. 26, 2002, [116 Stat. 2337](https://www.govinfo.gov/link/statute/116/2337).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2000—Pub. L. 106–386, § 2002(g)(2), formerly § 2002(f)(2), as renumbered by Pub. L. 107–297, which directed repeal of section 101(h) [title I, § 117(b)] of div. A of Pub. L. 105–277, was executed by striking out “, except any action under section 1605(a)(7) or 1610(f)” after “punitive damages”, to reflect the probable intent of Congress. See 1998 Amendment note below. 1998—Pub. L. 105–277 inserted “, except any action under section 1605(a)(7) or 1610(f)” after “punitive damages”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1998 Amendment Amendment by Pub. L. 105–277 applicable to any claim for which a foreign state is not immune under section 1605(a)(7) of this title arising before, on, or after Oct. 21, 1998, see section 101(h) [title I, § 117(c)] of Pub. L. 105–277, set out as a note under section 1610 of this title.
+Effective Date Section effective 90 days after Oct. 21, 1976, see section 8 of Pub. L. 94–583, set out as a note under section 1602 of this title.

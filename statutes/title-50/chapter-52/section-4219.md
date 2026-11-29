@@ -3,9 +3,9 @@ title: "Section 4219 - Compliance with Budget Act"
 usc_title: 50
 usc_section: "4219"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 4219"
-generated_at: "2026-11-23T21:26:39.091Z"
+generated_at: "2026-11-29T16:08:29.062Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ No authority under this subchapter to enter into contracts or to make payments s
 ## Source Credit
 
 *([Pub. L. 100–383, title I, § 109](https://www.govinfo.gov/link/plaw/100/public/383), Aug. 10, 1988, [102 Stat. 910](https://www.govinfo.gov/link/statute/102/910).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Budget Act, referred to in section catchline, probably means the Congressional Budget Act of 1974, titles I through IX of Pub. L. 93–344, July 12, 1974, 88 Stat. 297. For complete classification of this Act to the Code, see Short Title note set out under section 621 of Title 2, The Congress, and Tables.
+Codification Section was formerly classified to section 1989b–8 of the former Appendix to this title prior to editorial reclassification and renumbering as this section.

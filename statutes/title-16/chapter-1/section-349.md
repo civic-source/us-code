@@ -3,17 +3,25 @@ title: "Section 349 - Rights-of-way"
 usc_title: 16
 usc_section: "349"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 349"
-generated_at: "2026-11-23T21:25:51.414Z"
+generated_at: "2026-11-29T16:07:46.610Z"
 status: "active"
 ---
 
 # § 349. Rights-of-way
 
-Whenever consistent with the primary purposes of Denali National Park, the Act of February fifteenth, nineteen hundred and one, 1 1 See References in Text note below. applicable to the location of rights of way in certain national parks and national forests for irrigation and other purposes, shall be and remain applicable to the lands included within the park.
+Whenever consistent with the primary purposes of Denali National Park, the Act of February fifteenth, nineteen hundred and one,1 1 See References in Text note below. applicable to the location of rights of way in certain national parks and national forests for irrigation and other purposes, shall be and remain applicable to the lands included within the park.
 
 
 ## Source Credit
 
 *(Feb. 26, 1917, ch. 121, § 3, [39 Stat. 938](https://www.govinfo.gov/link/statute/39/938); [Pub. L. 96–487, title II, § 202(3)(a)](https://www.govinfo.gov/link/plaw/96/public/487), Dec. 2, 1980, [94 Stat. 2382](https://www.govinfo.gov/link/statute/94/2382).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text The Act of February fifteenth, nineteen hundred and one, referred to in text, is act Feb. 15, 1901, ch. 372, 31 Stat. 790, which is classified to section 959 of Title 43, Public Lands. The Act, insofar as it related to National Park System units, was repealed and restated as section 100902(a) of Title 54, National Park Service and Related Programs, by Pub. L. 113–287, §§ 3, 7, Dec. 19, 2014, 128 Stat. 3094, 3272.
+Statutory Notes and Related Subsidiaries
+Change of Name “Denali National Park” substituted in text for “Mount McKinley National Park” pursuant to Pub. L. 96–487, § 202(3)(a), which is classified to section 410hh–1(3)(a) of this title and which added lands to the park, established additional land as the Denali National Preserve, and redesignated the whole as the Denali National Park and Preserve.

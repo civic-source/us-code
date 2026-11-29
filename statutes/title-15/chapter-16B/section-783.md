@@ -3,9 +3,9 @@ title: "Section 783 - Hydroelectric generating facilities; lists, transmittal to
 usc_title: 15
 usc_section: "783"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 783"
-generated_at: "2026-11-23T21:25:39.764Z"
+generated_at: "2026-11-29T16:07:38.181Z"
 status: "active"
 ---
 
@@ -13,13 +13,18 @@ status: "active"
 
 Within ninety days of the effective date of this chapter, the Administrator of the Federal Energy Administration, in consultation with the Secretary of the Interior and the Secretary of the Army, shall—
 
-  - **(1)** transmit to the Congress—
-    - **(A)** a list of hydroelectric generating facilities and electric power transmission facilities which have been authorized for construction by the Congress and which are not yet completed, and
-    - **(B)** a list of opportunities to increase the capacity of existing hydroelectric generating facilities, and
-  - **(2)** provide, for each such facility which is listed—
-    - **(A)** a construction schedule and cost estimates for an expedited construction program which would make the facility available for service at the earliest practicable date, and
-    - **(B)** a statement of the accomplishments which could be provided by the expedited completion of each facility and a statement of any funds which have been appropriated but not yet obligated.
+- **(1)** transmit to the Congress—
+  - **(A)** a list of hydroelectric generating facilities and electric power transmission facilities which have been authorized for construction by the Congress and which are not yet completed, and
+  - **(B)** a list of opportunities to increase the capacity of existing hydroelectric generating facilities, and
+- **(2)** provide, for each such facility which is listed—
+  - **(A)** a construction schedule and cost estimates for an expedited construction program which would make the facility available for service at the earliest practicable date, and
+  - **(B)** a statement of the accomplishments which could be provided by the expedited completion of each facility and a statement of any funds which have been appropriated but not yet obligated.
 
 ## Source Credit
 
 *([Pub. L. 93–275, § 24](https://www.govinfo.gov/link/plaw/93/public/275), May 7, 1974, [88 Stat. 114](https://www.govinfo.gov/link/statute/88/114).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Federal Energy Administration terminated and functions vested by law in Administrator thereof transferred to Secretary of Energy (unless otherwise specifically provided) by sections 7151(a) and 7293 of Title 42, The Public Health and Welfare.

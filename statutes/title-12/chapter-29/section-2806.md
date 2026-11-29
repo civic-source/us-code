@@ -3,20 +3,27 @@ title: "Section 2806 - Compliance improvement methods"
 usc_title: 12
 usc_section: "2806"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 2806"
-generated_at: "2026-11-23T21:25:37.111Z"
+generated_at: "2026-11-29T16:07:35.867Z"
 status: "active"
 ---
 
 # § 2806. Compliance improvement methods
 
-- **(a)**
-  - **(1)** The Director of the Bureau of Consumer Financial Protection, with the assistance of the Secretary, the Director of the Bureau of the Census, the Board of Governors of the Federal Reserve System, the Federal Deposit Insurance Corporation, and such other persons as the Bureau deems appropriate, shall develop or assist in the improvement of, methods of matching addresses and census tracts to facilitate compliance by depository institutions in as economical a manner as possible with the requirements of this chapter.
-  - **(2)** There are authorized to be appropriated, such sums as may be necessary to carry out this subsection.
-  - **(3)** The Director of the Bureau of Consumer Financial Protection is authorized to utilize, contract with, act through, or compensate any person or agency in order to carry out this subsection.
-- **(b)** The Director of the Bureau of Consumer Financial Protection shall recommend to the Committee on Banking, Housing, and Urban Affairs of the Senate and the Committee on Financial Services of the House of Representatives, such additional legislation as the Director of the Bureau of Consumer Financial Protection deems appropriate to carry out the purpose of this chapter.
+- **(a)** In general
+  - **(1)** Consultation required The Director of the Bureau of Consumer Financial Protection, with the assistance of the Secretary, the Director of the Bureau of the Census, the Board of Governors of the Federal Reserve System, the Federal Deposit Insurance Corporation, and such other persons as the Bureau deems appropriate, shall develop or assist in the improvement of, methods of matching addresses and census tracts to facilitate compliance by depository institutions in as economical a manner as possible with the requirements of this chapter.
+  - **(2)** Authorization of appropriations There are authorized to be appropriated, such sums as may be necessary to carry out this subsection.
+  - **(3)** Contracting authority The Director of the Bureau of Consumer Financial Protection is authorized to utilize, contract with, act through, or compensate any person or agency in order to carry out this subsection.
+- **(b)** Recommendations to Congress The Director of the Bureau of Consumer Financial Protection shall recommend to the Committee on Banking, Housing, and Urban Affairs of the Senate and the Committee on Financial Services of the House of Representatives, such additional legislation as the Director of the Bureau of Consumer Financial Protection deems appropriate to carry out the purpose of this chapter.
 
 ## Source Credit
 
 *([Pub. L. 94–200, title III, § 307](https://www.govinfo.gov/link/plaw/94/public/200), as added [Pub. L. 111–203, title X, § 1094(6)](https://www.govinfo.gov/link/plaw/111/public/203), July 21, 2010, [124 Stat. 2101](https://www.govinfo.gov/link/statute/124/2101).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 2806, Pub. L. 94–200, title III, § 307, Dec. 31, 1975, 89 Stat. 1127; Pub. L. 100–628, title X, § 1087(c), Nov. 7, 1988, 102 Stat. 3280; Pub. L. 101–73, title VII, § 744(p)(3), Aug. 9, 1989, 103 Stat. 440, which related to research and improved methods; authorization of appropriations; recommendations to congressional committees, was repealed by Pub. L. 111–203, title X, § 1094(6), July 21, 2010, 124 Stat. 2101.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the designated transfer date, see section 1100H of Pub. L. 111–203, set out as an Effective Date of 2010 Amendment note under section 552a of Title 5, Government Organization and Employees.

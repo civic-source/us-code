@@ -3,9 +3,9 @@ title: "Section 1110 - Elevation of disputes to the Chief Acquisition Officer"
 usc_title: 14
 usc_section: "1110"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 1110"
-generated_at: "2026-11-23T21:25:35.396Z"
+generated_at: "2026-11-29T16:07:33.902Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ If, after 90 days following the elevation to the Chief Acquisition Officer of an
 ## Source Credit
 
 *(Added [Pub. L. 116–283, div. G, title LVXXXV](https://www.govinfo.gov/link/plaw/116/public/283) [LXXXV], § 8501(a)(5), Jan. 1, 2021, [134 Stat. 4745](https://www.govinfo.gov/link/statute/134/4745).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 1110 was renumbered section 5110 of this title.

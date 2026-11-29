@@ -3,9 +3,9 @@ title: "Section 4114 - Return of transferred offenders"
 usc_title: 18
 usc_section: "4114"
 chapter: 306
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 4114"
-generated_at: "2026-11-23T21:25:44.240Z"
+generated_at: "2026-11-29T16:07:41.389Z"
 status: "active"
 ---
 
@@ -22,3 +22,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 95–144, § 1](https://www.govinfo.gov/link/plaw/95/public/144), Oct. 28, 1977, [91 Stat. 1219](https://www.govinfo.gov/link/statute/91/1219); amended [Pub. L. 101–650, title III, § 321](https://www.govinfo.gov/link/plaw/101/public/650), Dec. 1, 1990, [104 Stat. 5117](https://www.govinfo.gov/link/statute/104/5117).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name Words “magistrate judge” substituted for “magistrate” wherever appearing in subsec. (b) pursuant to section 321 of Pub. L. 101–650, set out as a note under section 631 of Title 28, Judiciary and Judicial Procedure.

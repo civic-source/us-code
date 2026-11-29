@@ -3,9 +3,9 @@ title: "Section 110 - Review by court of appeals of issuance or denial of tempor
 usc_title: 29
 usc_section: "110"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 110"
-generated_at: "2026-11-23T21:26:02.166Z"
+generated_at: "2026-11-29T16:07:56.580Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Whenever any court of the United States shall issue or deny any temporary injunc
 ## Source Credit
 
 *(Mar. 23, 1932, ch. 90, § 10, [47 Stat. 72](https://www.govinfo.gov/link/statute/47/72); June 25, 1948, ch. 646, § 32(a), [62 Stat. 991](https://www.govinfo.gov/link/statute/62/991); May 24, 1949, ch. 139, § 127, [63 Stat. 107](https://www.govinfo.gov/link/statute/63/107); [Pub. L. 98–620, title IV, § 402(30)](https://www.govinfo.gov/link/plaw/98/public/620), Nov. 8, 1984, [98 Stat. 3359](https://www.govinfo.gov/link/statute/98/3359).)*
+
+## Notes
+
+1 So in original. Probably should be followed by a period.
+Editorial Notes
+Amendments 1984—Pub. L. 98–620 substituted “expeditiously” for “with the greatest possible expedition, giving the proceedings precedence over all other matters except older matters of the same character.”
+Statutory Notes and Related Subsidiaries
+Change of Name Act June 25, 1948, eff. Sept. 1, 1948, as amended by act May 24, 1949, substituted “court of appeals” for “circuit court of appeals”.
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–620 not applicable to cases pending on Nov. 8, 1984, see section 403 of Pub. L. 98–620, set out as a note under section 1657 of Title 28, Judiciary and Judicial Procedure.

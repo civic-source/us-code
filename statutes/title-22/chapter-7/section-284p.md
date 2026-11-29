@@ -3,9 +3,9 @@ title: "Section 284p - Seventh replenishment; authorization of appropriations"
 usc_title: 22
 usc_section: "284p"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 284p"
-generated_at: "2026-11-23T21:25:58.357Z"
+generated_at: "2026-11-29T16:07:53.240Z"
 status: "active"
 ---
 
@@ -16,4 +16,11 @@ status: "active"
 
 ## Source Credit
 
-*([Pub. L. 86–565, § 18](https://www.govinfo.gov/link/plaw/86/public/565), as added [Pub. L. 98–473, title I, § 101(1) [title I]](https://www.govinfo.gov/link/plaw/98/public/473), Oct. 12, 1984, [98 Stat. 1884](https://www.govinfo.gov/link/statute/98/1884), 1885.)*
+*([Pub. L. 86–565, § 18](https://www.govinfo.gov/link/plaw/86/public/565), as added [Pub. L. 98–473, title I, § 101(1) \[title I\]](https://www.govinfo.gov/link/plaw/98/public/473), Oct. 12, 1984, [98 Stat. 1884](https://www.govinfo.gov/link/statute/98/1884), 1885.)*
+
+## Notes
+
+Editorial Notes
+Codification Section 18 of Pub. L. 86–565 is based on section 901 of S. 2582, Ninety-eighth Congress, as reported Apr. 18, 1984, and enacted into law by Pub. L. 98–473.
+Statutory Notes and Related Subsidiaries
+Credits Available to Sub-Saharan Africa Pub. L. 98–473, title I, § 101(1) [title I], Oct. 12, 1984, 98 Stat. 1884, 1885, provided: “That the Secretary of the Treasury shall instruct the United States Executive Director to undertake negotiations to ensure, to the maximum extent possible consistent with the effective use of resources, that the amount of development credits made available to sub-Saharan Africa through the seventh replenishment shall equal or exceed the amount of development credits made available to sub-Saharan Africa through the sixth replenishment.”

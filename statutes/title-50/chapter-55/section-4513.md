@@ -3,9 +3,9 @@ title: "Section 4513 - Penalties"
 usc_title: 50
 usc_section: "4513"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 4513"
-generated_at: "2026-11-23T21:26:39.101Z"
+generated_at: "2026-11-29T16:08:29.080Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Any person who willfully performs any act prohibited, or willfully fails to perf
 ## Source Credit
 
 *(Sept. 8, 1950, ch. 932, title I, § 103, [64 Stat. 799](https://www.govinfo.gov/link/statute/64/799).)*
+
+## Notes
+
+Termination of Section For termination of section, see section 4564(a) of this title.
+Editorial Notes
+Codification Section was formerly classified to section 2073 of the former Appendix to this title prior to editorial reclassification and renumbering as this section.

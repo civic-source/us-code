@@ -3,9 +3,9 @@ title: "Section 715 - Staff attorneys and technical assistants"
 usc_title: 28
 usc_section: "715"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 715"
-generated_at: "2026-11-23T21:26:01.075Z"
+generated_at: "2026-11-29T16:07:57.677Z"
 status: "active"
 ---
 
@@ -19,3 +19,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 97–164, title I, § 120(c)(1)](https://www.govinfo.gov/link/plaw/97/public/164), Apr. 2, 1982, [96 Stat. 34](https://www.govinfo.gov/link/statute/96/34).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1982, see section 402 of Pub. L. 97–164, set out as an Effective Date of 1982 Amendment note under section 171 of this title.

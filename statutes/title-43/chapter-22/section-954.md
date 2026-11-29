@@ -3,9 +3,9 @@ title: "Section 954 - Survey; map of reservoirs"
 usc_title: 43
 usc_section: "954"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 954"
-generated_at: "2026-11-23T21:26:19.817Z"
+generated_at: "2026-11-29T16:08:13.743Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ At any time after the completion of such reservoir or reservoirs, which shall be
 ## Source Credit
 
 *(Jan. 13, 1897, ch. 11, § 3, [29 Stat. 484](https://www.govinfo.gov/link/statute/29/484); Mar. 3, 1925, ch. 462, [43 Stat. 1145](https://www.govinfo.gov/link/statute/43/1145); 1946 Reorg. Plan No. 3, § 403, eff. July 16, 1946, 11 F.R. 7876, [60 Stat. 1100](https://www.govinfo.gov/link/statute/60/1100).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Repeal; Savings Provision Section repealed by Pub. L. 94–579, title VII, § 706(a), Oct. 21, 1976, 90 Stat. 2793, effective on and after Oct. 21, 1976, insofar as applicable to the issuance of rights-of-way over, upon, under, and through the public lands and lands in the National Forest System. Such repeal not to be construed as terminating any valid lease, permit, patent, etc., existing on Oct. 21, 1976, see section 701 of Pub. L. 94–579, set out as a note under section 1701 of this title.
+Abolition of Office of Surveyor General and Transfer of Functions Act Mar. 3, 1925, abolished office of surveyor general and transferred administration of all activities in charge of surveyors general to Field Surveying Service under jurisdiction of United States Supervisor of Surveys.
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out under section 1451 of this title. “Officer, as the Secretary of the Interior may designate” substituted for “register” on authority of section 403 of Reorg. Plan No. 3 of 1946, which abolished all registers of district land offices and transferred functions of register of district land office to Secretary of the Interior. See section 403 of Reorg. Plan No. 3 of 1946, set out as a note under section 1 of this title.

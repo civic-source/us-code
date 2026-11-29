@@ -3,24 +3,24 @@ title: "Section 30107 - Local law enforcement grants for enforcement of cybercri
 usc_title: 34
 usc_section: "30107"
 chapter: 301
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 30107"
-generated_at: "2026-11-23T21:26:09.818Z"
+generated_at: "2026-11-29T16:08:05.758Z"
 status: "active"
 ---
 
 # § 30107. Local law enforcement grants for enforcement of cybercrimes
 
-- **(a)** In this section:
-  - **(1)** The term “computer” includes a computer network and an interactive electronic device.
-  - **(2)** The term “cybercrime against individuals”—
+- **(a)** Definitions In this section:
+  - **(1)** Computer The term “computer” includes a computer network and an interactive electronic device.
+  - **(2)** Cybercrime against individuals The term “cybercrime against individuals”—
     - **(A)** means a criminal offense applicable in the area under the jurisdiction of the relevant State, Indian Tribe, or unit of local government that involves the use of a computer to harass, threaten, stalk, extort, coerce, cause fear to, or intimidate an individual, or without consent distribute intimate images of an adult, except that use of a computer need not be an element of such an offense; and
     - **(B)** does not include the use of a computer to cause harm to a commercial entity, government agency, or non-natural person.
-  - **(3)** The terms “Indian Tribe”, “State”, “Tribal government”, and “unit of local government” have the meanings given such terms in section 12291(a) of this title , as amended by this Act.
-- **(b)** Subject to the availability of appropriations, the Attorney General shall award grants under this section to States, Indian Tribes, and units of local government for the prevention, enforcement, and prosecution of cybercrimes against individuals.
-- **(c)**
-  - **(1)** To request a grant under this section, the chief executive officer of a State, Tribal government, or unit of local government shall submit an application to the Attorney General not later than 90 days after the date on which funds to carry out this section are appropriated for a fiscal year, in such form as the Attorney General may require.
-  - **(2)** An application submitted under paragraph (1) shall include the following:
+  - **(3)** Indian tribe; State; Tribal government; unit of local government The terms “Indian Tribe”, “State”, “Tribal government”, and “unit of local government” have the meanings given such terms in section 12291(a) of this title, as amended by this Act.
+- **(b)** Authorization of grant program Subject to the availability of appropriations, the Attorney General shall award grants under this section to States, Indian Tribes, and units of local government for the prevention, enforcement, and prosecution of cybercrimes against individuals.
+- **(c)** Application
+  - **(1)** In general To request a grant under this section, the chief executive officer of a State, Tribal government, or unit of local government shall submit an application to the Attorney General not later than 90 days after the date on which funds to carry out this section are appropriated for a fiscal year, in such form as the Attorney General may require.
+  - **(2)** Contents An application submitted under paragraph (1) shall include the following:
     - **(A)** A certification that Federal funds made available under this section will not be used to supplant State, Tribal, or local funds, but will be used to increase the amounts of such funds that would, in the absence of Federal funds, be made available for law enforcement activities.
     - **(B)** An assurance that, not later than 30 days before the application (or any amendment to the application) was submitted to the Attorney General, the application (or amendment) was submitted for review to the governing body of the State, Tribe, or unit of local government (or to an organization designated by that governing body).
     - **(C)** An assurance that, before the application (or any amendment to the application) was submitted to the Attorney General—
@@ -34,7 +34,7 @@ status: "active"
       - **(iv)** the applicant will comply with all provisions of this section and all other applicable Federal laws.
     - **(F)** A certification that the State, Tribe, or in the case of a unit of local government, the State in which the unit of local government is located, has in effect criminal laws which prohibit cybercrimes against individuals.
     - **(G)** A certification that any equipment described in subsection (d)(8) purchased using grant funds awarded under this section will be used primarily for investigations and forensic analysis of evidence in matters involving cybercrimes against individuals.
-- **(d)** Grants awarded under this section may be used only for programs that provide—
+- **(d)** Use of funds Grants awarded under this section may be used only for programs that provide—
   - **(1)** training for State, Tribal, or local law enforcement personnel relating to cybercrimes against individuals, including—
     - **(A)** training such personnel to identify and protect victims of cybercrimes against individuals, provided that the training is developed in collaboration with victim service providers;
     - **(B)** training such personnel to utilize Federal, State, Tribal, local, and other resources to assist victims of cybercrimes against individuals;
@@ -59,15 +59,23 @@ status: "active"
   - **(8)** assistance to State, Tribal, or local law enforcement agencies and prosecutors in acquiring computers, computer equipment, and other equipment necessary to conduct investigations and forensic analysis of evidence in matters involving cybercrimes against individuals, including expenses incurred in the training, maintenance, or acquisition of technical updates necessary for the use of such equipment for the duration of a reasonable period of use of such equipment;
   - **(9)** assistance in the facilitation and promotion of sharing, with State, Tribal, and local law enforcement agencies and prosecutors, of the expertise and information of Federal law enforcement agencies about the investigation, analysis, and prosecution of matters involving laws that prohibit cybercrimes against individuals, including the use of multijurisdictional task forces; or
   - **(10)** assistance to State, Tribal, and local law enforcement and prosecutors in processing interstate extradition requests for violations of laws involving cybercrimes against individuals, including expenses incurred in the extradition of an offender from one State to another.
-- **(e)** On the date that is 1 year after the date on which a State, Indian Tribe, or unit of local government receives a grant under this section, and annually thereafter, the chief executive officer of the State, Tribal government, or unit of local government shall submit to the Attorney General a report which contains—
+- **(e)** Reports to the Attorney General On the date that is 1 year after the date on which a State, Indian Tribe, or unit of local government receives a grant under this section, and annually thereafter, the chief executive officer of the State, Tribal government, or unit of local government shall submit to the Attorney General a report which contains—
   - **(1)** a summary of the activities carried out during the previous year with any grant received under this section by such State, Indian Tribe, or unit of local government;
   - **(2)** an evaluation of the results of such activities; and
   - **(3)** such other information as the Attorney General may reasonably require.
-- **(f)** Not later than November 1 of each even-numbered fiscal year, the Attorney General shall submit to the Committee on the Judiciary of the House of Representatives and the Committee on the Judiciary of the Senate a report that contains a compilation of the information contained in the reports submitted under subsection (e).
-- **(g)**
-  - **(1)** There are authorized to be appropriated to carry out this section $10,000,000 for each of fiscal years 2023 through 2027.
-  - **(2)** Of the amount made available under paragraph (1) in any fiscal year, not more than 5 percent may be used for evaluation, monitoring, technical assistance, salaries, and administrative expenses.
+- **(f)** Reports to Congress Not later than November 1 of each even-numbered fiscal year, the Attorney General shall submit to the Committee on the Judiciary of the House of Representatives and the Committee on the Judiciary of the Senate a report that contains a compilation of the information contained in the reports submitted under subsection (e).
+- **(g)** Authorization of appropriations
+  - **(1)** In general There are authorized to be appropriated to carry out this section $10,000,000 for each of fiscal years 2023 through 2027.
+  - **(2)** Limitation Of the amount made available under paragraph (1) in any fiscal year, not more than 5 percent may be used for evaluation, monitoring, technical assistance, salaries, and administrative expenses.
 
 ## Source Credit
 
 *([Pub. L. 117–103, div. W, title XIV, § 1401](https://www.govinfo.gov/link/plaw/117/public/103), Mar. 15, 2022, [136 Stat. 945](https://www.govinfo.gov/link/statute/136/945).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in subsec. (a)(3), means div. W of Pub. L. 117–103, section 2(a)(1) of which amended section 12291(a) of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section not effective until Oct. 1 of the first fiscal year beginning after Mar. 15, 2022, see section 4(a) of div. W of Pub. L. 117–103, set out as a note under section 6851 of Title 15, Commerce and Trade.
+Definitions For definitions of terms used in this section, see section 12291 of this title, as made applicable by section 2(b) of div. W of Pub. L. 117–103, which is set out as a note under section 12291 of this title.

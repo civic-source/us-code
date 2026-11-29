@@ -3,9 +3,9 @@ title: "Section 3075 - “Function” and “Department of Defense” defined"
 usc_title: 50
 usc_section: "3075"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3075"
-generated_at: "2026-11-23T21:26:39.008Z"
+generated_at: "2026-11-29T16:08:28.929Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *(July 26, 1947, ch. 343, title III, § 308, [61 Stat. 509](https://www.govinfo.gov/link/statute/61/509); Aug. 10, 1949, ch. 412, § 12(e), [63 Stat. 591](https://www.govinfo.gov/link/statute/63/591); [Pub. L. 116–92, div. E, title LXVII, § 6742(b)(10)](https://www.govinfo.gov/link/plaw/116/public/92), Dec. 20, 2019, [133 Stat. 2240](https://www.govinfo.gov/link/statute/133/2240).)*
+
+## Notes
+
+Editorial Notes
+References in Text Title II of this Act, referred to in subsec. (b), means title II of the National Security Act of 1947, act July 26, 1947, ch. 343, 61 Stat. 499. Section 201(d) of title II, which was formerly classified to section 408 of this title prior to editorial reclassification and renumbering as section 3005 of this title, was repealed by Pub. L. 87–651, § 307, Sept. 7, 1962, 76 Stat. 526. Section 201, enacted by Pub. L. 116–92, div. E, title LXVII, § 6742(b)(6), 133 Stat. 2240, is classified to section 3005 of this title. Sections 205(c), 206(a), and 207(c) of title II, renumbered sections 205(b), 206, and 207 by Pub. L. 116–92, div. E, title LXVII, § 6742(b)(7)–(9), 133 Stat. 2240, were formerly classified to section 409 of this title prior to editorial reclassification and renumbering as section 3004 of this title. For complete classification of title II to the Code, see Tables.
+Codification Section was formerly classified to section 410 of this title prior to editorial reclassification and renumbering as this section, and to section 171n of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 6, 1966, 80 Stat. 378.
+Amendments 2019—Subsec. (a). Pub. L. 116–92 substituted “sections 3002, 3021, 3023, 3025, and 3073 of this title” for “this Act”. 1949—Subsec. (b). Act Aug. 10, 1949, substituted definition of “Department of Defense” for definition of “budget program”.

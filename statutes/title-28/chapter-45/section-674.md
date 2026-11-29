@@ -3,9 +3,9 @@ title: "Section 674 - Librarian"
 usc_title: 28
 usc_section: "674"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 674"
-generated_at: "2026-11-23T21:26:01.071Z"
+generated_at: "2026-11-29T16:07:57.675Z"
 status: "active"
 ---
 
@@ -19,3 +19,9 @@ status: "active"
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 919](https://www.govinfo.gov/link/statute/62/919); [Pub. L. 92–310, title II, § 206(d)](https://www.govinfo.gov/link/plaw/92/public/310), June 6, 1972, [86 Stat. 203](https://www.govinfo.gov/link/statute/86/203).)*
+
+## Notes
+
+Historical and Revision Notes This section gives statutory recognition to the office of librarian. For many years the Court has appointed its librarian directly through the Chief Justice, rather than through the marshal. Other members of the library staff are appointed by the librarian, with the approval of the Chief Justice. Under this section the marshal will not be required to certify to expenditures for some 2,000 books bought for the library each year but this will be the duty of the librarian.
+Editorial Notes
+Amendments 1972—Subsec. (d). Pub. L. 92–310 struck out sentence which required the librarian to furnish a bond.

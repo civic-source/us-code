@@ -3,9 +3,9 @@ title: "Section 8432c - Contributions of certain persons reemployed after servic
 usc_title: 5
 usc_section: "8432c"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8432c"
-generated_at: "2026-11-23T21:25:23.423Z"
+generated_at: "2026-11-29T16:07:21.575Z"
 status: "active"
 ---
 
@@ -34,4 +34,12 @@ status: "active"
 
 ## Source Credit
 
-*(Added [Pub. L. 106–113, div. B, § 1000(a)(7) [div. A, title III, § 334(a)]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1536](https://www.govinfo.gov/link/statute/113/1536), 1501A–440.)*
+*(Added [Pub. L. 106–113, div. B, § 1000(a)(7) \[div. A, title III, § 334(a)\]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1536](https://www.govinfo.gov/link/statute/113/1536), 1501A–440.)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text The Foreign Service Act of 1980, referred to in subsec. (a)(1), (3), is Pub. L. 96–465, Oct. 17, 1980, 94 Stat. 2071. Subchapters I and II of chapter 8 of the Act probably mean subchapters I and II of chapter 8 of title I of the Act which are classified generally to parts I (§ 4041 et seq.) and II (§ 4071 et seq.), respectively, of subchapter VIII of chapter 52 of Title 22, Foreign Relations and Intercourse. For complete classification of this Act to the Code, see Short Title note set out under section 3901 of Title 22 and Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 106–113, div. B, § 1000(a)(7) [div. A, title III, § 334(c)], Nov. 29, 1999, 113 Stat. 1536, 1501A–441, provided that: “The amendment made by subsection (a) [enacting this section] shall apply to persons reemployed on or after the date of enactment of this Act [Nov. 29, 1999].”

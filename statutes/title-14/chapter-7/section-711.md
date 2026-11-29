@@ -3,9 +3,9 @@ title: "Section 711 - Coast Guard officers as attachés to missions"
 usc_title: 14
 usc_section: "711"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 711"
-generated_at: "2026-11-23T21:25:35.382Z"
+generated_at: "2026-11-29T16:07:33.891Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Commissioned officers may, with the consent of the Secretary of State, be regula
 ## Source Credit
 
 *(Aug. 4, 1949, ch. 393, [63 Stat. 507](https://www.govinfo.gov/link/statute/63/507), § 150; renumbered § 711, [Pub. L. 115–282, title I, § 106(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4203](https://www.govinfo.gov/link/statute/132/4203).)*
+
+## Notes
+
+Historical and Revision Notes Experience since the war has indicated the necessity for making provision for the assignment of Coast Guard officers to diplomatic missions in those foreign countries which are extensively engaged in maritime commerce with the United States. This is largely the result of duties in connection with inspection of merchant vessels. This section authorizes the designation, with the consent of the State Department, of Coast Guard officers to be officially attached to diplomatic missions of the United States. Although Coast Guard advice on Coast Guard matters is always available to our diplomatic missions, in those locations where such advice and information are frequently sought, it is felt that the most effective utilization of Coast Guard services would be achieved by having Coast Guard officers attached to such missions. Provision for customs officers to be attached to diplomatic missions is contained in the act of March 4, 1923, as amended, 42 Stat. 1453 (title 19, U.S.C., 1946 ed., § 6). Before the transfer in 1939 of the Foreign Agriculture Service to the State Department, representatives of the Bureau of Agricultural Economics of the Department of Agriculture stationed abroad were agricultural attachés. Act of June 5, 1930, 46 Stat. 498 (title 7, U.S.C., 1946 ed., § 542(a)). 81st Congress, House Report No. 557.
+Editorial Notes
+Prior Provisions A prior section 711 was renumbered section 3712 of this title.
+Amendments 2018—Pub. L. 115–282 renumbered section 150 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Official Representation Items in Support of the Coast Guard Attaché Program Pub. L. 113–126, title III, § 312, July 7, 2014, 128 Stat. 1399, provided that: “Notwithstanding any other limitation on the amount of funds that may be used for official representation items, the Secretary of Homeland Security may use funds made available to the Secretary through the National Intelligence Program for necessary expenses for intelligence analysis and operations coordination activities for official representation items in support of the Coast Guard Attaché Program.”

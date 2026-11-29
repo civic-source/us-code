@@ -3,9 +3,9 @@ title: "Section 824 - Authorization of appropriations"
 usc_title: 30
 usc_section: "824"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 824"
-generated_at: "2026-11-23T21:26:00.393Z"
+generated_at: "2026-11-29T16:07:55.825Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ There are authorized to be appropriated, out of any moneys in the Treasury not o
 ## Source Credit
 
 *([Pub. L. 91–173, title I, § 114](https://www.govinfo.gov/link/plaw/91/public/173), as added [Pub. L. 95–164, title II, § 201](https://www.govinfo.gov/link/plaw/95/public/164), Nov. 9, 1977, [91 Stat. 1315](https://www.govinfo.gov/link/statute/91/1315).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 120 days after Nov. 9, 1977, see section 307 of Pub. L. 95–164, set out as an Effective Date of 1977 Amendment note under section 801 of this title.

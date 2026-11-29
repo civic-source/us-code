@@ -3,9 +3,9 @@ title: "Section 2 - Report of civil rights complaints, resolutions, and actions"
 usc_title: 7
 usc_section: "2"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2"
-generated_at: "2026-11-23T21:25:28.293Z"
+generated_at: "2026-11-29T16:07:26.422Z"
 status: "active"
 ---
 
@@ -13,14 +13,22 @@ status: "active"
 
 Each year, the Secretary shall—
 
-  - **(1)** prepare a report that describes, for each agency of the Department of Agriculture—
-    - **(A)** the number of civil rights complaints filed that relate to the agency, including whether a complaint is a program complaint or an employment complaint;
-    - **(B)** the length of time the agency took to process each civil rights complaint;
-    - **(C)** the number of proceedings brought against the agency, including the number of complaints described in paragraph (1) that were resolved with a finding of discrimination; and
-    - **(D)** the number and type of personnel actions taken by the agency following resolution of civil rights complaints;
-  - **(2)** submit to the Committee on Agriculture of the House of Representatives and the Committee on Agriculture, Nutrition, and Forestry of the Senate a copy of the report; and
-  - **(3)** make the report available to the public by posting the report on the website of the Department.
+- **(1)** prepare a report that describes, for each agency of the Department of Agriculture—
+  - **(A)** the number of civil rights complaints filed that relate to the agency, including whether a complaint is a program complaint or an employment complaint;
+  - **(B)** the length of time the agency took to process each civil rights complaint;
+  - **(C)** the number of proceedings brought against the agency, including the number of complaints described in paragraph (1) that were resolved with a finding of discrimination; and
+  - **(D)** the number and type of personnel actions taken by the agency following resolution of civil rights complaints;
+- **(2)** submit to the Committee on Agriculture of the House of Representatives and the Committee on Agriculture, Nutrition, and Forestry of the Senate a copy of the report; and
+- **(3)** make the report available to the public by posting the report on the website of the Department.
 
 ## Source Credit
 
 *([Pub. L. 110–234, title XIV, § 14010](https://www.govinfo.gov/link/plaw/110/public/234), May 22, 2008, [122 Stat. 1447](https://www.govinfo.gov/link/statute/122/1447); [Pub. L. 110–246, § 4(a)](https://www.govinfo.gov/link/plaw/110/public/246), title XIV, § 14010, June 18, 2008, [122 Stat. 1664](https://www.govinfo.gov/link/statute/122/1664), 2209.)*
+
+## Notes
+
+Editorial Notes
+Codification Pub. L. 110–234 and Pub. L. 110–246 enacted identical sections. Pub. L. 110–234 was repealed by section 4(a) of Pub. L. 110–246.
+Statutory Notes and Related Subsidiaries
+Effective Date Enactment of this section and repeal of Pub. L. 110–234 by Pub. L. 110–246 effective May 22, 2008, the date of enactment of Pub. L. 110–234, see section 4 of Pub. L. 110–246, set out as a note under section 8701 of this title.
+Definition of “Secretary” “Secretary” as meaning the Secretary of Agriculture, see section 8701 of this title.

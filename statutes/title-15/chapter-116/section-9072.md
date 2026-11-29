@@ -3,20 +3,28 @@ title: "Section 9072 - Pandemic relief for aviation workers"
 usc_title: 15
 usc_section: "9072"
 chapter: 116
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 9072"
-generated_at: "2026-11-23T21:25:40.132Z"
+generated_at: "2026-11-29T16:07:38.581Z"
 status: "active"
 ---
 
 # § 9072. Pandemic relief for aviation workers
 
-- **(a)** Notwithstanding any other provision of law, to preserve aviation jobs and compensate air carrier industry workers, the Secretary shall provide financial assistance that shall exclusively be used for the continuation of payment of employee wages, salaries, and benefits to—
+- **(a)** Financial assistance for employee wages, salaries, and benefits Notwithstanding any other provision of law, to preserve aviation jobs and compensate air carrier industry workers, the Secretary shall provide financial assistance that shall exclusively be used for the continuation of payment of employee wages, salaries, and benefits to—
   - **(1)** passenger air carriers, in an aggregate amount up to $25,000,000,000;
   - **(2)** cargo air carriers, in the aggregate amount up to $4,000,000,000; and
   - **(3)** contractors, in an aggregate amount up to $3,000,000,000.
-- **(b)** Notwithstanding any other provision of law, the Secretary, may use $67,000,000 of the funds made available under section 9080(a) 1 1 So in original. There is no subsec. (a) in section 9080 of this title . of this title for costs and administrative expenses associated with providing financial assistance under this part.
+- **(b)** Administrative expenses Notwithstanding any other provision of law, the Secretary, may use $67,000,000 of the funds made available under section 9080(a) 1 1 So in original. There is no subsec. (a) in section 9080 of this title. of this title for costs and administrative expenses associated with providing financial assistance under this part.
 
 ## Source Credit
 
 *([Pub. L. 116–136, div. A, title IV, § 4112](https://www.govinfo.gov/link/plaw/116/public/136), Mar. 27, 2020, [134 Stat. 498](https://www.govinfo.gov/link/statute/134/498); [Pub. L. 117–328, div. LL, § 102(d)(1)(B)](https://www.govinfo.gov/link/plaw/117/public/328), Dec. 29, 2022, [136 Stat. 6103](https://www.govinfo.gov/link/statute/136/6103).)*
+
+## Notes
+
+1 So in original. There is no subsec. (a) in section 9080 of this title.
+Editorial Notes
+Amendments 2022—Subsec. (b). Pub. L. 117–328 substituted “$67,000,000” for “$100,000,000”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2022 Amendment Amendment by Pub. L. 117–328 effective upon issuance of guidance or the promulgation of a rule by the Secretary of the Treasury, in consultation with the Secretary of Transportation, see section 102(c) of Pub. L. 117–328, set out as a note under secton 802 of Title 42, The Public Health and Welfare.

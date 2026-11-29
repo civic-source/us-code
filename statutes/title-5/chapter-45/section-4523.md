@@ -3,9 +3,9 @@ title: "Section 4523 - Award authority"
 usc_title: 5
 usc_section: "4523"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 4523"
-generated_at: "2026-11-23T21:25:23.195Z"
+generated_at: "2026-11-29T16:07:21.283Z"
 status: "active"
 ---
 
@@ -19,4 +19,10 @@ status: "active"
 
 ## Source Credit
 
-*(Added [Pub. L. 101–509, title V, § 529 [title IV, § 408(a)]](https://www.govinfo.gov/link/plaw/101/public/509), Nov. 5, 1990, [104 Stat. 1427](https://www.govinfo.gov/link/statute/104/1427), 1467.)*
+*(Added [Pub. L. 101–509, title V, § 529 \[title IV, § 408(a)\]](https://www.govinfo.gov/link/plaw/101/public/509), Nov. 5, 1990, [104 Stat. 1427](https://www.govinfo.gov/link/statute/104/1427), 1467.)*
+
+## Notes
+
+1 So in original. Probably should be “subsection”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1992, see section 529 [title IV, § 408(d)] of Pub. L. 101–509, set out as a note under section 4521 of this title.

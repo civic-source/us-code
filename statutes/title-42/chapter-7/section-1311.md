@@ -3,9 +3,9 @@ title: "Section 1311 - Public assistance payments to legal representatives"
 usc_title: 42
 usc_section: "1311"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1311"
-generated_at: "2026-11-23T21:26:31.236Z"
+generated_at: "2026-11-29T16:08:21.913Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ For purposes of subchapters I, X, XIV, and XVI, and part A of subchapter IV, pay
 ## Source Credit
 
 *(Aug. 14, 1935, ch. 531, title XI, § 1111, as added [Pub. L. 85–840, title V, § 511(a)](https://www.govinfo.gov/link/plaw/85/public/840), Aug. 28, 1958, [72 Stat. 1051](https://www.govinfo.gov/link/statute/72/1051); amended [Pub. L. 87–543, title I, § 141(d)](https://www.govinfo.gov/link/plaw/87/public/543), July 25, 1962, [76 Stat. 205](https://www.govinfo.gov/link/statute/76/205); [Pub. L. 90–248, title II, § 241(c)(3)](https://www.govinfo.gov/link/plaw/90/public/248), Jan. 2, 1968, [81 Stat. 917](https://www.govinfo.gov/link/statute/81/917).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1968—Pub. L. 90–248 struck out “IV,” after “I,” and inserted “and part A of subchapter IV,” after “XVI,”. 1962—Pub. L. 87–543 inserted reference to subchapter XVI.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 85–840, title V, § 511(b), Aug. 28, 1958, 72 Stat. 1052, provided that: “The amendment made by subsection (a) [enacting this section] shall be applicable in the case of payments to legal representatives by any State made after June 30, 1958; and to such payments by any State made after December 31, 1955, and prior to July 1, 1958, if certifications for payment to such State have been made by the Secretary of Health, Education, and Welfare [now Health and Human Services] with respect thereto, or such State has presented to the Secretary a claim (and such other data as the Secretary may require) with respect thereto, prior to July 1, 1959.”

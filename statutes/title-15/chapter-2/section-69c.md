@@ -3,16 +3,16 @@ title: "Section 69c - False advertising and invoicing"
 usc_title: 15
 usc_section: "69c"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 69c"
-generated_at: "2026-11-23T21:25:39.492Z"
+generated_at: "2026-11-29T16:07:37.818Z"
 status: "active"
 ---
 
 # § 69c. False advertising and invoicing
 
 - **(a)** For the purposes of this subchapter, a fur product or fur shall be considered to be falsely or deceptively advertised if any advertisement, representation, public announcement, or notice which is intended to aid, promote, or assist directly or indirectly in the sale or offering for sale of such fur product or fur—
-  - **(1)** does not show the name or names (as set forth in the Fur Products Name Guide) of the animal or animals that produced the fur, and such qualifying statement as may be required pursuant to section 69e(c) of this title ;
+  - **(1)** does not show the name or names (as set forth in the Fur Products Name Guide) of the animal or animals that produced the fur, and such qualifying statement as may be required pursuant to section 69e(c) of this title;
   - **(2)** does not show that the fur is used fur or that the fur product contains used fur, when such is the fact;
   - **(3)** does not show that the fur product or fur is bleached, dyed, or otherwise artificially colored fur when such is the fact;
   - **(4)** does not show that the fur product is composed in whole or in substantial part of paws, tails, bellies, or waste fur, when such is the fact;
@@ -20,7 +20,7 @@ status: "active"
   - **(6)** does not show the name of the country of origin of any imported furs or those contained in a fur product.
 - **(b)** For the purposes of this subchapter, a fur product or fur shall be considered to be falsely or deceptively invoiced—
   - **(1)** if such fur product or fur is not invoiced to show—
-    - **(A)** the name or names (as set forth in the Fur Products Name Guide) of the animal or animals that produced the fur, and such qualifying statement as may be required pursuant to section 69e(c) of this title ;
+    - **(A)** the name or names (as set forth in the Fur Products Name Guide) of the animal or animals that produced the fur, and such qualifying statement as may be required pursuant to section 69e(c) of this title;
     - **(B)** that the fur product contains or is composed of used fur, when such is the fact;
     - **(C)** that the fur product contains or is composed of bleached, dyed, or otherwise artificially colored fur, when such is the fact;
     - **(D)** that the fur product is composed in whole or in substantial part of paws, tails, bellies, or waste fur, when such is the fact;

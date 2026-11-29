@@ -3,28 +3,28 @@ title: "Section 6250b - Conditions for release; plan"
 usc_title: 42
 usc_section: "6250b"
 chapter: 77
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6250b"
-generated_at: "2026-11-23T21:26:32.858Z"
+generated_at: "2026-11-29T16:08:23.325Z"
 status: "active"
 ---
 
 # § 6250b. Conditions for release; plan
 
-- **(a)** The Secretary may sell products from the Reserve only upon a finding by the President that there is a severe energy supply interruption. Such a finding may be made only if he determines that—
+- **(a)** Finding The Secretary may sell products from the Reserve only upon a finding by the President that there is a severe energy supply interruption. Such a finding may be made only if he determines that—
   - **(1)** a dislocation in the heating oil market has resulted from such interruption; or
   - **(2)** a circumstance, other than that described in paragraph (1), exists that constitutes a regional supply shortage of significant scope and duration and that action taken under this section would assist directly and significantly in reducing the adverse impact of such shortage.
-- **(b)** For purposes of this section a “dislocation in the heating oil market” shall be deemed to occur only when—
+- **(b)** Definition For purposes of this section a “dislocation in the heating oil market” shall be deemed to occur only when—
   - **(1)** The price differential between crude oil, as reflected in an industry daily publication such as “Platt’s Oilgram Price Report” or “Oil Daily” and No. 2 heating oil, as reported in the Energy Information Administration’s retail price data for the Northeast, increases by more than 60 percent over its 5-year rolling average for the months of mid-October through March (considered as a heating season average), and continues for 7 consecutive days; and
   - **(2)** The price differential continues to increase during the most recent week for which price information is available.
-- **(c)** The Secretary shall conduct a continuing evaluation of the residential price data supplied by the Energy Information Administration for the Northeast and data on crude oil prices from published sources.
-- **(d)** After consultation with the heating oil industry, the Secretary shall determine procedures governing the release of petroleum distillate from the Reserve. The procedures shall provide that—
+- **(c)** Continuing evaluation The Secretary shall conduct a continuing evaluation of the residential price data supplied by the Energy Information Administration for the Northeast and data on crude oil prices from published sources.
+- **(d)** Release of petroleum distillate After consultation with the heating oil industry, the Secretary shall determine procedures governing the release of petroleum distillate from the Reserve. The procedures shall provide that—
   - **(1)** the Secretary may—
     - **(A)** sell petroleum distillate from the Reserve through a competitive process, or
     - **(B)** enter into exchange agreements for the petroleum distillate that results 1 1 So in original. Probably should be “result”. in the Secretary receiving a greater volume of petroleum distillate as repayment than the volume provided to the acquirer;
   - **(2)** in all such sales or exchanges, the Secretary shall receive revenue or its equivalent in petroleum distillate that provides the Department with fair market value. At no time may the oil be sold or exchanged resulting in a loss of revenue or value to the United States; and
   - **(3)** the Secretary shall only sell or dispose of the oil in the Reserve to entities customarily engaged in the sale and distribution of petroleum distillate.
-- **(e)** Within 45 days of November 9, 2000 , the Secretary shall transmit to the President and, if the President approves, to the Congress a plan describing—
+- **(e)** Plan Within 45 days of November 9, 2000, the Secretary shall transmit to the President and, if the President approves, to the Congress a plan describing—
   - **(1)** the acquisition of storage and related facilities or storage services for the Reserve, including the potential use of storage facilities not currently in use;
   - **(2)** the acquisition of petroleum distillate for storage in the Reserve;
   - **(3)** the anticipated methods of disposition of petroleum distillate from the Reserve;
@@ -35,3 +35,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 94–163, title I, § 183](https://www.govinfo.gov/link/plaw/94/public/163), as added [Pub. L. 106–469, title II, § 201(a)(3)](https://www.govinfo.gov/link/plaw/106/public/469), Nov. 9, 2000, [114 Stat. 2035](https://www.govinfo.gov/link/statute/114/2035); amended [Pub. L. 109–58, title III, § 301(d)](https://www.govinfo.gov/link/plaw/109/public/58), Aug. 8, 2005, [119 Stat. 684](https://www.govinfo.gov/link/statute/119/684).)*
+
+## Notes
+
+1 So in original. Probably should be “result”.
+Editorial Notes
+Amendments 2005—Subsec. (b)(1). Pub. L. 109–58 substituted “by more than 60 percent over its 5-year rolling average for the months of mid-October through March (considered as a heating season average)” for “by more tan 60 percent over its 5 year rolling average for the months of mid-October through March”.

@@ -1,13 +1,19 @@
 ---
-title: "Section 1614 - Repealed. Pub. L. 96–221, title VI, § 616(b) , Mar. 31, 1980 , 94 Stat. 182"
+title: "Section 1614 - Repealed. Pub. L. 96–221, title VI, § 616(b), Mar. 31, 1980, 94 Stat. 182"
 usc_title: 15
 usc_section: "1614"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1614"
-generated_at: "2026-11-23T21:25:39.839Z"
+generated_at: "2026-11-29T16:07:38.259Z"
 status: "repealed"
 ---
 
-# § 1614. Repealed. Pub. L. 96–221, title VI, § 616(b) , Mar. 31, 1980 , 94 Stat. 182
+# § 1614. Repealed. Pub. L. 96–221, title VI, § 616(b), Mar. 31, 1980, 94 Stat. 182
 
+
+## Notes
+
+Section, Pub. L. 90–321, title I, § 115, as added Pub. L. 93–495, title IV, § 413(a), Oct. 28, 1974, 88 Stat. 1520, related to liability of assignees. See section 1641 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective on expiration of two years and six months after Mar. 31, 1980, with all regulations, forms, and clauses required to be prescribed to be promulgated at least one year prior to such effective date, and allowing any creditor to comply with any amendments, in accordance with the regulations, forms, and clauses prescribed by the Board prior to such effective date, see section 625 of Pub. L. 96–221, set out as an Effective Date of 1980 Amendment note under section 1602 of this title.

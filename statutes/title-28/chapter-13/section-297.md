@@ -3,9 +3,9 @@ title: "Section 297 - Assignment of judges to courts of the freely associated co
 usc_title: 28
 usc_section: "297"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 297"
-generated_at: "2026-11-23T21:26:01.034Z"
+generated_at: "2026-11-29T16:07:57.595Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 100–702, title X, § 1022(1)](https://www.govinfo.gov/link/plaw/100/public/702), Nov. 19, 1988, [102 Stat. 4672](https://www.govinfo.gov/link/statute/102/4672); amended [Pub. L. 112–149, § 3](https://www.govinfo.gov/link/plaw/112/public/149), July 26, 2012, [126 Stat. 1145](https://www.govinfo.gov/link/statute/126/1145).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2012—Subsec. (a). Pub. L. 112–149 substituted “circuit, district, magistrate, or territorial judge of a court” for “circuit or district judge”.

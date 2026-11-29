@@ -3,9 +3,9 @@ title: "Section 7002 - Authorization of appropriations"
 usc_title: 7
 usc_section: "7002"
 chapter: 98
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 7002"
-generated_at: "2026-11-23T21:25:28.410Z"
+generated_at: "2026-11-29T16:07:26.583Z"
 status: "active"
 ---
 

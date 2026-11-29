@@ -3,16 +3,16 @@ title: "Section 7471 - Suspension or termination"
 usc_title: 7
 usc_section: "7471"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 7471"
-generated_at: "2026-11-23T21:25:28.431Z"
+generated_at: "2026-11-29T16:07:26.609Z"
 status: "active"
 ---
 
 # § 7471. Suspension or termination
 
-- **(a)** If the Secretary finds that an order issued under section 7463 of this title , or a provision of the order, obstructs or does not tend to effectuate the purposes of this subchapter, the Secretary shall suspend or terminate the operation of the order or provision.
-- **(b)** The suspension or termination of any order, or any provision of an order, shall not be considered an order under this subchapter.
+- **(a)** In general If the Secretary finds that an order issued under section 7463 of this title, or a provision of the order, obstructs or does not tend to effectuate the purposes of this subchapter, the Secretary shall suspend or terminate the operation of the order or provision.
+- **(b)** Limitation The suspension or termination of any order, or any provision of an order, shall not be considered an order under this subchapter.
 
 ## Source Credit
 

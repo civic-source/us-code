@@ -3,9 +3,9 @@ title: "Section 1265 - In-place toxic pollutants"
 usc_title: 33
 usc_section: "1265"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 1265"
-generated_at: "2026-11-23T21:26:11.362Z"
+generated_at: "2026-11-29T16:08:06.627Z"
 status: "active"
 ---
 

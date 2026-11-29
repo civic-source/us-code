@@ -3,15 +3,15 @@ title: "Section 11374 - Eligible activities"
 usc_title: 42
 usc_section: "11374"
 chapter: 119
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 11374"
-generated_at: "2026-11-23T21:26:33.416Z"
+generated_at: "2026-11-29T16:08:23.770Z"
 status: "active"
 ---
 
 # § 11374. Eligible activities
 
-- **(a)** Assistance provided under section 11372 of this title may be used for the following activities:
+- **(a)** In general Assistance provided under section 11372 of this title may be used for the following activities:
   - **(1)** The renovation, major rehabilitation, or conversion of buildings to be used as emergency shelters.
   - **(2)** The provision of essential services related to emergency shelter or street outreach, including services concerned with employment, health, education, family support services for homeless youth, substance abuse services, victim services, or mental health services, if—
     - **(A)** such essential services have not been provided by the local government during any part of the immediately preceding 12-month period or the Secretary determines that the local government is in a severe financial deficit; or
@@ -21,10 +21,20 @@ status: "active"
   - **(5)** Housing relocation or stabilization services for homeless individuals or families or individuals or families at risk of homelessness, including housing search, mediation or outreach to property owners, legal services, credit repair, providing security or utility deposits, utility payments, rental assistance for a final month at a location, assistance with moving costs, or other activities that are effective at—
     - **(A)** stabilizing individuals and families in their current housing; or
     - **(B)** quickly moving such individuals and families to other permanent housing.
-- **(b)** A grantee of assistance provided under section 11372 of this title for any fiscal year may not use an amount of such assistance for activities described in paragraphs (1) through (3) of subsection (a) that exceeds the greater of—
+- **(b)** Maximum allocation for emergency shelter activities A grantee of assistance provided under section 11372 of this title for any fiscal year may not use an amount of such assistance for activities described in paragraphs (1) through (3) of subsection (a) that exceeds the greater of—
   - **(1)** 60 percent of the aggregate amount of such assistance provided for the grantee for such fiscal year; or
   - **(2)** the amount expended by such grantee for such activities during fiscal year 1 1 So in original. Probably should be “the fiscal year”. most recently completed before the effective date under section 1503 of the Homeless Emergency Assistance and Rapid Transition to Housing Act of 2009.
 
 ## Source Credit
 
 *([Pub. L. 100–77, title IV, § 415](https://www.govinfo.gov/link/plaw/100/public/77), as added [Pub. L. 111–22, div. B, title II, § 1202](https://www.govinfo.gov/link/plaw/111/public/22), May 20, 2009, [123 Stat. 1679](https://www.govinfo.gov/link/statute/123/1679).)*
+
+## Notes
+
+1 So in original. Probably should be “the fiscal year”.
+Editorial Notes
+References in Text The effective date under section 1503 of the Homeless Emergency Assistance and Rapid Transition to Housing Act of 2009, referred to in subsec. (b)(2), is the effective date under section 1503 of div. B of Pub. L. 111–22, set out as an Effective Date of 2009 Amendment note under section 11302 of this title.
+Prior Provisions A prior section 11374, Pub. L. 100–77, title IV, § 415, formerly § 414, July 22, 1987, 101 Stat. 497; Pub. L. 100–628, title IV, §§ 422, 423(a), Nov. 7, 1988, 102 Stat. 3231; Pub. L. 101–625, title VIII, § 832(c), (d), (f)(6), Nov. 28, 1990, 104 Stat. 4360, 4361; Pub. L. 102–550, title XIV, § 1402(e), Oct. 28, 1992, 106 Stat. 4013; Pub. L. 104–330, title V, § 506(a)(4), Oct. 26, 1996, 110 Stat. 4044; Pub. L. 106–377, § 1(a)(1) [title II, § 229(b)], Oct. 27, 2000, 114 Stat. 1441, 1441A–31; renumbered § 415, Pub. L. 111–22, div. B, title II, § 1201(3), May 20, 2009, 123 Stat. 1678, which related to assistance used for activities relating to emergency shelter for homeless individuals, was repealed by Pub. L. 111–22, div. B, title II, § 1202, May 20, 2009, 123 Stat. 1679. Another prior section 415 of Pub. L. 100–77 was renumbered section 416 and is classified to section 11375 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the earlier of 18 months after May 20, 2009, or 3 months after publication of certain final regulations by Secretary of Housing and Urban Development, see section 1503 of Pub. L. 111–22, set out as an Effective Date of 2009 Amendment note under section 11302 of this title.
+Report by Comptroller General Pub. L. 100–628, title IV, § 423(b), Nov. 7, 1988, 102 Stat. 3232, required the Comptroller General to conduct a study and report to Congress not later than 1 year after Nov. 7, 1988, on programs to prevent homelessness implemented by grantees.

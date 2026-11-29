@@ -3,9 +3,9 @@ title: "Section 480 - Possessing counterfeit foreign obligations or securities"
 usc_title: 18
 usc_section: "480"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 480"
-generated_at: "2026-11-23T21:25:43.964Z"
+generated_at: "2026-11-29T16:07:41.090Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, within the United States, knowingly and with intent to defraud, possess
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 707](https://www.govinfo.gov/link/statute/62/707); [Pub. L. 103–322, title XXXIII, § 330016(1)(H)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147); [Pub. L. 107–56, title III, § 375(c)](https://www.govinfo.gov/link/plaw/107/public/56), Oct. 26, 2001, [115 Stat. 341](https://www.govinfo.gov/link/statute/115/341).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 274 (Mar. 4, 1909, ch. 321, § 160, 35 Stat. 1118). Mandatory punishment provision was rephrased in the alternative. Changes were also made in phraseology.
+Editorial Notes
+Amendments 2001—Pub. L. 107–56 substituted “20 years” for “one year”. 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $1,000”.

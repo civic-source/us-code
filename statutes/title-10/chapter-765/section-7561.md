@@ -3,9 +3,9 @@ title: "Section 7561 - Rations"
 usc_title: 10
 usc_section: "7561"
 chapter: 765
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 7561"
-generated_at: "2026-11-23T21:25:32.870Z"
+generated_at: "2026-11-29T16:07:31.574Z"
 status: "active"
 ---
 
@@ -18,9 +18,9 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 4561(a) 4561(b) 4561(c) 4561(d) | 10:724. 10:1195a (as applicable to issue). 10:716b. 10:725. 10:726. | R.S. 1141 (as applicable to issue); June 28, 1950, ch. 383, § 402(a) , 64 Stat. 272 . Feb. 2, 1901, ch. 192, § 40 , 31 Stat. 758 . |
-|  |  | R.S. 1293; July 16, 1892, ch. 195 (last 15 words before proviso under “Subsistence of the Army”), 27 Stat. 178 . |
-|  |  | Mar. 2, 1907, ch. 2511 (1st proviso under “Subsistence Department”), 34 Stat. 1165 . R.S. 1175. |
+| 4561(a) 4561(b) 4561(c) 4561(d) | 10:724. 10:1195a (as applicable to issue). 10:716b. 10:725. 10:726. | R.S. 1141 (as applicable to issue); June 28, 1950, ch. 383, § 402(a), 64 Stat. 272. Feb. 2, 1901, ch. 192, § 40, 31 Stat. 758. |
+|  |  | R.S. 1293; July 16, 1892, ch. 195 (last 15 words before proviso under “Subsistence of the Army”), 27 Stat. 178. |
+|  |  | Mar. 2, 1907, ch. 2511 (1st proviso under “Subsistence Department”), 34 Stat. 1165. R.S. 1175. |
 
 
 Historical and Revision Notes
@@ -52,3 +52,13 @@ Mar. 2, 1907, ch. 2511
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 255, § 4561; renumbered § 7561, [Pub. L. 115–232, div. A, title VIII, § 808(d)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1839](https://www.govinfo.gov/link/statute/132/1839).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 4561(a) 4561(b) 4561(c) 4561(d) 10:724. 10:1195a (as applicable to issue). 10:716b. 10:725. 10:726. R.S. 1141 (as applicable to issue); June 28, 1950, ch. 383, § 402(a), 64 Stat. 272. Feb. 2, 1901, ch. 192, § 40, 31 Stat. 758. R.S. 1293; July 16, 1892, ch. 195 (last 15 words before proviso under “Subsistence of the Army”), 27 Stat. 178. Mar. 2, 1907, ch. 2511 (1st proviso under “Subsistence Department”), 34 Stat. 1165. R.S. 1175. In subsection (a), the words “the components, and the quantities thereof” are substituted for the words “the kinds and quantities of the component articles”. The words “substitutive” and “a due regard” are omitted as surplusage. In subsection (b), the words “the components of the Army ration” are substituted for the words “such supplies as enter into the composition of the ration”. In subsection (c), the words “on active duty” are inserted for clarity. The words “under such regulations as may be prescribed by the Secretary of the Army”, in 10:725, are omitted, since the Secretary has inherent authority to issue regulations appropriate to exercising his statutory functions. The words “or reserve”, “prescribed for use on emergent occasions”, and “furnished”, in 10:725, are omitted as surplusage. In subsection (d), the words “Such quantities of” and “may be allowed” are omitted as surplusage.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 4561 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Executive Documents
+Delegation of Authority Authority of President under subsec. (a) of this section to prescribe uniform military ration applicable to Army delegated to Secretary of Defense by section 3(a) of Ex. Ord. No. 12781, Nov. 20, 1991, 56 F.R. 59203, set out as a note under section 301 of Title 3, The President.

@@ -3,9 +3,9 @@ title: "Section 3447 - Effect of transfers"
 usc_title: 20
 usc_section: "3447"
 chapter: 48
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 3447"
-generated_at: "2026-11-23T21:25:47.411Z"
+generated_at: "2026-11-29T16:07:44.552Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The transfer of a function or office from an officer or agency to the Secretary 
 ## Source Credit
 
 *([Pub. L. 96–88, title III, § 306](https://www.govinfo.gov/link/plaw/96/public/88), formerly § 307, Oct. 17, 1979, [93 Stat. 681](https://www.govinfo.gov/link/statute/93/681); renumbered § 306, [Pub. L. 103–382, title II, § 271(a)(2)](https://www.govinfo.gov/link/plaw/103/public/382), Oct. 20, 1994, [108 Stat. 3929](https://www.govinfo.gov/link/statute/108/3929).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 306 of Pub. L. 96–88 was renumbered section 305 and is classified to section 3446 of this title.

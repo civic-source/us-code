@@ -3,22 +3,27 @@ title: "Section 7274l - Authority to transfer certain Department of Energy prope
 usc_title: 42
 usc_section: "7274l"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 7274l"
-generated_at: "2026-11-23T21:26:33.060Z"
+generated_at: "2026-11-29T16:08:23.456Z"
 status: "active"
 ---
 
 # § 7274l. Authority to transfer certain Department of Energy property
 
-- **(a)**
+- **(a)** Authority to transfer
   - **(1)** Notwithstanding any other provision of law, the Secretary of Energy may transfer, for consideration, all right, title, and interest of the United States in and to the property referred to in subsection (b) to any person if the Secretary determines that such transfer will mitigate the adverse economic consequences that might otherwise arise from the closure of a Department of Energy facility.
   - **(2)** The amount of consideration received by the United States for a transfer under paragraph (1) may be less than the fair market value of the property transferred if the Secretary determines that the receipt of such lesser amount by the United States is in accordance with the purpose of such transfer under this section.
   - **(3)** The Secretary may require any additional terms and conditions with respect to a transfer of property under paragraph (1) that the Secretary determines appropriate to protect the interests of the United States.
-- **(b)** Property referred to in subsection (a) is the following property of the Department of Energy that is located at a Department of Energy facility to be closed or reconfigured:
+- **(b)** Covered property Property referred to in subsection (a) is the following property of the Department of Energy that is located at a Department of Energy facility to be closed or reconfigured:
   - **(1)** The personal property and equipment at the facility that the Secretary determines to be excess to the needs of the Department of Energy.
   - **(2)** Any personal property and equipment at the facility (other than the property and equipment referred to in paragraph (1)) the replacement cost of which does not exceed an amount equal to 110 percent of the costs of relocating the property or equipment to another facility of the Department of Energy.
 
 ## Source Credit
 
 *([Pub. L. 103–160, div. C, title XXXI, § 3155](https://www.govinfo.gov/link/plaw/103/public/160), Nov. 30, 1993, [107 Stat. 1953](https://www.govinfo.gov/link/statute/107/1953).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the National Defense Authorization Act for Fiscal Year 1994, and not as part of the Department of Energy Organization Act which comprises this chapter.

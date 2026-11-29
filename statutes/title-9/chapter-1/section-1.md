@@ -3,9 +3,9 @@ title: "Section 1 - “Maritime transactions” and “commerce” defined; exce
 usc_title: 9
 usc_section: "1"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "9 U.S.C. § 1"
-generated_at: "2026-11-23T21:25:24.634Z"
+generated_at: "2026-11-29T16:07:22.793Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ status: "active"
 ## Source Credit
 
 *(July 30, 1947, ch. 392, [61 Stat. 670](https://www.govinfo.gov/link/statute/61/670).)*
+
+## Notes
+
+Derivation Act Feb. 12, 1925, ch. 213, § 1, 43 Stat. 883.
+Statutory Notes and Related Subsidiaries
+Short Title of 2022 Amendment Pub. L. 117–90, § 1, Mar. 3, 2022, 136 Stat. 26, provided that: “This Act [enacting chapter 4 of this title, amending sections 2, 208, and 307 of this title, and enacting provisions set out as a note under section 401 of this title] may be cited as the ‘Ending Forced Arbitration of Sexual Assault and Sexual Harassment Act of 2021’.”

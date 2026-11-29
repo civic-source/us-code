@@ -3,9 +3,9 @@ title: "Section 59r - Trent River, Craven County, North Carolina"
 usc_title: 33
 usc_section: "59r"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 59r"
-generated_at: "2026-11-23T21:26:11.284Z"
+generated_at: "2026-11-29T16:08:06.496Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Those portions of the Trent River in the city of New Bern, county of Craven, Sta
 ## Source Credit
 
 *([Pub. L. 96–520, § 3](https://www.govinfo.gov/link/plaw/96/public/520), Dec. 12, 1980, [94 Stat. 3036](https://www.govinfo.gov/link/statute/94/3036).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Public Works and Transportation of House of Representatives treated as referring to Committee on Transportation and Infrastructure of House of Representatives by section 1(a) of Pub. L. 104–14, set out as a note preceding section 21 of Title 2, The Congress.

@@ -3,9 +3,9 @@ title: "Section 403g - Establishment; minimum area"
 usc_title: 16
 usc_section: "403g"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 403g"
-generated_at: "2026-11-23T21:25:51.424Z"
+generated_at: "2026-11-29T16:07:46.622Z"
 status: "active"
 ---
 

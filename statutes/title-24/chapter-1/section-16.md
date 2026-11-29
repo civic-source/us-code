@@ -3,9 +3,9 @@ title: "Section 16 - Allowance of rations to Navy hospitals"
 usc_title: 24
 usc_section: "16"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "24 U.S.C. § 16"
-generated_at: "2026-11-23T21:25:53.404Z"
+generated_at: "2026-11-29T16:07:48.798Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ For every Navy officer, seaman, or marine admitted into a Navy hospital, the ins
 ## Source Credit
 
 *(R.S. § 4812.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 4812 derived from act Feb. 26, 1811, ch. 26, § 5, 2 Stat. 650.

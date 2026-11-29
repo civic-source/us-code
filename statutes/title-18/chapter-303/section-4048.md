@@ -3,15 +3,15 @@ title: "Section 4048 - Fees for health care services for prisoners"
 usc_title: 18
 usc_section: "4048"
 chapter: 303
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 4048"
-generated_at: "2026-11-23T21:25:44.236Z"
+generated_at: "2026-11-29T16:07:41.383Z"
 status: "active"
 ---
 
 # § 4048. Fees for health care services for prisoners
 
-- **(a)** In this section—
+- **(a)** Definitions.— In this section—
   - **(1)** the term “account” means the trust fund account (or institutional equivalent) of a prisoner;
   - **(2)** the term “Director” means the Director of the Bureau of Prisons;
   - **(3)** the term “health care provider” means any person who is—
@@ -25,67 +25,41 @@ status: "active"
   - **(5)** the term “prisoner” means—
     - **(A)** any individual who is incarcerated in an institution under the jurisdiction of the Bureau of Prisons; or
     - **(B)** any other individual, as designated by the Director, who has been charged with or convicted of an offense against the United States.
-- **(b)**
-  - **(1)** The Director, in accordance with this section and with such regulations as the Director shall promulgate to carry out this section, may assess and collect a fee for health care services provided in connection with each health care visit requested by a prisoner.
-  - **(2)** The Director may not assess or collect a fee under this section for preventative health care services, emergency services, prenatal care, diagnosis or treatment of chronic infectious diseases, mental health care, or substance abuse treatment, as determined by the Director.
-- **(c)** Each fee assessed under this section shall be collected by the Director from the account of—
+- **(b)** Fees for Health Care Services.—
+  - **(1)** In general.— The Director, in accordance with this section and with such regulations as the Director shall promulgate to carry out this section, may assess and collect a fee for health care services provided in connection with each health care visit requested by a prisoner.
+  - **(2)** Exclusion.— The Director may not assess or collect a fee under this section for preventative health care services, emergency services, prenatal care, diagnosis or treatment of chronic infectious diseases, mental health care, or substance abuse treatment, as determined by the Director.
+- **(c)** Persons Subject to Fee.— Each fee assessed under this section shall be collected by the Director from the account of—
   - **(1)** the prisoner receiving health care services in connection with a health care visit described in subsection (b)(1); or
   - **(2)** in the case of health care services provided in connection with a health care visit described in subsection (b)(1) that results from an injury inflicted on a prisoner by another prisoner, the prisoner who inflicted the injury, as determined by the Director.
-- **(d)** Any fee assessed and collected under this section shall be in an amount of not less than $1.
-- **(e)** Notwithstanding any other provision of law, the consent of a prisoner shall not be required for the collection of a fee from the account of the prisoner under this section. However, each such prisoner shall be given a reasonable opportunity to dispute the amount of the fee or whether the prisoner qualifies under an exclusion under this section.
-- **(f)** Nothing in this section may be construed to permit any refusal of treatment to a prisoner on the basis that—
+- **(d)** Amount of Fee.— Any fee assessed and collected under this section shall be in an amount of not less than $1.
+- **(e)** No Consent Required.— Notwithstanding any other provision of law, the consent of a prisoner shall not be required for the collection of a fee from the account of the prisoner under this section. However, each such prisoner shall be given a reasonable opportunity to dispute the amount of the fee or whether the prisoner qualifies under an exclusion under this section.
+- **(f)** No Refusal of Treatment For Financial Reasons.— Nothing in this section may be construed to permit any refusal of treatment to a prisoner on the basis that—
   - **(1)** the account of the prisoner is insolvent; or
   - **(2)** the prisoner is otherwise unable to pay a fee assessed under this section.
-- **(g)**
-  - **(1)** Amounts collected by the Director under this section from a prisoner subject to an order of restitution issued pursuant to section 3663 or 3663A shall be paid to victims in accordance with the order of restitution.
-  - **(2)** Of amounts collected by the Director under this section from prisoners not subject to an order of restitution issued pursuant to section 3663 or 3663A—
-    - **(A)** 75 percent shall be deposited in the Crime Victims Fund established under section 1402 of the Victims of Crime Act of 1984 ( 42 U.S.C. 10601 ); 1 1 See References in Text note below. and
+- **(g)** Use of Amounts.—
+  - **(1)** Restitution of specific victims.— Amounts collected by the Director under this section from a prisoner subject to an order of restitution issued pursuant to section 3663 or 3663A shall be paid to victims in accordance with the order of restitution.
+  - **(2)** Allocation of other amounts.— Of amounts collected by the Director under this section from prisoners not subject to an order of restitution issued pursuant to section 3663 or 3663A—
+    - **(A)** 75 percent shall be deposited in the Crime Victims Fund established under section 1402 of the Victims of Crime Act of 1984 (42 U.S.C. 10601); 1 1 See References in Text note below. and
     - **(B)** 25 percent shall be available to the Attorney General for administrative expenses incurred in carrying out this section.
-- **(h)** Each person who is or becomes a prisoner shall be provided with written and oral notices of the provisions of this section and the applicability of this section to the prisoner. Notwithstanding any other provision of this section, a fee under this section may not be assessed against, or collected from, such person—
+- **(h)** Notice to Prisoners of Law.— Each person who is or becomes a prisoner shall be provided with written and oral notices of the provisions of this section and the applicability of this section to the prisoner. Notwithstanding any other provision of this section, a fee under this section may not be assessed against, or collected from, such person—
   - **(1)** until the expiration of the 30-day period beginning on the date on which each prisoner in the prison system is provided with such notices; and
   - **(2)** for services provided before the expiration of such period.
-- **(i)** The regulations promulgated by the Director under subsection (b)(1), and any amendments to those regulations, shall not take effect until the expiration of the 30-day period beginning on the date on which each prisoner in the prison system is provided with written and oral notices of the provisions of those regulations (or amendments, as the case may be). A fee under this section may not be assessed against, or collected from, a prisoner pursuant to such regulations (or amendments, as the case may be) for services provided before the expiration of such period.
-- **(j)** Before the beginning of any period a proposed regulation under this section is open to public comment, the Director shall provide written and oral notice of the provisions of that proposed regulation to groups that advocate on behalf of Federal prisoners and to each prisoner subject to such proposed regulation.
-- **(k)** Not later than 1 year after the date of the enactment of the Federal Prisoner Health Care Copayment Act of 2000, and annually thereafter, the Director shall transmit to Congress a report, which shall include—
+- **(i)** Notice to Prisoners of Regulations.— The regulations promulgated by the Director under subsection (b)(1), and any amendments to those regulations, shall not take effect until the expiration of the 30-day period beginning on the date on which each prisoner in the prison system is provided with written and oral notices of the provisions of those regulations (or amendments, as the case may be). A fee under this section may not be assessed against, or collected from, a prisoner pursuant to such regulations (or amendments, as the case may be) for services provided before the expiration of such period.
+- **(j)** Notice Before Public Comment Period.— Before the beginning of any period a proposed regulation under this section is open to public comment, the Director shall provide written and oral notice of the provisions of that proposed regulation to groups that advocate on behalf of Federal prisoners and to each prisoner subject to such proposed regulation.
+- **(k)** Reports to Congress.— Not later than 1 year after the date of the enactment of the Federal Prisoner Health Care Copayment Act of 2000, and annually thereafter, the Director shall transmit to Congress a report, which shall include—
   - **(1)** a description of the amounts collected under this section during the preceding 12-month period;
   - **(2)** an analysis of the effects of the implementation of this section, if any, on the nature and extent of heath care visits by prisoners;
   - **(3)** an itemization of the cost of implementing and administering the program;
   - **(4)** a description of current inmate health status indicators as compared to the year prior to enactment; and
   - **(5)** a description of the quality of health care services provided to inmates during the preceding 12-month period, as compared with the quality of those services provided during the 12-month period ending on the date of the enactment of such Act.
-- **(l)** The Bureau of Prisons shall provide comprehensive coverage for services relating to human immunodeficiency virus (HIV) and acquired immune deficiency syndrome (AIDS) to each Federal prisoner in the custody of the Bureau of Prisons when medically appropriate. The Bureau of Prisons may not assess or collect a fee under this section for providing such coverage.
-
-Definitions
-
-Fees for Health Care Services.—
-
-In general
-
-Exclusion
-
-Persons Subject to Fee
-
-Amount of Fee
-
-No Consent Required
-
-No Refusal of Treatment For Financial Reasons
-
-Use of Amounts.—
-
-Restitution of specific victims
-
-Allocation of other amounts
-
-Notice to Prisoners of Law
-
-Notice to Prisoners of Regulations
-
-Notice Before Public Comment Period
-
-Reports to Congress
-
-Comprehensive HIV/AIDS Services Required
+- **(l)** Comprehensive HIV/AIDS Services Required.— The Bureau of Prisons shall provide comprehensive coverage for services relating to human immunodeficiency virus (HIV) and acquired immune deficiency syndrome (AIDS) to each Federal prisoner in the custody of the Bureau of Prisons when medically appropriate. The Bureau of Prisons may not assess or collect a fee under this section for providing such coverage.
 
 ## Source Credit
 
 *(Added [Pub. L. 106–294, § 2(a)](https://www.govinfo.gov/link/plaw/106/public/294), Oct. 12, 2000, [114 Stat. 1038](https://www.govinfo.gov/link/statute/114/1038).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 1402 of the Victims of Crime Act of 1984, referred to in subsec. (g)(2)(A), is section 1402 of chapter XIV of title II of Pub. L. 98–473, which was classified to section 10601 of Title 42, The Public Health and Welfare, prior to editorial reclassification as section 20101 of Title 34, Crime Control and Law Enforcement. The date of the enactment of the Federal Prisoner Health Care Copayment Act of 2000, referred to in subsec. (k), is the date of enactment of Pub. L. 106–294, which was approved Oct. 12, 2000.

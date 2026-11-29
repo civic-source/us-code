@@ -3,9 +3,9 @@ title: "Section 1720 - Canceled stamps and envelopes"
 usc_title: 18
 usc_section: "1720"
 chapter: 83
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1720"
-generated_at: "2026-11-23T21:25:44.090Z"
+generated_at: "2026-11-29T16:07:41.207Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever uses or attempts to use in payment of postage, any canceled postage stam
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 783](https://www.govinfo.gov/link/statute/62/783); [Pub. L. 103–322, title XXXIII, § 330016(1)(G)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 328 (Mar. 4, 1909, ch. 321, § 205, 35 Stat. 1127). Reference to persons causing or procuring was omitted as unnecessary in view of definition of “principal” in section 2 of this title. Minor verbal changes were made.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $500” in two places in last par.

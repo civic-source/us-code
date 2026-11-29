@@ -3,17 +3,24 @@ title: "Section 678 - Rule of construction"
 usc_title: 42
 usc_section: "678"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 678"
-generated_at: "2026-11-23T21:26:31.172Z"
+generated_at: "2026-11-29T16:08:21.861Z"
 status: "active"
 ---
 
 # § 678. Rule of construction
 
-Nothing in this part shall be construed as precluding State courts from exercising their discretion to protect the health and safety of children in individual cases, including cases other than those described in section 671(a)(15)(D) of this title .
+Nothing in this part shall be construed as precluding State courts from exercising their discretion to protect the health and safety of children in individual cases, including cases other than those described in section 671(a)(15)(D) of this title.
 
 
 ## Source Credit
 
 *(Aug. 14, 1935, ch. 531, title IV, § 478, as added [Pub. L. 105–89, title I, § 101(d)](https://www.govinfo.gov/link/plaw/105/public/89), Nov. 19, 1997, [111 Stat. 2117](https://www.govinfo.gov/link/statute/111/2117).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 678, act Aug. 14, 1935, ch. 531, title IV, § 478, as added Oct. 22, 1986, Pub. L. 99–514, title XVIII, § 1883(b)(10)(A), 100 Stat. 2917, excluded from AFDC unit child for whom foster care maintenance payments are made, prior to repeal by Pub. L. 101–508, title V, § 5052(b), (c), Nov. 5, 1990, 104 Stat. 1388–228, applicable with respect to benefits for months beginning on or after the first day of the sixth calendar month following November 1990.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Nov. 19, 1997, except as otherwise provided, with delay permitted if State legislation is required, see section 501 of Pub. L. 105–89, set out as an Effective Date of 1997 Amendments note under section 622 of this title.

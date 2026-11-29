@@ -3,9 +3,9 @@ title: "Section 875 - Emergency shelters; construction; contents; implementation
 usc_title: 30
 usc_section: "875"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 875"
-generated_at: "2026-11-23T21:26:00.398Z"
+generated_at: "2026-11-29T16:07:55.833Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary or an authorized representative of the Secretary may prescribe in 
 ## Source Credit
 
 *([Pub. L. 91–173, title III, § 315](https://www.govinfo.gov/link/plaw/91/public/173), Dec. 30, 1969, [83 Stat. 787](https://www.govinfo.gov/link/statute/83/787).)*
+
+## Notes
+
+Editorial Notes
+Effective Date Section operative 90 days after Dec. 30, 1969, except to the extent an earlier date is specifically provided for in Pub. L. 91–173, see section 509 of Pub. L. 91–173, set out as a note under section 801 of this title.
+Statutory Notes and Related Subsidiaries
+Regulations Pub. L. 110–161, div. G, title I, § 112(b), Dec. 26, 2007, 121 Stat. 2168, provided that: “Not later than June 15, 2008, the Secretary of Labor shall propose regulations pursuant to section 315 of the Federal Coal Mine Health and Safety Act of 1969 [30 U.S.C. 875], consistent with the recommendations of the National Institute for Occupational Safety and Health pursuant to section 13 of the MINER Act (Public Law 109–236) [120 Stat. 504], requiring rescue chambers, or facilities that afford at least the same measure of protection, in underground coal mines. The Secretary shall finalize the regulations not later than December 31, 2008.”

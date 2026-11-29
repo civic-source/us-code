@@ -3,11 +3,16 @@ title: "Section 3796kk - Transferred"
 usc_title: 42
 usc_section: "3796kk"
 chapter: 46
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3796kk"
-generated_at: "2026-11-23T21:26:32.600Z"
+generated_at: "2026-11-29T16:08:23.070Z"
 status: "transferred"
 ---
 
 # § 3796kk. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 3796kk was editorially reclassified as section 10511 of Title 34, Crime Control and Law Enforcement.

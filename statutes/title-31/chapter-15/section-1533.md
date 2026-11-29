@@ -3,9 +3,9 @@ title: "Section 1533 - Transfers of appropriations for salaries and expenses to 
 usc_title: 31
 usc_section: "1533"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 1533"
-generated_at: "2026-11-23T21:26:10.557Z"
+generated_at: "2026-11-29T16:08:04.925Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ An appropriation of an executive agency for salaries and expenses is available t
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1533 | 31:697. | June 2, 1951, ch. 121 , ch. XI(proviso immediately before heading “Independent Offices”), 65 Stat. 61 . |
+| 1533 | 31:697. | June 2, 1951, ch. 121, ch. XI(proviso immediately before heading “Independent Offices”), 65 Stat. 61. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ June 2, 1951, ch. 121
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 933](https://www.govinfo.gov/link/statute/96/933).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 1533 31:697. June 2, 1951, ch. 121, ch. XI(proviso immediately before heading “Independent Offices”), 65 Stat. 61. The words “executive agency” are substituted for “department, agency, or corporation, in the executive branch of the Government” because of section 102 of the revised title. The words “authority of this section” are substituted for “foregoing authority” for clarity.

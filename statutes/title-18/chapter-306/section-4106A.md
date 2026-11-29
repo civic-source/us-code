@@ -3,9 +3,9 @@ title: "Section 4106A - Transfer of offenders on parole; parole of offenders tra
 usc_title: 18
 usc_section: "4106A"
 chapter: 306
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 4106A"
-generated_at: "2026-11-23T21:25:44.239Z"
+generated_at: "2026-11-29T16:07:41.388Z"
 status: "active"
 ---
 
@@ -18,14 +18,22 @@ status: "active"
     - **(B)** In making such determination, the United States Parole Commission shall consider—
       - **(i)** any recommendation of the United States Probation Service, including any recommendation as to the applicable guideline range; and
       - **(ii)** any documents provided by the transferring country;
+
+      relating to that offender.
+
     - **(C)** The combined periods of imprisonment and supervised release that result from such determination shall not exceed the term of imprisonment imposed by the foreign court on that offender.
     - **(D)** The duties conferred on a United States probation officer with respect to a defendant by section 3552 of this title shall, with respect to an offender so transferred, be carried out by the United States Probation Service.
   - **(2)**
     - **(A)** A determination by the United States Parole Commission under this subsection may be appealed to the United States court of appeals for the circuit in which the offender is imprisoned at the time of the determination of such Commission. Notice of appeal must be filed not later than 45 days after receipt of notice of such determination.
     - **(B)** The court of appeals shall decide and dispose of the appeal in accordance with section 3742 of this title as though the determination appealed had been a sentence imposed by a United States district court.
   - **(3)** During the supervised release of an offender under this subsection, the United States district court for the district in which the offender resides shall supervise the offender.
-- **(c)** This section shall apply only to offenses committed on or after November 1, 1987 .
+- **(c)** This section shall apply only to offenses committed on or after November 1, 1987.
 
 ## Source Credit
 
 *(Added [Pub. L. 100–690, title VII, § 7101(a)](https://www.govinfo.gov/link/plaw/100/public/690), Nov. 18, 1988, [102 Stat. 4415](https://www.govinfo.gov/link/statute/102/4415); amended [Pub. L. 101–647, title XXXV](https://www.govinfo.gov/link/plaw/101/public/647), §§ 3599B, 3599C, Nov. 29, 1990, [104 Stat. 4931](https://www.govinfo.gov/link/statute/104/4931), 4932.)*
+
+## Notes
+
+Editorial Notes
+Amendments 1990—Pub. L. 101–647, § 3599B, inserted “of” before second reference to “offenders” in section catchline. Subsec. (b)(1)(C). Pub. L. 101–647, § 3599C, inserted period at end.

@@ -3,9 +3,9 @@ title: "Section 450o - Andrew Johnson National Historic Site; authorization"
 usc_title: 16
 usc_section: "450o"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 450o"
-generated_at: "2026-11-23T21:25:51.531Z"
+generated_at: "2026-11-29T16:07:46.735Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ When title to the site of the Andrew Johnson Homestead and the site of the tailo
 ## Source Credit
 
 *(Aug. 29, 1935, ch. 801, § 1, [49 Stat. 958](https://www.govinfo.gov/link/statute/49/958); [Pub. L. 88–197, § 1](https://www.govinfo.gov/link/plaw/88/public/197), Dec. 11, 1963, [77 Stat. 349](https://www.govinfo.gov/link/statute/77/349).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name “National historic site” substituted in text for “national monument” on authority of Pub. L. 88–197, which redesignated Andrew Johnson National Monument as Andrew Johnson National Historic Site.
+Executive Documents
+Establishment of Monument; Boundaries Monument and boundaries established by Presidential Proc. No. 2554, Apr. 27, 1942, 56 Stat. 1955.

@@ -3,25 +3,21 @@ title: "Section 150704 - National officers"
 usc_title: 36
 usc_section: "150704"
 chapter: 1507
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 150704"
-generated_at: "2026-11-23T21:26:13.653Z"
+generated_at: "2026-11-29T16:08:09.406Z"
 status: "active"
 ---
 
 # § 150704. National officers
 
-- **(a)** The national officers of the corporation are a president, a first vice president, a second vice president, a third vice president, a secretary, and a treasurer. The president is chairman of the board of directors and of the executive committee described in section 150705(d) of this title .
-- **(b)** The national officers are elected biennially from among the officers and members of the member agencies and organizations participating in the annual national conference on citizenship, by a majority vote of the agencies and organizations sending delegates to, and participating in, the conference.
+- **(a)** National Officers.— The national officers of the corporation are a president, a first vice president, a second vice president, a third vice president, a secretary, and a treasurer. The president is chairman of the board of directors and of the executive committee described in section 150705(d) of this title.
+- **(b)** Election.— The national officers are elected biennially from among the officers and members of the member agencies and organizations participating in the annual national conference on citizenship, by a majority vote of the agencies and organizations sending delegates to, and participating in, the conference.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 150704 | 36:437. | Aug. 13, 1953, ch. 427, § 7 , 67 Stat. 563 . |
+| 150704 | 36:437. | Aug. 13, 1953, ch. 427, § 7, 67 Stat. 563. |
 
-
-National Officers
-
-Election
 
 Historical and Revision Notes
 
@@ -34,3 +30,7 @@ Aug. 13, 1953, ch. 427, § 7
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1392](https://www.govinfo.gov/link/statute/112/1392).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 150704 36:437. Aug. 13, 1953, ch. 427, § 7, 67 Stat. 563. In subsection (b), the words “For the purposes of initiating the corporation, the national officers shall be elected within ten days of August 13, 1953, by the persons named in section 431 of this title, to serve until the final session of the next following annual conference. Thereafter” are omitted as obsolete. The words “one vote to each such agency and to each such organization” are omitted because section 150703(b) of the revised title already states that each of those agencies and organizations has one vote.

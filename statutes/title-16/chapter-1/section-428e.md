@@ -3,9 +3,9 @@ title: "Section 428e - Lands acquired declared national battlefield; name"
 usc_title: 16
 usc_section: "428e"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 428e"
-generated_at: "2026-11-23T21:25:51.510Z"
+generated_at: "2026-11-29T16:07:46.714Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Upon the ceding of jurisdiction by the Legislature of the State of Tennessee and
 ## Source Credit
 
 *(Mar. 26, 1928, ch. 248, § 6, [45 Stat. 368](https://www.govinfo.gov/link/statute/45/368); [Pub. L. 86–738, § 4](https://www.govinfo.gov/link/plaw/86/public/738), Sept. 8, 1960, [74 Stat. 876](https://www.govinfo.gov/link/statute/74/876).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name “Fort Donelson National Battlefield” and “battlefield” substituted in text for “Fort Donelson National Military Park” and “park”, respectively, in view of redesignation of Fort Donelson National Military Park as Fort Donelson National Battlefield by Pub. L. 86–738. See section 428n of this title.

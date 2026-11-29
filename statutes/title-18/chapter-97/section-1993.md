@@ -1,13 +1,17 @@
 ---
-title: "Section 1993 - Repealed. Pub. L. 109–177, title I, § 110(a) , Mar. 9, 2006 , 120 Stat. 205 ]"
+title: "Section 1993 - Repealed. Pub. L. 109–177, title I, § 110(a), Mar. 9, 2006, 120 Stat. 205]"
 usc_title: 18
 usc_section: "1993"
 chapter: 97
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1993"
-generated_at: "2026-11-23T21:25:44.112Z"
+generated_at: "2026-11-29T16:07:41.229Z"
 status: "repealed"
 ---
 
-# [§ 1993. Repealed. Pub. L. 109–177, title I, § 110(a) , Mar. 9, 2006 , 120 Stat. 205 ]
+# [§ 1993. Repealed. Pub. L. 109–177, title I, § 110(a), Mar. 9, 2006, 120 Stat. 205]
 
+
+## Notes
+
+Section, added Pub. L. 107–56, title VIII, § 801, Oct. 26, 2001, 115 Stat. 374; amended Pub. L. 108–21, title VI, § 609, Apr. 30, 2003, 117 Stat. 692; Pub. L. 109–59, title III, § 3042(a), Aug. 10, 2005, 119 Stat. 1639, related to terrorist attacks and other acts of violence against public transportation systems. See section 1992 of this title.

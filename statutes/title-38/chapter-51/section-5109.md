@@ -3,9 +3,9 @@ title: "Section 5109 - Independent medical opinions"
 usc_title: 38
 usc_section: "5109"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 5109"
-generated_at: "2026-11-23T21:26:16.814Z"
+generated_at: "2026-11-29T16:08:11.024Z"
 status: "active"
 ---
 
@@ -21,3 +21,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 100–687, div. A, title I, § 103(a)(1)](https://www.govinfo.gov/link/plaw/100/public/687), Nov. 18, 1988, [102 Stat. 4107](https://www.govinfo.gov/link/statute/102/4107), § 3009; renumbered § 5109, [Pub. L. 102–40, title IV, § 402(b)(1)](https://www.govinfo.gov/link/plaw/102/public/40), May 7, 1991, [105 Stat. 238](https://www.govinfo.gov/link/statute/105/238); amended [Pub. L. 102–83, § 4(a)(3)](https://www.govinfo.gov/link/plaw/102/public/83), (4), (b)(1), (2)(E), Aug. 6, 1991, [105 Stat. 404](https://www.govinfo.gov/link/statute/105/404), 405; [Pub. L. 115–55, § 2(j)](https://www.govinfo.gov/link/plaw/115/public/55), Aug. 23, 2017, [131 Stat. 1109](https://www.govinfo.gov/link/statute/131/1109).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2017—Subsec. (d). Pub. L. 115–55 added subsec. (d). 1991—Pub. L. 102–40 renumbered section 3009 of this title as this section. Subsec. (a). Pub. L. 102–83, § 4(b)(1), (2)(E), substituted “Secretary” for “Administrator” in two places. Pub. L. 102–83, § 4(a)(3), (4), substituted “Department” for “Veterans’ Administration” wherever appearing. Subsecs. (b), (c). Pub. L. 102–83, § 4(b)(1), (2)(E), substituted “Secretary” for “Administrator” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2017 Amendment Amendment by Pub. L. 115–55 applicable to all claims for which the Secretary of Veterans Affairs provides notice of a decision under section 5104 of this title on or after the later of 540 days after Aug. 23, 2017, or 30 days after the date on which the Secretary submits to Congress a certification of certain capabilities of the Department of Veterans Affairs to carry out the new appeals system established by Pub. L. 115–55 and to address appeals of decisions on legacy claims, with provision for early applicability of the new appeals system to certain claims, see section 2(x) of Pub. L. 115–55, set out as a note under section 101 of this title, and bracketed note thereunder.
+Effective Date Section effective Sept. 1, 1989, see section 401(a) of Pub. L. 100–687, set out as a note under section 7251 of this title.

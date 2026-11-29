@@ -3,9 +3,9 @@ title: "Section 12 - Maximum aggregate compensation"
 usc_title: 42
 usc_section: "12"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 12"
-generated_at: "2026-11-23T21:26:33.073Z"
+generated_at: "2026-11-29T16:08:23.473Z"
 status: "active"
 ---
 
@@ -16,4 +16,4 @@ For each individual whose illness or death serves as the basis for compensation 
 
 ## Source Credit
 
-*([Pub. L. 106–398, § 1 [div. C, title XXXVI, § 3683]](https://www.govinfo.gov/link/plaw/106/public/398), as added [Pub. L. 108–375, div. C, title XXXI, § 3161](https://www.govinfo.gov/link/plaw/108/public/375), Oct. 28, 2004, [118 Stat. 2184](https://www.govinfo.gov/link/statute/118/2184).)*
+*([Pub. L. 106–398, § 1 \[div. C, title XXXVI, § 3683\]](https://www.govinfo.gov/link/plaw/106/public/398), as added [Pub. L. 108–375, div. C, title XXXI, § 3161](https://www.govinfo.gov/link/plaw/108/public/375), Oct. 28, 2004, [118 Stat. 2184](https://www.govinfo.gov/link/statute/118/2184).)*

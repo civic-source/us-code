@@ -3,25 +3,21 @@ title: "Section 1306 - Use of foreign credits"
 usc_title: 31
 usc_section: "1306"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 1306"
-generated_at: "2026-11-23T21:26:10.545Z"
+generated_at: "2026-11-29T16:08:04.909Z"
 status: "active"
 ---
 
 # § 1306. Use of foreign credits
 
-- **(a)** Foreign credits (including currencies) owed to or owned by the United States may be used by any agency for any purpose for which appropriations are made for the agency for the current fiscal year (including the carrying out of Acts requiring or authorizing the use of such credits), but only when reimbursement therefor is made to the Treasury from applicable appropriations of the agency.
-- **(b)** Credits described in subsection (a) that are received as exchanged allowances, or as the proceeds of the sale of personal property, may be used in whole or partial payment for the acquisition of similar items, to the extent and in the manner authorized by law, without reimbursement to the Treasury.
+- **(a)** In General.— Foreign credits (including currencies) owed to or owned by the United States may be used by any agency for any purpose for which appropriations are made for the agency for the current fiscal year (including the carrying out of Acts requiring or authorizing the use of such credits), but only when reimbursement therefor is made to the Treasury from applicable appropriations of the agency.
+- **(b)** Exception to Reimbursement Requirement.— Credits described in subsection (a) that are received as exchanged allowances, or as the proceeds of the sale of personal property, may be used in whole or partial payment for the acquisition of similar items, to the extent and in the manner authorized by law, without reimbursement to the Treasury.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1306 | 31:724. | July 15, 1952, ch. 758, § 1415 , 66 Stat. 662 . |
+| 1306 | 31:724. | July 15, 1952, ch. 758, § 1415, 66 Stat. 662. |
 
-
-In General
-
-Exception to Reimbursement Requirement
 
 Historical and Revision Notes
 
@@ -33,4 +29,13 @@ July 15, 1952, ch. 758, § 1415
 
 ## Source Credit
 
-*([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 918](https://www.govinfo.gov/link/statute/96/918); [Pub. L. 104–208, div. A, title I, § 101(f) [title VI, § 612(a)]](https://www.govinfo.gov/link/plaw/104/public/208), Sept. 30, 1996, [110 Stat. 3009–314](https://www.govinfo.gov/link/statute/110/3009), 3009–355.)*
+*([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 918](https://www.govinfo.gov/link/statute/96/918); [Pub. L. 104–208, div. A, title I, § 101(f) \[title VI, § 612(a)\]](https://www.govinfo.gov/link/plaw/104/public/208), Sept. 30, 1996, [110 Stat. 3009–314](https://www.govinfo.gov/link/statute/110/3009), 3009–355.)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 1306 31:724. July 15, 1952, ch. 758, § 1415, 66 Stat. 662. The words “are not available for expenditure by agencies except as provided annually in general appropriation laws” are substituted for “will not be available for expenditure by agencies of the United States after June 30, 1953, except as may be provided for annually in appropriation Acts” because of section 101 of the revised title.
+Editorial Notes
+Amendments 1996—Pub. L. 104–208 reenacted section catchline without change and amended text generally. Prior to amendment, text read as follows: “Foreign credits owed to or owned by the Treasury are not available for expenditure by agencies except as provided annually in general appropriation laws.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 1996 Amendment Pub. L. 104–208, div. A, title I, § 101(f) [title VI, § 612(b)], Sept. 30, 1996, 110 Stat. 3009–314, 3009–356, provided that: “The amendment made by this section [amending this section] shall take effect on the date of the enactment of this Act [Sept. 30, 1996] and shall apply thereafter.”
+Appropriations of Excess Currencies Pub. L. 102–391, title V, § 566, Oct. 6, 1992, 106 Stat. 1680, provided that: “The provisions of section 1306 of title 31, United States Code, shall not be waived to carry out the provisions of the Foreign Assistance Act of 1961 [22 U.S.C. 2151 et seq.] by any provision of law enacted after the date of enactment of this Act [Oct. 6, 1992] unless such provision makes specific reference to this section.” Similar provisions were contained in the following prior appropriations acts: Pub. L. 101–513, title V, § 570, Nov. 5, 1990, 104 Stat. 2041. Pub. L. 101–167, title V, § 583, Nov. 21, 1989, 103 Stat. 1251.

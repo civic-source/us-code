@@ -3,18 +3,18 @@ title: "Section 3361 - Strategy to respond to influence and information operatio
 usc_title: 22
 usc_section: "3361"
 chapter: 48
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 3361"
-generated_at: "2026-11-23T21:25:58.584Z"
+generated_at: "2026-11-29T16:07:53.704Z"
 status: "active"
 ---
 
 # § 3361. Strategy to respond to influence and information operations targeting Taiwan
 
-- **(a)** Not later than 180 days after December 23, 2022 , and annually thereafter for the following 5 years, the Secretary of State, in coordination with the Director of National Intelligence, shall develop and implement a strategy to respond to—
+- **(a)** In general Not later than 180 days after December 23, 2022, and annually thereafter for the following 5 years, the Secretary of State, in coordination with the Director of National Intelligence, shall develop and implement a strategy to respond to—
   - **(1)** covert, coercive, and corrupting activities carried out to advance the Chinese Communist Party’s “United Front” work related to Taiwan, including activities directed, coordinated, or otherwise supported by the United Front Work Department or its subordinate or affiliated entities; and
   - **(2)** information and disinformation campaigns, cyber attacks, and nontraditional propaganda measures supported by the Government of the People’s Republic of China and the Chinese Communist Party that are directed toward persons or entities in Taiwan.
-- **(b)** The strategy required under subsection (a) shall include descriptions of—
+- **(b)** Elements The strategy required under subsection (a) shall include descriptions of—
   - **(1)** the proposed response to propaganda and disinformation campaigns by the People’s Republic of China and cyber-intrusions targeting Taiwan, including—
     - **(A)** assistance in building the capacity of Taiwan’s public and private-sector entities to document and expose propaganda and disinformation supported by the Government of the People’s Republic of China, the Chinese Communist Party, or affiliated entities;
     - **(B)** assistance to enhance Taiwan’s ability to develop a holistic strategy to respond to sharp power operations, including election interference; and

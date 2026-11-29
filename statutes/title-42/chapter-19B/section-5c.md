@@ -3,17 +3,22 @@ title: "Section 5c - Non-Federal public bodies, installment construction payment
 usc_title: 42
 usc_section: "5c"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5c"
-generated_at: "2026-11-23T21:26:32.259Z"
+generated_at: "2026-11-29T16:08:22.805Z"
 status: "active"
 ---
 
 # § 1962d–5c. Non-Federal public bodies, installment construction payments
 
-- **(a)** In connection with any water resource development project, heretofore, herein, or hereafter authorized to be undertaken by the Secretary of the Army, the construction of which has not been initiated as of March 7, 1974 , where authorization requires that non-Federal public bodies make an agreed-upon cash contribution as part of their reimbursement to the Federal Government for construction costs, or a specific portion of the construction costs, and where there exists no other provision of law which would permit extended repayment for the construction costs or such specific portion of the construction costs involved, such non-Federal public bodies may make such repayment in annual installments during the period of construction.
-- **(b)** Upon the request of affected non-Federal public bodies, the Secretary of the Army is authorized to modify existing cost sharing agreements in order to effectuate the provisions of subsection (a) of this section.
+- **(a)** Annual installments during period of construction in absence of other provision for extended repayment In connection with any water resource development project, heretofore, herein, or hereafter authorized to be undertaken by the Secretary of the Army, the construction of which has not been initiated as of March 7, 1974, where authorization requires that non-Federal public bodies make an agreed-upon cash contribution as part of their reimbursement to the Federal Government for construction costs, or a specific portion of the construction costs, and where there exists no other provision of law which would permit extended repayment for the construction costs or such specific portion of the construction costs involved, such non-Federal public bodies may make such repayment in annual installments during the period of construction.
+- **(b)** Cost sharing; modification Upon the request of affected non-Federal public bodies, the Secretary of the Army is authorized to modify existing cost sharing agreements in order to effectuate the provisions of subsection (a) of this section.
 
 ## Source Credit
 
 *([Pub. L. 93–251, title I, § 40](https://www.govinfo.gov/link/plaw/93/public/251), Mar. 7, 1974, [88 Stat. 23](https://www.govinfo.gov/link/statute/88/23).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Water Resources Development Act of 1974, and not as part of the Water Resources Planning Act which comprises this chapter.

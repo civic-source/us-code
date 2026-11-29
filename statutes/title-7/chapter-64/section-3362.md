@@ -3,30 +3,38 @@ title: "Section 3362 - Distance education grants for insular areas"
 usc_title: 7
 usc_section: "3362"
 chapter: 64
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 3362"
-generated_at: "2026-11-23T21:25:28.335Z"
+generated_at: "2026-11-29T16:07:26.482Z"
 status: "active"
 ---
 
 # § 3362. Distance education grants for insular areas
 
-- **(a)** The Secretary may make competitive grants to eligible institutions in insular areas to strengthen the capacity of such institutions to carry out distance food and agricultural education programs using digital network technologies.
-- **(b)** Grants made under this section shall be used—
+- **(a)** In general The Secretary may make competitive grants to eligible institutions in insular areas to strengthen the capacity of such institutions to carry out distance food and agricultural education programs using digital network technologies.
+- **(b)** Use Grants made under this section shall be used—
   - **(1)** to acquire the equipment, instrumentation, networking capability, hardware and software, digital network technology, and infrastructure necessary to teach students and teachers about technology in the classroom;
   - **(2)** to develop and provide educational services (including faculty development) to prepare students or faculty seeking a degree or certificate that is approved by the State or a regional accrediting body recognized by the Secretary of Education;
   - **(3)** to provide teacher education, library and media specialist training, and preschool and teacher aid certification to individuals who seek to acquire or enhance technology skills in order to use technology in the classroom or instructional process;
   - **(4)** to implement a joint project to provide education regarding technology in the classroom with a local educational agency, community-based organization, national nonprofit organization, or business; or
   - **(5)** to provide leadership development to administrators, board members, and faculty of eligible institutions with institutional responsibility for technology education.
-- **(c)** Funds provided under this section shall not be used for the planning, acquisition, construction, rehabilitation, or repair of a building or facility.
-- **(d)** The Secretary may carry out this section in a manner that recognizes the different needs and opportunities for eligible institutions in the Atlantic and Pacific Oceans.
-- **(e)**
-  - **(1)** The Secretary may establish a requirement that an eligible institution receiving a grant under this section shall provide matching funds from non-Federal sources in an amount equal to not less than 50 percent of the grant.
-  - **(2)** If the Secretary establishes a matching requirement under paragraph (1), the Secretary shall retain an option to waive the requirement for an eligible institution for any fiscal year if the Secretary determines that the institution will be unlikely to meet the matching requirement for the fiscal year.
-- **(f)** There is authorized to be appropriated to carry out this section—
+- **(c)** Limitation on use of grant funds Funds provided under this section shall not be used for the planning, acquisition, construction, rehabilitation, or repair of a building or facility.
+- **(d)** Administration of program The Secretary may carry out this section in a manner that recognizes the different needs and opportunities for eligible institutions in the Atlantic and Pacific Oceans.
+- **(e)** Matching requirement
+  - **(1)** In general The Secretary may establish a requirement that an eligible institution receiving a grant under this section shall provide matching funds from non-Federal sources in an amount equal to not less than 50 percent of the grant.
+  - **(2)** Waivers If the Secretary establishes a matching requirement under paragraph (1), the Secretary shall retain an option to waive the requirement for an eligible institution for any fiscal year if the Secretary determines that the institution will be unlikely to meet the matching requirement for the fiscal year.
+- **(f)** Authorization of appropriations There is authorized to be appropriated to carry out this section—
   - **(1)** such sums as are necessary for each of fiscal years 2002 through 2013; and
   - **(2)** $2,000,000 for each of fiscal years 2014 through 2023.
 
 ## Source Credit
 
 *([Pub. L. 95–113, title XIV, § 1490](https://www.govinfo.gov/link/plaw/95/public/113), as added [Pub. L. 107–171, title VII, § 7503](https://www.govinfo.gov/link/plaw/107/public/171), May 13, 2002, [116 Stat. 464](https://www.govinfo.gov/link/statute/116/464); amended [Pub. L. 110–234, title VII, § 7143(a)](https://www.govinfo.gov/link/plaw/110/public/234), May 22, 2008, [122 Stat. 1232](https://www.govinfo.gov/link/statute/122/1232); [Pub. L. 110–246, § 4(a)](https://www.govinfo.gov/link/plaw/110/public/246), title VII, § 7143(a), June 18, 2008, [122 Stat. 1664](https://www.govinfo.gov/link/statute/122/1664), 1994; [Pub. L. 113–79, title VII, § 7127(a)](https://www.govinfo.gov/link/plaw/113/public/79), Feb. 7, 2014, [128 Stat. 877](https://www.govinfo.gov/link/statute/128/877); [Pub. L. 115–334, title VII, § 7136(a)](https://www.govinfo.gov/link/plaw/115/public/334), Dec. 20, 2018, [132 Stat. 4802](https://www.govinfo.gov/link/statute/132/4802).)*
+
+## Notes
+
+Editorial Notes
+Codification Pub. L. 110–234 and Pub. L. 110–246 made identical amendments to this section. The amendments by Pub. L. 110–234 were repealed by section 4(a) of Pub. L. 110–246.
+Amendments 2018—Subsec. (f)(2). Pub. L. 115–334 substituted “2023” for “2018”. 2014—Subsec. (a). Pub. L. 113–79, § 7127(a)(1), struck out “or noncompetitive” after “competitive”. Subsec. (f). Pub. L. 113–79, § 7127(a)(2), substituted “section—” for “section such sums as may be necessary for each of fiscal years 2002 through 2012.” and added pars. (1) and (2). 2008—Subsec. (f). Pub. L. 110–246, § 7143(a), substituted “2012” for “2007”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2008 Amendment Amendment of this section and repeal of Pub. L. 110–234 by Pub. L. 110–246 effective May 22, 2008, the date of enactment of Pub. L. 110–234, see section 4 of Pub. L. 110–246, set out as an Effective Date note under section 8701 of this title.

@@ -3,9 +3,9 @@ title: "Section 77ttt - Hearings by Commission"
 usc_title: 15
 usc_section: "77ttt"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 77ttt"
-generated_at: "2026-11-23T21:25:39.516Z"
+generated_at: "2026-11-29T16:07:37.865Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Hearings may be public and may be held before the Commission, any member or memb
 ## Source Credit
 
 *(May 27, 1933, ch. 38, title III, § 320, as added Aug. 3, 1939, ch. 411, [53 Stat. 1174](https://www.govinfo.gov/link/statute/53/1174).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions For transfer of functions of Securities and Exchange Commission, with certain exceptions, to Chairman of such Commission, see Reorg. Plan No. 10 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3175, 64 Stat. 1265, set out under section 78d of this title.

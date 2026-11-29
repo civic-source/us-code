@@ -3,17 +3,24 @@ title: "Section 2514 - Authorization for appropriations"
 usc_title: 15
 usc_section: "2514"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 2514"
-generated_at: "2026-11-23T21:25:39.930Z"
+generated_at: "2026-11-29T16:07:38.372Z"
 status: "active"
 ---
 
 # § 2514. Authorization for appropriations
 
-- **(a)** There are authorized to be appropriated to the Secretary of Energy, for purposes of carrying out this chapter, (1) not to exceed $30,000,000 for the fiscal year ending September 30, 1977 , except that at least $10,000,000 of such authorization shall be allocated for battery research and development; (2) not to exceed $40,000,000 for the fiscal year ending September 30, 1978 ; (3) not to exceed $25,000,000 for the fiscal year ending September 30, 1979 ; (4) not to exceed $20,000,000 for the fiscal year ending September 30, 1980 ; and (5) not to exceed $45,000,000 for the fiscal year ending September 30, 1981 . Any amount appropriated pursuant to this section shall remain available until expended, and any amount authorized for any fiscal year prior to the fiscal year ending September 30, 1981 , but not appropriated, may be appropriated for any succeeding fiscal year through the fiscal year ending September 30, 1983 .
-- **(b)** Any moneys received by the Secretary of Energy from vehicle sales or leases or other activities under this chapter may be retained and used for purposes of carrying out this chapter, notwithstanding the provisions of section 3302(b) of title 31 , and may remain available until expended; but the amount authorized to be appropriated for any fiscal year under subsection (a) shall be reduced by the amount of the moneys so received in that year.
+- **(a)** There are authorized to be appropriated to the Secretary of Energy, for purposes of carrying out this chapter, (1) not to exceed $30,000,000 for the fiscal year ending September 30, 1977, except that at least $10,000,000 of such authorization shall be allocated for battery research and development; (2) not to exceed $40,000,000 for the fiscal year ending September 30, 1978; (3) not to exceed $25,000,000 for the fiscal year ending September 30, 1979; (4) not to exceed $20,000,000 for the fiscal year ending September 30, 1980; and (5) not to exceed $45,000,000 for the fiscal year ending September 30, 1981. Any amount appropriated pursuant to this section shall remain available until expended, and any amount authorized for any fiscal year prior to the fiscal year ending September 30, 1981, but not appropriated, may be appropriated for any succeeding fiscal year through the fiscal year ending September 30, 1983.
+- **(b)** Any moneys received by the Secretary of Energy from vehicle sales or leases or other activities under this chapter may be retained and used for purposes of carrying out this chapter, notwithstanding the provisions of section 3302(b) of title 31, and may remain available until expended; but the amount authorized to be appropriated for any fiscal year under subsection (a) shall be reduced by the amount of the moneys so received in that year.
 
 ## Source Credit
 
 *([Pub. L. 94–413, § 16](https://www.govinfo.gov/link/plaw/94/public/413), Sept. 17, 1976, [90 Stat. 1270](https://www.govinfo.gov/link/statute/90/1270); [Pub. L. 95–91, title III, § 301(a)](https://www.govinfo.gov/link/plaw/95/public/91), Aug. 4, 1977, [91 Stat. 577](https://www.govinfo.gov/link/statute/91/577).)*
+
+## Notes
+
+Editorial Notes
+Codification In subsec. (b), “section 3302(b) of title 31” substituted for “section 3617 of the Revised Statutes (31 U.S.C. 484)” on authority of Pub. L. 97–258, § 4(b), Sept. 13, 1982, 96 Stat. 1067, the first section of which enacted Title 31, Money and Finance.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions “Secretary of Energy” substituted in text for “Administrator” pursuant to section 301(a) of Pub. L. 95–91, see Codification note set out under section 2502 of this title.

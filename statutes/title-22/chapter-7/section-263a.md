@@ -3,9 +3,9 @@ title: "Section 263a - International Criminal Police Organization"
 usc_title: 22
 usc_section: "263a"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 263a"
-generated_at: "2026-11-23T21:25:58.331Z"
+generated_at: "2026-11-29T16:07:53.216Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Attorney General is authorized to accept and maintain, on behalf of the Unit
 ## Source Credit
 
 *(June 10, 1938, ch. 335, [52 Stat. 640](https://www.govinfo.gov/link/statute/52/640); [Pub. L. 85–768](https://www.govinfo.gov/link/plaw/85/public/768), Aug. 27, 1958, [72 Stat. 921](https://www.govinfo.gov/link/statute/72/921); [Pub. L. 90–159](https://www.govinfo.gov/link/plaw/90/public/159), Nov. 28, 1967, [81 Stat. 517](https://www.govinfo.gov/link/statute/81/517); [Pub. L. 92–380, § 1](https://www.govinfo.gov/link/plaw/92/public/380), Aug. 10, 1972, [86 Stat. 531](https://www.govinfo.gov/link/statute/86/531); [Pub. L. 93–468, § 1](https://www.govinfo.gov/link/plaw/93/public/468), Oct. 24, 1974, [88 Stat. 1422](https://www.govinfo.gov/link/statute/88/1422); [Pub. L. 95–624, § 21(a)](https://www.govinfo.gov/link/plaw/95/public/624), Nov. 9, 1978, [92 Stat. 3466](https://www.govinfo.gov/link/statute/92/3466).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1978—Pub. L. 95–624 substituted provision authorizing payment of all dues and expenses for membership of the United States out of sums authorized and appropriated for Department of Justice for provisions authorizing each participating department and agency to pay its pro rata share of expenses of such membership and forbidding total dues paid for such membership to exceed $120,000 per annum. 1974—Pub. L. 93–468 substituted “$120,000” for “$80,000”. 1972—Pub. L. 92–380 substituted “$80,000” for “$28,500”. 1967—Pub. L. 90–159 substituted “$28,500” for “$25,000”. 1958—Pub. L. 85–768 authorized the Attorney General to designate departments and agencies which may participate, on a pro rata share basis, in the United States representation with the International Criminal Police Organization, and increased from $1,500 to $25,000 per annum the amount of expenses which may be incurred by reason of United States membership.

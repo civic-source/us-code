@@ -3,16 +3,16 @@ title: "Section 70507 - Forfeitures"
 usc_title: 46
 usc_section: "70507"
 chapter: 705
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 70507"
-generated_at: "2026-11-23T21:26:37.365Z"
+generated_at: "2026-11-29T16:08:27.223Z"
 status: "active"
 ---
 
 # § 70507. Forfeitures
 
-- **(a)** Property described in section 511(a) of the Comprehensive Drug Abuse Prevention and Control Act of 1970 ( 21 U.S.C. 881(a) ) that is used or intended for use to commit, or to facilitate the commission of, an offense under section 70503 or 70508 of this title may be seized and forfeited in the same manner that similar property may be seized and forfeited under section 511 of that Act ( 21 U.S.C. 881 ).
-- **(b)** Practices commonly recognized as smuggling tactics may provide prima facie evidence of intent to use a vessel to commit, or to facilitate the commission of, an offense under section 70503 of this title , and may support seizure and forfeiture of the vessel, even in the absence of controlled substances aboard the vessel. The following indicia, among others, may be considered, in the totality of the circumstances, to be prima facie evidence that a vessel is intended to be used to commit, or to facilitate the commission of, such an offense:
+- **(a)** In General.— Property described in section 511(a) of the Comprehensive Drug Abuse Prevention and Control Act of 1970 (21 U.S.C. 881(a)) that is used or intended for use to commit, or to facilitate the commission of, an offense under section 70503 or 70508 of this title may be seized and forfeited in the same manner that similar property may be seized and forfeited under section 511 of that Act (21 U.S.C. 881).
+- **(b)** Prima Facie Evidence of Violation.— Practices commonly recognized as smuggling tactics may provide prima facie evidence of intent to use a vessel to commit, or to facilitate the commission of, an offense under section 70503 of this title, and may support seizure and forfeiture of the vessel, even in the absence of controlled substances aboard the vessel. The following indicia, among others, may be considered, in the totality of the circumstances, to be prima facie evidence that a vessel is intended to be used to commit, or to facilitate the commission of, such an offense:
   - **(1)** The construction or adaptation of the vessel in a manner that facilitates smuggling, including—
     - **(A)** the configuration of the vessel to ride low in the water or present a low hull profile to avoid being detected visually or by radar;
     - **(B)** the presence of any compartment or equipment that is built or fitted out for smuggling, not including items such as a safe or lock-box reasonably used for the storage of personal valuables;
@@ -32,12 +32,8 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 70507 | 46 App.:1904. | Pub. L. 96–350, § 4 , Sept. 15, 1980 , 94 Stat. 1160 ; Pub. L. 99–570, title III, § 3202 , Oct. 27, 1986 , 100 Stat. 3207–97 ; Pub. L. 99–640, § 17 , Nov. 10, 1986 , 100 Stat. 3554 ; Pub. L. 107–295, title IV, § 418(b) , Nov. 25, 2002 , 116 Stat. 2123 . |
+| 70507 | 46 App.:1904. | Pub. L. 96–350, § 4, Sept. 15, 1980, 94 Stat. 1160; Pub. L. 99–570, title III, § 3202, Oct. 27, 1986, 100 Stat. 3207–97; Pub. L. 99–640, § 17, Nov. 10, 1986, 100 Stat. 3554; Pub. L. 107–295, title IV, § 418(b), Nov. 25, 2002, 116 Stat. 2123. |
 
-
-In General
-
-Prima Facie Evidence of Violation
 
 Historical and Revision Notes
 
@@ -70,3 +66,9 @@ Nov. 25, 2002
 ## Source Credit
 
 *([Pub. L. 109–304, § 10(2)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1688](https://www.govinfo.gov/link/statute/120/1688); [Pub. L. 114–120, title III, § 314(d)](https://www.govinfo.gov/link/plaw/114/public/120), Feb. 8, 2016, [130 Stat. 59](https://www.govinfo.gov/link/statute/130/59).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 70507 46 App.:1904. Pub. L. 96–350, § 4, Sept. 15, 1980, 94 Stat. 1160; Pub. L. 99–570, title III, § 3202, Oct. 27, 1986, 100 Stat. 3207–97; Pub. L. 99–640, § 17, Nov. 10, 1986, 100 Stat. 3554; Pub. L. 107–295, title IV, § 418(b), Nov. 25, 2002, 116 Stat. 2123.
+Editorial Notes
+Amendments 2016—Subsec. (a). Pub. L. 114–120 substituted “section 70503 or 70508” for “section 70503”.

@@ -3,9 +3,9 @@ title: "Section 4501 - Congressional findings and declaration of policy"
 usc_title: 7
 usc_section: "4501"
 chapter: 76
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 4501"
-generated_at: "2026-11-23T21:25:28.345Z"
+generated_at: "2026-11-29T16:07:26.495Z"
 status: "active"
 ---
 
@@ -22,3 +22,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 98–180, title I, § 110](https://www.govinfo.gov/link/plaw/98/public/180), Nov. 29, 1983, [97 Stat. 1136](https://www.govinfo.gov/link/statute/97/1136); [Pub. L. 107–171, title I, § 1505(h)(1)](https://www.govinfo.gov/link/plaw/107/public/171), May 13, 2002, [116 Stat. 210](https://www.govinfo.gov/link/statute/116/210).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2002—Subsec. (b). Pub. L. 107–171 inserted “and on imported dairy products” after “commercial use” and struck out “produced in the United States” after “fluid milk and dairy products” in first sentence and inserted “or the right of any person to import dairy products” before period at end of second sentence.
+Statutory Notes and Related Subsidiaries
+Short Title For short title of title I of Pub. L. 98–180 as the “Dairy Production Stabilization Act of 1983”, see Short Title of 1983 Amendment note set out under section 1421 of this title.

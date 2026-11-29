@@ -3,9 +3,9 @@ title: "Section 4909 - Prohibited acts"
 usc_title: 42
 usc_section: "4909"
 chapter: 65
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4909"
-generated_at: "2026-11-23T21:26:32.699Z"
+generated_at: "2026-11-29T16:08:23.165Z"
 status: "active"
 ---
 
@@ -14,9 +14,9 @@ status: "active"
 - **(a)** Except as otherwise provided in subsection (b), the following acts or the causing thereof are prohibited:
   - **(1)** In the case of a manufacturer, to distribute in commerce any new product manufactured after the effective date of a regulation prescribed under section 4905 of this title which is applicable to such product, except in conformity with such regulation.
   - **(2)**
-    - **(A)** The removal or rendering inoperative by any person, other than for purposes of maintenance, repair, or replacement, of any device or element of design incorporated into any product in compliance with regulations under section 4905 of this title , prior to its sale or delivery to the ultimate purchaser or while it is in use, or (B) the use of a product after such device or element of design has been removed or rendered inoperative by any person.
+    - **(A)** The removal or rendering inoperative by any person, other than for purposes of maintenance, repair, or replacement, of any device or element of design incorporated into any product in compliance with regulations under section 4905 of this title, prior to its sale or delivery to the ultimate purchaser or while it is in use, or (B) the use of a product after such device or element of design has been removed or rendered inoperative by any person.
   - **(3)** In the case of a manufacturer, to distribute in commerce any new product manufactured after the effective date of a regulation prescribed under section 4907(b) of this title (requiring information respecting noise) which is applicable to such product, except in conformity with such regulation.
-  - **(4)** The removal by any person of any notice affixed to a product or container pursuant to regulations prescribed under section 4907(b) of this title , prior to sale of the product to the ultimate purchaser.
+  - **(4)** The removal by any person of any notice affixed to a product or container pursuant to regulations prescribed under section 4907(b) of this title, prior to sale of the product to the ultimate purchaser.
   - **(5)** The importation into the United States by any person of any new product in violation of a regulation prescribed under section 4908 of this title which is applicable to such product.
   - **(6)** The failure or refusal by any person to comply with any requirement of section 4910(d) or 4912(a) of this title or regulations prescribed under section 4912(a), 4916, or 4917 of this title.
 - **(b)**

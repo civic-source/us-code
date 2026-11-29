@@ -3,9 +3,9 @@ title: "Section 321 - Eligibility to serve as trustee"
 usc_title: 11
 usc_section: "321"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 321"
-generated_at: "2026-11-23T21:25:34.892Z"
+generated_at: "2026-11-29T16:07:33.518Z"
 status: "active"
 ---
 
@@ -20,3 +20,14 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 95–598](https://www.govinfo.gov/link/plaw/95/public/598), Nov. 6, 1978, [92 Stat. 2561](https://www.govinfo.gov/link/statute/92/2561); [Pub. L. 98–353, title III, § 428](https://www.govinfo.gov/link/plaw/98/public/353), July 10, 1984, [98 Stat. 369](https://www.govinfo.gov/link/statute/98/369); [Pub. L. 99–554, title II](https://www.govinfo.gov/link/plaw/99/public/554), §§ 206, 257(c), Oct. 27, 1986, [100 Stat. 3098](https://www.govinfo.gov/link/statute/100/3098), 3114.)*
+
+## Notes
+
+Historical and Revision Notes
+legislative statements Section 321 indicates that an examiner may not serve as a trustee in the case.
+senate report no. 95–989 Section 321 is adapted from current Bankruptcy Act § 45 [section 73 of former title 11] and Bankruptcy Rule 209. Subsection (a) specifies that an individual may serve as trustee in a bankruptcy case only if he is competent to perform the duties of trustee and resides or has an office in the judicial district within which the case is pending, or in an adjacent judicial district. A corporation must be authorized by its charter or bylaws to act as trustee, and, for chapter 7 or 13 cases, must have an office in any of the above mentioned judicial districts.
+Editorial Notes
+Amendments 1986—Subsec. (a). Pub. L. 99–554, § 257(c), inserted reference to chapter 12 in two places. Subsec. (c). Pub. L. 99–554, § 206, added subsec. (c). 1984—Subsec. (b). Pub. L. 98–353 substituted “the case” for “a case” after “an examiner in”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1986 Amendment Effective date and applicability of amendment by section 206 of Pub. L. 99–554 dependent upon the judicial district involved, see section 302(d), (e) of Pub. L. 99–554, set out as a note under section 581 of Title 28, Judiciary and Judicial Procedure. Amendment by section 257 of Pub. L. 99–554 effective 30 days after Oct. 27, 1986, but not applicable to cases commenced under this title before that date, see section 302(a), (c)(1) of Pub. L. 99–554.
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–353 effective with respect to cases filed 90 days after July 10, 1984, see section 552(a) of Pub. L. 98–353, set out as a note under section 101 of this title.

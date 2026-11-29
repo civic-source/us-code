@@ -3,9 +3,9 @@ title: "Section 2347 - Sale of lots to lessees or individual owners"
 usc_title: 42
 usc_section: "2347"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2347"
-generated_at: "2026-11-23T21:26:32.416Z"
+generated_at: "2026-11-29T16:08:22.927Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *(Aug. 4, 1955, ch. 543, ch. 5, § 57, [69 Stat. 478](https://www.govinfo.gov/link/statute/69/478); [Pub. L. 87–719, § 13](https://www.govinfo.gov/link/plaw/87/public/719), Sept. 28, 1962, [76 Stat. 665](https://www.govinfo.gov/link/statute/76/665).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1962—Subsec. (b). Pub. L. 87–719 inserted provision that zoning restrictions to be taken into account at Los Alamos shall be those which the local government is likely to enact with respect to those lots.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Atomic Energy Commission abolished and functions transferred by sections 5814 and 5841 of this title. See also Transfer of Functions notes set out under those sections.

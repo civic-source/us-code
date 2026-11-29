@@ -1,13 +1,18 @@
 ---
-title: "Section 1737 - Repealed. Pub. L. 89–117, title XI, § 1108(aa) , Aug. 10, 1965 , 79 Stat. 507"
+title: "Section 1737 - Repealed. Pub. L. 89–117, title XI, § 1108(aa), Aug. 10, 1965, 79 Stat. 507"
 usc_title: 12
 usc_section: "1737"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1737"
-generated_at: "2026-11-23T21:25:36.922Z"
+generated_at: "2026-11-29T16:07:35.652Z"
 status: "repealed"
 ---
 
-# § 1737. Repealed. Pub. L. 89–117, title XI, § 1108(aa) , Aug. 10, 1965 , 79 Stat. 507
+# § 1737. Repealed. Pub. L. 89–117, title XI, § 1108(aa), Aug. 10, 1965, 79 Stat. 507
 
+
+## Notes
+
+Section, act June 27, 1934, ch. 847, title VI, § 602, as added Mar. 28, 1941, ch. 31, § 1, 55 Stat. 55; amended May 26, 1942, ch. 319, § 14(b) 56 Stat. 305; June 30, 1947, ch. 166, title II, § 206(l), 61 Stat. 208; 1947 Reorg. Plan No. 3, § 3, eff. July 27, 1947, 12 F.R. 4981, 61 Stat. 954; Apr. 20, 1950, ch. 94, title I, § 122, 64 Stat. 59, created the War Housing Insurance Fund.
+For establishment of the General Insurance Fund, see section 1735c of this title.

@@ -3,9 +3,9 @@ title: "Section 268 - Quarantine duties of consular and other officers"
 usc_title: 42
 usc_section: "268"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 268"
-generated_at: "2026-11-23T21:26:30.396Z"
+generated_at: "2026-11-29T16:08:21.244Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ status: "active"
 ## Source Credit
 
 *(July 1, 1944, ch. 373, title III, § 365, [58 Stat. 705](https://www.govinfo.gov/link/statute/58/705); 1953 Reorg. Plan No. 1, §§ 5, 8, eff. Apr. 11, 1953, 18 F.R. 2053, [67 Stat. 631](https://www.govinfo.gov/link/statute/67/631).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name “Secretary of Health and Human Services” substituted for “Secretary of Health, Education, and Welfare” in subsec. (a) pursuant to section 509(b) of Pub. L. 96–88, which is classified to section 3508(b) of Title 20, Education.
+Transfer of Functions For transfer of authorities, functions, personnel, and assets of the Coast Guard, including the authorities and functions of the Secretary of Transportation relating thereto, to the Department of Homeland Security, and for treatment of related references, see sections 468(b), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.
+Executive Documents
+Transfer of Functions Office of Surgeon General abolished by section 3 of Reorg. Plan No. 3 of 1966, eff. June 25, 1966, 31 F.R. 8855, 80 Stat. 1610, and functions thereof transferred to Secretary of Health, Education, and Welfare by section 1 of Reorg. Plan No. 3 of 1966, set out as a note under section 202 of this title. Office of Surgeon General reestablished within the Office of the Assistant Secretary for Health, see Notice of Department of Health and Human Services, Office of the Assistant Secretary for Health, Mar. 30, 1987, 52 F.R. 11754. Reference to Secretary of Health, Education, and Welfare substituted for reference to Federal Security Administrator pursuant to section 5 of Reorg. Plan No. 1, of 1953, set out as a note under section 3501 of this title, which transferred functions of Federal Security Administrator to Secretary of Health, Education, and Welfare and all agencies of Federal Security Agency to Department of Health, Education, and Welfare. Federal Security Agency and office of Administrator abolished by section 8 of Reorg. Plan No. 1 of 1953.

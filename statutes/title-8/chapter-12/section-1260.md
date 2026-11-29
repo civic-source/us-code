@@ -3,9 +3,9 @@ title: "Section 1260 - Removal of aliens falling into distress"
 usc_title: 8
 usc_section: "1260"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 1260"
-generated_at: "2026-11-23T21:25:25.169Z"
+generated_at: "2026-11-29T16:07:23.401Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Attorney General may remove from the United States any alien who falls into 
 ## Source Credit
 
 *(June 27, 1952, ch. 477, title II, ch. 5, § 250, [66 Stat. 219](https://www.govinfo.gov/link/statute/66/219).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original, “this Act”, meaning act June 27, 1952, ch. 477, 66 Stat. 163, known as the Immigration and Nationality Act, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 1101 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Abolition of Immigration and Naturalization Service and Transfer of Functions For abolition of Immigration and Naturalization Service, transfer of functions, and treatment of related references, see note set out under section 1551 of this title.

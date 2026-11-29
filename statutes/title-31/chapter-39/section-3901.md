@@ -3,9 +3,9 @@ title: "Section 3901 - Definitions and application"
 usc_title: 31
 usc_section: "3901"
 chapter: 39
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 3901"
-generated_at: "2026-11-23T21:26:10.600Z"
+generated_at: "2026-11-29T16:08:04.993Z"
 status: "active"
 ---
 
@@ -29,17 +29,17 @@ status: "active"
 - **(b)** This chapter applies to the Tennessee Valley Authority. However, regulations prescribed under this chapter do not apply to the Authority, and the Authority alone is responsible for carrying out this chapter as it applies to contracts of the Authority.
 - **(c)** This chapter applies to the United States Postal Service. However, the Postmaster General shall be responsible for issuing the implementing procurement regulations, solicitation provisions, and contract clauses for the United States Postal Service.
 - **(d)**
-  - **(1)** Notwithstanding subsection (a)(1) of this section, this chapter, except section 3907 of this title , applies to the District of Columbia Courts.
+  - **(1)** Notwithstanding subsection (a)(1) of this section, this chapter, except section 3907 of this title, applies to the District of Columbia Courts.
   - **(2)** A claim for an interest penalty not paid under this chapter may be filed in the same manner as claims are filed with respect to contracts to provide property or services for the District of Columbia Courts.
   - **(3)**
     - **(A)** Except as provided in subparagraph (B), an interest penalty under this chapter does not continue to accrue for more than one year or after a claim for an interest penalty is filed in the manner described in paragraph (2), whichever is earlier.
     - **(B)** If a claim for an interest penalty is filed in the manner described in paragraph (2) and interest is not available for such claims under the laws and regulations governing claims under contracts to provide property or services for the District of Columbia Courts, interest will accrue under this chapter as provided in paragraph (A) and from the date the claim is filed until the date the claim is paid.
   - **(4)** Paragraph (3) of this subsection does not prevent an interest penalty from accruing on a claim if such interest is available for such claim under the laws and regulations governing claims under contracts to provide property or services for the District of Columbia Courts. Such interest may accrue on an unpaid contract payment and on the unpaid penalty under this chapter.
-  - **(5)** Except as provided in section 3904 of this title , this chapter does not require an interest penalty on a payment that is not made because of a dispute between the head of an agency and a business concern over the amount of payment or compliance with the contract. A claim related to the dispute, and any interest payable for the period during which the dispute is being resolved, is subject to the laws and regulations governing claims under contracts to provide property or services for the District of Columbia Courts.
+  - **(5)** Except as provided in section 3904 of this title, this chapter does not require an interest penalty on a payment that is not made because of a dispute between the head of an agency and a business concern over the amount of payment or compliance with the contract. A claim related to the dispute, and any interest payable for the period during which the dispute is being resolved, is subject to the laws and regulations governing claims under contracts to provide property or services for the District of Columbia Courts.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 3901(a) | 31 App.:1805. | May 21, 1982 , Pub. L. 97–177 , §§ 6, 7(c), 96 Stat. 87 , 88. |
+| 3901(a) | 31 App.:1805. | May 21, 1982, Pub. L. 97–177, §§ 6, 7(c), 96 Stat. 87, 88. |
 | 3901(b) | 31 App.:1806. |  |
 
 
@@ -57,4 +57,14 @@ Pub. L. 97–177
 
 ## Source Credit
 
-*(Added [Pub. L. 97–452, § 1(18)(A)](https://www.govinfo.gov/link/plaw/97/public/452), Jan. 12, 1983, [96 Stat. 2474](https://www.govinfo.gov/link/statute/96/2474); amended [Pub. L. 100–496, § 2(a)](https://www.govinfo.gov/link/plaw/100/public/496) –(c)(1), Oct. 17, 1988, [102 Stat. 2455](https://www.govinfo.gov/link/statute/102/2455); [Pub. L. 105–277, div. A, § 101(c) [title I, § 162(a)]](https://www.govinfo.gov/link/plaw/105/public/277), Oct. 21, 1998, [112 Stat. 2681–121](https://www.govinfo.gov/link/statute/112/2681), 2681–148; [Pub. L. 105–362, title XIII, § 1301(c)(2)(A)](https://www.govinfo.gov/link/plaw/105/public/362), Nov. 10, 1998, [112 Stat. 3293](https://www.govinfo.gov/link/statute/112/3293); [Pub. L. 115–232, div. A, title VIII, § 836(g)(3)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1873](https://www.govinfo.gov/link/statute/132/1873).)*
+*(Added [Pub. L. 97–452, § 1(18)(A)](https://www.govinfo.gov/link/plaw/97/public/452), Jan. 12, 1983, [96 Stat. 2474](https://www.govinfo.gov/link/statute/96/2474); amended [Pub. L. 100–496, § 2(a)](https://www.govinfo.gov/link/plaw/100/public/496)–(c)(1), Oct. 17, 1988, [102 Stat. 2455](https://www.govinfo.gov/link/statute/102/2455); [Pub. L. 105–277, div. A, § 101(c) \[title I, § 162(a)\]](https://www.govinfo.gov/link/plaw/105/public/277), Oct. 21, 1998, [112 Stat. 2681–121](https://www.govinfo.gov/link/statute/112/2681), 2681–148; [Pub. L. 105–362, title XIII, § 1301(c)(2)(A)](https://www.govinfo.gov/link/plaw/105/public/362), Nov. 10, 1998, [112 Stat. 3293](https://www.govinfo.gov/link/statute/112/3293); [Pub. L. 115–232, div. A, title VIII, § 836(g)(3)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1873](https://www.govinfo.gov/link/statute/132/1873).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 3901(a) 31 App.:1805. May 21, 1982, Pub. L. 97–177, §§ 6, 7(c), 96 Stat. 87, 88. 3901(b) 31 App.:1806. In the chapter, the words “the head of” are added for clarity and consistency in the revised title and with other titles of the United States Code. In subsection (a)(1), the word “Federal” is omitted as unnecessary and for consistency in the revised title and with other titles of the Code. The words “for this purpose” are omitted because of the restatement. The words “the purpose of” and “or more” are omitted as surplus. In subsection (a)(5), the words “deemed to be” are substituted for “considered” for consistency in the revised title and with other titles of the Code. In subsection (a)(6), the words “real or personal” are omitted as surplus. The words “deemed to be” are added for consistency in the revised title and with other titles of the Code. In subsection (b), the words “the authority of” are omitted as surplus.
+Editorial Notes
+Amendments 2018—Subsec. (a)(4)(A)(ii)(II). Pub. L. 115–232 substituted “commercial product” for “commercial item”. 1998—Subsec. (c). Pub. L. 105–362 struck out “, except section 3906 of this title,” after “This chapter”. Subsec. (d). Pub. L. 105–277 added subsec. (d). 1988—Subsec. (a)(4). Pub. L. 100–496, § 2(a), amended par. (4) generally. Prior to amendment, par. (4) read as follows: “the head of an agency is deemed to receive an invoice on the later of the dates that— “(A) the designated payment office or finance center of the agency actually receives a proper invoice; or “(B) the head of the agency accepts the applicable property or service.” Subsec. (a)(5). Pub. L. 100–496, § 2(b), amended par. (5) generally, substituting “check for payment is dated or an electronic fund transfer is made” for “check for the payment is dated”. Subsec. (c). Pub. L. 100–496, § 2(c)(1), added subsec. (c).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Jan. 1, 2020, subject to a savings provision, see section 836(h) of Pub. L. 115–232, set out as an Effective Date of 2018 Amendment; Savings Provision note under section 453b of Title 6, Domestic Security.
+Effective Date of 1988 Amendment Amendment by section 2(a), (b) of Pub. L. 100–496 applicable to payments under contracts awarded, contracts renewed, and contract options exercised during or after the first fiscal quarter which begins more than 90 days after Oct. 17, 1988, and amendment by section 2(c)(1) of Pub. L. 100–496 applicable with respect to all obligations incurred on or after Jan. 1, 1989, see section 14(a), (c) of Pub. L. 100–496, set out as a note under section 3902 of this title.
+Short Title of 1988 Amendment Pub. L. 100–496, § 1, Oct. 17, 1988, 102 Stat. 2455, provided that: “This Act [enacting section 3905 of this title, amending this section, sections 3902 to 3904 and 3906 of this title, section 644 of Title 15, Commerce and Trade, and section 410 of Title 39, Postal Service, renumbering sections 3905 and 3906 of this title as 3906 and 3907, respectively, enacting provisions set out as notes under sections 3902, 3903, and 3906 of this title, and repealing provisions set out as a note under section 3903 of this title] may be cited as the ‘Prompt Payment Act Amendments of 1988’.”

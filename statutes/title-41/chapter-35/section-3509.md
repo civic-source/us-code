@@ -3,25 +3,21 @@ title: "Section 3509 - Notification of violations of Federal criminal law or ove
 usc_title: 41
 usc_section: "3509"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "41 U.S.C. § 3509"
-generated_at: "2026-11-23T21:26:18.809Z"
+generated_at: "2026-11-29T16:08:13.103Z"
 status: "active"
 ---
 
 # § 3509. Notification of violations of Federal criminal law or overpayments
 
-- **(a)** In this section, the term “covered contract” means any contract in an amount greater than $5,000,000 and more than 120 days in duration.
-- **(b)** The Federal Acquisition Regulation shall include, pursuant to FAR Case 2007–006 (as published at 72 Fed. Reg. 64019, November 14, 2007 ) or any follow-on FAR case, provisions that require timely notification by Federal contractors of violations of Federal criminal law or overpayments in connection with the award or performance of covered contracts or subcontracts, including those performed outside the United States and those for commercial products or commercial services.
+- **(a)** Definition.— In this section, the term “covered contract” means any contract in an amount greater than $5,000,000 and more than 120 days in duration.
+- **(b)** Federal Acquisition Regulation.— The Federal Acquisition Regulation shall include, pursuant to FAR Case 2007–006 (as published at 72 Fed. Reg. 64019, November 14, 2007) or any follow-on FAR case, provisions that require timely notification by Federal contractors of violations of Federal criminal law or overpayments in connection with the award or performance of covered contracts or subcontracts, including those performed outside the United States and those for commercial products or commercial services.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 3509 | 41:251 note. | Pub. L. 110–252, title VI , §§ 6102, 6103, June 30, 2008 , 122 Stat. 2386 , 2387. |
+| 3509 | 41:251 note. | Pub. L. 110–252, title VI, §§ 6102, 6103, June 30, 2008, 122 Stat. 2386, 2387. |
 
-
-Definition
-
-Federal Acquisition Regulation
 
 Historical and Revision Notes
 
@@ -36,3 +32,11 @@ June 30, 2008
 ## Source Credit
 
 *([Pub. L. 111–350, § 3](https://www.govinfo.gov/link/plaw/111/public/350), Jan. 4, 2011, [124 Stat. 3770](https://www.govinfo.gov/link/statute/124/3770); [Pub. L. 115–232, div. A, title VIII, § 836(b)(14)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1864](https://www.govinfo.gov/link/statute/132/1864).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 3509 41:251 note. Pub. L. 110–252, title VI, §§ 6102, 6103, June 30, 2008, 122 Stat. 2386, 2387. In subsection (b), the words “shall include” are substituted for “shall be amended” and “to include” to reflect the permanence of the provision. The words “within 180 days after the date of the enactment of this Act” are omitted as obsolete.
+Editorial Notes
+Amendments 2018—Subsec. (b). Pub. L. 115–232 substituted “commercial products or commercial services” for “commercial items”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Jan. 1, 2020, subject to a savings provision, see section 836(h) of Pub. L. 115–232, set out as an Effective Date of 2018 Amendment; Savings Provision note under section 453b of Title 6, Domestic Security.

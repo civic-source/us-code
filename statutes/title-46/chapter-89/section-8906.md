@@ -3,9 +3,9 @@ title: "Section 8906 - Penalty"
 usc_title: 46
 usc_section: "8906"
 chapter: 89
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 8906"
-generated_at: "2026-11-23T21:26:37.103Z"
+generated_at: "2026-11-29T16:08:27.003Z"
 status: "active"
 ---
 
@@ -26,3 +26,9 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 556](https://www.govinfo.gov/link/statute/97/556); [Pub. L. 104–324, title III, § 306(b)](https://www.govinfo.gov/link/plaw/104/public/324), Oct. 19, 1996, [110 Stat. 3918](https://www.govinfo.gov/link/statute/110/3918).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 8906 46:390d Section 8906 prescribes the penalties for violations of this chapter.
+Editorial Notes
+Amendments 1996—Pub. L. 104–324 substituted “not more than $25,000” for “$1,000”.

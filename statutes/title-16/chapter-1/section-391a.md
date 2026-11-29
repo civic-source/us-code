@@ -3,9 +3,9 @@ title: "Section 391a - Boundary on island of Maui changed"
 usc_title: 16
 usc_section: "391a"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 391a"
-generated_at: "2026-11-23T21:25:51.417Z"
+generated_at: "2026-11-29T16:07:46.614Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The boundary of the Hawaii National Park on the island of Maui is changed to rea
 ## Source Credit
 
 *(Feb. 12, 1927, ch. 111, § 1, [44 Stat. 1087](https://www.govinfo.gov/link/statute/44/1087).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Haleakala̅ National Park Establishment of detached portion of Hawaii National Park lying on island of Maui as Haleakala̅ National Park, effective July 1, 1961, see section 396b of this title.

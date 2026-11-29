@@ -3,9 +3,9 @@ title: "Section 7803 - Admiralty claims by United States"
 usc_title: 10
 usc_section: "7803"
 chapter: 781
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 7803"
-generated_at: "2026-11-23T21:25:32.880Z"
+generated_at: "2026-11-29T16:07:31.591Z"
 status: "active"
 ---
 
@@ -21,7 +21,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 4803(a) 4803(b) | 10:1862 (1st sentence; 2d sentence, less last 32 words; and provisos of last sentence). 10:1862 (3d sentence; and last sentence, less provisos). | Oct. 20, 1951, ch. 524 , §§ 2 (less last 32 words of 2d sentence), 6 (less applicability to § 1), 65 Stat. 572 , 573. |
+| 4803(a) 4803(b) | 10:1862 (1st sentence; 2d sentence, less last 32 words; and provisos of last sentence). 10:1862 (3d sentence; and last sentence, less provisos). | Oct. 20, 1951, ch. 524, §§ 2 (less last 32 words of 2d sentence), 6 (less applicability to § 1), 65 Stat. 572, 573. |
 | 4803(c) | 10:1866 less applicability to 10:1861). |  |
 
 
@@ -40,3 +40,11 @@ Oct. 20, 1951, ch. 524
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 271, § 4803; [Pub. L. 89–67](https://www.govinfo.gov/link/plaw/89/public/67), July 7, 1965, [79 Stat. 212](https://www.govinfo.gov/link/statute/79/212); [Pub. L. 101–189, div. A, title XVI, § 1633](https://www.govinfo.gov/link/plaw/101/public/189), Nov. 29, 1989, [103 Stat. 1608](https://www.govinfo.gov/link/statute/103/1608); renumbered § 7803, [Pub. L. 115–232, div. A, title VIII, § 808(d)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1839](https://www.govinfo.gov/link/statute/132/1839).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 4803(a) 4803(b) 10:1862 (1st sentence; 2d sentence, less last 32 words; and provisos of last sentence). 10:1862 (3d sentence; and last sentence, less provisos). Oct. 20, 1951, ch. 524, §§ 2 (less last 32 words of 2d sentence), 6 (less applicability to § 1), 65 Stat. 572, 573. 4803(c) 10:1866 less applicability to 10:1861). In subsection (a), the words “consider, ascertain, adjust, determine” are omitted as covered by the word “settle”, as defined in section 4801 of this title. The words “receive payment” are substituted for 10:1862 (2d sentence, less last 32 words). The words “of a kind that is within the admiralty jurisdiction” are substituted for the words “cognizable in admiralty”. Clause (2) is substituted for 10:1862 (last proviso of last sentence). 10:1862 (1st proviso of last sentence) is omitted as unnecessary, since other applicable claims laws are restated in this title. The words “by contract or otherwise” are omitted as surplusage. In subsection (b), the words “of the United States as miscellaneous receipts” and “to deliver” are omitted as surplusage.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 4803 of this title as this section. 1989—Subsec. (c). Pub. L. 101–189 substituted “$100,000” for “$10,000”. 1965—Subsec. (c). Pub. L. 89–67 substituted “$10,000” for “$1,000”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

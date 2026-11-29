@@ -3,9 +3,9 @@ title: "Section 324 - Prohibition of discrimination on the basis of sex"
 usc_title: 23
 usc_section: "324"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "23 U.S.C. § 324"
-generated_at: "2026-11-23T21:25:53.921Z"
+generated_at: "2026-11-29T16:07:49.434Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ No person shall on the ground of sex be excluded from participation in, be denie
 ## Source Credit
 
 *(Added [Pub. L. 93–87, title I, § 162(a)](https://www.govinfo.gov/link/plaw/93/public/87), Aug. 13, 1973, [87 Stat. 280](https://www.govinfo.gov/link/statute/87/280).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Civil Rights Act of 1964, referred to in text, is Pub. L. 88–352, July 2, 1964, 78 Stat. 241. Title VI of the Civil Rights Act of 1964 is classified generally to subchapter V (§ 2000d et seq.) of chapter 21 of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see Short Title note set out under section 2000d of Title 42 and Tables.

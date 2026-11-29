@@ -3,9 +3,9 @@ title: "Section 9420 - Recruit basic training: privacy"
 usc_title: 10
 usc_section: "9420"
 chapter: 951
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 9420"
-generated_at: "2026-11-23T21:25:32.996Z"
+generated_at: "2026-11-29T16:07:31.792Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Secretary of the Air Force shall require that access by military training in
 ## Source Credit
 
 *(Added [Pub. L. 105–261, div. A, title V, § 522(c)(1)](https://www.govinfo.gov/link/plaw/105/public/261), Oct. 17, 1998, [112 Stat. 2013](https://www.govinfo.gov/link/statute/112/2013), § 9320; renumbered § 9420, [Pub. L. 115–232, div. A, title VIII, § 806(a)(3)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1832](https://www.govinfo.gov/link/statute/132/1832).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 9320 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Implementation Pub. L. 105–261, div. A, title V, § 522(c)(3), Oct. 17, 1998, 112 Stat. 2013, provided that: “The Secretary of the Air Force shall implement section 9320 [now 9420] of title 10, United States Code, as added by paragraph (1), as rapidly as feasible and shall ensure that the provisions of that section are applied to all recruit basic training classes beginning not later than the first such class that enters basic training on or after April 15, 1999.”

@@ -3,9 +3,9 @@ title: "Section 2034 - Coordination with other agencies and organizations"
 usc_title: 38
 usc_section: "2034"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 2034"
-generated_at: "2026-11-23T21:26:16.690Z"
+generated_at: "2026-11-29T16:08:10.850Z"
 status: "active"
 ---
 
@@ -24,7 +24,7 @@ status: "active"
     - **(F)** Outreach services.
   - **(4)** Each assessment shall also indicate the extent to which the needs referred to in paragraph (3) are being met adequately by the programs of the Department, of other departments and agencies of the Federal Government, of State and local governments, and of nongovernmental organizations.
   - **(5)** Each assessment shall be carried out in accordance with uniform procedures and guidelines prescribed by the Secretary.
-  - **(6)** The Secretary shall review each annual assessment under this subsection and shall consolidate the findings and conclusions of each such assessment into the next annual report submitted to Congress under section 2065 of this title .
+  - **(6)** The Secretary shall review each annual assessment under this subsection and shall consolidate the findings and conclusions of each such assessment into the next annual report submitted to Congress under section 2065 of this title.
 - **(c)** In furtherance of subsection (a), the Secretary shall require the director of each medical center and the director of each regional benefits office, in coordination with representatives of State and local governments, other Federal officials, and nongovernmental organizations that have experience working with homeless persons in the areas served by such facility or office, to—
   - **(1)** develop a list of all public and private programs that provide assistance to homeless persons or homeless veterans in the area concerned, together with a description of the services offered by those programs;
   - **(2)** seek to encourage the development by the representatives of such entities, in coordination with the director, of a plan to coordinate among such public and private programs the provision of services to homeless veterans;
@@ -34,3 +34,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 105–114, title II, § 202(a)](https://www.govinfo.gov/link/plaw/105/public/114), Nov. 21, 1997, [111 Stat. 2286](https://www.govinfo.gov/link/statute/111/2286), § 1774; renumbered § 2034 and amended [Pub. L. 107–95](https://www.govinfo.gov/link/plaw/107/public/95), §§ 5(b)(1), 6(b), Dec. 21, 2001, [115 Stat. 918](https://www.govinfo.gov/link/statute/115/918), 919.)*
+
+## Notes
+
+Editorial Notes
+Amendments 2001—Pub. L. 107–95, § 5(b)(1), renumbered section 1774 of this title as this section. Subsec. (b)(1). Pub. L. 107–95, § 6(b)(1), inserted “annual” after “to make an”. Subsec. (b)(6). Pub. L. 107–95, § 6(b)(2), added par. (6).

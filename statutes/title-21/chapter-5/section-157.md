@@ -3,9 +3,9 @@ title: "Section 157 - Inspection"
 usc_title: 21
 usc_section: "157"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 157"
-generated_at: "2026-11-23T21:25:55.963Z"
+generated_at: "2026-11-29T16:07:51.126Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Any officer, agent, or employee of the Department of Agriculture duly authorized
 ## Source Credit
 
 *(Mar. 4, 1913, ch. 145, § 1 (part), [37 Stat. 833](https://www.govinfo.gov/link/statute/37/833); [Pub. L. 99–198, title XVII, § 1768(d)](https://www.govinfo.gov/link/plaw/99/public/198), Dec. 23, 1985, [99 Stat. 1655](https://www.govinfo.gov/link/statute/99/1655).)*
+
+## Notes
+
+Editorial Notes
+Codification See note set out under section 151 of this title. Another section 1768 of Pub. L. 99–198, cited as a credit to this section, amended section 136y of Title 7, Agriculture.
+Amendments 1985—Pub. L. 99–198 struck out “licensed under this chapter” after “enter and inspect any establishment”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1985 Amendment Amendment by Pub. L. 99–198 effective Dec. 23, 1985, except as otherwise provided, see section 1768(f) of Pub. L. 99–198, set out as a note under section 151 of this title.
+Transfer of Functions For transfer of functions of the Secretary of Agriculture relating to agricultural import and entry inspection activities under this chapter to the Secretary of Homeland Security, and for treatment of related references, see sections 231, 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.

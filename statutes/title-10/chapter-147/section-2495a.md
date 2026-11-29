@@ -3,9 +3,9 @@ title: "Section 2495a - Overseas package stores: treatment of United States wine
 usc_title: 10
 usc_section: "2495a"
 chapter: 147
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2495a"
-generated_at: "2026-11-23T21:25:32.623Z"
+generated_at: "2026-11-29T16:07:31.107Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary of Defense shall ensure that each nonappropriated-fund activity en
 ## Source Credit
 
 *(Added [Pub. L. 100–180, div. A, title III, § 311(a)(1)](https://www.govinfo.gov/link/plaw/100/public/180), Dec. 4, 1987, [101 Stat. 1073](https://www.govinfo.gov/link/statute/101/1073), § 2489; renumbered § 2495a, [Pub. L. 108–375, div. A, title VI, § 651(b)(2)](https://www.govinfo.gov/link/plaw/108/public/375), (c)(5), Oct. 28, 2004, [118 Stat. 1971](https://www.govinfo.gov/link/statute/118/1971), 1972.)*
+
+## Notes
+
+Editorial Notes
+Amendments 2004—Pub. L. 108–375 renumbered section 2489 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Regulations Deadline Pub. L. 100–180, div. A, title III, § 311(b), Dec. 4, 1987, 101 Stat. 1073, directed Secretary of Defense to prescribe regulations to implement this section not later than 90 days after Dec. 4, 1987.

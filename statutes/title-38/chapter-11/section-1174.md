@@ -3,20 +3,20 @@ title: "Section 1174 - Regulations regarding presumptions of service connection 
 usc_title: 38
 usc_section: "1174"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 1174"
-generated_at: "2026-11-23T21:26:16.592Z"
+generated_at: "2026-11-29T16:08:10.710Z"
 status: "active"
 ---
 
 # § 1174. Regulations regarding presumptions of service connection based on toxic exposure
 
-- **(a)** Not later than 160 days after the date on which the Secretary receives a recommendation to establish or modify a presumption of service connection under section 1173 of this title —
+- **(a)** Action Upon Recommendation.— Not later than 160 days after the date on which the Secretary receives a recommendation to establish or modify a presumption of service connection under section 1173 of this title—
   - **(1)** if the Secretary determines, in the discretion of the Secretary, that the presumption, or modification, is warranted, the Secretary shall—
     - **(A)** commence issuing regulations in accordance with the provisions of subchapter II of chapter 5 of title 5 (commonly referred to as the Administrative Procedures Act) setting forth the presumption or commence revising regulations to carry out such modification; and
     - **(B)** include in such regulations any time frame during which a health effect must become manifest; or
   - **(2)** if the Secretary determines, in the discretion of the Secretary, that the presumption, or modification, is not warranted, the Secretary shall publish in the Federal Register a notice of the determination, including the reasons supporting the determination.
-- **(b)**
+- **(b)** Removal of Presumption.—
   - **(1)**
     - **(A)** The Secretary may—
       - **(i)** issue a regulation to remove an illness from a presumption of service connection previously established pursuant to a regulation issued under subsection (a); and
@@ -27,10 +27,11 @@ status: "active"
     - **(B)** a survivor of a veteran who was awarded dependency and indemnity compensation under chapter 13 of this title for the death of a veteran resulting from such illness on the basis of such presumption shall continue to be entitled to receive dependency and indemnity compensation on such basis; and
     - **(C)** no veteran or survivor covered under subparagraph (A) or (B) shall have their compensation reduced solely because of the removal of an illness pursuant to paragraph (1).
 
-Action Upon Recommendation
-
-Removal of Presumption
-
 ## Source Credit
 
 *(Added [Pub. L. 117–168, title II, § 202(a)](https://www.govinfo.gov/link/plaw/117/public/168), Aug. 10, 2022, [136 Stat. 1770](https://www.govinfo.gov/link/statute/136/1770).)*
+
+## Notes
+
+Editorial Notes
+References in Text Title IV of the Sergeant First Class Heath Robinson Honoring our Promise to Address Comprehensive Toxics Act of 2022, referred to in subsec. (b)(1)(A)(ii), is title IV of Pub. L. 117–168, Aug. 10, 2022, 136 Stat. 1780, which enacted section 1120 of this title, amended sections 1112, 1113, 1116, 1117, and 1710 of this title, and enacted provisions set out as notes under sections 101, 1116, and 1120 of this title. For complete classification of title IV to the Code, see Tables.

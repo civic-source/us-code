@@ -3,9 +3,9 @@ title: "Section 30108 - Principal office"
 usc_title: 36
 usc_section: "30108"
 chapter: 301
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 30108"
-generated_at: "2026-11-23T21:26:13.548Z"
+generated_at: "2026-11-29T16:08:09.334Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The principal office of the corporation shall be in Philadelphia, Pennsylvania, 
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 30108 | 36:885(a). | Sept. 2, 1958 , Pub. L. 85–870, § 5(a) , 72 Stat. 1692 ; Nov. 11, 1977 , Pub. L. 95–167, § 1(c) , 91 Stat. 1347 . |
+| 30108 | 36:885(a). | Sept. 2, 1958, Pub. L. 85–870, § 5(a), 72 Stat. 1692; Nov. 11, 1977, Pub. L. 95–167, § 1(c), 91 Stat. 1347. |
 
 
 Historical and Revision Notes
@@ -38,3 +38,7 @@ Pub. L. 95–167, § 1(c)
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1316](https://www.govinfo.gov/link/statute/112/1316).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 30108 36:885(a). Sept. 2, 1958, Pub. L. 85–870, § 5(a), 72 Stat. 1692; Nov. 11, 1977, Pub. L. 95–167, § 1(c), 91 Stat. 1347. The word “various” is omitted as unnecessary.

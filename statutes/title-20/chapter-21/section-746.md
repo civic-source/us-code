@@ -1,13 +1,19 @@
 ---
-title: "Section 746 - Repealed. Pub. L. 92–318, title I, § 161(b)(3) , June 23, 1972 , 86 Stat. 303"
+title: "Section 746 - Repealed. Pub. L. 92–318, title I, § 161(b)(3), June 23, 1972, 86 Stat. 303"
 usc_title: 20
 usc_section: "746"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 746"
-generated_at: "2026-11-23T21:25:46.964Z"
+generated_at: "2026-11-29T16:07:44.198Z"
 status: "repealed"
 ---
 
-# § 746. Repealed. Pub. L. 92–318, title I, § 161(b)(3) , June 23, 1972 , 86 Stat. 303
+# § 746. Repealed. Pub. L. 92–318, title I, § 161(b)(3), June 23, 1972, 86 Stat. 303
 
+
+## Notes
+
+Section, Pub. L. 88–204, title III, § 306, as added Pub. L. 90–575, title IV, § 403, Oct. 16, 1968, 82 Stat. 1060, related to annual interest grants, providing in: subsec. (a) for power of Commissioner; subsec. (b) for maximum period and amount and approval by Secretary; subsec. (c) for authorization of appropriations and limitation on aggregate amount of contracts; subsec. (d) for maximum amount of funds usable in one State; and subsec. (e) certain prerequisites and nature of financing.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective July 1, 1972, see section 161(b)(3) of Pub. L. 92–318.

@@ -3,9 +3,9 @@ title: "Section 101 - Issuance of restraining orders and injunctions; limitation
 usc_title: 29
 usc_section: "101"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 101"
-generated_at: "2026-11-23T21:26:02.165Z"
+generated_at: "2026-11-29T16:07:56.579Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ No court of the United States, as defined in this chapter, shall have jurisdicti
 ## Source Credit
 
 *(Mar. 23, 1932, ch. 90, § 1, [47 Stat. 70](https://www.govinfo.gov/link/statute/47/70).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Act Mar. 23, 1932, ch. 90, 47 Stat. 70, which enacted this chapter, is popularly known as the “Norris-LaGuardia Act”.

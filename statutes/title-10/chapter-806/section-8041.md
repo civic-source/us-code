@@ -3,9 +3,9 @@ title: "Section 8041 - Headquarters, Marine Corps: function; composition"
 usc_title: 10
 usc_section: "8041"
 chapter: 806
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8041"
-generated_at: "2026-11-23T21:25:32.886Z"
+generated_at: "2026-11-29T16:07:31.603Z"
 status: "active"
 ---
 
@@ -23,4 +23,11 @@ status: "active"
 
 ## Source Credit
 
-*(Added [Pub. L. 99–433, title V, § 513(b)](https://www.govinfo.gov/link/plaw/99/public/433), Oct. 1, 1986, [100 Stat. 1052](https://www.govinfo.gov/link/statute/100/1052), § 5041; amended [Pub. L. 106–398, § 1 [[div. A]](https://www.govinfo.gov/link/plaw/106/public/398), title IX, § 902(a)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–224; [Pub. L. 112–239, div. A, title V, § 531(c)](https://www.govinfo.gov/link/plaw/112/public/239), Jan. 2, 2013, [126 Stat. 1726](https://www.govinfo.gov/link/statute/126/1726); renumbered § 8041, [Pub. L. 115–232, div. A, title VIII, § 807(a)(1)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1834](https://www.govinfo.gov/link/statute/132/1834).)*
+*(Added [Pub. L. 99–433, title V, § 513(b)](https://www.govinfo.gov/link/plaw/99/public/433), Oct. 1, 1986, [100 Stat. 1052](https://www.govinfo.gov/link/statute/100/1052), § 5041; amended [Pub. L. 106–398, § 1 \[\[div. A\]](https://www.govinfo.gov/link/plaw/106/public/398), title IX, § 902(a)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–224; [Pub. L. 112–239, div. A, title V, § 531(c)](https://www.govinfo.gov/link/plaw/112/public/239), Jan. 2, 2013, [126 Stat. 1726](https://www.govinfo.gov/link/statute/126/1726); renumbered § 8041, [Pub. L. 115–232, div. A, title VIII, § 807(a)(1)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1834](https://www.govinfo.gov/link/statute/132/1834).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 5041 of this title as this section. 2013—Subsec. (b)(4) to (6). Pub. L. 112–239 added par. (4) and redesignated former pars. (4) and (5) as (5) and (6), respectively. 2000—Subsec. (b)(3) to (7). Pub. L. 106–398 added par. (3), redesignated pars. (6) and (7) as (4) and (5), respectively, and struck out former pars. (3) to (5) which read as follows: “(3) The Chief of Staff of the Marine Corps. “(4) The Deputy Chiefs of Staff. “(5) The Assistant Chiefs of Staff.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

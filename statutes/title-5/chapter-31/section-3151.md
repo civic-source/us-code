@@ -3,9 +3,9 @@ title: "Section 3151 - The Federal Bureau of Investigation and Drug Enforcement 
 usc_title: 5
 usc_section: "3151"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 3151"
-generated_at: "2026-11-23T21:25:23.140Z"
+generated_at: "2026-11-29T16:07:21.220Z"
 status: "active"
 ---
 
@@ -41,3 +41,12 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 100–325, § 1(a)](https://www.govinfo.gov/link/plaw/100/public/325), May 30, 1988, [102 Stat. 579](https://www.govinfo.gov/link/statute/102/579); amended [Pub. L. 101–194, title V, § 506(b)(1)](https://www.govinfo.gov/link/plaw/101/public/194), Nov. 30, 1989, [103 Stat. 1758](https://www.govinfo.gov/link/statute/103/1758); [Pub. L. 109–108, title I, § 111](https://www.govinfo.gov/link/plaw/109/public/108), Nov. 22, 2005, [119 Stat. 2305](https://www.govinfo.gov/link/statute/119/2305).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 3393a, referred to in subsec. (a)(5)(E), was repealed by Pub. L. 107–296, title XIII, § 1321(a)(1)(B), Nov. 25, 2002, 116 Stat. 2296. Provisions of this title governing appointments and other personnel actions in the competitive service, referred to in subsec. (b)(2), are classified generally to section 3301 et seq. of this title.
+Amendments 2005—Subsec. (b). Pub. L. 109–108 struck out par. (1) designation before “Except as provided”, redesignated subpars. (A) and (B) as pars. (1) and (2), respectively, and struck out former par. (2) which read as follows: “(A) Notwithstanding any other provision of this section, an individual may not be selected for the FBI–DEA Senior Executive Service unless such individual is a career employee in the civil service. “(B) For the purpose of subparagraph (A), ‘career employee in the civil service’ shall have such meaning as the Attorney General, in consultation with the Director of the Office of Personnel Management, by regulation prescribes.” 1989—Subsec. (a)(5)(E). Pub. L. 101–194 added subpar. (E).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1989 Amendment Pub. L. 101–194, title V, § 506(d), Nov. 30, 1989, 103 Stat. 1759, provided that: “The amendments made by this section [enacting section 3393a of this title and amending this section, sections 3393, 3592 to 3594, 7701, 8336, 8339, 8414, and 8421 of this title, section 1601 of Title 10, Armed Forces, section 3945 of Title 22, Foreign Relations and Intercourse, and section 3610 of Title 50, War and National Defense] shall take effect on January 1, 1991.”

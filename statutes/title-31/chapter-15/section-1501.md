@@ -3,9 +3,9 @@ title: "Section 1501 - Documentary evidence requirement for Government obligatio
 usc_title: 31
 usc_section: "1501"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 1501"
-generated_at: "2026-11-23T21:26:10.555Z"
+generated_at: "2026-11-29T16:08:04.919Z"
 status: "active"
 ---
 
@@ -33,7 +33,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1501(a) | 31:200(a). | Aug. 26, 1954, ch. 935, § 1311(a) , (e), 68 Stat. 830 , 831. |
+| 1501(a) | 31:200(a). | Aug. 26, 1954, ch. 935, § 1311(a), (e), 68 Stat. 830, 831. |
 | 1501(b) | 31:200(e). |  |
 
 
@@ -50,3 +50,7 @@ Aug. 26, 1954, ch. 935, § 1311(a)
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 927](https://www.govinfo.gov/link/statute/96/927).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 1501(a) 31:200(a). Aug. 26, 1954, ch. 935, § 1311(a), (e), 68 Stat. 830, 831. 1501(b) 31:200(e). In subsection (a), before clause (1), the words “After August 26, 1954” are omitted as executed. In clause (1), the words “an agency and another person (including an agency)” are substituted for “the parties thereto, including Government agencies” for clarity. In clause (2), the word “valid” is omitted as unnecessary. In clause (6), the words “brought under authority of law” are omitted as surplus. In clause (9), the word “legally” is omitted as surplus. In subsection (b), the words “consistent with” are substituted for “as defined in” for clarity and for consistency with section 1108 of the revised title. The word “valid” is omitted as unnecessary.

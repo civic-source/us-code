@@ -3,17 +3,23 @@ title: "Section 14 - Contracts not affected"
 usc_title: 9
 usc_section: "14"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "9 U.S.C. § 14"
-generated_at: "2026-11-23T21:25:24.636Z"
+generated_at: "2026-11-29T16:07:22.795Z"
 status: "active"
 ---
 
 # § 14. Contracts not affected
 
-This title shall not apply to contracts made prior to January 1, 1926 .
+This title shall not apply to contracts made prior to January 1, 1926.
 
 
 ## Source Credit
 
 *(July 30, 1947, ch. 392, [61 Stat. 674](https://www.govinfo.gov/link/statute/61/674).)*
+
+## Notes
+
+Derivation Act Feb. 12, 1925, ch. 213, § 15, 43 Stat. 886.
+Editorial Notes
+Prior Provisions Act Feb. 12, 1925, ch. 213, § 14, 43 Stat. 886, former provisions of section 14 of this title relating to “short title” is not now covered.

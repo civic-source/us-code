@@ -3,9 +3,9 @@ title: "Section 6536 - Compensation of Financial Clerk of Senate"
 usc_title: 2
 usc_section: "6536"
 chapter: 65
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 6536"
-generated_at: "2026-11-23T21:25:21.359Z"
+generated_at: "2026-11-29T16:07:19.946Z"
 status: "active"
 ---
 
@@ -14,8 +14,17 @@ status: "active"
 The Financial Clerk of the Senate may be paid at a maximum annual rate of compensation not to exceed $39,000.
 
 
-Adjustment in Compensation Not To Supersede Adjustments in Compensation or Limitations by President Pro Tempore of the Senate
-
 ## Source Credit
 
 *([Pub. L. 93–371, § 4](https://www.govinfo.gov/link/plaw/93/public/371), Aug. 13, 1974, [88 Stat. 429](https://www.govinfo.gov/link/statute/88/429); [Pub. L. 94–59, title I, § 105](https://www.govinfo.gov/link/plaw/94/public/59), July 25, 1975, [89 Stat. 275](https://www.govinfo.gov/link/statute/89/275); [Pub. L. 116–94, div. E, title II, § 212(a)(3)(A)](https://www.govinfo.gov/link/plaw/116/public/94), Dec. 20, 2019, [133 Stat. 2775](https://www.govinfo.gov/link/statute/133/2775).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 64a–1 of this title prior to editorial reclassification and renumbering as this section.
+Amendments 2019—Pub. L. 116–94 repealed Pub. L. 94–59, § 105. See 1975 Amendment note below. 1975—Pub. L. 94–59, which substituted “$39,000” for “$37,620”, effective July 1, 1975, was repealed by Pub. L. 116–94. See above.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2019 Amendment Amendment by Pub. L. 116–94 effective on the later of the first day of the first applicable pay period beginning on or after Jan. 1, 2020, or the first day of the first applicable pay period beginning on or after Dec. 20, 2019, see section 212(c) of Pub. L. 116–94, set out as a note under section 282b of this title.
+Effective Date Section effective July 1, 1974, see section 4 of Pub. L. 93–371, set out in part as an Effective Date of 1974 Amendment note under section 273 of this title.
+1974 Adjustment in Compensation Not To Supersede Adjustments in Compensation or Limitations by President Pro Tempore of the Senate Adjustment in compensation by Pub. L. 93–371 not to supersede order of President pro tempore of the Senate authorizing higher rate of compensation or any authority of the President pro tempore to adjust rates of compensation or limitations under section 4 of the Federal Pay Comparability Act of 1970, see section 4 of Pub. L. 93–371, set out in part as a note under section 273 of this title.
+Increases in Compensation Increases in compensation for Senate officers and employees under authority of Federal Pay Comparability Act of 1970 (Pub. L. 91–656), see Salary Directives of President pro tempore of the Senate, set out as notes under section 4571 of this title.

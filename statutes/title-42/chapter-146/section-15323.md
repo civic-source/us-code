@@ -3,11 +3,16 @@ title: "Section 15323 - Transferred"
 usc_title: 42
 usc_section: "15323"
 chapter: 146
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 15323"
-generated_at: "2026-11-23T21:26:33.668Z"
+generated_at: "2026-11-29T16:08:23.948Z"
 status: "transferred"
 ---
 
 # § 15323. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 15323 was editorially reclassified as section 20923 of Title 52, Voting and Elections.

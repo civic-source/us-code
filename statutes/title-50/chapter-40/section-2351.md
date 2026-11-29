@@ -3,21 +3,30 @@ title: "Section 2351 - National coordinator on nonproliferation"
 usc_title: 50
 usc_section: "2351"
 chapter: 40
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 2351"
-generated_at: "2026-11-23T21:26:38.964Z"
+generated_at: "2026-11-29T16:08:28.858Z"
 status: "active"
 ---
 
 # § 2351. National coordinator on nonproliferation
 
-- **(a)** The President shall designate an individual to serve in the Executive Office of the President as the National Coordinator for Nonproliferation Matters.
-- **(b)** The Coordinator, under the direction of the National Security Council, shall advise and assist the President by—
+- **(a)** Designation of position The President shall designate an individual to serve in the Executive Office of the President as the National Coordinator for Nonproliferation Matters.
+- **(b)** Duties The Coordinator, under the direction of the National Security Council, shall advise and assist the President by—
   - **(1)** advising the President on nonproliferation of weapons of mass destruction, including issues related to terrorism, arms control, and international organized crime;
   - **(2)** chairing the Committee on Nonproliferation of the National Security Council; and
   - **(3)** taking such actions as are necessary to ensure that there is appropriate emphasis in, cooperation on, and coordination of, nonproliferation research efforts of the United States, including activities of Federal agencies as well as activities of contractors funded by the Federal Government.
-- **(c)** Of the total amount authorized to be appropriated under section 301, 1 1 See References in Text note below. $2,000,000 is available to the Department of Defense for carrying out research referred to in subsection (b)(3).
+- **(c)** Allocation of funds Of the total amount authorized to be appropriated under section 301,1 1 See References in Text note below. $2,000,000 is available to the Department of Defense for carrying out research referred to in subsection (b)(3).
 
 ## Source Credit
 
 *([Pub. L. 104–201, div. A, title XIV, § 1441](https://www.govinfo.gov/link/plaw/104/public/201), Sept. 23, 1996, [110 Stat. 2727](https://www.govinfo.gov/link/statute/110/2727); [Pub. L. 105–261, div. A, title X, § 1069(c)(2)](https://www.govinfo.gov/link/plaw/105/public/261), Oct. 17, 1998, [112 Stat. 2136](https://www.govinfo.gov/link/statute/112/2136).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 301, referred to in subsec. (c), is section 301 of Pub. L. 104–201, div. A, title III, Sept. 23, 1996, 110 Stat. 2475, which is not classified to the Code.
+Amendments 1998—Subsec. (b)(2). Pub. L. 105–261 substituted “of the National Security Council” for “established under section 1342”.
+Statutory Notes and Related Subsidiaries
+Commission To Assess Organization of Federal Government To Combat Proliferation of Weapons of Mass Destruction Pub. L. 104–293, title VII, subtitle A, Oct. 11, 1996, 110 Stat. 3470, as amended by Pub. L. 105–277, div. A, § 101(f) [title VII, § 708], Oct. 21, 1998, 112 Stat. 2681–337, 2681–390, established the Commission to Assess the Organization of the Federal Government to Combat the Proliferation of Weapons of Mass Destruction, directed the Commission to carry out a thorough study of the organization of the Federal Government, including the elements of the intelligence community, with respect to combatting the proliferation of weapons of mass destruction and, not later than 18 months after Jan. 18, 1998, to submit to Congress a report containing a detailed statement of its findings and conclusions, and provided that the Commission terminate 60 days after the date on which it submitted such report.

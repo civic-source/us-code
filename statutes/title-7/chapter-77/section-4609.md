@@ -3,27 +3,32 @@ title: "Section 4609 - Petition and review"
 usc_title: 7
 usc_section: "4609"
 chapter: 77
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 4609"
-generated_at: "2026-11-23T21:25:28.351Z"
+generated_at: "2026-11-29T16:07:26.503Z"
 status: "active"
 ---
 
 # § 4609. Petition and review
 
-- **(a)**
-  - **(1)** Subject to paragraph (4), a person subject to an order may file a written petition with the Secretary—
+- **(a)** Filing of petition; hearing
+  - **(1)** In general Subject to paragraph (4), a person subject to an order may file a written petition with the Secretary—
     - **(A)** that states that the order, any provision of the order, or any obligation imposed in connection with the order is not in accordance with law; and
     - **(B)** that requests—
       - **(i)** a modification of the order, provision, or obligation; or
       - **(ii)** to be exempted from the order, provision, or obligation.
-  - **(2)** In accordance with regulations issued by the Secretary, the petitioner shall be given an opportunity for a hearing on the petition.
-  - **(3)** After the hearing, the Secretary shall make a ruling on the petition that shall be final, if in accordance with law.
-  - **(4)** A petition filed under this subsection that challenges an order, any provision of the order, or any obligation imposed in connection with the order, shall be filed not later than 2 years after the later of—
+  - **(2)** Hearing In accordance with regulations issued by the Secretary, the petitioner shall be given an opportunity for a hearing on the petition.
+  - **(3)** Ruling After the hearing, the Secretary shall make a ruling on the petition that shall be final, if in accordance with law.
+  - **(4)** Statute of limitations A petition filed under this subsection that challenges an order, any provision of the order, or any obligation imposed in connection with the order, shall be filed not later than 2 years after the later of—
     - **(A)** the effective date of the order, provision, or obligation challenged in the petition; or
     - **(B)** the date on which the petitioner became subject to the order, provision, or obligation challenged in the petition.
-- **(b)** The district courts of the United States in any district in which such person is an inhabitant, or carries on business, are hereby vested with jurisdiction to review such ruling, provided a complaint for that purpose is filed within twenty days from the date of the entry of such ruling. Service of process in such proceedings may be had upon the Secretary by delivering to the Secretary a copy of the complaint. If the court determines that such ruling is not in accordance with law, it shall remand such proceedings to the Secretary with directions either (1) to make such ruling as the court shall determine to be in accordance with law, or (2) to take such further proceedings as, in its opinion, the law requires. The pendency of proceedings instituted pursuant to subsection (a) of this section shall not impede, hinder, or delay the United States or the Secretary from obtaining relief pursuant to section 4610 of this title .
+- **(b)** District court; jurisdiction; review; rulings The district courts of the United States in any district in which such person is an inhabitant, or carries on business, are hereby vested with jurisdiction to review such ruling, provided a complaint for that purpose is filed within twenty days from the date of the entry of such ruling. Service of process in such proceedings may be had upon the Secretary by delivering to the Secretary a copy of the complaint. If the court determines that such ruling is not in accordance with law, it shall remand such proceedings to the Secretary with directions either (1) to make such ruling as the court shall determine to be in accordance with law, or (2) to take such further proceedings as, in its opinion, the law requires. The pendency of proceedings instituted pursuant to subsection (a) of this section shall not impede, hinder, or delay the United States or the Secretary from obtaining relief pursuant to section 4610 of this title.
 
 ## Source Credit
 
 *([Pub. L. 98–590, § 10](https://www.govinfo.gov/link/plaw/98/public/590), Oct. 30, 1984, [98 Stat. 3121](https://www.govinfo.gov/link/statute/98/3121); [Pub. L. 105–185, title VI, § 605(i)](https://www.govinfo.gov/link/plaw/105/public/185), June 23, 1998, [112 Stat. 599](https://www.govinfo.gov/link/statute/112/599).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1998—Subsec. (a). Pub. L. 105–185 added subsec. (a) and struck out former subsec. (a) which read as follows: “Any person subject to an order may file, within a period prescribed by the Secretary, a written petition with the Secretary, stating that such order or any provision of such order or any obligation imposed in connection therewith is not in accordance with law and requesting a modification thereof or to be exempted therefrom. Such person shall thereupon be given an opportunity for a hearing upon such petition, in accordance with regulations made by the Secretary. After such hearing, the Secretary shall make a ruling upon such petition which shall be final, if in accordance with law.”

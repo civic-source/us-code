@@ -3,9 +3,9 @@ title: "Section 404 - Specific powers"
 usc_title: 39
 usc_section: "404"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "39 U.S.C. § 404"
-generated_at: "2026-11-23T21:26:12.767Z"
+generated_at: "2026-11-29T16:08:08.110Z"
 status: "active"
 ---
 
@@ -28,22 +28,25 @@ status: "active"
     - **(A)** shall consider—
       - **(i)** the effect of such closing or consolidation on the community served by such post office;
       - **(ii)** the effect of such closing or consolidation on employees of the Postal Service employed at such office;
-      - **(iii)** whether such closing or consolidation is consistent with the policy of the Government, as stated in section 101(b) of this title , that the Postal Service shall provide a maximum degree of effective and regular postal services to rural areas, communities, and small towns where post offices are not self-sustaining;
+      - **(iii)** whether such closing or consolidation is consistent with the policy of the Government, as stated in section 101(b) of this title, that the Postal Service shall provide a maximum degree of effective and regular postal services to rural areas, communities, and small towns where post offices are not self-sustaining;
       - **(iv)** the economic savings to the Postal Service resulting from such closing or consolidation; and
       - **(v)** such other factors as the Postal Service determines are necessary; and
-    - **(B)** may not consider compliance with any provision of the Occupational Safety and Health Act of 1970 ( 29 U.S.C. 651 et seq.).
+    - **(B)** may not consider compliance with any provision of the Occupational Safety and Health Act of 1970 (29 U.S.C. 651 et seq.).
   - **(3)** Any determination of the Postal Service to close or consolidate a post office shall be in writing and shall include the findings of the Postal Service with respect to the considerations required to be made under paragraph (2) of this subsection. Such determination and findings shall be made available to persons served by such post office.
   - **(4)** The Postal Service shall take no action to close or consolidate a post office until 60 days after its written determination is made available to persons served by such post office.
   - **(5)** A determination of the Postal Service to close or consolidate any post office may be appealed by any person served by such office to the Postal Regulatory Commission within 30 days after such determination is made available to such person under paragraph (3). The Commission shall review such determination on the basis of the record before the Postal Service in the making of such determination. The Commission shall make a determination based upon such review no later than 120 days after receiving any appeal under this paragraph. The Commission shall set aside any determination, findings, and conclusions found to be—
     - **(A)** arbitrary, capricious, an abuse of discretion, or otherwise not in accordance with the law;
     - **(B)** without observance of procedure required by law; or
     - **(C)** unsupported by substantial evidence on the record.
+
+    The Commission may affirm the determination of the Postal Service or order that the entire matter be returned for further consideration, but the Commission may not modify the determination of the Postal Service. The Commission may suspend the effectiveness of the determination of the Postal Service until the final disposition of the appeal. The provisions of section 556, section 557, and chapter 7 of title 5 shall not apply to any review carried out by the Commission under this paragraph.
+
   - **(6)** For purposes of paragraph (5), any appeal received by the Commission shall—
     - **(A)** if sent to the Commission through the mails, be considered to have been received on the date of the Postal Service postmark on the envelope or other cover in which such appeal is mailed; or
     - **(B)** if otherwise lawfully delivered to the Commission, be considered to have been received on the date determined based on any appropriate documentation or other indicia (as determined under regulations of the Commission).
 - **(e)**
   - **(1)** In this subsection, the term “nonpostal service” means any service that is not a postal service defined under section 102(5).
-  - **(2)** Nothing in this section shall be considered to permit or require that the Postal Service provide any nonpostal service, except that the Postal Service may provide nonpostal services which were offered as of January 1, 2006 , as provided under this subsection, or any nonpostal products or services authorized by chapter 37.
+  - **(2)** Nothing in this section shall be considered to permit or require that the Postal Service provide any nonpostal service, except that the Postal Service may provide nonpostal services which were offered as of January 1, 2006, as provided under this subsection, or any nonpostal products or services authorized by chapter 37.
   - **(3)** Not later than 2 years after the date of enactment of the Postal Accountability and Enhancement Act, the Postal Regulatory Commission shall review each nonpostal service offered by the Postal Service on the date of enactment of that Act and determine whether that nonpostal service shall continue, taking into account—
     - **(A)** the public need for the service; and
     - **(B)** the ability of the private sector to meet the public need for the service.
@@ -53,3 +56,15 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 91–375](https://www.govinfo.gov/link/plaw/91/public/375), Aug. 12, 1970, [84 Stat. 724](https://www.govinfo.gov/link/statute/84/724); [Pub. L. 94–421, § 9(a)](https://www.govinfo.gov/link/plaw/94/public/421), Sept. 24, 1976, [90 Stat. 1310](https://www.govinfo.gov/link/statute/90/1310); [Pub. L. 105–241, § 3](https://www.govinfo.gov/link/plaw/105/public/241), Sept. 28, 1998, [112 Stat. 1572](https://www.govinfo.gov/link/statute/112/1572); [Pub. L. 109–435, title I, § 102(a)](https://www.govinfo.gov/link/plaw/109/public/435), title IV, § 403(b)(2), title VI, § 604(a), title X, §§ 1006(a), 1010(e), Dec. 20, 2006, [120 Stat. 3200](https://www.govinfo.gov/link/statute/120/3200), 3227, 3241, 3258, 3261; [Pub. L. 117–108, title I, § 103(b)(1)](https://www.govinfo.gov/link/plaw/117/public/108), Apr. 6, 2022, [136 Stat. 1144](https://www.govinfo.gov/link/statute/136/1144).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Occupational Safety and Health Act of 1970, referred to in subsec. (d)(2)(B), is Pub. L. 91–596, Dec. 29, 1970, 84 Stat. 1590, which is classified principally to chapter 15 (§ 651 et seq.) of Title 29, Labor. For complete classification of this Act to the Code, see Short Title note set out under section 651 of Title 29 and Tables. The date of enactment of the Postal Accountability and Enhancement Act, referred to in subsec. (e)(3), is the date of enactment of Pub. L. 109–435, which was approved Dec. 20, 2006.
+Amendments 2022—Subsec. (e)(2). Pub. L. 117–108 inserted “, or any nonpostal products or services authorized by chapter 37” after “under this subsection”. 2006—Subsec. (a). Pub. L. 109–435, § 403(b)(2), substituted “Subject to the provisions of section 404a, but otherwise without” for “Without” in introductory provisions. Subsec. (a)(6) to (9). Pub. L. 109–435, § 102(a)(1), redesignated pars. (7) to (9) as (6) to (8), respectively, and struck out former par. (6), which read “to provide, establish, change, or abolish special nonpostal or similar services;”. Subsec. (b). Pub. L. 109–435, § 1010(e), added subsec. (b). Former subsec. (b) redesignated (d). Subsec. (b)(5). Pub. L. 109–435, § 604(a), substituted “Postal Regulatory Commission” for “Postal Rate Commission”. Subsec. (b)(6). Pub. L. 109–435, § 1006(a), added par. (6). Subsec. (c). Pub. L. 109–435, § 1010(e), added subsec. (c). Former subsec. (c) redesignated (e). Pub. L. 109–435, § 102(a)(2), added subsec. (c). Subsecs. (d), (e). Pub. L. 109–435, § 1010(e), redesignated subsecs. (b) and (c) as (d) and (e), respectively. 1998—Subsec. (b)(2). Pub. L. 105–241 amended par. (2) generally. Prior to amendment, par. (2) read as follows: “The Postal Service, in making a determination whether or not to close or consolidate a post office, shall consider— “(A) the effect of such closing or consolidation on the community served by such post office; “(B) the effect of such closing or consolidation on employees of the Postal Service employed at such office; “(C) whether such closing or consolidation is consistent with the policy of the Government, as stated in section 101(b) of this title, that the Postal Service shall provide a maximum degree of effective and regular postal services to rural areas, communities, and small towns where post offices are not self-sustaining; “(D) the economic savings to the Postal Service resulting from such closing or consolidation; and “(E) such other factors as the Postal Service determines are necessary.” 1976—Pub. L. 94–421 designated existing provisions as subsec. (a) and added subsec. (b).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2006 Amendment Pub. L. 109–435, title X, § 1006(b), Dec. 20, 2006, 120 Stat. 3258, provided that: “This section [amending this section] and the amendments made by this section shall apply with respect to any determination to close or consolidate a post office which is first made available, in accordance with paragraph (3) of section 404(b) of title 39, United States Code, after the end of the 3-month period beginning on the date of the enactment of this Act [Dec. 20, 2006].”
+Effective Date of 1976 Amendment Pub. L. 94–421, § 9(b), Sept. 24, 1976, 90 Stat. 1311, provided that: “The amendments made by subsection (a) of this section [amending this section] shall take effect on the day after the date on which the Commission on Postal Service transmits its final report under section 7(f)(1) of this Act [set out as a note under section 3661 of this title].”
+Effective Date Pars. (1), (3) to (9) of subsec. (a) of this section effective July 1, 1971, pursuant to Resolution No. 71–9 of the Board of Governors and par. (2) of subsec. (a) effective Jan. 20, 1971, pursuant to Resolution No. 71–10 of the Board of Governors. See section 15(a) of Pub. L. 91–375, set out as a note preceding section 101 of this title.
+Treatment of Existing Nonpostal Services Pub. L. 117–108, title I, § 103(b)(3), Apr. 6, 2022, 136 Stat. 1144, provided that: “All individual nonpostal services, provided directly or through licensing, that are continued pursuant to section 404(e) of title 39, United States Code, shall be considered to be expressly authorized by chapter 37 of such title (as added by subsection (a)(1)) and shall be subject to the requirements of section 3705 [probably means section 3705 of this title], subsections (a) through (d).”
+References to Postal Rate Commission Pub. L. 109–435, title VI, § 604(f), Dec. 20, 2006, 120 Stat. 3242, provided that: “Whenever a reference is made in any provision of law (other than this Act [see Tables for classification] or a provision of law amended by this Act), regulation, rule, document, or other record of the United States to the Postal Rate Commission, such reference shall be considered a reference to the Postal Regulatory Commission.”

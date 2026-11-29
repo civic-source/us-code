@@ -3,9 +3,9 @@ title: "Section 644 - Banker receiving unauthorized deposit of public money"
 usc_title: 18
 usc_section: "644"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 644"
-generated_at: "2026-11-23T21:25:43.976Z"
+generated_at: "2026-11-29T16:07:41.103Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, not being an authorized depositary of public moneys, knowingly receives
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 726](https://www.govinfo.gov/link/statute/62/726); [Pub. L. 103–322, title XXXIII, § 330016(2)(G)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2148](https://www.govinfo.gov/link/statute/108/2148); [Pub. L. 104–294, title VI, § 606(a)](https://www.govinfo.gov/link/plaw/104/public/294), Oct. 11, 1996, [110 Stat. 3511](https://www.govinfo.gov/link/statute/110/3511).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 182 (Mar. 4, 1909, ch. 321, § 96, 35 Stat. 1106). The smaller punishment for an offense involving $100 or less was added. (See reviser’s notes under sections 641 and 645 of this title.) Changes were made in phraseology.
+Editorial Notes
+Amendments 1996—Pub. L. 104–294 substituted “does not exceed $1,000” for “does not exceed $100”. 1994—Pub. L. 103–322 substituted “shall be fined under this title or not more than the amount so embezzled, whichever is greater, or imprisoned” for “shall be fined not more than the amount so embezzled or imprisoned”.

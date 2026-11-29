@@ -3,9 +3,9 @@ title: "Section 402 - Acquisition of lands and property; utilization of voluntar
 usc_title: 30
 usc_section: "402"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 402"
-generated_at: "2026-11-23T21:26:00.381Z"
+generated_at: "2026-11-29T16:07:55.810Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ For the purpose of this chapter the Secretary, acting through the United States 
 ## Source Credit
 
 *(Mar. 25, 1948, ch. 146, § 2, [62 Stat. 85](https://www.govinfo.gov/link/statute/62/85).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For provisions relating to closure and transfer of functions of the United States Bureau of Mines, see note set out under section 1 of this title.

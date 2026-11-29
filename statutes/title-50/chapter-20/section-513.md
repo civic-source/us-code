@@ -3,9 +3,9 @@ title: "Section 513 - Expansion of existing facilities; appropriations; testing 
 usc_title: 50
 usc_section: "513"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 513"
-generated_at: "2026-11-23T21:26:38.906Z"
+generated_at: "2026-11-29T16:08:28.743Z"
 status: "active"
 ---
 
@@ -18,3 +18,11 @@ status: "active"
 ## Source Credit
 
 *(Oct. 27, 1949, ch. 766, title I, § 103, [63 Stat. 937](https://www.govinfo.gov/link/statute/63/937); [Pub. L. 85–568, title III, § 301(d)(2)](https://www.govinfo.gov/link/plaw/85/public/568), (3), July 29, 1958, [72 Stat. 433](https://www.govinfo.gov/link/statute/72/433); [Pub. L. 106–391, title III, § 312(2)](https://www.govinfo.gov/link/plaw/106/public/391), Oct. 30, 2000, [114 Stat. 1594](https://www.govinfo.gov/link/statute/114/1594).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2000—Subsec. (a). Pub. L. 106–391, § 312(2)(A), (B), substituted “laboratories and centers” for “laboratories” and “transsonic, supersonic, and hypersonic” for “supersonic”. Subsec. (c). Pub. L. 106–391, § 312(2)(C), substituted “facility” for “laboratory”. 1958—Subsecs. (a), (c). Pub. L. 85–568 substituted “Administrator” for “Committee” in subsecs. (a) and (c), and “his” for “its” in subsec. (a).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1958 Amendment Amendment by Pub. L. 85–568 effective 90 days after July 29, 1958, or on any earlier date on which the Administrator of the National Aeronautics and Space Administration determines, and announces by proclamation, that the Administration has been organized and is prepared to discharge the duties and exercise the powers conferred upon it, see section 301(e) of Pub. L. 85–568, set out as a note under section 511 of this title.
+Additional Appropriations Act June 29, 1950, ch. 405, § 801, 64 Stat. 286, provided in part for an additional appropriation of $75,000,000, to remain available until expended; for the construction and completion and equipment of facilities at the Langley Aeronautical Laboratory, Langley Air Force Base, Virginia.

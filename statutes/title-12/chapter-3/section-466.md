@@ -3,9 +3,9 @@ title: "Section 466 - Reserves of banks in dependencies or insular possessions"
 usc_title: 12
 usc_section: "466"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 466"
-generated_at: "2026-11-23T21:25:36.796Z"
+generated_at: "2026-11-29T16:07:35.452Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ National banks, or banks organized under local laws, located in a dependency or 
 ## Source Credit
 
 *(Dec. 23, 1913, ch. 6, § 19(h), formerly § 19 (par. 11), [38 Stat. 270](https://www.govinfo.gov/link/statute/38/270); Aug. 15, 1914, ch. 252, [38 Stat. 692](https://www.govinfo.gov/link/statute/38/692); June 21, 1917, ch. 32, § 10, [40 Stat. 240](https://www.govinfo.gov/link/statute/40/240); Aug. 23, 1935, ch. 614, title II, § 203(a), [49 Stat. 704](https://www.govinfo.gov/link/statute/49/704); [Pub. L. 86–70, § 8(b)](https://www.govinfo.gov/link/plaw/86/public/70), June 25, 1959, [73 Stat. 142](https://www.govinfo.gov/link/statute/73/142); renumbered § 19(h), [Pub. L. 89–597, § 2(b)](https://www.govinfo.gov/link/plaw/89/public/597), Sept. 21, 1966, [80 Stat. 824](https://www.govinfo.gov/link/statute/80/824).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning act Dec. 23, 1913, ch. 6, 38 Stat. 251, known as the Federal Reserve Act. For complete classification of this Act to the Code, see References in Text note set out under section 226 of this title and Tables.
+Codification Section is comprised of subsec. (h), formerly eleventh par., of section 19 of act Dec. 23, 1913, as redesignated by Pub. L. 89–597.
+Amendments 1959—Pub. L. 86–70 struck out “in Alaska or” before “in a dependency”.
+Statutory Notes and Related Subsidiaries
+Change of Name Section 203(a) of act Aug. 23, 1935, changed name of Federal Reserve Board to Board of Governors of the Federal Reserve System.

@@ -3,15 +3,15 @@ title: "Section 398 - Military information support operations in information env
 usc_title: 10
 usc_section: "398"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 398"
-generated_at: "2026-11-23T21:25:32.263Z"
+generated_at: "2026-11-29T16:07:30.330Z"
 status: "active"
 ---
 
 # § 398. Military information support operations in information environment
 
-- **(a)**
+- **(a)** Congressional Notification Requirement.—
   - **(1)** Not later than 48 hours after the execution of any new military information support operation plan (in this section referred to as a “MISO plan”) approved by the commander of a combatant command, or any change in scope of any existing MISO plan, including any underlying MISO supporting plan, the Secretary of Defense shall promptly submit to the congressional defense committees notice in writing of such approval or execution of change in scope.
   - **(2)** A notification under paragraph (1) with respect to a MISO plan shall include each of the following:
     - **(A)** A description of the military information support operation program (in this section referred to as a “MISO program”) supported by the MISO plan.
@@ -23,24 +23,23 @@ status: "active"
     - **(G)** The expected duration and desired outcome of the MISO plan.
     - **(H)** Any other elements the Secretary determines appropriate.
   - **(3)** To the maximum extent practicable, the Secretary shall ensure that the congressional defense committees are notified promptly of any unauthorized disclosure of a clandestine military support operation covered by this section. A notification under this subsection may be verbal or written, but in the event of a verbal notification, the Secretary shall provide a written notification by not later than 48 hours after the provision of the verbal notification.
-- **(b)** Not later than 90 days after the last day of any fiscal year during which the Secretary conducts a MISO plan, the Secretary shall submit to the congressional defense committees a report on all such MISO plans conducted during such fiscal year. Such report shall include each of the following:
+- **(b)** Annual Report.— Not later than 90 days after the last day of any fiscal year during which the Secretary conducts a MISO plan, the Secretary shall submit to the congressional defense committees a report on all such MISO plans conducted during such fiscal year. Such report shall include each of the following:
   - **(1)** A list of each MISO program and the combatant command responsible for the program.
   - **(2)** For each MISO plan—
     - **(A)** a description of the plan and any supporting plans, including the objectives for the plan;
     - **(B)** a description of the intended target audience for the activities carried out under the plan and the means of distribution; and
     - **(C)** the cost of executing the plan.
-- **(c)** None of the funds authorized to be appropriated or otherwise made available for the Department of Defense for any fiscal year may be used to conduct a clandestine military information support operation that is designed to influence—
+- **(c)** Prohibition on Clandestine Operations Designed to Influence Opinions and Politics in United States.— None of the funds authorized to be appropriated or otherwise made available for the Department of Defense for any fiscal year may be used to conduct a clandestine military information support operation that is designed to influence—
   - **(1)** any political process taking place in the United States;
   - **(2)** the opinions of United States persons;
   - **(3)** United States policies; or
   - **(4)** media produced by United States entities for United States persons.
 
-Congressional Notification Requirement
-
-Annual Report
-
-Prohibition on Clandestine Operations Designed to Influence Opinions and Politics in United States
-
 ## Source Credit
 
 *(Added [Pub. L. 117–263, div. A, title X, § 1052(a)](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 2776](https://www.govinfo.gov/link/statute/136/2776).)*
+
+## Notes
+
+Editorial Notes
+Codification Another section 398 was renumbered section 398a of this title.

@@ -3,9 +3,9 @@ title: "Section 13616 - Prohibition of evictions"
 usc_title: 42
 usc_section: "13616"
 chapter: 135
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 13616"
-generated_at: "2026-11-23T21:26:33.622Z"
+generated_at: "2026-11-29T16:08:23.915Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any tenant who, except for reservation of a percentage of the units of a project
 ## Source Credit
 
 *([Pub. L. 102–550, title VI, § 656](https://www.govinfo.gov/link/plaw/102/public/550), Oct. 28, 1992, [106 Stat. 3824](https://www.govinfo.gov/link/statute/106/3824).)*
+
+## Notes
+
+Editorial Notes
+References in Text Covered section 8 housing, referred to in text, is defined in section 13619 of this title.

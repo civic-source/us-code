@@ -3,9 +3,9 @@ title: "Section 502 - Postage and revenue stamps of foreign governments"
 usc_title: 18
 usc_section: "502"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 502"
-generated_at: "2026-11-23T21:25:43.967Z"
+generated_at: "2026-11-29T16:07:41.094Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever forges, or counterfeits, or knowingly utters or uses any forged or count
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 713](https://www.govinfo.gov/link/statute/62/713); [Pub. L. 103–322, title XXXIII, § 330016(1)(G)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 349 (Mar. 4, 1909, ch. 321, § 220, 35 Stat. 1132; May 26, 1926, ch. 396, 44 Stat. 653). A paragraph defining “foreign government” was combined with other like provisions to form section 11 of this title. A proviso against repeal, “Provided, however, That nothing in this section shall be held to repeal or modify section 350 of this title [now section 504 of this title]”, was deleted as unnecessary since that section by express reference to this one makes it clear that these sections are in pari materia. Minor changes in phraseology were also made.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $500”.

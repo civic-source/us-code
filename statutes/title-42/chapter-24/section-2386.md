@@ -3,9 +3,9 @@ title: "Section 2386 - Transfer of installations without charge"
 usc_title: 42
 usc_section: "2386"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2386"
-generated_at: "2026-11-23T21:26:32.420Z"
+generated_at: "2026-11-29T16:08:22.929Z"
 status: "active"
 ---
 

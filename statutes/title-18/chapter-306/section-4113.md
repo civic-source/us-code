@@ -3,9 +3,9 @@ title: "Section 4113 - Status of alien offender transferred to a foreign country
 usc_title: 18
 usc_section: "4113"
 chapter: 306
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 4113"
-generated_at: "2026-11-23T21:25:44.240Z"
+generated_at: "2026-11-29T16:07:41.389Z"
 status: "active"
 ---
 
@@ -18,3 +18,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 95–144, § 1](https://www.govinfo.gov/link/plaw/95/public/144), Oct. 28, 1977, [91 Stat. 1219](https://www.govinfo.gov/link/statute/91/1219); amended [Pub. L. 104–208, div. C, title III, § 308(d)(4)(U)](https://www.govinfo.gov/link/plaw/104/public/208), (e)(1)(Q), (2)(I), (g)(3)(B), (5)(A)(iv), Sept. 30, 1996, [110 Stat. 3009–619](https://www.govinfo.gov/link/statute/110/3009), 3009–620, 3009–622, 3009–623.)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 240B of the Immigration and Nationality Act, referred to in subsec. (a), is classified to section 1229c of Title 8, Aliens and Nationality. Section 240 of the Immigration and Nationality Act, referred to in subsecs. (b) and (c), is classified to section 1229a of Title 8.
+Amendments 1996—Subsec. (a). Pub. L. 104–208, § 308(g)(5)(A)(iv)(I), substituted “section 240B of the Immigration and Nationality Act” for “section 1252(b) or section 1254(e) of title 8, United States Code,”. Subsec. (b). Pub. L. 104–208, § 308(g)(5)(A)(iv)(II), substituted “section 240 of the Immigration and Nationality Act” for “section 1252 of title 8, United States Code,”. Pub. L. 104–208, § 308(e)(1)(Q), (2)(I), substituted “removal” for “deportation” and “removed” for “deported”. Subsec. (c). Pub. L. 104–208, § 308(g)(3)(B), substituted “240 of the Immigration and Nationality Act” for “1226 of title 8, United States Code”. Pub. L. 104–208, § 308(d)(4)(U), (e)(2)(I), substituted “removal” for “exclusion and deportation” and “removed” for “deported”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1997 Amendment Amendment by Pub. L. 104–208 effective, with certain transitional provisions, on the first day of the first month beginning more than 180 days after Sept. 30, 1996, see section 309 of Pub. L. 104–208, set out as a note under section 1101 of Title 8, Aliens and Nationality.

@@ -3,16 +3,16 @@ title: "Section 26 - Sixteenth replenishment"
 usc_title: 22
 usc_section: "26"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 26"
-generated_at: "2026-11-23T21:25:58.375Z"
+generated_at: "2026-11-29T16:07:53.278Z"
 status: "active"
 ---
 
 # § 290g–26. Sixteenth replenishment
 
-- **(a)** The United States Governor of the Fund is authorized to contribute on behalf of the United States $591,000,000 to the sixteenth replenishment of the resources of the Fund, subject to obtaining the necessary appropriations.
-- **(b)** In order to pay for the United States contribution provided for in subsection (a), there are authorized to be appropriated, without fiscal year limitation, $591,000,000 for payment by the Secretary of the Treasury.
+- **(a)** In general The United States Governor of the Fund is authorized to contribute on behalf of the United States $591,000,000 to the sixteenth replenishment of the resources of the Fund, subject to obtaining the necessary appropriations.
+- **(b)** Authorization of appropriations In order to pay for the United States contribution provided for in subsection (a), there are authorized to be appropriated, without fiscal year limitation, $591,000,000 for payment by the Secretary of the Treasury.
 
 ## Source Credit
 

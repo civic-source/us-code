@@ -3,9 +3,9 @@ title: "Section 5541 - Fees for internal delivery in House of Representatives of
 usc_title: 2
 usc_section: "5541"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 5541"
-generated_at: "2026-11-23T21:25:21.335Z"
+generated_at: "2026-11-29T16:07:19.930Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Effective with respect to fiscal years beginning with fiscal year 1995, in the c
 ## Source Credit
 
 *([Pub. L. 104–53, title I, § 101](https://www.govinfo.gov/link/plaw/104/public/53), Nov. 19, 1995, [109 Stat. 520](https://www.govinfo.gov/link/statute/109/520); [Pub. L. 110–161, div. H, title I, § 103(a)](https://www.govinfo.gov/link/plaw/110/public/161), Dec. 26, 2007, [121 Stat. 2225](https://www.govinfo.gov/link/statute/121/2225).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 117j of this title prior to editorial reclassification and renumbering as this section. Section is from the Congressional Operations Appropriations Act, 1996, which is title I of the Legislative Branch Appropriations Act, 1996.
+Amendments 2007—Pub. L. 110–161 substituted “deposited in the Treasury for credit to the account of the Office of the Chief Administrative Officer” for “deposited in the Treasury as miscellaneous receipts”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2007 Amendment Pub. L. 110–161, div. H, title I, § 103(b), Dec. 26, 2007, 121 Stat. 2225, provided that: “The amendments made by this section [amending this section] shall apply with respect to fiscal year 2008 and each succeeding fiscal year.”

@@ -3,9 +3,9 @@ title: "Section 4622 - Establishment of semiconductor manufacturing technology r
 usc_title: 15
 usc_section: "4622"
 chapter: 72
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 4622"
-generated_at: "2026-11-23T21:25:39.997Z"
+generated_at: "2026-11-29T16:07:38.454Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of Energy shall initiate and carry out a program (hereinafter in t
 ## Source Credit
 
 *([Pub. L. 100–180, div. C, title I, § 3142](https://www.govinfo.gov/link/plaw/100/public/180), Dec. 4, 1987, [101 Stat. 1242](https://www.govinfo.gov/link/statute/101/1242).)*
+
+## Notes
+
+Editorial Notes
+References in Text This subchapter, referred to in text, was in the original “this subtitle” and was translated as reading “this part” meaning part D of title I of division C of Pub. L. 100–180 which enacted this subchapter, to reflect the probable intent of Congress because title I did not contain subtitles.

@@ -3,9 +3,9 @@ title: "Section 4371 - Congressional findings, declarations, and purposes"
 usc_title: 42
 usc_section: "4371"
 chapter: 56
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4371"
-generated_at: "2026-11-23T21:26:32.671Z"
+generated_at: "2026-11-29T16:08:23.136Z"
 status: "active"
 ---
 
@@ -21,8 +21,15 @@ status: "active"
   - **(3)** The Federal Government encourages and supports implementation of this policy through appropriate regional organizations established under existing law.
 - **(c)** The purposes of this chapter are—
   - **(1)** to assure that each Federal department and agency conducting or supporting public works activities which affect the environment shall implement the policies established under existing law; and
-  - **(2)** to authorize an Office of Environmental Quality, which, notwithstanding any other provision of law, shall provide the professional and administrative staff for the Council on Environmental Quality established by Public Law 91–190 .
+  - **(2)** to authorize an Office of Environmental Quality, which, notwithstanding any other provision of law, shall provide the professional and administrative staff for the Council on Environmental Quality established by Public Law 91–190.
 
 ## Source Credit
 
 *([Pub. L. 91–224, title II, § 202](https://www.govinfo.gov/link/plaw/91/public/224), Apr. 3, 1970, [84 Stat. 114](https://www.govinfo.gov/link/statute/84/114).)*
+
+## Notes
+
+Editorial Notes
+References in Text Public Law 91–190, referred to in subsec. (c)(2), is Pub. L. 91–190, Jan. 1, 1970, 83 Stat. 852, known as the National Environmental Policy Act of 1969, which is classified generally to chapter 55 (§ 4321 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 4321 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 91–224, title II, § 201, Apr. 3, 1970, 84 Stat. 114, provided that: “This title [enacting this chapter] may be cited as the ‘Environmental Quality Improvement Act of 1970’.”

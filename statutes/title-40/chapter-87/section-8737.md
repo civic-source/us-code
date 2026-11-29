@@ -3,9 +3,9 @@ title: "Section 8737 - Authorization of appropriations"
 usc_title: 40
 usc_section: "8737"
 chapter: 87
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 8737"
-generated_at: "2026-11-23T21:26:14.924Z"
+generated_at: "2026-11-29T16:08:08.614Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ An amount equal to not more than one cent for each inhabitant of the continental
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 8737 | 40:73 (1st, 2d sentences). | June 6, 1924, ch. 270, § 12 (1st, 2d sentences), formerly § 3 (1st, 2d sentences), 43 Stat. 463 ; renumbered § 12, July 19, 1952, ch. 949, § 2 (1st sentence), 66 Stat. 791 . |
+| 8737 | 40:73 (1st, 2d sentences). | June 6, 1924, ch. 270, § 12 (1st, 2d sentences), formerly § 3 (1st, 2d sentences), 43 Stat. 463; renumbered § 12, July 19, 1952, ch. 949, § 2 (1st sentence), 66 Stat. 791. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,7 @@ July 19, 1952, ch. 949, § 2
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1227](https://www.govinfo.gov/link/statute/116/1227).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 8737 40:73 (1st, 2d sentences). June 6, 1924, ch. 270, § 12 (1st, 2d sentences), formerly § 3 (1st, 2d sentences), 43 Stat. 463; renumbered § 12, July 19, 1952, ch. 949, § 2 (1st sentence), 66 Stat. 791.

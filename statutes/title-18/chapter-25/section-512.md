@@ -3,9 +3,9 @@ title: "Section 512 - Forfeiture of certain motor vehicles and motor vehicle par
 usc_title: 18
 usc_section: "512"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 512"
-generated_at: "2026-11-23T21:25:43.969Z"
+generated_at: "2026-11-29T16:07:41.096Z"
 status: "active"
 ---
 
@@ -16,15 +16,23 @@ status: "active"
   - **(2)** such motor vehicle or part has a replacement identification number that—
     - **(A)** is authorized by the Secretary of Transportation under chapter 301 of title 49; or
     - **(B)** conforms to applicable State law;
-  - **(3)** such removal, obliteration, tampering, or alteration is caused by collision or fire or is carried out as described in section 511(b) of this title ; or
-  - **(4)** such motor vehicle or part is in the possession or control of a motor vehicle scrap processor who does not know that such identification number was removed, obliterated, tampered with, or altered in any manner other than by collision or fire or as described in section 511(b) of this title .
+  - **(3)** such removal, obliteration, tampering, or alteration is caused by collision or fire or is carried out as described in section 511(b) of this title; or
+  - **(4)** such motor vehicle or part is in the possession or control of a motor vehicle scrap processor who does not know that such identification number was removed, obliterated, tampered with, or altered in any manner other than by collision or fire or as described in section 511(b) of this title.
 - **(b)** All provisions of law relating to—
   - **(1)** the seizure and condemnation of vessels, vehicles, merchandise, and baggage for violation of customs laws, and procedures for summary and judicial forfeiture applicable to such violations;
   - **(2)** the disposition of such vessels, vehicles, merchandise, and baggage or the proceeds from such disposition;
   - **(3)** the remission or mitigation of such forfeiture; and
   - **(4)** the compromise of claims and the award of compensation to informers with respect to such forfeiture;
-- **(c)** As used in this section, the terms “identification number”, “motor vehicle”, and “motor vehicle scrap processor” have the meanings given those terms in section 511 of this title .
+
+  shall apply to seizures and forfeitures under this section, to the extent that such provisions are not inconsistent with this section. The duties of the collector of customs or any other person with respect to seizure and forfeiture under such provisions shall be performed under this section by such persons as may be designated by the Attorney General.
+
+- **(c)** As used in this section, the terms “identification number”, “motor vehicle”, and “motor vehicle scrap processor” have the meanings given those terms in section 511 of this title.
 
 ## Source Credit
 
 *(Added [Pub. L. 98–547, title II, § 201(a)](https://www.govinfo.gov/link/plaw/98/public/547), Oct. 25, 1984, [98 Stat. 2769](https://www.govinfo.gov/link/statute/98/2769); amended [Pub. L. 103–272, § 5(e)(4)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1373](https://www.govinfo.gov/link/statute/108/1373).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Subsec. (a)(2)(A). Pub. L. 103–272 substituted “chapter 301 title 49” for “the National Traffic and Motor Vehicle Safety Act of 1966”.

@@ -3,9 +3,9 @@ title: "Section 8503 - Federal pilots authorized"
 usc_title: 46
 usc_section: "8503"
 chapter: 85
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 8503"
-generated_at: "2026-11-23T21:26:37.100Z"
+generated_at: "2026-11-29T16:08:27.001Z"
 status: "active"
 ---
 
@@ -26,3 +26,12 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 98–557, § 29(f)(3)(A)](https://www.govinfo.gov/link/plaw/98/public/557), Oct. 30, 1984, [98 Stat. 2874](https://www.govinfo.gov/link/statute/98/2874); amended [Pub. L. 101–380, title IV, § 4302(h)](https://www.govinfo.gov/link/plaw/101/public/380), Aug. 18, 1990, [104 Stat. 539](https://www.govinfo.gov/link/statute/104/539); [Pub. L. 105–383, title III, § 301(b)(8)](https://www.govinfo.gov/link/plaw/105/public/383), Nov. 13, 1998, [112 Stat. 3417](https://www.govinfo.gov/link/statute/112/3417); [Pub. L. 116–260, div. AA, title V, § 512(c)(6)(C)](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 2757](https://www.govinfo.gov/link/statute/134/2757).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2020—Subsec. (c). Pub. L. 116–260 substituted “Great Lakes St. Lawrence Seaway Development Corporation” for “Saint Lawrence Seaway Development Corporation”. 1998—Subsec. (a)(2). Pub. L. 105–383 added par. (2) and struck out former par. (2) which read as follows: “operating on the navigable waters of the United States.” 1990—Subsec. (e). Pub. L. 101–380 substituted “commits a class D felony” for “shall be fined not more than $50,000, imprisoned for not more than five years, or both”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1990 Amendment Amendment by Pub. L. 101–380 applicable to incidents occurring after Aug. 18, 1990, see section 1020 of Pub. L. 101–380, set out as an Effective Date note under section 2701 of Title 33, Navigation and Navigable Waters.
+Executive Documents
+Territorial Sea of United States For extension of territorial sea of United States, see Proc. No. 5928, set out as a note under section 1331 of Title 43, Public Lands.

@@ -1,13 +1,17 @@
 ---
-title: "Section 162 - Repealed. Pub. L. 85–207, § 13 , Aug. 28, 1957 , 71 Stat. 483 ]"
+title: "Section 162 - Repealed. Pub. L. 85–207, § 13, Aug. 28, 1957, 71 Stat. 483]"
 usc_title: 13
 usc_section: "162"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "13 U.S.C. § 162"
-generated_at: "2026-11-23T21:25:34.408Z"
+generated_at: "2026-11-29T16:07:33.231Z"
 status: "repealed"
 ---
 
-# [§ 162. Repealed. Pub. L. 85–207, § 13 , Aug. 28, 1957 , 71 Stat. 483 ]
+# [§ 162. Repealed. Pub. L. 85–207, § 13, Aug. 28, 1957, 71 Stat. 483]
 
+
+## Notes
+
+Section, act Aug. 31, 1954, ch. 1158, 68 Stat. 1021, related to acquisition of reports and material from governmental units, private persons, and agencies. See section 6(b) of this title.

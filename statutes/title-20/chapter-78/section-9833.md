@@ -3,28 +3,28 @@ title: "Section 9833 - Advanced Placement and International Baccalaureate progra
 usc_title: 20
 usc_section: "9833"
 chapter: 78
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 9833"
-generated_at: "2026-11-23T21:25:47.679Z"
+generated_at: "2026-11-29T16:07:44.744Z"
 status: "active"
 ---
 
 # § 9833. Advanced Placement and International Baccalaureate programs
 
-- **(a)** From the amounts appropriated under subsection ( l ), the Secretary is authorized to award grants, on a competitive basis, to eligible entities to enable the eligible entities to carry out the authorized activities described in subsection (g).
-- **(b)** The Secretary may award grants under this section for a period of not more than 5 years.
-- **(c)** The Secretary shall coordinate the activities carried out under this section with any activities carried out under section 7114 or 7117 of this title that provide students access to accelerated learning programs that provide—
+- **(a)** Program authorized From the amounts appropriated under subsection (l), the Secretary is authorized to award grants, on a competitive basis, to eligible entities to enable the eligible entities to carry out the authorized activities described in subsection (g).
+- **(b)** Duration of grants The Secretary may award grants under this section for a period of not more than 5 years.
+- **(c)** Coordination The Secretary shall coordinate the activities carried out under this section with any activities carried out under section 7114 or 7117 of this title that provide students access to accelerated learning programs that provide—
   - **(1)** postsecondary level courses accepted for credit at institutions of higher education, including dual or concurrent enrollment programs, and early college high schools; or
   - **(2)** postsecondary level instruction and examinations that are accepted for credit at institutions of higher education, including Advanced Placement and International Baccalaureate programs.
-- **(d)** In awarding grants under this section, the Secretary shall give priority to eligible entities that are part of a statewide strategy for increasing—
+- **(d)** Priority In awarding grants under this section, the Secretary shall give priority to eligible entities that are part of a statewide strategy for increasing—
   - **(1)** the availability of Advanced Placement or International Baccalaureate courses in mathematics, science, and critical foreign languages, and pre-Advanced Placement or pre-International Baccalaureate courses in such subjects, in high-need schools; and
   - **(2)** the number of students who participate in Advanced Placement or International Baccalaureate courses in mathematics, science, and critical foreign language in high-need schools, and take and score a 3, 4, or 5 on an Advanced Placement examination in such a subject, or pass an examination administered by the International Baccalaureate Organization in such a subject in such schools.
-- **(e)** The Secretary, to the extent practicable, shall—
+- **(e)** Equitable distribution The Secretary, to the extent practicable, shall—
   - **(1)** ensure an equitable geographic distribution of grants under this section among the States; and
   - **(2)** promote an increase in participation in Advanced Placement or International Baccalaureate mathematics, science, and critical foreign language courses and examinations in all States.
-- **(f)**
-  - **(1)** Each eligible entity desiring a grant under this section shall submit an application to the Secretary at such time, in such manner, and containing such information as the Secretary may reasonably require.
-  - **(2)** The application shall, at a minimum, include a description of—
+- **(f)** Application
+  - **(1)** In general Each eligible entity desiring a grant under this section shall submit an application to the Secretary at such time, in such manner, and containing such information as the Secretary may reasonably require.
+  - **(2)** Contents The application shall, at a minimum, include a description of—
     - **(A)** the goals and objectives for the project, including—
       - **(i)** increasing the number of teachers serving high-need schools who are qualified to teach Advanced Placement or International Baccalaureate courses in mathematics, science, or critical foreign languages;
       - **(ii)** increasing the number of qualified teachers serving high-need schools who are teaching Advanced Placement or International Baccalaureate courses in mathematics, science, or critical foreign languages to students in the high-need schools;
@@ -37,11 +37,11 @@ status: "active"
     - **(D)** how the eligible entity will ensure that teachers serving high-need schools are qualified to teach Advanced Placement or International Baccalaureate courses in mathematics, science, or critical foreign languages;
     - **(E)** how the eligible entity will provide for the involvement of business and community organizations and other entities, including institutions of higher education, in the activities to be assisted; and
     - **(F)** how the eligible entity will use funds received under this section, including how the eligible entity will evaluate the success of its project.
-- **(g)**
-  - **(1)** Each eligible entity that receives a grant under this section shall use the grant funds to carry out activities designed to increase—
+- **(g)** Authorized activities
+  - **(1)** In general Each eligible entity that receives a grant under this section shall use the grant funds to carry out activities designed to increase—
     - **(A)** the number of qualified teachers serving high-need schools who are teaching Advanced Placement or International Baccalaureate courses in mathematics, science, or critical foreign languages; and
     - **(B)** the number of students attending high-need schools who enroll in, and pass, the examinations for such Advanced Placement or International Baccalaureate courses.
-  - **(2)** The activities described in paragraph (1) may include—
+  - **(2)** Permissive activities The activities described in paragraph (1) may include—
     - **(A)** teacher professional development, in order to expand the pool of teachers in the participating State, local educational agency, or high-need school who are qualified to teach Advanced Placement or International Baccalaureate courses in mathematics, science, or critical foreign languages;
     - **(B)** pre-Advanced Placement or pre-International Baccalaureate course development and professional development;
     - **(C)** coordination and articulation between grade levels to prepare students to enroll and succeed in Advanced Placement or International Baccalaureate courses in mathematics, science, or critical foreign languages;
@@ -53,26 +53,34 @@ status: "active"
     - **(I)** providing salary increments or bonuses to teachers serving high-need schools who—
       - **(i)** become qualified to teach, and teach, Advanced Placement or International Baccalaureate courses in mathematics, science, or a critical foreign language; or
       - **(ii)** increase the number of low-income students, who take Advanced Placement or International Baccalaureate examinations in mathematics, science, or a critical foreign language with the goal of successfully passing such examinations.
-- **(h)**
-  - **(1)** Subject to paragraph (2), each eligible entity that receives a grant under this section shall provide, toward the cost of the activities assisted under the grant, from non-Federal sources, an amount equal to 100 percent of the amount of the grant, except that an eligible entity that is a high-need local educational agency shall provide an amount equal to not more than 50 percent of the amount of the grant.
-  - **(2)** The Secretary may waive all or part of the matching requirement described in paragraph (1) for any fiscal year for an eligible entity described in subparagraph (A) or (B) of section 9832(2) of this title , if the Secretary determines that applying the matching requirement to such eligible entity would result in serious hardship or an inability to carry out the authorized activities described in subsection (g).
-- **(i)** Grant funds provided under this section shall be used to supplement, not supplant, other Federal and non-Federal funds available to carry out the activities described in subsection (g).
-- **(j)**
-  - **(1)** Each eligible entity receiving a grant under this section shall collect and report to the Secretary annually such data on the results of the grant as the Secretary may reasonably require, including data regarding—
+- **(h)** Matching requirement
+  - **(1)** In general Subject to paragraph (2), each eligible entity that receives a grant under this section shall provide, toward the cost of the activities assisted under the grant, from non-Federal sources, an amount equal to 100 percent of the amount of the grant, except that an eligible entity that is a high-need local educational agency shall provide an amount equal to not more than 50 percent of the amount of the grant.
+  - **(2)** Waiver The Secretary may waive all or part of the matching requirement described in paragraph (1) for any fiscal year for an eligible entity described in subparagraph (A) or (B) of section 9832(2) of this title, if the Secretary determines that applying the matching requirement to such eligible entity would result in serious hardship or an inability to carry out the authorized activities described in subsection (g).
+- **(i)** Supplement not supplant Grant funds provided under this section shall be used to supplement, not supplant, other Federal and non-Federal funds available to carry out the activities described in subsection (g).
+- **(j)** Collecting and reporting requirements
+  - **(1)** Report Each eligible entity receiving a grant under this section shall collect and report to the Secretary annually such data on the results of the grant as the Secretary may reasonably require, including data regarding—
     - **(A)** the number of students enrolling in Advanced Placement or International Baccalaureate courses in mathematics, science, or a critical foreign language, and pre-Advanced Placement or pre-International Baccalaureate courses in such a subject, by the grade the student is enrolled in, and the distribution of grades those students receive;
     - **(B)** the number of students taking Advanced Placement or International Baccalaureate examinations in mathematics, science, or a critical foreign language, and the distribution of scores on those examinations by the grade the student is enrolled in at the time of the examination;
     - **(C)** the number of teachers receiving training in teaching Advanced Placement or International Baccalaureate courses in mathematics, science, or a critical foreign language who will be teaching such courses in the next school year;
     - **(D)** the number of teachers becoming qualified to teach Advanced Placement or International Baccalaureate courses in mathematics, science, or a critical foreign language; and
     - **(E)** the number of qualified teachers who are teaching Advanced Placement or International Baccalaureate courses in mathematics, science, or critical foreign languages to students in a high-need school.
-  - **(2)** Each eligible entity receiving a grant under this section shall report data required under paragraph (1)—
+  - **(2)** Reporting of data Each eligible entity receiving a grant under this section shall report data required under paragraph (1)—
     - **(A)** disaggregated by subject area;
-    - **(B)** in the case of student data, disaggregated in the same manner as information is disaggregated under section 6311(b)(2)(B)(xi) of this title ; and
+    - **(B)** in the case of student data, disaggregated in the same manner as information is disaggregated under section 6311(b)(2)(B)(xi) of this title; and
     - **(C)** to the extent feasible, in a manner that allows comparison of conditions before, during, and after the project.
-- **(k)** From the amount made available for any fiscal year under subsection ( l ), the Secretary shall reserve such sums as may be necessary—
+- **(k)** Evaluation and report From the amount made available for any fiscal year under subsection (l), the Secretary shall reserve such sums as may be necessary—
   - **(1)** to conduct an annual independent evaluation, by grant or by contract, of the program carried out under this section, which shall include an assessment of the impact of the program on student academic achievement; and
   - **(2)** to prepare and submit an annual report on the results of the evaluation described in paragraph (1) to the Committee on Health, Education, Labor, and Pensions of the Senate, the Committee on Education and Labor of the House of Representatives, and the Committees on Appropriations of the Senate and House of Representatives.
-- **(l)** There are authorized to be appropriated to carry out this section $75,000,000 for each of fiscal years 2011 through 2013.
+- **(l)** Authorization of appropriations There are authorized to be appropriated to carry out this section $75,000,000 for each of fiscal years 2011 through 2013.
 
 ## Source Credit
 
 *([Pub. L. 110–69, title VI, § 6123](https://www.govinfo.gov/link/plaw/110/public/69), Aug. 9, 2007, [121 Stat. 636](https://www.govinfo.gov/link/statute/121/636); [Pub. L. 111–358, title X, § 1003(b)](https://www.govinfo.gov/link/plaw/111/public/358), Jan. 4, 2011, [124 Stat. 4048](https://www.govinfo.gov/link/statute/124/4048); [Pub. L. 114–95, title IX, § 9215(i)(3)](https://www.govinfo.gov/link/plaw/114/public/95), Dec. 10, 2015, [129 Stat. 2167](https://www.govinfo.gov/link/statute/129/2167).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2015—Subsec. (c). Pub. L. 114–95, § 9215(i)(3)(A), substituted “any activities carried out under section 7114 or 7117 of this title that provide students access to accelerated learning programs that provide—” and pars. (1) and (2) for “the activities carried out under section 6535 of this title.” Subsec. (j)(2)(B). Pub. L. 114–95, § 9215(i)(3)(B), substituted “section 6311(b)(2)(B)(xi) of this title” for “section 6311(h)(1)(C)(i) of this title”. 2011—Subsec. (h)(1). Pub. L. 111–358, § 1003(b)(1), substituted “50” for “100” and “100” for “200”. Subsec. (l). Pub. L. 111–358, § 1003(b)(2), added subsec. (l) and struck out former subsec. (l). Prior to amendment, text read as follows: “There are authorized to be appropriated to carry out this section $75,000,000 for fiscal year 2008, and such sums as may be necessary for each of the 2 succeeding fiscal years.”
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Education and Labor of House of Representatives changed to Committee on Education and the Workforce of House of Representatives by House Resolution No. 5, One Hundred Eighteenth Congress, Jan. 9, 2023.
+Effective Date of 2015 Amendment Amendment by Pub. L. 114–95 effective Dec. 10, 2015, except with respect to certain noncompetitive programs and competitive programs, see section 5 of Pub. L. 114–95, set out as a note under section 6301 of this title.

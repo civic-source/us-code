@@ -3,9 +3,9 @@ title: "Section 33 - Superintendents in charge of reservations; administration o
 usc_title: 25
 usc_section: "33"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 33"
-generated_at: "2026-11-23T21:25:54.533Z"
+generated_at: "2026-11-29T16:07:50.083Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Superintendents and acting superintendents in charge of Indian reservations, sch
 ## Source Credit
 
 *(June 30, 1913, ch. 4, § 1, [38 Stat. 80](https://www.govinfo.gov/link/statute/38/80).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is from the Indian Appropriation Act, 1914.
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out in the Appendix to Title 5, Government Organization and Employees.

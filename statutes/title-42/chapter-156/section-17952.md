@@ -3,9 +3,9 @@ title: "Section 17952 - Regulatory references"
 usc_title: 42
 usc_section: "17952"
 chapter: 156
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 17952"
-generated_at: "2026-11-23T21:26:33.802Z"
+generated_at: "2026-11-29T16:08:24.072Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Each reference in this subchapter to a provision of the Code of Federal Regulati
 ## Source Credit
 
 *([Pub. L. 111–5, div. A, title XIII, § 13422](https://www.govinfo.gov/link/plaw/111/public/5), Feb. 17, 2009, [123 Stat. 276](https://www.govinfo.gov/link/statute/123/276).)*
+
+## Notes
+
+Editorial Notes
+References in Text This subchapter, referred to in text, was in the original “this subtitle”, meaning subtitle D (§ 13400 et seq.) of title XIII of div. A of Pub. L. 111–5, Feb. 17, 2009, 123 Stat. 258, which is classified principally to this subchapter. For complete classification of subtitle D to the Code, see Tables.

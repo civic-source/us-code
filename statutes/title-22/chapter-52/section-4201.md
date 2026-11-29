@@ -3,9 +3,9 @@ title: "Section 4201 - Fees for certification of invoices"
 usc_title: 22
 usc_section: "4201"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4201"
-generated_at: "2026-11-23T21:25:58.636Z"
+generated_at: "2026-11-29T16:07:53.778Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Fees for the consular certification of invoices shall be, and they are, included
 ## Source Credit
 
 *(Apr. 5, 1906, ch. 1366, § 9, [34 Stat. 101](https://www.govinfo.gov/link/statute/34/101).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of the Foreign Service Act of 1980 which comprises this chapter. A further provision of section 9 of act Apr. 5, 1906, repealed R.S. § 2851, which provided for certification of invoices of imported merchandise by the collector of the post, and R.S. § 1721, which prescribed a fee of one dollar to be charged by the consul-general for the British North American provinces, for certifying invoices of goods not exceeding $100 in value. Section was formerly classified to section 1181 of this title, and prior thereto to section 84 of this title.

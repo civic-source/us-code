@@ -3,9 +3,9 @@ title: "Section 4073 - Severability"
 usc_title: 20
 usc_section: "4073"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 4073"
-generated_at: "2026-11-23T21:25:47.434Z"
+generated_at: "2026-11-29T16:07:44.571Z"
 status: "active"
 ---
 

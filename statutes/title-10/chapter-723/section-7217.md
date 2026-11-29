@@ -3,9 +3,9 @@ title: "Section 7217 - Duties: chaplains; assistance required of commanding offi
 usc_title: 10
 usc_section: "7217"
 chapter: 723
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 7217"
-generated_at: "2026-11-23T21:25:32.843Z"
+generated_at: "2026-11-29T16:07:31.531Z"
 status: "active"
 ---
 
@@ -18,7 +18,7 @@ status: "active"
 | --- | --- | --- |
 | 3547(a) | 10:238. | R.S. 1125. |
 | 3547(b) | 10:239. | R.S. 1127. |
-|  | [Uncodified: Feb. 2, 1901, ch. 192, § 12 (last sentence), 31 Stat. 750 ]. | Feb. 2, 1901, ch. 192, § 12 (last sentence), 31 Stat. 750 . |
+|  | [Uncodified: Feb. 2, 1901, ch. 192, § 12 (last sentence), 31 Stat. 750]. | Feb. 2, 1901, ch. 192, § 12 (last sentence), 31 Stat. 750. |
 
 
 Historical and Revision Notes
@@ -38,3 +38,12 @@ Feb. 2, 1901, ch. 192, § 12
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 203, § 3547; renumbered § 7217, [Pub. L. 115–232, div. A, title VIII, § 808(b)(6)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1838](https://www.govinfo.gov/link/statute/132/1838).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 3547(a) 10:238. R.S. 1125. 3547(b) 10:239. R.S. 1127. [Uncodified: Feb. 2, 1901, ch. 192, § 12 (last sentence), 31 Stat. 750]. Feb. 2, 1901, ch. 192, § 12 (last sentence), 31 Stat. 750. In subsection (a), the words “members of the Army” are substituted for the words “officers and soldiers”. In subsection (b), the words “regiments, hospitals, and posts”, in 10:239, are omitted, since at the time of the enactment of section 1127 of the Revised Statutes, chaplains were authorized only for regiments, hospitals, and posts. The revised section preserves the broad coverage of the original statute. The words “Each commanding officer shall” are substituted for the words “It shall be the duty of commanders”, in 10:239. The word “furnish” is substituted for the words “to afford”, in 10:239. The words “including necessary transportation” are substituted for the last sentence of section 12 of the Act of February 2, 1901, ch. 192, 31 Stat. 750. The words “his command” are substituted for the words “the same”, in 10:239. The words “to assist” are substituted for the words “as may aid them”, in 10:239.
+Editorial Notes
+Prior Provisions A prior section 7217, act Aug. 10, 1956, ch. 1041, 70A Stat. 445, related to reports to Congress concerning appropriations for Department of the Navy, prior to repeal by Pub. L. 101–510, div. A, title XIII, § 1322(a)(15), Nov. 5, 1990, 104 Stat. 1672.
+Amendments 2018—Pub. L. 115–232 renumbered section 3547 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

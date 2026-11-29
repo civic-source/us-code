@@ -3,11 +3,16 @@ title: "Section 426a - Omitted"
 usc_title: 7
 usc_section: "426a"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 426a"
-generated_at: "2026-11-23T21:25:27.957Z"
+generated_at: "2026-11-29T16:07:26.041Z"
 status: "omitted"
 ---
 
 # § 426a. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, act Mar. 2, 1931, ch. 370, § 2, 46 Stat. 1469, authorized $1,000,000 per year for fiscal years 1932 to 1941, inclusive.

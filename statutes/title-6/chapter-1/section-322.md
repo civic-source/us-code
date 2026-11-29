@@ -3,22 +3,22 @@ title: "Section 322 - Continuity of the economy plan"
 usc_title: 6
 usc_section: "322"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 322"
-generated_at: "2026-11-23T21:25:25.782Z"
+generated_at: "2026-11-29T16:07:24.022Z"
 status: "active"
 ---
 
 # § 322. Continuity of the economy plan
 
-- **(a)**
-  - **(1)** The President shall develop and maintain a plan to maintain and restore the economy of the United States in response to a significant event.
-  - **(2)** The plan required under paragraph (1) shall—
+- **(a)** Requirement
+  - **(1)** In general The President shall develop and maintain a plan to maintain and restore the economy of the United States in response to a significant event.
+  - **(2)** Principles The plan required under paragraph (1) shall—
     - **(A)** be consistent with—
       - **(i)** a free market economy; and
       - **(ii)** the rule of law; and
     - **(B)** respect private property rights.
-  - **(3)** The plan required under paragraph (1) shall—
+  - **(3)** Contents The plan required under paragraph (1) shall—
     - **(A)** examine the distribution of goods and services across the United States necessary for the reliable functioning of the United States during a significant event;
     - **(B)** identify the economic functions of relevant actors, the disruption, corruption, or dysfunction of which would have a debilitating effect in the United States on—
       - **(i)** security;
@@ -63,7 +63,7 @@ status: "active"
     - **(Q)** determine whether the Secretary of Homeland Security, the National Guard, and the Secretary of Defense have adequate authority to assist the United States in a recovery from a severe economic degradation caused by a significant event;
     - **(R)** review and assess the authority and capability of heads of other agencies that the President determines necessary to assist the United States in a recovery from a severe economic degradation caused by a significant event; and
     - **(S)** consider any other matter that would aid in protecting and increasing the resilience of the economy of the United States from a significant event.
-- **(b)** In developing the plan required under subsection (a)(1), the President shall—
+- **(b)** Coordination In developing the plan required under subsection (a)(1), the President shall—
   - **(1)** receive advice from—
     - **(A)** the Secretary of Homeland Security;
     - **(B)** the Secretary of Defense;
@@ -77,8 +77,8 @@ status: "active"
   - **(2)** consult with economic sectors relating to critical infrastructure through sector-coordinated councils, as appropriate;
   - **(3)** consult with relevant State, Tribal, and local governments and organizations that represent those governments; and
   - **(4)** consult with any other non-Federal entity that the President determines necessary to complete the plan.
-- **(c)**
-  - **(1)** Not later than 2 years after January 1, 2021 , and not less frequently than every 3 years thereafter, the President shall submit the plan required under subsection (a)(1) and the information described in paragraph (2) to—
+- **(c)** Submission to Congress
+  - **(1)** In general Not later than 2 years after January 1, 2021, and not less frequently than every 3 years thereafter, the President shall submit the plan required under subsection (a)(1) and the information described in paragraph (2) to—
     - **(A)** the majority and minority leaders of the Senate;
     - **(B)** the Speaker and the minority leader of the House of Representatives;
     - **(C)** the Committee on Armed Services of the Senate;
@@ -99,16 +99,16 @@ status: "active"
     - **(R)** the Committee on Oversight and Reform of the House of Representatives;
     - **(S)** Committee on the Budget of the House of Representatives; and
     - **(T)** any other committee of the Senate or the House of Representatives that has jurisdiction over the subject of the plan.
-  - **(2)** The information described in this paragraph is—
+  - **(2)** Additional information The information described in this paragraph is—
     - **(A)** any change to Federal law that would be necessary to carry out the plan required under subsection (a)(1); and
     - **(B)** any proposed changes to the funding levels provided in appropriation Acts for the most recent fiscal year that can be implemented in future appropriation Acts or additional resources necessary to—
       - **(i)** implement the plan required under subsection (a)(1); or
       - **(ii)** maintain any program offices and personnel necessary to—
         - **(I)** maintain the plan required under subsection (a)(1) and the plans described in subsection (a)(3)(F); and
         - **(II)** conduct exercises, assessments, and updates to the plans described in subclause (I) over time.
-  - **(3)** The President may include the information described in paragraph (2)(B) in the budget required to be submitted by the President under section 1105(a) of title 31 .
-- **(d)** In this section:
-  - **(1)** The term “agency” has the meaning given the term in section 551 of title 5 .
+  - **(3)** Budget of the President The President may include the information described in paragraph (2)(B) in the budget required to be submitted by the President under section 1105(a) of title 31.
+- **(d)** Definitions In this section:
+  - **(1)** The term “agency” has the meaning given the term in section 551 of title 5.
   - **(2)** The term “economic sector” means a sector of the economy of the United States.
   - **(3)** The term “relevant actor” means—
     - **(A)** the Federal Government;
@@ -122,3 +122,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 116–283, div. H, title XCVI, § 9603](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 4829](https://www.govinfo.gov/link/statute/134/4829).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the William M. (Mac) Thornberry National Defense Authorization Act for Fiscal Year 2021, and not as part of the Homeland Security Act of 2002 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Oversight and Reform of House of Representatives changed to Committee on Oversight and Accountability of House of Representatives by House Resolution No. 5, One Hundred Eighteenth Congress, Jan. 9, 2023. Committee on Oversight and Accountability of House of Representatives changed to Committee on Oversight and Government Reform of House of Representatives by House Resolution No. 5, One Hundred Nineteenth Congress, Jan. 3, 2025.

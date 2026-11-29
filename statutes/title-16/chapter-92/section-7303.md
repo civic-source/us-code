@@ -3,19 +3,19 @@ title: "Section 7303 - Collaborative Forest Landscape Restoration Program"
 usc_title: 16
 usc_section: "7303"
 chapter: 92
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 7303"
-generated_at: "2026-11-23T21:25:52.065Z"
+generated_at: "2026-11-29T16:07:47.492Z"
 status: "active"
 ---
 
 # § 7303. Collaborative Forest Landscape Restoration Program
 
-- **(a)** The Secretary, in consultation with the Secretary of the Interior, shall establish a Collaborative Forest Landscape Restoration Program to select and fund ecological restoration treatments for priority forest landscapes in accordance with—
-  - **(1)** the Endangered Species Act of 1973 ( 16 U.S.C. 1531 et seq.);
-  - **(2)** the National Environmental Policy Act of 1969 ( 42 U.S.C. 4321 et seq.); and
+- **(a)** In general The Secretary, in consultation with the Secretary of the Interior, shall establish a Collaborative Forest Landscape Restoration Program to select and fund ecological restoration treatments for priority forest landscapes in accordance with—
+  - **(1)** the Endangered Species Act of 1973 (16 U.S.C. 1531 et seq.);
+  - **(2)** the National Environmental Policy Act of 1969 (42 U.S.C. 4321 et seq.); and
   - **(3)** any other applicable law.
-- **(b)** To be eligible for nomination under subsection (c), a collaborative forest landscape restoration proposal shall—
+- **(b)** Eligibility criteria To be eligible for nomination under subsection (c), a collaborative forest landscape restoration proposal shall—
   - **(1)** be based on a landscape restoration strategy that—
     - **(A)** is complete or substantially complete;
     - **(B)** identifies and prioritizes ecological restoration treatments for a 10-year period within a landscape that is—
@@ -35,7 +35,7 @@ status: "active"
     - **(A)** includes multiple interested persons representing diverse interests; and
     - **(B)**
       - **(i)** is transparent and nonexclusive; or
-      - **(ii)** meets the requirements for a resource advisory committee under subsections (c) through (f) of section 7125 of this title ; 1 1 See References in Text note below.
+      - **(ii)** meets the requirements for a resource advisory committee under subsections (c) through (f) of section 7125 of this title; 1 1 See References in Text note below.
   - **(3)** describe plans to—
     - **(A)** reduce the risk of uncharacteristic wildfire, including through the use of fire for ecological restoration and maintenance and reestablishing natural fire regimes, where appropriate;
     - **(B)** improve fish and wildlife habitat, including for endangered, threatened, and sensitive species;
@@ -60,20 +60,20 @@ status: "active"
     - **(C)** existing or proposed small or micro-businesses, clusters, or incubators; or
     - **(D)** other entities that will hire or train local people to complete such contracts, grants, or agreements; and
   - **(8)** be subject to any other requirements that the Secretary, in consultation with the Secretary of the Interior, determines to be necessary for the efficient and effective administration of the program.
-- **(c)**
-  - **(1)** A proposal shall be submitted to—
+- **(c)** Nomination process
+  - **(1)** Submission A proposal shall be submitted to—
     - **(A)** the appropriate Regional Forester; and
     - **(B)** if actions under the jurisdiction of the Secretary of the Interior are proposed, the appropriate—
       - **(i)** State Director of the Bureau of Land Management;
       - **(ii)** Regional Director of the Bureau of Indian Affairs; or
       - **(iii)** other official of the Department of the Interior.
-  - **(2)**
-    - **(A)** A Regional Forester may nominate for selection by the Secretary any proposals that meet the eligibility criteria established by subsection (b).
-    - **(B)** Any proposal nominated by the Regional Forester that proposes actions under the jurisdiction of the Secretary of the Interior shall include the concurrence of the appropriate—
+  - **(2)** Nomination
+    - **(A)** In general A Regional Forester may nominate for selection by the Secretary any proposals that meet the eligibility criteria established by subsection (b).
+    - **(B)** Concurrence Any proposal nominated by the Regional Forester that proposes actions under the jurisdiction of the Secretary of the Interior shall include the concurrence of the appropriate—
       - **(i)** State Director of the Bureau of Land Management;
       - **(ii)** Regional Director of the Bureau of Indian Affairs; or
       - **(iii)** other official of the Department of the Interior.
-  - **(3)** With respect to each proposal that is nominated under paragraph (2)—
+  - **(3)** Documentation With respect to each proposal that is nominated under paragraph (2)—
     - **(A)** the appropriate Regional Forester shall—
       - **(i)** include a plan to use Federal funds allocated to the region to fund those costs of planning and carrying out ecological restoration treatments on National Forest System land, consistent with the strategy, that would not be covered by amounts transferred to the Secretary from the Fund; and
       - **(ii)** provide evidence that amounts proposed to be transferred to the Secretary from the Fund during the first 2 fiscal years following selection would be used to carry out ecological restoration treatments consistent with the strategy during the same fiscal year in which the funds are transferred to the Secretary;
@@ -82,44 +82,44 @@ status: "active"
       - **(ii)** Regional Director of the Bureau of Indian Affairs; or
       - **(iii)** other official of the Department of the Interior; and
     - **(C)** if actions on land not under the jurisdiction of the Secretary or the Secretary of the Interior are proposed, the appropriate Regional Forester shall provide evidence that the landowner intends to participate in, and provide appropriate funding to carry out, the actions.
-- **(d)**
-  - **(1)** After consulting with the advisory panel established under subsection (e), the Secretary, in consultation with the Secretary of the Interior, shall, subject to paragraph (2), select the best proposals that—
+- **(d)** Selection process
+  - **(1)** In general After consulting with the advisory panel established under subsection (e), the Secretary, in consultation with the Secretary of the Interior, shall, subject to paragraph (2), select the best proposals that—
     - **(A)** have been nominated under subsection (c)(2); and
     - **(B)** meet the eligibility criteria established by subsection (b).
-  - **(2)** In selecting proposals under paragraph (1), the Secretary shall give special consideration to—
+  - **(2)** Criteria In selecting proposals under paragraph (1), the Secretary shall give special consideration to—
     - **(A)** the strength of the proposal and strategy;
     - **(B)** the strength of the ecological case of the proposal and the proposed ecological restoration strategies;
     - **(C)** the strength of the collaborative process and the likelihood of successful collaboration throughout implementation;
     - **(D)** whether the proposal is likely to achieve reductions in long-term wildfire management costs;
     - **(E)** whether the proposal would reduce the relative costs of carrying out ecological restoration treatments as a result of the use of woody biomass and small-diameter trees; and
     - **(F)** whether an appropriate level of non-Federal investment would be leveraged in carrying out the proposal.
-  - **(3)** The Secretary may select not more than—
+  - **(3)** Limitation The Secretary may select not more than—
     - **(A)** 10 proposals to be funded during any fiscal year;
     - **(B)** 2 proposals in any 1 region of the National Forest System to be funded during any fiscal year; and
     - **(C)** the number of proposals that the Secretary determines are likely to receive adequate funding.
-  - **(4)**
-    - **(A)** Subject to subparagraph (B), after consulting with the advisory panel established under subsection (e), if the Secretary determines that a proposal that has been selected under paragraph (1) and is being carried out continues to meet the eligibility criteria established by subsection (b), the Secretary, on a case-by-case basis, may issue for the proposal a 1-time extension of the 10-year period requirement under paragraph (1)(B) of that subsection.
-    - **(B)** The extension described in subparagraph (A)—
+  - **(4)** Waiver
+    - **(A)** In general Subject to subparagraph (B), after consulting with the advisory panel established under subsection (e), if the Secretary determines that a proposal that has been selected under paragraph (1) and is being carried out continues to meet the eligibility criteria established by subsection (b), the Secretary, on a case-by-case basis, may issue for the proposal a 1-time extension of the 10-year period requirement under paragraph (1)(B) of that subsection.
+    - **(B)** Limitation The extension described in subparagraph (A)—
       - **(i)** shall be for the shortest period of time practicable to complete implementation of the proposal, as determined by the Secretary; and
       - **(ii)** shall not exceed 10 years.
-- **(e)**
-  - **(1)** The Secretary shall establish and maintain an advisory panel comprised of not more than 15 members to evaluate, and provide recommendations on, each proposal that has been nominated under subsection (c)(2).
-  - **(2)** The Secretary shall ensure that the membership of the advisory panel is fairly balanced in terms of the points of view represented and the functions to be performed by the advisory panel.
-  - **(3)** The advisory panel shall include experts in ecological restoration, fire ecology, fire management, rural economic development, strategies for ecological adaptation to climate change, fish and wildlife ecology, and woody biomass and small-diameter tree utilization.
-- **(f)**
-  - **(1)** There is established in the Treasury of the United States a fund, to be known as the “Collaborative Forest Landscape Restoration Fund”, to be used to pay up to 50 percent of the cost of carrying out and monitoring ecological restoration treatments on National Forest System land for each proposal selected to be carried out under subsection (d).
-  - **(2)** The cost of carrying out ecological restoration treatments as provided in paragraph (1) may, as the Secretary determines to be appropriate, include cancellation and termination costs required to be obligated for contracts to carry out ecological restoration treatments on National Forest System land for each proposal selected to be carried out under subsection (d).
-  - **(3)** The Fund shall consist of such amounts as are appropriated to the Fund under paragraph (6).
-  - **(4)**
-    - **(A)** On request by the Secretary, the Secretary of the Treasury shall transfer from the Fund to the Secretary such amounts as the Secretary determines are appropriate, in accordance with paragraph (1).
-    - **(B)** The Secretary shall not expend money from the Fund on any 1 proposal—
+- **(e)** Advisory panel
+  - **(1)** In general The Secretary shall establish and maintain an advisory panel comprised of not more than 15 members to evaluate, and provide recommendations on, each proposal that has been nominated under subsection (c)(2).
+  - **(2)** Representation The Secretary shall ensure that the membership of the advisory panel is fairly balanced in terms of the points of view represented and the functions to be performed by the advisory panel.
+  - **(3)** Inclusion The advisory panel shall include experts in ecological restoration, fire ecology, fire management, rural economic development, strategies for ecological adaptation to climate change, fish and wildlife ecology, and woody biomass and small-diameter tree utilization.
+- **(f)** Collaborative Forest Landscape Restoration Fund
+  - **(1)** Establishment There is established in the Treasury of the United States a fund, to be known as the “Collaborative Forest Landscape Restoration Fund”, to be used to pay up to 50 percent of the cost of carrying out and monitoring ecological restoration treatments on National Forest System land for each proposal selected to be carried out under subsection (d).
+  - **(2)** Inclusion The cost of carrying out ecological restoration treatments as provided in paragraph (1) may, as the Secretary determines to be appropriate, include cancellation and termination costs required to be obligated for contracts to carry out ecological restoration treatments on National Forest System land for each proposal selected to be carried out under subsection (d).
+  - **(3)** Contents The Fund shall consist of such amounts as are appropriated to the Fund under paragraph (6).
+  - **(4)** Expenditures from Fund
+    - **(A)** In general On request by the Secretary, the Secretary of the Treasury shall transfer from the Fund to the Secretary such amounts as the Secretary determines are appropriate, in accordance with paragraph (1).
+    - **(B)** Limitation The Secretary shall not expend money from the Fund on any 1 proposal—
       - **(i)** during a period of more than 10 fiscal years; or
       - **(ii)** in excess of $4,000,000 in any 1 fiscal year.
-    - **(C)** The limitation described in subparagraph (B)(i) shall not apply to a proposal for which a 1-time extension is granted under subsection (d)(4).
-  - **(5)** The Secretary shall establish an accounting and reporting system for the Fund.
-  - **(6)** There is authorized to be appropriated to the Fund $80,000,000 for each of fiscal years 2019 through 2023, to remain available until expended.
-- **(g)**
-  - **(1)** Not later than 180 days after the date on which a proposal is selected to be carried out, the Secretary shall create, in collaboration with the interested persons, an implementation work plan and budget to implement the proposal that includes—
+    - **(C)** Exception The limitation described in subparagraph (B)(i) shall not apply to a proposal for which a 1-time extension is granted under subsection (d)(4).
+  - **(5)** Accounting and reporting system The Secretary shall establish an accounting and reporting system for the Fund.
+  - **(6)** Authorization of appropriations There is authorized to be appropriated to the Fund $80,000,000 for each of fiscal years 2019 through 2023, to remain available until expended.
+- **(g)** Program implementation and monitoring
+  - **(1)** Work plan Not later than 180 days after the date on which a proposal is selected to be carried out, the Secretary shall create, in collaboration with the interested persons, an implementation work plan and budget to implement the proposal that includes—
     - **(A)** a description of the manner in which the proposal would be implemented to achieve ecological and community economic benefit, including capacity building to accomplish restoration;
     - **(B)** a business plan that addresses—
       - **(i)** the anticipated unit treatment cost reductions over 10 years;
@@ -128,10 +128,10 @@ status: "active"
       - **(iv)** the projected local economic benefits of the proposal;
     - **(C)** documentation of the non-Federal investment in the priority landscape, including the sources and uses of the investments; and
     - **(D)** a plan to decommission any temporary roads established to carry out the proposal.
-  - **(2)** Amounts transferred to the Secretary from the Fund shall be used to carry out ecological restoration treatments that are—
+  - **(2)** Project implementation Amounts transferred to the Secretary from the Fund shall be used to carry out ecological restoration treatments that are—
     - **(A)** consistent with the proposal and strategy; and
     - **(B)** identified through the collaborative process described in subsection (b)(2).
-  - **(3)** The Secretary, in collaboration with the Secretary of the Interior and interested persons, shall prepare an annual report on the accomplishments of each selected proposal that includes—
+  - **(3)** Annual report The Secretary, in collaboration with the Secretary of the Interior and interested persons, shall prepare an annual report on the accomplishments of each selected proposal that includes—
     - **(A)** a description of all acres (or other appropriate unit) treated and restored through projects implementing the strategy;
     - **(B)** an evaluation of progress, including performance measures and how prior year evaluations have contributed to improved project performance;
     - **(C)** a description of community benefits achieved, including any local economic benefits;
@@ -139,8 +139,8 @@ status: "active"
     - **(E)** a summary of the costs of—
       - **(i)** treatments; and
       - **(ii)** relevant fire management activities.
-  - **(4)** The Secretary shall, in collaboration with the Secretary of the Interior and interested persons, use a multiparty monitoring, evaluation, and accountability process to assess the positive or negative ecological, social, and economic effects of projects implementing a selected proposal for not less than 15 years after project implementation commences.
-- **(h)** Not later than 5 years after the first fiscal year in which funding is made available to carry out ecological restoration projects under the program, and every 5 years thereafter, the Secretary, in consultation with the Secretary of the Interior, shall submit a report on the program, including an assessment of whether, and to what extent, the program is fulfilling the purposes of this chapter, to—
+  - **(4)** Multiparty monitoring The Secretary shall, in collaboration with the Secretary of the Interior and interested persons, use a multiparty monitoring, evaluation, and accountability process to assess the positive or negative ecological, social, and economic effects of projects implementing a selected proposal for not less than 15 years after project implementation commences.
+- **(h)** Report Not later than 5 years after the first fiscal year in which funding is made available to carry out ecological restoration projects under the program, and every 5 years thereafter, the Secretary, in consultation with the Secretary of the Interior, shall submit a report on the program, including an assessment of whether, and to what extent, the program is fulfilling the purposes of this chapter, to—
   - **(1)** the Committee on Energy and Natural Resources of the Senate;
   - **(2)** the Committee on Appropriations of the Senate;
   - **(3)** the Committee on Agriculture, Nutrition, and Forestry of the Senate;
@@ -151,3 +151,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 111–11, title IV, § 4003](https://www.govinfo.gov/link/plaw/111/public/11), Mar. 30, 2009, [123 Stat. 1141](https://www.govinfo.gov/link/statute/123/1141); [Pub. L. 115–334, title VIII, § 8629](https://www.govinfo.gov/link/plaw/115/public/334), Dec. 20, 2018, [132 Stat. 4865](https://www.govinfo.gov/link/statute/132/4865).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text The Endangered Species Act of 1973, referred to in subsec. (a)(1), is Pub. L. 93–205, Dec. 28, 1973, 87 Stat. 884, which is classified principally to chapter 35 (§ 1531 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 1531 of this title and Tables. The National Environmental Policy Act of 1969, referred to in subsec. (a)(2), is Pub. L. 91–190, Jan. 1, 1970, 83 Stat. 852, which is classified generally to chapter 55 (§ 4321 et seq.) of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see Short Title note set out under section 4321 of Title 42 and Tables. Section 7125 of this title, referred to in subsec. (b)(2)(B)(ii), was in the original “section 205 of Public Law 106–393 (16 U.S.C. 500 note)” and was translated as referring to section 205 of Pub. L. 106–393 as added by Pub. L. 110–343, div. C, title VI, § 601(a), Oct. 3, 2008, 122 Stat. 3905, which is classified to section 7125 of this title. A prior section 205 of Pub. L. 106–393 containing substantially similar provisions was set out in a note under section 500 of this title prior to repeal by Pub. L. 110–343, div. C, title VI, § 601(a), Oct. 3, 2008, 122 Stat. 3893.
+Amendments 2018—Subsec. (d)(4). Pub. L. 115–334, § 8629(a), added par. (4). Subsec. (f)(4)(C). Pub. L. 115–334, § 8629(b), added subpar. (C). Subsec. (f)(6). Pub. L. 115–334, § 8629(c), substituted “$80,000,000 for each of fiscal years 2019 through 2023” for “$40,000,000 for each of fiscal years 2009 through 2019”. Subsec. (h)(3) to (6). Pub. L. 115–334, § 8629(d), added pars. (3) and (6) and redesignated former pars. (3) and (4) as (4) and (5), respectively.

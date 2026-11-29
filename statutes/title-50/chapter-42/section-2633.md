@@ -1,13 +1,19 @@
 ---
-title: "Section 2633 - Repealed. Pub. L. 119–60, div. C, title XXXI, § 3111(b)(1) , Dec. 18, 2025 , 139 Stat. 1458"
+title: "Section 2633 - Repealed. Pub. L. 119–60, div. C, title XXXI, § 3111(b)(1), Dec. 18, 2025, 139 Stat. 1458"
 usc_title: 50
 usc_section: "2633"
 chapter: 42
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 2633"
-generated_at: "2026-11-23T21:26:38.981Z"
+generated_at: "2026-11-29T16:08:28.878Z"
 status: "repealed"
 ---
 
-# §§ 2631 to 2633. Repealed. Pub. L. 119–60, div. C, title XXXI, § 3111(b)(1) , Dec. 18, 2025 , 139 Stat. 1458
+# §§ 2631 to 2633. Repealed. Pub. L. 119–60, div. C, title XXXI, § 3111(b)(1), Dec. 18, 2025, 139 Stat. 1458
 
+
+## Notes
+
+Section 2631, Pub. L. 107–314, div. D, title XLIV, § 4451, formerly Pub. L. 104–201, div. C, title XXXI, § 3141, Sept. 23, 1996, 110 Stat. 2834; renumbered Pub. L. 107–314, div. D, title XLIV, § 4451, by Pub. L. 108–136, div. C, title XXXI, § 3141(g)(21), Nov. 24, 2003, 117 Stat. 1769, provided for an accelerated schedule for isolating high-level nuclear waste at the Defense Waste Processing Facility, Savannah River Site. See section 6211 of Title 10, Armed Forces.
+Section 2632, Pub. L. 107–314, div. D, title XLIV, § 4452, formerly Pub. L. 104–201, div. C, title XXXI, § 3142(e), Sept. 23, 1996, 110 Stat. 2836; renumbered Pub. L. 107–314, div. D, title XLIV, § 4452, by Pub. L. 108–136, div. C, title XXXI, § 3141(g)(22), Nov. 24, 2003, 117 Stat. 1769, required development and implementation of a multi-year plan for the clean-up of nuclear waste at the Savannah River Site. See section 6212 of Title 10, Armed Forces.
+Section 2633, Pub. L. 107–314, div. D, title XLIV, § 4453, formerly Pub. L. 106–398, § 1 [div. C, title XXXI, § 3137(a)], Oct. 30, 2000, 114 Stat. 1654, 1654A–460; renumbered Pub. L. 107–314, div. D, title XLIV, § 4453, and amended Pub. L. 108–136, div. C, title XXXI, §§ 3115(a), 3141(g)(23)(A), Nov. 24, 2003, 117 Stat. 1745, 1769, continued operations at the H–canyon facility at the Savannah River Site. See section 6213 of Title 10, Armed Forces.

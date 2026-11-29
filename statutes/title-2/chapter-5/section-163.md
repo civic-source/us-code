@@ -3,11 +3,16 @@ title: "Section 163 - Omitted"
 usc_title: 2
 usc_section: "163"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 163"
-generated_at: "2026-11-23T21:25:21.139Z"
+generated_at: "2026-11-29T16:07:19.720Z"
 status: "omitted"
 ---
 
 # § 163. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, act Mar. 3, 1925, ch. 423, § 7, 43 Stat. 1108, which required the Library of Congress Trust Fund Board to submit an annual report to Congress on moneys or securities received and held and operations, terminated, effective May 15, 2000, pursuant to section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance. See, also, page 10 of House Document No. 103–7.

@@ -3,9 +3,9 @@ title: "Section 935 - Art. 135. Courts of inquiry"
 usc_title: 10
 usc_section: "935"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 935"
-generated_at: "2026-11-23T21:25:32.355Z"
+generated_at: "2026-11-29T16:07:30.532Z"
 status: "active"
 ---
 
@@ -25,7 +25,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 935(a) 935(b) 935(c) | 50:731(a). 50:731(b). 50:731(c). | May 5, 1950, ch. 169, § 1 (Art. 135), 64 Stat. 143 . |
+| 935(a) 935(b) 935(c) | 50:731(a). 50:731(b). 50:731(c). | May 5, 1950, ch. 169, § 1 (Art. 135), 64 Stat. 143. |
 | 935(d) | 50:731(d). |  |
 | 935(e) | 50:731(e). |  |
 | 935(f) | 50:731(f). |  |
@@ -58,3 +58,11 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 76; [Pub. L. 114–328, div. E, title LXI, § 5501](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2960](https://www.govinfo.gov/link/statute/130/2960).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 935(a) 935(b) 935(c) 50:731(a). 50:731(b). 50:731(c). May 5, 1950, ch. 169, § 1 (Art. 135), 64 Stat. 143. 935(d) 50:731(d). 935(e) 50:731(e). 935(f) 50:731(f). 935(g) 50:731(g). 935(h) 50:731(h). In subsection (a), the words “Secretary concerned” are substituted for the words “Secretary of a Department”. In subsection (b), the word “commissioned” is inserted for clarity. The word “consists” is substituted for the words “shall consist”. In subsection (c), the word “has” is substituted for the words “shall have”. In subsection (e), the words “or affirmation” are omitted as covered by the definition of the word “oath” in section 1 of title 1. In subsection (g), the word “may” is substituted for the word “shall”. In subsection (h), the word “If” is substituted for the words “In case”.
+Editorial Notes
+Amendments 2016—Subsec. (c). Pub. L. 114–328 designated first through third sentences as pars. (1) to (3), respectively, and, in par. (2), substituted “who is (A) subject to this chapter, (B) employed by the Department of Defense, or (C) with respect to the Coast Guard, employed by the department in which the Coast Guard is operating when it is not operating as a service in the Navy, and” for “subject to this chapter or employed by the Department of Defense”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2016 Amendment Amendment by Pub. L. 114–328 effective on Jan. 1, 2019, as designated by the President, with implementing regulations and provisions relating to applicability to various situations, see section 5542 of Pub. L. 114–328 and Ex. Ord. No. 13825, set out as notes under section 801 of this title.

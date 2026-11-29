@@ -3,15 +3,15 @@ title: "Section 822 - Persons required to register"
 usc_title: 21
 usc_section: "822"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 822"
-generated_at: "2026-11-23T21:25:56.228Z"
+generated_at: "2026-11-29T16:07:51.355Z"
 status: "active"
 ---
 
 # § 822. Persons required to register
 
-- **(a)**
+- **(a)** Period of registration
   - **(1)** Every person who manufactures or distributes any controlled substance or list I chemical, or who proposes to engage in the manufacture or distribution of any controlled substance or list I chemical, shall obtain annually a registration issued by the Attorney General in accordance with the rules and regulations promulgated by him.
   - **(2)** Every person who dispenses, or who proposes to dispense, any controlled substance, shall obtain from the Attorney General a registration issued in accordance with the rules and regulations promulgated by him. The Attorney General shall, by regulation, determine the period of such registrations. In no event, however, shall such registrations be issued for less than one year nor for more than three years.
   - **(3)**
@@ -26,11 +26,11 @@ status: "active"
       - **(i)** the registrant’s certificate of registration;
       - **(ii)** any unexecuted order forms in the registrant’s possession; and
       - **(iii)** any other documentation that the Attorney General may require.
-- **(b)** Persons registered by the Attorney General under this subchapter to manufacture, distribute, or dispense controlled substances or list I chemicals are authorized to possess, manufacture, distribute, or dispense such substances or chemicals (including any such activity in the conduct of research) to the extent authorized by their registration and in conformity with the other provisions of this subchapter.
-- **(c)** The following persons shall not be required to register and may lawfully possess any controlled substance or list I chemical under this subchapter:
+- **(b)** Authorized activities Persons registered by the Attorney General under this subchapter to manufacture, distribute, or dispense controlled substances or list I chemicals are authorized to possess, manufacture, distribute, or dispense such substances or chemicals (including any such activity in the conduct of research) to the extent authorized by their registration and in conformity with the other provisions of this subchapter.
+- **(c)** Exceptions The following persons shall not be required to register and may lawfully possess any controlled substance or list I chemical under this subchapter:
   - **(1)** An agent or employee of any registered manufacturer, distributor, or dispenser of any controlled substance or list I chemical if such agent or employee is acting in the usual course of his business or employment.
   - **(2)** A common or contract carrier or warehouseman, or an employee thereof, whose possession of the controlled substance or list I chemical is in the usual course of his business or employment.
-  - **(3)** An ultimate user who possesses such substance for a purpose specified in section 802(27) of this title .
+  - **(3)** An ultimate user who possesses such substance for a purpose specified in section 802(27) of this title.
   - **(4)** An agent or employee of a research institution that is conducting research with a controlled substance if—
     - **(A)** the agent or employee is acting within the scope of the professional practice of the agent or employee;
     - **(B)** another agent or employee of the institution is registered to conduct research with a controlled substance in the same schedule;
@@ -38,9 +38,9 @@ status: "active"
       - **(i)** informs the Attorney General of the name, position title, and employing institution of the agent or employee who is not separately registered;
       - **(ii)** authorizes that agent or employee to perform research under the registration of the registered researcher; and
       - **(iii)** affirms that any act taken by that agent or employee involving a controlled substance shall be attributable to the registered researcher, as if the researcher had directly committed the act, for purposes of any proceeding under section 824(a) of this title to suspend or revoke the registration of the registered researcher; and
-    - **(D)** the Attorney General does not, within 30 days of receiving the information, authorization, and affirmation described in subparagraph (C), refuse, for a reason listed in section 824(a) of this title , to allow the agent or employee to possess the substance without a separate registration.
-- **(d)** The Attorney General may, by regulation, waive the requirement for registration of certain manufacturers, distributors, or dispensers if he finds it consistent with the public health and safety.
-- **(e)**
+    - **(D)** the Attorney General does not, within 30 days of receiving the information, authorization, and affirmation described in subparagraph (C), refuse, for a reason listed in section 824(a) of this title, to allow the agent or employee to possess the substance without a separate registration.
+- **(d)** Waiver The Attorney General may, by regulation, waive the requirement for registration of certain manufacturers, distributors, or dispensers if he finds it consistent with the public health and safety.
+- **(e)** Separate registration
   - **(1)** A separate registration shall be required at each principal place of business or professional practice where the applicant manufactures, distributes, or dispenses controlled substances or list I chemicals.
   - **(2)** Notwithstanding paragraph (1), a registrant who is a veterinarian shall not be required to have a separate registration in order to transport and dispense controlled substances in the usual course of veterinary practice at a site other than the registrant’s registered principal place of business or professional practice, so long as the site of transporting and dispensing is located in a State where the veterinarian is licensed to practice veterinary medicine and is not a principal place of business or professional practice.
   - **(3)** Notwithstanding paragraph (1), a registrant that is dispensing pursuant to section 823(h) of this title narcotic drugs to individuals for maintenance treatment or detoxification treatment shall not be required to have a separate registration to incorporate one or more mobile medication units into the registrant’s practice to dispense such narcotics at locations other than the registrant’s principal place of business or professional practice described in paragraph (1), so long as the registrant meets such standards for operation of a mobile medication unit as the Attorney General may establish.
@@ -60,12 +60,12 @@ status: "active"
       - **(ii)** the storage and security of controlled substances at the research sites;
       - **(iii)** the maintenance of records for the research sites; and
       - **(iv)** any other matters necessary to ensure effective controls against diversion at the research sites.
-- **(f)**
+- **(f)** Inspection
   - **(1)** The Attorney General is authorized to inspect the establishment of a registrant or applicant for registration in accordance with the rules and regulations promulgated by him.
   - **(2)**
     - **(A)** If a person is registered to conduct research with a controlled substance and applies for a registration, or for a modification of a registration, to conduct research with a second controlled substance that is in the same schedule as the first controlled substance, or is in a schedule with a higher numerical designation than the schedule of the first controlled substance, a new inspection by the Attorney General of the registered location is not required.
     - **(B)** Nothing in subparagraph (A) shall prohibit the Attorney General from conducting an inspection that the Attorney General determines necessary to ensure that a registrant maintains effective controls against diversion.
-- **(g)**
+- **(g)** Delivery of controlled substances by ultimate users for disposal
   - **(1)** An ultimate user who has lawfully obtained a controlled substance in accordance with this subchapter may, without being registered, deliver the controlled substance to another person for the purpose of disposal of the controlled substance if—
     - **(A)** the person receiving the controlled substance is authorized under this subchapter to engage in such activity; and
     - **(B)** the disposal takes place in accordance with regulations issued by the Attorney General to prevent diversion of controlled substances.
@@ -80,7 +80,7 @@ status: "active"
         - **(I)** the employee is—
         - **(II)** the hospice patient no longer requires the controlled substance because the plan of care of the hospice patient has been modified.
     - **(B)** For the purposes of this paragraph:
-      - **(i)** The terms “hospice care” and “hospice program” have the meanings given to those terms in section 1395x(dd) of title 42 .
+      - **(i)** The terms “hospice care” and “hospice program” have the meanings given to those terms in section 1395x(dd) of title 42.
       - **(ii)** The term “employee of a qualified hospice program” means a physician, physician assistant, nurse, or other person who—
         - **(I)** is employed by, or pursuant to arrangements made by, a qualified hospice program;
         - **(II)**
@@ -89,32 +89,32 @@ status: "active"
         - **(I)** has written policies and procedures for assisting in the disposal of the controlled substances of a person receiving hospice care after the person’s death;
         - **(II)** at the time when the controlled substances are first ordered—
         - **(III)** at the time following the disposal of the controlled substances—
-- **(h)** If a person is conducting research on a substance when the substance is added to schedule I, and the person is already registered to conduct research with a controlled substance in schedule I—
+- **(h)** Continuation of research on substances newly added to schedule I If a person is conducting research on a substance when the substance is added to schedule I, and the person is already registered to conduct research with a controlled substance in schedule I—
   - **(1)** not later than 90 days after the scheduling of the newly scheduled substance, the person shall submit a completed application for registration or modification of existing registration, to conduct research on the substance, in accordance with regulations issued by the Attorney General for purposes of this paragraph;
   - **(2)** the person may, notwithstanding subsections (a) and (b), continue to conduct the research on the substance until—
     - **(A)** the person withdraws the application described in paragraph (1) of this subsection; or
-    - **(B)** the Attorney General serves on the person an order to show cause proposing the denial of the application under section 824(c) of this title ;
+    - **(B)** the Attorney General serves on the person an order to show cause proposing the denial of the application under section 824(c) of this title;
   - **(3)** if the Attorney General serves an order to show cause as described in paragraph (2)(B) and the person requests a hearing, the hearing shall be held on an expedited basis and not later than 45 days after the request is made, except that the hearing may be held at a later time if so requested by the person; and
   - **(4)** if the person sends a copy of the application described in paragraph (1) to a manufacturer or distributor of the substance, receipt of the copy by the manufacturer or distributor shall constitute sufficient evidence that the person is authorized to receive the substance.
-- **(i)**
-  - **(1)** Except as provided in paragraph (3), a person who is registered to perform research on a controlled substance may perform manufacturing activities with small quantities of that substance, including activities described in paragraph (2), without being required to obtain a manufacturing registration, if—
+- **(i)** Treatment of certain manufacturing activities as coincident to research
+  - **(1)** In general Except as provided in paragraph (3), a person who is registered to perform research on a controlled substance may perform manufacturing activities with small quantities of that substance, including activities described in paragraph (2), without being required to obtain a manufacturing registration, if—
     - **(A)** the activities are performed for the purpose of the research; and
     - **(B)** the activities and the quantities of the substance involved in the activities are stated in—
-      - **(i)** a notification submitted to the Attorney General under section 823(n) of this title ;
-      - **(ii)** a research protocol filed with an application for registration approval under section 823(g) of this title ; or
+      - **(i)** a notification submitted to the Attorney General under section 823(n) of this title;
+      - **(ii)** a research protocol filed with an application for registration approval under section 823(g) of this title; or
       - **(iii)** a notification to the Attorney General that includes—
         - **(I)** the name of the registrant; and
         - **(II)** an attestation that the research to be conducted with the small quantities of manufactured substance is consistent with the scope of the research that is the basis for the registration.
-  - **(2)** Activities permitted under paragraph (1) include—
+  - **(2)** Activities included Activities permitted under paragraph (1) include—
     - **(A)** processing the substance to create extracts, tinctures, oils, solutions, derivatives, or other forms of the substance consistent with—
-      - **(i)** the information provided as part of a notification submitted to the Attorney General under section 823(n) of this title ; or
-      - **(ii)** a research protocol filed with an application for registration approval under section 823(g) of this title ; and
-    - **(B)** dosage form development studies performed for the purpose of requesting an investigational new drug exemption under section 355(i) of this title .
-  - **(3)** The authority under paragraph (1) to manufacture substances does not include the authority to grow marihuana.
+      - **(i)** the information provided as part of a notification submitted to the Attorney General under section 823(n) of this title; or
+      - **(ii)** a research protocol filed with an application for registration approval under section 823(g) of this title; and
+    - **(B)** dosage form development studies performed for the purpose of requesting an investigational new drug exemption under section 355(i) of this title.
+  - **(3)** Exception regarding marihuana The authority under paragraph (1) to manufacture substances does not include the authority to grow marihuana.
 
 (aa) the physician of the person receiving hospice care; and
 
-(bb) registered under section 823(g) of this title ; and
+(bb) registered under section 823(g) of this title; and
 
 (aa) is licensed to perform medical or nursing services by the jurisdiction in which the person receiving hospice care was located; and
 
@@ -130,8 +130,20 @@ status: "active"
 
 (bb) the time, date, and manner in which that disposal occurred.
 
-“Congress finds the following:
-
 ## Source Credit
 
 *([Pub. L. 91–513, title II, § 302](https://www.govinfo.gov/link/plaw/91/public/513), Oct. 27, 1970, [84 Stat. 1253](https://www.govinfo.gov/link/statute/84/1253); [Pub. L. 98–473, title II, § 510](https://www.govinfo.gov/link/plaw/98/public/473), Oct. 12, 1984, [98 Stat. 2072](https://www.govinfo.gov/link/statute/98/2072); [Pub. L. 103–200, § 3(b)](https://www.govinfo.gov/link/plaw/103/public/200), Dec. 17, 1993, [107 Stat. 2336](https://www.govinfo.gov/link/statute/107/2336); [Pub. L. 111–273, § 3(a)](https://www.govinfo.gov/link/plaw/111/public/273), Oct. 12, 2010, [124 Stat. 2859](https://www.govinfo.gov/link/statute/124/2859); [Pub. L. 113–143, § 2](https://www.govinfo.gov/link/plaw/113/public/143), Aug. 1, 2014, [128 Stat. 1750](https://www.govinfo.gov/link/statute/128/1750); [Pub. L. 115–271, title III, § 3222(a)](https://www.govinfo.gov/link/plaw/115/public/271), Oct. 24, 2018, [132 Stat. 3948](https://www.govinfo.gov/link/statute/132/3948); [Pub. L. 117–53, § 2](https://www.govinfo.gov/link/plaw/117/public/53), Nov. 10, 2021, [135 Stat. 411](https://www.govinfo.gov/link/statute/135/411); [Pub. L. 117–215, title I, § 103(b)(1)(B)](https://www.govinfo.gov/link/plaw/117/public/215), Dec. 2, 2022, [136 Stat. 2263](https://www.govinfo.gov/link/statute/136/2263); [Pub. L. 117–328, div. FF, title I, § 1252(a)](https://www.govinfo.gov/link/plaw/117/public/328), Dec. 29, 2022, [136 Stat. 5681](https://www.govinfo.gov/link/statute/136/5681); [Pub. L. 119–26](https://www.govinfo.gov/link/plaw/119/public/26), §§ 3(b)—(f), 4(1), July 16, 2025, [139 Stat. 413–416](https://www.govinfo.gov/link/statute/139/413).)*
+
+## Notes
+
+Editorial Notes
+References in Text This subchapter, referred to in subsecs. (a)(3), (b), (c), and (g)(1), was in the original “this title”, meaning title II of Pub. L. 91–513, Oct. 27, 1970, 84 Stat. 1242, and is popularly known as the “Controlled Substances Act”. For complete classification of title II to the Code, see second paragraph of Short Title note set out under section 801 of this title and Tables.
+Amendments 2025—Subsec. (c)(3). Pub. L. 119–26, § 3(b)(2), substituted “section 802(27)” for “section 802(25)”. Subsec. (c)(4). Pub. L. 119–26, § 3(b)(1), added par. (4). Subsec. (e)(3). Pub. L. 119–26, § 4(1), amended Pub. L. 117–328, § 1252(a). See 2022 Amendment note below. Subsec. (e)(4). Pub. L. 119–26, § 3(c), added par. (4). Subsec. (f). Pub. L. 119–26, § 3(d), designated existing provisions as par. (1) and added par. (2). Subsec. (h). Pub. L. 119–26, § 3(e), added subsec. (h). Subsec. (i). Pub. L. 119–26, § 3(f), added subsec. (i). 2022—Subsec. (e)(3). Pub. L. 117–328, § 1252(a), as amended by Pub. L. 119–26, § 4(1), added par. (3). Subsec. (g)(5)(A)(iii)(I)(bb). Pub. L. 117–215 substituted “823(g)” for “823(f)”. 2021—Subsec. (a)(3). Pub. L. 117–53 added par. (3). 2018—Subsec. (g)(5). Pub. L. 115–271 added par. (5). 2014—Subsec. (e). Pub. L. 113–143 designated existing provisions as par. (1) and added par. (2). 2010—Subsec. (g). Pub. L. 111–273 added subsec. (g). 1993—Subsec. (a)(1). Pub. L. 103–200, § 3(b)(1), inserted “or list I chemical” after “controlled substance” in two places. Subsec. (b). Pub. L. 103–200, § 3(b)(2), inserted “or list I chemicals” after “controlled substances” and “or chemicals” after “such substances”. Subsec. (c). Pub. L. 103–200, § 3(b)(3), inserted “or list I chemical” after “controlled substance” wherever appearing. Subsec. (e). Pub. L. 103–200, § 3(b)(4), inserted “or list I chemicals” after “controlled substances”. 1984—Subsec. (a). Pub. L. 98–473 designated existing provisions as par. (1), struck out provisions relating to dispensing controlled substances, and added par. (2).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2025 Amendment Pub. L. 119–26, § 4, July 16, 2025, 139 Stat. 416, provided that the amendment made by section 4(1) is effective as if included in the enactment of Pub. L. 117–328.
+Effective Date of 1993 Amendment Amendment by Pub. L. 103–200 effective on the date that is 120 days after Dec. 17, 1993, see section 11 of Pub. L. 103–200, set out as a note under section 802 of this title.
+Effective Date Section effective on first day of seventh calendar month that begins after Oct. 26, 1970, see section 704 of Pub. L. 91–513, set out as a note under section 801 of this title.
+Rule of Construction Relating to State and Local Law Pub. L. 115–271, title III, § 3222(c), Oct. 24, 2018, 132 Stat. 3949, provided that: “Nothing in this section [amending this section and enacting provisions set out as a note below] or the amendments made by this section shall be construed to prevent a State or local government from imposing additional controls or restrictions relating to the regulation of the disposal of controlled substances in hospice care or hospice programs.”
+Guidance Pub. L. 115–271, title III, § 3222(b), Oct. 24, 2018, 132 Stat. 3949, provided that: “The Attorney General may issue guidance to hospice programs (as defined in paragraph (5) of section 302(g) of the Controlled Substances Act (21 U.S.C. 822(g)), as added by subsection (a)) to assist the programs in satisfying the requirements under such paragraph (5).”
+Findings Pub. L. 111–273, § 2, Oct. 12, 2010, 124 Stat. 2858, provided that: “Congress finds the following: “(1) The nonmedical use of prescription drugs is a growing problem in the United States, particularly among teenagers. “(2) According to the Department of Justice’s 2009 National Prescription Drug Threat Assessment— “(A) the number of deaths and treatment admissions for controlled prescription drugs (CPDs) has increased significantly in recent years; “(B) unintentional overdose deaths involving prescription opioids, for example, increased 114 percent from 2001 to 2005, and the number of treatment admissions for prescription opioids increased 74 percent from 2002 to 2006; and “(C) violent crime and property crime associated with abuse and diversion of CPDs has increased in all regions of the United States over the past 5 years. “(3) According to the Office of National Drug Control Policy’s 2008 Report ‘Prescription for Danger’, prescription drug abuse is especially on the rise for teens— “(A) one-third of all new abusers of prescription drugs in 2006 were 12- to 17-year-olds; “(B) teens abuse prescription drugs more than any illicit drug except marijuana—more than cocaine, heroin, and methamphetamine combined; and “(C) responsible adults are in a unique position to reduce teen access to prescription drugs because the drugs often are found in the home. “(4) (A) Many State and local law enforcement agencies have established drug disposal programs (often called ‘take-back’ programs) to facilitate the collection and destruction of unused, unwanted, or expired medications. These programs help get outdated or unused medications off household shelves and out of the reach of children and teenagers. “(B) However, take-back programs often cannot dispose of the most dangerous pharmaceutical drugs—controlled substance medications—because Federal law does not permit take-back programs to accept controlled substances unless they get specific permission from the Drug Enforcement Administration and arrange for full-time law enforcement officers to receive the controlled substances directly from the member of the public who seeks to dispose of them. “(C) Individuals seeking to reduce the amount of unwanted controlled substances in their household consequently have few disposal options beyond discarding or flushing the substances, which may not be appropriate means of disposing of the substances. Drug take-back programs are also a convenient and effective means for individuals in various communities to reduce the introduction of some potentially harmful substances into the environment, particularly into water. “(D) Long-term care facilities face a distinct set of obstacles to the safe disposal of controlled substances due to the increased volume of controlled substances they handle. “(5) This Act [see Short Title of 2010 Amendment note set out under section 801 of this title] gives the Attorney General authority to promulgate new regulations, within the framework of the Controlled Substances Act [21 U.S.C. 801 et seq.], that will allow patients to deliver unused pharmaceutical controlled substances to appropriate entities for disposal in a safe and effective manner consistent with effective controls against diversion. “(6) The goal of this Act is to encourage the Attorney General to set controlled substance diversion prevention parameters that will allow public and private entities to develop a variety of methods of collection and disposal of controlled substances, including some pharmaceuticals, in a secure, convenient, and responsible manner. This will also serve to reduce instances of diversion and introduction of some potentially harmful substances into the environment.”
+Provisional Registration Pub. L. 91–513, title II, § 703, Oct. 27, 1970, 84 Stat. 1283, as amended by Pub. L. 99–514, § 2, Oct. 22, 1986, 100 Stat. 2095, provided that: “(a) (1) Any person who— “(A) is engaged in manufacturing, distributing, or dispensing any controlled substance on the day before the effective date of section 302 [this section], and “(B) is registered on such day under section 510 of the Federal Food, Drug, and Cosmetic Act [section 360 of this title] or under section 4722 of the Internal Revenue Code of 1986 [formerly I.R.C. 1954, section 4722 of Title 26], shall, with respect to each establishment for which such registration is in effect under any such section, be deemed to have a provisional registration under section 303 [section 823 of this title] for the manufacture, distribution, or dispensing (as the case may be) of controlled substances. “(2) During the period his provisional registration is in effect under this section, the registration number assigned such person under such section 510 [section 360 of this title] or under such section 4722 [section 4722 of Title 26] (as the case may be) shall be his registration number for purposes of section 303 of this title [section 823 of this title]. “(b) The provisions of section 304 [section 824 of this title], relating to suspension and revocation of registration, shall apply to a provisional registration under this section. “(c) Unless sooner suspended or revoked under subsection (b), a provisional registration of a person under subsection (a)(1) of this section shall be in effect until— “(1) the date on which such person has registered with the Attorney General under section 303 [section 823 of this title] or has had his registration denied under such section, or “(2) such date as may be prescribed by the Attorney General for registration of manufacturers, distributors, or dispensers, as the case may be, whichever occurs first.”

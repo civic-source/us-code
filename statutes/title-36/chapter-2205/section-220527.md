@@ -3,19 +3,19 @@ title: "Section 220527 - Complaints against national governing bodies"
 usc_title: 36
 usc_section: "220527"
 chapter: 2205
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 220527"
-generated_at: "2026-11-23T21:26:13.752Z"
+generated_at: "2026-11-29T16:08:09.481Z"
 status: "active"
 ---
 
 # § 220527. Complaints against national governing bodies
 
-- **(a)**
+- **(a)** General.—
   - **(1)** An amateur sports organization or person that belongs to or is eligible to belong to a national governing body may seek to compel the national governing body to comply with sections 220522, 220524, and 220525 of this title by filing a written complaint with the corporation. A copy of the complaint shall be served on the national governing body.
   - **(2)** The corporation shall establish procedures for the filing and disposition of complaints under this section.
-- **(b)** The corporation shall hold a hearing, within 90 days after the complaint is filed, to receive testimony to decide whether the national governing body is complying with sections 220522, 220524, and 220525 of this title.
-- **(c)**
+- **(b)** Hearings.— The corporation shall hold a hearing, within 90 days after the complaint is filed, to receive testimony to decide whether the national governing body is complying with sections 220522, 220524, and 220525 of this title.
+- **(c)** Disposition of Complaint.—
   - **(1)** If the corporation decides, as a result of the hearing, that the national governing body is complying with sections 220522, 220524, and 220525 of this title, it shall so notify the complainant and the national governing body.
   - **(2)** If the corporation decides, as a result of the hearing, that the national governing body is not complying with sections 220522, 220524, and 220525 of this title, it shall—
     - **(A)** place the national governing body on probation for a specified period of time, not to exceed 180 days, which the corporation considers necessary to enable the national governing body to comply with those sections; or
@@ -24,19 +24,13 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 220527(a)(1) | 36:395(a)(1) (1st, last sentences). | Sept. 21, 1950, ch. 975 , title II, § 205(a), as added Nov. 8, 1978 , Pub. L. 95–606, § 2 , 92 Stat. 3055 . |
+| 220527(a)(1) | 36:395(a)(1) (1st, last sentences). | Sept. 21, 1950, ch. 975, title II, § 205(a), as added Nov. 8, 1978, Pub. L. 95–606, § 2, 92 Stat. 3055. |
 | 220527(a)(2) | 36:395(a)(1) (3d sentence). |  |
 | 220527(b)(1) | 36:395(a)(1) (2d sentence). |  |
 | 220527(b)(2) | 36:395(a)(2). |  |
 | 220527(c) | 36:395(a)(3)(A). |  |
 | 220527(d) | 36:395(a)(3)(B)–(D). |  |
 
-
-General
-
-Hearings
-
-Disposition of Complaint
 
 Historical and Revision Notes
 
@@ -63,3 +57,9 @@ Pub. L. 95–606, § 2
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1476](https://www.govinfo.gov/link/statute/112/1476); [Pub. L. 116–189, § 7(d)](https://www.govinfo.gov/link/plaw/116/public/189), Oct. 30, 2020, [134 Stat. 960](https://www.govinfo.gov/link/statute/134/960).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 220527(a)(1) 36:395(a)(1) (1st, last sentences). Sept. 21, 1950, ch. 975, title II, § 205(a), as added Nov. 8, 1978, Pub. L. 95–606, § 2, 92 Stat. 3055. 220527(a)(2) 36:395(a)(1) (3d sentence). 220527(b)(1) 36:395(a)(1) (2d sentence). 220527(b)(2) 36:395(a)(2). 220527(c) 36:395(a)(3)(A). 220527(d) 36:395(a)(3)(B)–(D). In subsection (b)(2), the words “or person” are added for clarity and consistency in the section. The words “all available remedies” are substituted for “its remedies” for consistency with subsection (b)(1) of this section. The words “within the applicable national governing body” are omitted as unnecessary.
+Editorial Notes
+Amendments 2020—Subsec. (b). Pub. L. 116–189, § 7(d)(1), (3), redesignated subsec. (c) as (b) and struck out former subsec. (b) which related to exhaustion of remedies before filing a complaint. Subsec. (c). Pub. L. 116–189, § 7(d)(3), redesignated subsec. (d) as (c). Former subsec. (c) redesignated (b). Pub. L. 116–189, § 7(d)(2), substituted “The corporation” for “If the corporation decides that all available remedies have been exhausted as required by subsection (b)(1) of this section, it”. Subsec. (d). Pub. L. 116–189, § 7(d)(3), redesignated subsec. (d) as (c).

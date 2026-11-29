@@ -3,9 +3,9 @@ title: "Section 1553 - Assistant Commissioners and one District Director; compen
 usc_title: 8
 usc_section: "1553"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 1553"
-generated_at: "2026-11-23T21:25:25.208Z"
+generated_at: "2026-11-29T16:07:23.486Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ The compensation of the five assistant commissioners and one district director s
 ## Source Credit
 
 *(June 20, 1956, ch. 414, title II, § 201, [70 Stat. 307](https://www.govinfo.gov/link/statute/70/307).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 342b–1 of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 6, 1966, 80 Stat. 378.
+Prior Provisions Provisions similar to those in this section were contained in act July 7, 1955, ch. 279, title II, § 201, 69 Stat. 272.
+Statutory Notes and Related Subsidiaries
+Abolition of Immigration and Naturalization Service and Transfer of Functions For abolition of Immigration and Naturalization Service, transfer of functions, and treatment of related references, see note set out under section 1551 of this title.
+References in Other Laws to GS–16, 17, or 18 Pay Rates References in laws to the rates of pay for GS–16, 17, or 18, or to maximum rates of pay under the General Schedule, to be considered references to rates payable under specified sections of Title 5, Government Organization and Employees, see section 529 [title I, § 101(c)(1)] of Pub. L. 101–509, set out in a note under section 5376 of Title 5.

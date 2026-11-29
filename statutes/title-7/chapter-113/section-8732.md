@@ -3,15 +3,15 @@ title: "Section 8732 - Loan rates for nonrecourse marketing assistance loans"
 usc_title: 7
 usc_section: "8732"
 chapter: 113
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 8732"
-generated_at: "2026-11-23T21:25:28.480Z"
+generated_at: "2026-11-29T16:07:26.672Z"
 status: "active"
 ---
 
 # § 8732. Loan rates for nonrecourse marketing assistance loans
 
-- **(a)** For purposes of the 2008 crop year, the loan rate for a marketing assistance loan under section 8731 of this title for a loan commodity shall be equal to the following:
+- **(a)** 2008 crop year For purposes of the 2008 crop year, the loan rate for a marketing assistance loan under section 8731 of this title for a loan commodity shall be equal to the following:
   - **(1)** In the case of wheat, $2.75 per bushel.
   - **(2)** In the case of corn, $1.95 per bushel.
   - **(3)** In the case of grain sorghum, $1.95 per bushel.
@@ -39,7 +39,7 @@ status: "active"
   - **(16)** In the case of nongraded wool, $0.40 per pound.
   - **(17)** In the case of mohair, $4.20 per pound.
   - **(18)** In the case of honey, $0.60 per pound.
-- **(b)** Except as provided in section 8715 1 1 See References in Text note below. of this title, for purposes of the 2009 crop year, the loan rate for a marketing assistance loan under section 8731 of this title for a loan commodity shall be equal to the following:
+- **(b)** 2009 crop year Except as provided in section 8715 1 1 See References in Text note below. of this title, for purposes of the 2009 crop year, the loan rate for a marketing assistance loan under section 8731 of this title for a loan commodity shall be equal to the following:
   - **(1)** In the case of wheat, $2.75 per bushel.
   - **(2)** In the case of corn, $1.95 per bushel.
   - **(3)** In the case of grain sorghum, $1.95 per bushel.
@@ -68,7 +68,7 @@ status: "active"
   - **(17)** In the case of nongraded wool, $0.40 per pound.
   - **(18)** In the case of mohair, $4.20 per pound.
   - **(19)** In the case of honey, $0.60 per pound.
-- **(c)** Except as provided in section 8715 1 of this title, for purposes of each of the 2010 through 2012 crop years, the loan rate for a marketing assistance loan under section 8731 of this title for a loan commodity shall be equal to the following:
+- **(c)** 2010 through 2012 crop years Except as provided in section 8715 1 of this title, for purposes of each of the 2010 through 2012 crop years, the loan rate for a marketing assistance loan under section 8731 of this title for a loan commodity shall be equal to the following:
   - **(1)** In the case of wheat, $2.94 per bushel.
   - **(2)** In the case of corn, $1.95 per bushel.
   - **(3)** In the case of grain sorghum, $1.95 per bushel.
@@ -97,8 +97,17 @@ status: "active"
   - **(17)** In the case of nongraded wool, $0.40 per pound.
   - **(18)** In the case of mohair, $4.20 per pound.
   - **(19)** In the case of honey, $0.69 per pound.
-- **(d)** The Secretary shall establish a single loan rate in each county for each kind of other oilseeds described in subsections (a)(11), (b)(11), and (c)(11).
+- **(d)** Single county loan rate for other oilseeds The Secretary shall establish a single loan rate in each county for each kind of other oilseeds described in subsections (a)(11), (b)(11), and (c)(11).
 
 ## Source Credit
 
 *([Pub. L. 110–234, title I, § 1202](https://www.govinfo.gov/link/plaw/110/public/234), May 22, 2008, [122 Stat. 954](https://www.govinfo.gov/link/statute/122/954); [Pub. L. 110–246, § 4(a)](https://www.govinfo.gov/link/plaw/110/public/246), title I, § 1202, June 18, 2008, [122 Stat. 1664](https://www.govinfo.gov/link/statute/122/1664), 1682.)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 8715 of this title, referred to in subsecs. (b) and (c), was repealed by Pub. L. 113–79, title I, § 1103(a), Feb. 7, 2014, 128 Stat. 658.
+Codification Pub. L. 110–234 and Pub. L. 110–246 enacted identical sections. Pub. L. 110–234 was repealed by section 4(a) of Pub. L. 110–246.
+Statutory Notes and Related Subsidiaries
+Effective Date Enactment of this section and repeal of Pub. L. 110–234 by Pub. L. 110–246 effective May 22, 2008, the date of enactment of Pub. L. 110–234, see section 4 of Pub. L. 110–246, set out as a note under section 8701 of this title.

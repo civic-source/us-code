@@ -1,13 +1,19 @@
 ---
-title: "Section 821 - Repealed. Pub. L. 96–465, title II, § 2205(1) , Oct. 17, 1980 , 94 Stat. 2159"
+title: "Section 821 - Repealed. Pub. L. 96–465, title II, § 2205(1), Oct. 17, 1980, 94 Stat. 2159"
 usc_title: 22
 usc_section: "821"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 821"
-generated_at: "2026-11-23T21:25:58.390Z"
+generated_at: "2026-11-29T16:07:53.300Z"
 status: "repealed"
 ---
 
-# § 821. Repealed. Pub. L. 96–465, title II, § 2205(1) , Oct. 17, 1980 , 94 Stat. 2159
+# § 821. Repealed. Pub. L. 96–465, title II, § 2205(1), Oct. 17, 1980, 94 Stat. 2159
 
+
+## Notes
+
+Section, act Aug. 13, 1946, ch. 957, title II, § 201, 60 Stat. 1000, set forth provisions relating to appointment and duties of Director General.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Feb. 15, 1981, except as otherwise provided, see section 2403 of Pub. L. 96–465, set out as an Effective Date note under section 3901 of this title.

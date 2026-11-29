@@ -3,9 +3,9 @@ title: "Section 1006 - Cooperative programs"
 usc_title: 16
 usc_section: "1006"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1006"
-generated_at: "2026-11-23T21:25:51.803Z"
+generated_at: "2026-11-29T16:07:47.084Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary is authorized in cooperation with other Federal and with States an
 ## Source Credit
 
 *(Aug. 4, 1954, ch. 656, § 6, [68 Stat. 668](https://www.govinfo.gov/link/statute/68/668).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions For transfer of certain enforcement functions of Secretary or other official in Department of Agriculture under this chapter to Federal Inspector, Office of Federal Inspector for Alaska Natural Gas Transportation System, and subsequent transfer to Secretary of Energy, then to Federal Coordinator for Alaska Natural Gas Transportation Projects, see note set out under section 1002 of this title.

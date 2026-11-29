@@ -3,17 +3,23 @@ title: "Section 1643 - Import provisions with respect to trade-marks"
 usc_title: 48
 usc_section: "1643"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1643"
-generated_at: "2026-11-23T21:26:38.017Z"
+generated_at: "2026-11-29T16:08:26.225Z"
 status: "active"
 ---
 
 # § 1643. Import provisions with respect to trade-marks
 
-Section 1124 of title 15 , and section 1526 of title 19 , shall not apply to importations into the Virgin Islands of genuine foreign merchandise bearing a genuine foreign trade-mark, but shall remain applicable to importations of such merchandise from the Virgin Islands into the United States or its possessions; and the dealing in or possession of any such merchandise in the Virgin Islands shall not constitute a violation of any registrant’s right under the Trade Mark Act [ 15 U.S.C. 1051 et seq.].
+Section 1124 of title 15, and section 1526 of title 19, shall not apply to importations into the Virgin Islands of genuine foreign merchandise bearing a genuine foreign trade-mark, but shall remain applicable to importations of such merchandise from the Virgin Islands into the United States or its possessions; and the dealing in or possession of any such merchandise in the Virgin Islands shall not constitute a violation of any registrant’s right under the Trade Mark Act [15 U.S.C. 1051 et seq.].
 
 
 ## Source Credit
 
 *(July 22, 1954, ch. 558, § 28(c), [68 Stat. 509](https://www.govinfo.gov/link/statute/68/509).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Trade Mark Act, referred to in text, probably means the Trademark Act of 1946, also popularly known as the Lanham Act, act July 5, 1946, ch. 540, 60 Stat. 427, which is classified generally to chapter 22 (§ 1051 et seq.) of Title 15, Commerce and Trade. For complete classification of this Act to the Code, see Short Title note set out under section 1051 of Title 15 and Tables.
+Codification Section constitutes subsec. (c) of section 28 of act July 22, 1954. Subsec. (b) of section 28 amended section 3350 of former Title 26, Internal Revenue Code, 1939, and subsecs. (a) and (d) thereof are classified to sections 1642 and 1644, respectively, of this title.

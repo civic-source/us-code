@@ -3,9 +3,9 @@ title: "Section 1344 - Election disputes"
 usc_title: 28
 usc_section: "1344"
 chapter: 85
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1344"
-generated_at: "2026-11-23T21:26:01.085Z"
+generated_at: "2026-11-29T16:07:57.696Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ The district courts shall have original jurisdiction of any civil action to reco
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 932](https://www.govinfo.gov/link/statute/62/932).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 41(15) (Mar. 3, 1911, ch. 231, § 24, par. 15, 36 Stat. 1092). Words “civil action” were substituted for “suits,” in view of Rule 2 of the Federal Rules of Civil Procedure. Words “United States Senator” were added, as no reason appears for including Representatives and excluding Senators. Moreover, the Seventeenth amendment, providing for the popular election of Senators, was adopted after the passage of the 1911 law on which this section is based. Changes were made in phraseology.

@@ -3,9 +3,9 @@ title: "Section 19054 - Climate change research"
 usc_title: 42
 usc_section: "19054"
 chapter: 163
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 19054"
-generated_at: "2026-11-23T21:26:33.865Z"
+generated_at: "2026-11-29T16:08:24.130Z"
 status: "active"
 ---
 

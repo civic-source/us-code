@@ -3,9 +3,9 @@ title: "Section 122 - South Dakota"
 usc_title: 28
 usc_section: "122"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 122"
-generated_at: "2026-11-23T21:26:01.011Z"
+generated_at: "2026-11-29T16:07:57.557Z"
 status: "active"
 ---
 
@@ -13,11 +13,17 @@ status: "active"
 
 South Dakota constitutes one judicial district comprising four divisions.
 
-  - **(1)** The Northern Division comprises the counties of Brown, Campbell, Clark, Codington, Corson, Day, Deuel, Edmonds, Grant, Hamlin, McPherson, Marshall, Roberts, Spink, and Walworth. Court for the Northern Division shall be held at Aberdeen.
-  - **(2)** The Southern Division comprises the counties of Aurora, Beadle, Bon Homme, Brookings, Brule, Charles Mix, Clay, Davison, Douglas, Hanson, Hutchinson, Kingsbury, Lake, Lincoln, McCook, Miner, Minnehaha, Moody, Sanborn, Turner, Union, and Yankton. Court for the Southern Division shall be held at Sioux Falls.
-  - **(3)** The central division comprises the counties of Buffalo, Dewey, Faulk, Gregory, Haakon, Hand, Hughes, Hyde, Jerauld, Jones, Lyman, Mellette, Potter, Stanley, Sully, Todd, Tripp, and Ziebach. Court for the Central Division shall be held at Pierre.
-  - **(4)** The Western Division comprises the counties of Bennett, Butte, Custer, Fall River, Harding, Jackson, Lawrence, Meade, Pennington, Perkins, and Shannon. Court for the Western Division shall be held at Deadwood and Rapid City.
+- **(1)** The Northern Division comprises the counties of Brown, Campbell, Clark, Codington, Corson, Day, Deuel, Edmonds, Grant, Hamlin, McPherson, Marshall, Roberts, Spink, and Walworth. Court for the Northern Division shall be held at Aberdeen.
+- **(2)** The Southern Division comprises the counties of Aurora, Beadle, Bon Homme, Brookings, Brule, Charles Mix, Clay, Davison, Douglas, Hanson, Hutchinson, Kingsbury, Lake, Lincoln, McCook, Miner, Minnehaha, Moody, Sanborn, Turner, Union, and Yankton. Court for the Southern Division shall be held at Sioux Falls.
+- **(3)** The central division comprises the counties of Buffalo, Dewey, Faulk, Gregory, Haakon, Hand, Hughes, Hyde, Jerauld, Jones, Lyman, Mellette, Potter, Stanley, Sully, Todd, Tripp, and Ziebach. Court for the Central Division shall be held at Pierre.
+- **(4)** The Western Division comprises the counties of Bennett, Butte, Custer, Fall River, Harding, Jackson, Lawrence, Meade, Pennington, Perkins, and Shannon. Court for the Western Division shall be held at Deadwood and Rapid City.
 
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 889](https://www.govinfo.gov/link/statute/62/889); [Pub. L. 89–638](https://www.govinfo.gov/link/plaw/89/public/638), Oct. 10, 1966, [80 Stat. 883](https://www.govinfo.gov/link/statute/80/883); [Pub. L. 92–376](https://www.govinfo.gov/link/plaw/92/public/376), Aug. 10, 1972, [86 Stat. 529](https://www.govinfo.gov/link/statute/86/529); [Pub. L. 101–650, title III, § 324(b)](https://www.govinfo.gov/link/plaw/101/public/650), Dec. 1, 1990, [104 Stat. 5120](https://www.govinfo.gov/link/statute/104/5120).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 187 (Mar. 3, 1911, ch. 231, § 106, 36 Stat. 1123; June 11, 1932, ch. 242, 47 Stat. 300). A provision relating to maintenance of offices by the clerk was omitted as covered by sections 452 and 751 of this title. Provisions that the Northern Division included Lake Traverse Indian Reservation and that part of Standing Rock Indian Reservation lying in South Dakota; that the Southern Division included the Yorkton Indian Reservation; that the Central Division included the Cheyenne River, Lower Brule, and Crow Creek Indian Reservations; and that the Western Division included Rosebud and Pine Ridge Indian Reservations, were all omitted as surplusage. (See Reviser’s Note under section 114 of this title.) Changes in arrangement and phraseology were made.
+Editorial Notes
+Amendments 1990—Par. (3). Pub. L. 101–650, § 324(b)(1), struck out “Jackson,” after “Hyde,”. Par. (4). Pub. L. 101–650, § 324(b)(2), inserted “Jackson,” after “Harding,” and substituted “and Shannon” for “Shannon, Washabaugh, and Washington”. 1972—Par. (2). Pub. L. 92–376, § 1(a), removed Gregory County from the Southern Division. Par. (3). Pub. L. 92–376, § 1(b), added Gregory, Mellette, Todd, and Tripp counties to the Central Division and removed Armstrong county from the Central Division. Par. (4). Pub. L. 92–376, § 1(c), removed Mellette, Todd, and Tripp counties from the Western Division. 1966—Pub. L. 89–638 provided for holding court at Rapid City.

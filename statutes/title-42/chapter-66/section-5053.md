@@ -1,13 +1,17 @@
 ---
-title: "Section 5053 - Repealed. Pub. L. 94–293, § 5(b)(1) , May 27, 1976 , 90 Stat. 526"
+title: "Section 5053 - Repealed. Pub. L. 94–293, § 5(b)(1), May 27, 1976, 90 Stat. 526"
 usc_title: 42
 usc_section: "5053"
 chapter: 66
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5053"
-generated_at: "2026-11-23T21:26:32.714Z"
+generated_at: "2026-11-29T16:08:23.187Z"
 status: "repealed"
 ---
 
-# § 5053. Repealed. Pub. L. 94–293, § 5(b)(1) , May 27, 1976 , 90 Stat. 526
+# § 5053. Repealed. Pub. L. 94–293, § 5(b)(1), May 27, 1976, 90 Stat. 526
 
+
+## Notes
+
+Section, Pub. L. 93–113, title IV, § 413, Oct. 1, 1973, 87 Stat. 411, authorized Director to carry out programs of this chapter during fiscal year ending June 30, 1974, and three succeeding fiscal years, and authorizing Congress to appropriate such sums as necessary for each fiscal year.

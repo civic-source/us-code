@@ -3,11 +3,16 @@ title: "Section 17o - Repealed or Omitted"
 usc_title: 16
 usc_section: "17o"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 17o"
-generated_at: "2026-11-23T21:25:51.364Z"
+generated_at: "2026-11-29T16:07:46.558Z"
 status: "repealed"
 ---
 
 # § 17o. Repealed or Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 104–333, div. I, title VIII, § 814(a), Nov. 12, 1996, 110 Stat. 4190; Pub. L. 106–176, title I, § 120(a)(1), Mar. 10, 2000, 114 Stat. 28; Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272, which related to National Park Service housing improvement, was repealed in part and omitted in part. Section 17o consisted of pars. (1) to (19). Pars. (2) to (19) were repealed, and pars. (2), (3), (6) to (14), and (17) to (19) were restated in subchapter III (§ 101331 et seq.) of chapter 1013 of Title 54, National Park Service and Related Programs, by Pub. L. 113–287, §§ 3, 7, Dec. 19, 2014, 128 Stat. 3094, 3272, which Act enacted Title 54. For disposition of section 17o, see Disposition Table preceding section 100101 of Title 54. Par. (1), which stated the purposes of this section, was omitted from the Code given the repeal of pars. (2) to (19) and enactment of Title 54.

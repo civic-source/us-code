@@ -3,9 +3,9 @@ title: "Section 303 - Management expenses paid by State"
 usc_title: 7
 usc_section: "303"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 303"
-generated_at: "2026-11-23T21:25:27.943Z"
+generated_at: "2026-11-29T16:07:26.026Z"
 status: "active"
 ---
 

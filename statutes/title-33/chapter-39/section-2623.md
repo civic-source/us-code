@@ -3,9 +3,9 @@ title: "Section 2623 - Authorization of appropriations"
 usc_title: 33
 usc_section: "2623"
 chapter: 39
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 2623"
-generated_at: "2026-11-23T21:26:11.460Z"
+generated_at: "2026-11-29T16:08:06.785Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9653 - Ordnance and ordnance stores: District of Columbia high s
 usc_title: 10
 usc_section: "9653"
 chapter: 971
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 9653"
-generated_at: "2026-11-23T21:25:33.011Z"
+generated_at: "2026-11-29T16:07:31.814Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Secretary of the Air Force, under regulations to be prescribed by him, may i
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 9653 | 10:1183. | Feb. 5, 1891 , J. Res. 9, 26 Stat. 1113 . |
+| 9653 | 10:1183. | Feb. 5, 1891, J. Res. 9, 26 Stat. 1113. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ Feb. 5, 1891
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 582.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 9653 10:1183. Feb. 5, 1891, J. Res. 9, 26 Stat. 1113. The words “at his discretion and”, “belonging to the Government, and which can be spared for that purpose”, and “in each case” are omitted as surplusage. The words “high schools of the” are substituted for the words “High School of Washington”, since the various high schools of the District of Columbia have succeeded the Washington High School that existed at the time the statute was enacted. The words “except for property properly expended” are inserted for clarity.

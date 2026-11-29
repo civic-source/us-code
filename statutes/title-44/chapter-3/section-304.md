@@ -3,9 +3,9 @@ title: "Section 304 - Director of the Government Publishing Office: vacancy in o
 usc_title: 44
 usc_section: "304"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 304"
-generated_at: "2026-11-23T21:26:18.376Z"
+generated_at: "2026-11-29T16:08:14.098Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ In case of the death, resignation, absence, or sickness of the Director of the G
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1239](https://www.govinfo.gov/link/statute/82/1239); [Pub. L. 113–235, div. H, title I, § 1301(c)](https://www.govinfo.gov/link/plaw/113/public/235), (e)(1), (i)(1), Dec. 16, 2014, [128 Stat. 2537](https://www.govinfo.gov/link/statute/128/2537), 2538.)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 32 (Jan. 12, 1895, ch. 23, § 36, 28 Stat. 606; May 27, 1908, ch. 200, § 1, 35 Stat. 382.)
+Editorial Notes
+Amendments 2014—Pub. L. 113–235, § 1301(i)(1), substituted “or the Director’s” for “or his”. Pub. L. 113–235, § 1301(e)(1), substituted “Deputy Director of the Government Publishing Office” for “Deputy Public Printer”. Pub. L. 113–235, § 1301(c), substituted “Director of the Government Publishing Office” for “Public Printer” in section catchline and wherever appearing in text.

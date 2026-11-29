@@ -3,9 +3,9 @@ title: "Section 2221 - Annual notice and filing; current whereabouts of interest
 usc_title: 25
 usc_section: "2221"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 2221"
-generated_at: "2026-11-23T21:25:54.666Z"
+generated_at: "2026-11-29T16:07:50.265Z"
 status: "active"
 ---
 

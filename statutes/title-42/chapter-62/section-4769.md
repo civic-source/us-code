@@ -3,9 +3,9 @@ title: "Section 4769 - Authorization of appropriations"
 usc_title: 42
 usc_section: "4769"
 chapter: 62
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4769"
-generated_at: "2026-11-23T21:26:32.690Z"
+generated_at: "2026-11-29T16:08:23.159Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ There are authorized to be appropriated, without fiscal year limitation, such su
 ## Source Credit
 
 *([Pub. L. 91–648, title V, § 509](https://www.govinfo.gov/link/plaw/91/public/648), Jan. 5, 1971, [84 Stat. 1928](https://www.govinfo.gov/link/statute/84/1928).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, means the provisions of subchapters I, II, III, and IV of this chapter. See section 4761 of this title.

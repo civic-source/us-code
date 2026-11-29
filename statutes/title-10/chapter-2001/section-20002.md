@@ -3,9 +3,9 @@ title: "Section 20002 - Members: duty status"
 usc_title: 10
 usc_section: "20002"
 chapter: 2001
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 20002"
-generated_at: "2026-11-23T21:25:33.082Z"
+generated_at: "2026-11-29T16:07:31.919Z"
 status: "active"
 ---
 
@@ -13,9 +13,9 @@ status: "active"
 
 Under regulations prescribed by the Secretary of the Air Force, each member of the Space Force shall be placed in one of the following duty statuses:
 
-  - **(1)** Space Force active status.
-  - **(2)** Space Force inactive status.
-  - **(3)** Space Force retired status.
+- **(1)** Space Force active status.
+- **(2)** Space Force inactive status.
+- **(3)** Space Force retired status.
 
 ## Source Credit
 

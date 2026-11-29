@@ -3,9 +3,9 @@ title: "Section 723 - Memorial addresses: preparation; distribution"
 usc_title: 44
 usc_section: "723"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 723"
-generated_at: "2026-11-23T21:26:18.381Z"
+generated_at: "2026-11-29T16:08:14.106Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ After the final adjournment of each session of Congress, there shall be compiled
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1251](https://www.govinfo.gov/link/statute/82/1251); [Pub. L. 97–51, § 101(c)](https://www.govinfo.gov/link/plaw/97/public/51), Oct. 1, 1981, [95 Stat. 959](https://www.govinfo.gov/link/statute/95/959).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964, ed., § 151 (Aug. 23, 1894, ch. 307, 28 Stat. 447; Jan. 12, 1895, ch. 23, § 73, 28 Stat. 616; June 20, 1936, ch. 630, title I, § 1, 49 Stat. 1545).
+Editorial Notes
+Codification The 1981 amendment by Pub. L. 97–51 is based on section 4 of House Resolution 23, Ninety–seventh Congress, Mar. 10, 1981, as enacted into permanent law by H.R. 4120, as reported July 9, 1981, and incorporated by reference in section 101(c) of Pub. L. 97–51, to be effective as if enacted into law.
+Amendments 1981—Pub. L. 97–51 inserted “or a former Member of Congress who served as Speaker” after “relative to the death of a Member of Congress”.
+Statutory Notes and Related Subsidiaries
+Restriction on Number of Bound Eulogies Pub. L. 94–59, title VIII, July 25, 1975, 89 Stat. 296, provided that: “Hereafter, appropriations for authorized printing and binding for Congress shall not be available under the authority of section 723 of title 44 of the United States Code for the printing, publication, and distribution of more than fifty bound eulogies to be delivered to the family of the deceased, and in the case of a deceased Senator or deceased Representative (including Delegates to Congress and the Resident Commissioner from Puerto Rico), there shall be furnished to his successor in office two hundred and fifty copies.”

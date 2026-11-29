@@ -3,9 +3,9 @@ title: "Section 7229 - Command: commissioned officers of Army Medical Department
 usc_title: 10
 usc_section: "7229"
 chapter: 725
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 7229"
-generated_at: "2026-11-23T21:25:32.843Z"
+generated_at: "2026-11-29T16:07:31.532Z"
 status: "active"
 ---
 
@@ -17,11 +17,11 @@ status: "active"
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
 | 3579(a) | 10:82. | R.S. 1169. |
-| 3579(b) | 10:166e (less 1st sentence). | Apr. 16, 1947, ch. 38, § 106 (less 1st sentence), 61 Stat. 44 . |
+| 3579(b) | 10:166e (less 1st sentence). | Apr. 16, 1947, ch. 38, § 106 (less 1st sentence), 61 Stat. 44. |
 
 | 1958 Act | Col 2 | Col 3 |
 | --- | --- | --- |
-| 3579(a) | 10 App.:376(b). | Aug. 9, 1955, ch. 654, § 2 , 69 Stat. 579 . |
+| 3579(a) | 10 App.:376(b). | Aug. 9, 1955, ch. 654, § 2, 69 Stat. 579. |
 
 
 Historical and Revision Notes
@@ -47,3 +47,14 @@ Aug. 9, 1955, ch. 654, § 2
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 206, § 3579; [Pub. L. 85–861, § 1(60)](https://www.govinfo.gov/link/plaw/85/public/861), (87), Sept. 2, 1958, [72 Stat. 1462](https://www.govinfo.gov/link/statute/72/1462), 1482; [Pub. L. 87–142](https://www.govinfo.gov/link/plaw/87/public/142), Aug. 17, 1961, [75 Stat. 364](https://www.govinfo.gov/link/statute/75/364); [Pub. L. 90–329](https://www.govinfo.gov/link/plaw/90/public/329), June 4, 1968, [82 Stat. 170](https://www.govinfo.gov/link/statute/82/170); [Pub. L. 96–513, title II, § 212(a)](https://www.govinfo.gov/link/plaw/96/public/513), Dec. 12, 1980, [94 Stat. 2885](https://www.govinfo.gov/link/statute/94/2885); [Pub. L. 98–525, title XIV, § 1405(46)](https://www.govinfo.gov/link/plaw/98/public/525), Oct. 19, 1984, [98 Stat. 2625](https://www.govinfo.gov/link/statute/98/2625); renumbered § 7229, [Pub. L. 115–232, div. A, title VIII, § 808(b)(7)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1838](https://www.govinfo.gov/link/statute/132/1838).)*
+
+## Notes
+
+Historical and Revision Notes 1956 Act Revised section Source (U.S. Code) Source (Statutes at Large) 3579(a) 10:82. R.S. 1169. 3579(b) 10:166e (less 1st sentence). Apr. 16, 1947, ch. 38, § 106 (less 1st sentence), 61 Stat. 44. In subsection (a), the word “commissioned” is inserted for clarity. The words “Except as provided in section 94 of this title”, not contained in section 1169 of the Revised Statutes, but contained in 10:94, are omitted as surplusage, since 10:94 deals exclusively with assignments. The words “except within the Army Medical Service” are substituted for the words “in the line or in other staff corps”. Officers of the Army Nurse Corps and Women’s Medical Specialist Corps are not covered by subsection (a), since their command authority is specifically stated in subsection (b). In subsection (b), 10:166e (last 22 words of 1st sentence) is omitted as superseded by sections 3012(e) and 3065 of this title. The words “may exercise command only” are substituted for the words “shall not be entitled * * * to command except”. The words “by virtue of their rank” and “by competent authority” are omitted as surplusage.
+1958 Act Revised section Source (U.S. Code) Source (Statutes at Large) 3579(a) 10 App.:376(b). Aug. 9, 1955, ch. 654, § 2, 69 Stat. 579. The amendment of subsec. (b) also reflects the authority contained in section 3357 of this title to appoint males as reserve officers of the Corps concerned.
+Editorial Notes
+Prior Provisions A prior section 7229 was renumbered section 8629 of this title. A prior section 7230, added Pub. L. 85–43, § 1(1), May 31, 1957, 71 Stat. 44; amended Pub. L. 87–651, title I, § 125, Sept. 7, 1962, 76 Stat. 514, related to sale of degaussing equipment, prior to repeal by Pub. L. 103–160, div. A, title VIII, § 824(a)(4), Nov. 30, 1993, 107 Stat. 1707.
+Amendments 2018—Pub. L. 115–232 renumbered section 3579 of this title as this section. 1984—Subsec. (a). Pub. L. 98–525 substituted “subsection (b)” for “subsection (c)”. 1980—Subsec. (a). Pub. L. 96–513, § 212(a)(1), struck out “, other than an officer of the Army Nurse Corps or Army Medical Specialist Corps,” after “officer of the Army Medical Department”. Subsecs. (b), (c). Pub. L. 96–513, § 212(a)(2), (3), redesignated subsec. (c) as (b) and struck out former subsec. (b) which provided that an officer of the Army Nurse Corps or the Army Medical Specialist Corps exercise command only within his branch, or over persons placed under his charge. 1968—Pub. L. 90–329 substituted “Army Medical Department” for “Army Medical Service” in section catchline and in subsecs. (a) and (c). 1961—Subsec. (a). Pub. L. 87–142, § 1(1), substituted “Except as provided in subsection (c), a” for “A”. Subsec. (c). Pub. L. 87–142, § 1(2), added subsec. (c). 1958—Subsec. (a). Pub. L. 85–861, § 1(60), substituted “Army Medical Specialist Corps” for “Women’s Medical Specialist Corps”. Subsec. (b). Pub. L. 85–861, § 1(60), (87), substituted “Army Medical Specialist Corps” for “Women’s Medical Specialist Corps” and “his” for “her own” and “her”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–513 effective Sept. 15, 1981, but the authority to prescribe regulations under the amendment by Pub. L. 96–513 effective on Dec. 12, 1980, see section 701 of Pub. L. 96–513, set out as a note under section 101 of this title.

@@ -3,9 +3,9 @@ title: "Section 1363 - Buildings or property within special maritime and territo
 usc_title: 18
 usc_section: "1363"
 chapter: 65
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1363"
-generated_at: "2026-11-23T21:25:44.058Z"
+generated_at: "2026-11-29T16:07:41.181Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, within the special maritime and territorial jurisdiction of the United 
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 764](https://www.govinfo.gov/link/statute/62/764); [Pub. L. 103–322, title XXXIII, § 330016(1)(H)](https://www.govinfo.gov/link/plaw/103/public/322), (K), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147); [Pub. L. 104–132, title VII, § 703](https://www.govinfo.gov/link/plaw/104/public/132), Apr. 24, 1996, [110 Stat. 1294](https://www.govinfo.gov/link/statute/110/1294); [Pub. L. 107–56, title VIII, § 811(d)](https://www.govinfo.gov/link/plaw/107/public/56), Oct. 26, 2001, [115 Stat. 381](https://www.govinfo.gov/link/statute/115/381).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., §§ 464, 465 (Mar. 4, 1909, ch. 321, §§ 285, 286, 35 Stat. 1144). Said sections were consolidated and rewritten both as to form and substance. The provisions relating to arson are incorporated in section 81 of this title. (See reviser’s note under said section 81 of this title for explanation of changes.)
+Editorial Notes
+Amendments 2001—Pub. L. 107–56 struck out “or attempts to destroy or injure” after “destroys or injures” and inserted “or attempts or conspires to do such an act,” after “personal property,”. 1996—Pub. L. 104–132 substituted “any structure, conveyance, or other real or personal property” for “any building, structure or vessel, any machinery or building materials and supplies, military or naval stores, munitions of war or any structural aids or appliances for navigation or shipping”. 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $1,000” after “shipping, shall be” and for “fined not more than $5,000” after “jeopardy, shall be”.

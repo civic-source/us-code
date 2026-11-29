@@ -1,13 +1,19 @@
 ---
-title: "Section 162 - Repealed. Pub. L. 86–671, § 6 , July 14, 1960 , 74 Stat. 552 ."
+title: "Section 162 - Repealed. Pub. L. 86–671, § 6, July 14, 1960, 74 Stat. 552."
 usc_title: 12
 usc_section: "162"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 162"
-generated_at: "2026-11-23T21:25:36.771Z"
+generated_at: "2026-11-29T16:07:35.409Z"
 status: "repealed"
 ---
 
-# § 162. Repealed. Pub. L. 86–671, § 6 , July 14, 1960 , 74 Stat. 552 .
+# § 162. Repealed. Pub. L. 86–671, § 6, July 14, 1960, 74 Stat. 552.
 
+
+## Notes
+
+Section, act Feb. 26, 1881, ch. 82, 21 Stat. 352, prescribed the manner of verification of reports of condition of national banks. See section 1817 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Jan. 1, 1961, see section 7 of Pub. L. 86–671, set out as an Effective Date of 1960 Amendment note under section 1817 of this title.

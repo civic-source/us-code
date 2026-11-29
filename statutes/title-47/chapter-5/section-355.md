@@ -3,9 +3,9 @@ title: "Section 355 - Survival craft"
 usc_title: 47
 usc_section: "355"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 355"
-generated_at: "2026-11-23T21:26:36.011Z"
+generated_at: "2026-11-29T16:08:27.655Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Every ship required to be provided with survival craft radio by treaty to which 
 ## Source Credit
 
 *(June 19, 1934, ch. 652, title III, § 357, formerly § 355, as added May 20, 1937, ch. 229, § 10(b), [50 Stat. 194](https://www.govinfo.gov/link/statute/50/194); renumbered § 357 and amended Aug. 13, 1954, ch. 729, § 2(a)(1), (e), [68 Stat. 706](https://www.govinfo.gov/link/statute/68/706), 707; [Pub. L. 89–121, § 8](https://www.govinfo.gov/link/plaw/89/public/121), Aug. 13, 1965, [79 Stat. 516](https://www.govinfo.gov/link/statute/79/516).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1965—Pub. L. 89–121 substituted “survival craft” for “lifeboat”. 1954—Act Aug. 13, 1954, § 2(a)(1), amended credit to section by changing section number from “355” to “357” of act June 19, 1934. Act Aug. 13, 1954, § 2(e), provided that lifeboats be equipped with “radio equipment” rather than a “radio installation” and defined “radio equipment” as including portable as well as nonportable apparatus.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective May 20, 1937, unless deferred by the Commission, see section 16 of act May 20, 1937, set out as a note under section 351 of this title.

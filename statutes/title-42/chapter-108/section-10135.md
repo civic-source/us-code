@@ -3,18 +3,18 @@ title: "Section 10135 - Review of repository site selection"
 usc_title: 42
 usc_section: "10135"
 chapter: 108
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 10135"
-generated_at: "2026-11-23T21:26:33.337Z"
+generated_at: "2026-11-29T16:08:23.715Z"
 status: "active"
 ---
 
 # § 10135. Review of repository site selection
 
-- **(a)** For purposes of this section, the term “resolution of repository siting approval” means a joint resolution of the Congress, the matter after the resolving clause of which is as follows: “That there hereby is approved the site at .......... for a repository, with respect to which a notice of disapproval was submitted by .......... on ...........”. The first blank space in such resolution shall be filled with the name of the geographic location of the proposed site of the repository to which such resolution pertains; the second blank space in such resolution shall be filled with the designation of the State Governor and legislature or Indian tribe governing body submitting the notice of disapproval to which such resolution pertains; and the last blank space in such resolution shall be filled with the date of such submission.
-- **(b)** The designation of a site as suitable for application for a construction authorization for a repository shall be effective at the end of the 60-day period beginning on the date that the President recommends such site to the Congress under section 10134 of this title , unless the Governor and legislature of the State in which such site is located, or the governing body of an Indian tribe on whose reservation such site is located, as the case may be, has submitted to the Congress a notice of disapproval under section 10136 or 10138 of this title. If any such notice of disapproval has been submitted, the designation of such site shall not be effective except as provided under subsection (c).
-- **(c)** If any notice of disapproval of a repository site designation has been submitted to the Congress under section 10136 or 10138 of this title after a recommendation for approval of such site is made by the President under section 10134 of this title , such site shall be disapproved unless, during the first period of 90 calendar days of continuous session of the Congress after the date of the receipt by the Congress of such notice of disapproval, the Congress passes a resolution of repository siting approval in accordance with this subsection approving such site, and such resolution thereafter becomes law.
-- **(d)**
+- **(a)** “Resolution of repository siting approval” defined For purposes of this section, the term “resolution of repository siting approval” means a joint resolution of the Congress, the matter after the resolving clause of which is as follows: “That there hereby is approved the site at .......... for a repository, with respect to which a notice of disapproval was submitted by .......... on ...........”. The first blank space in such resolution shall be filled with the name of the geographic location of the proposed site of the repository to which such resolution pertains; the second blank space in such resolution shall be filled with the designation of the State Governor and legislature or Indian tribe governing body submitting the notice of disapproval to which such resolution pertains; and the last blank space in such resolution shall be filled with the date of such submission.
+- **(b)** State or Indian tribe petitions The designation of a site as suitable for application for a construction authorization for a repository shall be effective at the end of the 60-day period beginning on the date that the President recommends such site to the Congress under section 10134 of this title, unless the Governor and legislature of the State in which such site is located, or the governing body of an Indian tribe on whose reservation such site is located, as the case may be, has submitted to the Congress a notice of disapproval under section 10136 or 10138 of this title. If any such notice of disapproval has been submitted, the designation of such site shall not be effective except as provided under subsection (c).
+- **(c)** Congressional review of petitions If any notice of disapproval of a repository site designation has been submitted to the Congress under section 10136 or 10138 of this title after a recommendation for approval of such site is made by the President under section 10134 of this title, such site shall be disapproved unless, during the first period of 90 calendar days of continuous session of the Congress after the date of the receipt by the Congress of such notice of disapproval, the Congress passes a resolution of repository siting approval in accordance with this subsection approving such site, and such resolution thereafter becomes law.
+- **(d)** Procedures applicable to Senate
   - **(1)** The provisions of this subsection are enacted by the Congress—
     - **(A)** as an exercise of the rulemaking power of the Senate, and as such they are deemed a part of the rules of the Senate, but applicable only with respect to the procedure to be followed in the Senate in the case of resolutions of repository siting approval, and such provisions supersede other rules of the Senate only to the extent that they are inconsistent with such other rules; and
     - **(B)** with full recognition of the constitutional right of the Senate to change the rules (so far as relating to the procedure of the Senate) at any time, in the same manner and to the same extent as in the case of any other rule of the Senate.
@@ -32,7 +32,7 @@ status: "active"
     - **(B)** With respect to the resolution of the Senate with respect to such site—
       - **(i)** the procedure with respect to that or other resolutions of the Senate with respect to such site shall be the same as if no resolution from the House with respect to such site had been received; but
       - **(ii)** on any vote on final passage of a resolution of the Senate with respect to such site, a resolution from the House with respect to such site where the text is identical shall be automatically substituted for the resolution of the Senate.
-- **(e)**
+- **(e)** Procedures applicable to House of Representatives
   - **(1)** The provisions of this section 1 1 So in original. Probably should be “subsection”. are enacted by the Congress—
     - **(A)** as an exercise of the rulemaking power of the House of Representatives, and as such they are deemed a part of the rules of the House, but applicable only with respect to the procedure to be followed in the House in the case of resolutions of repository siting approval, and such provisions supersede other rules of the House only to the extent that they are inconsistent with such other rules; and
     - **(B)** with full recognition of the constitutional right of the House to change the rules (so far as relating to the procedure of the House) at any time, in the same manner and to the same extent as in the case of any other rule of the House.
@@ -44,11 +44,17 @@ status: "active"
     - **(B)** With respect to the resolution of the House with respect to such site—
       - **(i)** the procedure with respect to that or other resolutions of the House with respect to such site shall be the same as if no resolution from the Senate with respect to such site had been received; but
       - **(ii)** on any vote on final passage of a resolution of the House with respect to such site, a resolution from the Senate with respect to such site where the text is identical shall be automatically substituted for the resolution of the House.
-- **(f)** For purposes of this section—
+- **(f)** Computation of days For purposes of this section—
   - **(1)** continuity of session of Congress is broken only by an adjournment sine die; and
   - **(2)** the days on which either House is not in session because of an adjournment of more than 3 days to a day certain are excluded in the computation of the 90-day period referred to in subsection (c) and the 60-day period referred to in subsections (d) and (e).
-- **(g)** In considering any notice of disapproval submitted to the Congress under section 10136 or 10138 of this title, the Congress may obtain any comments of the Commission with respect to such notice of disapproval. The provision of such comments by the Commission shall not be construed as binding the Commission with respect to any licensing or authorization action concerning the repository involved.
+- **(g)** Information provided to Congress In considering any notice of disapproval submitted to the Congress under section 10136 or 10138 of this title, the Congress may obtain any comments of the Commission with respect to such notice of disapproval. The provision of such comments by the Commission shall not be construed as binding the Commission with respect to any licensing or authorization action concerning the repository involved.
 
 ## Source Credit
 
 *([Pub. L. 97–425, title I, § 115](https://www.govinfo.gov/link/plaw/97/public/425), Jan. 7, 1983, [96 Stat. 2217](https://www.govinfo.gov/link/statute/96/2217).)*
+
+## Notes
+
+1 So in original. Probably should be “subsection”.
+Statutory Notes and Related Subsidiaries
+Yucca Mountain, Nevada Repository Site Pub. L. 107–200, July 23, 2002, 116 Stat. 735, provided: “That there hereby is approved the site at Yucca Mountain, Nevada, for a repository, with respect to which a notice of disapproval was submitted by the Governor of the State of Nevada on April 8, 2002.”

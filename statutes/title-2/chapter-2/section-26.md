@@ -3,9 +3,9 @@ title: "Section 26 - Roll of Representatives-elect"
 usc_title: 2
 usc_section: "26"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 26"
-generated_at: "2026-11-23T21:25:21.108Z"
+generated_at: "2026-11-29T16:07:19.670Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Before the first meeting of each Congress the Clerk of the next preceding House 
 ## Source Credit
 
 *(R.S. §§ 31–33; [Pub. L. 104–186, title II, § 202(2)](https://www.govinfo.gov/link/plaw/104/public/186), Aug. 20, 1996, [110 Stat. 1724](https://www.govinfo.gov/link/statute/110/1724).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 31 derived from acts Feb. 21, 1867, ch. 56, § 1, 14 Stat. 397 and Mar. 3, 1863, ch. 108, 12 Stat. 804. R.S. §§ 32 and 33 derived from act Feb. 21, 1867, ch. 56, § 2, 14 Stat. 397. R.S. § 31 constitutes first sentence; R.S. § 32 constitutes second sentence; and R.S. § 33 constituted the third sentence, prior to repeal by Pub. L. 104–186. See 1996 Amendment note below.
+Amendments 1996—Pub. L. 104–186 struck out third sentence which read as follows: “In case of vacancies in the offices of both the Clerk and the Sergeant at Arms, or of the absence or inability of both to act, the duties of the Clerk relative to the preparation of the roll of the House of Representatives or the organization of the House shall be performed by the Doorkeeper of the next preceding House of Representatives.” See Codification note above.

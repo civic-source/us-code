@@ -3,17 +3,23 @@ title: "Section 5345 - Contracts for education in public schools; submission of 
 usc_title: 25
 usc_section: "5345"
 chapter: 46
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 5345"
-generated_at: "2026-11-23T21:25:54.726Z"
+generated_at: "2026-11-29T16:07:50.357Z"
 status: "active"
 ---
 
 # § 5345. Contracts for education in public schools; submission of education plan by contractor as prerequisite; criteria for approval of plan by Secretary of the Interior; participation by non-Indian students
 
-The Secretary of the Interior shall not enter into any contract for the education of Indians unless the prospective contractor has submitted to, and has had approved by the Secretary of the Interior, an education plan, which plan, in the determination of the Secretary, contains educational objectives which adequately address the educational needs of the Indian students who are to be beneficiaries of the contract and assures that the contract is capable of meeting such objectives: Provided , That where students other than Indian students participate in such programs, money expended under such contract shall be prorated to cover the participation of only the Indian students.
+The Secretary of the Interior shall not enter into any contract for the education of Indians unless the prospective contractor has submitted to, and has had approved by the Secretary of the Interior, an education plan, which plan, in the determination of the Secretary, contains educational objectives which adequately address the educational needs of the Indian students who are to be beneficiaries of the contract and assures that the contract is capable of meeting such objectives: Provided, That where students other than Indian students participate in such programs, money expended under such contract shall be prorated to cover the participation of only the Indian students.
 
 
 ## Source Credit
 
 *(Apr. 16, 1934, ch. 147, § 4, as added [Pub. L. 93–638, title II, § 202](https://www.govinfo.gov/link/plaw/93/public/638), Jan. 4, 1975, [88 Stat. 2213](https://www.govinfo.gov/link/statute/88/2213).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 455 of this title prior to editorial reclassification and renumbering as this section.
+Prior Provisions A prior section 4 of act Apr. 16, 1934, ch. 147, 48 Stat. 596; June 4, 1936, ch. 490, 49 Stat. 1458, directed Secretary of the Interior to report to Congress any contracts made under provisions of sections 5342 to 5344 of this title, prior to repeal by Pub. L. 86–533, § 1(15), June 29, 1960, 74 Stat. 248.

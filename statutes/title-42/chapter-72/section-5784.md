@@ -1,13 +1,20 @@
 ---
-title: "Section 5784 - Repealed. Pub. L. 115–385, title IV, § 402(c)(2) , Dec. 21, 2018 , 132 Stat. 5160"
+title: "Section 5784 - Repealed. Pub. L. 115–385, title IV, § 402(c)(2), Dec. 21, 2018, 132 Stat. 5160"
 usc_title: 42
 usc_section: "5784"
 chapter: 72
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5784"
-generated_at: "2026-11-23T21:26:32.821Z"
+generated_at: "2026-11-29T16:08:23.291Z"
 status: "repealed"
 ---
 
-# § 5784. Repealed. Pub. L. 115–385, title IV, § 402(c)(2) , Dec. 21, 2018 , 132 Stat. 5160
+# § 5784. Repealed. Pub. L. 115–385, title IV, § 402(c)(2), Dec. 21, 2018, 132 Stat. 5160
 
+
+## Notes
+
+Section, Pub. L. 93–415, title V, § 506, formerly § 505, as added Pub. L. 107–273, div. C, title II, § 12222(a), Nov. 2, 2002, 116 Stat. 1896; renumbered § 506, Pub. L. 115–385, title III, § 305, Dec. 21, 2018, 132 Stat. 5150, authorized appropriations for fiscal years 2004 to 2008.
+Editorial Notes
+Codification Pub. L. 115–385, § 402(c)(2), which directed the repeal of section 505 of Pub. L. 93–415, was executed by repealing this section, which was section 506 of Pub. L. 93–415, to reflect the probable intent of Congress and the renumbering of this section from section 505 to section 506 of the Act by section 305 of Pub. L. 115–385. A new section 505 of Pub. L. 93–415 was enacted by Pub. L. 115–385 and is classified to section 11314 of Title 34, Crime Control and Law Enforcement.
+Prior Provisions A prior section 5784, Pub. L. 93–415, title V, § 505, as added Pub. L. 102–586, § 5(a), Nov. 4, 1992, 106 Stat. 5028; amended Pub. L. 105–277, div. A, § 101(b) [title I, § 129(a)(2)(F)], Oct. 21, 1998, 112 Stat. 2681–50, 2681–76, related to grants for prevention programs, prior to the general amendment of this subchapter by Pub. L. 107–273. A prior section 5785, Pub. L. 93–415, title V, § 506, as added Pub. L. 102–586, § 5(a), Nov. 4, 1992, 106 Stat. 5029, authorized appropriations, prior to the general amendment of this subchapter by Pub. L. 107–273.

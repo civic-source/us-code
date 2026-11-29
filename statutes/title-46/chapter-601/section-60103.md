@@ -3,32 +3,26 @@ title: "Section 60103 - Oath of ownership on entry"
 usc_title: 46
 usc_section: "60103"
 chapter: 601
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 60103"
-generated_at: "2026-11-23T21:26:37.333Z"
+generated_at: "2026-11-29T16:08:27.192Z"
 status: "active"
 ---
 
 # § 60103. Oath of ownership on entry
 
-- **(a)** On entry of a vessel of the United States from a foreign port, the individual designated under subsection (b) shall state under oath that—
+- **(a)** Required Statement.— On entry of a vessel of the United States from a foreign port, the individual designated under subsection (b) shall state under oath that—
   - **(1)** the vessel’s certificate of documentation contains the names of all the owners of the vessel; or
   - **(2)** part of the ownership has been transferred since the certificate was issued and, to the best of the individual’s knowledge and belief, the vessel is still owned only by citizens of the United States.
-- **(b)** The statement under subsection (a) shall be made by—
+- **(b)** Person To Make Statement.— The statement under subsection (a) shall be made by—
   - **(1)** an owner if one resides at the port of entry; or
   - **(2)** the master if an owner does not reside at the port of entry.
-- **(c)** If the appropriate individual does not make the statement required by this section, the vessel is not entitled to the privileges of a vessel of the United States.
+- **(c)** Consequence of Not Making Statement.— If the appropriate individual does not make the statement required by this section, the vessel is not entitled to the privileges of a vessel of the United States.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
 | 60103 | 46 App.:42. | R.S. § 4173. |
 
-
-Required Statement
-
-Person To Make Statement
-
-Consequence of Not Making Statement
 
 Historical and Revision Notes
 
@@ -37,3 +31,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 109–304, § 9(b)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1674](https://www.govinfo.gov/link/statute/120/1674).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 60103 46 App.:42. R.S. § 4173. In subsection (a), the words “certificate of documentation” and “certificate” are substituted for “register” for consistency with chapter 121 of the revised title. In paragraph (2), the words “sold or” are omitted as unnecessary. The words “owned only by citizens of the United States” are substituted for “no foreign subject or citizen has . . . any share, by way of trust, confidence, or otherwise” for consistency in the revised title and to eliminate unnecessary words.

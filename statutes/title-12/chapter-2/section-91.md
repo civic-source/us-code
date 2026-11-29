@@ -3,9 +3,9 @@ title: "Section 91 - Transfers by bank and other acts in contemplation of insolv
 usc_title: 12
 usc_section: "91"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 91"
-generated_at: "2026-11-23T21:25:36.769Z"
+generated_at: "2026-11-29T16:07:35.405Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ All transfers of the notes, bonds, bills of exchange, or other evidences of debt
 ## Source Credit
 
 *(R.S. § 5242.)*
+
+## Notes
+
+Editorial Notes
+References in Text Chapter 4 of title 62 of the Revised Statutes, referred to in text, was in the original “this chapter”, meaning chapter 4 of title 62 of the Revised Statutes, consisting of R.S. §§ 5220 to 5244, which are classified to this section and sections 16, 43, 93, 93a, 181, 182, 192 to 194, 196, and 481 to 485 of this title. See, also, section 709 of Title 18, Crimes and Criminal Procedure. For complete classification of R.S. §§ 5220 to 5244 to the Code, see Tables.
+Codification R.S. § 5242 derived from act June 3, 1864, ch. 106, § 52, 13 Stat. 115, which was the National Bank Act, and act Mar. 3, 1873, ch. 269, § 2, 17 Stat. 603. See section 38 of this title.

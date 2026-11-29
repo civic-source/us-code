@@ -3,15 +3,15 @@ title: "Section 1906 - Exemption of ritual slaughter"
 usc_title: 7
 usc_section: "1906"
 chapter: 48
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1906"
-generated_at: "2026-11-23T21:25:28.188Z"
+generated_at: "2026-11-29T16:07:26.270Z"
 status: "active"
 ---
 
 # § 1906. Exemption of ritual slaughter
 
-Nothing in this chapter shall be construed to prohibit, abridge, or in any way hinder the religious freedom of any person or group. Notwithstanding any other provision of this chapter, in order to protect freedom of religion, ritual slaughter and the handling or other preparation of livestock for ritual slaughter are exempted from the terms of this chapter. For the purposes of this section the term “ritual slaughter” means slaughter in accordance with section 1902(b) of this title .
+Nothing in this chapter shall be construed to prohibit, abridge, or in any way hinder the religious freedom of any person or group. Notwithstanding any other provision of this chapter, in order to protect freedom of religion, ritual slaughter and the handling or other preparation of livestock for ritual slaughter are exempted from the terms of this chapter. For the purposes of this section the term “ritual slaughter” means slaughter in accordance with section 1902(b) of this title.
 
 
 ## Source Credit

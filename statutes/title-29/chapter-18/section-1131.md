@@ -3,9 +3,9 @@ title: "Section 1131 - Criminal penalties"
 usc_title: 29
 usc_section: "1131"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 1131"
-generated_at: "2026-11-23T21:26:02.262Z"
+generated_at: "2026-11-29T16:07:56.783Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 93–406, title I, § 501](https://www.govinfo.gov/link/plaw/93/public/406), Sept. 2, 1974, [88 Stat. 891](https://www.govinfo.gov/link/statute/88/891); [Pub. L. 107–204, title IX, § 904](https://www.govinfo.gov/link/plaw/107/public/204), July 30, 2002, [116 Stat. 805](https://www.govinfo.gov/link/statute/116/805); [Pub. L. 111–148, title VI, § 6601(b)](https://www.govinfo.gov/link/plaw/111/public/148), Mar. 23, 2010, [124 Stat. 779](https://www.govinfo.gov/link/statute/124/779).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2010—Pub. L. 111–148 designated existing provisions as subsec. (a) and added subsec. (b). 2002—Pub. L. 107–204 substituted “$100,000” for “$5,000”, “10 years” for “one year”, and “$500,000” for “$100,000”.
+Statutory Notes and Related Subsidiaries
+Regulations Secretary authorized, effective Sept. 2, 1974, to promulgate regulations wherever provisions of this subchapter call for the promulgation of regulations, see section 1031 of this title.

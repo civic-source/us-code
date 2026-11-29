@@ -3,9 +3,9 @@ title: "Section 838d - Transmission of non-Federal power"
 usc_title: 16
 usc_section: "838d"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 838d"
-generated_at: "2026-11-23T21:25:51.785Z"
+generated_at: "2026-11-29T16:07:47.059Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Administrator shall make available to all utilities on a fair and nondiscrim
 ## Source Credit
 
 *([Pub. L. 93–454, § 6](https://www.govinfo.gov/link/plaw/93/public/454), Oct. 18, 1974, [88 Stat. 1377](https://www.govinfo.gov/link/statute/88/1377).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Functions of Secretary of the Interior with respect to Bonneville Power Administration transferred to Secretary of Energy by section 7152(a)(1)(D), (2) of Title 42, The Public Health and Welfare, with Bonneville Power Administration to be preserved as a distinct organizational entity within Department of Energy and headed by an Administrator.

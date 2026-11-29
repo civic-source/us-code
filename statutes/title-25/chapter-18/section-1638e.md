@@ -3,30 +3,38 @@ title: "Section 1638e - Other funding, equipment, and supplies for facilities"
 usc_title: 25
 usc_section: "1638e"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 1638e"
-generated_at: "2026-11-23T21:25:54.624Z"
+generated_at: "2026-11-29T16:07:50.200Z"
 status: "active"
 ---
 
 # § 1638e. Other funding, equipment, and supplies for facilities
 
-- **(a)**
-  - **(1)** The head of any Federal agency to which funds, equipment, or other supplies are made available for the planning, design, construction, or operation of a health care or sanitation facility may transfer the funds, equipment, or supplies to the Secretary for the planning, design, construction, or operation of a health care or sanitation facility to achieve—
+- **(a)** Authorization
+  - **(1)** Authority to transfer funds The head of any Federal agency to which funds, equipment, or other supplies are made available for the planning, design, construction, or operation of a health care or sanitation facility may transfer the funds, equipment, or supplies to the Secretary for the planning, design, construction, or operation of a health care or sanitation facility to achieve—
     - **(A)** the purposes of this chapter; and
     - **(B)** the purposes for which the funds, equipment, or supplies were made available to the Federal agency.
-  - **(2)** The Secretary may—
+  - **(2)** Authority to accept funds The Secretary may—
     - **(A)** accept from any source, including Federal and State agencies, funds, equipment, or supplies that are available for the construction or operation of health care or sanitation facilities; and
-    - **(B)** use those funds, equipment, and supplies to plan, design,, 1 1 So in original. construct, and operate health care or sanitation facilities for Indians, including pursuant to a contract or compact under the Indian Self-Determination and Education Assistance Act ( 25 U.S.C. 450 et seq.). 2 2 See References in Text note below.
-  - **(3)** Receipt of funds by the Secretary under this subsection shall not affect any priority established under section 1631 of this title .
-- **(b)** The Secretary may enter into interagency agreements with Federal or State agencies and other entities, and accept funds, equipment, or other supplies from those entities, to provide for the planning, design, construction, and operation of health care or sanitation facilities to be administered by Indian health programs to achieve—
+    - **(B)** use those funds, equipment, and supplies to plan, design,,1 1 So in original. construct, and operate health care or sanitation facilities for Indians, including pursuant to a contract or compact under the Indian Self-Determination and Education Assistance Act (25 U.S.C. 450 et seq.).2 2 See References in Text note below.
+  - **(3)** Effect of receipt Receipt of funds by the Secretary under this subsection shall not affect any priority established under section 1631 of this title.
+- **(b)** Interagency agreements The Secretary may enter into interagency agreements with Federal or State agencies and other entities, and accept funds, equipment, or other supplies from those entities, to provide for the planning, design, construction, and operation of health care or sanitation facilities to be administered by Indian health programs to achieve—
   - **(1)** the purposes of this chapter; and
   - **(2)** the purposes for which the funds were appropriated or otherwise provided.
-- **(c)**
-  - **(1)** The Secretary, acting through the Service, shall establish, by regulation, standards for the planning, design, construction, and operation of health care or sanitation facilities serving Indians under this chapter.
-  - **(2)** Notwithstanding any other provision of law, any other applicable regulations of the Department shall apply in carrying out projects using funds transferred under this section.
-- **(d)** In this section, the term “sanitation facility” means a safe and adequate water supply system, sanitary sewage disposal system, or sanitary solid waste system (including all related equipment and support infrastructure).
+- **(c)** Establishment of standards
+  - **(1)** In general The Secretary, acting through the Service, shall establish, by regulation, standards for the planning, design, construction, and operation of health care or sanitation facilities serving Indians under this chapter.
+  - **(2)** Other regulations Notwithstanding any other provision of law, any other applicable regulations of the Department shall apply in carrying out projects using funds transferred under this section.
+- **(d)** Definition of sanitation facility In this section, the term “sanitation facility” means a safe and adequate water supply system, sanitary sewage disposal system, or sanitary solid waste system (including all related equipment and support infrastructure).
 
 ## Source Credit
 
 *([Pub. L. 94–437, title III, § 311](https://www.govinfo.gov/link/plaw/94/public/437), as added [Pub. L. 111–148, title X, § 10221(a)](https://www.govinfo.gov/link/plaw/111/public/148), Mar. 23, 2010, [124 Stat. 935](https://www.govinfo.gov/link/statute/124/935).)*
+
+## Notes
+
+1 So in original.
+2 See References in Text note below.
+Editorial Notes
+References in Text This chapter, referred to in subsecs. (a)(1)(A), (b)(1), and (c)(1), was in the original “this Act”, meaning Pub. L. 94–437, Sept. 30, 1976, 90 Stat. 1400, known as the Indian Health Care Improvement Act, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 1601 of this title and Tables. The Indian Self-Determination and Education Assistance Act (25 U.S.C. 450 et seq.), referred to in subsec. (a)(2)(B), is Pub. L. 93–638, Jan. 4, 1975, 88 Stat. 2203, which was classified principally to subchapter II (§ 450 et seq.) of chapter 14 of this title prior to editorial reclassification as chapter 46 (§ 5301 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 5301 of this title and Tables.
+Codification Section 311 of Pub. L. 94–437 is based on section 145 of title I of S. 1790, One Hundred Eleventh Congress, as reported by the Committee on Indian Affairs of the Senate in Dec. 2009, which was enacted into law by section 10221(a) of Pub. L. 111–148.

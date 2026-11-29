@@ -3,23 +3,28 @@ title: "Section 3908 - Disclaimers"
 usc_title: 25
 usc_section: "3908"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 3908"
-generated_at: "2026-11-23T21:25:54.701Z"
+generated_at: "2026-11-29T16:07:50.315Z"
 status: "active"
 ---
 
 # § 3908. Disclaimers
 
-- **(a)** Nothing in this chapter shall be construed to alter, diminish, repeal, or supersede any authority conferred on the Director pursuant to section 1632 of this title , and section 2004a of title 42 .
-- **(b)** This chapter shall not apply to open dump sites on Indian lands or Alaska Native lands—
+- **(a)** Authority of Director Nothing in this chapter shall be construed to alter, diminish, repeal, or supersede any authority conferred on the Director pursuant to section 1632 of this title, and section 2004a of title 42.
+- **(b)** Exempted lands and facilities This chapter shall not apply to open dump sites on Indian lands or Alaska Native lands—
   - **(1)** that comprise an area of one-half acre or less and that are used by individual families on lands to which they hold legal or beneficial title;
   - **(2)** of any size that have been or are being operated for a profit; or
   - **(3)** where solid waste from an industrial process is being or has been routinely disposed of at a privately owned facility in compliance with applicable Federal laws.
-- **(c)**
-  - **(1)** Nothing in this chapter shall be construed to amend or modify the authority or responsibility of the Administrator of the Environmental Protection Agency under the Solid Waste Disposal Act ( 42 U.S.C. 6901 et seq.).
-  - **(2)** Nothing in this chapter is intended to amend, repeal, or supersede any provision of the Solid Waste Disposal Act ( 42 U.S.C. 6901 et seq.).
+- **(c)** Rules of construction
+  - **(1)** Nothing in this chapter shall be construed to amend or modify the authority or responsibility of the Administrator of the Environmental Protection Agency under the Solid Waste Disposal Act (42 U.S.C. 6901 et seq.).
+  - **(2)** Nothing in this chapter is intended to amend, repeal, or supersede any provision of the Solid Waste Disposal Act (42 U.S.C. 6901 et seq.).
 
 ## Source Credit
 
 *([Pub. L. 103–399, § 9](https://www.govinfo.gov/link/plaw/103/public/399), Oct. 22, 1994, [108 Stat. 4168](https://www.govinfo.gov/link/statute/108/4168).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Solid Waste Disposal Act, referred to in subsec. (c), is title II of Pub. L. 89–272, Oct. 20, 1965, 79 Stat. 997, as amended generally by Pub. L. 94–580, § 2, Oct. 21, 1976, 90 Stat. 2795, which is classified generally to chapter 82 (§ 6901 et seq.) of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see Short Title note set out under section 6901 of Title 42 and Tables.

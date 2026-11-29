@@ -3,9 +3,9 @@ title: "Section 8476 - Administrative provisions"
 usc_title: 5
 usc_section: "8476"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8476"
-generated_at: "2026-11-23T21:25:23.434Z"
+generated_at: "2026-11-29T16:07:21.590Z"
 status: "active"
 ---
 
@@ -26,4 +26,12 @@ status: "active"
 
 ## Source Credit
 
-*(Added [Pub. L. 99–335, title I, § 101(a)](https://www.govinfo.gov/link/plaw/99/public/335), June 6, 1986, [100 Stat. 581](https://www.govinfo.gov/link/statute/100/581); amended [Pub. L. 101–509, title V, § 529 [title I, § 101(b)(9)(K)]](https://www.govinfo.gov/link/plaw/101/public/509), Nov. 5, 1990, [104 Stat. 1427](https://www.govinfo.gov/link/statute/104/1427), 1442.)*
+*(Added [Pub. L. 99–335, title I, § 101(a)](https://www.govinfo.gov/link/plaw/99/public/335), June 6, 1986, [100 Stat. 581](https://www.govinfo.gov/link/statute/100/581); amended [Pub. L. 101–509, title V, § 529 \[title I, § 101(b)(9)(K)\]](https://www.govinfo.gov/link/plaw/101/public/509), Nov. 5, 1990, [104 Stat. 1427](https://www.govinfo.gov/link/statute/104/1427), 1442.)*
+
+## Notes
+
+Editorial Notes
+References in Text Level IV of the Executive Schedule, referred to in subsec. (d)(1), is set out in section 5315 of this title.
+Amendments 1990—Subsec. (d)(1). Pub. L. 101–509 substituted “level IV of the Executive Schedule” for “grade GS–18 of the General Schedule”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1990 Amendment Amendment by Pub. L. 101–509 effective on such date as the President shall determine, but not earlier than 90 days, and not later than 180 days, after Nov. 5, 1990, see section 529 [title III, § 305] of Pub. L. 101–509, set out as a note under section 5301 of this title.

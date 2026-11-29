@@ -3,9 +3,9 @@ title: "Section 22106 - Principal office"
 usc_title: 36
 usc_section: "22106"
 chapter: 221
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 22106"
-generated_at: "2026-11-23T21:26:13.531Z"
+generated_at: "2026-11-29T16:08:09.322Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The principal office of the corporation shall be in the District of Columbia. Ho
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 22106 | 36:344. | Sept. 20, 1950, ch. 958, § 4 , 64 Stat. 871 . |
+| 22106 | 36:344. | Sept. 20, 1950, ch. 958, § 4, 64 Stat. 871. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,9 @@ Sept. 20, 1950, ch. 958, § 4
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1301](https://www.govinfo.gov/link/statute/112/1301).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 22106 36:344. Sept. 20, 1950, ch. 958, § 4, 64 Stat. 871. The words “the activities of the corporation are not confined to the District of Columbia but may be conducted throughout the United States” are substituted for “The corporation . . . shall have the right to conduct its activities in the said District and at any other place or places in the United States” for consistency in the revised title and to eliminate unnecessary words.
+Statutory Notes and Related Subsidiaries
+National Headquarters Pub. L. 86–208, Aug. 25, 1959, 73 Stat. 431, provided: “That the American Society of International Law, incorporated by the Act entitled ‘An Act to incorporate the American Society of International Law, and for other purposes’, approved September 20, 1950 (Public Law 794, ch. 958, Eighty-first Congress, second session (64 Stat. 869)) [now this chapter], is authorized to use the real estate described as lot 805 square 2512, situated in the city of Washington, District of Columbia, as the national headquarters of such society.”

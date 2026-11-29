@@ -3,9 +3,9 @@ title: "Section 50110 - Limitation on civil justice matters"
 usc_title: 34
 usc_section: "50110"
 chapter: 501
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 50110"
-generated_at: "2026-11-23T21:26:09.851Z"
+generated_at: "2026-11-29T16:08:05.788Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Federal law enforcement assistance provided under this chapter may not be used w
 ## Source Credit
 
 *([Pub. L. 98–473, title II, § 609W](https://www.govinfo.gov/link/plaw/98/public/473), Oct. 12, 1984, [98 Stat. 2106](https://www.govinfo.gov/link/statute/98/2106).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 10511 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

@@ -3,9 +3,9 @@ title: "Section 402a - Lease of unallotted irrigable lands for farming purposes"
 usc_title: 25
 usc_section: "402a"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 402a"
-generated_at: "2026-11-23T21:25:54.574Z"
+generated_at: "2026-11-29T16:07:50.125Z"
 status: "active"
 ---
 

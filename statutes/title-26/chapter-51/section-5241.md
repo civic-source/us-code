@@ -3,9 +3,9 @@ title: "Section 5241 - Authority to denature"
 usc_title: 26
 usc_section: "5241"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 5241"
-generated_at: "2026-11-23T21:26:06.715Z"
+generated_at: "2026-11-29T16:08:02.284Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Under such regulations as the Secretary shall prescribe, distilled spirits may b
 ## Source Credit
 
 *(Added [Pub. L. 85–859, title II, § 201](https://www.govinfo.gov/link/plaw/85/public/859), Sept. 2, 1958, [72 Stat. 1369](https://www.govinfo.gov/link/statute/72/1369); amended [Pub. L. 94–455, title XIX, § 1906(b)(13)(A)](https://www.govinfo.gov/link/plaw/94/public/455), Oct. 4, 1976, [90 Stat. 1834](https://www.govinfo.gov/link/statute/90/1834); [Pub. L. 96–39, title VIII, § 807(a)(37)](https://www.govinfo.gov/link/plaw/96/public/39), July 26, 1979, [93 Stat. 286](https://www.govinfo.gov/link/statute/93/286).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 5241, act Aug. 16, 1954, ch. 736, 68A Stat. 644, related to supervision of operations of internal revenue bonded warehouses, prior to the general revision of this chapter by Pub. L. 85–859. See sections 5201(a), 5202 (a), (c), (d), and 7803 of this title and section 22 of former Title 5, Executive Departments and Government Officers and Employees. Provisions similar to those comprising this section were contained in prior sections 5194(c), 5303, 5310(a), 5331(a)(1), act Aug. 16, 1954, ch. 736, 68A Stat. 635, 655, 658, 661, prior to the general revision of this chapter by Pub. L. 85–859.
+Amendments 1979—Pub. L. 96–39 substituted “a distilled spirits plant qualified for the processing of distilled spirits” for “any distilled spirits plant operated by a proprietor who is authorized to produce distilled spirits at such plant or on other bonded premises”, struck out provision that any other person operating bonded premises may, at the discretion of the Secretary and under such regulations as he may prescribe, be authorized to denature distilled spirits on such bonded premises, and inserted provision that distilled spirits denatured under this section may be used on the bonded premises of a distilled spirits plant in the manufacture of any article. 1976—Pub. L. 94–455 struck out “or his delegate” after “Secretary” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1979 Amendment Amendment by Pub. L. 96–39 effective Jan. 1, 1980, see section 810 of Pub. L. 96–39, set out as a note under section 5001 of this title.
+Effective Date Section effective July 1, 1959, see section 210(a)(1) of Pub. L. 85–859, set out as a note under section 5001 of this title.

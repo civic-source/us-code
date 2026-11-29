@@ -3,9 +3,9 @@ title: "Section 9506 - Limited appointments to career reserved Senior Executive 
 usc_title: 5
 usc_section: "9506"
 chapter: 95
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 9506"
-generated_at: "2026-11-23T21:25:23.461Z"
+generated_at: "2026-11-29T16:07:21.631Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5854 - Notification and reports by Chairman"
 usc_title: 42
 usc_section: "5854"
 chapter: 73
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5854"
-generated_at: "2026-11-23T21:26:32.834Z"
+generated_at: "2026-11-29T16:08:23.300Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Chairman of the Nuclear Regulatory Commission shall notify the other members
 ## Source Credit
 
 *([Pub. L. 113–235, div. D, title IV, § 401](https://www.govinfo.gov/link/plaw/113/public/235), Dec. 16, 2014, [128 Stat. 2330](https://www.govinfo.gov/link/statute/128/2330).)*
+
+## Notes
+
+Editorial Notes
+References in Text Reorganization Plan No. 1 of 1980, referred to in text, is set out as a note under section 5841 of this title.
+Codification Section was enacted as part of the Energy and Water Development and Related Agencies Appropriations Act, 2015, and also as part of the Consolidated and Further Continuing Appropriations Act, 2015, and not as part of the Energy Reorganization Act of 1974 which comprises this chapter.

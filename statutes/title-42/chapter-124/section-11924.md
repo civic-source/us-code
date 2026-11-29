@@ -3,9 +3,9 @@ title: "Section 11924 - Definitions"
 usc_title: 42
 usc_section: "11924"
 chapter: 124
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 11924"
-generated_at: "2026-11-23T21:26:33.447Z"
+generated_at: "2026-11-29T16:08:23.795Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 For purposes of this subchapter:
 
-  - **(1)** The term “controlled substance” has the meaning given such term in section 802 of title 21 .
-  - **(2)** The term “Secretary” means the Secretary of Housing and Urban Development.
+- **(1)** Controlled substance The term “controlled substance” has the meaning given such term in section 802 of title 21.
+- **(2)** Secretary The term “Secretary” means the Secretary of Housing and Urban Development.
 
 ## Source Credit
 

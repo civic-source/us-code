@@ -1,13 +1,17 @@
 ---
-title: "Section 2949 - Repealed. Pub. L. 93–644, § 9(c)(6) , Jan. 4, 1975 , 88 Stat. 2314"
+title: "Section 2949 - Repealed. Pub. L. 93–644, § 9(c)(6), Jan. 4, 1975, 88 Stat. 2314"
 usc_title: 42
 usc_section: "2949"
 chapter: 34
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2949"
-generated_at: "2026-11-23T21:26:32.437Z"
+generated_at: "2026-11-29T16:08:22.946Z"
 status: "repealed"
 ---
 
-# § 2949. Repealed. Pub. L. 93–644, § 9(c)(6) , Jan. 4, 1975 , 88 Stat. 2314
+# § 2949. Repealed. Pub. L. 93–644, § 9(c)(6), Jan. 4, 1975, 88 Stat. 2314
 
+
+## Notes
+
+Section, Pub. L. 88–452, title VI, § 609, Aug. 20, 1964, 78 Stat. 532; Pub. L. 90–222, title I, § 108(f), Dec. 23, 1967, 81 Stat. 715; Pub. L. 91–177, title I, § 109, Dec. 30, 1969, 83 Stat. 830; Pub. L. 92–424, §§ 12(b), 21, Sept. 19, 1972, 86 Stat. 692, 696; Pub. L. 93–386, § 2(b), Aug. 23, 1974, 88 Stat. 745, defined the terms “State”, “financial assistance”, “permanent resident of the United States”, “Director”, and “lower living standard budget”.

@@ -3,9 +3,9 @@ title: "Section 1974 - Inapplicability of chapter to certain seizures"
 usc_title: 22
 usc_section: "1974"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1974"
-generated_at: "2026-11-23T21:25:58.419Z"
+generated_at: "2026-11-29T16:07:53.366Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The provisions of this chapter shall not apply with respect to a seizure made by
 ## Source Credit
 
 *(Aug. 27, 1954, ch. 1018, § 4, [68 Stat. 883](https://www.govinfo.gov/link/statute/68/883); [Pub. L. 98–364, title III, § 303(b)](https://www.govinfo.gov/link/plaw/98/public/364), July 17, 1984, [98 Stat. 444](https://www.govinfo.gov/link/statute/98/444).)*
+
+## Notes
+
+1 So in original. Probably should be “of”.
+Editorial Notes
+Amendments 1984—Pub. L. 98–364 substituted “any applicable convention or treaty, if that treaty or convention was made with advice and consent to the Senate and was in force and effect for the United States and the seizing country at the time of the seizure” for “any fishery convention or treaty to which the United States is a party”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–364 applicable with respect to seizures made after Apr. 1, 1983, by foreign countries of vessels of the United States, see section 303(c) of Pub. L. 98–364, set out as a note under section 1972 of this title.

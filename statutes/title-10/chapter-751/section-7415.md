@@ -3,9 +3,9 @@ title: "Section 7415 - The Judge Advocate General’s School: master of laws in 
 usc_title: 10
 usc_section: "7415"
 chapter: 751
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 7415"
-generated_at: "2026-11-23T21:25:32.854Z"
+generated_at: "2026-11-29T16:07:31.553Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Under regulations prescribed by the Secretary of the Army, the Commandant of the
 ## Source Credit
 
 *(Added [Pub. L. 100–180, div. A, title V, § 504(a)](https://www.govinfo.gov/link/plaw/100/public/180), Dec. 4, 1987, [101 Stat. 1086](https://www.govinfo.gov/link/statute/101/1086), § 4315; renumbered § 7415, [Pub. L. 115–232, div. A, title VIII, § 808(c)(1)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1839](https://www.govinfo.gov/link/statute/132/1839).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 4315 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

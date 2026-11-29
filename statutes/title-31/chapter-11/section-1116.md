@@ -3,9 +3,9 @@ title: "Section 1116 - Agency performance reporting"
 usc_title: 31
 usc_section: "1116"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 1116"
-generated_at: "2026-11-23T21:26:10.542Z"
+generated_at: "2026-11-29T16:08:04.904Z"
 status: "active"
 ---
 
@@ -22,7 +22,7 @@ status: "active"
     - **(A)** why the goal was not met;
     - **(B)** those plans and schedules for achieving the established performance goal; and
     - **(C)** if the performance goal is impractical or infeasible, why that is the case and what action is recommended;
-  - **(4)** describe the use and assess the effectiveness in achieving performance goals of any waiver under section 9703 of this title ;
+  - **(4)** describe the use and assess the effectiveness in achieving performance goals of any waiver under section 9703 of this title;
   - **(5)** include a review of the performance goals and evaluation of the performance plan relative to the agency’s strategic human capital management;
   - **(6)** describe how the agency ensures the accuracy and reliability of the data used to measure progress towards its performance goals, including an identification of—
     - **(A)** the means used to verify and validate measured values;
@@ -35,10 +35,14 @@ status: "active"
 - **(d)** If an agency performance update includes any program activity or information that is specifically authorized under criteria established by an Executive Order to be kept secret in the interest of national defense or foreign policy and is properly classified pursuant to such Executive Order, the head of the agency shall make such information available in the classified appendix provided under section 1115(e).
 - **(e)** The functions and activities of this section shall be considered to be inherently governmental functions. The drafting of agency performance updates under this section shall be performed only by Federal employees.
 
-In general
-
-First report
-
 ## Source Credit
 
 *(Added [Pub. L. 111–352, § 4](https://www.govinfo.gov/link/plaw/111/public/352), Jan. 4, 2011, [124 Stat. 3871](https://www.govinfo.gov/link/statute/124/3871); amended [Pub. L. 118–190](https://www.govinfo.gov/link/plaw/118/public/190), §§ 2(b), 7(b), Dec. 23, 2024, [138 Stat. 2654](https://www.govinfo.gov/link/statute/138/2654), 2656.)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 1116, added Pub. L. 103–62, § 4(b), Aug. 3, 1993, 107 Stat. 288; amended Pub. L. 106–531, § 5(a)(1), (b), Nov. 22, 2000, 114 Stat. 2539; Pub. L. 107–296, title XIII, § 1311(b), Nov. 25, 2002, 116 Stat. 2290, related to program performance reports, prior to repeal by Pub. L. 111–352, § 4, Jan. 4, 2011, 124 Stat. 3871.
+Amendments 2024—Subsec. (b)(1). Pub. L. 118–190, § 7(b), substituted “shall occur not later than 150 days after” for “shall occur no less than 150 days after”. Subsec. (c)(8). Pub. L. 118–190, § 2(b)(1), added par. (8). Subsecs. (f) to (i). Pub. L. 118–190, § 2(b)(2), struck out subsecs. (f) to (i) which related to determination of unmet performance goals and various action plans to address unmet goals after 1, 2, and 3 consecutive fiscal years.
+Statutory Notes and Related Subsidiaries
+Merit Systems Protection Board Pub. L. 112–199, title I, § 116(b), Nov. 27, 2012, 126 Stat. 1474, provided that: “(1) In general.— Each report submitted annually by the Merit Systems Protection Board under section 1116 of title 31, United States Code, shall, with respect to the period covered by such report, include as an addendum the following: “(A) Information relating to the outcome of cases decided by the Merit Systems Protection Board during the period covered by such report in which violations of section 2302(b)(8) or (9)(A)(i), (B)(i), (C), or (D) of title 5, United States Code, were alleged. “(B) The number of such cases filed in the regional and field offices, and the number of petitions for review filed in such cases, during the period covered by such report, and the outcomes of any such cases or petitions for review (irrespective of when filed) decided during such period. “(2) First report.— The first report described under paragraph (1) submitted after the date of enactment of this Act [Nov. 27, 2012] shall include an addendum required under that paragraph that covers the period beginning on the effective date of this Act [see Effective Date of 2012 Amendment note set out under section 1204 of Title 5, Government Organization and Employees] and ending at the end of the fiscal year in which such effective date occurs.”

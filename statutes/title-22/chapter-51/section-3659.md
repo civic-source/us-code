@@ -1,13 +1,17 @@
 ---
-title: "Section 3659 - Repealed. Pub. L. 105–85, div. C, title XXXV, § 3523(a)(2) , Nov. 18, 1997 , 111 Stat. 2064"
+title: "Section 3659 - Repealed. Pub. L. 105–85, div. C, title XXXV, § 3523(a)(2), Nov. 18, 1997, 111 Stat. 2064"
 usc_title: 22
 usc_section: "3659"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 3659"
-generated_at: "2026-11-23T21:25:58.592Z"
+generated_at: "2026-11-29T16:07:53.715Z"
 status: "repealed"
 ---
 
-# § 3659. Repealed. Pub. L. 105–85, div. C, title XXXV, § 3523(a)(2) , Nov. 18, 1997 , 111 Stat. 2064
+# § 3659. Repealed. Pub. L. 105–85, div. C, title XXXV, § 3523(a)(2), Nov. 18, 1997, 111 Stat. 2064
 
+
+## Notes
+
+Section, Pub. L. 96–70, title I, § 1219, Sept. 27, 1979, 93 Stat. 466, related to salary protection upon conversion of pay rate.

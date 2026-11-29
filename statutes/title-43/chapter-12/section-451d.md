@@ -3,9 +3,9 @@ title: "Section 451d - Disposal of improvements; water rights; revertibil­ity o
 usc_title: 43
 usc_section: "451d"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 451d"
-generated_at: "2026-11-23T21:26:19.782Z"
+generated_at: "2026-11-29T16:08:13.692Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Within ninety days after receipt of notice of the approval by the Secretary of t
 ## Source Credit
 
 *(Aug. 13, 1953, ch. 428, § 5, [67 Stat. 567](https://www.govinfo.gov/link/statute/67/567).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Federal reclamation laws, referred to in text, are identified in section 451i of this title.

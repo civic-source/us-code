@@ -3,9 +3,9 @@ title: "Section 285 - Acceptance of membership by United States in Asian Develop
 usc_title: 22
 usc_section: "285"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 285"
-generated_at: "2026-11-23T21:25:58.358Z"
+generated_at: "2026-11-29T16:07:53.241Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The President is hereby authorized to accept membership for the United States in
 ## Source Credit
 
 *([Pub. L. 89–369, § 2](https://www.govinfo.gov/link/plaw/89/public/369), Mar. 16, 1966, [80 Stat. 71](https://www.govinfo.gov/link/statute/80/71).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 89–369, § 1, Mar. 16, 1966, 80 Stat. 71, provided: “That this Act [enacting this subchapter and amending section 24 of Title 12, Banks and Banking] may be cited as the ‘Asian Development Bank Act’.”
+Par Value Modification For Congressional direction that the Secretary of the Treasury maintain the value in terms of gold of the Asian Development Bank’s holdings of United States dollars following the establishment of a par value of the dollar at $38 for a fine troy ounce of gold pursuant to the Par Value Modification Act and for the authorization of the appropriations necessary to provide such maintenance of value, see section 5152 of Title 31, Money and Finance.

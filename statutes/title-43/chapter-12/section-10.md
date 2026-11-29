@@ -3,9 +3,9 @@ title: "Section 10 - San Diego area water reclamation program"
 usc_title: 43
 usc_section: "10"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 10"
-generated_at: "2026-11-23T21:26:19.764Z"
+generated_at: "2026-11-29T16:08:13.675Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 102–575, title XVI, § 1612](https://www.govinfo.gov/link/plaw/102/public/575), Oct. 30, 1992, [106 Stat. 4667](https://www.govinfo.gov/link/statute/106/4667).)*
+
+## Notes
+
+1 So in original. Probably should be followed by a comma.

@@ -3,9 +3,9 @@ title: "Section 623 - Duties of the Board"
 usc_title: 28
 usc_section: "623"
 chapter: 42
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 623"
-generated_at: "2026-11-23T21:26:01.067Z"
+generated_at: "2026-11-29T16:07:57.667Z"
 status: "active"
 ---
 
@@ -24,3 +24,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 90–219, title I, § 101](https://www.govinfo.gov/link/plaw/90/public/219), Dec. 20, 1967, [81 Stat. 665](https://www.govinfo.gov/link/statute/81/665); amended [Pub. L. 100–702, title III, § 302](https://www.govinfo.gov/link/plaw/100/public/702), Nov. 19, 1988, [102 Stat. 4648](https://www.govinfo.gov/link/statute/102/4648).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1988—Subsec. (a)(7). Pub. L. 100–702 added par. (7).
+Statutory Notes and Related Subsidiaries
+Termination of Reporting Requirements For termination, effective May 15, 2000, of provisions in subsec. (b) of this section relating to requirement that the Board transmit to Congress copies of all reports and recommendations submitted to the Judicial Conference of the United States, see section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance, and page 12 of House Document No. 103–7.

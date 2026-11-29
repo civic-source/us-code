@@ -3,9 +3,9 @@ title: "Section 5538 - Nonreduction in pay while serving in the uniformed servic
 usc_title: 5
 usc_section: "5538"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 5538"
-generated_at: "2026-11-23T21:25:23.274Z"
+generated_at: "2026-11-29T16:07:21.367Z"
 status: "active"
 ---
 
@@ -28,10 +28,18 @@ status: "active"
   - **(1)** The head of each agency referred to in section 2302(a)(2)(C)(ii) shall, in consultation with the Office, prescribe procedures to ensure that the rights under this section apply to the employees of such agency.
   - **(2)** The Administrator of the Federal Aviation Administration shall, in consultation with the Office, prescribe procedures to ensure that the rights under this section apply to the employees of that agency.
 - **(f)** For purposes of this section—
-  - **(1)** the terms “employee”, “Federal Government”, and “uniformed services” have the same respective meanings as given those terms in section 4303 of title 38 ;
+  - **(1)** the terms “employee”, “Federal Government”, and “uniformed services” have the same respective meanings as given those terms in section 4303 of title 38;
   - **(2)** the term “employing agency”, as used with respect to an employee entitled to any payments under this section, means the agency or other entity of the Government (including an agency referred to in section 2302(a)(2)(C)(ii)) with respect to which such employee has reemployment rights under chapter 43 of title 38; and
   - **(3)** the term “basic pay” includes any amount payable under section 5304.
 
 ## Source Credit
 
 *(Added [Pub. L. 111–8, div. D, title VII, § 751(a)](https://www.govinfo.gov/link/plaw/111/public/8), Mar. 11, 2009, [123 Stat. 693](https://www.govinfo.gov/link/statute/123/693); amended [Pub. L. 111–117, div. C, title VII, § 745(a)](https://www.govinfo.gov/link/plaw/111/public/117), Dec. 16, 2009, [123 Stat. 3219](https://www.govinfo.gov/link/statute/123/3219); [Pub. L. 115–232, div. A, title VI, § 605](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1795](https://www.govinfo.gov/link/statute/132/1795).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Subsec. (a). Pub. L. 115–232 inserted “section 12304b of title 10 or” after “under” in introductory provisions. 2009—Subsec. (b). Pub. L. 111–117 added subsec. (b) and struck out former subsec. (b), which read as follows: “(b)(1) Amounts under this section shall be payable with respect to each pay period (which would otherwise apply if the employee’s civilian employment had not been interrupted)— “(A) during which such employee is entitled to reemployment rights under chapter 43 of title 38 with respect to the position from which such employee is absent (as referred to in subsection (a)); and “(B) for which such employee does not otherwise receive basic pay (including by taking any annual, military, or other paid leave) to which such employee is entitled by virtue of such employee’s civilian employment with the Government. “(2) For purposes of this section, the period during which an employee is entitled to reemployment rights under chapter 43 of title 38— “(A) shall be determined disregarding the provisions of section 4312(d) of title 38; and “(B) shall include any period of time specified in section 4312(e) of title 38 within which an employee may report or apply for employment or reemployment following completion of service on active duty to which called or ordered as described in subsection (a).”
+Statutory Notes and Related Subsidiaries
+Effective Date of 2009 Amendment Pub. L. 111–117, div. C, title VII, § 745(b), Dec. 16, 2009, 123 Stat. 3219, provided that: “The amendments made by this section [amending this section] shall take effect on the first day of the first applicable pay period beginning on or after the date of the enactment of this Act [Dec. 16, 2009].”
+Effective Date Pub. L. 111–8, div. D, title VII, § 751(c), Mar. 11, 2009, 123 Stat. 695, provided that: “The amendments made by this section [enacting this section] shall apply with respect to pay periods (as described in section 5538(b) of title 5, United States Code, as amended by this section) beginning on or after the date of enactment of this Act [Mar. 11, 2009].”

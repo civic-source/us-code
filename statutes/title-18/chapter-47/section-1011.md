@@ -3,9 +3,9 @@ title: "Section 1011 - Federal land bank mortgage transactions"
 usc_title: 18
 usc_section: "1011"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1011"
-generated_at: "2026-11-23T21:25:44.030Z"
+generated_at: "2026-11-29T16:07:41.157Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, being a mortgagee, knowingly makes any false statement in any paper, pr
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 751](https://www.govinfo.gov/link/statute/62/751); [Pub. L. 103–322, title XXXIII, § 330016(1)(K)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on section 987 of title 12, U.S.C., 1940 ed., Banks and Banking (July 17, 1916, ch. 245, § 31, seventh paragraph, as added June 16, 1933, ch. 98, § 78, 48 Stat. 272). Minor changes were made in phraseology.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $5,000” in last par.

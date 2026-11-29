@@ -3,20 +3,25 @@ title: "Section 3033 - Payment of grants"
 usc_title: 42
 usc_section: "3033"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3033"
-generated_at: "2026-11-23T21:26:32.507Z"
+generated_at: "2026-11-29T16:08:22.999Z"
 status: "active"
 ---
 
 # § 3033. Payment of grants
 
-- **(a)** To the extent the Assistant Secretary determines a contribution to be appropriate, the Assistant Secretary shall require the recipient of any grant or contract under this subchapter to contribute money, facilities, or services for carrying out the project for which such grant or contract was made.
-- **(b)** Payments under this subchapter pursuant to a grant or contract may be made (after necessary adjustment, in the case of grants, on account of previously made overpayments or underpayments) in advance or by way of reimbursement, and in such installments and on such conditions, as the Assistant Secretary may determine.
-- **(c)** The Assistant Secretary shall make no grant or contract under this subchapter in any State that has established or designated a State agency for purposes of subchapter III unless the Assistant Secretary—
+- **(a)** Contributions To the extent the Assistant Secretary determines a contribution to be appropriate, the Assistant Secretary shall require the recipient of any grant or contract under this subchapter to contribute money, facilities, or services for carrying out the project for which such grant or contract was made.
+- **(b)** Payments Payments under this subchapter pursuant to a grant or contract may be made (after necessary adjustment, in the case of grants, on account of previously made overpayments or underpayments) in advance or by way of reimbursement, and in such installments and on such conditions, as the Assistant Secretary may determine.
+- **(c)** Consultation The Assistant Secretary shall make no grant or contract under this subchapter in any State that has established or designated a State agency for purposes of subchapter III unless the Assistant Secretary—
   - **(1)** consults with the State agency prior to issuing the grant or contract; and
   - **(2)** informs the State agency of the purposes of the grant or contract when the grant or contract is issued.
 
 ## Source Credit
 
 *([Pub. L. 89–73, title IV, § 431](https://www.govinfo.gov/link/plaw/89/public/73), as added [Pub. L. 106–501, title IV, § 401](https://www.govinfo.gov/link/plaw/106/public/501), Nov. 13, 2000, [114 Stat. 2265](https://www.govinfo.gov/link/statute/114/2265).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3033, Pub. L. 89–73, title IV, § 403, as added Pub. L. 93–29, title IV, § 401, May 3, 1973, 87 Stat. 46; amended Pub. L. 94–135, title I, § 109, Nov. 28, 1975, 89 Stat. 717; Pub. L. 95–478, title I, § 104(a)(3), Oct. 18, 1978, 92 Stat. 1537, related to task of attracting qualified persons to field of aging, prior to the general amendment of this subchapter by Pub. L. 97–115. A prior section 431 of Pub. L. 89–73 was classified to section 3037 of this title, prior to the general amendment of this subchapter by Pub. L. 106–501. Another prior section 431 of Pub. L. 89–73 was classified to section 3035g of this title, prior to the general amendment of this subchapter by Pub. L. 97–115. Another prior section 431 of Pub. L. 89–73 was renumbered section 451, and was classified to section 3037 of this title, prior to the general amendment of this subchapter by Pub. L. 97–115.

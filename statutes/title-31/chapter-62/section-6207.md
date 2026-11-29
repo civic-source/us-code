@@ -3,9 +3,9 @@ title: "Section 6207 - Authorization of appropriations"
 usc_title: 31
 usc_section: "6207"
 chapter: 62
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 6207"
-generated_at: "2026-11-23T21:26:10.638Z"
+generated_at: "2026-11-29T16:08:05.058Z"
 status: "active"
 ---
 

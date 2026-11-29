@@ -3,19 +3,19 @@ title: "Section 16162a - Accelerated payment of educational assistance"
 usc_title: 10
 usc_section: "16162a"
 chapter: 1607
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 16162a"
-generated_at: "2026-11-23T21:25:33.073Z"
+generated_at: "2026-11-29T16:07:31.907Z"
 status: "active"
 ---
 
 # § 16162a. Accelerated payment of educational assistance
 
-- **(a)** The educational assistance allowance payable under section 16162 of this title with respect to an eligible member described in subsection (b) may, upon the election of such eligible member, be paid on an accelerated basis in accordance with this section.
-- **(b)** An eligible member described in this subsection is a member of a reserve component entitled to educational assistance under this chapter who is—
+- **(a)** Payment on Accelerated Basis.— The educational assistance allowance payable under section 16162 of this title with respect to an eligible member described in subsection (b) may, upon the election of such eligible member, be paid on an accelerated basis in accordance with this section.
+- **(b)** Eligible Members.— An eligible member described in this subsection is a member of a reserve component entitled to educational assistance under this chapter who is—
   - **(1)** enrolled in an approved program of education not exceeding two years in duration and not leading to an associate, bachelors, masters, or other degree, subject to subsection (g); and
-  - **(2)** charged tuition and fees for the program of education that, when divided by the number of months (and fractions thereof) in the enrollment period, exceeds the amount equal to 200 percent of the monthly rate of educational assistance allowance otherwise payable with respect to the member under section 16162 of this title .
-- **(c)**
+  - **(2)** charged tuition and fees for the program of education that, when divided by the number of months (and fractions thereof) in the enrollment period, exceeds the amount equal to 200 percent of the monthly rate of educational assistance allowance otherwise payable with respect to the member under section 16162 of this title.
+- **(c)** Amount of Accelerated Payment.—
   - **(1)** The amount of the accelerated payment of educational assistance payable with respect to an eligible member making an election under subsection (a) for a program of education shall be the lesser of—
     - **(A)** the amount equal to 60 percent of the established charges for the program of education; or
     - **(B)** the aggregate amount of educational assistance allowance to which the member remains entitled under this chapter at the time of the payment.
@@ -25,29 +25,20 @@ status: "active"
       - **(ii)** In the case of an individual enrolled in a program of education not offered on a term, quarter, or semester basis, the tuition and fees charged the individual for the entire program of education.
     - **(B)** In this subsection, the term “established charges” does not include any fees or payments attributable to the purchase of a vehicle.
   - **(3)** The educational institution providing the program of education for which an accelerated payment of educational assistance allowance is elected by an eligible member under subsection (a) shall certify to the Secretary of Veterans Affairs the amount of the established charges for the program of education.
-- **(d)** An accelerated payment of educational assistance allowance made with respect to an eligible member under this section for a program of education shall be made not later than the last day of the month immediately following the month in which the Secretary of Veterans Affairs receives a certification from the educational institution regarding—
+- **(d)** Time of Payment.— An accelerated payment of educational assistance allowance made with respect to an eligible member under this section for a program of education shall be made not later than the last day of the month immediately following the month in which the Secretary of Veterans Affairs receives a certification from the educational institution regarding—
   - **(1)** the member’s enrollment in and pursuit of the program of education; and
   - **(2)** the amount of the established charges for the program of education.
-- **(e)**
+- **(e)** Charge Against Entitlement.—
   - **(1)** Except as provided in paragraph (2), for each accelerated payment of educational assistance allowance made with respect to an eligible member under this section, the member’s entitlement to educational assistance under this chapter shall be charged the number of months (and any fraction thereof) determined by dividing the amount of the accelerated payment by the full-time monthly rate of educational assistance allowance otherwise payable with respect to the member under section 16162 of this title as of the beginning date of the enrollment period for the program of education for which the accelerated payment is made.
   - **(2)** If the monthly rate of educational assistance allowance otherwise payable with respect to an eligible member under section 16162 of this title increases during the enrollment period of a program of education for which an accelerated payment of educational assistance allowance is made under this section, the charge to the member’s entitlement to educational assistance under this chapter shall be determined by prorating the entitlement chargeable, in the manner provided for under paragraph (1), for the periods covered by the initial rate and increased rate, respectively, in accordance with regulations prescribed by the Secretary of Veterans Affairs.
-- **(f)** The Secretary of Veterans Affairs shall prescribe regulations to carry out this section. The regulations shall include requirements, conditions, and methods for the request, issuance, delivery, certification of receipt and use, and recovery of overpayment of an accelerated payment of educational assistance allowance under this section. The regulations may include such elements of the regulations prescribed under section 3014A of title 38 as the Secretary of Veterans Affairs considers appropriate for purposes of this section.
-- **(g)** The aggregate amount of educational assistance payable under this section in any fiscal year for enrollments covered by subsection (b)(1) may not exceed $3,000,000.
-
-Payment on Accelerated Basis
-
-Eligible Members
-
-Amount of Accelerated Payment
-
-Time of Payment
-
-Charge Against Entitlement
-
-Regulations
-
-Limitation
+- **(f)** Regulations.— The Secretary of Veterans Affairs shall prescribe regulations to carry out this section. The regulations shall include requirements, conditions, and methods for the request, issuance, delivery, certification of receipt and use, and recovery of overpayment of an accelerated payment of educational assistance allowance under this section. The regulations may include such elements of the regulations prescribed under section 3014A of title 38 as the Secretary of Veterans Affairs considers appropriate for purposes of this section.
+- **(g)** Limitation.— The aggregate amount of educational assistance payable under this section in any fiscal year for enrollments covered by subsection (b)(1) may not exceed $3,000,000.
 
 ## Source Credit
 
 *(Added [Pub. L. 110–181, div. A, title V, § 528(b)(1)](https://www.govinfo.gov/link/plaw/110/public/181), Jan. 28, 2008, [122 Stat. 107](https://www.govinfo.gov/link/statute/122/107).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 110–181, div. A, title V, § 528(b)(3), Jan. 28, 2008, 122 Stat. 109, provided that: “The amendments made by this subsection [enacting this section] shall take effect on October 1, 2008, and shall only apply to initial enrollments in approved programs of education after such date.”

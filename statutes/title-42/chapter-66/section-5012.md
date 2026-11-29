@@ -1,13 +1,19 @@
 ---
-title: "Section 5012 - Repealed. Pub. L. 103–82, title III, § 346 , Sept. 21, 1993 , 107 Stat. 905"
+title: "Section 5012 - Repealed. Pub. L. 103–82, title III, § 346, Sept. 21, 1993, 107 Stat. 905"
 usc_title: 42
 usc_section: "5012"
 chapter: 66
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5012"
-generated_at: "2026-11-23T21:26:32.709Z"
+generated_at: "2026-11-29T16:08:23.174Z"
 status: "repealed"
 ---
 
-# § 5012. Repealed. Pub. L. 103–82, title III, § 346 , Sept. 21, 1993 , 107 Stat. 905
+# § 5012. Repealed. Pub. L. 103–82, title III, § 346, Sept. 21, 1993, 107 Stat. 905
 
+
+## Notes
+
+Section, Pub. L. 93–113, title II, § 212, Oct. 1, 1973, 87 Stat. 402; Pub. L. 94–135, title II, § 205(b)(3), Nov. 28, 1975, 89 Stat. 727; Pub. L. 95–478, title IV, § 402(c), Oct. 18, 1978, 92 Stat. 1557; Pub. L. 101–204, title IX, § 902(4), Dec. 7, 1989, 103 Stat. 1826, set forth conditions of grants and contracts and defined “community action agency”.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Oct. 1, 1993, see section 392 of Pub. L. 103–82, set out as an Effective Date of 1993 Amendment note under section 4951 of this title.

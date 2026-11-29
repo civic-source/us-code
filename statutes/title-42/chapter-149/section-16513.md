@@ -3,18 +3,18 @@ title: "Section 16513 - Eligible projects"
 usc_title: 42
 usc_section: "16513"
 chapter: 149
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 16513"
-generated_at: "2026-11-23T21:26:33.746Z"
+generated_at: "2026-11-29T16:08:24.019Z"
 status: "active"
 ---
 
 # § 16513. Eligible projects
 
-- **(a)** The Secretary may make guarantees under this section only for projects that—
+- **(a)** In general The Secretary may make guarantees under this section only for projects that—
   - **(1)** avoid, reduce, utilize, or sequester air pollutants or anthropogenic emissions of greenhouse gases; and
   - **(2)** employ new or significantly improved technologies as compared to commercial technologies in service in the United States at the time the guarantee is issued, including projects that employ elements of commercial technologies in combination with new or significantly improved technologies.
-- **(b)** Projects from the following categories shall be eligible for a guarantee under this section:
+- **(b)** Categories Projects from the following categories shall be eligible for a guarantee under this section:
   - **(1)** Renewable energy systems.
   - **(2)** Advanced fossil energy technology (including coal gasification meeting the criteria in subsection (d)).
   - **(3)** Hydrogen fuel cell technology for residential, industrial, or transportation applications.
@@ -29,9 +29,9 @@ status: "active"
   - **(10)** Refineries, meaning facilities at which crude oil is refined into gasoline.
   - **(11)** Energy storage technologies for residential, industrial, transportation, and power generation applications.
   - **(12)** Technologies or processes for reducing greenhouse gas emissions from industrial applications, including iron, steel, cement, and ammonia production, hydrogen production, and the generation of high-temperature heat.
-  - **(13)** Projects that increase the domestically produced supply of critical minerals (as defined in section 1606(a) of title 30 ), including through the production, processing, manufacturing, recycling, or fabrication of mineral alternatives.
-- **(c)** The Secretary may make guarantees for the following gasification projects:
-  - **(1)** Integrated gasification combined cycle plants meeting the emission levels under subsection (d), including—
+  - **(13)** Projects that increase the domestically produced supply of critical minerals (as defined in section 1606(a) of title 30), including through the production, processing, manufacturing, recycling, or fabrication of mineral alternatives.
+- **(c)** Gasification projects The Secretary may make guarantees for the following gasification projects:
+  - **(1)** Integrated gasification combined cycle projects Integrated gasification combined cycle plants meeting the emission levels under subsection (d), including—
     - **(A)** projects for the generation of electricity—
       - **(i)** for which, during the term of the guarantee—
         - **(I)** coal, biomass, petroleum coke, or a combination of coal, biomass, and petroleum coke will account for at least 65 percent of annual heat input; and
@@ -52,17 +52,25 @@ status: "active"
     - **(E)** a project to produce energy and clean fuels, using appropriate coal liquefaction technology, from Western bituminous or subbituminous coal, that—
       - **(i)** is owned by a State government; and
       - **(ii)** may include tribal and private coal resources.
-  - **(2)** Facilities that gasify coal, biomass, or petroleum coke in any combination to produce synthesis gas for use as a fuel or feedstock and for which electricity accounts for less than 65 percent of the useful energy output of the facility.
-  - **(3)** The Secretary is encouraged to make loan guarantees under this subchapter available for petroleum coke gasification projects.
-  - **(4)** Notwithstanding any other provision of law, funds awarded under the Department of Energy’s Clean Coal Power Initiative for Fischer-Tropsch coal-to-oil liquefaction projects may be used to finance the cost of loan guarantees for projects awarded such funds.
-- **(d)** In addition to any other applicable Federal or State emission limitation requirements, a project shall attain at least—
+  - **(2)** Industrial gasification projects Facilities that gasify coal, biomass, or petroleum coke in any combination to produce synthesis gas for use as a fuel or feedstock and for which electricity accounts for less than 65 percent of the useful energy output of the facility.
+  - **(3)** Petroleum coke gasification projects The Secretary is encouraged to make loan guarantees under this subchapter available for petroleum coke gasification projects.
+  - **(4)** Liquefaction project Notwithstanding any other provision of law, funds awarded under the Department of Energy’s Clean Coal Power Initiative for Fischer-Tropsch coal-to-oil liquefaction projects may be used to finance the cost of loan guarantees for projects awarded such funds.
+- **(d)** Emission levels In addition to any other applicable Federal or State emission limitation requirements, a project shall attain at least—
   - **(1)** total sulfur dioxide emissions in flue gas from the project that do not exceed 0.05 lb/MMBtu;
   - **(2)** a 90-percent removal rate (including any fuel pretreatment) of mercury from the coal-derived gas, and any other fuel, combusted by the project;
   - **(3)** total nitrogen oxide emissions in the flue gas from the project that do not exceed 0.08 lb/MMBtu; and
   - **(4)** total particulate emissions in the flue gas from the project that do not exceed 0.01 lb/MMBtu.
-- **(e)** A project that receives tax credits for clean coal technology shall not be disqualified from receiving a guarantee under this subchapter.
-- **(f)** Notwithstanding subsection (a)(2), the Secretary may, if regional variation significantly affects the deployment of a technology, make guarantees under this subchapter for up to 6 projects that employ the same or similar technology as another project, provided no more than 2 projects that use the same or a similar technology are located in the same region of the United States.
+- **(e)** Qualification of facilities receiving tax credits A project that receives tax credits for clean coal technology shall not be disqualified from receiving a guarantee under this subchapter.
+- **(f)** Regional variation Notwithstanding subsection (a)(2), the Secretary may, if regional variation significantly affects the deployment of a technology, make guarantees under this subchapter for up to 6 projects that employ the same or similar technology as another project, provided no more than 2 projects that use the same or a similar technology are located in the same region of the United States.
 
 ## Source Credit
 
 *([Pub. L. 109–58, title XVII, § 1703](https://www.govinfo.gov/link/plaw/109/public/58), Aug. 8, 2005, [119 Stat. 1120](https://www.govinfo.gov/link/statute/119/1120); [Pub. L. 109–168, § 1(b)(1)](https://www.govinfo.gov/link/plaw/109/public/168), Jan. 10, 2006, [119 Stat. 3580](https://www.govinfo.gov/link/statute/119/3580); [Pub. L. 110–140, title I, § 134(b)](https://www.govinfo.gov/link/plaw/110/public/140), Dec. 19, 2007, [121 Stat. 1513](https://www.govinfo.gov/link/statute/121/1513); [Pub. L. 116–260, div. Z, title IX, § 9010(b)](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 2605](https://www.govinfo.gov/link/statute/134/2605); [Pub. L. 117–58, div. D, title IV, § 40401(a)(2)(A)](https://www.govinfo.gov/link/plaw/117/public/58), Nov. 15, 2021, [135 Stat. 1034](https://www.govinfo.gov/link/statute/135/1034).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Subsec. (b)(13). Pub. L. 117–58 added par. (13). 2020—Subsec. (a)(1). Pub. L. 116–260, § 9010(b)(1)(A), inserted “, utilize” after “reduce”. Subsec. (a)(2). Pub. L. 116–260, § 9010(b)(1)(B), inserted “, including projects that employ elements of commercial technologies in combination with new or significantly improved technologies” before period at end. Subsec. (b)(4). Pub. L. 116–260, § 9010(b)(2)(A), inserted “, including manufacturing of nuclear supply components for advanced nuclear reactors” after “facilities”. Subsec. (b)(5). Pub. L. 116–260, § 9010(b)(2)(B), amended par. (5) generally. Prior to amendment, par. (5) read as follows: “Carbon capture and sequestration practices and technologies, including agricultural and forestry practices that store and sequester carbon.” Subsec. (b)(11), (12). Pub. L. 116–260, § 9010(b)(2)(C), added pars. (11) and (12). Subsec. (f). Pub. L. 116–260, § 9010(b)(3), added subsec. (f). 2007—Subsec. (b)(8). Pub. L. 110–140 added par. (8) and struck out former par. (8) which read as follows: “Production facilities for fuel efficient vehicles, including hybrid and advanced diesel vehicles.” 2006—Subsec. (c)(4). Pub. L. 109–168 substituted “Department of Energy’s Clean Coal Power Initiative for Fischer-Tropsch” for “clean coal power initiative under part A of subchapter IV for”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2007 Amendment Amendment by Pub. L. 110–140 effective on the date that is 1 day after Dec. 19, 2007, see section 1601 of Pub. L. 110–140, set out as an Effective Date note under section 1824 of Title 2, The Congress.
+Wage Rate Requirements For provisions relating to rates of wages to be paid to laborers and mechanics on projects for construction, alteration, or repair work funded under div. D or an amendment by div. D of Pub. L. 117–58, including authority of Secretary of Labor, see section 18851 of this title.

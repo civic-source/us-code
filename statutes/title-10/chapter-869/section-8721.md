@@ -3,9 +3,9 @@ title: "Section 8721 - Jurisdiction and control"
 usc_title: 10
 usc_section: "8721"
 chapter: 869
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8721"
-generated_at: "2026-11-23T21:25:32.945Z"
+generated_at: "2026-11-29T16:07:31.713Z"
 status: "active"
 ---
 
@@ -16,9 +16,9 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 7421(a) | 34 U.S.C. 524 (1st 36 words of 1st par.). | June 4, 1920, ch. 228 (1st par., 1st 36 words, of amended 3d and 4th provisos), 41 Stat. 813 ; June 30, 1938, ch. 851, § 1 , 52 Stat. 1253 ; June 17, 1944, ch. 262 , 58 Stat. 280 . |
-| 7421(b) | 34 U.S.C. 524 (293d word to end of 1st par.). | June 4, 1920, ch. 228 (1st par., 294th word to end, of amended 3d and 4th provisos), 41 Stat. 813 ; June 30, 1938, ch. 851, § 1 , 52 Stat. 1252 ; June 17, 1944, ch. 262 , 58 Stat. 280 . |
-|  | 34 U.S.C. 524a . | Feb. 25, 1928, ch. 104 , 45 Stat. 148 . |
+| 7421(a) | 34 U.S.C. 524 (1st 36 words of 1st par.). | June 4, 1920, ch. 228 (1st par., 1st 36 words, of amended 3d and 4th provisos), 41 Stat. 813; June 30, 1938, ch. 851, § 1, 52 Stat. 1253; June 17, 1944, ch. 262, 58 Stat. 280. |
+| 7421(b) | 34 U.S.C. 524 (293d word to end of 1st par.). | June 4, 1920, ch. 228 (1st par., 294th word to end, of amended 3d and 4th provisos), 41 Stat. 813; June 30, 1938, ch. 851, § 1, 52 Stat. 1252; June 17, 1944, ch. 262, 58 Stat. 280. |
+|  | 34 U.S.C. 524a. | Feb. 25, 1928, ch. 104, 45 Stat. 148. |
 
 
 Historical and Revision Notes
@@ -64,3 +64,13 @@ Feb. 25, 1928, ch. 104
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 457, § 7421; [Pub. L. 87–796, § 1(1)](https://www.govinfo.gov/link/plaw/87/public/796), Oct. 11, 1962, [76 Stat. 904](https://www.govinfo.gov/link/statute/76/904); [Pub. L. 94–258, title II, § 201(2)](https://www.govinfo.gov/link/plaw/94/public/258), Apr. 5, 1976, [90 Stat. 307](https://www.govinfo.gov/link/statute/90/307); [Pub. L. 98–525, title XIV, § 1405(50)](https://www.govinfo.gov/link/plaw/98/public/525), Oct. 19, 1984, [98 Stat. 2625](https://www.govinfo.gov/link/statute/98/2625); renumbered § 8721, [Pub. L. 115–232, div. A, title VIII, § 807(d)(5)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1836](https://www.govinfo.gov/link/statute/132/1836).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 7421(a) 34 U.S.C. 524 (1st 36 words of 1st par.). June 4, 1920, ch. 228 (1st par., 1st 36 words, of amended 3d and 4th provisos), 41 Stat. 813; June 30, 1938, ch. 851, § 1, 52 Stat. 1253; June 17, 1944, ch. 262, 58 Stat. 280. 7421(b) 34 U.S.C. 524 (293d word to end of 1st par.). June 4, 1920, ch. 228 (1st par., 294th word to end, of amended 3d and 4th provisos), 41 Stat. 813; June 30, 1938, ch. 851, § 1, 52 Stat. 1252; June 17, 1944, ch. 262, 58 Stat. 280. 34 U.S.C. 524a. Feb. 25, 1928, ch. 104, 45 Stat. 148. In subsection (b) the reference to the transfer of jurisdiction and administration is omitted as executed.
+Editorial Notes
+References in Text Section 194 of title 30, referred to in subsec. (b), was repealed by Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 644. Section 204 of title 30, included within the reference to sections 202–209 in subsec. (b), was repealed by Pub. L. 94–377, § 13(a), Aug. 4, 1976, 90 Stat. 1090, subject to valid existing rights. Sections 226d and 226e of title 30, referred to in subsec. (b), were omitted from the Code. See section 226 of Title 30, Mineral Lands and Mining. Section 227 of title 30, referred to in subsec. (b), was omitted from the Code.
+Prior Provisions A prior section 8721, acts Aug. 10, 1956, ch. 1041, 70A Stat. 538; Sept. 2, 1958, Pub. L. 85–861, § 1(190)(A), 72 Stat. 1534, related to hospital benefits for members of Air Force, other than of Regular Air Force, prior to repeal by Pub. L. 99–661, div. A, title VI, § 604(f)(1)(A), Nov. 14, 1986, 100 Stat. 3877.
+Amendments 2018—Pub. L. 115–232 renumbered section 7421 of this title as this section. 1984—Subsec. (b). Pub. L. 98–525 substituted “Naval Petroleum Reserves Numbered” for “naval petroleum reserves numbered”. 1976—Subsec. (a). Pub. L. 94–258 struck out “of the Navy” after “Secretary”, “and oil shale” after “naval petroleum”, and substituted “for national defense purposes” for “for naval purposes”, and “this chapter” for “section 7438 hereof”. 1962—Subsec. (a). Pub. L. 87–796 empowered the Secretary to take possession of all properties inside the oil shale reserves, and inserted the exception clause.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

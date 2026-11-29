@@ -3,17 +3,23 @@ title: "Section 257 - Market entry barriers proceeding"
 usc_title: 47
 usc_section: "257"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 257"
-generated_at: "2026-11-23T21:26:35.964Z"
+generated_at: "2026-11-29T16:08:27.618Z"
 status: "active"
 ---
 
 # § 257. Market entry barriers proceeding
 
-- **(a)** Within 15 months after February 8, 1996 , the Commission shall complete a proceeding for the purpose of identifying and eliminating, by regulations pursuant to its authority under this chapter (other than this section), market entry barriers for entrepreneurs and other small businesses in the provision and ownership of telecommunications services and information services, or in the provision of parts or services to providers of telecommunications services and information services.
-- **(b)** In carrying out subsection (a), the Commission shall seek to promote the policies and purposes of this chapter favoring diversity of media voices, vigorous economic competition, technological advancement, and promotion of the public interest, convenience, and necessity.
+- **(a)** Elimination of barriers Within 15 months after February 8, 1996, the Commission shall complete a proceeding for the purpose of identifying and eliminating, by regulations pursuant to its authority under this chapter (other than this section), market entry barriers for entrepreneurs and other small businesses in the provision and ownership of telecommunications services and information services, or in the provision of parts or services to providers of telecommunications services and information services.
+- **(b)** National policy In carrying out subsection (a), the Commission shall seek to promote the policies and purposes of this chapter favoring diversity of media voices, vigorous economic competition, technological advancement, and promotion of the public interest, convenience, and necessity.
 
 ## Source Credit
 
 *(June 19, 1934, ch. 652, title II, § 257, as added [Pub. L. 104–104, title I, § 101(a)](https://www.govinfo.gov/link/plaw/104/public/104), Feb. 8, 1996, [110 Stat. 77](https://www.govinfo.gov/link/statute/110/77); amended [Pub. L. 115–141, div. P, title IV, § 402(f)](https://www.govinfo.gov/link/plaw/115/public/141), Mar. 23, 2018, [132 Stat. 1089](https://www.govinfo.gov/link/statute/132/1089).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning act June 19, 1934, ch. 652, 48 Stat. 1064, known as the Communications Act of 1934, which is classified principally to this chapter. For complete classification of this Act to the Code, see section 609 of this title and Tables.
+Amendments 2018—Subsec. (c). Pub. L. 115–141 struck out subsec. (c). Text read as follows: “Every 3 years following the completion of the proceeding required by subsection (a), the Commission shall review and report to Congress on— “(1) any regulations prescribed to eliminate barriers within its jurisdiction that are identified under subsection (a) and that can be prescribed consistent with the public interest, convenience, and necessity; and “(2) the statutory barriers identified under subsection (a) that the Commission recommends be eliminated, consistent with the public interest, convenience, and necessity.”

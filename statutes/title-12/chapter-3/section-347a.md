@@ -3,9 +3,9 @@ title: "Section 347a - Advances to member bank groups; inadequate amounts of eli
 usc_title: 12
 usc_section: "347a"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 347a"
-generated_at: "2026-11-23T21:25:36.786Z"
+generated_at: "2026-11-29T16:07:35.436Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Upon receiving the consent of not less than five members of the Board of Governo
 ## Source Credit
 
 *(Dec. 23, 1913, ch. 6, § 10A, formerly § 10(a), as added Feb. 27, 1932, ch. 58, § 1, [47 Stat. 56](https://www.govinfo.gov/link/statute/47/56); amended Aug. 23, 1935, ch. 614, title II, § 203(a), [49 Stat. 704](https://www.govinfo.gov/link/statute/49/704); renumbered § 10A, [Pub. L. 102–242, title I, § 142(a)(1)](https://www.govinfo.gov/link/plaw/102/public/242), Dec. 19, 1991, [105 Stat. 2279](https://www.govinfo.gov/link/statute/105/2279).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 347b of this title, referred to in first par., was in the original a reference to section 10(b), meaning section 10(b) of the Federal Reserve Act. Section 10(b) of that Act was renumbered section 10B by Pub. L. 102–242, title I, § 142(a)(2), Dec. 19, 1991, 105 Stat. 2279, without a corresponding amendment to this section.
+Statutory Notes and Related Subsidiaries
+Change of Name Section 203(a) of act Aug. 23, 1935, changed name of Federal Reserve Board to Board of Governors of the Federal Reserve System.

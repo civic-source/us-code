@@ -3,11 +3,17 @@ title: "Section 146 - Renumbered § 198]"
 usc_title: 10
 usc_section: "146"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 146"
-generated_at: "2026-11-23T21:25:32.223Z"
+generated_at: "2026-11-29T16:07:30.234Z"
 status: "renumbered"
 ---
 
 # [§ 146. Renumbered § 198]
 
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Limitation on Involuntary Separation of Personnel Pub. L. 116–283, div. A, title IX, § 905(b), Jan. 1, 2021, 134 Stat. 3799, which provided that personnel of the Office of Local Defense Community Cooperation could not be involuntarily separated from service during the one-year period beginning on Jan. 1, 2021, except for cause, was repealed by Pub. L. 117–81, div. A, title IX, § 902(d), Dec. 27, 2021, 135 Stat. 1869.
+Administration of Programs Pub. L. 116–283, div. A, title IX, § 905(c), Jan. 1, 2021, 134 Stat. 3799, which authorized the Office of Local Defense Community Cooperation to administer any program, project, or other activity administered by the Office of Economic Adjustment of the Department of Defense, was repealed by Pub. L. 117–81, div. A, title IX, § 902(d), Dec. 27, 2021, 135 Stat. 1869.

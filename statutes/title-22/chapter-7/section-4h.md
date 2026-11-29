@@ -3,15 +3,15 @@ title: "Section 4h - Discussions to increase productive economic participation o
 usc_title: 22
 usc_section: "4h"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4h"
-generated_at: "2026-11-23T21:25:58.326Z"
+generated_at: "2026-11-29T16:07:53.204Z"
 status: "active"
 ---
 
 # § 262p–4h. Discussions to increase productive economic participation of poor; reports
 
-- **(a)** The Secretary of the Treasury shall instruct the United States Executive Director for each multilateral development bank to vigorously and continually advocate, in all replenishment negotiations and in discussion with other directors of such bank and with such bank, the following:
+- **(a)** In general The Secretary of the Treasury shall instruct the United States Executive Director for each multilateral development bank to vigorously and continually advocate, in all replenishment negotiations and in discussion with other directors of such bank and with such bank, the following:
   - **(1)** A major objective of such bank’s operations and financing in each borrowing country, as a long term priority, should be to increase the productive role of the poor in the economy of such country.
   - **(2)** Such bank should encourage and assist each borrowing country to develop sustainable national plans and strategies to eliminate the causes and alleviate the manifestations of poverty which keep the poor from leading economically and socially productive lives. Such plans and strategies should give attention to—
     - **(A)** the enhancement of human resources, including programs for basic nutrition, primary health services, basic education, and safe water and basic sanitation;
@@ -23,11 +23,19 @@ status: "active"
   - **(6)** Such bank should adopt procedures and budgetary allocations for administrative purposes, and establish appropriate staffing levels, to ensure that adequate resources are available to implement the bank’s program for enhancing the productive economic participation of the poor, in consultation with non-governmental groups.
   - **(7)** Such bank should adopt, as a separate and major criterion in the allocation of concessional financing resources, a preferential allocation to each country which undertakes significant efforts to enhance the productive economic participation of the poor.
   - **(8)** Such bank should require each country which receives structural adjustment assistance to have in place, after a reasonable phase-in period, a strategy to enhance the productive economic participation of the poor.
-- **(b)** Before the end of the 1-year period beginning on December 19, 1989 , the Secretary of the Treasury shall submit to the Committee on Banking, Finance and Urban Affairs and the Committee on Appropriations of the House of Representatives, and the Committee on Foreign Relations and the Committee on Appropriations of the Senate, a report on the following:
+- **(b)** Progress report Before the end of the 1-year period beginning on December 19, 1989, the Secretary of the Treasury shall submit to the Committee on Banking, Finance and Urban Affairs and the Committee on Appropriations of the House of Representatives, and the Committee on Foreign Relations and the Committee on Appropriations of the Senate, a report on the following:
   - **(1)** The status of advocacy and progress being made to implement the objectives of subsection (a), describing the success to date, the obstacles encountered, and future expectations of progress.
-  - **(2)** A description of the progress to date in achieving the purposes of section 262p–4f of this title , including the institutional capacity and effort devoted to assisting in the development of statistical measures to assess the well-being of the poor.
+  - **(2)** A description of the progress to date in achieving the purposes of section 262p–4f of this title, including the institutional capacity and effort devoted to assisting in the development of statistical measures to assess the well-being of the poor.
   - **(3)** A description and evaluation of the progress to date in developing effective mechanisms for involving non-governmental organizations, directly or indirectly, in the design, implementation, and monitoring of development projects, programs, and policies of the multilateral development banks.
 
 ## Source Credit
 
 *([Pub. L. 95–118, title XVI, § 1613](https://www.govinfo.gov/link/plaw/95/public/118), as added [Pub. L. 101–240, title V, § 501](https://www.govinfo.gov/link/plaw/101/public/240), Dec. 19, 1989, [103 Stat. 2505](https://www.govinfo.gov/link/statute/103/2505).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 1613 of Pub. L. 95–118 was renumbered section 1622 and is classified to section 262p–5 of this title.
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Banking, Finance and Urban Affairs of House of Representatives treated as referring to Committee on Banking and Financial Services of House of Representatives by section 1(a) of Pub. L. 104–14, set out as a note preceding section 21 of Title 2, The Congress. Committee on Banking and Financial Services of House of Representatives abolished and replaced by Committee on Financial Services of House of Representatives, and jurisdiction over matters relating to securities and exchanges and insurance generally transferred from Committee on Energy and Commerce of House of Representatives by House Resolution No. 5, One Hundred Seventh Congress, Jan. 3, 2001.
+Definitions The definitions in section 262p–5 of this title apply to this section.

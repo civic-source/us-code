@@ -3,9 +3,9 @@ title: "Section 582 - Warrant officer active-duty list: exclusions"
 usc_title: 10
 usc_section: "582"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 582"
-generated_at: "2026-11-23T21:25:32.290Z"
+generated_at: "2026-11-29T16:07:30.387Z"
 status: "active"
 ---
 
@@ -13,12 +13,20 @@ status: "active"
 
 Warrant officers in the following categories are not subject to this chapter:
 
-  - **(1)** Reserve warrant officers—
-    - **(A)** on active duty as authorized under section 115(a)(1)(B) or 115(b)(1) of this title, or excluded from counting for active duty end strengths under section 115(i) of this title ; or
-    - **(B)** on full-time National Guard duty.
-  - **(2)** Retired warrant officers on active duty (other than retired warrant officers who were recalled to active duty before February 1, 1992 , and have served continuously on active duty since that date).
-  - **(3)** Students enrolled in the Army Physician’s Assistant Program.
+- **(1)** Reserve warrant officers—
+  - **(A)** on active duty as authorized under section 115(a)(1)(B) or 115(b)(1) of this title, or excluded from counting for active duty end strengths under section 115(i) of this title; or
+  - **(B)** on full-time National Guard duty.
+- **(2)** Retired warrant officers on active duty (other than retired warrant officers who were recalled to active duty before February 1, 1992, and have served continuously on active duty since that date).
+- **(3)** Students enrolled in the Army Physician’s Assistant Program.
 
 ## Source Credit
 
 *(Added [Pub. L. 102–190, div. A, title XI, § 1112(a)](https://www.govinfo.gov/link/plaw/102/public/190), Dec. 5, 1991, [105 Stat. 1500](https://www.govinfo.gov/link/statute/105/1500); amended [Pub. L. 103–337, div. A, title V, § 501(d)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2748](https://www.govinfo.gov/link/statute/108/2748); [Pub. L. 104–106, div. A, title XV, § 1501(c)(5)](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 498](https://www.govinfo.gov/link/statute/110/498); [Pub. L. 108–375, div. A, title IV, § 416(i)](https://www.govinfo.gov/link/plaw/108/public/375), Oct. 28, 2004, [118 Stat. 1869](https://www.govinfo.gov/link/statute/118/1869).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2004—Par. (1). Pub. L. 108–375 amended par. (1) generally. Prior to amendment, par. (1) read as follows: “Reserve warrant officers— “(A) on active duty for training; “(B) on active duty under section 12301(d) of this title in connection with organizing, administering, recruiting, instructing, or training the reserve components; “(C) on active duty to pursue special work; “(D) ordered to active duty under section 12304 of this title; or “(E) on full-time National Guard duty.” 1996—Par. (1)(B). Pub. L. 104–106 substituted “section 12301(d)” for “section 672(d)”. Par. (1)(D). Pub. L. 104–106 substituted “section 12304” for “section 673b”. 1994—Par. (2). Pub. L. 103–337 inserted before period at end “(other than retired warrant officers who were recalled to active duty before February 1, 1992, and have served continuously on active duty since that date)”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1996 Amendment Pub. L. 104–106, div. A, title XV, § 1501(c), Feb. 10, 1996, 110 Stat. 498, provided that the amendment made by that section is effective as of Dec. 1, 1994, and as if included as an amendment made by the Reserve Officer Personnel Management Act, title XVI of Pub. L. 103–337, as originally enacted.
+Effective Date Section effective Feb. 1, 1992, see section 1132 of Pub. L. 102–190, set out as an Effective Date of 1991 Amendment note under section 521 of this title.

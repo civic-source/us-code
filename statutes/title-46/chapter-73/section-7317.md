@@ -3,9 +3,9 @@ title: "Section 7317 - Tankermen"
 usc_title: 46
 usc_section: "7317"
 chapter: 73
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 7317"
-generated_at: "2026-11-23T21:26:37.082Z"
+generated_at: "2026-11-29T16:08:26.991Z"
 status: "active"
 ---
 
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 545](https://www.govinfo.gov/link/statute/97/545).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 7317(a) 46:391a(10)(C) Section 7317(a) establishes the minimum standards an individual must meet in order to qualify for an endorsement as tankerman for various types of oil or hazardous substances. Subsection (b) specifies that the tankerman’s endorsement must specify the grades or types of cargo the holder is qualified and allowed to handle.

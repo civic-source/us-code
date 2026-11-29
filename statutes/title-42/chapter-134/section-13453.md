@@ -3,16 +3,16 @@ title: "Section 13453 - Pulp and paper"
 usc_title: 42
 usc_section: "13453"
 chapter: 134
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 13453"
-generated_at: "2026-11-23T21:26:33.607Z"
+generated_at: "2026-11-29T16:08:23.907Z"
 status: "active"
 ---
 
 # § 13453. Pulp and paper
 
-- **(a)** The Secretary shall conduct a 5-year program, in accordance with sections 13541 and 13542 of this title, on advanced pulp and paper technologies. Such program shall include activities on energy generation technologies, boilers, combustion processes, pulping processes (excluding de-inking), chemical recovery, causticizing, source reduction processes, and other related technologies that can improve the energy efficiency of, and reduce the adverse environmental impacts of, pulp and papermaking operations. This section does not authorize projects involving the combustion of waste paper, other than gasification.
-- **(b)** Within 180 days after October 24, 1992 , the Secretary shall solicit proposals for conducting activities under this section.
+- **(a)** Program direction The Secretary shall conduct a 5-year program, in accordance with sections 13541 and 13542 of this title, on advanced pulp and paper technologies. Such program shall include activities on energy generation technologies, boilers, combustion processes, pulping processes (excluding de-inking), chemical recovery, causticizing, source reduction processes, and other related technologies that can improve the energy efficiency of, and reduce the adverse environmental impacts of, pulp and papermaking operations. This section does not authorize projects involving the combustion of waste paper, other than gasification.
+- **(b)** Proposals Within 180 days after October 24, 1992, the Secretary shall solicit proposals for conducting activities under this section.
 
 ## Source Credit
 

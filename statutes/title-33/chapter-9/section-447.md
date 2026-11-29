@@ -3,9 +3,9 @@ title: "Section 447 - Bribery of inspector; penalty"
 usc_title: 33
 usc_section: "447"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 447"
-generated_at: "2026-11-23T21:26:11.304Z"
+generated_at: "2026-11-29T16:08:06.520Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Every person who, directly or indirectly, gives any sum of money or other bribe,
 ## Source Credit
 
 *(June 29, 1888, ch. 496, § 3, [25 Stat. 209](https://www.govinfo.gov/link/statute/25/209); Aug. 18, 1894, ch. 299, § 3, [28 Stat. 360](https://www.govinfo.gov/link/statute/28/360); May 28, 1908, ch. 212, § 8, [35 Stat. 428](https://www.govinfo.gov/link/statute/35/428); [Pub. L. 85–802, § 1(4)](https://www.govinfo.gov/link/plaw/85/public/802), Aug. 28, 1958, [72 Stat. 970](https://www.govinfo.gov/link/statute/72/970).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of section 3 of act June 29, 1888. Said section 3 of act June 29, 1888, enacted sections 443 to 448 of this title. See Codification note set out under section 443 of this title.
+Amendments 1958—Pub. L. 85–802 substituted “any supervisor of a harbor” for “the supervisor of the harbor”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1958 Amendment Amendment by Pub. L. 85–802 effective on sixtieth day after Aug. 28, 1958, see section 2 of Pub. L. 85–802, set out as a note under section 441 of this title.

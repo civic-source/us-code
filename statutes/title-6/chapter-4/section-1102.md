@@ -3,16 +3,16 @@ title: "Section 1102 - National Domestic Preparedness Consortium"
 usc_title: 6
 usc_section: "1102"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 1102"
-generated_at: "2026-11-23T21:25:25.861Z"
+generated_at: "2026-11-29T16:07:24.108Z"
 status: "active"
 ---
 
 # § 1102. National Domestic Preparedness Consortium
 
-- **(a)** The Secretary is authorized to establish, operate, and maintain a National Domestic Preparedness Consortium within the Department.
-- **(b)** Members of the National Domestic Preparedness Consortium shall consist of—
+- **(a)** In general The Secretary is authorized to establish, operate, and maintain a National Domestic Preparedness Consortium within the Department.
+- **(b)** Members Members of the National Domestic Preparedness Consortium shall consist of—
   - **(1)** the Center for Domestic Preparedness;
   - **(2)** the National Energetic Materials Research and Testing Center, New Mexico Institute of Mining and Technology;
   - **(3)** the National Center for Biomedical Research and Training, Louisiana State University;
@@ -20,8 +20,8 @@ status: "active"
   - **(5)** the National Exercise, Test, and Training Center, Nevada Test Site;
   - **(6)** the Transportation Technology Center, Incorporated, in Pueblo, Colorado; and
   - **(7)** the National Disaster Preparedness Training Center, University of Hawaii.
-- **(c)** The National Domestic Preparedness Consortium shall identify, develop, test, and deliver training to State, local, and tribal emergency response providers, provide on-site and mobile training at the performance and management and planning levels, and facilitate the delivery of training by the training partners of the Department.
-- **(d)** There are authorized to be appropriated to the Secretary—
+- **(c)** Duties The National Domestic Preparedness Consortium shall identify, develop, test, and deliver training to State, local, and tribal emergency response providers, provide on-site and mobile training at the performance and management and planning levels, and facilitate the delivery of training by the training partners of the Department.
+- **(d)** Authorization of appropriations There are authorized to be appropriated to the Secretary—
   - **(1)** for the Center for Domestic Preparedness—
     - **(A)** $57,000,000 for fiscal year 2008;
     - **(B)** $60,000,000 for fiscal year 2009;
@@ -32,7 +32,7 @@ status: "active"
     - **(B)** $23,000,000 for fiscal year 2009;
     - **(C)** $24,000,000 for fiscal year 2010; and
     - **(D)** $25,500,000 for fiscal year 2011.
-- **(e)** From the amounts appropriated pursuant to this section, the Secretary shall ensure that future amounts provided to each of the following entities are not less than the amounts provided to each such entity for participation in the Consortium in fiscal year 2007—
+- **(e)** Savings provision From the amounts appropriated pursuant to this section, the Secretary shall ensure that future amounts provided to each of the following entities are not less than the amounts provided to each such entity for participation in the Consortium in fiscal year 2007—
   - **(1)** the Center for Domestic Preparedness;
   - **(2)** the National Energetic Materials Research and Testing Center, New Mexico Institute of Mining and Technology;
   - **(3)** the National Center for Biomedical Research and Training, Louisiana State University;

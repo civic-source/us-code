@@ -3,9 +3,9 @@ title: "Section 1740 - Copies of consular papers"
 usc_title: 28
 usc_section: "1740"
 chapter: 115
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1740"
-generated_at: "2026-11-23T21:26:01.104Z"
+generated_at: "2026-11-29T16:07:57.728Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Copies of all official documents and papers in the office of any consul or vice 
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 947](https://www.govinfo.gov/link/statute/62/947).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 677 (R.S. § 896; Apr. 5, 1906, ch. 1366, § 3, 34 Stat. 100). Words “authenticated by the consul or vice consul” were substituted for “certified under the hand and seal of such officer”, for clarity. Words “in the courts of the United States”, were omitted after “admissible”. Such papers should be so admitted in all courts consistently with sections 1738 and 1739 of this title. See also Rule 44 of the Federal Rules of Civil Procedure. Changes were made in phraseology.

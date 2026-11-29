@@ -3,9 +3,9 @@ title: "Section 3701 - Purposes"
 usc_title: 33
 usc_section: "3701"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 3701"
-generated_at: "2026-11-23T21:26:11.488Z"
+generated_at: "2026-11-29T16:08:06.823Z"
 status: "active"
 ---
 
@@ -13,13 +13,22 @@ status: "active"
 
 The purposes of this chapter are to provide for—
 
-  - **(1)** development coordination 1 1 So in original. and implementation of a comprehensive interagency plan to—
-    - **(A)** monitor and conduct research on the processes and consequences of ocean acidification and coastal acidification on marine organisms and ecosystems; and
-    - **(B)** maintain and advise an interagency research, monitoring, and public outreach program on ocean acidification and coastal acidification;
-  - **(2)** maintenance of an ocean acidification program within the National Oceanic and Atmospheric Administration;
-  - **(3)** assessment and consideration of regional and national ecosystem and socioeconomic impacts of increased ocean acidification and coastal acidification; and
-  - **(4)** research adaptation strategies and mitigating the impacts of ocean and coastal acidification and related co-stressors on marine ecosystems.
+- **(1)** development coordination 1 1 So in original. and implementation of a comprehensive interagency plan to—
+  - **(A)** monitor and conduct research on the processes and consequences of ocean acidification and coastal acidification on marine organisms and ecosystems; and
+  - **(B)** maintain and advise an interagency research, monitoring, and public outreach program on ocean acidification and coastal acidification;
+- **(2)** maintenance of an ocean acidification program within the National Oceanic and Atmospheric Administration;
+- **(3)** assessment and consideration of regional and national ecosystem and socioeconomic impacts of increased ocean acidification and coastal acidification; and
+- **(4)** research adaptation strategies and mitigating the impacts of ocean and coastal acidification and related co-stressors on marine ecosystems.
 
 ## Source Credit
 
 *([Pub. L. 111–11, title XII, § 12402](https://www.govinfo.gov/link/plaw/111/public/11), Mar. 30, 2009, [123 Stat. 1436](https://www.govinfo.gov/link/statute/123/1436); [Pub. L. 117–167, div. B, title VI, § 10642](https://www.govinfo.gov/link/plaw/117/public/167), Aug. 9, 2022, [136 Stat. 1672](https://www.govinfo.gov/link/statute/136/1672).)*
+
+## Notes
+
+1 So in original.
+Editorial Notes
+Amendments 2022—Pub. L. 117–167, § 10642(b), struck out subsec. (a) designation and heading “Purposes” before “The purposes” in introductory provisions. Subsec. (a)(1). Pub. L. 117–167, § 10642(a)(1), substituted “development coordination and implementation” for “development and coordination” in introductory provisions, “acidification and coastal acidification on marine organisms” for “acidification on marine organisms” in subpar. (A), and “maintain and advise an interagency research, monitoring, and public outreach program on ocean acidification and coastal acidification;” for “establish an interagency research and monitoring program on ocean acidification;” in subpar. (B). Subsec. (a)(2). Pub. L. 117–167, § 10642(a)(2), substituted “maintenance” for “establishment”. Subsec. (a)(3). Pub. L. 117–167, § 10642(a)(3), inserted “and coastal acidification” after “ocean acidification”. Subsec. (a)(4). Pub. L. 117–167, § 10642(a)(4), substituted “mitigating the impacts of ocean and coastal acidification and related co-stressors on marine ecosystems.” for “techniques for effectively conserving marine ecosystems as they cope with increased ocean acidification.”
+Statutory Notes and Related Subsidiaries
+Short Title of 2022 Amendment Pub. L. 117–167, div. B, title VI, § 10641, Aug. 9, 2022, 136 Stat. 1672, provided that: “This subtitle [subtitle E (§§ 10641–10649) of title VI of div. B of Pub. L. 117–167, amending this section and sections 3702 to 3708 of this title] may be cited as the ‘Coastal and Ocean Acidification Research and Innovation Act of 2021’.”
+Short Title Pub. L. 111–11, title XII, § 12401, Mar. 30, 2009, 123 Stat. 1436, provided that: “This subtitle [subtitle D (§§ 12401–12409) of title XII of Pub. L. 111–11, enacting this chapter] may be cited as the ‘Federal Ocean Acidification Research And Monitoring Act of 2009’ or the ‘FOARAM Act’.”

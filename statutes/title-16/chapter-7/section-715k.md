@@ -3,17 +3,25 @@ title: "Section 715k - Authorization of appropriations for purposes of subchapte
 usc_title: 16
 usc_section: "715k"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 715k"
-generated_at: "2026-11-23T21:25:51.734Z"
+generated_at: "2026-11-29T16:07:46.981Z"
 status: "active"
 ---
 
 # § 715k. Authorization of appropriations for purposes of subchapter; disposal; reservation protectors
 
-For the acquisition, including the location, examination, and survey, of suitable areas of land, water, or land and water, for use as migratory bird reservations, and necessary expenses incident thereto, and for the administration, maintenance, and development of such areas and other preserves, reservations, or breeding grounds frequented by migratory birds and under the administration of the Secretary of the Interior, including the construction of dams, dikes, ditches, flumes, spillways, buildings, and other necessary improvements, and for the elimination of the loss of migratory birds from alkali poisoning, oil pollution of waters, or other causes, for cooperation with local authorities in wildlife conservation, for investigations and publications relating to North American birds, for personal services, printing, engraving, and issuance of circulars, posters, and other necessary matter and for the enforcement of the provisions of this subchapter, there are hereby authorized to be appropriated, in addition to all other amounts authorized by law to be appropriated, $200,000 for the fiscal year ending June 30, 1940 , and for each fiscal year thereafter. No part of any appropriation authorized by this section shall be used for payment of the salary, compensation, or expenses of any United States protector, except reservation protectors for the administration, maintenance and protection of such reservations and the birds thereon: Provided , That reservation protectors appointed under the provisions of this subchapter, shall be selected, when practicable, from qualified citizens of the State in which they are to be employed. The Secretary of the Interior is authorized and directed to make such expenditures and to employ such means, including personal services in the District of Columbia and elsewhere, as may be necessary to carry out the foregoing objects.
+For the acquisition, including the location, examination, and survey, of suitable areas of land, water, or land and water, for use as migratory bird reservations, and necessary expenses incident thereto, and for the administration, maintenance, and development of such areas and other preserves, reservations, or breeding grounds frequented by migratory birds and under the administration of the Secretary of the Interior, including the construction of dams, dikes, ditches, flumes, spillways, buildings, and other necessary improvements, and for the elimination of the loss of migratory birds from alkali poisoning, oil pollution of waters, or other causes, for cooperation with local authorities in wildlife conservation, for investigations and publications relating to North American birds, for personal services, printing, engraving, and issuance of circulars, posters, and other necessary matter and for the enforcement of the provisions of this subchapter, there are hereby authorized to be appropriated, in addition to all other amounts authorized by law to be appropriated, $200,000 for the fiscal year ending June 30, 1940, and for each fiscal year thereafter. No part of any appropriation authorized by this section shall be used for payment of the salary, compensation, or expenses of any United States protector, except reservation protectors for the administration, maintenance and protection of such reservations and the birds thereon: Provided, That reservation protectors appointed under the provisions of this subchapter, shall be selected, when practicable, from qualified citizens of the State in which they are to be employed. The Secretary of the Interior is authorized and directed to make such expenditures and to employ such means, including personal services in the District of Columbia and elsewhere, as may be necessary to carry out the foregoing objects.
 
 
 ## Source Credit
 
 *(Feb. 18, 1929, ch. 257, § 12, [45 Stat. 1224](https://www.govinfo.gov/link/statute/45/1224); 1939 Reorg. Plan No. II, § 4(f), eff. July 1, 1939, 4 F.R. 2731, [53 Stat. 1433](https://www.govinfo.gov/link/statute/53/1433); [Pub. L. 89–669, § 7(a)](https://www.govinfo.gov/link/plaw/89/public/669), Oct. 15, 1966, [80 Stat. 929](https://www.govinfo.gov/link/statute/80/929).)*
+
+## Notes
+
+Editorial Notes
+Codification Provisions of this section which related to appropriations for the fiscal year ending June 30, 1930, to June 30, 1939, were omitted.
+Amendments 1966—Pub. L. 89–669 substituted “grounds frequented by migratory birds” for “grounds frequented by migratory game birds”, and “United States protector” for “United States game protector”.
+Executive Documents
+Transfer of Functions Transfer of functions of Secretary of Agriculture to Secretary of the Interior by Reorg. Plan No. II of 1939, see Transfer of Functions note set out under section 715a of this title.

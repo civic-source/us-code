@@ -3,9 +3,9 @@ title: "Section 248 - Control and management of hospitals; furnishing prosthetic
 usc_title: 42
 usc_section: "248"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 248"
-generated_at: "2026-11-23T21:26:30.324Z"
+generated_at: "2026-11-29T16:08:21.189Z"
 status: "active"
 ---
 
@@ -22,3 +22,13 @@ The Surgeon General, pursuant to regulations, shall—
 ## Source Credit
 
 *(July 1, 1944, ch. 373, title III, § 321, [58 Stat. 695](https://www.govinfo.gov/link/statute/58/695); June 25, 1948, ch. 654, § 2, [62 Stat. 1017](https://www.govinfo.gov/link/statute/62/1017); [Pub. L. 95–622, title II, § 266](https://www.govinfo.gov/link/plaw/95/public/622), Nov. 9, 1978, [92 Stat. 3437](https://www.govinfo.gov/link/statute/92/3437).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1978—Subsec. (a). Pub. L. 95–622 struck out “, and tobacco” after “orthopedic devices”. 1948—Subsec. (a). Act June 25, 1948, § 2(a), amended subsec. (a) generally, continuing authority of Service to furnish tobacco to patients being treated by it. Subsec. (e). Act June 25, 1948, § 2(b), added subsec. (e).
+Statutory Notes and Related Subsidiaries
+Change of Name “Secretary of Health and Human Services” substituted for “Secretary of Health, Education, and Welfare” pursuant to section 509(b) of Pub. L. 96–88, which is classified to section 3508(b) of Title 20, Education.
+Executive Documents
+Transfer of Functions Functions of Public Health Service, Surgeon General of Public Health Service, and all other officers and employees of Public Health Service, and functions of all agencies of or in Public Health Service transferred to Secretary of Health, Education, and Welfare by Reorg. Plan No. 3 of 1966, eff. June 25, 1966, 31 F.R. 8855, 80 Stat. 1610, set out as a note under section 202 of this title.
+Delegation of Functions Functions of President delegated to Secretary of Health and Human Services, see Ex. Ord. No. 11140, Jan. 30, 1964, 29 F.R. 1637, as amended, set out as a note under section 202 of this title.

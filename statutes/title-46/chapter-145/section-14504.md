@@ -3,9 +3,9 @@ title: "Section 14504 - Remeasurement"
 usc_title: 46
 usc_section: "14504"
 chapter: 145
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 14504"
-generated_at: "2026-11-23T21:26:37.149Z"
+generated_at: "2026-11-29T16:08:27.043Z"
 status: "active"
 ---
 
@@ -21,3 +21,7 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 99–509, title V, § 5101(3)](https://www.govinfo.gov/link/plaw/99/public/509), Oct. 21, 1986, [100 Stat. 1923](https://www.govinfo.gov/link/statute/100/1923).)*
+
+## Notes
+
+Historical and Revision Notes Revised section 14504 Source: Section (U.S. Code) 46 App. U.S.C. 71. Section 14504(a) provides that the Secretary shall remeasure a vessel that has been measured under the regulatory measurement system if either the Secretary or the owner alleges an error in its measurement; if the vessel, or its use, undergoes a substantial change affecting its tonnage; if the vessel loses its eligibility for measurement under the simplified system because of a change in the vessel or its use; or if the vessel owner requests that the vessel be measured under the simplified system after having been measured under the standard regulatory measurement system. Section 14504(b) provides that a vessel that has been measured does not have to be remeasured to obtain another document or endorsement under chapter 121—“Documentation of Vessels”—except as provided above or in chapter 143 of this subtitle.

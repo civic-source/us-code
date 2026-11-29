@@ -3,9 +3,9 @@ title: "Section 8872 - Recaptures: award of salvage, costs, and expenses"
 usc_title: 10
 usc_section: "8872"
 chapter: 883
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8872"
-generated_at: "2026-11-23T21:25:32.964Z"
+generated_at: "2026-11-29T16:07:31.740Z"
 status: "active"
 ---
 
@@ -31,3 +31,11 @@ Historical and Revision Notes
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 481, § 7672; renumbered § 8872, [Pub. L. 115–232, div. A, title VIII, § 807(d)(9)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1837](https://www.govinfo.gov/link/statute/132/1837).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 7672 34 U.S.C. 1158 (less last sentence). R.S. 4652 (less last sentence). In subsection (c) the words “restore the property” are substituted for the words “adjudge to be restored.” A similar substitution is made in subsection (d). In subsection (d) the words “foreign government” are substituted for the words “foreign prince, government, or state”. Subsection (e) is derived from the next to the last sentence of R.S. 4652 which, when enacted, read: “The whole amount awarded as salvage shall be decreed to the captors and no part to the United States, and shall be distributed as in the case of proceeds of property condemned as prize.” The Act of March 3, 1899, ch. 413, § 13, 30 Stat. 1007, repealed all laws authorizing the distribution of prize money to captors. Accordingly, 34 U.S.C. 1158 states: “The whole amount awarded as salvage shall be disposed of as in the case of proceeds of property condemned as prize.” As shown in § 7668 of this title, the net proceeds of property condemned as prize must be decreed to the United States. Subsection (e) is phrased so as to state directly, instead of by reference, the fact that the amount awarded as salvage is paid to the government. While this is apparently inconsistent with R.S. 4652 as originally enacted, it is consistent with the intent expressed by Congress in the provision of the Act of March 3, 1899 (supra), which repealed provisions relating to the distribution of prize money and bounty to crews. This act, it is true, did not mention salvage; and salvage money is still occasionally awarded to crews of naval vessels. However, such occasions are rare, and it is the general policy of the Department of the Navy not to claim salvage on behalf of its personnel. No case appears in which salvage derived from prize has been claimed for such personnel. Prize salvage is more closely related to prize money than it is to other salvage. The determination by Congress that captors should not share in the proceeds of prizes is, therefore, as in 34 U.S.C. 1158, carried through the revised section to salvage derived from prize. The word “amounts” is substituted for the words “the whole amount”.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 7672 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

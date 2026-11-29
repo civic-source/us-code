@@ -3,9 +3,9 @@ title: "Section 1306 - Projected yields; determination; base period"
 usc_title: 7
 usc_section: "1306"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1306"
-generated_at: "2026-11-23T21:25:28.026Z"
+generated_at: "2026-11-29T16:07:26.112Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Notwithstanding any other provision of law, in the determination of farm yields 
 ## Source Credit
 
 *([Pub. L. 89–321, title VII, § 708](https://www.govinfo.gov/link/plaw/89/public/321), Nov. 3, 1965, [79 Stat. 1211](https://www.govinfo.gov/link/statute/79/1211); [Pub. L. 91–524, title IV, § 405(b)](https://www.govinfo.gov/link/plaw/91/public/524), as added [Pub. L. 93–86, § 1(12)(a)](https://www.govinfo.gov/link/plaw/93/public/86), Aug. 10, 1973, [87 Stat. 229](https://www.govinfo.gov/link/statute/87/229).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Food and Agriculture Act of 1965, and not as part of the Agricultural Adjustment Act of 1938 which comprises this chapter.
+Amendments 1973—Pub. L. 91–524, § 405(b), as added by Pub. L. 93–86, temporarily inserted “(except that in the case of wheat, if the yield is abnormally low in any one of the calendar years of the base period because of drought, flood, or other natural disaster, the Secretary shall take into account the actual yield proved by the producer in the other four years of such base period)” after “determining the projected yield”. See Effective and Termination Dates of 1973 Amendment note below.
+Statutory Notes and Related Subsidiaries
+Effective and Termination Dates of 1973 Amendment Pub. L. 91–524, title IV, § 405(b), as added by Pub. L. 93–86, § 1(12)(a), Aug. 10, 1973, 87 Stat. 229, provided that the amendment made by Pub. L. 91–524 is effective with respect to the 1974 through 1977 crops.

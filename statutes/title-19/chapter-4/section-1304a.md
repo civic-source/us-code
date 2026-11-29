@@ -3,9 +3,9 @@ title: "Section 1304a - Technical assistance to U.S. Customs and Border Protecti
 usc_title: 19
 usc_section: "1304a"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1304a"
-generated_at: "2026-11-23T21:25:42.688Z"
+generated_at: "2026-11-29T16:07:42.332Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of Agriculture shall make available to U.S. Customs and Border Pro
 ## Source Credit
 
 *([Pub. L. 113–79, title XII, § 12309(a)](https://www.govinfo.gov/link/plaw/113/public/79), Feb. 7, 2014, [128 Stat. 991](https://www.govinfo.gov/link/statute/128/991).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Agricultural Act of 2014, and not as part of the Tariff Act of 1930 which comprises this chapter.

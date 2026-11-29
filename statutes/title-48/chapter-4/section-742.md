@@ -3,9 +3,9 @@ title: "Section 742 - Acknowledgment of deeds"
 usc_title: 48
 usc_section: "742"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 742"
-generated_at: "2026-11-23T21:26:37.972Z"
+generated_at: "2026-11-29T16:08:26.173Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Deeds and other instruments affecting land situate in the District of Columbia, 
 ## Source Credit
 
 *(Mar. 2, 1917, ch. 145, § 54, [39 Stat. 968](https://www.govinfo.gov/link/statute/39/968); May 17, 1932, ch. 190, [47 Stat. 158](https://www.govinfo.gov/link/statute/47/158).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in act Mar. 22, 1902, ch. 273, 32 Stat. 88, except that that act required the certificate of the attorney general of Puerto Rico, rather than of the executive secretary of Puerto Rico as required by this section.
+Statutory Notes and Related Subsidiaries
+Change of Name “Puerto Rico” substituted in text for “Porto Rico” pursuant to act May 17, 1932, which is classified to section 731a of this title.

@@ -3,9 +3,9 @@ title: "Section 2219 - Limitation on separate sale"
 usc_title: 12
 usc_section: "2219"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 2219"
-generated_at: "2026-11-23T21:25:37.062Z"
+generated_at: "2026-11-29T16:07:35.829Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ If real property is acquired by any institution of the Farm Credit System throug
 ## Source Credit
 
 *([Pub. L. 92–181, title IV, § 4](https://www.govinfo.gov/link/plaw/92/public/181).35, as added [Pub. L. 99–205, title III, § 306](https://www.govinfo.gov/link/plaw/99/public/205), Dec. 23, 1985, [99 Stat. 1709](https://www.govinfo.gov/link/statute/99/1709).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective thirty days after Dec. 23, 1985, see section 401 of Pub. L. 99–205, set out as an Effective Date of 1985 Amendment note under section 2001 of this title.

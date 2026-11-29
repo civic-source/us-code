@@ -3,15 +3,15 @@ title: "Section 5b - Acceptance of amendments to Articles of Agreement of the Fu
 usc_title: 22
 usc_section: "5b"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 5b"
-generated_at: "2026-11-23T21:25:58.362Z"
+generated_at: "2026-11-29T16:07:53.248Z"
 status: "active"
 ---
 
 # § 286e–5b. Acceptance of amendments to Articles of Agreement of the Fund approved on June 28, 1990
 
-The United States Governor of the Fund may agree to and accept the amendments to the Articles of Agreement of the Fund as proposed in the resolution numbered 45–3 of the Board of Governors of the Fund that was approved by such Board on June 28, 1990 .
+The United States Governor of the Fund may agree to and accept the amendments to the Articles of Agreement of the Fund as proposed in the resolution numbered 45–3 of the Board of Governors of the Fund that was approved by such Board on June 28, 1990.
 
 
 ## Source Credit

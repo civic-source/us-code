@@ -3,9 +3,9 @@ title: "Section 902 - Art. 102. Forcing a safeguard"
 usc_title: 10
 usc_section: "902"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 902"
-generated_at: "2026-11-23T21:25:32.348Z"
+generated_at: "2026-11-29T16:07:30.512Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Any person subject to this chapter who forces a safeguard shall suffer death or 
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 902 | 50:696. | May 5, 1950, ch. 169, § 1 (Art. 102), 64 Stat. 137 . |
+| 902 | 50:696. | May 5, 1950, ch. 169, § 1 (Art. 102), 64 Stat. 137. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 70.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 902 50:696. May 5, 1950, ch. 169, § 1 (Art. 102), 64 Stat. 137.

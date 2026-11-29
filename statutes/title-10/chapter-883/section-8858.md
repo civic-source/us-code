@@ -3,9 +3,9 @@ title: "Section 8858 - Duties of prize master"
 usc_title: 10
 usc_section: "8858"
 chapter: 883
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8858"
-generated_at: "2026-11-23T21:25:32.960Z"
+generated_at: "2026-11-29T16:07:31.734Z"
 status: "active"
 ---
 
@@ -13,15 +13,15 @@ status: "active"
 
 The prize master shall take the captured vessel to the selected port. On arrival he shall—
 
-  - **(1)** deliver immediately to a prize commissioner the documents and papers and the inventory thereof;
-  - **(2)** make affidavit that the documents and papers and the inventory thereof and the prize property are the same and are in the same condition as delivered to him, or explaining any loss or absence or change in their condition;
-  - **(3)** report all information respecting the prize and her capture to the United States attorney;
-  - **(4)** deliver the persons sent as witnesses to the custody of the United States marshal; and
-  - **(5)** retain the prize in his custody until it is taken therefrom by process from the prize court.
+- **(1)** deliver immediately to a prize commissioner the documents and papers and the inventory thereof;
+- **(2)** make affidavit that the documents and papers and the inventory thereof and the prize property are the same and are in the same condition as delivered to him, or explaining any loss or absence or change in their condition;
+- **(3)** report all information respecting the prize and her capture to the United States attorney;
+- **(4)** deliver the persons sent as witnesses to the custody of the United States marshal; and
+- **(5)** retain the prize in his custody until it is taken therefrom by process from the prize court.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 7658 | 34 U.S.C. 1134 . | R.S. 4617. |
+| 7658 | 34 U.S.C. 1134. | R.S. 4617. |
 
 
 Historical and Revision Notes
@@ -33,3 +33,11 @@ Historical and Revision Notes
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 476, § 7658; renumbered § 8858, [Pub. L. 115–232, div. A, title VIII, § 807(d)(9)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1837](https://www.govinfo.gov/link/statute/132/1837).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 7658 34 U.S.C. 1134. R.S. 4617. The word “diligently” is omitted as surplusage.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 7658 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

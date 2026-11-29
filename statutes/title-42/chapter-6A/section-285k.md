@@ -3,16 +3,16 @@ title: "Section 285k - National Institute of General Medical Sciences"
 usc_title: 42
 usc_section: "285k"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 285k"
-generated_at: "2026-11-23T21:26:30.506Z"
+generated_at: "2026-11-29T16:08:21.323Z"
 status: "active"
 ---
 
 # § 285k. National Institute of General Medical Sciences
 
-- **(a)** The general purpose of the National Institute of General Medical Sciences is the conduct and support of research, training, and, as appropriate, health information dissemination, and other programs with respect to general or basic medical sciences and related natural or behavioral sciences which have significance for two or more other national research institutes or are outside the general area of responsibility of any other national research institute.
-- **(b)**
+- **(a)** General purpose The general purpose of the National Institute of General Medical Sciences is the conduct and support of research, training, and, as appropriate, health information dissemination, and other programs with respect to general or basic medical sciences and related natural or behavioral sciences which have significance for two or more other national research institutes or are outside the general area of responsibility of any other national research institute.
+- **(b)** Institutional development award program
   - **(1)**
     - **(A)** In the case of entities described in subparagraph (B), the Director of NIH, acting through the Director of the National Institute of General Medical Sciences, shall establish a program to enhance the competitiveness of such entities in obtaining funds from the national research institutes for conducting biomedical and behavioral research.
     - **(B)** The entities referred to in subparagraph (A) are entities that conduct biomedical and behavioral research and are located in a State in which the aggregate success rate for applications to the national research institutes for assistance for such research by the entities in the State has historically constituted a low success rate of obtaining such funds, relative to such aggregate rate for such entities in other States.
@@ -25,3 +25,9 @@ status: "active"
 ## Source Credit
 
 *(July 1, 1944, ch. 373, title IV, § 461, as added [Pub. L. 99–158, § 2](https://www.govinfo.gov/link/plaw/99/public/158), Nov. 20, 1985, [99 Stat. 857](https://www.govinfo.gov/link/statute/99/857); amended [Pub. L. 112–74, div. F, title II, § 221(b)(5)](https://www.govinfo.gov/link/plaw/112/public/74), Dec. 23, 2011, [125 Stat. 1088](https://www.govinfo.gov/link/statute/125/1088).)*
+
+## Notes
+
+Editorial Notes
+Codification Section 282(g) of this title, which was transferred and redesignated as subsec. (b) of this section by Pub. L. 112–74, div. F, title II, § 221(b)(5)(B), Dec. 23, 2011, 125 Stat. 1088, was based on act July 1, 1944, ch. 373, title IV, § 402(g), as added Pub. L. 103–43, title II, § 202, June 10, 1993, 107 Stat. 144.
+Amendments 2011—Pub. L. 112–74, § 221(b)(5)(A), substituted “National Institute of General Medical Sciences” for “Purpose of Institute” in section catchline, designated existing provisions as subsec. (a), and inserted subsec. heading. Subsec. (b). Pub. L. 112–74, § 221(b)(5)(C)(i), (ii), inserted heading and realigned margins. Pub. L. 112–74, § 221(b)(5)(B), transferred subsec. (g) of section 282 of this title and redesignated it as subsec. (b) of this section. See Codification note above. Subsec. (b)(1)(A). Pub. L. 112–74, § 221(b)(5)(C)(iii), substituted “acting through the Director of the National Institute of General Medical Sciences” for “acting through the Director of the National Center for Research Resources”.

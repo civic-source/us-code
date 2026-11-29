@@ -3,9 +3,9 @@ title: "Section 1981b - Farm loan interest rates"
 usc_title: 7
 usc_section: "1981b"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1981b"
-generated_at: "2026-11-23T21:25:28.211Z"
+generated_at: "2026-11-29T16:07:26.297Z"
 status: "active"
 ---
 
@@ -13,10 +13,18 @@ status: "active"
 
 Any loan for farm ownership purposes under subchapter I of this chapter, farm operating purposes under subchapter II of this chapter, or disaster emergency purposes under subchapter III of this chapter, other than a guaranteed loan, that is deferred, consolidated, rescheduled, or reamortized under this chapter shall, notwithstanding any other provision of this chapter, bear interest on the balance of the original loan and for the term of the original loan at a rate that is the lowest of—
 
-  - **(1)** the rate of interest on the original loan;
-  - **(2)** the rate being charged by the Secretary for loans, other than guaranteed loans, of the same type at the time at which the borrower applies for a deferral, consolidation, rescheduling, or reamortization; or
-  - **(3)** the rate being charged by the Secretary for loans, other than guaranteed loans, of the same type at the time of the deferral, consolidation, rescheduling, or reamortization.
+- **(1)** the rate of interest on the original loan;
+- **(2)** the rate being charged by the Secretary for loans, other than guaranteed loans, of the same type at the time at which the borrower applies for a deferral, consolidation, rescheduling, or reamortization; or
+- **(3)** the rate being charged by the Secretary for loans, other than guaranteed loans, of the same type at the time of the deferral, consolidation, rescheduling, or reamortization.
 
 ## Source Credit
 
 *([Pub. L. 87–128, title III, § 331B](https://www.govinfo.gov/link/plaw/87/public/128), as added [Pub. L. 98–258, title VI, § 605](https://www.govinfo.gov/link/plaw/98/public/258), Apr. 10, 1984, [98 Stat. 139](https://www.govinfo.gov/link/statute/98/139); amended [Pub. L. 107–171, title V, § 5305](https://www.govinfo.gov/link/plaw/107/public/171), May 13, 2002, [116 Stat. 345](https://www.govinfo.gov/link/statute/116/345).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this title”, meaning title III of Pub. L. 87–128, Aug. 8, 1961, 75 Stat. 307, known as the Consolidated Farm and Rural Development Act, which is classified principally to this chapter. For complete classification of title III to the Code, see Short Title note set out under section 1921 of this title and Tables.
+Amendments 2002—Pub. L. 107–171 substituted “lowest of—” for “lower of”, realigned margins for pars., substituted “original loan;” for “original loan or (2) the”, added par. (2), and redesignated former par. (2) as (3).
+Statutory Notes and Related Subsidiaries
+Adjustment of Interest Rates Pub. L. 100–71, title I, July 11, 1987, 101 Stat. 428, provided that: “The Secretary may adjust interest rates on existing nonsubsidized loans if he determines such interest rates are excessive in relation to prevailing commercial rates for comparable loans: Provided, That such rate adjustments shall constitute a change in the loan agreement and not a new loan.”

@@ -3,9 +3,9 @@ title: "Section 9540 - Architectural and engineering services"
 usc_title: 10
 usc_section: "9540"
 chapter: 963
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 9540"
-generated_at: "2026-11-23T21:25:33.008Z"
+generated_at: "2026-11-29T16:07:31.809Z"
 status: "active"
 ---
 
@@ -17,7 +17,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 9540(a) | 5:221 (1st sentence, less last 15 words). | Aug. 7, 1939, ch. 511, § 2 , 53 Stat. 1240 . |
+| 9540(a) | 5:221 (1st sentence, less last 15 words). | Aug. 7, 1939, ch. 511, § 2, 53 Stat. 1240. |
 | 9540(b) | 5:221 (less 1st sentence). |  |
 | 9540(c) | 5:221 (last 15 words of 1st sentence). |  |
 
@@ -37,3 +37,12 @@ Aug. 7, 1939, ch. 511, § 2
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 577; [Pub. L. 89–718, § 28](https://www.govinfo.gov/link/plaw/89/public/718), Nov. 2, 1966, [80 Stat. 1119](https://www.govinfo.gov/link/statute/80/1119); [Pub. L. 95–454, title VII, § 703(c)(3)](https://www.govinfo.gov/link/plaw/95/public/454), title VIII, § 801(a)(3)(I), Oct. 13, 1978, [92 Stat. 1217](https://www.govinfo.gov/link/statute/92/1217), 1222; [Pub. L. 96–513, title V, § 514(15)](https://www.govinfo.gov/link/plaw/96/public/513), Dec. 12, 1980, [94 Stat. 2936](https://www.govinfo.gov/link/statute/94/2936); [Pub. L. 118–31, div. B, title XXVIII, § 2881(c)](https://www.govinfo.gov/link/plaw/118/public/31), Dec. 22, 2023, [137 Stat. 780](https://www.govinfo.gov/link/statute/137/780).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 9540(a) 5:221 (1st sentence, less last 15 words). Aug. 7, 1939, ch. 511, § 2, 53 Stat. 1240. 9540(b) 5:221 (less 1st sentence). 9540(c) 5:221 (last 15 words of 1st sentence). In subsection (a), the words “and providing that in the opinion” are omitted as covered by the words “whenever he considers”. The words “needed for” are substituted for the words “required for the accomplishment of”. In subsection (c), reference is made in substance to the Classification Act of 1949, instead of the Classification Act of 1923 referred to in the source statute, since section 1106(a) of the Classification Act of 1949, 63 Stat. 972, provides that all references in other acts to the Classification Act of 1923 should be considered to refer to the Classification Act of 1949.
+Editorial Notes
+Amendments 2023—Subsec. (b). Pub. L. 118–31 substituted “10 percent” for “6 percent”. 1980—Subsec. (c). Pub. L. 96–513 substituted “and 7204, chapter 51, and subchapters III, IV, and VI of chapter 53 of title 5” for “5101–5115, 5331–5338, 5341, 5342, and 7204 of title 5 and subchapter VI of chapter 53 of such title 5”. 1978—Subsec. (c). Pub. L. 95–454, § 801(a)(3)(I), inserted reference to subchapter VI of chapter 53 of title 5. Pub. L. 95–454, § 703(c)(3), substituted “7204” for “7154”. 1966—Subsec. (c). Pub. L. 89–718 substituted “Sections 305, 3324, 5101–5115, 5331–5338, 5341, 5342, and 7154 of title 5” for “Sections 1071–1153 of title 5”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–513 effective Dec. 12, 1980, see section 701(b)(3) of Pub. L. 96–513, set out as a note under section 101 of this title.
+Effective Date of 1978 Amendment Amendment by section 703(c)(3) of Pub. L. 95–454 effective 90 days after Oct. 13, 1978, see section 907 of Pub. L. 95–454, set out as a note under section 1101 of Title 5, Government Organization and Employees. Amendment by section 801(a)(3)(I) of Pub. L. 95–454 effective on first day of first applicable pay period beginning on or after 90th day after Oct. 13, 1978, see section 801(a)(4) of Pub. L. 95–454, set out as an Effective Date note under section 5361 of Title 5.

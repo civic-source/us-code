@@ -3,15 +3,15 @@ title: "Section 12 - South Carolina fish hatchery; authorization of appropriatio
 usc_title: 16
 usc_section: "12"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 12"
-generated_at: "2026-11-23T21:25:51.747Z"
+generated_at: "2026-11-29T16:07:47.002Z"
 status: "active"
 ---
 
 # § 760–12. South Carolina fish hatchery; authorization of appropriations
 
-There are hereby authorized to be appropriated such funds as may be necessary to carry out the purposes of section 760–11 of this title .
+There are hereby authorized to be appropriated such funds as may be necessary to carry out the purposes of section 760–11 of this title.
 
 
 ## Source Credit

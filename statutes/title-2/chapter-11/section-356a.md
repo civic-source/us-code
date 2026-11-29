@@ -3,11 +3,16 @@ title: "Section 356a - Omitted"
 usc_title: 2
 usc_section: "356a"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 356a"
-generated_at: "2026-11-23T21:25:21.159Z"
+generated_at: "2026-11-29T16:07:19.744Z"
 status: "omitted"
 ---
 
 # § 356a. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 94–440, title II, [§ 100,] Oct. 1, 1976, 90 Stat. 1446, the Legislative Branch Appropriation Act, 1977, which provided salary rate limitations for positions or offices referred to in section 356 of this title, applied to fiscal year 1977 and was not repeated in subsequent appropriation acts. See decision B–145492 of the Comptroller General of the United States, dated Sept. 21, 1976. Pub. L. 94–440, title II, [§ 100,] was formerly set out as a note under section 5318 of Title 5, Government Organization and Employees.

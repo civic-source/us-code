@@ -3,9 +3,9 @@ title: "Section 6916 - Improvement of information sharing"
 usc_title: 7
 usc_section: "6916"
 chapter: 98
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 6916"
-generated_at: "2026-11-23T21:25:28.402Z"
+generated_at: "2026-11-29T16:07:26.572Z"
 status: "active"
 ---
 

@@ -1,13 +1,19 @@
 ---
-title: "Section 5818 - Repealed. Pub. L. 95–91, title VII, § 709(b) , Aug. 4, 1977 , 91 Stat. 608"
+title: "Section 5818 - Repealed. Pub. L. 95–91, title VII, § 709(b), Aug. 4, 1977, 91 Stat. 608"
 usc_title: 42
 usc_section: "5818"
 chapter: 73
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5818"
-generated_at: "2026-11-23T21:26:32.824Z"
+generated_at: "2026-11-29T16:08:23.294Z"
 status: "repealed"
 ---
 
-# § 5818. Repealed. Pub. L. 95–91, title VII, § 709(b) , Aug. 4, 1977 , 91 Stat. 608
+# § 5818. Repealed. Pub. L. 95–91, title VII, § 709(b), Aug. 4, 1977, 91 Stat. 608
 
+
+## Notes
+
+Section, Pub. L. 93–438, title I, § 108, Oct. 11, 1974, 88 Stat. 1241; Pub. L. 94–385, title I, §§ 162, 163, Aug. 14, 1976, 90 Stat. 1140, 1142; Pub. L. 95–39, title V, § 510(b), (c), June 3, 1977, 91 Stat. 200, related to establishment of an Energy Resources Council.
+Executive Documents
+Executive Order No. 11814 Ex. Ord. No. 11814, Oct. 11, 1974, 39 F.R. 36955, as amended by Ex. Ord. No. 11819, Nov. 16, 1974, 39 F.R. 40743; Ex. Ord. No. 11855, May 1, 1975, 40 F.R. 19423, which related to the activation of the Energy Resources Council, was revoked by Ex. Ord. No. 12083, Sept. 27, 1978, 43 F.R. 44813, formerly set out as a note under section 7101 of this title.

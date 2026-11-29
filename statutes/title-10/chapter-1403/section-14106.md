@@ -3,9 +3,9 @@ title: "Section 14106 - Communication with board by officers under consideration
 usc_title: 10
 usc_section: "14106"
 chapter: 1403
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 14106"
-generated_at: "2026-11-23T21:25:33.057Z"
+generated_at: "2026-11-29T16:07:31.889Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ Subject to regulations prescribed by the Secretary of the military department co
 ## Source Credit
 
 *(Added [Pub. L. 103–337, div. A, title XVI, § 1611](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2925](https://www.govinfo.gov/link/statute/108/2925); amended [Pub. L. 109–163, div. A, title V, § 505(b)](https://www.govinfo.gov/link/plaw/109/public/163), Jan. 6, 2006, [119 Stat. 3227](https://www.govinfo.gov/link/statute/119/3227); [Pub. L. 115–91, div. A, title V, § 501(b)](https://www.govinfo.gov/link/plaw/115/public/91), Dec. 12, 2017, [131 Stat. 1373](https://www.govinfo.gov/link/statute/131/1373).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in sections 3362(f), 5900, and 8362(f) of this title, prior to repeal by Pub. L. 103–337, § 1629(a)(1), (b)(2), (c)(1).
+Amendments 2017—Pub. L. 115–91 substituted “10 calendar days” for “the day”. 2006—Pub. L. 109–163 inserted “the day before” after “not later than”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2017 Amendment Amendment by Pub. L. 115–91 applicable with respect to promotion selection boards convened on or after Dec. 12, 2017, see section 501(c) of Pub. L. 115–91, set out as a note under section 614 of this title.
+Effective Date of 2006 Amendment Amendment by Pub. L. 109–163 effective Mar. 1, 2006, and applicable with respect to selection boards convened on or after that date, see section 505(c) of Pub. L. 109–163, set out as a note under section 614 of this title.
+Effective Date Section effective Oct. 1, 1996, see section 1691(b)(1) of Pub. L. 103–337, set out as a note under section 10001 of this title.

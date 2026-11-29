@@ -3,9 +3,9 @@ title: "Section 286p - Issuance, purpose, and redemption of Special Drawing Righ
 usc_title: 22
 usc_section: "286p"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 286p"
-generated_at: "2026-11-23T21:25:58.363Z"
+generated_at: "2026-11-29T16:07:53.250Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 90–349, § 4](https://www.govinfo.gov/link/plaw/90/public/349), June 19, 1968, [82 Stat. 188](https://www.govinfo.gov/link/statute/82/188).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of act July 31, 1945, ch. 339, 59 Stat. 512, known as the Bretton Woods Agreement Act, which comprises this subchapter.

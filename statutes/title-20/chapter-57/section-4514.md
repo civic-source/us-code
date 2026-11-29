@@ -3,9 +3,9 @@ title: "Section 4514 - Definitions"
 usc_title: 20
 usc_section: "4514"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 4514"
-generated_at: "2026-11-23T21:25:47.456Z"
+generated_at: "2026-11-29T16:07:44.584Z"
 status: "active"
 ---
 
@@ -13,11 +13,21 @@ status: "active"
 
 As used in this chapter—
 
-  - **(1)** the term “Board” means the Board of Trustees of the James Madison Memorial Fellowship Foundation;
-  - **(2)** the term “Foundation” means the James Madison Memorial Fellowship Foundation;
-  - **(3)** the term “institution of higher education” has the same meaning given that term by section 1001 of this title ; and
-  - **(4)** the term “secondary school” has the same meaning given that term by section 7801 of this title .
+- **(1)** the term “Board” means the Board of Trustees of the James Madison Memorial Fellowship Foundation;
+- **(2)** the term “Foundation” means the James Madison Memorial Fellowship Foundation;
+- **(3)** the term “institution of higher education” has the same meaning given that term by section 1001 of this title; and
+- **(4)** the term “secondary school” has the same meaning given that term by section 7801 of this title.
 
 ## Source Credit
 
-*([Pub. L. 99–500, § 101(b) [title VIII, § 815]](https://www.govinfo.gov/link/plaw/99/public/500), Oct. 18, 1986, [100 Stat. 1783–39](https://www.govinfo.gov/link/statute/100/1783), 1783–81, and [Pub. L. 99–591, § 101(b) [title VIII, § 815]](https://www.govinfo.gov/link/plaw/99/public/591), Oct. 30, 1986, [100 Stat. 3341–39](https://www.govinfo.gov/link/statute/100/3341), 3341–81; [Pub. L. 105–244, title I, § 102(a)(6)(G)](https://www.govinfo.gov/link/plaw/105/public/244), Oct. 7, 1998, [112 Stat. 1618](https://www.govinfo.gov/link/statute/112/1618); [Pub. L. 107–110, title X, § 1076(m)](https://www.govinfo.gov/link/plaw/107/public/110), Jan. 8, 2002, [115 Stat. 2092](https://www.govinfo.gov/link/statute/115/2092); [Pub. L. 114–95, title IX, § 9215(vv)](https://www.govinfo.gov/link/plaw/114/public/95), Dec. 10, 2015, [129 Stat. 2184](https://www.govinfo.gov/link/statute/129/2184).)*
+*([Pub. L. 99–500, § 101(b) \[title VIII, § 815\]](https://www.govinfo.gov/link/plaw/99/public/500), Oct. 18, 1986, [100 Stat. 1783–39](https://www.govinfo.gov/link/statute/100/1783), 1783–81, and [Pub. L. 99–591, § 101(b) \[title VIII, § 815\]](https://www.govinfo.gov/link/plaw/99/public/591), Oct. 30, 1986, [100 Stat. 3341–39](https://www.govinfo.gov/link/statute/100/3341), 3341–81; [Pub. L. 105–244, title I, § 102(a)(6)(G)](https://www.govinfo.gov/link/plaw/105/public/244), Oct. 7, 1998, [112 Stat. 1618](https://www.govinfo.gov/link/statute/112/1618); [Pub. L. 107–110, title X, § 1076(m)](https://www.govinfo.gov/link/plaw/107/public/110), Jan. 8, 2002, [115 Stat. 2092](https://www.govinfo.gov/link/statute/115/2092); [Pub. L. 114–95, title IX, § 9215(vv)](https://www.govinfo.gov/link/plaw/114/public/95), Dec. 10, 2015, [129 Stat. 2184](https://www.govinfo.gov/link/statute/129/2184).)*
+
+## Notes
+
+Editorial Notes
+Codification Pub. L. 99–591 is a corrected version of Pub. L. 99–500.
+Amendments 2015—Par. (4). Pub. L. 114–95 made technical amendment to reference in original act which appears in text as reference to section 7801 of this title. 2002—Par. (4). Pub. L. 107–110 substituted “7801” for “8801”. 1998—Par. (3). Pub. L. 105–244, § 102(a)(6)(G)(i), substituted “section 1001” for “section 1141(a)”. Par. (4). Pub. L. 105–244, § 102(a)(6)(G)(ii), substituted “section 8801” for “section 1141(d)”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2015 Amendment Amendment by Pub. L. 114–95 effective Dec. 10, 2015, except with respect to certain noncompetitive programs and competitive programs, see section 5 of Pub. L. 114–95, set out as a note under section 6301 of this title.
+Effective Date of 2002 Amendment Amendment by Pub. L. 107–110 effective Jan. 8, 2002, except with respect to certain noncompetitive programs and competitive programs, see section 5 of Pub. L. 107–110, set out as an Effective Date note under section 6301 of this title.
+Effective Date of 1998 Amendment Amendment by Pub. L. 105–244 effective Oct. 1, 1998, except as otherwise provided in Pub. L. 105–244, see section 3 of Pub. L. 105–244, set out as a note under section 1001 of this title.

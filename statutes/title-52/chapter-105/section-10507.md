@@ -3,19 +3,24 @@ title: "Section 10507 - Survey to compile registration and voting statistics"
 usc_title: 52
 usc_section: "10507"
 chapter: 105
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "52 U.S.C. § 10507"
-generated_at: "2026-11-23T21:26:42.323Z"
+generated_at: "2026-11-29T16:08:32.806Z"
 status: "active"
 ---
 
 # § 10507. Survey to compile registration and voting statistics
 
-- **(a)** Congress hereby directs the Director of the Census forthwith to conduct a survey to compile registration and voting statistics: (i) in every State or political subdivision with respect to which the prohibitions of section 10303(a) of this title are in effect, for every statewide general election for Members of the United States House of Representatives after January 1, 1974 ; and (ii) in every State or political subdivision for any election designated by the United States Commission on Civil Rights. Such surveys shall only include a count of citizens of voting age, race or color, and national origin, and a determination of the extent to which such persons are registered to vote and have voted in the elections surveyed.
-- **(b)** In any survey under subsection (a) of this section no person shall be compelled to disclose his race, color, national origin, political party affiliation, or how he voted (or the reasons therefor), nor shall any penalty be imposed for his failure or refusal to make such disclosures. Every person interrogated orally, by written survey or questionnaire, or by any other means with respect to such information shall be fully advised of his right to fail or refuse to furnish such information.
-- **(c)** The Director of the Census shall, at the earliest practicable time, report to the Congress the results of every survey conducted pursuant to the provisions of subsection (a) of this section.
-- **(d)** The provisions of section 9 and chapter 7 of title 13 shall apply to any survey, collection, or compilation of registration and voting statistics carried out under subsection (a) of this section.
+- **(a)** Elections to House of Representatives and elections designated by United States Commission on Civil Rights Congress hereby directs the Director of the Census forthwith to conduct a survey to compile registration and voting statistics: (i) in every State or political subdivision with respect to which the prohibitions of section 10303(a) of this title are in effect, for every statewide general election for Members of the United States House of Representatives after January 1, 1974; and (ii) in every State or political subdivision for any election designated by the United States Commission on Civil Rights. Such surveys shall only include a count of citizens of voting age, race or color, and national origin, and a determination of the extent to which such persons are registered to vote and have voted in the elections surveyed.
+- **(b)** Prohibition against compulsion to disclose personal data; advice of rights In any survey under subsection (a) of this section no person shall be compelled to disclose his race, color, national origin, political party affiliation, or how he voted (or the reasons therefor), nor shall any penalty be imposed for his failure or refusal to make such disclosures. Every person interrogated orally, by written survey or questionnaire, or by any other means with respect to such information shall be fully advised of his right to fail or refuse to furnish such information.
+- **(c)** Report to Congress The Director of the Census shall, at the earliest practicable time, report to the Congress the results of every survey conducted pursuant to the provisions of subsection (a) of this section.
+- **(d)** Confidentiality of information; penalties The provisions of section 9 and chapter 7 of title 13 shall apply to any survey, collection, or compilation of registration and voting statistics carried out under subsection (a) of this section.
 
 ## Source Credit
 
 *([Pub. L. 89–110, title II, § 207](https://www.govinfo.gov/link/plaw/89/public/110), as added [Pub. L. 94–73, title IV, § 403](https://www.govinfo.gov/link/plaw/94/public/73), Aug. 6, 1975, [89 Stat. 404](https://www.govinfo.gov/link/statute/89/404).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 1973aa–5 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

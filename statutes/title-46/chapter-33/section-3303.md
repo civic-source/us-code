@@ -3,15 +3,15 @@ title: "Section 3303 - Reciprocity for foreign vessels"
 usc_title: 46
 usc_section: "3303"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 3303"
-generated_at: "2026-11-23T21:26:37.041Z"
+generated_at: "2026-11-29T16:08:26.948Z"
 status: "active"
 ---
 
 # § 3303. Reciprocity for foreign vessels
 
-Except as provided in chapter 37 and section 3505 of this title , a foreign vessel of a country having inspection laws and standards similar to those of the United States and that has an unexpired certificate of inspection issued by proper authority of its respective country, is subject to an inspection to ensure that the condition of the vessel is as stated in its current certificate of inspection. A foreign country is considered to have inspection laws and standards similar to those of the United States when it is a party to an International Convention for Safety of Life at Sea to which the United States Government is currently a party. A foreign certificate of inspection may be accepted as evidence of lawful inspection only when presented by a vessel of a country that has by its laws accorded to vessels of the United States visiting that country the same privileges accorded to vessels of that country visiting the United States.
+Except as provided in chapter 37 and section 3505 of this title, a foreign vessel of a country having inspection laws and standards similar to those of the United States and that has an unexpired certificate of inspection issued by proper authority of its respective country, is subject to an inspection to ensure that the condition of the vessel is as stated in its current certificate of inspection. A foreign country is considered to have inspection laws and standards similar to those of the United States when it is a party to an International Convention for Safety of Life at Sea to which the United States Government is currently a party. A foreign certificate of inspection may be accepted as evidence of lawful inspection only when presented by a vessel of a country that has by its laws accorded to vessels of the United States visiting that country the same privileges accorded to vessels of that country visiting the United States.
 
 
 | Historical and Revision Notes | Col 2 |
@@ -26,3 +26,12 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 512](https://www.govinfo.gov/link/statute/97/512); [Pub. L. 102–587, title V, § 5210(a)](https://www.govinfo.gov/link/plaw/102/public/587), Nov. 4, 1992, [106 Stat. 5076](https://www.govinfo.gov/link/statute/106/5076); [Pub. L. 104–324, title XI, § 1111](https://www.govinfo.gov/link/plaw/104/public/324), Oct. 19, 1996, [110 Stat. 3970](https://www.govinfo.gov/link/statute/110/3970); [Pub. L. 108–293, title IV, § 411(b)](https://www.govinfo.gov/link/plaw/108/public/293), Aug. 9, 2004, [118 Stat. 1046](https://www.govinfo.gov/link/statute/118/1046).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 3303 46:362(a) 46:390c 46:391a(3) Section 3303 acknowledges the international concept of comity with respect to recognizing inspection laws and standards for foreign flag vessels that are similar to those of the United States. If a foreign nation is signatory to the International Convention for Safety of Life at Sea, it is presumed to have similar standards. However, reciprocity requirements for foreign flag tank vessels are included in chapter 37. Subsection (b) provides for a mutual waiver of fees for the inspection of foreign vessels carrying passengers from the United States.
+Editorial Notes
+Amendments 2004—Pub. L. 108–293 inserted “and section 3505” after “chapter 37”. 1996—Pub. L. 104–324 struck out subsec. (a) designation and subsec. (b) which read as follows: “The Secretary shall collect and pay to the Treasury the same fees for the inspection of foreign vessels carrying passengers from the United States that a foreign country charges vessels of the United States trading to the ports of that country. The Secretary may waive at any time the collection of the fees on notice of the proper authorities of any country concerned that the collection of fees for the inspection of vessels of the United States has been discontinued.” 1992—Subsec. (a). Pub. L. 102–587, in first sentence, struck out “only” after “is subject” and substituted “the condition of the vessel is” for “the condition of the vessel’s propulsion equipment and lifesaving equipment are”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Apr. 15, 1984, see section 2(g)(1) of Pub. L. 98–89, set out as a note under section 3101 of this title.
+International Convention for Safety of Life at Sea For International Conventions for the Safety of Life at Sea to which the United States has been a party, see section 1602 of Title 33, Navigation and Navigable Waters, and notes thereunder.

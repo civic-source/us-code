@@ -3,9 +3,9 @@ title: "Section 2385 - Installations transferable"
 usc_title: 42
 usc_section: "2385"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2385"
-generated_at: "2026-11-23T21:26:32.419Z"
+generated_at: "2026-11-29T16:08:22.929Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ All municipal installations are authorized to be transferred under this subchapt
 ## Source Credit
 
 *(Aug. 4, 1955, ch. 543, ch. 8, § 85, [69 Stat. 481](https://www.govinfo.gov/link/statute/69/481).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Atomic Energy Commission abolished and functions transferred by sections 5814 and 5841 of this title. See also Transfer of Functions notes set out under those sections.

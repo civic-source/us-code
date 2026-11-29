@@ -3,11 +3,16 @@ title: "Section 971 - Omitted"
 usc_title: 25
 usc_section: "971"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 971"
-generated_at: "2026-11-23T21:25:54.593Z"
+generated_at: "2026-11-29T16:07:50.159Z"
 status: "omitted"
 ---
 
 # § 971. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 87–629, § 1, Sept. 5, 1962, 76 Stat. 429, which related to membership roll, was omitted from the Code as being of special and not general application.

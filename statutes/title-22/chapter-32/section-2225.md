@@ -3,9 +3,9 @@ title: "Section 2225 - Integration of women"
 usc_title: 22
 usc_section: "2225"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2225"
-generated_at: "2026-11-23T21:25:58.450Z"
+generated_at: "2026-11-29T16:07:53.441Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The President is requested to instruct each representative of the United States 
 ## Source Credit
 
 *([Pub. L. 87–195](https://www.govinfo.gov/link/plaw/87/public/195), pt. I, § 305, as added [Pub. L. 93–559, § 54](https://www.govinfo.gov/link/plaw/93/public/559), Dec. 30, 1974, [88 Stat. 1818](https://www.govinfo.gov/link/statute/88/1818); amended [Pub. L. 94–161, title III, § 313(b)](https://www.govinfo.gov/link/plaw/94/public/161), Dec. 20, 1975, [89 Stat. 866](https://www.govinfo.gov/link/statute/89/866); [Pub. L. 95–88, title I, § 118(b)](https://www.govinfo.gov/link/plaw/95/public/88), Aug. 3, 1977, [91 Stat. 540](https://www.govinfo.gov/link/statute/91/540).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1977—Pub. L. 95–88 inserted request that President, in making United States contributions, take into account the progress, or lack of progress, of organizations in adopting and implementing policies and practices which encourage and promote the integration of women into the national economies of member and recipient countries, and into professional and policy-making positions within such organizations, in accordance with the World Plan of Action of the Decade for Women. 1975—Pub. L. 94–161 corrected the credit to read “pt. I” rather than “pt. III”.
+Executive Documents
+Delegation of Functions For delegation of functions of President under this section, see Ex. Ord. No. 12163, Sept. 29, 1979, 44 F.R. 56673, as amended, set out as a note under section 2381 of this title.

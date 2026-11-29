@@ -3,9 +3,9 @@ title: "Section 1497 - Oyster growers’ damages from dredging operations"
 usc_title: 28
 usc_section: "1497"
 chapter: 91
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1497"
-generated_at: "2026-11-23T21:26:01.092Z"
+generated_at: "2026-11-29T16:07:57.713Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ The United States Court of Federal Claims shall have jurisdiction to render judg
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 941](https://www.govinfo.gov/link/statute/62/941); [Pub. L. 97–164, title I, § 133(c)](https://www.govinfo.gov/link/plaw/97/public/164), Apr. 2, 1982, [96 Stat. 40](https://www.govinfo.gov/link/statute/96/40); [Pub. L. 102–572, title IX, § 902(a)(1)](https://www.govinfo.gov/link/plaw/102/public/572), Oct. 29, 1992, [106 Stat. 4516](https://www.govinfo.gov/link/statute/106/4516).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 250a (Aug. 30, 1935, ch. 831, § 13, 49 Stat. 1049; July 13, 1943, ch. 231, 57 Stat. 553). The proviso at the end of section 250a of title 28, U.S.C., 1940 ed., is incorporated in section 2501 of this title. Words “river and harbor improvements” were substituted for “such improvements”, in view of Dixon v. U.S., 103 Ct. Cl. 160, holding that words, “such improvements” were not limited to the specific improvements listed in the 1935 act, but applied to any river and harbor improvements. Changes were made in phraseology.
+Editorial Notes
+Amendments 1992—Pub. L. 102–572 substituted “United States Court of Federal Claims” for “United States Claims Court”. 1982—Pub. L. 97–164 substituted “growers’ ” for “growers,” in section catchline, and “United States Claims Court” for “Court of Claims” in text.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1992 Amendment Amendment by Pub. L. 102–572 effective Oct. 29, 1992, see section 911 of Pub. L. 102–572, set out as a note under section 171 of this title.
+Effective Date of 1982 Amendment Amendment by Pub. L. 97–164 effective Oct. 1, 1982, see section 402 of Pub. L. 97–164, set out as a note under section 171 of this title.

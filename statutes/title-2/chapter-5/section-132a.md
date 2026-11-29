@@ -3,9 +3,9 @@ title: "Section 132a - Appropriations for increase of general library"
 usc_title: 2
 usc_section: "132a"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 132a"
-generated_at: "2026-11-23T21:25:21.132Z"
+generated_at: "2026-11-29T16:07:19.710Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The unexpended balance of any sums appropriated by Congress for the increase of 
 ## Source Credit
 
 *(R.S. § 82; Feb. 7, 1902, No. 5, [32 Stat. 735](https://www.govinfo.gov/link/statute/32/735); Aug. 2, 1946, ch. 753, title II, § 223, [60 Stat. 838](https://www.govinfo.gov/link/statute/60/838).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 82 derived from acts Apr. 24, 1800, ch. 37, § 5, 2 Stat. 56, and Jan. 26, 1802, ch. 2, § 6, 2 Stat. 129.
+Amendments 1946—Act Aug. 2, 1946, changed composition of Joint Committee. See section 132b of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1946 Amendment Amendment by act Aug. 2, 1946, effective Jan. 3, 1947, see section 245 of that act, set out as a note under section 4301 of this title.

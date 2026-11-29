@@ -3,9 +3,9 @@ title: "Section 9035 - Deputy Chiefs of Staff and Assistant Chiefs of Staff"
 usc_title: 10
 usc_section: "9035"
 chapter: 905
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 9035"
-generated_at: "2026-11-23T21:25:32.973Z"
+generated_at: "2026-11-29T16:07:31.756Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 99–433, title V, § 522(e)](https://www.govinfo.gov/link/plaw/99/public/433), Oct. 1, 1986, [100 Stat. 1062](https://www.govinfo.gov/link/statute/100/1062), § 8035; [Pub. L. 110–181, div. A, title IX, § 902(c)](https://www.govinfo.gov/link/plaw/110/public/181), Jan. 28, 2008, [122 Stat. 273](https://www.govinfo.gov/link/statute/122/273); renumbered § 9035, [Pub. L. 115–232, div. A, title VIII, § 806(c)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1833](https://www.govinfo.gov/link/statute/132/1833).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 8035 of this title as this section. 2008—Subsec. (b). Pub. L. 110–181 amended subsec. (b) generally. Prior to amendment, subsec. (b) read as follows: “The number of Deputy Chiefs of Staff and Assistant Chiefs of Staff shall be prescribed by the Secretary, except that— “(1) there may not be more than five Deputy Chiefs of Staff; and “(2) there may not be more than three Assistant Chiefs of Staff.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

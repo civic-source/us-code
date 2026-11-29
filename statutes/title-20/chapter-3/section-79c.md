@@ -3,9 +3,9 @@ title: "Section 79c - Resident manager; powers and duties; compensation"
 usc_title: 20
 usc_section: "79c"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 79c"
-generated_at: "2026-11-23T21:25:46.928Z"
+generated_at: "2026-11-29T16:07:44.162Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Smithsonian Institution may select and designate a resident manager to assis
 ## Source Credit
 
 *(July 2, 1940, ch. 516, § 5, [54 Stat. 725](https://www.govinfo.gov/link/statute/54/725); 1946 Reorg. Plan No. 3, § 801, eff. July 16, 1946, 11 F.R. 7877, [60 Stat. 1101](https://www.govinfo.gov/link/statute/60/1101).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 1385 of Title 48, Territories and Insular Possessions.
+Executive Documents
+Transfer of Functions References to the “Board of Directors of the Canal Zone Biological Area” and its “executive officer” changed to “Smithsonian Institution” and provisions for the appointment and compensation of said executive officer were superseded by Reorg. Plan No. 3 of 1946, set out in the Appendix to Title 5, Government Organization and Employees.

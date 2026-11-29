@@ -3,9 +3,9 @@ title: "Section 1702 - Superintendent of Documents; sale of documents"
 usc_title: 44
 usc_section: "1702"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 1702"
-generated_at: "2026-11-23T21:26:18.396Z"
+generated_at: "2026-11-29T16:08:14.124Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Director of the Government Publishing Office shall appoint a competent perso
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1279](https://www.govinfo.gov/link/statute/82/1279); [Pub. L. 113–235, div. H, title I, § 1301(c)(1)](https://www.govinfo.gov/link/plaw/113/public/235), Dec. 16, 2014, [128 Stat. 2537](https://www.govinfo.gov/link/statute/128/2537).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., §§ 71, 73 (part) (Jan. 12, 1895, ch. 23, § 61, 28 Stat. 610; June 25, 1910, ch. 384, § 1, 36 Stat. 770; Aug. 7, 1946, ch. 770, § 1(62), 60 Stat. 871). This section incorporates only part of former section 73. The balance will be found in section 308 of the revision. “House of Representatives Publications Distribution Service” is substituted for “House Folding Room” because of the change of name under authority of Public Law 88–652.
+Editorial Notes
+Amendments 2014—Pub. L. 113–235 substituted “Director of the Government Publishing Office” for “Public Printer” wherever appearing.

@@ -1,13 +1,17 @@
 ---
-title: "Section 2659 - Repealed. Pub. L. 114–113, div. M, title VII, § 701(f) , Dec. 18, 2015 , 129 Stat. 2930"
+title: "Section 2659 - Repealed. Pub. L. 114–113, div. M, title VII, § 701(f), Dec. 18, 2015, 129 Stat. 2930"
 usc_title: 50
 usc_section: "2659"
 chapter: 42
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 2659"
-generated_at: "2026-11-23T21:26:38.981Z"
+generated_at: "2026-11-29T16:08:28.879Z"
 status: "repealed"
 ---
 
-# § 2659. Repealed. Pub. L. 114–113, div. M, title VII, § 701(f) , Dec. 18, 2015 , 129 Stat. 2930
+# § 2659. Repealed. Pub. L. 114–113, div. M, title VII, § 701(f), Dec. 18, 2015, 129 Stat. 2930
 
+
+## Notes
+
+Section, Pub. L. 107–314, div. D, title XLV, § 4508, formerly Pub. L. 106–65, div. C, title XXXI, § 3153, Oct. 5, 1999, 113 Stat. 940; renumbered Pub. L. 107–314, div. D, title XLV, § 4508, and amended Pub. L. 108–136, div. C, title XXXI, § 3141(h)(9), Nov. 24, 2003, 117 Stat. 1774; Pub. L. 112–239, div. C, title XXXI, § 3131(o)(1), Jan. 2, 2013, 126 Stat. 2183, related to report on security vulnerabilities of national security laboratory computers.

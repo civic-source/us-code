@@ -3,18 +3,18 @@ title: "Section 10412 - Designation of senior official for Department of Defense
 usc_title: 22
 usc_section: "10412"
 chapter: 111
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 10412"
-generated_at: "2026-11-23T21:25:58.798Z"
+generated_at: "2026-11-29T16:07:54.029Z"
 status: "active"
 ---
 
 # § 10412. Designation of senior official for Department of Defense activities relating to, and implementation plan for, the AUKUS partnership
 
-- **(a)** Not later than 90 days after December 22, 2023 , the Secretary of Defense shall designate a senior civilian official of the Department of Defense who shall be responsible for overseeing Department of Defense activities relating to the AUKUS partnership.
-- **(b)**
-  - **(1)** Not later than 90 days after December 22, 2023 , the Secretary of Defense, in coordination with the Administrator for Nuclear Security and the Secretary of State, shall submit to the appropriate committees of Congress a report containing an implementation plan outlining Department of Defense efforts relating to the AUKUS partnership.
-  - **(2)** The plan required by paragraph (1) shall include the following:
+- **(a)** Designation of senior official Not later than 90 days after December 22, 2023, the Secretary of Defense shall designate a senior civilian official of the Department of Defense who shall be responsible for overseeing Department of Defense activities relating to the AUKUS partnership.
+- **(b)** Plan
+  - **(1)** In general Not later than 90 days after December 22, 2023, the Secretary of Defense, in coordination with the Administrator for Nuclear Security and the Secretary of State, shall submit to the appropriate committees of Congress a report containing an implementation plan outlining Department of Defense efforts relating to the AUKUS partnership.
+  - **(2)** Elements The plan required by paragraph (1) shall include the following:
     - **(A)** Timelines and major anticipated milestones for the implementation of the AUKUS partnership.
     - **(B)** An identification of dependencies of such milestones on defense requirements that are—
       - **(i)** unrelated to the AUKUS partnership; and
@@ -34,8 +34,13 @@ status: "active"
       - **(iv)** the reduction in use of the Not Releasable to Foreign Nations (NOFORN) information handling caveat.
     - **(F)** Processes for the protection of privately held intellectual property, including patents.
     - **(G)** Recommended updates to other title 10 authorities or regulatory, policy, or process frameworks.
-- **(c)** Not later than 60 days after the date on which the plan required by subsection (b) is submitted, and semiannually thereafter not later than April 1 and October 1 each year through 2029, the senior civilian official designated under subsection (a) shall provide the congressional defense committees and the Committee on Foreign Affairs of the House of Representatives and the Committee on Foreign Relations of the Senate with a briefing on the status of all Department activities to implement the AUKUS partnership.
+- **(c)** Semiannual updates Not later than 60 days after the date on which the plan required by subsection (b) is submitted, and semiannually thereafter not later than April 1 and October 1 each year through 2029, the senior civilian official designated under subsection (a) shall provide the congressional defense committees and the Committee on Foreign Affairs of the House of Representatives and the Committee on Foreign Relations of the Senate with a briefing on the status of all Department activities to implement the AUKUS partnership.
 
 ## Source Credit
 
 *([Pub. L. 118–31, div. A, title XIII, § 1332](https://www.govinfo.gov/link/plaw/118/public/31), Dec. 22, 2023, [137 Stat. 505](https://www.govinfo.gov/link/statute/137/505).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+“Congressional Defense Committees” Defined Congressional defense committees means the Committees on Armed Services and Appropriations of the Senate and the House of Representatives, see section 3 of Pub. L. 118–31, set out as a note under section 101 of Title 10, Armed Forces.

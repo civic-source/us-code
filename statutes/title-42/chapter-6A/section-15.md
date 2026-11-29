@@ -3,15 +3,15 @@ title: "Section 15 - Application and use of adopted standards and implementation
 usc_title: 42
 usc_section: "15"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 15"
-generated_at: "2026-11-23T21:26:30.944Z"
+generated_at: "2026-11-29T16:08:21.646Z"
 status: "active"
 ---
 
 # § 300jj–15. Application and use of adopted standards and implementation specifications by Federal agencies
 
-For requirements relating to the application and use by Federal agencies of the standards and implementation specifications adopted under section 300jj–14 of this title , see section 17901 of this title .
+For requirements relating to the application and use by Federal agencies of the standards and implementation specifications adopted under section 300jj–14 of this title, see section 17901 of this title.
 
 
 ## Source Credit

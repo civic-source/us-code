@@ -3,9 +3,9 @@ title: "Section 2305 - Responsibility of the Government Accountability Office"
 usc_title: 5
 usc_section: "2305"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 2305"
-generated_at: "2026-11-23T21:25:23.127Z"
+generated_at: "2026-11-29T16:07:21.202Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ If requested by either House of the Congress (or any committee thereof), or if c
 ## Source Credit
 
 *(Added [Pub. L. 95–454, title I, § 101(a)](https://www.govinfo.gov/link/plaw/95/public/454), Oct. 13, 1978, [92 Stat. 1118](https://www.govinfo.gov/link/statute/92/1118), § 2304; amended [Pub. L. 102–378, § 2(6)](https://www.govinfo.gov/link/plaw/102/public/378), Oct. 2, 1992, [106 Stat. 1346](https://www.govinfo.gov/link/statute/106/1346); [Pub. L. 104–66, title II, § 2181(e)](https://www.govinfo.gov/link/plaw/104/public/66), Dec. 21, 1995, [109 Stat. 732](https://www.govinfo.gov/link/statute/109/732); [Pub. L. 108–271, § 8(b)](https://www.govinfo.gov/link/plaw/108/public/271), July 7, 2004, [118 Stat. 814](https://www.govinfo.gov/link/statute/118/814); renumbered § 2305, [Pub. L. 112–199, title I, § 109(a)(1)](https://www.govinfo.gov/link/plaw/112/public/199), Nov. 27, 2012, [126 Stat. 1470](https://www.govinfo.gov/link/statute/126/1470).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 2305 was renumbered section 2306 of this title.
+Amendments 2012—Pub. L. 112–199 renumbered section 2304 of this title as this section. 2004—Pub. L. 108–271 substituted “Government Accountability Office” for “General Accounting Office” in section catchline and text. 1995—Pub. L. 104–66 struck out subsec. (a) designation before “If requested by” and struck out subsec. (b) which read as follows: “The General Accounting Office shall prepare and submit an annual report to the President and the Congress on the activities of the Merit Systems Protection Board and the Office of Personnel Management. The report shall include a description of— “(1) significant actions taken by the Board to carry out its functions under this title; and “(2) significant actions of the Office of Personnel Management, including an analysis of whether or not the actions of the Office are in accord with merit system principles and free from prohibited personnel practices.” 1992—Subsec. (b). Pub. L. 102–378 substituted “The” for “the” at beginning of first sentence.

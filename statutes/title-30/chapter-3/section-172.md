@@ -3,9 +3,9 @@ title: "Section 172 - Certain Alabama lands subject to homestead entry"
 usc_title: 30
 usc_section: "172"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 172"
-generated_at: "2026-11-23T21:26:00.366Z"
+generated_at: "2026-11-29T16:07:55.783Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ All lands designated as agricultural in the reclassification of the public lands
 ## Source Credit
 
 *(Mar. 27, 1906, ch. 1347, § 2, [34 Stat. 88](https://www.govinfo.gov/link/statute/34/88).)*
+
+## Notes
+
+Editorial Notes
+References in Text Act March 27, 1906 (chapter 1347, section 1, Thirty-fourth Statutes, page 88), referred to in text, is not classified to the Code.

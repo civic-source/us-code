@@ -3,26 +3,22 @@ title: "Section 30702 - Application"
 usc_title: 46
 usc_section: "30702"
 chapter: 307
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 30702"
-generated_at: "2026-11-23T21:26:37.161Z"
+generated_at: "2026-11-29T16:08:27.053Z"
 status: "active"
 ---
 
 # § 30702. Application
 
-- **(a)** Except as otherwise provided, this chapter applies to a carrier engaged in the carriage of goods to or from any port in the United States.
-- **(b)** Sections 30703 and 30704 of this title do not apply to the carriage of live animals.
+- **(a)** In General.— Except as otherwise provided, this chapter applies to a carrier engaged in the carriage of goods to or from any port in the United States.
+- **(b)** Live Animals.— Sections 30703 and 30704 of this title do not apply to the carriage of live animals.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
 | 30702(a) | (no source). |  |
-| 30702(b) | 46 App.:195. | Feb. 13, 1893, ch. 105, § 7 , 27 Stat. 446 . |
+| 30702(b) | 46 App.:195. | Feb. 13, 1893, ch. 105, § 7, 27 Stat. 446. |
 
-
-In General
-
-Live Animals
 
 Historical and Revision Notes
 
@@ -37,3 +33,7 @@ Feb. 13, 1893, ch. 105, § 7
 ## Source Credit
 
 *([Pub. L. 109–304, § 6(c)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1516](https://www.govinfo.gov/link/statute/120/1516).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 30702(a) (no source). 30702(b) 46 App.:195. Feb. 13, 1893, ch. 105, § 7, 27 Stat. 446. Subsection (a) is added based on language appearing in various source provisions restated in this chapter. The word “carriage” is substituted for “transporting”, and the word “goods” is substituted for “merchandise or property”, to use the same terminology as in the Carriage of Goods By Sea Act (Apr. 16, 1936, ch. 229, 49 Stat. 1207). The words “to or from any port in the United States” are substituted for “from or between ports of the United States and foreign ports” in 46 App. U.S.C. 190 and 193, “from or between ports of the United States of America and foreign ports” in 46 App. U.S.C. 191, and “to or from any port in the United States of America” in 46 App. U.S.C. 192, for clarity and consistency. See Knott v. Botany Mills, 179 U.S. 69 (1900).

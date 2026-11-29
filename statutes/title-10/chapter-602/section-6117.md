@@ -3,28 +3,28 @@ title: "Section 6117 - Annual assessments and reports to the President and Congr
 usc_title: 10
 usc_section: "6117"
 chapter: 602
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 6117"
-generated_at: "2026-11-23T21:25:32.811Z"
+generated_at: "2026-11-29T16:07:31.485Z"
 status: "active"
 ---
 
 # § 6117. Annual assessments and reports to the President and Congress regarding the condition of the United States nuclear weapons stockpile
 
-- **(a)** For each nuclear weapon type in the stockpile of the United States, each official specified in subsection (b) on an annual basis shall, to the extent such official is directly responsible for the safety, reliability, performance, or military effectiveness of that nuclear weapon type, complete an assessment of the safety, reliability, performance, or military effectiveness (as the case may be) of that nuclear weapon type.
-- **(b)** The officials referred to in subsection (a) are the following:
+- **(a)** Annual Assessments Required.— For each nuclear weapon type in the stockpile of the United States, each official specified in subsection (b) on an annual basis shall, to the extent such official is directly responsible for the safety, reliability, performance, or military effectiveness of that nuclear weapon type, complete an assessment of the safety, reliability, performance, or military effectiveness (as the case may be) of that nuclear weapon type.
+- **(b)** Covered Officials.— The officials referred to in subsection (a) are the following:
   - **(1)** The head of each national security laboratory.
   - **(2)** The Commander of the United States Strategic Command.
-- **(c)** In support of the assessments required by subsection (a), the Administrator may establish teams, known as “dual validation teams”, to provide each national security laboratory responsible for weapons design with independent evaluations of the condition of each warhead for which such laboratory has lead responsibility. A dual validation team established by the Administrator shall—
+- **(c)** Dual Validation Teams in Support of Assessments.— In support of the assessments required by subsection (a), the Administrator may establish teams, known as “dual validation teams”, to provide each national security laboratory responsible for weapons design with independent evaluations of the condition of each warhead for which such laboratory has lead responsibility. A dual validation team established by the Administrator shall—
   - **(1)** be comprised of weapons experts from the laboratory that does not have lead responsibility for fielding the warhead being evaluated;
   - **(2)** have access to all surveillance and underground test data for all stockpile systems for use in the independent evaluations;
   - **(3)** use all relevant available data to conduct independent calculations; and
   - **(4)** pursue independent experiments to support the independent evaluations.
-- **(d)** The head of each national security laboratory shall establish and use one or more teams of experts, known as “red teams”, to assist in the assessments required by subsection (a). Each such team shall include experts from both of the other national security laboratories. Each such team for a national security laboratory shall—
+- **(d)** Use of Teams of Experts for Assessments.— The head of each national security laboratory shall establish and use one or more teams of experts, known as “red teams”, to assist in the assessments required by subsection (a). Each such team shall include experts from both of the other national security laboratories. Each such team for a national security laboratory shall—
   - **(1)** review both the matters covered by the assessments under subsection (a) performed by the head of that laboratory and any independent evaluations conducted by a dual validation team under subsection (c);
   - **(2)** subject such matters to challenge; and
   - **(3)** submit the results of such review and challenge, together with the findings and recommendations of such team with respect to such review and challenge, to the head of that laboratory.
-- **(e)** Not later than December 1 of each year, each official specified in subsection (b) shall submit to the Secretary concerned, and to the Nuclear Weapons Council, a report on the assessments that such official was required by subsection (a) to complete. The report shall include the following:
+- **(e)** Report on Assessments.— Not later than December 1 of each year, each official specified in subsection (b) shall submit to the Secretary concerned, and to the Nuclear Weapons Council, a report on the assessments that such official was required by subsection (a) to complete. The report shall include the following:
   - **(1)** The results of each such assessment.
   - **(2)**
     - **(A)** Such official’s determination as to whether or not one or more underground nuclear tests are necessary to resolve any issues identified in the assessments and, if so—
@@ -43,7 +43,7 @@ status: "active"
     - **(B)** a summary of all major assembly releases in place as of the date of the report for the active and inactive nuclear weapon stockpiles; and
     - **(C)** the views of the Commander on the stockpile responsiveness program under section 6131, the activities conducted under such program, and any suggestions to improve such program.
   - **(5)** An identification and discussion of any matter having an adverse effect on the capability of the official submitting the report to accurately determine the matters covered by the assessments.
-- **(f)**
+- **(f)** Submittals to the President and Congress.—
   - **(1)** Not later than February 1 of each year, the Secretary of Defense and the Secretary of Energy shall submit to the President—
     - **(A)** each report, without change, submitted to either Secretary under subsection (e) during the preceding year;
     - **(B)** any comments that the Secretaries individually or jointly consider appropriate with respect to each such report;
@@ -51,27 +51,17 @@ status: "active"
     - **(D)** any other information that the Secretaries individually or jointly consider appropriate.
   - **(2)** Not later than March 15 of each year, the President shall forward to Congress the matters received by the President under paragraph (1) for that year, together with any comments the President considers appropriate.
   - **(3)** If the President does not forward to Congress the matters required under paragraph (2) by the date required by such paragraph, the officials specified in subsection (b) shall provide a briefing to the congressional defense committees not later than March 30 on the report such officials submitted to the Secretary concerned under subsection (e).
-- **(g)** Each submittal under subsection (f) shall be in classified form only, with the classification level required for each portion of such submittal marked appropriately.
-- **(h)** In this section, the term “Secretary concerned” means—
+- **(g)** Classified Form.— Each submittal under subsection (f) shall be in classified form only, with the classification level required for each portion of such submittal marked appropriately.
+- **(h)** Definition.— In this section, the term “Secretary concerned” means—
   - **(1)** the Secretary of Energy, with respect to matters concerning the Department of Energy; and
   - **(2)** the Secretary of Defense, with respect to matters concerning the Department of Defense.
-
-Annual Assessments Required
-
-Covered Officials
-
-Dual Validation Teams in Support of Assessments
-
-Use of Teams of Experts for Assessments
-
-Report on Assessments
-
-Submittals to the President and Congress
-
-Classified Form
-
-Definition
 
 ## Source Credit
 
 *(Added and amended [Pub. L. 119–60, div. C, title XXXI, § 3111(a)](https://www.govinfo.gov/link/plaw/119/public/60), (d)(2)(B), Dec. 18, 2025, [139 Stat. 1353](https://www.govinfo.gov/link/statute/139/1353), 1462.)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 2525 of Title 50, War and National Defense, prior to repeal by Pub. L. 119–60, § 3111(b)(1).
+Amendments 2025—Pub. L. 119–60, § 3111(d)(2)(B), realigned margins.

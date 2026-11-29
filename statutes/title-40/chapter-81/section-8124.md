@@ -3,29 +3,23 @@ title: "Section 8124 - Transfer of jurisdiction between Federal and District of 
 usc_title: 40
 usc_section: "8124"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 8124"
-generated_at: "2026-11-23T21:26:14.912Z"
+generated_at: "2026-11-29T16:08:08.606Z"
 status: "active"
 ---
 
 # § 8124. Transfer of jurisdiction between Federal and District of Columbia authorities
 
-- **(a)** Federal and District of Columbia authorities administering properties in the District that are owned by the Federal Government or by the District may transfer jurisdiction over any part of the property among or between themselves for purposes of administration and maintenance under conditions the parties agree on. The National Capital Planning Commission shall recommend the transfer before it is completed.
-- **(b)** The District authorities shall report all transfers and agreements to Congress.
-- **(c)** Subsection (a) does not repeal any law in effect on May 20, 1932 , which authorized the transfer of jurisdiction of certain land among and between federal and District authorities.
+- **(a)** Transfer of Jurisdiction.— Federal and District of Columbia authorities administering properties in the District that are owned by the Federal Government or by the District may transfer jurisdiction over any part of the property among or between themselves for purposes of administration and maintenance under conditions the parties agree on. The National Capital Planning Commission shall recommend the transfer before it is completed.
+- **(b)** Report to Congress.— The District authorities shall report all transfers and agreements to Congress.
+- **(c)** Certain Laws Not Repealed.— Subsection (a) does not repeal any law in effect on May 20, 1932, which authorized the transfer of jurisdiction of certain land among and between federal and District authorities.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 8124(a), (b) | 40:122. | May 20, 1932, ch. 197, § 1 , 47 Stat. 161 ; Aug. 30, 1954, ch. 1076 , § (20), 68 Stat. 967 . |
-| 8124(c) | 40:123. | May 20, 1932, ch. 197, § 2 , 47 Stat. 162 . |
+| 8124(a), (b) | 40:122. | May 20, 1932, ch. 197, § 1, 47 Stat. 161; Aug. 30, 1954, ch. 1076, § (20), 68 Stat. 967. |
+| 8124(c) | 40:123. | May 20, 1932, ch. 197, § 2, 47 Stat. 162. |
 
-
-Transfer of Jurisdiction
-
-Report to Congress
-
-Certain Laws Not Repealed
 
 Historical and Revision Notes
 
@@ -48,3 +42,7 @@ May 20, 1932, ch. 197, § 2
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1207](https://www.govinfo.gov/link/statute/116/1207).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 8124(a), (b) 40:122. May 20, 1932, ch. 197, § 1, 47 Stat. 161; Aug. 30, 1954, ch. 1076, § (20), 68 Stat. 967. 8124(c) 40:123. May 20, 1932, ch. 197, § 2, 47 Stat. 162. In subsection (a), the words “National Capital Planning Commission” are substituted for “National Capital Park and Planning Commission” because of section 9 of the Act of June 6, 1924 (ch. 270), as added by section 1 of the Act of July 19, 1952 (ch. 949, 66 Stat. 790). See section 8711(f) of the revised title. In subsection (c), the words “but all such laws shall remain in full force and effect” are omitted as unnecessary.

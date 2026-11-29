@@ -3,9 +3,9 @@ title: "Section 26 - Locators’ rights of possession and enjoyment"
 usc_title: 30
 usc_section: "26"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 26"
-generated_at: "2026-11-23T21:26:00.360Z"
+generated_at: "2026-11-29T16:07:55.762Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The locators of all mining locations made on any mineral vein, lode, or ledge, s
 ## Source Credit
 
 *(R.S. § 2322.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 2322 derived from act May 10, 1872, ch. 152, § 3, 17 Stat. 91.

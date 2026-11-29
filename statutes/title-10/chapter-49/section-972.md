@@ -3,25 +3,31 @@ title: "Section 972 - Members: effect of time lost"
 usc_title: 10
 usc_section: "972"
 chapter: 49
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 972"
-generated_at: "2026-11-23T21:25:32.365Z"
+generated_at: "2026-11-29T16:07:30.553Z"
 status: "active"
 ---
 
 # § 972. Members: effect of time lost
 
-- **(a)** An enlisted member of an armed force who—
+- **(a)** Enlisted Members Required To Make Up Time Lost.— An enlisted member of an armed force who—
   - **(1)** deserts;
   - **(2)** is absent from his organization, station, or duty for more than one day without proper authority, as determined by competent authority;
   - **(3)** is confined by military or civilian authorities for more than one day in connection with a trial, whether before, during, or after the trial; or
   - **(4)** is unable for more than one day, as determined by competent authority, to perform his duties because of intemperate use of drugs or alcoholic liquor, or because of disease or injury resulting from his misconduct;
-- **(b)** In the case of an officer of an armed force who after February 10, 1996 —
+
+  is liable, after his return to full duty, to serve for a period that, when added to the period that he served before his absence from duty, amounts to the term for which he was enlisted or inducted.
+
+- **(b)** Officers Not Allowed Service Credit for Time Lost.— In the case of an officer of an armed force who after February 10, 1996—
   - **(1)** deserts;
   - **(2)** is absent from his organization, station, or duty for more than one day without proper authority, as determined by competent authority;
   - **(3)** is confined by military or civilian authorities for more than one day in connection with a trial, whether before, during, or after the trial; or
   - **(4)** is unable for more than one day, as determined by competent authority, to perform his duties because of intemperate use of drugs or alcoholic liquor, or because of disease or injury resulting from his misconduct;
-- **(c)** The Secretary concerned shall waive liability for a period of confinement in connection with a trial under subsection (a)(3), or exclusion of a period of confinement in connection with a trial under subsection (b)(3), in a case upon the occurrence of any of the following events:
+
+  the period of such desertion, absence, confinement, or inability to perform duties may not be counted in computing, for any purpose other than basic pay under section 205 of title 37, the officer’s length of service.
+
+- **(c)** Waiver of Recoupment of Time Lost for Confinement.— The Secretary concerned shall waive liability for a period of confinement in connection with a trial under subsection (a)(3), or exclusion of a period of confinement in connection with a trial under subsection (b)(3), in a case upon the occurrence of any of the following events:
   - **(1)** For each charge—
     - **(A)** the charge is dismissed before or during trial in a final disposition of the charge; or
     - **(B)** the trial results in an acquittal of the charge.
@@ -31,14 +37,8 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 972 | 10 App.:629a. 34 App.:183b. | July 24, 1956, ch. 692, § 1 , 70 Stat. 631 . |
+| 972 | 10 App.:629a. 34 App.:183b. | July 24, 1956, ch. 692, § 1, 70 Stat. 631. |
 
-
-Enlisted Members Required To Make Up Time Lost
-
-Officers Not Allowed Service Credit for Time Lost
-
-Waiver of Recoupment of Time Lost for Confinement
 
 Historical and Revision Notes
 
@@ -50,4 +50,12 @@ July 24, 1956, ch. 692, § 1
 
 ## Source Credit
 
-*(Added [Pub. L. 85–861, § 1(20)](https://www.govinfo.gov/link/plaw/85/public/861), Sept. 2, 1958, [72 Stat. 1443](https://www.govinfo.gov/link/statute/72/1443); amended [Pub. L. 104–106, div. A, title V, § 561(a)](https://www.govinfo.gov/link/plaw/104/public/106) –(c)(1), Feb. 10, 1996, [110 Stat. 321](https://www.govinfo.gov/link/statute/110/321), 322; [Pub. L. 105–85, div. A, title X, § 1073(a)(14)](https://www.govinfo.gov/link/plaw/105/public/85), Nov. 18, 1997, [111 Stat. 1900](https://www.govinfo.gov/link/statute/111/1900); [Pub. L. 108–375, div. A, title V, § 572](https://www.govinfo.gov/link/plaw/108/public/375), Oct. 28, 2004, [118 Stat. 1921](https://www.govinfo.gov/link/statute/118/1921).)*
+*(Added [Pub. L. 85–861, § 1(20)](https://www.govinfo.gov/link/plaw/85/public/861), Sept. 2, 1958, [72 Stat. 1443](https://www.govinfo.gov/link/statute/72/1443); amended [Pub. L. 104–106, div. A, title V, § 561(a)](https://www.govinfo.gov/link/plaw/104/public/106)–(c)(1), Feb. 10, 1996, [110 Stat. 321](https://www.govinfo.gov/link/statute/110/321), 322; [Pub. L. 105–85, div. A, title X, § 1073(a)(14)](https://www.govinfo.gov/link/plaw/105/public/85), Nov. 18, 1997, [111 Stat. 1900](https://www.govinfo.gov/link/statute/111/1900); [Pub. L. 108–375, div. A, title V, § 572](https://www.govinfo.gov/link/plaw/108/public/375), Oct. 28, 2004, [118 Stat. 1921](https://www.govinfo.gov/link/statute/118/1921).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 972 10 App.:629a. 34 App.:183b. July 24, 1956, ch. 692, § 1, 70 Stat. 631.
+Editorial Notes
+Amendments 2004—Subsec. (c). Pub. L. 108–375 added subsec. (c). 1997—Subsec. (b). Pub. L. 105–85 substituted “February 10, 1996” for “the date of the enactment of the National Defense Authorization Act for Fiscal Year 1996” in introductory provisions. 1996—Pub. L. 104–106, § 561(c)(1), substituted “Members: effect of time lost” for “Enlisted members: required to make up time lost” as section catchline. Pub. L. 104–106, § 561(a), designated existing provisions as subsec. (a), inserted heading, added par. (3), redesignated par. (5) as (4), struck out former pars. (3) and (4), and added subsec. (b). Prior to amendment, subsec. (a)(3) and (4) read as follows: “(3) is confined for more than one day while awaiting trial and disposition of his case, and whose conviction has become final; “(4) is confined for more than one day under a sentence that has become final; or”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1996 Amendment Pub. L. 104–106, div. A, title V, § 561(e), Feb. 10, 1996, 110 Stat. 323, provided that: “The amendments made by this section [enacting section 6328 of this title and amending this section and sections 1405, 3925, 3926, 8925, and 8926 of this title] shall take effect on the date of the enactment of this Act [Feb. 10, 1996] and shall apply to any period of time covered by section 972 of title 10, United States Code, that occurs after that date.”

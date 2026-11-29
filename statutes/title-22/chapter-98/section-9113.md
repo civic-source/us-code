@@ -3,18 +3,18 @@ title: "Section 9113 - Bilateral procedures, including memoranda of understandin
 usc_title: 22
 usc_section: "9113"
 chapter: 98
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 9113"
-generated_at: "2026-11-23T21:25:58.763Z"
+generated_at: "2026-11-29T16:07:53.977Z"
 status: "active"
 ---
 
 # § 9113. Bilateral procedures, including memoranda of understanding
 
-- **(a)**
-  - **(1)** Not later than 180 days after August 8, 2014 , the Secretary of State shall initiate a process to develop and enter into appropriate bilateral procedures, including memoranda of understanding, as appropriate, with non-Convention countries that are unlikely to become Convention countries in the foreseeable future, or with Convention countries that have unresolved abduction cases that occurred before the Hague Abduction Convention entered into force with respect to the United States or that country.
-  - **(2)** In carrying out paragraph (1), the Secretary of State shall give priority to countries with significant abduction cases and related issues.
-- **(b)** The bilateral procedures described in subsection (a) should include provisions relating to—
+- **(a)** Development
+  - **(1)** In general Not later than 180 days after August 8, 2014, the Secretary of State shall initiate a process to develop and enter into appropriate bilateral procedures, including memoranda of understanding, as appropriate, with non-Convention countries that are unlikely to become Convention countries in the foreseeable future, or with Convention countries that have unresolved abduction cases that occurred before the Hague Abduction Convention entered into force with respect to the United States or that country.
+  - **(2)** Prioritization In carrying out paragraph (1), the Secretary of State shall give priority to countries with significant abduction cases and related issues.
+- **(b)** Elements The bilateral procedures described in subsection (a) should include provisions relating to—
   - **(1)** the identification of—
     - **(A)** the Central Authority;
     - **(B)** the judicial or administrative authority that will promptly adjudicate abduction and access cases;

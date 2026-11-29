@@ -3,18 +3,24 @@ title: "Section 2136 - Reciprocal nondiscriminatory treatment"
 usc_title: 19
 usc_section: "2136"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 2136"
-generated_at: "2026-11-23T21:25:42.774Z"
+generated_at: "2026-11-29T16:07:42.487Z"
 status: "active"
 ---
 
 # § 2136. Reciprocal nondiscriminatory treatment
 
-- **(a)** Except as otherwise provided in this chapter or in any other provision of law, any duty or other import restriction or duty-free treatment proclaimed in carrying out any trade agreement under this subchapter shall apply to products of all foreign countries, whether imported directly or indirectly.
-- **(b)** The President shall determine, after the conclusion of all negotiations entered into under this chapter or at the end of the 5-year period beginning on January 3, 1975 , whichever is earlier, whether any major industrial country has failed to make concessions under trade agreements entered into under this chapter which provide competitive opportunities for the commerce of the United States in such country substantially equivalent to the competitive opportunities, provided by concessions made by the United States under trade agreements entered into under this chapter, for the commerce of such country in the United States.
-- **(c)** For purposes of this section, “major industrial country” means Canada, the European Economic Community, the individual member countries of such Community, Japan, and any other foreign country designated by the President for purposes of this subsection.
+- **(a)** Direct and indirect imports Except as otherwise provided in this chapter or in any other provision of law, any duty or other import restriction or duty-free treatment proclaimed in carrying out any trade agreement under this subchapter shall apply to products of all foreign countries, whether imported directly or indirectly.
+- **(b)** Presidential determination of whether major industrial countries have made substantially equivalent concessions to the United States The President shall determine, after the conclusion of all negotiations entered into under this chapter or at the end of the 5-year period beginning on January 3, 1975, whichever is earlier, whether any major industrial country has failed to make concessions under trade agreements entered into under this chapter which provide competitive opportunities for the commerce of the United States in such country substantially equivalent to the competitive opportunities, provided by concessions made by the United States under trade agreements entered into under this chapter, for the commerce of such country in the United States.
+- **(c)** Major industrial countries For purposes of this section, “major industrial country” means Canada, the European Economic Community, the individual member countries of such Community, Japan, and any other foreign country designated by the President for purposes of this subsection.
 
 ## Source Credit
 
 *([Pub. L. 93–618, title I, § 126](https://www.govinfo.gov/link/plaw/93/public/618), Jan. 3, 1975, [88 Stat. 1992](https://www.govinfo.gov/link/statute/88/1992); [Pub. L. 105–362, title XIV, § 1401(b)(1)](https://www.govinfo.gov/link/plaw/105/public/362), Nov. 10, 1998, [112 Stat. 3294](https://www.govinfo.gov/link/statute/112/3294).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsecs. (a) and (b), was in the original “this Act”, meaning Pub. L. 93–618, Jan. 3, 1975, 88 Stat. 1978, which is classified principally to this chapter. For complete classification of this Act to the Code, see References in Text note set out under section 2101 of this title and Tables.
+Amendments 1998—Subsecs. (c), (d). Pub. L. 105–362 redesignated subsec. (d) as (c) and struck out former subsec. (c) which related to recommendations to Congress for legislation following a Presidential determination that a major industrial country failed to grant equivalent concessions.

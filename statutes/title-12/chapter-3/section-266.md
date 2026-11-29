@@ -3,9 +3,9 @@ title: "Section 266 - State-chartered banks and other institutions as depositari
 usc_title: 12
 usc_section: "266"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 266"
-generated_at: "2026-11-23T21:25:36.781Z"
+generated_at: "2026-11-29T16:07:35.428Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Banks, savings banks, and savings and loan, building and loan, homestead associa
 ## Source Credit
 
 *([Pub. L. 95–147, § 2(d)](https://www.govinfo.gov/link/plaw/95/public/147), Oct. 28, 1977, [91 Stat. 1228](https://www.govinfo.gov/link/statute/91/1228).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of the Federal Reserve Act, which comprises this chapter.

@@ -3,15 +3,15 @@ title: "Section 17214 - Marine energy research, development, and demonstration"
 usc_title: 42
 usc_section: "17214"
 chapter: 152
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 17214"
-generated_at: "2026-11-23T21:26:33.775Z"
+generated_at: "2026-11-29T16:08:24.048Z"
 status: "active"
 ---
 
 # § 17214. Marine energy research, development, and demonstration
 
-- **(a)** The Secretary, in consultation with the Secretary of Defense, Secretary of Commerce (acting through the Under Secretary of Commerce for Oceans and Atmosphere) and other relevant Federal agencies, shall conduct a program of research, development, demonstration, and commercial application of marine energy technology, including activities to—
+- **(a)** In general The Secretary, in consultation with the Secretary of Defense, Secretary of Commerce (acting through the Under Secretary of Commerce for Oceans and Atmosphere) and other relevant Federal agencies, shall conduct a program of research, development, demonstration, and commercial application of marine energy technology, including activities to—
   - **(1)** assist technology development to improve the components, processes, and systems used for power generation from marine energy resources at a variety of scales;
   - **(2)** establish and expand critical testing infrastructure and facilities necessary to—
     - **(A)** demonstrate and prove marine energy devices at a range of scales in a manner that is cost-effective and efficient; and
@@ -41,13 +41,19 @@ status: "active"
       - **(i)** desalination;
       - **(ii)** disaster recovery and resilience; and
       - **(iii)** community microgrids in isolated power systems.
-- **(b)**
-  - **(1)** The Secretary, in consultation with the Secretary of Transportation and the Secretary of Commerce, shall conduct a study to examine opportunities for research and development in advanced marine energy technologies for non-power sector applications, including applications with respect to—
+- **(b)** Study of non-power sector applications for advanced marine energy technologies
+  - **(1)** In general The Secretary, in consultation with the Secretary of Transportation and the Secretary of Commerce, shall conduct a study to examine opportunities for research and development in advanced marine energy technologies for non-power sector applications, including applications with respect to—
     - **(A)** the maritime transportation sector;
     - **(B)** associated maritime energy infrastructure, including infrastructure that serves ports, to improve system resilience and disaster recovery; and
     - **(C)** enabling scientific missions at sea and in extreme environments, including the Arctic.
-  - **(2)** Not later than 1 year after December 27, 2020 , the Secretary shall submit to the Committee on Energy and Natural Resources of the Senate and the Committee on Science, Space, and Technology of the House of Representatives a report that describes the results of the study conducted under paragraph (1).
+  - **(2)** Report Not later than 1 year after December 27, 2020, the Secretary shall submit to the Committee on Energy and Natural Resources of the Senate and the Committee on Science, Space, and Technology of the House of Representatives a report that describes the results of the study conducted under paragraph (1).
 
 ## Source Credit
 
 *([Pub. L. 110–140, title VI, § 635](https://www.govinfo.gov/link/plaw/110/public/140), as added [Pub. L. 116–260, div. Z, title III, § 3001(a)](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 2482](https://www.govinfo.gov/link/statute/134/2482).)*
+
+## Notes
+
+1 So in original.
+Editorial Notes
+Prior Provisions A prior section 17214, Pub. L. 110–140, title VI, § 635, Dec. 19, 2007, 121 Stat. 1688, related to applicability of other laws, prior to the general amendment of this part by Pub. L. 116–260.

@@ -3,9 +3,9 @@ title: "Section 1767 - Fiscal agents and depositories; authorization to secure d
 usc_title: 12
 usc_section: "1767"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1767"
-generated_at: "2026-11-23T21:25:36.938Z"
+generated_at: "2026-11-29T16:07:35.676Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ status: "active"
 ## Source Credit
 
 *(June 26, 1934, ch. 750, title I, § 121, formerly § 17, [48 Stat. 1222](https://www.govinfo.gov/link/statute/48/1222); 1947, Reorg. Plan No. 1, § 401, eff. July 1, 1947, 12 F.R. 4534, [61 Stat. 952](https://www.govinfo.gov/link/statute/61/952); June 29, 1948, ch. 711, §§ 1, 2, [62 Stat. 1091](https://www.govinfo.gov/link/statute/62/1091); renumbered § 22, [Pub. L. 86–354, § 1](https://www.govinfo.gov/link/plaw/86/public/354), Sept. 22, 1959, [73 Stat. 637](https://www.govinfo.gov/link/statute/73/637); amended [Pub. L. 91–206, § 2(1)](https://www.govinfo.gov/link/plaw/91/public/206), Mar. 10, 1970, [84 Stat. 49](https://www.govinfo.gov/link/statute/84/49); renumbered title I, § 121, [Pub. L. 91–468, § 1(2)](https://www.govinfo.gov/link/plaw/91/public/468), Oct. 19, 1970, [84 Stat. 994](https://www.govinfo.gov/link/statute/84/994); amended [Pub. L. 95–630, title V, § 502(b)](https://www.govinfo.gov/link/plaw/95/public/630), Nov. 10, 1978, [92 Stat. 3681](https://www.govinfo.gov/link/statute/92/3681); [Pub. L. 100–86, title VII, § 716](https://www.govinfo.gov/link/plaw/100/public/86), Aug. 10, 1987, [101 Stat. 656](https://www.govinfo.gov/link/statute/101/656).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1987—Pub. L. 100–86 designated existing provisions as subsec. (a) and added subsec. (b). 1978—Pub. L. 95–630 substituted “Board” for “Administrator”. 1970—Pub. L. 91–206 substituted “Administrator” for “Director”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1978 Amendment Amendment by Pub. L. 95–630 effective on expiration of 120 days after Nov. 10, 1978, and transitional provisions, see section 509 of Pub. L. 95–630, set out as a note under section 1752 of this title.
+Executive Documents
+Transfer of Functions Transfer of functions of Farm Credit Administration and Governor thereof, generally, see notes set out under section 1751 of this title. Functions of Governor of Farm Credit Administration under this section transferred to Federal Deposit Insurance Corporation by Reorg. Plan No. 1 of 1947.

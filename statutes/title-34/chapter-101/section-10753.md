@@ -3,20 +3,20 @@ title: "Section 10753 - Review of applications"
 usc_title: 34
 usc_section: "10753"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 10753"
-generated_at: "2026-11-23T21:26:09.691Z"
+generated_at: "2026-11-29T16:08:05.646Z"
 status: "active"
 ---
 
 # § 10753. Review of applications
 
-- **(a)** The Attorney General shall make a grant under section 10751 of this title to carry out the projects described in the application submitted under section 10752 of this title upon determining that—
+- **(a)** In general The Attorney General shall make a grant under section 10751 of this title to carry out the projects described in the application submitted under section 10752 of this title upon determining that—
   - **(1)** the application is consistent with the requirements of this subchapter; and
   - **(2)** before the approval of the application, the Attorney General has made an affirmative finding in writing that the proposed project has been reviewed in accordance with this subchapter.
-- **(b)** Each application submitted under section 10752 of this title shall be considered approved, in whole or in part, by the Attorney General not later than 90 days after first received, unless the Attorney General informs the applicant of specific reasons for disapproval.
-- **(c)** Grant funds received under this subchapter shall not be used for land acquisition or construction projects.
-- **(d)** The Attorney General may not disapprove any application without first affording the applicant reasonable notice and an opportunity for reconsideration.
+- **(b)** Approval Each application submitted under section 10752 of this title shall be considered approved, in whole or in part, by the Attorney General not later than 90 days after first received, unless the Attorney General informs the applicant of specific reasons for disapproval.
+- **(c)** Restriction Grant funds received under this subchapter shall not be used for land acquisition or construction projects.
+- **(d)** Disapproval notice and reconsideration The Attorney General may not disapprove any application without first affording the applicant reasonable notice and an opportunity for reconsideration.
 
 ## Source Credit
 

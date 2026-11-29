@@ -3,9 +3,9 @@ title: "Section 209 - Copies of Supplements to Code of Laws of United States and
 usc_title: 1
 usc_section: "209"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "1 U.S.C. § 209"
-generated_at: "2026-11-23T21:25:19.921Z"
+generated_at: "2026-11-29T16:07:18.851Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Copies of the Code of Laws relating to the District of Columbia and copies of th
 ## Source Credit
 
 *(July 30, 1947, ch. 388, [61 Stat. 639](https://www.govinfo.gov/link/statute/61/639); Sept. 3, 1954, ch. 1263, § 2, [68 Stat. 1226](https://www.govinfo.gov/link/statute/68/1226); [Pub. L. 113–235, div. H, title I, § 1301(b)](https://www.govinfo.gov/link/plaw/113/public/235), Dec. 16, 2014, [128 Stat. 2537](https://www.govinfo.gov/link/statute/128/2537).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1954—Act Sept. 3, 1954, substituted “Administrator of General Services” for “Secretary of State”.
+Statutory Notes and Related Subsidiaries
+Change of Name “Government Publishing Office” substituted for “Government Printing Office” in text on authority of section 1301(b) of Pub. L. 113–235, set out as a note preceding section 301 of Title 44, Public Printing and Documents.

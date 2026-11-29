@@ -3,15 +3,15 @@ title: "Section 9547 - Termination"
 usc_title: 22
 usc_section: "9547"
 chapter: 102
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 9547"
-generated_at: "2026-11-23T21:25:58.778Z"
+generated_at: "2026-11-29T16:07:54.004Z"
 status: "active"
 ---
 
 # § 9547. Termination
 
-The provisions of this subchapter shall terminate on the date that is 5 years after August 2, 2017 .
+The provisions of this subchapter shall terminate on the date that is 5 years after August 2, 2017.
 
 
 ## Source Credit

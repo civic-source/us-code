@@ -3,11 +3,16 @@ title: "Section 3 - Omitted"
 usc_title: 48
 usc_section: "3"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 3"
-generated_at: "2026-11-23T21:26:37.963Z"
+generated_at: "2026-11-29T16:08:26.148Z"
 status: "omitted"
 ---
 
 # §§ 46–1 to 46–3. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Sections 46–1 to 46–3, relating to Territory of Alaska, were omitted in view of admission of Alaska into the Union. Section 46–1, act July 28, 1956, ch. 772, title I, § 101, 70 Stat. 709, authorized territorial legislature to enact laws on subject of mental health. Section 46–2, act July 28, 1956, ch. 772, title I, § 102, 70 Stat. 709, related to jurisdiction, functions and duties of commissioners and courts in carrying out section 46–1 of this title. Section 46–3, act July 28, 1956, ch. 772, title II, § 202, 70 Stat. 711, prescribed a land-grant program for purpose of section 46–1 of this title.

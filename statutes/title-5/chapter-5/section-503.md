@@ -3,23 +3,23 @@ title: "Section 503 - Witness fees and allowances"
 usc_title: 5
 usc_section: "503"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 503"
-generated_at: "2026-11-23T21:25:23.054Z"
+generated_at: "2026-11-29T16:07:21.109Z"
 status: "active"
 ---
 
 # § 503. Witness fees and allowances
 
-- **(a)** For the purpose of this section, “agency” has the meaning given it by section 5721 of this title .
+- **(a)** For the purpose of this section, “agency” has the meaning given it by section 5721 of this title.
 - **(b)** A witness is entitled to the fees and allowances allowed by statute for witnesses in the courts of the United States when—
-  - **(1)** he is subpenaed under section 304(a) of this title ; or
+  - **(1)** he is subpenaed under section 304(a) of this title; or
   - **(2)** he is subpenaed to and appears at a hearing before an agency authorized by law to hold hearings and subpena witnesses to attend the hearings.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 95 . | R.S. § 185. |
-|  | 5 U.S.C. 95a . | Aug. 2, 1946, ch. 744, § 10 , 60 Stat. 809 . |
+|  | 5 U.S.C. 95. | R.S. § 185. |
+|  | 5 U.S.C. 95a. | Aug. 2, 1946, ch. 744, § 10, 60 Stat. 809. |
 
 
 Historical and Revision Notes
@@ -35,3 +35,7 @@ Aug. 2, 1946, ch. 744, § 10
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 381](https://www.govinfo.gov/link/statute/80/381).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 95. R.S. § 185. 5 U.S.C. 95a. Aug. 2, 1946, ch. 744, § 10, 60 Stat. 809. Former sections 95 and 95a are combined and restated for clarity and brevity. The words “or expenses in the case of Government officers and employees” are omitted as covered by section 1823 of title 28. The word “agency” is substituted for “department” and defined to conform to the definition of “department” in section 18 of the Act of Aug. 2, 1946, ch. 744, 60 Stat. 811. This section was part of title IV of the Revised Statutes. The Act of July 26, 1947, ch. 343, § 201(d), as added Aug. 10, 1949, ch. 412, § 4, 63 Stat. 579 (former 5 U.S.C. 171–1), which provides “Except to the extent inconsistent with the provisions of this Act [National Security Act of 1947], the provisions of title IV of the Revised Statutes as now or hereafter amended shall be applicable to the Department of Defense” is omitted from this title but is not repealed. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.

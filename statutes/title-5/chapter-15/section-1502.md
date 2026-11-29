@@ -3,9 +3,9 @@ title: "Section 1502 - Influencing elections; taking part in political campaigns
 usc_title: 5
 usc_section: "1502"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 1502"
-generated_at: "2026-11-23T21:25:23.116Z"
+generated_at: "2026-11-29T16:07:21.190Z"
 status: "active"
 ---
 
@@ -24,7 +24,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 118k(a) (less 1st 41 words). | July 19, 1940, ch. 640, § 4 “Sec. 12(a) (less 1st 41 words)”, 54 Stat. 767 . |
+|  | 5 U.S.C. 118k(a) (less 1st 41 words). | July 19, 1940, ch. 640, § 4 “Sec. 12(a) (less 1st 41 words)”, 54 Stat. 767. |
 
 
 Historical and Revision Notes
@@ -38,3 +38,12 @@ July 19, 1940, ch. 640, § 4
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 404](https://www.govinfo.gov/link/statute/80/404); [Pub. L. 93–443, title IV, § 401(a)](https://www.govinfo.gov/link/plaw/93/public/443), Oct. 15, 1974, [88 Stat. 1290](https://www.govinfo.gov/link/statute/88/1290); [Pub. L. 112–230](https://www.govinfo.gov/link/plaw/112/public/230), §§ 2, 3(c), Dec. 28, 2012, [126 Stat. 1616](https://www.govinfo.gov/link/statute/126/1616).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 118k(a) (less 1st 41 words). July 19, 1940, ch. 640, § 4 “Sec. 12(a) (less 1st 41 words)”, 54 Stat. 767. In subsection (a), the term “State or local officer or employee”, defined in section 1501, is substituted for the first 41 words of former section 118k(a). The words “any part of his salary or compensation” are omitted as included in “anything of value”. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+Amendments 2012—Subsec. (a)(3). Pub. L. 112–230, § 2, amended par. (3) generally. Prior to amendment, par. (3) read as follows: “be a candidate for elective office.” Subsec. (c)(3). Pub. L. 112–230, § 3(c), which directed the substitution of “, municipality, or the District of Columbia’ ” for “ ‘or municipality” and “, municipal, or the District of Columbia’ ” for “ ‘or municipal”, was executed by substituting “, municipality, or the District of Columbia” for “or municipality” and “, municipal, or the District of Columbia” for “or municipal”, to reflect the probable intent of Congress. 1974—Subsec. (a)(3). Pub. L. 93–443 substituted “be a candidate for elective office” for “take an active part in political management or in political campaigns”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2012 Amendment Amendment by Pub. L. 112–230 effective 30 days after Dec. 28, 2012, see section 5(a) of Pub. L. 112–230, set out as a note under section 1501 of this title.
+Effective Date of 1974 Amendment Amendment by Pub. L. 93–443 effective Jan. 1, 1975, see section 410(a) of Pub. L. 93–443, set out as a note under section 30101 of Title 52, Voting and Elections.

@@ -1,13 +1,19 @@
 ---
-title: "Section 763a - Repealed. Aug. 4, 1949, ch. 393, § 20 , 63 Stat. 561"
+title: "Section 763a - Repealed. Aug. 4, 1949, ch. 393, § 20, 63 Stat. 561"
 usc_title: 33
 usc_section: "763a"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 763a"
-generated_at: "2026-11-23T21:26:11.340Z"
+generated_at: "2026-11-29T16:08:06.578Z"
 status: "repealed"
 ---
 
-# § 763a. Repealed. Aug. 4, 1949, ch. 393, § 20 , 63 Stat. 561
+# § 763a. Repealed. Aug. 4, 1949, ch. 393, § 20, 63 Stat. 561
 
+
+## Notes
+
+Section, act May 22, 1926, ch. 371, § 7, 44 Stat. 626, related to retirement of certain officers and employees of the Lighthouse Service.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective first day of third month after approval by President [Aug. 4, 1949], see section 19 of act Aug. 4, 1949, set out as an Effective Date note preceding chapter 1 of Title 14, Coast Guard.

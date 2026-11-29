@@ -3,9 +3,9 @@ title: "Section 4523 - Deductions for delinquent indebtedness"
 usc_title: 2
 usc_section: "4523"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 4523"
-generated_at: "2026-11-23T21:25:21.304Z"
+generated_at: "2026-11-29T16:07:19.895Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whenever a Representative, Delegate, Resident Commissioner, or a United States S
 ## Source Credit
 
 *(June 19, 1934, ch. 648, title I, § 1, [48 Stat. 1024](https://www.govinfo.gov/link/statute/48/1024); [Pub. L. 104–186, title II, § 203(8)](https://www.govinfo.gov/link/plaw/104/public/186), Aug. 20, 1996, [110 Stat. 1726](https://www.govinfo.gov/link/statute/110/1726).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 40a of this title prior to editorial reclassification and renumbering as this section.
+Amendments 1996—Pub. L. 104–186 substituted “Chief Administrative Officer of the House of Representatives in” for “Sergeant at Arms of the House in” and “Chief Administrative Officer of the House of Representatives shall be” for “Sergeant at Arms of the House shall be paid to the Clerk of the House and”.

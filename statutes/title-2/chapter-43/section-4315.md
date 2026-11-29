@@ -3,9 +3,9 @@ title: "Section 4315 - Overtime pay for FBI employees detailed to House Committe
 usc_title: 2
 usc_section: "4315"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 4315"
-generated_at: "2026-11-23T21:25:21.299Z"
+generated_at: "2026-11-29T16:07:19.891Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Federal Bureau of Investigation, notwithstanding any other provision of law,
 ## Source Credit
 
 *([Pub. L. 103–283, title I](https://www.govinfo.gov/link/plaw/103/public/283), July 22, 1994, [108 Stat. 1430](https://www.govinfo.gov/link/statute/108/1430).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified as a note under section 72a of this title prior to editorial reclassification and renumbering as this section.

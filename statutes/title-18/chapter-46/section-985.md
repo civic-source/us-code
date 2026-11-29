@@ -3,9 +3,9 @@ title: "Section 985 - Civil forfeiture of real property"
 usc_title: 18
 usc_section: "985"
 chapter: 46
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 985"
-generated_at: "2026-11-23T21:25:44.027Z"
+generated_at: "2026-11-29T16:07:41.152Z"
 status: "active"
 ---
 
@@ -26,6 +26,9 @@ status: "active"
     - **(A)** is a fugitive;
     - **(B)** resides outside the United States and efforts at service pursuant to rule 4 of the Federal Rules of Civil Procedure are unavailing; or
     - **(C)** cannot be located despite the exercise of due diligence,
+
+    constructive service may be made in accordance with the laws of the State in which the property is located.
+
   - **(3)** If real property has been posted in accordance with this subsection, it shall not be necessary for the court to issue an arrest warrant in rem, or to take any other action to establish in rem jurisdiction over the property.
 - **(d)**
   - **(1)** Real property may be seized prior to the entry of an order of forfeiture if—
@@ -43,3 +46,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 106–185, § 7(a)](https://www.govinfo.gov/link/plaw/106/public/185), Apr. 25, 2000, [114 Stat. 214](https://www.govinfo.gov/link/statute/114/214).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Federal Rules of Civil Procedure, referred to in subsec. (c)(2)(B), are set out in the Appendix to Title 28, Judiciary and Judicial Procedure.
+Statutory Notes and Related Subsidiaries
+Effective Date Section applicable to any forfeiture proceeding commenced on or after the date that is 120 days after Apr. 25, 2000, see section 21 of Pub. L. 106–185, set out as an Effective Date of 2000 Amendment note under section 1324 of Title 8, Aliens and Nationality.

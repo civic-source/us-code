@@ -3,9 +3,9 @@ title: "Section 4523 - Limitation on subsequent employment"
 usc_title: 12
 usc_section: "4523"
 chapter: 46
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 4523"
-generated_at: "2026-11-23T21:25:37.185Z"
+generated_at: "2026-11-29T16:07:35.931Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Neither the Director nor any former officer or employee of the Agency who, while
 ## Source Credit
 
 *([Pub. L. 102–550, title XIII, § 1319D](https://www.govinfo.gov/link/plaw/102/public/550), Oct. 28, 1992, [106 Stat. 3951](https://www.govinfo.gov/link/statute/106/3951); [Pub. L. 110–289, div. A, title I, § 1161(a)(5)](https://www.govinfo.gov/link/plaw/110/public/289), July 30, 2008, [122 Stat. 2779](https://www.govinfo.gov/link/statute/122/2779).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2008—Pub. L. 110–289 substituted “the Agency” for “the Office” wherever appearing.

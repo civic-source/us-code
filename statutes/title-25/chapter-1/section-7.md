@@ -3,9 +3,9 @@ title: "Section 7 - Fees for furnishing certified copies of records"
 usc_title: 25
 usc_section: "7"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 7"
-generated_at: "2026-11-23T21:25:54.530Z"
+generated_at: "2026-11-29T16:07:50.080Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Commissioner of Indian Affairs shall have the custody of said seal, and shal
 ## Source Credit
 
 *(July 26, 1892, ch. 256, § 4, [27 Stat. 273](https://www.govinfo.gov/link/statute/27/273); [Pub. L. 92–310, title II, § 229(b)](https://www.govinfo.gov/link/plaw/92/public/310), June 6, 1972, [86 Stat. 208](https://www.govinfo.gov/link/statute/86/208).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1972—Pub. L. 92–310 struck out provisions which required the receiving clerk to give a bond in the sum of $1,000.
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out in the Appendix to Title 5, Government Organization and Employees.

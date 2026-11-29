@@ -3,9 +3,9 @@ title: "Section 324 - Time, manner, etc., of annual payments"
 usc_title: 7
 usc_section: "324"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 324"
-generated_at: "2026-11-23T21:25:27.944Z"
+generated_at: "2026-11-29T16:07:26.027Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The sums appropriated by this subchapter to the States and Territories for the f
 ## Source Credit
 
 *(Aug. 30, 1890, ch. 841, § 2, [26 Stat. 418](https://www.govinfo.gov/link/statute/26/418); 1939 Reorg. Plan No. I, §§ 201, 204, eff. July 1, 1939, 4 F.R. 2728, [53 Stat. 1424](https://www.govinfo.gov/link/statute/53/1424); 1953 Reorg. Plan No. 1, §§ 5, 8, eff. Apr. 11, 1953, 18 F.R. 2053, [67 Stat. 631](https://www.govinfo.gov/link/statute/67/631); [Pub. L. 94–273, § 9(1)](https://www.govinfo.gov/link/plaw/94/public/273), Apr. 21, 1976, [90 Stat. 378](https://www.govinfo.gov/link/statute/90/378); [Pub. L. 96–88, title III, § 301(a)(2)(E)](https://www.govinfo.gov/link/plaw/96/public/88), Oct. 17, 1979, [93 Stat. 677](https://www.govinfo.gov/link/statute/93/677); [Pub. L. 97–98, title XIV, § 1419](https://www.govinfo.gov/link/plaw/97/public/98), Dec. 22, 1981, [95 Stat. 1306](https://www.govinfo.gov/link/statute/95/1306).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1976—Pub. L. 94–273 substituted “October” for “July” and “December” for “September”.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of functions under this section to Secretary of Agriculture, see note set out under section 321 of this title. Functions of Department of Health, Education, and Welfare and Secretary thereof under this subchapter transferred to Secretary of Education by section 301(a)(2)(E) of Pub. L. 96–88, which is classified to section 3441(a)(2)(E) of Title 20, Education. Transfer of functions from Secretary of the Interior to Secretary of Health, Education, and Welfare, see note set out under section 321 of this title.

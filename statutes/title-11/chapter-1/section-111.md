@@ -3,9 +3,9 @@ title: "Section 111 - Nonprofit budget and credit counseling agencies; financial
 usc_title: 11
 usc_section: "111"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 111"
-generated_at: "2026-11-23T21:25:34.889Z"
+generated_at: "2026-11-29T16:07:33.515Z"
 status: "active"
 ---
 
@@ -56,3 +56,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 109–8, title I, § 106(e)(1)](https://www.govinfo.gov/link/plaw/109/public/8), Apr. 20, 2005, [119 Stat. 38](https://www.govinfo.gov/link/statute/119/38); amended [Pub. L. 111–327, § 2(a)(8)](https://www.govinfo.gov/link/plaw/111/public/327), Dec. 22, 2010, [124 Stat. 3558](https://www.govinfo.gov/link/statute/124/3558).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2010—Subsec. (d)(1)(E). Pub. L. 111–327 substituted “; and” for period at end and realigned margin.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 180 days after Apr. 20, 2005, and not applicable with respect to cases commenced under this title before such effective date, except as otherwise provided, see section 1501 of Pub. L. 109–8, set out as an Effective Date of 2005 Amendment note under section 101 of this title.
+Debtor Financial Management Training Test Program Pub. L. 109–8, title I, § 105, Apr. 20, 2005, 119 Stat. 36, provided that the Director of the Executive Office for United States Trustees develop a financial management training curriculum and materials to educate individual debtors on how to better manage their finances, with 6 judicial districts used to test the program for 18 months beginning not later than 270 days after Apr. 20, 2005, and within 3 months after the conclusion of an evaluation, the Director should report to the Speaker of the House of Representatives and the President pro tempore of the Senate on the appropriate findings.

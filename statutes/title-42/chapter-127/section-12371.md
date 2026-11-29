@@ -3,15 +3,15 @@ title: "Section 12371 - Findings"
 usc_title: 42
 usc_section: "12371"
 chapter: 127
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 12371"
-generated_at: "2026-11-23T21:26:33.473Z"
+generated_at: "2026-11-29T16:08:23.812Z"
 status: "active"
 ---
 
 # § 12371. Findings
 
-- **(a)** The Congress finds that—
+- **(a)** Findings The Congress finds that—
   - **(1)** children and youth are inherently our most valuable resource and their welfare, protection, healthy development, and positive role in society are essential to the Nation;
   - **(2)** children and youth deserve love, respect, and guidance, as well as good health, shelter, food, education, productive work, and preparation for responsible participation in community life;
   - **(3)** an increasing opportunity for children and youth to participate in the decisions that affect their lives is essential;
@@ -25,8 +25,13 @@ status: "active"
     - **(F)** comprehensive community services which are efficient, coordinated, and readily available; and
     - **(G)** genuine participation in decisions concerning the planning and managing of their lives; and
   - **(6)** there is a great need for a comprehensive national policy with respect to young individuals, designed to engage Federal, State, and local government agencies, youth organizations, and other voluntary organizations.
-- **(b)** It is the policy of the Congress that the Federal Government should work jointly with the States and their citizens to develop recommendations and plans for action to meet the challenge and needs of young individuals.
+- **(b)** Statement of policy It is the policy of the Congress that the Federal Government should work jointly with the States and their citizens to develop recommendations and plans for action to meet the challenge and needs of young individuals.
 
 ## Source Credit
 
 *([Pub. L. 101–501, title IX, § 982](https://www.govinfo.gov/link/plaw/101/public/501), Nov. 3, 1990, [104 Stat. 1280](https://www.govinfo.gov/link/statute/104/1280).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1990, see section 1001(a) of Pub. L. 101–501, set out as an Effective Date of 1990 Amendment note under section 8621 of this title.

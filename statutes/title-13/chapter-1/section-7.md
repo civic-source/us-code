@@ -3,9 +3,9 @@ title: "Section 7 - Printing; requisitions upon Director of the Government Publi
 usc_title: 13
 usc_section: "7"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "13 U.S.C. § 7"
-generated_at: "2026-11-23T21:25:34.402Z"
+generated_at: "2026-11-29T16:07:33.224Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Secretary may make requisition upon the Director of the Government Publishin
 ## Source Credit
 
 *(Aug. 31, 1954, ch. 1158, [68 Stat. 1013](https://www.govinfo.gov/link/statute/68/1013); [Pub. L. 113–235, div. H, title I, § 1301(d)](https://www.govinfo.gov/link/plaw/113/public/235), Dec. 16, 2014, [128 Stat. 2537](https://www.govinfo.gov/link/statute/128/2537).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 13, U.S.C., 1952 ed., § 213, and section 1442 of title 42, U.S.C., 1952 ed., The Public Health and Welfare (June 18, 1929, ch. 28, § 13, 46 Stat. 25; July 15, 1949, ch. 338, title VI, § 607, 63 Stat. 441). Section consolidates section 213 of title 13, U.S.C., 1952 ed., with that part of subsection (b) of section 1442 of title 42, U.S.C., 1952 ed., which made such section 213 applicable to the censuses of housing. The enumeration in section 213 of title 13, U.S.C. 1952 ed., of the types of printing (“Blanks, schedules, circulars, pamphlets, envelopes, work sheets”) was omitted as unnecessary and covered by the words “miscellaneous printing”. The provisions have been reworded to make it clear that they relate to all statistical and census operations under this title, and changes were made in phraseology. For remainder of section 1442 of title 42, U.S.C., 1952 ed. (which section has been transferred in its entirety to this revised title), see Distribution Table.
+Statutory Notes and Related Subsidiaries
+Change of Name “Director of the Government Publishing Office” substituted for “Public Printer” in section catchline and in two places in text on authority of section 1301(d) of Pub. L. 113–235, set out as a note under section 301 of Title 44, Public Printing and Documents.

@@ -3,16 +3,16 @@ title: "Section 3223 - Technical assistance"
 usc_title: 29
 usc_section: "3223"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 3223"
-generated_at: "2026-11-23T21:26:02.345Z"
+generated_at: "2026-11-29T16:07:56.903Z"
 status: "active"
 ---
 
 # § 3223. Technical assistance
 
-- **(a)**
-  - **(1)** The Secretary shall ensure that the Department has sufficient capacity to, and does, provide, coordinate, and support the development of, appropriate training, technical assistance, staff development, and other activities, including—
+- **(a)** General technical assistance
+  - **(1)** In general The Secretary shall ensure that the Department has sufficient capacity to, and does, provide, coordinate, and support the development of, appropriate training, technical assistance, staff development, and other activities, including—
     - **(A)** assistance in replicating programs of demonstrated effectiveness, to States and localities;
     - **(B)** the training of staff providing rapid response services;
     - **(C)** the training of other staff of recipients of funds under this subchapter, including the staff of local boards and State boards;
@@ -21,13 +21,13 @@ status: "active"
     - **(F)** assistance regarding accounting and program operations to States and localities (when such assistance would not supplant assistance provided by the State);
     - **(G)** peer review activities under this subchapter; and
     - **(H)** in particular, assistance to States in making transitions to implement the provisions of this Act.
-  - **(2)**
-    - **(A)** In order to carry out paragraph (1) on behalf of a State or recipient of financial assistance under section 3221 or 3222 of this title, the Secretary, after consultation with the State or grant recipient, may award grants or enter into contracts or cooperative agreements.
-    - **(B)** Grants or contracts awarded under paragraph (1) to entities other than States or local units of government that are for amounts in excess of $100,000 shall only be awarded on a competitive basis.
-- **(b)**
-  - **(1)** Of the amounts available pursuant to section 3172(a)(2)(A) of this title , the Secretary shall reserve not more than 5 percent of such amounts to provide technical assistance to States that do not meet the State performance accountability measures for the primary indicators of performance described in section 3141(b)(2)(A)(i) of this title with respect to employment and training activities for dislocated workers. Using such reserved funds, the Secretary may provide such assistance to other States, local areas, and other entities involved in providing assistance to dislocated workers, to promote the continuous improvement of assistance provided to dislocated workers, under this subchapter.
-  - **(2)** Amounts reserved under this subsection may be used to provide for the training of staff, including specialists, who provide rapid response services. Such training shall include instruction in proven methods of promoting, establishing, and assisting labor-management committees. Such projects shall be administered through the Employment and Training Administration of the Department.
-- **(c)** The Secretary shall—
+  - **(2)** Form of assistance
+    - **(A)** In general In order to carry out paragraph (1) on behalf of a State or recipient of financial assistance under section 3221 or 3222 of this title, the Secretary, after consultation with the State or grant recipient, may award grants or enter into contracts or cooperative agreements.
+    - **(B)** Limitation Grants or contracts awarded under paragraph (1) to entities other than States or local units of government that are for amounts in excess of $100,000 shall only be awarded on a competitive basis.
+- **(b)** Dislocated worker technical assistance
+  - **(1)** Authority Of the amounts available pursuant to section 3172(a)(2)(A) of this title, the Secretary shall reserve not more than 5 percent of such amounts to provide technical assistance to States that do not meet the State performance accountability measures for the primary indicators of performance described in section 3141(b)(2)(A)(i) of this title with respect to employment and training activities for dislocated workers. Using such reserved funds, the Secretary may provide such assistance to other States, local areas, and other entities involved in providing assistance to dislocated workers, to promote the continuous improvement of assistance provided to dislocated workers, under this subchapter.
+  - **(2)** Training Amounts reserved under this subsection may be used to provide for the training of staff, including specialists, who provide rapid response services. Such training shall include instruction in proven methods of promoting, establishing, and assisting labor-management committees. Such projects shall be administered through the Employment and Training Administration of the Department.
+- **(c)** Promising and proven practices coordination The Secretary shall—
   - **(1)** establish a system through which States may share information regarding promising and proven practices with regard to the operation of workforce investment activities under this Act;
   - **(2)** evaluate and disseminate information regarding such promising and proven practices and identify knowledge gaps; and
   - **(3)** commission research under section 3224(b) of this title to address knowledge gaps identified under paragraph (2).
@@ -35,3 +35,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 113–128, title I, § 168](https://www.govinfo.gov/link/plaw/113/public/128), July 22, 2014, [128 Stat. 1566](https://www.govinfo.gov/link/statute/128/1566).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in subsecs. (a)(1)(E), (H) and (c)(1), is Pub. L. 113–128, July 22, 2014, 128 Stat. 1425, known as the Workforce Innovation and Opportunity Act, which enacted this chapter, repealed chapter 30 (§ 2801 et seq.) of this title and chapter 73 (§ 9201 et seq.) of Title 20, Education, and made amendments to numerous other sections and notes in the Code. For complete classification of this Act to the Code, see Short Title note set out under section 3101 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the first day of the first full program year after July 22, 2014 (July 1, 2015), see section 506 of Pub. L. 113–128, set out as a note under section 3101 of this title.

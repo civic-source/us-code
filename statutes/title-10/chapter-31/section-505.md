@@ -3,9 +3,9 @@ title: "Section 505 - Regular components: qualifications, term, grade"
 usc_title: 10
 usc_section: "505"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 505"
-generated_at: "2026-11-23T21:25:32.278Z"
+generated_at: "2026-11-29T16:07:30.361Z"
 status: "active"
 ---
 
@@ -21,10 +21,16 @@ status: "active"
     - **(A)** a specified period of at least two years but not more than eight years; or
     - **(B)** an unspecified period.
   - **(4)** No enlisted member is entitled to be reenlisted for a period that would expire before the end of the member’s current enlistment.
-- **(e)** For enlistments in the Space Force, see sections 20301 and 20302 of this title.
-
-Enlistments in the Space Force
+- **(e)** Enlistments in the Space Force.— For enlistments in the Space Force, see sections 20301 and 20302 of this title.
 
 ## Source Credit
 
 *(Added [Pub. L. 90–235, § 2(a)(1)(B)](https://www.govinfo.gov/link/plaw/90/public/235), Jan. 2, 1968, [81 Stat. 754](https://www.govinfo.gov/link/statute/81/754); amended [Pub. L. 93–290](https://www.govinfo.gov/link/plaw/93/public/290), May 24, 1974, [88 Stat. 173](https://www.govinfo.gov/link/statute/88/173); [Pub. L. 95–485, title VIII, § 820(a)](https://www.govinfo.gov/link/plaw/95/public/485), Oct. 20, 1978, [92 Stat. 1627](https://www.govinfo.gov/link/statute/92/1627); [Pub. L. 98–94, title X, § 1023](https://www.govinfo.gov/link/plaw/98/public/94), Sept. 24, 1983, [97 Stat. 671](https://www.govinfo.gov/link/statute/97/671); [Pub. L. 104–201, div. A, title V, § 511](https://www.govinfo.gov/link/plaw/104/public/201), Sept. 23, 1996, [110 Stat. 2514](https://www.govinfo.gov/link/statute/110/2514); [Pub. L. 109–163, div. A, title V](https://www.govinfo.gov/link/plaw/109/public/163), §§ 543, 544, Jan. 6, 2006, [119 Stat. 3253](https://www.govinfo.gov/link/statute/119/3253); [Pub. L. 110–417](https://www.govinfo.gov/link/plaw/110/public/417), [div. A], title V, § 531(a), Oct. 14, 2008, [122 Stat. 4449](https://www.govinfo.gov/link/statute/122/4449); [Pub. L. 116–283, div. A, title IX, § 924(b)(5)(A)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3822](https://www.govinfo.gov/link/statute/134/3822); [Pub. L. 118–31, div. A, title XVII, § 1717(b)(2)](https://www.govinfo.gov/link/plaw/118/public/31), Dec. 22, 2023, [137 Stat. 655](https://www.govinfo.gov/link/statute/137/655).)*
+
+## Notes
+
+Editorial Notes
+Codification Another section 505 was renumbered section 500e of this title.
+Amendments 2023—Pub. L. 118–31, § 1717(b)(2)(A), struck out “Regular Space Force,” after “Regular Marine Corps,” wherever appearing. Subsec. (e). Pub. L. 118–31, § 1717(b)(2)(B), added subsec. (e). 2021—Pub. L. 116–283 substituted “Regular Marine Corps, Regular Space Force,” for “Regular Marine Corps,” wherever appearing. 2008—Subsec. (d)(2), (3)(A). Pub. L. 110–417 substituted “eight years” for “six years”. 2006—Subsec. (a). Pub. L. 109–163, § 543, in first sentence, substituted “forty-two years of age” for “thirty-five years of age”. Subsec. (c). Pub. L. 109–163, § 544, substituted “eight years” for “six years”. 1996—Subsec. (d). Pub. L. 104–201 amended subsec. (d) generally. Prior to amendment, subsec. (d) read as follows: “The Secretary concerned may accept reenlistments in the Regular Army, Regular Navy, Regular Air Force, Regular Marine Corps, or Regular Coast Guard, as the case may be, for period of at least two but not more than six years. No enlisted member is entitled to be reenlisted for a period that would expire before the end of his current enlistment.” 1983—Subsecs. (c), (d). Pub. L. 98–94 substituted “at least two but not more than six years” for “two, three, four, five, or six years”. 1978—Subsecs. (d), (e). Pub. L. 95–485 redesignated subsec. (e) as (d). Former subsec. (d), which provided that in the Regular Army female persons may be enlisted only in the Women’s Army Corps, was struck out. 1974—Subsec. (a). Pub. L. 93–290, § 1, struck out provisions which prohibited the Secretary from accepting original enlistments from female persons less than 18 years of age, and which required consent of the parent or guardian for an original enlistment of a female person under 21 years of age. Subsec. (c). Pub. L. 93–290, § 2, substituted provisions permitting the Secretary to accept original enlistments of persons for the duration of their minority or for a period of two, three, four, five, or six years, for provisions which limited the Secretary to accept original enlistments from male persons for the duration of their minority or for a period of two, three, four, five, or six years, and from female persons for a period of two, three, four, five, or six years.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of authorities, functions, personnel, and assets of the Coast Guard, including the authorities and functions of the Secretary of Transportation relating thereto, to the Department of Homeland Security, and for treatment of related references, see sections 468(b), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.

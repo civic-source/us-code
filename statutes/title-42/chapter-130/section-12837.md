@@ -3,9 +3,9 @@ title: "Section 12837 - Interstate agreements"
 usc_title: 42
 usc_section: "12837"
 chapter: 130
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 12837"
-generated_at: "2026-11-23T21:26:33.558Z"
+generated_at: "2026-11-29T16:08:23.875Z"
 status: "active"
 ---
 

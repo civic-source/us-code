@@ -3,9 +3,9 @@ title: "Section 6102 - State marine casualty reporting system"
 usc_title: 46
 usc_section: "6102"
 chapter: 61
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 6102"
-generated_at: "2026-11-23T21:26:37.073Z"
+generated_at: "2026-11-29T16:08:26.982Z"
 status: "active"
 ---
 
@@ -26,3 +26,11 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 536](https://www.govinfo.gov/link/statute/97/536); [Pub. L. 98–557, § 7(b)(2)](https://www.govinfo.gov/link/plaw/98/public/557), Oct. 30, 1984, [98 Stat. 2862](https://www.govinfo.gov/link/statute/98/2862).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 6102 46:1486 Section 6102(a) requires the Secretary to prescribe regulations for a uniform State marine casualty reporting system for vessels. The Secretary may limit the scope and types of casualties to be investigated and reported by the State. It also requires the State to submit to the Secretary reports, information, and statistics on casualties reported to the State. Subsection (b) requires the Secretary to analyze the information that is received from the State. It also prohibits the Secretary from disclosing the information, proceeding against any person based on this information, or otherwise using the information, if the State cannot use the information in the same way.
+Editorial Notes
+Amendments 1984—Subsec. (a). Pub. L. 98–557 inserted provisions relating to alcohol as a contributing factor to the casualty.
+Statutory Notes and Related Subsidiaries
+Plan To Increase Marine Casualty Reporting Pub. L. 104–324, title III, § 314(a), Oct. 19, 1996, 110 Stat. 3922, provided that: “Not later than one year after enactment of this Act [Oct. 19, 1996], the Secretary of Transportation shall, in consultation with appropriate State agencies, submit to the Committee on Resources [now Committee on Natural Resources] of the House of Representatives and the Committee on Commerce, Science, and Transportation of the Senate a plan to increase reporting of vessel accidents to appropriate State law enforcement officials.”

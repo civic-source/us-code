@@ -3,9 +3,9 @@ title: "Section 608 - Absent uniformed services voters and overseas voters"
 usc_title: 18
 usc_section: "608"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 608"
-generated_at: "2026-11-23T21:25:43.975Z"
+generated_at: "2026-11-29T16:07:41.101Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 99–410, title II, § 202(a)](https://www.govinfo.gov/link/plaw/99/public/410), Aug. 28, 1986, [100 Stat. 929](https://www.govinfo.gov/link/statute/100/929).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Uniformed and Overseas Citizens Absentee Voting Act, referred to in text, is Pub. L. 99–410, Aug. 28, 1986, 100 Stat. 924, which was formerly classified principally to subchapter I–G (§ 1973ff et seq.) of chapter 20 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering in Title 52, Voting and Elections, and is now classified principally to chapter 203 (§ 20301 et seq.) of Title 52. For complete classification of this Act to the Code, see Tables.
+Prior Provisions A prior section 608, acts June 25, 1948, ch. 645, 62 Stat. 723; Feb. 7, 1972, Pub. L. 92–225, title II, § 203, 86 Stat. 9; Oct. 15, 1974, Pub. L. 93–443, title I, § 101(a), (b), 88 Stat. 1263, 1266, set limitations on campaign contributions and expenditures, prior to repeal by Pub. L. 94–283, title II, § 201(a), May 11, 1976, 90 Stat. 496. See section 30116 of Title 52, Voting and Elections.
+Statutory Notes and Related Subsidiaries
+Effective Date Section applicable with respect to elections taking place after Dec. 31, 1987, see section 204 of Pub. L. 99–410, set out as a note under section 20301 of Title 52, Voting and Elections.

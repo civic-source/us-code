@@ -3,9 +3,9 @@ title: "Section 1442 - Federal officers or agencies sued or prosecuted"
 usc_title: 28
 usc_section: "1442"
 chapter: 89
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1442"
-generated_at: "2026-11-23T21:26:01.089Z"
+generated_at: "2026-11-29T16:07:57.705Z"
 status: "active"
 ---
 
@@ -23,12 +23,18 @@ status: "active"
   - **(3)** prevented the escape of any individual who the officer reasonably believed to have committed, or was about to commit, in the presence of the officer, a crime of violence that resulted in, or was likely to result in, death or serious bodily injury.
 - **(d)** In this section, the following definitions apply:
   - **(1)** The terms “civil action” and “criminal prosecution” include any proceeding (whether or not ancillary to another proceeding) to the extent that in such proceeding a judicial order, including a subpoena for testimony or documents, is sought or issued. If removal is sought for a proceeding described in the previous sentence, and there is no other basis for removal, only that proceeding may be removed to the district court.
-  - **(2)** The term “crime of violence” has the meaning given that term in section 16 of title 18 .
+  - **(2)** The term “crime of violence” has the meaning given that term in section 16 of title 18.
   - **(3)** The term “law enforcement officer” means any employee described in subparagraph (A), (B), or (C) of section 8401(17) of title 5 and any special agent in the Diplomatic Security Service of the Department of State.
-  - **(4)** The term “serious bodily injury” has the meaning given that term in section 1365 of title 18 .
-  - **(5)** The term “State” includes the District of Columbia, United States territories and insular possessions, and Indian country (as defined in section 1151 of title 18 ).
+  - **(4)** The term “serious bodily injury” has the meaning given that term in section 1365 of title 18.
+  - **(5)** The term “State” includes the District of Columbia, United States territories and insular possessions, and Indian country (as defined in section 1151 of title 18).
   - **(6)** The term “State court” includes the Superior Court of the District of Columbia, a court of a United States territory or insular possession, and a tribal court.
 
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 938](https://www.govinfo.gov/link/statute/62/938); [Pub. L. 104–317, title II, § 206(a)](https://www.govinfo.gov/link/plaw/104/public/317), Oct. 19, 1996, [110 Stat. 3850](https://www.govinfo.gov/link/statute/110/3850); [Pub. L. 112–51, § 2(a)](https://www.govinfo.gov/link/plaw/112/public/51), (b), Nov. 9, 2011, [125 Stat. 545](https://www.govinfo.gov/link/statute/125/545); [Pub. L. 112–239, div. A, title X, § 1087](https://www.govinfo.gov/link/plaw/112/public/239), Jan. 2, 2013, [126 Stat. 1969](https://www.govinfo.gov/link/statute/126/1969).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., §§ 76 and 77 (Mar. 3, 1911, ch. 231, §§ 33, 34, 36 Stat. 1097, 1098; Aug. 23, 1916, ch. 399, 39 Stat. 532). Section consolidates sections 76 and 77 of title 28, U.S.C., 1940 ed. The revised subsection (a)(1) is extended to apply to all officers and employees of the United States or any agency thereof. Section 76 of title 28, U.S.C., 1940 ed., was limited to revenue officers engaged in the enforcement of the criminal or revenue laws. The procedural provisions of section 76 of title 28, U.S.C., 1940 ed., are incorporated in sections 1446 and 1447 of this title. (See reviser’s notes under those sections.) Changes were made in phraseology.
+Editorial Notes
+Amendments 2013—Subsecs. (c), (d). Pub. L. 112–239 added subsecs. (c) and (d) and struck out former subsec. (c) which read as follows: “As used in subsection (a), the terms ‘civil action’ and ‘criminal prosecution’ include any proceeding (whether or not ancillary to another proceeding) to the extent that in such proceeding a judicial order, including a subpoena for testimony or documents, is sought or issued. If removal is sought for a proceeding described in the previous sentence, and there is no other basis for removal, only that proceeding may be removed to the district court.” 2011—Subsec. (a). Pub. L. 112–51, § 2(a)(1), inserted “that is” after “or criminal prosecution”, “and that is” after “in a State court”, and “or directed to” after “against” in introductory provisions. Subsec. (a)(1). Pub. L. 112–51, § 2(b)(1), substituted “capacity, for or relating to” for “capacity for” and struck out “sued” after “thereof,”. Subsec. (a)(3), (4). Pub. L. 112–51, § 2(b)(2), inserted “or relating to” after “for”. Subsec. (c). Pub. L. 112–51, § 2(a)(2), added subsec. (c). 1996—Pub. L. 104–317, § 206(a)(1), inserted “or agencies” after “officers” in section catchline. Subsec. (a). Pub. L. 104–317, § 206(a)(2), struck out “persons” after “following” in introductory provisions and substituted “The United States or any agency thereof or any officer (or any person acting under that officer) of the United States or of any agency thereof, sued in an official or individual capacity for any act under color of such office” for “Any officer of the United States or any agency thereof, or person acting under him, for any act under color of such office” in par. (1).

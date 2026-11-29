@@ -3,9 +3,9 @@ title: "Section 85 - Suspension, revocation, and refusal to renew licenses; hear
 usc_title: 7
 usc_section: "85"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 85"
-generated_at: "2026-11-23T21:25:27.879Z"
+generated_at: "2026-11-29T16:07:25.964Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Secretary may refuse to renew, or may suspend or revoke, any license issued 
 ## Source Credit
 
 *(Aug. 11, 1916, ch. 313, pt. B, § 9, [39 Stat. 485](https://www.govinfo.gov/link/statute/39/485); Aug. 1, 1956, ch. 812, [70 Stat. 780](https://www.govinfo.gov/link/statute/70/780); [Pub. L. 90–487, § 1](https://www.govinfo.gov/link/plaw/90/public/487), Aug. 15, 1968, [82 Stat. 765](https://www.govinfo.gov/link/statute/82/765); [Pub. L. 94–582, § 11](https://www.govinfo.gov/link/plaw/94/public/582), Oct. 21, 1976, [90 Stat. 2879](https://www.govinfo.gov/link/statute/90/2879); [Pub. L. 103–156, § 12(h)](https://www.govinfo.gov/link/plaw/103/public/156), Nov. 24, 1993, [107 Stat. 1528](https://www.govinfo.gov/link/statute/107/1528); [Pub. L. 103–354, title II, § 293(a)(7)](https://www.govinfo.gov/link/plaw/103/public/354), Oct. 13, 1994, [108 Stat. 3237](https://www.govinfo.gov/link/statute/108/3237).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Pub. L. 103–354 substituted “Secretary” for “Administrator” wherever appearing. 1993—Pub. L. 103–156, which directed amendment of “Section 9” by substituting “or has used the license” for “or has used his license” and “instructions issued to the licensee” for “instructions issued to him”, without specifying the name of the Act being amended, was executed to this section, which is section 9 of the United States Grain Standards Act, to reflect the probable intent of Congress. 1976—Pub. L. 94–582 substituted “Administrator” for “Secretary” wherever appearing and “inspected or weighed or supervised the weighing of” for “inspected” in two places and authorized summary revocation of licenses based on conviction of prescribed offenses. 1968—Pub. L. 90–487 substituted provisions authorizing the suspension, revocation, and refusal of renewal of licenses by the Secretary, for provisions setting out the penalties for violations of this chapter. 1956—Act Aug. 1, 1956, provided penalties for persons who knowingly sample grain improperly and for persons who knowingly or willfully cause or attempt to cause the issuance of a false grade certificate by deceptive loading, handling, or sampling of grain, or any other means.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1976 Amendment Amendment by Pub. L. 94–582 effective 30 days after Oct. 21, 1976, see section 27 of Pub. L. 94–582, as amended, set out as a note under section 74 of this title.
+Effective Date of 1968 Amendment For effective date of amendment by Pub. L. 90–487, see section 2 of Pub. L. 90–487, set out as a note under section 78 of this title.

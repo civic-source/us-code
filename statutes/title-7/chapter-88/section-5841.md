@@ -3,18 +3,18 @@ title: "Section 5841 - Establishment, purpose, and functions of National Genetic
 usc_title: 7
 usc_section: "5841"
 chapter: 88
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 5841"
-generated_at: "2026-11-23T21:25:28.370Z"
+generated_at: "2026-11-29T16:07:26.531Z"
 status: "active"
 ---
 
 # § 5841. Establishment, purpose, and functions of National Genetic Resources Program
 
-- **(a)** The Secretary of Agriculture shall provide for a National Genetic Resources Program.
-- **(b)** The program is established for the purpose of maintaining and enhancing a program providing for the collection, preservation, and dissemination of genetic material of importance to American food and agriculture production.
-- **(c)** The program shall be administered by the Secretary through the Agricultural Research Service.
-- **(d)** The Secretary, acting through the program, shall—
+- **(a)** In general The Secretary of Agriculture shall provide for a National Genetic Resources Program.
+- **(b)** Purpose The program is established for the purpose of maintaining and enhancing a program providing for the collection, preservation, and dissemination of genetic material of importance to American food and agriculture production.
+- **(c)** Administration The program shall be administered by the Secretary through the Agricultural Research Service.
+- **(d)** Functions The Secretary, acting through the program, shall—
   - **(1)** provide for the collection, classification, preservation, and dissemination of genetic material of importance to the food and agriculture sectors of the United States;
   - **(2)** conduct research on the genetic materials collected and on methods for storage and preservation of those materials;
   - **(3)** coordinate the activities of the program with similar activities occurring domestically;
@@ -26,3 +26,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 101–624, title XVI, § 1632](https://www.govinfo.gov/link/plaw/101/public/624), Nov. 28, 1990, [104 Stat. 3744](https://www.govinfo.gov/link/statute/104/3744); [Pub. L. 104–127, title VIII, § 832(a)](https://www.govinfo.gov/link/plaw/104/public/127), Apr. 4, 1996, [110 Stat. 1168](https://www.govinfo.gov/link/statute/110/1168); [Pub. L. 115–334, title VII, § 7205(a)](https://www.govinfo.gov/link/plaw/115/public/334), Dec. 20, 2018, [132 Stat. 4803](https://www.govinfo.gov/link/statute/132/4803).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Subsec. (d)(6), (7). Pub. L. 115–334 added par. (6) and redesignated former par. (6) as (7). 1996—Subsec. (d)(4). Pub. L. 104–127 added par. (4) and struck out former par. (4) which read as follows: “make available upon request, without charge and without regard to the country from which such request originates, the genetic material which the program assembles;”.

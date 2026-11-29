@@ -3,9 +3,9 @@ title: "Section 1016 - Administration"
 usc_title: 30
 usc_section: "1016"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 1016"
-generated_at: "2026-11-23T21:26:00.414Z"
+generated_at: "2026-11-29T16:07:55.849Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Administration of this chapter shall be under the principles of multiple use of 
 ## Source Credit
 
 *([Pub. L. 91–581, § 17](https://www.govinfo.gov/link/plaw/91/public/581), Dec. 24, 1970, [84 Stat. 1571](https://www.govinfo.gov/link/statute/84/1571); [Pub. L. 109–58, title II, § 236(17)](https://www.govinfo.gov/link/plaw/109/public/58), Aug. 8, 2005, [119 Stat. 672](https://www.govinfo.gov/link/statute/119/672).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2005—Pub. L. 109–58 inserted section catchline.

@@ -3,9 +3,9 @@ title: "Section 3515 - Administrative powers"
 usc_title: 44
 usc_section: "3515"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 3515"
-generated_at: "2026-11-23T21:26:18.432Z"
+generated_at: "2026-11-29T16:08:14.169Z"
 status: "active"
 ---
 
@@ -16,4 +16,13 @@ Upon the request of the Director, each agency (other than an independent regulat
 
 ## Source Credit
 
-*(Added [Pub. L. 104–13, § 2](https://www.govinfo.gov/link/plaw/104/public/13), May 22, 1995, [109 Stat. 182](https://www.govinfo.gov/link/statute/109/182); amended [Pub. L. 106–398, § 1 [[div. A]](https://www.govinfo.gov/link/plaw/106/public/398), title X, § 1064(b)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–275.)*
+*(Added [Pub. L. 104–13, § 2](https://www.govinfo.gov/link/plaw/104/public/13), May 22, 1995, [109 Stat. 182](https://www.govinfo.gov/link/statute/109/182); amended [Pub. L. 106–398, § 1 \[\[div. A\]](https://www.govinfo.gov/link/plaw/106/public/398), title X, § 1064(b)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–275.)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3515, added Pub. L. 96–511, § 2(a), Dec. 11, 1980, 94 Stat. 2824, related to availability of agency services, personnel, and facilities prior to the general amendment of this chapter by Pub. L. 104–13.
+Amendments 2000—Pub. L. 106–398 substituted “subchapter” for “chapter”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2000 Amendment Amendment by Pub. L. 106–398 effective 30 days after Oct. 30, 2000, see section 1 [[div. A], title X, § 1065] of Pub. L. 106–398, Oct. 30, 2000, 114 Stat. 1654, formerly set out as an Effective Date note under former section 3531 of this title.
+Effective Date Section effective Oct. 1, 1995, except as otherwise provided, see section 4(a) of Pub. L. 104–13, set out as a note under section 3501 of this title.

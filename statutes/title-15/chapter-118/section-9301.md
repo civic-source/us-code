@@ -3,24 +3,29 @@ title: "Section 9301 - National coordinating entity for sustainable chemistry"
 usc_title: 15
 usc_section: "9301"
 chapter: 118
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 9301"
-generated_at: "2026-11-23T21:25:40.140Z"
+generated_at: "2026-11-29T16:07:38.586Z"
 status: "active"
 ---
 
 # § 9301. National coordinating entity for sustainable chemistry
 
-- **(a)** Not later than 180 days after January 1, 2021 , the Director of the Office of Science and Technology Policy shall convene an interagency entity (referred to in this chapter as the “Entity”) under the National Science and Technology Council with the responsibility to coordinate Federal programs and activities in support of sustainable chemistry, including those described in sections 9303 and 9304 of this title.
-- **(b)** In convening the Entity, the Director of the Office of Science and Technology Policy shall consider overlap and possible coordination with existing committees, subcommittees, or other groups of the National Science and Technology Council, such as—
+- **(a)** Establishment Not later than 180 days after January 1, 2021, the Director of the Office of Science and Technology Policy shall convene an interagency entity (referred to in this chapter as the “Entity”) under the National Science and Technology Council with the responsibility to coordinate Federal programs and activities in support of sustainable chemistry, including those described in sections 9303 and 9304 of this title.
+- **(b)** Coordination with existing groups In convening the Entity, the Director of the Office of Science and Technology Policy shall consider overlap and possible coordination with existing committees, subcommittees, or other groups of the National Science and Technology Council, such as—
   - **(1)** the Committee on Environment;
   - **(2)** the Committee on Technology;
   - **(3)** the Committee on Science; or
   - **(4)** related groups or subcommittees.
-- **(c)** The Entity shall be co-chaired by the Director of the Office of Science and Technology Policy and a representative from the Environmental Protection Agency, the National Institute of Standards and Technology, the National Science Foundation, or the Department of Energy, as selected by the Director of the Office of Science and Technology Policy.
-- **(d)** The Entity shall include representatives, including subject matter experts, from the Environmental Protection Agency, the National Institute of Standards and Technology, the National Science Foundation, the Department of Energy, the Department of Agriculture, the Department of Defense, the National Institutes of Health, the Centers for Disease Control and Prevention, the Food and Drug Administration, and other related Federal agencies, as appropriate.
-- **(e)** The Entity shall terminate on the date that is 10 years after January 1, 2021 .
+- **(c)** Co-chairs The Entity shall be co-chaired by the Director of the Office of Science and Technology Policy and a representative from the Environmental Protection Agency, the National Institute of Standards and Technology, the National Science Foundation, or the Department of Energy, as selected by the Director of the Office of Science and Technology Policy.
+- **(d)** Agency participation The Entity shall include representatives, including subject matter experts, from the Environmental Protection Agency, the National Institute of Standards and Technology, the National Science Foundation, the Department of Energy, the Department of Agriculture, the Department of Defense, the National Institutes of Health, the Centers for Disease Control and Prevention, the Food and Drug Administration, and other related Federal agencies, as appropriate.
+- **(e)** Termination The Entity shall terminate on the date that is 10 years after January 1, 2021.
 
 ## Source Credit
 
 *([Pub. L. 116–283, div. A, title II, § 261](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3497](https://www.govinfo.gov/link/statute/134/3497).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsec. (a), was in the original “this subtitle”, meaning subtitle E (§§ 261–267) of title II of Pub. L. 116–283, div. A, Jan. 1, 2021, 134 Stat. 3497, which is classified principally to this chapter. For complete classification of subtitle E to the Code, see Tables.

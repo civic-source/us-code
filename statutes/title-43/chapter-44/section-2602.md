@@ -3,9 +3,9 @@ title: "Section 2602 - Cooperative agreements with other agencies or private own
 usc_title: 43
 usc_section: "2602"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 2602"
-generated_at: "2026-11-23T21:26:19.897Z"
+generated_at: "2026-11-29T16:08:13.856Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of the Interior is authorized, in his discretion, to make cooperat
 ## Source Credit
 
 *(Aug. 28, 1937, ch. 876, title I, § 2, [50 Stat. 874](https://www.govinfo.gov/link/statute/50/874).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 1181b of this title prior to editorial reclassification and renumbering as this section.

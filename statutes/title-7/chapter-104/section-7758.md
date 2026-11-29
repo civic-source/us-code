@@ -3,17 +3,25 @@ title: "Section 7758 - Repeal of superseded laws"
 usc_title: 7
 usc_section: "7758"
 chapter: 104
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 7758"
-generated_at: "2026-11-23T21:25:28.448Z"
+generated_at: "2026-11-29T16:07:26.633Z"
 status: "active"
 ---
 
 # § 7758. Repeal of superseded laws
 
-- **(a)**
-- **(c)** Regulations issued under the authority of a provision of law repealed by subsection (a) 1 1 See Codification note below. shall remain in effect until such time as the Secretary issues a regulation under section 7754 of this title that supersedes the earlier regulation.
+- **(a)** , (b) Omitted
+- **(c)** Effect on regulations Regulations issued under the authority of a provision of law repealed by subsection (a) 1 1 See Codification note below. shall remain in effect until such time as the Secretary issues a regulation under section 7754 of this title that supersedes the earlier regulation.
 
 ## Source Credit
 
 *([Pub. L. 106–224, title IV, § 438](https://www.govinfo.gov/link/plaw/106/public/224), June 20, 2000, [114 Stat. 454](https://www.govinfo.gov/link/statute/114/454).)*
+
+## Notes
+
+1 See Codification note below.
+Editorial Notes
+Codification Section is comprised of section 438 of Pub. L. 106–224. Subsec. (a) of section 438 of Pub. L. 106–224 amended section 7759 of this title and repealed sections 148, 148a, 148c to 148f, 149, 150, 150a to 150g, 150aa to 150jj, 151 to 154, 156 to 164, 164a, 167, 1651 to 1656, and 2801 to 2813 of this title, and provisions set out as notes under sections 147a, 150, 150aa, 151, and 1651 of this title. Subsec. (b) of section 438 amended section 129a of Title 21, Food and Drugs.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of functions of the Secretary of Agriculture relating to agricultural import and entry inspection activities under this chapter to the Secretary of Homeland Security, and for treatment of related references, see sections 231, 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.

@@ -3,9 +3,9 @@ title: "Section 376 - Return of land donations not needed"
 usc_title: 43
 usc_section: "376"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 376"
-generated_at: "2026-11-23T21:26:19.758Z"
+generated_at: "2026-11-29T16:08:13.667Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Where real property or any interest therein heretofore has been, or hereafter sh
 ## Source Credit
 
 *(Dec. 5, 1924, ch. 4, § 4, subsec. Q, [43 Stat. 704](https://www.govinfo.gov/link/statute/43/704).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Definitions The definitions in section 371 of this title apply to this section.

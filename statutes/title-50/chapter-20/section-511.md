@@ -3,9 +3,9 @@ title: "Section 511 - Joint development of unitary plan for construction of faci
 usc_title: 50
 usc_section: "511"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 511"
-generated_at: "2026-11-23T21:26:38.906Z"
+generated_at: "2026-11-29T16:08:28.743Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Administrator of the National Aeronautics and Space Administration (hereinaf
 ## Source Credit
 
 *(Oct. 27, 1949, ch. 766, title I, § 101, [63 Stat. 936](https://www.govinfo.gov/link/statute/63/936); [Pub. L. 85–568, title III, § 301(d)(1)](https://www.govinfo.gov/link/plaw/85/public/568), (2), July 29, 1958, [72 Stat. 433](https://www.govinfo.gov/link/statute/72/433); [Pub. L. 106–391, title III, § 312(1)](https://www.govinfo.gov/link/plaw/106/public/391), Oct. 30, 2000, [114 Stat. 1594](https://www.govinfo.gov/link/statute/114/1594).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2000—Pub. L. 106–391 substituted “transsonic, supersonic, and hypersonic” for “transsonic and supersonic”. 1958—Pub. L. 85–568 substituted “The Administrator of the National Aeronautics and Space Administration (hereinafter referred to as the ‘Administrator’)” for “The National Advisory Committee for Aeronautics (hereinafter referred to as the ‘Committee’)”, and “Administrator” for “Committee” in second sentence.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1958 Amendment Pub. L. 85–568, title III, § 301(e), July 29, 1958, 72 Stat. 433, provided that: “This section [amending this section and sections 512, 513, and 515 of this title, section 22–1 of former Title 5, and sections 2302 and 2303 of Title 10, Armed Forces, and enacting provisions set out as a note under section 2472 of Title 42, The Public Health and Welfare] shall take effect ninety days after the date of the enactment of this Act [July 29, 1958], or on any earlier date on which the Administrator [of the National Aeronautics and Space Administration] shall determine, and announce by proclamation published in the Federal Register, that the Administration has been organized and is prepared to discharge the duties and exercise the powers conferred upon it by this Act.”
+Short Title Act Oct. 27, 1949, ch. 766, title I, § 106, 63 Stat. 937, provided that: “This title [enacting this subchapter] may be cited as the ‘Unitary Wind Tunnel Plan Act of 1949’.” Act Oct. 27, 1949, ch. 766, title II, § 205, 63 Stat. 938, provided that: “This title [enacting subchapter II of this chapter] may be cited as the ‘Air Engineering Development Center Act of 1949’.”

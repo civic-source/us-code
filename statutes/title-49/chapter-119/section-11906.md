@@ -3,9 +3,9 @@ title: "Section 11906 - General criminal penalty when specific penalty not provi
 usc_title: 49
 usc_section: "11906"
 chapter: 119
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 11906"
-generated_at: "2026-11-23T21:26:40.681Z"
+generated_at: "2026-11-29T16:08:30.897Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ When another criminal penalty is not provided under this chapter, a rail carrier
 ## Source Credit
 
 *(Added [Pub. L. 104–88, title I, § 102(a)](https://www.govinfo.gov/link/plaw/104/public/88), Dec. 29, 1995, [109 Stat. 852](https://www.govinfo.gov/link/statute/109/852); amended [Pub. L. 105–102, § 2(7)](https://www.govinfo.gov/link/plaw/105/public/102), Nov. 20, 1997, [111 Stat. 2204](https://www.govinfo.gov/link/statute/111/2204).)*
+
+## Notes
+
+Historical and Revision Notes
+Pub. L. 105–102 This amends 49:11906 to correct an erroneous cross-reference.
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 11914 of this title prior to the general amendment of this subtitle by Pub. L. 104–88, § 102(a). A prior section 11906, Pub. L. 95–473, Oct. 17, 1978, 92 Stat. 1459, related to evasion of regulation of motor carriers and brokers, prior to the general amendment of this subtitle by Pub. L. 104–88, § 102(a). See section 14906 of this title.
+Amendments 1997—Pub. L. 105–102 substituted “violation of this part” for “violation of this title”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1996, except as otherwise provided in Pub. L. 104–88, see section 2 of Pub. L. 104–88, set out as a note under section 1301 of this title.

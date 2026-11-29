@@ -3,9 +3,9 @@ title: "Section 505 - Sale of duplicate plates"
 usc_title: 44
 usc_section: "505"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 505"
-generated_at: "2026-11-23T21:26:18.379Z"
+generated_at: "2026-11-29T16:08:14.102Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Director of the Government Publishing Office shall sell, under regulations o
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1244](https://www.govinfo.gov/link/statute/82/1244); [Pub. L. 94–553, § 105(a)(1)](https://www.govinfo.gov/link/plaw/94/public/553), Oct. 19, 1976, [90 Stat. 2599](https://www.govinfo.gov/link/statute/90/2599); [Pub. L. 113–235, div. H, title I, § 1301(c)(1)](https://www.govinfo.gov/link/plaw/113/public/235), Dec. 16, 2014, [128 Stat. 2537](https://www.govinfo.gov/link/statute/128/2537).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 58 (Jan. 12, 1895, ch. 23, § 52, 28 Stat. 608).
+Editorial Notes
+Amendments 2014—Pub. L. 113–235 substituted “Director of the Government Publishing Office” for “Public Printer”. 1976—Pub. L. 94–553 struck out provision that a publication could not be copyrighted if it was reprinted from additional or duplicate plates purchased from the Government from which Government publications had been printed or if it was reprinted from other Government publications.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1976 Amendment Amendment by Pub. L. 94–553 effective Jan. 1, 1978, see section 102 of Pub. L. 94–553, set out as an Effective Date note preceding section 101 of Title 17, Copyrights.

@@ -3,9 +3,9 @@ title: "Section 3506 - Copies of laws"
 usc_title: 46
 usc_section: "3506"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 3506"
-generated_at: "2026-11-23T21:26:37.050Z"
+generated_at: "2026-11-29T16:08:26.957Z"
 status: "active"
 ---
 
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 520](https://www.govinfo.gov/link/statute/97/520).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 3506 46:492 Section 3506 requires the master of a passenger vessel to keep on board a copy of subtitle II of title 46, U.S.C. Copies of the subtitle shall be provided by the Secretary at reasonable cost.

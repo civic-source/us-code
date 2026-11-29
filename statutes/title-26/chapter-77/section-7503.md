@@ -3,9 +3,9 @@ title: "Section 7503 - Time for performance of acts where last day falls on Satu
 usc_title: 26
 usc_section: "7503"
 chapter: 77
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 7503"
-generated_at: "2026-11-23T21:26:06.976Z"
+generated_at: "2026-11-29T16:08:02.547Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ When the last day prescribed under authority of the internal revenue laws for pe
 ## Source Credit
 
 *(Aug. 16, 1954, ch. 736, 68A Stat. 896; [Pub. L. 94–455, title XIX, § 1906(b)(13)(A)](https://www.govinfo.gov/link/plaw/94/public/455), Oct. 4, 1976, [90 Stat. 1834](https://www.govinfo.gov/link/statute/90/1834).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1976—Pub. L. 94–455 struck out “or his delegate” after “Secretary”.
+Statutory Notes and Related Subsidiaries
+Applicability of This Section for Purposes of Section 10222(b) of Pub. L. 100–203 Pub. L. 100–647, title VI, § 6278, Nov. 10, 1988, 102 Stat. 3754, provided that: “Section 7503 of the 1986 Code shall apply for purposes of determining whether any disposition meets the requirements of section 10222(b)(2)(B) of the Revenue Act of 1987 [Pub. L. 100–203, set out as a note under section 301 of this title]. If any disposition meets the requirements of such section by reason of the preceding sentence, for all purposes of the 1986 Code, such disposition shall be deemed to have occurred on December 31, 1988.”

@@ -1,13 +1,19 @@
 ---
-title: "Section 1446h - Repealed. Pub. L. 104–127, title I, § 171(b)(2)(H) , Apr. 4, 1996 , 110 Stat. 938"
+title: "Section 1446h - Repealed. Pub. L. 104–127, title I, § 171(b)(2)(H), Apr. 4, 1996, 110 Stat. 938"
 usc_title: 7
 usc_section: "1446h"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1446h"
-generated_at: "2026-11-23T21:25:28.087Z"
+generated_at: "2026-11-29T16:07:26.177Z"
 status: "repealed"
 ---
 
-# §§ 1446f to 1446h. Repealed. Pub. L. 104–127, title I, § 171(b)(2)(H) , Apr. 4, 1996 , 110 Stat. 938
+# §§ 1446f to 1446h. Repealed. Pub. L. 104–127, title I, § 171(b)(2)(H), Apr. 4, 1996, 110 Stat. 938
 
+
+## Notes
+
+Section 1446f, act Oct. 31, 1949, ch. 792, title II, § 205, as added Nov. 28, 1990, Pub. L. 101–624, title VII, § 701(2), 104 Stat. 3457; amended Nov. 5, 1990, Pub. L. 101–508, title I, § 1105(a), 104 Stat. 1388–3; Dec. 13, 1991, Pub. L. 102–237, title I, § 110, 105 Stat. 1829; Aug. 10, 1993, Pub. L. 103–66, title I, § 1108, 107 Stat. 325, related to loans and payments for oilseeds for 1991 through 1995 marketing years.
+Section 1446g, act Oct. 31, 1949, ch. 792, title II, § 206, as added Nov. 28, 1990, Pub. L. 101–624, title IX, § 901(2), 104 Stat. 3478; amended Nov. 5, 1990, Pub. L. 101–508, title I, § 1105(c), 104 Stat. 1388–5; Dec. 13, 1991, Pub. L. 102–237, title I, § 111(a), 105 Stat. 1829; Aug. 10, 1993, Pub. L. 103–66, title I, § 1107(a), 107 Stat. 324, related to sugar price support for 1991 through 1997 crops.
+Section 1446h, act Oct. 31, 1949, ch. 792, title II, § 207, as added Nov. 28, 1990, Pub. L. 101–624, title X, § 1001, 104 Stat. 3488; amended Nov. 5, 1990, Pub. L. 101–508, title I, § 1105(d), 104 Stat. 1388–5; Aug. 10, 1993, Pub. L. 103–66, title I, § 1110, 107 Stat. 326, related to honey price support for the 1991 through 1998 crops of honey.

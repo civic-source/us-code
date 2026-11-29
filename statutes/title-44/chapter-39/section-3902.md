@@ -3,9 +3,9 @@ title: "Section 3902 - Appointment of Inspector General; supervision; removal; p
 usc_title: 44
 usc_section: "3902"
 chapter: 39
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 3902"
-generated_at: "2026-11-23T21:26:18.446Z"
+generated_at: "2026-11-29T16:08:14.184Z"
 status: "active"
 ---
 
@@ -29,3 +29,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 100–504, title II, § 202](https://www.govinfo.gov/link/plaw/100/public/504), Oct. 18, 1988, [102 Stat. 2530](https://www.govinfo.gov/link/statute/102/2530); amended [Pub. L. 113–235, div. H, title I, § 1301(c)(1)](https://www.govinfo.gov/link/plaw/113/public/235), Dec. 16, 2014, [128 Stat. 2537](https://www.govinfo.gov/link/statute/128/2537); [Pub. L. 116–94, div. P, title XVI, § 1602(c)(1)](https://www.govinfo.gov/link/plaw/116/public/94), Dec. 20, 2019, [133 Stat. 3211](https://www.govinfo.gov/link/statute/133/3211).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2019—Pub. L. 116–94, § 1602(c)(1)(A), inserted “; pay; limits on bonuses; counsel” after “removal” in section catchline. Subsec. (b). Pub. L. 116–94, § 1602(c)(1)(B), added subsec. (b) and struck out former subsec. (b) which read as follows: “The Inspector General may be removed from office by the Director of the Government Publishing Office. The Director of the Government Publishing Office shall, promptly upon such removal, communicate in writing the reasons for any such removal to each House of the Congress.” Subsecs. (c) to (e). Pub. L. 116–94, § 1602(c)(1)(C), added subsecs. (c) to (e). 2014—Pub. L. 113–235 substituted “Director of the Government Publishing Office” for “Public Printer” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 180 days after Oct. 18, 1988, see section 206 of 100–504, set out as a note under section 3901 of this title.

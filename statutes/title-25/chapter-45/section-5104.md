@@ -3,9 +3,9 @@ title: "Section 5104 - Exchanges of land"
 usc_title: 25
 usc_section: "5104"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 5104"
-generated_at: "2026-11-23T21:25:54.717Z"
+generated_at: "2026-11-29T16:07:50.339Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ For the purpose of effecting land consolidations between Indians and non-Indians
 ## Source Credit
 
 *(Aug. 10, 1939, ch. 662, § 2, [53 Stat. 1351](https://www.govinfo.gov/link/statute/53/1351).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 463e of this title prior to editorial reclassification and renumbering as this section.

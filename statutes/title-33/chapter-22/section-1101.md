@@ -3,9 +3,9 @@ title: "Section 1101 - Congressional declaration of policy and objectives"
 usc_title: 33
 usc_section: "1101"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 1101"
-generated_at: "2026-11-23T21:26:11.355Z"
+generated_at: "2026-11-29T16:08:06.612Z"
 status: "active"
 ---
 
@@ -25,3 +25,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 89–454, title I, § 2](https://www.govinfo.gov/link/plaw/89/public/454), June 17, 1966, [80 Stat. 203](https://www.govinfo.gov/link/statute/80/203).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title of 2021 Amendment Pub. L. 116–289, § 1, Jan. 5, 2021, 134 Stat. 4886, provided that: “This Act [enacting subchapter III of this chapter] may be cited as the ‘Young Fishermen’s Development Act’.”
+Short Title Section 1 of title I of Pub. L. 89–454, as renumbered and amended by Pub. L. 89–688, § 2(a), Oct. 15, 1966, 80 Stat. 1001, provided that: “This title [enacting this subchapter] may be cited as the ‘Marine Resources and Engineering Development Act of 1966’.”

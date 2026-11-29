@@ -3,9 +3,9 @@ title: "Section 19157 - Merit review"
 usc_title: 42
 usc_section: "19157"
 chapter: 163
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 19157"
-generated_at: "2026-11-23T21:26:33.875Z"
+generated_at: "2026-11-29T16:08:24.138Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Nothing in this part may be construed as altering any intellectual or broader im
 ## Source Credit
 
 *([Pub. L. 117–167, div. B, title V, § 10508](https://www.govinfo.gov/link/plaw/117/public/167), Aug. 9, 2022, [136 Stat. 1613](https://www.govinfo.gov/link/statute/136/1613).)*
+
+## Notes
+
+Editorial Notes
+References in Text This part, referred to in text, was in the original “this subtitle”, meaning subtitle A (§§ 10501–10510) of title V of div. B of Pub. L. 117–167, Aug. 9, 2022, 136 Stat. 1609, which is classified principally to this part. For complete classification of subtitle A to the Code, see Tables.

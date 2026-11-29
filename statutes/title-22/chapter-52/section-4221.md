@@ -3,9 +3,9 @@ title: "Section 4221 - Depositions and notarial acts; perjury"
 usc_title: 22
 usc_section: "4221"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4221"
-generated_at: "2026-11-23T21:25:58.637Z"
+generated_at: "2026-11-29T16:07:53.779Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Every secretary of embassy or legation and consular officer is authorized, whene
 ## Source Credit
 
 *(R.S. § 1750; Apr. 5, 1906, ch. 1366, § 3, [34 Stat. 100](https://www.govinfo.gov/link/statute/34/100); [Pub. L. 103–415, § 1(mm)(2)](https://www.govinfo.gov/link/plaw/103/public/415), Oct. 25, 1994, [108 Stat. 4304](https://www.govinfo.gov/link/statute/108/4304); [Pub. L. 105–277, div. G](https://www.govinfo.gov/link/plaw/105/public/277), subdiv. B, title XXII, § 2222(c)(1), Oct. 21, 1998, [112 Stat. 2681–818](https://www.govinfo.gov/link/statute/112/2681).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, probably means the act of Aug. 18, 1856, ch. 127, 11 Stat. 52. That act was incorporated into the Revised Statutes as R.S. §§ 208, 211, 1674 to 1676, 1680, 1685 to 1687, 1689, 1690, 1692, 1695, 1697, 1699, 1700, 1701, 1703, 1706, 1708, 1711, 1713, 1715, 1718, 1719, 1730, 1731, 1735, 1738 to 1741, 1743 to 1748, 1750 to 1752, 4207, 4213, 4580, 4581, 4583, and 4584. For complete classification of those sections of the Revised Statutes to the Code, see Tables.
+Codification R.S. § 1750 derived from act Aug. 18, 1856, ch. 127, § 24, 11 Stat. 61. Reference to “commercial agency” was omitted in view of the abolition of the grade of commercial agent by act Apr. 5, 1906. Section was not enacted as part of the Foreign Service Act of 1980 which comprises this chapter. Section was formerly classified to section 1203 of this title, and prior thereto to section 131 of this title.
+Amendments 1998—Pub. L. 105–277 inserted after first sentence “At any post, port, or place where there is no consular officer, the Secretary of State may authorize any other officer or employee of the United States Government who is a United States citizen serving overseas, including any contract employee of the United States Government, to perform such acts, and any such contractor so authorized shall not be considered to be a consular officer.” 1994—Pub. L. 103–415, which directed amendment of section 24 of the Act of August 18, 1856 (11 Stat. 61, 22 U.S.C. 4221) by inserting at end “Pursuant to such regulations as the Secretary of State may prescribe, the Secretary may designate any other employee of the Department of State who is a citizen of the United States to perform any notarial function authorized to be performed by a consular officer of the United States under this Act.”, was executed to this section, which is section 1750 of the Revised Statutes, to reflect the probable intent of Congress. Section 24 of the Act of Aug. 18, 1856, was restated in section 1750 of the Revised Statutes and repealed by section 5596 of the Revised Statutes.

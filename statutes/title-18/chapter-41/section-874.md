@@ -3,9 +3,9 @@ title: "Section 874 - Kickbacks from public works employees"
 usc_title: 18
 usc_section: "874"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 874"
-generated_at: "2026-11-23T21:25:44.000Z"
+generated_at: "2026-11-29T16:07:41.125Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, by force, intimidation, or threat of procuring dismissal from employmen
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 740](https://www.govinfo.gov/link/statute/62/740); [Pub. L. 103–322, title XXXIII, § 330016(1)(K)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on section 276b of title 40, U.S.C., 1940 ed., Public Buildings, Property, and Works (June 13, 1934, ch. 482, § 1, 48 Stat. 948). Slight changes of phraseology were made.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $5,000”.

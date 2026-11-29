@@ -3,9 +3,9 @@ title: "Section 16463 - Authorization of appropriations"
 usc_title: 42
 usc_section: "16463"
 chapter: 149
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 16463"
-generated_at: "2026-11-23T21:26:33.744Z"
+generated_at: "2026-11-29T16:08:24.017Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ There are authorized to be appropriated such funds as may be necessary to carry 
 ## Source Credit
 
 *([Pub. L. 109–58, title XII, § 1276](https://www.govinfo.gov/link/plaw/109/public/58), Aug. 8, 2005, [119 Stat. 978](https://www.govinfo.gov/link/statute/119/978).)*
+
+## Notes
+
+Editorial Notes
+References in Text This part, referred to in text, was in the original “this subtitle”, meaning subtitle F (§§ 1261–1277) of title XII of Pub. L. 109–58, Aug. 8, 2005, 119 Stat. 972, which enacted this part, amended sections 824 and 824m of Title 16, Conservation, repealed chapter 2C (§ 79 et seq.) of Title 15, Commerce and Trade, and section 825q of Title 16, and enacted provisions set out as notes under sections 15801 and 16451 of this title. For complete classification of subtitle F to the Code, see Short Title note set out under section 15801 of this title and Tables.

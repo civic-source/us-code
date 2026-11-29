@@ -3,9 +3,9 @@ title: "Section 3506 - Public inspection"
 usc_title: 7
 usc_section: "3506"
 chapter: 66
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 3506"
-generated_at: "2026-11-23T21:25:28.338Z"
+generated_at: "2026-11-29T16:07:26.485Z"
 status: "active"
 ---
 

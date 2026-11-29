@@ -1,13 +1,17 @@
 ---
-title: "Section 99 - Repealed. July 28, 1953, ch. 251 , title I, § 101, 67 Stat. 208"
+title: "Section 99 - Repealed. July 28, 1953, ch. 251, title I, § 101, 67 Stat. 208"
 usc_title: 21
 usc_section: "99"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 99"
-generated_at: "2026-11-23T21:25:55.955Z"
+generated_at: "2026-11-29T16:07:51.116Z"
 status: "repealed"
 ---
 
-# § 99. Repealed. July 28, 1953, ch. 251 , title I, § 101, 67 Stat. 208
+# § 99. Repealed. July 28, 1953, ch. 251, title I, § 101, 67 Stat. 208
 
+
+## Notes
+
+Section, act Aug. 31, 1951, ch. 374, title I, § 101, 65 Stat. 229, related to reimbursement for excess expenses of meat inspection.

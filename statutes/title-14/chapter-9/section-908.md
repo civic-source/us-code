@@ -3,9 +3,9 @@ title: "Section 908 - Long-term lease authority for lighthouse property"
 usc_title: 14
 usc_section: "908"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 908"
-generated_at: "2026-11-23T21:25:35.387Z"
+generated_at: "2026-11-29T16:07:33.895Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 107–295, title IV, § 417(a)](https://www.govinfo.gov/link/plaw/107/public/295), Nov. 25, 2002, [116 Stat. 2122](https://www.govinfo.gov/link/statute/116/2122), § 672a; amended [Pub. L. 113–281, title II, § 208(b)](https://www.govinfo.gov/link/plaw/113/public/281), Dec. 18, 2014, [128 Stat. 3026](https://www.govinfo.gov/link/statute/128/3026); [Pub. L. 115–232, div. C, title XXXV](https://www.govinfo.gov/link/plaw/115/public/232), §§ 3531(c)(4), 3533(e), Aug. 13, 2018, [132 Stat. 2320](https://www.govinfo.gov/link/statute/132/2320), 2321; renumbered § 908 and amended [Pub. L. 115–282, title I](https://www.govinfo.gov/link/plaw/115/public/282), §§ 107(b), 123(b)(2), Dec. 4, 2018, [132 Stat. 4205](https://www.govinfo.gov/link/statute/132/4205), 4240.)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Pub. L. 115–282, § 107(b), renumbered section 672a of this title as this section. Subsec. (a). Pub. L. 115–232 substituted “Commandant” for “Commandant of the Coast Guard” and “Section 1302 of title 40” for “Section 321 of chapter 314 of the Act of June 30, 1932 (40 U.S.C. 303b)”. Subsec. (b). Pub. L. 115–282, § 123(b)(2), substituted “section 2946” for “section 687”. 2014—Subsec. (b). Pub. L. 113–281 substituted “the fund established under section 687” for “the Treasury”.

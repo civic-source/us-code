@@ -3,9 +3,9 @@ title: "Section 50916 - Disclosing information"
 usc_title: 51
 usc_section: "50916"
 chapter: 509
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "51 U.S.C. § 50916"
-generated_at: "2026-11-23T21:26:42.553Z"
+generated_at: "2026-11-29T16:08:33.370Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Secretary of Transportation, an officer or employee of the United States Gov
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 70114 | 49 App.:2608(c). | Oct. 30, 1984 , Pub. L. 98–575, § 9(c) , 98 Stat. 3059 . |
+| 70114 | 49 App.:2608(c). | Oct. 30, 1984, Pub. L. 98–575, § 9(c), 98 Stat. 3059. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,9 @@ Pub. L. 98–575, § 9(c)
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(e)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1340](https://www.govinfo.gov/link/statute/108/1340), § 70114 of title 49; renumbered § 70114 then § 50916 of title 51 and amended [Pub. L. 111–314, § 4(d)(2)](https://www.govinfo.gov/link/plaw/111/public/314), (3)(P), (5)(S), Dec. 18, 2010, [124 Stat. 3440–3442](https://www.govinfo.gov/link/statute/124/3440).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 70114 49 App.:2608(c). Oct. 30, 1984, Pub. L. 98–575, § 9(c), 98 Stat. 3059. The words “data or” are omitted as surplus. The words “the head of” and “executive” are added for consistency in the revised title and with other titles of the United States Code.
+Editorial Notes
+Amendments 2010—Pub. L. 111–314, § 4(d)(5)(S), substituted “section 50907(b)” for “section 70106(b)”. Pub. L. 111–314, § 4(d)(2), (3)(P), successively renumbered section 70114 of title 49 and section 70114 of this title as this section.

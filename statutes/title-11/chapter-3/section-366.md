@@ -3,9 +3,9 @@ title: "Section 366 - Utility service"
 usc_title: 11
 usc_section: "366"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 366"
-generated_at: "2026-11-23T21:25:34.906Z"
+generated_at: "2026-11-29T16:07:33.533Z"
 status: "active"
 ---
 
@@ -35,3 +35,15 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 95–598](https://www.govinfo.gov/link/plaw/95/public/598), Nov. 6, 1978, [92 Stat. 2578](https://www.govinfo.gov/link/statute/92/2578); [Pub. L. 98–353, title III, § 443](https://www.govinfo.gov/link/plaw/98/public/353), July 10, 1984, [98 Stat. 373](https://www.govinfo.gov/link/statute/98/373); [Pub. L. 109–8, title IV, § 417](https://www.govinfo.gov/link/plaw/109/public/8), Apr. 20, 2005, [119 Stat. 108](https://www.govinfo.gov/link/statute/119/108); [Pub. L. 116–260, div. FF, title X, § 1001(h)](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 3221](https://www.govinfo.gov/link/statute/134/3221).)*
+
+## Notes
+
+Historical and Revision Notes
+legislative statements Section 366 of the House amendment represents a compromise between comparable provisions contained in H.R. 8200 as passed by the House and the Senate amendment. Subsection (a) is modified so that the applicable date is the date of the order for relief rather than the date of the filing of the petition. Subsection (b) contains a similar change but is otherwise derived from section 366(b) of the Senate amendment, with the exception that a time period for continued service of 20 days rather than 10 days is adopted.
+senate report no. 95–989 This section gives debtors protection from a cut-off of service by a utility because of the filing of a bankruptcy case. This section is intended to cover utilities that have some special position with respect to the debtor, such as an electric company, gas supplier, or telephone company that is a monopoly in the area so that the debtor cannot easily obtain comparable service from another utility. The utility may not alter, refuse, or discontinue service because of the nonpayment of a bill that would be discharged in the bankruptcy case. Subsection (b) protects the utility company by requiring the trustee or the debtor to provide, within ten days, adequate assurance of payment for service provided after the date of the petition.
+Editorial Notes
+Amendments 2020—Subsec. (d). Pub. L. 116–260, § 1001(h)(2), struck out subsec. (d) which read as follows: “Notwithstanding any other provision of this section, a utility may not alter, refuse, or discontinue service to a debtor who does not furnish adequate assurance of payment under this section if the debtor— “(1) is an individual; “(2) makes a payment to the utility for any debt owed to the utility for service provided during the 20-day period beginning on the date of the order for relief; and “(3) after the date on which the 20-day period beginning on the date of the order for relief ends, makes a payment to the utility for services provided during the pendency of case when such a payment becomes due.” Pub. L. 116–260, § 1001(h)(1), added subsec. (d). 2005—Subsec. (a). Pub. L. 109–8, § 417(1), substituted “subsections (b) and (c)” for “subsection (b)”. Subsec. (c). Pub. L. 109–8, § 417(2), added subsec. (c). 1984—Subsec. (a). Pub. L. 98–353 inserted “of the commencement of a case under this title or” after “basis”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2020 Amendment Pub. L. 116–260, div. FF, title X, § 1001(h)(2), Dec. 27, 2020, 134 Stat. 3221, provided that the amendment made by section 1001(h)(2) is effective on the date that is 1 year after Dec. 27, 2020.
+Effective Date of 2005 Amendment Amendment by Pub. L. 109–8 effective 180 days after Apr. 20, 2005, and not applicable with respect to cases commenced under this title before such effective date, except as otherwise provided, see section 1501 of Pub. L. 109–8, set out as a note under section 101 of this title.
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–353 effective with respect to cases filed 90 days after July 10, 1984, see section 552(a) of Pub. L. 98–353, set out as a note under section 101 of this title.

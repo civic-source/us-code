@@ -3,51 +3,39 @@ title: "Section 4816 - National technology and industrial base: periodic defense
 usc_title: 10
 usc_section: "4816"
 chapter: 382
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 4816"
-generated_at: "2026-11-23T21:25:32.789Z"
+generated_at: "2026-11-29T16:07:31.441Z"
 status: "active"
 ---
 
 # § 4816. National technology and industrial base: periodic defense capability assessments
 
-- **(a)** Each fiscal year, the Secretary of Defense shall prepare selected assessments of the capability of the national technology and industrial base to attain the national security objectives set forth in section 4811(a) of this title . The Secretary of Defense shall prepare such assessments in consultation with the Secretary of Commerce and the Secretary of Energy.
-- **(b)** The Secretary of Defense shall ensure that technology and industrial capability assessments—
+- **(a)** Periodic Assessment.— Each fiscal year, the Secretary of Defense shall prepare selected assessments of the capability of the national technology and industrial base to attain the national security objectives set forth in section 4811(a) of this title. The Secretary of Defense shall prepare such assessments in consultation with the Secretary of Commerce and the Secretary of Energy.
+- **(b)** Assessment Process.— The Secretary of Defense shall ensure that technology and industrial capability assessments—
   - **(1)** describe sectors or capabilities, their underlying infrastructure and processes;
   - **(2)** analyze present and projected financial performance of industries supporting the sectors or capabilities in the assessment;
   - **(3)** determine the extent to which the requirements associated with defense acquisition programs can be satisfied by the present and projected performance capacities of industries supporting the sectors or capabilities in the assessment, evaluate the reasons for any variance from applicable preceding determinations, and identify the extent to which those industries are comprised of only one potential source in the national technology and industrial base or have multiple potential sources;
   - **(4)** determine the extent to which the requirements associated with defense acquisition programs can be satisfied by the present and projected performance capacities of industries that do not actively support Department of Defense acquisition programs and identify the barriers to the participation of those industries;
   - **(5)** identify technological and industrial capabilities and processes for which there is potential for the national industrial and technology base not to be able to support the achievement of national security objectives; and
-  - **(6)** consider the effects of the termination of major defense acquisition programs (as the term is defined in section 4201 of this title ) in the previous fiscal year on the sectors and capabilities in the assessment.
-- **(c)** Each assessment under subsection (a) shall include a separate discussion and presentation regarding the extent to which the national technology and industrial base is dependent on items for which the source of supply, manufacture, or technology is outside of the United States and Canada and for which there is no immediately available source in the United States or Canada. The discussion and presentation regarding foreign dependency shall—
+  - **(6)** consider the effects of the termination of major defense acquisition programs (as the term is defined in section 4201 of this title) in the previous fiscal year on the sectors and capabilities in the assessment.
+- **(c)** Assessment of Extent of Dependency on Foreign Source Items.— Each assessment under subsection (a) shall include a separate discussion and presentation regarding the extent to which the national technology and industrial base is dependent on items for which the source of supply, manufacture, or technology is outside of the United States and Canada and for which there is no immediately available source in the United States or Canada. The discussion and presentation regarding foreign dependency shall—
   - **(1)** identify cases that pose an unacceptable risk of foreign dependency, as determined by the Secretary; and
   - **(2)** present actions being taken or proposed to be taken to remedy the risk posed by the cases identified under paragraph (1), including efforts to develop a domestic source for the item in question.
-- **(d)** Each assessment under subsection (a) shall include an examination of the extent to which the national technology and industrial base is affected by foreign boycotts. If it is determined that a foreign boycott (other than a boycott addressed in a previous assessment) is subjecting the national technology and industrial base to significant harm, the assessment shall include a separate discussion and presentation regarding that foreign boycott that shall, at a minimum—
+- **(d)** Assessment of Extent of Effects of Foreign Boycotts.— Each assessment under subsection (a) shall include an examination of the extent to which the national technology and industrial base is affected by foreign boycotts. If it is determined that a foreign boycott (other than a boycott addressed in a previous assessment) is subjecting the national technology and industrial base to significant harm, the assessment shall include a separate discussion and presentation regarding that foreign boycott that shall, at a minimum—
   - **(1)** identify the sectors that are subject to such harm;
   - **(2)** describe the harm resulting from such boycott; and
   - **(3)** identify actions necessary to minimize the effects of such boycott on the national technology and industrial base.
-- **(e)** The Secretary of Defense shall ensure that consideration of the technology and industrial base assessments is integrated into the overall budget, acquisition, and logistics support decision processes of the Department of Defense.
-
-Periodic Assessment
-
-Assessment Process
-
-Assessment of Extent of Dependency on Foreign Source Items
-
-Assessment of Extent of Effects of Foreign Boycotts
-
-Integrated Process
-
-Pilot Program Required
-
-Authorities
-
-Activities
-
-Termination
-
-Briefing Required
+- **(e)** Integrated Process.— The Secretary of Defense shall ensure that consideration of the technology and industrial base assessments is integrated into the overall budget, acquisition, and logistics support decision processes of the Department of Defense.
 
 ## Source Credit
 
 *(Added [Pub. L. 102–484, div. D, title XLII, § 4215](https://www.govinfo.gov/link/plaw/102/public/484), Oct. 23, 1992, [106 Stat. 2667](https://www.govinfo.gov/link/statute/106/2667), § 2505; amended [Pub. L. 103–35, title II, § 201(g)(7)](https://www.govinfo.gov/link/plaw/103/public/35), May 31, 1993, [107 Stat. 100](https://www.govinfo.gov/link/statute/107/100); [Pub. L. 104–201, div. A, title VIII, § 829(c)(1)](https://www.govinfo.gov/link/plaw/104/public/201), Sept. 23, 1996, [110 Stat. 2612](https://www.govinfo.gov/link/statute/110/2612); [Pub. L. 111–23, title III, § 303(b)](https://www.govinfo.gov/link/plaw/111/public/23), May 22, 2009, [123 Stat. 1731](https://www.govinfo.gov/link/statute/123/1731); [Pub. L. 111–383, div. A, title VIII, § 895(c)](https://www.govinfo.gov/link/plaw/111/public/383), Jan. 7, 2011, [124 Stat. 4314](https://www.govinfo.gov/link/statute/124/4314); [Pub. L. 112–239, div. A, title XVI, § 1602](https://www.govinfo.gov/link/plaw/112/public/239), Jan. 2, 2013, [126 Stat. 2062](https://www.govinfo.gov/link/statute/126/2062); [Pub. L. 114–92, div. A, title VIII, § 876](https://www.govinfo.gov/link/plaw/114/public/92), Nov. 25, 2015, [129 Stat. 941](https://www.govinfo.gov/link/statute/129/941); renumbered § 4816 and amended [Pub. L. 116–283, div. A, title XVIII](https://www.govinfo.gov/link/plaw/116/public/283), §§ 1867(b), (d)(4), 1883(b)(2), Jan. 1, 2021, [134 Stat. 4281](https://www.govinfo.gov/link/statute/134/4281), 4282, 4294; [Pub. L. 118–159, div. A, title XVII, § 1701(a)(41)](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 2206](https://www.govinfo.gov/link/statute/138/2206); [Pub. L. 119–60, div. A, title XVII, § 1701(a)(30)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1209](https://www.govinfo.gov/link/statute/139/1209).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2025—Subsec. (b)(6). Pub. L. 119–60 inserted closing parenthesis after “this title”. 2024—Subsec. (b)(6). Pub. L. 118–159, which directed substitution of “section 4201 of this title” for “section 2430 of this title) or major automated information systems (as defined in section 2445a of this title)”, was executed by making the substitution for “section 2430 of this title) or major automated information system programs (as defined in section 2445a of this title)” to reflect the probable intent of Congress. 2021—Pub. L. 116–283, § 1867(b), renumbered section 2505 of this title as this section. Subsec. (a). Pub. L. 116–283, § 1867(d)(4), substituted “section 4811(a)” for “section 2501(a)”. Subsec. (b)(6). Pub. L. 116–283, § 1883(b)(2), which directed that each reference in the text of title 10 to a section that was redesignated by title XVIII of Pub. L. 116–283, as such section was in effect before the redesignation, be amended by striking such reference and inserting a reference to the appropriate redesignated section, was not executed with respect to “section 2430”, which was redesignated as multiple sections. 2015—Subsec. (b)(3) to (6). Pub. L. 114–92 added pars. (3) and (4) and redesignated former pars. (3) and (4) as (5) and (6), respectively. 2013—Subsecs. (d), (e). Pub. L. 112–239 added subsec. (d) and redesignated former subsec. (d) as (e). 2011—Subsec. (b)(4). Pub. L. 111–383 inserted “or major automated information system programs (as defined in section 2445a of this title)” after “section 2430 of this title)”. 2009—Subsec. (b)(4). Pub. L. 111–23 added par. (4). 1996—Pub. L. 104–201 reenacted section catchline without change and amended text generally. Prior to amendment, text consisted of subsecs. (a) to (d) providing for National Defense Technology and Industrial Base Council to prepare, at least annually through fiscal year 1997 and biennially thereafter, a comprehensive assessment of capability of the national technology and industrial base to attain national security objectives. 1993—Pub. L. 103–35 substituted “capability” for “capabilty” in section catchline.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2021 Amendment Amendment by Pub. L. 116–283 effective Jan. 1, 2022, with additional provisions for delayed implementation and applicability of existing law, see section 1801(d) of Pub. L. 116–283, set out as a note preceding section 3001 of this title.
+Pilot Program on Strengthening the Defense Industrial and Innovation Base Pub. L. 115–91, div. A, title XVII, § 1711, Dec. 12, 2017, 131 Stat. 1811, as amended by Pub. L. 116–283, div. A, title II, § 213(c), Jan. 1, 2021, 134 Stat. 3457, provided that: “(a) Pilot Program Required.— The Secretary of Defense shall carry out a pilot program to assess the feasibility and advisability of increasing the capability of the defense industrial base and the defense innovation base to support— “(1) development, prototyping, and manufacturing production needs to meet military requirements; and “(2) development, prototyping, and manufacturing of emerging defense and commercial technologies. “(b) Authorities.— The Secretary shall carry out the pilot program under the following: “(1) [Former] Chapters 137 and 139 and sections 2371, 2371b, and 2373 of title 10, United States Code [now 10 U.S.C. 4021, 4022, 4023]. “(2) [Former] Section 230 of the John S. McCain National Defense Authorization Act for Fiscal Year 2019 (Public Law 115–232; 10 U.S.C. 2358 note [now 10 U.S.C. 4061 note prec.]). “(3) Such other legal authorities as the Secretary considers applicable to carrying out the pilot program. “(c) Activities.— Activities under the pilot program may include the following: “(1) Use of contracts, grants, or other transaction authorities to support development, prototyping, and manufacturing capabilities in small- and medium-sized manufacturers. “(2) Purchases of goods or equipment for testing and certification purposes. “(3) Incentives, including purchase commitments and cost sharing with nongovernmental sources, for the private sector to develop capabilities in areas of national security interest. “(4) Issuing loans or providing loan guarantees to small- and medium-sized companies to support manufacturing and production capabilities in areas of national security interest. “(5) Giving awards to third party entities to support investments in small- and medium-sized companies working in areas of national security interest, including debt and equity investments that would benefit missions of the Department of Defense. “(6) Such other activities as the Secretary determines necessary. “(d) Termination.— The pilot program shall terminate on December 31, 2026. “(e) Briefing Required.— No later than January 31, 2027, the Secretary of Defense shall provide a briefing to the Committees on Armed Services in the Senate and the House of Representatives on the results of the pilot program.”

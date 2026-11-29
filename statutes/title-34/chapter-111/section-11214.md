@@ -3,9 +3,9 @@ title: "Section 11214 - Grants to private entities; staffing"
 usc_title: 34
 usc_section: "11214"
 chapter: 111
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 11214"
-generated_at: "2026-11-23T21:26:09.706Z"
+generated_at: "2026-11-29T16:08:05.665Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ Nothing in this subchapter shall be construed to deny grants to private entities
 ## Source Credit
 
 *([Pub. L. 93–415, title III, § 314](https://www.govinfo.gov/link/plaw/93/public/415), Sept. 7, 1974, [88 Stat. 1131](https://www.govinfo.gov/link/statute/88/1131); [Pub. L. 98–473, title II, § 654](https://www.govinfo.gov/link/plaw/98/public/473), Oct. 12, 1984, [98 Stat. 2123](https://www.govinfo.gov/link/statute/98/2123); renumbered § 317 and amended [Pub. L. 100–690, title VII](https://www.govinfo.gov/link/plaw/100/public/690), §§ 7271(c)(4), 7275(a), Nov. 18, 1988, [102 Stat. 4453](https://www.govinfo.gov/link/statute/102/4453), 4457; renumbered § 314 and amended [Pub. L. 102–586, § 3(e)](https://www.govinfo.gov/link/plaw/102/public/586), (g)(2)(D), Nov. 4, 1992, [106 Stat. 5022](https://www.govinfo.gov/link/statute/106/5022), 5025.)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 5714 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Prior Provisions A prior section 314 of Pub. L. 93–415 was classified to section 5712b of Title 42, The Public Health and Welfare, prior to repeal by Pub. L. 102–586. Section 315 of title III of Pub. L. 93–415, as added Pub. L. 100–690, title VII, § 7277, Nov. 18, 1988, 102 Stat. 4457, related to authority of the Secretary to make grants for research, demonstration, and service projects, and was classified to section 5712c of Title 42, prior to repeal by Pub. L. 102–586. Section 316 of title III of Pub. L. 93–415, as added Pub. L. 103–322, title IV, § 40155, Sept. 13, 1994, 108 Stat. 1922, related to grants for prevention of sexual abuse and exploitation, and was classified to section 5712d of Title 42, prior to repeal by Pub. L. 109–162. A prior section 316 of Pub. L. 93–415 was renumbered section 313 of Pub. L. 93–415 and is classified to section 11213 of this title. Another prior section 316 of Pub. L. 93–415 was renumbered section 372 of Pub. L. 93–415 and is classified to section 11272 of this title. Another prior section 316 of Pub. L. 93–415 was renumbered section 382 of Pub. L. 93–415 and is classified to section 11274 of this title.
+Amendments 1992—Pub. L. 102–586, § 3(e), substituted “subchapter” for “part” wherever appearing and inserted “and the programs, projects, and activities they carry out under this subchapter” after “center” and “under this subchapter” before period at end. 1988—Pub. L. 100–690, § 7271(c)(4), substituted “runaway and homeless youth center” for “runaway center”. 1984—Pub. L. 98–473 amended section catchline and substituted “private entities” for “nonprofit private agencies” and “center” for “house” in text.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1988 Amendment Amendment by Pub. L. 100–690 effective Oct. 1, 1988, see section 7296(a) of Pub. L. 100–690, set out as a note under section 11101 of this title.
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–473 effective Oct. 12, 1984, see section 670(a) of Pub. L. 98–473, set out as a note under section 11101 of this title.

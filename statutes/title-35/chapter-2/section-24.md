@@ -3,9 +3,9 @@ title: "Section 24 - Subpoenas, witnesses"
 usc_title: 35
 usc_section: "24"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "35 U.S.C. § 24"
-generated_at: "2026-11-23T21:26:08.598Z"
+generated_at: "2026-11-29T16:08:04.281Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ The clerk of any United States court for the district wherein testimony is to be
 ## Source Credit
 
 *(July 19, 1952, ch. 950, [66 Stat. 795](https://www.govinfo.gov/link/statute/66/795); [Pub. L. 93–596, § 1](https://www.govinfo.gov/link/plaw/93/public/596), Jan. 2, 1975, [88 Stat. 1949](https://www.govinfo.gov/link/statute/88/1949).)*
+
+## Notes
+
+Historical and Revision Notes Based on Title 35, U.S.C., 1946 ed., §§ 54, 55 and 56 (R.S. 4906, amended Feb. 18, 1922, ch. 58, § 7, 42 Stat. 389, 391–2; R.S. 4907; R.S. 4908). Three sections of the existing statute are combined with some changes in language and placed in part 1 since they apply to trade-mark cases in the Patent Office as well as to patent cases. Reference to a repealed statute in the first paragraph is replaced by reference to the Federal Rules of Civil Procedure and certain rules are made applicable.
+Editorial Notes
+References in Text The Federal Rules of Civil Procedure, referred to in text, are set out in the Appendix to Title 28, Judiciary and Judicial Procedure.
+Amendments 1975—Pub. L. 93–596 substituted “Patent and Trademark Office” for “Patent Office” in two places.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1975 Amendment Amendment by Pub. L. 93–596 effective Jan. 2, 1975, see section 4 of Pub. L. 93–596, set out as a note under section 1111 of Title 15, Commerce and Trade.

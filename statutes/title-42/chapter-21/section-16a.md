@@ -3,18 +3,27 @@ title: "Section 16a - Short title; purpose; definition"
 usc_title: 42
 usc_section: "16a"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 16a"
-generated_at: "2026-11-23T21:26:32.292Z"
+generated_at: "2026-11-29T16:08:22.835Z"
 status: "active"
 ---
 
 # § 2000e–16a. Short title; purpose; definition
 
-- **(a)** Sections 2000e–16a to 2000e–16c of this title may be cited as the “Government Employee Rights Act of 1991”.
-- **(b)** The purpose of sections 2000e–16a to 2000e–16c of this title is to provide procedures to protect the rights of certain government employees, with respect to their public employment, to be free of discrimination on the basis of race, color, religion, sex, national origin, age, or disability.
-- **(c)** For purposes of sections 2000e–16a to 2000e–16c of this title, the term “violation” means a practice that violates section 2000e–16b(a) of this title .
+- **(a)** Short title Sections 2000e–16a to 2000e–16c of this title may be cited as the “Government Employee Rights Act of 1991”.
+- **(b)** Purpose The purpose of sections 2000e–16a to 2000e–16c of this title is to provide procedures to protect the rights of certain government employees, with respect to their public employment, to be free of discrimination on the basis of race, color, religion, sex, national origin, age, or disability.
+- **(c)** “Violation” defined For purposes of sections 2000e–16a to 2000e–16c of this title, the term “violation” means a practice that violates section 2000e–16b(a) of this title.
 
 ## Source Credit
 
 *([Pub. L. 102–166, title III, § 301](https://www.govinfo.gov/link/plaw/102/public/166), Nov. 21, 1991, [105 Stat. 1088](https://www.govinfo.gov/link/statute/105/1088); [Pub. L. 103–283, title III, § 312(f)(1)](https://www.govinfo.gov/link/plaw/103/public/283), July 22, 1994, [108 Stat. 1446](https://www.govinfo.gov/link/statute/108/1446); [Pub. L. 104–1, title V, § 504(a)(1)](https://www.govinfo.gov/link/plaw/104/public/1), Jan. 23, 1995, [109 Stat. 40](https://www.govinfo.gov/link/statute/109/40).)*
+
+## Notes
+
+Editorial Notes
+References in Text Sections 2000e–16a to 2000e–16c of this title, referred to in text, was in the original “this title”, meaning title III of Pub. L. 102–166, which is classified generally to sections 2000e–16a to 2000e–16c of this title. For complete classification of title III to the Code, see Tables.
+Codification Section was enacted as part of the Government Employee Rights Act of 1991, and not as part of the Civil Rights Act of 1964, title VII of which comprises this subchapter. Section was formerly classified to section 1201 of Title 2, The Congress.
+Amendments 1995—Pub. L. 104–1 amended section generally, substituting “rights of certain government employees” for “right of Senate and other government employees” in subsec. (b) and striking out definitions of “Senate employee” and “head of employing office” in subsec. (c). 1994—Subsec. (c)(1)(B) to (D). Pub. L. 103–283, which directed the amendment of subsec. (c) by striking out subpar. (B), redesignating subpars. (C) and (D) as (B) and (C), respectively, and striking out “or (B)” after “described in subparagraph (A)” in subpars. (B) and (C), was executed by making the amendment to subsec. (c)(1) to reflect the probable intent of Congress. Prior to amendment, subpar. (B) read as follows: “any employee of the Architect of the Capitol who is assigned to the Senate Restaurants or to the Superintendent of the Senate Office Buildings;”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Nov. 21, 1991, except as otherwise provided, see section 402 of Pub. L. 102–166, set out as an Effective Date of 1991 Amendment note under section 1981 of this title.

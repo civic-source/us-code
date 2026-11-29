@@ -3,9 +3,9 @@ title: "Section 945 - Continuing jurisdiction and closing of the case"
 usc_title: 11
 usc_section: "945"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 945"
-generated_at: "2026-11-23T21:25:34.946Z"
+generated_at: "2026-11-29T16:07:33.577Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 95–598](https://www.govinfo.gov/link/plaw/95/public/598), Nov. 6, 1978, [92 Stat. 2625](https://www.govinfo.gov/link/statute/92/2625); [Pub. L. 98–353, title III, § 498](https://www.govinfo.gov/link/plaw/98/public/353), July 10, 1984, [98 Stat. 384](https://www.govinfo.gov/link/statute/98/384).)*
+
+## Notes
+
+Historical and Revision Notes
+senate report no. 95–989 Section 948 [enacted as section 945] permits the court to retain jurisdiction over the case to ensure successful execution of the plan. The provision is the same as that found in section 96(e) of Chapter 9 of the present Act [section 416(e) of former title 11].
+Editorial Notes
+Amendments 1984—Subsec. (a). Pub. L. 98–353 substituted “implementation” for “execution”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–353 effective with respect to cases filed 90 days after July 10, 1984, see section 552(a) of Pub. L. 98–353, set out as a note under section 101 of this title.

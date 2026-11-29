@@ -3,17 +3,25 @@ title: "Section 7302 - Post-employment notification"
 usc_title: 5
 usc_section: "7302"
 chapter: 73
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 7302"
-generated_at: "2026-11-23T21:25:23.338Z"
+generated_at: "2026-11-29T16:07:21.462Z"
 status: "active"
 ---
 
 # § 7302. Post-employment notification
 
-- **(a)** Not later than the effective date of the amendments made by section 1106 of the National Defense Authorization Act for Fiscal Year 2004, 1 1 See References in Text note below. or 180 days after the date of the enactment of that Act, whichever is later, the Office of Personnel Management shall, in consultation with the Attorney General and the Office of Government Ethics, promulgate regulations requiring that each Executive branch agency notify any employee of that agency who is subject to the provisions of section 207(c)(1) of title 18 , as a result of the amendment to section 207(c)(2)(A)(ii) of that title by that Act.
-- **(b)** The regulations shall require that notice be given before, or as part of, the action that affects the employee’s coverage under section 207(c)(1) of title 18 , by virtue of the provisions of section 207(c)(2)(A)(ii) of that title, and again when employment or service in the covered position is terminated.
+- **(a)** Not later than the effective date of the amendments made by section 1106 of the National Defense Authorization Act for Fiscal Year 2004,1 1 See References in Text note below. or 180 days after the date of the enactment of that Act, whichever is later, the Office of Personnel Management shall, in consultation with the Attorney General and the Office of Government Ethics, promulgate regulations requiring that each Executive branch agency notify any employee of that agency who is subject to the provisions of section 207(c)(1) of title 18, as a result of the amendment to section 207(c)(2)(A)(ii) of that title by that Act.
+- **(b)** The regulations shall require that notice be given before, or as part of, the action that affects the employee’s coverage under section 207(c)(1) of title 18, by virtue of the provisions of section 207(c)(2)(A)(ii) of that title, and again when employment or service in the covered position is terminated.
 
 ## Source Credit
 
 *(Added [Pub. L. 108–136, div. A, title XI, § 1125(b)(2)](https://www.govinfo.gov/link/plaw/108/public/136), Nov. 24, 2003, [117 Stat. 1639](https://www.govinfo.gov/link/statute/117/1639).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text The effective date of the amendments made by section 1106 of the National Defense Authorization Act for Fiscal Year 2004, referred to in subsec. (a), probably means the effective date of the amendments made by section 1125 of the National Defense Authorization Act for Fiscal Year 2004, Pub. L. 108–136, which enacted this section. Pub. L. 108–136 does not contain a section 1106, and the provisions appearing in section 1106 of H.R. 1588, the National Defense Authorization Act for Fiscal Year 2004, as passed by the House of Representatives on May 22, 2003, were contained in section 1125 of Pub. L. 108–136. For effective date of amendments made by section 1125 of Pub. L. 108–136, see section 1125(c) of Pub. L. 108–136, set out as an Effective Date of 2003 Amendment note under section 5304 of this title. The date of the enactment of that Act, referred to in subsec. (a), is the date of enactment of the National Defense Authorization Act for Fiscal Year 2004, Pub. L. 108–136, which was approved Nov. 24, 2003.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on first day of first pay period beginning on or after Jan. 1, 2004, see section 1125(c)(1) of Pub. L. 108–136, set out as an Effective Date of 2003 Amendment note under section 5304 of this title.

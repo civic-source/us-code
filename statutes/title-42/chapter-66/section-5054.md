@@ -3,9 +3,9 @@ title: "Section 5054 - Distribution of benefits between rural and urban areas"
 usc_title: 42
 usc_section: "5054"
 chapter: 66
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5054"
-generated_at: "2026-11-23T21:26:32.714Z"
+generated_at: "2026-11-29T16:08:23.187Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Director shall adopt appropriate administrative measures to assure that the 
 ## Source Credit
 
 *([Pub. L. 93–113, title IV, § 414](https://www.govinfo.gov/link/plaw/93/public/113), Oct. 1, 1973, [87 Stat. 411](https://www.govinfo.gov/link/statute/87/411).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 93–113, Oct. 1, 1973, 87 Stat. 394, known as the Domestic Volunteer Service Act of 1973, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 4950 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Rural Program Report Pub. L. 96–143, § 16, Dec. 13, 1979, 93 Stat. 1082, provided that not later than Feb. 1, 1980, the Director of the ACTION Agency was to submit to appropriate committees of Congress a report specifying special needs and circumstances to be addressed in designing programs under Domestic Volunteer Service Act of 1973 [this chapter] for implementation in rural areas, such report to include a detailed statement of manner in which Director intended to address such needs and circumstances, together with a timetable for designing and implementing such programs.

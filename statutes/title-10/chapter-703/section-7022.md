@@ -3,24 +3,24 @@ title: "Section 7022 - Financial management"
 usc_title: 10
 usc_section: "7022"
 chapter: 703
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 7022"
-generated_at: "2026-11-23T21:25:32.834Z"
+generated_at: "2026-11-29T16:07:31.516Z"
 status: "active"
 ---
 
 # § 7022. Financial management
 
 - **(a)** The Secretary of the Army shall provide that the Assistant Secretary of the Army for Financial Management shall direct and manage financial management activities and operations of the Department of the Army, including ensuring that financial management systems of the Department of the Army comply with subsection (b). The authority of the Assistant Secretary for such direction and management shall include the authority to—
-  - **(1)** supervise and direct the preparation of budget estimates of the Department of the Army and otherwise carry out, with respect to the Department of the Army, the functions specified for the Under Secretary of Defense (Comptroller) in section 135(c) of this title ;
+  - **(1)** supervise and direct the preparation of budget estimates of the Department of the Army and otherwise carry out, with respect to the Department of the Army, the functions specified for the Under Secretary of Defense (Comptroller) in section 135(c) of this title;
   - **(2)** approve and supervise any project to design or enhance a financial management system for the Department of the Army; and
   - **(3)** approve the establishment and supervise the operation of any asset management system of the Department of the Army, including—
     - **(A)** systems for cash management, credit management, and debt collection; and
     - **(B)** systems for the accounting for the quantity, location, and cost of property and inventory.
 - **(b)**
   - **(1)** Financial management systems of the Department of the Army (including accounting systems, internal control systems, and financial reporting systems) shall be established and maintained in conformance with—
-    - **(A)** the accounting and financial reporting principles, standards, and requirements established by the Comptroller General under section 3511 of title 31 ; and
-    - **(B)** the internal control standards established by the Comptroller General under section 3512 of title 31 .
+    - **(A)** the accounting and financial reporting principles, standards, and requirements established by the Comptroller General under section 3511 of title 31; and
+    - **(B)** the internal control standards established by the Comptroller General under section 3512 of title 31.
   - **(2)** Such systems shall provide for—
     - **(A)** complete, reliable, consistent, and timely information which is prepared on a uniform basis and which is responsive to the financial information needs of department management;
     - **(B)** the development and reporting of cost information;
@@ -32,3 +32,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 100–456, div. A, title VII, § 702(a)(2)](https://www.govinfo.gov/link/plaw/100/public/456), Sept. 29, 1988, [102 Stat. 1993](https://www.govinfo.gov/link/statute/102/1993), § 3022; amended [Pub. L. 103–337, div. A, title X, § 1070(a)(15)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2856](https://www.govinfo.gov/link/statute/108/2856); [Pub. L. 104–106, div. A, title XV, § 1503(b)(1)](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 512](https://www.govinfo.gov/link/statute/110/512); renumbered § 7022, [Pub. L. 115–232, div. A, title VIII, § 808(a)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1838](https://www.govinfo.gov/link/statute/132/1838).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 3022 of this title as this section. 1996—Subsec. (a)(1). Pub. L. 104–106 substituted “Under Secretary of Defense (Comptroller)” for “Comptroller of the Department of Defense”. 1994—Subsec. (a)(1). Pub. L. 103–337 substituted “section 135(c)” for “section 137(c)”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Effective Date Section effective Jan. 20, 1989, see section 702(e)(1) of Pub. L. 100–456, set out as an Effective Date of 1988 Amendment note under section 7016 of this title.

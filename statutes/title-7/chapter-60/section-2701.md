@@ -3,9 +3,9 @@ title: "Section 2701 - Congressional findings and declaration of policy"
 usc_title: 7
 usc_section: "2701"
 chapter: 60
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2701"
-generated_at: "2026-11-23T21:25:28.305Z"
+generated_at: "2026-11-29T16:07:26.438Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ Eggs constitute one of the basic, natural foods in the diet. They are produced b
 ## Source Credit
 
 *([Pub. L. 93–428, § 2](https://www.govinfo.gov/link/plaw/93/public/428), Oct. 1, 1974, [88 Stat. 1171](https://www.govinfo.gov/link/statute/88/1171).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 93–428, § 21, Oct. 1, 1974, 88 Stat. 1179, provided that: “This Act [enacting this chapter and provisions set out as notes under this section] shall take effect upon enactment [Oct. 1, 1974]”.
+Short Title of 1993 Amendment Pub. L. 103–188, § 1, Dec. 14, 1993, 107 Stat. 2256, provided that: “This Act [amending sections 2707, 2708, and 2711 of this title and enacting provisions set out as a note under section 2703 of this title] may be cited as the ‘Egg Research and Consumer Information Act Amendments of 1993’.”
+Short Title of 1988 Amendment Pub. L. 100–575, § 1, Oct. 31, 1988, 102 Stat. 2895, provided that: “This Act [amending sections 2707 and 2712 of this title] may be cited as the ‘Egg Research and Consumer Information Act Amendments of 1988’.”
+Short Title of 1980 Amendment Pub. L. 96–276, § 1, June 17, 1980, 94 Stat. 541, provided: “That this Act [amending sections 2707, 2708, and 2714 of this title and enacting provisions set out as a note under section 4a of this title] may be cited as the ‘Egg Research and Consumer Information Act Amendments of 1980’.”
+Short Title Pub. L. 93–428, § 1, Oct. 1, 1974, 88 Stat. 1171, provided: “That this Act [enacting this chapter and provisions set out as notes under this section] shall be known as the ‘Egg Research and Consumer Information Act’.”
+Separability Pub. L. 93–428, § 19, Oct. 1, 1974, 88 Stat. 1179, provided that: “If any provision of this Act [enacting this chapter and provisions set out as notes under this section] or the application thereof to any person or circumstances is held invalid, the validity of the remainder of the Act and of the application of such provision to other persons and circumstances shall not be affected thereby”.

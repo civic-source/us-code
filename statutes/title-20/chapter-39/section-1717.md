@@ -3,17 +3,24 @@ title: "Section 1717 - Reopening proceedings"
 usc_title: 20
 usc_section: "1717"
 chapter: 39
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1717"
-generated_at: "2026-11-23T21:25:47.361Z"
+generated_at: "2026-11-29T16:07:44.503Z"
 status: "active"
 ---
 
 # § 1717. Reopening proceedings
 
-A parent or guardian of a child, or parents or guardians of children similarly situated, transported to a public school in accordance with a court order, or an educational agency subject to a court order or a desegregation plan under title VI of the Civil Rights Act of 1964 [ 42 U.S.C. 2000d et seq.] in effect on August 21, 1974 , and intended to end segregation of students on the basis of race, color, or national origin, may seek to reopen or intervene in the further implementation of such court order, currently in effect, if the time or distance of travel is so great as to risk the health of the student or significantly impinge on his or her educational process.
+A parent or guardian of a child, or parents or guardians of children similarly situated, transported to a public school in accordance with a court order, or an educational agency subject to a court order or a desegregation plan under title VI of the Civil Rights Act of 1964 [42 U.S.C. 2000d et seq.] in effect on August 21, 1974, and intended to end segregation of students on the basis of race, color, or national origin, may seek to reopen or intervene in the further implementation of such court order, currently in effect, if the time or distance of travel is so great as to risk the health of the student or significantly impinge on his or her educational process.
 
 
 ## Source Credit
 
 *([Pub. L. 93–380, title II, § 218](https://www.govinfo.gov/link/plaw/93/public/380), Aug. 21, 1974, [88 Stat. 518](https://www.govinfo.gov/link/statute/88/518).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Civil Rights Act of 1964, referred to in text, is Pub. L. 88–352, July 2, 1964, 78 Stat. 241. Title VI of the Civil Rights Act of 1964 is classified generally to subchapter V (§ 2000d et seq.) of chapter 21 of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see Short Title note set out under section 2000a of Title 42 and Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on and after sixtieth day after Aug. 21, 1974, see section 2(c) of Pub. L. 93–380, set out as a note under section 1221–1 of this title.

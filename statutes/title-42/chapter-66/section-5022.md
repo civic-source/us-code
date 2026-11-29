@@ -3,9 +3,9 @@ title: "Section 5022 - Payments; adjustments; advances or reimbursement; install
 usc_title: 42
 usc_section: "5022"
 chapter: 66
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5022"
-generated_at: "2026-11-23T21:26:32.710Z"
+generated_at: "2026-11-29T16:08:23.174Z"
 status: "active"
 ---
 

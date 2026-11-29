@@ -3,11 +3,16 @@ title: "Section 2518 - Renumbered § 4834]"
 usc_title: 10
 usc_section: "2518"
 chapter: 148
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2518"
-generated_at: "2026-11-23T21:25:32.623Z"
+generated_at: "2026-11-29T16:07:31.110Z"
 status: "renumbered"
 ---
 
 # [§ 2518. Renumbered § 4834]
 
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 2518 was renumbered section 2522 of this title and subsequently repealed.

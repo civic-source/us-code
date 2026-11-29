@@ -3,9 +3,9 @@ title: "Section 11 - Vacation on request of designation or registration as “re
 usc_title: 7
 usc_section: "11"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 11"
-generated_at: "2026-11-23T21:25:27.858Z"
+generated_at: "2026-11-29T16:07:25.937Z"
 status: "active"
 ---
 
@@ -16,4 +16,11 @@ Any person that has been designated or registered a registered entity in the man
 
 ## Source Credit
 
-*(Sept. 21, 1922, ch. 369, § 7, [42 Stat. 1002](https://www.govinfo.gov/link/statute/42/1002); [Pub. L. 93–463, title I, § 103(a)](https://www.govinfo.gov/link/plaw/93/public/463), (e), Oct. 23, 1974, [88 Stat. 1392](https://www.govinfo.gov/link/statute/88/1392); [Pub. L. 106–554, § 1(a)(5) [title I, § 123(a)(17)]](https://www.govinfo.gov/link/plaw/106/public/554), Dec. 21, 2000, [114 Stat. 2763](https://www.govinfo.gov/link/statute/114/2763), 2763A–409.)*
+*(Sept. 21, 1922, ch. 369, § 7, [42 Stat. 1002](https://www.govinfo.gov/link/statute/42/1002); [Pub. L. 93–463, title I, § 103(a)](https://www.govinfo.gov/link/plaw/93/public/463), (e), Oct. 23, 1974, [88 Stat. 1392](https://www.govinfo.gov/link/statute/88/1392); [Pub. L. 106–554, § 1(a)(5) \[title I, § 123(a)(17)\]](https://www.govinfo.gov/link/plaw/106/public/554), Dec. 21, 2000, [114 Stat. 2763](https://www.govinfo.gov/link/statute/114/2763), 2763A–409.)*
+
+## Notes
+
+Editorial Notes
+Amendments 2000—Pub. L. 106–554, in first sentence, substituted “person” for “board of trade”, inserted “or registered” after “designated”, inserted “or registration” after “designation” wherever appearing, and substituted “registered entity” for “contract market” in two places, in second sentence, substituted “designation or registration of the registered entity” for “designation of such board of trade as a contract market” and “registered entities” for “contract markets”, and, in last sentence, substituted “person” for “board of trade” and “designated or registered again a registered entity” for “designated again a contract market”. 1974—Pub. L. 93–463 substituted “Commission” for “Secretary of Agriculture” and “its order” for “his order”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1974 Amendment For effective date of amendment by Pub. L. 93–463, see section 418 of Pub. L. 93–463, set out as a note under section 2 of this title.

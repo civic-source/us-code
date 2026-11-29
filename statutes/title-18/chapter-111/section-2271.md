@@ -3,9 +3,9 @@ title: "Section 2271 - Conspiracy to destroy vessels"
 usc_title: 18
 usc_section: "2271"
 chapter: 111
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 2271"
-generated_at: "2026-11-23T21:25:44.132Z"
+generated_at: "2026-11-29T16:07:41.252Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, on the high seas, or within the United States, willfully and corruptly 
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 803](https://www.govinfo.gov/link/statute/62/803); [Pub. L. 103–322, title XXXIII, § 330016(1)(L)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 487 (Mar. 4, 1909, ch. 321, § 296, 35 Stat. 1146). Mandatory punishment provision was rephrased in the alternative. Reference to a person who “aids in building or fitting out any vessel” was omitted as unnecessary in view of section 2 making all aiders guilty as principal. Changes in phraseology were made.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $10,000” in last par.

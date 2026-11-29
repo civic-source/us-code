@@ -3,9 +3,9 @@ title: "Section 150709 - Headquarters and principal office"
 usc_title: 36
 usc_section: "150709"
 chapter: 1507
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 150709"
-generated_at: "2026-11-23T21:26:13.654Z"
+generated_at: "2026-11-29T16:08:09.407Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The headquarters and principal office of the corporation shall be in the Distric
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 150709 | 36:435(a). | Aug. 13, 1953, ch. 427, § 5(a) , 67 Stat. 563 . |
+| 150709 | 36:435(a). | Aug. 13, 1953, ch. 427, § 5(a), 67 Stat. 563. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ Aug. 13, 1953, ch. 427, § 5(a)
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1394](https://www.govinfo.gov/link/statute/112/1394).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 150709 36:435(a). Aug. 13, 1953, ch. 427, § 5(a), 67 Stat. 563. The word “office” is substituted for “offices” for consistency with section 150710 and other sections of the revised title. The words “the States of” and “various” are omitted as unnecessary.

@@ -3,9 +3,9 @@ title: "Section 2392 - Reduction of payments"
 usc_title: 42
 usc_section: "2392"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2392"
-generated_at: "2026-11-23T21:26:32.420Z"
+generated_at: "2026-11-29T16:08:22.929Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Any payment which becomes due under section 2391 of this title prior to the tran
 ## Source Credit
 
 *(Aug. 4, 1955, ch. 543, ch. 9, § 92, [69 Stat. 482](https://www.govinfo.gov/link/statute/69/482); [Pub. L. 94–187, title VI, § 601(1)](https://www.govinfo.gov/link/plaw/94/public/187), (8), Dec. 31, 1975, [89 Stat. 1077](https://www.govinfo.gov/link/statute/89/1077), 1078.)*
+
+## Notes
+
+Editorial Notes
+Amendments 1975—Pub. L. 94–187 substituted “Administrator” for “Commission” where appearing first time and “Energy Research and Development Administration” for “Commission” where appearing second time.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Energy Research and Development Administration terminated and functions vested by law in Administrator thereof transferred to Secretary of Energy (unless otherwise specifically provided) by sections 7151(a) and 7293 of this title.

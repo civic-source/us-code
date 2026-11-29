@@ -3,17 +3,24 @@ title: "Section 7711 - Regulations"
 usc_title: 15
 usc_section: "7711"
 chapter: 103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 7711"
-generated_at: "2026-11-23T21:25:40.069Z"
+generated_at: "2026-11-29T16:07:38.535Z"
 status: "active"
 ---
 
 # § 7711. Regulations
 
-- **(a)** The Commission may issue regulations to implement the provisions of this Act (not including the amendments made by sections 4 and 12). Any such regulations shall be issued in accordance with section 553 of title 5 .
-- **(b)** Subsection (a) may not be construed to authorize the Commission to establish a requirement pursuant to section 7704(a)(5)(A) of this title to include any specific words, characters, marks, or labels in a commercial electronic mail message, or to include the identification required by section 7704(a)(5)(A) of this title in any particular part of such a mail message (such as the subject line or body).
+- **(a)** In general The Commission may issue regulations to implement the provisions of this Act (not including the amendments made by sections 4 and 12). Any such regulations shall be issued in accordance with section 553 of title 5.
+- **(b)** Limitation Subsection (a) may not be construed to authorize the Commission to establish a requirement pursuant to section 7704(a)(5)(A) of this title to include any specific words, characters, marks, or labels in a commercial electronic mail message, or to include the identification required by section 7704(a)(5)(A) of this title in any particular part of such a mail message (such as the subject line or body).
 
 ## Source Credit
 
 *([Pub. L. 108–187, § 13](https://www.govinfo.gov/link/plaw/108/public/187), Dec. 16, 2003, [117 Stat. 2717](https://www.govinfo.gov/link/statute/117/2717).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act (not including the amendments made by sections 4 and 12), referred to in subsec. (a), is Pub. L. 108–187, Dec. 16, 2003, 117 Stat. 2699, which is classified principally to this chapter. Section 4 enacted section 7703 of this title, section 1037 of Title 18, Crimes and Criminal Procedure, and provisions listed in a table relating to sentencing guidelines set out as a note under section 994 of Title 28, Judiciary and Judicial Procedure. Section 12 amended section 227 of Title 47, Telecommunications. For complete classification of this Act to the Code, see Short Title note set out under section 7701 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 2004, see section 16 of Pub. L. 108–187, set out as a note under section 7701 of this title.

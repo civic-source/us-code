@@ -3,9 +3,9 @@ title: "Section 136 - Under Secretary of Defense for Personnel and Readiness"
 usc_title: 10
 usc_section: "136"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 136"
-generated_at: "2026-11-23T21:25:32.219Z"
+generated_at: "2026-11-29T16:07:30.221Z"
 status: "active"
 ---
 
@@ -19,3 +19,9 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 103–160, div. A, title IX, § 903(a)](https://www.govinfo.gov/link/plaw/103/public/160), Nov. 30, 1993, [107 Stat. 1727](https://www.govinfo.gov/link/statute/107/1727); amended [Pub. L. 104–106, div. A, title XV, § 1503(a)(2)](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 510](https://www.govinfo.gov/link/statute/110/510); [Pub. L. 106–65, div. A, title IX, § 923(a)](https://www.govinfo.gov/link/plaw/106/public/65), title X, § 1066(a)(1), Oct. 5, 1999, [113 Stat. 724](https://www.govinfo.gov/link/statute/113/724), 770; [Pub. L. 115–91, div. A, title IX, § 904(2)](https://www.govinfo.gov/link/plaw/115/public/91), Dec. 12, 2017, [131 Stat. 1512](https://www.govinfo.gov/link/statute/131/1512); [Pub. L. 117–81, div. A, title IX, § 901(f)(2)](https://www.govinfo.gov/link/plaw/117/public/81), Dec. 27, 2021, [135 Stat. 1868](https://www.govinfo.gov/link/statute/135/1868).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 136 was renumbered section 138 of this title.
+Amendments 2021—Subsec. (a). Pub. L. 117–81 substituted “an armed force” for “the armed forces”. 2017—Subsec. (a). Pub. L. 115–91 inserted at end “A person may not be appointed as Under Secretary within seven years after relief from active duty as a commissioned officer of a regular component of the armed forces.” 1999—Subsec. (a). Pub. L. 106–65, § 1066(a)(1), inserted “advice and” after “by and with the”. Subsec. (d). Pub. L. 106–65, § 923(a), added subsec. (d). 1996—Subsec. (c). Pub. L. 104–106 substituted “Under Secretary of Defense (Comptroller)” for “Comptroller”.

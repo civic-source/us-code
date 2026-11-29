@@ -3,9 +3,9 @@ title: "Section 9701 - Congressional findings and declaration of policy"
 usc_title: 42
 usc_section: "9701"
 chapter: 104
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 9701"
-generated_at: "2026-11-23T21:26:33.275Z"
+generated_at: "2026-11-29T16:08:23.666Z"
 status: "active"
 ---
 
@@ -20,6 +20,14 @@ status: "active"
   - **(1)** to reduce the likelihood and severity of potentially serious nuclear powerplant accidents; and
   - **(2)** to reduce the likelihood of disrupting the population in the vicinity of nuclear powerplants as the result of nuclear powerplant accidents.
 
+  Nothing in this chapter shall be construed as preventing the Secretary from undertaking projects or activities, in addition to those specified in this chapter, which appropriately further the purpose and objectives set forth in this subsection. Nothing in this chapter shall authorize the Secretary to assume responsibility for the management, cleanup or repair of any commercial nuclear powerplant. Nothing in this chapter shall be construed as limiting the authority of the Secretary under any other law.
+
+
 ## Source Credit
 
 *([Pub. L. 96–567, § 2](https://www.govinfo.gov/link/plaw/96/public/567), Dec. 22, 1980, [94 Stat. 3329](https://www.govinfo.gov/link/statute/94/3329).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 96–567, § 1, Dec. 22, 1980, 94 Stat. 3329, provided: “That this Act [enacting this chapter] may be cited as the ‘Nuclear Safety Research, Development, and Demonstration Act of 1980’.”

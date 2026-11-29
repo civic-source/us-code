@@ -3,16 +3,16 @@ title: "Section 891e - Restriction with respect to certain shipyard subsidies"
 usc_title: 33
 usc_section: "891e"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 891e"
-generated_at: "2026-11-23T21:26:11.345Z"
+generated_at: "2026-11-29T16:08:06.591Z"
 status: "active"
 ---
 
 # § 891e. Restriction with respect to certain shipyard subsidies
 
-- **(a)** The Secretary of Commerce may not award a contract for the construction, repair (except emergency repairs), or alteration of any vessel of the National Oceanic and Atmospheric Administration in a shipyard, if that vessel benefits or would benefit from significant subsidies for the construction, repair, or alteration of vessels in that shipyard.
-- **(b)** In this section, the term “significant subsidy” includes, but is not limited to, any of the following:
+- **(a)** In general The Secretary of Commerce may not award a contract for the construction, repair (except emergency repairs), or alteration of any vessel of the National Oceanic and Atmospheric Administration in a shipyard, if that vessel benefits or would benefit from significant subsidies for the construction, repair, or alteration of vessels in that shipyard.
+- **(b)** “Significant subsidy” defined In this section, the term “significant subsidy” includes, but is not limited to, any of the following:
   - **(1)** Officially supported export credits.
   - **(2)** Direct official operating support to the commercial shipbuilding and repair industry, or to a related entity that favors the operation of shipbuilding and repair, including but not limited to—
     - **(A)** grants;
@@ -25,8 +25,15 @@ status: "active"
   - **(5)** Tax policies and practices that favor the shipbuilding and repair industry, directly or indirectly, such as tax credits, deductions, exemptions, and preferences, including accelerated depreciation, if such benefits are not generally available to persons or firms not engaged in shipbuilding or repair.
   - **(6)** Any official regulation or practice that authorizes or encourages persons or firms engaged in shipbuilding or repair to enter into anticompetitive arrangements.
   - **(7)** Any indirect support directly related, in law or in fact, to shipbuilding and repair at national yards, including any public assistance favoring shipowners with an indirect effect on shipbuilding or repair activities, and any assistance provided to suppliers of significant inputs to shipbuilding, which results in benefits to domestic shipbuilders.
-  - **(8)** Any export subsidy identified in the Illustrative List of Export Subsidies in the Annex to the Agreement on Subsidies and Countervailing Measures referred to in section 3511(d)(12) of title 19 , or any other export subsidy prohibited by that agreement.
+  - **(8)** Any export subsidy identified in the Illustrative List of Export Subsidies in the Annex to the Agreement on Subsidies and Countervailing Measures referred to in section 3511(d)(12) of title 19, or any other export subsidy prohibited by that agreement.
 
 ## Source Credit
 
 *([Pub. L. 102–567, title VI, § 607](https://www.govinfo.gov/link/plaw/102/public/567), Oct. 29, 1992, [106 Stat. 4302](https://www.govinfo.gov/link/statute/106/4302); [Pub. L. 106–36, title I, § 1002(f)](https://www.govinfo.gov/link/plaw/106/public/36), June 25, 1999, [113 Stat. 133](https://www.govinfo.gov/link/statute/113/133).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1999—Subsec. (b)(8). Pub. L. 106–36 substituted “Agreement on Subsidies and Countervailing Measures referred to in section 3511(d)(12) of title 19, or any other export subsidy prohibited by that agreement” for “Agreement on Interpretation and Application of Articles VI, XVI, and XXIII of the General Agreement on Tariffs and Trade or any other export subsidy that may be prohibited as a result of the Uruguay Round of trade negotiations.”
+Statutory Notes and Related Subsidiaries
+Fisheries Research Vessel Procurement Pub. L. 106–450, title IV, § 401, Nov. 7, 2000, 114 Stat. 1945, provided that: “Notwithstanding section 644 of title 15, United States Code, and section 19.502–2 of title 48, Code of Federal Regulations, the Secretary of Commerce shall seek to procure Fisheries Research Vessels through full and open competition from responsible United States shipbuilding companies irrespective of size.”

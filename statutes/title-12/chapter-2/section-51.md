@@ -1,13 +1,17 @@
 ---
-title: "Section 51 - Repealed. Pub. L. 106–569, title XII, § 1233(c) , Dec. 27, 2000 , 114 Stat. 3037"
+title: "Section 51 - Repealed. Pub. L. 106–569, title XII, § 1233(c), Dec. 27, 2000, 114 Stat. 3037"
 usc_title: 12
 usc_section: "51"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 51"
-generated_at: "2026-11-23T21:25:36.765Z"
+generated_at: "2026-11-29T16:07:35.399Z"
 status: "repealed"
 ---
 
-# § 51. Repealed. Pub. L. 106–569, title XII, § 1233(c) , Dec. 27, 2000 , 114 Stat. 3037
+# § 51. Repealed. Pub. L. 106–569, title XII, § 1233(c), Dec. 27, 2000, 114 Stat. 3037
 
+
+## Notes
+
+Section, R.S. § 5138; Mar. 14, 1900, ch. 41, § 10, 31 Stat. 48; Feb. 25, 1927, ch. 191, § 4, 44 Stat. 1227; June 16, 1933, ch. 89, § 17(a), 48 Stat. 185; Aug. 23, 1935, ch. 614, title III, § 309, 49 Stat. 709, related to capital and surplus requirements.

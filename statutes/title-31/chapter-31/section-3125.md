@@ -3,9 +3,9 @@ title: "Section 3125 - Relief for lost, stolen, destroyed, mutilated, or defaced
 usc_title: 31
 usc_section: "3125"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 3125"
-generated_at: "2026-11-23T21:26:10.566Z"
+generated_at: "2026-11-29T16:08:04.941Z"
 status: "active"
 ---
 
@@ -19,7 +19,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 3125(a) | 31:738a(d). | July 8, 1937, ch. 444, § 8(a) –(d), 50 Stat. 481 ; Aug. 10, 1939, ch. 665, § 4 , 53 Stat. 1359 ; Nov. 8, 1945, ch. 453, § 153 , 59 Stat. 574 ; restated May 27, 1971 , Pub. L. 92–19 , 85 Stat. 74 . |
+| 3125(a) | 31:738a(d). | July 8, 1937, ch. 444, § 8(a)–(d), 50 Stat. 481; Aug. 10, 1939, ch. 665, § 4, 53 Stat. 1359; Nov. 8, 1945, ch. 453, § 153, 59 Stat. 574; restated May 27, 1971, Pub. L. 92–19, 85 Stat. 74. |
 | 3125(b) | 31:738a(a). |  |
 | 3125(c)(1) | 31:738a(b). |  |
 | 3125(c)(2) | 31:738a(c). |  |
@@ -56,3 +56,7 @@ Pub. L. 92–19
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 946](https://www.govinfo.gov/link/statute/96/946).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 3125(a) 31:738a(d). July 8, 1937, ch. 444, § 8(a)–(d), 50 Stat. 481; Aug. 10, 1939, ch. 665, § 4, 53 Stat. 1359; Nov. 8, 1945, ch. 453, § 153, 59 Stat. 574; restated May 27, 1971, Pub. L. 92–19, 85 Stat. 74. 3125(b) 31:738a(a). 3125(c)(1) 31:738a(b). 3125(c)(2) 31:738a(c). In the section, the word “obligation” is substituted for “security” in the defined term for consistency in the chapter and the revised title and to eliminate using the word “security” in 2 different ways in the same section. In subsection (b), the words “Under such regulations as he may deem necessary for the administration of this section” are omitted as unnecessary because of section 321(b) of the revised title. In subsection (c)(1), the words “whether before, at, or after maturity” and “in effect” are omitted as surplus.

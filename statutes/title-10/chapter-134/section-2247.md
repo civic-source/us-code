@@ -3,11 +3,16 @@ title: "Section 2247 - Renumbered § 2491b]"
 usc_title: 10
 usc_section: "2247"
 chapter: 134
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2247"
-generated_at: "2026-11-23T21:25:32.587Z"
+generated_at: "2026-11-29T16:07:31.023Z"
 status: "renumbered"
 ---
 
 # [§ 2247. Renumbered § 2491b]
 
+
+## Notes
+
+Editorial Notes
+Prior Provisions Another section 2247 was renumbered section 2249 of this title.

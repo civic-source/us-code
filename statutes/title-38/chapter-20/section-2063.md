@@ -3,15 +3,15 @@ title: "Section 2063 - Employment assistance"
 usc_title: 38
 usc_section: "2063"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 2063"
-generated_at: "2026-11-23T21:26:16.693Z"
+generated_at: "2026-11-29T16:08:10.855Z"
 status: "active"
 ---
 
 # § 2063. Employment assistance
 
-The Secretary may authorize homeless veterans receiving care through vocational rehabilitation programs to participate in the compensated work therapy program under section 1718 of this title .
+The Secretary may authorize homeless veterans receiving care through vocational rehabilitation programs to participate in the compensated work therapy program under section 1718 of this title.
 
 
 ## Source Credit

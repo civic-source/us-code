@@ -1,13 +1,17 @@
 ---
-title: "Section 39 - Repealed. Pub. L. 89–554, § 8(a) , Sept. 6, 1966 , 80 Stat. 632"
+title: "Section 39 - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 632"
 usc_title: 25
 usc_section: "39"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 39"
-generated_at: "2026-11-23T21:25:54.533Z"
+generated_at: "2026-11-29T16:07:50.084Z"
 status: "repealed"
 ---
 
-# § 39. Repealed. Pub. L. 89–554, § 8(a) , Sept. 6, 1966 , 80 Stat. 632
+# § 39. Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 632
 
+
+## Notes
+
+Section, R.S. § 2063, related to compensation for extra services rendered by Indian Agents.

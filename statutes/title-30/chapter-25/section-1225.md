@@ -3,9 +3,9 @@ title: "Section 1225 - Effect on colleges and universities"
 usc_title: 30
 usc_section: "1225"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 1225"
-generated_at: "2026-11-23T21:26:00.417Z"
+generated_at: "2026-11-29T16:07:55.854Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Nothing in this subchapter shall be construed to impair or modify the legal rela
 ## Source Credit
 
 *([Pub. L. 98–409, § 5](https://www.govinfo.gov/link/plaw/98/public/409), Aug. 29, 1984, [98 Stat. 1539](https://www.govinfo.gov/link/statute/98/1539).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Mining and Mineral Resources Research Institute Act of 1984, and not as part of the Surface Mining Control and Reclamation Act of 1977 which comprises this chapter.
+Prior Provisions A prior section 1225, Pub. L. 95–87, title III, § 305, Aug. 3, 1977, 91 Stat. 454, contained provisions similar to this section covering fiscal years 1978 through 1984.

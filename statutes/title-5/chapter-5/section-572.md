@@ -3,9 +3,9 @@ title: "Section 572 - General authority"
 usc_title: 5
 usc_section: "572"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 572"
-generated_at: "2026-11-23T21:25:23.073Z"
+generated_at: "2026-11-29T16:07:21.128Z"
 status: "active"
 ---
 
@@ -24,3 +24,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 101–552, § 4(b)](https://www.govinfo.gov/link/plaw/101/public/552), Nov. 15, 1990, [104 Stat. 2739](https://www.govinfo.gov/link/statute/104/2739), § 582; renumbered § 572, [Pub. L. 102–354, § 3(b)(2)](https://www.govinfo.gov/link/plaw/102/public/354), Aug. 26, 1992, [106 Stat. 944](https://www.govinfo.gov/link/statute/106/944).)*
+
+## Notes
+
+Editorial Notes
+Codification Section 572 of former Title 5, Executive Departments and Government Officers and Employees, was transferred to section 2257 of Title 7, Agriculture.
+Prior Provisions A prior section 572 was renumbered section 592 of this title.
+Amendments 1992—Pub. L. 102–354 renumbered section 582 of this title as this section.

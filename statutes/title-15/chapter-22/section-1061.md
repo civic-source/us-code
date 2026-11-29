@@ -3,9 +3,9 @@ title: "Section 1061 - Execution of acknowledgments and verifications"
 usc_title: 15
 usc_section: "1061"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1061"
-generated_at: "2026-11-23T21:25:39.780Z"
+generated_at: "2026-11-29T16:07:38.195Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Acknowledgments and verifications required under this chapter may be made before
 ## Source Credit
 
 *(July 5, 1946, ch. 540, title I, § 11, [60 Stat. 432](https://www.govinfo.gov/link/statute/60/432); [Pub. L. 97–247, § 14(c)](https://www.govinfo.gov/link/plaw/97/public/247), Aug. 27, 1982, [96 Stat. 321](https://www.govinfo.gov/link/statute/96/321).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Acts Feb. 20, 1905, ch. 592, § 2, 33 Stat. 724; Feb. 18, 1909, ch. 144, 35 Stat. 627.
+Amendments 1982—Pub. L. 97–247 substituted “is” for “shall be” after “whose authority”, and inserted “, or apostille of an official designated by a foreign country which, by treaty or convention, accords like effect to apostilles of designated officials in the United States”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1982 Amendment Amendment by Pub. L. 97–247 effective Aug. 27, 1982, see section 17(a) of Pub. L. 97–247, set out as a note under section 41 of Title 35, Patents.
+Repeal and Effect on Existing Rights Repeal of inconsistent provisions, effect of this chapter on pending proceedings and existing registrations and rights under prior acts, see notes set out under section 1051 of this title.

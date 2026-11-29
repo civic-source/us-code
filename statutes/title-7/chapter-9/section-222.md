@@ -3,9 +3,9 @@ title: "Section 222 - Federal Trade Commission powers adopted for enforcement of
 usc_title: 7
 usc_section: "222"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 222"
-generated_at: "2026-11-23T21:25:27.933Z"
+generated_at: "2026-11-29T16:07:26.018Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ For the efficient execution of the provisions of this chapter, and in order to p
 ## Source Credit
 
 *(Aug. 15, 1921, ch. 64, title IV, § 402, [42 Stat. 168](https://www.govinfo.gov/link/statute/42/168); Aug. 15, 1921, ch. 64, title V, § 503, as added Aug. 14, 1935, ch. 532, [49 Stat. 649](https://www.govinfo.gov/link/statute/49/649).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1935—Act Aug. 15, 1921, § 503, as added Aug. 14, 1935, purported to insert “or any live poultry dealer or handler” after “packer” but word “packer” does not appear in this section.
+Executive Documents
+Transfer of Functions Executive and administrative functions of Federal Trade Commission, with certain reservations, transferred to Chairman of such Commission by 1950 Reorg. Plan No. 8, § 1, eff. May 24, 1950, 15 F.R. 3175, 64 Stat. 1264, set out in the Appendix to Title 5, Government Organization and Employees.

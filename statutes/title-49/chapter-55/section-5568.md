@@ -3,28 +3,24 @@ title: "Section 5568 - Authorization of appropriations"
 usc_title: 49
 usc_section: "5568"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 5568"
-generated_at: "2026-11-23T21:26:40.666Z"
+generated_at: "2026-11-29T16:08:30.871Z"
 status: "active"
 ---
 
 # § 5568. Authorization of appropriations
 
-- **(a)** The following amounts may be appropriated to the Secretary of Transportation:
+- **(a)** General.— The following amounts may be appropriated to the Secretary of Transportation:
   - **(1)** not more than $15,000,000 to carry out section 5562(a)(1) and (3) of this title.
-  - **(2)** not more than $2,500,000 to carry out section 5562(a)(2) of this title .
-  - **(3)** not more than $2,500,000 to carry out section 5562(a)(4) of this title .
-- **(b)** Amounts appropriated to carry out this chapter remain available until expended.
+  - **(2)** not more than $2,500,000 to carry out section 5562(a)(2) of this title.
+  - **(3)** not more than $2,500,000 to carry out section 5562(a)(4) of this title.
+- **(b)** Availability of Amounts.— Amounts appropriated to carry out this chapter remain available until expended.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 5568 | 49 App.:1653(i)(9). | Oct. 15, 1966 , Pub. L. 89–670 , 80 Stat. 931 , § 4(i)(9); added Oct. 28, 1974 , Pub. L. 93–496 , §§ 6, 15, 88 Stat. 1530 , 1533; restated Feb. 5, 1976 , Pub. L. 94–210, § 707(3) , (5), 90 Stat. 125 ; Oct. 19, 1976 , Pub. L. 94–555, § 219(a) , 90 Stat. 2629 ; May 30, 1980 , Pub. L. 96–254, § 206(a) , 94 Stat. 412 . |
+| 5568 | 49 App.:1653(i)(9). | Oct. 15, 1966, Pub. L. 89–670, 80 Stat. 931, § 4(i)(9); added Oct. 28, 1974, Pub. L. 93–496, §§ 6, 15, 88 Stat. 1530, 1533; restated Feb. 5, 1976, Pub. L. 94–210, § 707(3), (5), 90 Stat. 125; Oct. 19, 1976, Pub. L. 94–555, § 219(a), 90 Stat. 2629; May 30, 1980, Pub. L. 96–254, § 206(a), 94 Stat. 412. |
 
-
-General
-
-Availability of Amounts
 
 Historical and Revision Notes
 
@@ -63,3 +59,7 @@ Pub. L. 96–254, § 206(a)
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(d)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 854](https://www.govinfo.gov/link/statute/108/854).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 5568 49 App.:1653(i)(9). Oct. 15, 1966, Pub. L. 89–670, 80 Stat. 931, § 4(i)(9); added Oct. 28, 1974, Pub. L. 93–496, §§ 6, 15, 88 Stat. 1530, 1533; restated Feb. 5, 1976, Pub. L. 94–210, § 707(3), (5), 90 Stat. 125; Oct. 19, 1976, Pub. L. 94–555, § 219(a), 90 Stat. 2629; May 30, 1980, Pub. L. 96–254, § 206(a), 94 Stat. 412. In subsection (a), before clause (1), the words “to the Secretary of Transportation” are added for clarity and consistency in this chapter. In subsection (b), the words “to carry out” are substituted for “for the purpose set forth . . . in” for consistency in the revised title and with other titles of the United States Code.

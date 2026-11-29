@@ -3,9 +3,9 @@ title: "Section 154 - Library of Congress Trust Fund Board; members; quorum; sea
 usc_title: 2
 usc_section: "154"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 154"
-generated_at: "2026-11-23T21:25:21.137Z"
+generated_at: "2026-11-29T16:07:19.717Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ A board is created and established, to be known as the “Library of Congress Tr
 ## Source Credit
 
 *(Mar. 3, 1925, ch. 423, § 1, [43 Stat. 1107](https://www.govinfo.gov/link/statute/43/1107); [Pub. L. 95–277](https://www.govinfo.gov/link/plaw/95/public/277), May 12, 1978, [92 Stat. 236](https://www.govinfo.gov/link/statute/92/236); [Pub. L. 102–246](https://www.govinfo.gov/link/plaw/102/public/246), §§ 1, 2, Feb. 18, 1992, [106 Stat. 31](https://www.govinfo.gov/link/statute/106/31); [Pub. L. 106–481, title II, § 201](https://www.govinfo.gov/link/plaw/106/public/481), Nov. 9, 2000, [114 Stat. 2190](https://www.govinfo.gov/link/statute/114/2190).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of first par. of section 1 of act Mar. 3, 1925. Second par. of section 1 is classified to section 155 of this title.
+Amendments 2000—Pub. L. 106–481 inserted “and the vice chair” after “the chairman” and “Upon request of the chair of the Board, any member whose term has expired may continue to serve on the Trust Fund Board until the earlier of the date on which such member’s successor is appointed or the expiration of the 1-year period which begins on the date such member’s term expires.” after first sentence and substituted “Seven members of the board” for “Nine members of the board”. 1992—Pub. L. 102–246 struck out “and” after “Librarian of Congress,” inserted “, four persons appointed by the Speaker of the House of Representatives (in consultation with the minority leader of the House of Representatives) for a term of five years each (the first appointments being for two, three, four, and five years, respectively), and four persons appointed by the majority leader of the Senate (in consultation with the minority leader of the Senate) for a term of five years each (the first appointments being for two, three, four, and five years, respectively)” after “respectively)”, and substituted “Nine” for “Three”. 1978—Pub. L. 95–277 inserted “(or an Assistant Secretary designated in writing by the Secretary of the Treasury)”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2000 Amendment Pub. L. 106–481, title II, § 202, Nov. 9, 2000, 114 Stat. 2191, provided that: “The amendments made by this title [amending this section] shall take effect on the date of the enactment of this Act [Nov. 9, 2000].”
+Short Title Act Mar. 3, 1925, enacting sections 154 to 162 and 163 of this title, is popularly known as the “Library of Congress Trust Fund Board Act”.

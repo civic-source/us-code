@@ -3,9 +3,9 @@ title: "Section 1169b - Use of local entities"
 usc_title: 16
 usc_section: "1169b"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1169b"
-generated_at: "2026-11-23T21:25:51.836Z"
+generated_at: "2026-11-29T16:07:47.119Z"
 status: "active"
 ---
 
@@ -16,4 +16,11 @@ Notwithstanding any other law to the contrary, the Secretary of Commerce shall, 
 
 ## Source Credit
 
-*([Pub. L. 89–702, title II, § 212](https://www.govinfo.gov/link/plaw/89/public/702), as added [Pub. L. 106–554, § 1(a)(4) [div. B, title I, § 144(e)(6)(A)(ii)]](https://www.govinfo.gov/link/plaw/106/public/554), Dec. 21, 2000, [114 Stat. 2763](https://www.govinfo.gov/link/statute/114/2763), 2763A–248; [Pub. L. 106–562, title I, § 106(a)(2)](https://www.govinfo.gov/link/plaw/106/public/562), Dec. 23, 2000, [114 Stat. 2799](https://www.govinfo.gov/link/statute/114/2799).)*
+*([Pub. L. 89–702, title II, § 212](https://www.govinfo.gov/link/plaw/89/public/702), as added [Pub. L. 106–554, § 1(a)(4) \[div. B, title I, § 144(e)(6)(A)(ii)\]](https://www.govinfo.gov/link/plaw/106/public/554), Dec. 21, 2000, [114 Stat. 2763](https://www.govinfo.gov/link/statute/114/2763), 2763A–248; [Pub. L. 106–562, title I, § 106(a)(2)](https://www.govinfo.gov/link/plaw/106/public/562), Dec. 23, 2000, [114 Stat. 2799](https://www.govinfo.gov/link/statute/114/2799).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Subsection (a), referred to in text, was a reference to subsection (a) of section 3 of Pub. L. 104–91 when the text of this section was originally enacted as subsec. (d) of section 3 of Pub. L. 104–91, set out in a note under section 1165 of this title, see Codification note below.
+Codification The text of this section as added by Pub. L. 106–554 and Pub. L. 106–562 is based on the text of Pub. L. 104–91, § 3(d), Jan. 6, 1996, 110 Stat. 9, as amended by Pub. L. 106–554, § 1(a)(4) [div. B, title I, § 144(e)(6)(A)(i)], Dec. 21, 2000, 114 Stat. 2763, 2763A–248; Pub. L. 106–562, title I, § 106(a)(1), Dec. 23, 2000, 114 Stat. 2799. Pub. L. 104–91, § 3(d), was included in a note set out under section 1165 of this title prior to being redesignated and transferred by Pub. L. 106–554 and Pub. L. 106–562 so as to appear as section 212 of Pub. L. 89–702. Another section 212 of Pub. L. 89–702 is classified to section 1169a of this title.

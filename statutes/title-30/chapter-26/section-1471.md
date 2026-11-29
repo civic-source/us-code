@@ -3,9 +3,9 @@ title: "Section 1471 - Severability"
 usc_title: 30
 usc_section: "1471"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 1471"
-generated_at: "2026-11-23T21:26:00.439Z"
+generated_at: "2026-11-29T16:07:55.884Z"
 status: "active"
 ---
 

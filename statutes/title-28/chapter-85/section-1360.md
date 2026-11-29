@@ -3,9 +3,9 @@ title: "Section 1360 - State civil jurisdiction in actions to which Indians are 
 usc_title: 28
 usc_section: "1360"
 chapter: 85
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1360"
-generated_at: "2026-11-23T21:26:01.086Z"
+generated_at: "2026-11-29T16:07:57.699Z"
 status: "active"
 ---
 
@@ -40,3 +40,14 @@ Wisconsin
 ## Source Credit
 
 *(Added Aug. 15, 1953, ch. 505, § 4, [67 Stat. 589](https://www.govinfo.gov/link/statute/67/589); amended Aug. 24, 1954, ch. 910, § 2, [68 Stat. 795](https://www.govinfo.gov/link/statute/68/795); [Pub. L. 85–615, § 2](https://www.govinfo.gov/link/plaw/85/public/615), Aug. 8, 1958, [72 Stat. 545](https://www.govinfo.gov/link/statute/72/545); [Pub. L. 95–598, title II, § 239](https://www.govinfo.gov/link/plaw/95/public/598), Nov. 6, 1978, [92 Stat. 2668](https://www.govinfo.gov/link/statute/92/2668); [Pub. L. 98–353, title I, § 110](https://www.govinfo.gov/link/plaw/98/public/353), July 10, 1984, [98 Stat. 342](https://www.govinfo.gov/link/statute/98/342).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1984—Subsec. (a). Pub. L. 98–353 struck out “or Territories” after “Each of the States”, struck out “or Territory” after “State” in 5 places, and substituted “within the State” for “within the Territory” in item relating to Alaska. 1978—Subsec. (a). Pub. L. 95–598 directed the amendment of subsec. (a) by substituting in the item relating to Alaska “within the State” for “within the Territory”, which amendment did not become effective pursuant to section 402(b) of Pub. L. 95–598, as amended, set out as an Effective Date note preceding section 101 of Title 11, Bankruptcy. 1958—Subsec. (a). Pub. L. 85–615 gave Alaska jurisdiction over civil causes of action between Indians or to which Indians are parties which arise in all Indian country within the Territory of Alaska. 1954—Subsec. (a). Act Aug. 24, 1954, brought the Menominee Tribe within the provisions of this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–353 effective July 10, 1984, see section 122(a) of Pub. L. 98–353, set out as an Effective Date note under section 151 of this title.
+Amendment of State Constitutions To Remove Legal Impediment; Effective Date Act Aug. 15, 1953, ch. 505, § 6, 67 Stat. 590, provided that: “Notwithstanding the provisions of any Enabling Act for the admission of a State, the consent of the United States is hereby given to the people of any State to amend, where necessary, their State constitution or existing statutes, as the case may be, to remove any legal impediment to the assumption of civil and criminal jurisdiction in accordance with the provisions of this Act [adding this section and section 1162 of Title 18, Crimes and Criminal Procedure]: Provided, That the provisions of this Act shall not become effective with respect to such assumption of jurisdiction by any such State until the people thereof have appropriately amended their State constitution or statutes as the case may be.”
+Consent of United States to Other States To Assume Jurisdiction Act Aug. 15, 1953, ch. 505, § 7, 67 Stat. 590, which gave consent of the United States to any other State not having jurisdiction with respect to criminal offenses or civil causes of action, or with respect to both, as provided for in this section and section 1162 of Title 18, Crimes and Criminal Procedure, to assume jurisdiction at such time and in such manner as the people of the State shall, by legislative action, obligate and bind the State to assumption thereof, was repealed by section 403(b) of Pub. L. 90–284, title IV, Apr. 11, 1968, 82 Stat. 79, such repeal not to affect any cession of jurisdiction made pursuant to such section prior to its repeal. Retrocession of jurisdiction by State acquired by State pursuant to section 7 of Act Aug. 15, 1953, prior to its repeal, see section 1323 of Title 25, Indians.
+Executive Documents
+Admission of Alaska as State Admission of Alaska into the Union was accomplished Jan. 3, 1959, on issuance of Proc. No. 3269, Jan. 3, 1959, 24 F.R. 81, 73 Stat. c16, as required by sections 1 and 8(c) of Pub. L. 85–508, July 7, 1958, 72 Stat. 339, set out as notes preceding section 21 of Title 48, Territories and Insular Possessions.

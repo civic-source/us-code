@@ -3,11 +3,16 @@ title: "Section 1951 - Repealed"
 usc_title: 22
 usc_section: "1951"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1951"
-generated_at: "2026-11-23T21:25:58.418Z"
+generated_at: "2026-11-29T16:07:53.365Z"
 status: "repealed"
 ---
 
 # § 1951. Repealed
 
+
+## Notes
+
+Subsecs. (a) and (b), acts Aug. 26, 1954, ch. 937, ch. III, § 451(a), (b), 68 Stat. 843; July 8, 1955, ch. 301, § 8(a), 69 Stat. 286; July 18, 1956, ch. 627, § 8(a), 70 Stat. 557; Aug. 14, 1957, Pub. L. 85–141, § 8(b), 71 Stat. 360; June 30, 1958, Pub. L. 85–477, ch. III, § 301, ch. V, § 501(12)(B), 72 Stat. 268, 271; July 24, 1959, Pub. L. 86–108, ch. III, § 301, 73 Stat. 252; May 14, 1960, Pub. L. 86–472, ch. III, § 301, 74 Stat. 138, which related to the creation of the President’s special authority and contingency fund authorized appropriations, were repealed by Pub. L. 87–195, pt. III, § 642(a)(2), Sept. 4, 1961, 75 Stat. 460. See section 2261 of this title.
+Subsec. (c), acts Aug. 26, 1954, ch. 937, ch. III, § 451(c), 68 Stat. 843; July 8, 1955, ch. 301, § 8(a), 69 Stat. 286; July 18, 1956, ch. 627, § 8(a), 70 Stat. 557; Aug. 14, 1957, Pub. L. 85–141, § 8(b), 71 Stat. 360; June 30, 1958, Pub. L. 85–477, ch. III, § 301, ch. V, § 501(12)(B), 72 Stat. 268, 271; July 24, 1959, Pub. L. 86–108, ch. III, § 301, 73 Stat. 252; May 14, 1960, Pub. L. 86–472, ch. III, § 301, 74 Stat. 138, related to declaration of purpose and use of funds in connection with right of self-determination for people subject to captivity of Communist despotism, and was repealed by Pub. L. 87–510, § 6, June 28, 1962, 76 Stat. 124.

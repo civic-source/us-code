@@ -3,9 +3,9 @@ title: "Section 44915 - Exemptions"
 usc_title: 49
 usc_section: "44915"
 chapter: 449
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 44915"
-generated_at: "2026-11-23T21:26:40.928Z"
+generated_at: "2026-11-29T16:08:31.341Z"
 status: "active"
 ---
 
@@ -13,13 +13,13 @@ status: "active"
 
 The Administrator of the Transportation Security Administration may exempt from sections 44901, 44903(a)–(c) and (e), 44906, 44935, and 44936 of this title airports in Alaska served only by air carriers that—
 
-  - **(1)** hold certificates issued under section 41102 of this title ;
-  - **(2)** operate aircraft with certificates for a maximum gross takeoff weight of less than 12,500 pounds; and
-  - **(3)** board passengers, or load property intended to be carried in an aircraft cabin, that will be screened under section 44901 of this title at another airport in Alaska before the passengers board, or the property is loaded on, an aircraft for a place outside Alaska.
+- **(1)** hold certificates issued under section 41102 of this title;
+- **(2)** operate aircraft with certificates for a maximum gross takeoff weight of less than 12,500 pounds; and
+- **(3)** board passengers, or load property intended to be carried in an aircraft cabin, that will be screened under section 44901 of this title at another airport in Alaska before the passengers board, or the property is loaded on, an aircraft for a place outside Alaska.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 44915 | 49 App.:1358. | Aug. 23, 1958 , Pub. L. 85–726 , 72 Stat. 731 , § 317; added July 12, 1976 , Pub. L. 94–353, § 17(a) , 90 Stat. 882 . |
+| 44915 | 49 App.:1358. | Aug. 23, 1958, Pub. L. 85–726, 72 Stat. 731, § 317; added July 12, 1976, Pub. L. 94–353, § 17(a), 90 Stat. 882. |
 
 
 Historical and Revision Notes
@@ -41,3 +41,9 @@ Pub. L. 94–353, § 17(a)
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(e)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1215](https://www.govinfo.gov/link/statute/108/1215); [Pub. L. 107–71, title I, § 101(f)(7)](https://www.govinfo.gov/link/plaw/107/public/71), (9), Nov. 19, 2001, [115 Stat. 603](https://www.govinfo.gov/link/statute/115/603); [Pub. L. 115–254, div. K, title I, § 1991(d)(13)](https://www.govinfo.gov/link/plaw/115/public/254), Oct. 5, 2018, [132 Stat. 3635](https://www.govinfo.gov/link/statute/132/3635).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 44915 49 App.:1358. Aug. 23, 1958, Pub. L. 85–726, 72 Stat. 731, § 317; added July 12, 1976, Pub. L. 94–353, § 17(a), 90 Stat. 882. In clause (1), the word “issued” is substituted for “granted” for consistency in this part. The words “by the Civil Aeronautics Board” are omitted as surplus. Clause (3) is substituted for 49 App.:1358 (words after 3d comma) for consistency in the revised title.
+Editorial Notes
+Amendments 2018—Pub. L. 115–254 substituted “Administrator of the Transportation Security Administration” for “Under Secretary of Transportation for Security” in introductory provisions. 2001—Pub. L. 107–71 substituted “Under Secretary of Transportation for Security” for “Administrator of the Federal Aviation Administration” in introductory provisions.

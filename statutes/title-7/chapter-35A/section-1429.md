@@ -3,17 +3,22 @@ title: "Section 1429 - Determinations of Secretary as final and conclusive"
 usc_title: 7
 usc_section: "1429"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1429"
-generated_at: "2026-11-23T21:25:28.065Z"
+generated_at: "2026-11-29T16:07:26.155Z"
 status: "active"
 ---
 
 # § 1429. Determinations of Secretary as final and conclusive
 
-Determinations made by the Secretary under this Act shall be final and conclusive: Provided , That the scope and nature of such determinations shall not be inconsistent with the provisions of the Commodity Credit Corporation Charter Act [ 15 U.S.C. 714 et seq.].
+Determinations made by the Secretary under this Act shall be final and conclusive: Provided, That the scope and nature of such determinations shall not be inconsistent with the provisions of the Commodity Credit Corporation Charter Act [15 U.S.C. 714 et seq.].
 
 
 ## Source Credit
 
 *(Oct. 31, 1949, ch. 792, title IV, § 412, [63 Stat. 1057](https://www.govinfo.gov/link/statute/63/1057).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is act Oct. 31, 1949, ch. 792, 63 Stat. 1051, known as the Agricultural Act of 1949, which is classified principally to this chapter (§ 1421 et seq.). For complete classification of this Act to the Code, see Short Title note set out under section 1421 of this title and Tables. The Commodity Credit Corporation Charter Act, referred to in text, is act June 29, 1948, ch. 704, 62 Stat. 1070, as amended, which is classified generally to subchapter II (§ 714 et seq.) of chapter 15 of Title 15, Commerce and Trade. For complete classification of this Act to the Code, see Short Title note set out under section 714 of Title 15 and Tables.

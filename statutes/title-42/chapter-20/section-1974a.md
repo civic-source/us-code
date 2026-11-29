@@ -3,11 +3,16 @@ title: "Section 1974a - Transferred"
 usc_title: 42
 usc_section: "1974a"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1974a"
-generated_at: "2026-11-23T21:26:32.270Z"
+generated_at: "2026-11-29T16:08:22.812Z"
 status: "transferred"
 ---
 
 # § 1974a. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 1974a was editorially reclassified as section 20702 of Title 52, Voting and Elections.

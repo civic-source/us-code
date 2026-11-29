@@ -3,20 +3,20 @@ title: "Section 1019b - Loan information to be disclosed and model disclosure fo
 usc_title: 20
 usc_section: "1019b"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1019b"
-generated_at: "2026-11-23T21:25:47.015Z"
+generated_at: "2026-11-29T16:07:44.243Z"
 status: "active"
 ---
 
 # § 1019b. Loan information to be disclosed and model disclosure form for covered institutions, institution-affiliated organizations, and lenders participating in preferred lender arrangements
 
-- **(a)**
-  - **(1)**
-    - **(A)** Not later than 18 months after August 14, 2008 , the Secretary, in coordination with the Board of Governors of the Federal Reserve System, shall determine the minimum information that lenders, covered institutions, and institution-affiliated organizations of such covered institutions participating in preferred lender arrangements shall make available regarding education loans described in section 1019(3)(A) of this title that are offered to students and the families of such students.
-    - **(B)** In carrying out subparagraph (A), the Secretary shall—
+- **(a)** Duties of the Secretary
+  - **(1)** Determination of minimum disclosures
+    - **(A)** In general Not later than 18 months after August 14, 2008, the Secretary, in coordination with the Board of Governors of the Federal Reserve System, shall determine the minimum information that lenders, covered institutions, and institution-affiliated organizations of such covered institutions participating in preferred lender arrangements shall make available regarding education loans described in section 1019(3)(A) of this title that are offered to students and the families of such students.
+    - **(B)** Consultation and content of minimum disclosures In carrying out subparagraph (A), the Secretary shall—
       - **(i)** consult with students, the families of such students, representatives of covered institutions (including financial aid administrators, admission officers, and business officers), representatives of institution-affiliated organizations, secondary school guidance counselors, lenders, loan servicers, and guaranty agencies;
-      - **(ii)** include, in the minimum information under subparagraph (A) that is required to be made available, the information that the Board of Governors of the Federal Reserve System requires to be disclosed under section 1638(e)(1) of title 15 , modified as necessary to apply to such loans; and
+      - **(ii)** include, in the minimum information under subparagraph (A) that is required to be made available, the information that the Board of Governors of the Federal Reserve System requires to be disclosed under section 1638(e)(1) of title 15, modified as necessary to apply to such loans; and
       - **(iii)** consider the merits of requiring each covered institution, and each institution-affiliated organization of such covered institution, with a preferred lender arrangement to provide to prospective borrowers and the families of such borrowers the following information for each type of education loan offered pursuant to such preferred lender arrangement:
         - **(I)** The interest rate and terms and conditions of the loan for the next award year, including loan forgiveness and deferment.
         - **(II)** Information on any charges, such as origination and Federal default fees, that are payable on the loan, and whether those charges will be—
@@ -26,32 +26,32 @@ status: "active"
         - **(VI)** The consequences for the borrower of defaulting on a loan, including limitations on the discharge of an education loan in bankruptcy.
         - **(VII)** Contact information for the lender.
         - **(VIII)** Other information suggested by the persons and entities with whom the Secretary has consulted under clause (i).
-  - **(2)** After making the determinations under paragraph (1), the Secretary, in coordination with the Board of Governors of the Federal Reserve System and after consultation with the public, shall—
+  - **(2)** Required disclosures After making the determinations under paragraph (1), the Secretary, in coordination with the Board of Governors of the Federal Reserve System and after consultation with the public, shall—
     - **(A)**
       - **(i)** provide that the information determined under paragraph (1) shall be disclosed by covered institutions, and institution-affiliated organizations of such covered institutions, with preferred lender arrangements to prospective borrowers and the families of such borrowers regarding the education loans described in section 1019(3)(A) of this title that are offered pursuant to such preferred lender arrangements; and
       - **(ii)** make clear that such covered institutions and institution-affiliated organizations may provide the required information on a form designed by the institution or organization instead of the model disclosure form described in subparagraph (B);
     - **(B)** develop a model disclosure form that may be used by covered institutions, institution-affiliated organizations, and preferred lenders that includes all of the information required under subparagraph (A)(i) in a format that—
       - **(i)** is easily usable by students, families, institutions, institution-affiliated organizations, lenders, loan servicers, and guaranty agencies; and
-      - **(ii)** is similar in format to the form developed by the Board of Governors of the Federal Reserve System under paragraphs (1) and (5)(A) of section 1638(e) 1 1 See References in Text note below. of title 15, in order to permit students and the families of students to easily compare private education loans and education loans described in section 1019(3)(A) of this title ; and
+      - **(ii)** is similar in format to the form developed by the Board of Governors of the Federal Reserve System under paragraphs (1) and (5)(A) of section 1638(e) 1 1 See References in Text note below. of title 15, in order to permit students and the families of students to easily compare private education loans and education loans described in section 1019(3)(A) of this title; and
     - **(C)** update such model disclosure form periodically, as necessary.
-- **(b)** Each lender that has a preferred lender arrangement with a covered institution, or an institution-affiliated organization of such covered institution, with respect to education loans described in section 1019(3)(A) of this title shall annually, by a date determined by the Secretary, provide to such covered institution or such institution-affiliated organization, and to the Secretary, the information the Secretary requires pursuant to subsection (a)(2)(A)(i) for each type of education loan described in section 1019(3)(A) of this title that the lender plans to offer pursuant to such preferred lender arrangement to students attending such covered institution, or to the families of such students, for the next award year.
-- **(c)**
-  - **(1)**
-    - **(A)** Each covered institution, and each institution-affiliated organization of such covered institution, that has a preferred lender arrangement shall provide the following information to students attending such institution, or the families of such students, as applicable:
+- **(b)** Duties of lenders Each lender that has a preferred lender arrangement with a covered institution, or an institution-affiliated organization of such covered institution, with respect to education loans described in section 1019(3)(A) of this title shall annually, by a date determined by the Secretary, provide to such covered institution or such institution-affiliated organization, and to the Secretary, the information the Secretary requires pursuant to subsection (a)(2)(A)(i) for each type of education loan described in section 1019(3)(A) of this title that the lender plans to offer pursuant to such preferred lender arrangement to students attending such covered institution, or to the families of such students, for the next award year.
+- **(c)** Duties of covered institutions and institution-affiliated organizations
+  - **(1)** Providing information to students and families
+    - **(A)** In general Each covered institution, and each institution-affiliated organization of such covered institution, that has a preferred lender arrangement shall provide the following information to students attending such institution, or the families of such students, as applicable:
       - **(i)** The information the Secretary requires pursuant to subsection (a)(2)(A)(i), for each type of education loan described in section 1019(3)(A) of this title offered pursuant to a preferred lender arrangement to students of such institution or the families of such students.
       - **(ii)**
         - **(I)** In the case of a covered institution, the information that the Board of Governors of the Federal Reserve System requires to be disclosed under section 1638(e)(11) of title 15 to the covered institution, for each type of private education loan offered pursuant to such preferred lender arrangement to students of such institution or the families of such students.
-        - **(II)** In the case of an institution-affiliated organization, the information the Board of Governors of the Federal Reserve System requires to be disclosed under section 1638(e)(1) of title 15 , for each type of private education loan offered pursuant to such preferred lender arrangement to students of the institution with which such organization is affiliated or the families of such students.
-    - **(B)** The information described in subparagraph (A) shall be provided in a manner that allows for the students or the families to take such information into account before selecting a lender or applying for an education loan.
-  - **(2)** Each covered institution, and each institution-affiliated organization of such covered institution, that has a preferred lender arrangement, shall—
+        - **(II)** In the case of an institution-affiliated organization, the information the Board of Governors of the Federal Reserve System requires to be disclosed under section 1638(e)(1) of title 15, for each type of private education loan offered pursuant to such preferred lender arrangement to students of the institution with which such organization is affiliated or the families of such students.
+    - **(B)** Timely provision of information The information described in subparagraph (A) shall be provided in a manner that allows for the students or the families to take such information into account before selecting a lender or applying for an education loan.
+  - **(2)** Annual report Each covered institution, and each institution-affiliated organization of such covered institution, that has a preferred lender arrangement, shall—
     - **(A)** prepare and submit to the Secretary an annual report, by a date determined by the Secretary, that includes, for each lender that has a preferred lender arrangement with such covered institution or organization—
       - **(i)** the information described in clauses (i) and (ii) of paragraph (1)(A); and
       - **(ii)** a detailed explanation of why such covered institution or institution-affiliated organization entered into a preferred lender arrangement with the lender, including why the terms, conditions, and provisions of each type of education loan provided pursuant to the preferred lender arrangement are beneficial for students attending such institution, or the families of such students, as applicable; and
     - **(B)** ensure that the report required under subparagraph (A) is made available to the public and provided to students attending or planning to attend such covered institution and the families of such students.
-  - **(3)**
-    - **(A)** Each covered institution, and each institution-affiliated organization of such covered institution, that has a preferred lender arrangement, shall comply with the code of conduct requirements of subparagraphs (A) through (C) of section 1094(a)(25) of this title .
-    - **(B)** For purposes of subparagraph (A), an institution-affiliated organization of a covered institution shall—
-      - **(i)** comply with the code of conduct developed and published by such covered institution under subparagraphs (A) and (B) of section 1094(a)(25) of this title ;
+  - **(3)** Code of conduct
+    - **(A)** In general Each covered institution, and each institution-affiliated organization of such covered institution, that has a preferred lender arrangement, shall comply with the code of conduct requirements of subparagraphs (A) through (C) of section 1094(a)(25) of this title.
+    - **(B)** Applicable code of conduct For purposes of subparagraph (A), an institution-affiliated organization of a covered institution shall—
+      - **(i)** comply with the code of conduct developed and published by such covered institution under subparagraphs (A) and (B) of section 1094(a)(25) of this title;
       - **(ii)** if such institution-affiliated organization has a website, publish such code of conduct prominently on the website; and
       - **(iii)** administer and enforce such code of conduct by, at a minimum, requiring that all of such organization’s agents with responsibilities with respect to education loans be annually informed of the provisions of such code of conduct.
 
@@ -59,7 +59,7 @@ status: "active"
 
 (bb) paid in whole or in part by the lender.
 
-(aa) borrowers of loans made under section 1078 of this title ;
+(aa) borrowers of loans made under section 1078 of this title;
 
 (bb) borrowers of loans made under section 1078–2 or 1078–8 of this title, who pay the interest while in school; and
 
@@ -68,3 +68,12 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 89–329, title I, § 153](https://www.govinfo.gov/link/plaw/89/public/329), as added [Pub. L. 110–315, title I, § 120](https://www.govinfo.gov/link/plaw/110/public/315), Aug. 14, 2008, [122 Stat. 3122](https://www.govinfo.gov/link/statute/122/3122); amended [Pub. L. 111–39, title I, § 101(b)(6)](https://www.govinfo.gov/link/plaw/111/public/39), July 1, 2009, [123 Stat. 1935](https://www.govinfo.gov/link/statute/123/1935).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 1638(e) of title 15, referred to in subsec. (a)(2)(B)(ii), was in the original “section 128(e)”, and was translated as meaning section 128(e) of Pub. L. 90–321, which is classified to section 1638(e) of title 15, to reflect the probable intent of Congress.
+Amendments 2009—Subsec. (a)(1)(B)(iii)(V). Pub. L. 111–39 substituted “borrowers of loans made under” for “borrowers who take out loans under” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2009 Amendment Amendment by Pub. L. 111–39 effective as if enacted on the date of enactment of Pub. L. 110–315 (Aug. 14, 2008), see section 3 of Pub. L. 111–39, set out as a note under section 1001 of this title.

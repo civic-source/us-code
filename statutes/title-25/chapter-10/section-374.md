@@ -3,9 +3,9 @@ title: "Section 374 - Attendance of witnesses"
 usc_title: 25
 usc_section: "374"
 chapter: 10
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 374"
-generated_at: "2026-11-23T21:25:54.567Z"
+generated_at: "2026-11-29T16:07:50.120Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The authority delegated to judges of the United States courts by section 24 of t
 ## Source Credit
 
 *(Aug. 1, 1914, ch. 222, § 1, [38 Stat. 586](https://www.govinfo.gov/link/statute/38/586).)*
+
+## Notes
+
+Editorial Notes
+Codification “Section 24 of title 35” substituted in text for “section 56 of title 35” on authority of act July 19, 1952, ch. 950, 66 Stat. 792, section 1 of which enacted Title 35, Patents.

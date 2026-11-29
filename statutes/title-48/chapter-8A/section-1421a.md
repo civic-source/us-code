@@ -3,9 +3,9 @@ title: "Section 1421a - Unincorporated territory; capital; powers of government;
 usc_title: 48
 usc_section: "1421a"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1421a"
-generated_at: "2026-11-23T21:26:37.991Z"
+generated_at: "2026-11-29T16:08:26.198Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Guam is declared to be an unincorporated territory of the United States and the 
 ## Source Credit
 
 *(Aug. 1, 1950, ch. 512, § 3, [64 Stat. 384](https://www.govinfo.gov/link/statute/64/384); [Pub. L. 86–316](https://www.govinfo.gov/link/plaw/86/public/316), Sept. 21, 1959, [73 Stat. 588](https://www.govinfo.gov/link/statute/73/588); [Pub. L. 90–497, § 12(a)](https://www.govinfo.gov/link/plaw/90/public/497), Sept. 11, 1968, [82 Stat. 847](https://www.govinfo.gov/link/statute/82/847).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1968—Pub. L. 90–497 substituted provisions that all matters concerning Guam which are not the program responsibility of other Federal departments or agencies be under the general administrative supervision of the Secretary of the Interior for provisions that the general administrative supervision of matters concerning Guam be under the head of such civilian department or agency of the Government of the United States as the President might direct. 1959—Pub. L. 86–316 permitted government of Guam, with consent of legislature, to be sued.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1968 Amendment Amendment by Pub. L. 90–497 necessary to authorize the holding of an election for Governor and Lieutenant Governor on Nov. 3, 1970, effective Jan. 1, 1970, and all other amendments unless otherwise provided effective Jan. 4, 1971, see section 13 of Pub. L. 90–497, set out as a note under section 1422 of this title.

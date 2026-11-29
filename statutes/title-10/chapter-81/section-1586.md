@@ -3,9 +3,9 @@ title: "Section 1586 - Rotation of career-conditional and career employees assig
 usc_title: 10
 usc_section: "1586"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1586"
-generated_at: "2026-11-23T21:25:32.516Z"
+generated_at: "2026-11-29T16:07:30.871Z"
 status: "active"
 ---
 
@@ -16,6 +16,9 @@ status: "active"
   - **(1)** who, while serving under a career-conditional or career appointment in the competitive civil service, is assigned at the request of the department concerned to duty outside the United States,
   - **(2)** who satisfactorily completes such duty, and
   - **(3)** who applies, not later than 30 days after his completion of such duty, for the right to return to a position in the United States as provided by subsection (c).
+
+  The Secretary of the department concerned may provide by regulation for the waiver of the provisions of paragraphs (2) and (3), or of either of such paragraphs, in those cases in which the application of such paragraphs, or either of them, would be against equity and good conscience or against the public interest.
+
 - **(c)** The right to return to a position in the United States granted under this section shall be without reduction in the seniority, status, and tenure held by the employee immediately before his assignment to duty outside the United States and the employee shall be placed, not later than 30 days after the date on which he is determined to be immediately available to exercise such right in accordance with the following provisions:
   - **(1)** The employee shall be placed in the position which he held immediately before his assignment to duty outside the United States, if such position exists.
   - **(2)** If such position does not exist, or with his consent, the employee shall be placed in a vacant existing position, or in a new continuing position, for which he is qualified, available for the purposes of this section in the department concerned, in the same geographical area as, with rights and benefits equal to the rights and benefits of, and in a grade equal to the grade of, the position which he held immediately before his assignment to duty outside the United States.
@@ -33,12 +36,17 @@ status: "active"
   - **(2)** The term “grade” means, as applicable, a grade of the General Schedule as prescribed in section 5104 of title 5 or a grade or level of the appropriate prevailing rate schedule.
 - **(h)** The Secretary of Defense may, under such regulations as he may prescribe, make the provisions of subsections (a) through (g) applicable to civilian employees of the Department of Defense who are residents of Guam, the Virgin Islands, or the Commonwealth of Puerto Rico at the time of their employment by the Department of Defense in the same manner as if the references in such subsections to the United States (when used in a geographical sense) were references to Guam, the Virgin Islands, or the Commonwealth of Puerto Rico, as the case may be.
 
-Section
-
-Sec
-
 Dwight D. Eisenhower.
 
 ## Source Credit
 
 *(Added [Pub. L. 86–585, § 1](https://www.govinfo.gov/link/plaw/86/public/585), July 5, 1960, [74 Stat. 325](https://www.govinfo.gov/link/statute/74/325); amended [Pub. L. 89–718, § 15](https://www.govinfo.gov/link/plaw/89/public/718), Nov. 2, 1966, [80 Stat. 1117](https://www.govinfo.gov/link/statute/80/1117); [Pub. L. 90–83, § 3(3)](https://www.govinfo.gov/link/plaw/90/public/83), Sept. 11, 1967, [81 Stat. 220](https://www.govinfo.gov/link/statute/81/220); [Pub. L. 96–513, title V, § 511(61)](https://www.govinfo.gov/link/plaw/96/public/513), Dec. 12, 1980, [94 Stat. 2925](https://www.govinfo.gov/link/statute/94/2925); [Pub. L. 96–600, § 1](https://www.govinfo.gov/link/plaw/96/public/600), Dec. 24, 1980, [94 Stat. 3493](https://www.govinfo.gov/link/statute/94/3493); [Pub. L. 97–295, § 1(20)(A)](https://www.govinfo.gov/link/plaw/97/public/295), Oct. 12, 1982, [96 Stat. 1290](https://www.govinfo.gov/link/statute/96/1290); [Pub. L. 98–525, title XIV, § 1405(29)](https://www.govinfo.gov/link/plaw/98/public/525), Oct. 19, 1984, [98 Stat. 2623](https://www.govinfo.gov/link/statute/98/2623); [Pub. L. 101–189, div. A, title XVI, § 1622(e)(4)](https://www.govinfo.gov/link/plaw/101/public/189), Nov. 29, 1989, [103 Stat. 1605](https://www.govinfo.gov/link/statute/103/1605).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1989—Subsec. (g). Pub. L. 101–189, in introductory provisions, substituted “In this section:” for “For the purposes of this section—”, in par. (1), inserted “The term” before “ ‘rotation’ ” and substituted the period for “; and”, and in par. (2), inserted “The term” before “ ‘grade’ ”. 1984—Subsec. (b). Pub. L. 98–525, § 1405(29)(A)(iii), in provisions following par. (3) struck out “of this subsection” after “paragraphs (2) and (3)”. Subsec. (b)(3). Pub. L. 98–525, § 1405(29)(A)(i), (ii), substituted “30” for “thirty” and struck out “of this section” after “subsection (c)”. Subsec. (c). Pub. L. 98–525, § 1405(29)(B)(i), in provisions preceding par. (1) substituted “30” for “thirty”. Subsec. (c)(3). Pub. L. 98–525, § 1405(29)(B)(ii), (iv), substituted “90 days” for “ninety days” and struck out “of this subsection” after “paragraph (2)”. Subsec. (c)(4). Pub. L. 98–525, § 1405(29)(B)(ii), (iv), substituted “90 days” for “ninety days” and struck out “of this subsection” after “paragraph (3)”. Subsec. (c)(5). Pub. L. 98–525, § 1405(29)(B)(iii)–(v), substituted “90-day” for “ninety-day”, struck out “of this subsection” after “paragraphs (3) and (4)”, and struck out “such” before “paragraph (4)”. Subsec. (c)(6). Pub. L. 98–525, § 1405(29)(B)(vi), struck out “of this subsection” after “paragraph (1)” and “of this subsection,” after “as applicable,”. Subsec. (d). Pub. L. 98–525, § 1405(29)(C), struck out “of this section” after “subsection (c)”. Subsec. (e)(1). Pub. L. 98–525, § 1405(29)(C), struck out “of this section” after “subsection (c)(1)”. Subsec. (e)(2). Pub. L. 98–525, § 1405(29)(D), struck out “of this subsection” after “paragraph (1)”. Subsec. (g)(1). Pub. L. 98–525, § 1405(29)(C), struck out “of this section” after “subsection (b)”. 1982—Subsecs. (d), (e)(1). Pub. L. 97–295 substituted “pay” for “compensation” wherever appearing. 1980—Subsecs. (c)(5), (e)(2). Pub. L. 96–513 substituted “Office of Personnel Management” for “United States Civil Service Commission”. Subsec. (h). Pub. L. 96–600 added subsec. (h). 1967—Subsec. (g)(2). Pub. L. 90–83 substituted “General Schedule as prescribed in section 5104 of title 5” for “compensation schedule for the General Schedule of the Classification Act of 1949, as amended,”. 1966—Pub. L. 89–718 substituted “sections 3501–3503 of title 5” for “section 12 of the Act of June 27, 1944 (5 U.S.C. 861)” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–513 effective Dec. 12, 1980, see section 701(b)(3) of Pub. L. 96–513, set out as a note under section 101 of this title.
+Executive Documents
+Ex. Ord. No. 10895. Duty in Alaska or Hawaii Ex. Ord. No. 10895, Nov. 25, 1960, 25 F.R. 12165, provided: By virtue of the authority vested in me by section 1586(f) of title 10 of the United States Code, and as President of the United States, and having determined that such action is necessary in the national interest, it is ordered as follows: Section 1. Assignment of an employee to duty in the State of Alaska or Hawaii under regulations prescribed pursuant to section 1586 of title 10 of the United States Code shall be held and considered for the purposes of that section, to be an assignment to duty outside the United States. Sec. 2. The Secretary of Defense shall from time to time, and at least annually, consider the need for continuing this order in effect, and he shall recommend the revocation thereof at such time as he may deem such action advisable. Dwight D. Eisenhower.

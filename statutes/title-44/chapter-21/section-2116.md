@@ -3,9 +3,9 @@ title: "Section 2116 - Legal status of reproductions; official seal; fees for co
 usc_title: 44
 usc_section: "2116"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 2116"
-generated_at: "2026-11-23T21:26:18.409Z"
+generated_at: "2026-11-29T16:08:14.140Z"
 status: "active"
 ---
 
@@ -18,3 +18,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1291](https://www.govinfo.gov/link/statute/82/1291), § 2112; [Pub. L. 94–575, § 4(b)](https://www.govinfo.gov/link/plaw/94/public/575), Oct. 21, 1976, [90 Stat. 2727](https://www.govinfo.gov/link/statute/90/2727); renumbered § 2116 and amended [Pub. L. 98–497, title I](https://www.govinfo.gov/link/plaw/98/public/497), §§ 102(a)(1), 107(a)(9), title II, § 201, Oct. 19, 1984, [98 Stat. 2280](https://www.govinfo.gov/link/statute/98/2280), 2286, 2292; [Pub. L. 113–187](https://www.govinfo.gov/link/plaw/113/public/187), §§ 3(d), 8(1), Nov. 26, 2014, [128 Stat. 2008](https://www.govinfo.gov/link/statute/128/2008), 2011.)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 399 (June 30, 1949, ch. 288, title V, § 509, as added Sept. 5, 1950, ch. 849, § 6(d), 64 Stat. 583).
+Editorial Notes
+Amendments 2014—Subsec. (a). Pub. L. 113–187, § 3(d), inserted “digital,” after “microphotographic,” in two places. Subsec. (c). Pub. L. 113–187, § 8(1), substituted “the Archivist’s custody” for “his custody”. 1984—Subsec. (a). Pub. L. 98–497, § 107(a)(9)(A), substituted “Archivist” for “Administrator of General Services”. Subsec. (b). Pub. L. 98–497, § 107(a)(9)(B), substituted “Archivist” for “Administrator”. Subsec. (c). Pub. L. 98–497, § 201, substituted provisions transferring functions from Administrator of General Services to Archivist of the United States, further substituted provisions relating to permissible fee charges for former provisions which set a fee not in excess of 10 percent above costs and expenses for making copies, inserted “unless appropriations available to the Archivist for this purpose are insufficient to cover the cost of performing the work”, and struck out provision that reimbursement may be accepted to cover cost of furnishing copies or reproductions that could not otherwise be furnished. 1976—Subsec. (a). Pub. L. 94–575 inserted reference to chapter 33 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–497 effective Apr. 1, 1985, see section 301 of Pub. L. 98–497, set out as a note under section 2102 of this title.

@@ -3,32 +3,26 @@ title: "Section 42302 - Investigations"
 usc_title: 46
 usc_section: "42302"
 chapter: 423
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 42302"
-generated_at: "2026-11-23T21:26:37.203Z"
+generated_at: "2026-11-29T16:08:27.085Z"
 status: "active"
 ---
 
 # § 42302. Investigations
 
-- **(a)** The Federal Maritime Commission shall investigate whether any laws, rules, regulations, policies, or practices of a foreign government, or any practices of a foreign carrier or other person providing maritime or maritime-related services in a foreign country, result in the existence of conditions that—
+- **(a)** In General.— The Federal Maritime Commission shall investigate whether any laws, rules, regulations, policies, or practices of a foreign government, or any practices of a foreign carrier or other person providing maritime or maritime-related services in a foreign country, result in the existence of conditions that—
   - **(1)** adversely affect the operations of United States carriers in United States oceanborne trade; and
   - **(2)** do not exist for foreign carriers of that country in the United States under the laws of the United States or as a result of acts of United States carriers or other persons providing maritime or maritime-related services in the United States.
-- **(b)** An investigation under subsection (a) may be initiated by the Commission on its own motion or on the petition of any person, including another component of the United States Government.
-- **(c)** The Commission shall complete an investigation under this section and render a decision within 120 days after it is initiated. However, the Commission may extend this 120-day period for an additional 90 days if the Commission is unable to obtain sufficient information to determine whether a condition specified in subsection (a) exists. A notice providing an extension shall state clearly the reasons for the extension.
+- **(b)** Initiation of Investigation.— An investigation under subsection (a) may be initiated by the Commission on its own motion or on the petition of any person, including another component of the United States Government.
+- **(c)** Time for Decision.— The Commission shall complete an investigation under this section and render a decision within 120 days after it is initiated. However, the Commission may extend this 120-day period for an additional 90 days if the Commission is unable to obtain sufficient information to determine whether a condition specified in subsection (a) exists. A notice providing an extension shall state clearly the reasons for the extension.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 42302(a) | 46 App.:1710a(b). | Pub. L. 100–418, title X, § 10002(b) , (c), Aug. 23, 1988 , 102 Stat. 1570 ; Pub. L. 105–258, title I, § 111(4) , Oct. 14, 1998 , 112 Stat. 1911 . |
+| 42302(a) | 46 App.:1710a(b). | Pub. L. 100–418, title X, § 10002(b), (c), Aug. 23, 1988, 102 Stat. 1570; Pub. L. 105–258, title I, § 111(4), Oct. 14, 1998, 112 Stat. 1911. |
 | 42302(b) | 46 App.:1710a(c)(1). |  |
 | 42302(c) | 46 App.:1710a(c)(2). |  |
 
-
-In General
-
-Initiation of Investigation
-
-Time for Decision
 
 Historical and Revision Notes
 
@@ -53,3 +47,7 @@ Oct. 14, 1998
 ## Source Credit
 
 *([Pub. L. 109–304, § 7](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1552](https://www.govinfo.gov/link/statute/120/1552).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 42302(a) 46 App.:1710a(b). Pub. L. 100–418, title X, § 10002(b), (c), Aug. 23, 1988, 102 Stat. 1570; Pub. L. 105–258, title I, § 111(4), Oct. 14, 1998, 112 Stat. 1911. 42302(b) 46 App.:1710a(c)(1). 42302(c) 46 App.:1710a(c)(2). In subsection (b), the words “including another component of the United States Government” are substituted for “including any common carrier, shipper, shippers’ association, ocean transportation intermediary, or marine terminal operator, or any branch, department, agency, or other component of the Government of the United States” for consistency with section 42101(b) of the revised title and to eliminate unnecessary words.

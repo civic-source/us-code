@@ -3,19 +3,26 @@ title: "Section 2622 - Taxable amount in case of taxable termination"
 usc_title: 26
 usc_section: "2622"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 2622"
-generated_at: "2026-11-23T21:26:06.541Z"
+generated_at: "2026-11-29T16:08:02.085Z"
 status: "active"
 ---
 
 # § 2622. Taxable amount in case of taxable termination
 
-- **(a)** For purposes of this chapter, the taxable amount in the case of a taxable termination shall be—
+- **(a)** In general For purposes of this chapter, the taxable amount in the case of a taxable termination shall be—
   - **(1)** the value of all property with respect to which the taxable termination has occurred, reduced by
   - **(2)** any deduction allowed under subsection (b).
-- **(b)** For purposes of subsection (a), there shall be allowed a deduction similar to the deduction allowed by section 2053 (relating to expenses, indebtedness, and taxes) for amounts attributable to the property with respect to which the taxable termination has occurred.
+- **(b)** Deduction for certain expenses For purposes of subsection (a), there shall be allowed a deduction similar to the deduction allowed by section 2053 (relating to expenses, indebtedness, and taxes) for amounts attributable to the property with respect to which the taxable termination has occurred.
 
 ## Source Credit
 
 *(Added [Pub. L. 94–455, title XX, § 2006(a)](https://www.govinfo.gov/link/plaw/94/public/455), Oct. 4, 1976, [90 Stat. 1888](https://www.govinfo.gov/link/statute/90/1888); amended [Pub. L. 99–514, title XIV, § 1431(a)](https://www.govinfo.gov/link/plaw/99/public/514), Oct. 22, 1986, [100 Stat. 2720](https://www.govinfo.gov/link/statute/100/2720).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1986—Pub. L. 99–514 amended section generally, substituting provisions relating to taxable amount in case of a taxable termination for former provisions which authorized the Secretary to promulgate regulations. See section 2663 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1986 Amendment Section applicable to generation-skipping transfers (within the meaning of section 2611 of this title) made after Oct. 22, 1986, except as otherwise provided, see section 1433 of Pub. L. 99–514, set out as a note under section 2601 of this title.

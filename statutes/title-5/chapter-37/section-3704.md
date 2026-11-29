@@ -3,16 +3,16 @@ title: "Section 3704 - Assignment of employees from private sector organizations
 usc_title: 5
 usc_section: "3704"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 3704"
-generated_at: "2026-11-23T21:25:23.177Z"
+generated_at: "2026-11-29T16:07:21.268Z"
 status: "active"
 ---
 
 # § 3704. Assignment of employees from private sector organizations
 
-- **(a)** An employee of a private sector organization assigned to an agency under this chapter is deemed, during the period of the assignment, to be on detail to such agency.
-- **(b)** An employee of a private sector organization assigned to an agency under this chapter—
+- **(a)** In General.— An employee of a private sector organization assigned to an agency under this chapter is deemed, during the period of the assignment, to be on detail to such agency.
+- **(b)** Terms and Conditions.— An employee of a private sector organization assigned to an agency under this chapter—
   - **(1)** may continue to receive pay and benefits from the private sector organization from which he is assigned;
   - **(2)** is deemed, notwithstanding subsection (a), to be an employee of the agency for the purposes of—
     - **(A)** chapter 73;
@@ -24,17 +24,20 @@ status: "active"
     - **(G)** chapter 21 of title 41;
   - **(3)** may not have access to any trade secrets or to any other nonpublic information which is of commercial value to the private sector organization from which he is assigned; and
   - **(4)** is subject to such regulations as the President may prescribe.
-- **(c)** An employee of a private sector organization assigned to an agency under this chapter who suffers disability or dies as a result of personal injury sustained while performing duties during the assignment shall be treated, for the purpose of subchapter I of chapter 81, as an employee as defined by section 8101 who had sustained the injury in the performance of duty, except that, if the employee or the employee’s dependents receive from the private sector organization any payment under an insurance policy for which the premium is wholly paid by the private sector organization, or other benefit of any kind on account of the same injury or death, then, the amount of such payment or benefit shall be credited against any compensation otherwise payable under subchapter I of chapter 81.
-- **(d)** A private sector organization may not charge the Federal Government, as direct or indirect costs under a Federal contract, the costs of pay or benefits paid by the organization to an employee assigned to an agency under this chapter for the period of the assignment.
 
-In General
+  The supervision of an employee of a private sector organization assigned to an agency under this chapter may be governed by agreement between the agency and the private sector organization concerned. Such an assignment may be made with or without reimbursement by the agency for the pay, or a part thereof, of the employee during the period of assignment, or for any contribution of the private sector organization to employee benefit systems.
 
-Terms and Conditions
-
-Coordination With Chapter
-
-Prohibition Against Charging Certain Costs to the Federal Government
+- **(c)** Coordination With Chapter 81.— An employee of a private sector organization assigned to an agency under this chapter who suffers disability or dies as a result of personal injury sustained while performing duties during the assignment shall be treated, for the purpose of subchapter I of chapter 81, as an employee as defined by section 8101 who had sustained the injury in the performance of duty, except that, if the employee or the employee’s dependents receive from the private sector organization any payment under an insurance policy for which the premium is wholly paid by the private sector organization, or other benefit of any kind on account of the same injury or death, then, the amount of such payment or benefit shall be credited against any compensation otherwise payable under subchapter I of chapter 81.
+- **(d)** Prohibition Against Charging Certain Costs to the Federal Government.— A private sector organization may not charge the Federal Government, as direct or indirect costs under a Federal contract, the costs of pay or benefits paid by the organization to an employee assigned to an agency under this chapter for the period of the assignment.
 
 ## Source Credit
 
 *(Added [Pub. L. 107–347, title II, § 209(c)(1)](https://www.govinfo.gov/link/plaw/107/public/347), Dec. 17, 2002, [116 Stat. 2928](https://www.govinfo.gov/link/statute/116/2928); amended [Pub. L. 111–350, § 5(a)(6)](https://www.govinfo.gov/link/plaw/111/public/350), Jan. 4, 2011, [124 Stat. 3841](https://www.govinfo.gov/link/statute/124/3841); [Pub. L. 117–286, § 4(c)(8)](https://www.govinfo.gov/link/plaw/117/public/286), Dec. 27, 2022, [136 Stat. 4354](https://www.govinfo.gov/link/statute/136/4354).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Federal Tort Claims Act, referred to in subsec. (b)(2)(D), is title IV of act Aug. 2, 1946, ch. 753, 60 Stat. 842, which was classified principally to chapter 20 (§§ 921, 922, 931–934, 941–946) of former Title 28, Judicial Code and Judiciary. Title IV of act Aug. 2, 1946, was substantially repealed and reenacted as sections 1346(b) and 2671 et seq. of Title 28, Judiciary and Judicial Procedure, by act June 25, 1948, ch. 646, 62 Stat. 992, the first section of which enacted Title 28. The Federal Tort Claims Act is also commonly used to refer to chapter 171 of Title 28, Judiciary and Judicial Procedure. For complete classification of title IV to the Code, see Tables. For distribution of former sections of Title 28 into the revised Title 28, see Table at the beginning of Title 28. Section 1043 of the Internal Revenue Code of 1986, referred to in subsec. (b)(2)(F), is classified to section 1043 of Title 26, Internal Revenue Code.
+Amendments 2022—Subsec. (b)(2)(E). Pub. L. 117–286 substituted “chapter 131 of this title;” for “the Ethics in Government Act of 1978;”. 2011—Subsec. (b)(2)(G). Pub. L. 111–350 substituted “chapter 21 of title 41” for “section 27 of the Office of Federal Procurement Policy Act”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 120 days after Dec. 17, 2002, see section 402(a) of Pub. L. 107–347, set out as a note under section 3601 of Title 44, Public Printing and Documents.

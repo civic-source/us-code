@@ -1,13 +1,18 @@
 ---
-title: "Section 45 - Repealed. Oct. 31, 1951, ch. 654, § 1(45) , 65 Stat. 703"
+title: "Section 45 - Repealed. Oct. 31, 1951, ch. 654, § 1(45), 65 Stat. 703"
 usc_title: 42
 usc_section: "45"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 45"
-generated_at: "2026-11-23T21:26:30.165Z"
+generated_at: "2026-11-29T16:08:21.075Z"
 status: "repealed"
 ---
 
-# §§ 44, 45. Repealed. Oct. 31, 1951, ch. 654, § 1(45) , 65 Stat. 703
+# §§ 44, 45. Repealed. Oct. 31, 1951, ch. 654, § 1(45), 65 Stat. 703
 
+
+## Notes
+
+Section 44, act Mar. 15, 1920, ch. 100, § 1, 41 Stat. 530; 1939 Reorg. Plan No. I, § 201, eff. July 1, 1939, 4 F.R. 2728, 53 Stat. 1424, related to transfer of surplus motor-propelled vehicles in War Department (now Department of the Army) to Federal Security Agency for use of Public Health Service.
+Section 45, act Mar. 15, 1920, ch. 100, § 4, 41 Stat. 531; 1939 Reorg. Plan No. I, § 201, eff. July 1, 1939, 4 F.R. 2728, 53 Stat. 1424, related to freight charges for transfer of motor-propelled vehicles in War Department (now Department of the Army) to Federal Security Agency for use of Public Health Service.

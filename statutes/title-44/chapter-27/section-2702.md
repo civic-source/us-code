@@ -3,9 +3,9 @@ title: "Section 2702 - Membership; chairman; meetings"
 usc_title: 44
 usc_section: "2702"
 chapter: 27
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 2702"
-generated_at: "2026-11-23T21:26:18.415Z"
+generated_at: "2026-11-29T16:08:14.146Z"
 status: "active"
 ---
 
@@ -27,9 +27,9 @@ status: "active"
       - **(v)** the Secretary of the Senate; and
       - **(vi)** the Clerk of the House of Representatives.
   - **(2)** Each member appointed under paragraph (1)(B) shall have knowledge or expertise in United States history, archival management, publishing, library science, or use of legislative records.
-- **(b)** The Secretary of the Senate shall serve as Chairman during the two-year period beginning on January 1, 1991 , and the Clerk of the House of Representatives shall serve as Chairman during the two-year period beginning on January 1, 1993 . Thereafter, such members shall alternate serving as Chairman for a term of two years.
+- **(b)** The Secretary of the Senate shall serve as Chairman during the two-year period beginning on January 1, 1991, and the Clerk of the House of Representatives shall serve as Chairman during the two-year period beginning on January 1, 1993. Thereafter, such members shall alternate serving as Chairman for a term of two years.
 - **(c)**
-  - **(1)** Members of the Committee referred to in subsection (a)(1)(A) shall serve only while holding such offices. Members appointed to the Committee under subsection (a)(1)(B) shall serve for a term of two years, and may be reappointed without limitation. The initial appointments for such terms shall begin on January 1, 1991 .
+  - **(1)** Members of the Committee referred to in subsection (a)(1)(A) shall serve only while holding such offices. Members appointed to the Committee under subsection (a)(1)(B) shall serve for a term of two years, and may be reappointed without limitation. The initial appointments for such terms shall begin on January 1, 1991.
   - **(2)** Any vacancy on the Committee shall not affect the powers of the Committee. Any vacancy in an appointed position on the Committee shall be filled in the same manner in which the original appointment was made.
 - **(d)**
   - **(1)** No later than thirty days after the date on which the first session of the 102d Congress begins, the Committee shall hold its first meeting. Thereafter, the Committee shall meet semiannually or at the call of a majority of its members.
@@ -38,3 +38,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 101–509, title IV, § 1(d)(1)](https://www.govinfo.gov/link/plaw/101/public/509), Nov. 5, 1990, [104 Stat. 1417](https://www.govinfo.gov/link/statute/104/1417).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date on which the first session of the 102d Congress begins, referred to in subsec. (d)(1), is Jan. 3, 1991.

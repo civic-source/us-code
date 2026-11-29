@@ -3,21 +3,21 @@ title: "Section 1503 - Millimeter wave spectrum"
 usc_title: 47
 usc_section: "1503"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 1503"
-generated_at: "2026-11-23T21:26:36.107Z"
+generated_at: "2026-11-29T16:08:27.725Z"
 status: "active"
 ---
 
 # § 1503. Millimeter wave spectrum
 
-- **(a)** Not later than 2 years after March 23, 2018 , the Commission shall publish a notice of proposed rulemaking to consider service rules to authorize mobile or fixed terrestrial wireless operations, including for advanced mobile service operations, in the radio frequency band between 42000 and 42500 megahertz.
-- **(b)** In conducting a rulemaking under subsection (a), the Commission shall—
+- **(a)** FCC proceeding Not later than 2 years after March 23, 2018, the Commission shall publish a notice of proposed rulemaking to consider service rules to authorize mobile or fixed terrestrial wireless operations, including for advanced mobile service operations, in the radio frequency band between 42000 and 42500 megahertz.
+- **(b)** Considerations In conducting a rulemaking under subsection (a), the Commission shall—
   - **(1)** consider how the band described in subsection (a) may be used to provide commercial wireless broadband service, including whether—
     - **(A)** such spectrum may be best used for licensed or unlicensed services, or some combination thereof; and
     - **(B)** to permit additional licensed operations in such band on a shared basis; and
   - **(2)** include technical characteristics under which the band described in subsection (a) may be employed for mobile or fixed terrestrial wireless operations, including any appropriate coexistence requirements.
-- **(c)** Any spectrum that has been made available for licensed or unlicensed use on or after February 11, 2016 , and that otherwise satisfies the requirements of section 1502 of this title may be counted towards the requirements of section 1502(a) of this title .
+- **(c)** Spectrum made available on and after February 11, 2016 Any spectrum that has been made available for licensed or unlicensed use on or after February 11, 2016, and that otherwise satisfies the requirements of section 1502 of this title may be counted towards the requirements of section 1502(a) of this title.
 
 ## Source Credit
 

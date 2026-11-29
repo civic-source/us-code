@@ -1,13 +1,17 @@
 ---
-title: "Section 469i - Repealed. Pub. L. 91–483, § 1(4) , Oct. 21, 1970 , 84 Stat. 1083"
+title: "Section 469i - Repealed. Pub. L. 91–483, § 1(4), Oct. 21, 1970, 84 Stat. 1083"
 usc_title: 16
 usc_section: "469i"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 469i"
-generated_at: "2026-11-23T21:25:51.637Z"
+generated_at: "2026-11-29T16:07:46.851Z"
 status: "repealed"
 ---
 
-# § 469i. Repealed. Pub. L. 91–483, § 1(4) , Oct. 21, 1970 , 84 Stat. 1083
+# § 469i. Repealed. Pub. L. 91–483, § 1(4), Oct. 21, 1970, 84 Stat. 1083
 
+
+## Notes
+
+Section, Pub. L. 88–655, § 6, Oct. 13, 1964, 78 Stat. 1088, authorized appropriations of up to $800,000 for carrying out provisions of sections 469d to 469i of this title.

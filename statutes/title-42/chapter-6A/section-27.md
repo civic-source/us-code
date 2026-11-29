@@ -3,9 +3,9 @@ title: "Section 27 - Required coverage for reconstructive surgery following mast
 usc_title: 42
 usc_section: "27"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 27"
-generated_at: "2026-11-23T21:26:30.902Z"
+generated_at: "2026-11-29T16:08:21.617Z"
 status: "active"
 ---
 
@@ -14,10 +14,15 @@ status: "active"
 The provisions of section 1185b of title 29 shall apply to group health plans, and and 1 1 So in original. health insurance issuers offering group or individual health insurance coverage, as if included in this subpart.
 
 
-In general
-
-Special rule for collective bargaining agreements
-
 ## Source Credit
 
-*(July 1, 1944, ch. 373, title XXVII, § 2727, formerly § 2706, as added [Pub. L. 105–277, div. A, § 101(f) [title IX, § 903(a)]](https://www.govinfo.gov/link/plaw/105/public/277), Oct. 21, 1998, [112 Stat. 2681–337](https://www.govinfo.gov/link/statute/112/2681), 2681–438; renumbered § 2727 and amended [Pub. L. 111–148, title I](https://www.govinfo.gov/link/plaw/111/public/148), §§ 1001(2), 1563(c)(5), formerly § 1562(c)(5), title X, § 10107(b)(1), Mar. 23, 2010, [124 Stat. 130](https://www.govinfo.gov/link/statute/124/130), 266, 911.)*
+*(July 1, 1944, ch. 373, title XXVII, § 2727, formerly § 2706, as added [Pub. L. 105–277, div. A, § 101(f) \[title IX, § 903(a)\]](https://www.govinfo.gov/link/plaw/105/public/277), Oct. 21, 1998, [112 Stat. 2681–337](https://www.govinfo.gov/link/statute/112/2681), 2681–438; renumbered § 2727 and amended [Pub. L. 111–148, title I](https://www.govinfo.gov/link/plaw/111/public/148), §§ 1001(2), 1563(c)(5), formerly § 1562(c)(5), title X, § 10107(b)(1), Mar. 23, 2010, [124 Stat. 130](https://www.govinfo.gov/link/statute/124/130), 266, 911.)*
+
+## Notes
+
+1 So in original.
+Editorial Notes
+Codification Section was formerly classified to section 300gg–6 of this title prior to renumbering by Pub. L. 111–148.
+Amendments 2010—Pub. L. 111–148, § 1563(c)(5), formerly § 1562(c)(5), as renumbered by Pub. L. 111–148, § 10107(b)(1), substituted “and health insurance issuers offering group or individual health insurance coverage” for “health insurance issuers providing health insurance coverage in connection with group health plans”.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 105–277, div. A, § 101(f) [title IX, § 903(c)(1)], Oct. 21, 1998, 112 Stat. 2681–337, 2681–438, provided that: “(A) In general.— The amendment made by subsection (a) [enacting this section] shall apply to group health plans for plan years beginning on or after the date of enactment of this Act [Oct. 21, 1998]. “(B) Special rule for collective bargaining agreements.— In the case of a group health plan maintained pursuant to 1 or more collective bargaining agreements between employee representatives and 1 or more employers, any plan amendment made pursuant to a collective bargaining agreement relating to the plan which amends the plan solely to conform to any requirement added by the amendment made by subsection (a) shall not be treated as a termination of such collective bargaining agreement.”

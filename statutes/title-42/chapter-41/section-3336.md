@@ -3,17 +3,23 @@ title: "Section 3336 - Amount of grant"
 usc_title: 42
 usc_section: "3336"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3336"
-generated_at: "2026-11-23T21:26:32.558Z"
+generated_at: "2026-11-29T16:08:23.036Z"
 status: "active"
 ---
 
 # § 3336. Amount of grant
 
-- **(a)** A grant under section 3335 of this title shall not exceed (1) 20 per centum of the cost of the project for which the grant is made; nor (2) the Federal grant made with respect to the project under the legislation referred to in paragraph (2) of section 3338 of this title . In no case shall the total Federal contributions to the cost of such project be more than 80 per centum. Notwithstanding any other provision of law, including requirements with respect to non-Federal contributions, grants under section 3335 of this title shall be eligible for inclusion (directly or through refunds or credits) as part of the financing for such projects: Provided , That proj­ects or activities on the basis of which assistance is provided under section 3305(c) of this title shall not be eligible for assistance under section 3335 of this title .
-- **(b)** There are authorized to be appropriated for grants under section 3335 of this title not to exceed $25,000,000 for the fiscal year ending June 30, 1967 , and not to exceed $50,000,000 for the fiscal year ending June 30, 1968 . Any amounts appropriated under this section shall remain available until expended, and any amounts authorized for any fiscal year under this section but not appropriated may be appropriated for any succeeding fiscal year commencing prior to July 1, 1970 .
+- **(a)** Limitation; Federal and non-Federal contributions; projects or activities eligible for assistance A grant under section 3335 of this title shall not exceed (1) 20 per centum of the cost of the project for which the grant is made; nor (2) the Federal grant made with respect to the project under the legislation referred to in paragraph (2) of section 3338 of this title. In no case shall the total Federal contributions to the cost of such project be more than 80 per centum. Notwithstanding any other provision of law, including requirements with respect to non-Federal contributions, grants under section 3335 of this title shall be eligible for inclusion (directly or through refunds or credits) as part of the financing for such projects: Provided, That proj­ects or activities on the basis of which assistance is provided under section 3305(c) of this title shall not be eligible for assistance under section 3335 of this title.
+- **(b)** Authorization of appropriations; availability of funds for expenditures There are authorized to be appropriated for grants under section 3335 of this title not to exceed $25,000,000 for the fiscal year ending June 30, 1967, and not to exceed $50,000,000 for the fiscal year ending June 30, 1968. Any amounts appropriated under this section shall remain available until expended, and any amounts authorized for any fiscal year under this section but not appropriated may be appropriated for any succeeding fiscal year commencing prior to July 1, 1970.
 
 ## Source Credit
 
 *([Pub. L. 89–754, title II, § 206](https://www.govinfo.gov/link/plaw/89/public/754), Nov. 3, 1966, [80 Stat. 1264](https://www.govinfo.gov/link/statute/80/1264); [Pub. L. 90–448, title VI, § 602(f)](https://www.govinfo.gov/link/plaw/90/public/448), Aug. 1, 1968, [82 Stat. 532](https://www.govinfo.gov/link/statute/82/532).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 3305 of this title, referred to in subsec. (a), was omitted from the Code pursuant to section 5316 of this title, which terminated the authority to make grants and loans under subchapter I of this chapter after Jan. 1, 1975.
+Amendments 1968—Subsec. (b). Pub. L. 90–448 permitted any amounts authorized for any fiscal year but not appropriated to be appropriated for any succeeding fiscal year commencing prior to July 1, 1970.

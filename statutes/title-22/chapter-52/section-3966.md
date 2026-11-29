@@ -3,18 +3,21 @@ title: "Section 3966 - Within-class salary increases"
 usc_title: 22
 usc_section: "3966"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 3966"
-generated_at: "2026-11-23T21:25:58.604Z"
+generated_at: "2026-11-29T16:07:53.738Z"
 status: "active"
 ---
 
 # § 3966. Within-class salary increases
 
-- **(a)** Any member of the Service receiving a salary under the Foreign Service Schedule shall be advanced to the next higher salary step in the member’s class at the beginning of the first applicable pay period following the completion by that member of a period of—
+- **(a)** Time period; limitation Any member of the Service receiving a salary under the Foreign Service Schedule shall be advanced to the next higher salary step in the member’s class at the beginning of the first applicable pay period following the completion by that member of a period of—
   - **(1)** 52 calendar weeks of service in each of salary steps 1 through 9, and
   - **(2)** 104 calendar weeks of service in each of salary steps 10 through 13,
-- **(b)** The Secretary may grant, on the basis of especially meritorious service, to any member of the Service receiving an increase in salary under subsection (a), an additional salary increase to any higher step in the salary class in which the member is serving.
+
+  unless the performance of the member during that period is found in a review by a selection board established under section 4002 of this title to fall below the standards of performance for his or her salary class.
+
+- **(b)** Additional increase for meritorious service The Secretary may grant, on the basis of especially meritorious service, to any member of the Service receiving an increase in salary under subsection (a), an additional salary increase to any higher step in the salary class in which the member is serving.
 
 ## Source Credit
 

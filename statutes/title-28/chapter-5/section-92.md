@@ -3,9 +3,9 @@ title: "Section 92 - Idaho"
 usc_title: 28
 usc_section: "92"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 92"
-generated_at: "2026-11-23T21:26:01.008Z"
+generated_at: "2026-11-29T16:07:57.548Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Idaho, exclusive of Yellowstone National Park, constitutes one judicial district
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 877](https://www.govinfo.gov/link/statute/62/877); [Pub. L. 91–272, § 5](https://www.govinfo.gov/link/plaw/91/public/272), June 2, 1970, [84 Stat. 297](https://www.govinfo.gov/link/statute/84/297).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 151 (Mar. 3, 1911, ch. 231, § 78, 36 Stat. 1109; May 11, 1939, ch. 121, 53 Stat. 738). All of Yellowstone National Park is included in the judicial district of Wyoming by section 131 of this title. Those parts of the park lying in Idaho are accordingly excluded from the judicial district of Idaho. A provision as to the places for maintenance of the clerk’s offices, and requiring that they be open at all times, was omitted as covered by sections 452–751 of this title. Changes in arrangement and phraseology were made.
+Editorial Notes
+Amendments 1970—Pub. L. 91–272 struck out provisions which had divided the judicial district of Idaho into a Northern Division, a Central Division, a Southern Division, and an Eastern Division.

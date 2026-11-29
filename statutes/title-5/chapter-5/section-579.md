@@ -3,9 +3,9 @@ title: "Section 579 - Arbitration proceedings"
 usc_title: 5
 usc_section: "579"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 579"
-generated_at: "2026-11-23T21:25:23.074Z"
+generated_at: "2026-11-29T16:07:21.132Z"
 status: "active"
 ---
 
@@ -31,3 +31,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 101–552, § 4(b)](https://www.govinfo.gov/link/plaw/101/public/552), Nov. 15, 1990, [104 Stat. 2742](https://www.govinfo.gov/link/statute/104/2742), § 589; renumbered § 579, [Pub. L. 102–354, § 3(b)(2)](https://www.govinfo.gov/link/plaw/102/public/354), Aug. 26, 1992, [106 Stat. 944](https://www.govinfo.gov/link/statute/106/944).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1992—Pub. L. 102–354 renumbered section 589 of this title as this section.

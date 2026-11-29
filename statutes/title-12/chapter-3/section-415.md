@@ -3,9 +3,9 @@ title: "Section 415 - Reduction of liability for outstanding notes by depositing
 usc_title: 12
 usc_section: "415"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 415"
-generated_at: "2026-11-23T21:25:36.794Z"
+generated_at: "2026-11-29T16:07:35.448Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Any Federal Reserve bank may at any time reduce its liability for outstanding Fe
 ## Source Credit
 
 *(Dec. 23, 1913, ch. 6, § 16 (par.), [38 Stat. 267](https://www.govinfo.gov/link/statute/38/267); June 21, 1917, ch. 32, § 7, [40 Stat. 237](https://www.govinfo.gov/link/statute/40/237); Jan. 30, 1934, ch. 6, § 2(b)(5), [48 Stat. 339](https://www.govinfo.gov/link/statute/48/339); Aug. 23, 1935, ch. 614, title II, § 203(a), [49 Stat. 704](https://www.govinfo.gov/link/statute/49/704); [Pub. L. 87–66, § 8(a)](https://www.govinfo.gov/link/plaw/87/public/66), June 30, 1961, [75 Stat. 147](https://www.govinfo.gov/link/statute/75/147); [Pub. L. 90–269, § 5](https://www.govinfo.gov/link/plaw/90/public/269), Mar. 18, 1968, [82 Stat. 50](https://www.govinfo.gov/link/statute/82/50); [Pub. L. 90–349, § 5(b)](https://www.govinfo.gov/link/plaw/90/public/349), June 19, 1968, [82 Stat. 189](https://www.govinfo.gov/link/statute/82/189).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 4 of the Old Series Currency Adjustment Act, referred to in text, which was classified to section 913 of former Title 31, was repealed by Pub. L. 97–258, § 5(b), Sept. 13, 1982, 96 Stat. 1068, the first section of which enacted Title 31, Money and Finance.
+Codification Section is comprised of the fifth par. of section 16 of act Dec. 23, 1913. Section was formerly comprised of the fifth and sixth pars. of section 16 of act Dec. 23, 1913, before repeal of the sixth par. by Pub. L. 90–269, see 1968 Amendment note below. For classification to this title of other pars. of section 16, see Codification note set out under section 411 of this title.
+Amendments 1968—Pub. L. 90–349 added Special Drawing Right certificates to the types of deposits which Federal Reserve banks may use in reducing their liability for outstanding Federal Reserve notes. Pub. L. 90–269 struck out second par. (sixth par. of section 16 of Act Dec. 23, 1913), which read as follows: “The Federal Reserve agent shall hold such gold certificates or lawful money available exclusively for exchange for the outstanding Federal Reserve notes when offered by the Reserve bank of which he is a director. Upon the request of the Secretary of the Treasury the Board of Governors of the Federal Reserve System shall require the Federal Reserve agent to transmit to the Treasurer of the United States so much of the gold certificates held by him as collateral security for Federal Reserve notes as may be required for the exclusive purpose of the redemption of such Federal Reserve notes, but such gold certificates when deposited with the Treasurer shall be counted and considered as if collateral security on deposit with the Federal Reserve agent.” 1961—Pub. L. 87–66 provided for reduction of liability for outstanding notes by payment of notes of series prior to 1928. 1934—Act Jan. 30, 1934, struck out “gold” wherever it appeared before “gold certificates,” and inserted “certificates” after “gold” wherever latter stood alone.
+Statutory Notes and Related Subsidiaries
+Change of Name Section 203(a) of act Aug. 23, 1935, changed name of Federal Reserve Board to Board of Governors of the Federal Reserve System.

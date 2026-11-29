@@ -3,9 +3,9 @@ title: "Section 553 - Duties of officials of Forest Service; stock laws; protect
 usc_title: 16
 usc_section: "553"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 553"
-generated_at: "2026-11-23T21:25:51.673Z"
+generated_at: "2026-11-29T16:07:46.901Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Officials of the Forest Service designated by the Secretary of Agriculture shall
 ## Source Credit
 
 *(May 23, 1908, ch. 192, [35 Stat. 259](https://www.govinfo.gov/link/statute/35/259).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions Functions of Secretary of Agriculture, administered through Bureau of Biological Survey, relating to conservation of wildlife, game, and migratory birds, transferred to Secretary of the Interior by Reorg. Plan No. II of 1939, § 4(f), eff. July 1, 1939, 4 F.R. 2731, 53 Stat. 1433, set out in the Appendix to Title 5, Government Organization and Employees.

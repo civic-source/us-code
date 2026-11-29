@@ -3,9 +3,9 @@ title: "Section 10206 - Members: physical examinations"
 usc_title: 10
 usc_section: "10206"
 chapter: 1007
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 10206"
-generated_at: "2026-11-23T21:25:33.023Z"
+generated_at: "2026-11-29T16:07:31.833Z"
 status: "active"
 ---
 
@@ -24,3 +24,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 103–337, div. A, title XVI, § 1661(a)(1)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2977](https://www.govinfo.gov/link/statute/108/2977); amended [Pub. L. 107–107, div. A, title V, § 516](https://www.govinfo.gov/link/plaw/107/public/107), Dec. 28, 2001, [115 Stat. 1094](https://www.govinfo.gov/link/statute/115/1094); [Pub. L. 109–163, div. A, title VII, § 732(a)](https://www.govinfo.gov/link/plaw/109/public/163), (b), Jan. 6, 2006, [119 Stat. 3351](https://www.govinfo.gov/link/statute/119/3351), 3352.)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 1004(a), (b) of this title, prior to repeal by Pub. L. 103–337, § 1661(a)(4)(A).
+Amendments 2006—Pub. L. 109–163, § 732(b), struck out “periodic” before “physical” in section catchline. Subsec. (a)(1). Pub. L. 109–163, § 732(a)(1), amended par. (1) generally. Prior to amendment, par. (1) read as follows: “be examined as to the member’s physical fitness every five years, or more often as the Secretary concerned considers necessary; and”. Subsec. (a)(2). Pub. L. 109–163, § 732(a)(2), substituted “to the Secretary concerned on an annual basis documentation of the medical and dental readiness of the member to perform military duties” for “annually to the Secretary concerned a certificate of physical condition”. 2001—Subsec. (a). Pub. L. 107–107, § 516(a)(1), (2), substituted “Selected Reserve” for “Ready Reserve” in introductory provisions and redesignated concluding provisions as subsec. (c). Subsec. (a)(1). Pub. L. 107–107, § 516(b), substituted “the member’s physical fitness” for “his physical fitness”. Subsec. (b). Pub. L. 107–107, § 516(a)(4), added subsec. (b). Former subsec. (b) redesignated (d). Subsec. (c). Pub. L. 107–107, § 516(a)(2), redesignated concluding provisions of subsec. (a) as (c). Subsec. (d). Pub. L. 107–107, § 516(a)(3), redesignated subsec. (b) as (d).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Dec. 1, 1994, except as otherwise provided, see section 1691 of Pub. L. 103–337, set out as a note under section 10001 of this title.

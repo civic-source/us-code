@@ -3,9 +3,9 @@ title: "Section 1365 - Tampering with consumer products"
 usc_title: 18
 usc_section: "1365"
 chapter: 65
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1365"
-generated_at: "2026-11-23T21:25:44.058Z"
+generated_at: "2026-11-29T16:07:41.181Z"
 status: "active"
 ---
 
@@ -29,9 +29,9 @@ status: "active"
 - **(g)** In addition to any other agency which has authority to investigate violations of this section, the Food and Drug Administration and the Department of Agriculture, respectively, have authority to investigate violations of this section involving a consumer product that is regulated by a provision of law such Administration or Department, as the case may be, administers.
 - **(h)** As used in this section—
   - **(1)** the term “consumer product” means—
-    - **(A)** any “food”, “drug”, “device”, or “cosmetic”, as those terms are respectively defined in section 201 of the Federal Food, Drug, and Cosmetic Act ( 21 U.S.C. 321 ); or
+    - **(A)** any “food”, “drug”, “device”, or “cosmetic”, as those terms are respectively defined in section 201 of the Federal Food, Drug, and Cosmetic Act (21 U.S.C. 321); or
     - **(B)** any article, product, or commodity which is customarily produced or distributed for consumption by individuals, or use by individuals for purposes of personal care or in the performance of services ordinarily rendered within the household, and which is designed to be consumed or expended in the course of such consumption or use;
-  - **(2)** the term “labeling” has the meaning given such term in section 201(m) of the Federal Food, Drug, and Cosmetic Act ( 21 U.S.C. 321(m) );
+  - **(2)** the term “labeling” has the meaning given such term in section 201(m) of the Federal Food, Drug, and Cosmetic Act (21 U.S.C. 321(m));
   - **(3)** the term “serious bodily injury” means bodily injury which involves—
     - **(A)** a substantial risk of death;
     - **(B)** extreme physical pain;
@@ -47,3 +47,12 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 98–127, § 2](https://www.govinfo.gov/link/plaw/98/public/127), Oct. 13, 1983, [97 Stat. 831](https://www.govinfo.gov/link/statute/97/831); amended [Pub. L. 101–647, title XXXV, § 3544](https://www.govinfo.gov/link/plaw/101/public/647), Nov. 29, 1990, [104 Stat. 4926](https://www.govinfo.gov/link/statute/104/4926); [Pub. L. 103–322, title XXXIII, § 330016(1)(L)](https://www.govinfo.gov/link/plaw/103/public/322), (O), (Q), (S), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147), 2148; [Pub. L. 107–307, § 2](https://www.govinfo.gov/link/plaw/107/public/307), Dec. 2, 2002, [116 Stat. 2445](https://www.govinfo.gov/link/statute/116/2445).)*
+
+## Notes
+
+Editorial Notes
+Codification Another section 1365 was renumbered section 1366 of this title.
+Amendments 2002—Subsecs. (f) to (h). Pub. L. 107–307 added subsec. (f) and redesignated former subsecs. (f) and (g) as (g) and (h), respectively. 1994—Subsec. (a)(1). Pub. L. 103–322, § 330016(1)(O), substituted “fined under this title” for “fined not more than $25,000”. Subsec. (a)(2), (3). Pub. L. 103–322, § 330016(1)(S), substituted “fined under this title” for “fined not more than $100,000”. Subsec. (a)(4). Pub. L. 103–322, § 330016(1)(Q), substituted “fined under this title” for “fined not more than $50,000”. Subsec. (b). Pub. L. 103–322, § 330016(1)(L), substituted “fined under this title” for “fined not more than $10,000”. Subsecs. (c)(1), (d), (e). Pub. L. 103–322, § 330016(1)(O), substituted “fined under this title” for “fined not more than $25,000”. 1990—Subsec. (g)(1)(A). Pub. L. 101–647 inserted opening quotation marks before “device”.
+Statutory Notes and Related Subsidiaries
+Short Title of 2002 Amendment Pub. L. 107–307, § 1, Dec. 2, 2002, 116 Stat. 2445, provided that: “This Act [amending this section] may be cited as the ‘Product Packaging Protection Act of 2002’.”
+Short Title Pub. L. 98–127, § 1, Oct. 13, 1983, 97 Stat. 831, provided: “That this Act [enacting this section and section 155A of Title 35, Patents] may be cited as the ‘Federal Anti-Tampering Act’.”

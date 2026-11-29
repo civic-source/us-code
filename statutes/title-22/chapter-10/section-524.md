@@ -3,9 +3,9 @@ title: "Section 524 - Information on shipments to be given Chairman of National 
 usc_title: 22
 usc_section: "524"
 chapter: 10
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 524"
-generated_at: "2026-11-23T21:25:58.388Z"
+generated_at: "2026-11-29T16:07:53.295Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ The Secretary of the Army or the Secretary of the Navy, as the case may be, shal
 ## Source Credit
 
 *(June 15, 1940, ch. 365, § 4, [54 Stat. 397](https://www.govinfo.gov/link/statute/54/397); July 26, 1947, ch. 343, title II, § 205(a), [61 Stat. 501](https://www.govinfo.gov/link/statute/61/501).)*
+
+## Notes
+
+Editorial Notes
+References in Text National Munitions Control Board, referred to in text, was established under section 452 of this title, which was repealed by act Aug. 26, 1954, ch. 937, title V, § 542(a)(12), 68 Stat. 861. See section 2778 of this title.
+Statutory Notes and Related Subsidiaries
+Change of Name Department of War designated Department of the Army and title of Secretary of War changed to Secretary of the Army by section 205(a) of act July 26, 1947, ch. 343, title II, 61 Stat. 501. Section 205(a) of act July 26, 1947, was repealed by section 53 of act Aug. 10, 1956, ch. 1041, 70A Stat. 641. Section 1 of act Aug. 10, 1956, enacted “Title 10, Armed Forces” which in sections 3010 to 3013 continued Department of the Army under administrative supervision of Secretary of the Army.
+Executive Documents
+Secretary of the Air Force For transfer of certain procurement and related functions and property, insofar as they pertain to Air Force, from Secretary of the Army and Department of the Army to Secretary of the Air Force and Department of the Air Force, see Secretary of Defense Transfer Order Nos. 6 [§ 1(a)(41)], eff. Jan. 15, 1948; 39 [§ 2zz], May 18, 1949.

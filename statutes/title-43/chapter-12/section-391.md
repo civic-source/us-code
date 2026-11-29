@@ -3,17 +3,29 @@ title: "Section 391 - Establishment of “reclamation fund”"
 usc_title: 43
 usc_section: "391"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 391"
-generated_at: "2026-11-23T21:26:19.774Z"
+generated_at: "2026-11-29T16:08:13.682Z"
 status: "active"
 ---
 
 # § 391. Establishment of “reclamation fund”
 
-All moneys received from the sale and disposal of public lands in Arizona, California, Colorado, Idaho, Kansas, Montana, Nebraska, Nevada, New Mexico, North Dakota, Oklahoma, Oregon, South Dakota, Utah, Washington, and Wyoming, beginning with the fiscal year ending June 30, 1901 , including the surplus of fees and commissions in excess of allowances to officers designated by the Secretary of the Interior, and excepting the 5 per centum of the proceeds of the sales of public lands in the above States set aside by law for educational and other purposes, shall be, and the same are, reserved, set aside, and appropriated as a special fund in the Treasury to be known as the “reclamation fund”, to be used in the examination and survey for and the construction and maintenance of irrigation works for the storage, diversion, and development of waters for the reclamation of arid and semiarid lands in the said States and Territories, and for the payment of all other expenditures provided for in this Act. The provisions of the Act entitled “An Act appropriating the receipts from the sale and disposal of public lands in certain States and Territories to the construction of irrigation works for the reclamation of arid lands,” approved June seventeenth, nineteen hundred and two, be, and the same are hereby, extended so as to include and apply to the State of Texas, American Samoa, Guam, the Northern Mariana Islands and the Virgin Islands.. 1 1 So in original.
+All moneys received from the sale and disposal of public lands in Arizona, California, Colorado, Idaho, Kansas, Montana, Nebraska, Nevada, New Mexico, North Dakota, Oklahoma, Oregon, South Dakota, Utah, Washington, and Wyoming, beginning with the fiscal year ending June 30, 1901, including the surplus of fees and commissions in excess of allowances to officers designated by the Secretary of the Interior, and excepting the 5 per centum of the proceeds of the sales of public lands in the above States set aside by law for educational and other purposes, shall be, and the same are, reserved, set aside, and appropriated as a special fund in the Treasury to be known as the “reclamation fund”, to be used in the examination and survey for and the construction and maintenance of irrigation works for the storage, diversion, and development of waters for the reclamation of arid and semiarid lands in the said States and Territories, and for the payment of all other expenditures provided for in this Act. The provisions of the Act entitled “An Act appropriating the receipts from the sale and disposal of public lands in certain States and Territories to the construction of irrigation works for the reclamation of arid lands,” approved June seventeenth, nineteen hundred and two, be, and the same are hereby, extended so as to include and apply to the State of Texas, American Samoa, Guam, the Northern Mariana Islands and the Virgin Islands..1 1 So in original.
 
 
 ## Source Credit
 
 *(June 17, 1902, ch. 1093, § 1 (part), [32 Stat. 388](https://www.govinfo.gov/link/statute/32/388); June 12, 1906, ch. 3288, [34 Stat. 259](https://www.govinfo.gov/link/statute/34/259); Oct. 28, 1921, ch. 114, § 1, [42 Stat. 208](https://www.govinfo.gov/link/statute/42/208); Mar. 3, 1925, ch. 462, [43 Stat. 1145](https://www.govinfo.gov/link/statute/43/1145); 1946 Reorg. Plan No. 3, § 403, eff. July 16, 1946, 11 F.R. 7876, [60 Stat. 1100](https://www.govinfo.gov/link/statute/60/1100); [Pub. L. 99–396, § 17](https://www.govinfo.gov/link/plaw/99/public/396), Aug. 27, 1986, [100 Stat. 843](https://www.govinfo.gov/link/statute/100/843).)*
+
+## Notes
+
+1 So in original.
+Editorial Notes
+References in Text This Act, referred to in first par., and the Act entitled “An Act appropriating the receipts from the sale and disposal of public lands in certain States and Territories to the construction of irrigation works for the reclamation of arid lands,” approved June seventeenth, nineteen hundred and two, referred to in second par., are act June 17, 1902, popularly known as the Reclamation Act, which is classified generally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 371 of this Title and Tables.
+Codification The first paragraph of this section is comprised of act June 17, 1902, and the second paragraph is comprised of act June 12, 1906, as amended.
+Amendments 1986—Pub. L. 99–396 inserted reference to American Samoa, Guam, the Northern Mariana Islands, and the Virgin Islands in second par.
+Statutory Notes and Related Subsidiaries
+Section as Unaffected by Submerged Lands Act Provisions of this section as not amended, modified or repealed by the Submerged Lands Act, see section 1303 of this title.
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out under section 1451 of this title. Words “officers designated by the Secretary of the Interior” substituted for “registers” on authority of section 403 of Reorg. Plan No. 3 of 1946, set out as a note under section 1 of this title. Previously, references to register and receiver changed to register by acts Mar. 3, 1925, and Oct. 28, 1921, which consolidated offices of register and receiver and provided for a single officer to be known as register.

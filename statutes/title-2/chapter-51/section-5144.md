@@ -3,9 +3,9 @@ title: "Section 5144 - Lump-sum allowances for House Minority Leader and Majorit
 usc_title: 2
 usc_section: "5144"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 5144"
-generated_at: "2026-11-23T21:25:21.325Z"
+generated_at: "2026-11-29T16:07:19.922Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 106–31, title III, § 3008](https://www.govinfo.gov/link/plaw/106/public/31), May 21, 1999, [113 Stat. 93](https://www.govinfo.gov/link/statute/113/93).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 74a–10 of this title prior to editorial reclassification and renumbering as this section. Section is from the 1999 Emergency Supplemental Appropriations Act.

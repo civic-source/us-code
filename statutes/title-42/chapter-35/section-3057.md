@@ -3,9 +3,9 @@ title: "Section 3057 - Statement of purpose"
 usc_title: 42
 usc_section: "3057"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3057"
-generated_at: "2026-11-23T21:26:32.517Z"
+generated_at: "2026-11-29T16:08:23.007Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ It is the purpose of this subchapter to promote the delivery of supportive servi
 ## Source Credit
 
 *([Pub. L. 89–73, title VI, § 601](https://www.govinfo.gov/link/plaw/89/public/73), as added [Pub. L. 100–175, title I, § 171](https://www.govinfo.gov/link/plaw/100/public/175), Nov. 29, 1987, [101 Stat. 959](https://www.govinfo.gov/link/statute/101/959).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3057, Pub. L. 89–73, title VI, § 601, as added Pub. L. 95–478, title I, § 106, Oct. 18, 1978, 92 Stat. 1548; amended Pub. L. 97–115, § 3(d), Dec. 29, 1981, 95 Stat. 1597, related to statement of purpose for grants to Indian tribes, prior to the general amendment of this subchapter by Pub. L. 100–175. A prior section 601 of Pub. L. 89–73, title VI, as added Pub. L. 91–69, § 9, Sept. 17, 1969, 83 Stat. 111; amended Pub. L. 93–29, title VI, § 601, May 3, 1973, 87 Stat. 55, related to grants and contracts for volunteer service projects and was classified to section 3044 of this title, prior to repeal by Pub. L. 93–113, title VI, § 604(a), Oct. 1, 1973, 87 Stat. 417.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1987, except not applicable with respect to any area plan submitted under section 3026(a) of this title or any State plan submitted under section 3027(a) of this title and approved for any fiscal year beginning before Nov. 29, 1987, see section 701(a), (b) of Pub. L. 100–175, set out as an Effective Date of 1987 Amendment note under section 3001 of this title.

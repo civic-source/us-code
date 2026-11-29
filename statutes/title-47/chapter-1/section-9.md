@@ -3,9 +3,9 @@ title: "Section 9 - Subsidized companies required to construct and operate lines
 usc_title: 47
 usc_section: "9"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 9"
-generated_at: "2026-11-23T21:26:35.923Z"
+generated_at: "2026-11-29T16:08:27.581Z"
 status: "active"
 ---
 

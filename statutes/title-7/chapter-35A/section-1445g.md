@@ -3,9 +3,9 @@ title: "Section 1445g - Production of commodities for conversion into industrial
 usc_title: 7
 usc_section: "1445g"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1445g"
-generated_at: "2026-11-23T21:25:28.080Z"
+generated_at: "2026-11-29T16:07:26.171Z"
 status: "active"
 ---
 
@@ -19,8 +19,15 @@ Notwithstanding any other provision of this Act—
   - **(2)** The payments under this subsection shall be at such rate or rates as the Secretary determines to be fair and reasonable, taking into consideration the participation necessary to ensure an adequate supply of the agricultural commodities for conversion into industrial hydrocarbons and blending with gasoline or other fossil fuels for use as motor or industrial fuels.
   - **(3)** The Secretary may issue such regulations as the Secretary deems necessary to carry out the provisions of this subsection.
   - **(4)** There are authorized to be appropriated such sums as may be necessary to carry out the provisions of this subsection.
-  - **(5)** The provisions of this subsection shall become effective October 1, 1978 .
+  - **(5)** The provisions of this subsection shall become effective October 1, 1978.
 
 ## Source Credit
 
 *(Oct. 31, 1949, ch. 792, title I, § 112, as added [Pub. L. 95–279, title II, § 201](https://www.govinfo.gov/link/plaw/95/public/279), May 15, 1978, [92 Stat. 241](https://www.govinfo.gov/link/statute/92/241).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in provision preceding subsec. (a), is act Oct. 31, 1949, ch. 792, 63 Stat. 1051, known as the Agricultural Act of 1949, which is classified principally to this chapter (§ 1421 et seq.). For complete classification of this Act to the Code, see Short Title note set out under section 1421 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Inapplicability of Section Section inapplicable to 2014 through 2018 crops of covered commodities, cotton, and sugar and inapplicable to milk during period beginning Feb. 7, 2014, through Dec. 31, 2018, see section 9092(b)(6) of this title. Section inapplicable to 2008 through 2012 crops of covered commodities, peanuts, and sugar and inapplicable to milk during period beginning June 18, 2008, through Dec. 31, 2012, see section 8782(b)(6) of this title. Section inapplicable to 2002 through 2007 crops of covered commodities, peanuts, and sugar and inapplicable to milk during period beginning May 13, 2002, through Dec. 31, 2007, see section 7992(b)(6) of this title. Section inapplicable to 1996 through 2002 crops of loan commodities, peanuts, and sugar and inapplicable to milk during period beginning Apr. 4, 1996, and ending Dec. 31, 2002, see section 7301(b)(1)(F) of this title.

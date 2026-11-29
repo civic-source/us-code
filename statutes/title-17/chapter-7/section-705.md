@@ -3,9 +3,9 @@ title: "Section 705 - Copyright Office records: Preparation, maintenance, public
 usc_title: 17
 usc_section: "705"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "17 U.S.C. § 705"
-generated_at: "2026-11-23T21:25:41.724Z"
+generated_at: "2026-11-29T16:07:40.259Z"
 status: "active"
 ---
 
@@ -18,3 +18,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 94–553, title I, § 101](https://www.govinfo.gov/link/plaw/94/public/553), Oct. 19, 1976, [90 Stat. 2592](https://www.govinfo.gov/link/statute/90/2592); [Pub. L. 106–379, § 3(a)(2)](https://www.govinfo.gov/link/plaw/106/public/379), Oct. 27, 2000, [114 Stat. 1445](https://www.govinfo.gov/link/statute/114/1445).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2000—Subsec. (a). Pub. L. 106–379 amended subsec. (a) generally. Prior to amendment, subsec. (a) read as follows: “The Register of Copyrights shall provide and keep in the Copyright Office records of all deposits, registrations, recordations, and other actions taken under this title, and shall prepare indexes of all such records.”

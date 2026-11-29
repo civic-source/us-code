@@ -3,9 +3,9 @@ title: "Section 2672 - Participation in international activities; restriction; e
 usc_title: 22
 usc_section: "2672"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2672"
-generated_at: "2026-11-23T21:25:58.524Z"
+generated_at: "2026-11-29T16:07:53.620Z"
 status: "active"
 ---
 
@@ -13,7 +13,7 @@ status: "active"
 
 The Secretary of State is authorized to—
 
-- **(a)** provide for participation by the United States in international activities which arise from time to time in the conduct of foreign affairs for which provision has not been made by the terms of any treaty, convention, or special Act of Congress: Provided , That this subsection shall not be construed as granting authority to accept membership for the United States in any international organization, or to participate in the activities of any international organization for more than one year without approval by the Congress; and
+- **(a)** provide for participation by the United States in international activities which arise from time to time in the conduct of foreign affairs for which provision has not been made by the terms of any treaty, convention, or special Act of Congress: Provided, That this subsection shall not be construed as granting authority to accept membership for the United States in any international organization, or to participate in the activities of any international organization for more than one year without approval by the Congress; and
 - **(b)** pay the expenses of participation in activities in which the United States participates by authority of subsection (a) of this section, including, but not limited to the following:
   - **(1)** Employment of aliens;
   - **(2)** Travel expenses without regard to the Standardized Government Travel Regulations and to the rates of per diem allowances in lieu of subsistence expenses under subchapter I of chapter 57 of title 5;
@@ -23,3 +23,8 @@ The Secretary of State is authorized to—
 ## Source Credit
 
 *(Aug. 1, 1956, ch. 841, title I, § 5, [70 Stat. 891](https://www.govinfo.gov/link/statute/70/891); renumbered title I, [Pub. L. 97–241, title II, § 202(a)](https://www.govinfo.gov/link/plaw/97/public/241), Aug. 24, 1982, [96 Stat. 282](https://www.govinfo.gov/link/statute/96/282).)*
+
+## Notes
+
+Editorial Notes
+Codification In subsec. (b)(2), “subchapter I of chapter 57 of title 5” substituted for “the Travel Expense Act of 1949, as amended (5 U.S.C. 835–842),” on authority of Pub. L. 89–554, § 7(b), Sept. 6, 1966, 80 Stat. 631, the first section of which enacted Title 5, Government Organization and Employees. Section was formerly classified to section 170j of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 6, 1966, 80 Stat. 378.

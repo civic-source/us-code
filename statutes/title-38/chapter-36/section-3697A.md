@@ -3,9 +3,9 @@ title: "Section 3697A - Educational and vocational counseling"
 usc_title: 38
 usc_section: "3697A"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 3697A"
-generated_at: "2026-11-23T21:26:16.768Z"
+generated_at: "2026-11-29T16:08:10.959Z"
 status: "active"
 ---
 
@@ -22,14 +22,14 @@ status: "active"
 - **(d)** At such intervals as the Secretary determines necessary, the Secretary shall make available information concerning the need for general education and for trained personnel in the various crafts, trades, and professions. Facilities of other Federal agencies collecting such information shall be utilized to the extent the Secretary determines practicable.
 - **(e)** The Secretary shall take appropriate steps (including individual notification where feasible) to acquaint all individuals described in subsection (b) of this section with the availability and advantages of counseling services under this section.
 
-Information
-
-Certification of Eligibility
-
-Definitions
-
-Deadline for Implementation
-
 ## Source Credit
 
 *(Added [Pub. L. 102–16, § 2(a)](https://www.govinfo.gov/link/plaw/102/public/16), Mar. 22, 1991, [105 Stat. 48](https://www.govinfo.gov/link/statute/105/48), § 1797A; renumbered § 3697A, [Pub. L. 102–83, § 5(a)](https://www.govinfo.gov/link/plaw/102/public/83), Aug. 6, 1991, [105 Stat. 406](https://www.govinfo.gov/link/statute/105/406); amended [Pub. L. 110–252, title V, § 5003(b)(2)(B)](https://www.govinfo.gov/link/plaw/110/public/252), June 30, 2008, [122 Stat. 2375](https://www.govinfo.gov/link/statute/122/2375).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2008—Subsec. (b)(1). Pub. L. 110–252 substituted “32, or 33” for “or 32”. 1991—Pub. L. 102–83 renumbered section 1797A of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2008 Amendment Amendment by Pub. L. 110–252 effective Aug. 1, 2009, see section 5003(d) of Pub. L. 110–252, set out as a note under section 16163 of Title 10, Armed Forces.
+Department of Veterans Affairs Provision of Information on Articulation Agreements Between Institutions of Higher Learning Pub. L. 114–315, title IV, § 415, Dec. 16, 2016, 130 Stat. 1564, provided that: “(a) Information.— Department of Veterans Affairs counselors who provide educational or vocational counseling services pursuant to section 3697A of title 38, United States Code, shall provide to any eligible individual who requests such counseling services information about the articulation agreements of each institution of higher learning in which the individual is interested. “(b) Certification of Eligibility.— When the Secretary of Veterans Affairs provides to an individual a certification of eligibility for educational assistance provided by the Department of Veterans Affairs, the Secretary shall also include detailed information on such educational assistance, including information on requesting education counseling services and on articulation agreements. “(c) Definitions.— In this section: “(1) The term ‘institution of higher learning’ has the meaning given such term in section 3452(f) of title 38, United States Code. “(2) The term ‘articulation agreement’ has the meaning given such term in section 486A of the Higher Education Act of 1965 (Public Law 89–329; 20 U.S.C. 1093a). “(d) Deadline for Implementation.— The Secretary of Veterans Affairs shall implement this section not later than 90 days after the date of the enactment of this Act [Dec. 16, 2016].”

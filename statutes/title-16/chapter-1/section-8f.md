@@ -1,13 +1,17 @@
 ---
-title: "Section 8f - Repealed. Pub. L. 113–287, § 7 , Dec. 19, 2014 , 128 Stat. 3272"
+title: "Section 8f - Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
 usc_title: 16
 usc_section: "8f"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 8f"
-generated_at: "2026-11-23T21:25:51.363Z"
+generated_at: "2026-11-29T16:07:46.556Z"
 status: "repealed"
 ---
 
-# § 8f. Repealed. Pub. L. 113–287, § 7 , Dec. 19, 2014 , 128 Stat. 3272
+# § 8f. Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272
 
+
+## Notes
+
+Section, acts June 3, 1948, ch. 401, § 2, 62 Stat. 334; Aug. 1, 1956, ch. 852, § 5, 70 Stat. 908, defined the word “State” as used in former section 8e of this title. See section 101512(a) of Title 54, National Park Service and Related Programs.

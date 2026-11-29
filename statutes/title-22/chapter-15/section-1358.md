@@ -3,9 +3,9 @@ title: "Section 1358 - Rights of third countries"
 usc_title: 22
 usc_section: "1358"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1358"
-generated_at: "2026-11-23T21:25:58.394Z"
+generated_at: "2026-11-29T16:07:53.312Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The benefits granted by subchapters I to IV of this chapter, and by the executiv
 ## Source Credit
 
 *(Apr. 30, 1946, ch. 244, title V, § 509, [60 Stat. 158](https://www.govinfo.gov/link/statute/60/158).)*
+
+## Notes
+
+Suspension of Provisions Section not applicable during such time as the revised agreement between the United States and the Philippines is in effect, see section 1373 of this title.
+Editorial Notes
+References in Text Subchapters I to IV of this chapter, referred to in text, was in the original “this Act”, meaning act Apr. 30, 1946, ch. 244, 60 Stat. 141, known as the Philippine Trade Act of 1946, which is classified principally to subchapters I to IV of this chapter. Subchapters I, II, and III of this chapter were omitted from the Code. For complete classification of this Act to the Code, see Short Title note set out under section 1354 of this title and Tables. The executive agreement provided for in subchapter III of this chapter, referred to in text, expired July 4, 1974.

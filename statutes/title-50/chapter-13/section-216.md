@@ -3,9 +3,9 @@ title: "Section 216 - Preventing transportation of goods to aid insurrection"
 usc_title: 50
 usc_section: "216"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 216"
-generated_at: "2026-11-23T21:26:38.901Z"
+generated_at: "2026-11-29T16:08:28.734Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of the Treasury is authorized to prohibit and prevent the transpor
 ## Source Credit
 
 *(R.S. § 5312.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 5312 derived from act May 20, 1862, ch. 81, § 3, 12 Stat. 404.

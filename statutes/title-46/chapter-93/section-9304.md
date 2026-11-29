@@ -3,9 +3,9 @@ title: "Section 9304 - Pilotage pools"
 usc_title: 46
 usc_section: "9304"
 chapter: 93
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 9304"
-generated_at: "2026-11-23T21:26:37.104Z"
+generated_at: "2026-11-29T16:08:27.005Z"
 status: "active"
 ---
 
@@ -31,3 +31,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 559](https://www.govinfo.gov/link/statute/97/559).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 9304 46:216b(e) Section 9304 provides for the formation of a pool by a voluntary association of United States registered pilots to provide for efficient pilotage services. Subsection (a) permits the Secretary to authorize formation of United States pilotage pools. Subsection (b) sets forth the restrictions and conditions that the Secretary may prescribe for these pools.

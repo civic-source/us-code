@@ -3,17 +3,29 @@ title: "Section 4554 - Regulations and orders"
 usc_title: 50
 usc_section: "4554"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 4554"
-generated_at: "2026-11-23T21:26:39.104Z"
+generated_at: "2026-11-29T16:08:29.089Z"
 status: "active"
 ---
 
 # § 4554. Regulations and orders
 
-- **(a)** Subject to section 4559 of this title and subsection (b), the President may prescribe such regulations and issue such orders as the President may determine to be appropriate to carry out this chapter.
-- **(b)** Any procurement regulation, procedure, or form issued pursuant to subsection (a) shall be issued pursuant to section 25 of the Office of Federal Procurement Policy Act [now 41 U.S.C. 1302 , 1303], and shall conform to any governmentwide procurement policy or regulation issued pursuant to section 6 or 25 of that Act [see 41 U.S.C. 1121 et seq., 1302, 1303].
+- **(a)** In general Subject to section 4559 of this title and subsection (b), the President may prescribe such regulations and issue such orders as the President may determine to be appropriate to carry out this chapter.
+- **(b)** Procurement regulations Any procurement regulation, procedure, or form issued pursuant to subsection (a) shall be issued pursuant to section 25 of the Office of Federal Procurement Policy Act [now 41 U.S.C. 1302, 1303], and shall conform to any governmentwide procurement policy or regulation issued pursuant to section 6 or 25 of that Act [see 41 U.S.C. 1121 et seq., 1302, 1303].
 
 ## Source Credit
 
 *(Sept. 8, 1950, ch. 932, title VII, § 704, [64 Stat. 816](https://www.govinfo.gov/link/statute/64/816); July 31, 1951, ch. 275, title I, § 109(c), [65 Stat. 139](https://www.govinfo.gov/link/statute/65/139); [Pub. L. 102–558, title I, § 134](https://www.govinfo.gov/link/plaw/102/public/558), Oct. 28, 1992, [106 Stat. 4212](https://www.govinfo.gov/link/statute/106/4212).)*
+
+## Notes
+
+Termination of Section For termination of section, see section 4564(a) of this title.
+Editorial Notes
+References in Text This chapter, referred to in subsec. (a), was in the original “this Act”, meaning act Sept. 8, 1950, ch. 932, 64 Stat. 798, known as the Defense Production Act of 1950, which is classified principally to this chapter. For complete classification of this Act to the Code, see section 4501 of this title and Tables. Sections 6 and 25 of the Office of Federal Procurement Policy Act, referred to in subsec. (b), were sections 6 and 25 of Pub. L. 93–400, which were classified to sections 405 and 421, respectively, of former Title 41, Public Contracts, and were repealed and largely restated in subchapter II (§ 1121 et seq.) of chapter 11 and as sections 1302 and 1303 of Title 41, Public Contracts, by Pub. L. 111–350, §§ 3, 7(b), Jan. 4, 2011, 124 Stat. 3677, 3855.
+Codification Section was formerly classified to section 2154 of the former Appendix to this title prior to editorial reclassification and renumbering as this section.
+Amendments 1992—Pub. L. 102–558 amended section generally, substituting present provisions for provisions authorizing promulgation of rules, regulations, and orders by the President in order to carry out this chapter. 1951—Act July 31, 1951, limited authority to regulate natural gas where a State agency is handling the matter.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1992 Amendment Amendment by Pub. L. 102–558 deemed to have become effective Mar. 1, 1992, see section 304 of Pub. L. 102–558, set out as a note under section 4502 of this title.
+Executive Documents
+Delegation of Functions Authority of President to implement the Defense Production Act of 1950 (this chapter) in this subchapter— (1) with respect to hoarding of health and medical resources necessary to respond to the spread of COVID–19 within the United States delegated to Secretary of Health and Human Services, see section 2(a)(ii) of Ex. Ord. 13910, Mar. 23, 2020, 85 F.R. 17001, set out as a note under section 4512 of this title; (2) with respect to responding to the spread of COVID–19 within the United States delegated to Secretary of Health and Human Services and Secretary of Homeland Security, see section 2(a) of Ex. Ord. No. 13911, Mar. 27, 2020, 85 F.R. 18403, set out as a note under section 4511 of this title; (3) in addition to the delegation of authority in Ex. Ord. No. 13911, delegated to Chief Executive Officer of the United States International Development Finance Corporation, see section 2 of Ex. Ord. No. 13922, May 14, 2020, 85 F.R. 30583, set out as a note under section 4532 of this title; and (4) with respect to addressing the national energy emergency declared under Ex. Ord. No. 14156, Jan. 20, 2025, 90 F.R. 8433, set out as a note under section 1621 of this title, delegated to the Chief Executive Officer of the United States International Development Finance Corporation, see section 6(d) of Ex. Ord. No. 14241, Mar. 20, 2025, 90 F.R. 13673, set out as a note under section 1601 of Title 30, Mineral Lands and Mining. Functions of President under this chapter relating to production, conservation, use, control, distribution, and allocation of energy, delegated to Secretary of Energy, see section 4 of Ex. Ord. No. 11790, eff. June 25, 1974, 39 F.R. 23185, set out as a note under section 761 of Title 15, Commerce and Trade.

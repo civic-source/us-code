@@ -3,9 +3,9 @@ title: "Section 5325 - Performance of duties by clerical assistants of dead or r
 usc_title: 2
 usc_section: "5325"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 5325"
-generated_at: "2026-11-23T21:25:21.327Z"
+generated_at: "2026-11-29T16:07:19.924Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Any clerical assistants who continue on the House pay rolls under the provisions
 ## Source Credit
 
 *(Aug. 21, 1935, ch. 600, § 2, [49 Stat. 680](https://www.govinfo.gov/link/statute/49/680).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 92c of this title prior to editorial reclassification and renumbering as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 3, 1935, see section 4 of act Aug. 21, 1935, set out as a note under section 5324 of this title.

@@ -3,9 +3,9 @@ title: "Section 1741 - Maximum and minimum quantities for set-aside; “commodit
 usc_title: 7
 usc_section: "1741"
 chapter: 42
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1741"
-generated_at: "2026-11-23T21:25:28.179Z"
+generated_at: "2026-11-29T16:07:26.263Z"
 status: "active"
 ---
 
@@ -39,3 +39,8 @@ Cheese (pounds)
 ## Source Credit
 
 *(Aug. 28, 1954, ch. 1041, title I, § 101, [68 Stat. 897](https://www.govinfo.gov/link/statute/68/897).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Act Aug. 28, 1954, enacting sections 397, 1446b and 1446c of this title, this chapter, chapters 43 and 44 of this title, and section 590h–3 of Title 16, Conservation, and amending sections 602, 608c, 608e–1, 1301, 1326–1330, 1332, 1334–1335, 1340, 1344, 1371, 1374, 1421, 1428, 1441, 1446, 1446d of this title and sections 590h and 590o of Title 16, Conservation, is popularly known as the “Agricultural Act of 1954”.

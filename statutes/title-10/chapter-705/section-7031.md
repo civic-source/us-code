@@ -3,9 +3,9 @@ title: "Section 7031 - The Army Staff: function; composition"
 usc_title: 10
 usc_section: "7031"
 chapter: 705
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 7031"
-generated_at: "2026-11-23T21:25:32.834Z"
+generated_at: "2026-11-29T16:07:31.516Z"
 status: "active"
 ---
 
@@ -28,7 +28,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 3031(a) 3031(b) | 10:21a(a). 10:21a(b). | June 28, 1950, ch. 383, § 201 , 64 Stat. 265 . |
+| 3031(a) 3031(b) | 10:21a(a). 10:21a(b). | June 28, 1950, ch. 383, § 201, 64 Stat. 265. |
 | 3031(c) | 10:21a(c). |  |
 | 3031(d) | 10:21a(d). |  |
 
@@ -50,3 +50,12 @@ June 28, 1950, ch. 383, § 201
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 150, § 3031; [Pub. L. 93–547](https://www.govinfo.gov/link/plaw/93/public/547), Dec. 26, 1974, [88 Stat. 1742](https://www.govinfo.gov/link/statute/88/1742); [Pub. L. 93–608, § 1(6)](https://www.govinfo.gov/link/plaw/93/public/608), Jan. 2, 1975, [88 Stat. 1968](https://www.govinfo.gov/link/statute/88/1968); [Pub. L. 98–525, title V, § 515](https://www.govinfo.gov/link/plaw/98/public/525), Oct. 19, 1984, [98 Stat. 2522](https://www.govinfo.gov/link/statute/98/2522); [Pub. L. 99–433, title V, § 502(a)](https://www.govinfo.gov/link/plaw/99/public/433), Oct. 1, 1986, [100 Stat. 1039](https://www.govinfo.gov/link/statute/100/1039); renumbered § 7031, [Pub. L. 115–232, div. A, title VIII, § 808(a)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1838](https://www.govinfo.gov/link/statute/132/1838).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 3031(a) 3031(b) 10:21a(a). 10:21a(b). June 28, 1950, ch. 383, § 201, 64 Stat. 265. 3031(c) 10:21a(c). 3031(d) 10:21a(d). In subsection (a), the words “an Army Staff consisting of—” are substituted for the words “a staff, which shall be known as the Army Staff, and which shall consist of—”. The words “under regulations prescribed by the Secretary of the Army” are omitted, since the Secretary has inherent authority to issue regulations appropriate to exercising his statutory functions. In subsection (c), the third sentence is substituted for 10:21a(c) (1st 13 words and 1st proviso). The words “officers and employees * * * or under the jurisdiction of” are omitted as surplusage. In subsections (c) and (d), the word “hereafter” is omitted, since all wars and emergencies declared by Congress before June 24, 1950, have been terminated. In subsection (d), the second sentence is substituted for 10:21a(d) (last 31 words of 1st sentence). The third sentence is substituted for 10:21a(d) (2d sentence). 10:21a(d) (1st 13 words of last sentence) is omitted as executed. The words “This subsection does not apply” are substituted for the words “and shall be in applicable”.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 3031 of this title as this section. 1986—Pub. L. 99–433 amended section generally, substituting “The Army Staff: function; composition” for “Composition: assignment and detail of members of Army and civilians” in section catchline and substituting in text provisions relating to establishment and composition of the Army Staff and authorizing the Secretary to prescribe the organization, duties, and titles of the Army Staff for provisions relating to establishment and composition of the Army Staff, authorizing the Secretary to prescribe the organization, duties, and titles of the Army Staff and authorizing part of the Army Staff to be designated as the Army General Staff, and limiting the number of officers who may be assigned or detailed to permanent duty in the executive part of the Department of the Army and on or with the Army General Staff. 1984—Subsec. (d). Pub. L. 98–525 struck out subsec. (d) which provided that no commissioned officer who was assigned or detailed to duty in the executive part of the Department of the Army could serve for a tour of duty of more than four years, but that the Secretary could extend such a tour of duty if he made a special finding that the extension was necessary in the public interest, that no officer could be assigned or detailed to duty in the executive part of the Department of the Army within two years after relief from that duty, except upon a special finding by the Secretary that the assignment or detail was necessary in the public interest, and that the subsection did not apply in time of war, or of national emergency declared by Congress. 1975—Subsec. (c). Pub. L. 93–608 struck out requirement of quarterly report to Congress on the number of officers in the executive part of the Department of the Army and the number of commissioned officers on or with the Army General Staff and the justification therefor. 1974—Subsec. (a)(3). Pub. L. 93–547 increased the number of Deputy Chiefs of Staff from three to four.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Effective Date of 1984 Amendment Pub. L. 98–525, title V, § 515, Oct. 19, 1984, 98 Stat. 2522, provided that the amendment made by that section is effective Oct. 1, 1984.

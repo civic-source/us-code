@@ -3,9 +3,9 @@ title: "Section 499j - Orders; effective date; continuance in force; suspension,
 usc_title: 7
 usc_section: "499j"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 499j"
-generated_at: "2026-11-23T21:25:27.967Z"
+generated_at: "2026-11-29T16:07:26.051Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any order of the Secretary under this chapter other than an order for the paymen
 ## Source Credit
 
 *(June 10, 1930, ch. 436, § 10, [46 Stat. 535](https://www.govinfo.gov/link/statute/46/535).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 560 of this title.

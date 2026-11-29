@@ -3,15 +3,15 @@ title: "Section 5925g - Urban, indoor, and other emerging agricultural productio
 usc_title: 7
 usc_section: "5925g"
 chapter: 88
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 5925g"
-generated_at: "2026-11-23T21:25:28.375Z"
+generated_at: "2026-11-29T16:07:26.539Z"
 status: "active"
 ---
 
 # § 5925g. Urban, indoor, and other emerging agricultural production research, education, and extension initiative
 
-- **(a)** In consultation with the Urban Agriculture and Innovative Production Advisory Committee established under section 6923(b) of this title , the Secretary may make competitive grants to support research, education, and extension activities for the purposes of facilitating the development of urban, indoor, and other emerging agricultural production, harvesting, transportation, aggregation, packaging, distribution, and markets, including by—
+- **(a)** Competitive research and extension grants authorized In consultation with the Urban Agriculture and Innovative Production Advisory Committee established under section 6923(b) of this title, the Secretary may make competitive grants to support research, education, and extension activities for the purposes of facilitating the development of urban, indoor, and other emerging agricultural production, harvesting, transportation, aggregation, packaging, distribution, and markets, including by—
   - **(1)** assessing and developing strategies to remediate contaminated sites;
   - **(2)** determining and developing the best production management and integrated pest management practices;
   - **(3)** identifying and promoting the horticultural, social, and economic factors that contribute to successful urban, indoor, and other emerging agricultural production;
@@ -20,16 +20,23 @@ status: "active"
   - **(6)** examining building material efficiencies and structural upgrades for the purpose of optimizing growth of agricultural products;
   - **(7)** developing new crop varieties and agricultural products to connect to new markets; or
   - **(8)** examining the impacts of crop exposure to urban elements on environmental quality and food safety.
-- **(b)** Subparagraphs (A) through (E) of paragraph (4), paragraph (7), and paragraph (11)(B) of subsection (b) of section 3157 of this title shall apply with respect to the making of grants under this section.
-- **(c)** The Secretary may give priority to grant proposals that involve—
+- **(b)** Grant types and process Subparagraphs (A) through (E) of paragraph (4), paragraph (7), and paragraph (11)(B) of subsection (b) of section 3157 of this title shall apply with respect to the making of grants under this section.
+- **(c)** Priority The Secretary may give priority to grant proposals that involve—
   - **(1)** the cooperation of multiple entities; or
   - **(2)** States or regions with a high concentration of or significant interest in urban farms, rooftop farms, and indoor production facilities.
-- **(d)**
-  - **(1)** Of the funds of the Commodity Credit Corporation, the Secretary shall use to carry out this section—
+- **(d)** Funding
+  - **(1)** Mandatory funding Of the funds of the Commodity Credit Corporation, the Secretary shall use to carry out this section—
     - **(A)** $10,000,000 for fiscal year 2019, to remain available until expended; and
     - **(B)** $2,000,000 for each of fiscal years 2024 through 2031.
-  - **(2)** In addition to amounts made available under paragraph (1), there is authorized to be appropriated to carry out this section $10,000,000 for each of fiscal years 2019 through 2023.
+  - **(2)** Authorization of appropriations In addition to amounts made available under paragraph (1), there is authorized to be appropriated to carry out this section $10,000,000 for each of fiscal years 2019 through 2023.
 
 ## Source Credit
 
 *([Pub. L. 101–624, title XVI, § 1672E](https://www.govinfo.gov/link/plaw/101/public/624), as added [Pub. L. 115–334, title VII, § 7212(a)](https://www.govinfo.gov/link/plaw/115/public/334), Dec. 20, 2018, [132 Stat. 4812](https://www.govinfo.gov/link/statute/132/4812); amended [Pub. L. 118–22, div. B, title I, § 102(d)(5)(B)](https://www.govinfo.gov/link/plaw/118/public/22), Nov. 17, 2023, [137 Stat. 117](https://www.govinfo.gov/link/statute/137/117); [Pub. L. 119–21, title I, § 10604(a)](https://www.govinfo.gov/link/plaw/119/public/21), July 4, 2025, [139 Stat. 109](https://www.govinfo.gov/link/statute/139/109).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2025—Subsec. (d)(1)(B). Pub. L. 119–21 substituted “each of fiscal years 2024 through 2031” for “fiscal year 2024, to remain available until expended”. 2023—Subsec. (d)(1). Pub. L. 118–22 inserted dash after “section”, designated remainder of existing provisions as subpar. (A), and added subpar. (B).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2023 Amendment Amendment by Pub. L. 118–22 to be applied and administered as if enacted on Sept. 30, 2023, see section 102(g) of Pub. L. 118–22, set out in an Extension of Agricultural Programs note under section 9001 of this title.

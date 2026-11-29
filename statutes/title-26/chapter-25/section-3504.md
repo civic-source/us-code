@@ -3,9 +3,9 @@ title: "Section 3504 - Acts to be performed by agents"
 usc_title: 26
 usc_section: "3504"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 3504"
-generated_at: "2026-11-23T21:26:06.587Z"
+generated_at: "2026-11-29T16:08:02.160Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ In case a fiduciary, agent, or other person has the control, receipt, custody, o
 ## Source Credit
 
 *(Aug. 16, 1954, ch. 736, 68A Stat. 471; [Pub. L. 85–866, title I, § 71](https://www.govinfo.gov/link/plaw/85/public/866), Sept. 2, 1958, [72 Stat. 1660](https://www.govinfo.gov/link/statute/72/1660); [Pub. L. 94–455, title XIX, § 1906(b)(13)(A)](https://www.govinfo.gov/link/plaw/94/public/455), Oct. 4, 1976, [90 Stat. 1834](https://www.govinfo.gov/link/statute/90/1834).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1976—Pub. L. 94–455 struck out “or his delegate” after “Secretary” in three places. 1958—Pub. L. 85–866 substituted “title” for “subtitle” in first sentence.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1958 Amendment Pub. L. 85–866, title I, § 71, Sept. 2, 1958, 72 Stat. 1660, provided that the amendment made by that section is effective with respect to remuneration paid after Dec. 31, 1954.

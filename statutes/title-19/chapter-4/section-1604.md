@@ -3,9 +3,9 @@ title: "Section 1604 - Seizure; prosecution 1 1 See Codification note below."
 usc_title: 19
 usc_section: "1604"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1604"
-generated_at: "2026-11-23T21:25:42.732Z"
+generated_at: "2026-11-29T16:07:42.410Z"
 status: "active"
 ---
 
@@ -17,3 +17,14 @@ It shall be the duty of the Attorney General of the United States immediately to
 ## Source Credit
 
 *(June 17, 1930, ch. 497, title IV, § 604, [46 Stat. 754](https://www.govinfo.gov/link/statute/46/754); [Pub. L. 91–271, title III, § 301(bb)](https://www.govinfo.gov/link/plaw/91/public/271), June 2, 1970, [84 Stat. 291](https://www.govinfo.gov/link/statute/84/291); [Pub. L. 96–417, title VI, § 610](https://www.govinfo.gov/link/plaw/96/public/417), Oct. 10, 1980, [94 Stat. 1746](https://www.govinfo.gov/link/statute/94/1746).)*
+
+## Notes
+
+1 See Codification note below.
+Editorial Notes
+Codification As enacted by act June 17, 1930, the catchline for this section was “Same—prosecution”, as this section was intended to be read as a continuation of the provisions introduced in sections 1602 and 1603 of this title. The use of “such” in text is meant to refer back to section 1603 of this title.
+Prior Provisions Provisions similar to those in this section were contained in act Sept. 21, 1922, ch. 356, title IV, § 604, 42 Stat. 984. That section was superseded by section 604 of act June 17, 1930, comprising this section, and repealed by section 651(a)(1) of the 1930 act. Prior provisions substantially similar in effect, with a further provision for an allowance for expenses and services, were contained in R.S. § 3085. Provisions requiring district attorneys to cause investigations to be made before a United States commissioner and to initiate and prosecute proper proceedings to recover fines and penalties were contained in act June 22, 1874, ch. 391, § 15, 18 Stat. 189. Both of these sections were repealed by act Sept. 21, 1922, ch. 356, title IV, §§ 642, 643, 42 Stat. 989. The 1922 act also superseded a provision contained in R.S. § 3087, requiring collectors to cause suits to be commenced without delay and prosecuted to effect.
+Amendments 1980—Pub. L. 96–417 substituted “the Attorney General of the United States” and “the Attorney General” for “every United States district attorney” and “such district attorney”, respectively, and authorized institution of proceedings in the Court of International Trade. 1970—Pub. L. 91–271 substituted reference to customs officers for reference to collectors.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–417 effective Nov. 1, 1980, and applicable with respect to civil actions pending on or commenced on or after such date, see section 701(a) of Pub. L. 96–417, set out as a note under section 251 of Title 28, Judiciary and Judicial Procedure.
+Effective Date of 1970 Amendment For effective date of amendment by Pub. L. 91–271, see section 203 of Pub. L. 91–271, set out as a note under section 1500 of this title.

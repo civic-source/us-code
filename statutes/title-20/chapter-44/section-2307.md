@@ -3,9 +3,9 @@ title: "Section 2307 - Authorization of appropriations"
 usc_title: 20
 usc_section: "2307"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 2307"
-generated_at: "2026-11-23T21:25:47.374Z"
+generated_at: "2026-11-29T16:07:44.512Z"
 status: "active"
 ---
 
@@ -13,13 +13,21 @@ status: "active"
 
 There are authorized to be appropriated to carry out this chapter (other than sections 2324 and 2327 of this title)—
 
-  - **(1)** $1,229,568,538 for fiscal year 2019;
-  - **(2)** $1,246,782,498 for fiscal year 2020;
-  - **(3)** $1,264,237,452 for fiscal year 2021;
-  - **(4)** $1,281,936,777 for fiscal year 2022;
-  - **(5)** $1,299,883,892 for fiscal year 2023; and
-  - **(6)** $1,318,082,266 for fiscal year 2024.
+- **(1)** $1,229,568,538 for fiscal year 2019;
+- **(2)** $1,246,782,498 for fiscal year 2020;
+- **(3)** $1,264,237,452 for fiscal year 2021;
+- **(4)** $1,281,936,777 for fiscal year 2022;
+- **(5)** $1,299,883,892 for fiscal year 2023; and
+- **(6)** $1,318,082,266 for fiscal year 2024.
 
 ## Source Credit
 
 *([Pub. L. 88–210, § 9](https://www.govinfo.gov/link/plaw/88/public/210), as added [Pub. L. 109–270, § 1(b)](https://www.govinfo.gov/link/plaw/109/public/270), Aug. 12, 2006, [120 Stat. 691](https://www.govinfo.gov/link/statute/120/691); amended [Pub. L. 115–224, § 10](https://www.govinfo.gov/link/plaw/115/public/224), July 31, 2018, [132 Stat. 1576](https://www.govinfo.gov/link/statute/132/1576).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 2307, Pub. L. 88–210, § 8, as added Pub. L. 105–332, § 1(b), Oct. 31, 1998, 112 Stat. 3083, related to authorization of appropriations, prior to the general amendment of this chapter by Pub. L. 109–270.
+Amendments 2018—Pub. L. 115–224 amended section generally. Prior to amendment, text read as follows: “There is authorized to be appropriated to carry out this chapter (other than sections 2324, 2327, and 2328 of this title, and subchapter II) such sums as may be necessary for each of the fiscal years 2007 through 2012.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–224 effective July 1, 2019, see section 4 of Pub. L. 115–224, set out as a note under section 2301 of this title.

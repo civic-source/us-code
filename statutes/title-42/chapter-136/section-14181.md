@@ -3,11 +3,16 @@ title: "Section 14181 - Transferred"
 usc_title: 42
 usc_section: "14181"
 chapter: 136
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 14181"
-generated_at: "2026-11-23T21:26:33.635Z"
+generated_at: "2026-11-29T16:08:23.928Z"
 status: "transferred"
 ---
 
 # § 14181. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 14181 was editorially reclassified as section 12621 of Title 34, Crime Control and Law Enforcement.

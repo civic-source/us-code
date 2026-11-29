@@ -3,9 +3,9 @@ title: "Section 1111 - Annual reports: time for furnishing manuscript and proofs
 usc_title: 44
 usc_section: "1111"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 1111"
-generated_at: "2026-11-23T21:26:18.386Z"
+generated_at: "2026-11-29T16:08:14.111Z"
 status: "active"
 ---
 
@@ -16,4 +16,12 @@ The appropriations made for printing and binding may not be used for an annual r
 
 ## Source Credit
 
-*([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1263](https://www.govinfo.gov/link/statute/82/1263); [Pub. L. 94–273, § 28](https://www.govinfo.gov/link/plaw/94/public/273), Apr. 21, 1976, [90 Stat. 380](https://www.govinfo.gov/link/statute/90/380); [Pub. L. 106–113, div. B, § 1000(a)(9) [title IV, § 4732(b)(22)]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1536](https://www.govinfo.gov/link/statute/113/1536), 1501A–585; [Pub. L. 113–235, div. H, title I, § 1301(c)](https://www.govinfo.gov/link/plaw/113/public/235), Dec. 16, 2014, [128 Stat. 2537](https://www.govinfo.gov/link/statute/128/2537).)*
+*([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1263](https://www.govinfo.gov/link/statute/82/1263); [Pub. L. 94–273, § 28](https://www.govinfo.gov/link/plaw/94/public/273), Apr. 21, 1976, [90 Stat. 380](https://www.govinfo.gov/link/statute/90/380); [Pub. L. 106–113, div. B, § 1000(a)(9) \[title IV, § 4732(b)(22)\]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1536](https://www.govinfo.gov/link/statute/113/1536), 1501A–585; [Pub. L. 113–235, div. H, title I, § 1301(c)](https://www.govinfo.gov/link/plaw/113/public/235), Dec. 16, 2014, [128 Stat. 2537](https://www.govinfo.gov/link/statute/128/2537).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., Supp. II, § 121 (July 1, 1916, ch. 209, § 3, 39 Stat. 336; June 20, 1936, ch. 630, § 8, 49 Stat. 1550).
+Editorial Notes
+Amendments 2014—Pub. L. 113–235 substituted “Director of the Government Publishing Office” for “Public Printer” in section catchline and introductory provisions of first undesignated par. 1999—Pub. L. 106–113 struck out “the Commissioner of Patents,” after “Smithsonian Institution,” in last par. 1976—Pub. L. 94–273 substituted “February” for “November” and “March” for “December” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1999 Amendment Amendment by Pub. L. 106–113 effective 4 months after Nov. 29, 1999, see section 1000(a)(9) [title IV, § 4731] of Pub. L. 106–113, set out as a note under section 1 of Title 35, Patents.

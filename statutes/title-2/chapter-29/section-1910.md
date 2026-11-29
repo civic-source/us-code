@@ -3,23 +3,28 @@ title: "Section 1910 - Report of disbursements"
 usc_title: 2
 usc_section: "1910"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 1910"
-generated_at: "2026-11-23T21:25:21.257Z"
+generated_at: "2026-11-29T16:07:19.857Z"
 status: "active"
 ---
 
 # § 1910. Report of disbursements
 
-- **(a)** Not later than 60 days after the last day of each semiannual period, the Chief of the Capitol Police shall submit to Congress, with respect to that period, a detailed, itemized report of the disbursements for the operations of the United States Capitol Police.
-- **(b)** The report required by subsection (a) shall include—
+- **(a)** In general Not later than 60 days after the last day of each semiannual period, the Chief of the Capitol Police shall submit to Congress, with respect to that period, a detailed, itemized report of the disbursements for the operations of the United States Capitol Police.
+- **(b)** Contents The report required by subsection (a) shall include—
   - **(1)** the name of each person or entity who receives a payment from the Capitol Police and the amount thereof;
   - **(2)** a description of any service rendered to the Capitol Police, together with service dates;
   - **(3)** a statement of all amounts appropriated to, or received or expended by, the Capitol Police and any unexpended balances of such amounts for any open fiscal year; and
   - **(4)** such additional information as may be required by regulation of the Committee on House Administration of the House of Representatives or the Committee on Rules and Administration of the Senate.
-- **(c)** Each report under this section shall be printed as a House document.
-- **(d)** This section shall apply with respect to the semiannual periods of October 1 through March 31 and April 1 through September 30 of each year, beginning with the semiannual period in which this section is enacted.
+- **(c)** Printing Each report under this section shall be printed as a House document.
+- **(d)** Effective date This section shall apply with respect to the semiannual periods of October 1 through March 31 and April 1 through September 30 of each year, beginning with the semiannual period in which this section is enacted.
 
 ## Source Credit
 
 *([Pub. L. 109–55, title I, § 1005](https://www.govinfo.gov/link/plaw/109/public/55), Aug. 2, 2005, [119 Stat. 575](https://www.govinfo.gov/link/statute/119/575).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is from the Legislative Branch Appropriations Act, 2006.

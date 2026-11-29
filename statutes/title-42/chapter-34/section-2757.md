@@ -1,13 +1,18 @@
 ---
-title: "Section 2757 - Repealed. Pub. L. 90–575, title I, § 131(a) , Oct. 16, 1968 , 82 Stat. 1028"
+title: "Section 2757 - Repealed. Pub. L. 90–575, title I, § 131(a), Oct. 16, 1968, 82 Stat. 1028"
 usc_title: 42
 usc_section: "2757"
 chapter: 34
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2757"
-generated_at: "2026-11-23T21:26:32.433Z"
+generated_at: "2026-11-29T16:08:22.942Z"
 status: "repealed"
 ---
 
-# § 2757. Repealed. Pub. L. 90–575, title I, § 131(a) , Oct. 16, 1968 , 82 Stat. 1028
+# § 2757. Repealed. Pub. L. 90–575, title I, § 131(a), Oct. 16, 1968, 82 Stat. 1028
 
+
+## Notes
+
+Section, Pub. L. 89–329, title IV, § 442, Nov. 8, 1965, 79 Stat. 1251, authorized appropriations for the fiscal years ending June 30, 1966, 1967, and 1968, to carry out the provisions of part C of title I of Pub. L. 88–452, which was classified to this part.
+In addition to repealing this section, section 131 of Pub. L. 90–575 redesignated part C of title I of Pub. L. 88–452 as part C of title IV of Pub. L. 89–329 and renumbered the sections within that part. As a result, a new section 442 of Pub. L. 89–329 was created at the same time this section 442 was repealed. The new part C of title IV of Pub. L. 89–329 has been editorially transferred in the Code from this part to part C (§ 1087–51 et seq.) of subchapter IV of chapter 28 of Title 20, Education, and the new section 442 is classified to section 1087–52 of Title 20.

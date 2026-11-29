@@ -3,9 +3,9 @@ title: "Section 369 - Annual report"
 usc_title: 45
 usc_section: "369"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "45 U.S.C. § 369"
-generated_at: "2026-11-23T21:26:19.213Z"
+generated_at: "2026-11-29T16:08:14.402Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ On or before July 1 of 1989, and of each calendar year thereafter, the Railroad 
 ## Source Credit
 
 *([Pub. L. 100–647, title VII, § 7105](https://www.govinfo.gov/link/plaw/100/public/647), Nov. 10, 1988, [102 Stat. 3772](https://www.govinfo.gov/link/statute/102/3772).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Railroad Unemployment Insurance and Retirement Improvement Act of 1988 and also as part of the Technical and Miscellaneous Revenue Act of 1988, and not as part of the Railroad Unemployment Insurance Act which comprises this chapter.

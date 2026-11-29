@@ -3,9 +3,9 @@ title: "Section 1595 - Seizure"
 usc_title: 7
 usc_section: "1595"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1595"
-generated_at: "2026-11-23T21:25:28.124Z"
+generated_at: "2026-11-29T16:07:26.211Z"
 status: "active"
 ---
 
@@ -22,3 +22,8 @@ status: "active"
 ## Source Credit
 
 *(Aug. 9, 1939, ch. 615, title IV, § 405, [53 Stat. 1286](https://www.govinfo.gov/link/statute/53/1286).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date See section 1610 of this title

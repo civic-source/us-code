@@ -3,9 +3,9 @@ title: "Section 3720C - Debt Collection Improvement Account"
 usc_title: 31
 usc_section: "3720C"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 3720C"
-generated_at: "2026-11-23T21:26:10.589Z"
+generated_at: "2026-11-29T16:08:04.982Z"
 status: "active"
 ---
 
@@ -26,12 +26,12 @@ status: "active"
     - **(A)** 5 percent of the amount of delinquent nontax debt collected by the agency in the previous fiscal year, or
     - **(B)** 5 percent of the average annual amount of delinquent nontax debt collected by the agency in the previous 4 fiscal years.
   - **(4)** In consultation with the Secretary of the Treasury, the Office of Management and Budget may adjust the amount described in paragraph (3) for an agency to reflect the level of effort in credit management programs by the agency. As an indicator of the level of effort in credit management, the Office of Management and Budget shall consider the following:
-    - **(A)** The number of days between the date a claim or debt became delinquent and the date which an agency referred the debt or claim to the Secretary of the Treasury or obtained an exemption from this referral under section 3711(g)(2) of this title .
+    - **(A)** The number of days between the date a claim or debt became delinquent and the date which an agency referred the debt or claim to the Secretary of the Treasury or obtained an exemption from this referral under section 3711(g)(2) of this title.
     - **(B)** The ratio of delinquent debts or claims to total receivables for a given program, and the change in this ratio over a period of time.
 - **(c)**
   - **(1)** The Secretary of the Treasury may make payments from the Account solely to reimburse agencies for qualified expenses. For agencies with franchise funds, such payments may be credited to subaccounts designated for debt collection.
   - **(2)** For purposes of this section, the term “qualified expenses” means expenditures for the improvement of credit management, debt collection, and debt recovery activities, including—
-    - **(A)** account servicing (including cross-servicing under section 3711(g) of this title ),
+    - **(A)** account servicing (including cross-servicing under section 3711(g) of this title),
     - **(B)** automatic data processing equipment acquisitions,
     - **(C)** delinquent debt collection,
     - **(D)** measures to minimize delinquent debt,
@@ -47,3 +47,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 104–134, title III, § 31001(t)(1)](https://www.govinfo.gov/link/plaw/104/public/134), Apr. 26, 1996, [110 Stat. 1321–373](https://www.govinfo.gov/link/statute/110/1321).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Congressional Budget Act of 1974, referred to in subsec. (d), is titles I through IX of Pub. L. 93–344, July 12, 1974, 88 Stat. 297. Title V of the Act, known as the Federal Credit Reform Act of 1990, is classified generally to subchapter III (§ 661 et seq.) of chapter 17A of Title 2, The Congress. For complete classification of this Act to the Code, see Short Title note set out under section 621 of Title 2 and Tables.

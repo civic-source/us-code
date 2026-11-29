@@ -3,15 +3,15 @@ title: "Section 407g - State right-of-way for park-type road; reconveyance of in
 usc_title: 16
 usc_section: "407g"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 407g"
-generated_at: "2026-11-23T21:25:51.428Z"
+generated_at: "2026-11-29T16:07:46.627Z"
 status: "active"
 ---
 
 # § 407g. State right-of-way for park-type road; reconveyance of interest upon completion of road
 
-The Secretary is authorized to convey to the State of New Mexico a right-of-way over lands between the western boundary of the southeast quarter of section 34, township 24 south, range 25 east, and the vicinity of the caverns for the use of the State in constructing a park-type road for public use thereon: Provided , That the State may construct a road which shall meet the general standards of National Park Service roads and shall agree to reconvey its interests in such lands and any improvements thereon, without cost to the United States, upon completion of such road. The location of the road shall be determined by the Secretary, after consultation with officials of the State of New Mexico.
+The Secretary is authorized to convey to the State of New Mexico a right-of-way over lands between the western boundary of the southeast quarter of section 34, township 24 south, range 25 east, and the vicinity of the caverns for the use of the State in constructing a park-type road for public use thereon: Provided, That the State may construct a road which shall meet the general standards of National Park Service roads and shall agree to reconvey its interests in such lands and any improvements thereon, without cost to the United States, upon completion of such road. The location of the road shall be determined by the Secretary, after consultation with officials of the State of New Mexico.
 
 
 ## Source Credit

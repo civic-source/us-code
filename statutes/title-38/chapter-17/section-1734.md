@@ -3,19 +3,27 @@ title: "Section 1734 - Hospital and nursing home care and medical services in th
 usc_title: 38
 usc_section: "1734"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 1734"
-generated_at: "2026-11-23T21:26:16.663Z"
+generated_at: "2026-11-29T16:08:10.810Z"
 status: "active"
 ---
 
 # § 1734. Hospital and nursing home care and medical services in the United States
 
-- **(a)** The Secretary shall furnish hospital and nursing home care and medical services to any individual described in subsection (b) in the same manner, and subject to the same terms and conditions, as apply to the furnishing of such care and services to individuals who are veterans as defined in section 101(2) of this title . Any disability of an individual described in subsection (b) that is a service-connected disability for purposes of this subchapter (as provided for under section 1735(2) of this title ) shall be considered to be a service-connected disability for purposes of furnishing care and services under the preceding sentence.
+- **(a)** The Secretary shall furnish hospital and nursing home care and medical services to any individual described in subsection (b) in the same manner, and subject to the same terms and conditions, as apply to the furnishing of such care and services to individuals who are veterans as defined in section 101(2) of this title. Any disability of an individual described in subsection (b) that is a service-connected disability for purposes of this subchapter (as provided for under section 1735(2) of this title) shall be considered to be a service-connected disability for purposes of furnishing care and services under the preceding sentence.
 - **(b)** Subsection (a) applies to any individual who is a Commonwealth Army veteran or new Philippine Scout and who—
   - **(1)** is residing in the United States; and
   - **(2)** is a citizen of the United States or an alien lawfully admitted to the United States for permanent residence.
 
 ## Source Credit
 
-*(Added [Pub. L. 96–22, title I, § 106(a)](https://www.govinfo.gov/link/plaw/96/public/22), June 13, 1979, [93 Stat. 53](https://www.govinfo.gov/link/statute/93/53), § 634; renumbered § 1734 and amended [Pub. L. 102–83](https://www.govinfo.gov/link/plaw/102/public/83), §§ 4(a)(3), (4), (b)(1), (2)(E), 5(a), Aug. 6, 1991, [105 Stat. 404–406](https://www.govinfo.gov/link/statute/105/404); [Pub. L. 106–377, § 1(a)(1) [title V, § 501(b)]](https://www.govinfo.gov/link/plaw/106/public/377), Oct. 27, 2000, [114 Stat. 1441](https://www.govinfo.gov/link/statute/114/1441), 1441A–57; [Pub. L. 108–170, title I, § 103](https://www.govinfo.gov/link/plaw/108/public/170), Dec. 6, 2003, [117 Stat. 2044](https://www.govinfo.gov/link/statute/117/2044).)*
+*(Added [Pub. L. 96–22, title I, § 106(a)](https://www.govinfo.gov/link/plaw/96/public/22), June 13, 1979, [93 Stat. 53](https://www.govinfo.gov/link/statute/93/53), § 634; renumbered § 1734 and amended [Pub. L. 102–83](https://www.govinfo.gov/link/plaw/102/public/83), §§ 4(a)(3), (4), (b)(1), (2)(E), 5(a), Aug. 6, 1991, [105 Stat. 404–406](https://www.govinfo.gov/link/statute/105/404); [Pub. L. 106–377, § 1(a)(1) \[title V, § 501(b)\]](https://www.govinfo.gov/link/plaw/106/public/377), Oct. 27, 2000, [114 Stat. 1441](https://www.govinfo.gov/link/statute/114/1441), 1441A–57; [Pub. L. 108–170, title I, § 103](https://www.govinfo.gov/link/plaw/108/public/170), Dec. 6, 2003, [117 Stat. 2044](https://www.govinfo.gov/link/statute/117/2044).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Prior section 1734 was renumbered section 3534 of this title. Another prior section 1734, Pub. L. 85–857, Sept. 2, 1958, 72 Stat. 1199, as amended by Pub. L. 89–358, § 4(m), Mar. 3, 1966, 80 Stat. 25, related to overcharging of eligible persons by educational institutions, prior to the general amendment of this section by Pub. L. 92–540, title III, § 313, Oct. 24, 1972, 86 Stat. 1084. See section 3690 of this title.
+Amendments 2003—Pub. L. 108–170 amended text generally. Prior to amendment, text read as follows: “(a) The Secretary, within the limits of Department facilities, may furnish hospital and nursing home care and medical services to Commonwealth Army veterans and new Philippine Scouts for the treatment of the service-connected disabilities of such veterans and scouts. “(b) An individual who is in receipt of benefits under subchapter II or IV of chapter 11 of this title paid by reason of service described in section 107(a) of this title who is residing in the United States and who is a citizen of, or an alien lawfully admitted for permanent residence in, the United States shall be eligible for hospital and nursing home care and medical services in the same manner as a veteran, and the disease or disability for which such benefits are paid shall be considered to be a service-connected disability for purposes of this chapter.” 2000—Pub. L. 106–377 designated existing provisions as subsec. (a) and added subsec. (b). 1991—Pub. L. 102–83, § 5(a), renumbered section 634 of this title as this section. Pub. L. 102–83, § 4(b)(1), (2)(E), substituted “Secretary” for “Administrator”. Pub. L. 102–83, § 4(a)(3), (4), substituted “Department” for “Veterans’ Administration”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1979, see section 107 of Pub. L. 96–22, set out as an Effective Date of 1979 Amendment note under section 1701 of this title.

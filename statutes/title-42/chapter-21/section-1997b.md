@@ -3,9 +3,9 @@ title: "Section 1997b - Certification requirements; Attorney General to personal
 usc_title: 42
 usc_section: "1997b"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1997b"
-generated_at: "2026-11-23T21:26:32.277Z"
+generated_at: "2026-11-29T16:08:22.821Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ status: "active"
     - **(A)** the alleged conditions which deprive rights, privileges, or immunities secured or protected by the Constitution or laws of the United States and the alleged pattern or practice of resistance to the full enjoyment of such rights, privileges, or immunities;
     - **(B)** the supporting facts giving rise to the alleged conditions and the alleged pattern or practice, including the dates or time period during which the alleged conditions and pattern or practice of resistance occurred; and when feasible, the identity of all persons reasonably suspected of being involved in causing the alleged conditions and pattern or practice at the time of the certification, and the date on which the alleged conditions and pattern or practice were first brought to the attention of the Attorney General; and
     - **(C)** the minimum measures which the Attorney General believes may remedy the alleged conditions and the alleged pattern or practice of resistance;
-  - **(2)** that the Attorney General has notified in writing the Governor or chief executive officer and attorney general or chief legal officer of the appropriate State or political subdivision and the director of the institution of the Attorney General’s intention to commence an investigation of such institution, that such notice was delivered at least seven days prior to the commencement of such investigation and that between the time of such notice and the commencement of an action under section 1997a of this title —
+  - **(2)** that the Attorney General has notified in writing the Governor or chief executive officer and attorney general or chief legal officer of the appropriate State or political subdivision and the director of the institution of the Attorney General’s intention to commence an investigation of such institution, that such notice was delivered at least seven days prior to the commencement of such investigation and that between the time of such notice and the commencement of an action under section 1997a of this title—
     - **(A)** the Attorney General has made a reasonable good faith effort to consult with the Governor or chief executive officer and attorney general or chief legal officer of the appropriate State or political subdivision and the director of the institution, or their designees, regarding financial, technical, or other assistance which may be available from the United States and which the Attorney General believes may assist in the correction of such conditions and pattern or practice of resistance;
     - **(B)** the Attorney General has encouraged the appropriate officials to correct the alleged conditions and pattern or practice of resistance through informal methods of conference, conciliation and persuasion, including, to the extent feasible, discussion of the possible costs and fiscal impacts of alternative minimum corrective measures, and it is the Attorney General’s opinion that reasonable efforts at voluntary correction have not succeeded; and
     - **(C)** the Attorney General is satisfied that the appropriate officials have had a reasonable time to take appropriate action to correct such conditions and pattern or practice, taking into consideration the time required to remodel or make necessary changes in physical facilities or relocate residents, reasonable legal or procedural requirements, the urgency of the need to correct such conditions, and other circumstances involved in correcting such conditions; and
@@ -25,4 +25,9 @@ status: "active"
 
 ## Source Credit
 
-*([Pub. L. 96–247, § 4](https://www.govinfo.gov/link/plaw/96/public/247), May 23, 1980, [94 Stat. 350](https://www.govinfo.gov/link/statute/94/350); [Pub. L. 97–256, title II, § 201(a)](https://www.govinfo.gov/link/plaw/97/public/256), Sept. 8, 1982, [96 Stat. 816](https://www.govinfo.gov/link/statute/96/816); [Pub. L. 104–134, title I, § 101[(a)]](https://www.govinfo.gov/link/plaw/104/public/134) [title VIII, § 803(b)], Apr. 26, 1996, [110 Stat. 1321](https://www.govinfo.gov/link/statute/110/1321), 1321–71; renumbered title I, [Pub. L. 104–140, § 1(a)](https://www.govinfo.gov/link/plaw/104/public/140), May 2, 1996, [110 Stat. 1327](https://www.govinfo.gov/link/statute/110/1327).)*
+*([Pub. L. 96–247, § 4](https://www.govinfo.gov/link/plaw/96/public/247), May 23, 1980, [94 Stat. 350](https://www.govinfo.gov/link/statute/94/350); [Pub. L. 97–256, title II, § 201(a)](https://www.govinfo.gov/link/plaw/97/public/256), Sept. 8, 1982, [96 Stat. 816](https://www.govinfo.gov/link/statute/96/816); [Pub. L. 104–134, title I, § 101\[(a)\]](https://www.govinfo.gov/link/plaw/104/public/134) [title VIII, § 803(b)], Apr. 26, 1996, [110 Stat. 1321](https://www.govinfo.gov/link/statute/110/1321), 1321–71; renumbered title I, [Pub. L. 104–140, § 1(a)](https://www.govinfo.gov/link/plaw/104/public/140), May 2, 1996, [110 Stat. 1327](https://www.govinfo.gov/link/statute/110/1327).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1996—Subsec. (a)(1). Pub. L. 104–134, § 101[(a)] [title VIII, § 803(b)(1)(A)], substituted “the Attorney General” for “he” in introductory provisions and in subpar. (C). Subsec. (a)(2). Pub. L. 104–134, § 101[(a)] [title VIII, § 803(b)(1)(A)], substituted “the Attorney General” for “he” wherever appearing in introductory provisions and in subpars. (A) to (C). Pub. L. 104–134, § 101[(a)] [title VIII, § 803(b)(1)(B)], substituted “the Attorney General’s” for “his” in introductory provisions and in subpar. (B). Subsec. (a)(3). Pub. L. 104–134, § 101[(a)] [title VIII, § 803(b)(1)(A)], substituted “the Attorney General” for “he”. Subsec. (b). Pub. L. 104–134, § 101[(a)] [title VIII, § 803(b)(2)], amended subsec. (b) generally. Prior to amendment, subsec. (b) read as follows: “Any certification made by the Attorney General pursuant to this section shall be personally signed by him.” 1982—Subsec. (a). Pub. L. 97–256 substituted “section 1997a of this title” for “section 1997 of this title” in provisions preceding par. (1).

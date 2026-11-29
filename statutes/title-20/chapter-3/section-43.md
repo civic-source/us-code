@@ -3,9 +3,9 @@ title: "Section 43 - Appointment of regents; terms of office; vacancies"
 usc_title: 20
 usc_section: "43"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 43"
-generated_at: "2026-11-23T21:25:46.912Z"
+generated_at: "2026-11-29T16:07:44.149Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The regents to be selected shall be appointed as follows: The Members of the Sen
 ## Source Credit
 
 *(R.S. § 5581; [Pub. L. 91–551, § 1(b)](https://www.govinfo.gov/link/plaw/91/public/551), (c), Dec. 15, 1970, [84 Stat. 1440](https://www.govinfo.gov/link/statute/84/1440).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 5581 derived from act Aug. 10, 1846, ch. 178, § 3, 9 Stat. 103.
+Amendments 1970—Pub. L. 91–551 authorized appointment of three additional members of the board by joint resolution of Congress.

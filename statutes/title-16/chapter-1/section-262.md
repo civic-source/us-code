@@ -3,9 +3,9 @@ title: "Section 262 - Total area; consent of Congress to acquisition of lands an
 usc_title: 16
 usc_section: "262"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 262"
-generated_at: "2026-11-23T21:25:51.402Z"
+generated_at: "2026-11-29T16:07:46.597Z"
 status: "active"
 ---
 
@@ -13,9 +13,14 @@ status: "active"
 
 The total area of the Cumberland Gap National Historical Park, as determined pursuant to this subchapter, shall comprise not less than six thousand acres and shall not exceed fifty thousand acres, and lands may be added to the park following its establishment within the aforesaid limitations. The park shall not include any land within the city limits of Middlesboro and Pineville, Kentucky; Cumberland Gap, Tennessee; which the proper officials thereof shall indicate to the Secretary of the Interior prior to the establishment of said park are required for expansion of said cities.
 
-- **(a)** The consent of Congress is given to the States of Tennessee, Kentucky, and Virginia to enter into a compact providing for (1) the acquisition of the lands, structures, and other property in the Cumberland Gap-Cumberland Ford areas referred to in section 261 of this title , and (2) the transfer of title to such lands, structures, and other property to the United States.
+- **(a)** The consent of Congress is given to the States of Tennessee, Kentucky, and Virginia to enter into a compact providing for (1) the acquisition of the lands, structures, and other property in the Cumberland Gap-Cumberland Ford areas referred to in section 261 of this title, and (2) the transfer of title to such lands, structures, and other property to the United States.
 - **(b)** The right to alter, amend, or repeal this section is expressly reserved.
 
 ## Source Credit
 
 *(June 11, 1940, ch. 304, § 2, [54 Stat. 263](https://www.govinfo.gov/link/statute/54/263); May 26, 1943, ch. 103, § 2, [57 Stat. 85](https://www.govinfo.gov/link/statute/57/85).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1943—Act May 26, 1943, among other changes, inserted minimum acreage limitation in first par. and added pars. (a) and (b).

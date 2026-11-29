@@ -1,13 +1,20 @@
 ---
-title: "Section 5864 - Repealed. Pub. L. 103–382, title III, § 361(a) , Oct. 20, 1994 , 108 Stat. 3974"
+title: "Section 5864 - Repealed. Pub. L. 103–382, title III, § 361(a), Oct. 20, 1994, 108 Stat. 3974"
 usc_title: 20
 usc_section: "5864"
 chapter: 68
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 5864"
-generated_at: "2026-11-23T21:25:47.473Z"
+generated_at: "2026-11-29T16:07:44.598Z"
 status: "repealed"
 ---
 
-# §§ 5861 to 5864. Repealed. Pub. L. 103–382, title III, § 361(a) , Oct. 20, 1994 , 108 Stat. 3974
+# §§ 5861 to 5864. Repealed. Pub. L. 103–382, title III, § 361(a), Oct. 20, 1994, 108 Stat. 3974
 
+
+## Notes
+
+Section 5861, Pub. L. 103–227, title II, § 231, Mar. 31, 1994, 108 Stat. 151; Pub. L. 103–382, title III, § 394(f)(2), Oct. 20, 1994, 108 Stat. 4027, stated purpose of this part to provide leadership in educational technology.
+Section 5862, Pub. L. 103–227, title II, § 232, Mar. 31, 1994, 108 Stat. 152; Pub. L. 103–382, title III, § 394(f)(3), Oct. 20, 1994, 108 Stat. 4027, related to Federal leadership in use of technology in education.
+Section 5863, Pub. L. 103–227, title II, § 234, Mar. 31, 1994, 108 Stat. 155, related to uses of funds.
+Section 5864, Pub. L. 103–227, title II, § 235, Mar. 31, 1994, 108 Stat. 156, related to non-Federal share of cost of activities assisted under grants or contracts under this part.

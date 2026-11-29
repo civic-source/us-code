@@ -1,13 +1,17 @@
 ---
-title: "Section 230 - Repealed. Apr. 27, 1956, ch. 211, § 5(e) , 70 Stat. 117"
+title: "Section 230 - Repealed. Apr. 27, 1956, ch. 211, § 5(e), 70 Stat. 117"
 usc_title: 42
 usc_section: "230"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 230"
-generated_at: "2026-11-23T21:26:30.226Z"
+generated_at: "2026-11-29T16:08:21.112Z"
 status: "repealed"
 ---
 
-# § 230. Repealed. Apr. 27, 1956, ch. 211, § 5(e) , 70 Stat. 117
+# § 230. Repealed. Apr. 27, 1956, ch. 211, § 5(e), 70 Stat. 117
 
+
+## Notes
+
+Section, act July 1, 1944, ch. 373, title VII, § 706, formerly title VI, § 606, 58 Stat. 713; renumbered title VII, § 706, Aug. 13, 1946, ch. 958, § 5, 60 Stat. 1049; amended Feb. 28, 1948, ch. 83, § 9(a), 62 Stat. 47; Oct. 12, 1949, ch. 681, title V, § 521(g), 63 Stat. 835, provided for computation of retired pay. See section 212 of this title.

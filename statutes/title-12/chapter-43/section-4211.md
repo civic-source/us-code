@@ -1,13 +1,17 @@
 ---
-title: "Section 4211 - Repealed. Pub. L. 105–362, title X, § 1001(e) , Nov. 10, 1998 , 112 Stat. 3291"
+title: "Section 4211 - Repealed. Pub. L. 105–362, title X, § 1001(e), Nov. 10, 1998, 112 Stat. 3291"
 usc_title: 12
 usc_section: "4211"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 4211"
-generated_at: "2026-11-23T21:25:37.171Z"
+generated_at: "2026-11-29T16:07:35.918Z"
 status: "repealed"
 ---
 
-# § 4211. Repealed. Pub. L. 105–362, title X, § 1001(e) , Nov. 10, 1998 , 112 Stat. 3291
+# § 4211. Repealed. Pub. L. 105–362, title X, § 1001(e), Nov. 10, 1998, 112 Stat. 3291
 
+
+## Notes
+
+Section, Pub. L. 101–647, title XXV, § 2571, Nov. 29, 1990, 104 Stat. 4899, related to Government accountability and public reports on processing of declarations.

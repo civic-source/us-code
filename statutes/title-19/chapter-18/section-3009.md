@@ -3,9 +3,9 @@ title: "Section 3009 - Coordination of trade policy and Convention"
 usc_title: 19
 usc_section: "3009"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 3009"
-generated_at: "2026-11-23T21:25:42.833Z"
+generated_at: "2026-11-29T16:07:42.595Z"
 status: "active"
 ---
 

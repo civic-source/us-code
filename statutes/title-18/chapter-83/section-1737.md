@@ -3,9 +3,9 @@ title: "Section 1737 - Manufacturer of sexually related mail matter"
 usc_title: 18
 usc_section: "1737"
 chapter: 83
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1737"
-generated_at: "2026-11-23T21:25:44.092Z"
+generated_at: "2026-11-29T16:07:41.209Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 91–375, § 6(j)(37)(A)](https://www.govinfo.gov/link/plaw/91/public/375), Aug. 12, 1970, [84 Stat. 781](https://www.govinfo.gov/link/statute/84/781); amended [Pub. L. 103–322, title XXXIII, § 330016(1)(K)](https://www.govinfo.gov/link/plaw/103/public/322), (L), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Subsec. (a). Pub. L. 103–322 substituted “fined under this title” for “fined not more than $5,000” after “section, shall be” and for “fined not more than $10,000” after “offense, and shall be”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on first day of sixth month which begins after Aug. 12, 1970, see section 15(b) of Pub. L. 91–375, set out as a note preceding section 101 of Title 39, Postal Service.

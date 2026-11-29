@@ -3,16 +3,14 @@ title: "Section 3044 - Complaint—(Rule)"
 usc_title: 18
 usc_section: "3044"
 chapter: 203
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3044"
-generated_at: "2026-11-23T21:25:44.173Z"
+generated_at: "2026-11-29T16:07:41.303Z"
 status: "active"
 ---
 
 # § 3044. Complaint—(Rule)
 
-
-See Federal Rules of Criminal Procedure
 
 ## Source Credit
 

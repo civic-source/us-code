@@ -3,9 +3,9 @@ title: "Section 698m - Authorization of appropriations for Big Cypress Preserve 
 usc_title: 16
 usc_section: "698m"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 698m"
-generated_at: "2026-11-23T21:25:51.727Z"
+generated_at: "2026-11-29T16:07:46.971Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 93–440, § 8](https://www.govinfo.gov/link/plaw/93/public/440), Oct. 11, 1974, [88 Stat. 1261](https://www.govinfo.gov/link/statute/88/1261); [Pub. L. 95–625, title II, § 201(1)](https://www.govinfo.gov/link/plaw/95/public/625), Nov. 10, 1978, [92 Stat. 3473](https://www.govinfo.gov/link/statute/92/3473); [Pub. L. 100–301, § 7](https://www.govinfo.gov/link/plaw/100/public/301), Apr. 29, 1988, [102 Stat. 446](https://www.govinfo.gov/link/statute/102/446).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1988—Subsec. (a). Pub. L. 100–301, § 7(1), designated existing provisions as subsec. (a), substituted “Except as provided in subsection (b), there” for “There”, and added subsec. (b). 1978—Pub. L. 95–625 increased land acquisition appropriations authorization to $156,700,000 from $116,000,000.

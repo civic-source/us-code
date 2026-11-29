@@ -3,11 +3,16 @@ title: "Section 2510 - Omitted"
 usc_title: 22
 usc_section: "2510"
 chapter: 34
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2510"
-generated_at: "2026-11-23T21:25:58.506Z"
+generated_at: "2026-11-29T16:07:53.557Z"
 status: "omitted"
 ---
 
 # § 2510. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 87–293, title I, § 11, Sept. 22, 1961, 75 Stat. 619; Pub. L. 95–331, § 6, Aug. 2, 1978, 92 Stat. 415; Pub. L. 99–83, title XI, § 1102(b), Aug. 8, 1985, 99 Stat. 272, which required the President to transmit to Congress, at least once in each fiscal year, a report on operations under this chapter, terminated, effective May 15, 2000, pursuant to section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance. See, also, page 26 of House Document No. 103–7.

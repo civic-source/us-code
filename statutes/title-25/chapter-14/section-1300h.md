@@ -3,11 +3,18 @@ title: "Section 1300h - Omitted"
 usc_title: 25
 usc_section: "1300h"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 1300h"
-generated_at: "2026-11-23T21:25:54.598Z"
+generated_at: "2026-11-29T16:07:50.169Z"
 status: "omitted"
 ---
 
 # § 1300h. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 100–420, § 2, Sept. 8, 1988, 102 Stat. 1577, which set out congressional findings, was omitted from the Code as being of special and not general application.
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 100–420, § 1, Sept. 8, 1988, 102 Stat. 1577, provided that Pub. L. 100–420, enacting this subchapter, could be cited as the “Lac Vieux Desert Band of Lake Superior Chippewa Indians Act”.

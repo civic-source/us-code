@@ -3,9 +3,9 @@ title: "Section 62 - Discontinuance and transfer of agencies"
 usc_title: 25
 usc_section: "62"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 62"
-generated_at: "2026-11-23T21:25:54.534Z"
+generated_at: "2026-11-29T16:07:50.086Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The President shall, whenever he may judge it expedient, discontinue any Indian 
 ## Source Credit
 
 *(R.S. § 2059.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 2059 derived from act June 30, 1834, ch. 162, § 4, 4 Stat. 735.
+Executive Documents
+Delegation of Functions For delegation to Secretary of the Interior of authority vested in President by this section, see Ex. Ord. No. 10250, June 5, 1951, 16 F.R. 5385, set out as a note under section 301 of Title 3, The President.

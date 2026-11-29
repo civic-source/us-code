@@ -3,11 +3,16 @@ title: "Section 1241 - Omitted"
 usc_title: 30
 usc_section: "1241"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 1241"
-generated_at: "2026-11-23T21:26:00.422Z"
+generated_at: "2026-11-29T16:07:55.861Z"
 status: "omitted"
 ---
 
 # § 1241. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 95–87, title IV, § 412, formerly § 411, Aug. 3, 1977, 91 Stat. 466, renumbered § 412, Pub. L. 101–508, title VI, § 6010(1), Nov. 5, 1990, 104 Stat. 1388–296, which required the Secretary of the Interior or the State pursuant to an approved State program to report to Congress annually on operations under the fund together with recommendations for future use of the fund, terminated, effective May 15, 2000, pursuant to section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance. See, also, page 109 of House Document No. 103–7.

@@ -3,16 +3,16 @@ title: "Section 12338 - Supportive services"
 usc_title: 42
 usc_section: "12338"
 chapter: 127
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 12338"
-generated_at: "2026-11-23T21:26:33.471Z"
+generated_at: "2026-11-29T16:08:23.811Z"
 status: "active"
 ---
 
 # § 12338. Supportive services
 
-- **(a)** The Commissioner shall carry out a program for making grants to a State, that has designated an independent State body under section 12336 of this title and provided for coordinated services under section 12337 of this title , for distribution by the chief executive officer under a State plan approved under section 12337 of this title to demonstrate successful program approaches to fill service gaps identified through State planning and advocacy efforts for any of the areas specified in paragraph (2).
-- **(b)** The services eligible to be provided under subsection (a) are services—
+- **(a)** Authority The Commissioner shall carry out a program for making grants to a State, that has designated an independent State body under section 12336 of this title and provided for coordinated services under section 12337 of this title, for distribution by the chief executive officer under a State plan approved under section 12337 of this title to demonstrate successful program approaches to fill service gaps identified through State planning and advocacy efforts for any of the areas specified in paragraph (2).
+- **(b)** Eligible services The services eligible to be provided under subsection (a) are services—
   - **(1)** that are designed to facilitate the provision of comprehensive community based services that are efficient, coordinated, and readily available through such activities as case planning, case management, intake and assessment, and information and referral; and
   - **(2)** that serve any of the following purposes—
     - **(A)** provide adequate and safe physical shelter to young individuals and the families of such individuals, especially in emergency circumstances;
@@ -31,3 +31,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 101–501, title IX, § 932](https://www.govinfo.gov/link/plaw/101/public/501), Nov. 3, 1990, [104 Stat. 1273](https://www.govinfo.gov/link/statute/104/1273).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1990, see section 1001(a) of Pub. L. 101–501, set out as an Effective Date of 1990 Amendment note under section 8621 of this title.

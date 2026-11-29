@@ -3,9 +3,9 @@ title: "Section 4m - Population, health, and nutrition programs"
 usc_title: 22
 usc_section: "4m"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4m"
-generated_at: "2026-11-23T21:25:58.326Z"
+generated_at: "2026-11-29T16:07:53.205Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of the Treasury shall instruct the United States Executive Directo
 ## Source Credit
 
 *([Pub. L. 95–118, title XVI, § 1618](https://www.govinfo.gov/link/plaw/95/public/118), as added [Pub. L. 101–513, title V, § 562(a)(2)](https://www.govinfo.gov/link/plaw/101/public/513), Nov. 5, 1990, [104 Stat. 2033](https://www.govinfo.gov/link/statute/104/2033).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Definitions The definitions in section 262p–5 of this title apply to this section.

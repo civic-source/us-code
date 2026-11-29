@@ -3,9 +3,9 @@ title: "Section 3 - Number of electors"
 usc_title: 3
 usc_section: "3"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "3 U.S.C. § 3"
-generated_at: "2026-11-23T21:25:20.076Z"
+generated_at: "2026-11-29T16:07:19.036Z"
 status: "active"
 ---
 

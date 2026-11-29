@@ -3,22 +3,29 @@ title: "Section 4d - Initiation of discussions to facilitate financing of human 
 usc_title: 22
 usc_section: "4d"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4d"
-generated_at: "2026-11-23T21:25:58.325Z"
+generated_at: "2026-11-29T16:07:53.204Z"
 status: "active"
 ---
 
 # § 262p–4d. Initiation of discussions to facilitate financing of human welfare and natural resource programs in sub-Saharan Africa in connection with debt reduction and conversion
 
-- **(a)** The Congress finds that—
+- **(a)** Findings The Congress finds that—
   - **(1)** the heavy burden of debt borne by sub-Saharan governments undermines efforts by such governments to finance projects and programs designed to promote charitable, educational, and scientific purposes, including education, human welfare, health, agricultural research and development, and conservation, restoration and enhancement of the natural resource base; and
   - **(2)** the financing of programs to promote such charitable, educational, and scientific purposes should be facilitated in the context of reducing and converting sovereign debt of sub-Saharan governments, as encouraged in the final communique of the June 1988 economic summit conference in Toronto, Canada, through such means as—
     - **(A)** concessional interest rates;
     - **(B)** extended repayment periods; or
     - **(C)** partial or complete write-offs of debt service obligations.
-- **(b)** The Secretary of the Treasury shall instruct the United States Executive Director of the African Development Bank and the African Development Fund to initiate discussions with the directors of such institutions and propose that such institutions, jointly with the International Bank for Reconstruction and Development, the International Development Association, and the International Finance Corporation, as appropriate, provide advice and assistance to government creditors holding sovereign debt of any sub-Saharan government, and to sub-Saharan governments which desire to finance programs with local currencies obtained through debt reduction and conversion to promote charitable, educational, and scientific (including conservation and restoration of natural resources) purposes, as a condition of reducing or converting such sovereign debt.
+- **(b)** Initiation of discussions to facilitate financing of human welfare and natural resource programs in sub-Saharan Africa in connection with debt reduction and conversion The Secretary of the Treasury shall instruct the United States Executive Director of the African Development Bank and the African Development Fund to initiate discussions with the directors of such institutions and propose that such institutions, jointly with the International Bank for Reconstruction and Development, the International Development Association, and the International Finance Corporation, as appropriate, provide advice and assistance to government creditors holding sovereign debt of any sub-Saharan government, and to sub-Saharan governments which desire to finance programs with local currencies obtained through debt reduction and conversion to promote charitable, educational, and scientific (including conservation and restoration of natural resources) purposes, as a condition of reducing or converting such sovereign debt.
 
 ## Source Credit
 
 *([Pub. L. 95–118, title XVI, § 1609](https://www.govinfo.gov/link/plaw/95/public/118), as added [Pub. L. 100–461, title V, § 555](https://www.govinfo.gov/link/plaw/100/public/461), Oct. 1, 1988, [102 Stat. 2268–36](https://www.govinfo.gov/link/statute/102/2268).)*
+
+## Notes
+
+Editorial Notes
+Codification Section 1609 of Pub. L. 95–118 is based on section 9 of H.R. 4645, One Hundredth Congress, as reported Sept. 28, 1988, and enacted into law by Pub. L. 100–461.
+Statutory Notes and Related Subsidiaries
+Definitions The definitions in section 262p–5 of this title apply to this section.

@@ -3,9 +3,9 @@ title: "Section 668c - Definitions"
 usc_title: 16
 usc_section: "668c"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 668c"
-generated_at: "2026-11-23T21:25:51.710Z"
+generated_at: "2026-11-29T16:07:46.943Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ As used in this subchapter “whoever” includes also associations, partnership
 ## Source Credit
 
 *(June 8, 1940, ch. 278, § 4, [54 Stat. 251](https://www.govinfo.gov/link/statute/54/251); [Pub. L. 92–535, § 4](https://www.govinfo.gov/link/plaw/92/public/535), Oct. 23, 1972, [86 Stat. 1065](https://www.govinfo.gov/link/statute/86/1065).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1972—Pub. L. 92–535 substituted “poison, wound, kill, capture, trap, collect, molest” for “wound, kill, capture, trap, collect, or otherwise willfully molest”.

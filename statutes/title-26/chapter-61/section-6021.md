@@ -3,9 +3,9 @@ title: "Section 6021 - Listing by Secretary of taxable objects owned by nonresid
 usc_title: 26
 usc_section: "6021"
 chapter: 61
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 6021"
-generated_at: "2026-11-23T21:26:06.757Z"
+generated_at: "2026-11-29T16:08:02.327Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Whenever there are in any internal revenue district any articles subject to tax,
 ## Source Credit
 
 *(Aug. 16, 1954, ch. 736, 68A Stat. 740; [Pub. L. 94–455, title XIX, § 1906(b)(13)(A)](https://www.govinfo.gov/link/plaw/94/public/455), Oct. 4, 1976, [90 Stat. 1834](https://www.govinfo.gov/link/statute/90/1834).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1976—Pub. L. 94–455 struck out “or his delegate” after “Secretary” wherever appearing.

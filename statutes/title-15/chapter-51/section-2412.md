@@ -3,15 +3,15 @@ title: "Section 2412 - Board of Directors"
 usc_title: 15
 usc_section: "2412"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 2412"
-generated_at: "2026-11-23T21:25:39.927Z"
+generated_at: "2026-11-29T16:07:38.368Z"
 status: "active"
 ---
 
 # § 2412. Board of Directors
 
-- **(a)** The Center shall have a Board of Directors, to be comprised of not more than twenty-seven members, as follows:
+- **(a)** Membership The Center shall have a Board of Directors, to be comprised of not more than twenty-seven members, as follows:
   - **(1)** a Chairman, appointed by the President, by and with the advice and consent of the Senate;
   - **(2)** the Secretary of the Treasury;
   - **(3)** the Secretary of Commerce;
@@ -24,18 +24,26 @@ status: "active"
   - **(10)** not less than one member who shall be appointed by the President, by and with the advice and consent of the Senate, from among the general public;
   - **(11)** not less than one member who shall be appointed by the President, by and with the advice and consent of the Senate, from among qualified individuals associated with leading institutions of higher education; and
   - **(12)** such other qualified members from the public or private sectors whom the President may deem appropriate who shall be appointed by the President, by and with the advice and consent of the Senate.
-- **(b)**
+
+  When unable to attend a meeting of the Board, a member appointed under clauses (2), (3), (4), and (5) shall appoint an appropriate alternate from such member’s Department or agency to represent such member at that meeting.
+
+- **(b)** Term
   - **(1)** The members of the Board appointed under clauses (7), (8), (9), (10), (11), and any private sector members appointed pursuant to clause (12) of subsection (a) shall be appointed for a four-year term coterminous with the term of the President. Members other than members appointed under such clauses, with the exception of the Chairman, shall serve as long as such member is head of the department or agency represented on the Board. No person shall serve as an acting or temporary member in positions requiring Senate confirmation including that of Chairman, for a period in excess of three months.
   - **(2)** The President shall appoint a Chairman for a term of four years coterminous with the term of the President. In appointing a Chairman, the President may appoint an individual who is an officer of the United States. If that officer has been appointed to his current position, by and with the advice and consent of the Senate, or if such individual is the Vice President of the United States, such individual may be appointed chairman by the President without the requirement of confirmation by the Senate.
-- **(c)** Any member appointed to fill a vacancy occurring before the expiration of the term for which his predecessor was appointed shall be appointed for the remainder of that term.
-- **(d)**
-  - **(1)** Each member of the Board appointed under clauses (7), (8), (9), (10), (11), and any private sector members appointed pursuant to clause (12) of subsection (a) may be compensated at the daily rate provided for GS–18 of the General Schedule under section 5332 of title 5 , including traveltime, for each day such member is engaged in the performance of his duties as a member of the Board and shall be entitled to reimbursement for travel, subsistence, and other necessary expenses incurred in carrying out the functions of the Board.
+- **(c)** Vacancies Any member appointed to fill a vacancy occurring before the expiration of the term for which his predecessor was appointed shall be appointed for the remainder of that term.
+- **(d)** Compensation, travel, subsistence, and other expense items
+  - **(1)** Each member of the Board appointed under clauses (7), (8), (9), (10), (11), and any private sector members appointed pursuant to clause (12) of subsection (a) may be compensated at the daily rate provided for GS–18 of the General Schedule under section 5332 of title 5, including traveltime, for each day such member is engaged in the performance of his duties as a member of the Board and shall be entitled to reimbursement for travel, subsistence, and other necessary expenses incurred in carrying out the functions of the Board.
   - **(2)** Other members of the Board, with the exception of the Chairman, and the Executive Director of the Center shall serve without additional compensation but shall be reimbursed for travel, subsistence, and other necessary expenses incurred by them in carrying out the functions of the Board.
   - **(3)** The Chairman shall be compensated as set forth in paragraph (1) of this subsection, except if the Chairman holds some other position in the Federal Government such individual shall be compensated as set forth in paragraph (2) of this subsection.
-- **(e)**
+- **(e)** Executive Committee of the Board
   - **(1)** The Chairman shall appoint an Executive Committee of the Board, not to exceed seven members, including the Executive Director of the Center.
   - **(2)** The Executive Committee of the Board shall meet at the call of the Chairman, but in no case less frequently than once every ninety days.
 
 ## Source Credit
 
 *([Pub. L. 94–136, title II, § 202](https://www.govinfo.gov/link/plaw/94/public/136), Nov. 28, 1975, [89 Stat. 735](https://www.govinfo.gov/link/statute/89/735).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+References in Other Laws to GS–16, 17, or 18 Pay Rates References in laws to the rates of pay for GS–16, 17, or 18, or to maximum rates of pay under the General Schedule, to be considered references to rates payable under specified sections of Title 5, Government Organization and Employees, see section 529 [title I, § 101(c)(1)] of Pub. L. 101–509, set out in a note under section 5376 of Title 5.

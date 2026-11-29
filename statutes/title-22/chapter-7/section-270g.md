@@ -1,13 +1,18 @@
 ---
-title: "Section 270g - Repealed. Pub. L. 88–619, § 3 , Oct. 3, 1964 , 78 Stat. 995"
+title: "Section 270g - Repealed. Pub. L. 88–619, § 3, Oct. 3, 1964, 78 Stat. 995"
 usc_title: 22
 usc_section: "270g"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 270g"
-generated_at: "2026-11-23T21:25:58.337Z"
+generated_at: "2026-11-29T16:07:53.219Z"
 status: "repealed"
 ---
 
-# §§ 270 to 270g. Repealed. Pub. L. 88–619, § 3 , Oct. 3, 1964 , 78 Stat. 995
+# §§ 270 to 270g. Repealed. Pub. L. 88–619, § 3, Oct. 3, 1964, 78 Stat. 995
 
+
+## Notes
+
+Sections 270 to 270c, act July 3, 1930, ch. 851, §§ 1–4, 46 Stat. 1005, 1006, related to international tribunals, the administration of oaths, perjury, testimony of witnesses, production of documentary evidence, subpoena power, contempt and its punishment, the authority of commissioners to take evidence, and to procedure. See section 1782 of Title 28, Judiciary and Judicial Procedure.
+Sections 270d to 270g, act July 3, 1930, ch. 851, §§ 5–8, as added June 7, 1933, ch. 50, 48 Stat. 117, 118, related to international tribunals, issuance of subpoenas upon application of United States’ agent to United States district court, proceedings thereon, notice to foreign governments, forwarding of certified transcripts of testimony to agents of United States and any opposing government, perjury and contempt and the penalties therefor, and declared the Supreme Court of the District of Columbia to be a district court of the United States. See section 1782 of Title 28.

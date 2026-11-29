@@ -3,9 +3,9 @@ title: "Section 964 - Additional penalties"
 usc_title: 21
 usc_section: "964"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 964"
-generated_at: "2026-11-23T21:25:56.265Z"
+generated_at: "2026-11-29T16:07:51.389Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any penalty imposed for violation of this subchapter shall be in addition to, an
 ## Source Credit
 
 *([Pub. L. 91–513, title III, § 1014](https://www.govinfo.gov/link/plaw/91/public/513), Oct. 27, 1970, [84 Stat. 1291](https://www.govinfo.gov/link/statute/84/1291).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on first day of seventh calendar month that begins after Oct. 26, 1970, see 1105(a) of Pub. L. 91–513, set out as a under section 951 of this title.

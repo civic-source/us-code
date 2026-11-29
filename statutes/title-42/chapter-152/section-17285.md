@@ -3,15 +3,15 @@ title: "Section 17285 - Sense of Congress relating to the use of renewable resou
 usc_title: 42
 usc_section: "17285"
 chapter: 152
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 17285"
-generated_at: "2026-11-23T21:26:33.783Z"
+generated_at: "2026-11-29T16:08:24.055Z"
 status: "active"
 ---
 
 # § 17285. Sense of Congress relating to the use of renewable resources to generate energy
 
-- **(a)** Congress finds that—
+- **(a)** Findings Congress finds that—
   - **(1)** the United States has a quantity of renewable energy resources that is sufficient to supply a significant portion of the energy needs of the United States;
   - **(2)** the agricultural, forestry, and working land of the United States can help ensure a sustainable domestic energy system;
   - **(3)** accelerated development and use of renewable energy technologies provide numerous benefits to the United States, including improved national security, improved balance of payments, healthier rural economies, improved environmental quality, and abundant, reliable, and affordable energy for all citizens of the United States;
@@ -19,10 +19,15 @@ status: "active"
   - **(5)** increased energy production from domestic renewable resources would attract substantial new investments in energy infrastructure, create economic growth, develop new jobs for the citizens of the United States, and increase the income for farm, ranch, and forestry jobs in the rural regions of the United States;
   - **(6)** increased use of renewable energy is practical and can be cost effective with the implementation of supportive policies and proper incentives to stimulate markets and infrastructure; and
   - **(7)** public policies aimed at enhancing renewable energy production and accelerating technological improvements will further reduce energy costs over time and increase market demand.
-- **(b)** It is the sense of Congress that it is the goal of the United States that, not later than January 1, 2025 , the agricultural, forestry, and working land of the United States should—
+- **(b)** Sense of Congress It is the sense of Congress that it is the goal of the United States that, not later than January 1, 2025, the agricultural, forestry, and working land of the United States should—
   - **(1)** provide from renewable resources not less than 25 percent of the total energy consumed in the United States; and
   - **(2)** continue to produce safe, abundant, and affordable food, feed, and fiber.
 
 ## Source Credit
 
 *([Pub. L. 110–140, title VIII, § 806](https://www.govinfo.gov/link/plaw/110/public/140), Dec. 19, 2007, [121 Stat. 1722](https://www.govinfo.gov/link/statute/121/1722).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the date that is 1 day after Dec. 19, 2007, see section 1601 of Pub. L. 110–140, set out as a note under section 1824 of Title 2, The Congress.

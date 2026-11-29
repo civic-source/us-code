@@ -3,9 +3,9 @@ title: "Section 7406 - Interstate air quality agencies; program cost limitations
 usc_title: 42
 usc_section: "7406"
 chapter: 85
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 7406"
-generated_at: "2026-11-23T21:26:33.077Z"
+generated_at: "2026-11-29T16:08:23.479Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ For the purpose of developing implementation plans for any interstate air qualit
 ## Source Credit
 
 *(July 14, 1955, ch. 360, title I, § 106, as added [Pub. L. 90–148, § 2](https://www.govinfo.gov/link/plaw/90/public/148), Nov. 21, 1967, [81 Stat. 490](https://www.govinfo.gov/link/statute/81/490); amended [Pub. L. 91–604, § 3(c)](https://www.govinfo.gov/link/plaw/91/public/604), Dec. 31, 1970, [84 Stat. 1677](https://www.govinfo.gov/link/statute/84/1677); [Pub. L. 101–549, title I, § 102(f)(2)](https://www.govinfo.gov/link/plaw/101/public/549), title VIII, § 802(f), Nov. 15, 1990, [104 Stat. 2420](https://www.govinfo.gov/link/statute/104/2420), 2688.)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 1857c–1 of this title.
+Prior Provisions A prior section 106 of act July 14, 1955, was renumbered section 117 by Pub. L. 91–604 and is classified to section 7417 of this title.
+Amendments 1990—Pub. L. 101–549, § 102(f)(2)(A), inserted “or of implementing section 7506a of this title (relating to control of interstate air pollution) or section 7511c of this title (relating to control of interstate ozone pollution)” after “section 7407 of this title”. Pub. L. 101–549, § 102(f)(2)(B), which directed insertion of “any commission established under section 7506a of this title (relating to control of interstate air pollution) or section 7511c of this title (relating to control of interstate ozone pollution) or” after “program costs of”, was executed by making the insertion after that phrase the first place it appeared to reflect the probable intent of Congress. Pub. L. 101–549, § 102(f)(2)(C), which directed insertion of “or such commission” after “such agency” in last sentence, was executed by making insertion after “such agency” the first place it appeared in the last sentence to reflect the probable intent of Congress. Pub. L. 101–549, §§ 102(f)(2)(D), 802(f), substituted “three-fifths of the air quality implementation program costs of such agency or commission” for “three-fourths of the air quality planning program costs of such agency”. 1970—Pub. L. 91–604 struck out designation “(a)”, substituted provisions authorizing Federal grants for the purpose of developing implementation plans and provisions requiring the designated State agency to be capable of recommending plans for implementation of national primary and secondary ambient air quality standards, for provisions authorizing Federal grants for the purpose of expediting the establishment of air quality standards and provisions requiring the designated State agency to be capable of recommending standards of air quality and plans for implementation thereof, respectively, and struck out subsec. (b) which authorized establishment of air quality planning commissions.

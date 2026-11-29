@@ -3,9 +3,9 @@ title: "Section 6393 - Administrative procedure and judicial review"
 usc_title: 42
 usc_section: "6393"
 chapter: 77
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6393"
-generated_at: "2026-11-23T21:26:32.955Z"
+generated_at: "2026-11-29T16:08:23.370Z"
 status: "active"
 ---
 
@@ -26,3 +26,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 94–163, title V, § 523](https://www.govinfo.gov/link/plaw/94/public/163), Dec. 22, 1975, [89 Stat. 962](https://www.govinfo.gov/link/statute/89/962).)*
+
+## Notes
+
+1 See References in Text note below.
+2 So in original. The closing parenthesis probably should follow “another law”.
+3 So in original. Probably should be “amends”.
+Editorial Notes
+References in Text This Act, referred to in subsec. (a)(1), (2)(B), (4), is Pub. L. 94–163, Dec. 22, 1975, 89 Stat. 871, known as the Energy Policy and Conservation Act. Title I of the Act is classified principally to subchapter I (§ 6211 et seq.) of this chapter. Section 103 of the Act was classified to section 6212 of this title, prior to repeal by Pub. L. 114–113, div. O, title I, § 101(a), Dec. 18, 2015, 129 Stat. 2987. Title II of the Act is classified generally to subchapter II (§ 6271 et seq.) of this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 6201 of this title and Tables. This title, referred to in subsec. (a)(1), (2)(B), is title V of Pub. L. 94–163, Dec. 22, 1975, 89 Stat. 956, which is classified principally to this subchapter. For complete classification of title V to the Code, see Tables. The Economic Stabilization Act of 1970, referred to in subsec. (b), is title II of Pub. L. 91–379, Aug. 15, 1970, 84 Stat. 799, formerly set out as an Economic Stabilization Provisions note under section 1904 of Title 12, Banks and Banking.

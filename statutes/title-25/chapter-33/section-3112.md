@@ -3,17 +3,22 @@ title: "Section 3112 - Alaska Native technical assistance program"
 usc_title: 25
 usc_section: "3112"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 3112"
-generated_at: "2026-11-23T21:25:54.685Z"
+generated_at: "2026-11-29T16:07:50.293Z"
 status: "active"
 ---
 
 # § 3112. Alaska Native technical assistance program
 
-- **(a)** The Secretary, in consultation with the village and regional corporations established pursuant to the Alaska Native Claims Settlement Act ( 43 U.S.C. 1601 et seq.), shall establish a program of technical assistance for such corporations to promote the sustained yield management of their forest resources. Such technical assistance shall also be available to promote local processing and other value-added activities with such forest resources.
-- **(b)** The technical assistance to be provided by the Secretary pursuant to subsection (a) shall be made available through contracts, grants or agreements entered into in accordance with, and made available to entities eligible for, such contracts, grants, or agreements under the Indian Self-Determination Act [ 25 U.S.C. 5321 et seq.].
+- **(a)** Establishment The Secretary, in consultation with the village and regional corporations established pursuant to the Alaska Native Claims Settlement Act (43 U.S.C. 1601 et seq.), shall establish a program of technical assistance for such corporations to promote the sustained yield management of their forest resources. Such technical assistance shall also be available to promote local processing and other value-added activities with such forest resources.
+- **(b)** Indian Self-Determination Act The technical assistance to be provided by the Secretary pursuant to subsection (a) shall be made available through contracts, grants or agreements entered into in accordance with, and made available to entities eligible for, such contracts, grants, or agreements under the Indian Self-Determination Act [25 U.S.C. 5321 et seq.].
 
 ## Source Credit
 
 *([Pub. L. 101–630, title III, § 313](https://www.govinfo.gov/link/plaw/101/public/630), Nov. 28, 1990, [104 Stat. 4540](https://www.govinfo.gov/link/statute/104/4540).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Alaska Native Claims Settlement Act, referred to in subsec. (a), is Pub. L. 92–203, Dec. 18, 1971, 85 Stat. 688, which is classified generally to chapter 33 (§ 1601 et seq.) of Title 43, Public Lands. For complete classification of this Act to the Code, see Short Title note set out under section 1601 of Title 43 and Tables. The Indian Self-Determination Act, referred to in subsec. (b), is title I of Pub. L. 93–638, Jan. 4, 1975, 88 Stat. 2206, which is classified principally to subchapter I (§ 5321 et seq.) of chapter 46 of this title. For complete classification of this Act to the Code, see Short Title note set out under section 5301 of this title and Tables.

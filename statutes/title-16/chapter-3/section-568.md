@@ -3,9 +3,9 @@ title: "Section 568 - Cooperation by Secretary of Agriculture with States in est
 usc_title: 16
 usc_section: "568"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 568"
-generated_at: "2026-11-23T21:25:51.677Z"
+generated_at: "2026-11-29T16:07:46.907Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ The Secretary of Agriculture is authorized and directed, in cooperation with the
 ## Source Credit
 
 *(June 7, 1924, ch. 348, § 5, [43 Stat. 654](https://www.govinfo.gov/link/statute/43/654); Oct. 26, 1949, ch. 735, § 3, [63 Stat. 910](https://www.govinfo.gov/link/statute/63/910).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1949—Act Oct. 26, 1949, enlarged and clarified the Federal-State educational program with small forest-land owners, and increased the annual appropriations from $100,000 to $500,000.
+Statutory Notes and Related Subsidiaries
+Fiscal Year Transition Period of July 1, 1976, Through September 30, 1976, Deemed Fiscal Year for Purposes of Matching Requirements Fiscal year transition period of July 1, 1976, through Sept. 30, 1976, deemed fiscal year for purposes of this section relating to matching requirements, see section 202(2) of Pub. L. 94–274, Apr. 21, 1976, 90 Stat. 392, set out as a note under section 2652 of Title 7, Agriculture.
+Contributions by States, etc. Act Sept. 21, 1944, ch. 412, title II, § 208, 58 Stat. 736, provided: “No part of any appropriation which is available for carrying out the Cooperative Farm Forestry Act (16 U.S.C. 568b) [repealed] and sections 4 and 5 of the Clarke-McNary Act (16 U.S.C. 567 [repealed], 568) shall be expended in any State or Territory unless the State or Territory, or local subdivision thereof, or individuals, or associations contribute a sum equal to that to be allotted therefrom by the Government or make contributions other than money deemed by the Secretary to be the value equivalent thereof.”
+Appropriations Available for 3 Years Act Sept. 21, 1944, ch. 412, title II, § 209, 58 Stat. 737, provided: “Appropriations for carrying out the Cooperative Farm Forestry Act (16 U.S.C. 568b) [repealed] and sections 4 and 5 of the Clarke-McNary Act (16 U.S.C. 567 [repealed], 568) and Acts supplementary thereto allocated for the production or procurement of nursery stock by any Federal agency, or funds appropriated to any Federal agency for allocation to cooperating States for the production or procurement of nursery stock, shall remain available for expenditure for not more than three fiscal years.”

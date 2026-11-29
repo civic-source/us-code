@@ -3,9 +3,9 @@ title: "Section 3459 - Supplemental authority of the Secretary"
 usc_title: 16
 usc_section: "3459"
 chapter: 54
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 3459"
-generated_at: "2026-11-23T21:25:51.975Z"
+generated_at: "2026-11-29T16:07:47.362Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The authority of the Secretary under this subchapter to assist councils in the d
 ## Source Credit
 
 *([Pub. L. 97–98, title XV, § 1536](https://www.govinfo.gov/link/plaw/97/public/98), as added [Pub. L. 107–171, title II, § 2504](https://www.govinfo.gov/link/plaw/107/public/171), May 13, 2002, [116 Stat. 274](https://www.govinfo.gov/link/statute/116/274).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3459, Pub. L. 97–98, title XV, § 1536, Dec. 22, 1981, 95 Stat. 1340; Pub. L. 101–624, title XIV, § 1452(a), Nov. 28, 1990, 104 Stat. 3611, related to limitation on assistance, prior to the general amendment of this subchapter by Pub. L. 107–171.

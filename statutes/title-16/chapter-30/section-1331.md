@@ -3,9 +3,9 @@ title: "Section 1331 - Congressional findings and declaration of policy"
 usc_title: 16
 usc_section: "1331"
 chapter: 30
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1331"
-generated_at: "2026-11-23T21:25:51.858Z"
+generated_at: "2026-11-29T16:07:47.154Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Congress finds and declares that wild free-roaming horses and burros are living 
 ## Source Credit
 
 *([Pub. L. 92–195, § 1](https://www.govinfo.gov/link/plaw/92/public/195), Dec. 15, 1971, [85 Stat. 649](https://www.govinfo.gov/link/statute/85/649).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 92–195, Dec. 15, 1971, 85 Stat. 649, which enacted this chapter, is popularly known as the “Wild Free-Roaming Horses and Burros Act”.

@@ -3,11 +3,16 @@ title: "Section 7165 - Transferred"
 usc_title: 20
 usc_section: "7165"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 7165"
-generated_at: "2026-11-23T21:25:47.552Z"
+generated_at: "2026-11-29T16:07:44.655Z"
 status: "transferred"
 ---
 
 # § 7165. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 89–10, title IV, § 4155, as added Pub. L. 107–110, title IV, § 401, Jan. 8, 2002, 115 Stat. 1765, which related to transfer of school disciplinary records, was renumbered section 8537 of Pub. L. 89–10 by Pub. L. 114–95, title IV, § 4001(a)(3), title VIII, § 8001(a)(6), Dec. 10, 2015, 129 Stat. 1966, 2088, 2089, and transferred to section 7917 of this title.

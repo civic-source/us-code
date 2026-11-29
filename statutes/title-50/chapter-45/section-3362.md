@@ -3,18 +3,26 @@ title: "Section 3362 - Foreign Terrorist Asset Tracking Center"
 usc_title: 50
 usc_section: "3362"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3362"
-generated_at: "2026-11-23T21:26:39.044Z"
+generated_at: "2026-11-29T16:08:28.991Z"
 status: "active"
 ---
 
 # § 3362. Foreign Terrorist Asset Tracking Center
 
-- **(a)** The Director of National Intelligence shall establish within the Central Intelligence Agency an element responsible for conducting all-source intelligence analysis of information relating to the financial capabilities, practices, and activities of individuals, groups, and nations associated with international terrorism in their activities relating to international terrorism.
-- **(b)** The element established under subsection (a) shall be known as the Foreign Terrorist Asset Tracking Center.
-- **(c)** The element required by subsection (a) shall be established as soon as practicable after November 27, 2002 , but not later than 90 days after November 27, 2002 .
+- **(a)** Establishment The Director of National Intelligence shall establish within the Central Intelligence Agency an element responsible for conducting all-source intelligence analysis of information relating to the financial capabilities, practices, and activities of individuals, groups, and nations associated with international terrorism in their activities relating to international terrorism.
+- **(b)** Designation The element established under subsection (a) shall be known as the Foreign Terrorist Asset Tracking Center.
+- **(c)** Deadline for establishment The element required by subsection (a) shall be established as soon as practicable after November 27, 2002, but not later than 90 days after November 27, 2002.
 
 ## Source Credit
 
 *([Pub. L. 107–306, title III, § 341](https://www.govinfo.gov/link/plaw/107/public/306), Nov. 27, 2002, [116 Stat. 2398](https://www.govinfo.gov/link/statute/116/2398); [Pub. L. 108–458, title I, § 1071(g)(2)(C)](https://www.govinfo.gov/link/plaw/108/public/458), Dec. 17, 2004, [118 Stat. 3691](https://www.govinfo.gov/link/statute/118/3691).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 404n–1 of this title prior to editorial reclassification and renumbering as this section.
+Amendments 2004—Subsec. (a). Pub. L. 108–458 substituted “Director of National Intelligence shall establish within the Central Intelligence Agency” for “Director of Central Intelligence, acting as the head of the intelligence community, shall establish in the Central Intelligence Agency”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2004 Amendment For Determination by President that amendment by Pub. L. 108–458 take effect on Apr. 21, 2005, see Memorandum of President of the United States, Apr. 21, 2005, 70 F.R. 23925, set out as a note under section 3001 of this title. Amendment by Pub. L. 108–458 effective not later than six months after Dec. 17, 2004, except as otherwise expressly provided, see section 1097(a) of Pub. L. 108–458, set out in an Effective Date of 2004 Amendment; Transition Provisions note under section 3001 of this title.

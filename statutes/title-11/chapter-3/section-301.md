@@ -3,9 +3,9 @@ title: "Section 301 - Voluntary cases"
 usc_title: 11
 usc_section: "301"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 301"
-generated_at: "2026-11-23T21:25:34.890Z"
+generated_at: "2026-11-29T16:07:33.516Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 95–598](https://www.govinfo.gov/link/plaw/95/public/598), Nov. 6, 1978, [92 Stat. 2558](https://www.govinfo.gov/link/statute/92/2558); [Pub. L. 109–8, title V, § 501(b)](https://www.govinfo.gov/link/plaw/109/public/8), Apr. 20, 2005, [119 Stat. 118](https://www.govinfo.gov/link/statute/119/118).)*
+
+## Notes
+
+Historical and Revision Notes
+legislative statements Sections 301, 302, 303, and 304 are all modified in the House amendment to adopt an idea contained in sections 301 and 303 of the Senate amendment requiring a petition commencing a case to be filed with the bankruptcy court. The exception contained in section 301 of the Senate bill relating to cases filed under chapter 9 is deleted. Chapter 9 cases will be handled by a bankruptcy court as are other title 11 cases.
+senate report no. 95–989 Section 301 specifies the manner in which a voluntary bankruptcy case is commenced. The debtor files a petition under this section under the particular operative chapter of the bankruptcy code under which he wishes to proceed. The filing of the petition constitutes an order for relief in the case under that chapter. The section contains no change from current law, except for the use of the phrase “order for relief” instead of “adjudication.” The term adjudication is replaced by a less pejorative phrase in light of the clear power of Congress to permit voluntary bankruptcy without the necessity for an adjudication, as under the 1898 act [former title 11], which was adopted when voluntary bankruptcy was a concept not thoroughly tested.
+Editorial Notes
+Amendments 2005—Pub. L. 109–8 designated existing provisions as subsec. (a), struck out “The commencement of a voluntary case under a chapter of this title constitutes an order for relief under such chapter.” at end, and added subsec. (b).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2005 Amendment Amendment by Pub. L. 109–8 effective 180 days after Apr. 20, 2005, and not applicable with respect to cases commenced under this title before such effective date, except as otherwise provided, see section 1501 of Pub. L. 109–8, set out as a note under section 101 of this title.

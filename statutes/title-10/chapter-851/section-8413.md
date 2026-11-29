@@ -3,9 +3,9 @@ title: "Section 8413 - Aviation cadets: appointment as reserve officers"
 usc_title: 10
 usc_section: "8413"
 chapter: 851
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8413"
-generated_at: "2026-11-23T21:25:32.916Z"
+generated_at: "2026-11-29T16:07:31.666Z"
 status: "active"
 ---
 
@@ -16,8 +16,8 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 6913(a) | 34 U.S.C. 850f . | Aug. 4, 1942, ch. 547, § 7 , 56 Stat. 738 . |
-| 6913(b) | 34 U.S.C. 850g . | Aug. 4, 1942, ch. 547, § 8 , 56 Stat. 738 . |
+| 6913(a) | 34 U.S.C. 850f. | Aug. 4, 1942, ch. 547, § 7, 56 Stat. 738. |
+| 6913(b) | 34 U.S.C. 850g. | Aug. 4, 1942, ch. 547, § 8, 56 Stat. 738. |
 
 
 Historical and Revision Notes
@@ -41,3 +41,12 @@ Aug. 4, 1942, ch. 547, § 8
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 427, § 6913; [Pub. L. 96–513, title V, § 513(20)](https://www.govinfo.gov/link/plaw/96/public/513), Dec. 12, 1980, [94 Stat. 2932](https://www.govinfo.gov/link/statute/94/2932); [Pub. L. 109–163, div. A, title V, § 515(b)(1)(O)](https://www.govinfo.gov/link/plaw/109/public/163), Jan. 6, 2006, [119 Stat. 3233](https://www.govinfo.gov/link/statute/119/3233); renumbered § 8413, [Pub. L. 115–232, div. A, title VIII, § 807(c)(1)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1836](https://www.govinfo.gov/link/statute/132/1836).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 6913(a) 34 U.S.C. 850f. Aug. 4, 1942, ch. 547, § 7, 56 Stat. 738. 6913(b) 34 U.S.C. 850g. Aug. 4, 1942, ch. 547, § 8, 56 Stat. 738. In subsection (a) the proviso is omitted as unnecessary. Section 1 of the Act of April 28, 1950, ch. 120, 64 Stat. 90, terminated service credit for lump-sum payments granted under § 12 of the Act of August 4, 1942, ch. 547, 56 Stat. 738, and thereby removed the only consequences of the proviso. The words “section 6023(b) of this title” are substituted for the words “law for designation or appointment as naval aviators” to provide specific reference to those requirements. The words “and designated a naval aviator” are added for clarity and to authorize specifically the designation, which is implied in 34 U.S.C. 850f.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 6913 of this title as this section. 2006—Subsec. (a). Pub. L. 109–163 substituted “Navy Reserve” for “Naval Reserve”. 1980—Subsec. (a). Pub. L. 96–513 substituted “section 2003” for “section 6023(b)”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–513 effective Dec. 12, 1980, see section 701(b)(3) of Pub. L. 96–513, set out as a note under section 101 of this title.

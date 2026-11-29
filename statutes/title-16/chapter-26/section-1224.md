@@ -3,9 +3,9 @@ title: "Section 1224 - Commercial and industrial development considerations; rep
 usc_title: 16
 usc_section: "1224"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1224"
-generated_at: "2026-11-23T21:25:51.838Z"
+generated_at: "2026-11-29T16:07:47.122Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 544 - Limitation as to holdings prior to final payment of charge
 usc_title: 43
 usc_section: "544"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 544"
-generated_at: "2026-11-23T21:26:19.790Z"
+generated_at: "2026-11-29T16:08:13.703Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ No person shall at any one time or in any manner, except as hereinafter otherwis
 ## Source Credit
 
 *(Aug. 9, 1912, ch. 278, § 3, [37 Stat. 266](https://www.govinfo.gov/link/statute/37/266); July 11, 1956, ch. 563, § 2, [70 Stat. 524](https://www.govinfo.gov/link/statute/70/524).)*
+
+## Notes
+
+Editorial Notes
+References in Text The reclamation Act of June 17, 1902, referred to in text, is identified in section 541 of this title as act June 17, 1902, ch. 1093, 32 Stat. 388, which is classified generally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 371 of this title and Tables.
+Codification Section comprises part of section 3 of act Aug. 9, 1912. Remainder of section 3 is set out as section 543 of this title.
+Amendments 1956—Act July 11, 1956, increased period during which land could be held from two years to five years, and to authorize delivery of water for that period.
+Statutory Notes and Related Subsidiaries
+Amendment of Existing Contracts For provisions authorizing the Secretary of the Interior to amend existing contracts under the Federal reclamation laws to conform to the provisions of this section, see section 3 of act July 11, 1956, set out as a note under section 423e of this title.

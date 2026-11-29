@@ -3,9 +3,9 @@ title: "Section 1353c - Immigration officials; service in foreign contiguous ter
 usc_title: 8
 usc_section: "1353c"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 1353c"
-generated_at: "2026-11-23T21:25:25.177Z"
+generated_at: "2026-11-29T16:07:23.438Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Nothing in section 209 of title 18 relative to augmenting salaries of Government
 ## Source Credit
 
 *(Mar. 4, 1921, ch. 161, § 1, [41 Stat. 1424](https://www.govinfo.gov/link/statute/41/1424); Sept. 3, 1954, ch. 1263, § 6, [68 Stat. 1227](https://www.govinfo.gov/link/statute/68/1227).)*
+
+## Notes
+
+Editorial Notes
+Codification “Section 209 of title 18” substituted in text for “section 1914 of title 18” on authority of section 2 of Pub. L. 87–849, Oct. 23, 1962, 76 Stat. 1126, which repealed section 1914 and supplanted it with section 209, and which provided that exemptions from section 1914 shall be deemed exemptions from section 209. For further details, see Exemptions note set out under section 203 of Title 18, Crimes and Criminal Procedure. Section was not enacted as part of the Immigration and Nationality Act which comprises this chapter. Section constituted a part of section 1 of act Mar. 4, 1921, ch. 161, 41 Stat. 1424, which rendered act Mar. 3, 1917, ch. 163, § 1, 39 Stat. 1106 (section 66 of former Title 5), inapplicable to immigration officials under the circumstances stated. Section was formerly classified to section 68 of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 6, 1966, 80 Stat. 378. Prior thereto, section was classified to section 109c of this title.
+Amendments 1954—Act Sept. 3, 1954, amended section generally, substituting “section 1914 of title 18” for reference to the proviso in the Act of March 3, 1917 (5 U.S.C. 66), and substituting “Immigration and Naturalization Service—Salaries and Expenses” for “Expenses of regulating immigration”.
+Statutory Notes and Related Subsidiaries
+Abolition of Immigration and Naturalization Service and Transfer of Functions For abolition of Immigration and Naturalization Service, transfer of functions, and treatment of related references, see note set out under section 1551 of this title.

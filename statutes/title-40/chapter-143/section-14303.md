@@ -3,15 +3,15 @@ title: "Section 14303 - Functions"
 usc_title: 40
 usc_section: "14303"
 chapter: 143
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 14303"
-generated_at: "2026-11-23T21:26:14.954Z"
+generated_at: "2026-11-29T16:08:08.638Z"
 status: "active"
 ---
 
 # § 14303. Functions
 
-- **(a)** In carrying out the purposes of this subtitle, the Appalachian Regional Commission shall—
+- **(a)** In General.— In carrying out the purposes of this subtitle, the Appalachian Regional Commission shall—
   - **(1)** develop, on a continuing basis, comprehensive and coordinated plans and programs and establish priorities under those plans and programs, giving due consideration to other federal, state, and local planning in the Appalachian region;
   - **(2)** conduct and sponsor investigations, research, and studies, including an inventory and analysis of the resources of the region, and, in cooperation with federal, state, and local agencies, sponsor demonstration projects designed to foster regional productivity and growth;
   - **(3)** review and study, in cooperation with the agency involved, federal, state, and local public and private programs and, where appropriate, recommend modifications or additions which will increase their effectiveness in the region;
@@ -23,16 +23,12 @@ status: "active"
   - **(9)** encourage the use of eco-industrial development technologies and approaches;
   - **(10)** seek to coordinate the economic development activities of, and the use of economic development resources by, federal agencies in the region; and
   - **(11)** support broadband access in the Appalachian region.
-- **(b)** In carrying out its functions under this section, the Commission shall identify the characteristics of, and may distinguish between the needs and goals of, appropriate subregional areas, including central, northern, and southern Appalachia.
+- **(b)** Identify Needs and Goals of Subregional Areas.— In carrying out its functions under this section, the Commission shall identify the characteristics of, and may distinguish between the needs and goals of, appropriate subregional areas, including central, northern, and southern Appalachia.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 14303 | 40 App.:102. | Pub. L. 89–4, title I, § 102 , Mar. 9, 1965 , 79 Stat. 7 ; Pub. L. 90–103, title I, § 102 , Oct. 11, 1967 , 81 Stat. 257 ; Pub. L. 94–188, title I, § 105 , Dec. 31, 1975 , 89 Stat. 1080 ; Pub. L. 107–149, § 3 , Mar. 12, 2002 , 116 Stat. 66 . |
+| 14303 | 40 App.:102. | Pub. L. 89–4, title I, § 102, Mar. 9, 1965, 79 Stat. 7; Pub. L. 90–103, title I, § 102, Oct. 11, 1967, 81 Stat. 257; Pub. L. 94–188, title I, § 105, Dec. 31, 1975, 89 Stat. 1080; Pub. L. 107–149, § 3, Mar. 12, 2002, 116 Stat. 66. |
 
-
-In General
-
-Identify Needs and Goals of Subregional Areas
 
 Historical and Revision Notes
 
@@ -65,3 +61,12 @@ Mar. 12, 2002
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1258](https://www.govinfo.gov/link/statute/116/1258); [Pub. L. 117–58, div. A, title I, § 11506(b)](https://www.govinfo.gov/link/plaw/117/public/58), Nov. 15, 2021, [135 Stat. 584](https://www.govinfo.gov/link/statute/135/584).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 14303 40 App.:102. Pub. L. 89–4, title I, § 102, Mar. 9, 1965, 79 Stat. 7; Pub. L. 90–103, title I, § 102, Oct. 11, 1967, 81 Stat. 257; Pub. L. 94–188, title I, § 105, Dec. 31, 1975, 89 Stat. 1080; Pub. L. 107–149, § 3, Mar. 12, 2002, 116 Stat. 66.
+Editorial Notes
+Amendments 2021—Subsec. (a)(11). Pub. L. 117–58 added par. (11).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2021 Amendment Amendment by Pub. L. 117–58 effective Oct. 1, 2021, see section 10003 of Pub. L. 117–58, set out as a note under section 101 of Title 23, Highways.
+Termination of Advisory Councils Advisory councils established after Jan. 5, 1973, to terminate not later than the expiration of the 2-year period beginning on the date of their establishment, unless, in the case of a council established by the President or an officer of the Federal Government, such council is renewed by appropriate action prior to the expiration of such 2-year period, or in the case of a council established by the Congress, its duration is otherwise provided by law. See sections 1001(2) and 1013 of Title 5, Government Organization and Employees.

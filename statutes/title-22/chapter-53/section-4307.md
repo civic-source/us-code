@@ -3,9 +3,9 @@ title: "Section 4307 - Preemption"
 usc_title: 22
 usc_section: "4307"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4307"
-generated_at: "2026-11-23T21:25:58.641Z"
+generated_at: "2026-11-29T16:07:53.782Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Notwithstanding any other law, no act of any Federal agency shall be effective t
 ## Source Credit
 
 *(Aug. 1, 1956, ch. 841, title II, § 207, as added [Pub. L. 97–241, title II, § 202(b)](https://www.govinfo.gov/link/plaw/97/public/241), Aug. 24, 1982, [96 Stat. 288](https://www.govinfo.gov/link/statute/96/288).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1982, see section 204 of Pub. L. 97–241, set out as a note under section 4301 of this title.

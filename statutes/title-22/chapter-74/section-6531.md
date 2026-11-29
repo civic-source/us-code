@@ -3,9 +3,9 @@ title: "Section 6531 - Abolition of United States Information Agency"
 usc_title: 22
 usc_section: "6531"
 chapter: 74
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 6531"
-generated_at: "2026-11-23T21:25:58.691Z"
+generated_at: "2026-11-29T16:07:53.868Z"
 status: "active"
 ---
 
@@ -14,8 +14,12 @@ status: "active"
 The United States Information Agency (other than the Broadcasting Board of Governors and the International Broadcasting Bureau) is abolished.
 
 
-“This title [see Tables for classification], and the amendments made by this title, shall take effect on the earlier of—
-
 ## Source Credit
 
 *([Pub. L. 105–277, div. G](https://www.govinfo.gov/link/plaw/105/public/277), subdiv. A, title XIII, § 1311, Oct. 21, 1998, [112 Stat. 2681–776](https://www.govinfo.gov/link/statute/112/2681).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name Broadcasting Board of Governors renamed United States Agency for Global Media pursuant to section 6204(a)(21) of this title. The renaming was effectuated by notice to congressional appropriations committees dated May 24, 2018, and became effective Aug. 22, 2018.
+Effective Date Pub. L. 105–277, div. G, subdiv. A, title XIII, § 1301, Oct. 21, 1998, 112 Stat. 2681–776, provided that: “This title [see Tables for classification], and the amendments made by this title, shall take effect on the earlier of— “(1) October 1, 1999; or “(2) the date of abolition [Oct. 1, 1999] of the United States Information Agency pursuant to the reorganization plan described in section 1601 [22 U.S.C. 6601].”

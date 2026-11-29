@@ -1,13 +1,17 @@
 ---
-title: "Section 853o - Repealed. Pub. L. 107–372, title II, § 271(1) , Dec. 19, 2002 , 116 Stat. 3094"
+title: "Section 853o - Repealed. Pub. L. 107–372, title II, § 271(1), Dec. 19, 2002, 116 Stat. 3094"
 usc_title: 33
 usc_section: "853o"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 853o"
-generated_at: "2026-11-23T21:26:11.341Z"
+generated_at: "2026-11-29T16:08:06.581Z"
 status: "repealed"
 ---
 
-# § 853o. Repealed. Pub. L. 107–372, title II, § 271(1) , Dec. 19, 2002 , 116 Stat. 3094
+# § 853o. Repealed. Pub. L. 107–372, title II, § 271(1), Dec. 19, 2002, 116 Stat. 3094
 
+
+## Notes
+
+Section, acts June 3, 1948, ch. 390, § 16, 62 Stat. 299; Oct. 12, 1949, ch. 681, title V, § 531(b)(41), 63 Stat. 840; Pub. L. 85–422, § 11(c), May 20, 1958, 72 Stat. 132; Pub. L. 87–649, § 9(b)(2), Sept. 7, 1962, 76 Stat. 495; Pub. L. 96–342, title VIII, § 813(g), Sept. 8, 1980, 94 Stat. 1110; Pub. L. 98–94, title IX, §§ 922(c), 923(e), Sept. 24, 1983, 97 Stat. 642, 643; Pub. L. 99–348, title II, § 206, July 1, 1986, 100 Stat. 701, related to computation of retirement pay. See section 3045 of this title.

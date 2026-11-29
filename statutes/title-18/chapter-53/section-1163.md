@@ -3,9 +3,9 @@ title: "Section 1163 - Embezzlement and theft from Indian tribal organizations"
 usc_title: 18
 usc_section: "1163"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1163"
-generated_at: "2026-11-23T21:25:44.049Z"
+generated_at: "2026-11-29T16:07:41.174Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Whoever embezzles, steals, knowingly converts to his use or the use of another, 
 ## Source Credit
 
 *(Added Aug. 1, 1956, ch. 822, § 2, [70 Stat. 792](https://www.govinfo.gov/link/statute/70/792); amended [Pub. L. 103–322, title XXXIII, § 330016(1)(H)](https://www.govinfo.gov/link/plaw/103/public/322), (K), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147); [Pub. L. 104–294, title VI, § 606(a)](https://www.govinfo.gov/link/plaw/104/public/294), Oct. 11, 1996, [110 Stat. 3511](https://www.govinfo.gov/link/statute/110/3511).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1996—Pub. L. 104–294 substituted “$1,000” for “$100” in third par. 1994—Pub. L. 103–322, in third par., substituted “fined under this title” for “fined not more than $5,000” after “Shall be” and for “fined not more than $1,000” after “he shall be”.

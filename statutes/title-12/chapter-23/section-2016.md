@@ -3,17 +3,26 @@ title: "Section 2016 - Interest rates and other charges"
 usc_title: 12
 usc_section: "2016"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 2016"
-generated_at: "2026-11-23T21:25:37.051Z"
+generated_at: "2026-11-29T16:07:35.810Z"
 status: "active"
 ---
 
 # § 2016. Interest rates and other charges
 
-- **(a)** Loans and discounts made by a Farm Credit Bank shall bear such rate or rates of interest or discount, and be on such terms and conditions, as may be determined by the board of directors of the bank from time to time.
-- **(b)** In setting rates and charges, it shall be the objective to provide the types of credit needed by eligible borrowers at the lowest reasonable costs on a sound business basis taking into consideration the cost of money to the bank, necessary reserve and expenses of the bank and associations, and providing services to members. The loan documents or discounting and financing agreements, may provide for the interest rate or rates to vary from time to time during the repayment period of the loan or agreement.
+- **(a)** In general Loans and discounts made by a Farm Credit Bank shall bear such rate or rates of interest or discount, and be on such terms and conditions, as may be determined by the board of directors of the bank from time to time.
+- **(b)** Setting rates and charges In setting rates and charges, it shall be the objective to provide the types of credit needed by eligible borrowers at the lowest reasonable costs on a sound business basis taking into consideration the cost of money to the bank, necessary reserve and expenses of the bank and associations, and providing services to members. The loan documents or discounting and financing agreements, may provide for the interest rate or rates to vary from time to time during the repayment period of the loan or agreement.
 
 ## Source Credit
 
 *([Pub. L. 92–181, title I, § 1](https://www.govinfo.gov/link/plaw/92/public/181).8, as added [Pub. L. 100–233, title IV, § 401](https://www.govinfo.gov/link/plaw/100/public/233), Jan. 6, 1988, [101 Stat. 1626](https://www.govinfo.gov/link/statute/101/1626); amended [Pub. L. 100–399, title IV, § 401(g)](https://www.govinfo.gov/link/plaw/100/public/399), Aug. 17, 1988, [102 Stat. 996](https://www.govinfo.gov/link/statute/102/996).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 2016, Pub. L. 92–181, title I, § 1.8, Dec. 10, 1971, 85 Stat. 586; Pub. L. 96–592, title I, § 105, Dec. 24, 1980, 94 Stat. 3438, related to eligibility, prior to the general amendment of this subchapter by Pub. L. 100–233, § 401.
+Amendments 1988—Subsec. (a). Pub. L. 100–399 substituted “such rate or rates of interest or discount, and be” for “interest at a rate or rates, and”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1988 Amendment Amendment by Pub. L. 100–399 effective immediately after amendment made by section 401 of Pub. L. 100–233, which was effective 6 months after Jan. 6, 1988, see section 1001(b) of Pub. L. 100–399, set out as a note under section 2002 of this title.
+Effective Date Pub. L. 100–233, title IV, § 401, Jan. 6, 1988, 101 Stat. 1622, provided that this section is effective 6 months after Jan. 6, 1988.

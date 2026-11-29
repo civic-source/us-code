@@ -3,18 +3,27 @@ title: "Section 2671 - Establishment of technical assistance program"
 usc_title: 7
 usc_section: "2671"
 chapter: 59
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2671"
-generated_at: "2026-11-23T21:25:28.305Z"
+generated_at: "2026-11-29T16:07:26.438Z"
 status: "active"
 ---
 
 # § 2671. Establishment of technical assistance program
 
-- **(a)** In this section, the term “tribally designated housing entity” has the meaning given the term in section 4103 of title 25 .
-- **(b)** The Secretary shall, in coordination with the Office of Tribal Relations established under section 6921 1 1 See References in Text note below. of this title, provide technical assistance to improve access by Tribal entities to rural development programs funded by the Department of Agriculture through available cooperative agreement authorities of the Secretary.
-- **(c)** Technical assistance provided under subsection (b) shall address the unique challenge of Tribal governments, Tribal producers, Tribal businesses, Tribal business entities, and tribally designated housing entities in accessing Department of Agriculture-supported rural infrastructure, rural cooperative development, rural business and industry, rural housing, and other rural development activities.
+- **(a)** Definition In this section, the term “tribally designated housing entity” has the meaning given the term in section 4103 of title 25.
+- **(b)** In general The Secretary shall, in coordination with the Office of Tribal Relations established under section 6921 1 1 See References in Text note below. of this title, provide technical assistance to improve access by Tribal entities to rural development programs funded by the Department of Agriculture through available cooperative agreement authorities of the Secretary.
+- **(c)** Technical assistance Technical assistance provided under subsection (b) shall address the unique challenge of Tribal governments, Tribal producers, Tribal businesses, Tribal business entities, and tribally designated housing entities in accessing Department of Agriculture-supported rural infrastructure, rural cooperative development, rural business and industry, rural housing, and other rural development activities.
 
 ## Source Credit
 
 *([Pub. L. 115–334, title VI, § 6302](https://www.govinfo.gov/link/plaw/115/public/334), Dec. 20, 2018, [132 Stat. 4748](https://www.govinfo.gov/link/statute/132/4748).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 6921 of this title, referred to in subsec. (b), was in the original “section 309 of the Department of Agriculture Reorganization Act of 1994”, and was translated as meaning section 309 of Pub. L. 103–354, the Federal Crop Insurance Reform and Department of Agriculture Reorganization Act of 1994, to reflect the probable intent of Congress. The Department of Agriculture Reorganization Act of 1994 is title II of Pub. L. 103–354, Oct. 13, 1994, 108 Stat. 3209.
+Codification Section was enacted as part of the Agriculture Improvement Act of 2018, and not as part of title V of the Rural Development Act of 1972 which comprises this subchapter.
+Statutory Notes and Related Subsidiaries
+Definition of “Secretary” “Secretary” means the Secretary of Agriculture, see section 2 of Pub. L. 115–334, set out as a note under section 9001 of this title.

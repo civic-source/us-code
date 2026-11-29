@@ -3,9 +3,9 @@ title: "Section 30901 - Short title"
 usc_title: 46
 usc_section: "30901"
 chapter: 309
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 30901"
-generated_at: "2026-11-23T21:26:37.163Z"
+generated_at: "2026-11-29T16:08:27.054Z"
 status: "active"
 ---
 
@@ -26,3 +26,9 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 109–304, § 6(c)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1517](https://www.govinfo.gov/link/statute/120/1517).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 30901 46 App.:741 note.
+Statutory Notes and Related Subsidiaries
+Short Title Act Mar. 9, 1920, ch. 95, 41 Stat. 525, which enacted chapter 20 (§ 741 et seq.) of the former Appendix to this title, was popularly known as the “Suits in Admiralty Act”, prior to being repealed and restated in this chapter by Pub. L. 109–304, §§ 6(c), 19, Oct. 6, 2006, 120 Stat. 1509, 1710.

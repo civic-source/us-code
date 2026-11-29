@@ -3,21 +3,24 @@ title: "Section 15705 - Biannual meetings of representatives of all Commissions"
 usc_title: 40
 usc_section: "15705"
 chapter: 157
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 15705"
-generated_at: "2026-11-23T21:26:14.976Z"
+generated_at: "2026-11-29T16:08:08.652Z"
 status: "active"
 ---
 
 # § 15705. Biannual meetings of representatives of all Commissions
 
-- **(a)** Representatives of each Commission, the Appalachian Regional Commission, and the Denali Commission shall meet biannually to discuss issues confronting regions suffering from chronic and contiguous distress and successful strategies for promoting regional development.
-- **(b)** The chair of each meeting shall rotate among the Commissions, with the Appalachian Regional Commission to host the first meeting.
-
-In General
-
-Chair of Meetings
+- **(a)** In General.— Representatives of each Commission, the Appalachian Regional Commission, and the Denali Commission shall meet biannually to discuss issues confronting regions suffering from chronic and contiguous distress and successful strategies for promoting regional development.
+- **(b)** Chair of Meetings.— The chair of each meeting shall rotate among the Commissions, with the Appalachian Regional Commission to host the first meeting.
 
 ## Source Credit
 
 *(Added [Pub. L. 110–234, title XIV, § 14217(a)(2)](https://www.govinfo.gov/link/plaw/110/public/234), May 22, 2008, [122 Stat. 1480](https://www.govinfo.gov/link/statute/122/1480), and [Pub. L. 110–246, § 4(a)](https://www.govinfo.gov/link/plaw/110/public/246), title XIV, § 14217(a)(2), June 18, 2008, [122 Stat. 1664](https://www.govinfo.gov/link/statute/122/1664), 2242.)*
+
+## Notes
+
+Editorial Notes
+Codification Pub. L. 110–234 and Pub. L. 110–246 enacted identical sections. Pub. L. 110–234 was repealed by section 4(a) of Pub. L. 110–246.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the first day of the first fiscal year beginning after June 18, 2008, see section 14217(d) of Pub. L. 110–246, set out as a note under section 15101 of this title.

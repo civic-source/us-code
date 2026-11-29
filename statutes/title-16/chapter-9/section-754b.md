@@ -3,9 +3,9 @@ title: "Section 754b - Funds from private entities credited to Resource Manageme
 usc_title: 16
 usc_section: "754b"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 754b"
-generated_at: "2026-11-23T21:25:51.745Z"
+generated_at: "2026-11-29T16:07:46.998Z"
 status: "active"
 ---
 
@@ -16,4 +16,4 @@ Notwithstanding any other provision of law, in fiscal year 1999 and thereafter, 
 
 ## Source Credit
 
-*([Pub. L. 106–113, div. B, § 1000(a)(3) [title I]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1535](https://www.govinfo.gov/link/statute/113/1535), 1501A–139.)*
+*([Pub. L. 106–113, div. B, § 1000(a)(3) \[title I\]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1535](https://www.govinfo.gov/link/statute/113/1535), 1501A–139.)*

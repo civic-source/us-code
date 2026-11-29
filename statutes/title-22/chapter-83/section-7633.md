@@ -3,23 +3,23 @@ title: "Section 7633 - Assistance to combat malaria"
 usc_title: 22
 usc_section: "7633"
 chapter: 83
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 7633"
-generated_at: "2026-11-23T21:25:58.723Z"
+generated_at: "2026-11-29T16:07:53.916Z"
 status: "active"
 ---
 
 # § 7633. Assistance to combat malaria
 
-- **(a)**
-- **(b)**
-  - **(1)** In addition to funds available under section 104(c) of the Foreign Assistance Act of 1961 ( 22 U.S.C. 2151b(c) ) for such purpose or under any other provision of that Act [ 22 U.S.C. 2151 et seq.], there are authorized to be appropriated to the President, from amounts authorized to be appropriated under section 7671 of this title , $5,000,000,000 during the 5-year period beginning on October 1, 2008 to carry out section 104C of the Foreign Assistance Act of 1961, as added by subsection (a) [ 22 U.S.C. 2151b–4 ], including for the development of anti-malarial pharmaceuticals by the Medicines for Malaria Venture.
-  - **(2)** Amounts appropriated pursuant to paragraph (1) are authorized to remain available until expended.
-  - **(3)** Unobligated balances of funds made available for fiscal year 2001, 2002, or 2003 under section 104(c) of the Foreign Assistance Act of 1961 ( 22 U.S.C. 2151b(c) 1 1 So in original. Probably should be followed by a second closing parenthesis. (as in effect immediately before May 27, 2003 ) and made available for the control of malaria shall be transferred to, merged with, and made available for the same purposes as funds made available for fiscal years 2009 through 2013 under paragraph (1).
-- **(c)** Providing assistance for the prevention, control, treatment, and the ultimate eradication of malaria is—
+- **(a)** Omitted
+- **(b)** Authorization of appropriations
+  - **(1)** In general In addition to funds available under section 104(c) of the Foreign Assistance Act of 1961 (22 U.S.C. 2151b(c)) for such purpose or under any other provision of that Act [22 U.S.C. 2151 et seq.], there are authorized to be appropriated to the President, from amounts authorized to be appropriated under section 7671 of this title, $5,000,000,000 during the 5-year period beginning on October 1, 2008 to carry out section 104C of the Foreign Assistance Act of 1961, as added by subsection (a) [22 U.S.C. 2151b–4], including for the development of anti-malarial pharmaceuticals by the Medicines for Malaria Venture.
+  - **(2)** Availability of funds Amounts appropriated pursuant to paragraph (1) are authorized to remain available until expended.
+  - **(3)** Transfer of prior year funds Unobligated balances of funds made available for fiscal year 2001, 2002, or 2003 under section 104(c) of the Foreign Assistance Act of 1961 (22 U.S.C. 2151b(c) 1 1 So in original. Probably should be followed by a second closing parenthesis. (as in effect immediately before May 27, 2003) and made available for the control of malaria shall be transferred to, merged with, and made available for the same purposes as funds made available for fiscal years 2009 through 2013 under paragraph (1).
+- **(c)** Statement of policy Providing assistance for the prevention, control, treatment, and the ultimate eradication of malaria is—
   - **(1)** a major objective of the foreign assistance program of the United States; and
   - **(2)** 1 component of a comprehensive United States global health strategy to reduce disease burdens and strengthen communities around the world.
-- **(d)** The President shall establish a comprehensive, 5-year strategy to combat global malaria that—
+- **(d)** Development of a comprehensive 5-Year strategy The President shall establish a comprehensive, 5-year strategy to combat global malaria that—
   - **(1)** strengthens the capacity of the United States to be an effective leader of international efforts to reduce 2 2 So in original. Probably should be followed by “the”. malaria burden;
   - **(2)** maintains sufficient flexibility and remains responsive to the ever-changing nature of the global malaria challenge;
   - **(3)** includes specific objectives and multisectoral approaches and strategies to reduce the prevalence, mortality, incidence, and spread of malaria;
@@ -38,3 +38,12 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 108–25, title III, § 303](https://www.govinfo.gov/link/plaw/108/public/25), May 27, 2003, [117 Stat. 736](https://www.govinfo.gov/link/statute/117/736); [Pub. L. 110–293, title III, § 303(b)](https://www.govinfo.gov/link/plaw/110/public/293), July 30, 2008, [122 Stat. 2960](https://www.govinfo.gov/link/statute/122/2960).)*
+
+## Notes
+
+1 So in original. Probably should be followed by a second closing parenthesis.
+2 So in original. Probably should be followed by “the”.
+Editorial Notes
+References in Text The Foreign Assistance Act of 1961, referred to in subsec. (b)(1), is Pub. L. 87–195, Sept. 4, 1961, 75 Stat. 424, which is classified principally to chapter 32 (§ 2151 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 2151 of this title and Tables. This chapter, referred to in subsec. (d)(5), was in the original “this Act”, meaning Pub. L. 108–25, May 27, 2003, 117 Stat. 711, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 7601 of this title and Tables.
+Codification Section is comprised of section 303 of Pub. L. 108–25. Subsec. (a) and another subsec. (c) of section 303 of Pub. L. 108–25, respectively, enacted section 2151b–4 of this title and amended section 2151b of this title.
+Amendments 2008—Subsec. (b)(1). Pub. L. 110–293, § 303(b)(1)(A), substituted “$5,000,000,000 during the 5-year period beginning on October 1, 2008” for “such sums as may be necessary for fiscal years 2004 through 2008”. Subsec. (b)(3). Pub. L. 110–293, § 303(b)(1)(B), substituted “fiscal years 2009 through 2013” for “fiscal years 2004 through 2008”. Subsecs. (c), (d). Pub. L. 110–293, § 303(b)(2), added subsecs. (c) relating to statement of policy and (d).

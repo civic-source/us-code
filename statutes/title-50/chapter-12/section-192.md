@@ -3,11 +3,16 @@ title: "Section 192 - Transferred"
 usc_title: 50
 usc_section: "192"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 192"
-generated_at: "2026-11-23T21:26:38.900Z"
+generated_at: "2026-11-29T16:08:28.732Z"
 status: "transferred"
 ---
 
 # § 192. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section, act June 15, 1917, ch. 30, title II, § 2, 40 Stat. 220; Mar. 28, 1940, ch. 72, § 3(a), 54 Stat. 79; Nov. 15, 1941, ch. 471, § 3, 55 Stat. 763; Aug. 9, 1950, ch. 656, § 3, 64 Stat. 428; Pub. L. 107–295, title I, § 104(b), Nov. 25, 2002, 116 Stat. 2085; Pub. L. 108–293, title VIII, § 802(b), Aug. 9, 2004, 118 Stat. 1079; Pub. L. 115–282, title IV, § 407(c)(1), (2), Dec. 4, 2018, 132 Stat. 4267, was transferred to section 70052 of Title 46, Shipping, by Pub. L. 115–282, title IV, § 407(c)(3), Dec. 4, 2018, 132 Stat. 4267.

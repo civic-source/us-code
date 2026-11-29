@@ -3,9 +3,9 @@ title: "Section 6108 - Relationship to State laws"
 usc_title: 49
 usc_section: "6108"
 chapter: 61
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 6108"
-generated_at: "2026-11-23T21:26:40.668Z"
+generated_at: "2026-11-29T16:08:30.875Z"
 status: "active"
 ---
 

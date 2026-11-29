@@ -3,27 +3,24 @@ title: "Section 389 - Examination of international design application"
 usc_title: 35
 usc_section: "389"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "35 U.S.C. § 389"
-generated_at: "2026-11-23T21:26:08.642Z"
+generated_at: "2026-11-29T16:08:04.328Z"
 status: "active"
 ---
 
 # § 389. Examination of international design application
 
-- **(a)** The Director shall cause an examination to be made pursuant to this title of an international design application designating the United States.
-- **(b)** All questions of substance and, unless otherwise required by the treaty and Regulations, procedures regarding an international design application designating the United States shall be determined as in the case of applications filed under chapter 16.
-- **(c)** The Director may prescribe fees for filing international design applications, for designating the United States, and for any other processing, services, or materials relating to international design applications, and may provide for later payment of such fees, including surcharges for later submission of fees.
-- **(d)** The Director may issue a patent based on an international design application designating the United States, in accordance with the provisions of this title. Such patent shall have the force and effect of a patent issued on an application filed under chapter 16.
-
-In General
-
-Applicability of Chapter
-
-Fees
-
-Issuance of Patent
+- **(a)** In General.— The Director shall cause an examination to be made pursuant to this title of an international design application designating the United States.
+- **(b)** Applicability of Chapter 16.— All questions of substance and, unless otherwise required by the treaty and Regulations, procedures regarding an international design application designating the United States shall be determined as in the case of applications filed under chapter 16.
+- **(c)** Fees.— The Director may prescribe fees for filing international design applications, for designating the United States, and for any other processing, services, or materials relating to international design applications, and may provide for later payment of such fees, including surcharges for later submission of fees.
+- **(d)** Issuance of Patent.— The Director may issue a patent based on an international design application designating the United States, in accordance with the provisions of this title. Such patent shall have the force and effect of a patent issued on an application filed under chapter 16.
 
 ## Source Credit
 
 *(Added [Pub. L. 112–211, title I, § 101(a)](https://www.govinfo.gov/link/plaw/112/public/211), Dec. 18, 2012, [126 Stat. 1530](https://www.govinfo.gov/link/statute/126/1530).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the later of the date that is 1 year after Dec. 18, 2012, or the date that the Geneva Act of the Hague Agreement Concerning the International Registration of Industrial Designs enters into force with respect to the United States (May 13, 2015), and applicable only to certain applications filed on and after that effective date and patents issuing thereon, see section 103 of Pub. L. 112–211, set out as an Effective Date of 2012 Amendment note under section 100 of this title.

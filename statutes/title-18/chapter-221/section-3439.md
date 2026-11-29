@@ -3,16 +3,14 @@ title: "Section 3439 - Demurrers and special pleas in bar or abatement abolished
 usc_title: 18
 usc_section: "3439"
 chapter: 221
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3439"
-generated_at: "2026-11-23T21:25:44.200Z"
+generated_at: "2026-11-29T16:07:41.336Z"
 status: "active"
 ---
 
 # § 3439. Demurrers and special pleas in bar or abatement abolished; relief on motion—(Rule)
 
-
-See Federal Rules of Criminal Procedure
 
 ## Source Credit
 

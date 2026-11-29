@@ -3,17 +3,24 @@ title: "Section 157 - Right of employees as to organization, collective bargaini
 usc_title: 29
 usc_section: "157"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 157"
-generated_at: "2026-11-23T21:26:02.167Z"
+generated_at: "2026-11-29T16:07:56.582Z"
 status: "active"
 ---
 
 # § 157. Right of employees as to organization, collective bargaining, etc.
 
-Employees shall have the right to self-organization, to form, join, or assist labor organizations, to bargain collectively through representatives of their own choosing, and to engage in other concerted activities for the purpose of collective bargaining or other mutual aid or protection, and shall also have the right to refrain from any or all of such activities except to the extent that such right may be affected by an agreement requiring membership in a labor organization as a condition of employment as authorized in section 158(a)(3) of this title .
+Employees shall have the right to self-organization, to form, join, or assist labor organizations, to bargain collectively through representatives of their own choosing, and to engage in other concerted activities for the purpose of collective bargaining or other mutual aid or protection, and shall also have the right to refrain from any or all of such activities except to the extent that such right may be affected by an agreement requiring membership in a labor organization as a condition of employment as authorized in section 158(a)(3) of this title.
 
 
 ## Source Credit
 
 *(July 5, 1935, ch. 372, § 7, [49 Stat. 452](https://www.govinfo.gov/link/statute/49/452); June 23, 1947, ch. 120, title I, § 101, [61 Stat. 140](https://www.govinfo.gov/link/statute/61/140).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1947—Act June 23, 1947, restated rights of employees to bargain collectively and inserted provision that they have right to refrain from joining in concerted activities with their fellow employees.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1947 Amendment For effective date of amendment by act June 23, 1947, see section 104 of act June 23, 1947, set out as a note under section 151 of this title.

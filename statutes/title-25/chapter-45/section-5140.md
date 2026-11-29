@@ -3,9 +3,9 @@ title: "Section 5140 - Mortgaged property governed by State law"
 usc_title: 25
 usc_section: "5140"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 5140"
-generated_at: "2026-11-23T21:25:54.720Z"
+generated_at: "2026-11-29T16:07:50.344Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Trust or restricted tribal or tribal corporation property mortgaged pursuant to 
 ## Source Credit
 
 *([Pub. L. 91–229, § 4](https://www.govinfo.gov/link/plaw/91/public/229), Apr. 11, 1970, [84 Stat. 120](https://www.govinfo.gov/link/statute/84/120).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 491 of this title prior to editorial reclassification and renumbering as this section.

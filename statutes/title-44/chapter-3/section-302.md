@@ -3,9 +3,9 @@ title: "Section 302 - Deputy Director of the Government Publishing Office: appoi
 usc_title: 44
 usc_section: "302"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 302"
-generated_at: "2026-11-23T21:26:18.376Z"
+generated_at: "2026-11-29T16:08:14.098Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Director of the Government Publishing Office shall appoint a suitable person
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1239](https://www.govinfo.gov/link/statute/82/1239); [Pub. L. 113–235, div. H, title I, § 1301(b)](https://www.govinfo.gov/link/plaw/113/public/235), (c), (e), (h), Dec. 16, 2014, [128 Stat. 2537](https://www.govinfo.gov/link/statute/128/2537), 2538.)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 39 (May 27, 1908, ch. 200, § 1, 35 Stat. 382). Phraseology is changed to conform with section 301 of this revision.
+Editorial Notes
+Amendments 2014—Pub. L. 113–235, § 1301(h), in first sentence, struck out “, who must be a practical printer and versed in the art of bookbinding,” after “suitable person” and, in second sentence, substituted “The Deputy Director of the Government Publishing Office” for “He” and “and perform” for “, and perform” and struck out “perform the duties formerly required of the chief clerk,” after “shall” and “of him” after “required”. Pub. L. 113–235, § 1301(e), substituted “Deputy Director of the Government Publishing Office” for “Deputy Public Printer” in section catchline and the first place appearing in text. Pub. L. 113–235, § 1301(c)(2), which directed amendment of this section by substituting “Director of the Government Publishing Office” for “Public Printer” in section catchline, was not executed to reflect the probable intent of Congress and the subsequent amendment by section 1301(e)(2) of Pub. L. 113–235. See 2014 Amendment note above. Pub. L. 113–235, § 1301(c)(1), substituted “Director of the Government Publishing Office” for “Public Printer” in two places in text.
+Statutory Notes and Related Subsidiaries
+Change of Name “Government Publishing Office” substituted for “Government Printing Office” in text on authority of section 1301(b) of Pub. L. 113–235, set out as a note preceding section 301 of this title. Pub. L. 113–235, div. H, title I, § 1301(f), Dec. 16, 2014, 128 Stat. 2538, provided that: “Any reference in any law other than in title 44, United States Code, or in any rule, regulation, certificate, directive, instruction, or other official paper in force on the date of enactment of this Act [Dec. 16, 2014] to the Deputy Public Printer shall be considered to refer and apply to the Deputy Director of the Government Publishing Office.”

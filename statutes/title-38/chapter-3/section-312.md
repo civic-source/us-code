@@ -3,18 +3,18 @@ title: "Section 312 - Inspector General"
 usc_title: 38
 usc_section: "312"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 312"
-generated_at: "2026-11-23T21:26:16.551Z"
+generated_at: "2026-11-29T16:08:10.655Z"
 status: "active"
 ---
 
 # § 312. Inspector General
 
-- **(a)** There is in the Department an Inspector General, who is appointed by the President, by and with the advice and consent of the Senate, as provided in chapter 4 of title 5. The Inspector General performs the functions, has the responsibilities, and exercises the powers specified in that Act. 1 1 See References in Text note below.
+- **(a)** There is in the Department an Inspector General, who is appointed by the President, by and with the advice and consent of the Senate, as provided in chapter 4 of title 5. The Inspector General performs the functions, has the responsibilities, and exercises the powers specified in that Act.1 1 See References in Text note below.
 - **(b)**
-  - **(1)** The Secretary shall provide for not less than 40 full-time positions in the Office of Inspector General in addition to the number of such positions in that office on March 15, 1989 .
-  - **(2)** The President shall include in the budget transmitted to the Congress for each fiscal year pursuant to section 1105 of title 31 an estimate of the amount for the Office of Inspector General that is sufficient to provide for a number of full-time positions in that office that is not less than the number of full-time positions in that office on March 15, 1989 , plus 40.
+  - **(1)** The Secretary shall provide for not less than 40 full-time positions in the Office of Inspector General in addition to the number of such positions in that office on March 15, 1989.
+  - **(2)** The President shall include in the budget transmitted to the Congress for each fiscal year pursuant to section 1105 of title 31 an estimate of the amount for the Office of Inspector General that is sufficient to provide for a number of full-time positions in that office that is not less than the number of full-time positions in that office on March 15, 1989, plus 40.
 - **(c)**
   - **(1)** Whenever the Inspector General, in carrying out the duties and responsibilities established under chapter 4 of title 5, issues a work product the Inspector General shall—
     - **(A)** submit the work product to—
@@ -44,34 +44,30 @@ status: "active"
     - **(B)** provide the witness an opportunity to attend and testify voluntarily.
   - **(5)** Whenever requiring by subpoena under paragraph (1) the attendance and testimony of a witness, the Inspector General shall, to the greatest extent practicable, travel to residence 2 2 So in original. Probably should be preceded by “the”. of the witness, the principal place of business of the witness, or other similar location that is in proximity to the residence of the witness.
   - **(6)**
-    - **(A)** Along with each semiannual report submitted by the Inspector General pursuant to section 5(b) of the Inspector General Act of 1978 (5 U.S.C. App. 5(b)), 1 the Inspector General shall include a report on the exercise of the authority provided by paragraph (1).
+    - **(A)** Along with each semiannual report submitted by the Inspector General pursuant to section 5(b) of the Inspector General Act of 1978 (5 U.S.C. App. 5(b)),1 the Inspector General shall include a report on the exercise of the authority provided by paragraph (1).
     - **(B)** Each report submitted under subparagraph (A) shall include, for the most recently completed six-month period, the following:
       - **(i)** The number of testimonial subpoenas issued and the number of individuals interviewed pursuant to such subpoenas.
       - **(ii)** The number of proposed testimonial subpoenas with respect to which the Attorney General objected under paragraph (3)(B).
       - **(iii)** A discussion of any challenges or concerns that the Inspector General has encountered exercising the authority provided by paragraph (1).
       - **(iv)** Such other matters as the Inspector General considers appropriate.
   - **(7)**
-    - **(A)** The authority provided by paragraph (1)(A) shall terminate on December 11, 2026 .
+    - **(A)** The authority provided by paragraph (1)(A) shall terminate on December 11, 2026.
     - **(B)** The termination of authority by subparagraph (A) shall not affect the enforceability of a subpoena issued under paragraph (1)(A) before the date of such termination.
-
-In general
-
-Semiannual report
-
-Training
-
-Timing of Training
-
-Elements
-
-Design and Update
-
-System
-
-Relation to Certain Training
-
-Notice to Employees
 
 ## Source Credit
 
 *(Added [Pub. L. 102–83, § 2(a)](https://www.govinfo.gov/link/plaw/102/public/83), Aug. 6, 1991, [105 Stat. 383](https://www.govinfo.gov/link/statute/105/383); amended [Pub. L. 103–446, title XII, § 1201(e)(3)](https://www.govinfo.gov/link/plaw/103/public/446), (g)(1), Nov. 2, 1994, [108 Stat. 4685](https://www.govinfo.gov/link/statute/108/4685), 4687; [Pub. L. 114–113, div. J, title II, § 239](https://www.govinfo.gov/link/plaw/114/public/113), Dec. 18, 2015, [129 Stat. 2700](https://www.govinfo.gov/link/statute/129/2700); [Pub. L. 114–223, div. A, title II, § 244](https://www.govinfo.gov/link/plaw/114/public/223), Sept. 29, 2016, [130 Stat. 884](https://www.govinfo.gov/link/statute/130/884); [Pub. L. 117–136, § 2(a)](https://www.govinfo.gov/link/plaw/117/public/136), June 7, 2022, [136 Stat. 1251](https://www.govinfo.gov/link/statute/136/1251); [Pub. L. 117–286, § 4(b)(60)](https://www.govinfo.gov/link/plaw/117/public/286), Dec. 27, 2022, [136 Stat. 4350](https://www.govinfo.gov/link/statute/136/4350); [Pub. L. 118–83, div. B, title III, § 332](https://www.govinfo.gov/link/plaw/118/public/83), Sept. 26, 2024, [138 Stat. 1541](https://www.govinfo.gov/link/statute/138/1541); [Pub. L. 119–37, div. G, title IV, § 7401](https://www.govinfo.gov/link/plaw/119/public/37), Nov. 12, 2025, [139 Stat. 654](https://www.govinfo.gov/link/statute/139/654); [Pub. L. 119–103, div. D, title IV, § 4402](https://www.govinfo.gov/link/plaw/119/public/103), Sept. 2, 2026, [140 Stat. 1009](https://www.govinfo.gov/link/statute/140/1009).)*
+
+## Notes
+
+1 See References in Text note below.
+2 So in original. Probably should be preceded by “the”.
+Editorial Notes
+References in Text The Inspector General Act of 1978 and that Act, referred to in subsecs. (a) and (d)(1)(A), (6)(A), is Pub. L. 95–452, Oct. 12, 1978, 92 Stat. 1101, which was set out in the Appendix to Title 5, Government Organization and Employees, and was substantially repealed and restated in chapter 4 (§ 401 et seq.) of Title 5 by Pub. L. 117–286, §§ 3(b), 7, Dec. 27, 2022, 136 Stat. 4206, 4361. Section 5(b) of the Act was repealed and restated as section 405(c) of Title 5. For disposition of sections of the Act into chapter 4 of Title 5, see Disposition Table preceding section 101 of Title 5.
+Prior Provisions Prior section 312 was renumbered section 1112 of this title. Provisions similar to those in this section were contained in section 9(b) of Pub. L. 100–527, known as the Department of Veterans Affairs Act, prior to repeal by Pub. L. 102–83, § 3(3).
+Amendments 2026—Subsec. (d)(7)(A). Pub. L. 119–103 substituted “December 11, 2026” for “September 30, 2026”. 2025—Subsec. (d)(7)(A). Pub. L. 119–37 substituted “September 30, 2026” for “September 30, 2025”. 2024—Subsec. (d)(7)(A). Pub. L. 118–83 substituted “September 30, 2025” for “May 31, 2025”. 2022—Subsec. (a). Pub. L. 117–286, § 4(b)(60)(A), substituted “chapter 4 of title 5.” for “the Inspector General Act of 1978 (5 U.S.C. App.).” Subsec. (c)(1). Pub. L. 117–286, § 4(b)(60)(B), substituted “chapter 4 of title 5,” for “the Inspector General Act of 1978 (5 U.S.C. App.),”. Subsec. (d). Pub. L. 117–136 added subsec. (d). 2016—Subsec. (c)(1). Pub. L. 114–223, in introductory provisions, struck out “that makes a recommendation or otherwise suggests corrective action,” after “work product”. 2015—Subsec. (c). Pub. L. 114–113 added subsec. (c). 1994—Subsec. (a). Pub. L. 103–446, § 1201(e)(3), substituted “(5 U.S.C. App.)” for “(5 U.S.C. App. 3)”. Subsec. (b)(3). Pub. L. 103–446, § 1201(g)(1), struck out par. (3) which read as follows: “The Secretary shall provide the number of additional full-time positions in the Office of Inspector General required by paragraph (1) not later than September 30, 1991.”
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Oversight and Government Reform of House of Representatives changed to Committee on Oversight and Reform of House of Representatives by House Resolution No. 6, One Hundred Sixteenth Congress, Jan. 9, 2019. Committee on Oversight and Reform of House of Representatives changed to Committee on Oversight and Accountability of House of Representatives by House Resolution No. 5, One Hundred Eighteenth Congress, Jan. 9, 2023.
+Effective Date of 2025 Amendment Amendment by Pub. L. 119–37 effective as if enacted on Sept. 30, 2025, see section 7406 of Pub. L. 119–37, set out as a note under section 111A of this title.
+Effective Date of 2022 Amendment Pub. L. 117–136, § 2(b), June 7, 2022, 136 Stat. 1252, provided that: “(1) In general.— Subsection (d) of section 312 of title 38, United States Code, as added by subsection (a), shall take effect on the date of the enactment of this Act [June 7, 2022]. “(2) Semiannual report.— Paragraph (6) of subsection (d) of such section, as so added, shall apply beginning on the date that is seven months after the first day of the first fiscal year beginning after the date of the enactment of this Act.”
+Department of Veterans Affairs Employee Training Regarding Office of Inspector General Pub. L. 118–210, title V, § 501, Jan. 2, 2025, 138 Stat. 2797, provided that: “(a) Training.— The Secretary of Veterans Affairs shall require each employee of the Department of Veterans Affairs who begins employment with the Department on or after the date of the enactment of this Act [Jan. 2, 2025] to receive training that the Inspector General of the Department shall develop on the reporting of wrongdoing to, responding to requests from, and the duty of cooperating with the Office of Inspector General of the Department. “(b) Timing of Training.— In carrying out subsection (a), the Secretary shall require each employee of the Department covered under such subsection to undergo the training required by such subsection not later than one year after the date on which the employee begins employment with the Department. “(c) Elements.— Training developed and required under subsection (a) shall include the following: “(1) Definition of the role, responsibilities, and legal authority of the Inspector General of the Department and the duties of employees of the Department for engaging with the Office of Inspector General. “(2) Identification of Federal whistleblower protection rights, including the right to report fraud, waste, abuse, and other wrongdoing to Congress. “(3) Identification of the circumstances and mechanisms for reporting fraud, waste, abuse, and other wrongdoing to the Inspector General, including making confidential complaints to the Inspector General. “(4) Identification of the prohibitions and remedies that help to protect employees of the Department from retaliation when reporting wrongdoing to the Inspector General. “(5) Recognition of opportunities to engage with staff of the Office of Inspector General to improve programs, operations, and services of the Department. “(6) Notification of the authority of the Inspector General to subpoena the attendance and testimony of witnesses, including former employees of the Department, as necessary to carry out the duties of the Office of Inspector General under section 312 of title 38, United States Code. “(d) Design and Update.— The Inspector General of the Department shall design, and update as the Inspector General considers appropriate, the training developed and required by subsection (a). “(e) System.— The Secretary shall provide, via the talent management system of the Department, or successor system, the training developed and required under subsection (a). “(f) Relation to Certain Training.— The Secretary shall ensure that training developed and required under subsection (a) is separate and distinct from training provided under section 733 of title 38, United States Code. “(g) Notice to Employees.— The Secretary shall ensure that the Inspector General is afforded the opportunity, not less frequently than twice each year and more frequently if the Inspector General considers appropriate under extraordinary circumstances, to use the electronic mail system of the Department to notify all authorized users of such system of the following: “(1) The roles and responsibilities of the employees of the Department when engaging with the Office of Inspector General. “(2) The availability of training provided under subsection (a). “(3) How to access training provided under subsection (a). “(4) Information about how to contact the Office of Inspector General, including a link to any website-based reporting form of the Office.”

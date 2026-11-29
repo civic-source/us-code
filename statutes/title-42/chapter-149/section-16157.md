@@ -3,15 +3,15 @@ title: "Section 16157 - Demonstration"
 usc_title: 42
 usc_section: "16157"
 chapter: 149
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 16157"
-generated_at: "2026-11-23T21:26:33.701Z"
+generated_at: "2026-11-29T16:08:23.977Z"
 status: "active"
 ---
 
 # § 16157. Demonstration
 
-- **(a)** In carrying out the programs under this section, the Secretary shall fund a limited number of demonstration projects, consistent with this subchapter and a determination of the maturity, cost-effectiveness, and environmental impacts of technologies supporting each project. In selecting projects under this subsection, the Secretary shall, to the extent practicable and in the public interest, select projects that—
+- **(a)** In general In carrying out the programs under this section, the Secretary shall fund a limited number of demonstration projects, consistent with this subchapter and a determination of the maturity, cost-effectiveness, and environmental impacts of technologies supporting each project. In selecting projects under this subsection, the Secretary shall, to the extent practicable and in the public interest, select projects that—
   - **(1)** involve using hydrogen and related products at existing facilities or installations, such as existing office buildings, military bases, vehicle fleet centers, transit bus authorities, or units of the National Park System;
   - **(2)** depend on reliable power from hydrogen to carry out essential activities;
   - **(3)** lead to the replication of hydrogen technologies and draw such technologies into the marketplace;
@@ -29,8 +29,11 @@ status: "active"
     - **(E)** commercial and residential portable, continuous, and backup electric power generation;
   - **(11)** in accordance with any code or standards developed in a region, fund prototype, pilot fleet, and infrastructure regional hydrogen supply corridors along the interstate highway system in varied climates across the United States; and
   - **(12)** fund demonstration programs that explore the use of hydrogen blends, hybrid hydrogen, and hydrogen reformed from renewable agricultural fuels, including the use of hydrogen in hybrid electric, heavier duty, and advanced internal combustion-powered vehicles.
-- **(b)**
-  - **(1)** As a component of the demonstration program under this section, the Secretary shall provide grants, on a cost share basis as appropriate, to eligible entities (as determined by the Secretary) for use in—
+
+  The Secretary shall give preference to projects which address multiple elements contained in paragraphs (1) through (12).
+
+- **(b)** System demonstrations
+  - **(1)** 1 1 So in original. No par. (2) has been enacted. In general As a component of the demonstration program under this section, the Secretary shall provide grants, on a cost share basis as appropriate, to eligible entities (as determined by the Secretary) for use in—
     - **(A)** devising system design concepts that provide for the use of advanced composite vehicles in programs under section 16122 of this title that—
       - **(i)** have as a primary goal the reduction of drive energy requirements;
       - **(ii)** after 2010, add another research and development phase, as defined in subsection (c), including the vehicle and infrastructure partnerships developed under the learning demonstrations program concept of the Department; and
@@ -39,10 +42,10 @@ status: "active"
       - **(i)** incorporates renewable hydrogen production, off-grid electricity production, and fleet applications in industrial or commercial service;
       - **(ii)** integrates energy or applications described in clause (i), such as stationary, portable, micro, and mobile fuel cells, into a high-density commercial or residential building complex or agricultural community; and
       - **(iii)** is managed in cooperation with industry, State, tribal, and local governments, agricultural organizations, and nonprofit generators and distributors of electricity.
-- **(c)** In carrying out the demonstrations under subsection (a), the Secretary, in consultation with the Task Force and the Technical Advisory Committee, shall—
+- **(c)** Identification of new program requirements In carrying out the demonstrations under subsection (a), the Secretary, in consultation with the Task Force and the Technical Advisory Committee, shall—
   - **(1)** after 2008 for stationary and portable applications, and after 2010 for vehicles, identify new requirements that refine technological concepts, planning, and applications; and
   - **(2)** during the second phase of the learning demonstrations under subsection (b)(1)(A)(ii), redesign subsequent program work to incorporate those requirements.
-- **(d)** There are authorized to be appropriated to carry out this section—
+- **(d)** Authorization of appropriations There are authorized to be appropriated to carry out this section—
   - **(1)** $185,000,000 for fiscal year 2006;
   - **(2)** $200,000,000 for fiscal year 2007;
   - **(3)** $250,000,000 for fiscal year 2008;
@@ -53,3 +56,7 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 109–58, title VIII, § 808](https://www.govinfo.gov/link/plaw/109/public/58), Aug. 8, 2005, [119 Stat. 850](https://www.govinfo.gov/link/statute/119/850).)*
+
+## Notes
+
+1 So in original. No par. (2) has been enacted.

@@ -3,11 +3,16 @@ title: "Section 1755 - Omitted"
 usc_title: 25
 usc_section: "1755"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 1755"
-generated_at: "2026-11-23T21:25:54.639Z"
+generated_at: "2026-11-29T16:07:50.223Z"
 status: "omitted"
 ---
 
 # § 1755. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 98–134, § 6, Oct. 18, 1983, 97 Stat. 855, which related to State jurisdiction over the reservation, was omitted from the Code as being of special and not general application.

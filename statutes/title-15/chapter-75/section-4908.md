@@ -3,16 +3,16 @@ title: "Section 4908 - Information on service sector"
 usc_title: 15
 usc_section: "4908"
 chapter: 75
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 4908"
-generated_at: "2026-11-23T21:25:40.008Z"
+generated_at: "2026-11-29T16:07:38.470Z"
 status: "active"
 ---
 
 # § 4908. Information on service sector
 
-- **(a)** The Secretary shall ensure that, to the extent possible, there is included in the Data Bank information on service sector economic activity that is as complete and timely as information on economic activity in the merchandise sector.
-- **(b)** The Secretary shall undertake a new benchmark survey of service transactions, including transactions with respect to—
+- **(a)** Service sector information The Secretary shall ensure that, to the extent possible, there is included in the Data Bank information on service sector economic activity that is as complete and timely as information on economic activity in the merchandise sector.
+- **(b)** Survey The Secretary shall undertake a new benchmark survey of service transactions, including transactions with respect to—
   - **(1)** banking services;
   - **(2)** information services, including computer software services;
   - **(3)** brokerage services;
@@ -21,7 +21,7 @@ status: "active"
   - **(6)** engineering services;
   - **(7)** construction services; and
   - **(8)** health services.
-- **(c)** The Secretary shall provide—
+- **(c)** General information and index of leading indicators The Secretary shall provide—
   - **(1)** not less than once a year, comprehensive information on the service sector of the economy; and
   - **(2)** an index of leading indicators which includes the measurement of service sector activity in direct proportion to the contribution of the service sector to the gross national product of the United States.
 

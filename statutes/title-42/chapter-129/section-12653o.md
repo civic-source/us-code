@@ -3,16 +3,16 @@ title: "Section 12653o - National service programs clearinghouses"
 usc_title: 42
 usc_section: "12653o"
 chapter: 129
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 12653o"
-generated_at: "2026-11-23T21:26:33.529Z"
+generated_at: "2026-11-29T16:08:23.854Z"
 status: "active"
 ---
 
 # § 12653o. National service programs clearinghouses
 
-- **(a)** The Corporation shall provide assistance, by grant, contract, or cooperative agreement, to entities with expertise in the dissemination of information through clearinghouses to establish 1 or more clearinghouses for information regarding the national service laws, which shall include information on service-learning and on service through other programs receiving assistance under the national service laws.
-- **(b)** Such a clearinghouse may—
+- **(a)** In general The Corporation shall provide assistance, by grant, contract, or cooperative agreement, to entities with expertise in the dissemination of information through clearinghouses to establish 1 or more clearinghouses for information regarding the national service laws, which shall include information on service-learning and on service through other programs receiving assistance under the national service laws.
+- **(b)** Function of clearinghouse Such a clearinghouse may—
   - **(1)** assist entities carrying out State or local service-learning and national service programs with needs assessments and planning;
   - **(2)** conduct research and evaluations concerning service-learning or programs receiving assistance under the national service laws, except that such clearinghouse may not conduct such research and evaluations if the recipient of the grant, contract, or cooperative agreement establishing the clearinghouse under this section is receiving funds for such purpose under part III of division B or under this division (not including this section);
   - **(3)**
@@ -35,3 +35,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 101–610, title I, § 198O](https://www.govinfo.gov/link/plaw/101/public/610), as added [Pub. L. 111–13, title I, § 1808](https://www.govinfo.gov/link/plaw/111/public/13), Apr. 21, 2009, [123 Stat. 1572](https://www.govinfo.gov/link/statute/123/1572).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 12653o, Pub. L. 101–610, title I, § 195O, as added Pub. L. 102–484, div. A, title X, § 1092(a)(1), Oct. 23, 1992, 106 Stat. 2532, which defined terms used in former part H of this subchapter, was renumbered section 166 of Pub. L. 101–610 and transferred to section 12626 of this title and subsequently renumbered section 165 of Pub. L. 101–610 by section 1516(1) of Pub. L. 111–13.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 2009, see section 6101(a) of Pub. L. 111–13, set out as an Effective Date of 2009 Amendment note under section 4950 of this title.

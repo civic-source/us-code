@@ -3,16 +3,16 @@ title: "Section 182 - Center for Excellence in Disaster Management and Humanitar
 usc_title: 10
 usc_section: "182"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 182"
-generated_at: "2026-11-23T21:25:32.233Z"
+generated_at: "2026-11-29T16:07:30.254Z"
 status: "active"
 ---
 
 # § 182. Center for Excellence in Disaster Management and Humanitarian Assistance
 
-- **(a)** The Secretary of Defense may operate a Center for Excellence in Disaster Management and Humanitarian Assistance (in this section referred to as the “Center”).
-- **(b)**
+- **(a)** Establishment.— The Secretary of Defense may operate a Center for Excellence in Disaster Management and Humanitarian Assistance (in this section referred to as the “Center”).
+- **(b)** Missions.—
   - **(1)** The Center shall be used to provide and facilitate education, training, and research in civil-military operations, particularly operations that require international disaster management and humanitarian assistance and operations that require coordination between the Department of Defense and other agencies.
   - **(2)** The Center shall be used to make available high-quality disaster management and humanitarian assistance in response to disasters.
   - **(3)** The Center shall be used to provide and facilitate education, training, interagency coordination, and research on the following additional matters:
@@ -23,8 +23,8 @@ status: "active"
     - **(E)** Tropical medicine, particularly in relation to the medical readiness requirements of the Department of Defense.
   - **(4)** The Center shall develop a repository of disaster risk indicators for the Asia-Pacific region.
   - **(5)** The Center shall perform such other missions as the Secretary of Defense may specify.
-- **(c)** The Secretary of Defense may enter into an agreement with appropriate officials of an institution of higher education to provide for joint operation of the Center. Any such agreement shall provide for the institution to furnish necessary administrative services for the Center, including administration and allocation of funds.
-- **(d)**
+- **(c)** Joint Operation With Educational Institution Authorized.— The Secretary of Defense may enter into an agreement with appropriate officials of an institution of higher education to provide for joint operation of the Center. Any such agreement shall provide for the institution to furnish necessary administrative services for the Center, including administration and allocation of funds.
+- **(d)** Acceptance of Donations.—
   - **(1)** Except as provided in paragraph (2), the Secretary of Defense may accept, on behalf of the Center, donations to be used to defray the costs of the Center or to enhance the operation of the Center. Such donations may be accepted from any agency of the Federal Government, any State or local government, any foreign government, any foundation or other charitable organization (including any that is organized or operates under the laws of a foreign country), or any other private source in the United States or a foreign country.
   - **(2)** The Secretary may not accept a donation under paragraph (1) if the acceptance of the donation would compromise or appear to compromise—
     - **(A)** the ability of the Department of Defense, any employee of the Department, or members of the armed forces, to carry out any responsibility or duty of the Department in a fair and objective manner; or
@@ -32,14 +32,11 @@ status: "active"
   - **(3)** The Secretary shall prescribe written guidance setting forth the criteria to be used in determining whether or not the acceptance of a foreign donation would have a result described in paragraph (2).
   - **(4)** Funds accepted by the Secretary under paragraph (1) as a donation on behalf of the Center shall be credited to appropriations available to the Department of Defense for the Center. Funds so credited shall be merged with the appropriations to which credited and shall be available for the Center for the same purposes and the same period as the appropriations with which merged.
 
-Establishment
-
-Missions
-
-Joint Operation With Educational Institution Authorized
-
-Acceptance of Donations
-
 ## Source Credit
 
 *(Added [Pub. L. 105–85, div. A, title III, § 382(a)(1)](https://www.govinfo.gov/link/plaw/105/public/85), Nov. 18, 1997, [111 Stat. 1709](https://www.govinfo.gov/link/statute/111/1709).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Payments for Education and Training of Personnel of Foreign Countries Pub. L. 107–248, title VIII, § 8093, Oct. 23, 2002, 116 Stat. 1558, provided that: “During the current fiscal year and hereafter, under regulations prescribed by the Secretary of Defense, the Center of Excellence for Disaster Management and Humanitarian Assistance [probably should be Center for Excellence in Disaster Management and Humanitarian Assistance] may also pay, or authorize payment for, the expenses of providing or facilitating education and training for appropriate military and civilian personnel of foreign countries in disaster management, peace operations, and humanitarian assistance.” Similar provisions were contained in the following prior appropriation acts: Pub. L. 107–117, div. A, title VIII, § 8109, Jan. 10, 2002, 115 Stat. 2272. Pub. L. 106–259, title VIII, § 8109, Aug. 9, 2000, 114 Stat. 698. Pub. L. 106–79, title VIII, § 8139, Oct. 25, 1999, 113 Stat. 1269.

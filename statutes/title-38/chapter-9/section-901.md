@@ -3,9 +3,9 @@ title: "Section 901 - Authority to prescribe rules for conduct and penalties for
 usc_title: 38
 usc_section: "901"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 901"
-generated_at: "2026-11-23T21:26:16.565Z"
+generated_at: "2026-11-29T16:08:10.677Z"
 status: "active"
 ---
 
@@ -27,3 +27,9 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 102–83, § 2(a)](https://www.govinfo.gov/link/plaw/102/public/83), Aug. 6, 1991, [105 Stat. 397](https://www.govinfo.gov/link/statute/105/397); amended [Pub. L. 112–154, title I, § 109](https://www.govinfo.gov/link/plaw/112/public/154), Aug. 6, 2012, [126 Stat. 1174](https://www.govinfo.gov/link/statute/126/1174).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Prior section 901 was renumbered section 2301 of this title. Provisions similar to those in this section were contained in section 218(a) of this title prior to repeal by Pub. L. 102–83, § 2(a).
+Amendments 2012—Subsec. (f). Pub. L. 112–154 added subsec. (f).

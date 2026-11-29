@@ -3,17 +3,17 @@ title: "Section 5674 - Trade consultations concerning imports"
 usc_title: 7
 usc_section: "5674"
 chapter: 87
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 5674"
-generated_at: "2026-11-23T21:25:28.365Z"
+generated_at: "2026-11-29T16:07:26.525Z"
 status: "active"
 ---
 
 # § 5674. Trade consultations concerning imports
 
-- **(a)** The Secretary shall require consultation between the Administrator of the Service and the heads of other appropriate agencies and offices of the Department of Agriculture, including the Administrator of the Animal and Plant Health Inspection Service, prior to relaxing or removing any restriction on the importation of any agricultural commodity into the United States.
-- **(b)** The Secretary shall consult with the United States Trade Representative prior to relaxing or removing any restriction on the importation of any agricultural commodity or a product thereof into the United States.
-- **(c)** The Secretary shall monitor the compliance of World Trade Organization member countries with the sanitary and phytosanitary measures of the Agreement on Agriculture of the Uruguay Round of Multilateral Trade Negotiations of the General Agreement on Tariffs and Trade. If the Secretary has reason to believe that any country may have failed to meet the commitment on sanitary and phytosanitary measures under the Agreement in a manner that adversely impacts the exports of a United States agricultural commodity, the Secretary shall—
+- **(a)** Consultation between agencies The Secretary shall require consultation between the Administrator of the Service and the heads of other appropriate agencies and offices of the Department of Agriculture, including the Administrator of the Animal and Plant Health Inspection Service, prior to relaxing or removing any restriction on the importation of any agricultural commodity into the United States.
+- **(b)** Consultation with Trade Representative The Secretary shall consult with the United States Trade Representative prior to relaxing or removing any restriction on the importation of any agricultural commodity or a product thereof into the United States.
+- **(c)** Monitoring compliance with sanitary and phytosanitary measures The Secretary shall monitor the compliance of World Trade Organization member countries with the sanitary and phytosanitary measures of the Agreement on Agriculture of the Uruguay Round of Multilateral Trade Negotiations of the General Agreement on Tariffs and Trade. If the Secretary has reason to believe that any country may have failed to meet the commitment on sanitary and phytosanitary measures under the Agreement in a manner that adversely impacts the exports of a United States agricultural commodity, the Secretary shall—
   - **(1)** provide such information to the United States Trade Representative of the circumstances surrounding the matter arising under this subsection; and
   - **(2)** with respect to any such circumstances that the Secretary considers to have a continuing adverse effect on United States agricultural exports, report to the Committee on Agriculture, and the Committee on Ways and Means, of the House of Representatives and the Committee on Agriculture, Nutrition, and Forestry, and the Committee on Finance, of the Senate—
     - **(A)** that a country may have failed to meet the sanitary and phytosanitary commitments; and
@@ -22,3 +22,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 95–501, title IV, § 414](https://www.govinfo.gov/link/plaw/95/public/501), as added [Pub. L. 101–624, title XV, § 1531](https://www.govinfo.gov/link/plaw/101/public/624), Nov. 28, 1990, [104 Stat. 3685](https://www.govinfo.gov/link/statute/104/3685); amended [Pub. L. 104–127, title II, § 242(b)](https://www.govinfo.gov/link/plaw/104/public/127), Apr. 4, 1996, [110 Stat. 965](https://www.govinfo.gov/link/statute/110/965).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1996—Subsec. (c). Pub. L. 104–127 added subsec. (c).

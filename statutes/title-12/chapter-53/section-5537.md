@@ -3,15 +3,15 @@ title: "Section 5537 - Senior investor protections"
 usc_title: 12
 usc_section: "5537"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 5537"
-generated_at: "2026-11-23T21:25:37.287Z"
+generated_at: "2026-11-29T16:07:36.017Z"
 status: "active"
 ---
 
 # § 5537. Senior investor protections
 
-- **(a)** As used in this section—
+- **(a)** Definitions As used in this section—
   - **(1)** the term “eligible entity” means—
     - **(A)** a securities commission (or any agency or office performing like functions) of a State that the Office determines has adopted rules on the appropriate use of designations in the offer or sale of securities or the provision of investment advice that meet or exceed the minimum requirements of the NASAA Model Rule on the Use of Senior-Specific Certifications and Professional Designations (or any successor thereto);
     - **(B)** the insurance commission (or any agency or office performing like functions) of any State that the Office determines has—
@@ -31,8 +31,8 @@ status: "active"
   - **(5)** the term “NASAA” means the North American Securities Administrators Association;
   - **(6)** the term “Office” means the Office of Financial Literacy of the Bureau;
   - **(7)** the term “senior” means any individual who has attained the age of 62 years or older; and
-  - **(8)** the term “State” has the same meaning as in section 78c(a) of title 15 .
-- **(b)** The Office shall establish a program under which the Office may make grants to States or eligible entities—
+  - **(8)** the term “State” has the same meaning as in section 78c(a) of title 15.
+- **(b)** Grants to States for enhanced protection of seniors from being misled by false designations The Office shall establish a program under which the Office may make grants to States or eligible entities—
   - **(1)** to hire staff to identify, investigate, and prosecute (through civil, administrative, or criminal enforcement actions) cases involving misleading or fraudulent marketing;
   - **(2)** to fund technology, equipment, and training for regulators, prosecutors, and law enforcement officers, in order to identify salespersons and advisers who target seniors through the use of misleading designations;
   - **(3)** to fund technology, equipment, and training for prosecutors to increase the successful prosecution of salespersons and advisers who target seniors with the use of misleading designations;
@@ -40,7 +40,7 @@ status: "active"
   - **(5)** to provide educational materials and training to seniors to increase awareness and understanding of misleading or fraudulent marketing;
   - **(6)** to develop comprehensive plans to combat misleading or fraudulent marketing of financial products to seniors; and
   - **(7)** to enhance provisions of State law to provide protection for seniors against misleading or fraudulent marketing.
-- **(c)** A State or eligible entity desiring a grant under this section shall submit an application to the Office, in such form and in such a manner as the Office may determine, that includes—
+- **(c)** Applications A State or eligible entity desiring a grant under this section shall submit an application to the Office, in such form and in such a manner as the Office may determine, that includes—
   - **(1)** a proposal for activities to protect seniors from misleading or fraudulent marketing that are proposed to be funded using a grant under this section, including—
     - **(A)** an identification of the scope of the problem of misleading or fraudulent marketing in the State;
     - **(B)** a description of how the proposed activities would—
@@ -49,8 +49,8 @@ status: "active"
       - **(iii)** discourage and reduce cases of misleading or fraudulent marketing; and
     - **(C)** a description of how the proposed activities would be coordinated with other State efforts; and
   - **(2)** any other information, as the Office determines is appropriate.
-- **(d)** The Office may establish such performance objectives and reporting requirements for States and eligible entities receiving a grant under this section as the Office determines are necessary to carry out and assess the effectiveness of the program under this section.
-- **(e)** The amount of a grant under this section may not exceed—
+- **(d)** Performance objectives and reporting requirements The Office may establish such performance objectives and reporting requirements for States and eligible entities receiving a grant under this section as the Office determines are necessary to carry out and assess the effectiveness of the program under this section.
+- **(e)** Maximum amount The amount of a grant under this section may not exceed—
   - **(1)** $500,000 for each of 3 consecutive fiscal years, if the recipient is a State, or an eligible entity of a State, that has adopted rules—
     - **(A)** on the appropriate use of designations in the offer or sale of securities or investment advice that meet or exceed the minimum requirements of the NASAA Model Rule on the Use of Senior-Specific Certifications and Professional Designations (or any successor thereto);
     - **(B)** on the appropriate use of designations in the sale of insurance products that, to the extent practicable, conform to the minimum requirements of the National Association of Insurance Commissioners Model Regulation on the Use of Senior-Specific Certifications and Professional Designations in the Sale of Life Insurance and Annuities (or any successor thereto); and
@@ -60,10 +60,17 @@ status: "active"
     - **(B)** rules—
       - **(i)** on the appropriate use of designations in the sale of insurance products that, to the extent practicable, conform to the minimum requirements of the National Association of Insurance Commissioners Model Regulation on the Use of Senior-Specific Certifications and Professional Designations in the Sale of Life Insurance and Annuities (or any successor thereto); and
       - **(ii)** with respect to fiduciary or suitability requirements in the sale of annuities that meet or exceed the minimum requirements established by the Suitability in Annuity Transactions Model Regulation of the National Association of Insurance Commissioners (or any successor thereto).
-- **(f)** A State or eligible entity that receives a grant under this section may make a subgrant, as the State or eligible entity determines is necessary to carry out the activities funded using a grant under this section.
-- **(g)** A State or eligible entity that receives a grant under this section may reapply for a grant under this section, notwithstanding the limitations on grant amounts under subsection (e).
-- **(h)** There are authorized to be appropriated to carry out this section, $8,000,000 for each of fiscal years 2011 through 2015.
+- **(f)** Subgrants A State or eligible entity that receives a grant under this section may make a subgrant, as the State or eligible entity determines is necessary to carry out the activities funded using a grant under this section.
+- **(g)** Reapplication A State or eligible entity that receives a grant under this section may reapply for a grant under this section, notwithstanding the limitations on grant amounts under subsection (e).
+- **(h)** Authorization of appropriations There are authorized to be appropriated to carry out this section, $8,000,000 for each of fiscal years 2011 through 2015.
 
 ## Source Credit
 
 *([Pub. L. 111–203, title IX, § 989A](https://www.govinfo.gov/link/plaw/111/public/203), July 21, 2010, [124 Stat. 1941](https://www.govinfo.gov/link/statute/124/1941).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of subtitle C of title X of Pub. L. 111–203, which comprises this part.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 1 day after July 21, 2010, except as otherwise provided, see section 4 of Pub. L. 111–203, set out as a note under section 5301 of this title.

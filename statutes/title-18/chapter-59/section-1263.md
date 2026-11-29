@@ -3,9 +3,9 @@ title: "Section 1263 - Marks and labels on packages"
 usc_title: 18
 usc_section: "1263"
 chapter: 59
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1263"
-generated_at: "2026-11-23T21:25:44.053Z"
+generated_at: "2026-11-29T16:07:41.177Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Whoever knowingly ships into any place within the United States any package cont
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 761](https://www.govinfo.gov/link/statute/62/761); [Pub. L. 90–518, § 1](https://www.govinfo.gov/link/plaw/90/public/518), Sept. 26, 1968, [82 Stat. 872](https://www.govinfo.gov/link/statute/82/872); [Pub. L. 103–322, title XXXIII, § 330016(1)(H)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 390 (Mar. 4, 1909, ch. 321, § 240, 35 Stat. 1137; June 25, 1936, ch. 815, § 8, 49 Stat. 1930.) Reference to persons causing or procuring was omitted as unnecessary in view of definition of “principal” in section 2 of this title. References to Territory, District, etc., were revised and same changes made as in section 1264 of this title. The provision that “such liquor shall be forfeited to the United States” was omitted as covered by section 3615 of this title, which was derived from section 224 of title 27, U.S.C., 1940 ed., Intoxicating Liquors. The provision that such liquor “may be seized and condemned by like proceedings as those provided by law for the seizure and forfeiture of property imported into the United States contrary to law” was likewise omitted as covered by section 3615 of this title, which provides for seizure and forfeiture under the internal revenue laws rather than under provisions of law “for the seizure and forfeiture of property imported into the United States contrary to law” or, in other words, rather than under the customs laws. Section 224 of title 27, U.S.C., 1940 ed., Intoxicating Liquors, on which said section 3615 of this title is based, was derived from the Liquor Enforcement Act of 1936 (Act June 25, 1936, ch. 815, 49 Stat. 1928). Said section 224 included, in its coverage, section 390 of title 18, U.S.C., 1940 ed., on which this revised section is based, even though the Liquor Enforcement Act of 1936, in another section thereof, in amending said section 390, retained the provision that seizures and forfeitures thereunder should be under the customs laws. By eliminating this conflicting provision, a uniform procedure for seizures and forfeitures, under the internal revenue laws, is established under said section 3615 of this title.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $1,000”. 1968—Pub. L. 90–518 struck out “of or package” after “any package” and substituted “shipment is accompanied by copy of a bill of lading, or other document showing” for “package is so labeled on the outside cover as to plainly show”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1968 Amendment Pub. L. 90–518, § 3, Sept. 26, 1968, 82 Stat. 872, provided that: “This Act [amending this section] shall become effective ninety days after the date of its enactment [Sept. 26, 1968].”
+Congressional Disclaimer of Intent To Preempt State Regulation of Shipments of Intoxicating Liquor Pub. L. 90–518, § 2, Sept. 26, 1968, 82 Stat. 872, provided that: “Nothing contained in this Act [amending this section] shall be construed as indicating an intent on the part of Congress to deprive any State of the power to enact additional prohibitions with respect to the shipment of intoxicating liquors.”

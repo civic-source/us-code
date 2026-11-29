@@ -3,9 +3,9 @@ title: "Section 937 - Application of BBEDCA"
 usc_title: 2
 usc_section: "937"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 937"
-generated_at: "2026-11-23T21:25:21.211Z"
+generated_at: "2026-11-29T16:07:19.810Z"
 status: "active"
 ---
 
@@ -13,15 +13,22 @@ status: "active"
 
 For purposes of this chapter—
 
-  - **(1)** notwithstanding section 275 of BBEDCA, the provisions of sections 905, 906, 907, and 922 of this title, as amended by this title, 1 1 See References in Text note below. shall apply to the provisions of this chapter;
-  - **(2)** references in sections 905, 906, 907, and 922 of this title to “this subchapter” or “this title” 1 shall be interpreted as applying to this chapter;
-  - **(3)** references in sections 905, 906, 907, and 922 of this title to “ section 904 of this title ” shall be interpreted as referencing section 934 of this title ;
-  - **(4)** the reference in section 906(b) of this title to “section 902 or 903 of this title” shall be interpreted as referencing section 934 of this title ;
-  - **(5)** the reference in section 906(d)(1) of this title to “section 902 or 903 of this title” shall be interpreted as referencing section 935 of this title ;
-  - **(6)** the reference in section 906(d)(4) of this title to “section 902 or 903 of this title” shall be interpreted as referencing section 934 of this title ;
-  - **(7)** section 906(k) of this title shall apply to a sequestration, if any, under this chapter; and
-  - **(8)** references 2 2 So in original. Probably should be “the reference”. in section 907(e) of this title to “section 901, 902, or 903 of this title” shall be interpreted as referencing section 933 of this title .
+- **(1)** notwithstanding section 275 of BBEDCA, the provisions of sections 905, 906, 907, and 922 of this title, as amended by this title,1 1 See References in Text note below. shall apply to the provisions of this chapter;
+- **(2)** references in sections 905, 906, 907, and 922 of this title to “this subchapter” or “this title” 1 shall be interpreted as applying to this chapter;
+- **(3)** references in sections 905, 906, 907, and 922 of this title to “section 904 of this title” shall be interpreted as referencing section 934 of this title;
+- **(4)** the reference in section 906(b) of this title to “section 902 or 903 of this title” shall be interpreted as referencing section 934 of this title;
+- **(5)** the reference in section 906(d)(1) of this title to “section 902 or 903 of this title” shall be interpreted as referencing section 935 of this title;
+- **(6)** the reference in section 906(d)(4) of this title to “section 902 or 903 of this title” shall be interpreted as referencing section 934 of this title;
+- **(7)** section 906(k) of this title shall apply to a sequestration, if any, under this chapter; and
+- **(8)** references 2 2 So in original. Probably should be “the reference”. in section 907(e) of this title to “section 901, 902, or 903 of this title” shall be interpreted as referencing section 933 of this title.
 
 ## Source Credit
 
 *([Pub. L. 111–139, title I, § 8](https://www.govinfo.gov/link/plaw/111/public/139), Feb. 12, 2010, [124 Stat. 21](https://www.govinfo.gov/link/statute/124/21).)*
+
+## Notes
+
+1 See References in Text note below.
+2 So in original. Probably should be “the reference”.
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this title”, meaning title I of Pub. L. 111–139, Feb. 12, 2010, 124 Stat. 8, which is classified principally to this chapter. For complete classification of title I to the Code, see Short Title note set out under section 931 of this title and Tables. Section 275 of BBEDCA, referred to in par. (1), is section 275 of the Balanced Budget and Emergency Deficit Control Act of 1985, Pub. L. 99–177, which is set out as a note under section 900 of this title. As amended by this title, referred to in par. (1), means as amended by title I of Pub. L. 111–139. “This title”, appearing in quotes in par. (2), refers to the references to “this title” in the original in sections 905, 906, 907, and 922 of this title. “This title” appears untranslated in sections 906(h)(1), (j)(1), (3) and 922(a)(2), (3) of this title and translated as “this chapter” following “subchapter I of” in section 922(d) of this title. Those references to “this title” mean title II of Pub. L. 99–177, known as the Balanced Budget and Emergency Deficit Control Act of 1985. See References in Text notes set out under section 906 and 922 of this title.

@@ -3,9 +3,9 @@ title: "Section 2428a - Congressional declaration of policy toward Korea; transm
 usc_title: 22
 usc_section: "2428a"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2428a"
-generated_at: "2026-11-23T21:25:58.493Z"
+generated_at: "2026-11-29T16:07:53.528Z"
 status: "active"
 ---
 
@@ -18,8 +18,14 @@ status: "active"
   - **(4)** these interests can be served most effectively by a policy which involves consultations by the United States Government, as appropriate, with the governments of the region, particularly those directly involved.
 - **(b)**
   - **(1)** Any implementation of the foregoing policy shall be carried out in regular consultation with the Congress.
-  - **(2)** Repealed. Pub. L. 103–236, title I, § 139(5) , Apr. 30, 1994 , 108 Stat. 398 .
+  - **(2)** Repealed. Pub. L. 103–236, title I, § 139(5), Apr. 30, 1994, 108 Stat. 398.
 
 ## Source Credit
 
 *([Pub. L. 95–105, title V, § 512](https://www.govinfo.gov/link/plaw/95/public/105), Aug. 17, 1977, [91 Stat. 861](https://www.govinfo.gov/link/statute/91/861); [Pub. L. 103–236, title I, § 139(5)](https://www.govinfo.gov/link/plaw/103/public/236), Apr. 30, 1994, [108 Stat. 398](https://www.govinfo.gov/link/statute/108/398).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Foreign Relations Authorization Act, Fiscal Year 1978, and not as part of the Foreign Assistance Act of 1961 which comprises this chapter.
+Amendments 1994—Subsec. (b)(2). Pub. L. 103–236 struck out par. (2) which read as follows: “Not later than February 15, 1978, and not later than February 15 of each year thereafter until any such withdrawal is completed, the President shall transmit a report in writing to the Speaker of the House of Representatives and the Committees on Foreign Relations, Armed Services, and Intelligence of the Senate assessing the implementation of the foregoing policy.”

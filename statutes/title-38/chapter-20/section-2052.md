@@ -3,9 +3,9 @@ title: "Section 2052 - Requirements"
 usc_title: 38
 usc_section: "2052"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 2052"
-generated_at: "2026-11-23T21:26:16.692Z"
+generated_at: "2026-11-29T16:08:10.853Z"
 status: "active"
 ---
 
@@ -27,7 +27,7 @@ status: "active"
   - **(5)** The loan is secured.
   - **(6)** The loan is subject to such terms and conditions as the Secretary determines are reasonable, taking into account other housing projects with similarities in size, location, population, and services provided.
 - **(b)** For purposes of this subchapter, a multifamily transitional housing project referred to in subsection (a)(1) is a project that—
-  - **(1)** provides transitional housing to homeless veterans, which housing may be single room occupancy (as defined in section 8(n) of the United States Housing Act of 1937 ( 42 U.S.C. 1437f (n)));
+  - **(1)** provides transitional housing to homeless veterans, which housing may be single room occupancy (as defined in section 8(n) of the United States Housing Act of 1937 (42 U.S.C. 1437f (n)));
   - **(2)** provides supportive services and counselling services (including job counselling) at the project site with the goal of making such veterans self-sufficient;
   - **(3)** requires that each such veteran seek to obtain and maintain employment;
   - **(4)** charges a reasonable fee for occupying a unit in such housing; and
@@ -40,8 +40,16 @@ status: "active"
     - **(C)** the provisions of paragraphs (4) and (5) of subsection (b) are met.
 - **(d)** In determining whether to guarantee a loan under this subchapter, the Secretary shall consider—
   - **(1)** the availability of Department of Veterans Affairs medical services to residents of the multifamily transitional housing project; and
-  - **(2)** the extent to which needs of homeless veterans are met in a community, as assessed under section 107 of Public Law 102–405 .
+  - **(2)** the extent to which needs of homeless veterans are met in a community, as assessed under section 107 of Public Law 102–405.
 
 ## Source Credit
 
 *(Added [Pub. L. 105–368, title VI, § 601(a)](https://www.govinfo.gov/link/plaw/105/public/368), Nov. 11, 1998, [112 Stat. 3343](https://www.govinfo.gov/link/statute/112/3343), § 3773; renumbered § 2052 and amended [Pub. L. 107–95, § 5(d)(1)](https://www.govinfo.gov/link/plaw/107/public/95), (2)(C), Dec. 21, 2001, [115 Stat. 918](https://www.govinfo.gov/link/statute/115/918); [Pub. L. 108–454, title IV, § 402(b)](https://www.govinfo.gov/link/plaw/108/public/454), Dec. 10, 2004, [118 Stat. 3616](https://www.govinfo.gov/link/statute/118/3616).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 107 of Public Law 102–405, referred to in subsec. (d)(2), is set out as a note under section 527 of this title.
+Amendments 2004—Subsec. (c)(1). Pub. L. 108–454 substituted “services, other commercial activities,” for “services”. 2001—Pub. L. 107–95, § 5(d)(1), renumbered section 3773 of this title as this section. Subsec. (a). Pub. L. 107–95, § 5(d)(2)(C), substituted “section 2051 of this title” for “section 3772 of this title” in introductory provisions.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1998, see section 602(f) of Pub. L. 105–368, set out as an Effective Date of 1998 Amendment note under section 2106 of this title.

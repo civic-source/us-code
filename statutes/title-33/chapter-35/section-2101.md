@@ -3,9 +3,9 @@ title: "Section 2101 - Congressional statement of findings and purpose"
 usc_title: 33
 usc_section: "2101"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 2101"
-generated_at: "2026-11-23T21:26:11.420Z"
+generated_at: "2026-11-29T16:08:06.722Z"
 status: "active"
 ---
 
@@ -22,3 +22,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 98–623, title II, § 202](https://www.govinfo.gov/link/plaw/98/public/623), Nov. 8, 1984, [98 Stat. 3394](https://www.govinfo.gov/link/statute/98/3394).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this title”, meaning title II of Pub. L. 98–623, which in addition to enacting this chapter also enacted section 1220d of Title 16, Conservation, and amended sections 1220, 1220a, 1220b, and 1220c of Title 16.
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 98–623, title II, § 201, Nov. 8, 1984, 98 Stat. 3394, provided that: “This title [enacting this chapter and section 1220d of Title 16, Conservation, and amending sections 1220 to 1220c of Title 16] may be cited as the ‘National Fishing Enhancement Act of 1984’.”

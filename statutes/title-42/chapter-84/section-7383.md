@@ -3,16 +3,16 @@ title: "Section 7383 - Commission on Safeguards, Security, and Counterintelligen
 usc_title: 42
 usc_section: "7383"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 7383"
-generated_at: "2026-11-23T21:26:33.067Z"
+generated_at: "2026-11-29T16:08:23.465Z"
 status: "active"
 ---
 
 # § 7383. Commission on Safeguards, Security, and Counterintelligence at Department of Energy Facilities
 
-- **(a)** There is hereby established a commission to be known as the Commission on Safeguards, Security, and Counterintelligence at Department of Energy Facilities (in this section referred to as the “Commission”).
-- **(b)**
+- **(a)** Establishment There is hereby established a commission to be known as the Commission on Safeguards, Security, and Counterintelligence at Department of Energy Facilities (in this section referred to as the “Commission”).
+- **(b)** Membership and organization
   - **(1)** The Commission shall be composed of nine members appointed from among individuals in the public and private sectors who have significant experience in matters related to the security of nuclear weapons and materials, the classification of information, or counterintelligence matters, as follows:
     - **(A)** Two shall be appointed by the chairman of the Committee on Armed Services of the Senate, in consultation with the ranking member of that Committee.
     - **(B)** One shall be appointed by the ranking member of the Committee on Armed Services of the Senate, in consultation with the chairman of that Committee.
@@ -29,11 +29,11 @@ status: "active"
   - **(4)**
     - **(A)** After five members of the Commission have been appointed under paragraph (1), the chairman of the Committee on Armed Services of the Senate, in consultation with the chairman of the Committee on Armed Services of the House of Representatives, shall designate the chairman of the Commission from among the members appointed under paragraph (1)(A).
     - **(B)** The chairman of the Commission may be designated once five members of the Commission have been appointed under paragraph (1).
-  - **(5)** The initial members of the Commission shall be appointed not later than 60 days after October 5, 1999 .
+  - **(5)** The initial members of the Commission shall be appointed not later than 60 days after October 5, 1999.
   - **(6)** The members of the Commission shall establish procedures for the activities of the Commission, including procedures for calling meetings, requirements for quorums, and the manner of taking votes.
   - **(7)** The Commission shall meet not less often than once every three months.
   - **(8)** The Commission may commence its activities under this section upon the designation of the chairman of the Commission under paragraph (4).
-- **(c)**
+- **(c)** Duties
   - **(1)** The Commission shall, in accordance with this section, review the safeguards, security, and counterintelligence activities (including activities relating to information management, computer security, and personnel security) at Department of Energy facilities to—
     - **(A)** determine the adequacy of those activities to ensure the security of sensitive information, processes, and activities under the jurisdiction of the Department against threats to the disclosure of such information, processes, and activities; and
     - **(B)** make recommendations for actions the Commission determines as being necessary to ensure that such security is achieved and maintained.
@@ -43,13 +43,13 @@ status: "active"
     - **(C)** Evaluations of specific concerns set forth in Department reports regarding the status of safeguards, security, or counterintelligence activities at particular Department facilities or at facilities throughout the Department.
     - **(D)** Reviews of relevant laws, Department orders, and other requirements relating to safeguards, security, and counterintelligence activities at Department facilities.
     - **(E)** Any other activities relating to safeguards, security, and counterintelligence activities at Department facilities that the Secretary of Energy considers appropriate.
-- **(d)**
+- **(d)** Reports
   - **(1)** Not later than February 15 each year, the Commission shall submit to the Secretary of Energy and to the Committee on Armed Services of the Senate and the Committee on Armed Services of the House of Representatives a report on the activities of the Commission during the preceding year. The report shall be submitted in unclassified form, but may include a classified annex.
   - **(2)** Each report—
     - **(A)** shall describe the activities of the Commission during the year covered by the report;
     - **(B)** shall set forth proposals for any changes in safeguards, security, or counterintelligence activities at Department of Energy facilities that the Commission considers appropriate in light of such activities; and
     - **(C)** may include any other recommendations for legislation or administrative action that the Commission considers appropriate.
-- **(e)**
+- **(e)** Personnel matters
   - **(1)**
     - **(A)** Each member of the Commission who is not an officer or employee of the Federal Government shall be compensated at a rate equal to the daily equivalent of the annual rate of basic pay prescribed for level V of the Executive Schedule under section 5316 of title 5 for each day (including travel time) during which such member is engaged in the performance of the duties of the Commission.
     - **(B)** All members of the Commission who are officers or employees of the United States shall serve without compensation by reason of their service on the Commission.
@@ -59,11 +59,21 @@ status: "active"
     - **(B)** The Commission may fix the compensation of the personnel of the Commission without regard to the provisions of chapter 51 and subchapter III of chapter 53 of title 5 relating to classification of positions and General Schedule pay rates.
   - **(4)** Any officer or employee of the United States may be detailed to the Commission without reimbursement, and such detail shall be without interruption or loss of civil service status or privilege.
   - **(5)** The members and employees of the Commission shall hold security clearances appropriate for the matters considered by the Commission in the discharge of its duties under this section.
-- **(f)** The provisions of chapter 10 of title 5 shall not apply to the activities of the Commission.
-- **(g)**
+- **(f)** Applicability of chapter 10 of title 5 The provisions of chapter 10 of title 5 shall not apply to the activities of the Commission.
+- **(g)** Funding
   - **(1)** From amounts authorized to be appropriated by sections 3101 and 3103, the Secretary of Energy shall make available to the Commission not more than $1,000,000 for the activities of the Commission under this section.
   - **(2)** Amounts made available to the Commission under this subsection shall remain available until expended.
 
 ## Source Credit
 
 *([Pub. L. 106–65, div. C, title XXXI, § 3142](https://www.govinfo.gov/link/plaw/106/public/65), Oct. 5, 1999, [113 Stat. 931](https://www.govinfo.gov/link/statute/113/931); [Pub. L. 117–286, § 4(a)(268)](https://www.govinfo.gov/link/plaw/117/public/286), Dec. 27, 2022, [136 Stat. 4335](https://www.govinfo.gov/link/statute/136/4335).)*
+
+## Notes
+
+Editorial Notes
+References in Text Sections 3101 and 3103, referred to in subsec. (g), are sections 3101 and 3103 of Pub. L. 106–65, div. C, title XXXI, Oct. 5, 1999, 113 Stat. 915, 919, which are not classified to the Code.
+Codification Section is comprised of section 3142 of Pub. L. 106–65. Subsec. (h)(1) of section 3142 of Pub. L. 106–65 repealed section 3161 of Pub. L. 105–85, formerly set out as a note under section 7251 of this title. Subsec. (h)(2) of section 3142 of Pub. L. 106–65 amended section 2657 of Title 50, War and National Defense.
+Amendments 2022—Subsec. (f). Pub. L. 117–286 substituted “chapter 10 of title 5” for “FACA” in heading and “chapter 10 of title 5” for “the Federal Advisory Committee Act (5 U.S.C. App.)” in text.
+Statutory Notes and Related Subsidiaries
+Change of Name Reference to the Director of Central Intelligence or the Director of the Central Intelligence Agency in the Director’s capacity as the head of the intelligence community deemed to be a reference to the Director of National Intelligence. Reference to the Director of Central Intelligence or the Director of the Central Intelligence Agency in the Director’s capacity as the head of the Central Intelligence Agency deemed to be a reference to the Director of the Central Intelligence Agency. See section 1081(a), (b) of Pub. L. 108–458, set out as a note under section 3001 of Title 50, War and National Defense.
+Short Title Pub. L. 106–65, div. C, title XXXI, § 3141, Oct. 5, 1999, 113 Stat. 931, provided that: “This subtitle [subtitle D, §§ 3141–3156, of title XXXI of div. C of Pub. L. 106–65, enacting this subchapter and section 2282b of this title, amending sections 2165, 2274, 2275, 2277, and 2282a of this title, enacting provisions set out as notes under sections 2165 and 2282b of this title and section 435 of Title 50, War and National Defense, amending provisions set out as a note under section 7274m of this title, and repealing provisions set out as a note under section 7251 of this title] may be cited as the ‘Department of Energy Facilities Safeguards, Security, and Counterintelligence Enhancement Act of 1999’.”

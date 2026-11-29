@@ -3,9 +3,9 @@ title: "Section 797f - Contracting out"
 usc_title: 45
 usc_section: "797f"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "45 U.S.C. § 797f"
-generated_at: "2026-11-23T21:26:19.231Z"
+generated_at: "2026-11-29T16:08:14.427Z"
 status: "active"
 ---
 

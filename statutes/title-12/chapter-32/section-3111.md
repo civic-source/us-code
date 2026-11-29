@@ -3,9 +3,9 @@ title: "Section 3111 - Criminal penalty"
 usc_title: 12
 usc_section: "3111"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 3111"
-generated_at: "2026-11-23T21:25:37.126Z"
+generated_at: "2026-11-29T16:07:35.882Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Whoever, with the intent to deceive, to gain financially, or to cause financial 
 ## Source Credit
 
 *([Pub. L. 95–369, § 17](https://www.govinfo.gov/link/plaw/95/public/369), as added [Pub. L. 102–242, title II, § 213](https://www.govinfo.gov/link/plaw/102/public/242), Dec. 19, 1991, [105 Stat. 2303](https://www.govinfo.gov/link/statute/105/2303).)*
+
+## Notes
+
+Editorial Notes
+References in Text For definition of “this chapter”, referred to in text, see References in Text note set out under section 3101 of this title.

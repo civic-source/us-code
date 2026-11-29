@@ -3,15 +3,15 @@ title: "Section 57103 - Donation of vessels in the National Defense Reserve Flee
 usc_title: 46
 usc_section: "57103"
 chapter: 571
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 57103"
-generated_at: "2026-11-23T21:26:37.321Z"
+generated_at: "2026-11-29T16:08:27.182Z"
 status: "active"
 ---
 
 # § 57103. Donation of vessels in the National Defense Reserve Fleet
 
-- **(a)** The Secretary of Transportation may convey the right, title, and interest of the United States Government in any vessel of the National Defense Reserve Fleet that has been identified by the Secretary as an obsolete vessel, if the recipient—
+- **(a)** In General.— The Secretary of Transportation may convey the right, title, and interest of the United States Government in any vessel of the National Defense Reserve Fleet that has been identified by the Secretary as an obsolete vessel, if the recipient—
   - **(1)** is a non-profit organization, a State, or a municipal corporation or political subdivision of a State;
   - **(2)** agrees not to use, or allow others to use, the vessel for commercial transportation purposes;
   - **(3)** agrees to make the vessel available to the Government whenever the Secretary indicates that it is needed by the Government;
@@ -21,30 +21,18 @@ status: "active"
   - **(7)** agrees that when the recipient no longer requires the vessel for use as described in the business plan required under paragraph (5)—
     - **(A)** the recipient will, at the discretion of the Secretary, reconvey the vessel to the Government in good condition except for ordinary wear and tear; or
     - **(B)** if the Board of Trustees of the recipient has decided to dissolve the recipient according to the laws of the State in which the recipient is incorporated, then—
-      - **(i)** the recipient shall distribute the vessel, as an asset of the recipient, to a person that has been determined exempt from taxation under section 501(c)(3) of the Internal Revenue Code of 1986 ( 26 U.S.C. 501(c)(3) ), or to the Federal Government or a State or local government for a public purpose; and
+      - **(i)** the recipient shall distribute the vessel, as an asset of the recipient, to a person that has been determined exempt from taxation under section 501(c)(3) of the Internal Revenue Code of 1986 (26 U.S.C. 501(c)(3)), or to the Federal Government or a State or local government for a public purpose; and
       - **(ii)** the vessel shall be disposed of by a court of competent jurisdiction of the county in which the principal office of the recipient is located, for such purposes as the court shall determine, or to such organizations as the court shall determine are organized exclusively for public purposes.
-- **(b)** At the Secretary’s discretion, additional equipment from other obsolete vessels of the Fleet may be conveyed to assist the recipient with maintenance, repairs, or modifications.
-- **(c)** The Secretary may require any additional terms the Secretary considers appropriate.
-- **(d)** If conveyance is made under this section, the vessel shall be delivered to the recipient at a time and place to be determined by the Secretary. The vessel shall be conveyed in an “as is” condition.
-- **(e)** If at any time prior to delivery of the vessel to the recipient, the Secretary determines that a different disposition of the vessel would better serve the interests of the Government, the Secretary shall pursue the more favorable disposition of the obsolete vessel and shall not be liable for any damages that may result from an intended recipient’s reliance upon a proposed transfer.
-- **(f)** The Secretary shall include in any conveyance under this section terms under which all right, title, and interest conveyed by the Secretary shall revert to the Government if the Secretary determines the vessel has been used other than as described in the business plan required under subsection (a)(5).
+- **(b)** Other Equipment.— At the Secretary’s discretion, additional equipment from other obsolete vessels of the Fleet may be conveyed to assist the recipient with maintenance, repairs, or modifications.
+- **(c)** Additional Terms.— The Secretary may require any additional terms the Secretary considers appropriate.
+- **(d)** Delivery of Vessel.— If conveyance is made under this section, the vessel shall be delivered to the recipient at a time and place to be determined by the Secretary. The vessel shall be conveyed in an “as is” condition.
+- **(e)** Limitations.— If at any time prior to delivery of the vessel to the recipient, the Secretary determines that a different disposition of the vessel would better serve the interests of the Government, the Secretary shall pursue the more favorable disposition of the obsolete vessel and shall not be liable for any damages that may result from an intended recipient’s reliance upon a proposed transfer.
+- **(f)** Reversion.— The Secretary shall include in any conveyance under this section terms under which all right, title, and interest conveyed by the Secretary shall revert to the Government if the Secretary determines the vessel has been used other than as described in the business plan required under subsection (a)(5).
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 57103 | 46 App.:1158(b). | June 29, 1936, ch. 858 , title V, § 508(b), as added Pub. L. 108–136, title XXXV, § 3512(2) , Nov. 24, 2003 , 117 Stat. 1789 . |
+| 57103 | 46 App.:1158(b). | June 29, 1936, ch. 858, title V, § 508(b), as added Pub. L. 108–136, title XXXV, § 3512(2), Nov. 24, 2003, 117 Stat. 1789. |
 
-
-In General
-
-Other Equipment
-
-Additional Terms
-
-Delivery of Vessel
-
-Limitations
-
-Reversion
 
 Historical and Revision Notes
 
@@ -61,3 +49,9 @@ Nov. 24, 2003
 ## Source Credit
 
 *([Pub. L. 109–304, § 8(c)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1659](https://www.govinfo.gov/link/statute/120/1659); [Pub. L. 112–213, title IV, § 408(a)](https://www.govinfo.gov/link/plaw/112/public/213), Dec. 20, 2012, [126 Stat. 1571](https://www.govinfo.gov/link/statute/126/1571); [Pub. L. 118–31, div. C, title XXXV, § 3514(j)(5)](https://www.govinfo.gov/link/plaw/118/public/31), Dec. 22, 2023, [137 Stat. 812](https://www.govinfo.gov/link/statute/137/812).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 57103 46 App.:1158(b). June 29, 1936, ch. 858, title V, § 508(b), as added Pub. L. 108–136, title XXXV, § 3512(2), Nov. 24, 2003, 117 Stat. 1789. In subsection (a), before paragraph (1), the words “Notwithstanding section 1160(j) of this title” are omitted as unnecessary because section 46 App. U.S.C. 1160(j) is restated in section 57101 of the revised title and that section contains an exception which includes this section. In paragraph (1), the words “Commonwealth, or possession of the United States” and “or the District of Columbia” are omitted as unnecessary because of the definition of “State” in chapter 1 of the revised title.
+Editorial Notes
+Amendments 2023—Pub. L. 118–31, § 3514(j)(5)(A), struck out “nonretention” before “vessels” in section catchline. Subsec. (a). Pub. L. 118–31, § 3514(j)(5)(B), struck out “of insufficient value to warrant its further preservation” after “obsolete vessel”. 2012—Pub. L. 112–213 substituted “Donation of nonretention vessels in the National Defense Reserve Fleet” for “Sale of obsolete vessels in National Defense Reserve Fleet” in section catchline.

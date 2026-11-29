@@ -3,9 +3,9 @@ title: "Section 10301 - Application"
 usc_title: 46
 usc_section: "10301"
 chapter: 103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 10301"
-generated_at: "2026-11-23T21:26:37.108Z"
+generated_at: "2026-11-29T16:08:27.008Z"
 status: "active"
 ---
 
@@ -13,7 +13,7 @@ status: "active"
 
 - **(a)** Except as otherwise specifically provided, this chapter applies to a vessel of the United States—
   - **(1)** on a voyage between a port in the United States and a port in a foreign country (except a port in Canada, Mexico, or the West Indies); or
-  - **(2)** of at least 75 gross tons as measured under section 14502 of this title , or an alternate tonnage measured under section 14302 of this title as prescribed by the Secretary under section 14104 of this title on a voyage between a port of the United States on the Atlantic Ocean and a port of the United States on the Pacific Ocean.
+  - **(2)** of at least 75 gross tons as measured under section 14502 of this title, or an alternate tonnage measured under section 14302 of this title as prescribed by the Secretary under section 14104 of this title on a voyage between a port of the United States on the Atlantic Ocean and a port of the United States on the Pacific Ocean.
 - **(b)** This chapter does not apply to a vessel on which the seamen are entitled by custom or agreement to share in the profit or result of a voyage or to riding gang members.
 - **(c)** Unless otherwise provided, this chapter does not apply to a foreign vessel.
 
@@ -29,3 +29,9 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 561](https://www.govinfo.gov/link/statute/97/561); [Pub. L. 104–324, title VII, § 737](https://www.govinfo.gov/link/plaw/104/public/324), Oct. 19, 1996, [110 Stat. 3941](https://www.govinfo.gov/link/statute/110/3941); [Pub. L. 109–241, title III, § 312(c)(2)](https://www.govinfo.gov/link/plaw/109/public/241), July 11, 2006, [120 Stat. 533](https://www.govinfo.gov/link/statute/120/533).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 10301 46:564 46:566 46:574 Section 10301 specifies that vessels on foreign and intercoastal voyages (except for fishing vessels and foreign vessels) are subject to the seamen protection and relief provisions contained in chapter 103.
+Editorial Notes
+Amendments 2006—Subsec. (b). Pub. L. 109–241 inserted “or to riding gang members” after “voyage”. 1996—Subsec. (a)(2). Pub. L. 104–324 inserted “as measured under section 14502 of this title, or an alternate tonnage measured under section 14302 of this title as prescribed by the Secretary under section 14104 of this title” after “75 gross tons”.

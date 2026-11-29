@@ -3,9 +3,9 @@ title: "Section 6991 - Accession of Taiwan to the WTO"
 usc_title: 22
 usc_section: "6991"
 chapter: 77
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 6991"
-generated_at: "2026-11-23T21:25:58.704Z"
+generated_at: "2026-11-29T16:07:53.885Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 It is the sense of the Congress that—
 
-  - **(1)** immediately upon approval by the General Council of the WTO of the terms and conditions of the accession of the People’s Republic of China to the WTO, the United States representative to the WTO should request that the General Council of the WTO consider Taiwan’s accession to the WTO as the next order of business of the Council during the same session; and
-  - **(2)** the United States should be prepared to aggressively counter any effort by any WTO member, upon the approval of the General Council of the WTO of the terms and conditions of the accession of the People’s Republic of China to the WTO, to block the accession of Taiwan to the WTO.
+- **(1)** immediately upon approval by the General Council of the WTO of the terms and conditions of the accession of the People’s Republic of China to the WTO, the United States representative to the WTO should request that the General Council of the WTO consider Taiwan’s accession to the WTO as the next order of business of the Council during the same session; and
+- **(2)** the United States should be prepared to aggressively counter any effort by any WTO member, upon the approval of the General Council of the WTO of the terms and conditions of the accession of the People’s Republic of China to the WTO, to block the accession of Taiwan to the WTO.
 
 ## Source Credit
 

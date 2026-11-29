@@ -3,9 +3,9 @@ title: "Section 3133 - Exercise of rulemaking powers"
 usc_title: 15
 usc_section: "3133"
 chapter: 58
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 3133"
-generated_at: "2026-11-23T21:25:39.964Z"
+generated_at: "2026-11-29T16:07:38.411Z"
 status: "active"
 ---
 
@@ -18,3 +18,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 95–523, title III, § 305](https://www.govinfo.gov/link/plaw/95/public/523), Oct. 27, 1978, [92 Stat. 1907](https://www.govinfo.gov/link/statute/92/1907).)*
+
+## Notes
+
+1 So in original. No subsec. (b) has been enacted.
+Editorial Notes
+References in Text This subchapter, referred to in text, was in the original “this title”, meaning title III of Pub. L. 95–523, Oct. 27, 1978, 92 Stat. 1904, which enacted this subchapter and amended sections 632 and 636 of Title 2, The Congress. For complete classification of this Act to the Code, see Short Title note set out under section 3101 of this title and Tables.

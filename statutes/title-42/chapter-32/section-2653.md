@@ -3,15 +3,15 @@ title: "Section 2653 - Limitation or repeal of other provisions for recovery of 
 usc_title: 42
 usc_section: "2653"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2653"
-generated_at: "2026-11-23T21:26:32.429Z"
+generated_at: "2026-11-29T16:08:22.937Z"
 status: "active"
 ---
 
 # § 2653. Limitation or repeal of other provisions for recovery of hospital and medical care costs
 
-This chapter does not limit or repeal any other provision of law providing for recovery by the United States of the costs of care and treatment described in section 2651 of this title .
+This chapter does not limit or repeal any other provision of law providing for recovery by the United States of the costs of care and treatment described in section 2651 of this title.
 
 
 ## Source Credit

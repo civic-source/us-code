@@ -3,16 +3,14 @@ title: "Section 3233 - Transfer within district—(Rule)"
 usc_title: 18
 usc_section: "3233"
 chapter: 211
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3233"
-generated_at: "2026-11-23T21:25:44.192Z"
+generated_at: "2026-11-29T16:07:41.328Z"
 status: "active"
 ---
 
 # § 3233. Transfer within district—(Rule)
 
-
-See Federal Rules of Criminal Procedure
 
 ## Source Credit
 
@@ -21,3 +19,5 @@ See Federal Rules of Criminal Procedure
 ## Notes
 
 See Federal Rules of Criminal Procedure Arraignment, plea, trial, sentence in district of more than one division, Rule 19.
+Editorial Notes
+References in Text Rule 19 of the Federal Rules of Criminal Procedure, referred to in text, was rescinded Feb. 28, 1966, eff. July 1, 1966.

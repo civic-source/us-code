@@ -3,17 +3,22 @@ title: "Section 5197e - Authorization of appropriations and transfers of funds"
 usc_title: 42
 usc_section: "5197e"
 chapter: 68
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5197e"
-generated_at: "2026-11-23T21:26:32.775Z"
+generated_at: "2026-11-29T16:08:23.246Z"
 status: "active"
 ---
 
 # § 5197e. Authorization of appropriations and transfers of funds
 
-- **(a)** There are authorized to be appropriated such sums as may be necessary to carry out the provisions of this subchapter.
-- **(b)** Funds made available for the purposes of this subchapter may be allocated or transferred for any of the purposes of this subchapter, with the approval of the Director of the Office of Management and Budget, to any agency or government corporation designated to assist in carrying out this subchapter. Each such allocation or transfer shall be reported in full detail to the Congress within 30 days after such allocation or transfer.
+- **(a)** Authorization of appropriations There are authorized to be appropriated such sums as may be necessary to carry out the provisions of this subchapter.
+- **(b)** Transfer authority Funds made available for the purposes of this subchapter may be allocated or transferred for any of the purposes of this subchapter, with the approval of the Director of the Office of Management and Budget, to any agency or government corporation designated to assist in carrying out this subchapter. Each such allocation or transfer shall be reported in full detail to the Congress within 30 days after such allocation or transfer.
 
 ## Source Credit
 
 *([Pub. L. 93–288, title VI, § 626](https://www.govinfo.gov/link/plaw/93/public/288), as added [Pub. L. 103–337, div. C, title XXXIV, § 3411(a)(3)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 3110](https://www.govinfo.gov/link/statute/108/3110).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 2260 of the former Appendix to Title 50, War and National Defense, prior to repeal by Pub. L. 103–337, § 3412(a).

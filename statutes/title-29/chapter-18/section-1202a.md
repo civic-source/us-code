@@ -3,16 +3,16 @@ title: "Section 1202a - Employee plans compliance resolution system"
 usc_title: 29
 usc_section: "1202a"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 1202a"
-generated_at: "2026-11-23T21:26:02.280Z"
+generated_at: "2026-11-29T16:07:56.810Z"
 status: "active"
 ---
 
 # § 1202a. Employee plans compliance resolution system
 
-- **(a)** The Secretary of the Treasury shall have full authority to establish and implement the Employee Plans Compliance Resolution System (or any successor program) and any other employee plans correction policies, including the authority to waive income, excise, or other taxes to ensure that any tax, penalty, or sanction is not excessive and bears a reasonable relationship to the nature, extent, and severity of the failure.
-- **(b)** The Secretary of the Treasury shall continue to update and improve the Employee Plans Compliance Resolution System (or any successor program), giving special attention to—
+- **(a)** In general The Secretary of the Treasury shall have full authority to establish and implement the Employee Plans Compliance Resolution System (or any successor program) and any other employee plans correction policies, including the authority to waive income, excise, or other taxes to ensure that any tax, penalty, or sanction is not excessive and bears a reasonable relationship to the nature, extent, and severity of the failure.
+- **(b)** Improvements The Secretary of the Treasury shall continue to update and improve the Employee Plans Compliance Resolution System (or any successor program), giving special attention to—
   - **(1)** increasing the awareness and knowledge of small employers concerning the availability and use of the program;
   - **(2)** taking into account special concerns and circumstances that small employers face with respect to compliance and correction of compliance failures;
   - **(3)** extending the duration of the self-correction period under the Self-Correction Program for significant compliance failures;
@@ -22,3 +22,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 109–280, title XI, § 1101](https://www.govinfo.gov/link/plaw/109/public/280), Aug. 17, 2006, [120 Stat. 1055](https://www.govinfo.gov/link/statute/120/1055).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Pension Protection Act of 2006, and not as part of the Employee Retirement Income Security Act of 1974 which comprises this chapter.

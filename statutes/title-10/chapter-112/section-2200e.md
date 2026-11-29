@@ -3,9 +3,9 @@ title: "Section 2200e - Definitions"
 usc_title: 10
 usc_section: "2200e"
 chapter: 112
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2200e"
-generated_at: "2026-11-23T21:25:32.570Z"
+generated_at: "2026-11-29T16:07:30.982Z"
 status: "active"
 ---
 
@@ -13,14 +13,19 @@ status: "active"
 
 In this chapter:
 
-  - **(1)** The term “cyber” includes the following:
-    - **(A)** Offensive cyber operations.
-    - **(B)** Defensive cyber operations.
-    - **(C)** Department of Defense information network operations and defense.
-    - **(D)** Any other information technology that the Secretary of Defense considers to be related to the cyber activities of the Department of Defense.
-  - **(2)** The term “institution of higher education” has the meaning given the term in section 101 of the Higher Education Act of 1965 ( 20 U.S.C. 1001 ).
-  - **(3)** The term “Center of Academic Excellence in Cyber Education” means an institution of higher education that is designated by the Director of the National Security Agency as a Center of Academic Excellence in Cyber Education.
+- **(1)** The term “cyber” includes the following:
+  - **(A)** Offensive cyber operations.
+  - **(B)** Defensive cyber operations.
+  - **(C)** Department of Defense information network operations and defense.
+  - **(D)** Any other information technology that the Secretary of Defense considers to be related to the cyber activities of the Department of Defense.
+- **(2)** The term “institution of higher education” has the meaning given the term in section 101 of the Higher Education Act of 1965 (20 U.S.C. 1001).
+- **(3)** The term “Center of Academic Excellence in Cyber Education” means an institution of higher education that is designated by the Director of the National Security Agency as a Center of Academic Excellence in Cyber Education.
 
 ## Source Credit
 
-*(Added [Pub. L. 106–398, § 1 [[div. A]](https://www.govinfo.gov/link/plaw/106/public/398), title IX, § 922(a)(1)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–236; amended [Pub. L. 115–91, div. A, title XVI, § 1649(c)](https://www.govinfo.gov/link/plaw/115/public/91), Dec. 12, 2017, [131 Stat. 1752](https://www.govinfo.gov/link/statute/131/1752).)*
+*(Added [Pub. L. 106–398, § 1 \[\[div. A\]](https://www.govinfo.gov/link/plaw/106/public/398), title IX, § 922(a)(1)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–236; amended [Pub. L. 115–91, div. A, title XVI, § 1649(c)](https://www.govinfo.gov/link/plaw/115/public/91), Dec. 12, 2017, [131 Stat. 1752](https://www.govinfo.gov/link/statute/131/1752).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2017—Pub. L. 115–91 amended section generally. Prior to amendment, section defined “information assurance”, “institution of higher education”, and “Center of Academic Excellence in Information Assurance Education”.

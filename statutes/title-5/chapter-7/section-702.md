@@ -3,21 +3,20 @@ title: "Section 702 - Right of review"
 usc_title: 5
 usc_section: "702"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 702"
-generated_at: "2026-11-23T21:25:23.084Z"
+generated_at: "2026-11-29T16:07:21.154Z"
 status: "active"
 ---
 
 # § 702. Right of review
 
-  - **(1)** affects other limitations on judicial review or the power or duty of the court to dismiss any action or deny relief on any other appropriate legal or equitable ground; or
-  - **(2)** confers authority to grant relief if any other statute that grants consent to suit expressly or impliedly forbids the relief which is sought.
+A person suffering legal wrong because of agency action, or adversely affected or aggrieved by agency action within the meaning of a relevant statute, is entitled to judicial review thereof. An action in a court of the United States seeking relief other than money damages and stating a claim that an agency or an officer or employee thereof acted or failed to act in an official capacity or under color of legal authority shall not be dismissed nor relief therein be denied on the ground that it is against the United States or that the United States is an indispensable party. The United States may be named as a defendant in any such action, and a judgment or decree may be entered against the United States: Provided, That any mandatory or injunctive decree shall specify the Federal officer or officers (by name or by title), and their successors in office, personally responsible for compliance. Nothing herein (1) affects other limitations on judicial review or the power or duty of the court to dismiss any action or deny relief on any other appropriate legal or equitable ground; or (2) confers authority to grant relief if any other statute that grants consent to suit expressly or impliedly forbids the relief which is sought.
 
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 1009(a) . | June 11, 1946, ch. 324, § 10(a) , 60 Stat. 243 . |
+|  | 5 U.S.C. 1009(a). | June 11, 1946, ch. 324, § 10(a), 60 Stat. 243. |
 
 
 Historical and Revision Notes
@@ -31,3 +30,9 @@ June 11, 1946, ch. 324, § 10(a)
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 392](https://www.govinfo.gov/link/statute/80/392); [Pub. L. 94–574, § 1](https://www.govinfo.gov/link/plaw/94/public/574), Oct. 21, 1976, [90 Stat. 2721](https://www.govinfo.gov/link/statute/90/2721).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 1009(a). June 11, 1946, ch. 324, § 10(a), 60 Stat. 243. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+Amendments 1976—Pub. L. 94–574 removed the defense of sovereign immunity as a bar to judicial review of Federal administrative action otherwise subject to judicial review.

@@ -3,9 +3,9 @@ title: "Section 316 - Rights of several roads through canyons"
 usc_title: 25
 usc_section: "316"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 316"
-generated_at: "2026-11-23T21:25:54.558Z"
+generated_at: "2026-11-29T16:07:50.108Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The provisions of section 935 1 1 See References in Text note below. of title 43
 ## Source Credit
 
 *(Mar. 2, 1899, ch. 374, § 6, [30 Stat. 992](https://www.govinfo.gov/link/statute/30/992).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 935 of title 43, referred to in text, was repealed by Pub. L. 94–579, title VII, § 706(a), Oct. 21, 1976, 90 Stat. 2793, effective on and after Oct. 21, 1976, insofar as applicable to the issuance of rights-of-way over, under, and through the public lands and lands in the National Forest System.

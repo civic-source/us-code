@@ -3,9 +3,9 @@ title: "Section 2 - Validity, irrevocability, and enforcement of agreements to a
 usc_title: 9
 usc_section: "2"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "9 U.S.C. § 2"
-generated_at: "2026-11-23T21:25:24.634Z"
+generated_at: "2026-11-29T16:07:22.793Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ A written provision in any maritime transaction or a contract evidencing a trans
 ## Source Credit
 
 *(July 30, 1947, ch. 392, [61 Stat. 670](https://www.govinfo.gov/link/statute/61/670); [Pub. L. 117–90, § 2(b)(1)(A)](https://www.govinfo.gov/link/plaw/117/public/90), Mar. 3, 2022, [136 Stat. 27](https://www.govinfo.gov/link/statute/136/27).)*
+
+## Notes
+
+Derivation Act Feb. 12, 1925, ch. 213, § 2, 43 Stat. 883.
+Editorial Notes
+Amendments 2022—Pub. L. 117–90 inserted “or as otherwise provided in chapter 4” before period at end.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2022 Amendment Amendment by Pub. L. 117–90 applicable with respect to any dispute or claim that arises or accrues on or after Mar. 3, 2022, see section 3 of Pub. L. 117–90, set out as an Effective Date note under section 401 of this title.

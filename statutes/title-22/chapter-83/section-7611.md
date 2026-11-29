@@ -3,15 +3,15 @@ title: "Section 7611 - Development of a comprehensive, five-year, global strateg
 usc_title: 22
 usc_section: "7611"
 chapter: 83
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 7611"
-generated_at: "2026-11-23T21:25:58.720Z"
+generated_at: "2026-11-29T16:07:53.912Z"
 status: "active"
 ---
 
 # § 7611. Development of a comprehensive, five-year, global strategy
 
-- **(a)** The President shall establish a comprehensive, integrated, 5-year strategy to expand and improve efforts to combat global HIV/AIDS. This strategy shall—
+- **(a)** Strategy The President shall establish a comprehensive, integrated, 5-year strategy to expand and improve efforts to combat global HIV/AIDS. This strategy shall—
   - **(1)** further strengthen the capability of the United States to be an effective leader of the international campaign against this disease and strengthen the capacities of nations experiencing HIV/AIDS epidemics to combat this disease;
   - **(2)** maintain sufficient flexibility and remain responsive to—
     - **(A)** changes in the epidemic;
@@ -21,7 +21,7 @@ status: "active"
   - **(4)** provide a plan to—
     - **(A)** prevent 12,000,000 new HIV infections worldwide;
     - **(B)** support—
-      - **(i)** the increase in the number of individuals with HIV/AIDS receiving antiretroviral treatment above the goal established under section 7672(a)(3) of this title and increased pursuant to paragraphs (1) through (3) of section 7673(d) of this title ; and
+      - **(i)** the increase in the number of individuals with HIV/AIDS receiving antiretroviral treatment above the goal established under section 7672(a)(3) of this title and increased pursuant to paragraphs (1) through (3) of section 7673(d) of this title; and
       - **(ii)** additional treatment through coordinated multilateral efforts;
     - **(C)** support care for 12,000,000 individuals infected with or affected by HIV/AIDS, including 5,000,000 orphans and vulnerable children affected by HIV/AIDS, with an emphasis on promoting a comprehensive, coordinated system of services to be integrated throughout the continuum of care;
     - **(D)** help partner countries in the effort to achieve goals of 80 percent access to counseling, testing, and treatment to prevent the transmission of HIV from mother to child, emphasizing a continuum of care model;
@@ -90,10 +90,10 @@ status: "active"
     - **(A)** expanding and enhancing the coverage of the Directly Observed Treatment Short-course (DOTS) in order to treat individuals infected with tuberculosis and HIV, including multi-drug resistant or extensively drug resistant tuberculosis; and
     - **(B)** improving coordination and integration of HIV/AIDS and tuberculosis programming;
   - **(28)** ensure coordination between the Global AIDS Coordinator and the Malaria Coordinator and address issues of comorbidity between HIV/AIDS and malaria; and
-  - **(29)** include a longer term estimate of the projected resource needs, progress toward greater sustainability and country ownership of HIV/AIDS programs, and the anticipated role of the United States in the global effort to combat HIV/AIDS during the 10-year period beginning on October 1, 2013 .
-- **(b)**
-  - **(1)** Not later than October 1, 2009 , the President shall submit a report to the appropriate congressional committees that sets forth the strategy described in subsection (a).
-  - **(2)** The report required under paragraph (1) shall include a discussion of the following elements:
+  - **(29)** include a longer term estimate of the projected resource needs, progress toward greater sustainability and country ownership of HIV/AIDS programs, and the anticipated role of the United States in the global effort to combat HIV/AIDS during the 10-year period beginning on October 1, 2013.
+- **(b)** Report
+  - **(1)** In general Not later than October 1, 2009, the President shall submit a report to the appropriate congressional committees that sets forth the strategy described in subsection (a).
+  - **(2)** Contents The report required under paragraph (1) shall include a discussion of the following elements:
     - **(A)** The purpose, scope, methodology, and general and specific objectives of the strategy.
     - **(B)** The problems, risks, and threats to the successful pursuit of the strategy.
     - **(C)** The desired goals, objectives, activities, and outcome-related performance measures of the strategy.
@@ -149,13 +149,13 @@ status: "active"
     - **(V)** A description of planned resource distribution and global investment by region.
     - **(W)** A description of coordination efforts in order to better implement the Stop TB Strategy and to address the problem of coinfection of HIV/AIDS and tuberculosis and of projected challenges or barriers to successful implementation.
     - **(X)** A description of coordination efforts to address malaria and comorbidity with malaria and HIV/AIDS.
-- **(c)**
-  - **(1)** The Global AIDS Coordinator shall enter into a contract with the Institute of Medicine of the National Academies that provides that not later than 18 months after July 30, 2008 , the Institute, in consultation with the Global AIDS Coordinator and other relevant parties representing the public and private sector, shall provide the Global AIDS Coordinator with a design plan and budget for the evaluation and collection of baseline and subsequent data to address the elements set forth in paragraph (2)(B). The Global AIDS Coordinator shall submit the budget and design plan to the appropriate congressional committees.
-  - **(2)**
-    - **(A)** Not later than 4 years after July 30, 2008 , the Institute of Medicine of the National Academies shall publish a study that includes—
+- **(c)** Study of progress toward achievement of policy objectives
+  - **(1)** Design and budget plan for data evaluation The Global AIDS Coordinator shall enter into a contract with the Institute of Medicine of the National Academies that provides that not later than 18 months after July 30, 2008, the Institute, in consultation with the Global AIDS Coordinator and other relevant parties representing the public and private sector, shall provide the Global AIDS Coordinator with a design plan and budget for the evaluation and collection of baseline and subsequent data to address the elements set forth in paragraph (2)(B). The Global AIDS Coordinator shall submit the budget and design plan to the appropriate congressional committees.
+  - **(2)** Study
+    - **(A)** In general Not later than 4 years after July 30, 2008, the Institute of Medicine of the National Academies shall publish a study that includes—
       - **(i)** an assessment of the performance of United States-assisted global HIV/AIDS programs; and
       - **(ii)** an evaluation of the impact on health of prevention, treatment, and care efforts that are supported by United States funding, including multilateral and bilateral programs involving joint operations.
-    - **(B)** The study conducted under this paragraph shall include—
+    - **(B)** Content The study conducted under this paragraph shall include—
       - **(i)** an assessment of progress toward prevention, treatment, and care targets;
       - **(ii)** an assessment of the effects on health systems, including on the financing and management of health systems and the quality of service delivery and staffing;
       - **(iii)** an assessment of efforts to address gender-specific aspects of HIV/AIDS, including gender related constraints to accessing services and addressing underlying social and economic vulnerabilities of women and men;
@@ -164,54 +164,54 @@ status: "active"
       - **(vi)** an evaluation of the impact on child health and welfare of interventions authorized under this chapter on behalf of orphans and vulnerable children;
       - **(vii)** an evaluation of the impact of programs and activities authorized in this chapter on child mortality; and
       - **(viii)** recommendations for improving the programs referred to in subparagraph (A)(i).
-    - **(C)** Assessments and impact evaluations conducted under the study shall utilize sound statistical methods and techniques for the behavioral sciences, including random assignment methodologies as feasible. Qualitative data on process variables should be used for assessments and impact evaluations, wherever possible.
-  - **(3)** The Institute of Medicine may enter into contracts or cooperative agreements or award grants to conduct the study under paragraph (2).
-  - **(4)** There are authorized to be appropriated such sums as may be necessary to carry out the study under this subsection.
-- **(d)**
-  - **(1)** Not later than 3 years after July 30, 2008 , the Comptroller General of the United States shall submit a report on the global HIV/AIDS programs of the United States to the appropriate congressional committees.
-  - **(2)** The report required under paragraph (1) shall include—
+    - **(C)** Methodologies Assessments and impact evaluations conducted under the study shall utilize sound statistical methods and techniques for the behavioral sciences, including random assignment methodologies as feasible. Qualitative data on process variables should be used for assessments and impact evaluations, wherever possible.
+  - **(3)** Contract authority The Institute of Medicine may enter into contracts or cooperative agreements or award grants to conduct the study under paragraph (2).
+  - **(4)** Authorization of appropriations There are authorized to be appropriated such sums as may be necessary to carry out the study under this subsection.
+- **(d)** Comptroller General report
+  - **(1)** Report required Not later than 3 years after July 30, 2008, the Comptroller General of the United States shall submit a report on the global HIV/AIDS programs of the United States to the appropriate congressional committees.
+  - **(2)** Contents The report required under paragraph (1) shall include—
     - **(A)** a description and assessment of the monitoring and evaluation practices and policies in place for these programs;
     - **(B)** an assessment of coordination within Federal agencies involved in these programs, examining both internal coordination within these programs and integration with the larger global health and development agenda of the United States;
     - **(C)** an assessment of procurement policies and practices within these programs;
     - **(D)** an assessment of harmonization with national government HIV/AIDS and public health strategies as well as other international efforts;
     - **(E)** an assessment of the impact of global HIV/AIDS funding and programs on other United States global health programming; and
     - **(F)** recommendations for improving the global HIV/AIDS programs of the United States.
-- **(e)**
-  - **(1)** Not later than 1 year after July 30, 2008 , and annually thereafter, the Global AIDS Coordinator shall publish a best practices report that highlights the programs receiving financial assistance from the United States that have the potential for replication or adaption, particularly at a low cost, across global AIDS programs, including those that focus on both generalized and localized epidemics.
-  - **(2)**
-    - **(A)** The Global AIDS Coordinator shall disseminate the full findings of the annual best practices report on the Internet website of the Office of the Global AIDS Coordinator.
-    - **(B)** The Global AIDS Coordinator shall develop guidance to ensure timely submission and dissemination of significant information regarding best practices with respect to global AIDS programs.
-- **(f)**
-  - **(1)**
-    - **(A)** The Inspectors General of the Department of State and Broadcasting Board of Governors, the Department of Health and Human Services, and the United States Agency for International Development shall jointly develop coordinated annual plans for oversight activity in each of the fiscal years 2009 through March 25 of fiscal year 2025, with regard to the programs authorized under this chapter and sections 2151b–2, 2151b–3, and 2151b–4 of this title.
-    - **(B)** The plans developed under subparagraph (A) shall include a schedule for financial audits, inspections, and performance reviews, as appropriate.
-    - **(C)**
-      - **(i)** The first plan developed under subparagraph (A) shall be completed not later than the later of—
-        - **(I)** September 1, 2008 ; or
-        - **(II)** 60 days after July 30, 2008 .
-      - **(ii)** Each of the plans for fiscal years 2010 through 2013 developed under subparagraph (A) shall be completed not later than 30 days before each of the fiscal years 2010 through 2013, respectively.
-      - **(iii)** The plan developed under subparagraph (A) for fiscal year 2014 shall be completed not later than 60 days after December 2, 2013 .
-      - **(iv)** Each of the last eleven plans developed under subparagraph (A) shall be completed not later than 30 days before each of the fiscal years 2015 through 2025, respectively.
-  - **(2)** In order to avoid duplication and maximize efficiency, the Inspectors General described in paragraph (1) shall coordinate their activities with—
+- **(e)** Best practices report
+  - **(1)** In general Not later than 1 year after July 30, 2008, and annually thereafter, the Global AIDS Coordinator shall publish a best practices report that highlights the programs receiving financial assistance from the United States that have the potential for replication or adaption, particularly at a low cost, across global AIDS programs, including those that focus on both generalized and localized epidemics.
+  - **(2)** Dissemination of findings
+    - **(A)** Publication on Internet website The Global AIDS Coordinator shall disseminate the full findings of the annual best practices report on the Internet website of the Office of the Global AIDS Coordinator.
+    - **(B)** Dissemination guidance The Global AIDS Coordinator shall develop guidance to ensure timely submission and dissemination of significant information regarding best practices with respect to global AIDS programs.
+- **(f)** Inspectors General
+  - **(1)** Oversight plan
+    - **(A)** Development The Inspectors General of the Department of State and Broadcasting Board of Governors, the Department of Health and Human Services, and the United States Agency for International Development shall jointly develop coordinated annual plans for oversight activity in each of the fiscal years 2009 through March 25 of fiscal year 2025, with regard to the programs authorized under this chapter and sections 2151b–2, 2151b–3, and 2151b–4 of this title.
+    - **(B)** Contents The plans developed under subparagraph (A) shall include a schedule for financial audits, inspections, and performance reviews, as appropriate.
+    - **(C)** Deadline
+      - **(i)** Initial plan The first plan developed under subparagraph (A) shall be completed not later than the later of—
+        - **(I)** September 1, 2008; or
+        - **(II)** 60 days after July 30, 2008.
+      - **(ii)** 2010 through 2013 plans Each of the plans for fiscal years 2010 through 2013 developed under subparagraph (A) shall be completed not later than 30 days before each of the fiscal years 2010 through 2013, respectively.
+      - **(iii)** 2014 plan The plan developed under subparagraph (A) for fiscal year 2014 shall be completed not later than 60 days after December 2, 2013.
+      - **(iv)** Subsequent plans Each of the last eleven plans developed under subparagraph (A) shall be completed not later than 30 days before each of the fiscal years 2015 through 2025, respectively.
+  - **(2)** Coordination In order to avoid duplication and maximize efficiency, the Inspectors General described in paragraph (1) shall coordinate their activities with—
     - **(A)** the Government Accountability Office; and
     - **(B)** the Inspectors General of the Department of Commerce, the Department of Defense, the Department of Labor, and the Peace Corps, as appropriate, pursuant to the 2004 Memorandum of Agreement Coordinating Audit Coverage of Programs and Activities Implementing the President’s Emergency Plan for AIDS Relief, or any successor agreement.
-  - **(3)** The Global AIDS Coordinator and the Coordinator of the United States Government Activities to Combat Malaria Globally shall make available necessary funds not exceeding $15,000,000 during the 5-year period beginning on October 1, 2008 to the Inspectors General described in paragraph (1) for the audits, inspections, and reviews described in that paragraph.
-- **(g)**
-  - **(1)** Not later than September 30, 2009 , and annually thereafter through March 25, 2025 , the Global AIDS Coordinator shall complete a study of treatment providers that—
+  - **(3)** Funding The Global AIDS Coordinator and the Coordinator of the United States Government Activities to Combat Malaria Globally shall make available necessary funds not exceeding $15,000,000 during the 5-year period beginning on October 1, 2008 to the Inspectors General described in paragraph (1) for the audits, inspections, and reviews described in that paragraph.
+- **(g)** Annual study
+  - **(1)** In general Not later than September 30, 2009, and annually thereafter through March 25, 2025, the Global AIDS Coordinator shall complete a study of treatment providers that—
     - **(A)** represents a range of countries and service environments;
     - **(B)** estimates the per-patient cost of antiretroviral HIV/AIDS treatment and the care of people with HIV/AIDS not receiving antiretroviral treatment, including a comparison of the costs for equivalent services provided by programs not receiving assistance under this chapter;
     - **(C)** estimates per-patient costs across the program and in specific categories of service providers, including—
       - **(i)** urban and rural providers;
       - **(ii)** country-specific providers; and
       - **(iii)** other subcategories, as appropriate.
-  - **(2)** The studies required to be submitted by September 30, 2014 , and annually thereafter through March 25, 2025 , shall include, in addition to the elements set forth under paragraph (1), the following elements:
+  - **(2)** 2013 through 2025 studies The studies required to be submitted by September 30, 2014, and annually thereafter through March 25, 2025, shall include, in addition to the elements set forth under paragraph (1), the following elements:
     - **(A)** A plan for conducting cost studies of United States assistance under section 2151b–2 of this title in partner countries, taking into account the goal for more systematic collection of data, as well as the demands of such analysis on available human and fiscal resources.
     - **(B)** A comprehensive and harmonized expenditure analysis by partner country, including—
       - **(i)** an analysis of Global Fund and national partner spending and comparable data across United States, Global Fund, and national partner spending; or
       - **(ii)** where providing such comparable data is not currently practicable, an explanation of why it is not currently practicable, and when it will be practicable.
-  - **(3)** Not later than 90 days after the completion of each study under paragraph (1), the Global AIDS Coordinator shall make the results of such study available on a publicly accessible Web site.
-  - **(4)** In this subsection, the term “partner country” means a country with a minimum United States Government investment of HIV/AIDS assistance of at least $5,000,000 in the prior fiscal year.
-- **(h)** The Global AIDS Coordinator shall develop a message, to be prominently displayed by each program receiving funds under this chapter, that—
+  - **(3)** Publication Not later than 90 days after the completion of each study under paragraph (1), the Global AIDS Coordinator shall make the results of such study available on a publicly accessible Web site.
+  - **(4)** Partner country defined In this subsection, the term “partner country” means a country with a minimum United States Government investment of HIV/AIDS assistance of at least $5,000,000 in the prior fiscal year.
+- **(h)** Message The Global AIDS Coordinator shall develop a message, to be prominently displayed by each program receiving funds under this chapter, that—
   - **(1)** demonstrates that the program is a commitment by citizens of the United States to the global fight against HIV/AIDS, tuberculosis, and malaria; and
   - **(2)** enhances awareness by program recipients that the program is an effort on behalf of the citizens of the United States.
 
@@ -220,3 +220,13 @@ George W. Bush.
 ## Source Credit
 
 *([Pub. L. 108–25, title I, § 101](https://www.govinfo.gov/link/plaw/108/public/25), May 27, 2003, [117 Stat. 718](https://www.govinfo.gov/link/statute/117/718); [Pub. L. 110–293, title I, § 101](https://www.govinfo.gov/link/plaw/110/public/293), July 30, 2008, [122 Stat. 2923](https://www.govinfo.gov/link/statute/122/2923); [Pub. L. 113–56](https://www.govinfo.gov/link/plaw/113/public/56), §§ 2, 3(a), Dec. 2, 2013, [127 Stat. 648](https://www.govinfo.gov/link/statute/127/648); [Pub. L. 115–305, § 2](https://www.govinfo.gov/link/plaw/115/public/305), Dec. 11, 2018, [132 Stat. 4402](https://www.govinfo.gov/link/statute/132/4402); [Pub. L. 118–47, div. F, title VII, § 7072(a)](https://www.govinfo.gov/link/plaw/118/public/47), Mar. 23, 2024, [138 Stat. 852](https://www.govinfo.gov/link/statute/138/852).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsecs. (c)(2)(B)(vi), (vii), (f)(1)(A), (g)(1)(B), and (h), was in the original “this Act”, meaning Pub. L. 108–25, May 27, 2003, 117 Stat. 711, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 7601 of this title and Tables.
+Amendments 2024—Subsec. (f)(1)(A). Pub. L. 118–47, § 7072(a)(1)(A), substituted “March 25 of fiscal year 2025” for “2023”. Subsec. (f)(1)(C)(iv). Pub. L. 118–47, § 7072(a)(1)(B), substituted “eleven” for “nine” and “2025” for “2023”. Subsec. (g)(1). Pub. L. 118–47, § 7072(a)(2)(A), substituted “March 25, 2025” for “September 30, 2024” in introductory provisions. Subsec. (g)(2). Pub. L. 118–47, § 7072(a)(2)(B), substituted “2025” for “2024” in heading and “March 25, 2025” for “September 30, 2024” in introductory provisions. 2018—Subsec. (f)(1)(A). Pub. L. 115–305, § 2(1)(A), substituted “2023” for “2018”. Subsec. (f)(1)(C)(iv). Pub. L. 115–305, § 2(1)(B), substituted “nine” for “four” and “2023” for “2018”. Subsec. (g)(1). Pub. L. 115–305, § 2(2)(A), substituted “2024” for “2019” in introductory provisions. Subsec. (g)(2). Pub. L. 115–305, § 2(2)(B), substituted “2024” for “2018” in heading and introductory provisions. 2013—Subsec. (f)(1)(A). Pub. L. 113–56, § 2(1), substituted “coordinated annual plans for oversight activity in each of the fiscal years 2009 through 2018” for “5 coordinated annual plans for oversight activity in each of the fiscal years 2009 through 2013”. Subsec. (f)(1)(C)(ii). Pub. L. 113–56, § 2(2)(A), substituted “2010 through 2013 plans” for “Subsequent plans” in heading and “the plans for fiscal years 2010 through 2013” for “the last four plans” in text. Subsec. (f)(1)(C)(iii), (iv). Pub. L. 113–56, § 2(2)(B), added cls. (iii) and (iv). Subsec. (g)(1). Pub. L. 113–56, § 3(a)(1), substituted “through September 30, 2019” for “through September 30, 2013” in introductory provisions. Subsec. (g)(2), (3). Pub. L. 113–56, § 3(a)(2), (3), added par. (2) and redesignated former par. (2) as (3). Subsec. (g)(4). Pub. L. 113–56, § 3(a)(4), added par. (4). 2008—Subsec. (a). Pub. L. 110–293, § 101(a), amended subsec. (a) generally. Prior to amendment, subsec. (a) required the President to establish a comprehensive, integrated, five-year strategy to combat global HIV/AIDS that strengthened the capacity of the United States to be an effective leader of the international campaign against HIV/AIDS and set out standards in pars. (1) to (10) for this strategy. Subsec. (b). Pub. L. 110–293, § 101(b), amended subsec. (b) generally. Prior to amendment, subsec. (b) consisted of pars. (1) to (3) relating to presidential submission of a report to Congress setting forth the strategy described in subsec. (a). Subsec. (c). Pub. L. 110–293, § 101(c), amended subsec. (c) generally. Prior to amendment, subsec. (c) related to the study of success rates and distribution of resources under the strategy described in subsec. (a). Subsecs. (d) to (f). Pub. L. 110–293, § 101(d), added subsecs. (d) to (f). Subsecs. (g), (h). Pub. L. 110–293, § 101(e), added subsecs. (g) and (h).
+Statutory Notes and Related Subsidiaries
+Change of Name Broadcasting Board of Governors renamed United States Agency for Global Media pursuant to section 6204(a)(21) of this title. The renaming was effectuated by notice to congressional appropriations committees dated May 24, 2018, and became effective Aug. 22, 2018.
+Executive Documents
+Delegation of Certain Authority Under the United States Leadership Against HIV/AIDS, Tuberculosis, and Malaria Act of 2003 For delegation of functions of President under this chapter to Secretary of State, see Delegation of Functions note set out under section 7601 of this title. Memorandum of President of the United States, Feb. 23, 2004, 69 F.R. 9509, provided: Memorandum for the Secretary of State By the authority vested in me as President by the Constitution and the laws of the United States, including section 301 of title 3, United States Code, I hereby delegate to you the functions and authority conferred upon the President by sections 202(c), 305, and 313 of the United States Leadership Against HIV/AIDS, Tuberculosis, and Malaria Act of 2003 (Public Law 108–25) [22 U.S.C. 7622(c), 7635, and 7653], to provide the specified reports to the Congress. In addition, I delegate to you the authority vested in the President by section 101 of Public Law 108–25 [22 U.S.C. 7611] to establish a comprehensive, integrated, 5-year strategy to combat global HIV/AIDS and to submit to the appropriate congressional committees a report setting forth the strategy. You are authorized and directed to publish this memorandum in the Federal Register. George W. Bush.

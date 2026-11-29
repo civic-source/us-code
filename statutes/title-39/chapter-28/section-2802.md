@@ -3,15 +3,15 @@ title: "Section 2802 - Strategic plans"
 usc_title: 39
 usc_section: "2802"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "39 U.S.C. § 2802"
-generated_at: "2026-11-23T21:26:12.777Z"
+generated_at: "2026-11-29T16:08:08.125Z"
 status: "active"
 ---
 
 # § 2802. Strategic plans
 
-- **(a)** No later than September 30, 1997 , the Postal Service shall submit to the President and the Congress a strategic plan for its program activities. Such plan shall contain—
+- **(a)** No later than September 30, 1997, the Postal Service shall submit to the President and the Congress a strategic plan for its program activities. Such plan shall contain—
   - **(1)** a comprehensive mission statement covering the major functions and operations of the Postal Service;
   - **(2)** general goals and objectives, including outcome-related goals and objectives, for the major functions and operations of the Postal Service;
   - **(3)** a description of how the goals and objectives are to be achieved, including a description of the operational processes, skills and technology, and the human, capital, information, and other resources required to meet those goals and objectives;
@@ -22,16 +22,11 @@ status: "active"
 - **(c)** The performance plan required under section 2803 shall be consistent with the Postal Service’s strategic plan. A performance plan may not be submitted for a fiscal year not covered by a current strategic plan under this section.
 - **(d)** When developing a strategic plan, the Postal Service shall solicit and consider the views and suggestions of those entities potentially affected by or interested in such a plan, and shall advise the Congress of the contents of the plan.
 
-Office of inspector general of the united states postal service.—
-
-In general
-
-Specific requirements
-
-First submission
-
-Postal inspection service
-
 ## Source Credit
 
 *(Added [Pub. L. 103–62, § 7](https://www.govinfo.gov/link/plaw/103/public/62), Aug. 3, 1993, [107 Stat. 292](https://www.govinfo.gov/link/statute/107/292).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Strategic Planning Pub. L. 104–208, div. A, title I, § 101(f) [title VI, § 662(d)], Sept. 30, 1996, 110 Stat. 3009–314, 3009–381, provided that: “(1) Office of inspector general of the united states postal service.— “(A) In general.— Strategic plans shall be prepared under this paragraph addressing staffing requirements, general goals and objectives for major functions and operations of the Office of Inspector General of the United States Postal Service, and how goals and objectives of the Office are to be achieved, including a description of operational processes, skills and technology, and the human, capital, information, and other resources required to meet those goals and objectives. “(B) Specific requirements.— Plans under this paragraph— “(i) shall be prepared by the Inspector General of the United States Postal Service; “(ii) shall each cover a 5-year period (the beginning and ending dates of which shall be specified in each such plan); and “(iii) shall be included, as part of the annual budget required under section 2009 of title 39, United States Code, at least every 3 years. “(C) First submission.— The first plan under this paragraph shall be prepared in time to be included with the annual budget under section 2009 of title 39, United States Code, next due to be submitted after the end of the 6-month period beginning on the date of the appointment of the first Inspector General to be appointed pursuant to the amendments made by this section [amending sections 102, 202, 204, 410, and 1003 of this title, section 5315 of Title 5, Government Organization and Employees, and section 8G of the Inspector General Act of 1978, Pub. L. 95–452, formerly set out in the Appendix to Title 5, and renumbering another section 8G of the Inspector General Act of 1978 as 8H]. “(2) Postal inspection service.— The Chief Postal Inspector shall, with respect to the Postal Inspection Service, prepare a strategic plan similar in content to that required under paragraph (1)(A) with respect to the Office of Inspector General of the United States Postal Service. Such plan shall be prepared in time to be included with the annual budget under section 2009 of such title 39 next due to be submitted after the end of the 30-day period beginning on the date of the enactment of this Act [Sept. 30, 1996].”

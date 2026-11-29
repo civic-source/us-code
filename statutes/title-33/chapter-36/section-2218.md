@@ -3,9 +3,9 @@ title: "Section 2218 - General applicability of cost sharing"
 usc_title: 33
 usc_section: "2218"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 2218"
-generated_at: "2026-11-23T21:26:11.424Z"
+generated_at: "2026-11-29T16:08:06.731Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Unless otherwise specified, the cost sharing provisions of this subchapter shall
 ## Source Credit
 
 *([Pub. L. 99–662, title I, § 108](https://www.govinfo.gov/link/plaw/99/public/662), Nov. 17, 1986, [100 Stat. 4089](https://www.govinfo.gov/link/statute/100/4089).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is Pub. L. 99–662, Nov. 17, 1986, 100 Stat. 4082, known as the Water Resources Development Act of 1986. For complete classification of this Act to the Code, see Short Title note set out under section 2201 of this title and Tables.

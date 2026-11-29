@@ -3,9 +3,9 @@ title: "Section 9 - Authorization of special studies, compilations, and transcri
 usc_title: 29
 usc_section: "9"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 9"
-generated_at: "2026-11-23T21:26:02.159Z"
+generated_at: "2026-11-29T16:07:56.568Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Department of Labor is authorized, within the discretion of the Secretary of
 ## Source Credit
 
 *(Apr. 13, 1934, ch. 118, § 1, [48 Stat. 582](https://www.govinfo.gov/link/statute/48/582); Apr. 11, 1935, ch. 59, [49 Stat. 154](https://www.govinfo.gov/link/statute/49/154); June 15, 1937, ch. 349, [50 Stat. 259](https://www.govinfo.gov/link/statute/50/259); Apr. 15, 1939, ch. 71, [53 Stat. 581](https://www.govinfo.gov/link/statute/53/581).)*
+
+## Notes
+
+Editorial Notes
+Codification This section and sections 9a and 9b of this title comprised sections 1 to 3 of act Apr. 13, 1934. Section 4 of that act provided as follows: “This Act shall cease to be effective one year after the date of its enactment.” The act was temporarily extended by acts Apr. 11, 1935, and June 15, 1937, and was made permanent by act Apr. 15, 1939.

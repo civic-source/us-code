@@ -3,9 +3,9 @@ title: "Section 785 - Foreign ownership; comprehensive review; sources of inform
 usc_title: 15
 usc_section: "785"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 785"
-generated_at: "2026-11-23T21:25:39.764Z"
+generated_at: "2026-11-29T16:07:38.181Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Administrator shall conduct a comprehensive review of foreign ownership of, 
 ## Source Credit
 
 *([Pub. L. 93–275, § 26](https://www.govinfo.gov/link/plaw/93/public/275), May 7, 1974, [88 Stat. 115](https://www.govinfo.gov/link/statute/88/115).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Federal Energy Administration terminated and functions vested by law in Administrator thereof transferred to Secretary of Energy (unless otherwise specifically provided) by sections 7151(a) and 7293 of Title 42, The Public Health and Welfare.

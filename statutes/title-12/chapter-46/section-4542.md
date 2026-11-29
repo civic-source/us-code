@@ -3,9 +3,9 @@ title: "Section 4542 - Housing Price Index"
 usc_title: 12
 usc_section: "4542"
 chapter: 46
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 4542"
-generated_at: "2026-11-23T21:25:37.186Z"
+generated_at: "2026-11-29T16:07:35.932Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Director shall establish and maintain a method of assessing the national ave
 ## Source Credit
 
 *([Pub. L. 102–550, title XIII, § 1322](https://www.govinfo.gov/link/plaw/102/public/550), as added [Pub. L. 110–289, div. A, title I, § 1124(d)](https://www.govinfo.gov/link/plaw/110/public/289), July 30, 2008, [122 Stat. 2693](https://www.govinfo.gov/link/statute/122/2693).)*
+
+## Notes
+
+Editorial Notes
+References in Text The effective date of the Federal Housing Finance Regulatory Reform Act of 2008, referred to in text, probably means the date of enactment of div. A of Pub. L. 110–289, which was approved July 30, 2008.
+Prior Provisions A prior section 4542, Pub. L. 102–550, title XIII, § 1322, Oct. 28, 1992, 106 Stat. 3953, related to the Secretary of Housing and Urban Development’s prior approval authority for new programs, prior to repeal by Pub. L. 110–289, div. A, title I, § 1121(2), July 30, 2008, 122 Stat. 2689.

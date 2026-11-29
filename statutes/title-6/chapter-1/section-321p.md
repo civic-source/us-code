@@ -3,9 +3,9 @@ title: "Section 321p - National planning and education"
 usc_title: 6
 usc_section: "321p"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 321p"
-generated_at: "2026-11-23T21:25:25.781Z"
+generated_at: "2026-11-29T16:07:24.021Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 The Secretary shall, to the extent practicable—
 
-  - **(1)** include in national planning frameworks the threat of an EMP or GMD event; and
-  - **(2)** conduct outreach to educate owners and operators of critical infrastructure, emergency planners, and emergency response providers at all levels of government regarding threats of EMP and GMD.
+- **(1)** include in national planning frameworks the threat of an EMP or GMD event; and
+- **(2)** conduct outreach to educate owners and operators of critical infrastructure, emergency planners, and emergency response providers at all levels of government regarding threats of EMP and GMD.
 
 ## Source Credit
 

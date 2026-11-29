@@ -3,9 +3,9 @@ title: "Section 187 - Nonapplicability to certain persons"
 usc_title: 35
 usc_section: "187"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "35 U.S.C. § 187"
-generated_at: "2026-11-23T21:26:08.616Z"
+generated_at: "2026-11-29T16:08:04.307Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ The prohibitions and penalties of this chapter shall not apply to any officer or
 ## Source Credit
 
 *(July 19, 1952, ch. 950, [66 Stat. 808](https://www.govinfo.gov/link/statute/66/808).)*
+
+## Notes
+
+Historical and Revision Notes Based on Title 35, U.S.C., 1946 ed., § 157 (Feb. 1, 1952, ch. 4, § 7, 66 Stat. 6). Language is changed.

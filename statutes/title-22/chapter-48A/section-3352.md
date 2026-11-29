@@ -3,15 +3,15 @@ title: "Section 3352 - Establishment"
 usc_title: 22
 usc_section: "3352"
 chapter: 48
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 3352"
-generated_at: "2026-11-23T21:25:58.583Z"
+generated_at: "2026-11-29T16:07:53.703Z"
 status: "active"
 ---
 
 # § 3352. Establishment
 
-Subject to section 2321h of this title , the President may establish a regional contingency stockpile for Taiwan that consists of munitions and other appropriate defense articles.
+Subject to section 2321h of this title, the President may establish a regional contingency stockpile for Taiwan that consists of munitions and other appropriate defense articles.
 
 
 ## Source Credit

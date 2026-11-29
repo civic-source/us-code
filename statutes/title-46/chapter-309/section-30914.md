@@ -3,9 +3,9 @@ title: "Section 30914 - Release of privately owned vessel after arrest or attach
 usc_title: 46
 usc_section: "30914"
 chapter: 309
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 30914"
-generated_at: "2026-11-23T21:26:37.166Z"
+generated_at: "2026-11-29T16:08:27.056Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ If a privately owned vessel not in the possession of the United States or a fede
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 30914 | 46 App.:744. | Mar. 9, 1920, ch. 95, § 4 , 41 Stat. 526 . |
+| 30914 | 46 App.:744. | Mar. 9, 1920, ch. 95, § 4, 41 Stat. 526. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ Mar. 9, 1920, ch. 95, § 4
 ## Source Credit
 
 *([Pub. L. 109–304, § 6(c)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1519](https://www.govinfo.gov/link/statute/120/1519).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 30914 46 App.:744. Mar. 9, 1920, ch. 95, § 4, 41 Stat. 526. The words “on a statement” are substituted for “upon the suggestion” as more appropriate.

@@ -3,9 +3,9 @@ title: "Section 348a - Transactions with foreign banks; supervision of Board of 
 usc_title: 12
 usc_section: "348a"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 348a"
-generated_at: "2026-11-23T21:25:36.787Z"
+generated_at: "2026-11-29T16:07:35.437Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Board of Governors of the Federal Reserve System shall exercise special supe
 ## Source Credit
 
 *(Dec. 23, 1913, ch. 6, § 14(g), as added June 16, 1933, ch. 89, § 10, [48 Stat. 181](https://www.govinfo.gov/link/statute/48/181); amended Aug. 23, 1935, ch. 614, title II, § 203(a), [49 Stat. 704](https://www.govinfo.gov/link/statute/49/704).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name Section 203(a) of act Aug. 23, 1935, changed name of Federal Reserve Board to Board of Governors of the Federal Reserve System.

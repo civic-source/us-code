@@ -3,18 +3,18 @@ title: "Section 19194 - Research awards"
 usc_title: 42
 usc_section: "19194"
 chapter: 163
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 19194"
-generated_at: "2026-11-23T21:26:33.877Z"
+generated_at: "2026-11-29T16:08:24.140Z"
 status: "active"
 ---
 
 # § 19194. Research awards
 
-- **(a)** The Director shall make awards, on a competitive basis, to institutions of higher education or nonprofit organizations (or consortia of such institutions or organizations)—
+- **(a)** In general The Director shall make awards, on a competitive basis, to institutions of higher education or nonprofit organizations (or consortia of such institutions or organizations)—
   - **(1)** to expand research efforts to better understand the factors contributing to, and consequences of, sex-based and sexual harassment affecting individuals in the STEM workforce, including students and trainees; and
   - **(2)** to examine approaches to reduce the incidence and negative consequences of such harassment.
-- **(b)** Activities funded by an award under this section may include—
+- **(b)** Use of funds Activities funded by an award under this section may include—
   - **(1)** research on the sex-based and sexual harassment experiences of individuals, including in racial and ethnic minority groups, disabled individuals, foreign nationals, sexual-minority individuals, and others;
   - **(2)** development and assessment of policies, procedures, trainings, and interventions, with respect to sex-based and sexual harassment, conflict management, and ways to foster respectful and inclusive climates;
   - **(3)** research on approaches for remediating the negative impacts and outcomes of such harassment on individuals experiencing such harassment;

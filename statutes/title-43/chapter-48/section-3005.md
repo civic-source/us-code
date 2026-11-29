@@ -3,17 +3,22 @@ title: "Section 3005 - Savings clause"
 usc_title: 43
 usc_section: "3005"
 chapter: 48
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 3005"
-generated_at: "2026-11-23T21:26:19.903Z"
+generated_at: "2026-11-29T16:08:13.862Z"
 status: "active"
 ---
 
 # § 3005. Savings clause
 
-Notwithstanding any other provision of this chapter, the Secretary of the Interior and the Secretary of Agriculture shall continue to manage public lands under the principles of multiple use and sustained yield in accordance with the Federal Land Policy and Management Act of 1976 ( 43 U.S.C. 1701 et seq.) or the Forest and Rangeland Renewable Resources Planning Act of 1974 ( 16 U.S.C. 1600 et seq.), respectively, including for due consideration of mineral and nonrenewable energy-related projects and other nonrenewable energy uses, for the purposes of land use planning, permit processing, and conducting environmental reviews.
+Notwithstanding any other provision of this chapter, the Secretary of the Interior and the Secretary of Agriculture shall continue to manage public lands under the principles of multiple use and sustained yield in accordance with the Federal Land Policy and Management Act of 1976 (43 U.S.C. 1701 et seq.) or the Forest and Rangeland Renewable Resources Planning Act of 1974 (16 U.S.C. 1600 et seq.), respectively, including for due consideration of mineral and nonrenewable energy-related projects and other nonrenewable energy uses, for the purposes of land use planning, permit processing, and conducting environmental reviews.
 
 
 ## Source Credit
 
 *([Pub. L. 116–260, div. Z, title III, § 3106](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 2517](https://www.govinfo.gov/link/statute/134/2517).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this subtitle”, meaning subtitle B (§§ 3101–3106) of title III of div. Z of Pub. L. 116–260, Dec. 27, 2020, 134 Stat. 2513, which is classified principally to this chapter. For complete classification of subtitle B to the Code, see Tables. The Federal Land Policy and Management Act of 1976, referred to in text, is Pub. L. 94–579, Oct. 21, 1976, 90 Stat. 2743, which is classified principally to chapter 35 (§ 1701 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 1701 of this title and Tables. The Forest and Rangeland Renewable Resources Planning Act of 1974, referred to in text, is Pub. L. 93–378, Aug. 17, 1974, 88 Stat. 476, which is classified generally to subchapter I (§ 1600 et seq.) of chapter 36 of Title 16, Conservation. For complete classification of this Act to the Code, see Short Title note set out under section 1600 of Title 16 and Tables.

@@ -3,9 +3,9 @@ title: "Section 12901 - Purpose"
 usc_title: 42
 usc_section: "12901"
 chapter: 131
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 12901"
-generated_at: "2026-11-23T21:26:33.572Z"
+generated_at: "2026-11-29T16:08:23.884Z"
 status: "active"
 ---
 
@@ -14,10 +14,16 @@ status: "active"
 The purpose of this chapter 1 1 See References in Text note below. is to provide States and localities with the resources and incentives to devise long-term comprehensive strategies for meeting the housing needs of persons with acquired immunodeficiency syndrome and families of such persons.
 
 
-Interim regulations
-
-Final regulations
-
 ## Source Credit
 
 *([Pub. L. 101–625, title VIII, § 852](https://www.govinfo.gov/link/plaw/101/public/625), Nov. 28, 1990, [104 Stat. 4375](https://www.govinfo.gov/link/statute/104/4375); [Pub. L. 102–550, title VI, § 606(j)(1)](https://www.govinfo.gov/link/plaw/102/public/550), Oct. 28, 1992, [106 Stat. 3810](https://www.govinfo.gov/link/statute/106/3810).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this title”, and was translated as reading “this subtitle”, meaning subtitle D (§§ 851–863) of title VIII of Pub. L. 101–625, to reflect the probable intent of Congress.
+Amendments 1992—Pub. L. 102–550 inserted before period at end “and families of such persons”.
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 101–625, title VIII, § 851, Nov. 28, 1990, 104 Stat. 4375, provided that: “This subtitle [subtitle D (§§ 851–863) of title VIII of Pub. L. 101–625, enacting this chapter] may be cited as the ‘AIDS Housing Opportunity Act’.”
+Regulations Pub. L. 102–550, title VI, § 606(k), Oct. 28, 1992, 106 Stat. 3811, provided that: “(1) Interim regulations.— Not later than the expiration of the 30-day period beginning on the date of the enactment of this Act [Oct. 28, 1992], the Secretary of Housing and Urban Development shall submit to the Congress a copy of proposed interim regulations implementing subtitle D of title VIII of the Cranston-Gonzalez National Affordable Housing Act [42 U.S.C. 12901 et seq.] (as amended by this section). Not later than the expiration of the 45-day period beginning on the date of the enactment of this Act, but not before the expiration of the 15-day period beginning upon the submission of the proposed interim regulations to the Congress, the Secretary shall publish interim regulations implementing such subtitle (as amended), which shall take effect upon publication. “(2) Final regulations.— Not later than the expiration of the 90-day period beginning upon the publication of interim regulations under paragraph (1), the Secretary shall issue final regulations implementing subtitle D of title VIII of the Cranston-Gonzalez National Affordable Housing Act (as amended by this section) after notice and opportunity for public comment regarding the interim regulations, pursuant to the provisions of section 553 of title 5, United States Code (notwithstanding subsections (a)(2), (b)(B), and (d)(3) of such section). The duration of the period for public comment under such section 553 shall be not less than 60 days, and the final regulations shall take effect upon issuance.”

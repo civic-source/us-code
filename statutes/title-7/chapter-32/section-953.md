@@ -3,9 +3,9 @@ title: "Section 953 - Reports; by whom made; penalties"
 usc_title: 7
 usc_section: "953"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 953"
-generated_at: "2026-11-23T21:25:28.018Z"
+generated_at: "2026-11-29T16:07:26.102Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ It shall be the duty of each warehouseman, broker, cleaner, sheller, dealer, gro
 ## Source Credit
 
 *(June 24, 1936, ch. 745, § 3, [49 Stat. 1899](https://www.govinfo.gov/link/statute/49/1899); May 12, 1938, ch. 199, § 3, [52 Stat. 349](https://www.govinfo.gov/link/statute/52/349); [Pub. L. 85–105, § 3](https://www.govinfo.gov/link/plaw/85/public/105), July 17, 1957, [71 Stat. 306](https://www.govinfo.gov/link/statute/71/306).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1957—Pub. L. 85–105 amended section generally, and, among other changes, divided first sentence into two sentences, substituting “owner other than the original producer of peanuts” for “owner or operator of peanut picking or threshing machines,” and inserted “to give such reports or information” in last sentence. 1938—Act May 12, 1938, among other changes, inserted “crusher, salter, manufacturer of peanut products” after “cooperative association”.

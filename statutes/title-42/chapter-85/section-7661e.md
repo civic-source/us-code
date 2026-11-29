@@ -3,16 +3,16 @@ title: "Section 7661e - Other authorities"
 usc_title: 42
 usc_section: "7661e"
 chapter: 85
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 7661e"
-generated_at: "2026-11-23T21:26:33.160Z"
+generated_at: "2026-11-29T16:08:23.556Z"
 status: "active"
 ---
 
 # § 7661e. Other authorities
 
-- **(a)** Nothing in this subchapter shall prevent a State, or interstate permitting authority, from establishing additional permitting requirements not inconsistent with this chapter.
-- **(b)** The provisions of this subchapter, including provisions regarding schedules for submission and approval or disapproval of permit applications, shall apply to permits implementing the requirements of subchapter IV–A except as modified by that subchapter.
+- **(a)** In general Nothing in this subchapter shall prevent a State, or interstate permitting authority, from establishing additional permitting requirements not inconsistent with this chapter.
+- **(b)** Permits implementing acid rain provisions The provisions of this subchapter, including provisions regarding schedules for submission and approval or disapproval of permit applications, shall apply to permits implementing the requirements of subchapter IV–A except as modified by that subchapter.
 
 ## Source Credit
 

@@ -3,15 +3,15 @@ title: "Section 3705 - NOAA ocean acidification activities"
 usc_title: 33
 usc_section: "3705"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 3705"
-generated_at: "2026-11-23T21:26:11.489Z"
+generated_at: "2026-11-29T16:08:06.825Z"
 status: "active"
 ---
 
 # § 3705. NOAA ocean acidification activities
 
-- **(a)** The Secretary shall establish and maintain an ocean acidification program within the National Oceanic and Atmospheric Administration to conduct research, monitoring, coordination, and other activities consistent with the strategic research and implementation plan developed by the Subcommittee under section 3704 of this title that—
+- **(a)** In general The Secretary shall establish and maintain an ocean acidification program within the National Oceanic and Atmospheric Administration to conduct research, monitoring, coordination, and other activities consistent with the strategic research and implementation plan developed by the Subcommittee under section 3704 of this title that—
   - **(1)** includes—
     - **(A)** interdisciplinary research among the ocean and atmospheric sciences, and coordinated research and activities to improve understanding of ocean acidification and coastal acidification;
     - **(B)** the establishment of a long-term monitoring program of ocean acidification and coastal acidification utilizing existing global and national ocean observing assets, including leveraging, as appropriate, the Integrated Ocean Observing System and the ocean observing assets of other Federal, State, and Tribal agencies, and adding instrumentation and sampling stations as appropriate to the aims of the research program;
@@ -27,23 +27,31 @@ status: "active"
       - **(ii)** how multiple environmental stressors may contribute to and exacerbate ocean and coastal acidification on living marine resources and coastal ecosystems; and
     - **(K)** research to support the development of adaptation and mitigation strategies to address the socioeconomic impacts of ocean and coastal acidification on coastal communities;
   - **(2)** provides grants for critical research, education, and outreach projects that explore and communicate the effects of ocean acidification and coastal acidification on ecosystems and the socioeconomic impacts of increased ocean acidification and coastal acidification that are relevant to the goals and priorities of the strategic research plan;
-  - **(3)** incorporates a competitive merit-based process for awarding grants that may be conducted jointly with other participating agencies or under the National Oceanographic Partnership Program under section 8931 of title 10 ; and
+  - **(3)** incorporates a competitive merit-based process for awarding grants that may be conducted jointly with other participating agencies or under the National Oceanographic Partnership Program under section 8931 of title 10; and
   - **(4)** includes an ongoing mechanism that allows industry members, coastal stakeholders, fishery management councils and commissions, non-Federal resource managers, community acidification networks, indigenous knowledge groups, and scientific experts to provide input on monitoring needs that are necessary to support on the ground management, decision making, and adaptation related to ocean acidification and its impacts.
-- **(b)** In conducting the Program, the Secretary may enter into and perform such contracts, leases, grants, or cooperative agreements as may be necessary to carry out the purposes of this chapter on such terms as the Secretary considers appropriate.
-- **(c)** The National Oceanic and Atmospheric Administration shall serve as the lead Federal agency responsible for coordinating the Federal response to ocean and coastal acidification. The Administration may enter into Memoranda of Understanding to—
+- **(b)** Additional authority In conducting the Program, the Secretary may enter into and perform such contracts, leases, grants, or cooperative agreements as may be necessary to carry out the purposes of this chapter on such terms as the Secretary considers appropriate.
+- **(c)** Relationship to interagency working group The National Oceanic and Atmospheric Administration shall serve as the lead Federal agency responsible for coordinating the Federal response to ocean and coastal acidification. The Administration may enter into Memoranda of Understanding to—
   - **(1)** coordinate monitoring and research efforts among Federal agencies in cooperation with State, local, and Tribal governments and international partners; this may include analysis and synthesis of the results of monitoring and research;
   - **(2)** maintain an Ocean Acidification Information Exchange described under section 3703(b)(5) of this title to allow for information to be electronically accessible, including information—
     - **(A)** on ocean acidification developed through or used by the ocean acidification program described under subsection (a); or
     - **(B)** that would be useful to State governments, local governments, Tribal governments, resource managers, policymakers, researchers, and other stakeholders in mitigating or adapting to the impacts of ocean acidification and coastal acidification; and
   - **(3)** establishing and maintaining the data archive system under subsection (d).
-- **(d)**
-  - **(1)** The Secretary, in coordination with the members of the interagency working group, shall support the long-term stewardship of, and access to, data relating to ocean and coastal acidification through providing the data on a publicly accessible data archive system. To the extent possible, this data archive system shall collect and provide access to ocean and coastal acidification data—
+- **(d)** Data archive system
+  - **(1)** In general The Secretary, in coordination with the members of the interagency working group, shall support the long-term stewardship of, and access to, data relating to ocean and coastal acidification through providing the data on a publicly accessible data archive system. To the extent possible, this data archive system shall collect and provide access to ocean and coastal acidification data—
     - **(A)** from relevant federally funded research;
     - **(B)** provided by a Federal, State, or local government, academic scientist, citizen scientist, or industry organization;
     - **(C)** voluntarily submitted by Tribes or Tribal governments; and
     - **(D)** from existing global or national data assets that are currently maintained within Federal agencies.
-  - **(2)** The Secretary to, the extent possible, shall ensure all such data adheres to data and metadata standards to support the public findability, accessibility, interoperability, and reusability of such data.
+  - **(2)** Data standards The Secretary to, the extent possible, shall ensure all such data adheres to data and metadata standards to support the public findability, accessibility, interoperability, and reusability of such data.
 
 ## Source Credit
 
 *([Pub. L. 111–11, title XII, § 12406](https://www.govinfo.gov/link/plaw/111/public/11), Mar. 30, 2009, [123 Stat. 1440](https://www.govinfo.gov/link/statute/123/1440); [Pub. L. 115–232, div. A, title VIII, § 809(k)(2)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1843](https://www.govinfo.gov/link/statute/132/1843); [Pub. L. 116–271, title I, § 111](https://www.govinfo.gov/link/plaw/116/public/271), Dec. 31, 2020, [134 Stat. 3343](https://www.govinfo.gov/link/statute/134/3343); [Pub. L. 117–167, div. B, title VI, § 10646](https://www.govinfo.gov/link/plaw/117/public/167), Aug. 9, 2022, [136 Stat. 1679](https://www.govinfo.gov/link/statute/136/1679).)*
+
+## Notes
+
+1 So in original. Probably should be followed by a semicolon.
+Editorial Notes
+Amendments 2022—Subsec. (a). Pub. L. 117–167, § 10646(1)(A), inserted “coordination,” after “research, monitoring,” in introductory provisions. Subsec. (a)(1). Pub. L. 117–167, § 10646(1)(D), substituted “acidification and coastal acidification” for “acidification” wherever appearing. Amendment was not executed in subpars. (F), (J), and (K) as added by Pub. L. 117–167, § 10646(1)(B)(v), (viii), to reflect the probable intent of Congress. Subsec. (a)(1)(B). Pub. L. 117–167, § 10646(1)(B)(i), inserted “including leveraging, as appropriate, the Integrated Ocean Observing System and the ocean observing assets of other Federal, State, and Tribal agencies,” after “ocean observing assets,”. Subsec. (a)(1)(C), (D). Pub. L. 117–167, § 10646(1)(B)(iii), added subpars. (C) and (D). Former subpars. (C) and (D) redesignated (E) and (G), respectively. Subsec. (a)(1)(E). Pub. L. 117–167, § 10646(1)(B)(ii), (iv), redesignated subpar. (C) as (E) and substituted “adaptation and mitigation” for “adaptation”. Former subpar. (E) redesignated (H). Subsec. (a)(1)(F). Pub. L. 117–167, § 10646(1)(B)(v), added subpar. (F). Subsec. (a)(1)(G). Pub. L. 117–167, § 10646(1)(B)(ii), redesignated subpar. (D) as (G). Subsec. (a)(1)(H). Pub. L. 117–167, § 10646(1)(B)(ii), (vi), redesignated subpar. (E) as (H), substituted “their respective impacts” for “its impacts”, and struck out “and” at end. Subsec. (a)(1)(I). Pub. L. 117–167, § 10646(1)(B)(vii)(II), which directed the substitution of a semicolon for a period at the end, could not be executed because a semicolon, rather than a period, already appeared at the end. Pub. L. 117–167, § 10646(1)(B)(ii), (vii)(I), redesignated subpar. (F) as (I) and substituted “research, monitoring, and adaptation and mitigation strategies” for “monitoring and impacts research”. Subsec. (a)(1)(J), (K). Pub. L. 117–167, § 10646(1)(B)(viii), added subpars. (J) and (K). Subsec. (a)(2). Pub. L. 117–167, § 10646(1)(D), substituted “acidification and coastal acidification” for “acidification” in two places. Pub. L. 117–167, § 10646(1)(C), substituted “critical research, education, and outreach projects that explore and communicate” for “critical research projects that explore”. Subsecs. (c), (d). Pub. L. 117–167, § 10646(2), added subsecs. (c) and (d). 2020—Subsec. (a)(4). Pub. L. 116–271 added par. (4). 2018—Subsec. (a)(3). Pub. L. 115–232 substituted “section 8931 of title 10” for “section 7901 of title 10”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of Title 10, Armed Forces.

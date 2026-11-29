@@ -1,13 +1,17 @@
 ---
-title: "Section 1740 - Repealed. Pub. L. 89–117, title XI, § 1108(aa) , Aug. 10, 1965 , 79 Stat. 507"
+title: "Section 1740 - Repealed. Pub. L. 89–117, title XI, § 1108(aa), Aug. 10, 1965, 79 Stat. 507"
 usc_title: 12
 usc_section: "1740"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1740"
-generated_at: "2026-11-23T21:25:36.923Z"
+generated_at: "2026-11-29T16:07:35.654Z"
 status: "repealed"
 ---
 
-# § 1740. Repealed. Pub. L. 89–117, title XI, § 1108(aa) , Aug. 10, 1965 , 79 Stat. 507
+# § 1740. Repealed. Pub. L. 89–117, title XI, § 1108(aa), Aug. 10, 1965, 79 Stat. 507
 
+
+## Notes
+
+Section, act June 27, 1934, ch. 847, title VI, § 605, as added Mar. 28, 1941, ch. 31, § 1, 55 Stat. 61; amended May 26, 1942, ch. 319, §§ 9, 14(b), 56 Stat. 303, 305; 1947 Reorg. Plan No. 3, § 3, eff. July 27, 1947, 12 F.R. 4981, 61 Stat. 954; Apr. 20, 1950, ch. 94, title I, § 122, 64 Stat. 59, provided for disposition and investment of surplus money in the War Housing Insurance Fund and for credit and payment of charges and fees.

@@ -3,32 +3,27 @@ title: "Section 2111b - Senior military colleges: Department of Defense internat
 usc_title: 10
 usc_section: "2111b"
 chapter: 103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2111b"
-generated_at: "2026-11-23T21:25:32.554Z"
+generated_at: "2026-11-29T16:07:30.956Z"
 status: "active"
 ---
 
 # § 2111b. Senior military colleges: Department of Defense international student program
 
-- **(a)** The Secretary of Defense shall establish a program to facilitate the enrollment and instruction of persons from foreign countries as international students at the senior military colleges.
-- **(b)** The purposes of the program shall be—
+- **(a)** Program Requirement.— The Secretary of Defense shall establish a program to facilitate the enrollment and instruction of persons from foreign countries as international students at the senior military colleges.
+- **(b)** Purposes.— The purposes of the program shall be—
   - **(1)** to provide a high-quality, cost-effective military-based educational experience for international students in furtherance of the military-to-military program objectives of the Department of Defense; and
   - **(2)** to enhance the educational experience and preparation of future United States military leaders through increased, extended interaction with highly qualified potential foreign military leaders.
-- **(c)** Guidelines for implementation of the program shall be developed in coordination with the senior military colleges.
-- **(d)** The Secretary of Defense shall annually identify to the senior military colleges the international students who, based on criteria established by the Secretary, the Secretary recommends be considered for admission under the program. The Secretary shall identify the recommended international students to the senior military colleges as early as possible each year to enable those colleges to consider them in a timely manner in their respective admissions processes.
-- **(e)** An international student who is admitted to a senior military college under the program under this section is responsible for the cost of instruction at that college. The Secretary of Defense may, from funds available to the Department of Defense other than funds available for financial assistance under section 2107a of this title , provide some or all of the costs of instruction for any such student.
-
-Program Requirement
-
-Purposes
-
-Coordination With the Senior Military Colleges
-
-Recommendations for Admission of Students Under the Program
-
-DOD Financial Support
+- **(c)** Coordination With the Senior Military Colleges.— Guidelines for implementation of the program shall be developed in coordination with the senior military colleges.
+- **(d)** Recommendations for Admission of Students Under the Program.— The Secretary of Defense shall annually identify to the senior military colleges the international students who, based on criteria established by the Secretary, the Secretary recommends be considered for admission under the program. The Secretary shall identify the recommended international students to the senior military colleges as early as possible each year to enable those colleges to consider them in a timely manner in their respective admissions processes.
+- **(e)** DOD Financial Support.— An international student who is admitted to a senior military college under the program under this section is responsible for the cost of instruction at that college. The Secretary of Defense may, from funds available to the Department of Defense other than funds available for financial assistance under section 2107a of this title, provide some or all of the costs of instruction for any such student.
 
 ## Source Credit
 
 *(Added [Pub. L. 106–65, div. A, title V, § 541(a)(1)](https://www.govinfo.gov/link/plaw/106/public/65), Oct. 5, 1999, [113 Stat. 606](https://www.govinfo.gov/link/statute/113/606).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 106–65, div. A, title V, § 541(b), Oct. 5, 1999, 113 Stat. 607, provided that: “The Secretary of Defense shall implement the program under section 2111b of title 10, United States Code, as added by subsection (a), with students entering the senior military colleges after May 1, 2000.”

@@ -3,9 +3,9 @@ title: "Section 1306 - Participation by financial institutions"
 usc_title: 18
 usc_section: "1306"
 chapter: 61
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1306"
-generated_at: "2026-11-23T21:25:44.054Z"
+generated_at: "2026-11-29T16:07:41.178Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Whoever knowingly violates section 5136A 1 1 See References in Text note below. 
 ## Source Credit
 
 *(Added [Pub. L. 90–203, § 5(a)](https://www.govinfo.gov/link/plaw/90/public/203), Dec. 15, 1967, [81 Stat. 611](https://www.govinfo.gov/link/statute/81/611); amended [Pub. L. 101–73, title IX, § 962(b)](https://www.govinfo.gov/link/plaw/101/public/73), Aug. 9, 1989, [103 Stat. 502](https://www.govinfo.gov/link/statute/103/502); [Pub. L. 103–322, title XXXIII, § 330016(1)(H)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 5136A of the Revised Statutes of the United States, referred to in text, was renumbered section 5136B and a new section 5136A was added by Pub. L. 106–102, title I, § 121(a), Nov. 12, 1999, 113 Stat. 1373. Sections 5136A and 5136B of the Revised Statutes are classified to sections 24a and 25a, respectively, of Title 12, Banks and Banking. Section 9A of the Federal Reserve Act, referred to in text, is classified to section 339 of Title 12. Section 20 of the Federal Deposit Insurance Act, referred to in text, is classified to section 1829a of Title 12.
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $1,000”. 1989—Pub. L. 101–73 struck out reference to section 410 of the National Housing Act.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Apr. 1, 1968, see section 6 of Pub. L. 90–203, set out as a note under section 25a of Title 12, Banks and Banking.

@@ -3,17 +3,17 @@ title: "Section 17063 - Energy information for commercial buildings"
 usc_title: 42
 usc_section: "17063"
 chapter: 152
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 17063"
-generated_at: "2026-11-23T21:26:33.760Z"
+generated_at: "2026-11-29T16:08:24.034Z"
 status: "active"
 ---
 
 # § 17063. Energy information for commercial buildings
 
-- **(a)**
-- **(b)**
-  - **(1)** Not later than 2 years after April 30, 2015 , the Secretary of Energy, in collaboration with the Administrator of the Environmental Protection Agency, shall complete a study—
+- **(a)** Omitted
+- **(b)** Study
+  - **(1)** In general Not later than 2 years after April 30, 2015, the Secretary of Energy, in collaboration with the Administrator of the Environmental Protection Agency, shall complete a study—
     - **(A)** on the impact of—
       - **(i)** State and local performance benchmarking and disclosure policies, and any associated building efficiency policies, for commercial and multifamily buildings; and
       - **(ii)** programs and systems in which utilities provide aggregated information regarding whole building energy consumption and usage information to owners of multitenant commercial, residential, and mixed-use buildings;
@@ -29,16 +29,22 @@ status: "active"
       - **(v)** implementation practices, including disclosure methods and phase-in of compliance;
       - **(vi)** the safety and security of benchmarking tools offered by government agencies, and the resiliency of those tools against cyber attacks; and
       - **(vii)** international experiences with regard to building benchmarking and disclosure laws and data aggregation for multitenant buildings.
-  - **(2)** At the conclusion of the study, the Secretary shall submit to the Committee on Energy and Commerce of the House of Representatives and Committee on Energy and Natural Resources of the Senate a report on the results of the study.
-- **(c)**
-  - **(1)** Not later than 18 months after April 30, 2015 , and following opportunity for public notice and comment, the Secretary of Energy, in coordination with other relevant agencies, shall maintain, and if necessary create, a database for the purpose of storing and making available public energy-related information on commercial and multifamily buildings, including—
+  - **(2)** Submission to Congress At the conclusion of the study, the Secretary shall submit to the Committee on Energy and Commerce of the House of Representatives and Committee on Energy and Natural Resources of the Senate a report on the results of the study.
+- **(c)** Creation and maintenance of database
+  - **(1)** In general Not later than 18 months after April 30, 2015, and following opportunity for public notice and comment, the Secretary of Energy, in coordination with other relevant agencies, shall maintain, and if necessary create, a database for the purpose of storing and making available public energy-related information on commercial and multifamily buildings, including—
     - **(A)** data provided under Federal, State, local, and other laws or programs regarding building benchmarking and energy information disclosure;
     - **(B)** information on buildings that have disclosed energy ratings and certifications; and
     - **(C)** energy-related information on buildings provided voluntarily by the owners of the buildings, only in an anonymous form unless the owner provides otherwise.
-  - **(2)** The database maintained pursuant to paragraph (1) shall complement and not duplicate the functions of the Environmental Protection Agency’s Energy Star Portfolio Manager tool.
-- **(d)** The Secretary of Energy shall seek input from stakeholders to maximize the effectiveness of the actions taken under this section.
-- **(e)** Not later than 2 years after April 30, 2015 , and every 2 years thereafter, the Secretary of Energy shall submit to the Committee on Energy and Commerce of the House of Representatives and Committee on Energy and Natural Resources of the Senate a report on the progress made in complying with this section.
+  - **(2)** Complementary programs The database maintained pursuant to paragraph (1) shall complement and not duplicate the functions of the Environmental Protection Agency’s Energy Star Portfolio Manager tool.
+- **(d)** Input from stakeholders The Secretary of Energy shall seek input from stakeholders to maximize the effectiveness of the actions taken under this section.
+- **(e)** Report Not later than 2 years after April 30, 2015, and every 2 years thereafter, the Secretary of Energy shall submit to the Committee on Energy and Commerce of the House of Representatives and Committee on Energy and Natural Resources of the Senate a report on the progress made in complying with this section.
 
 ## Source Credit
 
 *([Pub. L. 114–11, title III, § 301](https://www.govinfo.gov/link/plaw/114/public/11), Apr. 30, 2015, [129 Stat. 189](https://www.govinfo.gov/link/statute/129/189).)*
+
+## Notes
+
+1 So in original. Probably should be “television”.
+Editorial Notes
+Codification Section is comprised of section 301 of Pub. L. 114–11. Subsec. (a) of section 301 of Pub. L. 114–11 amended section 17091 of this title. Section was enacted as part of the Energy Efficiency Improvement Act of 2015, and not as part of the Energy Independence and Security Act of 2007 which comprises this chapter.

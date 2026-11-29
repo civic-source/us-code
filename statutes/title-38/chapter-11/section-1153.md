@@ -3,9 +3,9 @@ title: "Section 1153 - Aggravation"
 usc_title: 38
 usc_section: "1153"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 1153"
-generated_at: "2026-11-23T21:26:16.582Z"
+generated_at: "2026-11-29T16:08:10.702Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ A preexisting injury or disease will be considered to have been aggravated by ac
 ## Source Credit
 
 *([Pub. L. 85–857](https://www.govinfo.gov/link/plaw/85/public/857), Sept. 2, 1958, [72 Stat. 1124](https://www.govinfo.gov/link/statute/72/1124), § 353; renumbered § 1153, [Pub. L. 102–83, § 5(a)](https://www.govinfo.gov/link/plaw/102/public/83), Aug. 6, 1991, [105 Stat. 406](https://www.govinfo.gov/link/statute/105/406); [Pub. L. 116–283, div. A, title IX, § 926(a)(15)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3830](https://www.govinfo.gov/link/statute/134/3830).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Pub. L. 116–283 substituted “air, or space service” for “or air service”. 1991—Pub. L. 102–83 renumbered section 353 of this title as this section.

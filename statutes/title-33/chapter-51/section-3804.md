@@ -3,9 +3,9 @@ title: "Section 3804 - Compliance with international law"
 usc_title: 33
 usc_section: "3804"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 3804"
-generated_at: "2026-11-23T21:26:11.490Z"
+generated_at: "2026-11-29T16:08:06.826Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any action taken under this chapter shall be taken in accordance with treaties t
 ## Source Credit
 
 *([Pub. L. 111–281, title X, § 1014](https://www.govinfo.gov/link/plaw/111/public/281), Oct. 15, 2010, [124 Stat. 3025](https://www.govinfo.gov/link/statute/124/3025).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this title”, meaning title X of Pub. L. 111–281, Oct. 15, 2010, 124 Stat. 3023, which enacted this chapter and repealed chapter 37 (§ 2401 et seq.) of this title. For complete classification of title X to the Code, see Tables.

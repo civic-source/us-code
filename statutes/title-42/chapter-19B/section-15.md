@@ -3,9 +3,9 @@ title: "Section 15 - Protection of United States from liability for damages; exc
 usc_title: 42
 usc_section: "15"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 15"
-generated_at: "2026-11-23T21:26:32.262Z"
+generated_at: "2026-11-29T16:08:22.807Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The requirement in any water resources development project under the jurisdictio
 ## Source Credit
 
 *([Pub. L. 93–251, title I, § 9](https://www.govinfo.gov/link/plaw/93/public/251), Mar. 7, 1974, [88 Stat. 16](https://www.govinfo.gov/link/statute/88/16).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Water Resources Development Act of 1974, and not as part of the Water Resources Planning Act which comprises this chapter.

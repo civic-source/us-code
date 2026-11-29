@@ -3,9 +3,9 @@ title: "Section 357 - Condemnation of lands under laws of States"
 usc_title: 25
 usc_section: "357"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 357"
-generated_at: "2026-11-23T21:25:54.566Z"
+generated_at: "2026-11-29T16:07:50.118Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Lands allotted in severalty to Indians may be condemned for any public purpose u
 ## Source Credit
 
 *(Mar. 3, 1901, ch. 832, § 3, [31 Stat. 1084](https://www.govinfo.gov/link/statute/31/1084).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of the second paragraph of section 3 of act Mar. 3, 1901. The first paragraph of such section 3 is classified to section 319 of this title.

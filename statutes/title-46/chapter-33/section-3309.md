@@ -3,9 +3,9 @@ title: "Section 3309 - Certificate of inspection"
 usc_title: 46
 usc_section: "3309"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 3309"
-generated_at: "2026-11-23T21:26:37.045Z"
+generated_at: "2026-11-29T16:08:26.952Z"
 status: "active"
 ---
 
@@ -30,3 +30,12 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 515](https://www.govinfo.gov/link/statute/97/515); [Pub. L. 98–498, title II, § 211(a)](https://www.govinfo.gov/link/plaw/98/public/498), Oct. 19, 1984, [98 Stat. 2303](https://www.govinfo.gov/link/statute/98/2303); [Pub. L. 104–324, title VI, § 606](https://www.govinfo.gov/link/plaw/104/public/324), Oct. 19, 1996, [110 Stat. 3931](https://www.govinfo.gov/link/statute/110/3931); [Pub. L. 111–281, title V, § 522(c)](https://www.govinfo.gov/link/plaw/111/public/281), Oct. 15, 2010, [124 Stat. 2957](https://www.govinfo.gov/link/statute/124/2957).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 3309 46:390c 46:391a(8) 46:395(d) 46:399 Section 3309 provides for the issuance of a certificate of inspection that attests to the fact that the vessel has been found to be in compliance with the applicable maritime safety laws and regulations. Under this provision the Coast Guard can issue a temporary certificate of inspection upon compliance with the applicable laws or regulations to facilitate the preparation, processing, and forwarding of the regular certificate of inspection to the vessel. A temporary certificate does not imply less than satisfactory compliance.
+Editorial Notes
+Amendments 2010—Subsec. (d). Pub. L. 111–281 added subsec. (d). 1996—Subsec. (c). Pub. L. 104–324 struck out “(but not more than 60 days)” after “30 days” in introductory provisions. 1984—Subsec. (c). Pub. L. 98–498 added subsec. (c).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–498 effective 180 days after Oct. 19, 1984, see section 214 of Pub. L. 98–498, set out as an Effective Date note under section 2306 of this title.
+Effective Date Section effective Apr. 15, 1984, see section 2(g)(1) of Pub. L. 98–89, set out as a note under section 3101 of this title.

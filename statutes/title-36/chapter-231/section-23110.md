@@ -3,9 +3,9 @@ title: "Section 23110 - Service of process"
 usc_title: 36
 usc_section: "23110"
 chapter: 231
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 23110"
-generated_at: "2026-11-23T21:26:13.545Z"
+generated_at: "2026-11-29T16:08:09.332Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The corporation shall have a designated agent in the District of Columbia to rec
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 23110 | 36:4305(b). | July 14, 1964 , Pub. L. 88–372, § 5(b) , 78 Stat. 316 . |
+| 23110 | 36:4305(b). | July 14, 1964, Pub. L. 88–372, § 5(b), 78 Stat. 316. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Pub. L. 88–372, § 5(b)
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1314](https://www.govinfo.gov/link/statute/112/1314).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 23110 36:4305(b). July 14, 1964, Pub. L. 88–372, § 5(b), 78 Stat. 316. The words “at all times” and “authorized” are omitted as unnecessary.

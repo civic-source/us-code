@@ -3,9 +3,9 @@ title: "Section 15 - Inapplicability of the Act of State doctrine"
 usc_title: 9
 usc_section: "15"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "9 U.S.C. § 15"
-generated_at: "2026-11-23T21:25:24.636Z"
+generated_at: "2026-11-29T16:07:22.795Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Enforcement of arbitral agreements, confirmation of arbitral awards, and executi
 ## Source Credit
 
 *(Added [Pub. L. 100–669, § 1](https://www.govinfo.gov/link/plaw/100/public/669), Nov. 16, 1988, [102 Stat. 3969](https://www.govinfo.gov/link/statute/102/3969).)*
+
+## Notes
+
+Editorial Notes
+Codification Another section 15 of this title was renumbered section 16 of this title.

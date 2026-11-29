@@ -3,23 +3,28 @@ title: "Section 6338 - Special allocation procedures"
 usc_title: 20
 usc_section: "6338"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 6338"
-generated_at: "2026-11-23T21:25:47.506Z"
+generated_at: "2026-11-29T16:07:44.623Z"
 status: "active"
 ---
 
 # § 6338. Special allocation procedures
 
-- **(a)**
-  - **(1)** If a State educational agency determines that a local educational agency in the State is unable or unwilling to provide for the special educational needs of children who are living in institutions for neglected children as described in section 6333(c)(1)(B) of this title , the State educational agency shall, if such agency assumes responsibility for the special educational needs of such children, receive the portion of such local educational agency’s allocation under sections 6333, 6334, 6335, and 6337 of this title that is attributable to such children.
-  - **(2)** If the State educational agency does not assume such responsibility, any other State or local public agency that does assume such responsibility shall receive that portion of the local educational agency’s allocation.
-- **(b)** The State educational agency may allocate the amounts of grants under sections 6333, 6334, 6335, and 6337 of this title among the affected local educational agencies—
+- **(a)** Allocations for neglected children
+  - **(1)** In general If a State educational agency determines that a local educational agency in the State is unable or unwilling to provide for the special educational needs of children who are living in institutions for neglected children as described in section 6333(c)(1)(B) of this title, the State educational agency shall, if such agency assumes responsibility for the special educational needs of such children, receive the portion of such local educational agency’s allocation under sections 6333, 6334, 6335, and 6337 of this title that is attributable to such children.
+  - **(2)** Special rule If the State educational agency does not assume such responsibility, any other State or local public agency that does assume such responsibility shall receive that portion of the local educational agency’s allocation.
+- **(b)** Allocations among local educational agencies The State educational agency may allocate the amounts of grants under sections 6333, 6334, 6335, and 6337 of this title among the affected local educational agencies—
   - **(1)** if two or more local educational agencies serve, in whole or in part, the same geographical area;
   - **(2)** if a local educational agency provides free public education for children who reside in the school district of another local educational agency; or
   - **(3)** to reflect the merger, creation, or change of boundaries of one or more local educational agencies.
-- **(c)** If a State educational agency determines that the amount of a grant a local educational agency would receive under sections 6333, 6334, 6335, and 6337 of this title is more than such local educational agency will use, the State educational agency shall make the excess amount available to other local educational agencies in the State that need additional funds in accordance with criteria established by the State educational agency.
+- **(c)** Reallocation If a State educational agency determines that the amount of a grant a local educational agency would receive under sections 6333, 6334, 6335, and 6337 of this title is more than such local educational agency will use, the State educational agency shall make the excess amount available to other local educational agencies in the State that need additional funds in accordance with criteria established by the State educational agency.
 
 ## Source Credit
 
 *([Pub. L. 89–10, title I, § 1126](https://www.govinfo.gov/link/plaw/89/public/10), as added [Pub. L. 107–110, title I, § 101](https://www.govinfo.gov/link/plaw/107/public/110), Jan. 8, 2002, [115 Stat. 1534](https://www.govinfo.gov/link/statute/115/1534).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 6338, Pub. L. 89–10, title I, § 1127, as added Pub. L. 103–382, title I, § 101, Oct. 20, 1994, 108 Stat. 3577, related to carryover and waiver, prior to the general amendment of this subchapter by Pub. L. 107–110. A prior section 1126 of Pub. L. 89–10 was classified to section 6337 of this title, prior to the general amendment of this subchapter by Pub. L. 107–110.

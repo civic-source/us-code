@@ -3,9 +3,9 @@ title: "Section 5304 - Salaries of Representatives, Delegates, and Resident Comm
 usc_title: 2
 usc_section: "5304"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 5304"
-generated_at: "2026-11-23T21:25:21.326Z"
+generated_at: "2026-11-29T16:07:19.922Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The salaries of Representatives in Congress, Delegates from Territories, and Res
 ## Source Credit
 
 *(July 16, 1914, ch. 141, § 1, [38 Stat. 458](https://www.govinfo.gov/link/statute/38/458).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 37 of this title prior to editorial reclassification and renumbering as this section.

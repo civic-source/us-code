@@ -3,9 +3,9 @@ title: "Section 2103 - The excepted service"
 usc_title: 5
 usc_section: "2103"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 2103"
-generated_at: "2026-11-23T21:25:23.119Z"
+generated_at: "2026-11-29T16:07:21.193Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 408](https://www.govinfo.gov/link/statute/80/408); [Pub. L. 95–454, title IV, § 401(c)](https://www.govinfo.gov/link/plaw/95/public/454), Oct. 13, 1978, [92 Stat. 1154](https://www.govinfo.gov/link/statute/92/1154).)*
+
+## Notes
+
+Historical and Revision Notes The section is supplied for convenience. The “excepted service” has come to mean all employees not in the competitive service, for whatever reason.
+Editorial Notes
+Amendments 1978—Subsec. (a). Pub. L. 95–454 inserted reference to Senior Executive Service.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1978 Amendment Amendment by Pub. L. 95–454 effective 9 months after Oct. 13, 1978, and congressional review of provisions of sections 401 through 412 of Pub. L. 95–454, see section 415 of Pub. L. 95–454, set out as an Effective Date note under section 3131 of this title.

@@ -3,19 +3,19 @@ title: "Section 285x - Additional subscription to shares"
 usc_title: 22
 usc_section: "285x"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 285x"
-generated_at: "2026-11-23T21:25:58.359Z"
+generated_at: "2026-11-29T16:07:53.243Z"
 status: "active"
 ---
 
 # § 285x. Additional subscription to shares
 
-- **(a)**
+- **(a)** United States share
   - **(1)** The United States Governor of the Bank is authorized to subscribe on behalf of the United States to one hundred twenty-three thousand three hundred and seventy-five additional shares of the capital stock of the Bank.
   - **(2)** Any subscription to the capital stock of the Bank shall be effective only to such extent or in such amounts as are provided in advance in appropriation Acts.
-- **(b)** In order to pay for the increase in the United States subscription to the Bank provided for in subsection (a), there are authorized to be appropriated, without fiscal year limitation, $1,322,999,476 for payment by the Secretary of the Treasury.
-- **(c)**
+- **(b)** Authorization of appropriations In order to pay for the increase in the United States subscription to the Bank provided for in subsection (a), there are authorized to be appropriated, without fiscal year limitation, $1,322,999,476 for payment by the Secretary of the Treasury.
+- **(c)** Continued membership of Republic of China in Bank
   - **(1)** The Congress hereby finds that—
     - **(A)** the Republic of China (Taiwan) is a charter member in good standing of the Asian Development Bank;
     - **(B)** the Republic of China has grown from a borrower to a lender in the Asian Development Bank; and

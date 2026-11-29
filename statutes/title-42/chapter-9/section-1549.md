@@ -3,9 +3,9 @@ title: "Section 1549 - Laborers and mechanics; wages; preference in employment"
 usc_title: 42
 usc_section: "1549"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1549"
-generated_at: "2026-11-23T21:26:32.088Z"
+generated_at: "2026-11-29T16:08:22.678Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Notwithstanding any other provision of law, the wages of every laborer and mecha
 ## Source Credit
 
 *(Oct. 14, 1940, ch. 862, title III, § 309, formerly § 12, [54 Stat. 1128](https://www.govinfo.gov/link/statute/54/1128); renumbered title III, § 309, June 28, 1941, ch. 260, § 4(b), [55 Stat. 363](https://www.govinfo.gov/link/statute/55/363); amended Jan. 21, 1942, ch. 14, § 9, [56 Stat. 12](https://www.govinfo.gov/link/statute/56/12).)*
+
+## Notes
+
+Editorial Notes
+References in Text Subchapters III and VI of this chapter, referred to in text, were comprised of sections 1531 to 1536 and 1571 to 1576, respectively, of this title and have been omitted from the Code. For further details, see note set out under section 1522 of this title.
+Amendments 1942—Act Jan. 21, 1942, inserted last sentence.

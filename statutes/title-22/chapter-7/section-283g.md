@@ -3,9 +3,9 @@ title: "Section 283g - Status, privileges, and immunities of the United States"
 usc_title: 22
 usc_section: "283g"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 283g"
-generated_at: "2026-11-23T21:25:58.353Z"
+generated_at: "2026-11-29T16:07:53.235Z"
 status: "active"
 ---
 

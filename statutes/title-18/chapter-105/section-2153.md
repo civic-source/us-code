@@ -3,9 +3,9 @@ title: "Section 2153 - Destruction of war material, war premises, or war utiliti
 usc_title: 18
 usc_section: "2153"
 chapter: 105
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 2153"
-generated_at: "2026-11-23T21:25:44.115Z"
+generated_at: "2026-11-29T16:07:41.233Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ status: "active"
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 799](https://www.govinfo.gov/link/statute/62/799); June 30, 1953, ch. 175, § 2, [67 Stat. 133](https://www.govinfo.gov/link/statute/67/133); Sept. 3, 1954, ch. 1261, title I, § 102, [68 Stat. 1217](https://www.govinfo.gov/link/statute/68/1217); [Pub. L. 103–322, title XXXIII, § 330016(1)(L)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on section 102 of title 50, U.S.C., 1940 ed., War and National Defense (Apr. 20, 1918, ch. 59, § 2, 40 Stat. 534). “As herein defined” was deleted as surplusage. The conspiracy provisions are new. Their addition to the section was strongly urged by the Criminal Division of the Department of Justice, considering the gravity of the substantive offense as evidenced by the prescribed punishment therefor. The punishment provisions of the general conspiracy statute, section 371 of this title, are inadequate. Words “upon conviction thereof” were omitted as unnecessary since punishment cannot be imposed until a conviction is secured. Minor changes were made in phraseology.
+Editorial Notes
+Amendments 1994—Subsec. (a). Pub. L. 103–322 substituted “fined under this title” for “fined not more than $10,000”. 1954—Act Sept. 3, 1954, made section applicable in time of national emergency as well as war, and recognized the possibility of bacteriological warfare by making “contamination” a crime. 1953—Subsec. (a). Act June 30, 1953, inserted “or defense activities” after “carrying on the war”.
+Statutory Notes and Related Subsidiaries
+Repeals Act June 30, 1953, ch. 175, § 7, 67 Stat. 134, repealed Joint Res. July 3, 1952, ch. 570, § 1(a)(29), 66 Stat. 333; Joint Res. Mar. 31, 1953, ch. 13, § 1, 67 Stat. 18, formerly cited as credits to this section and also formerly set out as a note under this section.

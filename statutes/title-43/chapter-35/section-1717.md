@@ -3,9 +3,9 @@ title: "Section 1717 - Qualifications of conveyees"
 usc_title: 43
 usc_section: "1717"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 1717"
-generated_at: "2026-11-23T21:26:19.874Z"
+generated_at: "2026-11-29T16:08:13.823Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ No tract of land may be disposed of under this Act, whether by sale, exchange, o
 ## Source Credit
 
 *([Pub. L. 94–579, title II, § 207](https://www.govinfo.gov/link/plaw/94/public/579), Oct. 21, 1976, [90 Stat. 2757](https://www.govinfo.gov/link/statute/90/2757).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is Pub. L. 94–579, Oct. 21, 1976, 90 Stat. 2743, known as the Federal Land Policy and Management Act of 1976. For complete classification of this Act to the Code, see Tables.

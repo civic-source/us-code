@@ -3,9 +3,9 @@ title: "Section 2779 - Transportation to and from certain places of employment"
 usc_title: 14
 usc_section: "2779"
 chapter: 27
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 2779"
-generated_at: "2026-11-23T21:25:35.446Z"
+generated_at: "2026-11-29T16:07:33.947Z"
 status: "active"
 ---
 
@@ -25,3 +25,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 96–376, § 10(a)](https://www.govinfo.gov/link/plaw/96/public/376), Oct. 3, 1980, [94 Stat. 1510](https://www.govinfo.gov/link/statute/94/1510), § 660; amended [Pub. L. 99–145, title XVI, § 1623](https://www.govinfo.gov/link/plaw/99/public/145), Nov. 8, 1985, [99 Stat. 778](https://www.govinfo.gov/link/statute/99/778); [Pub. L. 99–550, § 2(e)](https://www.govinfo.gov/link/plaw/99/public/550), Oct. 27, 1986, [100 Stat. 3070](https://www.govinfo.gov/link/statute/100/3070); renumbered § 2779, [Pub. L. 115–282, title I, § 116(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4226](https://www.govinfo.gov/link/statute/132/4226); [Pub. L. 116–283, div. G, title LVXXXV](https://www.govinfo.gov/link/plaw/116/public/283) [LXXXV], § 8505(a)(46), Jan. 1, 2021, [134 Stat. 4750](https://www.govinfo.gov/link/statute/134/4750).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Subsecs. (a), (b)(3), (c)(2). Pub. L. 116–283 substituted “individuals” for “persons” wherever appearing. 2018—Pub. L. 115–282 renumbered section 660 of this title as this section. 1986—Subsec. (e). Pub. L. 99–550 struck out subsec. (e) which provided that passenger motor vehicles of the United States could be used to provide transportation between the residence and place of work of the Commandant. See section 1344 of Title 31, Money and Finance. 1985—Subsec. (e). Pub. L. 99–145 added subsec. (e).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1985 Amendment Pub. L. 99–145, title XVI, § 1623, Nov. 8, 1985, 99 Stat. 778, provided that the amendment made by that section is effective Oct. 1, 1985.

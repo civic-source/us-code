@@ -3,9 +3,9 @@ title: "Section 515 - Reenlistment after discharge as warrant officer"
 usc_title: 10
 usc_section: "515"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 515"
-generated_at: "2026-11-23T21:25:32.282Z"
+generated_at: "2026-11-29T16:07:30.366Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ A person who has been discharged from a regular component of an armed force unde
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 515 | 10:600d (last 36 words of last sentence). 34:135d (last 36 words of last sentence). 10:600m (last 21 words of 3d sentence). 34:430a (last 21 words of 3d sentence). | May 29, 1954, ch. 249 , §§ 6 (last 36 words of last sentence), 15 (last 21 words of 3d sentence), 68 Stat. 159 , 164. |
+| 515 | 10:600d (last 36 words of last sentence). 34:135d (last 36 words of last sentence). 10:600m (last 21 words of 3d sentence). 34:430a (last 21 words of 3d sentence). | May 29, 1954, ch. 249, §§ 6 (last 36 words of last sentence), 15 (last 21 words of 3d sentence), 68 Stat. 159, 164. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ May 29, 1954, ch. 249
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 19.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 515 10:600d (last 36 words of last sentence). 34:135d (last 36 words of last sentence). 10:600m (last 21 words of 3d sentence). 34:430a (last 21 words of 3d sentence). May 29, 1954, ch. 249, §§ 6 (last 36 words of last sentence), 15 (last 21 words of 3d sentence), 68 Stat. 159, 164. The first 20 words are inserted for clarity. The word “request” is substituted for the word “application”.

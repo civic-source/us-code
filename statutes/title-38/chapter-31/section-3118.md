@@ -3,9 +3,9 @@ title: "Section 3118 - Personnel training, development, and qualifications"
 usc_title: 38
 usc_section: "3118"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 3118"
-generated_at: "2026-11-23T21:26:16.729Z"
+generated_at: "2026-11-29T16:08:10.897Z"
 status: "active"
 ---
 
@@ -18,3 +18,12 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 96–466, title I, § 101(a)](https://www.govinfo.gov/link/plaw/96/public/466), Oct. 17, 1980, [94 Stat. 2184](https://www.govinfo.gov/link/statute/94/2184), § 1518; amended [Pub. L. 101–237, title IV, § 423(b)(1)](https://www.govinfo.gov/link/plaw/101/public/237), Dec. 18, 1989, [103 Stat. 2092](https://www.govinfo.gov/link/statute/103/2092); renumbered § 3118 and amended [Pub. L. 102–83, § 5(a)](https://www.govinfo.gov/link/plaw/102/public/83), (c)(1), Aug. 6, 1991, [105 Stat. 406](https://www.govinfo.gov/link/statute/105/406); [Pub. L. 104–275, title I, § 101(f)(2)(C)](https://www.govinfo.gov/link/plaw/104/public/275), Oct. 9, 1996, [110 Stat. 3325](https://www.govinfo.gov/link/statute/110/3325).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Rehabilitation Act of 1973 (29 U.S.C. ch. 16), referred to in subsec. (c), is Pub. L. 93–112, Sept. 26, 1973, 87 Stat. 355, which is classified generally to chapter 16 (§ 701 et seq.) of Title 29, Labor. For complete classification of this Act to the Code, see Short Title note set out under section 701 of Title 29 and Tables.
+Prior Provisions Prior section 3118 was renumbered section 5318 of this title.
+Amendments 1996—Subsec. (c). Pub. L. 104–275 substituted “3106(f)” for “3106(e)”. 1991—Pub. L. 102–83, § 5(a), renumbered section 1518 of this title as this section. Subsec. (c). Pub. L. 102–83, § 5(c)(1), substituted “3106(e)” for “1506(e)”. 1989—Pub. L. 101–237 substituted “Secretary” and “Department of Veterans Affairs” for “Administrator” and “Veterans’ Administration”, respectively, wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1980, see section 802(a)(2) of Pub. L. 96–466, set out as a note under section 3100 of this title.

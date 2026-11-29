@@ -3,15 +3,15 @@ title: "Section 2155 - Liability of banks; United States not liable"
 usc_title: 12
 usc_section: "2155"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 2155"
-generated_at: "2026-11-23T21:25:37.058Z"
+generated_at: "2026-11-29T16:07:35.822Z"
 status: "active"
 ---
 
 # § 2155. Liability of banks; United States not liable
 
-- **(a)**
+- **(a)** Joint and several liability of banks
   - **(1)** Each bank of the System shall be fully liable on notes, bonds, debentures, or other obligations issued by it individually, and shall be liable for the interest payments on long-term notes, bonds, debentures, or other obligations issued by other banks operating under the same subchapter of this chapter.
   - **(2)**
     - **(A)** Each bank shall also be primarily liable for the portion of any issue of consolidated or System-wide obligations made on its behalf and be jointly and severally liable for the payment of any additional sums as called upon by the Farm Credit Administration in order to make payments of interest or principal which any bank primarily liable therefor shall be unable to make.
@@ -20,10 +20,18 @@ status: "active"
     - **(D)** If the Farm Credit Administration makes any such call and the available collateral of all such banks does not fully satisfy the liability necessitating such calls, such calls shall be made on all nondefaulting banks in proportion to each such bank’s remaining assets.
     - **(E)** Any System bank that, pursuant to a call by the Farm Credit Administration, makes a payment of principal or interest to the holder of any consolidated or System-wide obligation issued on behalf of another System bank shall be subrogated to all rights of the holder against such other bank to the extent of such payment.
     - **(F)** On making such a call with respect to obligations issued on behalf of a System bank, the Farm Credit Administration shall appoint a receiver for the bank, which shall expeditiously liquidate or otherwise wind up the affairs of the bank.
-- **(b)** Each bank participating in an issue shall by appropriate resolution undertake such responsibility as provided in subsection (a), and in the case of consolidated or System-wide obligations shall authorize the execution of such long-term notes, bonds, debentures, or other obligations on its behalf. When a consolidated or System-wide issue is approved, the notes, bonds, debentures, or other obligations shall be executed and the banks shall be liable thereon as provided herein.
-- **(c)** The United States shall not be liable or assume any liability directly or indirectly thereon.
-- **(d)** Beginning 5 years after January 6, 1988 , the Farm Credit Administration shall not call on any System institution to satisfy the liability of the institution on any joint, consolidated, or System-wide obligation participated in by the institution or with respect to which the institution is primarily, or jointly and severally, liable, before the Farm Credit Insurance Fund is exhausted, even if the Fund is only able to make a partial payment because of insufficient amounts in the Fund.
+- **(b)** Resolutions as to liability; execution of obligations Each bank participating in an issue shall by appropriate resolution undertake such responsibility as provided in subsection (a), and in the case of consolidated or System-wide obligations shall authorize the execution of such long-term notes, bonds, debentures, or other obligations on its behalf. When a consolidated or System-wide issue is approved, the notes, bonds, debentures, or other obligations shall be executed and the banks shall be liable thereon as provided herein.
+- **(c)** United States liability The United States shall not be liable or assume any liability directly or indirectly thereon.
+- **(d)** Insurance Fund called on before invoking joint and several liability Beginning 5 years after January 6, 1988, the Farm Credit Administration shall not call on any System institution to satisfy the liability of the institution on any joint, consolidated, or System-wide obligation participated in by the institution or with respect to which the institution is primarily, or jointly and severally, liable, before the Farm Credit Insurance Fund is exhausted, even if the Fund is only able to make a partial payment because of insufficient amounts in the Fund.
 
 ## Source Credit
 
 *([Pub. L. 92–181, title IV, § 4](https://www.govinfo.gov/link/plaw/92/public/181).4, Dec. 10, 1971, [85 Stat. 611](https://www.govinfo.gov/link/statute/85/611); [Pub. L. 99–205, title I, § 101(4)](https://www.govinfo.gov/link/plaw/99/public/205), title II, § 205(f)(2), Dec. 23, 1985, [99 Stat. 1679](https://www.govinfo.gov/link/statute/99/1679), 1706; [Pub. L. 100–233, title II, § 207(c)](https://www.govinfo.gov/link/plaw/100/public/233), title III, § 303, Jan. 6, 1988, [101 Stat. 1608](https://www.govinfo.gov/link/statute/101/1608), 1620; [Pub. L. 100–399, title III, § 303](https://www.govinfo.gov/link/plaw/100/public/399), Aug. 17, 1988, [102 Stat. 995](https://www.govinfo.gov/link/statute/102/995).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1988—Subsec. (a). Pub. L. 100–233, § 303(a), amended subsec. (a) generally. Prior to amendment, subsec. (a) read as follows: “Each bank of the System shall be fully liable on notes, bonds, debentures, or other obligations issued by it individually, and shall be liable for the interest payments on long-term notes, bonds, debentures, or other obligations issued by other banks operating under the same subchapter of this chapter. Each bank shall also be primarily liable for the portion of any issue of consolidated or System-wide obligations made on its behalf and be jointly and severally liable for the payment of any additional sums as called upon by the Farm Credit Administration in order to make payments of interest or principal which any bank primarily liable therefor shall be unable to make. Such calls shall be made first upon the other banks operating under the same subchapter of this chapter as the defaulting bank, and second upon banks operating under other subchapters of this chapter, taking into consideration the capital, surplus, bonds, debentures, or other obligations which each may have outstanding at the time of such assessment.” Subsec. (c). Pub. L. 100–233, § 207(c), redesignated subsec. (d) as (c), and struck out former subsec. (c) which provided that for purposes of this part, the term “bank” included the Capital Corporation. Subsec. (d). Pub. L. 100–399 redesignated subsec. (e) as (d). Pub. L. 100–233, § 207(c), redesignated subsec. (d) as (c). Subsec. (e). Pub. L. 100–399 redesignated subsec. (e) as (d). Pub. L. 100–233, § 303(b), added subsec. (e). 1985—Subsec. (b). Pub. L. 99–205, § 205(f)(2), substituted “execution of” for “Governor to execute” in first sentence and struck out “by the Governor” after “shall be executed” in second sentence. Subsecs. (c), (d). Pub. L. 99–205, § 101(4), added subsec. (c) and redesignated former subsec. (c) as (d).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1988 Amendment Amendment by Pub. L. 100–399 effective as if enacted immediately after enactment of Pub. L. 100–233, which was approved Jan. 6, 1988, see section 1001(a) of Pub. L. 100–399, set out as a note under section 2002 of this title.
+Effective Date of 1985 Amendment Amendment by Pub. L. 99–205 effective thirty days after Dec. 23, 1985, see section 401 of Pub. L. 99–205, set out as a note under section 2001 of this title.

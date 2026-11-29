@@ -3,9 +3,9 @@ title: "Section 3122 - Banks and trust companies as depositaries"
 usc_title: 31
 usc_section: "3122"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 3122"
-generated_at: "2026-11-23T21:26:10.566Z"
+generated_at: "2026-11-29T16:08:04.940Z"
 status: "active"
 ---
 
@@ -16,9 +16,9 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 3122(a) | 31:753(d)(last sentence related to 31:771). | Sept. 24, 1917, ch. 56 , 40 Stat. 288 , § 18(d)(last sentence related to § 8); added Mar. 3, 1919, ch. 100, § 1 , 40 Stat. 1309 . |
-|  | 31:771. | Sept. 24, 1917, ch. 56, § 8 , 40 Stat. 291 ; restated Apr. 4, 1918, ch. 44, § 5 , 40 Stat. 504 ; Jan. 30, 1934, ch. 6, § 14(a)(2) , 48 Stat. 343 ; Aug. 27, 1949, ch. 517, § 7(b) , 63 Stat. 668 ; Sept. 21, 1966 , Pub. L. 89–597, § 2(d) , 80 Stat. 824 . |
-| 3122(b) | 31:772. | July 9, 1918, ch. 142, § 4 , 40 Stat. 845 . |
+| 3122(a) | 31:753(d)(last sentence related to 31:771). | Sept. 24, 1917, ch. 56, 40 Stat. 288, § 18(d)(last sentence related to § 8); added Mar. 3, 1919, ch. 100, § 1, 40 Stat. 1309. |
+|  | 31:771. | Sept. 24, 1917, ch. 56, § 8, 40 Stat. 291; restated Apr. 4, 1918, ch. 44, § 5, 40 Stat. 504; Jan. 30, 1934, ch. 6, § 14(a)(2), 48 Stat. 343; Aug. 27, 1949, ch. 517, § 7(b), 63 Stat. 668; Sept. 21, 1966, Pub. L. 89–597, § 2(d), 80 Stat. 824. |
+| 3122(b) | 31:772. | July 9, 1918, ch. 142, § 4, 40 Stat. 845. |
 
 
 Historical and Revision Notes
@@ -64,3 +64,7 @@ July 9, 1918, ch. 142, § 4
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 945](https://www.govinfo.gov/link/statute/96/945).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 3122(a) 31:753(d)(last sentence related to 31:771). Sept. 24, 1917, ch. 56, 40 Stat. 288, § 18(d)(last sentence related to § 8); added Mar. 3, 1919, ch. 100, § 1, 40 Stat. 1309. 31:771. Sept. 24, 1917, ch. 56, § 8, 40 Stat. 291; restated Apr. 4, 1918, ch. 44, § 5, 40 Stat. 504; Jan. 30, 1934, ch. 6, § 14(a)(2), 48 Stat. 343; Aug. 27, 1949, ch. 517, § 7(b), 63 Stat. 668; Sept. 21, 1966, Pub. L. 89–597, § 2(d), 80 Stat. 824. 3122(b) 31:772. July 9, 1918, ch. 142, § 4, 40 Stat. 845. In the section, the words “war-savings certificates” are omitted because the authority to issue them was ended by section 2(b)(3) of the Public Debt Act of 1941 (ch. 7, 55 Stat. 7). In subsection (a), the words “in his discretion” are omitted as surplus. The word “obligation” is substituted for “bonds and certificates of indebtedness, Treasury bills” for consistency and to eliminate unnecessary words. The words “and arising from the payment of internal revenue taxes” are omitted as superseded by 26:6302(c). The word “conditions” is substituted for “terms and conditions” because it is inclusive. The words “upon and” are omitted as surplus. In subsection (b), the words “The Secretary may designate a bank or trust company that is a depositary under subsection (a) of this section” are substituted for “Any incorporated bank or trust company designated as a depositary by the Secretary of the Treasury under the authority conferred by section 771 of this title, which gives security for such deposits as, and to amounts, by him prescribed, may, upon and subject to such terms and conditions as the Secretary of the Treasury may prescribe, act” to eliminate unnecessary words.

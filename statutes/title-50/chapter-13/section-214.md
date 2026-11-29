@@ -1,13 +1,17 @@
 ---
-title: "Section 214 - Repealed. Aug. 10, 1956, ch. 1041, § 53 , 70A Stat. 641"
+title: "Section 214 - Repealed. Aug. 10, 1956, ch. 1041, § 53, 70A Stat. 641"
 usc_title: 50
 usc_section: "214"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 214"
-generated_at: "2026-11-23T21:26:38.901Z"
+generated_at: "2026-11-29T16:08:28.734Z"
 status: "repealed"
 ---
 
-# § 214. Repealed. Aug. 10, 1956, ch. 1041, § 53 , 70A Stat. 641
+# § 214. Repealed. Aug. 10, 1956, ch. 1041, § 53, 70A Stat. 641
 
+
+## Notes
+
+Section, R.S. § 5310, provided that property taken on inland waters of the United States was not a maritime prize. See section 7651 of Title 10, Armed Forces.

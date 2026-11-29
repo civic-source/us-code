@@ -3,9 +3,9 @@ title: "Section 2229 - Travel and per diem expenses of temporary or seasonal emp
 usc_title: 7
 usc_section: "2229"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2229"
-generated_at: "2026-11-23T21:25:28.286Z"
+generated_at: "2026-11-29T16:07:26.411Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Under such regulations as may be prescribed by the Secretary of Agriculture, fun
 ## Source Credit
 
 *(Aug. 3, 1956, ch. 950, § 12, [70 Stat. 1034](https://www.govinfo.gov/link/statute/70/1034).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 541e of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 6, 1966, 80 Stat. 378. “Subchapter I of chapter 57 of title 5” substituted in text for “the Travel Expense Act of 1949” on authority of Pub. L. 89–554, § 7(b), Sept. 6, 1966, 80 Stat. 631, the first section of which enacted Title 5, Government Organization and Employees.

@@ -3,16 +3,16 @@ title: "Section 12251 - Authority to make grants"
 usc_title: 34
 usc_section: "12251"
 chapter: 121
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 12251"
-generated_at: "2026-11-23T21:26:09.734Z"
+generated_at: "2026-11-29T16:08:05.685Z"
 status: "active"
 ---
 
 # § 12251. Authority to make grants
 
-- **(a)** The Attorney General may make grants, on a competitive basis, to States to carry out in accordance with this part family unity demonstration projects that enable eligible offenders to live in community correctional facilities with their children.
-- **(b)** For the purpose of making grants under subsection (a), the Attorney General shall give preference to a State that includes in the application required by section 12252 of this title assurances that if the State receives a grant—
+- **(a)** General authority The Attorney General may make grants, on a competitive basis, to States to carry out in accordance with this part family unity demonstration projects that enable eligible offenders to live in community correctional facilities with their children.
+- **(b)** Preferences For the purpose of making grants under subsection (a), the Attorney General shall give preference to a State that includes in the application required by section 12252 of this title assurances that if the State receives a grant—
   - **(1)** both the State corrections agency and the State health and human services agency will participate substantially in, and cooperate closely in all aspects of, the development and operation of the family unity demonstration project for which such a grant is requested;
   - **(2)** boards made up of community members, including residents, local businesses, corrections officials, former prisoners, child development professionals, educators, and maternal and child health professionals will be established to advise the State regarding the operation of such project;
   - **(3)** the State has in effect a policy that provides for the placement of all prisoners, whenever possible, in correctional facilities for which they qualify that are located closest to their respective family homes;
@@ -24,8 +24,13 @@ status: "active"
     - **(C)** review applications by prisoners in the sequence in which the State receives such applications; and
     - **(D)** not more than 50 days after reviewing such applications approve or disapprove the application; and
   - **(7)** for the purposes of selecting eligible offenders to participate in such project, the State has authorized State courts to sentence an eligible offender directly to a community correctional facility, provided that the court gives assurances that the offender would have otherwise served a term of imprisonment.
-- **(c)** The Attorney General shall make grants under subsection (a) on a competitive basis, based on such criteria as the Attorney General shall issue by rule and taking into account the preferences described in subsection (b).
+- **(c)** Selection of grantees The Attorney General shall make grants under subsection (a) on a competitive basis, based on such criteria as the Attorney General shall issue by rule and taking into account the preferences described in subsection (b).
 
 ## Source Credit
 
 *([Pub. L. 103–322, title III, § 31911](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 1894](https://www.govinfo.gov/link/statute/108/1894).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 13891 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

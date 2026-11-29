@@ -3,9 +3,9 @@ title: "Section 4710 - Collection and compilation of information"
 usc_title: 12
 usc_section: "4710"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 4710"
-generated_at: "2026-11-23T21:25:37.213Z"
+generated_at: "2026-11-29T16:07:35.951Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 The Fund shall—
 
-  - **(1)** collect and compile information pertinent to community development financial institutions that will assist in creating, developing, expanding, and preserving such institutions; and
-  - **(2)** make such information available to promote the purposes of this subchapter.
+- **(1)** collect and compile information pertinent to community development financial institutions that will assist in creating, developing, expanding, and preserving such institutions; and
+- **(2)** make such information available to promote the purposes of this subchapter.
 
 ## Source Credit
 

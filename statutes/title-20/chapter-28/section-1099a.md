@@ -3,22 +3,27 @@ title: "Section 1099a - State responsibilities"
 usc_title: 20
 usc_section: "1099a"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1099a"
-generated_at: "2026-11-23T21:25:47.223Z"
+generated_at: "2026-11-29T16:07:44.408Z"
 status: "active"
 ---
 
 # § 1099a. State responsibilities
 
-- **(a)** As part of the integrity program authorized by this part, each State, through one State agency or several State agencies selected by the State, shall—
+- **(a)** State responsibilities As part of the integrity program authorized by this part, each State, through one State agency or several State agencies selected by the State, shall—
   - **(1)** furnish the Secretary, upon request, information with respect to the process for licensing or other authorization for institutions of higher education to operate within the State;
   - **(2)** notify the Secretary promptly whenever the State revokes a license or other authority to operate an institution of higher education; and
   - **(3)** notify the Secretary promptly whenever the State has credible evidence that an institution of higher education within the State—
     - **(A)** has committed fraud in the administration of the student assistance programs authorized by this subchapter; or
     - **(B)** has substantially violated a provision of this subchapter.
-- **(b)** Each institution of higher education shall provide evidence to the Secretary that the institution has authority to operate within a State at the time the institution is certified under subpart 3 of this part.
+- **(b)** Institutional responsibility Each institution of higher education shall provide evidence to the Secretary that the institution has authority to operate within a State at the time the institution is certified under subpart 3 of this part.
 
 ## Source Credit
 
 *([Pub. L. 89–329, title IV, § 495](https://www.govinfo.gov/link/plaw/89/public/329), as added [Pub. L. 105–244, title IV, § 491(2)](https://www.govinfo.gov/link/plaw/105/public/244), Oct. 7, 1998, [112 Stat. 1758](https://www.govinfo.gov/link/statute/112/1758).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Prior sections 1099a to 1099a–3 were omitted in the general amendment of this subpart by Pub. L. 105–244. Section 1099a, Pub. L. 89–329, title IV, § 494, as added Pub. L. 102–325, title IV, § 499, July 23, 1992, 106 Stat. 635, authorized State postsecondary review program. Section 1099a–1, Pub. L. 89–329, title IV, § 494A, as added Pub. L. 102–325, title IV, § 499, July 23, 1992, 106 Stat. 635, related to State postsecondary review entity agreements. Section 1099a–2, Pub. L. 89–329, title IV, § 494B, as added Pub. L. 102–325, title IV, § 499, July 23, 1992, 106 Stat. 637, related to Federal reimbursement of State postsecondary review costs. Section 1099a–3, Pub. L. 89–329, title IV, § 494C, as added Pub. L. 102–325, title IV, § 499, July 23, 1992, 106 Stat. 637; amended Pub. L. 103–208, § 2(i)(1), (2), Dec. 20, 1993, 107 Stat. 2478, related to functions of State review entities.

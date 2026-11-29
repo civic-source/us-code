@@ -3,9 +3,9 @@ title: "Section 629 - Federal Judicial Center Foundation"
 usc_title: 28
 usc_section: "629"
 chapter: 42
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 629"
-generated_at: "2026-11-23T21:26:01.068Z"
+generated_at: "2026-11-29T16:07:57.668Z"
 status: "active"
 ---
 
@@ -21,3 +21,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 100–702, title III, § 301(a)](https://www.govinfo.gov/link/plaw/100/public/702), Nov. 19, 1988, [102 Stat. 4646](https://www.govinfo.gov/link/statute/102/4646).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 629, added Pub. L. 90–219, title I, § 101, Dec. 20, 1967, 81 Stat. 667, related to organization provisions for the Board, prior to repeal by Pub. L. 95–598, title II, § 230(1), Nov. 6, 1978, 92 Stat. 2665, effective Nov. 6, 1978.

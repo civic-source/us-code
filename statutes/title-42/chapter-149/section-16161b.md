@@ -3,18 +3,18 @@ title: "Section 16161b - National clean hydrogen strategy and roadmap"
 usc_title: 42
 usc_section: "16161b"
 chapter: 149
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 16161b"
-generated_at: "2026-11-23T21:26:33.702Z"
+generated_at: "2026-11-29T16:08:23.978Z"
 status: "active"
 ---
 
 # § 16161b. National clean hydrogen strategy and roadmap
 
-- **(a)**
-  - **(1)** In carrying out the programs established under sections 16154 and 16161a of this title, the Secretary, in consultation with the heads of relevant offices of the Department, shall develop a technologically and economically feasible national strategy and roadmap to facilitate widescale production, processing, delivery, storage, and use of clean hydrogen.
-  - **(2)** The national clean hydrogen strategy and roadmap developed under paragraph (1) shall focus on—
-    - **(A)** establishing a standard of hydrogen production that achieves the standard developed under section 16166(a) of this title , including interim goals towards meeting that standard;
+- **(a)** Development
+  - **(1)** In general In carrying out the programs established under sections 16154 and 16161a of this title, the Secretary, in consultation with the heads of relevant offices of the Department, shall develop a technologically and economically feasible national strategy and roadmap to facilitate widescale production, processing, delivery, storage, and use of clean hydrogen.
+  - **(2)** Inclusions The national clean hydrogen strategy and roadmap developed under paragraph (1) shall focus on—
+    - **(A)** establishing a standard of hydrogen production that achieves the standard developed under section 16166(a) of this title, including interim goals towards meeting that standard;
     - **(B)**
       - **(i)** clean hydrogen production and use from natural gas, coal, renewable energy sources, nuclear energy, and biomass; and
       - **(ii)** identifying potential barriers, pathways, and opportunities, including Federal policy needs, to transition to a clean hydrogen economy;
@@ -32,10 +32,17 @@ status: "active"
     - **(G)** prioritizing activities that improve the ability of the Department to develop tools to model, analyze, and optimize single-input, multiple-output integrated hybrid energy systems and multiple-input, multiple-output integrated hybrid energy systems that maximize efficiency in providing hydrogen, high-value heat, electricity, and chemical synthesis services;
     - **(H)** identifying the appropriate points of interaction between and among Federal agencies involved in the production, processing, delivery, storage, and use of clean hydrogen and clarifying the responsibilities of those Federal agencies, and potential regulatory obstacles and recommendations for modifications, in order to support the deployment of clean hydrogen; and
     - **(I)** identifying geographic zones or regions in which clean hydrogen technologies could efficiently and economically be introduced in order to transition existing infrastructure to rely on clean hydrogen, in support of decarbonizing all relevant sectors of the economy.
-- **(b)**
-  - **(1)** Not later than 180 days after November 15, 2021 , the Secretary shall submit to Congress the clean hydrogen strategy and roadmap developed under subsection (a).
-  - **(2)** The Secretary shall submit to Congress updates to the clean hydrogen strategy and roadmap under paragraph (1) not less frequently than once every 3 years after the date on which the Secretary initially submits the report and roadmap.
+- **(b)** Reports to Congress
+  - **(1)** In general Not later than 180 days after November 15, 2021, the Secretary shall submit to Congress the clean hydrogen strategy and roadmap developed under subsection (a).
+  - **(2)** Updates The Secretary shall submit to Congress updates to the clean hydrogen strategy and roadmap under paragraph (1) not less frequently than once every 3 years after the date on which the Secretary initially submits the report and roadmap.
 
 ## Source Credit
 
 *([Pub. L. 109–58, title VIII, § 814](https://www.govinfo.gov/link/plaw/109/public/58), as added [Pub. L. 117–58, div. D, title III, § 40314(2)](https://www.govinfo.gov/link/plaw/117/public/58), Nov. 15, 2021, [135 Stat. 1010](https://www.govinfo.gov/link/statute/135/1010).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 814 of Pub. L. 109–58 was renumbered section 819 and is classified to section 16163 of this title.
+Statutory Notes and Related Subsidiaries
+Wage Rate Requirements For provisions relating to rates of wages to be paid to laborers and mechanics on projects for construction, alteration, or repair work funded under div. D or an amendment by div. D of Pub. L. 117–58, including authority of Secretary of Labor, see section 18851 of this title.

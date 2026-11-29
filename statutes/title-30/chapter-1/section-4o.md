@@ -3,11 +3,16 @@ title: "Section 4o - Transferred"
 usc_title: 30
 usc_section: "4o"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 4o"
-generated_at: "2026-11-23T21:26:00.359Z"
+generated_at: "2026-11-29T16:07:55.759Z"
 status: "transferred"
 ---
 
 # §§ 4f to 4o. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Sections 4f to 4o were transferred to sections 451 to 460, respectively, of this title, and subsequently repealed by Pub. L. 91–173, title V, § 509, Dec. 30, 1969, 83 Stat. 803.

@@ -3,19 +3,27 @@ title: "Section 1403 - Miscellaneous provisions"
 usc_title: 26
 usc_section: "1403"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 1403"
-generated_at: "2026-11-23T21:26:06.511Z"
+generated_at: "2026-11-29T16:08:02.037Z"
 status: "active"
 ---
 
 # § 1403. Miscellaneous provisions
 
-- **(a)** This chapter may be cited as the “Self-Employment Contributions Act of 1954”.
-- **(b)**
+- **(a)** Title of chapter This chapter may be cited as the “Self-Employment Contributions Act of 1954”.
+- **(b)** Cross references
   - **(1)** For provisions relating to returns, see section 6017.
   - **(2)** For provisions relating to collection of taxes in Virgin Islands, Guam, American Samoa, and Puerto Rico, see section 7651.
 
 ## Source Credit
 
 *(Aug. 16, 1954, ch. 736, 68A Stat. 355; [Pub. L. 86–778, title I, § 103(m)](https://www.govinfo.gov/link/plaw/86/public/778), Sept. 13, 1960, [74 Stat. 938](https://www.govinfo.gov/link/statute/74/938); [Pub. L. 89–368, title I, § 102(b)(6)](https://www.govinfo.gov/link/plaw/89/public/368), Mar. 15, 1966, [80 Stat. 64](https://www.govinfo.gov/link/statute/80/64); [Pub. L. 98–369, div. A, title IV, § 412(b)(2)](https://www.govinfo.gov/link/plaw/98/public/369), July 18, 1984, [98 Stat. 792](https://www.govinfo.gov/link/statute/98/792).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1984—Subsec. (b)(3). Pub. L. 98–369 struck out par. (3) referring to section 6015 for provisions relating to declarations of estimated tax on self-employment income. 1966—Subsec. (b)(3). Pub. L. 89–368 added par. (3). 1960—Subsec. (b)(2). Pub. L. 86–778 included Guam and American Samoa.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–369 applicable with respect to taxable years beginning after Dec. 31, 1984, see section 414(a)(1) of Pub. L. 98–369, set out as a note under section 6654 of this title.
+Effective Date of 1966 Amendment Amendment by Pub. L. 89–368 applicable with respect to taxable years beginning after December 31, 1966, see section 102(d) of Pub. L. 89–368, set out as a note under section 6654 of this title.

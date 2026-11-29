@@ -1,13 +1,17 @@
 ---
-title: "Section 3371 - Repealed. Pub. L. 105–332, § 6(b)(1) , Oct. 31, 1998 , 112 Stat. 3128"
+title: "Section 3371 - Repealed. Pub. L. 105–332, § 6(b)(1), Oct. 31, 1998, 112 Stat. 3128"
 usc_title: 25
 usc_section: "3371"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 3371"
-generated_at: "2026-11-23T21:25:54.690Z"
+generated_at: "2026-11-29T16:07:50.300Z"
 status: "repealed"
 ---
 
-# § 3371. Repealed. Pub. L. 105–332, § 6(b)(1) , Oct. 31, 1998 , 112 Stat. 3128
+# § 3371. Repealed. Pub. L. 105–332, § 6(b)(1), Oct. 31, 1998, 112 Stat. 3128
 
+
+## Notes
+
+Section, Pub. L. 102–325, title XIII, § 1371, July 23, 1992, 106 Stat. 815; Pub. L. 105–244, title I, § 102(a)(8)(D), Oct. 7, 1998, 112 Stat. 1619, related to American Indian teacher training.

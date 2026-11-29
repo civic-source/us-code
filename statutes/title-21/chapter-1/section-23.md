@@ -3,9 +3,9 @@ title: "Section 23 - Penalties"
 usc_title: 21
 usc_section: "23"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 23"
-generated_at: "2026-11-23T21:25:55.947Z"
+generated_at: "2026-11-29T16:07:51.114Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any person, firm or corporation, or association who shall knowingly pack or caus
 ## Source Credit
 
 *(Aug. 3, 1912, ch. 273, § 6, [37 Stat. 251](https://www.govinfo.gov/link/statute/37/251).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is also set out as section 233 of Title 15, Commerce and Trade.

@@ -3,26 +3,22 @@ title: "Section 56105 - Forfeiture procedure"
 usc_title: 46
 usc_section: "56105"
 chapter: 561
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 56105"
-generated_at: "2026-11-23T21:26:37.315Z"
+generated_at: "2026-11-29T16:08:27.177Z"
 status: "active"
 ---
 
 # § 56105. Forfeiture procedure
 
-- **(a)** A forfeiture under this chapter may be enforced in the same way as a forfeiture under the laws on the collection of duties. However, such a forfeiture may be remitted without seizure of the vessel.
-- **(b)** In a proceeding under this chapter to enforce a forfeiture, a prior criminal conviction of a person for a violation of this chapter with respect to the subject matter of the forfeiture is prima facie evidence of the violation against the person convicted.
+- **(a)** In General.— A forfeiture under this chapter may be enforced in the same way as a forfeiture under the laws on the collection of duties. However, such a forfeiture may be remitted without seizure of the vessel.
+- **(b)** Prior Convictions.— In a proceeding under this chapter to enforce a forfeiture, a prior criminal conviction of a person for a violation of this chapter with respect to the subject matter of the forfeiture is prima facie evidence of the violation against the person convicted.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 56105(a) | 46 App.:836. | Sept. 7, 1916, ch. 451, § 38 , as added July 15, 1918, ch. 152, § 4 , 40 Stat. 902 ; Pub. L. 101–225, title III, § 304(b) , Dec. 12, 1989 , 103 Stat. 1924 . |
-| 56105(b) | 46 App.:837. | Sept. 7, 1916, ch. 451, § 39 , as added July 15, 1918, ch. 152, § 4 , 40 Stat. 902 . |
+| 56105(a) | 46 App.:836. | Sept. 7, 1916, ch. 451, § 38, as added July 15, 1918, ch. 152, § 4, 40 Stat. 902; Pub. L. 101–225, title III, § 304(b), Dec. 12, 1989, 103 Stat. 1924. |
+| 56105(b) | 46 App.:837. | Sept. 7, 1916, ch. 451, § 39, as added July 15, 1918, ch. 152, § 4, 40 Stat. 902. |
 
-
-In General
-
-Prior Convictions
 
 Historical and Revision Notes
 
@@ -51,3 +47,7 @@ July 15, 1918, ch. 152, § 4
 ## Source Credit
 
 *([Pub. L. 109–304, § 8(c)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1654](https://www.govinfo.gov/link/statute/120/1654).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 56105(a) 46 App.:836. Sept. 7, 1916, ch. 451, § 38, as added July 15, 1918, ch. 152, § 4, 40 Stat. 902; Pub. L. 101–225, title III, § 304(b), Dec. 12, 1989, 103 Stat. 1924. 56105(b) 46 App.:837. Sept. 7, 1916, ch. 451, § 39, as added July 15, 1918, ch. 152, § 4, 40 Stat. 902.

@@ -3,9 +3,9 @@ title: "Section 26 - Calumet River, Cook County, Illinois, old channel"
 usc_title: 33
 usc_section: "26"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 26"
-generated_at: "2026-11-23T21:26:11.280Z"
+generated_at: "2026-11-29T16:08:06.491Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The portion of the old channel of the Calumet River in the northwest quarter of 
 ## Source Credit
 
 *(Apr. 21, 1904, ch. 1409, [33 Stat. 239](https://www.govinfo.gov/link/statute/33/239), 240; Feb. 27, 1915, ch. 68, [38 Stat. 817](https://www.govinfo.gov/link/statute/38/817).)*
+
+## Notes
+
+Editorial Notes
+References in Text Act of Congress approved July 5, 1884, referred to in text, is act July 5, 1884, ch. 229, 23 Stat. 143, which provided in part for the appropriation of $50,000 for the continuing improvement of the Calumet River, provided that no part of such appropriation be expended until the right of way should have been conveyed to the United States, free from expense, and the United States released from liability to adjacent property owners, to the satisfaction of the Secretary of War.

@@ -3,9 +3,9 @@ title: "Section 24 - Duties of marshals"
 usc_title: 50
 usc_section: "24"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 24"
-generated_at: "2026-11-23T21:26:38.891Z"
+generated_at: "2026-11-29T16:08:28.697Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ When an alien enemy is required by the President, or by order of any court, judg
 ## Source Credit
 
 *(R.S. § 4070.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 4070 derived from act July 6, 1798, ch. 66, § 3, 1 Stat. 578.

@@ -3,21 +3,25 @@ title: "Section 14003 - Reserve active-status lists: position of officers on the
 usc_title: 10
 usc_section: "14003"
 chapter: 1401
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 14003"
-generated_at: "2026-11-23T21:25:33.056Z"
+generated_at: "2026-11-29T16:07:31.888Z"
 status: "active"
 ---
 
 # § 14003. Reserve active-status lists: position of officers on the list
 
-- **(a)** Officers shall be carried on the reserve active-status list of the armed force of which they are members in the order of seniority of the grade in which they are serving in an active status. Officers serving in the same grade shall be carried in the order of their rank in that grade.
-- **(b)** An officer whose position on the reserve active-status list results from service under a temporary appointment or in a grade held by reason of assignment to a position has, when that appointment or assignment ends, the grade and position on that list that the officer would have held if the officer had not received that appointment or assignment.
-
-Position on List
-
-Effect on Position Held by Reason of Temporary Appointment or Assignment
+- **(a)** Position on List.— Officers shall be carried on the reserve active-status list of the armed force of which they are members in the order of seniority of the grade in which they are serving in an active status. Officers serving in the same grade shall be carried in the order of their rank in that grade.
+- **(b)** Effect on Position Held by Reason of Temporary Appointment or Assignment.— An officer whose position on the reserve active-status list results from service under a temporary appointment or in a grade held by reason of assignment to a position has, when that appointment or assignment ends, the grade and position on that list that the officer would have held if the officer had not received that appointment or assignment.
 
 ## Source Credit
 
 *(Added [Pub. L. 103–337, div. A, title XVI, § 1611](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2923](https://www.govinfo.gov/link/statute/108/2923); amended [Pub. L. 104–106, div. A, title XV, § 1501(b)(22)](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 497](https://www.govinfo.gov/link/statute/110/497).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1996—Pub. L. 104–106 inserted “lists” in section catchline.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–106 effective as if included in the Reserve Officer Personnel Management Act, title XVI of Pub. L. 103–337, as enacted on Oct. 5, 1994, see section 1501(f)(3) of Pub. L. 104–106, set out as a note under section 113 of this title.
+Effective Date Section effective Oct. 1, 1996, see section 1691(b)(1) of Pub. L. 103–337, set out as a note under section 10001 of this title.

@@ -3,22 +3,22 @@ title: "Section 1111 - Data exchange standardization for improved interoperabili
 usc_title: 42
 usc_section: "1111"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1111"
-generated_at: "2026-11-23T21:26:31.222Z"
+generated_at: "2026-11-29T16:08:21.897Z"
 status: "active"
 ---
 
 # § 1111. Data exchange standardization for improved interoperability
 
-- **(a)**
+- **(a)** Data exchange standards
   - **(1)** The Secretary of Labor, in consultation with an interagency work group which shall be established by the Office of Management and Budget, and considering State and employer perspectives, shall, by rule, designate a data exchange standard for any category of information required under subchapter III, subchapter XII, or this subchapter.
   - **(2)** Data exchange standards designated under paragraph (1) shall, to the extent practicable, be nonproprietary and interoperable.
   - **(3)** In designating data exchange standards under this subsection, the Secretary of Labor shall, to the extent practicable, incorporate—
     - **(A)** interoperable standards developed and maintained by an international voluntary consensus standards body, as defined by the Office of Management and Budget, such as the International Organization for Standardization;
     - **(B)** interoperable standards developed and maintained by intergovernmental partnerships, such as the National Information Exchange Model; and
     - **(C)** interoperable standards developed and maintained by Federal entities with authority over contracting and financial assistance, such as the Federal Acquisition Regulations Council.
-- **(b)**
+- **(b)** Data exchange standards for reporting
   - **(1)** The Secretary of Labor, in consultation with an interagency work group established by the Office of Management and Budget, and considering State and employer perspectives, shall, by rule, designate data exchange standards to govern the reporting required under subchapter III, subchapter XII, or this subchapter.
   - **(2)** The data exchange standards required by paragraph (1) shall, to the extent practicable—
     - **(A)** incorporate a widely accepted, nonproprietary, searchable, computer-readable format;
@@ -26,10 +26,11 @@ status: "active"
     - **(C)** be capable of being continually upgraded as necessary.
   - **(3)** In designating reporting standards under this subsection, the Secretary of Labor shall, to the extent practicable, incorporate existing nonproprietary standards, such as the eXtensible Markup Language.
 
-Data exchange standards
-
-Data reporting standards
-
 ## Source Credit
 
 *(Aug. 14, 1935, ch. 531, title IX, § 911, as added [Pub. L. 112–96, title II, § 2104(a)](https://www.govinfo.gov/link/plaw/112/public/96), Feb. 22, 2012, [126 Stat. 161](https://www.govinfo.gov/link/statute/126/161).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date; Regulations Pub. L. 112–96, title II, § 2104(b), Feb. 22, 2012, 126 Stat. 162, provided that: “(1) Data exchange standards.— The Secretary of Labor shall issue a proposed rule under section 911(a)(1) of the Social Security Act [42 U.S.C. 1111(a)(1)] (as added by subsection (a)) within 12 months after the date of the enactment of this section [Feb. 22, 2012], and shall issue a final rule under such section 911(a)(1), after public comment, within 24 months after such date of enactment. “(2) Data reporting standards.— The reporting standards required under section 911(b)(1) of such Act [42 U.S.C. 1111(b)(1)] (as so added) shall become effective with respect to reports required in the first reporting period, after the effective date of the final rule referred to in paragraph (1) of this subsection, for which the authority for data collection and reporting is established or renewed under the Paperwork Reduction Act [44 U.S.C. 3501 et seq.].”

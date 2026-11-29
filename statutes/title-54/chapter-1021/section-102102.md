@@ -3,65 +3,43 @@ title: "Section 102102 - Authority of Secretary to enter into lease for building
 usc_title: 54
 usc_section: "102102"
 chapter: 1021
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "54 U.S.C. § 102102"
-generated_at: "2026-11-23T21:26:42.777Z"
+generated_at: "2026-11-29T16:08:33.083Z"
 status: "active"
 ---
 
 # § 102102. Authority of Secretary to enter into lease for buildings and associated property
 
-- **(a)** To facilitate the administration of the System, the Secretary, under such terms and conditions as the Secretary may consider advisable, and except as provided in subsection (b) and subject to subsection (c), may enter into a lease with any person or government entity for the use of buildings and associated property administered by the Secretary as part of the System.
-- **(b)** The Secretary may not use a lease under subsection (a) to authorize the lessee to engage in activities that are subject to authorization by the Secretary through a concession contract, commercial use authorization, or similar instrument.
-- **(c)** Buildings and associated property leased under subsection (a)—
+- **(a)** In General.— To facilitate the administration of the System, the Secretary, under such terms and conditions as the Secretary may consider advisable, and except as provided in subsection (b) and subject to subsection (c), may enter into a lease with any person or government entity for the use of buildings and associated property administered by the Secretary as part of the System.
+- **(b)** Prohibited Activities.— The Secretary may not use a lease under subsection (a) to authorize the lessee to engage in activities that are subject to authorization by the Secretary through a concession contract, commercial use authorization, or similar instrument.
+- **(c)** Use.— Buildings and associated property leased under subsection (a)—
   - **(1)** shall be used for an activity that is consistent with the purposes established by law for the System unit in which the building is located;
   - **(2)** shall not result in degradation of the purposes and values of the System unit; and
   - **(3)** shall be compatible with Service programs.
-- **(d)**
-  - **(1)** With respect to a lease under subsection (a)—
+- **(d)** Rental Amounts.—
+  - **(1)** In general.— With respect to a lease under subsection (a)—
     - **(A)** payment of fair market value rental shall be required; and
     - **(B)** section 1302 of title 40 shall not apply.
-  - **(2)** The Secretary may adjust the rental amount as appropriate to take into account any amounts to be expended by the lessee for preservation, maintenance, restoration, improvement, or repair and related expenses.
-- **(e)**
-  - **(1)** Rental payments under a lease under subsection (a) shall be deposited in a special account in the Treasury.
-  - **(2)** Amounts in the special account shall be available until expended, without further appropriation, for infrastructure needs at System units, including—
+  - **(2)** Adjustment.— The Secretary may adjust the rental amount as appropriate to take into account any amounts to be expended by the lessee for preservation, maintenance, restoration, improvement, or repair and related expenses.
+- **(e)** Special Account.—
+  - **(1)** Deposits.— Rental payments under a lease under subsection (a) shall be deposited in a special account in the Treasury.
+  - **(2)** Availability.— Amounts in the special account shall be available until expended, without further appropriation, for infrastructure needs at System units, including—
     - **(A)** facility refurbishment;
     - **(B)** repair and replacement;
     - **(C)** infrastructure projects associated with System unit resource protection; and
     - **(D)** direct maintenance of the leased buildings and associated property.
-  - **(3)** The Secretary shall develop procedures for the use of the special account that ensure accountability and demonstrated results consistent with this section and sections 100101(b), 100502, 100507, 100751(b), 100754, 100901(b) and (c), 100906(a) and (d), 101302(b)(1) and (c) to (e), 101306, 101702(b) and (c), 101901, 102701, and 102702 of this title.
-- **(f)** The Secretary shall prescribe regulations implementing this section that include provisions to encourage and facilitate competition in the leasing process and provide for timely and adequate public comment.
+  - **(3)** Accountability and results.— The Secretary shall develop procedures for the use of the special account that ensure accountability and demonstrated results consistent with this section and sections 100101(b), 100502, 100507, 100751(b), 100754, 100901(b) and (c), 100906(a) and (d), 101302(b)(1) and (c) to (e), 101306, 101702(b) and (c), 101901, 102701, and 102702 of this title.
+- **(f)** Regulations.— The Secretary shall prescribe regulations implementing this section that include provisions to encourage and facilitate competition in the leasing process and provide for timely and adequate public comment.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 102102(a) | 16 U.S.C. 1a–2 (matter before (a)). | Pub. L. 91–383, § 3 (matter before (a)), Aug. 18, 1970 , 84 Stat. 826 . |
-|  | 16 U.S.C. 1a–2(k)(1) . | Pub. L. 91–383, § 3(k) , as added Pub. L. 105–391, title VIII, § 802(a) , Nov. 13, 1998 , 112 Stat. 3522 . |
+| 102102(a) | 16 U.S.C. 1a–2 (matter before (a)). | Pub. L. 91–383, § 3 (matter before (a)), Aug. 18, 1970, 84 Stat. 826. |
+|  | 16 U.S.C. 1a–2(k)(1). | Pub. L. 91–383, § 3(k), as added Pub. L. 105–391, title VIII, § 802(a), Nov. 13, 1998, 112 Stat. 3522. |
 | 102102(b) through (d) | 16 U.S.C. 1a–2(k)(2) through (4)(B). |  |
-| 102102(e) | 16 U.S.C. 1a–2(k)(5) . |  |
-| 102102(f) | 16 U.S.C. 1a–2(k)(4)(C) . |  |
+| 102102(e) | 16 U.S.C. 1a–2(k)(5). |  |
+| 102102(f) | 16 U.S.C. 1a–2(k)(4)(C). |  |
 
-
-In General
-
-Prohibited Activities
-
-Use
-
-Rental Amounts.—
-
-In general
-
-Adjustment
-
-Special Account.—
-
-Deposits
-
-Availability
-
-Accountability and results
-
-Regulations
 
 Historical and Revision Notes
 
@@ -98,3 +76,7 @@ Nov. 13, 1998
 ## Source Credit
 
 *([Pub. L. 113–287, § 3](https://www.govinfo.gov/link/plaw/113/public/287), Dec. 19, 2014, [128 Stat. 3152](https://www.govinfo.gov/link/statute/128/3152).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 102102(a) 16 U.S.C. 1a–2 (matter before (a)). Pub. L. 91–383, § 3 (matter before (a)), Aug. 18, 1970, 84 Stat. 826. 16 U.S.C. 1a–2(k)(1). Pub. L. 91–383, § 3(k), as added Pub. L. 105–391, title VIII, § 802(a), Nov. 13, 1998, 112 Stat. 3522. 102102(b) through (d) 16 U.S.C. 1a–2(k)(2) through (4)(B). 102102(e) 16 U.S.C. 1a–2(k)(5). 102102(f) 16 U.S.C. 1a–2(k)(4)(C).

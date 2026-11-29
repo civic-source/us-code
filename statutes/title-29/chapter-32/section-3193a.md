@@ -3,9 +3,9 @@ title: "Section 3193a - Transfer of administration of Job Corps program to Emplo
 usc_title: 29
 usc_section: "3193a"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 3193a"
-generated_at: "2026-11-23T21:26:02.341Z"
+generated_at: "2026-11-29T16:07:56.898Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary of Labor shall submit to the Committees on Appropriations of the H
 ## Source Credit
 
 *([Pub. L. 111–117, div. D, title I, § 108](https://www.govinfo.gov/link/plaw/111/public/117), Dec. 16, 2009, [123 Stat. 3238](https://www.govinfo.gov/link/statute/123/3238).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text The Workforce Investment Act of 1998, referred to in text, is Pub. L. 105–220, Aug. 7, 1998, 112 Stat. 936, and was repealed by Pub. L. 113–128, title V, §§ 506, 511(a), July 22, 2014, 128 Stat. 1703, 1705, effective July 1, 2015. Title I–C of the Act probably means subtitle C of title I of Pub. L. 105–220, which was classified generally to subchapter III (former § 2881 et seq.) of former chapter 30 of this title. Pursuant to section 3361(a) of this title, references to a provision of the Workforce Investment Act of 1998 are deemed to refer to the corresponding provision of the Workforce Innovation and Opportunity Act, Pub. L. 113–128, July 22, 2014, 128 Stat. 1425, effective July 1, 2015. For complete classification of the Workforce Investment Act of 1998 to the Code, see Tables. For complete classification of the Workforce Innovation and Opportunity Act to the Code, see Short Title note set out under section 3101 of this title and Tables. Section 2883a of this title, referred to in text, was omitted from the Code pursuant to this section.
+Codification Section was enacted as part of the Department of Labor Appropriations Act, 2010, and also as part of the Departments of Labor, Health and Human Services, and Education, and Related Agencies Appropriations Act, 2010, and the Consolidated Appropriations Act, 2010, and not as part of title I of the Workforce Innovation and Opportunity Act which comprises this subchapter. Section was formerly classified to section 2883b of this title.

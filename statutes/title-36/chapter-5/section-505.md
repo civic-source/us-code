@@ -3,9 +3,9 @@ title: "Section 505 - Extension of wires along parade routes"
 usc_title: 36
 usc_section: "505"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 505"
-generated_at: "2026-11-23T21:26:13.482Z"
+generated_at: "2026-11-29T16:08:09.279Z"
 status: "active"
 ---
 
@@ -16,8 +16,8 @@ The Mayor of the District of Columbia, the Secretary of the Interior, and the In
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 505 | 36:727. | Aug. 6, 1956, ch. 974, § 7 , 70 Stat. 1050 . |
-|  | 36:730. | Aug. 6, 1956, ch. 974, § 10 , as added Jan. 30, 1968 , Pub. L. 90–251, § 4 , 82 Stat. 4 . |
+| 505 | 36:727. | Aug. 6, 1956, ch. 974, § 7, 70 Stat. 1050. |
+|  | 36:730. | Aug. 6, 1956, ch. 974, § 10, as added Jan. 30, 1968, Pub. L. 90–251, § 4, 82 Stat. 4. |
 
 
 Historical and Revision Notes
@@ -39,3 +39,7 @@ Pub. L. 90–251, § 4
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1265](https://www.govinfo.gov/link/statute/112/1265).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 505 36:727. Aug. 6, 1956, ch. 974, § 7, 70 Stat. 1050. 36:730. Aug. 6, 1956, ch. 974, § 10, as added Jan. 30, 1968, Pub. L. 90–251, § 4, 82 Stat. 4. The words “communications companies” are substituted for “telegraph, telephone, radio-broadcasting, and television companies” to eliminate unnecessary words.

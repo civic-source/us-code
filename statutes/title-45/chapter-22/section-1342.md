@@ -3,17 +3,22 @@ title: "Section 1342 - Exemption from liability"
 usc_title: 45
 usc_section: "1342"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "45 U.S.C. § 1342"
-generated_at: "2026-11-23T21:26:19.243Z"
+generated_at: "2026-11-29T16:08:14.444Z"
 status: "active"
 ---
 
 # § 1342. Exemption from liability
 
-- **(a)** No person referred to in section 726(f)(8)(C)(i), (ii), or (iii) of this title shall be liable, for money damages or otherwise, to any party if, with respect to the subject matter of the action, suit, or proceeding, such person was fulfilling a duty, in connection with any action taken under this subchapter, which such person in good faith reasonably believed to be required by law or vested in such person.
-- **(b)** This section shall not apply to claims arising out of the Securities Act of 1933 [ 15 U.S.C. 77a et seq.], the Securities Exchange Act of 1934 [ 15 U.S.C. 78a et seq.], or the Constitution or laws of any State, territory, or possession of the United States relating to transactions in securities, which claims are in connection with a public offering under section 1312 of this title .
+- **(a)** In general No person referred to in section 726(f)(8)(C)(i), (ii), or (iii) of this title shall be liable, for money damages or otherwise, to any party if, with respect to the subject matter of the action, suit, or proceeding, such person was fulfilling a duty, in connection with any action taken under this subchapter, which such person in good faith reasonably believed to be required by law or vested in such person.
+- **(b)** Exception This section shall not apply to claims arising out of the Securities Act of 1933 [15 U.S.C. 77a et seq.], the Securities Exchange Act of 1934 [15 U.S.C. 78a et seq.], or the Constitution or laws of any State, territory, or possession of the United States relating to transactions in securities, which claims are in connection with a public offering under section 1312 of this title.
 
 ## Source Credit
 
 *([Pub. L. 99–509, title IV, § 4034](https://www.govinfo.gov/link/plaw/99/public/509), Oct. 21, 1986, [100 Stat. 1909](https://www.govinfo.gov/link/statute/100/1909).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Securities Act of 1933, referred to in subsec. (b), is act May 27, 1933, ch. 38, title I, 48 Stat. 74, which is classified generally to subchapter I (§ 77a et seq.) of chapter 2A of Title 15, Commerce and Trade. For complete classification of this Act to the Code, see section 77a of Title 15 and Tables. The Securities Exchange Act of 1934, referred to in subsec. (b), is act June 6, 1934, ch. 404, 48 Stat. 881, which is classified principally to chapter 2B (§ 78a et seq.) of Title 15. For complete classification of this Act to the Code, see section 78a of Title 15 and Tables.

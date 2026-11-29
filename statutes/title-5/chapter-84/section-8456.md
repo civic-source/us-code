@@ -3,9 +3,9 @@ title: "Section 8456 - Military reserve technicians"
 usc_title: 5
 usc_section: "8456"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8456"
-generated_at: "2026-11-23T21:25:23.431Z"
+generated_at: "2026-11-29T16:07:21.585Z"
 status: "active"
 ---
 
@@ -30,3 +30,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 99–335, title I, § 101(a)](https://www.govinfo.gov/link/plaw/99/public/335), June 6, 1986, [100 Stat. 570](https://www.govinfo.gov/link/statute/100/570), § 8457; amended [Pub. L. 99–556, title I, § 118](https://www.govinfo.gov/link/plaw/99/public/556), Oct. 27, 1986, [100 Stat. 3134](https://www.govinfo.gov/link/statute/100/3134); renumbered § 8456, [Pub. L. 100–238, title I, § 124(b)(1)(B)](https://www.govinfo.gov/link/plaw/100/public/238), Jan. 8, 1988, [101 Stat. 1756](https://www.govinfo.gov/link/statute/101/1756); [Pub. L. 103–337, div. A, title XVI, § 1677(a)(4)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 3019](https://www.govinfo.gov/link/statute/108/3019).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 8456, added Pub. L. 99–355, title I, § 101(a), June 6, 1986, 100 Stat. 569, related to relationship between annuity and workers’ compensation, prior to repeal by Pub. L. 100–238, title I, § 124(b)(1)(A), Jan. 8, 1988, 101 Stat. 1756. See section 8464a of this title.
+Amendments 1994—Subsec. (a)(1)(A). Pub. L. 103–337 substituted “section 10101” for “section 261(a)”. 1988—Pub. L. 100–238 renumbered section 8457 of this title as this section. 1986—Subsec. (a)(1)(C), (D), (2)(A), (B). Pub. L. 99–556 substituted “subsection (b)” for “subsection (c)”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–337 effective Dec. 1, 1994, except as otherwise provided, see section 1691 of Pub. L. 103–337, set out as an Effective Date note under section 10001 of Title 10, Armed Forces.

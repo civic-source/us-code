@@ -3,9 +3,9 @@ title: "Section 1 - Definitions"
 usc_title: 16
 usc_section: "1"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1"
-generated_at: "2026-11-23T21:25:51.684Z"
+generated_at: "2026-11-29T16:07:46.920Z"
 status: "active"
 ---
 
@@ -13,20 +13,26 @@ status: "active"
 
 In this subchapter:
 
-  - **(1)** The term “Administrative Unit” means a national forest or national grassland.
-  - **(2)** The term “outfitter or guide” means an individual, organization, or business who provides outfitting or guiding services, as defined in section 251.51 of title 36, Code of Federal Regulations.
-  - **(3)** The term “partner” means a non-Federal entity that engages in a partnership.
-  - **(4)** The term “partnership” means arrangements between the Department of Agriculture or the Forest Service and a non-Federal entity that are voluntary, mutually beneficial, and entered into for the purpose of mutually agreed-upon objectives.
-  - **(5)** The term “priority area” means a well-defined region on National Forest System land selected by the Secretary under section 583k–3(a) of this title .
-  - **(6)** The term “Secretary” means the Secretary of Agriculture.
-  - **(7)** The term “strategy” means the National Forest System Trails Volunteer and Partnership Strategy authorized by section 583k–2(a) of this title .
-  - **(8)** The term “trail maintenance” means any activity to maintain the usability and sustainability of trails within the National Forest System, including—
-    - **(A)** ensuring trails are passable by the users for which they are managed;
-    - **(B)** preventing environmental damage resulting from trail deterioration;
-    - **(C)** protecting public safety; and
-    - **(D)** averting future deferred maintenance costs.
-  - **(9)** The term “volunteer” means an individual whose services are accepted by the Secretary without compensation under the Volunteers in the National Forests Act of 1972 ( 16 U.S.C. 558a et seq.). 1 1 See References in Text note below.
+- **(1)** Administrative Unit The term “Administrative Unit” means a national forest or national grassland.
+- **(2)** Outfitter or guide The term “outfitter or guide” means an individual, organization, or business who provides outfitting or guiding services, as defined in section 251.51 of title 36, Code of Federal Regulations.
+- **(3)** Partner The term “partner” means a non-Federal entity that engages in a partnership.
+- **(4)** Partnership The term “partnership” means arrangements between the Department of Agriculture or the Forest Service and a non-Federal entity that are voluntary, mutually beneficial, and entered into for the purpose of mutually agreed-upon objectives.
+- **(5)** Priority area The term “priority area” means a well-defined region on National Forest System land selected by the Secretary under section 583k–3(a) of this title.
+- **(6)** Secretary The term “Secretary” means the Secretary of Agriculture.
+- **(7)** Strategy The term “strategy” means the National Forest System Trails Volunteer and Partnership Strategy authorized by section 583k–2(a) of this title.
+- **(8)** Trail maintenance The term “trail maintenance” means any activity to maintain the usability and sustainability of trails within the National Forest System, including—
+  - **(A)** ensuring trails are passable by the users for which they are managed;
+  - **(B)** preventing environmental damage resulting from trail deterioration;
+  - **(C)** protecting public safety; and
+  - **(D)** averting future deferred maintenance costs.
+- **(9)** Volunteer The term “volunteer” means an individual whose services are accepted by the Secretary without compensation under the Volunteers in the National Forests Act of 1972 (16 U.S.C. 558a et seq.).1 1 See References in Text note below.
 
 ## Source Credit
 
 *([Pub. L. 114–245, § 3](https://www.govinfo.gov/link/plaw/114/public/245), Nov. 28, 2016, [130 Stat. 990](https://www.govinfo.gov/link/statute/130/990).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text The Volunteers in the National Forests Act of 1972, referred to in par. (9), is Pub. L. 92–300, May 18, 1972, 86 Stat. 147, which was classified generally to former sections 558a to 558d of this title, prior to being amended generally and renamed the Volunteers in the National Forests and Public Lands Act by Pub. L. 118–234, title III, § 341, Jan. 4, 2025, 138 Stat. 2913. Section 342 of Pub. L. 118–234, set out as a note under section 558a of this title, provides that a reference in any law to the Volunteers in National Forests Act of 1972 shall be deemed to be a reference to the Volunteers in the National Forests and Public Lands Act. For complete classification of this Act to the Code, see Short Title note set out under section 558a of this title and Tables.

@@ -3,9 +3,9 @@ title: "Section 1410 - Other judicial review prohibited"
 usc_title: 2
 usc_section: "1410"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 1410"
-generated_at: "2026-11-23T21:25:21.230Z"
+generated_at: "2026-11-29T16:07:19.828Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Except as expressly authorized by sections 1407, 1408, and 1409 of this title, t
 ## Source Credit
 
 *([Pub. L. 104–1, title IV, § 410](https://www.govinfo.gov/link/plaw/104/public/1), Jan. 23, 1995, [109 Stat. 37](https://www.govinfo.gov/link/statute/109/37).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 104–1, Jan. 23, 1995, 109 Stat. 3, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 1301 of this title and Tables.

@@ -3,9 +3,9 @@ title: "Section 2441 - Authority to establish certain contracting, program manag
 usc_title: 50
 usc_section: "2441"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 2441"
-generated_at: "2026-11-23T21:26:38.976Z"
+generated_at: "2026-11-29T16:08:28.869Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Administrator may, for the purposes of carrying out the responsibilities of 
 ## Source Credit
 
 *([Pub. L. 106–65, div. C, title XXXII, § 3241](https://www.govinfo.gov/link/plaw/106/public/65), Oct. 5, 1999, [113 Stat. 964](https://www.govinfo.gov/link/statute/113/964); [Pub. L. 112–239, div. C, title XXXI, § 3111(b)(1)](https://www.govinfo.gov/link/plaw/112/public/239), (2), Jan. 2, 2013, [126 Stat. 2169](https://www.govinfo.gov/link/statute/126/2169); [Pub. L. 113–66, div. C, title XXXI, § 3145(d)](https://www.govinfo.gov/link/plaw/113/public/66), Dec. 26, 2013, [127 Stat. 1071](https://www.govinfo.gov/link/statute/127/1071); [Pub. L. 116–92, div. C, title XXXI, § 3111(b)](https://www.govinfo.gov/link/plaw/116/public/92), Dec. 20, 2019, [133 Stat. 1950](https://www.govinfo.gov/link/statute/133/1950); [Pub. L. 118–31, div. C, title XXXI, § 3114](https://www.govinfo.gov/link/plaw/118/public/31), Dec. 22, 2023, [137 Stat. 790](https://www.govinfo.gov/link/statute/137/790).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this title”, meaning title XXXII of div. C of Pub. L. 106–65, Oct. 5, 1999, 113 Stat. 953, which is classified principally to this chapter. For complete classification of title XXXII to the Code, see Short Title note set out under section 2401 of this title and Tables.
+Amendments 2023—Pub. L. 118–31 substituted “1,200” for “800”. 2019—Pub. L. 116–92 substituted “800” for “600”. 2013—Pub. L. 113–66, in last sentence, substituted “positions established” for “excepted positions established”, “a position” for “an excepted position”, and “position not established under this section” for “nonexcepted position”. Pub. L. 112–239, in section catchline, inserted “contracting, program management,” before “scientific” and, in text, substituted “600 contracting, program management, scientific” for “300 scientific” and inserted at end “To ensure that the excepted positions established under this section are used, the Administrator, to the extent practicable, shall appoint an individual to such an excepted position to replace the vacancy of a nonexcepted position.”
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Mar. 1, 2000, see section 3299 of Pub. L. 106–65, set out as a note under section 2401 of this title.

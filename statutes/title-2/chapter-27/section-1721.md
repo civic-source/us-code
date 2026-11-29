@@ -3,15 +3,15 @@ title: "Section 1721 - Establishment"
 usc_title: 2
 usc_section: "1721"
 chapter: 27
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 1721"
-generated_at: "2026-11-23T21:25:21.240Z"
+generated_at: "2026-11-29T16:07:19.839Z"
 status: "active"
 ---
 
 # § 1721. Establishment
 
-The Librarian shall establish in the Library of Congress a National Recording Preservation Board whose members shall be selected in accordance with the procedures described in section 1722 of this title .
+The Librarian shall establish in the Library of Congress a National Recording Preservation Board whose members shall be selected in accordance with the procedures described in section 1722 of this title.
 
 
 ## Source Credit

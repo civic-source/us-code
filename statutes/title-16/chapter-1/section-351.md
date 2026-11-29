@@ -3,9 +3,9 @@ title: "Section 351 - Control; rules and regulations"
 usc_title: 16
 usc_section: "351"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 351"
-generated_at: "2026-11-23T21:25:51.415Z"
+generated_at: "2026-11-29T16:07:46.610Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Denali National Park shall be under the executive control of the Secretary of th
 ## Source Credit
 
 *(Feb. 26, 1917, ch. 121, § 5, [39 Stat. 938](https://www.govinfo.gov/link/statute/39/938); [Pub. L. 96–487, title II, § 202(3)(a)](https://www.govinfo.gov/link/plaw/96/public/487), Dec. 2, 1980, [94 Stat. 2382](https://www.govinfo.gov/link/statute/94/2382).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name “Denali National Park” substituted in text for “Mount McKinley National Park” pursuant to Pub. L. 96–487, § 202(3)(a), which is classified to section 410hh–1(3)(a) of this title and which added lands to the park, established additional land as the Denali National Preserve, and redesignated the whole as the Denali National Park and Preserve.

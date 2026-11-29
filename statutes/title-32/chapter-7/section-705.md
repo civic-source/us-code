@@ -3,9 +3,9 @@ title: "Section 705 - Purchase of uniforms and equipment by officers of National
 usc_title: 32
 usc_section: "705"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "32 U.S.C. § 705"
-generated_at: "2026-11-23T21:26:08.298Z"
+generated_at: "2026-11-29T16:08:04.107Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Officers of the Army National Guard not in Federal service may buy articles of i
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 705 | 32:156. | June 3, 1916, ch. 134, § 109 ; restated June 4, 1920, ch. 227 , subch. 1, § 47; restated June 3, 1924, ch. 244, § 3 ; restated Oct. 14, 1940, ch. 875, § 3 , 54 Stat. 1136 ; Mar. 25, 1948, ch. 157, § 5(b) , 62 Stat. 91 ; Oct. 12, 1949, ch. 681, § 501(f)(2) and (3) (as applicable to § 109 of the Act of June 3, 1916, ch. 134 ), 63 Stat. 827 ; July 9, 1952, ch. 608, § 803 (12th par.), 66 Stat. 505 . |
+| 705 | 32:156. | June 3, 1916, ch. 134, § 109; restated June 4, 1920, ch. 227, subch. 1, § 47; restated June 3, 1924, ch. 244, § 3; restated Oct. 14, 1940, ch. 875, § 3, 54 Stat. 1136; Mar. 25, 1948, ch. 157, § 5(b), 62 Stat. 91; Oct. 12, 1949, ch. 681, § 501(f)(2) and (3) (as applicable to § 109 of the Act of June 3, 1916, ch. 134), 63 Stat. 827; July 9, 1952, ch. 608, § 803 (12th par.), 66 Stat. 505. |
 
 
 Historical and Revision Notes
@@ -50,3 +50,7 @@ July 9, 1952, ch. 608, § 803
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 613.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 705 32:156. June 3, 1916, ch. 134, § 109; restated June 4, 1920, ch. 227, subch. 1, § 47; restated June 3, 1924, ch. 244, § 3; restated Oct. 14, 1940, ch. 875, § 3, 54 Stat. 1136; Mar. 25, 1948, ch. 157, § 5(b), 62 Stat. 91; Oct. 12, 1949, ch. 681, § 501(f)(2) and (3) (as applicable to § 109 of the Act of June 3, 1916, ch. 134), 63 Stat. 827; July 9, 1952, ch. 608, § 803 (12th par.), 66 Stat. 505. The reference to 10:1106 is omitted, since that section related only to sales of uniforms and equipment to cadets at the United States Military Academy. The reference to 10:904 is omitted as covered by the language of the revised section. The words “at average current costs, including overhead, as determined by the Secretary concerned” are inserted to reflect sections 4621 and 9621 of title 10, which apply to all sales of individual clothing and equipment. The words “articles of individual clothing and equipment” are substituted for the words “uniforms, accouterments, and equipment”. The words “active and inactive”, “on proper identification”, and “rules and” are omitted as surplusage.

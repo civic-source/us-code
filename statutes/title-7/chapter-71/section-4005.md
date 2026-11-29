@@ -3,9 +3,9 @@ title: "Section 4005 - “Fuel conversion price” defined"
 usc_title: 7
 usc_section: "4005"
 chapter: 71
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 4005"
-generated_at: "2026-11-23T21:25:28.342Z"
+generated_at: "2026-11-29T16:07:26.489Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ As used in this chapter, the phrase “fuel conversion price” means the price 
 ## Source Credit
 
 *([Pub. L. 96–494, title II, § 212](https://www.govinfo.gov/link/plaw/96/public/494), Dec. 3, 1980, [94 Stat. 2578](https://www.govinfo.gov/link/statute/94/2578).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this title”, meaning title II of Pub. L. 96–494, Dec. 3, 1980, 94 Stat. 2570, which enacted this chapter and section 1445h of this title, amended sections 1444c, 1445b, 1445e, and 1446 of this title, and enacted provisions set out as notes under sections 1445e, and 1445h and 4001 of this title and section 714c of Title 15, Commerce and Trade. For complete classification of title II to the Code, see Short Title note set out under section 4001 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Dec. 3, 1980, see section 213 of Pub. L. 96–494, set out as a note under section 4001 of this title.

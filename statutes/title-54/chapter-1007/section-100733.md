@@ -3,20 +3,20 @@ title: "Section 100733 - Recordation of mining claims; publication of notice"
 usc_title: 54
 usc_section: "100733"
 chapter: 1007
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "54 U.S.C. § 100733"
-generated_at: "2026-11-23T21:26:42.758Z"
+generated_at: "2026-11-29T16:08:33.064Z"
 status: "active"
 ---
 
 # § 100733. Recordation of mining claims; publication of notice
 
-All mining claims under the Mining Law of 1872 (30 U.S.C. chapter 2, sections 161 and 162, and chapters 12A and 16) that lie within the boundaries of System units in existence on September 28, 1976 , that were not recorded with the Secretary within one year after September 28, 1976 , shall be conclusively presumed to be abandoned and shall be void. The recordation does not render valid any claim that was not valid on September 28, 1976 , or that becomes invalid after that date.
+All mining claims under the Mining Law of 1872 (30 U.S.C. chapter 2, sections 161 and 162, and chapters 12A and 16) that lie within the boundaries of System units in existence on September 28, 1976, that were not recorded with the Secretary within one year after September 28, 1976, shall be conclusively presumed to be abandoned and shall be void. The recordation does not render valid any claim that was not valid on September 28, 1976, or that becomes invalid after that date.
 
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 100733 | 16 U.S.C. 1907 . | Pub. L. 94–429, § 8 , Sept. 28, 1976 , 90 Stat. 1343 . |
+| 100733 | 16 U.S.C. 1907. | Pub. L. 94–429, § 8, Sept. 28, 1976, 90 Stat. 1343. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,9 @@ Sept. 28, 1976
 ## Source Credit
 
 *([Pub. L. 113–287, § 3](https://www.govinfo.gov/link/plaw/113/public/287), Dec. 19, 2014, [128 Stat. 3109](https://www.govinfo.gov/link/statute/128/3109).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 100733 16 U.S.C. 1907. Pub. L. 94–429, § 8, Sept. 28, 1976, 90 Stat. 1343. The section is substituted for the source provision to eliminate obsolete words. The words “in existence on September 28, 1976” are added for clarity to show that the provision applies only to System units that were part of the System on that date.
+Editorial Notes
+References in Text The Mining Law of 1872, referred to in text, is act May 10, 1872, ch. 152, 17 Stat. 91, which was incorporated into the Revised Statutes of 1878 as R.S. §§ 2319 to 2328, 2331, 2333 to 2337, and 2344, which are classified to sections 22 to 24, 26 to 28, 29, 30, 33 to 35, 37, 39 to 42, and 47 of Title 30, Mineral Lands and Mining. For complete classification of such Revised Statutes sections to the Code, see Tables.

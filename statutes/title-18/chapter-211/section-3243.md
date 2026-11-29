@@ -3,9 +3,9 @@ title: "Section 3243 - Jurisdiction of State of Kansas over offenses committed b
 usc_title: 18
 usc_section: "3243"
 chapter: 211
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3243"
-generated_at: "2026-11-23T21:25:44.193Z"
+generated_at: "2026-11-29T16:07:41.329Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Jurisdiction is conferred on the State of Kansas over offenses committed by or a
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 827](https://www.govinfo.gov/link/statute/62/827).)*
+
+## Notes
+
+Historical and Revision Notes Based on section 217a of title 25, U.S.C., 1940 ed., Indians (June 8, 1940, ch. 276, 54 Stat. 249). The attention of Congress is directed to consideration of the question whether this section should be broadened and made applicable to all states rather than only to Kansas. Such change was not regarded as within the scope of this revision. Changes were made in phraseology.

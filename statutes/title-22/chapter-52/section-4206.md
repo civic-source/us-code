@@ -3,9 +3,9 @@ title: "Section 4206 - Fees for services to American vessels or seamen prohibite
 usc_title: 22
 usc_section: "4206"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4206"
-generated_at: "2026-11-23T21:25:58.636Z"
+generated_at: "2026-11-29T16:07:53.778Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ No fees named in the tariff of consular fees prescribed by order of the Presiden
 ## Source Credit
 
 *(June 26, 1884, ch. 121, § 12, [23 Stat. 56](https://www.govinfo.gov/link/statute/23/56).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of the Foreign Service Act of 1980 which comprises this chapter. Provisions of section 12 of act June 26, 1884 (this section), permitting the Secretary of the Treasury to allow consular officers who are paid in whole or in part by fees such compensation for their services as they would have received but for the prohibition in this section were superseded by section 4223 of this title and were omitted, as was a provision of said section appropriating a sum sufficient for the payment of the compensation herein mentioned. Section was formerly classified to section 1186 of this title, and prior thereto to section 89 of this title.

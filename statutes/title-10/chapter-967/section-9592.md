@@ -3,9 +3,9 @@ title: "Section 9592 - Radiograms and telegrams: forwarding charges due connecti
 usc_title: 10
 usc_section: "9592"
 chapter: 967
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 9592"
-generated_at: "2026-11-23T21:25:33.009Z"
+generated_at: "2026-11-29T16:07:31.811Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ In the operation of telegraph lines, cables, or radio stations, members of the A
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 9592 | 10:1319. | May 12, 1917, ch. 12 (proviso under “Washington-Alaska Military Cable and Telegraph System”), 40 Stat. 43 . |
+| 9592 | 10:1319. | May 12, 1917, ch. 12 (proviso under “Washington-Alaska Military Cable and Telegraph System”), 40 Stat. 43. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,9 @@ May 12, 1917, ch. 12
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 578; [Pub. L. 97–258, § 2(b)(1)(A)](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 1052](https://www.govinfo.gov/link/statute/96/1052); [Pub. L. 104–316, title I, § 105(e)](https://www.govinfo.gov/link/plaw/104/public/316), Oct. 19, 1996, [110 Stat. 3830](https://www.govinfo.gov/link/statute/110/3830).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 9592 10:1319. May 12, 1917, ch. 12 (proviso under “Washington-Alaska Military Cable and Telegraph System”), 40 Stat. 43. The words “members of the Air Force” are substituted for the words “Signal Corps”, since the Air Force does not have organic corps created by statute. The words “Government”, “and to this end”, “as may be”, and “amount of such” are omitted as surplusage.
+Editorial Notes
+Amendments 1996—Pub. L. 104–316 substituted “of the forwarding” for “, or may file a claim with the General Accounting Office for the forwarding” in second sentence. 1982—Pub. L. 97–258 substituted “official” for “officer”.

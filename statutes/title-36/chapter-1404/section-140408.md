@@ -3,23 +3,19 @@ title: "Section 140408 - Records and inspection"
 usc_title: 36
 usc_section: "140408"
 chapter: 1404
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 140408"
-generated_at: "2026-11-23T21:26:13.636Z"
+generated_at: "2026-11-29T16:08:09.395Z"
 status: "active"
 ---
 
 # § 140408. Records and inspection
 
-- **(a)** The corporation shall keep—
+- **(a)** Records.— The corporation shall keep—
   - **(1)** correct and complete records of account;
   - **(2)** minutes of the proceedings of the members, board of directors, and committees of the corporation having any of the authority of the board of directors of the corporation; and
   - **(3)** at the principal office of the corporation, a record of the names and addresses of the members of the corporation entitled to vote on matters relating to the corporation.
-- **(b)** A member entitled to vote on any matter relating to the corporation, or an agent or attorney of the member, may inspect the records of the corporation for any proper purpose at any reasonable time.
-
-Records
-
-Inspection
+- **(b)** Inspection.— A member entitled to vote on any matter relating to the corporation, or an agent or attorney of the member, may inspect the records of the corporation for any proper purpose at any reasonable time.
 
 ## Source Credit
 

@@ -3,9 +3,9 @@ title: "Section 4193 - Protests"
 usc_title: 22
 usc_section: "4193"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4193"
-generated_at: "2026-11-23T21:25:58.635Z"
+generated_at: "2026-11-29T16:07:53.777Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Consuls and vice consuls shall have the right, in the ports or places to which t
 ## Source Credit
 
 *(R.S. § 1707; June 25, 1948, ch. 646, § 39, [62 Stat. 992](https://www.govinfo.gov/link/statute/62/992).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 1707 derived from act Apr. 14, 1792, ch. 24, § 2, 1 Stat. 255. Section was not enacted as part of the Foreign Service Act of 1980 which comprises this chapter. Section was formerly classified to section 1173 of this title, and prior thereto to section 73 of this title.
+Amendments 1948—Act June 25, 1948, repealed second sentence relating to authenticated copies of consular acts received as evidence.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1948 Amendment Act June 25, 1948, ch. 646, § 38, 62 Stat. 992, provided that the amendment made by that act is effective Sept. 1, 1948.

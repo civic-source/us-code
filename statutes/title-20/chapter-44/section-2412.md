@@ -3,9 +3,9 @@ title: "Section 2412 - Prohibition on use of funds to induce out-of-State reloca
 usc_title: 20
 usc_section: "2412"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 2412"
-generated_at: "2026-11-23T21:25:47.391Z"
+generated_at: "2026-11-29T16:07:44.526Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ No funds provided under this chapter shall be used for the purpose of directly p
 ## Source Credit
 
 *([Pub. L. 88–210, title II, § 222](https://www.govinfo.gov/link/plaw/88/public/210), formerly title III, § 322, as added [Pub. L. 109–270, § 1(b)](https://www.govinfo.gov/link/plaw/109/public/270), Aug. 12, 2006, [120 Stat. 745](https://www.govinfo.gov/link/statute/120/745); renumbered title II, § 222, [Pub. L. 115–224, title II, § 201(a)(5)](https://www.govinfo.gov/link/plaw/115/public/224), (7), July 31, 2018, [132 Stat. 1621](https://www.govinfo.gov/link/statute/132/1621).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 2412, Pub. L. 88–210, title III, § 322, as added Pub. L. 105–332, § 1(b), Oct. 31, 1998, 112 Stat. 3124, prohibited use of funds to induce out-of-State relocation of businesses, prior to the general amendment of this chapter by Pub. L. 109–270. Another prior section 2412, Pub. L. 88–210, title IV, § 412, as added Pub. L. 101–392, title IV, § 406(a), Sept. 25, 1990, 104 Stat. 812, authorized grants for development, production, and distribution of instructional telecommunications materials and services, prior to the general amendment of this chapter by Pub. L. 105–332.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–224 effective July 1, 2019, see section 4 of Pub. L. 115–224, set out as a note under section 2301 of this title.

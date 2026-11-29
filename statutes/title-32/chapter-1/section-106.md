@@ -3,9 +3,9 @@ title: "Section 106 - Annual appropriations"
 usc_title: 32
 usc_section: "106"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "32 U.S.C. § 106"
-generated_at: "2026-11-23T21:26:08.279Z"
+generated_at: "2026-11-29T16:08:04.078Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Sums will be appropriated annually, out of any money in the Treasury not otherwi
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 106 | 32:21. | June 3, 1916, ch. 134, § 67 (1st par.), 39 Stat. 199 . |
+| 106 | 32:21. | June 3, 1916, ch. 134, § 67 (1st par.), 39 Stat. 199. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ June 3, 1916, ch. 134, § 67
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 599.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 106 32:21. June 3, 1916, ch. 134, § 67 (1st par.), 39 Stat. 199. The words “issue of” are substituted for the words “the expense of providing”. The words “for issue to the National Guard” and “pertaining to said guard as are or may be” are omitted as surplusage.

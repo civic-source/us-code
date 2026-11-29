@@ -3,9 +3,9 @@ title: "Section 4 - Construction of provisions not to exclude operation of State
 usc_title: 42
 usc_section: "4"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4"
-generated_at: "2026-11-23T21:26:32.294Z"
+generated_at: "2026-11-29T16:08:22.837Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Nothing contained in any title of this Act shall be construed as indicating an i
 ## Source Credit
 
 *([Pub. L. 88–352, title XI, § 1104](https://www.govinfo.gov/link/plaw/88/public/352), July 2, 1964, [78 Stat. 268](https://www.govinfo.gov/link/statute/78/268).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is Pub. L. 88–352, July 2, 1964, 78 Stat. 241, known as the Civil Rights Act of 1964, which is classified principally to subchapters II to IX of this chapter (§ 2000a et seq.). For complete classification of this Act to the Code, see Short Title note set out under section 2000a of this title and Tables.

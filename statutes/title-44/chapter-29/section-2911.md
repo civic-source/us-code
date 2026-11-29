@@ -3,34 +3,22 @@ title: "Section 2911 - Disclosure requirement for official business conducted us
 usc_title: 44
 usc_section: "2911"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 2911"
-generated_at: "2026-11-23T21:26:18.418Z"
+generated_at: "2026-11-29T16:08:14.149Z"
 status: "active"
 ---
 
 # § 2911. Disclosure requirement for official business conducted using non-official electronic messaging accounts
 
-- **(a)** An officer or employee of an executive agency may not create or send a record using a non-official electronic messaging account unless such officer or employee—
+- **(a)** In General.— An officer or employee of an executive agency may not create or send a record using a non-official electronic messaging account unless such officer or employee—
   - **(1)** copies an official electronic messaging account of the officer or employee in the original creation or transmission of the record; or
   - **(2)** forwards a complete copy of the record to an official electronic messaging account of the officer or employee not later than 20 days after the original creation or transmission of the record.
-- **(b)** The intentional violation of subsection (a) (including any rules, regulations, or other implementing guidelines), as determined by the appropriate supervisor, shall be a basis for disciplinary action in accordance with subchapter I, II, or V of chapter 75 of title 5, as the case may be.
-- **(c)** In this section:
-  - **(1)** The term “electronic messages” means electronic mail and other electronic messaging systems that are used for purposes of communicating between individuals.
-  - **(2)** The term “electronic messaging account” means any account that sends electronic messages.
-  - **(3)** The term “executive agency” has the meaning given that term in section 105 of title 5 .
-
-In General
-
-Adverse Actions
-
-Definitions
-
-Electronic messages
-
-Electronic messaging account
-
-Executive agency
+- **(b)** Adverse Actions.— The intentional violation of subsection (a) (including any rules, regulations, or other implementing guidelines), as determined by the appropriate supervisor, shall be a basis for disciplinary action in accordance with subchapter I, II, or V of chapter 75 of title 5, as the case may be.
+- **(c)** Definitions.— In this section:
+  - **(1)** Electronic messages.— The term “electronic messages” means electronic mail and other electronic messaging systems that are used for purposes of communicating between individuals.
+  - **(2)** Electronic messaging account.— The term “electronic messaging account” means any account that sends electronic messages.
+  - **(3)** Executive agency.— The term “executive agency” has the meaning given that term in section 105 of title 5.
 
 ## Source Credit
 

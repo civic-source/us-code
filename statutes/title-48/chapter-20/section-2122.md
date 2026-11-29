@@ -3,9 +3,9 @@ title: "Section 2122 - Location of Oversight Board"
 usc_title: 48
 usc_section: "2122"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 2122"
-generated_at: "2026-11-23T21:26:38.137Z"
+generated_at: "2026-11-29T16:08:26.303Z"
 status: "active"
 ---
 

@@ -3,16 +3,16 @@ title: "Section 7243 - Applications"
 usc_title: 20
 usc_section: "7243"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 7243"
-generated_at: "2026-11-23T21:25:47.565Z"
+generated_at: "2026-11-29T16:07:44.663Z"
 status: "active"
 ---
 
 # § 7243. Applications
 
-- **(a)** Each statewide organization, or a consortium of such organizations, that desires a grant under this part shall submit an application to the Secretary at such time and in such manner as the Secretary may require, which shall include the information described in subsection (b).
-- **(b)** Each application submitted under subsection (a) shall include, at a minimum, the following:
+- **(a)** Submissions Each statewide organization, or a consortium of such organizations, that desires a grant under this part shall submit an application to the Secretary at such time and in such manner as the Secretary may require, which shall include the information described in subsection (b).
+- **(b)** Contents Each application submitted under subsection (a) shall include, at a minimum, the following:
   - **(1)** A description of the applicant’s approach to family engagement in education.
   - **(2)** A description of how the State educational agency and any partner organization will support the statewide family engagement center that will be operated by the applicant including a description of the State educational agency and any partner organization’s commitment of such support.
   - **(3)** A description of the applicant’s plan for building a statewide infrastructure for family engagement in education, that includes—
@@ -41,8 +41,15 @@ status: "active"
     - **(J)** conduct sufficient outreach to assist parents, including parents who the applicant may have a difficult time engaging with a school or local educational agency; and
     - **(K)** conduct outreach to low-income students and parents, including low-income students and parents who are not proficient in English.
   - **(7)** An assurance that the applicant will conduct training programs in the community to improve adult literacy, including financial literacy.
-- **(c)** In awarding grants for activities described in this part, the Secretary shall give priority to statewide family engagement centers that will use funds under section 7244 of this title for evidence-based activities, which, for the purposes of this part is defined as activities meeting the requirements of section 7801(21)(A)(i) of this title .
+- **(c)** Priority In awarding grants for activities described in this part, the Secretary shall give priority to statewide family engagement centers that will use funds under section 7244 of this title for evidence-based activities, which, for the purposes of this part is defined as activities meeting the requirements of section 7801(21)(A)(i) of this title.
 
 ## Source Credit
 
 *([Pub. L. 89–10, title IV, § 4503](https://www.govinfo.gov/link/plaw/89/public/10), as added [Pub. L. 114–95, title IV, § 4501](https://www.govinfo.gov/link/plaw/114/public/95), Dec. 10, 2015, [129 Stat. 2017](https://www.govinfo.gov/link/statute/129/2017).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Prior sections 7243 to 7243c were repealed by Pub. L. 114–95, § 5, title IV, § 4001(b)(1)(C), Dec. 10, 2015, 129 Stat. 1806, 1967, effective Dec. 10, 2015, except with respect to certain noncompetitive programs and competitive programs. Section 7243, Pub. L. 89–10, title V, § 5411, as added Pub. L. 107–110, title V, § 501, Jan. 8, 2002, 115 Stat. 1811, related to programs authorized. Section 7243a, Pub. L. 89–10, title V, § 5412, as added Pub. L. 107–110, title V, § 501, Jan. 8, 2002, 115 Stat. 1812, related to applications for awards. Section 7243b, Pub. L. 89–10, title V, § 5413, as added Pub. L. 107–110, title V, § 501, Jan. 8, 2002, 115 Stat. 1812, related to program requirements. Section 7243c, Pub. L. 89–10, title V, § 5414, as added Pub. L. 107–110, title V, § 501, Jan. 8, 2002, 115 Stat. 1813, related to studies of national significance.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Dec. 10, 2015, except with respect to certain noncompetitive programs and competitive programs, see section 5 of Pub. L. 114–95, set out as an Effective Date of 2015 Amendment note under section 6301 of this title.

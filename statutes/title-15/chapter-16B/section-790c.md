@@ -3,9 +3,9 @@ title: "Section 790c - Analysis and evaluation of energy information; establishm
 usc_title: 15
 usc_section: "790c"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 790c"
-generated_at: "2026-11-23T21:25:39.765Z"
+generated_at: "2026-11-29T16:07:38.183Z"
 status: "active"
 ---
 
@@ -14,7 +14,7 @@ status: "active"
 - **(a)** The Director shall establish and maintain the scientific, engineering, statistical, or other technical capability to perform analysis of energy information to—
   - **(1)** verify the accuracy of items of energy information submitted to the Director; and
   - **(2)** insure the coordination and comparability of the energy information in possession of the Office and other Federal agencies.
-- **(b)** The Director shall establish and maintain the professional and analytic capability to evaluate independently the adequacy and comprehensiveness of the energy information in possession of the Office and other agencies of the Federal Government in relation to the purposes of this chapter and for the performance of the analyses described in section 790a of this title . Such analytic capability shall include—
+- **(b)** The Director shall establish and maintain the professional and analytic capability to evaluate independently the adequacy and comprehensiveness of the energy information in possession of the Office and other agencies of the Federal Government in relation to the purposes of this chapter and for the performance of the analyses described in section 790a of this title. Such analytic capability shall include—
   - **(1)** expertise in economics, finance, and accounting;
   - **(2)** the capability to evaluate estimates of reserves of mineral fuels and nonmineral energy resources utilizing alternative methodologies;
   - **(3)** the development and evaluation of energy flow and accounting models describing the production, distribution, and consumption of energy by the various sectors of the economy and lines of commerce in the energy industry;
@@ -24,3 +24,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 93–275, § 54](https://www.govinfo.gov/link/plaw/93/public/275), as added [Pub. L. 94–385, title I, § 142](https://www.govinfo.gov/link/plaw/94/public/385), Aug. 14, 1976, [90 Stat. 1137](https://www.govinfo.gov/link/statute/90/1137).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 150 days after Aug. 14, 1976, see section 143 of Pub. L. 94–385, set out as a note under section 790 of this title.
+Transfer of Functions Functions assigned to Director of Office of Energy Information and Analysis under this subchapter vested in Administrator of the Energy Information Administration within Department of Energy by section 7135(c) of Title 42, The Public Health and Welfare. Federal Energy Administration terminated and functions vested by law in Administrator thereof transferred to Secretary of Energy (unless otherwise specifically provided) by sections 7151(a) and 7293 of Title 42.

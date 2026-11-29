@@ -3,9 +3,9 @@ title: "Section 193 - Privilege of witnesses"
 usc_title: 2
 usc_section: "193"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 193"
-generated_at: "2026-11-23T21:25:21.150Z"
+generated_at: "2026-11-29T16:07:19.731Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ No witness is privileged to refuse to testify to any fact, or to produce any pap
 ## Source Credit
 
 *(R.S. § 103; June 22, 1938, ch. 594, [52 Stat. 942](https://www.govinfo.gov/link/statute/52/942).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 103 derived from act Jan. 24, 1862, ch. 11, 12 Stat. 333.
+Amendments 1938—Act June 22, 1938, reenacted section without change.

@@ -3,9 +3,9 @@ title: "Section 7501 - Definitions"
 usc_title: 16
 usc_section: "7501"
 chapter: 94
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 7501"
-generated_at: "2026-11-23T21:25:52.067Z"
+generated_at: "2026-11-29T16:07:47.495Z"
 status: "active"
 ---
 
@@ -13,14 +13,19 @@ status: "active"
 
 In this chapter:
 
-  - **(1)** The term “coastal county” has the meaning given the term by the National Oceanic and Atmospheric Administration in the document entitled “NOAA’s List of Coastal Counties for the Bureau of the Census” (or similar successor document).
-  - **(2)** The term “coastal State” has the meaning given the term “coastal state” in section 1453 of this title .
-  - **(3)** The term “Foundation” means the National Fish and Wildlife Foundation established by section 3701(a) of this title .
-  - **(4)** The term “Fund” means the National Oceans and Coastal Security Fund established under section 7503(a) of this title .
-  - **(5)** The term “Indian tribe” means any federally recognized Indian tribe.
-  - **(6)** Except as otherwise specifically provided, the term “Administrator” means the Under Secretary of Commerce for Oceans and Atmosphere and Administrator of the National Oceanic and Atmospheric Administration.
-  - **(7)** The term “tidal shoreline” has the meaning given that term pursuant to section 923.110(c)(2)(i) of title 15, Code of Federal Regulations, or a similar successor regulation.
+- **(1)** Coastal county The term “coastal county” has the meaning given the term by the National Oceanic and Atmospheric Administration in the document entitled “NOAA’s List of Coastal Counties for the Bureau of the Census” (or similar successor document).
+- **(2)** Coastal State The term “coastal State” has the meaning given the term “coastal state” in section 1453 of this title.
+- **(3)** Foundation The term “Foundation” means the National Fish and Wildlife Foundation established by section 3701(a) of this title.
+- **(4)** Fund The term “Fund” means the National Oceans and Coastal Security Fund established under section 7503(a) of this title.
+- **(5)** Indian tribe The term “Indian tribe” means any federally recognized Indian tribe.
+- **(6)** Administrator Except as otherwise specifically provided, the term “Administrator” means the Under Secretary of Commerce for Oceans and Atmosphere and Administrator of the National Oceanic and Atmospheric Administration.
+- **(7)** Tidal shoreline The term “tidal shoreline” has the meaning given that term pursuant to section 923.110(c)(2)(i) of title 15, Code of Federal Regulations, or a similar successor regulation.
 
 ## Source Credit
 
 *([Pub. L. 114–113, div. O, title IX, § 902](https://www.govinfo.gov/link/plaw/114/public/113), Dec. 18, 2015, [129 Stat. 3031](https://www.govinfo.gov/link/statute/129/3031).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 114–113, div. O, title IX, § 901, Dec. 18, 2015, 129 Stat. 3031, provided that: “This title [enacting this chapter] may be cited as the ‘National Oceans and Coastal Security Act’.”

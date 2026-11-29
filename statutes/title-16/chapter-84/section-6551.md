@@ -3,15 +3,15 @@ title: "Section 6551 - Findings and purpose"
 usc_title: 16
 usc_section: "6551"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 6551"
-generated_at: "2026-11-23T21:25:52.044Z"
+generated_at: "2026-11-29T16:07:47.463Z"
 status: "active"
 ---
 
 # § 6551. Findings and purpose
 
-- **(a)** Congress finds that—
+- **(a)** Findings Congress finds that—
   - **(1)** high levels of tree mortality resulting from insect infestation (including the interaction between insects and diseases) may result in—
     - **(A)** increased fire risk;
     - **(B)** loss of old trees and old growth;
@@ -46,7 +46,7 @@ status: "active"
     - **(B)** many diseases (such as white pine blister rust, beech bark disease, and many other diseases) can weaken trees and forest stands and predispose trees and forest stands to insect attack; and
     - **(C)** certain diseases are spread using insects as vectors (including Dutch elm disease and pine pitch canker); and
   - **(12)** funding and implementation of an initiative to combat forest pest infestations and associated diseases should not come at the expense of supporting other programs and initiatives of the Secretary.
-- **(b)** The purposes of this subchapter are—
+- **(b)** Purposes The purposes of this subchapter are—
   - **(1)** to require the Secretary to develop an accelerated basic and applied assessment program to combat infestations by forest-damaging insects and associated diseases;
   - **(2)** to enlist the assistance of colleges and universities (including forestry schools, land grant colleges and universities, and 1890 Institutions), State agencies, and private landowners to carry out the program; and
   - **(3)** to carry out applied silvicultural assessments.

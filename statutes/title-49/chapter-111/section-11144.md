@@ -3,9 +3,9 @@ title: "Section 11144 - Records: form; inspection; preservation"
 usc_title: 49
 usc_section: "11144"
 chapter: 111
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 11144"
-generated_at: "2026-11-23T21:26:40.678Z"
+generated_at: "2026-11-29T16:08:30.892Z"
 status: "active"
 ---
 
@@ -25,3 +25,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 104–88, title I, § 102(a)](https://www.govinfo.gov/link/plaw/104/public/88), Dec. 29, 1995, [109 Stat. 835](https://www.govinfo.gov/link/statute/109/835).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 11144, Pub. L. 95–473, Oct. 17, 1978, 92 Stat. 1426; Pub. L. 96–296, § 24(c), July 1, 1980, 94 Stat. 816, related to form, inspection, and preservation of records, prior to the general amendment of this subtitle by Pub. L. 104–88, § 102(a). See sections 11144, 14122, and 15722 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1996, except as otherwise provided in Pub. L. 104–88, see section 2 of Pub. L. 104–88, set out as a note under section 1301 of this title.

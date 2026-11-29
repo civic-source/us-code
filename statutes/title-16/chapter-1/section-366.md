@@ -3,9 +3,9 @@ title: "Section 366 - Collection of water on reservation"
 usc_title: 16
 usc_section: "366"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 366"
-generated_at: "2026-11-23T21:25:51.416Z"
+generated_at: "2026-11-29T16:07:46.612Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The authority conferred upon the Secretary of the Interior to collect the hot wa
 ## Source Credit
 
 *(Mar. 3, 1891, ch. 533, § 6, [26 Stat. 844](https://www.govinfo.gov/link/statute/26/844); Mar. 4, 1921, ch. 161, § 1, [41 Stat. 1407](https://www.govinfo.gov/link/statute/41/1407).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name “Hot Springs National Park” substituted in text for “Hot Springs Reservation” pursuant to act Mar. 4, 1921.

@@ -1,13 +1,17 @@
 ---
-title: "Section 123 - Repealed. June 25, 1936, ch. 815, § 9 , 49 Stat. 1930"
+title: "Section 123 - Repealed. June 25, 1936, ch. 815, § 9, 49 Stat. 1930"
 usc_title: 27
 usc_section: "123"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "27 U.S.C. § 123"
-generated_at: "2026-11-23T21:26:00.003Z"
+generated_at: "2026-11-29T16:07:55.278Z"
 status: "repealed"
 ---
 
-# § 123. Repealed. June 25, 1936, ch. 815, § 9 , 49 Stat. 1930
+# § 123. Repealed. June 25, 1936, ch. 815, § 9, 49 Stat. 1930
 
+
+## Notes
+
+Section, acts Mar. 3, 1917, ch. 162, § 5, 39 Stat. 1069; Mar. 4, 1917, ch. 192, 39 Stat. 1202; Feb. 24, 1919, ch. 18, title XIV, § 1407, 40 Stat. 1151; Jan. 11, 1934, ch. 1, title I, § 12, 48 Stat. 316, prescribed punishment for violation of section 122 of this title.

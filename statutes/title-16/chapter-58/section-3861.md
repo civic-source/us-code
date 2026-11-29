@@ -3,19 +3,19 @@ title: "Section 3861 - Establishment of State technical committees"
 usc_title: 16
 usc_section: "3861"
 chapter: 58
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 3861"
-generated_at: "2026-11-23T21:25:52.001Z"
+generated_at: "2026-11-29T16:07:47.404Z"
 status: "active"
 ---
 
 # § 3861. Establishment of State technical committees
 
-- **(a)** The Secretary shall establish a technical committee in each State to assist the Secretary in the considerations relating to implementation and technical aspects of the conservation programs under this chapter.
-- **(b)** The Secretary shall review and update as necessary—
+- **(a)** Establishment The Secretary shall establish a technical committee in each State to assist the Secretary in the considerations relating to implementation and technical aspects of the conservation programs under this chapter.
+- **(b)** Standards The Secretary shall review and update as necessary—
   - **(1)** standard operating procedures to standardize the operations of State technical committees; and
   - **(2)** standards to be used by State technical committees in the development of technical guidelines for the implementation of the conservation provisions of this chapter.
-- **(c)** Each State technical committee shall be composed of agricultural producers and other professionals that represent a variety of disciplines in the soil, water, wetland, and wildlife sciences. The technical committee for a State shall include representatives from among the following:
+- **(c)** Composition Each State technical committee shall be composed of agricultural producers and other professionals that represent a variety of disciplines in the soil, water, wetland, and wildlife sciences. The technical committee for a State shall include representatives from among the following:
   - **(1)** The Natural Resources Conservation Service.
   - **(2)** The Farm Service Agency.
   - **(3)** The Forest Service.
@@ -34,3 +34,12 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 99–198, title XII, § 1261](https://www.govinfo.gov/link/plaw/99/public/198), as added [Pub. L. 101–624, title XIV, § 1446](https://www.govinfo.gov/link/plaw/101/public/624), Nov. 28, 1990, [104 Stat. 3604](https://www.govinfo.gov/link/statute/104/3604); amended [Pub. L. 104–127, title III, § 342(a)](https://www.govinfo.gov/link/plaw/104/public/127), Apr. 4, 1996, [110 Stat. 1009](https://www.govinfo.gov/link/statute/110/1009); [Pub. L. 110–234, title II, § 2711](https://www.govinfo.gov/link/plaw/110/public/234), title VII, § 7511(c)(38), May 22, 2008, [122 Stat. 1083](https://www.govinfo.gov/link/statute/122/1083), 1271; [Pub. L. 110–246, § 4(a)](https://www.govinfo.gov/link/plaw/110/public/246), title II, § 2711, title VII, § 7511(c)(38), June 18, 2008, [122 Stat. 1664](https://www.govinfo.gov/link/statute/122/1664), 1811, 2032; [Pub. L. 113–79, title II, § 2607](https://www.govinfo.gov/link/plaw/113/public/79), Feb. 7, 2014, [128 Stat. 760](https://www.govinfo.gov/link/statute/128/760); [Pub. L. 115–334, title II, § 2822](https://www.govinfo.gov/link/plaw/115/public/334), Dec. 20, 2018, [132 Stat. 4603](https://www.govinfo.gov/link/statute/132/4603).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsecs. (a) and (b)(2), was in the original “this title”, meaning title XII of Pub. L. 99–198, which enacted this chapter and former section 2005a of this title and amended sections 590g, 2004, 2005, 2006, and 2009 of this title, sections 4207 and 4209 of Title 7, Agriculture, and provisions set out as a note under section 1981 of Title 7.
+Codification Pub. L. 110–234 and Pub. L. 110–246 made identical amendments to this section. The amendments by Pub. L. 110–234 were repealed by section 4(a) of Pub. L. 110–246.
+Amendments 2018—Subsec. (b)(2). Pub. L. 115–334, § 2822(a), struck out “under section 3862(b) of this title” after “technical guidelines”. Subsec. (c)(14). Pub. L. 115–334, § 2822(b), added par. (14). 2014—Subsec. (b). Pub. L. 113–79, in introductory provisions, substituted “The Secretary shall review and update as necessary” for “Not later than 180 days after the date of enactment of the Food, Conservation, and Energy Act of 2008, the Secretary shall develop”. 2008—Pub. L. 110–246, § 2711, which directed the general amendment of section 1261 of the “Farm Security Act of 1985”, was executed by making the amendment to this section, which is section 1261 of the Food Security Act of 1985, to reflect the probable intent of Congress. Prior to amendment, section related to the establishment in each State of a technical committee to assist the Secretary in the technical considerations relating to implementation of conservation provisions under this chapter, composition of each such committee, and development of standards to be used in the development of guidelines under former section 3862(b) of this title. Subsec. (c)(4). Pub. L. 110–246, § 7511(c)(38), which directed amendment of par. (4) by substituting “National Institute of Food and Agriculture” for “Extension Service”, could not be executed because “Extension Service” did not appear subsequent to amendment by Pub. L. 110–246, § 2711. See above. 1996—Subsec. (c)(9) to (12). Pub. L. 104–127 added pars. (9) to (12).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2008 Amendment Amendment of this section and repeal of Pub. L. 110–234 by Pub. L. 110–246 effective May 22, 2008, the date of enactment of Pub. L. 110–234, except as otherwise provided, see section 4 of Pub. L. 110–246, set out as an Effective Date note under section 8701 of Title 7, Agriculture. Amendment by section 7511(c)(38) of Pub. L. 110–246 effective Oct. 1, 2009, see section 7511(c) of Pub. L. 110–246, set out as a note under section 1522 of Title 7, Agriculture.

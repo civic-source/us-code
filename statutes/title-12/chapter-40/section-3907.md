@@ -3,9 +3,9 @@ title: "Section 3907 - Capital adequacy"
 usc_title: 12
 usc_section: "3907"
 chapter: 40
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 3907"
-generated_at: "2026-11-23T21:25:37.154Z"
+generated_at: "2026-11-29T16:07:35.903Z"
 status: "active"
 ---
 
@@ -15,7 +15,7 @@ status: "active"
   - **(1)** Each appropriate Federal banking agency shall cause banking institutions to achieve and maintain adequate capital by establishing minimum levels of capital for such banking institutions and by using such other methods as the appropriate Federal banking agency deems appropriate. Each appropriate Federal banking agency shall seek to make the capital standards required under this section or other provisions of Federal law for insured depository institutions countercyclical so that the amount of capital required to be maintained by an insured depository institution increases in times of economic expansion and decreases in times of economic contraction, consistent with the safety and soundness of the insured depository institution.
   - **(2)** Each appropriate Federal banking agency shall have the authority to establish such minimum level of capital for a banking institution as the appropriate Federal banking agency, in its discretion, deems to be necessary or appropriate in light of the particular circumstances of the banking institution.
 - **(b)**
-  - **(1)** Failure of a banking institution to maintain capital at or above its minimum level as established pursuant to subsection (a) may be deemed by the appropriate Federal banking agency, in its discretion, to constitute an unsafe and unsound practice within the meaning of section 1818 of this title .
+  - **(1)** Failure of a banking institution to maintain capital at or above its minimum level as established pursuant to subsection (a) may be deemed by the appropriate Federal banking agency, in its discretion, to constitute an unsafe and unsound practice within the meaning of section 1818 of this title.
   - **(2)**
     - **(A)** In addition to, or in lieu of, any other action authorized by law, including paragraph (1), the appropriate Federal banking agency may issue a directive to a banking institution that fails to maintain captial 1 1 So in original. Probably should be “capital”. at or above its required level as established pursuant to subsection (a).
     - **(B)**
@@ -29,3 +29,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 98–181, title I](https://www.govinfo.gov/link/plaw/98/public/181) [title IX, § 908], Nov. 30, 1983, [97 Stat. 1280](https://www.govinfo.gov/link/statute/97/1280); [Pub. L. 111–203, title VI, § 616(c)](https://www.govinfo.gov/link/plaw/111/public/203), July 21, 2010, [124 Stat. 1615](https://www.govinfo.gov/link/statute/124/1615).)*
+
+## Notes
+
+1 So in original. Probably should be “capital”.
+Editorial Notes
+Amendments 2010—Subsec. (a)(1). Pub. L. 111–203 inserted at end “Each appropriate Federal banking agency shall seek to make the capital standards required under this section or other provisions of Federal law for insured depository institutions countercyclical so that the amount of capital required to be maintained by an insured depository institution increases in times of economic expansion and decreases in times of economic contraction, consistent with the safety and soundness of the insured depository institution.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 2010 Amendment Amendment by Pub. L. 111–203 effective on the transfer date, see section 616(e) of Pub. L. 111–203, set out as a note under section 1467a of this title.

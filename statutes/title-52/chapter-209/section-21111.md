@@ -3,9 +3,9 @@ title: "Section 21111 - Actions by the Attorney General for declaratory and inju
 usc_title: 52
 usc_section: "21111"
 chapter: 209
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "52 U.S.C. § 21111"
-generated_at: "2026-11-23T21:26:42.338Z"
+generated_at: "2026-11-29T16:08:32.831Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Attorney General may bring a civil action against any State or jurisdiction 
 ## Source Credit
 
 *([Pub. L. 107–252, title IV, § 401](https://www.govinfo.gov/link/plaw/107/public/252), Oct. 29, 2002, [116 Stat. 1715](https://www.govinfo.gov/link/statute/116/1715); [Pub. L. 118–106, § 2(b)](https://www.govinfo.gov/link/plaw/118/public/106), Oct. 4, 2024, [138 Stat. 1593](https://www.govinfo.gov/link/statute/138/1593).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 15511 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Amendments 2024—Pub. L. 118–106 substituted “21083, and 21083a” for “and 21083”.

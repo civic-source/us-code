@@ -3,9 +3,9 @@ title: "Section 154 - Proceeds of sales of lands not subject to certain deductio
 usc_title: 25
 usc_section: "154"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 154"
-generated_at: "2026-11-23T21:25:54.544Z"
+generated_at: "2026-11-29T16:07:50.092Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ No part of the expenses of the public lands service shall be deducted from the p
 ## Source Credit
 
 *(July 4, 1884, ch. 180, § 10, [23 Stat. 98](https://www.govinfo.gov/link/statute/23/98); 1946 Reorg. Plan No. 3, § 403, eff. July 16, 1946, 11 F.R. 7876, [60 Stat. 1100](https://www.govinfo.gov/link/statute/60/1100).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out in the Appendix to Title 5, Government Organization and Employees. “Bureau of Land Management” substituted in text for “General Land Office” pursuant to section 403 of Reorg. Plan No. 3 of 1946, set out in the Appendix to Title 5, which established the Bureau and transferred thereto the functions of the General Land Office.

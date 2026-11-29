@@ -3,49 +3,43 @@ title: "Section 1730C - Licensure of health care professionals providing treatme
 usc_title: 38
 usc_section: "1730C"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 1730C"
-generated_at: "2026-11-23T21:26:16.662Z"
+generated_at: "2026-11-29T16:08:10.809Z"
 status: "active"
 ---
 
 # § 1730C. Licensure of health care professionals providing treatment via telemedicine
 
-- **(a)** Notwithstanding any provision of law regarding the licensure of health care professionals, a covered health care professional may practice the health care profession of the health care professional at any location in any State or any of the Freely Associated States (as defined in section 1724(f) of this title ), regardless of where the covered health care professional or the patient is located, if the covered health care professional is using telemedicine to provide treatment to an individual under this chapter.
-- **(b)** For purposes of this section, a covered health care professional is any of the following individuals:
+- **(a)** In General.— Notwithstanding any provision of law regarding the licensure of health care professionals, a covered health care professional may practice the health care profession of the health care professional at any location in any State or any of the Freely Associated States (as defined in section 1724(f) of this title), regardless of where the covered health care professional or the patient is located, if the covered health care professional is using telemedicine to provide treatment to an individual under this chapter.
+- **(b)** Covered Health Care Professionals.— For purposes of this section, a covered health care professional is any of the following individuals:
   - **(1)** A health care professional who—
     - **(A)** is an employee of the Department appointed under section 7306, 7401, 7405, 7406, or 7408 of this title or under title 5;
     - **(B)** is authorized by the Secretary to provide health care under this chapter;
     - **(C)** is required to adhere to all standards for quality relating to the provision of health care in accordance with applicable policies of the Department; and
     - **(D)**
       - **(i)** has an active, current, full, and unrestricted license, registration, or certification in a State to practice the health care profession of the health care professional; or
-      - **(ii)** with respect to a health care profession listed under section 7402(b) of this title , has the qualifications for such profession as set forth by the Secretary.
+      - **(ii)** with respect to a health care profession listed under section 7402(b) of this title, has the qualifications for such profession as set forth by the Secretary.
   - **(2)** A postgraduate health care employee who—
-    - **(A)** is appointed under section 7401(1), 7401(3), or 7405 of this title or title 5 for any category of personnel described in paragraph (1) or (3) of section 7401 of this title ;
+    - **(A)** is appointed under section 7401(1), 7401(3), or 7405 of this title or title 5 for any category of personnel described in paragraph (1) or (3) of section 7401 of this title;
     - **(B)** must obtain an active, current, full, and unrestricted license, registration, or certification or meet qualification standards set forth by the Secretary within a specified time frame; and
     - **(C)** is under the clinical supervision of a health care professional described in paragraph (1); or
   - **(3)** A health professions trainee who—
     - **(A)** is appointed under section 7405 or 7406 of this title; and
     - **(B)** is under the clinical supervision of a health care professional described in paragraph (1).
-- **(c)** Subsection (a) shall apply to a covered health care professional providing treatment to a patient regardless of whether the covered health care professional or patient is located in a facility owned by the Federal Government during such treatment.
-- **(d)**
+- **(c)** Property of Federal Government.— Subsection (a) shall apply to a covered health care professional providing treatment to a patient regardless of whether the covered health care professional or patient is located in a facility owned by the Federal Government during such treatment.
+- **(d)** Relation to State Law.—
   - **(1)** The provisions of this section shall supersede any provisions of the law of any State to the extent that such provision of State law are inconsistent with this section.
   - **(2)** No State shall deny or revoke the license, registration, or certification of a covered health care professional who otherwise meets the qualifications of the State for holding the license, registration, or certification on the basis that the covered health care professional has engaged or intends to engage in activity covered by subsection (a).
-- **(e)** Nothing in this section may be construed to remove, limit, or otherwise affect any obligation of a covered health care professional under the Controlled Substances Act ( 21 U.S.C. 801 et seq.).
-- **(f)** In this section, the term “State” means a State, as defined in section 101(20) of this title , or a political subdivision of a State.
-
-In General
-
-Covered Health Care Professionals
-
-Property of Federal Government
-
-Relation to State Law
-
-Rule of Construction
-
-State Defined
+- **(e)** Rule of Construction.— Nothing in this section may be construed to remove, limit, or otherwise affect any obligation of a covered health care professional under the Controlled Substances Act (21 U.S.C. 801 et seq.).
+- **(f)** State Defined.— In this section, the term “State” means a State, as defined in section 101(20) of this title, or a political subdivision of a State.
 
 ## Source Credit
 
 *(Added [Pub. L. 115–182, title I, § 151(a)](https://www.govinfo.gov/link/plaw/115/public/182), June 6, 2018, [132 Stat. 1430](https://www.govinfo.gov/link/statute/132/1430); amended [Pub. L. 116–283, div. H, title XCI, § 9101](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 4780](https://www.govinfo.gov/link/statute/134/4780); [Pub. L. 118–42, div. G, title II, § 209(a)(4)(B)](https://www.govinfo.gov/link/plaw/118/public/42), Mar. 9, 2024, [138 Stat. 441](https://www.govinfo.gov/link/statute/138/441).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Controlled Substances Act, referred to in subsec. (e), is title II of Pub. L. 91–513, Oct. 27, 1970, 84 Stat. 1242, which is classified principally to subchapter I (§ 801 et seq.) of chapter 13 of Title 21, Food and Drugs. For complete classification of this Act to the Code, see Short Title note set out under section 801 of Title 21 and Tables.
+Amendments 2024—Subsec. (a). Pub. L. 118–42 substituted “any State or any of the Freely Associated States (as defined in section 1724(f) of this title)” for “any State”. 2021—Subsec. (b). Pub. L. 116–283 amended subsec. (b) generally. Prior to amendment, subsec. (b) related to who were considered covered health care professionals.

@@ -3,15 +3,15 @@ title: "Section 14501 - Findings and purpose"
 usc_title: 42
 usc_section: "14501"
 chapter: 139
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 14501"
-generated_at: "2026-11-23T21:26:33.640Z"
+generated_at: "2026-11-29T16:08:23.931Z"
 status: "active"
 ---
 
 # § 14501. Findings and purpose
 
-- **(a)** The Congress finds and declares that—
+- **(a)** Findings The Congress finds and declares that—
   - **(1)** the willingness of volunteers to offer their services is deterred by the potential for liability actions against them;
   - **(2)** as a result, many nonprofit public and private organizations and governmental entities, including voluntary associations, social service agencies, educational institutions, and other civic programs, have been adversely affected by the withdrawal of volunteers from boards of directors and service in other capacities;
   - **(3)** the contribution of these programs to their communities is thereby diminished, resulting in fewer and higher cost programs than would be obtainable if volunteers were participating;
@@ -25,12 +25,14 @@ status: "active"
     - **(D)**
       - **(i)** liability reform for volunteers, will promote the free flow of goods and services, lessen burdens on interstate commerce and uphold constitutionally protected due process rights; and
       - **(ii)** therefore, liability reform is an appropriate use of the powers contained in article 1, section 8, clause 3 of the United States Constitution, and the fourteenth amendment to the United States Constitution.
-- **(b)** The purpose of this chapter is to promote the interests of social service program beneficiaries and taxpayers and to sustain the availability of programs, nonprofit organizations, and governmental entities that depend on volunteer contributions by reforming the laws to provide certain protections from liability abuses related to volunteers serving nonprofit organizations and governmental entities.
-
-In General
-
-Application
+- **(b)** Purpose The purpose of this chapter is to promote the interests of social service program beneficiaries and taxpayers and to sustain the availability of programs, nonprofit organizations, and governmental entities that depend on volunteer contributions by reforming the laws to provide certain protections from liability abuses related to volunteers serving nonprofit organizations and governmental entities.
 
 ## Source Credit
 
 *([Pub. L. 105–19, § 2](https://www.govinfo.gov/link/plaw/105/public/19), June 18, 1997, [111 Stat. 218](https://www.govinfo.gov/link/statute/111/218).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 105–19, § 7, June 18, 1997, 111 Stat. 223, provided that: “(a) In General.— This Act [enacting this chapter] shall take effect 90 days after the date of enactment of this Act [June 18, 1997]. “(b) Application.— This Act applies to any claim for harm caused by an act or omission of a volunteer where that claim is filed on or after the effective date of this Act but only if the harm that is the subject of the claim or the conduct that caused such harm occurred after such effective date.”
+Short Title Pub. L. 105–19, § 1, June 18, 1997, 111 Stat. 218, provided that: “This Act [enacting this chapter] may be cited as the ‘Volunteer Protection Act of 1997’.”

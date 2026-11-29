@@ -3,18 +3,18 @@ title: "Section 7724 - Executive Director"
 usc_title: 10
 usc_section: "7724"
 chapter: 776
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 7724"
-generated_at: "2026-11-23T21:25:32.877Z"
+generated_at: "2026-11-29T16:07:31.588Z"
 status: "active"
 ---
 
 # § 7724. Executive Director
 
-- **(a)**
+- **(a)** Appointment and Qualifications.—
   - **(1)** There shall be an Executive Director of the Army National Military Cemeteries who shall meet such professional qualifications as may be established by the Secretary of the Army.
   - **(2)** The Executive Director reports directly to the Secretary.
-- **(b)** The Executive Director is responsible for the following:
+- **(b)** Responsibilities.— The Executive Director is responsible for the following:
   - **(1)** Exercising authority, direction and control over all aspects of the Cemeteries.
   - **(2)** Establishing and maintaining full accountability for all gravesites and inurnment niches in the Cemeteries.
   - **(3)** Oversight of the construction, operation and maintenance, and repair of the buildings, structures, and utilities of the Cemeteries.
@@ -26,10 +26,14 @@ status: "active"
   - **(9)** Providing recommendations regarding any request for an exception to interment and inurnment eligibility policy.
   - **(10)** Supervising the superintendents of the Cemeteries.
 
-Appointment and Qualifications
-
-Responsibilities
-
 ## Source Credit
 
 *(Added [Pub. L. 112–81, div. A, title V, § 591(a)(1)](https://www.govinfo.gov/link/plaw/112/public/81), Dec. 31, 2011, [125 Stat. 1440](https://www.govinfo.gov/link/statute/125/1440), § 4724; renumbered § 7724, [Pub. L. 115–232, div. A, title VIII, § 808(d)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1839](https://www.govinfo.gov/link/statute/132/1839).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 7724 was renumbered section 8894 of this title.
+Amendments 2018—Pub. L. 115–232 renumbered section 4724 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

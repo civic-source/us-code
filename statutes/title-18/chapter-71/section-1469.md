@@ -3,9 +3,9 @@ title: "Section 1469 - Presumptions"
 usc_title: 18
 usc_section: "1469"
 chapter: 71
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1469"
-generated_at: "2026-11-23T21:25:44.069Z"
+generated_at: "2026-11-29T16:07:41.188Z"
 status: "active"
 ---
 

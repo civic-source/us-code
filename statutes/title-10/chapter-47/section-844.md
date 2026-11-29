@@ -3,9 +3,9 @@ title: "Section 844 - Art. 44. Former jeopardy"
 usc_title: 10
 usc_section: "844"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 844"
-generated_at: "2026-11-23T21:25:32.335Z"
+generated_at: "2026-11-29T16:07:30.489Z"
 status: "active"
 ---
 
@@ -17,13 +17,19 @@ status: "active"
   - **(1)** A court-martial with a military judge alone is a trial in the sense of this section (article) if, without fault of the accused—
     - **(A)** after introduction of evidence; and
     - **(B)** before announcement of findings under section 853 of this title (article 53);
+
+    the case is dismissed or terminated by the convening authority or the special trial counsel or on motion of the prosecution for failure of available evidence or witnesses.
+
   - **(2)** A court-martial with a military judge and members is a trial in the sense of this section (article) if, without fault of the accused—
     - **(A)** after the members, having taken an oath as members under section 842 of this title (article 42) and after completion of challenges under section 841 of this title (article 41), are impaneled; and
     - **(B)** before announcement of findings under section 853 of this title (article 53);
 
+    the case is dismissed or terminated by the convening authority or the special trial counsel or on motion of the prosecution for failure of available evidence or witnesses.
+
+
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 844(a) 844(b) 844(c) | 50:619(a). 50:619(b). 50:619(c). | May 5, 1950, ch. 169, § 1 (Art. 44), 64 Stat. 122 . |
+| 844(a) 844(b) 844(c) | 50:619(a). 50:619(b). 50:619(c). | May 5, 1950, ch. 169, § 1 (Art. 44), 64 Stat. 122. |
 
 
 Historical and Revision Notes
@@ -41,3 +47,12 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 52; [Pub. L. 114–328, div. E, title LVII, § 5226](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2910](https://www.govinfo.gov/link/statute/130/2910); [Pub. L. 117–81, div. A, title V, § 538](https://www.govinfo.gov/link/plaw/117/public/81), Dec. 27, 2021, [135 Stat. 1698](https://www.govinfo.gov/link/statute/135/1698).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 844(a) 844(b) 844(c) 50:619(a). 50:619(b). 50:619(c). May 5, 1950, ch. 169, § 1 (Art. 44), 64 Stat. 122. In subsection (a), the word “may” is substituted for the word “shall”. In subsection (b), the word “is” is substituted for the words “shall be held to be”. In subsection (c), the word “after” is substituted for the words “subsequent to”. The word “before” is substituted for the words “prior to”. The word “is” is substituted for the words “shall be”.
+Editorial Notes
+Amendments 2021—Subsec. (c). Pub. L. 117–81 inserted “or the special trial counsel” after “the convening authority” in two places. 2016—Subsec. (c). Pub. L. 114–328 amended subsec. (c) generally. Prior to amendment, subsec. (c) read as follows: “A proceeding which, after the introduction of evidence but before a finding, is dismissed or terminated by the convening authority or on motion of the prosecution for failure of available evidence or witnesses without any fault of the accused is a trial in the sense of this article.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 2021 Amendment Amendment by Pub. L. 117–81 effective on the date that is two years after Dec. 27, 2021, and applicable with respect to offenses that occur after that date, with provisions for delayed effect and applicability if regulations are not prescribed by the President before the date that is two years after Dec. 27, 2021, see section 539C of Pub. L. 117–81, set out as a note under section 801 of this title.
+Effective Date of 2016 Amendment Amendment by Pub. L. 114–328 effective on Jan. 1, 2019, as designated by the President, with implementing regulations and provisions relating to applicability to various situations, see section 5542 of Pub. L. 114–328 and Ex. Ord. No. 13825, set out as notes under section 801 of this title.

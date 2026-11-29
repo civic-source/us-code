@@ -3,9 +3,9 @@ title: "Section 2405 - Disposition of inactive cemeteries"
 usc_title: 38
 usc_section: "2405"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 2405"
-generated_at: "2026-11-23T21:26:16.704Z"
+generated_at: "2026-11-29T16:08:10.872Z"
 status: "active"
 ---
 
@@ -18,3 +18,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 93–43, § 2(a)](https://www.govinfo.gov/link/plaw/93/public/43), June 18, 1973, [87 Stat. 77](https://www.govinfo.gov/link/statute/87/77), § 1005; amended [Pub. L. 99–576, title VII, § 701(56)](https://www.govinfo.gov/link/plaw/99/public/576), Oct. 28, 1986, [100 Stat. 3295](https://www.govinfo.gov/link/statute/100/3295); [Pub. L. 101–237, title III, § 313(b)(1)](https://www.govinfo.gov/link/plaw/101/public/237), (4), Dec. 18, 1989, [103 Stat. 2077](https://www.govinfo.gov/link/statute/103/2077); renumbered § 2405, [Pub. L. 102–83, § 5(a)](https://www.govinfo.gov/link/plaw/102/public/83), Aug. 6, 1991, [105 Stat. 406](https://www.govinfo.gov/link/statute/105/406); [Pub. L. 105–368, title IV, § 403(c)(7)](https://www.govinfo.gov/link/plaw/105/public/368), Nov. 11, 1998, [112 Stat. 3339](https://www.govinfo.gov/link/statute/112/3339).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1998—Subsec. (c). Pub. L. 105–368, in first sentence, substituted “under the control of the National Cemetery Administration” for “within the National Cemetery System” and “under the control of such Administration” for “within such System”. 1991—Pub. L. 102–83 renumbered section 1005 of this title as this section. 1989—Subsec. (a). Pub. L. 101–237, § 313(b)(4), inserted “of the Interior” after “funds appropriated to the Secretary”. Pub. L. 101–237, § 313(b)(1), substituted “Secretary may transfer” for “Administrator may transfer” and “Secretary’s” for “Administrator’s”. Subsecs. (b), (c). Pub. L. 101–237, § 313(b)(1), substituted “Secretary” for “Administrator” wherever appearing. 1986—Subsec. (a). Pub. L. 99–576, § 701(56)(A), substituted “the Administrator’s” for “his”. Subsec. (c). Pub. L. 99–576, § 701(56)(B), substituted “The Administrator” for “He”.

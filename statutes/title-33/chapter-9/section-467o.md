@@ -1,13 +1,17 @@
 ---
-title: "Section 467o - Repealed. Pub. L. 118–272, div. A, title I, § 1132(e) , Jan. 4, 2025 , 138 Stat. 3024"
+title: "Section 467o - Repealed. Pub. L. 118–272, div. A, title I, § 1132(e), Jan. 4, 2025, 138 Stat. 3024"
 usc_title: 33
 usc_section: "467o"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 467o"
-generated_at: "2026-11-23T21:26:11.308Z"
+generated_at: "2026-11-29T16:08:06.527Z"
 status: "repealed"
 ---
 
-# § 467o. Repealed. Pub. L. 118–272, div. A, title I, § 1132(e) , Jan. 4, 2025 , 138 Stat. 3024
+# § 467o. Repealed. Pub. L. 118–272, div. A, title I, § 1132(e), Jan. 4, 2025, 138 Stat. 3024
 
+
+## Notes
+
+Section, Pub. L. 92–367, § 15, as added Pub. L. 117–263, div. H, title LXXXI, § 8122, Dec. 23, 2022, 136 Stat. 3713, related to national low-head dam inventory. See section 467d of this title.

@@ -1,13 +1,20 @@
 ---
-title: "Section 1903 - Repealed. Pub. L. 95–445, § 5(b) , Oct. 10, 1978 , 92 Stat. 1069"
+title: "Section 1903 - Repealed. Pub. L. 95–445, § 5(b), Oct. 10, 1978, 92 Stat. 1069"
 usc_title: 7
 usc_section: "1903"
 chapter: 48
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1903"
-generated_at: "2026-11-23T21:25:28.187Z"
+generated_at: "2026-11-29T16:07:26.270Z"
 status: "repealed"
 ---
 
-# § 1903. Repealed. Pub. L. 95–445, § 5(b) , Oct. 10, 1978 , 92 Stat. 1069
+# § 1903. Repealed. Pub. L. 95–445, § 5(b), Oct. 10, 1978, 92 Stat. 1069
 
+
+## Notes
+
+Section, Pub. L. 85–765, § 3, Aug. 27, 1958, 72 Stat. 862, related to limitations on Government procurement and price support, modifications during national emergency, and statements of eligibility.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective one year after Oct. 10, 1978, and nonapplicability during not to exceed additional 18 months in hardship cases, see sec. 7 of Pub. L. 95–445 set out as an Effective Date of 1978 Amendment note under section 603 of Title 21, Food and Drugs.
+Contracts For or Procurement of Livestock Products During the Period From June 30, 1960, to August 30, 1960 Pub. L. 86–547, June 29, 1960, 74 Stat. 255, permitted any agency or instrumentality of the United States, during the period from June 30, 1960, to August 30, 1960, to contract for or procure livestock products produced or processed by a slaughterer or processor which slaughters or handles for slaughter livestock by methods other than those designated and approved by the Secretary of Agriculture if such slaughterer or processor has contracted for the purchase of the equipment necessary to enable him to adopt such methods but such equipment has not been delivered to him.

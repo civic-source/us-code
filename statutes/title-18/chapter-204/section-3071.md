@@ -3,9 +3,9 @@ title: "Section 3071 - Information for which rewards authorized"
 usc_title: 18
 usc_section: "3071"
 chapter: 204
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3071"
-generated_at: "2026-11-23T21:25:44.177Z"
+generated_at: "2026-11-29T16:07:41.308Z"
 status: "active"
 ---
 
@@ -23,3 +23,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 98–533, title I, § 101(a)](https://www.govinfo.gov/link/plaw/98/public/533), Oct. 19, 1984, [98 Stat. 2706](https://www.govinfo.gov/link/statute/98/2706); amended [Pub. L. 103–359, title VIII, § 803(a)](https://www.govinfo.gov/link/plaw/103/public/359), Oct. 14, 1994, [108 Stat. 3438](https://www.govinfo.gov/link/statute/108/3438).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Pub. L. 103–359 designated existing provisions as subsec. (a) and added subsec. (b).
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 98–533, § 1, Oct. 19, 1984, 98 Stat. 2706, provided that: “This Act [enacting this chapter and section 2708 of Title 22, Foreign Relations and Intercourse, amending sections 2669, 2678 and 2704 of Title 22, enacting provisions set out as a note under section 5928 of Title 5, Government Organization and Employees and amending provisions set out as a note under section 2651 of Title 22] may be cited as the ‘1984 Act to Combat International Terrorism’.”
+Attorney General’s Authority To Pay Rewards To Combat Terrorism Pub. L. 107–56, title V, § 501, Oct. 26, 2001, 115 Stat. 363, which provided that funds available to Attorney General could be used for payment of rewards to combat terrorism and defend Nation against terrorist acts, in accordance with procedures and regulations established or issued by Attorney General, and set forth conditions in making such rewards, was repealed by Pub. L. 107–273, div. A, title III, § 301(c)(1), Nov. 2, 2002, 116 Stat. 1781.

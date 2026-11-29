@@ -3,9 +3,9 @@ title: "Section 8287d - Assistance to Federal agencies in achieving energy effic
 usc_title: 42
 usc_section: "8287d"
 chapter: 91
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 8287d"
-generated_at: "2026-11-23T21:26:33.196Z"
+generated_at: "2026-11-29T16:08:23.598Z"
 status: "active"
 ---
 
@@ -16,4 +16,12 @@ The Secretary in fiscal year 1999 and thereafter, shall continue the process beg
 
 ## Source Credit
 
-*([Pub. L. 105–277, div. A, § 101(e) [title II]](https://www.govinfo.gov/link/plaw/105/public/277), Oct. 21, 1998, [112 Stat. 2681–231](https://www.govinfo.gov/link/statute/112/2681), 2681–278.)*
+*([Pub. L. 105–277, div. A, § 101(e) \[title II\]](https://www.govinfo.gov/link/plaw/105/public/277), Oct. 21, 1998, [112 Stat. 2681–231](https://www.govinfo.gov/link/statute/112/2681), 2681–278.)*
+
+## Notes
+
+Editorial Notes
+References in Text The Energy Policy Act of 1992, referred to in text, is Pub. L. 102–486, Oct. 24, 1992, 106 Stat. 2776. For complete classification of this Act to the Code, see Short Title note set out under section 13201 of this title and Tables.
+Codification Section was enacted as part of Department of the Interior and Related Agencies Appropriations Act, 1999, and also as part of the Omnibus Consolidated and Emergency Supplemental Appropriations Act, 1999, and not as part of the National Energy Conservation Policy Act which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Similar Provisions Similar provisions were contained in the following prior appropriation act: Pub. L. 105–83, title II, Nov. 14, 1997, 111 Stat. 1582.

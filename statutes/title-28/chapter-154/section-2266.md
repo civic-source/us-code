@@ -3,9 +3,9 @@ title: "Section 2266 - Limitation periods for determining applications and motio
 usc_title: 28
 usc_section: "2266"
 chapter: 154
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 2266"
-generated_at: "2026-11-23T21:26:01.123Z"
+generated_at: "2026-11-29T16:07:57.765Z"
 status: "active"
 ---
 
@@ -56,3 +56,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 104–132, title I, § 107(a)](https://www.govinfo.gov/link/plaw/104/public/132), Apr. 24, 1996, [110 Stat. 1224](https://www.govinfo.gov/link/statute/110/1224); amended [Pub. L. 109–177, title V, § 507(e)](https://www.govinfo.gov/link/plaw/109/public/177), Mar. 9, 2006, [120 Stat. 251](https://www.govinfo.gov/link/statute/120/251).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2006—Subsec. (b)(1)(A). Pub. L. 109–177 substituted “450 days after the date on which the application is filed, or 60 days after the date on which the case is submitted for decision, whichever is earlier” for “180 days after the date on which the application is filed”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2006 Amendment Amendment by Pub. L. 109–177 applicable to cases pending on or after Mar. 9, 2006, with special rule for certain cases pending on that date, see section 507(d) of Pub. L. 109–177, set out as a note under section 2251 of this title.
+Effective Date Section applicable to cases pending on or after Apr. 24, 1996, see section 107(c) of Pub. L. 104–132, set out as a note under section 2261 of this title.

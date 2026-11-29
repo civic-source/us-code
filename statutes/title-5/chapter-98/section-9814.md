@@ -3,9 +3,9 @@ title: "Section 9814 - Qualifications pay"
 usc_title: 5
 usc_section: "9814"
 chapter: 98
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 9814"
-generated_at: "2026-11-23T21:25:23.465Z"
+generated_at: "2026-11-29T16:07:21.634Z"
 status: "active"
 ---
 
@@ -29,3 +29,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 108–201, § 3(a)](https://www.govinfo.gov/link/plaw/108/public/201), Feb. 24, 2004, [118 Stat. 474](https://www.govinfo.gov/link/statute/118/474).)*
+
+## Notes
+
+Editorial Notes
+References in Text The General Schedule, referred to in subsec. (a), is set out under section 5332 of this title.

@@ -1,13 +1,22 @@
 ---
-title: "Section 295 - Repealed. Pub. L. 86–694, § 2 , Sept. 2, 1960 , 74 Stat. 739"
+title: "Section 295 - Repealed. Pub. L. 86–694, § 2, Sept. 2, 1960, 74 Stat. 739"
 usc_title: 24
 usc_section: "295"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "24 U.S.C. § 295"
-generated_at: "2026-11-23T21:25:53.410Z"
+generated_at: "2026-11-29T16:07:48.810Z"
 status: "repealed"
 ---
 
-# §§ 291 to 295. Repealed. Pub. L. 86–694, § 2 , Sept. 2, 1960 , 74 Stat. 739
+# §§ 291 to 295. Repealed. Pub. L. 86–694, § 2, Sept. 2, 1960, 74 Stat. 739
 
+
+## Notes
+
+Section 291, act Mar. 4, 1921, ch. 169, § 1, 41 Stat. 1440, established a commission to make recommendations for memorials and entombments for Arlington Memorial Amphitheater.
+Section 292, act Mar. 4, 1921, ch. 169, § 2, 41 Stat. 1440, provided for a chairman and disbursing officer.
+Section 293, act Mar. 4, 1921, ch. 169, § 3, 41 Stat. 1440, required specific Congressional authorization for erection of memorials and interments.
+Section 294, act Mar. 4, 1921, ch. 169, § 4, 41 Stat. 1440, related to restrictions on inscriptions and entombments.
+Section 295, act Mar. 4, 1921, ch. 169, § 5, 41 Stat. 1440, related to character of the inscription.
+Sections are covered by section 295a of this title.

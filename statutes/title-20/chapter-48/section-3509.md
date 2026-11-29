@@ -3,9 +3,9 @@ title: "Section 3509 - Coordination of programs for handicapped"
 usc_title: 20
 usc_section: "3509"
 chapter: 48
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 3509"
-generated_at: "2026-11-23T21:25:47.417Z"
+generated_at: "2026-11-29T16:07:44.556Z"
 status: "active"
 ---
 

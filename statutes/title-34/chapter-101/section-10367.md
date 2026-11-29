@@ -3,9 +3,9 @@ title: "Section 10367 - “Local entity” defined"
 usc_title: 34
 usc_section: "10367"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 10367"
-generated_at: "2026-11-23T21:26:09.650Z"
+generated_at: "2026-11-29T16:08:05.608Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ For purposes of this subchapter, the term “local entity” means a child suppo
 ## Source Credit
 
 *([Pub. L. 90–351, title I, § 1607](https://www.govinfo.gov/link/plaw/90/public/351), as added [Pub. L. 102–521, § 4(a)(3)](https://www.govinfo.gov/link/plaw/102/public/521), Oct. 25, 1992, [106 Stat. 3406](https://www.govinfo.gov/link/statute/106/3406).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 3796cc–6 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

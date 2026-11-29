@@ -3,24 +3,35 @@ title: "Section 12653a - Presidential awards for service"
 usc_title: 42
 usc_section: "12653a"
 chapter: 129
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 12653a"
-generated_at: "2026-11-23T21:26:33.524Z"
+generated_at: "2026-11-29T16:08:23.851Z"
 status: "active"
 ---
 
 # § 12653a. Presidential awards for service
 
-- **(a)**
-  - **(1)** The President, acting through the Corporation, may make Presidential awards for service to individuals providing significant service, and to outstanding service programs.
-  - **(2)** Notwithstanding section 12511 of this title —
+- **(a)** Presidential awards
+  - **(1)** In general The President, acting through the Corporation, may make Presidential awards for service to individuals providing significant service, and to outstanding service programs.
+  - **(2)** Individuals and programs Notwithstanding section 12511 of this title—
     - **(A)** an individual receiving an award under this subsection need not be a participant in a program authorized under this chapter; and
     - **(B)** a program receiving an award under this subsection need not be a program authorized under this chapter.
-  - **(3)** In making an award under this section to an individual or program, the President, acting through the Corporation—
+  - **(3)** Nature of award In making an award under this section to an individual or program, the President, acting through the Corporation—
     - **(A)** is authorized to incur necessary expenses for the honorary recognition of the individual or program; and
     - **(B)** is not authorized to make a cash award to such individual or program.
-- **(b)** The President, acting through the Corporation, shall ensure that information concerning individuals and programs receiving awards under this section is widely disseminated.
+- **(b)** Information The President, acting through the Corporation, shall ensure that information concerning individuals and programs receiving awards under this section is widely disseminated.
 
 ## Source Credit
 
 *([Pub. L. 101–610, title I, § 198A](https://www.govinfo.gov/link/plaw/101/public/610), formerly § 198B, as added [Pub. L. 103–82, title I, § 104(c)](https://www.govinfo.gov/link/plaw/103/public/82), Sept. 21, 1993, [107 Stat. 843](https://www.govinfo.gov/link/statute/107/843); renumbered § 198A and amended [Pub. L. 111–13, title I](https://www.govinfo.gov/link/plaw/111/public/13), §§ 1803(b), 1804, Apr. 21, 2009, [123 Stat. 1554](https://www.govinfo.gov/link/statute/123/1554).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsec. (a)(2), was in the original “this Act”, meaning Pub. L. 101–610, Nov. 16, 1990, 104 Stat. 3127, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 12501 of this title and Tables.
+Codification Section was formerly classified to section 12653b of this title.
+Prior Provisions A prior section 12653a, Pub. L. 101–610, title I, § 198A, as added Pub. L. 103–82, title I, § 104(c), Sept. 21, 1993, 107 Stat. 842, related to clearinghouses, prior to repeal by Pub. L. 111–13, title I, § 1803(a)(1), Apr. 21, 2009, 123 Stat. 1554, effective Oct. 1, 2009. Another prior section 12653a, Pub. L. 101–610, title I, § 195A, as added Pub. L. 102–484, div. A, title X, § 1092(a)(1), Oct. 23, 1992, 106 Stat. 2523, which provided for establishment of Civilian Community Corps Demonstration Program, was renumbered section 152 of Pub. L. 101–610 by Pub. L. 103–82, § 104(b), and transferred to section 12612 of this title.
+Amendments 2009—Subsec. (a)(2). Pub. L. 111–13, § 1804, substituted “section 12511” for “section 12511(19)”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2009 Amendment Amendment by Pub. L. 111–13 effective Oct. 1, 2009, see section 6101(a) of Pub. L. 111–13, set out as a note under section 4950 of this title.
+Effective Date Section effective Oct. 1, 1993, see section 123 of Pub. L. 103–82, set out as an Effective Date of 1993 Amendment note under section 1701 of Title 16, Conservation.

@@ -3,9 +3,9 @@ title: "Section 3197 - Notification of reorganization"
 usc_title: 42
 usc_section: "3197"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3197"
-generated_at: "2026-11-23T21:26:32.544Z"
+generated_at: "2026-11-29T16:08:23.028Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Not later than 30 days before the date of any reorganization of the offices, pro
 ## Source Credit
 
 *([Pub. L. 89–136, title V, § 507](https://www.govinfo.gov/link/plaw/89/public/136), as added [Pub. L. 105–393, title I, § 102(a)](https://www.govinfo.gov/link/plaw/105/public/393), Nov. 13, 1998, [112 Stat. 3611](https://www.govinfo.gov/link/statute/112/3611).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 507 of Pub. L. 89–136 was classified to section 3187 of this title prior to repeal by Pub. L. 97–35, § 1821(a)(8). Prior sections 3201 to 3204 were repealed by Pub. L. 105–393, title I, § 102(a), Nov. 13, 1998, 112 Stat. 3597. Section 3201, Pub. L. 89–136, title VI, § 601(a), Aug. 26, 1965, 79 Stat. 569; Pub. L. 97–195, § 1(c)(3), June 16, 1982, 96 Stat. 115, related to appointment of Assistant Secretary of Commerce and Administrator for Economic Development. Section 3202, Pub. L. 89–136, title VI, § 602, Aug. 26, 1965, 79 Stat. 570, related to National Public Advisory Committee on Regional Economic Development. Section 3203, Pub. L. 89–136, title VI, § 603, Aug. 26, 1965, 79 Stat. 570, authorized Secretary to consult with other persons and agencies. Section 3204, Pub. L. 89–136, title VI, § 604, as added Pub. L. 90–103, title II, § 204, Oct. 11, 1967, 81 Stat. 268, conditioned assistance upon proper administration, operation, and maintenance of project.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Feb. 11, 1999, see section 105 of Pub. L. 105–393, set out as a note under section 3121 of this title.

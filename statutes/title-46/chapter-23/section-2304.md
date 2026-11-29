@@ -3,9 +3,9 @@ title: "Section 2304 - Duty to provide assistance at sea"
 usc_title: 46
 usc_section: "2304"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 2304"
-generated_at: "2026-11-23T21:26:37.035Z"
+generated_at: "2026-11-29T16:08:26.943Z"
 status: "active"
 ---
 
@@ -28,3 +28,9 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 509](https://www.govinfo.gov/link/statute/97/509); [Pub. L. 109–304, § 15(8)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1703](https://www.govinfo.gov/link/statute/120/1703).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 2304 46:728 Section 2304 requires a master or individual in charge of a vessel to render assistance to those in danger at sea if able to do so without seriously endangering the vessel or crew.
+Editorial Notes
+Amendments 2006—Subsec. (a). Pub. L. 109–304 designated existing provisions as par. (1) and added par. (2).

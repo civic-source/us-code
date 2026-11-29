@@ -3,9 +3,9 @@ title: "Section 255 - Guam and Virgin Islands included as “State”"
 usc_title: 10
 usc_section: "255"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 255"
-generated_at: "2026-11-23T21:25:32.247Z"
+generated_at: "2026-11-29T16:07:30.289Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ For purposes of this chapter, the term “State” includes Guam and the Virgin 
 ## Source Credit
 
 *(Added [Pub. L. 90–497, § 11](https://www.govinfo.gov/link/plaw/90/public/497), Sept. 11, 1968, [82 Stat. 847](https://www.govinfo.gov/link/statute/82/847), § 335; amended [Pub. L. 96–513, title V, § 511(11)(A)](https://www.govinfo.gov/link/plaw/96/public/513), Dec. 12, 1980, [94 Stat. 2920](https://www.govinfo.gov/link/statute/94/2920); [Pub. L. 109–163, div. A, title X, § 1057(a)(8)](https://www.govinfo.gov/link/plaw/109/public/163), Jan. 6, 2006, [119 Stat. 3441](https://www.govinfo.gov/link/statute/119/3441); renumbered § 255, [Pub. L. 114–328, div. A, title XII, § 1241(a)(2)](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2497](https://www.govinfo.gov/link/statute/130/2497).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2016—Pub. L. 114–328 renumbered section 335 of this title as this section. 2006—Pub. L. 109–163 struck out “the unincorporated territories of” before “Guam”. 1980—Pub. L. 96–513 inserted “and Virgin Islands” after “Guam” in section catchline and inserted provision respecting applicability to the Virgin Islands.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–513 effective Dec. 12, 1980, see section 701(b)(3) of Pub. L. 96–513, set out as a note under section 101 of this title.
+Effective Date Pub. L. 90–497, § 11, Sept. 11, 1968, 82 Stat. 847, provided that this section is effective on date of enactment of Pub. L. 90–497, which was approved on Sept. 11, 1968.

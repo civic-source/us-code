@@ -3,9 +3,9 @@ title: "Section 1444 - Eligibility to membership in banks"
 usc_title: 12
 usc_section: "1444"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1444"
-generated_at: "2026-11-23T21:25:36.831Z"
+generated_at: "2026-11-29T16:07:35.503Z"
 status: "active"
 ---
 
@@ -20,3 +20,8 @@ status: "active"
 ## Source Credit
 
 *(July 22, 1932, ch. 522, § 24, [47 Stat. 739](https://www.govinfo.gov/link/statute/47/739); [Pub. L. 101–73, title VII, § 701(b)(1)](https://www.govinfo.gov/link/plaw/101/public/73), (3)(A), Aug. 9, 1989, [103 Stat. 412](https://www.govinfo.gov/link/statute/103/412); [Pub. L. 110–289, div. A, title II, § 1204(8)](https://www.govinfo.gov/link/plaw/110/public/289), July 30, 2008, [122 Stat. 2786](https://www.govinfo.gov/link/statute/122/2786).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2008—Subsec. (b). Pub. L. 110–289 substituted “the Director” for “the Board”. 1989—Subsec. (b). Pub. L. 101–73 substituted “Board” for “board”.

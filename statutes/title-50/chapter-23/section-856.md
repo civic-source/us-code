@@ -3,9 +3,9 @@ title: "Section 856 - Continuing offense"
 usc_title: 50
 usc_section: "856"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 856"
-generated_at: "2026-11-23T21:26:38.909Z"
+generated_at: "2026-11-29T16:08:28.749Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Failure to file a registration statement as required by this subchapter is a con
 ## Source Credit
 
 *(Aug. 1, 1956, ch. 849, § 7, [70 Stat. 900](https://www.govinfo.gov/link/statute/70/900).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of the Internal Security Act of 1950 which comprises subchapters I to III of this chapter.

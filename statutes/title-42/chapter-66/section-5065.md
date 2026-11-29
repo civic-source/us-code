@@ -3,9 +3,9 @@ title: "Section 5065 - Protection against improper use"
 usc_title: 42
 usc_section: "5065"
 chapter: 66
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5065"
-generated_at: "2026-11-23T21:26:32.717Z"
+generated_at: "2026-11-29T16:08:23.189Z"
 status: "active"
 ---
 
@@ -13,9 +13,21 @@ status: "active"
 
 Whoever falsely—
 
-  - **(1)** advertises or represents; or
-  - **(2)** publishes or displays any sign, symbol, or advertisement, reasonably calculated to convey the impression,
+- **(1)** advertises or represents; or
+- **(2)** publishes or displays any sign, symbol, or advertisement, reasonably calculated to convey the impression,
+
+that an entity is affiliated with, funded by, or operating under the authority of the Corporation, VISTA, or any of the programs of the National Senior Service Corps may be enjoined under an action filed by the Attorney General, on a complaint by the Director.
+
 
 ## Source Credit
 
 *([Pub. L. 93–113, title IV, § 425](https://www.govinfo.gov/link/plaw/93/public/113), as added and amended [Pub. L. 103–82, title III, § 370](https://www.govinfo.gov/link/plaw/103/public/82), title IV, § 405(a)(11), Sept. 21, 1993, [107 Stat. 909](https://www.govinfo.gov/link/statute/107/909), 921; [Pub. L. 111–13, title II, § 2155](https://www.govinfo.gov/link/plaw/111/public/13), Apr. 21, 2009, [123 Stat. 1592](https://www.govinfo.gov/link/statute/123/1592).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2009—Pub. L. 111–13 substituted “Service Corps” for “Volunteer Corps” in concluding provisions. 1993—Pub. L. 103–82, § 405(a)(11), substituted “the Corporation” for “ACTION” in concluding provisions.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2009 Amendment Amendment by Pub. L. 111–13 effective Oct. 1, 2009, see section 6101(a) of Pub. L. 111–13, set out as a note under section 4950 of this title.
+Effective Date of 1993 Amendment Amendment by section 405(a)(11) of Pub. L. 103–82 effective Apr. 4, 1994, see section 406(b) of Pub. L. 103–82, set out as a note under section 8332 of Title 5, Government Organization and Employees.
+Effective Date Section effective Oct. 1, 1993, see section 392 of Pub. L. 103–82, set out as an Effective Date of 1993 Amendment note under section 4951 of this title.

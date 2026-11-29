@@ -3,9 +3,9 @@ title: "Section 4103 - Limitation on rights of members of the Auxiliary and temp
 usc_title: 14
 usc_section: "4103"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 4103"
-generated_at: "2026-11-23T21:25:35.461Z"
+generated_at: "2026-11-29T16:07:33.961Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Members of the Auxiliary and temporary members of the Reserve shall be entitled 
 ## Source Credit
 
 *(Aug. 4, 1949, ch. 393, [63 Stat. 557](https://www.govinfo.gov/link/statute/63/557), § 893; renumbered § 4103, [Pub. L. 115–282, title I, § 120(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4237](https://www.govinfo.gov/link/statute/132/4237).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 14, U.S.C., 1946 ed., § 271 (Feb. 19, 1941, ch. 8, title I, § 12, as added Sept. 30, 1944, ch. 453, § 8, 58 Stat. 761). Temporary members of the Reserve are included within the provisions of this section. Changes were made in phraseology. 81st Congress, House Report No. 557.
+Editorial Notes
+Amendments 2018—Pub. L. 115–282 renumbered section 893 of this title as this section.

@@ -3,16 +3,16 @@ title: "Section 1738d - Repayment of principal"
 usc_title: 7
 usc_section: "1738d"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1738d"
-generated_at: "2026-11-23T21:25:28.177Z"
+generated_at: "2026-11-29T16:07:26.261Z"
 status: "active"
 ---
 
 # § 1738d. Repayment of principal
 
-- **(a)** The principal amount owed under each new obligation issued under section 1738c of this title shall be repaid in United States dollars.
-- **(b)** Principal repayments on new obligations issued under section 1738c of this title shall be deposited in Commodity Credit Corporation accounts.
+- **(a)** Currency of payment The principal amount owed under each new obligation issued under section 1738c of this title shall be repaid in United States dollars.
+- **(b)** Deposit of payments Principal repayments on new obligations issued under section 1738c of this title shall be deposited in Commodity Credit Corporation accounts.
 
 ## Source Credit
 

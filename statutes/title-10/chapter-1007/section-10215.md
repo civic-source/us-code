@@ -3,9 +3,9 @@ title: "Section 10215 - Officers of Army National Guard of the United States and
 usc_title: 10
 usc_section: "10215"
 chapter: 1007
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 10215"
-generated_at: "2026-11-23T21:25:33.024Z"
+generated_at: "2026-11-29T16:07:31.835Z"
 status: "active"
 ---
 
@@ -13,10 +13,10 @@ status: "active"
 
 - **(a)**
   - **(1)** Officers of the Army National Guard of the United States who are not on active duty—
-    - **(A)** may order members of the Army National Guard of the United States to active duty for training under section 12301(d) of this title ; and
+    - **(A)** may order members of the Army National Guard of the United States to active duty for training under section 12301(d) of this title; and
     - **(B)** with the approval of the Secretary of the Air Force, may order members of the Air National Guard of the United States to active duty for training under that section.
   - **(2)** Officers of the Air National Guard of the United States who are not on active duty—
-    - **(A)** may order members of the Air National Guard of the United States to active duty for training under section 12301(d) of this title ; and
+    - **(A)** may order members of the Air National Guard of the United States to active duty for training under section 12301(d) of this title; and
     - **(B)** with the approval of the Secretary of the Army, may order members of the Army National Guard of the United States to active duty for training under that section.
 - **(b)** Officers of the Army National Guard of the United States or the Air National Guard of the United States who are not on active duty—
   - **(1)** may enlist, reenlist, or extend the enlistments of persons as Reserves of the Army or Reserves of the Air Force for service in the Army National Guard of the United States or the Air National Guard of the United States, as the case may be; and
@@ -26,3 +26,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 103–337, div. A, title XVI, § 1661(a)(1)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2979](https://www.govinfo.gov/link/statute/108/2979).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in sections 3080 and 8080 of this title, prior to repeal by Pub. L. 103–337, § 1661(a)(3)(A).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Dec. 1, 1994, except as otherwise provided, see section 1691 of Pub. L. 103–337, set out as a note under section 10001 of this title.

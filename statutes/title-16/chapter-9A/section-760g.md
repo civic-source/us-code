@@ -3,15 +3,15 @@ title: "Section 760g - Authorization of appropriations for migratory game fish s
 usc_title: 16
 usc_section: "760g"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 760g"
-generated_at: "2026-11-23T21:25:51.748Z"
+generated_at: "2026-11-29T16:07:47.002Z"
 status: "active"
 ---
 
 # § 760g. Authorization of appropriations for migratory game fish study
 
-There are hereby authorized to be appropriated such sums as may be necessary to carry out the provisions of sections 760e to 760g of this title: Provided , That no more than $2,700,000 be appropriated for this purpose in any one fiscal year.
+There are hereby authorized to be appropriated such sums as may be necessary to carry out the provisions of sections 760e to 760g of this title: Provided, That no more than $2,700,000 be appropriated for this purpose in any one fiscal year.
 
 
 ## Source Credit

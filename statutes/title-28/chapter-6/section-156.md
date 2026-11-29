@@ -3,9 +3,9 @@ title: "Section 156 - Staff; expenses"
 usc_title: 28
 usc_section: "156"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 156"
-generated_at: "2026-11-23T21:26:01.030Z"
+generated_at: "2026-11-29T16:07:57.586Z"
 status: "active"
 ---
 
@@ -21,3 +21,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 98–353, title I, § 104(a)](https://www.govinfo.gov/link/plaw/98/public/353), July 10, 1984, [98 Stat. 339](https://www.govinfo.gov/link/statute/98/339); amended [Pub. L. 99–554, title I](https://www.govinfo.gov/link/plaw/99/public/554), §§ 103, 142, 144(a), Oct. 27, 1986, [100 Stat. 3090](https://www.govinfo.gov/link/statute/100/3090), 3096; [Pub. L. 100–702, title X, § 1003(a)(3)](https://www.govinfo.gov/link/plaw/100/public/702), Nov. 19, 1988, [102 Stat. 4665](https://www.govinfo.gov/link/statute/102/4665).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1988—Subsec. (a). Pub. L. 100–702 inserted at end “A law clerk appointed under this section shall be exempt from the provisions of subchapter I of chapter 63 of title 5, unless specifically included by the appointing judge or by local rule of court.” 1986—Subsec. (d). Pub. L. 99–554, § 103, added subsec. (d). Subsecs. (e), (f). Pub. L. 99–554, §§ 142, 144(a), added subsecs. (e) and (f).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1986 Amendment Amendment by section 103 of Pub. L. 99–554 effective Oct. 27, 1986, and amendment by sections 142 and 144 of Pub. L. 99–554 effective 30 days after Oct. 27, 1986, see section 302(a), (b) of Pub. L. 99–554, set out as a note under section 581 of this title.

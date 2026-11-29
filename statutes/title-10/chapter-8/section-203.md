@@ -1,13 +1,17 @@
 ---
-title: "Section 203 - Repealed. Pub. L. 114–328, div. A, title V, § 502(d)(1) , Dec. 23, 2016 , 130 Stat. 2102 ]"
+title: "Section 203 - Repealed. Pub. L. 114–328, div. A, title V, § 502(d)(1), Dec. 23, 2016, 130 Stat. 2102]"
 usc_title: 10
 usc_section: "203"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 203"
-generated_at: "2026-11-23T21:25:32.237Z"
+generated_at: "2026-11-29T16:07:30.263Z"
 status: "repealed"
 ---
 
-# [§ 203. Repealed. Pub. L. 114–328, div. A, title V, § 502(d)(1) , Dec. 23, 2016 , 130 Stat. 2102 ]
+# [§ 203. Repealed. Pub. L. 114–328, div. A, title V, § 502(d)(1), Dec. 23, 2016, 130 Stat. 2102]
 
+
+## Notes
+
+Section, added Pub. L. 105–85, div. A, title II, § 235(a), Nov. 18, 1997, 111 Stat. 1665; amended Pub. L. 107–314, div. A, title II, § 225(b)(1)(A), (B)(i), Dec. 2, 2002, 116 Stat. 2486, related to appointment of Director of Missile Defense Agency.

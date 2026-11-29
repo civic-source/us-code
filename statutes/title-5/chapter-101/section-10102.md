@@ -3,16 +3,16 @@ title: "Section 10102 - Strategic human capital plan"
 usc_title: 5
 usc_section: "10102"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 10102"
-generated_at: "2026-11-23T21:25:23.467Z"
+generated_at: "2026-11-29T16:07:21.638Z"
 status: "active"
 ---
 
 # § 10102. Strategic human capital plan
 
-- **(a)** Not later than 6 months after the date of enactment of this chapter, the Administrator shall develop and submit to the appropriate committees of Congress a strategic human capital plan to shape and improve the workforce of the Agency.
-- **(b)** The strategic human capital plan shall include—
+- **(a)** Plan Development.— Not later than 6 months after the date of enactment of this chapter, the Administrator shall develop and submit to the appropriate committees of Congress a strategic human capital plan to shape and improve the workforce of the Agency.
+- **(b)** Contents.— The strategic human capital plan shall include—
   - **(1)** a workforce gap analysis, including an assessment of—
     - **(A)** the critical skills and competencies that will be needed in the workforce of the Agency to support the mission and responsibilities of, and effectively manage, the Agency during the 10-year period beginning on the date of enactment of this chapter;
     - **(B)** the skills and competencies of the workforce of the Agency on the day before the date of enactment of this chapter and projected trends in that workforce, based on expected losses due to retirement and other attrition; and
@@ -28,14 +28,13 @@ status: "active"
     - **(C)** describes the training given to the Surge Capacity Force during the calendar year preceding the year of submission of the plan under subsection (c);
     - **(D)** states whether the Surge Capacity Force is able to adequately prepare for, respond to, and recover from natural disasters, acts of terrorism, and other man-made disasters, including catastrophic incidents; and
     - **(E)** describes any additional authorities or resources necessary to address any deficiencies in the Surge Capacity Force.
-- **(c)** Not later than May 1, 2007 , and May 1st of each of the next 5 succeeding years, the Administrator shall submit to the appropriate committees of Congress an update of the strategic human capital plan, including an assessment by the Administrator, using results-oriented performance measures, of the progress of the Department and the Agency in implementing the strategic human capital plan.
-
-Plan Development
-
-Contents
-
-Annual Updates
+- **(c)** Annual Updates.— Not later than May 1, 2007, and May 1st of each of the next 5 succeeding years, the Administrator shall submit to the appropriate committees of Congress an update of the strategic human capital plan, including an assessment by the Administrator, using results-oriented performance measures, of the progress of the Department and the Agency in implementing the strategic human capital plan.
 
 ## Source Credit
 
 *(Added [Pub. L. 109–295, title VI, § 621(a)](https://www.govinfo.gov/link/plaw/109/public/295), Oct. 4, 2006, [120 Stat. 1412](https://www.govinfo.gov/link/statute/120/1412).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of enactment of this chapter, referred to in subsecs. (a) and (b)(1), is the date of enactment of Pub. L. 109–295, which was approved Oct. 4, 2006.

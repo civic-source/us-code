@@ -3,9 +3,9 @@ title: "Section 2103 - Supervision and maintenance of Old Senate Chamber"
 usc_title: 2
 usc_section: "2103"
 chapter: 30
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 2103"
-generated_at: "2026-11-23T21:25:21.280Z"
+generated_at: "2026-11-29T16:07:19.876Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Commission shall have responsibility for the supervision and maintenance of 
 ## Source Credit
 
 *([Pub. L. 100–696, title IX, § 901(a)](https://www.govinfo.gov/link/plaw/100/public/696), Nov. 18, 1988, [102 Stat. 4610](https://www.govinfo.gov/link/statute/102/4610); [Pub. L. 107–68, title I, § 108(a)](https://www.govinfo.gov/link/plaw/107/public/68), Nov. 12, 2001, [115 Stat. 569](https://www.govinfo.gov/link/statute/115/569).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was classified to section 188b–2 of former Title 40, prior to the enactment of Title 40, Public Buildings, Property, and Works, by Pub. L. 107–217, § 1, Aug. 21, 2002, 116 Stat. 1062. Section is based on section 3 of Senate Resolution No. 382, Ninetieth Congress, Oct. 1, 1968, which was enacted into permanent law by Pub. L. 100–696.
+Amendments 2001—Pub. L. 107–68 substituted “and of the Old Supreme Court Chamber insofar as each” for “insofar as it”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2001 Amendment Pub. L. 107–68, title I, § 108(c), Nov. 12, 2001, 115 Stat. 569, provided that: “The amendments made by this section [amending this section and section 2105 of this title] shall apply to fiscal year 2002 and all succeeding fiscal years.”

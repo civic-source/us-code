@@ -3,17 +3,24 @@ title: "Section 2305 - Powers of Atomic Energy Commission"
 usc_title: 42
 usc_section: "2305"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2305"
-generated_at: "2026-11-23T21:26:32.412Z"
+generated_at: "2026-11-29T16:08:22.924Z"
 status: "active"
 ---
 
 # § 2305. Powers of Atomic Energy Commission
 
-The Commission shall have all powers conferred by the Atomic Energy Act of 1954 [ 42 U.S.C. 2011 et seq.], including the power to make, promulgate, issue, rescind, and amend such rules, regulations, and delegations as may be appropriate to carry out the provisions of this chapter and shall be subject to the limitations contained in chapter 14 of that Act [ 42 U.S.C. 2201 et seq.]. Nothing contained in this chapter shall impair the powers vested in the Commission by the Atomic Energy Act of 1954, as amended, or any other law.
+The Commission shall have all powers conferred by the Atomic Energy Act of 1954 [42 U.S.C. 2011 et seq.], including the power to make, promulgate, issue, rescind, and amend such rules, regulations, and delegations as may be appropriate to carry out the provisions of this chapter and shall be subject to the limitations contained in chapter 14 of that Act [42 U.S.C. 2201 et seq.]. Nothing contained in this chapter shall impair the powers vested in the Commission by the Atomic Energy Act of 1954, as amended, or any other law.
 
 
 ## Source Credit
 
 *(Aug. 4, 1955, ch. 543, ch. 11, § 111, [69 Stat. 483](https://www.govinfo.gov/link/statute/69/483).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Atomic Energy Act of 1954, as amended, referred to in text, is act Aug. 1, 1946, ch. 724, as added by act Aug. 30, 1954, ch. 1073, § 1, 68 Stat. 919, which is classified principally to chapter 23 (§ 2011 et seq.) of this title. Chapter 14 of that Act, referred to in text, is classified to subchapter XIII (§ 2201 et seq.) of division A of chapter 23 of this title. For complete classification of this Act to the Code, see Short Title note set out under section 2011 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Atomic Energy Commission abolished and functions transferred by sections 5814 and 5841 of this title. See also Transfer of Functions notes set out under those sections.

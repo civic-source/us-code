@@ -3,23 +3,24 @@ title: "Section 826a - Art. 26a. Military magistrates"
 usc_title: 10
 usc_section: "826a"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 826a"
-generated_at: "2026-11-23T21:25:32.331Z"
+generated_at: "2026-11-29T16:07:30.478Z"
 status: "active"
 ---
 
 # § 826a. Art. 26a. Military magistrates
 
-- **(a)** A military magistrate shall be a commissioned officer of the armed forces who—
+- **(a)** Qualifications.— A military magistrate shall be a commissioned officer of the armed forces who—
   - **(1)** is a member of the bar of a Federal court or a member of the bar of the highest court of a State; and
   - **(2)** is certified to be qualified, by reason of education, training, experience, and judicial temperament, for duty as a military magistrate by the Judge Advocate General of the armed force of which the officer is a member.
-- **(b)** In accordance with regulations prescribed by the Secretary concerned, in addition to duties when designated under section 819 or 830a of this title (article 19 or 30a), a military magistrate may be assigned to perform other duties of a nonjudicial nature.
-
-Qualifications
-
-Duties
+- **(b)** Duties.— In accordance with regulations prescribed by the Secretary concerned, in addition to duties when designated under section 819 or 830a of this title (article 19 or 30a), a military magistrate may be assigned to perform other duties of a nonjudicial nature.
 
 ## Source Credit
 
 *(Added [Pub. L. 114–328, div. E, title LV, § 5185](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2901](https://www.govinfo.gov/link/statute/130/2901).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on Jan. 1, 2019, as designated by the President, with implementing regulations and provisions relating to applicability to various situations, see section 5542 of Pub. L. 114–328 and Ex. Ord. 13825, set out as notes under section 801 of this title.

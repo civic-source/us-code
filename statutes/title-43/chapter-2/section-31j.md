@@ -3,9 +3,9 @@ title: "Section 31j - Biological research activity of Survey; review and report 
 usc_title: 43
 usc_section: "31j"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 31j"
-generated_at: "2026-11-23T21:26:19.740Z"
+generated_at: "2026-11-29T16:08:13.636Z"
 status: "active"
 ---
 
@@ -16,4 +16,4 @@ Beginning in fiscal year 1998 and once every five years thereafter, the National
 
 ## Source Credit
 
-*([Pub. L. 104–208, div. A, title I, § 101(d) [title I]](https://www.govinfo.gov/link/plaw/104/public/208), Sept. 30, 1996, [110 Stat. 3009–181](https://www.govinfo.gov/link/statute/110/3009), 3009–189.)*
+*([Pub. L. 104–208, div. A, title I, § 101(d) \[title I\]](https://www.govinfo.gov/link/plaw/104/public/208), Sept. 30, 1996, [110 Stat. 3009–181](https://www.govinfo.gov/link/statute/110/3009), 3009–189.)*

@@ -3,9 +3,9 @@ title: "Section 4592 - Payment of sums due deceased Senators and Senate personne
 usc_title: 2
 usc_section: "4592"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 4592"
-generated_at: "2026-11-23T21:25:21.316Z"
+generated_at: "2026-11-29T16:07:19.913Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Under regulations prescribed by the Secretary of the Senate, a person serving as
 ## Source Credit
 
 *(Jan. 6, 1951, ch. 1213, Ch. I, § 1, [64 Stat. 1224](https://www.govinfo.gov/link/statute/64/1224); [Pub. L. 92–607](https://www.govinfo.gov/link/plaw/92/public/607), ch. V, § 503, Oct. 31, 1972, [86 Stat. 1505](https://www.govinfo.gov/link/statute/86/1505).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 50 of the Revised Statutes, referred to in text, was classified to section 38 of this title and was repealed by Pub. L. 104–186, title II, § 203(4), Aug. 20, 1996, 110 Stat. 1725. See section 5305 of this title.
+Codification Section was formerly classified to section 36a of this title prior to editorial reclassification and renumbering as this section.
+Amendments 1972—Pub. L. 92–607 inserted provisions for designation of a beneficiary by Senators and officers and employees whose compensation is disbursed by Secretary of Senate to whom shall be paid any unpaid balance of salary or other sums due such person at time of death.

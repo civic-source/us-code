@@ -1,13 +1,17 @@
 ---
-title: "Section 555 - Repealed. Aug. 13, 1954, ch. 732, § 9(c) , 68 Stat. 721"
+title: "Section 555 - Repealed. Aug. 13, 1954, ch. 732, § 9(c), 68 Stat. 721"
 usc_title: 25
 usc_section: "555"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 555"
-generated_at: "2026-11-23T21:25:54.584Z"
+generated_at: "2026-11-29T16:07:50.136Z"
 status: "repealed"
 ---
 
-# § 555. Repealed. Aug. 13, 1954, ch. 732, § 9(c) , 68 Stat. 721
+# § 555. Repealed. Aug. 13, 1954, ch. 732, § 9(c), 68 Stat. 721
 
+
+## Notes
+
+Section, act June 1, 1938, ch. 310, § 5, 52 Stat. 606, related to devise of restricted or trust property.

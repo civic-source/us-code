@@ -3,22 +3,28 @@ title: "Section 2026 - Senate Staff Health and Fitness Facility Revolving Fund"
 usc_title: 2
 usc_section: "2026"
 chapter: 30
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 2026"
-generated_at: "2026-11-23T21:25:21.272Z"
+generated_at: "2026-11-29T16:07:19.870Z"
 status: "active"
 ---
 
 # § 2026. Senate Staff Health and Fitness Facility Revolving Fund
 
-- **(a)** There is established in the Treasury of the United States a revolving fund to be known as the Senate Staff Health and Fitness Facility Revolving Fund (“the revolving fund”).
-- **(b)** The Architect of the Capitol shall deposit in the revolving fund—
+- **(a)** Establishment There is established in the Treasury of the United States a revolving fund to be known as the Senate Staff Health and Fitness Facility Revolving Fund (“the revolving fund”).
+- **(b)** Deposit of receipts The Architect of the Capitol shall deposit in the revolving fund—
   - **(1)** any amounts received as dues or other assessments for use of the Senate Staff Health and Fitness Facility, and
   - **(2)** any amounts received from the operation of the Senate waste recycling program.
-- **(c)** Subject to the approval of the Committee on Appropriations of the Senate, amounts in the revolving fund shall be available to the Architect of the Capitol, without fiscal year limitation, for payment of costs of the Senate Staff Health and Fitness Facility.
-- **(d)** The Architect of the Capitol shall withdraw from the revolving fund and deposit in the Treasury of the United States as miscellaneous receipts all moneys in the revolving fund that the Architect determines are in excess of the current and reasonably foreseeable needs of the Senate Staff Health and Fitness Facility.
-- **(e)** The Committee on Rules and Administration of the Senate shall promulgate regulations pertaining to the operation and use of the Senate Staff Health and Fitness Facility.
+- **(c)** Availability of funds Subject to the approval of the Committee on Appropriations of the Senate, amounts in the revolving fund shall be available to the Architect of the Capitol, without fiscal year limitation, for payment of costs of the Senate Staff Health and Fitness Facility.
+- **(d)** Withdrawal of excess amounts The Architect of the Capitol shall withdraw from the revolving fund and deposit in the Treasury of the United States as miscellaneous receipts all moneys in the revolving fund that the Architect determines are in excess of the current and reasonably foreseeable needs of the Senate Staff Health and Fitness Facility.
+- **(e)** Regulations The Committee on Rules and Administration of the Senate shall promulgate regulations pertaining to the operation and use of the Senate Staff Health and Fitness Facility.
 
 ## Source Credit
 
-*([Pub. L. 106–554, § 1(a)(2) [title I, § 4]](https://www.govinfo.gov/link/plaw/106/public/554), Dec. 21, 2000, [114 Stat. 2763](https://www.govinfo.gov/link/statute/114/2763), 2763A–96; [Pub. L. 108–7, div. H, title I, § 1207](https://www.govinfo.gov/link/plaw/108/public/7), Feb. 20, 2003, [117 Stat. 375](https://www.govinfo.gov/link/statute/117/375).)*
+*([Pub. L. 106–554, § 1(a)(2) \[title I, § 4\]](https://www.govinfo.gov/link/plaw/106/public/554), Dec. 21, 2000, [114 Stat. 2763](https://www.govinfo.gov/link/statute/114/2763), 2763A–96; [Pub. L. 108–7, div. H, title I, § 1207](https://www.govinfo.gov/link/plaw/108/public/7), Feb. 20, 2003, [117 Stat. 375](https://www.govinfo.gov/link/statute/117/375).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 121f of this title prior to editorial reclassification and renumbering as this section. Section is from the Congressional Operations Appropriations Act, 2001, which is title I of the Legislative Branch Appropriations Act, 2001.
+Amendments 2003—Subsecs. (a), (b)(1). Pub. L. 108–7, § 1207(1), (2), inserted “Staff” after “Senate”. Subsec. (c). Pub. L. 108–7, § 1207(3), inserted “Staff” after “costs of the Senate”. Subsec. (d). Pub. L. 108–7, § 1207(4), inserted “Staff” after “Senate”. Subsec. (e). Pub. L. 108–7, § 1207(5), added subsec. (e) and struck out former subsec. (e) which read as follows: “Subject to the approval of the Committee on Rules and Administration of the Senate, the Architect of the Capitol may issue such regulations as may be necessary to carry out the provisions of this section.”

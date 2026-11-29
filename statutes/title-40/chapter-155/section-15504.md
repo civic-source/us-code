@@ -3,9 +3,9 @@ title: "Section 15504 - Program development criteria"
 usc_title: 40
 usc_section: "15504"
 chapter: 155
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 15504"
-generated_at: "2026-11-23T21:26:14.974Z"
+generated_at: "2026-11-29T16:08:08.651Z"
 status: "active"
 ---
 
@@ -13,13 +13,20 @@ status: "active"
 
 In considering programs and projects to be provided assistance by a Commission under this subtitle, and in establishing a priority ranking of the requests for assistance provided to the Commission, the Commission shall follow procedures that ensure, to the maximum extent practicable, consideration of—
 
-  - **(1)** the relationship of the project or class of projects to overall regional development;
-  - **(2)** the per capita income and poverty and unemployment and outmigration rates in an area;
-  - **(3)** the financial resources available to the applicants for assistance seeking to carry out the project, with emphasis on ensuring that projects are adequately financed to maximize the probability of successful economic development;
-  - **(4)** the importance of the project or class of projects in relation to the other projects or classes of projects that may be in competition for the same funds;
-  - **(5)** the prospects that the project for which assistance is sought will improve, on a continuing rather than a temporary basis, the opportunities for employment, the average level of income, or the economic development of the area to be served by the project; and
-  - **(6)** the extent to which the project design provides for detailed outcome measurements by which grant expenditures and the results of the expenditures may be evaluated.
+- **(1)** the relationship of the project or class of projects to overall regional development;
+- **(2)** the per capita income and poverty and unemployment and outmigration rates in an area;
+- **(3)** the financial resources available to the applicants for assistance seeking to carry out the project, with emphasis on ensuring that projects are adequately financed to maximize the probability of successful economic development;
+- **(4)** the importance of the project or class of projects in relation to the other projects or classes of projects that may be in competition for the same funds;
+- **(5)** the prospects that the project for which assistance is sought will improve, on a continuing rather than a temporary basis, the opportunities for employment, the average level of income, or the economic development of the area to be served by the project; and
+- **(6)** the extent to which the project design provides for detailed outcome measurements by which grant expenditures and the results of the expenditures may be evaluated.
 
 ## Source Credit
 
 *(Added [Pub. L. 110–234, title XIV, § 14217(a)(2)](https://www.govinfo.gov/link/plaw/110/public/234), May 22, 2008, [122 Stat. 1476](https://www.govinfo.gov/link/statute/122/1476), and [Pub. L. 110–246, § 4(a)](https://www.govinfo.gov/link/plaw/110/public/246), title XIV, § 14217(a)(2), June 18, 2008, [122 Stat. 1664](https://www.govinfo.gov/link/statute/122/1664), 2238.)*
+
+## Notes
+
+Editorial Notes
+Codification Pub. L. 110–234 and Pub. L. 110–246 enacted identical sections. Pub. L. 110–234 was repealed by section 4(a) of Pub. L. 110–246.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the first day of the first fiscal year beginning after June 18, 2008, see section 14217(d) of Pub. L. 110–246, set out as a note under section 15101 of this title.

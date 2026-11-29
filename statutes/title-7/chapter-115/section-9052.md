@@ -3,24 +3,32 @@ title: "Section 9052 - Calculation of average feed cost and actual dairy product
 usc_title: 7
 usc_section: "9052"
 chapter: 115
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 9052"
-generated_at: "2026-11-23T21:25:28.494Z"
+generated_at: "2026-11-29T16:07:26.693Z"
 status: "active"
 ---
 
 # § 9052. Calculation of average feed cost and actual dairy production margins
 
-- **(a)** The Secretary shall calculate the national average feed cost for each month using the following data:
+- **(a)** Calculation of average feed cost The Secretary shall calculate the national average feed cost for each month using the following data:
   - **(1)** The price of corn for a month shall be the price received during that month by farmers in the United States for corn, as reported in the monthly Agricultural Prices report by the Secretary.
   - **(2)** The price of soybean meal for a month shall be the central Illinois price for soybean meal, as reported in the Market News–Monthly Soybean Meal Price Report by the Secretary.
   - **(3)** The price of alfalfa hay for a month shall be the price received during that month by farmers in the United States for alfalfa hay, as reported in the monthly Agricultural Prices report by the Secretary.
-- **(b)**
-  - **(1)** For use in dairy margin coverage, the Secretary shall calculate the actual dairy production margin for each month by subtracting—
+- **(b)** Calculation of actual dairy production margin
+  - **(1)** In general For use in dairy margin coverage, the Secretary shall calculate the actual dairy production margin for each month by subtracting—
     - **(A)** the average feed cost for that month, determined in accordance with subsection (a); from
     - **(B)** the all-milk price for that month.
-  - **(2)** The calculation required by this subsection shall be made as soon as practicable using the full-month price of the applicable reference month.
+  - **(2)** Time for calculation The calculation required by this subsection shall be made as soon as practicable using the full-month price of the applicable reference month.
 
 ## Source Credit
 
 *([Pub. L. 113–79, title I, § 1402](https://www.govinfo.gov/link/plaw/113/public/79), Feb. 7, 2014, [128 Stat. 689](https://www.govinfo.gov/link/statute/128/689); [Pub. L. 115–123, div. F, § 60101(b)(1)(B)](https://www.govinfo.gov/link/plaw/115/public/123), Feb. 9, 2018, [132 Stat. 311](https://www.govinfo.gov/link/statute/132/311); [Pub. L. 115–334, title I, § 1401(k)(3)](https://www.govinfo.gov/link/plaw/115/public/334), Dec. 20, 2018, [132 Stat. 4516](https://www.govinfo.gov/link/statute/132/4516).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Subsec. (b)(1). Pub. L. 115–334 substituted “dairy margin coverage” for “the margin protection program” in introductory provisions. Pub. L. 115–123 substituted “month” for “consecutive 2-month period” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–334 effective on Jan. 1, 2019, see section 1401(m) of Pub. L. 115–334, set out as a note under section 9051 of this title. Amendment by Pub. L. 115–123 applicable beginning with the 2018 calendar year, see section 60101(b)(5) of Pub. L. 115–123, set out as a note under section 9051 of this title.
+Collection of Alfalfa Hay Data Pub. L. 115–334, title I, § 1401(c), Dec. 20, 2018, 132 Stat. 4512, provided that: “Not later than 120 days after the date of the enactment of this Act [Dec. 20, 2018], the Secretary [of Agriculture], acting through the National Agricultural Statistics Service, shall revise monthly price survey reports to include prices for high-quality alfalfa hay in the top five milk producing States, as measured by volume of milk produced during the previous month.”

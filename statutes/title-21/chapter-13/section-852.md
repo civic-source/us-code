@@ -3,9 +3,9 @@ title: "Section 852 - Application of treaties and other international agreements
 usc_title: 21
 usc_section: "852"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 852"
-generated_at: "2026-11-23T21:25:56.246Z"
+generated_at: "2026-11-29T16:07:51.371Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Nothing in the Single Convention on Narcotic Drugs, the Convention on Psychotrop
 ## Source Credit
 
 *([Pub. L. 91–513, title II, § 412](https://www.govinfo.gov/link/plaw/91/public/513), as added [Pub. L. 95–633, title I, § 107(a)](https://www.govinfo.gov/link/plaw/95/public/633), Nov. 10, 1978, [92 Stat. 3773](https://www.govinfo.gov/link/statute/92/3773).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on date the Convention on Psychotropic Substances enters into force in the United States [July 15, 1980], see section 112 of Pub. L. 95–633, set out as a note under section 801a of this title.

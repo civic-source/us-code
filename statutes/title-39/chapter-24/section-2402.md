@@ -3,9 +3,9 @@ title: "Section 2402 - Annual report"
 usc_title: 39
 usc_section: "2402"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "39 U.S.C. § 2402"
-generated_at: "2026-11-23T21:26:12.777Z"
+generated_at: "2026-11-29T16:08:08.125Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Postmaster General shall render an annual report to the Board concerning the
 ## Source Credit
 
 *([Pub. L. 91–375](https://www.govinfo.gov/link/plaw/91/public/375), Aug. 12, 1970, [84 Stat. 743](https://www.govinfo.gov/link/statute/84/743).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective July 1, 1971, pursuant to Resolution No. 71–9 of the Board of Governors. See section 15(a) of Pub. L. 91–375, set out as a note preceding section 101 of this title.
+Termination of Reporting Requirements For termination, effective May 15, 2000, of provisions in this section relating to the requirement that the Board transmit annual reports to Congress, see section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance, and page 195 of House Document No. 103–7.

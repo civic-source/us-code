@@ -3,9 +3,9 @@ title: "Section 271g - Authorization of appropriations"
 usc_title: 16
 usc_section: "271g"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 271g"
-generated_at: "2026-11-23T21:25:51.403Z"
+generated_at: "2026-11-29T16:07:46.598Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ There are hereby authorized to be appropriated such sums as may be necessary to 
 ## Source Credit
 
 *([Pub. L. 88–590, § 8](https://www.govinfo.gov/link/plaw/88/public/590), as added [Pub. L. 92–154, § 1(d)](https://www.govinfo.gov/link/plaw/92/public/154), Nov. 12, 1971, [85 Stat. 421](https://www.govinfo.gov/link/statute/85/421); amended [Pub. L. 94–578, title I, § 101(12)](https://www.govinfo.gov/link/plaw/94/public/578), Oct. 21, 1976, [90 Stat. 2732](https://www.govinfo.gov/link/statute/90/2732).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1976—Pub. L. 94–578 substituted “$104,500” for “$16,000”.

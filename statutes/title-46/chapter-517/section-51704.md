@@ -3,17 +3,17 @@ title: "Section 51704 - Training for maritime oil pollution prevention, response
 usc_title: 46
 usc_section: "51704"
 chapter: 517
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 51704"
-generated_at: "2026-11-23T21:26:37.243Z"
+generated_at: "2026-11-29T16:08:27.116Z"
 status: "active"
 ---
 
 # § 51704. Training for maritime oil pollution prevention, response, and clean-up
 
-- **(a)** The Secretary of Transportation shall assist maritime training institutions approved by the Secretary in establishing a training program for maritime oil pollution prevention, response, and clean-up.
-- **(b)** Subject to subsection (c), the Secretary may provide, with title free of all liens, to maritime training institutions that have a program established under subsection (a), offshore supply vessels and tug/supply vessels that were built in the United States and are in the possession of the Maritime Administration because of a default on a loan guaranteed under chapter 537 of this title.
-- **(c)** In addition to any other requirements the Secretary considers appropriate, the following requirements apply to vessels provided under this section:
+- **(a)** Assistance in Establishing Program.— The Secretary of Transportation shall assist maritime training institutions approved by the Secretary in establishing a training program for maritime oil pollution prevention, response, and clean-up.
+- **(b)** Providing Training Vessels.— Subject to subsection (c), the Secretary may provide, with title free of all liens, to maritime training institutions that have a program established under subsection (a), offshore supply vessels and tug/supply vessels that were built in the United States and are in the possession of the Maritime Administration because of a default on a loan guaranteed under chapter 537 of this title.
+- **(c)** Requirements.— In addition to any other requirements the Secretary considers appropriate, the following requirements apply to vessels provided under this section:
   - **(1)** The vessel shall be offered to the institution at a location selected by the Secretary.
   - **(2)** The institution shall use the vessel to train students and appropriate maritime industry personnel in oil spill prevention, response, clean-up, and related skills.
   - **(3)** The institution shall make the vessel and qualified students available to appropriate Federal, State, and local oil spill response authorities when there is a maritime oil spill.
@@ -23,16 +23,10 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 51704(a) | 46 App.:1295d(c)(1). | June 29, 1936, ch. 858 , title XIII, § 1305(c), as added Pub. L. 101–595, title VII, § 712 , Nov. 16, 1990 , 104 Stat. 2998 . |
+| 51704(a) | 46 App.:1295d(c)(1). | June 29, 1936, ch. 858, title XIII, § 1305(c), as added Pub. L. 101–595, title VII, § 712, Nov. 16, 1990, 104 Stat. 2998. |
 | 51704(b) | 46 App.:1295d(c) (2)(A), (4). |  |
 | 51704(c) | 46 App.:1295d(c) (2)(B), (3). |  |
 
-
-Assistance in Establishing Program
-
-Providing Training Vessels
-
-Requirements
 
 Historical and Revision Notes
 
@@ -53,3 +47,7 @@ Nov. 16, 1990
 ## Source Credit
 
 *([Pub. L. 109–304, § 8(b)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1583](https://www.govinfo.gov/link/statute/120/1583).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 51704(a) 46 App.:1295d(c)(1). June 29, 1936, ch. 858, title XIII, § 1305(c), as added Pub. L. 101–595, title VII, § 712, Nov. 16, 1990, 104 Stat. 2998. 51704(b) 46 App.:1295d(c) (2)(A), (4). 51704(c) 46 App.:1295d(c) (2)(B), (3). In subsection (c)(5), the words “or titled under the law of a State” are substituted for “documented under the laws of . . . any State” for consistency with the terminology in 46 U.S.C. 2101(46) (which is being moved to chapter 1 of the revised title) and 46 U.S.C. ch. 125.

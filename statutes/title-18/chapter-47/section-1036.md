@@ -3,9 +3,9 @@ title: "Section 1036 - Entry by false pretenses to any real property, vessel, or
 usc_title: 18
 usc_section: "1036"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1036"
-generated_at: "2026-11-23T21:25:44.039Z"
+generated_at: "2026-11-29T16:07:41.165Z"
 status: "active"
 ---
 
@@ -14,15 +14,23 @@ status: "active"
 - **(a)** Whoever, by any fraud or false pretense, enters or attempts to enter—
   - **(1)** any real property belonging in whole or in part to, or leased by, the United States;
   - **(2)** any vessel or aircraft belonging in whole or in part to, or leased by, the United States;
-  - **(3)** any secure or restricted area of any seaport, designated as secure in an approved security plan, as required under section 70103 of title 46 , United States Code, and the rules and regulations promulgated under that section; or
+  - **(3)** any secure or restricted area of any seaport, designated as secure in an approved security plan, as required under section 70103 of title 46, United States Code, and the rules and regulations promulgated under that section; or
   - **(4)** any secure area of any airport,
+
+  shall be punished as provided in subsection (b) of this section.
+
 - **(b)** The punishment for an offense under subsection (a) of this section is—
   - **(1)** a fine under this title or imprisonment for not more than 10 years, or both, if the offense is committed with the intent to commit a felony; or
   - **(2)** a fine under this title or imprisonment for not more than 6 months, or both, in any other case.
 - **(c)** As used in this section—
   - **(1)** the term “secure area” means an area access to which is restricted by the airport authority, captain of the seaport, or a public agency; and
-  - **(2)** the term “airport” has the meaning given such term in section 47102 of title 49 .
+  - **(2)** the term “airport” has the meaning given such term in section 47102 of title 49.
 
 ## Source Credit
 
 *(Added [Pub. L. 106–547, § 2(a)](https://www.govinfo.gov/link/plaw/106/public/547), Dec. 19, 2000, [114 Stat. 2738](https://www.govinfo.gov/link/statute/114/2738); amended [Pub. L. 109–177, title III, § 302(a)](https://www.govinfo.gov/link/plaw/109/public/177), Mar. 9, 2006, [120 Stat. 233](https://www.govinfo.gov/link/statute/120/233).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2006—Pub. L. 109–177, § 302(a)(4), substituted “any airport or seaport” for “any airport” in section catchline. Subsec. (a)(3), (4). Pub. L. 109–177, § 302(a)(1), added par. (3) and redesignated former par. (3) as (4). Subsec. (b)(1). Pub. L. 109–177, § 302(a)(2), substituted “10 years” for “5 years”. Subsec. (c)(1). Pub. L. 109–177, § 302(a)(3), inserted “, captain of the seaport,” after “airport authority”.

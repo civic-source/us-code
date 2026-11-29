@@ -3,29 +3,25 @@ title: "Section 60134 - Preference for private sector land remote sensing system
 usc_title: 51
 usc_section: "60134"
 chapter: 601
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "51 U.S.C. § 60134"
-generated_at: "2026-11-23T21:26:42.558Z"
+generated_at: "2026-11-29T16:08:33.378Z"
 status: "active"
 ---
 
 # § 60134. Preference for private sector land remote sensing system
 
-- **(a)** If a successor land remote sensing system to Landsat 7 can be funded and managed by the private sector while still achieving the goals stated in subsection (b) without jeopardizing the domestic, national security, and foreign policy interests of the United States, preference should be given to the development of such a system by the private sector without competition from the United States Government.
-- **(b)** The goals referred to in subsection (a) are—
+- **(a)** In General.— If a successor land remote sensing system to Landsat 7 can be funded and managed by the private sector while still achieving the goals stated in subsection (b) without jeopardizing the domestic, national security, and foreign policy interests of the United States, preference should be given to the development of such a system by the private sector without competition from the United States Government.
+- **(b)** Goals.— The goals referred to in subsection (a) are—
   - **(1)** to encourage the development, launch, and operation of a land remote sensing system that adequately serves the civilian, national security, commercial, and foreign policy interests of the United States;
   - **(2)** to encourage the development, launch, and operation of a land remote sensing system that maintains data continuity with the Landsat system; and
-  - **(3)** to incorporate system enhancements, including any such enhancements developed under the technology demonstration program under section 60133 of this title , which may potentially yield a system that is less expensive to build and operate, and more responsive to data users, than is the Landsat system otherwise projected to be in operation in the future.
+  - **(3)** to incorporate system enhancements, including any such enhancements developed under the technology demonstration program under section 60133 of this title, which may potentially yield a system that is less expensive to build and operate, and more responsive to data users, than is the Landsat system otherwise projected to be in operation in the future.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 60134(a) | 15 U.S.C. 5641(c) . | Pub. L. 102–555, title IV, § 401(b) , (c), Oct. 28, 1992 , 106 Stat. 4176 . |
-| 60134(b) | 15 U.S.C. 5641(b) . |  |
+| 60134(a) | 15 U.S.C. 5641(c). | Pub. L. 102–555, title IV, § 401(b), (c), Oct. 28, 1992, 106 Stat. 4176. |
+| 60134(b) | 15 U.S.C. 5641(b). |  |
 
-
-In General
-
-Goals
 
 Historical and Revision Notes
 
@@ -46,3 +42,7 @@ Oct. 28, 1992
 ## Source Credit
 
 *([Pub. L. 111–314, § 3](https://www.govinfo.gov/link/plaw/111/public/314), Dec. 18, 2010, [124 Stat. 3418](https://www.govinfo.gov/link/statute/124/3418).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 60134(a) 15 U.S.C. 5641(c). Pub. L. 102–555, title IV, § 401(b), (c), Oct. 28, 1992, 106 Stat. 4176. 60134(b) 15 U.S.C. 5641(b). In subsection (b), in the matter before paragraph (1), the words “In carrying out subsection (a), the Landsat Program Management shall consider the ability of each of the options to” are omitted as obsolete. The omitted words refer to section 401(a) of the Land Remote Sensing Policy Act of 1992 (15 U.S.C. 5641(a)), which required, within 5 years after October 28, 1992, the Landsat Program Management, in consultation with representatives of appropriate United States Government agencies, to assess and report to Congress on options for a successor land remote sensing system to Landsat 7. In subsection (b)(3), the words “otherwise projected to be in operation in the future” are substituted for “projected to be in operation through the year 2000” to eliminate obsolete language.

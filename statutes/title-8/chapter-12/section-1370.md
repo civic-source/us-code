@@ -3,9 +3,9 @@ title: "Section 1370 - Reimbursement of States and localities for emergency ambu
 usc_title: 8
 usc_section: "1370"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 1370"
-generated_at: "2026-11-23T21:25:25.185Z"
+generated_at: "2026-11-29T16:07:23.452Z"
 status: "active"
 ---
 
@@ -13,9 +13,16 @@ status: "active"
 
 Subject to the availability of appropriations, the Attorney General shall fully reimburse States and political subdivisions of States for costs incurred by such a State or subdivision for emergency ambulance services provided to any alien who—
 
-  - **(1)** is injured while crossing a land or sea border of the United States without inspection or at any time or place other than as designated by the Attorney General; and
-  - **(2)** is under the custody of the State or subdivision pursuant to a transfer, request, or other action by a Federal authority.
+- **(1)** is injured while crossing a land or sea border of the United States without inspection or at any time or place other than as designated by the Attorney General; and
+- **(2)** is under the custody of the State or subdivision pursuant to a transfer, request, or other action by a Federal authority.
 
 ## Source Credit
 
 *([Pub. L. 104–208, div. C, title V, § 563](https://www.govinfo.gov/link/plaw/104/public/208), Sept. 30, 1996, [110 Stat. 3009–683](https://www.govinfo.gov/link/statute/110/3009).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Illegal Immigration Reform and Immigrant Responsibility Act of 1996, and also as part of the Omnibus Consolidated Appropriations Act, 1997, and not as part of the Immigration and Nationality Act which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Abolition of Immigration and Naturalization Service and Transfer of Functions For abolition of Immigration and Naturalization Service, transfer of functions, and treatment of related references, see note set out under section 1551 of this title.

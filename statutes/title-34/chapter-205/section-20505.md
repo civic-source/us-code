@@ -3,9 +3,9 @@ title: "Section 20505 - Limitation on liability"
 usc_title: 34
 usc_section: "20505"
 chapter: 205
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 20505"
-generated_at: "2026-11-23T21:26:09.787Z"
+generated_at: "2026-11-29T16:08:05.732Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 108–21, title III, § 305](https://www.govinfo.gov/link/plaw/108/public/21), Apr. 30, 2003, [117 Stat. 664](https://www.govinfo.gov/link/statute/117/664).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 5791d of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

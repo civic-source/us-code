@@ -3,22 +3,22 @@ title: "Section 3711 - Management of Indian rangelands and farmlands"
 usc_title: 25
 usc_section: "3711"
 chapter: 39
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 3711"
-generated_at: "2026-11-23T21:25:54.697Z"
+generated_at: "2026-11-29T16:07:50.310Z"
 status: "active"
 ---
 
 # § 3711. Management of Indian rangelands and farmlands
 
-- **(a)** Consistent with the provisions of the Indian Self-Determination and Education Assistance Act [ 25 U.S.C. 5301 et seq.], the Secretary shall provide for the management of Indian agricultural lands to achieve the following objectives:
+- **(a)** Management objectives Consistent with the provisions of the Indian Self-Determination and Education Assistance Act [25 U.S.C. 5301 et seq.], the Secretary shall provide for the management of Indian agricultural lands to achieve the following objectives:
   - **(1)** To protect, conserve, utilize, and maintain the highest productive potential on Indian agricultural lands through the application of sound conservation practices and techniques. These practices and techniques shall be applied to planning, development, inventorying, classification, and management of agricultural resources.
   - **(2)** To increase production and expand the diversity and availability of agricultural products for subsistence, income, and employment of Indians and Alaska Natives, through the development of agricultural resources on Indian lands.
   - **(3)** To manage agricultural resources consistent with integrated resource management plans in order to protect and maintain other values such as wildlife, fisheries, cultural resources, recreation and to regulate water runoff and minimize soil erosion.
   - **(4)** To enable Indian farmers and ranchers to maximize the potential benefits available to them through their land by providing technical assistance, training, and education in conservation practices, management and economics of agribusiness, sources and use of credit and marketing of agricultural products, and other applicable subject areas.
   - **(5)** To develop Indian agricultural lands and associated value-added industries of Indians and Indian tribes to promote self-sustaining communities.
   - **(6)** To assist trust and restricted Indian landowners in leasing their agricultural lands for a reasonable annual return, consistent with prudent management and conservation practices, and community goals as expressed in the tribal management plans and appropriate tribal ordinances.
-- **(b)**
+- **(b)** Indian agricultural resource management planning program
   - **(1)** To meet the management objectives of this section, a 10-year Indian agriculture resource management and monitoring plan shall be developed and implemented as follows:
     - **(A)** Pursuant to a self-determination contract or self-governance compact, an Indian tribe may develop or implement an Indian agriculture resource plan. Subject to the provisions of subparagraph (C), the tribe shall have broad discretion in designing and carrying out the planning process.
     - **(B)** If a tribe chooses not to contract the development or implementation of the plan, the Secretary shall develop or implement, as appropriate, the plan in close consultation with the affected tribe.
@@ -36,3 +36,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 103–177, title I, § 101](https://www.govinfo.gov/link/plaw/103/public/177), Dec. 3, 1993, [107 Stat. 2014](https://www.govinfo.gov/link/statute/107/2014).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Indian Self-Determination and Education Assistance Act, referred to in subsec. (a), is Pub. L. 93–638, Jan. 4, 1975, 88 Stat. 2203, which is classified principally to chapter 46 (§ 5301 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 5301 of this title and Tables.

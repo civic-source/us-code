@@ -3,43 +3,34 @@ title: "Section 622 - Collocation among United States Postal Service properties"
 usc_title: 40
 usc_section: "622"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 622"
-generated_at: "2026-11-23T21:26:14.832Z"
+generated_at: "2026-11-29T16:08:08.552Z"
 status: "active"
 ---
 
 # § 622. Collocation among United States Postal Service properties
 
-- **(a)** Each year, the Postmaster General shall—
+- **(a)** Identification of Postal Property.— Each year, the Postmaster General shall—
   - **(1)** identify a list of postal properties with space available for use by Federal agencies; and
   - **(2)** not later than September 30, submit the list to—
     - **(A)** the Committee on Homeland Security and Governmental Affairs of the Senate; and
     - **(B)** the Committee on Oversight and Government Reform of the House of Representatives.
-- **(b)** Each year, the Postmaster General may submit the list under subsection (a) to the Council.
-- **(c)**
-  - **(1)** Not later than 30 days after the completion of a list under subsection (a), the Council shall provide the list to each Federal agency.
-  - **(2)** Not later than 90 days after the receipt of the list submitted under paragraph (1), each Federal agency shall—
+- **(b)** Voluntary Identification of Postal Property.— Each year, the Postmaster General may submit the list under subsection (a) to the Council.
+- **(c)** Submission of List of Postal Properties to Federal Agencies.—
+  - **(1)** In general.— Not later than 30 days after the completion of a list under subsection (a), the Council shall provide the list to each Federal agency.
+  - **(2)** Review by federal agencies.— Not later than 90 days after the receipt of the list submitted under paragraph (1), each Federal agency shall—
     - **(A)** review the list;
     - **(B)** review properties under the control of the Federal agency; and
     - **(C)** recommend collocations if appropriate.
-- **(d)** On approval of the recommendations under subsection (c) by the Postmaster General and the applicable agency head, the Federal agency or appropriate landholding entity may work with the Postmaster General to establish appropriate terms of a lease for each postal property.
-- **(e)** Nothing in this section exceeds, modifies, or supplants any other Federal law relating to any competitive bidding process governing the leasing of postal property.
-
-Identification of Postal Property
-
-Voluntary Identification of Postal Property
-
-Submission of List of Postal Properties to Federal Agencies.—
-
-In general
-
-Review by federal agencies
-
-Terms of Collocation
-
-Rule of Construction
+- **(d)** Terms of Collocation.— On approval of the recommendations under subsection (c) by the Postmaster General and the applicable agency head, the Federal agency or appropriate landholding entity may work with the Postmaster General to establish appropriate terms of a lease for each postal property.
+- **(e)** Rule of Construction.— Nothing in this section exceeds, modifies, or supplants any other Federal law relating to any competitive bidding process governing the leasing of postal property.
 
 ## Source Credit
 
 *(Added [Pub. L. 114–318, § 3(a)](https://www.govinfo.gov/link/plaw/114/public/318), Dec. 16, 2016, [130 Stat. 1609](https://www.govinfo.gov/link/statute/130/1609).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Oversight and Government Reform of House of Representatives changed to Committee on Oversight and Reform of House of Representatives by House Resolution No. 6, One Hundred Sixteenth Congress, Jan. 9, 2019. Committee on Oversight and Reform of House of Representatives changed to Committee on Oversight and Accountability of House of Representatives by House Resolution No. 5, One Hundred Eighteenth Congress, Jan. 9, 2023.

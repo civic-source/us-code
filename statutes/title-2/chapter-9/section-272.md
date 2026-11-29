@@ -3,9 +3,9 @@ title: "Section 272 - Legislative Counsel"
 usc_title: 2
 usc_section: "272"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 272"
-generated_at: "2026-11-23T21:25:21.151Z"
+generated_at: "2026-11-29T16:07:19.733Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Legislative Counsel shall be appointed by the President pro tempore of the S
 ## Source Credit
 
 *(Feb. 24, 1919, ch. 18, title XIII, § 1303(a), (d), [40 Stat. 1141](https://www.govinfo.gov/link/statute/40/1141); June 2, 1924, ch. 234, title XI, § 1101, [43 Stat. 353](https://www.govinfo.gov/link/statute/43/353); Sept. 20, 1941, ch. 412, title VI, § 602, [55 Stat. 726](https://www.govinfo.gov/link/statute/55/726).)*
+
+## Notes
+
+Editorial Notes
+Codification Provisions authorizing appointment of a legislative counsel for the House of Representatives by the Speaker were omitted in view of nonapplicability of section to Speaker, employee, etc., of the House of Representatives pursuant to section 531 of Pub. L. 91–510, set out as a note under section 281 of this title. See section 282 of this title for provisions authorizing appointment, etc., of Legislative Counsel of the House of Representatives.
+Amendments 1941—Act Sept. 20, 1941, substituted “President pro tempore of the Senate” for “President of the Senate.”

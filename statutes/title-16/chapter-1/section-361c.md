@@ -3,9 +3,9 @@ title: "Section 361c - Additions to park"
 usc_title: 16
 usc_section: "361c"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 361c"
-generated_at: "2026-11-23T21:25:51.415Z"
+generated_at: "2026-11-29T16:07:46.611Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The boundaries of the Hot Springs National Park in the State of Arkansas are ext
 ## Source Credit
 
 *(June 15, 1936, ch. 554, § 1, [49 Stat. 1516](https://www.govinfo.gov/link/statute/49/1516); Aug. 10, 1939, ch. 639, [53 Stat. 1341](https://www.govinfo.gov/link/statute/53/1341).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1939—Act Aug. 10, 1939, repealed proviso which limited expenditure of funds.

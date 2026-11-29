@@ -3,18 +3,18 @@ title: "Section 6372e - Grants for technical assistance"
 usc_title: 42
 usc_section: "6372e"
 chapter: 77
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6372e"
-generated_at: "2026-11-23T21:26:32.949Z"
+generated_at: "2026-11-29T16:08:23.367Z"
 status: "active"
 ---
 
 # § 6372e. Grants for technical assistance
 
-- **(a)** The Secretary may make grants to States and to units of local government and public care institutions in payment of technical assistance program costs for buildings owned by units of local government and public care institutions the applications for which have been approved under section 6372d of this title .
-- **(b)** Amounts made available for purposes of this section (together with any amounts available for such purposes from other Federal sources) may not be used to pay more than 50 percent of technical assistance program costs.
-- **(c)** Grants made under this section in any State in any year shall be made in accordance with the requirements contained in section 6372g of this title .
-- **(d)** The Secretary shall prescribe rules limiting the amount of funds allocated to a State which may be expended for administrative expenses by such State.
+- **(a)** Authorization of Secretary The Secretary may make grants to States and to units of local government and public care institutions in payment of technical assistance program costs for buildings owned by units of local government and public care institutions the applications for which have been approved under section 6372d of this title.
+- **(b)** Restriction on use of funds Amounts made available for purposes of this section (together with any amounts available for such purposes from other Federal sources) may not be used to pay more than 50 percent of technical assistance program costs.
+- **(c)** Allocation requirements Grants made under this section in any State in any year shall be made in accordance with the requirements contained in section 6372g of this title.
+- **(d)** Prescription of rules limiting allocations to States for administrative expenses The Secretary shall prescribe rules limiting the amount of funds allocated to a State which may be expended for administrative expenses by such State.
 
 ## Source Credit
 

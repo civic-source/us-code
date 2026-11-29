@@ -3,9 +3,9 @@ title: "Section 409a - Sale of restricted lands; reinvestment in other restricte
 usc_title: 25
 usc_section: "409a"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 409a"
-generated_at: "2026-11-23T21:25:54.575Z"
+generated_at: "2026-11-29T16:07:50.126Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Whenever any nontaxable land of a restricted Indian of the Five Civilized Tribes
 ## Source Credit
 
 *(Mar. 2, 1931, ch. 374, [46 Stat. 1471](https://www.govinfo.gov/link/statute/46/1471); June 30, 1932, ch. 333, [47 Stat. 474](https://www.govinfo.gov/link/statute/47/474).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1932—Act June 30, 1932, made section applicable to lands of any restricted Indian of any other Indian tribe, and provided for sale of lands to any State and acquisition by any State instead of only to and by the State of Oklahoma.

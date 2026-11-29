@@ -3,9 +3,9 @@ title: "Section 4502 - Congressional findings and declaration of policy"
 usc_title: 42
 usc_section: "4502"
 chapter: 59
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4502"
-generated_at: "2026-11-23T21:26:32.674Z"
+generated_at: "2026-11-29T16:08:23.140Z"
 status: "active"
 ---
 
@@ -27,3 +27,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 91–609, title VII, § 702](https://www.govinfo.gov/link/plaw/91/public/609), Dec. 31, 1970, [84 Stat. 1791](https://www.govinfo.gov/link/statute/84/1791); [Pub. L. 95–128, title VI, § 601(b)](https://www.govinfo.gov/link/plaw/95/public/128), Oct. 12, 1977, [91 Stat. 1143](https://www.govinfo.gov/link/statute/91/1143); [Pub. L. 98–479, title II, § 204(i)](https://www.govinfo.gov/link/plaw/98/public/479), Oct. 17, 1984, [98 Stat. 2233](https://www.govinfo.gov/link/statute/98/2233); [Pub. L. 102–550, title IX, § 921(1)](https://www.govinfo.gov/link/plaw/102/public/550), Oct. 28, 1992, [106 Stat. 3883](https://www.govinfo.gov/link/statute/106/3883).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1992—Subsec. (d)(8). Pub. L. 102–550 added par. (8) and struck out former par. (8) which read as follows: “facilitate increased coordination in the administration of Federal programs so as to encourage desirable patterns of urban development and redevelopment, encourage the prudent use of energy and other natural resources, and protect the physical environment.” 1984—Subsec. (d)(8). Pub. L. 98–479 struck out “of” before “the physical environment”. 1977—Subsec. (a). Pub. L. 95–128, § 601(b)(1), substituted “rapid changes in patterns of urban settlement, including change in population distribution and economic bases of urban areas, have created” for “the rapid growth of urban population and uneven expansion of urban development in the United States, together with a decline in farm population, slower growth in rural areas, and migration to the cities, has created” and included the threat to “social” environment and the financial viability of our cities, and conservation of “energy”. Subsec. (b). Pub. L. 95–128, § 601(b)(2), included findings respecting costly urban redevelopment and wasteful use of energy and struck out “growth” after “national urban”. Subsec. (c). Pub. L. 95–128, § 601(b)(3), included conservation of “energy”, struck out “growth” after “nation urban” in first sentence and substituted in second sentence “urban development and redevelopment” for “urban growth” and “urban policy” for “growth and stabilization policy”. Subsec. (d). Pub. L. 95–128, § 601(b)(4)–(6), struck out “growth” before “policy” in introductory text; substituted in par. (3) “encourage patterns of development and redevelopment which minimize” for “help reverse trends of migration and physical growth which reinforce”; and in par. (8) substituted “urban development and redevelopment” for “urban growth and stabilization” and “protect” for “the protection” and required the national urban policy to “encourage” prudent use of resources, including “energy”.

@@ -3,17 +3,17 @@ title: "Section 283 - Situations involving bombings of places of public use, Gov
 usc_title: 10
 usc_section: "283"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 283"
-generated_at: "2026-11-23T21:25:32.250Z"
+generated_at: "2026-11-29T16:07:30.296Z"
 status: "active"
 ---
 
 # § 283. Situations involving bombings of places of public use, Government facilities, public transportation systems, and infrastructure facilities
 
-- **(a)** Upon the request of the Attorney General, the Secretary of Defense may provide assistance in support of Department of Justice activities related to the enforcement of section 2332f of title 18 during situations involving bombings of places of public use, Government facilities, public transportation systems, and infrastructure facilities.
-- **(b)** Military explosive ordnance disposal units providing rendering-safe support to Department of Justice activities relating to the enforcement of section 175, 229, or 2332a of title 18 in emergency situations involving weapons of mass destruction shall provide such support in a manner consistent with the provisions of section 382 1 1 See References in Text note below. of this title.
-- **(c)**
+- **(a)** In General.— Upon the request of the Attorney General, the Secretary of Defense may provide assistance in support of Department of Justice activities related to the enforcement of section 2332f of title 18 during situations involving bombings of places of public use, Government facilities, public transportation systems, and infrastructure facilities.
+- **(b)** Rendering-safe Support.— Military explosive ordnance disposal units providing rendering-safe support to Department of Justice activities relating to the enforcement of section 175, 229, or 2332a of title 18 in emergency situations involving weapons of mass destruction shall provide such support in a manner consistent with the provisions of section 382 1 1 See References in Text note below. of this title.
+- **(c)** Regulations.—
   - **(1)** The Secretary of Defense and the Attorney General shall jointly prescribe regulations concerning the types of assistance that may be provided under this section. Such regulations shall also describe the actions that Department of Defense personnel may take in circumstances incident to the provision of assistance under this section.
   - **(2)**
     - **(A)** Except as provided in subparagraph (B), the regulations prescribed under paragraph (1) may not authorize any of the following actions:
@@ -23,7 +23,7 @@ status: "active"
     - **(B)** Such regulations may authorize an action described in subparagraph (A) to be taken under the following conditions:
       - **(i)** The action is considered necessary for the immediate protection of human life, and civilian law enforcement officials are not capable of taking the action.
       - **(ii)** The action is otherwise authorized under subsection (a) or under otherwise applicable law.
-- **(d)** The term “explosive ordnance”—
+- **(d)** Explosive Ordnance Defined.— The term “explosive ordnance”—
   - **(1)** means—
     - **(A)** bombs and warheads;
     - **(B)** guided and ballistic missiles;
@@ -38,14 +38,13 @@ status: "active"
     - **(K)** all similar or related items or components explosive in nature; and
   - **(2)** includes all munitions containing explosives, propellants, nuclear fission or fusion materials, and biological and chemical agents.
 
-In General
-
-Rendering-safe Support
-
-Regulations
-
-Explosive Ordnance Defined
-
 ## Source Credit
 
 *(Added [Pub. L. 114–92, div. A, title X, § 1082(a)](https://www.govinfo.gov/link/plaw/114/public/92), Nov. 25, 2015, [129 Stat. 1002](https://www.govinfo.gov/link/statute/129/1002), § 383; renumbered § 283, [Pub. L. 114–328, div. A, title XII, § 1241(a)(2)](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2497](https://www.govinfo.gov/link/statute/130/2497).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 382 of this title, referred to in subsec. (b), was renumbered section 282 of this title by Pub. L. 114–328, div. A, title XII, § 1241(a)(2), Dec. 23, 2016, 130 Stat. 2497.
+Amendments 2016—Pub. L. 114–328 renumbered section 383 of this title as this section.

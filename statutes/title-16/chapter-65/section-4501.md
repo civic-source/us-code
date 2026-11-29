@@ -3,16 +3,16 @@ title: "Section 4501 - Forestry and related natural resource assistance"
 usc_title: 16
 usc_section: "4501"
 chapter: 65
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 4501"
-generated_at: "2026-11-23T21:25:52.018Z"
+generated_at: "2026-11-29T16:07:47.424Z"
 status: "active"
 ---
 
 # § 4501. Forestry and related natural resource assistance
 
-- **(a)** To achieve the maximum impact from activities undertaken under the authority of this chapter, the Secretary shall focus such activities on the key countries which could have a substantial impact on emissions of greenhouse gases related to global warming.
-- **(b)** In support of forestry and related natural resource activities outside of the United States and its territories and possessions, the Secretary of Agriculture may—
+- **(a)** Focus of activities To achieve the maximum impact from activities undertaken under the authority of this chapter, the Secretary shall focus such activities on the key countries which could have a substantial impact on emissions of greenhouse gases related to global warming.
+- **(b)** Authority for international forestry activities In support of forestry and related natural resource activities outside of the United States and its territories and possessions, the Secretary of Agriculture may—
   - **(1)** provide assistance that promotes sustainable development and global environmental stability, including assistance for—
     - **(A)** conservation and sustainable management of forest land;
     - **(B)** forest plantation technology and tree improvement;
@@ -26,8 +26,17 @@ status: "active"
   - **(3)** provide education and training opportunities to promote the transfer and utilization of scientific information and technologies;
   - **(4)** engage in scientific exchange and cooperative research with foreign governmental, educational, technical and research institutions; and
   - **(5)** cooperate with domestic and international organizations that further international programs for the management and protection of forests, rangelands, wildlife and fisheries, and related natural resource activities.
-- **(c)** The Secretary shall undertake the activities described in subsection (b), in countries that receive assistance from the Agency for International Development only at the request, or with the concurrence, of the Administrator of the Agency for International Development.
+- **(c)** Eligible countries The Secretary shall undertake the activities described in subsection (b), in countries that receive assistance from the Agency for International Development only at the request, or with the concurrence, of the Administrator of the Agency for International Development.
 
 ## Source Credit
 
 *([Pub. L. 101–513, title VI, § 602](https://www.govinfo.gov/link/plaw/101/public/513), Nov. 5, 1990, [104 Stat. 2070](https://www.govinfo.gov/link/statute/104/2070); [Pub. L. 102–574, § 2(b)(1)](https://www.govinfo.gov/link/plaw/102/public/574), Oct. 29, 1992, [106 Stat. 4596](https://www.govinfo.gov/link/statute/106/4596).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsecs. (a) and (b), was in the original “this title”, meaning title VI of Pub. L. 101–513, Nov. 5, 1990, 104 Stat. 2070, which is classified principally to this chapter. For complete classification of title VI to the Code, see Short Title note set out below and Tables.
+Amendments 1992—Subsec. (b). Pub. L. 102–574 struck out “(hereinafter referred to in this chapter as the Secretary)” after “Agriculture” in introductory provisions.
+Statutory Notes and Related Subsidiaries
+Short Title of 1992 Amendment Pub. L. 102–574, § 1, Oct. 29, 1992, 106 Stat. 4593, provided that: “This Act [enacting sections 4502a and 4503a to 4503d of this title, amending this section and section 4503 of this title, and enacting provisions set out as notes under sections 4502a and 4503a of this title] may be cited as the ‘Hawaii Tropical Forest Recovery Act’.”
+Short Title Pub. L. 101–513, title VI, § 601, Nov. 5, 1990, 104 Stat. 2070, provided that: “This title [enacting this chapter and amending sections 1641, 1643, 2101, and 2109 of this title] may be cited as the ‘International Forestry Cooperation Act of 1990’.”

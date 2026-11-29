@@ -3,9 +3,9 @@ title: "Section 746 - Extent of customer claims"
 usc_title: 11
 usc_section: "746"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 746"
-generated_at: "2026-11-23T21:25:34.939Z"
+generated_at: "2026-11-29T16:07:33.569Z"
 status: "active"
 ---
 
@@ -19,3 +19,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 95–598](https://www.govinfo.gov/link/plaw/95/public/598), Nov. 6, 1978, [92 Stat. 2613](https://www.govinfo.gov/link/statute/92/2613); [Pub. L. 97–222, § 12](https://www.govinfo.gov/link/plaw/97/public/222), July 27, 1982, [96 Stat. 238](https://www.govinfo.gov/link/statute/96/238).)*
+
+## Notes
+
+Historical and Revision Notes
+senate report no. 95–989 Section 746(a) protects entities who deal in good faith with the debtor after the filing of the petition and before a trustee is appointed by deeming such entities to be customers. The principal application of this section will be in an involuntary case before the order for relief, because § 701(b) requires prompt appointment of an interim trustee after the order for relief. Subsection (b) indicates that an entity who holds securities that are either part of the capital of the debtor or that are subordinated to the claims of any creditor of the debtor is not a customer with respect to those securities. This subsection will apply when the stockbroker has sold securities in itself to the customer or when the customer has otherwise placed such securities in an account with the stockbroker.
+Editorial Notes
+Amendments 1982—Pub. L. 97–222, § 12(c), substituted “claims” for “claim” in section catchline. Subsec. (a). Pub. L. 97–222, § 12(a), substituted “enters into” for “effects, with respect to cash or a security,”, struck out “with respect to such cash or security” wherever appearing, and substituted “the date of the filing of the petition” for “such date”, and “entered into” for “effected”. Subsec. (b). Pub. L. 97–222, § 12(b), substituted “transferred to the debtor” for “has a claim for” in provisions preceding par. (1), and struck out “is” in par. (2).

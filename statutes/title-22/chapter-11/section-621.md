@@ -3,9 +3,9 @@ title: "Section 621 - Reports to Congress"
 usc_title: 22
 usc_section: "621"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 621"
-generated_at: "2026-11-23T21:25:58.390Z"
+generated_at: "2026-11-29T16:07:53.299Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Attorney General shall every six months report to the Congress concerning ad
 ## Source Credit
 
 *(June 8, 1938, ch. 327, § 11, as added Apr. 29, 1942, ch. 263, § 1, [56 Stat. 258](https://www.govinfo.gov/link/statute/56/258); amended [Pub. L. 104–65, § 19](https://www.govinfo.gov/link/plaw/104/public/65), Dec. 19, 1995, [109 Stat. 704](https://www.govinfo.gov/link/statute/109/704).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1995—Pub. L. 104–65 added text and struck out former text which read as follows: “The Attorney General shall, from time to time, make a report to the Congress concerning the administration of this subchapter, including the nature, sources, and content of political propaganda disseminated or distributed.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 1995 Amendment Amendment by Pub. L. 104–65 effective Jan. 1, 1996, see section 24 of Pub. L. 104–65, set out as an Effective Date note under section 1601 of Title 2, The Congress.
+Effective Date Section effective on the sixtieth day after Apr. 29, 1942, except that prior to such sixtieth day the Attorney General may make, prescribe, amend, and rescind such rules, regulations, and forms as may be necessary to carry out act Apr. 29, 1942, see section 3 of act Apr. 29, 1942, set out as an Effective Date of 1942 Amendment note under section 611 of this title.

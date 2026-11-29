@@ -3,23 +3,17 @@ title: "Section 649b - Selection for promotion"
 usc_title: 10
 usc_section: "649b"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 649b"
-generated_at: "2026-11-23T21:25:32.307Z"
+generated_at: "2026-11-29T16:07:30.421Z"
 status: "active"
 ---
 
 # § 649b. Selection for promotion
 
-- **(a)** Except as provided in this section, the selection for promotion of officers in any competitive category of officers designated for purposes of this subchapter shall be governed by the provisions of subchapter I of this chapter.
-- **(b)** Section 616(b) of this title shall not apply to the selection for promotion of officers described in subsection (a).
-- **(c)** In making recommendations pursuant to section 616 of this title for purposes of the administration of this subchapter, a selection board convened under section 611(a) of this title may recommend that an officer considered by the board be excluded from future consideration for promotion under this chapter.
-
-In General
-
-No Recommendation for Promotion of Officers Below Promotion Zone
-
-Recommendation for Officers To Be Excluded From Future Consideration for Promotion
+- **(a)** In General.— Except as provided in this section, the selection for promotion of officers in any competitive category of officers designated for purposes of this subchapter shall be governed by the provisions of subchapter I of this chapter.
+- **(b)** No Recommendation for Promotion of Officers Below Promotion Zone.— Section 616(b) of this title shall not apply to the selection for promotion of officers described in subsection (a).
+- **(c)** Recommendation for Officers To Be Excluded From Future Consideration for Promotion.— In making recommendations pursuant to section 616 of this title for purposes of the administration of this subchapter, a selection board convened under section 611(a) of this title may recommend that an officer considered by the board be excluded from future consideration for promotion under this chapter.
 
 ## Source Credit
 

@@ -3,9 +3,9 @@ title: "Section 5404 - Human capital performance payments"
 usc_title: 5
 usc_section: "5404"
 chapter: 54
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 5404"
-generated_at: "2026-11-23T21:25:23.259Z"
+generated_at: "2026-11-29T16:07:21.353Z"
 status: "active"
 ---
 
@@ -26,3 +26,9 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 108–136, div. A, title XI, § 1129(a)](https://www.govinfo.gov/link/plaw/108/public/136), Nov. 24, 2003, [117 Stat. 1643](https://www.govinfo.gov/link/statute/117/1643).)*
+
+## Notes
+
+Editorial Notes
+References in Text Executive Level IV, referred to in subsec. (b)(2), is set out in section 5315 of this title.
+Prior Provisions A prior section 5404, added Pub. L. 95–454, title V, § 501, Oct. 13, 1978, 92 Stat. 1183; amended Pub. L. 98–615, title II, § 201(a), Nov. 8, 1984, 98 Stat. 3210; Pub. L. 101–103, § 3(a), Sept. 30, 1989, 103 Stat. 670, related to merit increases, prior to repeal by Pub. L. 103–89, § 3(a)(1), (c), Sept. 30, 1993, 107 Stat. 981, 983, eff. Nov. 1, 1993.

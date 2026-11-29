@@ -3,9 +3,9 @@ title: "Section 121 - Agricultural entry or purchase of lands withdrawn or class
 usc_title: 30
 usc_section: "121"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 121"
-generated_at: "2026-11-23T21:26:00.366Z"
+generated_at: "2026-11-29T16:07:55.782Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Lands withdrawn or classified as phosphate, nitrate, potash, oil, gas, or asphal
 ## Source Credit
 
 *(July 17, 1914, ch. 142, § 1, [38 Stat. 509](https://www.govinfo.gov/link/statute/38/509); June 16, 1955, ch. 145, § 2, [69 Stat. 138](https://www.govinfo.gov/link/statute/69/138).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1955—Act June 16, 1955, removed 160-acre limitation on desert entry.
+Statutory Notes and Related Subsidiaries
+Additional Desert-Land Entry Increase of limitation with respect to desert entries to 320 acres, see note set out under section 83 of this title.

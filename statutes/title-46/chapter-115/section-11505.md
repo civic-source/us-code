@@ -3,9 +3,9 @@ title: "Section 11505 - Disposal of forfeitures"
 usc_title: 46
 usc_section: "11505"
 chapter: 115
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 11505"
-generated_at: "2026-11-23T21:26:37.126Z"
+generated_at: "2026-11-29T16:08:27.020Z"
 status: "active"
 ---
 
@@ -28,3 +28,9 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 584](https://www.govinfo.gov/link/statute/97/584); [Pub. L. 103–206, title IV, § 421](https://www.govinfo.gov/link/plaw/103/public/206), Dec. 20, 1993, [107 Stat. 2438](https://www.govinfo.gov/link/statute/107/2438).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 11505 46:706 Section 11505 provides for the disposal of wages forfeited by deserting seamen.
+Editorial Notes
+Amendments 1993—Subsec. (a). Pub. L. 103–206, § 421(1), substituted “The balance shall be transferred to the appropriate district court of the United States when the voyage is completed.” for “The balance shall be transferred to the Secretary when the voyage is completed, as prescribed by the Secretary.” Subsec. (b). Pub. L. 103–206, § 421(2), struck out at beginning “Within one month of receiving the balance under subsection (a) of this section, the Secretary shall transfer the balance to the appropriate district court of the United States.”

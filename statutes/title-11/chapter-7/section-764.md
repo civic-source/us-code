@@ -3,9 +3,9 @@ title: "Section 764 - Voidable transfers"
 usc_title: 11
 usc_section: "764"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 764"
-generated_at: "2026-11-23T21:25:34.942Z"
+generated_at: "2026-11-29T16:07:33.571Z"
 status: "active"
 ---
 
@@ -19,3 +19,15 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 95–598](https://www.govinfo.gov/link/plaw/95/public/598), Nov. 6, 1978, [92 Stat. 2618](https://www.govinfo.gov/link/statute/92/2618); [Pub. L. 97–222, § 17](https://www.govinfo.gov/link/plaw/97/public/222), July 27, 1982, [96 Stat. 240](https://www.govinfo.gov/link/statute/96/240); [Pub. L. 98–353, title III, § 487](https://www.govinfo.gov/link/plaw/98/public/353), July 10, 1984, [98 Stat. 383](https://www.govinfo.gov/link/statute/98/383); [Pub. L. 111–16, § 2(9)](https://www.govinfo.gov/link/plaw/111/public/16), May 7, 2009, [123 Stat. 1607](https://www.govinfo.gov/link/statute/123/1607).)*
+
+## Notes
+
+Historical and Revision Notes
+legislative statements Section 764 of the House amendment is derived from the House bill.
+senate report no. 95–989 Section 764 permits the trustee to void any transfer of property that, except for such transfer, would have been customer property, to the extent permitted under section 544, 545, 547, 548, 549, or 724(a).
+house report no. 95–595 Section 764 indicates the extent to which the avoiding powers may be used by the trustee under subchapter IV of chapter 7. If property recovered would have been customer property if never transferred, then subsection (a) indicates that it will be so treated when recovered. Subsection (b) prohibits avoiding any transaction that occurs before or within five days after the petition if the transaction is approved by the Commission and concerns an open contractual commitment. This enables the Commission to exercise its discretion to protect the integrity of the market by insuring that transactions cleared with other brokers will not be undone on a preference or a fraudulent transfer theory. Subsection (c) insulates variation margin payments and other deposits from the avoiding powers except to the extent of actual fraud under section 548(a)(1). This facilitates prepetition transfers and protects the ordinary course of business in the market.
+Editorial Notes
+Amendments 2009—Subsec. (b). Pub. L. 111–16 substituted “seven days” for “five days” in introductory provisions. 1984—Subsec. (a). Pub. L. 98–353 substituted “any transfer by the debtor” for “any transfer”. 1982—Subsec. (a). Pub. L. 97–222, § 17(a), substituted “but” for “except”, inserted “such property” after “trustee, and”, and substituted “shall be” for “is” wherever appearing. Subsec. (b). Pub. L. 97–222, § 17(b), substituted “order for relief” for “date of the filing of the petition”. Subsec. (c). Pub. L. 97–222, § 17(c), struck out subsec. (c) which provided that the trustee could not avoid a transfer that was a margin payment to or deposit with a commodity broker or forward contract merchant or was a settlement payment made by a clearing organization and that occurred before the commencement of the case.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2009 Amendment Amendment by Pub. L. 111–16 effective Dec. 1, 2009, see section 7 of Pub. L. 111–16, set out as a note under section 109 of this title.
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–353 effective with respect to cases filed 90 days after July 10, 1984, see section 552(a) of Pub. L. 98–353, set out as a note under section 101 of this title.

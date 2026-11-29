@@ -3,9 +3,9 @@ title: "Section 357 - Establishment of rates of discount"
 usc_title: 12
 usc_section: "357"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 357"
-generated_at: "2026-11-23T21:25:36.788Z"
+generated_at: "2026-11-29T16:07:35.439Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Every Federal reserve bank shall have power to establish from time to time, subj
 ## Source Credit
 
 *(Dec. 23, 1913, ch. 6, § 14(d), [38 Stat. 264](https://www.govinfo.gov/link/statute/38/264); Apr. 13, 1920, ch. 128, [41 Stat. 550](https://www.govinfo.gov/link/statute/41/550); Mar. 4, 1923, ch. 252, title IV, § 407, [42 Stat. 1480](https://www.govinfo.gov/link/statute/42/1480); Aug. 23, 1935, ch. 614, title II, §§ 203(a), 206(b), [49 Stat. 704](https://www.govinfo.gov/link/statute/49/704), 706.)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of subsec. (d) of section 14 of act Dec. 23, 1913. For classification to this title of remainder of section 14, see Codification note under section 353 of this title.
+Amendments 1935—Act Aug. 23, 1935, § 206(b), inserted words at end of section beginning “but each such”.
+Statutory Notes and Related Subsidiaries
+Change of Name Section 203(a) of act Aug. 23, 1935, changed name of Federal Reserve Board to Board of Governors of the Federal Reserve System.

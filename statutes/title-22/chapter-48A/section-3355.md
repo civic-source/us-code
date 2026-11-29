@@ -3,16 +3,16 @@ title: "Section 3355 - Multi-year plan to fulfill defensive requirements of mili
 usc_title: 22
 usc_section: "3355"
 chapter: 48
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 3355"
-generated_at: "2026-11-23T21:25:58.583Z"
+generated_at: "2026-11-29T16:07:53.703Z"
 status: "active"
 ---
 
 # § 3355. Multi-year plan to fulfill defensive requirements of military forces of Taiwan
 
-- **(a)** Not later than 180 days after December 23, 2022 , the Secretary of Defense and the Secretary of State, in consultation with the Director of National Intelligence, shall engage for the purposes of establishing a joint consultative mechanism with appropriate officials of Taiwan to develop and implement a multi-year plan to provide for the acquisition of appropriate defensive capabilities by Taiwan and to engage with Taiwan in a series of combined training, exercises, and planning activities consistent with the Taiwan Relations Act ( Public Law 96–8 ; 22 U.S.C. 3301 et seq.).
-- **(b)** The plan required by subsection (a) shall include the following:
+- **(a)** Multi-year plan Not later than 180 days after December 23, 2022, the Secretary of Defense and the Secretary of State, in consultation with the Director of National Intelligence, shall engage for the purposes of establishing a joint consultative mechanism with appropriate officials of Taiwan to develop and implement a multi-year plan to provide for the acquisition of appropriate defensive capabilities by Taiwan and to engage with Taiwan in a series of combined training, exercises, and planning activities consistent with the Taiwan Relations Act (Public Law 96–8; 22 U.S.C. 3301 et seq.).
+- **(b)** Elements The plan required by subsection (a) shall include the following:
   - **(1)** An identification of the defensive military capability gaps and capacity shortfalls of Taiwan that are required to—
     - **(A)** allow Taiwan to respond effectively to aggression by the People’s Liberation Army or other actors from the People’s Republic of China; and
     - **(B)** advance a strategy of denial, reduce the threat of conflict, thwart an invasion, and mitigate other risks to the United States and Taiwan.
@@ -25,9 +25,9 @@ status: "active"
   - **(6)** An assessment of the capability gaps and capacity shortfalls described in paragraph (5)(B) that could be addressed in a sufficient and timely manner by—
     - **(A)** the Foreign Military Financing, Foreign Military Sales, and Direct Commercial Sales programs of the Department of State;
     - **(B)** Department of Defense security assistance authorized by chapter 16 of title 10;
-    - **(C)** Department of State training and education programs authorized by chapter 5 of part II of the Foreign Assistance Act of 1961 ( 22 U.S.C. 2347 et seq.);
-    - **(D)** section 506 of the Foreign Assistance Act of 1961 ( 22 U.S.C. 2318 );
-    - **(E)** the provision of excess defense articles pursuant to the requirements of the Arms Export Control Act ( 22 U.S.C. 2751 et seq.); or
+    - **(C)** Department of State training and education programs authorized by chapter 5 of part II of the Foreign Assistance Act of 1961 (22 U.S.C. 2347 et seq.);
+    - **(D)** section 506 of the Foreign Assistance Act of 1961 (22 U.S.C. 2318);
+    - **(E)** the provision of excess defense articles pursuant to the requirements of the Arms Export Control Act (22 U.S.C. 2751 et seq.); or
     - **(F)** any other authority available to the Secretary of Defense or the Secretary of State.
   - **(7)** A description of United States or Taiwan engagement with other countries that could assist in addressing in a sufficient and timely manner the capability gaps and capacity shortfalls identified pursuant to paragraph (1).
   - **(8)** An identification of opportunities to build interoperability, combined readiness, joint planning capability, and shared situational awareness between the United States, Taiwan, and other foreign partners and allies, as appropriate, through combined training, exercises, and planning events, including—
@@ -43,8 +43,14 @@ status: "active"
       - **(i)** the feasibility of employing such methods in different scenarios; and
       - **(ii)** recommendations for improving the ability of the Armed Forces to deliver such assistance to Taiwan; and
     - **(D)** an assessment of any challenges in providing such assistance to Taiwan in the event of a crisis or conflict and recommendations for addressing such challenges.
-- **(c)** The joint consultative mechanism required in subsection (a) shall convene on a recurring basis and not less than annually.
+- **(c)** Recurrence The joint consultative mechanism required in subsection (a) shall convene on a recurring basis and not less than annually.
 
 ## Source Credit
 
 *([Pub. L. 117–263, div. E, title LV, § 5506](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 3299](https://www.govinfo.gov/link/statute/136/3299).)*
+
+## Notes
+
+1 So in original. The semicolon probably should be a period.
+Editorial Notes
+References in Text The Taiwan Relations Act, referred to in subsec. (a), is Pub. L. 96–8, Apr. 10, 1979, 93 Stat. 14, which is classified generally to chapter 48 (§ 3301 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 3301 of this title and Tables. The Foreign Assistance Act of 1961, referred to in subsec. (b)(6)(C), is Pub. L. 87–195, Sept. 4, 1961, 75 Stat. 424. Chapter 5 of part II of the Act is classified generally to part V (§ 2347 et seq.) of subchapter II of chapter 32 of this title. For complete classification of this Act to the Code, see Short Title note set out under section 2151 of this title and Tables. The Arms Export Control Act, referred to in subsec. (b)(6)(E), is Pub. L. 90–629, Oct. 22, 1968, 82 Stat. 1320, which is classified principally to chapter 39 (§ 2751 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 2751 of this title and Tables.

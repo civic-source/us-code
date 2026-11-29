@@ -3,9 +3,9 @@ title: "Section 1737 - Copy of officer’s bond"
 usc_title: 28
 usc_section: "1737"
 chapter: 115
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1737"
-generated_at: "2026-11-23T21:26:01.102Z"
+generated_at: "2026-11-29T16:07:57.727Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Any person to whose custody the bond of any officer of the United States has bee
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 947](https://www.govinfo.gov/link/statute/62/947).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., §§ 326, 499, 513, and 514 (R.S. §§ 783, 795; Feb. 22, 1875, ch. 95, § 3, 18 Stat. 333; Mar. 3, 1911, ch. 231, §§ 220, 291, 36 Stat. 1152, 1167). Sections 326, 499, 513, and 514 of title 28, U.S.C., 1940 ed., were consolidated. They related to the bonds of particular officers, namely the Clerk of the Supreme Court, the United States marshals, and the clerks of the district courts. The revised section eliminates all inconsistent provisions of such sections. The requirement that certified copies be furnished is new. The other provisions of sections 326, 499, 513, and 514 of title 28, U.S.C., 1940 ed., are now incorporated in sections 544 and 952 of this title. Changes were made in phraseology.

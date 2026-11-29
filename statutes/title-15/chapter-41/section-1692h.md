@@ -3,9 +3,9 @@ title: "Section 1692h - Multiple debts"
 usc_title: 15
 usc_section: "1692h"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1692h"
-generated_at: "2026-11-23T21:25:39.885Z"
+generated_at: "2026-11-29T16:07:38.309Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ If any consumer owes multiple debts and makes any single payment to any debt col
 ## Source Credit
 
 *([Pub. L. 90–321, title VIII, § 810](https://www.govinfo.gov/link/plaw/90/public/321), as added [Pub. L. 95–109](https://www.govinfo.gov/link/plaw/95/public/109), Sept. 20, 1977, [91 Stat. 880](https://www.govinfo.gov/link/statute/91/880).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective upon the expiration of six months after Sept. 20, 1977, see section 819 of Pub. L. 90–321, as added by Pub. L. 95–109, set out as a note under section 1692 of this title.

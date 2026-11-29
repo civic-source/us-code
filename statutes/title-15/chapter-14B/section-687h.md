@@ -3,9 +3,9 @@ title: "Section 687h - Jurisdiction and service of process"
 usc_title: 15
 usc_section: "687h"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 687h"
-generated_at: "2026-11-23T21:25:39.716Z"
+generated_at: "2026-11-29T16:07:38.139Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any suit or action brought under section 687, 687a, 687c, 687e, or 687g of this 
 ## Source Credit
 
 *([Pub. L. 85–699, title III, § 316](https://www.govinfo.gov/link/plaw/85/public/699), as added [Pub. L. 89–779, § 7](https://www.govinfo.gov/link/plaw/89/public/779), Nov. 6, 1966, [80 Stat. 1364](https://www.govinfo.gov/link/statute/80/1364).)*
+
+## Notes
+
+Editorial Notes
+References in Text For definition of “this chapter”, referred to in text, see References in Text note set out under section 661 of this title.

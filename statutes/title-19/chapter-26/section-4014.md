@@ -3,9 +3,9 @@ title: "Section 4014 - Consultation and layover provisions for, and effective da
 usc_title: 19
 usc_section: "4014"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 4014"
-generated_at: "2026-11-23T21:25:42.870Z"
+generated_at: "2026-11-29T16:07:42.685Z"
 status: "active"
 ---
 
@@ -13,15 +13,25 @@ status: "active"
 
 If a provision of this chapter provides that the implementation of an action by the President by proclamation is subject to the consultation and layover requirements of this section, such action may be proclaimed only if—
 
-  - **(1)** the President has obtained advice regarding the proposed action from—
-    - **(A)** the appropriate advisory committees established under section 2155 of this title ; and
-    - **(B)** the Commission;
-  - **(2)** the President has submitted to the Committee on Finance of the Senate and the Committee on Ways and Means of the House of Representatives a report that sets forth—
-    - **(A)** the action proposed to be proclaimed and the reasons therefor; and
-    - **(B)** the advice obtained under paragraph (1);
-  - **(3)** a period of 60 calendar days, beginning on the first day on which the requirements set forth in paragraphs (1) and (2) have been met has expired; and
-  - **(4)** the President has consulted with such Committees regarding the proposed action during the period referred to in paragraph (3).
+- **(1)** the President has obtained advice regarding the proposed action from—
+  - **(A)** the appropriate advisory committees established under section 2155 of this title; and
+  - **(B)** the Commission;
+- **(2)** the President has submitted to the Committee on Finance of the Senate and the Committee on Ways and Means of the House of Representatives a report that sets forth—
+  - **(A)** the action proposed to be proclaimed and the reasons therefor; and
+  - **(B)** the advice obtained under paragraph (1);
+- **(3)** a period of 60 calendar days, beginning on the first day on which the requirements set forth in paragraphs (1) and (2) have been met has expired; and
+- **(4)** the President has consulted with such Committees regarding the proposed action during the period referred to in paragraph (3).
 
 ## Source Credit
 
 *([Pub. L. 109–53, title I, § 104](https://www.govinfo.gov/link/plaw/109/public/53), Aug. 2, 2005, [119 Stat. 465](https://www.govinfo.gov/link/statute/119/465).)*
+
+## Notes
+
+Termination of Section For termination of section by section 107(d) of Pub. L. 109–53, see Effective and Termination Dates note below.
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 109–53, Aug. 2, 2005, 119 Stat. 462, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 4001 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Effective and Termination Dates Section effective on the date the Dominican Republic-Central America-United States Free Trade Agreement enters into force (Mar. 1, 2006) and to cease to have effect on the date the Agreement ceases to be in force with respect to the United States, and, during any period in which a country ceases to be a CAFTA–DR country, to cease to have effect with respect to such country, see section 107 of Pub. L. 109–53, set out as a note under section 4001 of this title.
+Executive Documents
+Proc. No. 7987. To Implement the Dominican Republic-Central America-United States Free Trade Agreement Proc. No. 7987, Feb. 28, 2006, 71 F.R. 10829, provided in par. (8) that the United States Trade Representative is authorized to exercise the President’s authority under this section to obtain advice from the appropriate advisory committees and the United States International Trade Commission on the proposed implementation of an action by presidential proclamation; to submit a report on such proposed action to the appropriate congressional committees; and to consult with those congressional committees regarding the proposed action.

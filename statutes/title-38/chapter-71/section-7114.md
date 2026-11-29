@@ -3,9 +3,9 @@ title: "Section 7114 - Internship program"
 usc_title: 38
 usc_section: "7114"
 chapter: 71
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7114"
-generated_at: "2026-11-23T21:26:16.836Z"
+generated_at: "2026-11-29T16:08:11.059Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary shall establish a competitive internship program of the Board for 
 ## Source Credit
 
 *(Added [Pub. L. 118–196, § 5(a)](https://www.govinfo.gov/link/plaw/118/public/196), Dec. 23, 2024, [138 Stat. 2673](https://www.govinfo.gov/link/statute/138/2673).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Deadline for Establishing Internship Program Pub. L. 118–196, § 5(c), Dec. 23, 2024, 138 Stat. 2673, provided that: “The Secretary of Veterans Affairs shall establish the internship program required by section 7114 of such title [meaning title 38, United States Code], as added by subsection (a), not later than one year after the date of the enactment of this Act [Dec. 23, 2024].”

@@ -3,9 +3,9 @@ title: "Section 831 - Art. 31. Compulsory self-incrimination prohibited"
 usc_title: 10
 usc_section: "831"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 831"
-generated_at: "2026-11-23T21:25:32.332Z"
+generated_at: "2026-11-29T16:07:30.483Z"
 status: "active"
 ---
 
@@ -18,7 +18,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 831(a) 831(b) | 50:602(a). 50:602(b). | May 5, 1950, ch. 169, § 1 (Art 31), 64 Stat. 118 . |
+| 831(a) 831(b) | 50:602(a). 50:602(b). | May 5, 1950, ch. 169, § 1 (Art 31), 64 Stat. 118. |
 | 831(c) | 50:602(c). |  |
 | 831(d) | 50:602(d). |  |
 
@@ -40,3 +40,7 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 48.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 831(a) 831(b) 50:602(a). 50:602(b). May 5, 1950, ch. 169, § 1 (Art 31), 64 Stat. 118. 831(c) 50:602(c). 831(d) 50:602(d). The word “may” is substituted for the word “shall” throughout the revised section.

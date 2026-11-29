@@ -3,9 +3,9 @@ title: "Section 2506 - Liaison role of Department of Labor"
 usc_title: 29
 usc_section: "2506"
 chapter: 27
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 2506"
-generated_at: "2026-11-23T21:26:02.314Z"
+generated_at: "2026-11-29T16:07:56.861Z"
 status: "active"
 ---
 
@@ -13,9 +13,9 @@ status: "active"
 
 The Department of Labor shall serve as a liaison among employers, labor unions, and community-based organizations. The liaison role may include—
 
-  - **(1)** coordination of employers, labor unions, and community-based organizations with respect to technical assistance provided under section 2503(a) of this title ;
-  - **(2)** conducting regular assessment meetings with representatives of employers, labor unions, and community-based organizations with respect to such technical assistance; and
-  - **(3)** seeking the input of employers and labor unions with respect to strategies and recommendations for improving such technical assistance.
+- **(1)** coordination of employers, labor unions, and community-based organizations with respect to technical assistance provided under section 2503(a) of this title;
+- **(2)** conducting regular assessment meetings with representatives of employers, labor unions, and community-based organizations with respect to such technical assistance; and
+- **(3)** seeking the input of employers and labor unions with respect to strategies and recommendations for improving such technical assistance.
 
 ## Source Credit
 

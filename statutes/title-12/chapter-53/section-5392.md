@@ -3,18 +3,25 @@ title: "Section 5392 - Prohibition of circumvention and prevention of conflicts 
 usc_title: 12
 usc_section: "5392"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 5392"
-generated_at: "2026-11-23T21:25:37.261Z"
+generated_at: "2026-11-29T16:07:35.999Z"
 status: "active"
 ---
 
 # § 5392. Prohibition of circumvention and prevention of conflicts of interest
 
-- **(a)** Funds for the orderly liquidation of any covered financial company under this subchapter shall only be provided as specified under this subchapter.
-- **(b)** No governmental entity may take any action to circumvent the purposes of this subchapter.
-- **(c)** In the event that the Corporation is appointed receiver for more than 1 covered financial company or is appointed receiver for a covered financial company and receiver for any insured depository institution that is an affiliate of such covered financial company, the Corporation shall take appropriate action, as necessary to avoid any conflicts of interest that may arise in connection with multiple receiverships.
+- **(a)** No other funding Funds for the orderly liquidation of any covered financial company under this subchapter shall only be provided as specified under this subchapter.
+- **(b)** Limit on governmental actions No governmental entity may take any action to circumvent the purposes of this subchapter.
+- **(c)** Conflict of interest In the event that the Corporation is appointed receiver for more than 1 covered financial company or is appointed receiver for a covered financial company and receiver for any insured depository institution that is an affiliate of such covered financial company, the Corporation shall take appropriate action, as necessary to avoid any conflicts of interest that may arise in connection with multiple receiverships.
 
 ## Source Credit
 
 *([Pub. L. 111–203, title II, § 212](https://www.govinfo.gov/link/plaw/111/public/203), July 21, 2010, [124 Stat. 1516](https://www.govinfo.gov/link/statute/124/1516).)*
+
+## Notes
+
+Editorial Notes
+References in Text This subchapter, referred to in subsecs. (a) and (b), was in the original “this title”, meaning title II of Pub. L. 111–203, July 21, 2010, 124 Stat. 1442, which is classified principally to this subchapter. For complete classification of title II to the Code, see Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 1 day after July 21, 2010, except as otherwise provided, see section 4 of Pub. L. 111–203, set out as a note under section 5301 of this title.

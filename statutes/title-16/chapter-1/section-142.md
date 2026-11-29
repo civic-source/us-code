@@ -3,9 +3,9 @@ title: "Section 142 - Control; regulations"
 usc_title: 16
 usc_section: "142"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 142"
-generated_at: "2026-11-23T21:25:51.382Z"
+generated_at: "2026-11-29T16:07:46.578Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Wind Cave National Park shall be under the exclusive control of the Secretary of
 ## Source Credit
 
 *(Jan. 9, 1903, ch. 63, § 2, [32 Stat. 765](https://www.govinfo.gov/link/statute/32/765).)*
+
+## Notes
+
+Editorial Notes
+Codification This section is a part of section 2 of act Jan. 9, 1903. The other part of section 2 of said act is classified to section 141 of this title. See note under section 141.

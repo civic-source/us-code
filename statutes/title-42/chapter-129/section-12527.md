@@ -3,19 +3,26 @@ title: "Section 12527 - Participation of students and teachers from private scho
 usc_title: 42
 usc_section: "12527"
 chapter: 129
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 12527"
-generated_at: "2026-11-23T21:26:33.483Z"
+generated_at: "2026-11-29T16:08:23.819Z"
 status: "active"
 ---
 
 # § 12527. Participation of students and teachers from private schools
 
-- **(a)** To the extent consistent with the number of students in the State, in the territory, or served by the Indian tribe or in the school district of the local educational agency involved who are enrolled in private nonprofit elementary schools and secondary schools, such State, territory, or Indian tribe, or agency shall (after consultation with appropriate private school representatives) make provision—
+- **(a)** In general To the extent consistent with the number of students in the State, in the territory, or served by the Indian tribe or in the school district of the local educational agency involved who are enrolled in private nonprofit elementary schools and secondary schools, such State, territory, or Indian tribe, or agency shall (after consultation with appropriate private school representatives) make provision—
   - **(1)** for the inclusion of services and arrangements for the benefit of such students so as to allow for the equitable participation of such students in the programs implemented to carry out the objectives and provide the benefits described in this part; and
   - **(2)** for the training of the teachers of such students so as to allow for the equitable participation of such teachers in the programs implemented to carry out the objectives and provide the benefits described in this part.
-- **(b)** If a State, territory, Indian tribe, or local educational agency is prohibited by law from providing for the participation of students or teachers from private nonprofit schools as required by subsection (a), or if the Corporation determines that a State, territory, Indian tribe, or local educational agency substantially fails or is unwilling to provide for such participation on an equitable basis, the Chief Executive Officer shall waive such requirements and shall arrange for the provision of services to such students and teachers.
+- **(b)** Waiver If a State, territory, Indian tribe, or local educational agency is prohibited by law from providing for the participation of students or teachers from private nonprofit schools as required by subsection (a), or if the Corporation determines that a State, territory, Indian tribe, or local educational agency substantially fails or is unwilling to provide for such participation on an equitable basis, the Chief Executive Officer shall waive such requirements and shall arrange for the provision of services to such students and teachers.
 
 ## Source Credit
 
 *([Pub. L. 101–610, title I, § 115](https://www.govinfo.gov/link/plaw/101/public/610), as added [Pub. L. 111–13, title I, § 1201](https://www.govinfo.gov/link/plaw/111/public/13), Apr. 21, 2009, [123 Stat. 1473](https://www.govinfo.gov/link/statute/123/1473).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 12527, Pub. L. 101–610, title I, § 115, as added Pub. L. 103–82, title I, § 103(a)(2), Sept. 21, 1993, 107 Stat. 830, related to consideration of applications, prior to the general amendment of this part by Pub. L. 111–13. Another prior section 12527, Pub. L. 101–610, title I, § 117, Nov. 16, 1990, 104 Stat. 3138; Pub. L. 102–10, § 4(5), Mar. 12, 1991, 105 Stat. 30, prescribed authorized uses of funds, prior to repeal by Pub. L. 103–82, § 103(a)(2). A prior section 115 of Pub. L. 101–610 was classified to section 12525 of this title prior to repeal by Pub. L. 103–82.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 2009, see section 6101(a) of Pub. L. 111–13, set out as an Effective Date of 2009 Amendment note under section 4950 of this title.

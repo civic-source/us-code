@@ -3,9 +3,9 @@ title: "Section 459b - Cape Cod National Seashore; description of area"
 usc_title: 16
 usc_section: "459b"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 459b"
-generated_at: "2026-11-23T21:25:51.545Z"
+generated_at: "2026-11-29T16:07:46.749Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 87–126, § 1](https://www.govinfo.gov/link/plaw/87/public/126), Aug. 7, 1961, [75 Stat. 284](https://www.govinfo.gov/link/statute/75/284).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Separability Pub. L. 87–126, § 10, Aug. 7, 1961, 75 Stat. 293, provided that: “If any provision of this Act [sections 459b to 459b–8 of this title] or the application of such provision to any person or circumstance is held invalid, the remainder of this Act [such sections] or the application of such provision to persons or circumstances other than those to which it is held invalid shall not be affected thereby.”

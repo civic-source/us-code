@@ -3,26 +3,31 @@ title: "Section 1445c - Dr. Nancy Foster Scholarship Program"
 usc_title: 16
 usc_section: "1445c"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1445c"
-generated_at: "2026-11-23T21:25:51.883Z"
+generated_at: "2026-11-29T16:07:47.187Z"
 status: "active"
 ---
 
 # § 1445c. Dr. Nancy Foster Scholarship Program
 
-- **(a)** The Secretary shall establish and administer through the National Ocean Service the Dr. Nancy Foster Scholarship Program. Under the program, the Secretary shall award graduate education scholarships in oceanography, marine biology or maritime archeology, to be known as Dr. Nancy Foster Scholarships.
-- **(b)** The purposes of the Dr. Nancy Foster Scholarship Program are—
+- **(a)** Establishment The Secretary shall establish and administer through the National Ocean Service the Dr. Nancy Foster Scholarship Program. Under the program, the Secretary shall award graduate education scholarships in oceanography, marine biology or maritime archeology, to be known as Dr. Nancy Foster Scholarships.
+- **(b)** Purposes The purposes of the Dr. Nancy Foster Scholarship Program are—
   - **(1)** to recognize outstanding scholarship in oceanography, marine biology, or maritime archeology, particularly by women and members of minority groups; and
   - **(2)** to encourage independent graduate level research in oceanography, marine biology, or maritime archeology.
-- **(c)** Each Dr. Nancy Foster Scholarship—
+- **(c)** Award Each Dr. Nancy Foster Scholarship—
   - **(1)** shall be used to support graduate studies in oceanography, marine biology, or maritime archeology at a graduate level institution of higher education; and
   - **(2)** shall be awarded in accordance with guidelines issued by the Secretary.
-- **(d)** The amount of each Dr. Nancy Foster Scholarship shall be provided directly to a recipient selected by the Secretary upon receipt of certification that the recipient will adhere to a specific and detailed plan of study and research approved by a graduate level institution of higher education.
-- **(e)** Of the amount available each fiscal year to carry out this chapter, the Secretary shall award 1 percent as Dr. Nancy Foster Scholarships.
-- **(f)** The Secretary shall require an individual receiving a scholarship under this section to repay the full amount of the scholarship to the Secretary if the Secretary determines that the individual, in obtaining or using the scholarship, engaged in fraudulent conduct or failed to comply with any term or condition of the scholarship.
-- **(g)** In this section the term “maritime archeology” includes the curation, preservation, and display of maritime artifacts.
+- **(d)** Distribution of funds The amount of each Dr. Nancy Foster Scholarship shall be provided directly to a recipient selected by the Secretary upon receipt of certification that the recipient will adhere to a specific and detailed plan of study and research approved by a graduate level institution of higher education.
+- **(e)** Funding Of the amount available each fiscal year to carry out this chapter, the Secretary shall award 1 percent as Dr. Nancy Foster Scholarships.
+- **(f)** Scholarship repayment requirement The Secretary shall require an individual receiving a scholarship under this section to repay the full amount of the scholarship to the Secretary if the Secretary determines that the individual, in obtaining or using the scholarship, engaged in fraudulent conduct or failed to comply with any term or condition of the scholarship.
+- **(g)** Maritime archeology defined In this section the term “maritime archeology” includes the curation, preservation, and display of maritime artifacts.
 
 ## Source Credit
 
 *([Pub. L. 92–532, title III, § 318](https://www.govinfo.gov/link/plaw/92/public/532), as added [Pub. L. 106–513, § 18](https://www.govinfo.gov/link/plaw/106/public/513), Nov. 13, 2000, [114 Stat. 2392](https://www.govinfo.gov/link/statute/114/2392).)*
+
+## Notes
+
+Editorial Notes
+Codification For similar provisions relating to the Dr. Nancy Foster Scholarship Program, see section 1445c–1 of this title.

@@ -3,9 +3,9 @@ title: "Section 2741 - Time limit on award; report concerning deed"
 usc_title: 14
 usc_section: "2741"
 chapter: 27
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 2741"
-generated_at: "2026-11-23T21:25:35.441Z"
+generated_at: "2026-11-29T16:07:33.943Z"
 status: "active"
 ---
 
@@ -21,3 +21,9 @@ status: "active"
 ## Source Credit
 
 *(Aug. 4, 1949, ch. 393, [63 Stat. 536](https://www.govinfo.gov/link/statute/63/536), § 496; [Pub. L. 87–526, § 1(5)](https://www.govinfo.gov/link/plaw/87/public/526), July 10, 1962, [76 Stat. 141](https://www.govinfo.gov/link/statute/76/141); [Pub. L. 111–281, title II, § 224(c)(2)](https://www.govinfo.gov/link/plaw/111/public/281), Oct. 15, 2010, [124 Stat. 2922](https://www.govinfo.gov/link/statute/124/2922); renumbered § 2741, [Pub. L. 115–282, title I, § 116(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4226](https://www.govinfo.gov/link/statute/132/4226); [Pub. L. 116–283, div. G, title LVXXXV](https://www.govinfo.gov/link/plaw/116/public/283) [LXXXV], § 8505(a)(34), Jan. 1, 2021, [134 Stat. 4749](https://www.govinfo.gov/link/statute/134/4749).)*
+
+## Notes
+
+Historical and Revision Notes This section establishes a time limit on the making of awards. It follows the established practice in all the armed forces (see title 10, U.S.C., 1946 ed., § 1409 and title 34, U.S.C., 1946 ed., § 360). 81st Congress, House Report No. 557.
+Editorial Notes
+Amendments 2021—Subsec. (a). Pub. L. 116–283, § 8505(a)(34)(A), substituted “an individual” for “a person” in introductory provisions. Subsec. (b)(1). Pub. L. 116–283, § 8505(a)(34)(B), substituted “individual’s” for “person’s”. Subsec. (b)(2). Pub. L. 116–283, § 8505(a)(34)(C), substituted “individual” for “person”. 2018—Pub. L. 115–282 renumbered section 496 of this title as this section. 2010—Subsec. (a). Pub. L. 111–281, § 224(c)(2)(A), substituted “Coast Guard cross, distinguished service medal, silver star medal, distinguished flying cross,” for “distinguished service medal, distinguished flying cross,” in introductory provisions. Subsec. (b)(2). Pub. L. 111–281, § 224(c)(2)(B), substituted “Coast Guard cross, distinguished service medal, silver star medal, distinguished flying cross,” for “distinguished service medal, distinguished flying cross,”. 1962—Pub. L. 87–526 incorporated existing provisions in subsec. (a), included the distinguished flying cross and bar in lieu of any award in the enumeration of medals, and extended the time limit for recommending award of a medal after performance of the deed justifying the award from one to three years and added subsec. (b).

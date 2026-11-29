@@ -3,9 +3,9 @@ title: "Section 2131 - National Statuary Hall"
 usc_title: 2
 usc_section: "2131"
 chapter: 30
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 2131"
-generated_at: "2026-11-23T21:25:21.282Z"
+generated_at: "2026-11-29T16:07:19.878Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Suitable structures and railings shall be erected in the old hall of Representat
 ## Source Credit
 
 *(R.S. § 1814; Aug. 15, 1876, ch. 287, [19 Stat. 147](https://www.govinfo.gov/link/statute/19/147).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was classified to section 187 of former Title 40, prior to the enactment of Title 40, Public Buildings, Property, and Works, by Pub. L. 107–217, § 1, Aug. 21, 2002, 116 Stat. 1062. R.S. § 1814 derived from act July 2, 1864, ch. 210, § 2, 13 Stat. 347. Section 2 of act July 2, 1864, gave the supervision and direction of the National Statuary Hall to the Commissioner of Public Buildings.
+Statutory Notes and Related Subsidiaries
+Change of Name Change of name of Architect of the Capitol, functions abolished, transferred, etc., by prior acts, see Prior Provisions and Change of Name notes set out under former section 1801 of this title.

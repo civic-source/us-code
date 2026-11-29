@@ -3,9 +3,9 @@ title: "Section 515 - Reports to Congress"
 usc_title: 50
 usc_section: "515"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 515"
-generated_at: "2026-11-23T21:26:38.906Z"
+generated_at: "2026-11-29T16:08:28.743Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Administrator shall submit semi-annual written reports to the Congress cover
 ## Source Credit
 
 *(Oct. 27, 1949, ch. 766, title I, § 105, [63 Stat. 937](https://www.govinfo.gov/link/statute/63/937); [Pub. L. 85–568, title III, § 301(d)(2)](https://www.govinfo.gov/link/plaw/85/public/568), July 29, 1958, [72 Stat. 433](https://www.govinfo.gov/link/statute/72/433).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1958—Pub. L. 85–568 substituted “Administrator” for “Committee” and “Administrator’s” for “Committee’s”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1958 Amendment Amendment by Pub. L. 85–568 effective 90 days after July 29, 1958, or on any earlier date on which the Administrator of the National Aeronautics and Space Administration determines, and announces by proclamation, that the Administration has been organized and is prepared to discharge the duties and exercise the powers conferred upon it, see section 301(e) of Pub. L. 85–568, set out as a note under section 511 of this title.

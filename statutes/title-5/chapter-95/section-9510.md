@@ -3,9 +3,9 @@ title: "Section 9510 - General workforce staffing"
 usc_title: 5
 usc_section: "9510"
 chapter: 95
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 9510"
-generated_at: "2026-11-23T21:25:23.462Z"
+generated_at: "2026-11-29T16:07:21.631Z"
 status: "active"
 ---
 
@@ -33,3 +33,9 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 105–206, title I, § 1201(a)](https://www.govinfo.gov/link/plaw/105/public/206), July 22, 1998, [112 Stat. 717](https://www.govinfo.gov/link/statute/112/717); amended [Pub. L. 114–137, § 2(c)](https://www.govinfo.gov/link/plaw/114/public/137), Mar. 18, 2016, [130 Stat. 312](https://www.govinfo.gov/link/statute/130/312).)*
+
+## Notes
+
+Editorial Notes
+References in Text GS–9, referred to in subsec. (b)(3), is contained in the General Schedule which is set out under section 5332 of this title.
+Amendments 2016—Subsec. (b)(5). Pub. L. 114–137 substituted “3318(c)” for “3318(b)”.

@@ -3,9 +3,9 @@ title: "Section 3703 - Injunctions"
 usc_title: 28
 usc_section: "3703"
 chapter: 178
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 3703"
-generated_at: "2026-11-23T21:26:01.146Z"
+generated_at: "2026-11-29T16:07:57.803Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ A civil action to enjoin a violation of section 3702 may be commenced in an appr
 ## Source Credit
 
 *(Added [Pub. L. 102–559, § 2(a)](https://www.govinfo.gov/link/plaw/102/public/559), Oct. 28, 1992, [106 Stat. 4228](https://www.govinfo.gov/link/statute/106/4228).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1993, see section 3 of Pub. L. 102–559, set out as a note under section 3701 of this title.

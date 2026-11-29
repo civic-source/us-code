@@ -3,9 +3,9 @@ title: "Section 8781 - Marine Corps post laundries: disposition of receipts"
 usc_title: 10
 usc_section: "8781"
 chapter: 877
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8781"
-generated_at: "2026-11-23T21:25:32.956Z"
+generated_at: "2026-11-29T16:07:31.728Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 7581 | 34 U.S.C. 724 . | July 11, 1919, ch. 9 , 41 Stat. 155 (proviso). |
+| 7581 | 34 U.S.C. 724. | July 11, 1919, ch. 9, 41 Stat. 155 (proviso). |
 
 
 Historical and Revision Notes
@@ -32,3 +32,12 @@ July 11, 1919, ch. 9
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 470, § 7581; renumbered § 8781, [Pub. L. 115–232, div. A, title VIII, § 807(d)(9)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1837](https://www.govinfo.gov/link/statute/132/1837).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 7581 34 U.S.C. 724. July 11, 1919, ch. 9, 41 Stat. 155 (proviso). In subsection (a) the words “Marine Corps” are inserted before the words “post laundries” for clarity. The words “maintenance and” are added to the first sentence and the words “maintenance and operation” are omitted from the second sentence.
+Editorial Notes
+Prior Provisions A prior section 8781, acts Aug. 10, 1956, ch. 1041, 70A Stat. 542; July 12, 1960, Pub. L. 86–616, § 7(a), 74 Stat. 391, authorized Secretary of Air Force to convene at any time a board of officers to review record of any commissioned officer on active list of Regular Air Force to determine whether he should be required, because of substandard performance of duty, to show cause for his retention on active list, prior to repeal by Pub. L. 96–513, title II, § 213, Dec. 12, 1980, 94 Stat. 2885, effective Sept. 15, 1981. See section 1181(a) of this title.
+Amendments 2018—Pub. L. 115–232 renumbered section 7581 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

@@ -3,9 +3,9 @@ title: "Section 10154 - Retired Reserve"
 usc_title: 10
 usc_section: "10154"
 chapter: 1005
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 10154"
-generated_at: "2026-11-23T21:25:33.022Z"
+generated_at: "2026-11-29T16:07:31.829Z"
 status: "active"
 ---
 
@@ -13,17 +13,22 @@ status: "active"
 
 The Retired Reserve consists of the following Reserves:
 
-  - **(1)** Reserves who are or have been retired under section 7311, 8323, or 9311 of this title or under section 291 1 1 See References in Text note below. of title 14.
-  - **(2)** Reserves who have been transferred to the Retired Reserve, retain their status as Reserves, and are otherwise qualified.
-
-Authority
-
-Covered Members
-
-Effect on Commissary and Exchange Benefits
-
-Limitation on Color and Format
+- **(1)** Reserves who are or have been retired under section 7311, 8323, or 9311 of this title or under section 291 1 1 See References in Text note below. of title 14.
+- **(2)** Reserves who have been transferred to the Retired Reserve, retain their status as Reserves, and are otherwise qualified.
 
 ## Source Credit
 
 *(Added [Pub. L. 103–337, div. A, title XVI, § 1661(a)(1)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2975](https://www.govinfo.gov/link/statute/108/2975); amended [Pub. L. 107–107, div. A, title V, § 517(a)](https://www.govinfo.gov/link/plaw/107/public/107), Dec. 28, 2001, [115 Stat. 1094](https://www.govinfo.gov/link/statute/115/1094); [Pub. L. 115–232, div. A, title VIII, § 809(a)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1840](https://www.govinfo.gov/link/statute/132/1840).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 291 of title 14, referred to in par. (1), was redesignated section 2152 of title 14 by Pub. L. 115–282, title I, § 112(b), Dec. 4, 2018, 132 Stat. 4216, and references to section 291 of title 14 deemed to refer to such redesignated section, see section 123(b)(1) of Pub. L. 115–282, set out as a References to Sections of Title 14 as Redesignated by Pub. L. 115–282 note preceding section 101 of Title 14, Coast Guard.
+Prior Provisions Provisions similar to those in this section were contained in section 274 of this title, prior to repeal by Pub. L. 103–337, § 1661(a)(2)(A).
+Amendments 2018—Par. (1). Pub. L. 115–232 substituted “section 7311, 8323, or 9311” for “section 3911, 6323, or 8911”. 2001—Par. (2). Pub. L. 107–107 struck out “upon their request” after “Retired Reserve”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Effective Date of 2001 Amendment Pub. L. 107–107, div. A, title V, § 517(g), Dec. 28, 2001, 115 Stat. 1096, provided that: “The amendments made by this section [enacting sections 12108 and 12244 of this title and amending this section and sections 14513 to 14515 of this title] shall take effect on the first day of the first month that begins more than 180 days after the date of the enactment of this Act [Dec. 28, 2001].”
+Effective Date Section effective Dec. 1, 1994, except as otherwise provided, see section 1691 of Pub. L. 103–337, set out as a note under section 10001 of this title.
+Authority To Issue Military Identification Cards to So-Called Honorary Retirees of the Naval and Marine Corps Reserves Pub. L. 103–337, div. A, title III, § 377, Oct. 5, 1994, 108 Stat. 2737, as amended by Pub. L. 104–106, div. A, title XV, § 1501(d)(1), Feb. 10, 1996, 110 Stat. 500; Pub. L. 105–85, div. A, title X, § 1073(d)(1)(E)(i), Nov. 18, 1997, 111 Stat. 1905; Pub. L. 109–163, div. A, title V, § 515(h), Jan. 6, 2006, 119 Stat. 3237, provided that: “(a) Authority.— The Secretary of the Navy may issue a military identification card to a member of the Retired Reserve described in subsection (b). “(b) Covered Members.— A member of the Retired Reserve referred to in subsection (a) is a member of the Navy Reserve or Marine Corps Reserve who transferred to the Retired Reserve under section 274(2) [see 10154(2)] of title 10, United States Code, without having completed the years of service required under section 1331(a)(2) [see 12731(a)(2)] of such title for eligibility for retired pay under chapter 67 [see 1223] of such title or who after November 30, 1994, transferred to the Retired Reserve under section 10154(2) of title 10, United States Code, without having completed the years of service required under section 12731(a)(2) of such title for eligibility for retired pay under chapter 1223 of such title. “(c) Effect on Commissary and Exchange Benefits.— The issuance of a military identification card under subsection (a) to a member of the Retired Reserve does not confer eligibility for commissary and exchange benefits on that member. “(d) Limitation on Color and Format.— The Secretary shall ensure that the color and format in which a military identification card is issued under subsection (a) is not similar to the color and format in which a military identification card is issued by the Department of Defense to individuals other than members described in subsection (b).”

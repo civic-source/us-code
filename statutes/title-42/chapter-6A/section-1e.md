@@ -1,13 +1,17 @@
 ---
-title: "Section 1e - Repealed. Pub. L. 115–377, § 2(3) , Dec. 21, 2018 , 132 Stat. 5114"
+title: "Section 1e - Repealed. Pub. L. 115–377, § 2(3), Dec. 21, 2018, 132 Stat. 5114"
 usc_title: 42
 usc_section: "1e"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1e"
-generated_at: "2026-11-23T21:26:30.409Z"
+generated_at: "2026-11-29T16:08:21.254Z"
 status: "repealed"
 ---
 
-# § 280b–1e. Repealed. Pub. L. 115–377, § 2(3) , Dec. 21, 2018 , 132 Stat. 5114
+# § 280b–1e. Repealed. Pub. L. 115–377, § 2(3), Dec. 21, 2018, 132 Stat. 5114
 
+
+## Notes
+
+Section, July 1, 1944, ch. 373, title III, § 393C–1, as added Pub. L. 110–206, § 4, Apr. 28, 2008, 122 Stat. 715, provided that the Secretary, acting with appropriate health officials, could conduct a study on traumatic brain injury.

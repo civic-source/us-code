@@ -3,9 +3,9 @@ title: "Section 10214 - Adjutants general and assistant adjutants general: refer
 usc_title: 10
 usc_section: "10214"
 chapter: 1007
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 10214"
-generated_at: "2026-11-23T21:25:33.024Z"
+generated_at: "2026-11-29T16:07:31.835Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ In any case in which, under the laws of a State, an officer of the National Guar
 ## Source Credit
 
 *(Added [Pub. L. 103–337, div. A, title XVI, § 1661(a)(1)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2979](https://www.govinfo.gov/link/statute/108/2979); amended [Pub. L. 111–383, div. A, title X, § 1075(b)(51)](https://www.govinfo.gov/link/plaw/111/public/383), Jan. 7, 2011, [124 Stat. 4371](https://www.govinfo.gov/link/statute/124/4371).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 281 of this title, prior to repeal by Pub. L. 103–337, § 1661(a)(2)(A).
+Amendments 2011—Pub. L. 111–383 substituted “14508(h)” for “14508(e)”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Dec. 1, 1994, except as otherwise provided, see section 1691 of Pub. L. 103–337, set out as a note under section 10001 of this title.

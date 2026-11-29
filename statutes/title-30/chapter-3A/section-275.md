@@ -3,9 +3,9 @@ title: "Section 275 - Laws applicable"
 usc_title: 30
 usc_section: "275"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 275"
-generated_at: "2026-11-23T21:26:00.379Z"
+generated_at: "2026-11-29T16:07:55.808Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The general provisions of sections 181 to 184, 185 to 188, 189 to 192, 193, and 
 ## Source Credit
 
 *(Apr. 17, 1926, ch. 158, § 5, [44 Stat. 302](https://www.govinfo.gov/link/statute/44/302).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 194 of this title, referred to in text, was repealed by Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 644.
+Codification Section was not enacted as part of act Feb. 25, 1920, ch. 85, 41 Stat. 437, known as the Mineral Leasing Act, which comprises this chapter.

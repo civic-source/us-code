@@ -3,9 +3,9 @@ title: "Section 3264 - Limitation on removal"
 usc_title: 18
 usc_section: "3264"
 chapter: 212
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3264"
-generated_at: "2026-11-23T21:25:44.193Z"
+generated_at: "2026-11-29T16:07:41.330Z"
 status: "active"
 ---
 
@@ -24,3 +24,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 106–523, § 2(a)](https://www.govinfo.gov/link/plaw/106/public/523), Nov. 22, 2000, [114 Stat. 2489](https://www.govinfo.gov/link/statute/114/2489).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Federal Rules of Criminal Procedure, referred to in subsec. (b)(3), are set out in the Appendix to this title.

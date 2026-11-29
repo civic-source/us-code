@@ -3,15 +3,15 @@ title: "Section 305 - Federal Financing Bank"
 usc_title: 31
 usc_section: "305"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 305"
-generated_at: "2026-11-23T21:26:10.516Z"
+generated_at: "2026-11-29T16:08:04.845Z"
 status: "active"
 ---
 
 # § 305. Federal Financing Bank
 
-The Federal Financing Bank, established under section 4 of the Federal Financing Bank Act of 1973 ( 12 U.S.C. 2283 ), is subject to the direction and supervision of the Secretary of the Treasury.
+The Federal Financing Bank, established under section 4 of the Federal Financing Bank Act of 1973 (12 U.S.C. 2283), is subject to the direction and supervision of the Secretary of the Treasury.
 
 
 | Historical and Revision Notes | Col 2 | Col 3 |
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 879](https://www.govinfo.gov/link/statute/96/879).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 305 (no source). The section is included to provide in subchapter I of chapter 3 of the revised title a complete list of the organizational units established by law that are in the Department of the Treasury or are subject to the direction and supervision of the Secretary of the Treasury.

@@ -3,21 +3,30 @@ title: "Section 4314 - Limitation on allowance authority of Committee on House O
 usc_title: 2
 usc_section: "4314"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 4314"
-generated_at: "2026-11-23T21:25:21.299Z"
+generated_at: "2026-11-29T16:07:19.891Z"
 status: "active"
 ---
 
 # § 4314. Limitation on allowance authority of Committee on House Oversight
 
-- **(a)** An order under the provision of law specified in subsection (c) may fix or adjust the allowances of the House of Representatives only by reason of—
+- **(a)** In general An order under the provision of law specified in subsection (c) may fix or adjust the allowances of the House of Representatives only by reason of—
   - **(1)** a change in the price of materials, services, or office space;
   - **(2)** a technological change or other improvement in office equipment; or
   - **(3)** an increase under section 5303 of title 5 in rates of pay under the General Schedule.
-- **(b)** In the case of reasons other than the reasons specified in paragraph (1), (2), or (3) of subsection (a), the fixing and adjustment of the allowances of the House of Representatives in the categories described in the provision of law specified in subsection (c) may be carried out only by resolution of the House of Representatives.
-- **(c)** The provision of law referred to in subsections (a) and (b) is section 4313 of this title .
+- **(b)** Resolution requirement In the case of reasons other than the reasons specified in paragraph (1), (2), or (3) of subsection (a), the fixing and adjustment of the allowances of the House of Representatives in the categories described in the provision of law specified in subsection (c) may be carried out only by resolution of the House of Representatives.
+- **(c)** Provision specified The provision of law referred to in subsections (a) and (b) is section 4313 of this title.
 
 ## Source Credit
 
 *([Pub. L. 94–440, title II, § 101](https://www.govinfo.gov/link/plaw/94/public/440), Oct. 1, 1976, [90 Stat. 1448](https://www.govinfo.gov/link/statute/90/1448); [Pub. L. 104–186, title I, § 103](https://www.govinfo.gov/link/plaw/104/public/186), Aug. 20, 1996, [110 Stat. 1720](https://www.govinfo.gov/link/statute/110/1720).)*
+
+## Notes
+
+Editorial Notes
+References in Text The General Schedule, referred to in subsec. (a)(3), is set out under section 5332 of Title 5, Government Organization and Employees.
+Codification Section was formerly classified to section 57a of this title prior to editorial reclassification and renumbering as this section. Section is based on House Resolution No. 1372, § 1, Ninety-fourth Congress, July 1, 1976, which was enacted into permanent law by Pub. L. 94–440.
+Amendments 1996—Pub. L. 104–186 amended section generally. Prior to amendment, section consisted of subsecs. (a) and (b) relating to limitations on authority of the Committee on House Administration to fix and adjust allowances.
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on House Oversight of House of Representatives changed to Committee on House Administration of House of Representatives by House Resolution No. 5, One Hundred Sixth Congress, Jan. 6, 1999.

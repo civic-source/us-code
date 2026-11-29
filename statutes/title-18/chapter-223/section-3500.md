@@ -3,9 +3,9 @@ title: "Section 3500 - Demands for production of statements and reports of witne
 usc_title: 18
 usc_section: "3500"
 chapter: 223
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3500"
-generated_at: "2026-11-23T21:25:44.202Z"
+generated_at: "2026-11-29T16:07:41.339Z"
 status: "active"
 ---
 
@@ -23,3 +23,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 85–269](https://www.govinfo.gov/link/plaw/85/public/269), Sept. 2, 1957, [71 Stat. 595](https://www.govinfo.gov/link/statute/71/595); amended [Pub. L. 91–452, title I, § 102](https://www.govinfo.gov/link/plaw/91/public/452), Oct. 15, 1970, [84 Stat. 926](https://www.govinfo.gov/link/statute/84/926).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1970—Subsec. (a). Pub. L. 91–452, § 102(a), struck out “to an agent of the Government” after “(other than the defendant)”. Subsec. (d). Pub. L. 91–452, § 102(b), substituted “subsection” for “paragraph”. Subsec. (e). Pub. L. 91–452, § 102(c), (d), struck out “or” after “by him;” in par. (1), struck out “to an agent of the Government” after “said witness” in par. (2), and added par. (3).

@@ -3,11 +3,16 @@ title: "Section 415b - Omitted"
 usc_title: 7
 usc_section: "415b"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 415b"
-generated_at: "2026-11-23T21:25:27.956Z"
+generated_at: "2026-11-29T16:07:26.040Z"
 status: "omitted"
 ---
 
 # § 415b. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, act May 17, 1928, ch. 602, § 1, 45 Stat. 593, authorized appropriations of funds for purposes of former section 415c of this title, and was omitted from the Code as obsolete.

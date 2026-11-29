@@ -3,9 +3,9 @@ title: "Section 455 - Authorization of appropriations"
 usc_title: 50
 usc_section: "455"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 455"
-generated_at: "2026-11-23T21:26:38.905Z"
+generated_at: "2026-11-29T16:08:28.742Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ There are authorized to be appropriated such sums as the Congress may from time 
 ## Source Credit
 
 *(July 2, 1948, ch. 811, § 6, [62 Stat. 1226](https://www.govinfo.gov/link/statute/62/1226); [Pub. L. 93–155, title VIII, § 809](https://www.govinfo.gov/link/plaw/93/public/155), Nov. 16, 1973, [87 Stat. 618](https://www.govinfo.gov/link/statute/87/618).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 14 of act July 2, 1948, ch. 811, 62 Stat. 1228 (classified to section 462 of this title) prior to the general amendment of act July 2, 1948, by Pub. L. 93–155.
+Amendments 1973—Pub. L. 93–155 substituted provisions respecting authorization of appropriations, for prior provisions respecting acceptance of plants by Administrator of General Services, disposition of plants, and conditions of lease, now covered in section 453 of this title.

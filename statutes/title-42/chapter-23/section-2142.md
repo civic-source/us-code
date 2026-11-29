@@ -3,9 +3,9 @@ title: "Section 2142 - Domestic medical isotope production"
 usc_title: 42
 usc_section: "2142"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2142"
-generated_at: "2026-11-23T21:26:32.341Z"
+generated_at: "2026-11-29T16:08:22.875Z"
 status: "active"
 ---
 
@@ -27,3 +27,9 @@ status: "active"
 ## Source Credit
 
 *(Aug. 1, 1946, ch. 724, title I, § 112, as added [Pub. L. 112–239, div. C, title XXXI, § 3176(a)](https://www.govinfo.gov/link/plaw/112/public/239), Jan. 2, 2013, [126 Stat. 2215](https://www.govinfo.gov/link/statute/126/2215); [Pub. L. 113–66, div. C, title XXXI, § 3144](https://www.govinfo.gov/link/plaw/113/public/66), Dec. 26, 2013, [127 Stat. 1071](https://www.govinfo.gov/link/statute/127/1071).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsec. (a), was in the original “this Act”, meaning act Aug. 1, 1946, ch. 724, as added by act Aug. 30, 1954, ch. 1073, § 1, 68 Stat. 919, known as the Atomic Energy Act of 1954, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 2011 of this title and Tables.
+Amendments 2013—Pub. L. 113–66 inserted section designation and catchline.

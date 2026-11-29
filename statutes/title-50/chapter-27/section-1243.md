@@ -1,13 +1,19 @@
 ---
-title: "Section 1243 - Repealed. Pub. L. 85–861, § 36A , Sept. 2, 1958 , 72 Stat. 1569"
+title: "Section 1243 - Repealed. Pub. L. 85–861, § 36A, Sept. 2, 1958, 72 Stat. 1569"
 usc_title: 50
 usc_section: "1243"
 chapter: 27
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 1243"
-generated_at: "2026-11-23T21:26:38.910Z"
+generated_at: "2026-11-29T16:08:28.753Z"
 status: "repealed"
 ---
 
-# §§ 1241 to 1243. Repealed. Pub. L. 85–861, § 36A , Sept. 2, 1958 , 72 Stat. 1569
+# §§ 1241 to 1243. Repealed. Pub. L. 85–861, § 36A, Sept. 2, 1958, 72 Stat. 1569
 
+
+## Notes
+
+Section 1241, act Sept. 3, 1954, ch. 1257, title III, § 316, 68 Stat. 1159, provided for promotion to first lieutenant. See section 14301 et seq. of Title 10, Armed Forces.
+Section 1242, act Sept. 3, 1954, ch. 1257, title III, § 317, 68 Stat. 1159, provided for promotion to captain, major, lieutenant colonel, and colonel to fill unit vacancies. See section 14301 et seq. of Title 10.
+Section 1243, act Sept. 3, 1954, ch. 1257, title III, § 318, 68 Stat. 1159, provided for promotion to brigadier general and major general to fill vacancies. See section 14315 of Title 10.

@@ -3,9 +3,9 @@ title: "Section 282f - Jurisdiction and venue of actions"
 usc_title: 22
 usc_section: "282f"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 282f"
-generated_at: "2026-11-23T21:25:58.352Z"
+generated_at: "2026-11-29T16:07:53.233Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ For the purpose of any action which may be brought within the United States or i
 ## Source Credit
 
 *(Aug. 11, 1955, ch. 788, § 8, [69 Stat. 670](https://www.govinfo.gov/link/statute/69/670).)*
+
+## Notes
+
+Court Rules
+Federal Rules of Civil Procedure One form of action, see rule 2, Title 28, Appendix, Judiciary and Judicial Procedure.

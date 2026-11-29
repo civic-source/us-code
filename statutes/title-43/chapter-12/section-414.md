@@ -3,9 +3,9 @@ title: "Section 414 - Appropriation for projects essential"
 usc_title: 43
 usc_section: "414"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 414"
-generated_at: "2026-11-23T21:26:19.776Z"
+generated_at: "2026-11-29T16:08:13.685Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Expenditures shall not be made for carrying out the purposes of the reclamation 
 ## Source Credit
 
 *(Aug. 13, 1914, ch. 247, § 16, [38 Stat. 690](https://www.govinfo.gov/link/statute/38/690).)*
+
+## Notes
+
+Editorial Notes
+References in Text The reclamation law, referred to in text, is defined in section 472 of this title.
+Codification Words “there shall annually, in the Budget, be submitted to Congress” substituted for “the Secretary of the Interior shall annually in the regular Book of Estimates, submit to Congress” in view of the Budget and Accounting Act, 1921, act June 10, 1921, ch. 18, 42 Stat. 20. See sections 1104 and 1105 of Title 31, Money and Finance.

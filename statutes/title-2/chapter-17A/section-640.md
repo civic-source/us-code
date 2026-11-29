@@ -3,9 +3,9 @@ title: "Section 640 - House approval of regular appropriation bills"
 usc_title: 2
 usc_section: "640"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 640"
-generated_at: "2026-11-23T21:25:21.172Z"
+generated_at: "2026-11-29T16:07:19.768Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ It shall not be in order in the House of Representatives to consider any resolut
 ## Source Credit
 
 *([Pub. L. 93–344, title III, § 309](https://www.govinfo.gov/link/plaw/93/public/344), July 12, 1974, [88 Stat. 314](https://www.govinfo.gov/link/statute/88/314); [Pub. L. 99–177, title II, § 201(b)](https://www.govinfo.gov/link/plaw/99/public/177), Dec. 12, 1985, [99 Stat. 1052](https://www.govinfo.gov/link/statute/99/1052).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 1330 of Title 31 prior to the general revision and enactment of Title 31, Money and Finance, by Pub. L. 97–258, § 1, Sept. 13, 1982, 96 Stat. 877.
+Amendments 1985—Pub. L. 99–177 substituted “House approval of regular appropriation bills” for “Completion of action on bills providing new budget authority and certain new spending authority” in section catchline, and amended section generally. Prior to amendment, section read as follows: “Except as otherwise provided pursuant to this subchapter, not later than the seventh day after Labor Day of each year, the Congress shall complete action on all bills and resolutions— “(1) providing new budget authority for the fiscal year beginning on October 1 of such year, other than supplemental, deficiency, and continuing appropriation bills and resolutions, and other than the reconciliation bill for such year, if required to be reported under section 641(c) of this title; and “(2) providing new spending authority described in section 651(c)(2)(C) of this title which is to become effective during such fiscal year. Paragraph (1) shall not apply to any bill or resolution if legislation authorizing the enactment of new budget authority to be provided in such bill or resolution has not been timely enacted.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 1985 Amendment Amendment by Pub. L. 99–177 effective Dec. 12, 1985, and applicable with respect to fiscal years beginning after Sept. 30, 1985, see section 275(a)(1) of Pub. L. 99–177, formerly set out as an Effective and Termination Dates note under section 900 of this title prior to repeal by Pub. L. 112–25, title I, § 104(a), Aug. 2, 2011, 125 Stat. 246.

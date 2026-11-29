@@ -3,25 +3,33 @@ title: "Section 6413 - Requirement of initial referendum"
 usc_title: 7
 usc_section: "6413"
 chapter: 93
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 6413"
-generated_at: "2026-11-23T21:25:28.390Z"
+generated_at: "2026-11-29T16:07:26.558Z"
 status: "active"
 ---
 
 # § 6413. Requirement of initial referendum
 
-- **(a)** Within the 60-day period immediately preceding the effective date of an order issued under section 6405(a) of this title , the Secretary shall conduct a referendum among fluid milk processors to ascertain whether the order shall go into effect.
-- **(b)** If, as a result of the referendum conducted under subsection (a), the Secretary determines that implementation of the order is favored—
+- **(a)** In general Within the 60-day period immediately preceding the effective date of an order issued under section 6405(a) of this title, the Secretary shall conduct a referendum among fluid milk processors to ascertain whether the order shall go into effect.
+- **(b)** Implementation If, as a result of the referendum conducted under subsection (a), the Secretary determines that implementation of the order is favored—
   - **(1)** by at least 50 percent of fluid milk processors voting in the referendum; and
   - **(2)** by fluid milk processors voting in the referendum that marketed during the representative period, as determined by the Secretary, 60 percent or more of the volume of fluid milk products marketed by fluid milk processors voting in the referendum;
-- **(c)** The Secretary shall be reimbursed from any assessments collected by the Board for any expenses incurred by the Department in connection with the conduct of any referendum under this chapter.
-- **(d)**
-  - **(1)** Referenda conducted pursuant to this chapter shall be conducted in a manner determined by the Secretary.
-  - **(2)** A fluid milk processor who chooses to vote in any referendum conducted under this chapter shall register with the Secretary prior to the voting period, after receiving notice from the Secretary concerning the referendum under paragraph (4).
-  - **(3)** A fluid milk processor who votes in any referendum conducted under this chapter shall vote in accordance with procedures established by the Secretary. The ballots and other information or reports that reveal or tend to reveal the vote of any processor shall be held strictly confidential.
-  - **(4)** The Secretary shall notify all processors at least 30 days prior to a referendum conducted under this chapter. The notice shall explain the procedure established under this subsection.
+
+  the order shall become effective as provided in section 6405(b) of this title.
+
+- **(c)** Costs of referendum The Secretary shall be reimbursed from any assessments collected by the Board for any expenses incurred by the Department in connection with the conduct of any referendum under this chapter.
+- **(d)** Manner
+  - **(1)** In general Referenda conducted pursuant to this chapter shall be conducted in a manner determined by the Secretary.
+  - **(2)** Advance registration A fluid milk processor who chooses to vote in any referendum conducted under this chapter shall register with the Secretary prior to the voting period, after receiving notice from the Secretary concerning the referendum under paragraph (4).
+  - **(3)** Voting A fluid milk processor who votes in any referendum conducted under this chapter shall vote in accordance with procedures established by the Secretary. The ballots and other information or reports that reveal or tend to reveal the vote of any processor shall be held strictly confidential.
+  - **(4)** Notice The Secretary shall notify all processors at least 30 days prior to a referendum conducted under this chapter. The notice shall explain the procedure established under this subsection.
 
 ## Source Credit
 
 *([Pub. L. 101–624, title XIX, § 1999N](https://www.govinfo.gov/link/plaw/101/public/624), Nov. 28, 1990, [104 Stat. 3924](https://www.govinfo.gov/link/statute/104/3924); [Pub. L. 104–127, title I, § 146(d)(1)](https://www.govinfo.gov/link/plaw/104/public/127), Apr. 4, 1996, [110 Stat. 919](https://www.govinfo.gov/link/statute/110/919).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1996—Subsec. (b)(2). Pub. L. 104–127 substituted “fluid milk processors voting in the referendum;” for “all processors;”.

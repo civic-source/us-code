@@ -3,9 +3,9 @@ title: "Section 5347 - Reimbursement to school districts for educating non-resid
 usc_title: 25
 usc_section: "5347"
 chapter: 46
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 5347"
-generated_at: "2026-11-23T21:25:54.727Z"
+generated_at: "2026-11-29T16:07:50.358Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any school district educating Indian students who are members of recognized Indi
 ## Source Credit
 
 *(Apr. 16, 1934, ch. 147, § 6, as added [Pub. L. 93–638, title II, § 202](https://www.govinfo.gov/link/plaw/93/public/638), Jan. 4, 1975, [88 Stat. 2214](https://www.govinfo.gov/link/statute/88/2214).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 457 of this title prior to editorial reclassification and renumbering as this section.

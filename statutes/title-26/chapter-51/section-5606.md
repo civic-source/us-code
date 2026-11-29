@@ -3,9 +3,9 @@ title: "Section 5606 - Penalty relating to containers of distilled spirits"
 usc_title: 26
 usc_section: "5606"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 5606"
-generated_at: "2026-11-23T21:26:06.731Z"
+generated_at: "2026-11-29T16:08:02.299Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Whoever violates any provision of section 5301, or of any regulation issued purs
 ## Source Credit
 
 *(Added [Pub. L. 85–859, title II, § 201](https://www.govinfo.gov/link/plaw/85/public/859), Sept. 2, 1958, [72 Stat. 1402](https://www.govinfo.gov/link/statute/72/1402).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 5606, act Aug. 16, 1954, ch. 736, 68A Stat. 684, related to penalty and forfeiture for distilling without giving bond, prior to the general revision of this chapter by Pub. L. 85–859. See sections 5601(a)(4), 5602, and 5615(3) of this title. Provisions similar to those comprising this section were contained in prior section 5641, act Aug. 16, 1954, ch. 736, 68A Stat. 692, prior to the general revision of this chapter by Pub. L. 85–859.

@@ -3,9 +3,9 @@ title: "Section 1516 - Statistical information"
 usc_title: 15
 usc_section: "1516"
 chapter: 40
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1516"
-generated_at: "2026-11-23T21:25:39.828Z"
+generated_at: "2026-11-29T16:07:38.245Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary of Commerce shall have control of the work of gathering and distri
 ## Source Credit
 
 *(Feb. 14, 1903, ch. 552, § 4 (part), [32 Stat. 826](https://www.govinfo.gov/link/statute/32/826).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 601 of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 6, 1966, 80 Stat. 378. Section is based on part of the first par. of section 4 of act Feb. 14, 1903. The rest of the first par. and the second par. of section 4 are classified to sections 1511 and 1515 of this title, respectively.
+Statutory Notes and Related Subsidiaries
+Change of Name Act Mar. 4, 1913, ch. 141, 37 Stat. 736, provided that the Department of Commerce and Labor and Secretary of Commerce and Labor were to be thereafter called the Department of Commerce and Secretary of Commerce and that the act creating the Department of Commerce and Labor (act Feb. 14, 1903) was amended accordingly.

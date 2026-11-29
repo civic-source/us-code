@@ -3,17 +3,22 @@ title: "Section 11291 - Providing information for personnel of Social Security A
 usc_title: 42
 usc_section: "11291"
 chapter: 118
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 11291"
-generated_at: "2026-11-23T21:26:33.405Z"
+generated_at: "2026-11-29T16:08:23.760Z"
 status: "active"
 ---
 
 # § 11291. Providing information for personnel of Social Security Administration
 
 - **(a)** The Secretary shall develop a mechanism to ensure the prompt provision of the most current information concerning Alzheimer’s disease and related dementias to the Commissioner of Social Security, particularly information which will increase the understanding of personnel of the Social Security Administration concerning such disease and dementias.
-- **(b)** The Commissioner of Social Security shall ensure that information received under subsection (a) is provided to personnel of the Social Security Administration, particularly personnel involved in the process of determining, for purposes of titles II and XVI of the Social Security Act [ 42 U.S.C. 401 et seq., 1381 et seq.], whether an individual is under a disability.
+- **(b)** The Commissioner of Social Security shall ensure that information received under subsection (a) is provided to personnel of the Social Security Administration, particularly personnel involved in the process of determining, for purposes of titles II and XVI of the Social Security Act [42 U.S.C. 401 et seq., 1381 et seq.], whether an individual is under a disability.
 
 ## Source Credit
 
 *([Pub. L. 99–660, title IX, § 961](https://www.govinfo.gov/link/plaw/99/public/660), Nov. 14, 1986, [100 Stat. 3814](https://www.govinfo.gov/link/statute/100/3814).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Social Security Act, referred to in subsec. (b), is act Aug. 14, 1935, ch. 531, 49 Stat. 620. Titles II and XVI of the Social Security Act are classified generally to subchapters II (§ 401 et seq.) and XVI (§ 1381 et seq.), respectively, of chapter 7 of this title. For complete classification of this Act to the Code, see section 1305 of this title and Tables.

@@ -3,9 +3,9 @@ title: "Section 1 - Nondiscrimination with regard to reasonable accommodations r
 usc_title: 42
 usc_section: "1"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1"
-generated_at: "2026-11-23T21:26:32.308Z"
+generated_at: "2026-11-29T16:08:22.847Z"
 status: "active"
 ---
 
@@ -13,12 +13,17 @@ status: "active"
 
 It shall be an unlawful employment practice for a covered entity to—
 
-  - **(1)** not make reasonable accommodations to the known limitations related to the pregnancy, childbirth, or related medical conditions of a qualified employee, unless such covered entity can demonstrate that the accommodation would impose an undue hardship on the operation of the business of such covered entity;
-  - **(2)** require a qualified employee affected by pregnancy, childbirth, or related medical conditions to accept an accommodation other than any reasonable accommodation arrived at through the interactive process referred to in section 2000gg(7) of this title ;
-  - **(3)** deny employment opportunities to a qualified employee if such denial is based on the need of the covered entity to make reasonable accommodations to the known limitations related to the pregnancy, childbirth, or related medical conditions of the qualified employee;
-  - **(4)** require a qualified employee to take leave, whether paid or unpaid, if another reasonable accommodation can be provided to the known limitations related to the pregnancy, childbirth, or related medical conditions of the qualified employee; or
-  - **(5)** take adverse action in terms, conditions, or privileges of employment against a qualified employee on account of the employee requesting or using a reasonable accommodation to the known limitations related to the pregnancy, childbirth, or related medical conditions of the employee.
+- **(1)** not make reasonable accommodations to the known limitations related to the pregnancy, childbirth, or related medical conditions of a qualified employee, unless such covered entity can demonstrate that the accommodation would impose an undue hardship on the operation of the business of such covered entity;
+- **(2)** require a qualified employee affected by pregnancy, childbirth, or related medical conditions to accept an accommodation other than any reasonable accommodation arrived at through the interactive process referred to in section 2000gg(7) of this title;
+- **(3)** deny employment opportunities to a qualified employee if such denial is based on the need of the covered entity to make reasonable accommodations to the known limitations related to the pregnancy, childbirth, or related medical conditions of the qualified employee;
+- **(4)** require a qualified employee to take leave, whether paid or unpaid, if another reasonable accommodation can be provided to the known limitations related to the pregnancy, childbirth, or related medical conditions of the qualified employee; or
+- **(5)** take adverse action in terms, conditions, or privileges of employment against a qualified employee on account of the employee requesting or using a reasonable accommodation to the known limitations related to the pregnancy, childbirth, or related medical conditions of the employee.
 
 ## Source Credit
 
 *([Pub. L. 117–328, div. II, § 103](https://www.govinfo.gov/link/plaw/117/public/328), Dec. 29, 2022, [136 Stat. 6085](https://www.govinfo.gov/link/statute/136/6085).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 180 days after Dec. 29, 2022, see section 109 of div. II of Pub. L. 117–328, set out as a note under section 2000gg of this title.

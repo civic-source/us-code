@@ -3,16 +3,16 @@ title: "Section 3209 - Reports respecting standards"
 usc_title: 15
 usc_section: "3209"
 chapter: 59
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 3209"
-generated_at: "2026-11-23T21:25:39.966Z"
+generated_at: "2026-11-29T16:07:38.413Z"
 status: "active"
 ---
 
 # § 3209. Reports respecting standards
 
-- **(a)** Not later than 1 year after November 9, 1978 , and annually thereafter for 10 years, each State regulatory authority (with respect to each gas utility for which it has ratemaking authority), and each nonregulated gas utility, shall report to the Secretary, in such manner as the Secretary shall prescribe, respecting its consideration of the standards established by this chapter. Such report shall include a summary of the determinations made and actions taken with respect to each of such standards on a utility-by-utility basis.
-- **(b)** Not later than 18 months after November 9, 1978 , and annually thereafter for 10 years, the Secretary shall submit a report to the President and the Congress containing—
+- **(a)** State authorities and nonregulated utilities Not later than 1 year after November 9, 1978, and annually thereafter for 10 years, each State regulatory authority (with respect to each gas utility for which it has ratemaking authority), and each nonregulated gas utility, shall report to the Secretary, in such manner as the Secretary shall prescribe, respecting its consideration of the standards established by this chapter. Such report shall include a summary of the determinations made and actions taken with respect to each of such standards on a utility-by-utility basis.
+- **(b)** Secretary Not later than 18 months after November 9, 1978, and annually thereafter for 10 years, the Secretary shall submit a report to the President and the Congress containing—
   - **(1)** a summary of the reports submitted under subsection (a),
   - **(2)** his analysis of such reports, and
   - **(3)** his actions under this chapter, and his recommendations for such further Federal actions, including any legislation, regarding retail gas utility rates (and other practices) as may be necessary to carry out the purposes of this chapter.
@@ -20,3 +20,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 95–617, title III, § 309](https://www.govinfo.gov/link/plaw/95/public/617), Nov. 9, 1978, [92 Stat. 3153](https://www.govinfo.gov/link/statute/92/3153).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Definitions The definition of Secretary in section 2602 of Title 16, Conservation, applies to this section.

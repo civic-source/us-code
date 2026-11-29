@@ -3,9 +3,9 @@ title: "Section 4324 - Return by Custodian, to United States, of payments under 
 usc_title: 50
 usc_section: "4324"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 4324"
-generated_at: "2026-11-23T21:26:39.097Z"
+generated_at: "2026-11-29T16:08:29.071Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Alien Property Custodian is authorized and directed to return to the United 
 ## Source Credit
 
 *(Oct. 6, 1917, ch. 106, § 27, as added Mar. 10, 1928, ch. 167, § 15, [45 Stat. 274](https://www.govinfo.gov/link/statute/45/274).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 27 of the former Appendix to this title prior to editorial reclassification and renumbering as this section.
+Executive Documents
+Transfer of Functions Functions vested by law in Alien Property Custodian and Office of Alien Property Custodian transferred to Attorney General by Reorg. Plan No. 1 of 1947, § 101, eff. July 1, 1947, 12 F.R. 4534, 61 Stat. 951, set out in the Appendix to Title 5, Government Organization and Employees.

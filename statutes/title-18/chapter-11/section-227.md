@@ -3,9 +3,9 @@ title: "Section 227 - Wrongfully influencing a private entity’s employment dec
 usc_title: 18
 usc_section: "227"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 227"
-generated_at: "2026-11-23T21:25:43.955Z"
+generated_at: "2026-11-29T16:07:41.078Z"
 status: "active"
 ---
 
@@ -14,11 +14,22 @@ status: "active"
 - **(a)** Whoever, being a covered government person, with the intent to influence, solely on the basis of partisan political affiliation, an employment decision or employment practice of any private entity—
   - **(1)** takes or withholds, or offers or threatens to take or withhold, an official act, or
   - **(2)** influences, or offers or threatens to influence, the official act of another,
+
+  shall be fined under this title or imprisoned for not more than 15 years, or both, and may be disqualified from holding any office of honor, trust, or profit under the United States.
+
 - **(b)** In this section, the term “covered government person” means—
   - **(1)** a Senator or Representative in, or a Delegate or Resident Commissioner to, the Congress;
   - **(2)** an employee of either House of Congress; or
-  - **(3)** the President, Vice President, an employee of the United States Postal Service or the Postal Regulatory Commission, or any other executive branch employee (as such term is defined under section 2105 of title 5 , United States Code).
+  - **(3)** the President, Vice President, an employee of the United States Postal Service or the Postal Regulatory Commission, or any other executive branch employee (as such term is defined under section 2105 of title 5, United States Code).
 
 ## Source Credit
 
 *(Added [Pub. L. 110–81, title I, § 102(a)](https://www.govinfo.gov/link/plaw/110/public/81), Sept. 14, 2007, [121 Stat. 739](https://www.govinfo.gov/link/statute/121/739); amended [Pub. L. 112–105, § 18(a)](https://www.govinfo.gov/link/plaw/112/public/105), Apr. 4, 2012, [126 Stat. 304](https://www.govinfo.gov/link/statute/126/304).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2012—Pub. L. 112–105 inserted “or an officer or employee of the legislative or executive branch” after “Congress” in section catchline, designated existing provisions as subsec. (a), substituted “a covered government person” for “a Senator or Representative in, or a Delegate or Resident Commissioner to, the Congress or an employee of either House of Congress” in introductory provisions, and added subsec. (b).
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 110–81, title I, § 105(b), Sept. 14, 2007, 121 Stat. 741, provided that: “The amendments made by section 102 [enacting this section] shall take effect on the date of the enactment of this Act [Sept. 14, 2007].”
+Construction Pub. L. 110–81, title I, § 102(b), Sept. 14, 2007, 121 Stat. 739, provided that: “Nothing in section 227 of title 18, United States Code, as added by this section, shall be construed to create any inference with respect to whether the activity described in section 227 of title 18, United States Code, was a criminal or civil offense before the enactment of this Act [Sept. 14, 2007], including under section 201(b), 201(c), any of sections 203 through 209, or section 872, of title 18, United States Code.”

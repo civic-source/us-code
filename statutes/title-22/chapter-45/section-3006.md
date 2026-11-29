@@ -3,9 +3,9 @@ title: "Section 3006 - Commission report to Congress; periodic reports; expendit
 usc_title: 22
 usc_section: "3006"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 3006"
-generated_at: "2026-11-23T21:25:58.575Z"
+generated_at: "2026-11-29T16:07:53.690Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Commission is authorized and directed to report to the House of Representati
 ## Source Credit
 
 *([Pub. L. 94–304, § 6](https://www.govinfo.gov/link/plaw/94/public/304), June 3, 1976, [90 Stat. 662](https://www.govinfo.gov/link/statute/90/662).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Termination of Reporting Requirements For termination, effective May 15, 2000, of provisions of law requiring submittal to Congress of any annual, semiannual, or other regular periodic report listed in House Document No. 103–7 (in which a report required under this section is listed on page 157), see section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance.

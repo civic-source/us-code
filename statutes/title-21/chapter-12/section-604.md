@@ -3,9 +3,9 @@ title: "Section 604 - Post mortem examination of carcasses and marking or labeli
 usc_title: 21
 usc_section: "604"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 604"
-generated_at: "2026-11-23T21:25:56.208Z"
+generated_at: "2026-11-29T16:07:51.333Z"
 status: "active"
 ---
 
@@ -16,4 +16,13 @@ For the purposes hereinbefore set forth the Secretary shall cause to be made by 
 
 ## Source Credit
 
-*(Mar. 4, 1907, ch. 2907, title I, § 4, formerly 2nd par., [34 Stat. 1260](https://www.govinfo.gov/link/statute/34/1260); renumbered § 4 and amended [Pub. L. 90–201](https://www.govinfo.gov/link/plaw/90/public/201), §§ 1, 3, 4, 12(a)–(d), Dec. 15, 1967, [81 Stat. 584](https://www.govinfo.gov/link/statute/81/584), 588, 592; [Pub. L. 109–97, title VII, § 798[(a)]](https://www.govinfo.gov/link/plaw/109/public/97) (1), Nov. 10, 2005, [119 Stat. 2166](https://www.govinfo.gov/link/statute/119/2166).)*
+*(Mar. 4, 1907, ch. 2907, title I, § 4, formerly 2nd par., [34 Stat. 1260](https://www.govinfo.gov/link/statute/34/1260); renumbered § 4 and amended [Pub. L. 90–201](https://www.govinfo.gov/link/plaw/90/public/201), §§ 1, 3, 4, 12(a)–(d), Dec. 15, 1967, [81 Stat. 584](https://www.govinfo.gov/link/statute/81/584), 588, 592; [Pub. L. 109–97, title VII, § 798\[(a)\]](https://www.govinfo.gov/link/plaw/109/public/97)(1), Nov. 10, 2005, [119 Stat. 2166](https://www.govinfo.gov/link/statute/119/2166).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 72 of this title.
+Amendments 2005—Pub. L. 109–97 substituted “amenable species” for “cattle, sheep, swine, goats, horses, mules, and other equines”. 1967—Pub. L. 90–201, §§ 3, 4, 12(a)–(d), struck out “interstate or foreign” before “commerce” and “of Agriculture” after “Secretary” in three places; struck out “for human consumption” before “at any slaughtering” and “for transportation or sale” after “District of Columbia” and inserted “which are capable of use as human food” after “commerce”; included horses, mules, and other equines in the list of animals; substituted “adulterated” for “unsound, unhealthful, unwholesome, or otherwise unfit for human food” after “ ‘Inspected and condemned,’ all carcasses and parts thereof of animals found to be” and before “, it shall be destroyed”; substituted “not adulterated” for “sound, healthful, wholesome, and fit for human food”; and substituted “adulterated” for “unsound, unhealthful, unwholesome, or in any way unfit for human food” before “and if any carcass”, respectively.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2005 Amendment Amendment by Pub. L. 109–97 effective the day after 120 days after Nov. 10, 2005, see section 798(b) of Pub. L. 109–97, set out as a note under section 601 of this title.
+Effective Date of 1967 Amendment Amendment by Pub. L. 90–201 effective Dec. 15, 1967, except that with respect to equines (other than horses) and their carcasses and parts thereof, meat, and meat food products thereof, amendment effective upon expiration of sixty days after Dec. 15, 1967, see section 20(b) of Pub. L. 90–201, set out as an Effective Date note under section 601 of this title.

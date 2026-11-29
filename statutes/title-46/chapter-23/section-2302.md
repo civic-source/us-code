@@ -3,18 +3,18 @@ title: "Section 2302 - Penalties for negligent operations and interfering with s
 usc_title: 46
 usc_section: "2302"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 2302"
-generated_at: "2026-11-23T21:26:37.034Z"
+generated_at: "2026-11-29T16:08:26.942Z"
 status: "active"
 ---
 
 # § 2302. Penalties for negligent operations and interfering with safe operation
 
 - **(a)** A person operating a vessel in a negligent manner or interfering with the safe operation of a vessel, so as to endanger the life, limb, or property of a person is liable to the United States Government for a civil penalty of not more than $5,000 in the case of a recreational vessel, or $25,000 in the case of any other vessel.
-- **(b)**
-  - **(1)** A person operating a vessel in a grossly negligent manner that endangers the life, limb, or property of a person commits a class A misdemeanor.
-  - **(2)** A person operating a vessel in a grossly negligent manner that results in serious bodily injury, as defined in section 1365(h)(3) of title 18 —
+- **(b)** Grossly Negligent Operation.—
+  - **(1)** Misdemeanor.— A person operating a vessel in a grossly negligent manner that endangers the life, limb, or property of a person commits a class A misdemeanor.
+  - **(2)** Felony.— A person operating a vessel in a grossly negligent manner that results in serious bodily injury, as defined in section 1365(h)(3) of title 18—
     - **(A)** commits a class E felony; and
     - **(B)** may be assessed a civil penalty of not more than $35,000.
 - **(c)** An individual who is under the influence of alcohol, or a dangerous drug in violation of a law of the United States when operating a vessel, as determined under standards prescribed by the Secretary by regulation—
@@ -40,12 +40,6 @@ status: "active"
 | 2302(c) | 46:1484(b) |
 
 
-Grossly Negligent Operation.—
-
-Misdemeanor
-
-Felony
-
 Historical and Revision Notes
 
 2302(a)
@@ -57,3 +51,12 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 508](https://www.govinfo.gov/link/statute/97/508); [Pub. L. 98–557, § 7(a)](https://www.govinfo.gov/link/plaw/98/public/557), Oct. 30, 1984, [98 Stat. 2862](https://www.govinfo.gov/link/statute/98/2862); [Pub. L. 101–380, title IV](https://www.govinfo.gov/link/plaw/101/public/380), §§ 4105(b)(2), 4302(a), Aug. 18, 1990, [104 Stat. 513](https://www.govinfo.gov/link/statute/104/513), 537; [Pub. L. 102–587, title V, § 5102](https://www.govinfo.gov/link/plaw/102/public/587), Nov. 4, 1992, [106 Stat. 5071](https://www.govinfo.gov/link/statute/106/5071); [Pub. L. 105–383, title III](https://www.govinfo.gov/link/plaw/105/public/383), §§ 302(a), 304(c), title IV, § 408(a), Nov. 13, 1998, [112 Stat. 3417](https://www.govinfo.gov/link/statute/112/3417), 3419, 3430; [Pub. L. 107–295, title III, § 325](https://www.govinfo.gov/link/plaw/107/public/295), Nov. 25, 2002, [116 Stat. 2105](https://www.govinfo.gov/link/statute/116/2105); [Pub. L. 119–60, div. G, title LXXIII, § 7311](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1759](https://www.govinfo.gov/link/statute/139/1759).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 2302(a) 46:1461(d) 46:1484(b) 2302(b) 46:1461(d) 46:1483 2302(c) 46:1484(b) Section 2302 states that the negligent operation of a vessel is prohibited. These acts are subject to civil and criminal penalties and the involved vessel is subject to an in rem action. The negligent operation provisions have their genesis in the Act of April 25, 1940, 54 Stat. 167, when Congress prescribed that no person shall operate any motorboat or any vessel in a reckless or negligent manner. This provision was directed at all vessels and not those solely engaged in recreational boating. When the Federal Boat Safety Act of 1971, P.L. 92–75, 85 Stat. 217 (46 U.S.C. 1461) was enacted it adopted the reckless or negligent operation provisions of the 1940 Act. It adopted for the first time a provision for assessing civil penalties in addition to criminal penalties. It dropped the word “reckless” because of redundancy. It also combined the two classes of vessels; “any motorboat or any vessel” into one class by using the word “vessel” and defined vessel as including every description of watercraft.
+Editorial Notes
+Amendments 2025—Subsec. (b). Pub. L. 119–60 amended subsec. (b) generally. Prior to amendment, subsec. (b) read as follows: “A person operating a vessel in a grossly negligent manner that endangers the life, limb, or property of a person commits a class A misdemeanor.” 2002—Subsec. (a). Pub. L. 107–295 substituted “$5,000 in the case of a recreational vessel, or $25,000 in the case of any other vessel” for “$1,000” 1998—Pub. L. 105–383, § 302(a)(1), substituted “Penalties for negligent operations and interfering with safe operation” for “Penalties for negligent operations” in section catchline. Subsec. (a). Pub. L. 105–383, § 302(a)(2), substituted “or interfering with the safe operation of a vessel, so as to endanger” for “that endangers”. Subsec. (c)(1). Pub. L. 105–383, § 304(c), substituted “$5,000; or” for “$1,000 for a first violation and not more than $5,000 for a subsequent violation; or”. Subsec. (e). Pub. L. 105–383, § 408(a), added subsec. (e). 1992—Subsec. (c)(1). Pub. L. 102–587 substituted “$1,000 for a first violation and not more than $5,000 for a subsequent violation” for “$1,000”. 1990—Subsec. (b). Pub. L. 101–380, § 4302(a)(1), substituted “commits a class A misdemeanor” for “shall be fined not more than $5,000, imprisoned for not more than one year, or both”. Subsec. (c). Pub. L. 101–380, §§ 4105(b)(2), 4302(a)(2)(A), substituted “under the influence of alcohol, or a dangerous drug in violation of a law of the United States” for “intoxicated” and struck out “, shall be” after “by the Secretary by regulation”. Subsec. (c)(1). Pub. L. 101–380, § 4302(a)(2)(B), substituted “is liable” for “liable”. Subsec. (c)(2). Pub. L. 101–380, § 4302(a)(2)(C), amended par. (2) generally. Prior to amendment, par. (2) read as follows: “fined not more than $5,000, imprisoned for not more than one year, or both.” 1984—Subsecs. (c), (d). Pub. L. 98–557 added subsec. (c) and redesignated former subsec. (c) as (d).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1998 Amendment Pub. L. 105–383, title IV, § 408(b), Nov. 13, 1998, 112 Stat. 3431, provided that: “The amendment made by subsection (a) [amending this section] takes effect January 1, 1999.”
+Effective Date of 1990 Amendment Amendment by Pub. L. 101–380 applicable to incidents occurring after Aug. 18, 1990, see section 1020 of Pub. L. 101–380, set out as an Effective Date note under section 2701 of Title 33, Navigation and Navigable Waters.

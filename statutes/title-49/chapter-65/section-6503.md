@@ -3,20 +3,20 @@ title: "Section 6503 - Transportation research and development 5-year strategic 
 usc_title: 49
 usc_section: "6503"
 chapter: 65
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 6503"
-generated_at: "2026-11-23T21:26:40.670Z"
+generated_at: "2026-11-29T16:08:30.879Z"
 status: "active"
 ---
 
 # § 6503. Transportation research and development 5-year strategic plan
 
-- **(a)** Not later than 180 days after the date of publication of the Department of Transportation Strategic Plan and not less frequently than once every 5 years thereafter, the Secretary shall develop a 5-year transportation research and development strategic plan to guide future Federal transportation research and development activities.
-- **(b)** Each strategic plan developed under subsection (a) shall be consistent with—
-  - **(1)** section 306 of title 5 ;
+- **(a)** In General.— Not later than 180 days after the date of publication of the Department of Transportation Strategic Plan and not less frequently than once every 5 years thereafter, the Secretary shall develop a 5-year transportation research and development strategic plan to guide future Federal transportation research and development activities.
+- **(b)** Consistency.— Each strategic plan developed under subsection (a) shall be consistent with—
+  - **(1)** section 306 of title 5;
   - **(2)** sections 1115 and 1116 of title 31; and
   - **(3)** any other research and development plan within the Department of Transportation.
-- **(c)** Each strategic plandeveloped under subsection (a) shall—
+- **(c)** Contents.— Each strategic plandeveloped under subsection (a) shall—
   - **(1)** describe how the plan furthers the primary purposes of the transportation research and development program, which shall include—
     - **(A)** improving mobility of people and goods;
     - **(B)** reducing congestion;
@@ -33,23 +33,22 @@ status: "active"
   - **(3)** for each research and development activity—
     - **(A)** identify the anticipated annual funding levels for the period covered by the strategic plan; and
     - **(B)** describe the research findings the Department expects to discover at the end of the period covered by the strategic plan.
-- **(d)** The Secretary shall ensure that each strategic plan developed under this section—
+- **(d)** Considerations.— The Secretary shall ensure that each strategic plan developed under this section—
   - **(1)** reflects input from a wide range of external stakeholders;
   - **(2)** includes and integrates the research and development programs of all of the modal administrations of the Department of Transportation, including aviation, transit, rail, and maritime and joint programs;
   - **(3)** takes into account research and development by other Federal, State, local, private sector, and nonprofit institutions;
-  - **(4)** not later than December 31, 2021 , and not less frequently than once every 5 years thereafter, is published on a public website; and
+  - **(4)** not later than December 31, 2021, and not less frequently than once every 5 years thereafter, is published on a public website; and
   - **(5)** takes into account how research and development by other Federal, State, private sector, and nonprofit institutions—
     - **(A)** contributes to the achievement of the purposes identified under subsection (c)(1); and
     - **(B)** avoids unnecessary duplication of those efforts.
 
-In General
-
-Consistency
-
-Contents
-
-Considerations
-
 ## Source Credit
 
 *(Added [Pub. L. 114–94, div. A, title VI, § 6019(b)(1)](https://www.govinfo.gov/link/plaw/114/public/94), Dec. 4, 2015, [129 Stat. 1580](https://www.govinfo.gov/link/statute/129/1580); amended [Pub. L. 117–58, div. B, title V, § 25014](https://www.govinfo.gov/link/plaw/117/public/58), Nov. 15, 2021, [135 Stat. 869](https://www.govinfo.gov/link/statute/135/869).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Subsec. (a). Pub. L. 117–58, § 25014(1), substituted “Not later than 180 days after the date of publication of the Department of Transportation Strategic Plan and not less frequently than once every 5 years thereafter, the Secretary” for “The Secretary”. Subsec. (b). Pub. L. 117–58, § 25014(2), substituted “Each strategic” for “The strategic” in introductory provisions. Subsec. (c). Pub. L. 117–58, § 25014(3)(A), substituted “Each strategic” for “The strategic” in introductory provisions. Subsec. (c)(1)(G). Pub. L. 117–58, § 25014(3)(B), added subpar. (G). Subsec. (d). Pub. L. 117–58, § 25014(4)(A), substituted “each strategic” for “the strategic” in introductory provisions. Subsec. (d)(4). Pub. L. 117–58, § 25014(4)(B), substituted “2021, and not less frequently than once every 5 years thereafter” for “2016”. Subsec. (e). Pub. L. 117–58, § 25014(5), struck out subsec. (e). Prior to amendment, text read as follows: “Not later than 2 ½ years after the date of enactment of this chapter, the Secretary may publish on a public website an interim report that— “(1) provides an assessment of the 5-year research and development strategic plan of the Department of Transportation described in this section; and “(2) includes a description of the extent to which the research and development is or is not successfully meeting the purposes described under subsection (c)(1).”
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 2015, see section 1003 of Pub. L. 114–94, set out as an Effective Date of 2015 Amendment note under section 5313 of Title 5, Government Organization and Employees.

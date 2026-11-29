@@ -3,9 +3,9 @@ title: "Section 20701 - Promotion rates"
 usc_title: 10
 usc_section: "20701"
 chapter: 2015
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 20701"
-generated_at: "2026-11-23T21:25:33.093Z"
+generated_at: "2026-11-29T16:07:31.928Z"
 status: "active"
 ---
 
@@ -13,9 +13,9 @@ status: "active"
 
 Not later than December 31 of each year, the Secretary of the Air Force shall submit to the Committees on Armed Forces of the Senate and the House of Representatives a report on the promotion rates of members of the Space Force for the preceding fiscal year. Such report shall include—
 
-  - **(1)** the number of and percentage of members of the Space Force in each grade selected for promotion;
-  - **(2)** the number of and percentage of members of the Space Force in each career specialty track selected for promotion; and
-  - **(3)** the number of members of the Space Force who were selected for promotion to the grade of brigadier general, major general, lieutenant general, or general, disaggregated by career specialty track.
+- **(1)** the number of and percentage of members of the Space Force in each grade selected for promotion;
+- **(2)** the number of and percentage of members of the Space Force in each career specialty track selected for promotion; and
+- **(3)** the number of members of the Space Force who were selected for promotion to the grade of brigadier general, major general, lieutenant general, or general, disaggregated by career specialty track.
 
 ## Source Credit
 

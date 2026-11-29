@@ -3,9 +3,9 @@ title: "Section 2613 - Authority for issuance and amendment of plan"
 usc_title: 7
 usc_section: "2613"
 chapter: 58
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2613"
-generated_at: "2026-11-23T21:25:28.301Z"
+generated_at: "2026-11-29T16:07:26.433Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ To effectuate the declared policy of this chapter, the Secretary shall, subject 
 ## Source Credit
 
 *([Pub. L. 91–670, title III, § 304](https://www.govinfo.gov/link/plaw/91/public/670), Jan. 11, 1971, [84 Stat. 2042](https://www.govinfo.gov/link/statute/84/2042); [Pub. L. 101–624, title XIX, § 1938](https://www.govinfo.gov/link/plaw/101/public/624), Nov. 28, 1990, [104 Stat. 3866](https://www.govinfo.gov/link/statute/104/3866).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1990—Pub. L. 101–624 substituted “handlers and importers” for “persons engaged in the handling of potatoes (hereinafter referred to as handlers)”, inserted “or imported”, substituted “50” for “forty-eight contiguous”, and inserted before period at end “and in foreign countries, if importers are subject to a plan and such potatoes are imported into the United States”.

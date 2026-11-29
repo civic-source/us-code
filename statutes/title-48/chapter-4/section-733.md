@@ -3,9 +3,9 @@ title: "Section 733 - Citizens; former Spanish subjects and children; body polit
 usc_title: 48
 usc_section: "733"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 733"
-generated_at: "2026-11-23T21:26:37.970Z"
+generated_at: "2026-11-29T16:08:26.169Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ All inhabitants continuing to reside in Puerto Rico who were Spanish subjects on
 ## Source Credit
 
 *(Apr. 12, 1900, ch. 191, § 7, [31 Stat. 79](https://www.govinfo.gov/link/statute/31/79); May 17, 1932, ch. 190, [47 Stat. 158](https://www.govinfo.gov/link/statute/47/158).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of the Puerto Rican Federal Relations Act which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Change of Name “Puerto Rico” substituted in text for “Porto Rico” pursuant to act May 17, 1932, which is classified to section 731a of this title.

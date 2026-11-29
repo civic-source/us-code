@@ -3,9 +3,9 @@ title: "Section 1679i - Statute of limitations"
 usc_title: 15
 usc_section: "1679i"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1679i"
-generated_at: "2026-11-23T21:25:39.867Z"
+generated_at: "2026-11-29T16:07:38.283Z"
 status: "active"
 ---
 
@@ -13,11 +13,19 @@ status: "active"
 
 Any action to enforce any liability under this subchapter may be brought before the later of—
 
-  - **(1)** the end of the 5-year period beginning on the date of the occurrence of the violation involved; or
-  - **(2)** in any case in which any credit repair organization has materially and willfully misrepresented any information which—
-    - **(A)** the credit repair organization is required, by any provision of this subchapter, to disclose to any consumer; and
-    - **(B)** is material to the establishment of the credit repair organization’s liability to the consumer under this subchapter,
+- **(1)** the end of the 5-year period beginning on the date of the occurrence of the violation involved; or
+- **(2)** in any case in which any credit repair organization has materially and willfully misrepresented any information which—
+  - **(A)** the credit repair organization is required, by any provision of this subchapter, to disclose to any consumer; and
+  - **(B)** is material to the establishment of the credit repair organization’s liability to the consumer under this subchapter,
+
+  the end of the 5-year period beginning on the date of the discovery by the consumer of the misrepresentation.
+
 
 ## Source Credit
 
 *([Pub. L. 90–321, title IV, § 411](https://www.govinfo.gov/link/plaw/90/public/321), as added [Pub. L. 104–208, div. A, title II, § 2451](https://www.govinfo.gov/link/plaw/104/public/208), Sept. 30, 1996, [110 Stat. 3009–461](https://www.govinfo.gov/link/statute/110/3009).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section applicable after the end of the 6-month period beginning on Sept. 30, 1996, except with respect to contracts entered into by a credit repair organization before the end of such period, see section 413 of Pub. L. 90–321, as added by Pub. L. 104–208, set out as a note under section 1679 of this title.

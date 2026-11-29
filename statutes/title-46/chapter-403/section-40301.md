@@ -3,15 +3,15 @@ title: "Section 40301 - Application"
 usc_title: 46
 usc_section: "40301"
 chapter: 403
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 40301"
-generated_at: "2026-11-23T21:26:37.180Z"
+generated_at: "2026-11-29T16:08:27.067Z"
 status: "active"
 ---
 
 # § 40301. Application
 
-- **(a)** This part applies to an agreement between or among ocean common carriers to—
+- **(a)** Ocean Common Carrier Agreements.— This part applies to an agreement between or among ocean common carriers to—
   - **(1)** discuss, fix, or regulate transportation rates, including through rates, cargo space accommodations, and other conditions of service;
   - **(2)** pool or apportion traffic, revenues, earnings, or losses;
   - **(3)** allot ports or regulate the number and character of voyages between ports;
@@ -19,31 +19,21 @@ status: "active"
   - **(5)** engage in an exclusive, preferential, or cooperative working arrangement between themselves or with a marine terminal operator;
   - **(6)** control, regulate, or prevent competition in international ocean transportation; or
   - **(7)** discuss and agree on any matter related to a service contract.
-- **(b)** This part applies to an agreement between or among marine terminal operators, or between or among one or more marine terminal operators and one or more ocean common carriers, to—
+- **(b)** Marine Terminal Operator Agreements.— This part applies to an agreement between or among marine terminal operators, or between or among one or more marine terminal operators and one or more ocean common carriers, to—
   - **(1)** discuss, fix, or regulate rates or other conditions of service; or
   - **(2)** engage in exclusive, preferential, or cooperative working arrangements, to the extent the agreement involves ocean transportation in the foreign commerce of the United States.
-- **(c)** This part does not apply to an acquisition by any person, directly or indirectly, of any voting security or assets of any other person.
-- **(d)** This part does not apply to a maritime labor agreement. However, this subsection does not exempt from this part any rate, charge, regulation, or practice of a common carrier that is required to be set forth in a tariff or is an essential term of a service contract, whether or not the rate, charge, regulation, or practice arises out of, or is otherwise related to, a maritime labor agreement.
-- **(e)** This part (except sections 40305 and 40307(a)) does not apply to an assessment agreement.
+- **(c)** Acquisitions.— This part does not apply to an acquisition by any person, directly or indirectly, of any voting security or assets of any other person.
+- **(d)** Maritime Labor Agreements.— This part does not apply to a maritime labor agreement. However, this subsection does not exempt from this part any rate, charge, regulation, or practice of a common carrier that is required to be set forth in a tariff or is an essential term of a service contract, whether or not the rate, charge, regulation, or practice arises out of, or is otherwise related to, a maritime labor agreement.
+- **(e)** Assessment Agreements.— This part (except sections 40305 and 40307(a)) does not apply to an assessment agreement.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 40301(a) | 46 App.:1703(a). | Pub. L. 98–237, § 4 , Mar. 20, 1984 , 98 Stat. 70 ; Pub. L. 105–258, title I, § 103 , Oct. 14, 1998 , 112 Stat. 1904 . |
+| 40301(a) | 46 App.:1703(a). | Pub. L. 98–237, § 4, Mar. 20, 1984, 98 Stat. 70; Pub. L. 105–258, title I, § 103, Oct. 14, 1998, 112 Stat. 1904. |
 | 40301(b) | 46 App.:1703(b). |  |
 | 40301(c) | 46 App.:1703(c). |  |
-| 40301(d) | 46 App.:1704(f). | Pub. L. 98–237, § 5(e) (last sentence), (f), Mar. 20, 1984 , 98 Stat. 70 ; Pub. L. 104–88, title III, § 335(c)(2) , Dec. 29, 1995 , 109 Stat. 954 ; Pub. L. 105–258, title I, § 104(a)(2) , (b), Oct. 14, 1998 , 112 Stat. 1904 , 1905. |
+| 40301(d) | 46 App.:1704(f). | Pub. L. 98–237, § 5(e) (last sentence), (f), Mar. 20, 1984, 98 Stat. 70; Pub. L. 104–88, title III, § 335(c)(2), Dec. 29, 1995, 109 Stat. 954; Pub. L. 105–258, title I, § 104(a)(2), (b), Oct. 14, 1998, 112 Stat. 1904, 1905. |
 | 40301(e) | 46 App.:1704(e) (last sentence). |  |
 
-
-Ocean Common Carrier Agreements
-
-Marine Terminal Operator Agreements
-
-Acquisitions
-
-Maritime Labor Agreements
-
-Assessment Agreements
 
 Historical and Revision Notes
 
@@ -90,3 +80,7 @@ Oct. 14, 1998
 ## Source Credit
 
 *([Pub. L. 109–304, § 7](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1528](https://www.govinfo.gov/link/statute/120/1528).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 40301(a) 46 App.:1703(a). Pub. L. 98–237, § 4, Mar. 20, 1984, 98 Stat. 70; Pub. L. 105–258, title I, § 103, Oct. 14, 1998, 112 Stat. 1904. 40301(b) 46 App.:1703(b). 40301(c) 46 App.:1703(c). 40301(d) 46 App.:1704(f). Pub. L. 98–237, § 5(e) (last sentence), (f), Mar. 20, 1984, 98 Stat. 70; Pub. L. 104–88, title III, § 335(c)(2), Dec. 29, 1995, 109 Stat. 954; Pub. L. 105–258, title I, § 104(a)(2), (b), Oct. 14, 1998, 112 Stat. 1904, 1905. 40301(e) 46 App.:1704(e) (last sentence).

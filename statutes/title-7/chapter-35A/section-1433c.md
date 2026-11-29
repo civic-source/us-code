@@ -3,9 +3,9 @@ title: "Section 1433c - Advance recourse commodity loans"
 usc_title: 7
 usc_section: "1433c"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1433c"
-generated_at: "2026-11-23T21:25:28.069Z"
+generated_at: "2026-11-29T16:07:26.159Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Notwithstanding any other provision of this Act, the Secretary may make advance 
 ## Source Credit
 
 *(Oct. 31, 1949, ch. 792, title IV, § 424, as added [Pub. L. 99–198, title X, § 1003](https://www.govinfo.gov/link/plaw/99/public/198), Dec. 23, 1985, [99 Stat. 1447](https://www.govinfo.gov/link/statute/99/1447).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is act Oct. 31, 1949, ch. 792, 63 Stat. 1051, known as the Agricultural Act of 1949, which is classified principally to this chapter (§ 1421 et seq.). For complete classification of this Act to the Code, see Short Title note set out under section 1421 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Effective and Termination Dates Pub. L. 99–198, title X, § 1003, Dec. 23, 1985, 99 Stat. 1447, provided that this section is effective for the 1986 through 1990 crops.
+Inapplicability of Section Section inapplicable to 2014 through 2018 crops of covered commodities, cotton, and sugar and inapplicable to milk during period beginning Feb. 7, 2014, through Dec. 31, 2018, see section 9092(b)(10) of this title. Section inapplicable to 2008 through 2012 crops of covered commodities, peanuts, and sugar and inapplicable to milk during period beginning June 18, 2008, through Dec. 31, 2012, see section 8782(b)(10) of this title. Section inapplicable to 2002 through 2007 crops of covered commodities, peanuts, and sugar and inapplicable to milk during period beginning May 13, 2002, through Dec. 31, 2007, see section 7992(b)(10) of this title. Section inapplicable to 1996 through 2002 crops of loan commodities, peanuts, and sugar and inapplicable to milk during period beginning Apr. 4, 1996, and ending Dec. 31, 2002, see section 7301(b)(1)(J) of this title.

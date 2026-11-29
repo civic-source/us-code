@@ -3,17 +3,17 @@ title: "Section 12e - Watsonville Area Water Recycling Project"
 usc_title: 43
 usc_section: "12e"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 12e"
-generated_at: "2026-11-23T21:26:19.764Z"
+generated_at: "2026-11-29T16:08:13.676Z"
 status: "active"
 ---
 
 # § 390h–12e. Watsonville Area Water Recycling Project
 
-- **(a)** The Secretary, in cooperation with the City of Watsonville, California, is authorized to participate in the design, planning, and construction of the Watsonville Area Water Recycling Project to reclaim and reuse water in the Pajaro Valley in Santa Cruz County, California.
-- **(b)** The Federal share of the cost of a project described in subsection (a) shall not exceed 25 percent of the total cost.
-- **(c)** The Secretary shall not provide funds for the operation or maintenance of a project described in subsection (a).
+- **(a)** Authorization The Secretary, in cooperation with the City of Watsonville, California, is authorized to participate in the design, planning, and construction of the Watsonville Area Water Recycling Project to reclaim and reuse water in the Pajaro Valley in Santa Cruz County, California.
+- **(b)** Cost share The Federal share of the cost of a project described in subsection (a) shall not exceed 25 percent of the total cost.
+- **(c)** Limitation The Secretary shall not provide funds for the operation or maintenance of a project described in subsection (a).
 
 ## Source Credit
 

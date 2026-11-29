@@ -3,9 +3,9 @@ title: "Section 130513 - Distribution of assets on dissolution or final liquidat
 usc_title: 36
 usc_section: "130513"
 chapter: 1305
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 130513"
-generated_at: "2026-11-23T21:26:13.633Z"
+generated_at: "2026-11-29T16:08:09.393Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ On dissolution or final liquidation of the corporation, any assets remaining aft
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 130513 | 36:1085. | July 16, 1964 , Pub. L. 88–378, § 15 , 78 Stat. 328 . |
+| 130513 | 36:1085. | July 16, 1964, Pub. L. 88–378, § 15, 78 Stat. 328. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Pub. L. 88–378, § 15
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1379](https://www.govinfo.gov/link/statute/112/1379).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 130513 36:1085. July 16, 1964, Pub. L. 88–378, § 15, 78 Stat. 328. The words “dissolution or final liquidation” are substituted for “final dissolution or liquidation” for consistency in the revised title. The word “satisfaction” is omitted as included in “discharge”, and the word “obligations” is omitted as included in “liabilities”. The words “outstanding” and “and all Federal and State laws applicable thereto” are omitted as unnecessary.

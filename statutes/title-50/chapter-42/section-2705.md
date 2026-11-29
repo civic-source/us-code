@@ -1,13 +1,18 @@
 ---
-title: "Section 2705 - Repealed. Pub. L. 119–60, div. C, title XXXI, § 3111(b)(1) , Dec. 18, 2025 , 139 Stat. 1458"
+title: "Section 2705 - Repealed. Pub. L. 119–60, div. C, title XXXI, § 3111(b)(1), Dec. 18, 2025, 139 Stat. 1458"
 usc_title: 50
 usc_section: "2705"
 chapter: 42
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 2705"
-generated_at: "2026-11-23T21:26:38.982Z"
+generated_at: "2026-11-29T16:08:28.879Z"
 status: "repealed"
 ---
 
-# §§ 2704, 2705. Repealed. Pub. L. 119–60, div. C, title XXXI, § 3111(b)(1) , Dec. 18, 2025 , 139 Stat. 1458
+# §§ 2704, 2705. Repealed. Pub. L. 119–60, div. C, title XXXI, § 3111(b)(1), Dec. 18, 2025, 139 Stat. 1458
 
+
+## Notes
+
+Section 2704, Pub. L. 107–314, div. D, title XLVI, § 4604, formerly Pub. L. 102–484, div. C, title XXXI, § 3161, Oct. 23, 1992, 106 Stat. 2644; Pub. L. 103–337, div. A, title X, § 1070(c)(2), Oct. 5, 1994, 108 Stat. 2857; Pub. L. 105–277, div. A, § 101(f) [title VIII, § 405(d)(7)(A), (f)(6)(A)], Oct. 21, 1998, 112 Stat. 2681–337, 2681–419, 2681–430; Pub. L. 107–107, div. A, title X, § 1048(h)(1), Dec. 28, 2001, 115 Stat. 1229; renumbered Pub. L. 107–314, div. D, title XLVI, § 4604, and amended Pub. L. 108–136, div. C, title XXXI, § 3141(i)(5), Nov. 24, 2003, 117 Stat. 1777; Pub. L. 112–239, div. C, title XXXI, §§ 3131(q)(1), (bb)(1)(A), (C), 3134(b)(1), Jan. 2, 2013, 126 Stat. 2183, 2185, 2193; Pub. L. 113–66, div. C, title XXXI, § 3146(g)(4), Dec. 26, 2013, 127 Stat. 1079; Pub. L. 113–128, title V, § 512(d), July 22, 2014, 128 Stat. 1706; Pub. L. 113–291, div. C, title XXXI, § 3142(o), Dec. 19, 2014, 128 Stat. 3901, related to development of Department of Energy defense nuclear facilities workforce restructuring plans. See section 6243 of Title 10, Armed Forces.
+Section 2705, Pub. L. 107–314, div. D, title XLVI, § 4605, formerly Pub. L. 106–398, § 1 [div. C, title XXXI, § 3195], Oct. 30, 2000, 114 Stat. 1654, 1654A–481; renumbered Pub. L. 107–314, div. D, title XLVI, § 4605, by Pub. L. 108–136, div. C, title XXXI, § 3141(i)(6), Nov. 24, 2003, 117 Stat. 1778; Pub. L. 113–66, div. C, title XXXI, § 3146(g)(5), Dec. 26, 2013, 127 Stat. 1079, provided authority to provide certificates of commendation to Department of Energy and contractor employees for exemplary service in stockpile stewardship and security. See section 6244 of Title 10, Armed Forces.

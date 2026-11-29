@@ -3,20 +3,20 @@ title: "Section 220525 - Granting sanctions for amateur athletic competitions"
 usc_title: 36
 usc_section: "220525"
 chapter: 2205
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 220525"
-generated_at: "2026-11-23T21:26:13.751Z"
+generated_at: "2026-11-29T16:08:09.481Z"
 status: "active"
 ---
 
 # § 220525. Granting sanctions for amateur athletic competitions
 
-- **(a)** For the sport that it governs, a national governing body promptly shall—
+- **(a)** Prompt Review and Decision.— For the sport that it governs, a national governing body promptly shall—
   - **(1)** review a request by an amateur sports organization or person for a sanction to hold an international amateur athletic competition in the United States or to sponsor United States amateur athletes to compete in international amateur athletic competition outside the United States; and
   - **(2)** grant the sanction if—
     - **(A)** the national governing body does not decide by clear and convincing evidence that holding or sponsoring an international amateur athletic competition would be detrimental to the best interest of the sport; and
     - **(B)** the requirements of subsection (b) of this section are met.
-- **(b)** An amateur sports organization or person may be granted a sanction under this section only if the organization or person meets the following requirements:
+- **(b)** Requirements.— An amateur sports organization or person may be granted a sanction under this section only if the organization or person meets the following requirements:
   - **(1)** The organization or person must pay the national governing body any required sanctioning fee, if the fee is reasonable and nondiscriminatory.
   - **(2)** For a sanction to hold an international amateur athletic competition in the United States, the organization or person must—
     - **(A)** submit to the national governing body an audited or notarized financial report of similar events, if any, conducted by the organization or person; and
@@ -35,7 +35,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 220525(a)(1) | 36:392(a)(4). | Sept. 21, 1950, ch. 975 , title II, § 202(a)(4), (b), as added Nov. 8, 1978 , Pub. L. 95–606, § 2 , 92 Stat. 3052 , 3053. |
+| 220525(a)(1) | 36:392(a)(4). | Sept. 21, 1950, ch. 975, title II, § 202(a)(4), (b), as added Nov. 8, 1978, Pub. L. 95–606, § 2, 92 Stat. 3052, 3053. |
 | 220525(a) (2)(A) | 36:392(b) (words before cl. (1)). |  |
 | 220525(a) (2)(B) | (no source). |  |
 | 220525(b) (words before par. (1)) | 36:392(b)(1) (words before subcl. (A)), (2) (words before subcl. (A)). |  |
@@ -46,10 +46,6 @@ status: "active"
 | 220525(b) (3)(B) | 36:392(b)(2)(B) (words before subcl. (i)). |  |
 | 220525(b)(4) | 36:392(b)(1)(B)(i)– (vi), (2)(B)(i)–(vi). |  |
 
-
-Prompt Review and Decision
-
-Requirements
 
 Historical and Revision Notes
 
@@ -70,3 +66,9 @@ Pub. L. 95–606, § 2
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1474](https://www.govinfo.gov/link/statute/112/1474); [Pub. L. 115–126, title II, § 203](https://www.govinfo.gov/link/plaw/115/public/126), Feb. 14, 2018, [132 Stat. 323](https://www.govinfo.gov/link/statute/132/323).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 220525(a)(1) 36:392(a)(4). Sept. 21, 1950, ch. 975, title II, § 202(a)(4), (b), as added Nov. 8, 1978, Pub. L. 95–606, § 2, 92 Stat. 3052, 3053. 220525(a) (2)(A) 36:392(b) (words before cl. (1)). 220525(a) (2)(B) (no source). 220525(b) (words before par. (1)) 36:392(b)(1) (words before subcl. (A)), (2) (words before subcl. (A)). 220525(b)(1) 36:392(b)(1)(A), (2)(A). 220525(b) (2)(A) 36:392(b)(1)(C). 220525(b) (2)(B) 36:392(b)(1)(B) (words before subcl. (i)). 220525(b) (3)(A) 36:392(b)(2)(C). 220525(b) (3)(B) 36:392(b)(2)(B) (words before subcl. (i)). 220525(b)(4) 36:392(b)(1)(B)(i)– (vi), (2)(B)(i)–(vi). In subsection (a), the words “and determine whether to grant such sanction, in accordance with the provisions of subsection (b) of this section” and “As a result of its review under subsection (a)(4) of this section” are omitted as unnecessary. Clause (2)(B) is added because of the reorganization of the section. In subsection (b), the language before paragraph (1) is substituted for 36:392(b)(1) (words before subclause (A)) and (2) (words before subclause (A)) because of the reorganization of the section. Paragraph (1) is substituted for 36:392(b)(1)(A) and (2)(A), and paragraph (4) is substituted for 36:392(b)(1)(B)(i)–(vi) and (2)(B)(i)–(vi), to avoid repeating identical language.
+Editorial Notes
+Amendments 2018—Subsec. (b)(4)(G). Pub. L. 115–126, which directed amendment of section 220525(b)(4), without specifying the title to be amended, by adding subpar. (G), was executed to this section, to reflect the probable intent of Congress.

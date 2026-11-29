@@ -3,17 +3,23 @@ title: "Section 1313a - Revised water quality standards"
 usc_title: 33
 usc_section: "1313a"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 1313a"
-generated_at: "2026-11-23T21:26:11.379Z"
+generated_at: "2026-11-29T16:08:06.655Z"
 status: "active"
 ---
 
 # § 1313a. Revised water quality standards
 
-The review, revision, and adoption or promulgation of revised or new water quality standards pursuant to section 303(c) of the Federal Water Pollution Control Act [ 33 U.S.C. 1313(c) ] shall be completed by the date three years after December 29, 1981 . No grant shall be made under title II of the Federal Water Pollution Control Act [ 33 U.S.C. 1281 et seq.] after such date until water quality standards are reviewed and revised pursuant to section 303(c), except where the State has in good faith submitted such revised water quality standards and the Administrator has not acted to approve or disapprove such submission within one hundred and twenty days of receipt.
+The review, revision, and adoption or promulgation of revised or new water quality standards pursuant to section 303(c) of the Federal Water Pollution Control Act [33 U.S.C. 1313(c)] shall be completed by the date three years after December 29, 1981. No grant shall be made under title II of the Federal Water Pollution Control Act [33 U.S.C. 1281 et seq.] after such date until water quality standards are reviewed and revised pursuant to section 303(c), except where the State has in good faith submitted such revised water quality standards and the Administrator has not acted to approve or disapprove such submission within one hundred and twenty days of receipt.
 
 
 ## Source Credit
 
 *([Pub. L. 97–117, § 24](https://www.govinfo.gov/link/plaw/97/public/117), Dec. 29, 1981, [95 Stat. 1632](https://www.govinfo.gov/link/statute/95/1632).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Federal Water Pollution Control Act, referred to in text, is act June 30, 1948, ch. 758, as amended generally by Pub. L. 92–500, § 2, Oct. 18, 1972, 86 Stat. 816. Title II of the Act is classified generally to subchapter II (§ 1281 et seq.) of this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 1251 of this title and Tables.
+Codification Section was enacted as part of the Municipal Wastewater Treatment Construction Grant Amendments of 1981, and not as part of the Federal Water Pollution Control Act which comprises this chapter.

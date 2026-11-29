@@ -3,9 +3,9 @@ title: "Section 8479 - Exculpatory provisions; insurance"
 usc_title: 5
 usc_section: "8479"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8479"
-generated_at: "2026-11-23T21:25:23.438Z"
+generated_at: "2026-11-29T16:07:21.591Z"
 status: "active"
 ---
 

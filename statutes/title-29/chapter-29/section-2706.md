@@ -3,16 +3,16 @@ title: "Section 2706 - Authorization of appropriations"
 usc_title: 29
 usc_section: "2706"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 2706"
-generated_at: "2026-11-23T21:26:02.318Z"
+generated_at: "2026-11-29T16:07:56.869Z"
 status: "active"
 ---
 
 # § 2706. Authorization of appropriations
 
-- **(a)** There are authorized to be appropriated to carry out this chapter such sums as may be necessary for each of the fiscal years 1995 through 1997.
-- **(b)** Amounts appropriated under subsection (a) shall remain available until expended.
+- **(a)** In general There are authorized to be appropriated to carry out this chapter such sums as may be necessary for each of the fiscal years 1995 through 1997.
+- **(b)** Availability Amounts appropriated under subsection (a) shall remain available until expended.
 
 ## Source Credit
 

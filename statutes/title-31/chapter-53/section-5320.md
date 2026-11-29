@@ -3,9 +3,9 @@ title: "Section 5320 - Injunctions"
 usc_title: 31
 usc_section: "5320"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 5320"
-generated_at: "2026-11-23T21:26:10.624Z"
+generated_at: "2026-11-29T16:08:05.037Z"
 status: "active"
 ---
 
@@ -16,8 +16,8 @@ When the Secretary of the Treasury believes a person has violated, is violating,
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 5320 | 31:1057. | Oct. 26, 1970 , Pub. L. 91–508, § 208 , 84 Stat. 1120 . |
-|  | 31:1143(b)(words before last comma). | Sept. 21, 1973 , Pub. L. 93–110, § 203(b) (words be­fore last comma), 87 Stat. 353 . |
+| 5320 | 31:1057. | Oct. 26, 1970, Pub. L. 91–508, § 208, 84 Stat. 1120. |
+|  | 31:1143(b)(words before last comma). | Sept. 21, 1973, Pub. L. 93–110, § 203(b)(words be­fore last comma), 87 Stat. 353. |
 
 
 Historical and Revision Notes
@@ -39,3 +39,7 @@ Pub. L. 93–110, § 203(b)
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 999](https://www.govinfo.gov/link/statute/96/999).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 5320 31:1057. Oct. 26, 1970, Pub. L. 91–508, § 208, 84 Stat. 1120. 31:1143(b)(words before last comma). Sept. 21, 1973, Pub. L. 93–110, § 203(b)(words be­fore last comma), 87 Stat. 353. The words “has violated, is violating, or will violate this subchapter” are substituted for “has engaged, is engaged, or is about to engage in any acts or practices constituting a violation of the provisions of this chapter” in 31:1057 and “failed to submit a report required under any rule or regulation issued under this subchapter or has violated any rule or regulation issued hereunder” in 31:1143(b)(words before last comma) to eliminate unnecessary words. The words “or a regulation prescribed” are added because of the restatement. The words “in his discretion” are omitted as surplus. The word “civil” is added because of rule 2 of the Federal Rules of Civil Procedure (28 App. U.S.C.). The word “possession” is substituted for “other place subject to the jurisdiction” for consistency in the revised title and with other titles of the United States Code. The words “or to enforce compliance with the subchapter, regulation, or order” are substituted for 31:1057(last sentence) and the words “a mandatory injunction commanding such person to comply with such rule or regulation” in 31:1143(b)(words before last comma) to eliminate unnecessary words. The words “and upon a proper showing . . . permanent or” are omitted as surplus.

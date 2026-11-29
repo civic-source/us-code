@@ -3,18 +3,18 @@ title: "Section 10163 - Monitored Retrievable Storage Commission"
 usc_title: 42
 usc_section: "10163"
 chapter: 108
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 10163"
-generated_at: "2026-11-23T21:26:33.344Z"
+generated_at: "2026-11-29T16:08:23.719Z"
 status: "active"
 ---
 
 # § 10163. Monitored Retrievable Storage Commission
 
-- **(a)**
+- **(a)** 1 1 So in original. No subsec. (b) has been enacted. Establishment
   - **(1)**
     - **(A)** There is established a Monitored Retrievable Storage Review Commission (hereinafter in this section referred to as the “MRS Commission”), that shall consist of 3 members who shall be appointed by and serve at the pleasure of the President pro tempore of the Senate and the Speaker of the House of Representatives.
-    - **(B)** Members of the MRS Commission shall be appointed not later than 30 days after December 22, 1987 , from among persons who as a result of training, experience and attainments are exceptionally well qualified to evaluate the need for a monitored retrievable storage facility as a part of the Nation’s nuclear waste management system.
+    - **(B)** Members of the MRS Commission shall be appointed not later than 30 days after December 22, 1987, from among persons who as a result of training, experience and attainments are exceptionally well qualified to evaluate the need for a monitored retrievable storage facility as a part of the Nation’s nuclear waste management system.
     - **(C)** The MRS Commission shall prepare a report on the need for a monitored retrievable storage facility as a part of a national nuclear waste management system that achieves the purposes of this chapter. In preparing the report under this subparagraph, the MRS Commission shall—
       - **(i)** review the status and adequacy of the Secretary’s evaluation of the systems advantages and disadvantages of bringing such a facility into the national nuclear waste disposal system;
       - **(ii)** obtain comment and available data on monitored retrievable storage from affected parties, including States containing potentially acceptable sites;
@@ -28,7 +28,7 @@ status: "active"
     - **(E)** the reliability of the national system for the disposal of radioactive waste;
     - **(F)** the ability of the Secretary to fulfill contractual commitments of the Department under this chapter to accept spent nuclear fuel for disposal; and
     - **(G)** economic factors, including the impact on the costs likely to be imposed on ratepayers of the Nation’s electric utilities for temporary at-reactor storage of spent nuclear fuel prior to final disposal in a repository, as well as the costs likely to be imposed on ratepayers of the Nation’s electric utilities in building and operating such a facility.
-  - **(3)** The report under this subsection, together with the recommendation of the MRS Commission, shall be transmitted to Congress on November 1, 1989 .
+  - **(3)** The report under this subsection, together with the recommendation of the MRS Commission, shall be transmitted to Congress on November 1, 1989.
   - **(4)**
     - **(A)**
       - **(i)** Each member of the MRS Commission shall be paid at the rate provided for level III of the Executive Schedule for each day (including travel time) such member is engaged in the work of the MRS Commission, and shall receive travel expenses, including per diem in lieu of subsistence in the same manner as is permitted under sections 5702 and 5703 of title 5.
@@ -42,4 +42,14 @@ status: "active"
 
 ## Source Credit
 
-*([Pub. L. 97–425, title I, § 143](https://www.govinfo.gov/link/plaw/97/public/425), as added [Pub. L. 100–202, § 101(d) [title III, § 300]](https://www.govinfo.gov/link/plaw/100/public/202), Dec. 22, 1987, [101 Stat. 1329–104](https://www.govinfo.gov/link/statute/101/1329), 1329–121; [Pub. L. 100–203, title V, § 5021](https://www.govinfo.gov/link/plaw/100/public/203), Dec. 22, 1987, [101 Stat. 1330–232](https://www.govinfo.gov/link/statute/101/1330); amended [Pub. L. 100–507, § 2](https://www.govinfo.gov/link/plaw/100/public/507), Oct. 18, 1988, [102 Stat. 2541](https://www.govinfo.gov/link/statute/102/2541).)*
+*([Pub. L. 97–425, title I, § 143](https://www.govinfo.gov/link/plaw/97/public/425), as added [Pub. L. 100–202, § 101(d) \[title III, § 300\]](https://www.govinfo.gov/link/plaw/100/public/202), Dec. 22, 1987, [101 Stat. 1329–104](https://www.govinfo.gov/link/statute/101/1329), 1329–121; [Pub. L. 100–203, title V, § 5021](https://www.govinfo.gov/link/plaw/100/public/203), Dec. 22, 1987, [101 Stat. 1330–232](https://www.govinfo.gov/link/statute/101/1330); amended [Pub. L. 100–507, § 2](https://www.govinfo.gov/link/plaw/100/public/507), Oct. 18, 1988, [102 Stat. 2541](https://www.govinfo.gov/link/statute/102/2541).)*
+
+## Notes
+
+1 So in original. No subsec. (b) has been enacted.
+Editorial Notes
+References in Text Level III of the Executive Schedule, referred to in subsec. (a)(4)(A)(i), is set out in section 5314 of Title 5, Government Organization and Employees.
+Codification Pub. L. 100–202 and Pub. L. 100–203 added identical sections.
+Amendments 1988—Subsec. (a)(3). Pub. L. 100–507 amended par. (3) generally. Prior to amendment, par. (3) read as follows: “The report under this subsection, together with the recommendation of the MRS Commission, shall be transmitted to Congress on June 1, 1989.”
+Statutory Notes and Related Subsidiaries
+References in Other Laws to GS–16, 17, or 18 Pay Rates References in laws to the rates of pay for GS–16, 17, or 18, or to maximum rates of pay under the General Schedule, to be considered references to rates payable under specified sections of Title 5, Government Organization and Employees, see section 529 [title I, § 101(c)(1)] of Pub. L. 101–509, set out in a note under section 5376 of Title 5.

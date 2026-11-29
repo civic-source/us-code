@@ -3,9 +3,9 @@ title: "Section 469g - Ice Age National Scientific Reserve; recommendations for 
 usc_title: 16
 usc_section: "469g"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 469g"
-generated_at: "2026-11-23T21:25:51.637Z"
+generated_at: "2026-11-29T16:07:46.851Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The comprehensive plan presented by the Secretary to the President of the Senate
 ## Source Credit
 
 *([Pub. L. 88–655, § 4](https://www.govinfo.gov/link/plaw/88/public/655), Oct. 13, 1964, [78 Stat. 1087](https://www.govinfo.gov/link/statute/78/1087); [Pub. L. 91–483, § 1(2)](https://www.govinfo.gov/link/plaw/91/public/483), Oct. 21, 1970, [84 Stat. 1083](https://www.govinfo.gov/link/statute/84/1083).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1970—Pub. L. 91–483 removed restriction that the Secretary make no commitment with respect to financing of facilities and services within the reserve and that no Federal appropriations be available for such purpose.

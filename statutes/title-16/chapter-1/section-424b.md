@@ -3,15 +3,15 @@ title: "Section 424b - Application of laws to donated lands"
 usc_title: 16
 usc_section: "424b"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 424b"
-generated_at: "2026-11-23T21:25:51.504Z"
+generated_at: "2026-11-29T16:07:46.710Z"
 status: "active"
 ---
 
 # § 424b. Application of laws to donated lands
 
-All laws affecting the Chickamauga and Chattanooga National Military Park shall be extended and apply to any addition or additions which may be added to said park under the authority of this section and section 424a of this title .
+All laws affecting the Chickamauga and Chattanooga National Military Park shall be extended and apply to any addition or additions which may be added to said park under the authority of this section and section 424a of this title.
 
 
 ## Source Credit

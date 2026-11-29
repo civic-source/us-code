@@ -3,17 +3,22 @@ title: "Section 3503 - “Antitrust law” defined"
 usc_title: 15
 usc_section: "3503"
 chapter: 61
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 3503"
-generated_at: "2026-11-23T21:25:39.971Z"
+generated_at: "2026-11-29T16:07:38.419Z"
 status: "active"
 ---
 
 # § 3503. “Antitrust law” defined
 
-As used in this chapter, the term “antitrust law” means the Sherman Act ( 15 U.S.C. 1 et seq.), the Clayton Act ( 15 U.S.C. 12 et seq.), and the Federal Trade Commission Act ( 15 U.S.C. 41 et seq.).
+As used in this chapter, the term “antitrust law” means the Sherman Act (15 U.S.C. 1 et seq.), the Clayton Act (15 U.S.C. 12 et seq.), and the Federal Trade Commission Act (15 U.S.C. 41 et seq.).
 
 
 ## Source Credit
 
 *([Pub. L. 96–308, § 5](https://www.govinfo.gov/link/plaw/96/public/308), July 9, 1980, [94 Stat. 939](https://www.govinfo.gov/link/statute/94/939).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Sherman Act (15 U.S.C. 1 et seq.), referred to in text, is act July 2, 1890, ch. 647, 26 Stat. 209, which is classified to sections 1 to 7 of this title. For complete classification of this Act to the Code, see Short Title note set out under section 1 of this title and Tables. The Clayton Act (15 U.S.C. 12 et seq.), referred to in text, is act Oct. 15, 1914, ch. 323, 38 Stat. 730, which is classified generally to sections 12, 13, 14 to 19, 21, and 22 to 27 of this title, and sections 52 and 53 of Title 29, Labor. For further details and complete classification of this Act to the Code, see References in Text note set out under section 12 of this title and Tables. The Federal Trade Commission Act (15 U.S.C. 41 et seq.), referred to in text, is act Sept. 26, 1914, ch. 311, 38 Stat. 717, which is classified generally to subchapter I (§ 41 et seq.) of chapter 2 of this title. For complete classification of this Act to the Code, see section 58 of this title and Tables.

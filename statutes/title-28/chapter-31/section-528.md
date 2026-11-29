@@ -3,9 +3,9 @@ title: "Section 528 - Disqualification of officers and employees of the Departme
 usc_title: 28
 usc_section: "528"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 528"
-generated_at: "2026-11-23T21:26:01.051Z"
+generated_at: "2026-11-29T16:07:57.633Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Attorney General shall promulgate rules and regulations which require the di
 ## Source Credit
 
 *(Added [Pub. L. 95–521, title VI, § 603(a)](https://www.govinfo.gov/link/plaw/95/public/521), Oct. 26, 1978, [92 Stat. 1874](https://www.govinfo.gov/link/statute/92/1874).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 26, 1978, see section 604 of Pub. L. 95–521, set out as a note under section 591 of this title.

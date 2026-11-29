@@ -3,17 +3,17 @@ title: "Section 7261c - Technology partnerships ombudsman"
 usc_title: 42
 usc_section: "7261c"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 7261c"
-generated_at: "2026-11-23T21:26:33.058Z"
+generated_at: "2026-11-29T16:08:23.453Z"
 status: "active"
 ---
 
 # § 7261c. Technology partnerships ombudsman
 
-- **(a)** The Secretary of Energy shall direct the director of each national laboratory of the Department of Energy, and may direct the director of each facility under the jurisdiction of the Department of Energy, to appoint a technology partnership ombudsman to hear and help resolve complaints from outside organizations regarding the policies and actions of each such laboratory or facility with respect to technology partnerships (including cooperative research and development agreements), patents, and technology licensing.
-- **(b)** An ombudsman appointed under subsection (a) shall be a senior official of the national laboratory or facility who is not involved in day-to-day technology partnerships, patents, or technology licensing, or, if appointed from outside the laboratory or facility, function as such a senior official.
-- **(c)** Each ombudsman appointed under subsection (a) shall—
+- **(a)** Appointment of ombudsman The Secretary of Energy shall direct the director of each national laboratory of the Department of Energy, and may direct the director of each facility under the jurisdiction of the Department of Energy, to appoint a technology partnership ombudsman to hear and help resolve complaints from outside organizations regarding the policies and actions of each such laboratory or facility with respect to technology partnerships (including cooperative research and development agreements), patents, and technology licensing.
+- **(b)** Qualifications An ombudsman appointed under subsection (a) shall be a senior official of the national laboratory or facility who is not involved in day-to-day technology partnerships, patents, or technology licensing, or, if appointed from outside the laboratory or facility, function as such a senior official.
+- **(c)** Duties Each ombudsman appointed under subsection (a) shall—
   - **(1)** serve as the focal point for assisting the public and industry in resolving complaints and disputes with the national laboratory or facility regarding technology partnerships, patents, and technology licensing;
   - **(2)** promote the use of collaborative alternative dispute resolution techniques such as mediation to facilitate the speedy and low-cost resolution of complaints and disputes, when appropriate; and
   - **(3)** report quarterly on the number and nature of complaints and disputes raised, along with the ombudsman’s assessment of their resolution, consistent with the protection of confidential and sensitive information, to—
@@ -25,3 +25,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 106–404, § 11](https://www.govinfo.gov/link/plaw/106/public/404), Nov. 1, 2000, [114 Stat. 1749](https://www.govinfo.gov/link/statute/114/1749).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Technology Transfer Commercialization Act of 2000, and not as part of the Department of Energy Organization Act which comprises this chapter.

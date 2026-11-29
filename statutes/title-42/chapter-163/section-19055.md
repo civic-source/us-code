@@ -3,9 +3,9 @@ title: "Section 19055 - Social, behavioral, and economic sciences"
 usc_title: 42
 usc_section: "19055"
 chapter: 163
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 19055"
-generated_at: "2026-11-23T21:26:33.865Z"
+generated_at: "2026-11-29T16:08:24.131Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 The Director shall—
 
-  - **(1)** actively communicate opportunities and solicit proposals for social, behavioral, and economic science researchers to participate in cross-cutting and interdisciplinary programs, including the Convergence Accelerator and agency priority activities, and the Mid-Scale Research Infrastructure program; and
-  - **(2)** ensure social, behavioral, and economic science researchers are represented on relevant merit review panels for such activities.
+- **(1)** actively communicate opportunities and solicit proposals for social, behavioral, and economic science researchers to participate in cross-cutting and interdisciplinary programs, including the Convergence Accelerator and agency priority activities, and the Mid-Scale Research Infrastructure program; and
+- **(2)** ensure social, behavioral, and economic science researchers are represented on relevant merit review panels for such activities.
 
 ## Source Credit
 

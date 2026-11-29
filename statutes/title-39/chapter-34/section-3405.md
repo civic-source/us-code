@@ -3,9 +3,9 @@ title: "Section 3405 - Markings"
 usc_title: 39
 usc_section: "3405"
 chapter: 34
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "39 U.S.C. § 3405"
-generated_at: "2026-11-23T21:26:12.786Z"
+generated_at: "2026-11-29T16:08:08.137Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ All matter relating to blind or other handicapped persons mailed under section 3
 ## Source Credit
 
 *([Pub. L. 91–375](https://www.govinfo.gov/link/plaw/91/public/375), Aug. 12, 1970, [84 Stat. 758](https://www.govinfo.gov/link/statute/84/758).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective July 1, 1971, pursuant to Resolution No. 71–9 of the Board of Governors. See section 15(a) of Pub. L. 91–375, set out as a note preceding section 101 of this title.

@@ -3,9 +3,9 @@ title: "Section 511h - Publication of information relating to tobacco"
 usc_title: 7
 usc_section: "511h"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 511h"
-generated_at: "2026-11-23T21:25:27.970Z"
+generated_at: "2026-11-29T16:07:26.055Z"
 status: "active"
 ---
 

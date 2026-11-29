@@ -3,18 +3,24 @@ title: "Section 791 - Congressional declaration of purpose"
 usc_title: 15
 usc_section: "791"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 791"
-generated_at: "2026-11-23T21:25:39.766Z"
+generated_at: "2026-11-29T16:07:38.183Z"
 status: "active"
 ---
 
 # § 791. Congressional declaration of purpose
 
-  - **(1)** to provide for a means to assist in meeting the essential needs of the United States for fuels, in a manner which is consistent, to the fullest extent practicable, with existing national commitments to protect and improve the environment, and
-  - **(2)** to provide requirements for reports respecting energy resources.
+The purposes of this chapter are (1) to provide for a means to assist in meeting the essential needs of the United States for fuels, in a manner which is consistent, to the fullest extent practicable, with existing national commitments to protect and improve the environment, and (2) to provide requirements for reports respecting energy resources.
 
 
 ## Source Credit
 
 *([Pub. L. 93–319, § 1(b)](https://www.govinfo.gov/link/plaw/93/public/319), June 22, 1974, [88 Stat. 246](https://www.govinfo.gov/link/statute/88/246).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 93–319 which, in addition to enacting this chapter and provision set out as a note under this section, enacted sections 1857c–10 and 1857f–6f of Title 42, The Public Health and Welfare, and amended sections 1857b–1, 1857c–5, 1857c–8, 1857c–9, 1857d–1, 1857f–1, 1857f–6e, 1857f–7, 1857h–5, and 1857l of Title 42. For complete classification of this Act to the Code, see Tables.
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 93–319, § 1(a), June 22, 1974, 88 Stat. 246, provided that Pub. L. 93–319 [enacting this chapter, enacting sections 1857c–10 and 1857f–6f of Title 42, The Public Health and Welfare, and amending sections 1857b–1, 1857c–5, 1857c–8, 1857c–9, 1857d–1, 1857f–1, 1857f–6e, 1857f–7, 1857h–5, and 1857l of Title 42] may be cited as the “Energy Supply and Environmental Coordination Act of 1974”.

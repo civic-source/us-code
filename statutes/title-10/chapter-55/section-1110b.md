@@ -3,33 +3,36 @@ title: "Section 1110b - TRICARE program: extension of dependent coverage"
 usc_title: 10
 usc_section: "1110b"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1110b"
-generated_at: "2026-11-23T21:25:32.426Z"
+generated_at: "2026-11-29T16:07:30.711Z"
 status: "active"
 ---
 
 # § 1110b. TRICARE program: extension of dependent coverage
 
-- **(a)** In accordance with subsection (c), an individual described in subsection (b) shall be deemed to be a dependent (as described in section 1072(2)(D) of this title ) for purposes of coverage under the TRICARE program.
-- **(b)** An individual described in this subsection is an individual who—
+- **(a)** In General.— In accordance with subsection (c), an individual described in subsection (b) shall be deemed to be a dependent (as described in section 1072(2)(D) of this title) for purposes of coverage under the TRICARE program.
+- **(b)** Individual Described.— An individual described in this subsection is an individual who—
   - **(1)** would be a dependent under section 1072(2) of this title but for exceeding an age limit under such section;
   - **(2)** has not attained the age of 26;
   - **(3)** is not eligible to enroll in an eligible employer-sponsored plan (as defined in section 5000A(f)(2) of the Internal Revenue Code of 1986);
-  - **(4)** is not otherwise a dependent of a member or a former member under any subparagraph of section 1072(2) of this title ; and
+  - **(4)** is not otherwise a dependent of a member or a former member under any subparagraph of section 1072(2) of this title; and
   - **(5)** meets other criteria specified in regulations prescribed by the Secretary, similar to regulations prescribed by the Secretary of Health and Human Services under section 2714(b) of the Public Health Service Act.
-- **(c)**
+- **(c)** Premium.—
   - **(1)** The Secretary shall prescribe by regulation a premium (or premiums) for coverage under the TRICARE program provided pursuant to this section to an individual described in subsection (b). Such premium shall apply instead of any enrollment fees required under section 1075 or 1075a of this title, as appropriate.
   - **(2)** The monthly amount of the premium in effect for a month for coverage under the TRICARE program pursuant to this section shall be the amount equal to the cost of such coverage that the Secretary determines on an appropriate actuarial basis.
   - **(3)** The Secretary shall prescribe the requirements and procedures applicable to the payment of premiums under this subsection.
-  - **(4)** Amounts collected as premiums under this subsection shall be credited to the appropriation available for the Defense Health Program Account under section 1100 of this title , shall be merged with sums in such Account that are available for the fiscal year in which collected, and shall be available under subsection (b) of such section for such fiscal year.
-
-In General
-
-Individual Described
-
-Premium
+  - **(4)** Amounts collected as premiums under this subsection shall be credited to the appropriation available for the Defense Health Program Account under section 1100 of this title, shall be merged with sums in such Account that are available for the fiscal year in which collected, and shall be available under subsection (b) of such section for such fiscal year.
 
 ## Source Credit
 
 *(Added [Pub. L. 111–383, div. A, title VII, § 702(a)(1)](https://www.govinfo.gov/link/plaw/111/public/383), Jan. 7, 2011, [124 Stat. 4244](https://www.govinfo.gov/link/statute/124/4244); [Pub. L. 114–328, div. A, title VII, § 701(j)(1)(F)](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2192](https://www.govinfo.gov/link/statute/130/2192); [Pub. L. 115–91, div. A, title VII, § 739(f)](https://www.govinfo.gov/link/plaw/115/public/91), Dec. 12, 2017, [131 Stat. 1447](https://www.govinfo.gov/link/statute/131/1447).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 5000A of the Internal Revenue Code of 1986, referred to in subsec. (b)(3), is classified to section 5000A of Title 26, Internal Revenue Code. Section 2714 of the Public Health Service Act, referred to in subsec. (b)(5), is classified to section 300gg–14 of Title 42, The Public Health and Welfare.
+Amendments 2017—Subsec. (c)(1). Pub. L. 115–91 substituted “section 1075 or 1075a of this title, as appropriate” for “section 1075 of this section”. 2016—Subsec. (c)(1). Pub. L. 114–328 inserted at end “Such premium shall apply instead of any enrollment fees required under section 1075 of this section.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 2016 Amendment Amendment by Pub. L. 114–328 applicable with respect to the provision of health care under the TRICARE program beginning on Jan. 1, 2018, see section 701(k) of Pub. L. 114–328, set out as a note under section 1072 of this title.
+Effective Date and Regulations Pub. L. 111–383, div. A, title VII, § 702(b), Jan. 7, 2011, 124 Stat. 4245, provided that: “The amendments made by this section [enacting this section] shall take effect on January 1, 2011. The Secretary of Defense shall prescribe an interim final rule with respect to such amendments, effective not later than January 1, 2011.”

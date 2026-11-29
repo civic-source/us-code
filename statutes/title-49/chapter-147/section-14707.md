@@ -3,24 +3,26 @@ title: "Section 14707 - Private enforcement of registration requirement"
 usc_title: 49
 usc_section: "14707"
 chapter: 147
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 14707"
-generated_at: "2026-11-23T21:26:40.695Z"
+generated_at: "2026-11-29T16:08:30.920Z"
 status: "active"
 ---
 
 # § 14707. Private enforcement of registration requirement
 
-- **(a)** If a person provides transportation by motor vehicle or service in clear violation of section 13901–13904 or 13906, a person injured by the transportation or service may bring a civil action to enforce any such section. In a civil action under this subsection, trial is in the judicial district in which the person who violated that section operates.
-- **(b)** A copy of the complaint in a civil action under subsection (a) shall be served on the Secretary and a certificate of service must appear in the complaint filed with the court. The Secretary may intervene in a civil action under subsection (a). The Secretary may notify the district court in which the action is pending that the Secretary intends to consider the matter that is the subject of the complaint in a proceeding before the Secretary. When that notice is filed, the court shall stay further action pending disposition of the proceeding before the Secretary.
-- **(c)** In a civil action under subsection (a), the court may determine the amount of and award a reasonable attorney’s fee to the prevailing party. That fee is in addition to costs allowable under the Federal Rules of Civil Procedure.
-
-In General
-
-Procedure
-
-Attorney’s Fees
+- **(a)** In General.— If a person provides transportation by motor vehicle or service in clear violation of section 13901–13904 or 13906, a person injured by the transportation or service may bring a civil action to enforce any such section. In a civil action under this subsection, trial is in the judicial district in which the person who violated that section operates.
+- **(b)** Procedure.— A copy of the complaint in a civil action under subsection (a) shall be served on the Secretary and a certificate of service must appear in the complaint filed with the court. The Secretary may intervene in a civil action under subsection (a). The Secretary may notify the district court in which the action is pending that the Secretary intends to consider the matter that is the subject of the complaint in a proceeding before the Secretary. When that notice is filed, the court shall stay further action pending disposition of the proceeding before the Secretary.
+- **(c)** Attorney’s Fees.— In a civil action under subsection (a), the court may determine the amount of and award a reasonable attorney’s fee to the prevailing party. That fee is in addition to costs allowable under the Federal Rules of Civil Procedure.
 
 ## Source Credit
 
 *(Added [Pub. L. 104–88, title I, § 103](https://www.govinfo.gov/link/plaw/104/public/88), Dec. 29, 1995, [109 Stat. 910](https://www.govinfo.gov/link/statute/109/910).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Federal Rules of Civil Procedure, referred to in subsec. (c), are set out in the Appendix to Title 28, Judiciary and Judicial Procedure.
+Prior Provisions Provisions similar to those in this section were contained in section 11708 of this title prior to the general amendment of this subtitle by Pub. L. 104–88, § 102(a).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1996, except as otherwise provided in Pub. L. 104–88, see section 2 of Pub. L. 104–88, set out as a note under section 1301 of this title.

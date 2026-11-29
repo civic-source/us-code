@@ -3,9 +3,9 @@ title: "Section 10123 - Authority for 100 per centum grants"
 usc_title: 34
 usc_section: "10123"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 10123"
-generated_at: "2026-11-23T21:26:09.619Z"
+generated_at: "2026-11-29T16:08:05.583Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ A grant authorized under this subchapter may be up to 100 per centum of the tota
 ## Source Credit
 
 *([Pub. L. 90–351, title I, § 203](https://www.govinfo.gov/link/plaw/90/public/351), as added [Pub. L. 96–157, § 2](https://www.govinfo.gov/link/plaw/96/public/157), Dec. 27, 1979, [93 Stat. 1174](https://www.govinfo.gov/link/statute/93/1174).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 3723 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Prior Provisions A prior section 203 of Pub. L. 90–351, title I, June 19, 1968, 82 Stat. 199; Pub. L. 91–644, title I, § 3(a)–(c), Jan. 2, 1971, 84 Stat. 1881; Pub. L. 93–83, § 2, Aug. 6, 1973, 87 Stat. 198; Pub. L. 93–415, title V, § 542, Sept. 7, 1974, 88 Stat. 1142; Pub. L. 94–503, title I, § 105, Oct. 15, 1976, 90 Stat. 2408; Pub. L. 95–115, § 9(b), Oct. 3, 1977, 91 Stat. 1061, provided for establishment of State planning agencies, prior to the general amendment of this chapter by Pub. L. 96–157.

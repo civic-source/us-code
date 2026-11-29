@@ -3,15 +3,15 @@ title: "Section 15091 - Findings, purposes, and policy"
 usc_title: 42
 usc_section: "15091"
 chapter: 144
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 15091"
-generated_at: "2026-11-23T21:26:33.663Z"
+generated_at: "2026-11-29T16:08:23.944Z"
 status: "active"
 ---
 
 # § 15091. Findings, purposes, and policy
 
-- **(a)** Congress makes the following findings:
+- **(a)** Findings Congress makes the following findings:
   - **(1)** It is in the best interest of our Nation to preserve, strengthen, and maintain the family.
   - **(2)** Families of children with disabilities provide support, care, and training to their children that can save States millions of dollars. Without the efforts of family caregivers, many persons with disabilities would receive care through State-supported out-of-home placements.
   - **(3)** Most families of children with disabilities, especially families in unserved and underserved populations, do not have access to family-centered and family-directed services to support such families in their efforts to care for such children at home.
@@ -22,13 +22,18 @@ status: "active"
     - **(B)** to enable families of children with disabilities to nurture and enjoy their children at home;
     - **(C)** to enable families of children with disabilities to make informed choices and decisions regarding the nature of supports, resources, services, and other assistance made available to such families; and
     - **(D)** to support family caregivers of adults with disabilities.
-- **(b)** The purposes of this subchapter are—
+- **(b)** Purposes The purposes of this subchapter are—
   - **(1)** to promote and strengthen the implementation of comprehensive State systems of family support services, for families with children with disabilities, that are family-centered and family-directed, and that provide families with the greatest possible decisionmaking authority and control regarding the nature and use of services and support;
   - **(2)** to promote leadership by families in planning, policy development, implementation, and evaluation of family support services for families of children with disabilities;
   - **(3)** to promote and develop interagency coordination and collaboration between agencies responsible for providing the services; and
   - **(4)** to increase the availability of, funding for, access to, and provision of family support services for families of children with disabilities.
-- **(c)** It is the policy of the United States that all programs, projects, and activities funded under this subchapter shall be family-centered and family-directed, and shall be provided in a manner consistent with the goal of providing families of children with disabilities with the support the families need to raise their children at home.
+- **(c)** Policy It is the policy of the United States that all programs, projects, and activities funded under this subchapter shall be family-centered and family-directed, and shall be provided in a manner consistent with the goal of providing families of children with disabilities with the support the families need to raise their children at home.
 
 ## Source Credit
 
 *([Pub. L. 106–402, title II, § 202](https://www.govinfo.gov/link/plaw/106/public/402), Oct. 30, 2000, [114 Stat. 1728](https://www.govinfo.gov/link/statute/114/1728).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title For short title of this subchapter as the “Families of Children With Disabilities Support Act of 2000”, see section 201 of Pub. L. 106–402, set out as a note under section 15001 of this title.

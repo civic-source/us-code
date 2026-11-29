@@ -1,13 +1,17 @@
 ---
-title: "Section 475 - Repealed. Pub. L. 104–127, title VIII, § 870 , Apr. 4, 1996 , 110 Stat. 1175"
+title: "Section 475 - Repealed. Pub. L. 104–127, title VIII, § 870, Apr. 4, 1996, 110 Stat. 1175"
 usc_title: 7
 usc_section: "475"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 475"
-generated_at: "2026-11-23T21:25:27.962Z"
+generated_at: "2026-11-29T16:07:26.046Z"
 status: "repealed"
 ---
 
-# § 475. Repealed. Pub. L. 104–127, title VIII, § 870 , Apr. 4, 1996 , 110 Stat. 1175
+# § 475. Repealed. Pub. L. 104–127, title VIII, § 870, Apr. 4, 1996, 110 Stat. 1175
 
+
+## Notes
+
+Section, acts May 3, 1924, ch. 149, § 1, 43 Stat. 115; Mar. 3, 1927, ch. 337, § 5, 44 Stat. 1373; Aug. 8, 1946, ch. 909, 60 Stat. 940; May 29, 1958, Pub. L. 85–430, § 2, 72 Stat. 149; June 30, 1972, Pub. L. 92–331, § 1, 86 Stat. 400, directed Secretary of Agriculture to issue cotton crop reports at certain times during growing and harvesting season.

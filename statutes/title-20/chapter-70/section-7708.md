@@ -3,19 +3,28 @@ title: "Section 7708 - Facilities"
 usc_title: 20
 usc_section: "7708"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 7708"
-generated_at: "2026-11-23T21:25:47.606Z"
+generated_at: "2026-11-29T16:07:44.695Z"
 status: "active"
 ---
 
 # § 7708. Facilities
 
-- **(a)** From the amount appropriated for any fiscal year under section 7714(e) of this title , the Secretary may continue to provide assistance for school facilities that were supported by the Secretary under section 10 of the Act of September 23, 1950 (Public Law 815, 81st Congress) (as such Act was in effect on the day preceding October 20, 1994 ).
-- **(b)**
-  - **(1)** The Secretary shall, as soon as practicable, transfer to the appropriate local educational agency or another appropriate entity all the right, title, and interest of the United States in and to each facility provided under section 10 of the Act of September 23, 1950 1 1 See References in Text note below. (Public Law 815, 81st Congress), or under section 204 or 310 of the Act of September 30, 1950 1 (Public Law 874, 81st Congress) (as such Acts were in effect on January 1, 1958 ).
-  - **(2)** Any such transfer shall be without charge to such agency or entity, and prior to such transfer, the transfer shall be consented to by the local educational agency or other appropriate entity, and may be made on such terms and conditions as the Secretary deems appropriate to carry out the purposes of this subchapter.
+- **(a)** Current facilities From the amount appropriated for any fiscal year under section 7714(e) of this title, the Secretary may continue to provide assistance for school facilities that were supported by the Secretary under section 10 of the Act of September 23, 1950 (Public Law 815, 81st Congress) (as such Act was in effect on the day preceding October 20, 1994).
+- **(b)** Transfer of facilities
+  - **(1)** In general The Secretary shall, as soon as practicable, transfer to the appropriate local educational agency or another appropriate entity all the right, title, and interest of the United States in and to each facility provided under section 10 of the Act of September 23, 1950 1 1 See References in Text note below. (Public Law 815, 81st Congress), or under section 204 or 310 of the Act of September 30, 1950 1 (Public Law 874, 81st Congress) (as such Acts were in effect on January 1, 1958).
+  - **(2)** Other requirements Any such transfer shall be without charge to such agency or entity, and prior to such transfer, the transfer shall be consented to by the local educational agency or other appropriate entity, and may be made on such terms and conditions as the Secretary deems appropriate to carry out the purposes of this subchapter.
 
 ## Source Credit
 
 *([Pub. L. 89–10, title VII, § 7008](https://www.govinfo.gov/link/plaw/89/public/10), formerly title VIII, § 8008, as added [Pub. L. 103–382, title I, § 101](https://www.govinfo.gov/link/plaw/103/public/382), Oct. 20, 1994, [108 Stat. 3764](https://www.govinfo.gov/link/statute/108/3764); renumbered title VII, § 7008, and amended [Pub. L. 114–95, title VII](https://www.govinfo.gov/link/plaw/114/public/95), §§ 7001(c)(2), 7008, Dec. 10, 2015, [129 Stat. 2074](https://www.govinfo.gov/link/statute/129/2074), 2086.)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 10 of the Act of September 23, 1950 (Public Law 815, 81st Congress) (as such Act was in effect on the day preceding October 20, 1994), referred to in subsec. (a), means section 10 of act Sept. 23, 1950, ch. 995, which was classified to section 640 of this title prior to repeal by Pub. L. 103–382, title III, § 331(a), Oct. 20, 1994, 108 Stat. 3965. Section 10 of the Act of September 23, 1950 (Public Law 815, 81st Congress) (as such Act was in effect on January 1, 1958), referred to in subsec. (b)(1), probably means section 10 of act Sept. 23, 1950, ch. 995, as added by Pub. L. 85–620, title I, § 101, Aug. 12, 1958, 72 Stat. 553, as amended, which was classified to section 640 of this title prior to repeal by Pub. L. 103–382, title III, § 331(a), Oct. 20, 1994, 108 Stat. 3965. The act Sept. 23, 1950, did not contain a section 10 on Jan. 1, 1958. Sections 204 and 310 of the Act of September 30, 1950 (Public Law 874, 81st Congress) (as such Act was in effect on January 1, 1958), referred to in subsec. (b)(1), probably mean sections 204 and 310 of act Sept. 23, 1950, ch. 995, which were classified to sections 274 and 300, respectively, of this title prior to the general amendment of that Act by Pub. L. 85–620, Aug. 12, 1958, 72 Stat. 548. The act Sept. 30, 1950, did not contain a section 204 or 310 on Jan. 1, 1958.
+Amendments 2015—Subsec. (a). Pub. L. 114–95, § 7008, substituted “section 7714(e) of this title” for “section 7714(f) of this title”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2015 Amendment Amendment by Pub. L. 114–95 effective Dec. 10, 2015, and effective with respect to appropriations for use under this subchapter beginning fiscal year 2017, except as otherwise provided in such amendment, see section 5 of Pub. L. 114–95, set out as a note under section 6301 of this title.

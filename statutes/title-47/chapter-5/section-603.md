@@ -1,13 +1,18 @@
 ---
-title: "Section 603 - Repealed. Pub. L. 103–414, title III, § 304(a)(13) , Oct. 25, 1994 , 108 Stat. 4297"
+title: "Section 603 - Repealed. Pub. L. 103–414, title III, § 304(a)(13), Oct. 25, 1994, 108 Stat. 4297"
 usc_title: 47
 usc_section: "603"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 603"
-generated_at: "2026-11-23T21:26:36.045Z"
+generated_at: "2026-11-29T16:08:27.681Z"
 status: "repealed"
 ---
 
-# §§ 602, 603. Repealed. Pub. L. 103–414, title III, § 304(a)(13) , Oct. 25, 1994 , 108 Stat. 4297
+# §§ 602, 603. Repealed. Pub. L. 103–414, title III, § 304(a)(13), Oct. 25, 1994, 108 Stat. 4297
 
+
+## Notes
+
+Section 602, acts June 19, 1934, ch. 652, title VII, § 702(a), (b), formerly title VI, § 602(a), (b), 48 Stat. 1102; May 20, 1937, ch. 229, § 15, 50 Stat. 197; Mar. 18, 1940, ch. 66, 54 Stat. 54; renumbered title VII, § 702(a), (b), Oct. 30, 1984, Pub. L. 98–549, § 6(a), 98 Stat. 2804, repealed certain prior provisions relating to communications and directed Commission to study and report, not later than Jan. 1, 1941, on radio requirements necessary for ships navigating Great Lakes and inland waters of the United States.
+Section 603, act June 19, 1934, ch. 652, title VII, § 703, formerly title VI, § 603, 48 Stat. 1102; renumbered title VII, § 703, Oct. 30, 1984, Pub. L. 98–549, § 6(a), 98 Stat. 2804, related to transfers from Federal Radio Commission, Interstate Commerce Commission, and Postmaster General.

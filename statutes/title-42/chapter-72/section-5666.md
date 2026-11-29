@@ -3,11 +3,16 @@ title: "Section 5666 - Transferred"
 usc_title: 42
 usc_section: "5666"
 chapter: 72
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5666"
-generated_at: "2026-11-23T21:26:32.818Z"
+generated_at: "2026-11-29T16:08:23.288Z"
 status: "transferred"
 ---
 
 # § 5666. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 5666 was editorially reclassified as section 11172 of Title 34, Crime Control and Law Enforcement.

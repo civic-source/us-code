@@ -3,9 +3,9 @@ title: "Section 20304 - Assumption of risk by employees"
 usc_title: 49
 usc_section: "20304"
 chapter: 203
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 20304"
-generated_at: "2026-11-23T21:26:40.713Z"
+generated_at: "2026-11-29T16:08:30.951Z"
 status: "active"
 ---
 
@@ -16,8 +16,8 @@ An employee of a railroad carrier injured by a vehicle or train used in violatio
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 20304 | 45:7. | Mar. 2, 1893, ch. 196, § 8 , 27 Stat. 532 ; June 22, 1988 , Pub. L. 100–342, § 13(1)(H) , 102 Stat. 631 . |
-|  | 45:8 (words before 16th comma). | Mar. 2, 1903, ch. 976, § 1 (words before 23d comma), 32 Stat. 943 ; June 22, 1988 , Pub. L. 100–342, § 13(2)(A) , 102 Stat. 631 . |
+| 20304 | 45:7. | Mar. 2, 1893, ch. 196, § 8, 27 Stat. 532; June 22, 1988, Pub. L. 100–342, § 13(1)(H), 102 Stat. 631. |
+|  | 45:8 (words before 16th comma). | Mar. 2, 1903, ch. 976, § 1 (words before 23d comma), 32 Stat. 943; June 22, 1988, Pub. L. 100–342, § 13(2)(A), 102 Stat. 631. |
 
 
 Historical and Revision Notes
@@ -47,3 +47,7 @@ Pub. L. 100–342, § 13(2)(A)
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(e)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 883](https://www.govinfo.gov/link/statute/108/883).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 20304 45:7. Mar. 2, 1893, ch. 196, § 8, 27 Stat. 532; June 22, 1988, Pub. L. 100–342, § 13(1)(H), 102 Stat. 631. 45:8 (words before 16th comma). Mar. 2, 1903, ch. 976, § 1 (words before 23d comma), 32 Stat. 943; June 22, 1988, Pub. L. 100–342, § 13(2)(A), 102 Stat. 631. The words “after learning of the violation” are substituted for “after the unlawful use of such locomotive, car, or train had been brought to his knowledge” in 45:7 for clarity.

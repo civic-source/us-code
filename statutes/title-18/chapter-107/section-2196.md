@@ -3,9 +3,9 @@ title: "Section 2196 - Drunkenness or neglect of duty by seamen"
 usc_title: 18
 usc_section: "2196"
 chapter: 107
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 2196"
-generated_at: "2026-11-23T21:25:44.117Z"
+generated_at: "2026-11-29T16:07:41.234Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Whoever, being a master, officer, radio operator, seaman, apprentice or other pe
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 801](https://www.govinfo.gov/link/statute/62/801).)*
+
+## Notes
+
+Historical and Revision Notes Based on section 704 of title 46, U.S.C., 1940 ed., Shipping (R.S. § 4602). Words “officer, radio operator,” and “or other person employed on” were inserted at beginning of section to insure clarity and scope of section. Section 701 of title 46, U.S.C., 1940 ed., Shipping, is very similar to this section as revised, and has been applied to mates [Morris v. Cornell, D.C. Mass. 1843, Fed. Cas. No. 9,829; Gladding v. Constant, D.C. Mass. 1844, Fed. Cas. No. 5,468; Foye v. Dabney, D.C. Mass. 1853, Fed. Cas. No. 5,022; Foye v. Lickie, D.C. Mass. 1853, Fed. Cas. No. 5,023; The Sylvia De Grasse, D.C.N.Y. 1843, Fed. Cas. No. 12,676; The Sadie C. Sumner, D.C. Mass. 1905, 142 F. 611], as well as engineers, assistant engineers and cooks. (See notes of decisions under section 701, of title 46, U.S.C., Shipping.) Words “be guilty of a misdemeanor” were omitted as unnecessary in view of general definition of “misdemeanor” in section 1 of this title. Minor changes were made in phraseology including substitution of “one year” for “twelve months” at end of section.

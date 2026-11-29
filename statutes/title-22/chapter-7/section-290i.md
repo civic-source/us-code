@@ -3,9 +3,9 @@ title: "Section 290i - Acceptance of membership"
 usc_title: 22
 usc_section: "290i"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 290i"
-generated_at: "2026-11-23T21:25:58.376Z"
+generated_at: "2026-11-29T16:07:53.279Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The President is hereby authorized to accept membership for the United States in
 ## Source Credit
 
 *([Pub. L. 97–35, title XIII, § 1332](https://www.govinfo.gov/link/plaw/97/public/35), Aug. 13, 1981, [95 Stat. 741](https://www.govinfo.gov/link/statute/95/741).)*
+
+## Notes
+
+Editorial Notes
+References in Text This subchapter, referred to in text, was in the original “this part”, meaning part 3 of subtitle B of title XIII of Pub. L. 97–35, Aug. 13, 1981, 95 Stat. 741, known as the African Development Bank Act, which enacted this subchapter and amended sections 262d, 262f, and 276c–2 of this title and section 24 of Title 12, Banks and Banking. For complete classification of part 3 to the Code, see Short Title note set out below and Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 97–35, title XIII, § 1372, Aug. 13, 1981, 95 Stat. 746, provided that: “This subtitle [subtitle B (§§ 1311–1372) of title XIII of Pub. L. 97–35, enacting this subchapter and sections 262g–1 to 262g–3, 283z–2, 284o, 285w, and 286e–1h of this title, amending sections 262d, 262f, 262g, 276c–2, 283w, 283z–1, 285s, 285t, 285u, 286e–1f, and 286u of this title and section 24 of Title 12, Banks and Banking, repealing section 286e–10 of this title, and enacting provisions set out as notes under sections 262c, 262g–2, and 290i of this title] shall take effect upon its enactment [Aug. 13, 1981], except that funds authorized to be appropriated by any provision contained in part 1 [enacting section 286e–1h of this title and amending section 286e–1f of this title] or part 4 [enacting sections 283z–2 and 285w of this title and amending sections 283w, 283z–1, 285s, 285t, and 285u of this title] shall not be available for use or obligation prior to October 1, 1981.”
+Short Title Pub. L. 97–35, title XIII, § 1331, Aug. 13, 1981, 95 Stat. 741, provided that: “This part [part 3 (§§ 1331–1342) of subtitle B of title XIII of Pub. L. 97–35, enacting this subchapter and amending sections 262d, 262f, and 276c–2 of this title and section 24 of Title 12, Banks and Banking] may be cited as the ‘African Development Bank Act’.”

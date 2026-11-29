@@ -3,9 +3,9 @@ title: "Section 51316 - Temporary appointments to the Academy"
 usc_title: 46
 usc_section: "51316"
 chapter: 513
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 51316"
-generated_at: "2026-11-23T21:26:37.232Z"
+generated_at: "2026-11-29T16:08:27.108Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Notwithstanding any other provision of law, the Maritime Administrator may appoi
 ## Source Credit
 
 *(Added [Pub. L. 110–417, div. C, title XXXV, § 3506(h)(1)](https://www.govinfo.gov/link/plaw/110/public/417), Oct. 14, 2008, [122 Stat. 4765](https://www.govinfo.gov/link/statute/122/4765).)*
+
+## Notes
+
+Editorial Notes
+References in Text The General Schedule, referred to in text, is set out under section 5332 of Title 5, Government Organization and Employees.

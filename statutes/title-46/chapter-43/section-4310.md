@@ -3,9 +3,9 @@ title: "Section 4310 - Repair and replacement of defects"
 usc_title: 46
 usc_section: "4310"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 4310"
-generated_at: "2026-11-23T21:26:37.063Z"
+generated_at: "2026-11-29T16:08:26.969Z"
 status: "active"
 ---
 
@@ -38,3 +38,9 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 532](https://www.govinfo.gov/link/statute/97/532); [Pub. L. 107–295, title IV, § 433](https://www.govinfo.gov/link/plaw/107/public/295), Nov. 25, 2002, [116 Stat. 2129](https://www.govinfo.gov/link/statute/116/2129); [Pub. L. 115–282, title VI, § 601(c)(4)(B)(ii)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4290](https://www.govinfo.gov/link/statute/132/4290).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 4310 46:1464 Section 4310 imposes certain requirements on a recreational vessel and associated equipment manufacturer to provide notification of a defect or the failure of compliance after a manufacturer discovers the defect or failure. This section spells out the procedure for notification and who shall be notified. It assures the public of notification while protecting the manufacturer from the potential of damaging and inaccurate disclosures.
+Editorial Notes
+Amendments 2018—Subsec. (f). Pub. L. 115–282 substituted “Advisory Committee” for “Advisory Council”. 2002—Subsec. (c)(1)(A) to (C). Pub. L. 107–295, § 433(2), inserted “by first class mail or” before “by certified mail”. Subsec. (c)(2)(A), (B). Pub. L. 107–295, § 433(1), substituted “10” for “5”.

@@ -3,32 +3,31 @@ title: "Section 14905 - Officer considered for removal: retirement or discharge"
 usc_title: 10
 usc_section: "14905"
 chapter: 1411
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 14905"
-generated_at: "2026-11-23T21:25:33.069Z"
+generated_at: "2026-11-29T16:07:31.901Z"
 status: "active"
 ---
 
 # § 14905. Officer considered for removal: retirement or discharge
 
-- **(a)** At any time during proceedings under this chapter with respect to the removal of an officer from an active status, the Secretary of the military department concerned may grant a request by the officer—
+- **(a)** Voluntary Retirement or Discharge.— At any time during proceedings under this chapter with respect to the removal of an officer from an active status, the Secretary of the military department concerned may grant a request by the officer—
   - **(1)** for voluntary retirement, if the officer is qualified for retirement;
   - **(2)** for transfer to the Retired Reserve if the officer has completed the years of service required for eligibility for retired pay under chapter 1223 of this title and is otherwise eligible for transfer to the Retired Reserve; or
   - **(3)** for discharge in accordance with subsection (b)(3).
-- **(b)** An officer removed from an active status under section 14903 of this title shall—
+- **(b)** Required Retirement or Discharge.— An officer removed from an active status under section 14903 of this title shall—
   - **(1)** if eligible for voluntary retirement under any provision of law on the date of such removal, be retired in the grade and with the retired pay for which he would be eligible if retired under that provision;
   - **(2)** if eligible for transfer to the Retired Reserve and has completed the years of service required for retired pay under chapter 1223 of this title, be transferred to the Retired Reserve; and
   - **(3)** if ineligible for retirement or transfer to the Retired Reserve under paragraph (1) or (2) on the date of such removal—
-    - **(A)** be honorably discharged in the grade then held, in the case of an officer whose case was brought under subsection (a) of section 14902 of this title ; or
-    - **(B)** be discharged in the grade then held, in the case of an officer whose case was brought under subsection (b) of section 14902 of this title .
-- **(c)** An officer who is discharged under subsection (b)(3) is entitled, if eligible therefor, to separation pay under section 1174(c) of this title .
-
-Voluntary Retirement or Discharge
-
-Required Retirement or Discharge
-
-Separation Pay
+    - **(A)** be honorably discharged in the grade then held, in the case of an officer whose case was brought under subsection (a) of section 14902 of this title; or
+    - **(B)** be discharged in the grade then held, in the case of an officer whose case was brought under subsection (b) of section 14902 of this title.
+- **(c)** Separation Pay.— An officer who is discharged under subsection (b)(3) is entitled, if eligible therefor, to separation pay under section 1174(c) of this title.
 
 ## Source Credit
 
 *(Added [Pub. L. 103–337, div. A, title XVI, § 1611](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2959](https://www.govinfo.gov/link/statute/108/2959).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1996, see section 1691(b)(1) of Pub. L. 103–337, set out as a note under section 10001 of this title.

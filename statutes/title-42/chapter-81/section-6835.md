@@ -3,19 +3,24 @@ title: "Section 6835 - Federal compliance"
 usc_title: 42
 usc_section: "6835"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6835"
-generated_at: "2026-11-23T21:26:32.981Z"
+generated_at: "2026-11-29T16:08:23.393Z"
 status: "active"
 ---
 
 # § 6835. Federal compliance
 
-- **(a)**
-  - **(1)** The head of each Federal agency shall adopt procedures necessary to assure that new Federal buildings meet or exceed the Federal building energy standards established under section 6834 of this title .
+- **(a)** Procedures
+  - **(1)** The head of each Federal agency shall adopt procedures necessary to assure that new Federal buildings meet or exceed the Federal building energy standards established under section 6834 of this title.
   - **(2)** The Federal building energy standards established under section 6834 of this title shall apply to new buildings under the jurisdiction of the Architect of the Capitol. The Architect shall adopt procedures necessary to assure that such buildings meet or exceed such standards.
-- **(b)** The head of a Federal agency may expend Federal funds for the construction of a new Federal building only if the building meets or exceeds the appropriate Federal building energy standards established under section 6834 of this title .
+- **(b)** Construction of new buildings The head of a Federal agency may expend Federal funds for the construction of a new Federal building only if the building meets or exceeds the appropriate Federal building energy standards established under section 6834 of this title.
 
 ## Source Credit
 
 *([Pub. L. 94–385, title III, § 306](https://www.govinfo.gov/link/plaw/94/public/385), as added [Pub. L. 102–486, title I, § 101(a)(2)](https://www.govinfo.gov/link/plaw/102/public/486), Oct. 24, 1992, [106 Stat. 2785](https://www.govinfo.gov/link/statute/106/2785).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 6835, Pub. L. 94–385, title III, § 306, Aug. 14, 1976, 90 Stat. 1148; Pub. L. 96–399, title III, § 326(d), Oct. 8, 1980, 94 Stat. 1650; Pub. L. 97–35, title X, § 1041(d), Aug. 13, 1981, 95 Stat. 621, related to compliance with final performance standards by Federal agencies, prior to repeal by Pub. L. 102–486, title I, § 101(a)(2), Oct. 24, 1992, 106 Stat. 2783.

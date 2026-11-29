@@ -3,9 +3,9 @@ title: "Section 2604 - United Seamen’s Service: cooperation and assistance"
 usc_title: 10
 usc_section: "2604"
 chapter: 155
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2604"
-generated_at: "2026-11-23T21:25:32.635Z"
+generated_at: "2026-11-29T16:07:31.130Z"
 status: "active"
 ---
 
@@ -24,3 +24,9 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 91–603, § 3(1)](https://www.govinfo.gov/link/plaw/91/public/603), Dec. 31, 1970, [84 Stat. 1674](https://www.govinfo.gov/link/statute/84/1674).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 91–603, § 1, Dec. 31, 1970, 84 Stat. 1674, provided: “That this Act [enacting this section, amending sections 1151, 1152, 1171, and 1223 of Title 46, Appendix, Shipping, and enacting provisions set out as a note under this section] may be cited as the ‘Seamen’s Service Act’.”
+Congressional Declaration of Purpose Pub. L. 91–603, § 2, Dec. 31, 1970, 84 Stat. 1674, provided that: “It is the purpose of this Act [enacting this section and amending sections 1151, 1152, 1171 and 1223 of Title 46, Appendix, Shipping], by authorizing appropriate departments and agencies of the United States Government to cooperate with the United Seamen’s Service (a nonprofit, charitable organization incorporated under the laws of the State of New York) in the establishment and operation of facilities for United States merchant seamen in foreign areas, to promote the welfare of such seamen, essential to the overall interests of shipment of United States goods and supplies to such areas.”

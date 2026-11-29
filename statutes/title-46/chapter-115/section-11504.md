@@ -3,9 +3,9 @@ title: "Section 11504 - Enforcement of forfeitures"
 usc_title: 46
 usc_section: "11504"
 chapter: 115
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 11504"
-generated_at: "2026-11-23T21:26:37.126Z"
+generated_at: "2026-11-29T16:08:27.020Z"
 status: "active"
 ---
 
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 584](https://www.govinfo.gov/link/statute/97/584).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 11504 46:705 Section 11504 provides that when a seaman has committed a criminal offense, a forfeiture may be enforced through civil proceedings.

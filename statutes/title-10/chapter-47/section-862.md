@@ -3,9 +3,9 @@ title: "Section 862 - Art. 62. Appeal by the United States"
 usc_title: 10
 usc_section: "862"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 862"
-generated_at: "2026-11-23T21:25:32.341Z"
+generated_at: "2026-11-29T16:07:30.499Z"
 status: "active"
 ---
 
@@ -31,7 +31,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 862(a) 862(b) | 50:649(a). 50:649(b). | May 5, 1950, ch. 169, § 1 (Art. 62), 64 Stat. 127 . |
+| 862(a) 862(b) | 50:649(a). 50:649(b). | May 5, 1950, ch. 169, § 1 (Art. 62), 64 Stat. 127. |
 
 
 Historical and Revision Notes
@@ -47,3 +47,13 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 58; [Pub. L. 98–209, § 5(c)(1)](https://www.govinfo.gov/link/plaw/98/public/209), Dec. 6, 1983, [97 Stat. 1398](https://www.govinfo.gov/link/statute/97/1398); [Pub. L. 103–337, div. A, title IX, § 924(c)(2)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2831](https://www.govinfo.gov/link/statute/108/2831); [Pub. L. 104–106, div. A, title XI, § 1141(a)](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 466](https://www.govinfo.gov/link/statute/110/466); [Pub. L. 114–328, div. E, title LIX, § 5326](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2928](https://www.govinfo.gov/link/statute/130/2928); [Pub. L. 115–91, div. A, title V, § 531(h)](https://www.govinfo.gov/link/plaw/115/public/91), Dec. 12, 2017, [131 Stat. 1385](https://www.govinfo.gov/link/statute/131/1385).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 862(a) 862(b) 50:649(a). 50:649(b). May 5, 1950, ch. 169, § 1 (Art. 62), 64 Stat. 127.
+Editorial Notes
+Amendments 2017—Subsec. (b). Pub. L. 115–91 struck out “, notwithstanding section 866(c) of this title (article 66(c))” after “matters of law”. 2016—Subsec. (a)(1). Pub. L. 114–328, § 5326(1)(A), in introductory provisions, substituted “general or special court-martial, or in a pretrial proceeding under section 830a of this title (article 30a), the United States may appeal the following:” for “court-martial in which a military judge presides and in which a punitive discharge may be adjudged, the United States may appeal the following (other than an order or ruling that is, or that amounts to, a finding of not guilty with respect to the charge or specification):”. Subsec. (a)(1)(G). Pub. L. 114–328, § 5326(1)(B), added subpar. (G). Subsec. (a)(2). Pub. L. 114–328, § 5326(2), designated existing provisions as subpar. (A) and added subpar. (B). Subsecs. (d), (e). Pub. L. 114–328, § 5326(3), added subsecs. (d) and (e). 1996—Subsec. (a)(1). Pub. L. 104–106 amended par. (1) generally. Prior to amendment, par. (1) read as follows: “In a trial by court-martial in which a military judge presides and in which a punitive discharge may be adjudged, the United States may appeal an order or ruling of the military judge which terminates the proceedings with respect to a charge or specification or which excludes evidence that is substantial proof of a fact material in the proceeding. However, the United States may not appeal an order or ruling that is, or that amounts to, a finding of not guilty with respect to the charge or specification.” 1994—Subsec. (b). Pub. L. 103–337 substituted “Court of Criminal Appeals” for “Court of Military Review” in two places. 1983—Pub. L. 98–209 amended section generally, substituting “Appeal by the United States” for “Reconsideration and revision” as section catchline, and, in text, substituting provisions relating to appeals by the United States for provisions relating to the convening authority returning the record to the court for reconsideration and appropriate action.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2017 Amendment Amendment by Pub. L. 115–91 effective immediately after the amendments made by div. E (§§ 5001–5542) of Pub. L. 114–328 take effect as provided for in section 5542 of that Act (10 U.S.C. 801 note), see section 531(p) of Pub. L. 115–91, set out as a note under section 801 of this title.
+Effective Date of 2016 Amendment Amendment by Pub. L. 114–328 effective on Jan. 1, 2019, as designated by the President, with implementing regulations and provisions relating to applicability to various situations, see section 5542 of Pub. L. 114–328 and Ex. Ord. No. 13825, set out as notes under section 801 of this title.
+Effective Date of 1983 Amendment Amendment by Pub. L. 98–209 effective first day of eighth calendar month beginning after Dec. 6, 1983, but not to apply to any case in which the findings and sentence were adjudged by a court-martial before that date, and the proceedings in any such case to be held in the same manner and with the same effect as if such amendments had not been enacted, see section 12(a)(1), (4) of Pub. L. 98–209, set out as a note under section 801 of this title.

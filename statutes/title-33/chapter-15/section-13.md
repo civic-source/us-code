@@ -1,13 +1,17 @@
 ---
-title: "Section 13 - Repealed. Pub. L. 113–121, title I, § 1014(c)(3) , June 10, 2014 , 128 Stat. 1222"
+title: "Section 13 - Repealed. Pub. L. 113–121, title I, § 1014(c)(3), June 10, 2014, 128 Stat. 1222"
 usc_title: 33
 usc_section: "13"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 13"
-generated_at: "2026-11-23T21:26:11.328Z"
+generated_at: "2026-11-29T16:08:06.559Z"
 status: "repealed"
 ---
 
-# § 701b–13. Repealed. Pub. L. 113–121, title I, § 1014(c)(3) , June 10, 2014 , 128 Stat. 1222
+# § 701b–13. Repealed. Pub. L. 113–121, title I, § 1014(c)(3), June 10, 2014, 128 Stat. 1222
 
+
+## Notes
+
+Section, Pub. L. 104–303, title II, § 211, Oct. 12, 1996, 110 Stat. 3681; Pub. L. 106–53, title II, § 223, Aug. 17, 1999, 113 Stat. 296; Pub. L. 106–60, title VI, § 606, Sept. 29, 1999, 113 Stat. 501; Pub. L. 110–114, title V, § 5157, Nov. 8, 2007, 121 Stat. 1257, related to construction of flood control projects by non-Federal interests.

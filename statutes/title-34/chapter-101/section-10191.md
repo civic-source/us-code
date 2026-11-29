@@ -3,17 +3,17 @@ title: "Section 10191 - Crime prevention campaign grant"
 usc_title: 34
 usc_section: "10191"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 10191"
-generated_at: "2026-11-23T21:26:09.626Z"
+generated_at: "2026-11-29T16:08:05.590Z"
 status: "active"
 ---
 
 # § 10191. Crime prevention campaign grant
 
-- **(a)** The Attorney General may provide a grant to a national private, nonprofit organization that has expertise in promoting crime prevention through public outreach and media campaigns in coordination with law enforcement agencies and other local government officials, and representatives of community public interest organizations, including schools and youth-serving organizations, faith-based, and victims’ organizations and employers.
-- **(b)** To request a grant under this section, an organization described in subsection (a) shall submit an application to the Attorney General in such form and containing such information as the Attorney General may require.
-- **(c)** An organization that receives a grant under this section shall—
+- **(a)** Grant authorization The Attorney General may provide a grant to a national private, nonprofit organization that has expertise in promoting crime prevention through public outreach and media campaigns in coordination with law enforcement agencies and other local government officials, and representatives of community public interest organizations, including schools and youth-serving organizations, faith-based, and victims’ organizations and employers.
+- **(b)** Application To request a grant under this section, an organization described in subsection (a) shall submit an application to the Attorney General in such form and containing such information as the Attorney General may require.
+- **(c)** Use of funds An organization that receives a grant under this section shall—
   - **(1)** create and promote national public communications campaigns;
   - **(2)** develop and distribute publications and other educational materials that promote crime prevention;
   - **(3)** design and maintain web sites and related web-based materials and tools;
@@ -24,7 +24,7 @@ status: "active"
   - **(8)** operate McGruff-related programs, including McGruff Club;
   - **(9)** operate the Teens, Crime, and Community Program; and
   - **(10)** evaluate crime prevention programs and trends.
-- **(d)** There are authorized to be appropriated to carry out this section—
+- **(d)** Authorization of appropriations There are authorized to be appropriated to carry out this section—
   - **(1)** for fiscal year 2007, $7,000,000;
   - **(2)** for fiscal year 2008, $8,000,000;
   - **(3)** for fiscal year 2009, $9,000,000; and
@@ -33,3 +33,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 90–351, title I, § 519](https://www.govinfo.gov/link/plaw/90/public/351), as added [Pub. L. 109–248, title VI, § 626](https://www.govinfo.gov/link/plaw/109/public/248), July 27, 2006, [120 Stat. 636](https://www.govinfo.gov/link/statute/120/636).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 3765 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Prior Provisions A prior section 519 of Pub. L. 90–351, title I, June 19, 1968, 82 Stat. 208; Pub. L. 91–644, title I, § 7(7), Jan. 2, 1971, 84 Stat. 1888; Pub. L. 93–83, § 2, Aug. 6, 1973, 87 Stat. 214; Pub. L. 94–273, § 5(5), Apr. 21, 1976, 90 Stat. 377; Pub. L. 94–503, title I, § 125, Oct. 15, 1976, 90 Stat. 2422; Pub. L. 95–115, § 9(a), Oct. 3, 1977, 91 Stat. 1060, related to annual reports to President and Congress, prior to the general amendment of title I of Pub. L. 90–351 by Pub. L. 96–157.

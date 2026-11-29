@@ -3,9 +3,9 @@ title: "Section 3923 - Restriction on use of eminent domain in acquisitions"
 usc_title: 16
 usc_section: "3923"
 chapter: 59
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 3923"
-generated_at: "2026-11-23T21:25:52.006Z"
+generated_at: "2026-11-29T16:07:47.410Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The powers of condemnation or eminent domain shall not be used in the acquisitio
 ## Source Credit
 
 *([Pub. L. 99–645, title III, § 305](https://www.govinfo.gov/link/plaw/99/public/645), Nov. 10, 1986, [100 Stat. 3588](https://www.govinfo.gov/link/statute/100/3588).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 99–645, Nov. 10, 1986, 100 Stat. 3582, known as the Emergency Wetlands Resources Act of 1986. For complete classification of this Act to the Code, see Short Title note set out under section 3901 of this title and Tables.

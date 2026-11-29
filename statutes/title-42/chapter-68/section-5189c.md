@@ -3,9 +3,9 @@ title: "Section 5189c - Transportation assistance to individuals and households"
 usc_title: 42
 usc_section: "5189c"
 chapter: 68
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5189c"
-generated_at: "2026-11-23T21:26:32.765Z"
+generated_at: "2026-11-29T16:08:23.232Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The President may provide transportation assistance to relocate individuals disp
 ## Source Credit
 
 *([Pub. L. 93–288, title IV, § 425](https://www.govinfo.gov/link/plaw/93/public/288), as added [Pub. L. 109–295, title VI, § 689f](https://www.govinfo.gov/link/plaw/109/public/295), Oct. 4, 2006, [120 Stat. 1452](https://www.govinfo.gov/link/statute/120/1452).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 93–288, May 22, 1974, 88 Stat. 143. For complete classification of this Act to the Code, see Short Title note set out under section 5121 of this title and Tables.
+Codification Another section 425 of Pub. L. 93–288 was renumbered section 427 and is classified to section 5189e of this title.

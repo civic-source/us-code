@@ -1,13 +1,17 @@
 ---
-title: "Section 381 - Repealed. Pub. L. 104–208, div. A, title I, § 101(e) [title VII, § 708(a)] , Sept. 30, 1996 , 110 Stat. 3009–233 , 3009–312"
+title: "Section 381 - Repealed. Pub. L. 104–208, div. A, title I, § 101(e) [title VII, § 708(a)], Sept. 30, 1996, 110 Stat. 3009–233, 3009–312"
 usc_title: 20
 usc_section: "381"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 381"
-generated_at: "2026-11-23T21:25:46.961Z"
+generated_at: "2026-11-29T16:07:44.193Z"
 status: "repealed"
 ---
 
-# § 381. Repealed. Pub. L. 104–208, div. A, title I, § 101(e) [title VII, § 708(a)] , Sept. 30, 1996 , 110 Stat. 3009–233 , 3009–312
+# § 381. Repealed. Pub. L. 104–208, div. A, title I, § 101(e) [title VII, § 708(a)], Sept. 30, 1996, 110 Stat. 3009–233, 3009–312
 
+
+## Notes
+
+Section, act June 19, 1956, ch. 407, title VII, § 701, as added Mar. 15, 1990, Pub. L. 101–254, § 22(a), 104 Stat. 107, authorized Secretary to carry out program for purpose of evaluating and assessing programs authorized under this chapter.

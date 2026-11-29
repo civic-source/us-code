@@ -1,13 +1,18 @@
 ---
-title: "Section 1927 - Repealed. Pub. L. 87–195 , pt. III, § 642(a)(2), Sept. 4, 1961 , 75 Stat. 460"
+title: "Section 1927 - Repealed. Pub. L. 87–195, pt. III, § 642(a)(2), Sept. 4, 1961, 75 Stat. 460"
 usc_title: 22
 usc_section: "1927"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1927"
-generated_at: "2026-11-23T21:25:58.416Z"
+generated_at: "2026-11-29T16:07:53.356Z"
 status: "repealed"
 ---
 
-# §§ 1926, 1927. Repealed. Pub. L. 87–195 , pt. III, § 642(a)(2), Sept. 4, 1961 , 75 Stat. 460
+# §§ 1926, 1927. Repealed. Pub. L. 87–195, pt. III, § 642(a)(2), Sept. 4, 1961, 75 Stat. 460
 
+
+## Notes
+
+Section 1926, acts Aug. 26, 1954, ch. 937, ch. II, § 406, 68 Stat. 844; July 8, 1955, ch. 301, § 8(e), 69 Stat. 286; July 18, 1956, ch. 627, § 8(e), 70 Stat. 558; Aug. 14, 1957, Pub. L. 85–141, § 8(f), 71 Stat. 361; June 30, 1958, Pub. L. 85–477, ch. II, § 205(e), 72 Stat. 266; July 24, 1959, Pub. L. 86–108, ch. II, § 205(f), 73 Stat. 250; May 14, 1960, Pub. L. 86–472, ch. II, § 204(g), 74 Stat. 137, authorized appropriations for United Nations Children’s Fund.
+Section 1927, acts Aug. 26, 1954, ch. 937, ch. II, § 407, 68 Stat. 844; July 8, 1955, ch. 301, § 8(f), 69 Stat. 286; July 18, 1956, ch. 627, § 8(f), 70 Stat. 558; Aug. 14, 1957, Pub. L. 85–141, § 8(g), 71 Stat. 361; June 30, 1958, Pub. L. 85–477, ch. II, § 205(f), 72 Stat. 266; July 24, 1959, Pub. L. 86–108, ch. II, § 205(g), 73 Stat. 250; May 14, 1960, Pub. L. 86–472, ch. II, § 204(h), 74 Stat. 137, authorized appropriations for contributions to Palestine refugees in Near East. See section 2221 of this title.

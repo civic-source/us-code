@@ -3,16 +3,16 @@ title: "Section 9903 - Consolidated report on unified investment climate stateme
 usc_title: 22
 usc_section: "9903"
 chapter: 106
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 9903"
-generated_at: "2026-11-23T21:25:58.791Z"
+generated_at: "2026-11-29T16:07:54.018Z"
 status: "active"
 ---
 
 # § 9903. Consolidated report on unified investment climate statement and country commercial guide
 
-- **(a)** The Secretary of State and the Secretary of Commerce shall jointly produce and make publicly available on a United States Government internet website an annual country- and region-specific report regarding commercial relations with foreign countries and regions and safeguarding United States economic and business interests abroad, including with regard to United States exports and investments, including by small- and medium-size enterprises.
-- **(b)** Each report required under subsection (a) shall include the following with respect to each country or region covered by each such report:
+- **(a)** In general The Secretary of State and the Secretary of Commerce shall jointly produce and make publicly available on a United States Government internet website an annual country- and region-specific report regarding commercial relations with foreign countries and regions and safeguarding United States economic and business interests abroad, including with regard to United States exports and investments, including by small- and medium-size enterprises.
+- **(b)** Matters to be included Each report required under subsection (a) shall include the following with respect to each country or region covered by each such report:
   - **(1)** Information about doing business in each country or region.
   - **(2)** Background information about each country’s or region’s political environment.
   - **(3)** Information about selling United States products and services in each country or region.
@@ -37,7 +37,7 @@ status: "active"
   - **(9)** Information about services and personnel of the diplomatic mission of the United States available to United States businesses to support their activities in each country or region.
   - **(10)** Any significant trade or commercial agreement that exists between the United States and each country or region.
   - **(11)** A point of contact at the diplomatic or consular mission of the United States in each country or region for United States businesses.
-- **(c)** Nothing in this section may be construed to require the duplication of existing reports.
+- **(c)** Rule of construction Nothing in this section may be construed to require the duplication of existing reports.
 
 ## Source Credit
 

@@ -3,9 +3,9 @@ title: "Section 485a - Definitions"
 usc_title: 43
 usc_section: "485a"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 485a"
-generated_at: "2026-11-23T21:26:19.783Z"
+generated_at: "2026-11-29T16:08:13.694Z"
 status: "active"
 ---
 
@@ -13,7 +13,7 @@ status: "active"
 
 As used in this subchapter—
 
-- **(a)** The term “Federal reclamation laws” shall mean the Act of June 17, 1902 ( 32 Stat. 388 ), and all Acts amendatory thereof or supplementary thereto.
+- **(a)** The term “Federal reclamation laws” shall mean the Act of June 17, 1902 (32 Stat. 388), and all Acts amendatory thereof or supplementary thereto.
 - **(b)** The term “Secretary” shall mean the Secretary of the Interior.
 - **(c)** The term “project” shall mean any reclamation or irrigation project, including incidental features thereof, authorized by the Federal reclamation laws, or constructed by the United States pursuant to said laws, or in connection with which there is a repayment contract executed by the United States, pursuant to said laws, or any project constructed or operated and maintained by the Secretary through the Bureau of Reclamation for the reclamation of arid lands or other purposes.
 - **(d)** The term “construction charges” shall mean the amounts of principal obligations payable to the United States under water-right applications, repayment contracts, orders of the Secretary, or other forms of obligation entered into pursuant to the Federal reclamation laws, excepting amounts payable for water rental or power charges, operation and maintenance and other yearly service charges, and excepting also any other operation and maintenance, interest, or other charges which are not covered into the principal sums of the construction accounts of the Bureau of Reclamation.
@@ -27,3 +27,9 @@ As used in this subchapter—
 ## Source Credit
 
 *(Aug. 4, 1939, ch. 418, § 2, [53 Stat. 1187](https://www.govinfo.gov/link/statute/53/1187); [Pub. L. 85–611, § 3](https://www.govinfo.gov/link/plaw/85/public/611), Aug. 8, 1958, [72 Stat. 543](https://www.govinfo.gov/link/statute/72/543).)*
+
+## Notes
+
+Editorial Notes
+References in Text This subchapter, referred to in text, was in the original “this Act”, meaning act Aug. 4, 1939, ch. 418, 53 Stat. 1187, known as the Reclamation Project Act of 1939, which enacted this subchapter, sections 375a, 380a, and 387 to 389 of this title and section 16d of former Title 41, Public Contracts, and enacted provision set out as a note under section 485j of this title. For complete classification of this Act to the Code, see section 485k of this title and Tables. Act of June 17, 1902, referred to in subsec. (a), is popularly known as the Reclamation Act, which is classified generally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 371 of this title and Tables.
+Amendments 1958—Subsecs. (h) to (k). Pub. L. 85–611 repealed subsec. (h) which defined “annual returns” and “normal returns”, and redesignated subsecs. (i) to (k) as (h) to (j), respectively.

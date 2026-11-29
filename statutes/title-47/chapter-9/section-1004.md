@@ -3,9 +3,9 @@ title: "Section 1004 - Systems security and integrity"
 usc_title: 47
 usc_section: "1004"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 1004"
-generated_at: "2026-11-23T21:26:36.084Z"
+generated_at: "2026-11-29T16:08:27.711Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ A telecommunications carrier shall ensure that any interception of communication
 ## Source Credit
 
 *([Pub. L. 103–414, title I, § 105](https://www.govinfo.gov/link/plaw/103/public/414), Oct. 25, 1994, [108 Stat. 4283](https://www.govinfo.gov/link/statute/108/4283).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the date that is 4 years after Oct. 25, 1994, see section 111(b) of Pub. L. 103–414, set out as a note under section 1001 of this title.

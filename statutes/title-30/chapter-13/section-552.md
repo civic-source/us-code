@@ -3,9 +3,9 @@ title: "Section 552 - Definitions"
 usc_title: 30
 usc_section: "552"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 552"
-generated_at: "2026-11-23T21:26:00.384Z"
+generated_at: "2026-11-29T16:07:55.814Z"
 status: "active"
 ---
 

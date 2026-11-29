@@ -3,11 +3,16 @@ title: "Section 788g - Omitted"
 usc_title: 25
 usc_section: "788g"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 788g"
-generated_at: "2026-11-23T21:25:54.591Z"
+generated_at: "2026-11-29T16:07:50.154Z"
 status: "omitted"
 ---
 
 # § 788g. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 90–506, § 3, Sept. 21, 1968, 82 Stat. 859, which related to distribution of judgment funds to heirs of deceased enrollees, was omitted from the Code as being of special and not general application.

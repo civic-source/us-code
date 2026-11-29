@@ -3,9 +3,9 @@ title: "Section 8413 - Deferred retirement"
 usc_title: 5
 usc_section: "8413"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8413"
-generated_at: "2026-11-23T21:25:23.413Z"
+generated_at: "2026-11-29T16:07:21.564Z"
 status: "active"
 ---
 
@@ -22,3 +22,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 99–335, title I, § 101(a)](https://www.govinfo.gov/link/plaw/99/public/335), June 6, 1986, [100 Stat. 525](https://www.govinfo.gov/link/statute/100/525); amended [Pub. L. 99–556, title I, § 105(b)(1)](https://www.govinfo.gov/link/plaw/99/public/556), Oct. 27, 1986, [100 Stat. 3132](https://www.govinfo.gov/link/statute/100/3132).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1986—Subsec. (b)(1). Pub. L. 99–556 inserted “but before attaining the applicable minimum retirement age under section 8412(h)” in first sentence and substituted “such minimum retirement age” for “the applicable minimum retirement age under section 8412(h)” in second sentence.

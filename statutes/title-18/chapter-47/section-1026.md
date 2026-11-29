@@ -3,9 +3,9 @@ title: "Section 1026 - Compromise, adjustment, or cancellation of farm indebtedn
 usc_title: 18
 usc_section: "1026"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1026"
-generated_at: "2026-11-23T21:25:44.033Z"
+generated_at: "2026-11-29T16:07:41.160Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever knowingly makes any false statement for the purpose of influencing in an
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 755](https://www.govinfo.gov/link/statute/62/755); [Pub. L. 103–322, title XXXIII, § 330016(1)(H)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on section 1150c(a) of title 12, U.S.C., 1940 ed., Banks and Banking (Dec. 20, 1944, ch. 623, § 4(a), 58 Stat. 837). Words “of Agriculture” were inserted after “Secretary” for reasons of identification. Words “upon conviction thereof” were omitted as surplusage, since punishment can not be imposed until after conviction. Other changes were made in phraseology without change of substance.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $1,000”.

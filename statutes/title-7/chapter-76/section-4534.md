@@ -3,15 +3,15 @@ title: "Section 4534 - Required terms of order; agreements under order; records"
 usc_title: 7
 usc_section: "4534"
 chapter: 76
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 4534"
-generated_at: "2026-11-23T21:25:28.348Z"
+generated_at: "2026-11-29T16:07:26.498Z"
 status: "active"
 ---
 
 # § 4534. Required terms of order; agreements under order; records
 
-- **(a)** The dairy products research order issued under section 4533(b) of this title shall—
+- **(a)** Required terms The dairy products research order issued under section 4533(b) of this title shall—
   - **(1)** provide for the establishment and administration, by the Institute, of appropriate scientific research activities designed to facilitate the expansion of markets for dairy products marketed in the United States;
   - **(2)** specify the powers of the board, including the powers to—
     - **(A)** receive and evaluate, or on its own initiative develop and budget for, research plans or projects designed to—
@@ -36,12 +36,12 @@ status: "active"
     - **(F)** account for the receipt and disbursement of all funds entrusted to the board;
   - **(4)** prohibit any monies received under this subchapter by the board to be used in any manner for the purpose of influencing governmental policy or actions, except as provided in paragraph (2)(F); and
   - **(5)** require that each person receiving milk from producers for commercial use and any person marketing milk of that person’s own production directly to consumers maintain and make available for inspection by the Secretary such books and records as may be required by the order and file with the Secretary reports at the time, in the manner, and having the content prescribed by the order.
-- **(b)** Any agreement made under subsection (a)(2)(G) shall provide that—
+- **(b)** Agreements under order Any agreement made under subsection (a)(2)(G) shall provide that—
   - **(1)** the person with whom such agreement is made shall develop and submit to the board a research plan or project together with a budget that shows estimated costs to be incurred to carry out such plan or project;
   - **(2)** such plan or project shall become effective on the approval of the Secretary; and
   - **(3)** such person shall keep accurate records of all of its transactions, account for funds received and expended, make periodic reports to the board of activities conducted to carry out such plan or project, and submit such other reports as the Secretary or the board may require.
-- **(c)**
-  - **(1)** Information, books, and records made available to, and reports filed with, the Secretary under subsection (a)(6) shall be kept confidential by all officers and employees of the Department, except that such information, books, records, and reports as the Secretary deems relevant may be disclosed by such officers and employees in any suit or administrative proceeding that is brought at the request of the Secretary or to which the Secretary or any officer of the United States is a party, and that involves the order issued under section 4533(b) of this title .
+- **(c)** Confidentiality of records; disclosure exceptions; penalty for violation
+  - **(1)** Information, books, and records made available to, and reports filed with, the Secretary under subsection (a)(6) shall be kept confidential by all officers and employees of the Department, except that such information, books, records, and reports as the Secretary deems relevant may be disclosed by such officers and employees in any suit or administrative proceeding that is brought at the request of the Secretary or to which the Secretary or any officer of the United States is a party, and that involves the order issued under section 4533(b) of this title.
   - **(2)** Paragraph (1) shall not be construed to prohibit—
     - **(A)** the issuance of general statements, based on such information, books, records, and reports, of the number of persons subject to the order or of statistical data collected from such persons if such statements do not specifically identify the data furnished by any one of such persons; or
     - **(B)** the publication, at the direction of the Secretary, of the name of any person violating the order, together with a statement of the particular provisions of the order violated by the person.

@@ -3,9 +3,9 @@ title: "Section 1040 - Fraud in connection with major disaster or emergency bene
 usc_title: 18
 usc_section: "1040"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1040"
-generated_at: "2026-11-23T21:25:44.040Z"
+generated_at: "2026-11-29T16:07:41.166Z"
 status: "active"
 ---
 
@@ -14,6 +14,9 @@ status: "active"
 - **(a)** Whoever, in a circumstance described in subsection (b) of this section, knowingly—
   - **(1)** falsifies, conceals, or covers up by any trick, scheme, or device any material fact; or
   - **(2)** makes any materially false, fictitious, or fraudulent statement or representation, or makes or uses any false writing or document knowing the same to contain any materially false, fictitious, or fraudulent statement or representation,
+
+  in any matter involving any benefit authorized, transported, transmitted, transferred, disbursed, or paid in connection with a major disaster declaration under section 401 of the Robert T. Stafford Disaster Relief and Emergency Assistance Act (42 U.S.C. 5170) or an emergency declaration under section 501 of the Robert T. Stafford Disaster Relief and Emergency Assistance Act (42 U.S.C. 5191), or in connection with any procurement of property or services related to any emergency or major disaster declaration as a prime contractor with the United States or as a subcontractor or supplier on a contract in which there is a prime contract with the United States, shall be fined under this title, imprisoned not more than 30 years, or both.
+
 - **(b)** A circumstance described in this subsection is any instance where—
   - **(1)** the authorization, transportation, transmission, transfer, disbursement, or payment of the benefit is in or affects interstate or foreign commerce;
   - **(2)** the benefit is transported in the mail at any point in the authorization, transportation, transmission, transfer, disbursement, or payment of that benefit; or

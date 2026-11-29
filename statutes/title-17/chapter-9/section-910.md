@@ -3,9 +3,9 @@ title: "Section 910 - Enforcement of exclusive rights"
 usc_title: 17
 usc_section: "910"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "17 U.S.C. § 910"
-generated_at: "2026-11-23T21:25:41.731Z"
+generated_at: "2026-11-29T16:07:40.264Z"
 status: "active"
 ---
 
@@ -25,3 +25,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 98–620, title III, § 302](https://www.govinfo.gov/link/plaw/98/public/620), Nov. 8, 1984, [98 Stat. 3352](https://www.govinfo.gov/link/statute/98/3352); amended [Pub. L. 101–553, § 2(b)(1)](https://www.govinfo.gov/link/plaw/101/public/553), Nov. 15, 1990, [104 Stat. 2750](https://www.govinfo.gov/link/statute/104/2750); [Pub. L. 105–80, § 12(a)(23)](https://www.govinfo.gov/link/plaw/105/public/80), Nov. 13, 1997, [111 Stat. 1535](https://www.govinfo.gov/link/statute/111/1535).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Federal Rules of Civil Procedure, referred to in subsec. (b)(2), are set out in the Appendix to Title 28, Judiciary and Judicial Procedure. Section 337 of the Tariff Act of 1930, referred to in subsec. (c)(1)(A), is classified to section 1337 of Title 19, Customs Duties.
+Amendments 1997—Subsec. (a). Pub. L. 105–80 substituted “As used” for “as used” in second sentence. 1990—Subsec. (a). Pub. L. 101–553 inserted sentences at end defining “any person” and providing that any State and any instrumentality, officer, or employee be subject to the provisions of this chapter in the same manner and to the same extent as any nongovernmental entity.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1990 Amendment Amendment by Pub. L. 101–553 effective with respect to violations that occur on or after Nov. 15, 1990, see section 3 of Pub. L. 101–553, set out as a note under section 501 of this title.

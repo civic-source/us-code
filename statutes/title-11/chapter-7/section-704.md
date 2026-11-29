@@ -3,9 +3,9 @@ title: "Section 704 - Duties of trustee"
 usc_title: 11
 usc_section: "704"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 704"
-generated_at: "2026-11-23T21:25:34.933Z"
+generated_at: "2026-11-29T16:07:33.562Z"
 status: "active"
 ---
 
@@ -14,7 +14,7 @@ status: "active"
 - **(a)** The trustee shall—
   - **(1)** collect and reduce to money the property of the estate for which such trustee serves, and close such estate as expeditiously as is compatible with the best interests of parties in interest;
   - **(2)** be accountable for all property received;
-  - **(3)** ensure that the debtor shall perform his intention as specified in section 521(a)(2)(B) of this title ;
+  - **(3)** ensure that the debtor shall perform his intention as specified in section 521(a)(2)(B) of this title;
   - **(4)** investigate the financial affairs of the debtor;
   - **(5)** if a purpose would be served, examine proofs of claims and object to the allowance of any claim that is improper;
   - **(6)** if advisable, oppose the discharge of the debtor;
@@ -57,3 +57,17 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 95–598](https://www.govinfo.gov/link/plaw/95/public/598), Nov. 6, 1978, [92 Stat. 2605](https://www.govinfo.gov/link/statute/92/2605); [Pub. L. 98–353, title III](https://www.govinfo.gov/link/plaw/98/public/353), §§ 311(a), 474, July 10, 1984, [98 Stat. 355](https://www.govinfo.gov/link/statute/98/355), 381; [Pub. L. 99–554, title II, § 217](https://www.govinfo.gov/link/plaw/99/public/554), Oct. 27, 1986, [100 Stat. 3100](https://www.govinfo.gov/link/statute/100/3100); [Pub. L. 109–8, title I, § 102(c)](https://www.govinfo.gov/link/plaw/109/public/8), title II, § 219(a), title IV, § 446(b), title XI, § 1105(a), Apr. 20, 2005, [119 Stat. 32](https://www.govinfo.gov/link/statute/119/32), 55, 118, 192; [Pub. L. 111–16, § 2(7)](https://www.govinfo.gov/link/plaw/111/public/16), May 7, 2009, [123 Stat. 1607](https://www.govinfo.gov/link/statute/123/1607); [Pub. L. 111–327, § 2(a)(24)](https://www.govinfo.gov/link/plaw/111/public/327), Dec. 22, 2010, [124 Stat. 3560](https://www.govinfo.gov/link/statute/124/3560).)*
+
+## Notes
+
+Historical and Revision Notes
+legislative statements Section 704(8) of the Senate amendment is deleted in the House amendment. Trustees should give constructive notice of the commencement of the case in the manner specified under section 549(c) of title 11.
+senate report no. 95–989 The essential duties of the trustee are enumerated in this section. Others, or elaborations on these, may be prescribed by the Rules of Bankruptcy Procedure to the extent not inconsistent with those prescribed by this section. The duties are derived from section 47a of the Bankruptcy Act [section 75(a) of former title 11]. The trustee’s principal duty is to collect and reduce to money the property of the estate for which he serves, and to close up the estate as expeditiously as is compatible with the best interests of parties in interest. He must be accountable for all property received, and must investigate the financial affairs of the debtor. If a purpose would be served (such as if there are assets that will be distributed), the trustee is required to examine proofs of claims and object to the allowance of any claim that is improper. If advisable, the trustee must oppose the discharge of the debtor, which is for the benefit of general unsecured creditors whom the trustee represents. The trustee is responsible to furnish such information concerning the estate and its administration as is requested by a party in interest. If the business of the debtor is authorized to be operated, then the trustee is required to file with governmental units charged with the responsibility for collection or determination of any tax arising out of the operation of the business periodic reports and summaries of the operation, including a statement of receipts and disbursements, and such other information as the court requires. He is required to give constructive notice of the commencement of the case in the manner specified under section 342(b).
+Editorial Notes
+References in Text Section 3 of the Employee Retirement Income Security Act of 1974, referred to in subsec. (a)(11), is classified to section 1002 of Title 29, Labor. Sections 464 and 466 of the Social Security Act, referred to in subsec. (c)(1)(A)(i), are classified to sections 664 and 666, respectively, of Title 42, The Public Health and Welfare.
+Amendments 2010—Subsec. (a)(3). Pub. L. 111–327 substituted “521(a)(2)(B)” for “521(2)(B)”. 2009—Subsec. (b)(1)(B). Pub. L. 111–16 substituted “7 days” for “5 days”. 2005—Pub. L. 109–8, § 102(c)(1), designated existing provisions as subsec. (a). Subsec. (a)(10). Pub. L. 109–8, § 219(a)(1), added par. (10). Subsec. (a)(11). Pub. L. 109–8, § 446(b), added par. (11). Subsec. (a)(12). Pub. L. 109–8, § 1105(a), added par. (12). Subsec. (b). Pub. L. 109–8, § 102(c)(2), added subsec. (b). Subsec. (c). Pub. L. 109–8, § 219(a)(2), added subsec. (c). 1986—Par. (8). Pub. L. 99–554, § 217(1), inserted “, with the United States trustee,” after “with the court” and “the United States trustee or” after “information as”. Par. (9). Pub. L. 99–554, § 217(2), inserted “with the United States trustee” after “court”. 1984—Par. (1). Pub. L. 98–353, § 474, substituted “close such estate” for “close up such estate”. Pars. (3) to (9). Pub. L. 98–353, § 311(a), added par. (3) and redesignated former pars. (3) to (8) as (4) to (9), respectively.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2009 Amendment Amendment by Pub. L. 111–16 effective Dec. 1, 2009, see section 7 of Pub. L. 111–16, set out as a note under section 109 of this title.
+Effective Date of 2005 Amendment Amendment by Pub. L. 109–8 effective 180 days after Apr. 20, 2005, and not applicable with respect to cases commenced under this title before such effective date, except as otherwise provided, see section 1501 of Pub. L. 109–8, set out as a note under section 101 of this title.
+Effective Date of 1986 Amendment Effective date and applicability of amendment by Pub. L. 99–554 dependent upon the judicial district involved, see section 302(d), (e) of Pub. L. 99–554, set out as a note under section 581 of Title 28, Judiciary and Judicial Procedure.
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–353 effective with respect to cases filed 90 days after July 10, 1984, see section 552(a) of Pub. L. 98–353, set out as a note under section 101 of this title.

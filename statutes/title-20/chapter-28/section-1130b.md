@@ -3,17 +3,25 @@ title: "Section 1130b - Authorization of appropriations"
 usc_title: 20
 usc_section: "1130b"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1130b"
-generated_at: "2026-11-23T21:25:47.240Z"
+generated_at: "2026-11-29T16:07:44.422Z"
 status: "active"
 ---
 
 # § 1130b. Authorization of appropriations
 
-- **(a)** There are authorized to be appropriated such sums as may be necessary for the fiscal year 2009 and such sums as may be necessary for each of the five succeeding fiscal years to carry out the provisions of section 1130–1 of this title .
-- **(b)** There are authorized to be appropriated such sums as may be necessary for fiscal year 2009, and such sums as may be necessary for the five succeeding fiscal years, to carry out the provisions of section 1130a of this title .
+- **(a)** Centers for international business education There are authorized to be appropriated such sums as may be necessary for the fiscal year 2009 and such sums as may be necessary for each of the five succeeding fiscal years to carry out the provisions of section 1130–1 of this title.
+- **(b)** Education and training programs There are authorized to be appropriated such sums as may be necessary for fiscal year 2009, and such sums as may be necessary for the five succeeding fiscal years, to carry out the provisions of section 1130a of this title.
 
 ## Source Credit
 
 *([Pub. L. 89–329, title VI, § 614](https://www.govinfo.gov/link/plaw/89/public/329), formerly § 613, as added [Pub. L. 96–374, title VI, § 601(a)](https://www.govinfo.gov/link/plaw/96/public/374), Oct. 3, 1980, [94 Stat. 1469](https://www.govinfo.gov/link/statute/94/1469); amended [Pub. L. 99–498, title VI, § 612](https://www.govinfo.gov/link/plaw/99/public/498), Oct. 17, 1986, [100 Stat. 1519](https://www.govinfo.gov/link/statute/100/1519); renumbered § 614 and amended [Pub. L. 100–418, title VI](https://www.govinfo.gov/link/plaw/100/public/418), §§ 6261(1), 6262, Aug. 23, 1988, [102 Stat. 1520](https://www.govinfo.gov/link/statute/102/1520), 1523; [Pub. L. 101–600, § 7](https://www.govinfo.gov/link/plaw/101/public/600), Nov. 16, 1990, [104 Stat. 3046](https://www.govinfo.gov/link/statute/104/3046); [Pub. L. 102–325, title VI, § 601](https://www.govinfo.gov/link/plaw/102/public/325), July 23, 1992, [106 Stat. 733](https://www.govinfo.gov/link/statute/106/733); [Pub. L. 105–244, title VI, § 602(c)](https://www.govinfo.gov/link/plaw/105/public/244), Oct. 7, 1998, [112 Stat. 1783](https://www.govinfo.gov/link/statute/112/1783); [Pub. L. 110–315, title VI, § 611(c)](https://www.govinfo.gov/link/plaw/110/public/315), Aug. 14, 2008, [122 Stat. 3339](https://www.govinfo.gov/link/statute/122/3339).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2008—Subsec. (a). Pub. L. 110–315, § 611(c)(1), substituted “such sums as may be necessary” for “$11,000,000”, “2009” for “1999”, and “five” for “4”. Subsec. (b). Pub. L. 110–315, § 611(c)(2), substituted “such sums as may be necessary” for “$7,000,000”, “2009” for “1999”, and “five” for “4”. 1998—Pub. L. 105–244 substituted “1999” for “1993” in subsecs. (a) and (b). 1992—Pub. L. 102–325 amended section generally. Prior to amendment, section read as follows: “(a) There are authorized to be appropriated $7,500,000 for the fiscal year 1988 and for each of the 4 succeeding fiscal years to carry out the provisions of section 1130–1 of this title. “(b) There are authorized to be appropriated $5,000,000 for fiscal year 1987, and such sums as may be necessary for the 4 succeeding fiscal years, to carry out the provisions of section 1130a of this title.” 1990—Subsec. (a). Pub. L. 101–600 substituted “$7,500,000” for “$5,000,000” and “4 succeeding” for “3 succeeding”. 1988—Pub. L. 100–418, § 6262, amended section generally. Prior to amendment, section read as follows: “There are authorized to be appropriated to carry out this part $5,000,000 for fiscal year 1987, and such sums as may be necessary for the 4 succeeding fiscal years.” 1986—Pub. L. 99–498 amended section generally. Prior to amendment, section read as follows: “There are authorized to be appropriated $7,500,000 for fiscal year 1981 and for each of the succeeding fiscal years ending prior to October 1, 1985, to carry out the provisions of this part.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 1998 Amendment Amendment by Pub. L. 105–244 effective Oct. 1, 1998, except as otherwise provided in Pub. L. 105–244, see section 3 of Pub. L. 105–244, set out as a note under section 1001 of this title.
+Effective Date of 1992 Amendment Amendment by Pub. L. 102–325 effective Oct. 1, 1992, see section 2 of Pub. L. 102–325, set out as a note under section 1001 of this title.

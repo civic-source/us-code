@@ -3,9 +3,9 @@ title: "Section 1343 - Statistical Abstract of the United States"
 usc_title: 44
 usc_section: "1343"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 1343"
-generated_at: "2026-11-23T21:26:18.393Z"
+generated_at: "2026-11-29T16:08:14.116Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ In addition to the usual number of the Statistical Abstract of the United States
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1273](https://www.govinfo.gov/link/statute/82/1273).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 291 (Jan. 12, 1895, ch. 23, § 73, 28 Stat. 616; Aug. 23, 1912, ch. 350, § 1, 37 Stat. 407; 1950 Reorg. Plan No. 5, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1263).

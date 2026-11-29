@@ -3,9 +3,9 @@ title: "Section 845 - Income tax laws; modification or repeal by legislature"
 usc_title: 48
 usc_section: "845"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 845"
-generated_at: "2026-11-23T21:26:37.975Z"
+generated_at: "2026-11-29T16:08:26.180Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Puerto Rican Legislature shall have power by due enactment to amend, alter, 
 ## Source Credit
 
 *(Feb. 26, 1926, ch. 27, §§ 261, 1200, [44 Stat. 52](https://www.govinfo.gov/link/statute/44/52), 125; May 17, 1932, ch. 190, [47 Stat. 158](https://www.govinfo.gov/link/statute/47/158).)*
+
+## Notes
+
+Editorial Notes
+Codification Similar provisions of act Feb. 26, 1926, which related to the Philippine Islands, were formerly classified to section 1055 of this title. Section was not enacted as part of the Puerto Rican Federal Relations Act which comprises this chapter.
+Prior Provisions Provisions similar to those in this section were contained in act June 2, 1924, ch. 234, § 261, 43 Stat. 294, prior to repeal by section 1200 of act Feb. 26, 1926, to take effect Jan. 1, 1925.
+Statutory Notes and Related Subsidiaries
+Change of Name “Puerto Rico” substituted in text for “Porto Rico” pursuant to act May 17, 1932, which is classified to section 731a of this title.

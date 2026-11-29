@@ -3,9 +3,9 @@ title: "Section 3049 - Warrant for removal"
 usc_title: 18
 usc_section: "3049"
 chapter: 203
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3049"
-generated_at: "2026-11-23T21:25:44.174Z"
+generated_at: "2026-11-29T16:07:41.303Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Only one writ or warrant is necessary to remove a prisoner from one district to 
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 817](https://www.govinfo.gov/link/statute/62/817).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 604 (R.S. § 1029).

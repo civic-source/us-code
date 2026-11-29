@@ -3,9 +3,9 @@ title: "Section 520 - Transmission of petitions in United States Court of Federa
 usc_title: 28
 usc_section: "520"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 520"
-generated_at: "2026-11-23T21:26:01.049Z"
+generated_at: "2026-11-29T16:07:57.627Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 91 . | R.S. § 188. |
+|  | 5 U.S.C. 91. | R.S. § 188. |
 
 
 Historical and Revision Notes
@@ -26,3 +26,12 @@ Historical and Revision Notes
 ## Source Credit
 
 *(Added [Pub. L. 89–554, § 4(c)](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 614](https://www.govinfo.gov/link/statute/80/614); amended [Pub. L. 97–164, title I, § 118(a)](https://www.govinfo.gov/link/plaw/97/public/164), Apr. 2, 1982, [96 Stat. 32](https://www.govinfo.gov/link/statute/96/32); [Pub. L. 102–572, title IX, § 902(b)(1)](https://www.govinfo.gov/link/plaw/102/public/572), Oct. 29, 1992, [106 Stat. 4516](https://www.govinfo.gov/link/statute/106/4516).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 91. R.S. § 188. The section is reorganized and restated for clarity. In subsection (a), the word “concerning” is substituted for “touching”. In subsection (b), the words “without delay” are omitted as unnecessary in view of the requirement that the statement be furnished “Within a reasonable time”. The word “briefly” is substituted for “succinctly”. The words “in suit” are omitted as unnecessary. The words “executive department” are substituted for “department” because “department” as used in R.S. § 188 meant “executive department”. (See R.S. § 159.) The words “military department” are inserted to preserve the application of the source law. Before enactment of the National Security Act Amendments of 1949 (63 Stat. 578), the Department of the Army, the Department of the Navy, and the Department of the Air Force were Executive departments. The National Security Act Amendments of 1949 established the Department of Defense as an Executive Department including the Department of the Army, the Department of the Navy, and the Department of the Air Force as military departments, not as Executive departments. However, the source law for this section, which was in effect in 1949, remained applicable to the Secretaries of the military departments by virtue of section 12(g) of the National Security Act Amendments of 1949 (63 Stat. 591), which is set out in the reviser’s note for section 301 of title 5, United States Code.
+Editorial Notes
+Amendments 1992—Pub. L. 102–572 substituted “United States Court of Federal Claims” for “United States Claims Court” in section catchline and subsec. (a). 1982—Pub. L. 97–164, § 118(a)(2), substituted “United States Claims Court or in United States Court of Appeals for the Federal Circuit” for “Court of Claims” in section catchline. Subsec. (a). Pub. L. 97–164, § 118(a)(1), substituted “United States Claims Court or in the United States Court of Appeals for the Federal Circuit” for “Court of Claims”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1992 Amendment Amendment by Pub. L. 102–572 effective Oct. 29, 1992, see section 911 of Pub. L. 102–572, set out as a note under section 171 of this title.
+Effective Date of 1982 Amendment Amendment by Pub. L. 97–164 effective Oct. 1, 1982, see section 402 of Pub. L. 97–164, set out as a note under section 171 of this title.

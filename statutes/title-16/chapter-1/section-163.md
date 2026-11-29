@@ -3,9 +3,9 @@ title: "Section 163 - Jurisdiction by the United States; fugitives from justice"
 usc_title: 16
 usc_section: "163"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 163"
-generated_at: "2026-11-23T21:25:51.386Z"
+generated_at: "2026-11-29T16:07:46.582Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Sole and exclusive jurisdiction is assumed by the United States over the territo
 ## Source Credit
 
 *(Aug. 22, 1914, ch. 264, § 1, [38 Stat. 699](https://www.govinfo.gov/link/statute/38/699).)*
+
+## Notes
+
+Editorial Notes
+Codification A provision accepting the act of the Montana Legislature which ceded to the United States Exclusive Jurisdiction over the Territory referred to in this section has been omitted as executed.

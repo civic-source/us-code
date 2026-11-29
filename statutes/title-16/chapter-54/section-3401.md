@@ -1,13 +1,17 @@
 ---
-title: "Section 3401 - Repealed. Pub. L. 104–127, title III, § 336(f)(1) , Apr. 4, 1996 , 110 Stat. 1007"
+title: "Section 3401 - Repealed. Pub. L. 104–127, title III, § 336(f)(1), Apr. 4, 1996, 110 Stat. 1007"
 usc_title: 16
 usc_section: "3401"
 chapter: 54
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 3401"
-generated_at: "2026-11-23T21:25:51.973Z"
+generated_at: "2026-11-29T16:07:47.360Z"
 status: "repealed"
 ---
 
-# § 3401. Repealed. Pub. L. 104–127, title III, § 336(f)(1) , Apr. 4, 1996 , 110 Stat. 1007
+# § 3401. Repealed. Pub. L. 104–127, title III, § 336(f)(1), Apr. 4, 1996, 110 Stat. 1007
 
+
+## Notes
+
+Section, Pub. L. 97–98, title XV, § 1501, Dec. 22, 1981, 95 Stat. 1328, reaffirmed congressional policy regarding soil and water conservation.

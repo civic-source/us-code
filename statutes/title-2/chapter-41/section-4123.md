@@ -3,20 +3,25 @@ title: "Section 4123 - Authority of Attending Physician in response to medical c
 usc_title: 2
 usc_section: "4123"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 4123"
-generated_at: "2026-11-23T21:25:21.296Z"
+generated_at: "2026-11-29T16:07:19.887Z"
 status: "active"
 ---
 
 # § 4123. Authority of Attending Physician in response to medical contingencies or public health emergencies at Capitol
 
-- **(a)** The Attending Physician to Congress shall have the authority and responsibility for overseeing and coordinating the use of medical assets in response to a bioterrorism event and other medical contingencies or public health emergencies occurring within the Capitol Buildings or the United States Capitol Grounds. This shall include the authority to enact quarantine and to declare death. These actions will be carried out in close cooperation and communication with the Commissioner of Public Health, Chief Medical Examiner, and other Public Health Officials of the District of Columbia government.
-- **(b)** In this section—
-  - **(1)** the term “Capitol Buildings” has the meaning given such term in section 5101 of title 40 ; and
-  - **(2)** the term “United States Capitol Grounds” has the meaning given such term in section 5102(a) of title 40 .
-- **(c)** Subsection (a) shall take effect on January 23, 2004 , and shall apply during any fiscal year occurring on or after January 23, 2004 .
+- **(a)** In general The Attending Physician to Congress shall have the authority and responsibility for overseeing and coordinating the use of medical assets in response to a bioterrorism event and other medical contingencies or public health emergencies occurring within the Capitol Buildings or the United States Capitol Grounds. This shall include the authority to enact quarantine and to declare death. These actions will be carried out in close cooperation and communication with the Commissioner of Public Health, Chief Medical Examiner, and other Public Health Officials of the District of Columbia government.
+- **(b)** Definitions In this section—
+  - **(1)** the term “Capitol Buildings” has the meaning given such term in section 5101 of title 40; and
+  - **(2)** the term “United States Capitol Grounds” has the meaning given such term in section 5102(a) of title 40.
+- **(c)** Effective date Subsection (a) shall take effect on January 23, 2004, and shall apply during any fiscal year occurring on or after January 23, 2004.
 
 ## Source Credit
 
 *([Pub. L. 108–199, div. H, § 151](https://www.govinfo.gov/link/plaw/108/public/199), Jan. 23, 2004, [118 Stat. 448](https://www.govinfo.gov/link/statute/118/448).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 121g of this title prior to editorial reclassification and renumbering as this section.

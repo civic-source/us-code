@@ -3,9 +3,9 @@ title: "Section 1493 - Prosecution; authorization to seek review; local or Feder
 usc_title: 48
 usc_section: "1493"
 chapter: 10
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1493"
-generated_at: "2026-11-23T21:26:38.006Z"
+generated_at: "2026-11-29T16:08:26.211Z"
 status: "active"
 ---
 
@@ -20,3 +20,8 @@ The prosecution in a territory or Commonwealth is authorized—unless precluded 
 ## Source Credit
 
 *([Pub. L. 98–454, title X, § 1003](https://www.govinfo.gov/link/plaw/98/public/454), Oct. 5, 1984, [98 Stat. 1746](https://www.govinfo.gov/link/statute/98/1746).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on ninetieth day following Oct. 5, 1984, see section 1005 of Pub. L. 98–454, set out as an Effective Date of 1984 Amendment note under section 1424 of this title.

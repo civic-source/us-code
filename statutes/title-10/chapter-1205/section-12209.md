@@ -3,9 +3,9 @@ title: "Section 12209 - Officer candidates: enlisted Reserves"
 usc_title: 10
 usc_section: "12209"
 chapter: 1205
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 12209"
-generated_at: "2026-11-23T21:25:33.038Z"
+generated_at: "2026-11-29T16:07:31.857Z"
 status: "active"
 ---
 
@@ -20,7 +20,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 600(a) 600(b) 600(c) 600(d) | 50:935(a). 50:954(a). 50:973. 50:954(b). | July 9, 1952, ch. 608 , §§ 215(a), 230, 242, 66 Stat. 486 , 489, 492. |
+| 600(a) 600(b) 600(c) 600(d) | 50:935(a). 50:954(a). 50:973. 50:954(b). | July 9, 1952, ch. 608, §§ 215(a), 230, 242, 66 Stat. 486, 489, 492. |
 
 
 Historical and Revision Notes
@@ -40,3 +40,11 @@ July 9, 1952, ch. 608
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 26, § 600; renumbered § 12209, [Pub. L. 103–337, div. A, title XVI, § 1662(c)(3)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2990](https://www.govinfo.gov/link/statute/108/2990); [Pub. L. 104–106, div. A, title XV, § 1501(b)(12)(A)](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 496](https://www.govinfo.gov/link/statute/110/496).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 600(a) 600(b) 600(c) 600(d) 50:935(a). 50:954(a). 50:973. 50:954(b). July 9, 1952, ch. 608, §§ 215(a), 230, 242, 66 Stat. 486, 489, 492. In subsection (a), the words “who is not in active Federal service” are substituted for the words “when not in the active military service of the United States”. The word “during” is substituted for the words “for the period of”. In subsection (c), the words “active duty other than active duty for training without pay” are substituted for the words “active duty or active duty for training with pay”. The words “enlisted members of the reserve components designated as”, “enlisted”, and “under the Career Compensation Act of 1949, as amended” are omitted as surplusage.
+Editorial Notes
+Amendments 1996—Pub. L. 104–106 substituted “candidates: enlisted Reserves” for “candidates” in section catchline. 1994—Pub. L. 103–337 renumbered section 600 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–106 effective as if included in the Reserve Officer Personnel Management Act, title XVI of Pub. L. 103–337, as enacted on Oct. 5, 1994, see section 1501(f)(3) of Pub. L. 104–106, set out as a note under section 113 of this title.

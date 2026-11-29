@@ -3,9 +3,9 @@ title: "Section 3909 - Aircraft deemed public aircraft"
 usc_title: 14
 usc_section: "3909"
 chapter: 39
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 3909"
-generated_at: "2026-11-23T21:25:35.460Z"
+generated_at: "2026-11-29T16:07:33.960Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ While assigned to authorized Coast Guard duty, any aircraft shall be deemed to b
 ## Source Credit
 
 *(Aug. 4, 1949, ch. 393, [63 Stat. 556](https://www.govinfo.gov/link/statute/63/556), § 828; [Pub. L. 104–324, title IV, § 407](https://www.govinfo.gov/link/plaw/104/public/324), Oct. 19, 1996, [110 Stat. 3925](https://www.govinfo.gov/link/statute/110/3925); renumbered § 3909 and amended [Pub. L. 115–282, title I](https://www.govinfo.gov/link/plaw/115/public/282), §§ 119(b), 123(b)(2), Dec. 4, 2018, [132 Stat. 4236](https://www.govinfo.gov/link/statute/132/4236), 4240.)*
+
+## Notes
+
+Historical and Revision Notes Based on title 14, U.S.C., 1946 ed., § 266a (Feb. 19, 1941, ch. 8, title I, § 7A, as added Sept. 30, 1944, ch. 453, § 4, 58 Stat. 760). The last clause of said section is eliminated because it might be construed to exempt planes of members from being licensed according to law. Changes were made in phraseology. 81st Congress, House Report No. 557.
+Editorial Notes
+Amendments 2018—Pub. L. 115–282, § 123(b)(2), substituted “sections 937 and 938” for “sections 646 and 647” and “sections 3904 and 3912” for “sections 823a and 831”. Pub. L. 115–282, § 119(b), renumbered section 828 of this title as this section. 1996—Pub. L. 104–324 reenacted section catchline without change and amended text generally. Prior to amendment, text read as follows: “Any aircraft, while assigned to authorized Coast Guard duty shall be deemed to be a vessel of the Coast Guard within the meaning of section 646 of this title.”

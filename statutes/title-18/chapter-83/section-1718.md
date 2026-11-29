@@ -1,13 +1,17 @@
 ---
-title: "Section 1718 - Repealed. Pub. L. 101–647, title XII, § 1210(c) , Nov. 29, 1990 , 104 Stat. 4832 ]"
+title: "Section 1718 - Repealed. Pub. L. 101–647, title XII, § 1210(c), Nov. 29, 1990, 104 Stat. 4832]"
 usc_title: 18
 usc_section: "1718"
 chapter: 83
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1718"
-generated_at: "2026-11-23T21:25:44.090Z"
+generated_at: "2026-11-29T16:07:41.207Z"
 status: "repealed"
 ---
 
-# [§ 1718. Repealed. Pub. L. 101–647, title XII, § 1210(c) , Nov. 29, 1990 , 104 Stat. 4832 ]
+# [§ 1718. Repealed. Pub. L. 101–647, title XII, § 1210(c), Nov. 29, 1990, 104 Stat. 4832]
 
+
+## Notes
+
+Section, acts June 25, 1948, ch. 645, 62 Stat. 782; Aug. 12, 1970, Pub. L. 91–375, § 6(j)(28), 84 Stat. 780, provided that libelous matter on wrappers or envelopes was nonmailable.

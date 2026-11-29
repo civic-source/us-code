@@ -3,23 +3,24 @@ title: "Section 1351 - Fraud in foreign labor contracting"
 usc_title: 18
 usc_section: "1351"
 chapter: 63
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1351"
-generated_at: "2026-11-23T21:25:44.057Z"
+generated_at: "2026-11-29T16:07:41.180Z"
 status: "active"
 ---
 
 # § 1351. Fraud in foreign labor contracting
 
-- **(a)** Whoever knowingly and with intent to defraud recruits, solicits, or hires a person outside the United States or causes another person to recruit, solicit, or hire a person outside the United States, or attempts to do so, for purposes of employment in the United States by means of materially false or fraudulent pretenses, representations or promises regarding that employment shall be fined under this title or imprisoned for not more than 5 years, or both.
-- **(b)** Whoever knowingly and with intent to defraud recruits, solicits, or hires a person outside the United States or causes another person to recruit, solicit, or hire a person outside the United States, or attempts to do so, for purposes of employment performed on a United States Government contract performed outside the United States, or on a United States military installation or mission outside the United States or other property or premises outside the United States owned or controlled by the United States Government, by means of materially false or fraudulent pretenses, representations, or promises regarding that employment, shall be fined under this title or imprisoned for not more than 5 years, or both.
-
-Work Inside the United States
-
-Work Outside the United States
-
-Work Inside the United States
+- **(a)** Work Inside the United States.— Whoever knowingly and with intent to defraud recruits, solicits, or hires a person outside the United States or causes another person to recruit, solicit, or hire a person outside the United States, or attempts to do so, for purposes of employment in the United States by means of materially false or fraudulent pretenses, representations or promises regarding that employment shall be fined under this title or imprisoned for not more than 5 years, or both.
+- **(b)** Work Outside the United States.— Whoever knowingly and with intent to defraud recruits, solicits, or hires a person outside the United States or causes another person to recruit, solicit, or hire a person outside the United States, or attempts to do so, for purposes of employment performed on a United States Government contract performed outside the United States, or on a United States military installation or mission outside the United States or other property or premises outside the United States owned or controlled by the United States Government, by means of materially false or fraudulent pretenses, representations, or promises regarding that employment, shall be fined under this title or imprisoned for not more than 5 years, or both.
 
 ## Source Credit
 
 *(Added [Pub. L. 110–457, title II, § 222(e)(2)](https://www.govinfo.gov/link/plaw/110/public/457), Dec. 23, 2008, [122 Stat. 5070](https://www.govinfo.gov/link/statute/122/5070); amended [Pub. L. 112–239, div. A, title XVII, § 1706(a)](https://www.govinfo.gov/link/plaw/112/public/239), Jan. 2, 2013, [126 Stat. 2097](https://www.govinfo.gov/link/statute/126/2097).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2013—Subsec. (a). Pub. L. 112–239, § 1706(a)(1), which directed substitution of “(a) Work Inside the United States.—Whoever knowingly and with intent to defraud recruits, solicits, or hires a person outside the United States or causes another person to recruit, solicit, or hire a person outside the United States, or attempts to do so,” for “Whoever knowingly and with the intent to defraud recruits, solicits or hires a person outside the United States”, was executed by making the substitution for “Whoever knowingly and with intent to defraud recruits, solicits or hires a person outside the United States” to reflect the probable intent of Congress. Subsec. (b). Pub. L. 112–239, § 1706(a)(2), added subsec. (b).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2013 Amendment Amendment by Pub. L. 112–239 effective Jan. 2, 2013 and applicable to conduct taking place on or after Jan. 2, 2013, see section 7104d(c)(3) of Title 22, Foreign Relations and Intercourse.

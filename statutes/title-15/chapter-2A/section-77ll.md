@@ -3,9 +3,9 @@ title: "Section 77ll - Effective date of subchapter"
 usc_title: 15
 usc_section: "77ll"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 77ll"
-generated_at: "2026-11-23T21:25:39.512Z"
+generated_at: "2026-11-29T16:07:37.857Z"
 status: "active"
 ---
 

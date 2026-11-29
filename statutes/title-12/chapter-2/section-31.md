@@ -3,9 +3,9 @@ title: "Section 31 - Rights and liabilities as affected by change of name"
 usc_title: 12
 usc_section: "31"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 31"
-generated_at: "2026-11-23T21:25:36.764Z"
+generated_at: "2026-11-29T16:07:35.397Z"
 status: "active"
 ---
 

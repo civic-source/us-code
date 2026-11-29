@@ -3,9 +3,9 @@ title: "Section 502 - Liability of shareholders of Federal reserve banks on cont
 usc_title: 12
 usc_section: "502"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 502"
-generated_at: "2026-11-23T21:25:36.797Z"
+generated_at: "2026-11-29T16:07:35.454Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The shareholders of every Federal reserve bank shall be held individually respon
 ## Source Credit
 
 *(Dec. 23, 1913, ch. 6, § 2 (par.), [38 Stat. 252](https://www.govinfo.gov/link/statute/38/252).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning act Dec. 23, 1913, ch. 6, 38 Stat. 251, known as the Federal Reserve Act. For complete classification of this Act to the Code, see References in Text note set out under section 226 of this title and Tables.
+Codification Section is comprised of the fourth par. of section 2 of act Dec. 23, 1913. For classification of other pars. of section 2 of this Act, see Codification note set out under section 222 of this title.

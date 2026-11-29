@@ -3,48 +3,30 @@ title: "Section 20138 - Insurance and indemnification"
 usc_title: 51
 usc_section: "20138"
 chapter: 201
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "51 U.S.C. § 20138"
-generated_at: "2026-11-23T21:26:42.528Z"
+generated_at: "2026-11-29T16:08:33.321Z"
 status: "active"
 ---
 
 # § 20138. Insurance and indemnification
 
-- **(a)** In this section:
-  - **(1)** The term “space vehicle” means an object intended for launch, launched, or assembled in outer space, including the space shuttle and other components of a space transportation system, together with related equipment, devices, components, and parts.
-  - **(2)** The term “third party” means any person who may institute a claim against a user for death, bodily injury, or loss of or damage to property.
-  - **(3)** The term “user” includes anyone who enters into an agreement with the Administration for use of all or a portion of a space vehicle, who owns or provides property to be flown on a space vehicle, or who employs a person to be flown on a space vehicle.
-- **(b)** The Administration is authorized on such terms and to the extent it may deem appropriate to provide liability insurance for any user of a space vehicle to compensate all or a portion of claims by third parties for death, bodily injury, or loss of or damage to property resulting from activities carried on in connection with the launch, operations, or recovery of the space vehicle. Appropriations available to the Administration may be used to acquire such insurance, but such appropriations shall be reimbursed to the maximum extent practicable by the users under reimbursement policies established pursuant to section 20113 of this title .
-- **(c)** Under such regulations in conformity with this section as the Administrator shall prescribe taking into account the availability, cost, and terms of liability insurance, any agreement between the Administration and a user of a space vehicle may provide that the United States will indemnify the user against claims (including reasonable expenses of litigation or settlement) by third parties for death, bodily injury, or loss of or damage to property resulting from activities carried on in connection with the launch, operations, or recovery of the space vehicle, but only to the extent that such claims are not compensated by liability insurance of the user. Such indemnification may be limited to claims resulting from other than the actual negligence or willful misconduct of the user.
-- **(d)** An agreement made under subsection (c) that provides indemnification must also provide for—
+- **(a)** Definitions.— In this section:
+  - **(1)** Space vehicle.— The term “space vehicle” means an object intended for launch, launched, or assembled in outer space, including the space shuttle and other components of a space transportation system, together with related equipment, devices, components, and parts.
+  - **(2)** Third party.— The term “third party” means any person who may institute a claim against a user for death, bodily injury, or loss of or damage to property.
+  - **(3)** User.— The term “user” includes anyone who enters into an agreement with the Administration for use of all or a portion of a space vehicle, who owns or provides property to be flown on a space vehicle, or who employs a person to be flown on a space vehicle.
+- **(b)** Authorization.— The Administration is authorized on such terms and to the extent it may deem appropriate to provide liability insurance for any user of a space vehicle to compensate all or a portion of claims by third parties for death, bodily injury, or loss of or damage to property resulting from activities carried on in connection with the launch, operations, or recovery of the space vehicle. Appropriations available to the Administration may be used to acquire such insurance, but such appropriations shall be reimbursed to the maximum extent practicable by the users under reimbursement policies established pursuant to section 20113 of this title.
+- **(c)** Indemnification.— Under such regulations in conformity with this section as the Administrator shall prescribe taking into account the availability, cost, and terms of liability insurance, any agreement between the Administration and a user of a space vehicle may provide that the United States will indemnify the user against claims (including reasonable expenses of litigation or settlement) by third parties for death, bodily injury, or loss of or damage to property resulting from activities carried on in connection with the launch, operations, or recovery of the space vehicle, but only to the extent that such claims are not compensated by liability insurance of the user. Such indemnification may be limited to claims resulting from other than the actual negligence or willful misconduct of the user.
+- **(d)** Terms of Indemnification Agreement.— An agreement made under subsection (c) that provides indemnification must also provide for—
   - **(1)** notice to the United States of any claim or suit against the user for the death, bodily injury, or loss of or damage to the property; and
   - **(2)** control of or assistance in the defense by the United States, at its election, of that suit or claim.
-- **(e)** No payment may be made under subsection (c) unless the Administrator or the Administrator’s designee certifies that the amount is just and reasonable.
-- **(f)** Upon the approval by the Administrator, payments under subsection (c) may be made, at the Administrator’s election, either from funds available for research and development not otherwise obligated or from funds appropriated for such payments.
+- **(e)** Certification of Just and Reasonable Amount.— No payment may be made under subsection (c) unless the Administrator or the Administrator’s designee certifies that the amount is just and reasonable.
+- **(f)** Payments.— Upon the approval by the Administrator, payments under subsection (c) may be made, at the Administrator’s election, either from funds available for research and development not otherwise obligated or from funds appropriated for such payments.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 20138 | 42 U.S.C. 2458b . | Pub. L. 85–568, title III, § 308 , as added Pub. L. 96–48, § 6(b)(2) , Aug. 8, 1979 , 93 Stat. 348 . |
+| 20138 | 42 U.S.C. 2458b. | Pub. L. 85–568, title III, § 308, as added Pub. L. 96–48, § 6(b)(2), Aug. 8, 1979, 93 Stat. 348. |
 
-
-Definitions
-
-Space vehicle
-
-Third party
-
-User
-
-Authorization
-
-Indemnification
-
-Terms of Indemnification Agreement
-
-Certification of Just and Reasonable Amount
-
-Payments
 
 Historical and Revision Notes
 
@@ -63,3 +45,7 @@ Aug. 8, 1979
 ## Source Credit
 
 *([Pub. L. 111–314, § 3](https://www.govinfo.gov/link/plaw/111/public/314), Dec. 18, 2010, [124 Stat. 3344](https://www.govinfo.gov/link/statute/124/3344).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 20138 42 U.S.C. 2458b. Pub. L. 85–568, title III, § 308, as added Pub. L. 96–48, § 6(b)(2), Aug. 8, 1979, 93 Stat. 348.

@@ -3,9 +3,9 @@ title: "Section 29 - Condensed and simplified versions of House precedents; othe
 usc_title: 2
 usc_section: "29"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 29"
-generated_at: "2026-11-23T21:25:21.109Z"
+generated_at: "2026-11-29T16:07:19.672Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Parliamentarian of the House of Representatives shall prepare, compile, and 
 ## Source Credit
 
 *([Pub. L. 91–510, title III, § 332](https://www.govinfo.gov/link/plaw/91/public/510), Oct. 26, 1970, [84 Stat. 1186](https://www.govinfo.gov/link/statute/84/1186); [Pub. L. 113–235, div. H, title I, § 1301(b)](https://www.govinfo.gov/link/plaw/113/public/235), Dec. 16, 2014, [128 Stat. 2537](https://www.govinfo.gov/link/statute/128/2537).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name “Government Publishing Office” substituted for “Government Printing Office” in text on authority of section 1301(b) of Pub. L. 113–235, set out as a note preceding section 301 of Title 44, Public Printing and Documents.
+Effective Date Section effective immediately prior to noon on Jan. 3, 1971, see section 601(1) of Pub. L. 91–510, set out as an Effective Date of 1970 Amendment note under section 4301 of this title.

@@ -3,11 +3,16 @@ title: "Section 1441c - Omitted"
 usc_title: 42
 usc_section: "1441c"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1441c"
-generated_at: "2026-11-23T21:26:32.044Z"
+generated_at: "2026-11-29T16:08:22.646Z"
 status: "omitted"
 ---
 
 # § 1441c. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 90–448, title XVI, § 1603, Aug. 1, 1968, 82 Stat. 602; Pub. L. 91–152, title IV, § 412(a), Dec. 24, 1969, 83 Stat. 398; Pub. L. 93–383, title VIII, § 801(3), Aug. 22, 1974, 88 Stat. 722; Pub. L. 95–557, title IX, § 906, Oct. 31, 1978, 92 Stat. 2127; Pub. L. 96–399, title III, § 312, Oct. 8, 1980, 94 Stat. 1644, which required the President to transmit to Congress an annual report on housing needs, conservation, production, and rehabilitation, terminated, effective May 15, 2000, pursuant to section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance. See, also, item 13 on page 31 of House Document No. 103–7.

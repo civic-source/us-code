@@ -3,9 +3,9 @@ title: "Section 4101 - Definitions"
 usc_title: 18
 usc_section: "4101"
 chapter: 306
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 4101"
-generated_at: "2026-11-23T21:25:44.238Z"
+generated_at: "2026-11-29T16:07:41.385Z"
 status: "active"
 ---
 
@@ -32,3 +32,10 @@ As used in this chapter the term—
 ## Source Credit
 
 *(Added [Pub. L. 95–144, § 1](https://www.govinfo.gov/link/plaw/95/public/144), Oct. 28, 1977, [91 Stat. 1213](https://www.govinfo.gov/link/statute/91/1213); amended [Pub. L. 98–473, title II, § 223(m)(1)](https://www.govinfo.gov/link/plaw/98/public/473), Oct. 12, 1984, [98 Stat. 2029](https://www.govinfo.gov/link/statute/98/2029).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1984—Subsec. (f). Pub. L. 98–473 inserted “including a term of supervised release pursuant to section 3583” after “supervision”. Subsec. (g). Pub. L. 98–473 substituted “under which” for “to a penalty of imprisonment the execution of which is suspended” and “a” for “the suspended” before “penalty”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–473 effective Nov. 1, 1987, and applicable only to offenses committed after the taking effect of such amendment, see section 235(a)(1) of Pub. L. 98–473, set out as an Effective Date note under section 3551 of this title.

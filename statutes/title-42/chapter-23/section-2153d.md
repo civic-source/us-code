@@ -3,17 +3,25 @@ title: "Section 2153d - Authority to continue agreements for cooperation entered
 usc_title: 42
 usc_section: "2153d"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2153d"
-generated_at: "2026-11-23T21:26:32.344Z"
+generated_at: "2026-11-29T16:08:22.878Z"
 status: "active"
 ---
 
 # § 2153d. Authority to continue agreements for cooperation entered into prior to March 10, 1978
 
-- **(a)** The amendments to section 2153 of this title made by this Act shall not affect the authority to continue cooperation pursuant to agreements for cooperation entered into prior to March 10, 1978 .
+- **(a)** The amendments to section 2153 of this title made by this Act shall not affect the authority to continue cooperation pursuant to agreements for cooperation entered into prior to March 10, 1978.
 - **(b)** Nothing in this Act shall affect the authority to include dispute settlement provisions, including arbitration, in any agreement made pursuant to an Agreement for Cooperation.
 
 ## Source Credit
 
 *([Pub. L. 95–242, title IV, § 405](https://www.govinfo.gov/link/plaw/95/public/242), Mar. 10, 1978, [92 Stat. 148](https://www.govinfo.gov/link/statute/92/148).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, means the Nuclear Non-Proliferation Act of 1978, Pub. L. 95–242, Mar. 10, 1978, 92 Stat. 120, which is classified principally to chapter 47 (§ 3201 et seq.) of Title 22, Foreign Relations and Intercourse. For complete classification of this Act to the Code, see Short Title note set out under section 3201 of Title 22 and Tables.
+Codification Section was enacted as part of the Nuclear Non-Proliferation Act of 1978, and not as part of the Atomic Energy Act of 1954 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Mar. 10, 1978, except as otherwise provided and regardless of any requirements for the promulgation of implementing regulations, see section 603(c) of Pub. L. 95–242, set out as a note under section 3201 of Title 22, Foreign Relations and Intercourse.

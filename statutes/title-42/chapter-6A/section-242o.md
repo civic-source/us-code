@@ -3,9 +3,9 @@ title: "Section 242o - Health conferences; publication of health educational inf
 usc_title: 42
 usc_section: "242o"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 242o"
-generated_at: "2026-11-23T21:26:30.252Z"
+generated_at: "2026-11-29T16:08:21.135Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ status: "active"
 ## Source Credit
 
 *(July 1, 1944, ch. 373, title III, § 310, formerly §§ 309, 310, as added [Pub. L. 93–353, title I, § 107(a)](https://www.govinfo.gov/link/plaw/93/public/353), July 23, 1974, [88 Stat. 371](https://www.govinfo.gov/link/statute/88/371); renumbered § 310, [Pub. L. 95–623, § 6(a)](https://www.govinfo.gov/link/plaw/95/public/623), (b), Nov. 9, 1978, [92 Stat. 3447](https://www.govinfo.gov/link/statute/92/3447).)*
+
+## Notes
+
+Editorial Notes
+Codification Subsec. (a) of this section consists of former section 309 of act July 1, 1944, prior to the renumbering of that section as section 310(a) by Pub. L. 95–623. Subsec. (b) of this section consists of former section 310 of act July 1, 1944, prior to the renumbering of that section as section 310(b) by Pub. L. 95–623.
+Prior Provisions A prior section 310 of act July 1, 1944, was renumbered section 329, and was classified to section 254b of this title prior to the general amendment of subpart I (§ 254b et seq.) of part D of this subchapter by Pub. L. 104–299. Provisions similar to those comprising subsec. (a) of this section were contained in section 312 of act July 1, 1944, ch. 373, title III, 58 Stat. 693, as amended (formerly classified to section 244 of this title), prior to repeal by Pub. L. 93–353, § 102(a). Provisions similar to those comprising subsec. (b) of this section were contained in section 315 of act July 1, 1944, ch. 373, title III, 58 Stat. 695; Oct. 30, 1970, Pub. L. 91–515, title II, § 282, 84 Stat. 1308 (formerly classified to section 247 of this title), prior to repeal by Pub. L. 93–353, § 102(a).

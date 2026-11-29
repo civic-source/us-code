@@ -3,15 +3,15 @@ title: "Section 4115 - Longitudinal study of job counseling, training, and place
 usc_title: 38
 usc_section: "4115"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 4115"
-generated_at: "2026-11-23T21:26:16.796Z"
+generated_at: "2026-11-29T16:08:11.004Z"
 status: "active"
 ---
 
 # § 4115. Longitudinal study of job counseling, training, and placement service for veterans
 
-- **(a)**
+- **(a)** Study Required.—
   - **(1)** The Secretary shall enter into a contract with a non-government entity to conduct a longitudinal study of a statistically valid sample of each of the groups of individuals described in paragraph (2). The contract shall provide for the study of each such group over a period of at least 5 years.
   - **(2)** The groups of individuals described in this paragraph are the following:
     - **(A)** Veterans who have received intensive services.
@@ -37,17 +37,13 @@ status: "active"
     - **(O)** Whether such individual had contact with a One-Stop Career Center employee while attending a workshop or job fair under the Transition GPS Program of the Department of Defense.
     - **(P)** Demographic information about such individual.
     - **(Q)** Such other information as the Secretary determines appropriate.
-- **(b)**
+- **(b)** Annual Report.—
   - **(1)** By not later than July 1 of each year covered by the study required under subsection (a), the Secretary shall submit to the Committee on Veterans’ Affairs of the Senate and the Committee on Veterans’ Affairs of the House of Representatives a report on the outcomes of the study during the preceding year.
   - **(2)** The Secretary shall include in each report submitted under paragraph (1) the following:
     - **(A)** Information with respect to job fairs attended by One-Stop Career Center employees at which the employees had contact with a veteran, including, for the year preceding the year in which the report is submitted, the following:
       - **(i)** The number of job fairs attended by One-Stop Career Center employees at which the employees had contact with a veteran.
       - **(ii)** The number of veterans contacted at each such job fair.
     - **(B)** Such information as the Secretary determines is necessary to determine the long-term outcomes of the individuals in the groups described in subsection (a)(2).
-
-Study Required
-
-Annual Report
 
 ## Source Credit
 

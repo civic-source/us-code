@@ -3,9 +3,9 @@ title: "Section 2 - Education and outreach"
 usc_title: 42
 usc_section: "2"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2"
-generated_at: "2026-11-23T21:26:30.958Z"
+generated_at: "2026-11-29T16:08:21.652Z"
 status: "active"
 ---
 
@@ -13,14 +13,14 @@ status: "active"
 
 The WTC Program Administrator shall institute a program that provides education and outreach on the existence and availability of services under the WTC Program. The outreach and education program—
 
-  - **(1)** shall include—
-    - **(A)** the establishment of a public Web site with information about the WTC Program;
-    - **(B)** meetings with potentially eligible populations;
-    - **(C)** development and dissemination of outreach materials informing people about the program; and
-    - **(D)** the establishment of phone information services; and
-  - **(2)** shall be conducted in a manner intended—
-    - **(A)** to reach all affected populations; and
-    - **(B)** to include materials for culturally and linguistically diverse populations.
+- **(1)** shall include—
+  - **(A)** the establishment of a public Web site with information about the WTC Program;
+  - **(B)** meetings with potentially eligible populations;
+  - **(C)** development and dissemination of outreach materials informing people about the program; and
+  - **(D)** the establishment of phone information services; and
+- **(2)** shall be conducted in a manner intended—
+  - **(A)** to reach all affected populations; and
+  - **(B)** to include materials for culturally and linguistically diverse populations.
 
 ## Source Credit
 

@@ -3,9 +3,9 @@ title: "Section 275 - Functions"
 usc_title: 2
 usc_section: "275"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 275"
-generated_at: "2026-11-23T21:25:21.152Z"
+generated_at: "2026-11-29T16:07:19.734Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Office of the Legislative Counsel shall aid in drafting public bills and res
 ## Source Credit
 
 *(Feb. 24, 1919, ch. 18, title XIII, § 1303(b), (d), [40 Stat. 1141](https://www.govinfo.gov/link/statute/40/1141); June 2, 1924, ch. 234, title XI, § 1101, [43 Stat. 353](https://www.govinfo.gov/link/statute/43/353); Aug. 2, 1946, ch. 753, title I, §§ 102, 121, [60 Stat. 814](https://www.govinfo.gov/link/statute/60/814), 822.)*
+
+## Notes
+
+Editorial Notes
+Codification Provisions setting forth functions of office of legislative counsel with respect to the House of Representatives and the committees thereof were omitted in view of nonapplicability of section to Speaker, employee, etc., of the House of Representatives pursuant to section 531 of Pub. L. 91–510, set out as a note under section 281 of this title. See section 281b of this title for functions of Office of Legislative Counsel of House of Representatives.
+Amendments 1946—Act Aug. 2, 1946, substituted “Committee on Rules and Administration” for “Library Committee of the Senate” and “Committee on House Administration” for “Library Committee of the House of Representatives”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1946 Amendment Act Aug. 2, 1946, ch. 753, title I, § 142, 60 Stat. 834, provided that the amendment made by that act is effective Jan. 2, 1947.

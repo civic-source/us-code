@@ -3,15 +3,15 @@ title: "Section 6543 - Watershed Condition Framework"
 usc_title: 16
 usc_section: "6543"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 6543"
-generated_at: "2026-11-23T21:25:52.043Z"
+generated_at: "2026-11-29T16:07:47.463Z"
 status: "active"
 ---
 
 # § 6543. Watershed Condition Framework
 
-- **(a)** The Secretary of Agriculture, acting through the Chief of the Forest Service (referred to in this section as the “Secretary”), may establish and maintain a Watershed Condition Framework for National Forest System land—
+- **(a)** In general The Secretary of Agriculture, acting through the Chief of the Forest Service (referred to in this section as the “Secretary”), may establish and maintain a Watershed Condition Framework for National Forest System land—
   - **(1)** to evaluate and classify the condition of watersheds, taking into consideration—
     - **(A)** water quality and quantity;
     - **(B)** aquatic habitat and biota;
@@ -40,10 +40,10 @@ status: "active"
   - **(4)** to prioritize protection and restoration activities for each watershed restoration action plan;
   - **(5)** to implement each watershed protection and restoration action plan; and
   - **(6)** to monitor the effectiveness of protection and restoration actions and indicators of watershed health.
-- **(b)** In carrying out subsection (a), the Secretary shall—
+- **(b)** Coordination In carrying out subsection (a), the Secretary shall—
   - **(1)** coordinate with interested non-Federal landowners and State, Tribal, and local governments within the relevant watershed; and
   - **(2)** provide for an active and ongoing public engagement process.
-- **(c)** Notwithstanding paragraph (2) of subsection (a), the Secretary may identify a watershed as a priority for rehabilitation in the Watershed Condition Framework without using the process described in that subsection if a Forest Supervisor determines that—
+- **(c)** Emergency designation Notwithstanding paragraph (2) of subsection (a), the Secretary may identify a watershed as a priority for rehabilitation in the Watershed Condition Framework without using the process described in that subsection if a Forest Supervisor determines that—
   - **(1)** a wildfire has significantly diminished the condition of the watershed; and
   - **(2)** the emergency stabilization activities of the Burned Area Emergency Response Team are insufficient to return the watershed to proper function.
 

@@ -3,9 +3,9 @@ title: "Section 8443 - Rights of a child"
 usc_title: 5
 usc_section: "8443"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8443"
-generated_at: "2026-11-23T21:25:23.430Z"
+generated_at: "2026-11-29T16:07:21.584Z"
 status: "active"
 ---
 
@@ -21,12 +21,26 @@ status: "active"
   - **(1)** commences on the day after the annuitant, employee, or Member dies;
   - **(2)** commences or resumes on the first day of the month in which the child later becomes or again becomes a student as described by section 8441(4), if any lump sum paid is returned to the Fund; or
   - **(3)** commences or resumes on the first day of the month in which the child later becomes or again becomes incapable of self-support because of a mental or physical disability incurred before age 18 (or a later recurrence of such disability), if any lump sum paid is returned to the Fund.
-    - **(A)** becomes 18 years of age unless then a student as described or incapable of self-support;
-    - **(B)** becomes capable of self-support after becoming 18 years of age unless then such a student;
-    - **(C)** becomes 22 years of age if then such a student and capable of self-support;
-    - **(D)** ceases to be such a student after becoming 18 years of age unless then incapable of self-support; or
-    - **(E)** dies or marries;
+
+  This annuity and the right thereto terminate on the last day of the month before the child—
+
+  - **(A)** becomes 18 years of age unless then a student as described or incapable of self-support;
+  - **(B)** becomes capable of self-support after becoming 18 years of age unless then such a student;
+  - **(C)** becomes 22 years of age if then such a student and capable of self-support;
+  - **(D)** ceases to be such a student after becoming 18 years of age unless then incapable of self-support; or
+  - **(E)** dies or marries;
+
+  whichever occurs first. On the death of the surviving wife or husband, or former wife or husband, or termination of the annuity of a child, the annuity of any other child or children shall be recomputed and paid as though the wife or husband, former wife or husband, or child had not survived the annuitant, employee, or Member. If the annuity of a child under this subchapter terminates under subparagraph (E) because of marriage, then, if such marriage ends, such annuity shall resume on the first day of the month in which it ends, but only if any lump sum paid is returned to the Fund, and that individual is not otherwise ineligible for such annuity.
+
 
 ## Source Credit
 
-*(Added [Pub. L. 99–335, title I, § 101(a)](https://www.govinfo.gov/link/plaw/99/public/335), June 6, 1986, [100 Stat. 563](https://www.govinfo.gov/link/statute/100/563); amended [Pub. L. 99–556, title I, § 117(a)](https://www.govinfo.gov/link/plaw/99/public/556), Oct. 27, 1986, [100 Stat. 3134](https://www.govinfo.gov/link/statute/100/3134); [Pub. L. 104–208, div. A, title I, § 101(f) [title VI, § 633(a)(2)]](https://www.govinfo.gov/link/plaw/104/public/208), Sept. 30, 1996, [110 Stat. 3009–314](https://www.govinfo.gov/link/statute/110/3009), 3009–363.)*
+*(Added [Pub. L. 99–335, title I, § 101(a)](https://www.govinfo.gov/link/plaw/99/public/335), June 6, 1986, [100 Stat. 563](https://www.govinfo.gov/link/statute/100/563); amended [Pub. L. 99–556, title I, § 117(a)](https://www.govinfo.gov/link/plaw/99/public/556), Oct. 27, 1986, [100 Stat. 3134](https://www.govinfo.gov/link/statute/100/3134); [Pub. L. 104–208, div. A, title I, § 101(f) \[title VI, § 633(a)(2)\]](https://www.govinfo.gov/link/plaw/104/public/208), Sept. 30, 1996, [110 Stat. 3009–314](https://www.govinfo.gov/link/statute/110/3009), 3009–363.)*
+
+## Notes
+
+Editorial Notes
+References in Text The Social Security Act, referred to in subsec. (a)(3), is act Aug. 14, 1935, ch. 531, 49 Stat. 620. Title II of the Social Security Act is classified generally to subchapter II (§ 401 et seq.) of chapter 7 of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see section 1305 of Title 42 and Tables.
+Amendments 1996—Subsec. (b). Pub. L. 104–208 inserted at end “If the annuity of a child under this subchapter terminates under subparagraph (E) because of marriage, then, if such marriage ends, such annuity shall resume on the first day of the month in which it ends, but only if any lump sum paid is returned to the Fund, and that individual is not otherwise ineligible for such annuity.” 1986—Subsec. (a)(2). Pub. L. 99–556 inserted “(including any adjustment based on section 8340)”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–208 applicable with respect to termination of marriage taking effect before, on, or after Sept. 30, 1996, except that benefits are payable only with respect to amounts accruing for periods beginning on first day of month beginning after the later of termination of marriage or Sept. 30, 1996, see section 101(f) [title VI, § 633(b)] of Pub. L. 104–208, set out as a note under section 8341 of this title.

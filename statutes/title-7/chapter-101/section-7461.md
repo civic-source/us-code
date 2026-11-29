@@ -3,15 +3,15 @@ title: "Section 7461 - Findings and purposes"
 usc_title: 7
 usc_section: "7461"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 7461"
-generated_at: "2026-11-23T21:25:28.429Z"
+generated_at: "2026-11-29T16:07:26.607Z"
 status: "active"
 ---
 
 # § 7461. Findings and purposes
 
-- **(a)** Congress finds that—
+- **(a)** Findings Congress finds that—
   - **(1)** domestically produced kiwifruit are grown by many individual producers;
   - **(2)** virtually all domestically produced kiwifruit are grown in the State of California, although there is potential for production in many other areas of the United States;
   - **(3)** kiwifruit move in interstate and foreign commerce, and kiwifruit that do not move in channels of commerce directly burden or affect interstate commerce;
@@ -19,7 +19,7 @@ status: "active"
   - **(5)** the maintenance and expansion of existing domestic and foreign markets for kiwifruit, and the development of additional and improved markets for kiwifruit, are vital to the welfare of kiwifruit producers and other persons concerned with producing, marketing, and processing kiwifruit;
   - **(6)** a coordinated program of research, promotion, and consumer information regarding kiwifruit is necessary for the maintenance and development of the markets; and
   - **(7)** kiwifruit producers, handlers, and importers are unable to implement and finance such a program without cooperative action.
-- **(b)** The purposes of this subchapter are—
+- **(b)** Purposes The purposes of this subchapter are—
   - **(1)** to authorize the establishment of an orderly procedure for the development and financing (through an assessment) of an effective and coordinated program of research, promotion, and consumer information regarding kiwifruit;
   - **(2)** to use the program to strengthen the position of the kiwifruit industry in domestic and foreign markets and maintain, develop, and expand markets for kiwifruit; and
   - **(3)** to treat domestically produced kiwifruit and imported kiwifruit equitably.

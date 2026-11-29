@@ -3,38 +3,38 @@ title: "Section 2218a - National Sea-Based Deterrence Fund"
 usc_title: 10
 usc_section: "2218a"
 chapter: 131
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2218a"
-generated_at: "2026-11-23T21:25:32.575Z"
+generated_at: "2026-11-29T16:07:30.991Z"
 status: "active"
 ---
 
 # § 2218a. National Sea-Based Deterrence Fund
 
-- **(a)** There is established in the Treasury of the United States a fund to be known as the “National Sea-Based Deterrence Fund”.
-- **(b)** The Secretary of Defense shall administer the Fund consistent with the provisions of this section.
-- **(c)**
+- **(a)** Establishment.— There is established in the Treasury of the United States a fund to be known as the “National Sea-Based Deterrence Fund”.
+- **(b)** Administration of Fund.— The Secretary of Defense shall administer the Fund consistent with the provisions of this section.
+- **(c)** Fund Purposes.—
   - **(1)** Funds in the Fund shall be available for obligation and expenditure only for construction (including design of vessels), purchase, alteration, and conversion of national sea-based deterrence vessels.
   - **(2)** Funds in the Fund may not be used for a purpose or program unless the purpose or program is authorized by law.
-- **(d)** There shall be deposited in the Fund all funds appropriated to the Department of Defense for construction (including design of vessels), purchase, alteration, and conversion of national sea-based deterrence vessels.
-- **(e)** No part of an appropriation that is deposited in the Fund pursuant to subsection (d) shall remain available for obligation more than five years after the end of fiscal year for which appropriated except to the extent specifically provided by law.
-- **(f)**
+- **(d)** Deposits.— There shall be deposited in the Fund all funds appropriated to the Department of Defense for construction (including design of vessels), purchase, alteration, and conversion of national sea-based deterrence vessels.
+- **(e)** Expiration of Funds After 5 Years.— No part of an appropriation that is deposited in the Fund pursuant to subsection (d) shall remain available for obligation more than five years after the end of fiscal year for which appropriated except to the extent specifically provided by law.
+- **(f)** Authority to Enter Into Economic Order Quantity Contracts.—
   - **(1)** The Secretary of the Navy may use funds deposited in the Fund to enter into contracts known as “economic order quantity contracts” with private shipyards and other commercial or government entities to achieve economic efficiencies based on production economies for major components or subsystems. The authority under this subsection extends to the procurement of parts, components, and systems (including weapon systems) common with and required for other nuclear powered vessels under joint economic order quantity contracts.
   - **(2)** A contract entered into under paragraph (1) shall provide that any obligation of the United States to make a payment under the contract is subject to the availability of appropriations for that purpose, and that total liability to the Government for termination of any contract entered into shall be limited to the total amount of funding obligated at time of termination.
-- **(g)**
+- **(g)** Authority to Begin Manufacturing and Fabrication Efforts Prior to Ship Authorization.—
   - **(1)** The Secretary of the Navy may use funds deposited into the Fund to enter into contracts for advance construction of national sea-based deterrence vessels to support achieving cost savings through workload management, manufacturing efficiencies, or workforce stability, or to phase fabrication activities within shipyard and manage sub-tier manufacturer capacity.
   - **(2)** A contract entered into under paragraph (1) shall provide that any obligation of the United States to make a payment under the contract is subject to the availability of appropriations for that purpose, and that total liability to the Government for termination of any contract entered into shall be limited to the total amount of funding obligated at time of termination.
-- **(h)**
+- **(h)** Authority to Use Incremental Funding to Enter Into Contracts for Certain Items.—
   - **(1)** The Secretary of the Navy may use funds deposited into the Fund to enter into incrementally funded contracts for—
     - **(A)** advance procurement of high value, long lead time items for nuclear powered vessels to better support construction schedules and achieve cost savings through schedule reductions and properly phased installment payments; and
     - **(B)** construction of the first two Columbia class submarines.
   - **(2)** A contract entered into under paragraph (1) shall provide that any obligation of the United States to make a payment under the contract is subject to the availability of appropriations for that purpose, and that total liability to the Government for termination of any contract entered into shall be limited to the total amount of funding obligated at time of termination.
-- **(i)**
+- **(i)** Authority for Multiyear Procurement of Critical Components to Support Continuous Production.—
   - **(1)** To implement the continuous production of critical components, the Secretary of the Navy may use funds deposited in the Fund, in conjunction with funds appropriated for the procurement of other nuclear-powered vessels, to enter into one or more multiyear contracts (including economic ordering quantity contracts), for the procurement of critical contractor-furnished and Government-furnished components for critical components of national sea-based deterrence vessels. The authority under this subsection extends to the procurement of equivalent critical components common with and required for other nuclear-powered vessels.
   - **(2)** In each annual budget request submitted to Congress, the Secretary shall clearly identify funds requested for critical components and the individual ships and programs for which such funds are requested.
   - **(3)** Any contract entered into pursuant to paragraph (1) shall provide that any obligation of the United States to make a payment under the contract is subject to the availability of appropriations for that purpose and that the total liability to the Government for the termination of the contract shall be limited to the total amount of funding obligated for the contract as of the date of the termination.
-- **(j)** Budget requests submitted to Congress for the Fund shall separately identify the amount requested for programs, projects, and activities for construction (including design of vessels), purchase, alteration, and conversion of national sea-based deterrence vessels.
-- **(k)** In this section:
+- **(j)** Budget Requests.— Budget requests submitted to Congress for the Fund shall separately identify the amount requested for programs, projects, and activities for construction (including design of vessels), purchase, alteration, and conversion of national sea-based deterrence vessels.
+- **(k)** Definitions.— In this section:
   - **(1)** The term “Fund” means the National Sea-Based Deterrence Fund established by subsection (a).
   - **(2)** The term “national sea-based deterrence vessel” means any submersible vessel constructed or purchased after fiscal year 2016 that is owned, operated, or controlled by the Department of Defense and that carries operational intercontinental ballistic missiles.
   - **(3)** The term “critical component” means any of the following:
@@ -65,30 +65,11 @@ status: "active"
     - **(Y)** Castings, forgings, and tank structure.
     - **(Z)** Hatches and hull penetrators.
 
-Establishment
-
-Administration of Fund
-
-Fund Purposes
-
-Deposits
-
-Expiration of Funds After
-
-Years
-
-Authority to Enter Into Economic Order Quantity Contracts
-
-Authority to Begin Manufacturing and Fabrication Efforts Prior to Ship Authorization
-
-Authority to Use Incremental Funding to Enter Into Contracts for Certain Items
-
-Authority for Multiyear Procurement of Critical Components to Support Continuous Production
-
-Budget Requests
-
-Definitions
-
 ## Source Credit
 
 *(Added [Pub. L. 113–291, div. A, title X, § 1022(a)(1)](https://www.govinfo.gov/link/plaw/113/public/291), Dec. 19, 2014, [128 Stat. 3486](https://www.govinfo.gov/link/statute/128/3486); amended [Pub. L. 114–92, div. A, title X, § 1022(a)](https://www.govinfo.gov/link/plaw/114/public/92), Nov. 25, 2015, [129 Stat. 965](https://www.govinfo.gov/link/statute/129/965); [Pub. L. 114–328, div. A, title X, § 1023](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2388](https://www.govinfo.gov/link/statute/130/2388); [Pub. L. 115–91, div. A, title X, § 1022](https://www.govinfo.gov/link/plaw/115/public/91), Dec. 12, 2017, [131 Stat. 1548](https://www.govinfo.gov/link/statute/131/1548); [Pub. L. 116–283, div. A, title X, § 1023(a)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3840](https://www.govinfo.gov/link/statute/134/3840); [Pub. L. 118–31, div. A, title X, § 1016](https://www.govinfo.gov/link/plaw/118/public/31), Dec. 22, 2023, [137 Stat. 382](https://www.govinfo.gov/link/statute/137/382).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2023—Subsec. (k)(3)(P) to (Z). Pub. L. 118–31 added subpars. (P) to (Z). 2021—Subsec. (h)(1). Pub. L. 116–283 substituted “incrementally funded contracts for—” for “incrementally funded contracts for advance procurement of high value, long lead time items for nuclear powered vessels to better support construction schedules and achieve cost savings through schedule reductions and properly phased installment payments.” and added subpars. (A) and (B). 2017—Subsec. (i). Pub. L. 115–91, § 1022(c), struck out “of the Common Missile Compartment” after “Continuous Production” in heading. Subsec. (i)(1). Pub. L. 115–91, § 1022(a)(2), substituted “equivalent critical components” for “equivalent critical parts, components, systems, and subsystems”. Pub. L. 115–91, § 1022(a)(1), which directed the substitution of “critical components” for “the common missile compartment” wherever appearing, was executed by making the substitution for “the common missile compartment” the first time appearing and for “the common missile compartments” the second time appearing, to reflect the probable intent of Congress. Subsec. (i)(2). Pub. L. 115–91, § 1022(a)(1), substituted “critical components” for “the common missile compartment”. Subsec. (k)(3). Pub. L. 115–91, § 1022(b), added par. (3). 2016—Subsecs. (i), (j). Pub. L. 114–328, § 1023(a), added subsec. (i) and redesignated former subsec. (i) as (j). Former subsec. (j) redesignated (k). Subsec. (k). Pub. L. 114–328, § 1023(a)(1), redesignated subsec. (j) as (k). Subsec. (k)(2). Pub. L. 114–328, § 1023(b), substituted “any submersible vessel constructed or purchased after fiscal year 2016 that is” for “any vessel” and inserted “and” before “that carries”. 2015—Subsecs. (f) to (j). Pub. L. 114–92 added subsecs. (f) to (h) and redesignated former subsecs. (f) and (g) as (i) and (j), respectively.

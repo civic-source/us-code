@@ -1,13 +1,17 @@
 ---
-title: "Section 7629 - Repealed. Pub. L. 113–79, title VII, § 7304 , Feb. 7, 2014 , 128 Stat. 888"
+title: "Section 7629 - Repealed. Pub. L. 113–79, title VII, § 7304, Feb. 7, 2014, 128 Stat. 888"
 usc_title: 7
 usc_section: "7629"
 chapter: 103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 7629"
-generated_at: "2026-11-23T21:25:28.440Z"
+generated_at: "2026-11-29T16:07:26.621Z"
 status: "repealed"
 ---
 
-# § 7629. Repealed. Pub. L. 113–79, title VII, § 7304 , Feb. 7, 2014 , 128 Stat. 888
+# § 7629. Repealed. Pub. L. 113–79, title VII, § 7304, Feb. 7, 2014, 128 Stat. 888
 
+
+## Notes
+
+Section, Pub. L. 105–185, title IV, § 409, as added Pub. L. 107–171, title VII, § 7207(e), May 13, 2002, 116 Stat. 441; amended Pub. L. 110–234, title VII, § 7308, May 22, 2008, 122 Stat. 1243; Pub. L. 110–246, § 4(a), title VII, § 7308, June 18, 2008, 122 Stat. 1664, 2004, related to bovine Johne’s disease control program.

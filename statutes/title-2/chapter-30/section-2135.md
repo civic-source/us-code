@@ -3,9 +3,9 @@ title: "Section 2135 - Private studios and works of art"
 usc_title: 2
 usc_section: "2135"
 chapter: 30
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 2135"
-generated_at: "2026-11-23T21:25:21.283Z"
+generated_at: "2026-11-29T16:07:19.878Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ No room in the Capitol shall be used for private studios or works of art, withou
 ## Source Credit
 
 *(Mar. 3, 1875, ch. 130, [18 Stat. 376](https://www.govinfo.gov/link/statute/18/376).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was classified to section 190 of former Title 40, prior to the enactment of Title 40, Public Buildings, Property, and Works, by Pub. L. 107–217, § 1, Aug. 21, 2002, 116 Stat. 1062.

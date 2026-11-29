@@ -3,9 +3,9 @@ title: "Section 971a - Alaskan lands within highway, telephone, and pipeline wit
 usc_title: 43
 usc_section: "971a"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 971a"
-generated_at: "2026-11-23T21:26:19.818Z"
+generated_at: "2026-11-29T16:08:13.745Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Upon revocation of a withdrawal for highways, telephone lines, or pipelines, in 
 ## Source Credit
 
 *(Aug. 1, 1956, ch. 848, § 1, [70 Stat. 898](https://www.govinfo.gov/link/statute/70/898).)*
+
+## Notes
+
+Editorial Notes
+Codification This section was formerly classified to section 420 of Title 48, Territories and Insular Possessions.

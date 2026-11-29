@@ -3,9 +3,9 @@ title: "Section 1115 - Misconduct or neglect of ship officers"
 usc_title: 18
 usc_section: "1115"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1115"
-generated_at: "2026-11-23T21:25:44.045Z"
+generated_at: "2026-11-29T16:07:41.170Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Every captain, engineer, pilot, or other person employed on any steamboat or ves
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 757](https://www.govinfo.gov/link/statute/62/757); [Pub. L. 103–322, title XXXIII, § 330016(1)(L)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 461 (Mar. 4, 1909, ch. 321, § 282, 35 Stat. 1144). Section restores the intent of the original enactments, R.S. § 5344, and act Mar. 3, 1905, ch. 1454, § 5, 33 Stat. 1025, and makes this section one of general application. In the Criminal Code of 1909, by placing it in chapter 11, limited to places within the special maritime and territorial jurisdiction of the United States, such original intent was inadvertently lost as indicated by the entire absence of report or comment on such limitation.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $10,000” in two places.

@@ -3,9 +3,9 @@ title: "Section 4101e - Exemption from fees for certain map change requests"
 usc_title: 42
 usc_section: "4101e"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4101e"
-generated_at: "2026-11-23T21:26:32.633Z"
+generated_at: "2026-11-29T16:08:23.102Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Notwithstanding any other provision of law, a requester shall be exempt from sub
 ## Source Credit
 
 *([Pub. L. 113–89, § 22](https://www.govinfo.gov/link/plaw/113/public/89), Mar. 21, 2014, [128 Stat. 1028](https://www.govinfo.gov/link/statute/128/1028).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Homeowner Flood Insurance Affordability Act of 2014, and not as part of the National Flood Insurance Act of 1968 which comprises this chapter.

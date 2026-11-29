@@ -3,9 +3,9 @@ title: "Section 1461 - Rules and regulations governing inspection and copying"
 usc_title: 43
 usc_section: "1461"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 1461"
-generated_at: "2026-11-23T21:26:19.838Z"
+generated_at: "2026-11-29T16:08:13.774Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Nothing in sections 1460 to 1463 of this title shall be construed to limit or re
 ## Source Credit
 
 *(Aug. 24, 1912, ch. 370, § 2, [37 Stat. 498](https://www.govinfo.gov/link/statute/37/498).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 489 of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 6, 1966, 80 Stat. 378.
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out under section 1451 of this title.

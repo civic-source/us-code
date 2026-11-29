@@ -3,27 +3,27 @@ title: "Section 16274 - Nuclear science and engineering support"
 usc_title: 42
 usc_section: "16274"
 chapter: 149
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 16274"
-generated_at: "2026-11-23T21:26:33.713Z"
+generated_at: "2026-11-29T16:08:23.990Z"
 status: "active"
 ---
 
 # § 16274. Nuclear science and engineering support
 
-- **(a)**
-  - **(1)** The Secretary shall conduct a program to invest in human resources and infrastructure in the nuclear sciences and related fields, including health physics, nuclear engineering, and radiochemistry, consistent with missions of the Department related to civilian nuclear research, development, demonstration, and commercial application.
-  - **(2)** In carrying out the program under this subsection, the Secretary shall—
+- **(a)** University nuclear science and engineering support
+  - **(1)** In general The Secretary shall conduct a program to invest in human resources and infrastructure in the nuclear sciences and related fields, including health physics, nuclear engineering, and radiochemistry, consistent with missions of the Department related to civilian nuclear research, development, demonstration, and commercial application.
+  - **(2)** Requirements In carrying out the program under this subsection, the Secretary shall—
     - **(A)** conduct a graduate and undergraduate fellowship program to attract new and talented students, which may include fellowships for students to spend time at National Laboratories in the areas of nuclear science, engineering, and health physics with a member of the National Laboratory staff acting as a mentor;
     - **(B)** conduct a junior faculty research initiation grant program to assist universities in recruiting and retaining new faculty in the nuclear sciences and engineering by awarding grants to junior faculty for research on issues related to nuclear energy engineering and science;
     - **(C)** support fundamental nuclear sciences, engineering, and health physics research through a nuclear engineering education and research program;
     - **(D)** promote collaborations, partnerships, and knowledge sharing between institutions of higher education, National Laboratories, other Federal agencies, industry, and associated labor unions; and
     - **(E)** support communication and outreach related to nuclear science, engineering, and health physics.
-  - **(3)** The Secretary shall conduct—
+  - **(3)** University-National Laboratory interactions The Secretary shall conduct—
     - **(A)** a fellowship program for professors at universities to spend sabbaticals at National Laboratories in the areas of nuclear science and technology; and
     - **(B)** a visiting scientist program in which National Laboratory staff can spend time in academic nuclear science and engineering departments.
-  - **(4)**
-    - **(A)** In carrying out the program under this subsection, the Secretary may support—
+  - **(4)** Strengthening university research and training reactors and associated infrastructure
+    - **(A)** In general.— In carrying out the program under this subsection, the Secretary may support—
       - **(i)** converting research reactors from high-enrichment fuels to low-enrichment fuels and upgrading operational instrumentation;
       - **(ii)** revitalizing and upgrading existing nuclear science and engineering infrastructure that support the development of advanced nuclear technologies and applications;
       - **(iii)** regional or subregional university-led consortia to—
@@ -33,15 +33,15 @@ status: "active"
       - **(iv)** student training programs, in collaboration with the United States nuclear industry, in relicensing and upgrading reactors, including through the provision of technical assistance; and
       - **(v)** reactor improvements that emphasize research, training, and education, including through the Innovations in Nuclear Infrastructure and Education Program or any similar program.
     - **(B)** Of any amounts appropriated to carry out the program under this subsection, there is authorized to be appropriated to the Secretary to carry out clauses (ii) and (iii) of subparagraph (A) $55,000,000 for each of fiscal years 2023 through 2027.
-  - **(5)**
-    - **(A)** The Secretary shall carry out a subprogram to be known as the Advanced Nuclear Research Infrastructure Enhancement Subprogram in order to—
+  - **(5)** Advanced nuclear research infrastructure enhancement
+    - **(A)** In general The Secretary shall carry out a subprogram to be known as the Advanced Nuclear Research Infrastructure Enhancement Subprogram in order to—
       - **(i)** demonstrate various advanced nuclear reactor and nuclear microreactor concepts;
       - **(ii)** establish medical isotope production reactors or other specialized applications; and
       - **(iii)** advance other research infrastructure that, in the determination of the Secretary, is consistent with the mission of the Department.
-    - **(B)** In carrying out the subprogram, the Secretary shall establish—
+    - **(B)** New nuclear science and engineering facilities In carrying out the subprogram, the Secretary shall establish—
       - **(i)** not more than 4 new research reactors; and
       - **(ii)** new nuclear science and engineering facilities, as required to address research demand and identified infrastructure gaps.
-    - **(C)** New research reactors and facilities established under subparagraph (B) shall be established in a manner that—
+    - **(C)** Locations New research reactors and facilities established under subparagraph (B) shall be established in a manner that—
       - **(i)** supports the regional or subregional consortia described in paragraph (4)(C); 1 1 So in original. Probably means “paragraph (4)(A)(iii)”. and
       - **(ii)** encourages the participation of—
         - **(I)** historically Black colleges and universities;
@@ -49,46 +49,52 @@ status: "active"
         - **(III)** minority-serving institutions;
         - **(IV)** EPSCoR universities; and
         - **(V)** junior or community colleges.
-    - **(D)** New research reactors established under subparagraph (B) shall not use high-enriched uranium, as defined in section 16281 of this title .
-    - **(E)** The Research Reactor Infrastructure subprogram within the Radiological Facilities Management program of the Department, as authorized by paragraph (6), shall be expanded to provide fuel services to research reactors established by this paragraph.
-    - **(F)** Of any amounts appropriated to carry out the program under this section, there are authorized to be appropriated to the Secretary to carry out the subprogram under this paragraph—
+    - **(D)** Fuel requirements New research reactors established under subparagraph (B) shall not use high-enriched uranium, as defined in section 16281 of this title.
+    - **(E)** Fuel services The Research Reactor Infrastructure subprogram within the Radiological Facilities Management program of the Department, as authorized by paragraph (6), shall be expanded to provide fuel services to research reactors established by this paragraph.
+    - **(F)** Authorization of appropriations Of any amounts appropriated to carry out the program under this section, there are authorized to be appropriated to the Secretary to carry out the subprogram under this paragraph—
       - **(i)** $45,000,000 for fiscal year 2023;
       - **(ii)** $60,000,000 for fiscal year 2024;
       - **(iii)** $65,000,000 for fiscal year 2025;
       - **(iv)** $80,000,000 for fiscal year 2026; and
       - **(v)** $140,000,000 for fiscal year 2027.
-  - **(6)**
-    - **(A)** The Secretary shall carry out a program under which the Secretary shall provide project management, technical support, quality engineering and inspection, and nuclear material handling support to research reactors located at universities.
-    - **(B)** Of any amounts appropriated to carry out the program under this subsection, there are authorized to be appropriated to the Secretary to carry out the program under this paragraph $20,000,000 for each of fiscal years 2021 through 2025.
-  - **(7)** In carrying out the programs under this section, the Department shall, to the maximum extent practicable, allocate 20 percent of funds appropriated to nuclear energy research and development programs annually, excluding funds appropriated for the Advanced Reactor Demonstration Program of the Department, to fund university-led research and university infrastructure projects through an open, competitive solicitation process.
-  - **(8)** Funding for a project provided under this subsection may be used for a portion of the operating and maintenance costs of a research reactor at a university used in the project.
-  - **(9)** In this subsection:
-    - **(A)** The term “junior faculty” means a faculty member who was awarded a doctorate less than 10 years before receipt of an award from the grant program described in paragraph (2)(B).
-    - **(B)** The term “junior or community college” means—
+  - **(6)** Radiological facilities management
+    - **(A)** In general The Secretary shall carry out a program under which the Secretary shall provide project management, technical support, quality engineering and inspection, and nuclear material handling support to research reactors located at universities.
+    - **(B)** Authorization of appropriations Of any amounts appropriated to carry out the program under this subsection, there are authorized to be appropriated to the Secretary to carry out the program under this paragraph $20,000,000 for each of fiscal years 2021 through 2025.
+  - **(7)** Nuclear energy university program In carrying out the programs under this section, the Department shall, to the maximum extent practicable, allocate 20 percent of funds appropriated to nuclear energy research and development programs annually, excluding funds appropriated for the Advanced Reactor Demonstration Program of the Department, to fund university-led research and university infrastructure projects through an open, competitive solicitation process.
+  - **(8)** Operations and maintenance Funding for a project provided under this subsection may be used for a portion of the operating and maintenance costs of a research reactor at a university used in the project.
+  - **(9)** Definitions In this subsection:
+    - **(A)** Junior faculty The term “junior faculty” means a faculty member who was awarded a doctorate less than 10 years before receipt of an award from the grant program described in paragraph (2)(B).
+    - **(B)** Junior or community college The term “junior or community college” means—
       - **(i)** a public institution of high education, including additional locations, at which the highest awarded degree, or the predominantly awarded degree, is an associate degree; or
-      - **(ii)** any Tribal college or university (as defined in section 1059c of title 20 ).
-    - **(C)** The term “EPSCoR university” means an institution of higher education located in a State eligible to participate in the program defined in section 502 of the America COMPETES Reauthorization Act of 2010 ( 42 U.S.C. 1862p note).
-    - **(D)** The term “historically Black college or university” has the meaning given the term “part B institution” in section 1061 of title 20 .
-    - **(E)** The term “minority-serving institution” means a Hispanic-serving institution, an Alaska Native-serving institution, a Native Hawaiian-serving institution, a Predominantly Black Institution, an Asian American and Native American Pacific Islander-serving institution, or a Native American-serving nontribal institution as described in section 1067q of title 20 .
-    - **(F)** The term “Tribal College or University” has the meaning given such term in section 1059c of title 20 .
-- **(b)**
-  - **(1)** In carrying out the program under subsection (a), the Secretary shall establish a nuclear energy traineeship subprogram under which the Secretary shall competitively award traineeships in coordination with universities to provide focused, advanced training to meet critical mission needs of the Department, including in industries that are represented by skilled labor unions.
-  - **(2)** In carrying out the subprogram under this subsection, the Secretary shall—
+      - **(ii)** any Tribal college or university (as defined in section 1059c of title 20).
+    - **(C)** EPSCoR university The term “EPSCoR university” means an institution of higher education located in a State eligible to participate in the program defined in section 502 of the America COMPETES Reauthorization Act of 2010 (42 U.S.C. 1862p note).
+    - **(D)** Historically Black college or university The term “historically Black college or university” has the meaning given the term “part B institution” in section 1061 of title 20.
+    - **(E)** Minority-serving institution The term “minority-serving institution” means a Hispanic-serving institution, an Alaska Native-serving institution, a Native Hawaiian-serving institution, a Predominantly Black Institution, an Asian American and Native American Pacific Islander-serving institution, or a Native American-serving nontribal institution as described in section 1067q of title 20.
+    - **(F)** Tribal College or University The term “Tribal College or University” has the meaning given such term in section 1059c of title 20.
+- **(b)** Nuclear energy traineeship subprogram
+  - **(1)** Establishment In carrying out the program under subsection (a), the Secretary shall establish a nuclear energy traineeship subprogram under which the Secretary shall competitively award traineeships in coordination with universities to provide focused, advanced training to meet critical mission needs of the Department, including in industries that are represented by skilled labor unions.
+  - **(2)** Requirements In carrying out the subprogram under this subsection, the Secretary shall—
     - **(A)** encourage appropriate partnerships among National Laboratories, affected universities, community colleges, trade schools, registered apprenticeship programs, pre-apprenticeship programs, and industry; and
     - **(B)** on an annual basis, evaluate the needs of the nuclear energy community to implement traineeships for focused topical areas addressing mission-specific workforce needs.
-    - **(A)** 2 2 So in original. There are two subpars. (A). Probably should be designated par. (3). In carrying out the subprogram under this subsection, the Secretary may implement traineeships in focus areas that, in the determination of the Secretary, are necessary to support the nuclear energy sector in the United States, including—
+    - **(A)** Focus areas.— 2 2 So in original. There are two subpars. (A). Probably should be designated par. (3). In carrying out the subprogram under this subsection, the Secretary may implement traineeships in focus areas that, in the determination of the Secretary, are necessary to support the nuclear energy sector in the United States, including—
       - **(i)** research and development;
       - **(ii)** construction and operation;
       - **(iii)** associated supply chains; and
       - **(iv)** workforce training and retraining to support transitioning workforces.
-  - **(4)** There are authorized to be appropriated to the Secretary to carry out the subprogram under this subsection $5,000,000 for each of fiscal years 2023 through 2027.
-
-In general
-
-Focus areas
-
-“The purposes of this subtitle [subtitle L (§§ 10741–10745) of title VI of div. B of Pub. L. 117–167 , amending this section and section 16274a of this title and enacting provisions set out as notes under sections 15801 and 16274a of this title] are—
+  - **(4)** Authorization of appropriations 3 3 So in original. There is no par. (3). There are authorized to be appropriated to the Secretary to carry out the subprogram under this subsection $5,000,000 for each of fiscal years 2023 through 2027.
 
 ## Source Credit
 
 *([Pub. L. 109–58, title IX, § 954](https://www.govinfo.gov/link/plaw/109/public/58), Aug. 8, 2005, [119 Stat. 886](https://www.govinfo.gov/link/statute/119/886); [Pub. L. 115–248, § 2(d)](https://www.govinfo.gov/link/plaw/115/public/248), Sept. 28, 2018, [132 Stat. 3155](https://www.govinfo.gov/link/statute/132/3155); [Pub. L. 116–260, div. Z, title II, § 2003(c)](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 2463](https://www.govinfo.gov/link/statute/134/2463); [Pub. L. 117–58, div. D, title X, § 41002(b)(2)](https://www.govinfo.gov/link/plaw/117/public/58), Nov. 15, 2021, [135 Stat. 1128](https://www.govinfo.gov/link/statute/135/1128); [Pub. L. 117–167, div. B, title VI](https://www.govinfo.gov/link/plaw/117/public/167), §§ 10743, 10744, Aug. 9, 2022, [136 Stat. 1718](https://www.govinfo.gov/link/statute/136/1718), 1719; [Pub. L. 117–263, div. E, title LIX, § 5914(2)](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 3449](https://www.govinfo.gov/link/statute/136/3449); [Pub. L. 118–31, div. C, title XXXI, § 3131(p)(2)](https://www.govinfo.gov/link/plaw/118/public/31), Dec. 22, 2023, [137 Stat. 803](https://www.govinfo.gov/link/statute/137/803).)*
+
+## Notes
+
+1 So in original. Probably means “paragraph (4)(A)(iii)”.
+2 So in original. There are two subpars. (A). Probably should be designated par. (3).
+3 So in original. There is no par. (3).
+Editorial Notes
+References in Text Section 502 of the America COMPETES Reauthorization Act of 2010, referred to in subsec. (a)(9)(C), is section 502 of Pub. L. 111–358, which is set out as a note under section 1862p of this title.
+Amendments 2023—Subsec. (b). Pub. L. 118–31, § 3131(p)(2)(A), struck out “graduate” before “traineeship” in heading. Subsec. (b)(1). Pub. L. 118–31, § 3131(p)(2)(B), struck out “graduate” before “traineeship” and before “traineeships”. Subsec. (b)(2)(A). Pub. L. 118–31, § 3131(p)(2)(F), added subpar. (A) relating to focus areas. Amendment directing addition of subpar. (A) “after paragraph (2)” was executed by adding subpar. (A) at end of par. (2). Pub. L. 118–31, § 3131(p)(2)(C), inserted “community colleges, trade schools, registered apprenticeship programs, pre-apprenticeship programs,” after “affected universities,” in subpar. (A) relating to appropriate partnerships among National Laboratories. Subsec. (b)(2)(B). Pub. L. 118–31, § 3131(p)(2)(B), struck out “graduate” before “traineeships”. Subsec. (b)(3), (4). Pub. L. 118–31, § 3131(p)(2)(D), (E), substituted “2023 through 2027” for “2021 through 2025” in par. (3) and then redesignated par. (3) as (4). 2022—Subsec. (a)(2)(D). Pub. L. 117–167, § 10743(1), amended subpar. (D) generally. Prior to amendment, subpar. (D) read as follows: “encourage collaborative nuclear research among industry, National Laboratories, and universities; and”. Subsec. (a)(4). Pub. L. 117–167, § 10743(2), amended par. (4) generally. Prior to amendment, text read as follows: “In carrying out the program under this subsection, the Secretary may support— “(A) converting research reactors from high-enrichment fuels to low-enrichment fuels and upgrading operational instrumentation; “(B) consortia of universities to broaden access to university research reactors; “(C) student training programs, in collaboration with the United States nuclear industry, in relicensing and upgrading reactors, including through the provision of technical assistance; and “(D) reactor improvements that emphasize research, training, and education, including through the Innovations in Nuclear Infrastructure and Education Program or any similar program.” Subsec. (a)(5). Pub. L. 117–167, § 10744(2), added par. (5). Former par. (5) redesignated (6) Subsec. (a)(5)(E), (F). Pub. L. 117–263 added subpar. (E) and redesignated former subpar. (E) as (F). Subsec. (a)(6) to (8). Pub. L. 117–167, § 10744(1), resignated pars. (5) to (7) as (6) to (8), respectively. Former par. (8) redesignated (9). Subsec. (a)(9). Pub. L. 117–167, § 10744(1), (3), redesignated par. (8) as (9) and amended it generally. Prior to amendment, par. defined “junior faculty”. 2021—Subsec. (a)(6). Pub. L. 117–58 inserted “, excluding funds appropriated for the Advanced Reactor Demonstration Program of the Department,” after “annually”. 2020—Pub. L. 116–260, § 2003(c)(1), substituted “Nuclear” for “University nuclear” in section catchline. Subsec. (a). Pub. L. 116–260, § 2003(c)(10), designated existing provisions as subsec. (a) and inserted heading. Pub. L. 116–260, § 2003(c)(9), added pars. (5) and (6). Subsec. (b). Pub. L. 116–260, § 2003(c)(11), added subsec. (b). Pub. L. 116–260, § 2003(c)(7), redesignated subsec. (b) as par. (2). Pub. L. 116–260, § 2003(c)(2), substituted “this subsection” for “this section” in introductory provisions, redesignated pars. (1) to (5) as subpars. (A) to (E), respectively, and realigned margins. Subsec. (c). Pub. L. 116–260, § 2003(c)(7), redesignated subsec. (c) as par. (3). Pub. L. 116–260, § 2003(c)(3), redesignated pars. (1) and (2) as subpars. (A) and (B), respectively, and realigned margins. Subsec. (d). Pub. L. 116–260, § 2003(c)(7), redesignated subsec. (d) as par. (4). Pub. L. 116–260, § 2003(c)(4), substituted “this subsection” for “this section” in introductory provisions, redesignated pars. (1) to (4) as subpars. (A) to (D), respectively, and realigned margins. Subsec. (e). Pub. L. 116–260, § 2003(c)(8), redesignated subsec. (e) as par. (7). Margins realigned to reflect the probable intent of Congress. Pub. L. 116–260, § 2003(c)(5), substituted “this subsection” for “this section”. Subsec. (f). Pub. L. 116–260, § 2003(c)(8), redesignated subsec. (f) as par. (8). Margins realigned to reflect the probable intent of Congress. Pub. L. 116–260, § 2003(c)(6), substituted “this subsection” for “this section” and “paragraph (2)(B)” for “subsection (b)(2)”. 2018—Subsec. (d)(4). Pub. L. 115–248 substituted “that emphasize” for “as part of a taking into consideration effort that emphasizes”.
+Statutory Notes and Related Subsidiaries
+Purposes Pub. L. 117–167, div. B, title VI, § 10742, Aug. 9, 2022, 136 Stat. 1718, provided that: “The purposes of this subtitle [subtitle L (§§ 10741–10745) of title VI of div. B of Pub. L. 117–167, amending this section and section 16274a of this title and enacting provisions set out as notes under sections 15801 and 16274a of this title] are— “(1) to upgrade the nuclear research capabilities of universities in the United States to meet the research requirements of advanced nuclear energy systems; “(2) to ensure the continued operation of university research reactors; “(3) to coordinate available resources to enable the establishment, including the start and efficient completion of construction, of new nuclear science and engineering facilities; and “(4) to support— “(A) workforce development critical to maintaining United States leadership in nuclear science and engineering and related disciplines; and “(B) the establishment or enhancement of nuclear science and engineering capabilities and other, related capabilities at historically Black colleges and universities, Tribal colleges or universities, minority-serving institutions, EPSCoR universities, junior or community colleges, and associate-degree-granting colleges.” [For definitions of terms used in section 10742 of div. B of Pub. L. 117–167, set out above, see section 18901 of this title.]
+Wage Rate Requirements For provisions relating to rates of wages to be paid to laborers and mechanics on projects for construction, alteration, or repair work funded under div. D or an amendment by div. D of Pub. L. 117–58, including authority of Secretary of Labor, see section 18851 of this title.

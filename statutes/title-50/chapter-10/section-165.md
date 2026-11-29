@@ -1,13 +1,17 @@
 ---
-title: "Section 165 - Repealed. Aug. 26, 1954, ch. 937 , title V, § 542(a)(13), 68 Stat. 861"
+title: "Section 165 - Repealed. Aug. 26, 1954, ch. 937, title V, § 542(a)(13), 68 Stat. 861"
 usc_title: 50
 usc_section: "165"
 chapter: 10
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 165"
-generated_at: "2026-11-23T21:26:38.897Z"
+generated_at: "2026-11-29T16:08:28.724Z"
 status: "repealed"
 ---
 
-# § 165. Repealed. Aug. 26, 1954, ch. 937 , title V, § 542(a)(13), 68 Stat. 861
+# § 165. Repealed. Aug. 26, 1954, ch. 937, title V, § 542(a)(13), 68 Stat. 861
 
+
+## Notes
+
+Section, acts Mar. 3, 1925, ch. 426, § 4, 43 Stat. 1111; Mar. 3, 1927, ch. 355, 44 Stat. 1388; Sept. 1, 1937, ch. 895, 50 Stat. 887, related to exportation of helium gas. See section 2778 of Title 22, Foreign Relations and Intercourse.

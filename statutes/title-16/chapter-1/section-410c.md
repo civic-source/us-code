@@ -3,9 +3,9 @@ title: "Section 410c - Preservation of primitive condition"
 usc_title: 16
 usc_section: "410c"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 410c"
-generated_at: "2026-11-23T21:25:51.432Z"
+generated_at: "2026-11-29T16:07:46.632Z"
 status: "active"
 ---
 

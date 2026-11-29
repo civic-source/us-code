@@ -3,9 +3,9 @@ title: "Section 315 - Detail of regular members of Army and Air Force to duty wi
 usc_title: 32
 usc_section: "315"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "32 U.S.C. § 315"
-generated_at: "2026-11-23T21:26:08.288Z"
+generated_at: "2026-11-29T16:08:04.087Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 315(a) 315(b) | 32:68 (less 2d sentence). 32:69. 32:68 (2d sentence). | June 3, 1916, ch. 134, § 100 , 39 Stat. 208 . |
+| 315(a) 315(b) | 32:68 (less 2d sentence). 32:69. 32:68 (2d sentence). | June 3, 1916, ch. 134, § 100, 39 Stat. 208. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,11 @@ Barack Obama.
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 604; [Pub. L. 100–456, div. A, title XII, § 1234(b)(1)](https://www.govinfo.gov/link/plaw/100/public/456), Sept. 29, 1988, [102 Stat. 2059](https://www.govinfo.gov/link/statute/102/2059); [Pub. L. 109–163, div. A, title X, § 1057(b)(2)](https://www.govinfo.gov/link/plaw/109/public/163), Jan. 6, 2006, [119 Stat. 3441](https://www.govinfo.gov/link/statute/119/3441).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 315(a) 315(b) 32:68 (less 2d sentence). 32:69. 32:68 (2d sentence). June 3, 1916, ch. 134, § 100, 39 Stat. 208. In subsection (a), 32:68 (last sentence) is omitted as surplusage, since positive provisions relating to the assignment or detail of retired officers to that duty are covered by section 3504(a) or 8504(a) of title 10. The words “of the active list”, in 32:68, are omitted for the same reason. The words “so detailed” are substituted for the words “detailed under section 68 of this title”, in 32:69. The words “relative or lineal”, in 32:69, are omitted as surplusage.
+Editorial Notes
+Amendments 2006—Pub. L. 109–163 substituted “State, the Commonwealth of Puerto Rico, the District of Columbia, Guam, and the Virgin Islands” for “State and Territory, Puerto Rico, and the District of Columbia” wherever appearing. 1988—Subsecs. (a), (b). Pub. L. 100–456 struck out “the Canal Zone,” after “Puerto Rico,”.
+Executive Documents
+Delegation of Functions and Authority Under Sections 315 and 325 of Title 32, United States Code Memorandum of President of the United States, Apr. 14, 2011, 76 F.R. 22003, provided: Memorandum for the Secretary of Defense By the authority vested in me as President by the Constitution and the laws of the United States of America, including section 301 of title 3, United States Code, I hereby delegate to you: (a) the functions and authority of the President contained in section 315 of title 32, United States Code, to permit a commissioned officer of the Regular Army or Regular Air Force to accept a commission in the Army National Guard or the Air National Guard, as the case may be, terminable at your discretion, without prejudicing his or her rank and without vacating his or her regular appointment; and (b) the functions and authority of the President contained in section 325 of title 32, United States Code, to authorize the service of an officer of the Army National Guard or the Air National Guard on active duty without relieving that officer from duty in the National Guard of his or her State, or of the Commonwealth of Puerto Rico, Guam, or the United States Virgin Islands, or the District of Columbia and to give such authorization in advance for the purpose of establishing the succession of command of a unit. This delegation of functions and authority supersedes and replaces the July 23, 2004, delegation to the Secretary of Defense of the functions and authority of the President contained in section 325 of title 32, United States Code. You are further authorized and directed to make necessary arrangements to fund the exercise of these functions and authority from the proper appropriation, prescribe regulations to implement these functions and authority, and to publish this memorandum in the Federal Register. Barack Obama.

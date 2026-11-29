@@ -3,30 +3,29 @@ title: "Section 10103 - Career paths"
 usc_title: 5
 usc_section: "10103"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 10103"
-generated_at: "2026-11-23T21:25:23.467Z"
+generated_at: "2026-11-29T16:07:21.638Z"
 status: "active"
 ---
 
 # § 10103. Career paths
 
-- **(a)** The Administrator shall—
+- **(a)** In General.— The Administrator shall—
   - **(1)** ensure that appropriate career paths for personnel of the Agency are identified, including the education, training, experience, and assignments necessary for career progression within the Agency; and
   - **(2)** publish information on the career paths described in paragraph (1).
-- **(b)** The Administrator shall ensure that all personnel of the Agency are provided the opportunity to acquire the education, training, and experience necessary to qualify for promotion within the Agency, including, as appropriate, the opportunity to participate in the Rotation Program established under section 844 of the Homeland Security Act of 2002.
-- **(c)** The Administrator shall establish a policy for assigning Agency personnel to positions that provides for a balance between—
+- **(b)** Education, Training, and Experience.— The Administrator shall ensure that all personnel of the Agency are provided the opportunity to acquire the education, training, and experience necessary to qualify for promotion within the Agency, including, as appropriate, the opportunity to participate in the Rotation Program established under section 844 of the Homeland Security Act of 2002.
+- **(c)** Policy.— The Administrator shall establish a policy for assigning Agency personnel to positions that provides for a balance between—
   - **(1)** the need for such personnel to serve in career enhancing positions; and
   - **(2)** the need to require service in a position for a sufficient period of time to provide the stability necessary—
     - **(A)** to carry out the duties of that position; and
     - **(B)** for responsibility and accountability for actions taken in that position.
 
-In General
-
-Education, Training, and Experience
-
-Policy
-
 ## Source Credit
 
 *(Added [Pub. L. 109–295, title VI, § 621(a)](https://www.govinfo.gov/link/plaw/109/public/295), Oct. 4, 2006, [120 Stat. 1413](https://www.govinfo.gov/link/statute/120/1413).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 844 of the Homeland Security Act of 2002, referred to in subsec. (b), is classified to section 414 of Title 6, Domestic Security.

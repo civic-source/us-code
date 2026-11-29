@@ -3,9 +3,9 @@ title: "Section 20704 - Disclosure of records or papers"
 usc_title: 52
 usc_section: "20704"
 chapter: 207
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "52 U.S.C. § 20704"
-generated_at: "2026-11-23T21:26:42.329Z"
+generated_at: "2026-11-29T16:08:32.814Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Unless otherwise ordered by a court of the United States, neither the Attorney G
 ## Source Credit
 
 *([Pub. L. 86–449, title III, § 304](https://www.govinfo.gov/link/plaw/86/public/449), May 6, 1960, [74 Stat. 88](https://www.govinfo.gov/link/statute/74/88).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 1974c of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

@@ -1,13 +1,19 @@
 ---
-title: "Section 1232a - Repealed. Pub. L. 92–178, title IV, § 401(g)(7)(A) , Dec. 10, 1971 , 85 Stat. 534"
+title: "Section 1232a - Repealed. Pub. L. 92–178, title IV, § 401(g)(7)(A), Dec. 10, 1971, 85 Stat. 534"
 usc_title: 15
 usc_section: "1232a"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1232a"
-generated_at: "2026-11-23T21:25:39.803Z"
+generated_at: "2026-11-29T16:07:38.221Z"
 status: "repealed"
 ---
 
-# § 1232a. Repealed. Pub. L. 92–178, title IV, § 401(g)(7)(A) , Dec. 10, 1971 , 85 Stat. 534
+# § 1232a. Repealed. Pub. L. 92–178, title IV, § 401(g)(7)(A), Dec. 10, 1971, 85 Stat. 534
 
+
+## Notes
+
+Section, Pub. L. 91–614, title III, § 304, Dec. 31, 1970, 84 Stat. 1845, related to Federal manufacturers excise tax on labels and provided for violations and penalties. It was not a part of the Automobile Information Disclosure Act, which comprises this chapter generally.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Pub. L. 92–178, title IV, § 401(g)(7)(B), Dec. 10, 1971, 85 Stat. 534, provided that: “Subparagraph (A) [repealing this section] shall apply to acts (or failures to act) after the date of the enactment of this Act [Dec. 10, 1971].”

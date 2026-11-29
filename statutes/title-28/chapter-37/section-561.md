@@ -3,9 +3,9 @@ title: "Section 561 - United States Marshals Service"
 usc_title: 28
 usc_section: "561"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 561"
-generated_at: "2026-11-23T21:26:01.057Z"
+generated_at: "2026-11-29T16:07:57.645Z"
 status: "active"
 ---
 
@@ -30,3 +30,9 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 100–690, title VII, § 7608(a)(1)](https://www.govinfo.gov/link/plaw/100/public/690), Nov. 18, 1988, [102 Stat. 4512](https://www.govinfo.gov/link/statute/102/4512); amended [Pub. L. 107–273, div. A, title III, § 301(b)](https://www.govinfo.gov/link/plaw/107/public/273), Nov. 2, 2002, [116 Stat. 1781](https://www.govinfo.gov/link/statute/116/1781); [Pub. L. 109–177, title V, § 505](https://www.govinfo.gov/link/plaw/109/public/177), Mar. 9, 2006, [120 Stat. 247](https://www.govinfo.gov/link/statute/120/247).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 561, added Pub. L. 89–554, § 4(c), Sept. 6, 1966, 80 Stat. 619; amended Pub. L. 95–530, § 2, Oct. 27, 1978, 92 Stat. 2028, related to appointment, term, and residence of United States marshals, prior to repeal by Pub. L. 100–690, § 7608(a)(1).
+Amendments 2006—Subsec. (i). Pub. L. 109–177 added subsec. (i). 2002—Subsec. (i). Pub. L. 107–273 struck out subsec. (i) which read as follows: “There are authorized to be appropriated such sums as may be necessary to carry out the functions of the Service.”

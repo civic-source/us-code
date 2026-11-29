@@ -3,9 +3,9 @@ title: "Section 485 - Declaration of policy"
 usc_title: 43
 usc_section: "485"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 485"
-generated_at: "2026-11-23T21:26:19.783Z"
+generated_at: "2026-11-29T16:08:13.694Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ For the purpose of providing for United States reclamation projects a feasible a
 ## Source Credit
 
 *(Aug. 4, 1939, ch. 418, § 1, [53 Stat. 1187](https://www.govinfo.gov/link/statute/53/1187).)*
+
+## Notes
+
+Editorial Notes
+References in Text This subchapter, referred to in text, was in the original “this Act”, meaning act Aug. 4, 1939, ch. 418, 53 Stat. 1187, known as the Reclamation Project Act of 1939, which enacted this subchapter, sections 375a, 380a, and 387 to 389 of this title and section 16d of former Title 41, Public Contracts, and enacted provision set out as a note under section 485j of this title. For complete classification of this Act to the Code, see section 485k of this title and Tables.

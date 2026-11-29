@@ -3,9 +3,9 @@ title: "Section 349 - Rediscount for intermediate credit banks of obligations gi
 usc_title: 12
 usc_section: "349"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 349"
-generated_at: "2026-11-23T21:25:36.787Z"
+generated_at: "2026-11-29T16:07:35.437Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ Any Federal reserve bank may, subject to regulations and limitations to be presc
 ## Source Credit
 
 *(Dec. 23, 1913, ch. 6, § 13A (par.), formerly § 13a, as added Mar. 4, 1923, ch. 252, title IV, § 404, [42 Stat. 1479](https://www.govinfo.gov/link/statute/42/1479); amended May 19, 1932, ch. 191, § 5, [47 Stat. 160](https://www.govinfo.gov/link/statute/47/160); Aug. 23, 1935, ch. 614, title II, § 203(a), [49 Stat. 704](https://www.govinfo.gov/link/statute/49/704); renumbered § 13A, [Pub. L. 102–242, title I, § 142(e)(1)](https://www.govinfo.gov/link/plaw/102/public/242), Dec. 19, 1991, [105 Stat. 2281](https://www.govinfo.gov/link/statute/105/2281).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Subchapter VIII of this chapter, referred to in text, was in the original “section 9 of this Act”, meaning section 9 of act Dec. 23, 1913, ch. 6, 38 Stat. 251, known as the Federal Reserve Act. Section 9 of the act is classified generally to subchapter VIII (§ 321 et seq.) of this chapter. Section 1031 of this title, referred to in text, was repealed by Pub. L. 92–181, title V, § 5.26(a), Dec. 10, 1971, 85 Stat. 624. See section 2074 of this title.
+Codification Section is comprised of second par. of section 13A, formerly section 13a, as added Mar. 4, 1923. Pars. 1, 3 to 5 of section 13A are set out as sections 348, 350 to 352 of this title, respectively.
+Amendments 1932—Act May 19, 1932, inserted last sentence.
+Statutory Notes and Related Subsidiaries
+Change of Name Section 203(a) of act Aug. 23, 1935, changed name of Federal Reserve Board to Board of Governors of the Federal Reserve System.

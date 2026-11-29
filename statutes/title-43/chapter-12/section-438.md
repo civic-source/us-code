@@ -1,13 +1,17 @@
 ---
-title: "Section 438 - Repealed. Aug. 13, 1953, ch. 428, § 10 , 67 Stat. 568"
+title: "Section 438 - Repealed. Aug. 13, 1953, ch. 428, § 10, 67 Stat. 568"
 usc_title: 43
 usc_section: "438"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 438"
-generated_at: "2026-11-23T21:26:19.781Z"
+generated_at: "2026-11-29T16:08:13.691Z"
 status: "repealed"
 ---
 
-# § 438. Repealed. Aug. 13, 1953, ch. 428, § 10 , 67 Stat. 568
+# § 438. Repealed. Aug. 13, 1953, ch. 428, § 10, 67 Stat. 568
 
+
+## Notes
+
+Section, acts Feb. 14, 1920, ch. 76, 41 Stat. 434; Jan. 21, 1922, ch. 32, § 1, 42 Stat. 358; Dec. 5, 1924, ch. 4, § 4(m), 43 Stat. 703, related to exchange of farm unit. See sections 451 to 451k of this title.

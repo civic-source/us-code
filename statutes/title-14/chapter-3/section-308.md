@@ -3,16 +3,16 @@ title: "Section 308 - Chief Acquisition Officer"
 usc_title: 14
 usc_section: "308"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 308"
-generated_at: "2026-11-23T21:25:35.355Z"
+generated_at: "2026-11-29T16:07:33.864Z"
 status: "active"
 ---
 
 # § 308. Chief Acquisition Officer
 
-- **(a)** There shall be in the Coast Guard a Chief Acquisition Officer selected by the Commandant who shall be a Rear Admiral or civilian from the Senior Executive Service (career reserved) and who meets the qualifications set forth under subsection (b). The Chief Acquisition Officer shall serve at the Assistant Commandant level and have acquisition management as that individual’s primary duty.
-- **(b)**
+- **(a)** In General.— There shall be in the Coast Guard a Chief Acquisition Officer selected by the Commandant who shall be a Rear Admiral or civilian from the Senior Executive Service (career reserved) and who meets the qualifications set forth under subsection (b). The Chief Acquisition Officer shall serve at the Assistant Commandant level and have acquisition management as that individual’s primary duty.
+- **(b)** Qualifications.—
   - **(1)** The Chief Acquisition Officer and any flag officer serving in the Acquisition Directorate shall be an acquisition professional with a Level III acquisition management certification and must have at least 10 years experience in an acquisition position, of which at least 4 years were spent as—
     - **(A)** the program executive officer;
     - **(B)** the program manager of a Level 1 or Level 2 acquisition project or program;
@@ -21,7 +21,7 @@ status: "active"
     - **(E)** any other acquisition position of significant responsibility in which the primary duties are supervisory or management duties.
   - **(2)** The Commandant shall periodically publish a list of the positions designated under paragraph (1).
   - **(3)** In this subsection each of the terms “Level 1 acquisition” and “Level 2 acquisition” has the meaning that term has in chapter 11 of this title.
-- **(c)** The functions of the Chief Acquisition Officer include—
+- **(c)** Functions of the Chief Acquisition Officer.— The functions of the Chief Acquisition Officer include—
   - **(1)** monitoring the performance of acquisition projects and programs on the basis of applicable performance measurements and advising the Commandant, through the chain of command, regarding the appropriate business strategy to achieve the missions of the Coast Guard;
   - **(2)** maximizing the use of full and open competition at the prime contract and subcontract levels in the acquisition of property, capabilities, assets, and services by the Coast Guard by establishing policies, procedures, and practices that ensure that the Coast Guard receives a sufficient number of sealed bids or competitive proposals from responsible sources to fulfill the Government’s requirements, including performance and delivery schedules, at the lowest cost or best value considering the nature of the property, capability, asset, or service procured;
   - **(3)** making acquisition decisions in concurrence with the technical authority, or technical authorities, of the Coast Guard, as designated by the Commandant, consistent with all other applicable laws and decisions establishing procedures within the Coast Guard;
@@ -35,19 +35,19 @@ status: "active"
     - **(A)** keeping the Commandant informed of the progress of major acquisition programs (as that term is defined in section 1171);
     - **(B)** informing the Commandant on a continuing basis of any developments on such programs that may require new or revisited trade-offs among cost, schedule, technical feasibility, and performance, including—
       - **(i)** significant cost growth or schedule slippage; and
-      - **(ii)** requirements creep (as that term is defined in section 3104(c)(1) of title 10 ); and
+      - **(ii)** requirements creep (as that term is defined in section 3104(c)(1) of title 10); and
     - **(C)** ensuring that the views of the Commandant regarding such programs on cost, schedule, technical feasibility, and performance trade-offs are strongly considered by program managers and program executive officers in all phases of the acquisition process.
-
-In General
-
-Qualifications.—
-
-Functions of the Chief Acquisition Officer
-
-Requirement to establish
-
-Subject to appropriations
 
 ## Source Credit
 
 *(Added [Pub. L. 111–281, title IV, § 401(a)](https://www.govinfo.gov/link/plaw/111/public/281), Oct. 15, 2010, [124 Stat. 2929](https://www.govinfo.gov/link/statute/124/2929), § 56; amended [Pub. L. 114–328, div. A, title VIII, § 899(a)](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2332](https://www.govinfo.gov/link/statute/130/2332); renumbered § 308 and amended [Pub. L. 115–282, title I](https://www.govinfo.gov/link/plaw/115/public/282), §§ 104(b), 123(b)(2), (c)(4), Dec. 4, 2018, [132 Stat. 4196](https://www.govinfo.gov/link/statute/132/4196), 4240, 4241; [Pub. L. 117–81, div. A, title XVII, § 1702(d)(1)](https://www.govinfo.gov/link/plaw/117/public/81), Dec. 27, 2021, [135 Stat. 2156](https://www.govinfo.gov/link/statute/135/2156); [Pub. L. 119–60, div. G, title LXXII, § 7201(b)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1675](https://www.govinfo.gov/link/statute/139/1675).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 308, act Aug. 4, 1949, ch. 393, 63 Stat. 519, provided for retired pay of warrant officers involuntarily retired under section 307, prior to repeal by act May 29, 1954, ch. 249, § 20(o), 68 Stat. 167, and by Pub. L. 88–130, § 1(10)(A), Sept. 24, 1963, 77 Stat. 177.
+Amendments 2025—Pub. L. 119–60 renumbered section 308 of this title as this section, resulting in no change. 2021—Subsec. (c)(10)(B)(ii). Pub. L. 117–81 substituted “section 3104(c)(1)” for “section 2547(c)(1)”. 2018—Pub. L. 115–282, § 104(b), renumbered section 56 of this title as this section. Subsec. (b)(3). Pub. L. 115–282, § 123(c)(4), substituted “chapter 11” for “chapter 15”. Subsec. (c)(10)(A). Pub. L. 115–282, § 123(b)(2), substituted “section 1171” for “section 581”. 2016—Subsec. (c)(10). Pub. L. 114–328 added par. (10).
+Statutory Notes and Related Subsidiaries
+Selection Deadline Pub. L. 111–281, title IV, § 401(c), Oct. 15, 2010, 124 Stat. 2930, provided that: “As soon as practicable after the date of enactment of this Act [Oct. 15, 2010], but no later than October 1, 2011, the Commandant of the Coast Guard shall select a Chief Acquisition Officer under section 56 [now 308] of title 14, United States Code, as amended by this section.”
+Special Rate Supplements Pub. L. 111–281, title IV, § 401(d), Oct. 15, 2010, 124 Stat. 2930, as amended by Pub. L. 111–330, § 1(3), Dec. 22, 2010, 124 Stat. 3569, provided that: “(1) Requirement to establish.— Not later than 1 year after the date of enactment of this Act [Oct. 15, 2010] and in accordance with section 9701.333 of title 5, Code of Federal Regulations, the Commandant of the Coast Guard shall establish special rate supplements that provide higher pay levels for employees necessary to carry out the amendment made by this section [enacting this section]. “(2) Subject to appropriations.— The requirement under paragraph (1) is subject to the availability of appropriations.”
+Elevation of Disputes to the Chief Acquisition Officer Pub. L. 111–281, title IV, § 401(e), Oct. 15, 2010, 124 Stat. 2931, which directed the Commandant to provide to Congress a description of the issues involved in disputes elevated to the Chief Acquisition Officer that remained unresolved after 90 days, was repealed by Pub. L. 116–283, div. G, title LVXXXV [LXXXV], § 8501(a)(4), Jan. 1, 2021, 134 Stat. 4745.

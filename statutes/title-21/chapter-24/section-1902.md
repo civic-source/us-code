@@ -3,9 +3,9 @@ title: "Section 1902 - Purpose"
 usc_title: 21
 usc_section: "1902"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 1902"
-generated_at: "2026-11-23T21:25:56.293Z"
+generated_at: "2026-11-29T16:07:51.416Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The purpose of this chapter is to provide authority for the identification of, a
 ## Source Credit
 
 *([Pub. L. 106–120, title VIII, § 803](https://www.govinfo.gov/link/plaw/106/public/120), Dec. 3, 1999, [113 Stat. 1626](https://www.govinfo.gov/link/statute/113/1626).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this title”, meaning title VIII of Pub. L. 106–120, Dec. 3, 1999, 113 Stat. 1626, which is classified generally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 1901 of this title and Tables.

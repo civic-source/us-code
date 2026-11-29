@@ -1,13 +1,19 @@
 ---
-title: "Section 11903a - Repealed. Pub. L. 105–276, title V, § 582(a)(13) , Oct. 21, 1998 , 112 Stat. 2644"
+title: "Section 11903a - Repealed. Pub. L. 105–276, title V, § 582(a)(13), Oct. 21, 1998, 112 Stat. 2644"
 usc_title: 42
 usc_section: "11903a"
 chapter: 124
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 11903a"
-generated_at: "2026-11-23T21:26:33.444Z"
+generated_at: "2026-11-29T16:08:23.791Z"
 status: "repealed"
 ---
 
-# § 11903a. Repealed. Pub. L. 105–276, title V, § 582(a)(13) , Oct. 21, 1998 , 112 Stat. 2644
+# § 11903a. Repealed. Pub. L. 105–276, title V, § 582(a)(13), Oct. 21, 1998, 112 Stat. 2644
 
+
+## Notes
+
+Section, Pub. L. 101–625, title V, § 520, Nov. 28, 1990, 104 Stat. 4202; Pub. L. 102–389, title II, Oct. 6, 1992, 106 Stat. 1587; Pub. L. 102–550, title I, § 126(b), Oct. 28, 1992, 106 Stat. 3710; Pub. L. 103–227, title X, §§ 1052, 1053, Mar. 31, 1994, 108 Stat. 274, 280; Pub. L. 104–330, title V, § 501(d)(2), Oct. 26, 1996, 110 Stat. 4043, authorized grants for public and assisted housing youth sports programs.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective and applicable beginning upon Oct. 1, 1999, except as otherwise provided, with provision that Secretary may implement repeal before such date, and with savings provision, see section 503 of Pub. L. 105–276, set out as an Effective Date of 1998 Amendment note under section 1437 of this title.

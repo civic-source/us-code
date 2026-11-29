@@ -3,9 +3,9 @@ title: "Section 1904 - Classified list of Government publications for selection 
 usc_title: 44
 usc_section: "1904"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 1904"
-generated_at: "2026-11-23T21:26:18.399Z"
+generated_at: "2026-11-29T16:08:14.127Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ The Superintendent of Documents shall currently issue a classified list of Gover
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1284](https://www.govinfo.gov/link/statute/82/1284).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964, ed. § 83 (R.S. § 502; Jan. 12, 1895, ch. 23, §§ 53, 61, 28 Stat. 608, 610; Aug. 9, 1962, Pub. L. 87–579, § 3, 76 Stat. 353).

@@ -3,9 +3,9 @@ title: "Section 2104 - Reviews of State court decisions"
 usc_title: 28
 usc_section: "2104"
 chapter: 133
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 2104"
-generated_at: "2026-11-23T21:26:01.119Z"
+generated_at: "2026-11-29T16:07:57.749Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ A review by the Supreme Court of a judgment or decree of a State court shall be 
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 962](https://www.govinfo.gov/link/statute/62/962); [Pub. L. 100–352, § 5(d)(1)](https://www.govinfo.gov/link/plaw/100/public/352), June 27, 1988, [102 Stat. 663](https://www.govinfo.gov/link/statute/102/663).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 871 (R.S., § 1003). Words “An appeal to” were substituted for “writs of error from”, in view of the abolition of the writ of error. Changes were made in phraseology.
+Editorial Notes
+Amendments 1988—Pub. L. 100–352 substituted “Reviews of State court decisions” for “Appeals from State courts” in section catchline and amended text generally. Prior to amendment, text read as follows: “An appeal to the Supreme Court from a State court shall be taken in the same manner and under the same regulations, and shall have the same effect, as if the judgment or decree appealed from had been rendered in a court of the United States.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 1988 Amendment Amendment by Pub. L. 100–352 effective ninety days after June 27, 1988, except that such amendment not to apply to cases pending in Supreme Court on such effective date or affect right to review or manner of reviewing judgment or decree of court which was entered before such effective date, see section 7 of Pub. L. 100–352, set out as a note under section 1254 of this title.

@@ -3,9 +3,9 @@ title: "Section 337 - Proceedings in name of United States; provision as to subp
 usc_title: 21
 usc_section: "337"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 337"
-generated_at: "2026-11-23T21:25:55.982Z"
+generated_at: "2026-11-29T16:07:51.142Z"
 status: "active"
 ---
 
@@ -19,6 +19,17 @@ status: "active"
     - **(B)** before 90 days after the State has given notice to the Secretary of such intent if the Secretary has, within such 30 days, commenced an informal or formal enforcement action pertaining to the food which would be the subject of such proceeding, or
     - **(C)** if the Secretary is diligently prosecuting a proceeding in court pertaining to such food, has settled such proceeding, or has settled the informal or formal enforcement action pertaining to such food.
 
+    In any court proceeding described in subparagraph (C), a State may intervene as a matter of right.
+
+
 ## Source Credit
 
 *(June 25, 1938, ch. 675, § 310, formerly § 307, [52 Stat. 1046](https://www.govinfo.gov/link/statute/52/1046); Sept. 3, 1954, ch. 1263, § 37, [68 Stat. 1239](https://www.govinfo.gov/link/statute/68/1239); [Pub. L. 101–535, § 4](https://www.govinfo.gov/link/plaw/101/public/535), Nov. 8, 1990, [104 Stat. 2362](https://www.govinfo.gov/link/statute/104/2362); renumbered § 310, [Pub. L. 102–282, § 2](https://www.govinfo.gov/link/plaw/102/public/282), May 13, 1992, [106 Stat. 150](https://www.govinfo.gov/link/statute/106/150).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1990—Pub. L. 101–535 substituted “(a) Except as provided in subsection (b), all” for “All” and “any proceeding under this section” for “any such proceeding” and added subsec. (b). 1954—Act Sept. 3, 1954, struck out reference to section 654 of title 28.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1990 Amendment Amendment by Pub. L. 101–535 effective 24 months after Nov. 8, 1990, except that such amendment effective Dec. 31, 1993, with respect to dietary supplements of vitamins, minerals, herbs, or other similar nutritional substances, see section 10(a)(1)(C) of Pub. L. 101–535, set out as a note under section 343 of this title.
+Construction of Amendments by Pub. L. 101–535 Amendments by Pub. L. 101–535 not to be construed to alter authority of Secretary of Health and Human Services and Secretary of Agriculture under the Federal Food, Drug, and Cosmetic Act (21 U.S.C. 301 et seq.), the Federal Meat Inspection Act (21 U.S.C. 601 et seq.), the Poultry Products Inspection Act (21 U.S.C. 451 et seq.), and the Egg Products Inspection Act (21 U.S.C. 1031 et seq.), see section 9 of Pub. L. 101–535, set out as a note under section 343 of this title.

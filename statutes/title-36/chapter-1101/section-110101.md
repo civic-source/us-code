@@ -3,9 +3,9 @@ title: "Section 110101 - Definition"
 usc_title: 36
 usc_section: "110101"
 chapter: 1101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 110101"
-generated_at: "2026-11-23T21:26:13.610Z"
+generated_at: "2026-11-29T16:08:09.383Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ For purposes of this chapter, “State” includes the District of Columbia and 
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 110101 | 36:2713. | Aug. 21, 1984 , Pub. L. 98–391, § 14 , 98 Stat. 1360 . |
+| 110101 | 36:2713. | Aug. 21, 1984, Pub. L. 98–391, § 14, 98 Stat. 1360. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Pub. L. 98–391, § 14
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1366](https://www.govinfo.gov/link/statute/112/1366).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 110101 36:2713. Aug. 21, 1984, Pub. L. 98–391, § 14, 98 Stat. 1360. The words “the Commonwealth of Puerto Rico” are omitted as included in “the territories and possessions of the United States”.

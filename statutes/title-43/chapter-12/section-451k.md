@@ -3,9 +3,9 @@ title: "Section 451k - Availability of appropriations; expenses as nonreimbursab
 usc_title: 43
 usc_section: "451k"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 451k"
-generated_at: "2026-11-23T21:26:19.782Z"
+generated_at: "2026-11-29T16:08:13.693Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Appropriations heretofore or hereafter made for carrying on the functions of the
 ## Source Credit
 
 *(Aug. 13, 1953, ch. 428, § 13, [67 Stat. 568](https://www.govinfo.gov/link/statute/67/568).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Federal reclamation laws, referred to in text, are identified in section 451i of this title.

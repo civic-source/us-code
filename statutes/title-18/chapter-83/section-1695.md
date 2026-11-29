@@ -3,9 +3,9 @@ title: "Section 1695 - Carriage of matter out of mail on vessels"
 usc_title: 18
 usc_section: "1695"
 chapter: 83
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1695"
-generated_at: "2026-11-23T21:25:44.083Z"
+generated_at: "2026-11-29T16:07:41.202Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Whoever carries any letter or packet on board any vessel which carries the mail,
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 777](https://www.govinfo.gov/link/statute/62/777); [Pub. L. 103–322, title XXXIII, § 330016(1)(A)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2146](https://www.govinfo.gov/link/statute/108/2146).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 308 (Mar. 4, 1909, ch. 321, § 185, 35 Stat. 1124). The words “thirty days” were substituted for “one month,” to make the term of imprisonment more definite and to conform to other comparable sections. (See section 1693 of this title.) Minor changes were made in phraseology.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $50”.
+Statutory Notes and Related Subsidiaries
+Study of Private Carriage of Mail; Reports to President and Congress Congressional findings of need for study and reevaluation of restrictions on private carriage of letters and packets contained in this section and submission by United States Postal Service of reports to President and Congress for modernization of law, regulations, and administrative practices, see section 7 of Pub. L. 91–375, set out as a note under section 601 of Title 39, Postal Service.

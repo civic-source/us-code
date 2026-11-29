@@ -3,9 +3,9 @@ title: "Section 36 - Sale of excess land"
 usc_title: 22
 usc_section: "36"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 36"
-generated_at: "2026-11-23T21:25:58.348Z"
+generated_at: "2026-11-29T16:07:53.228Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Notwithstanding any other provision of law, the Commissioner is authorized to di
 ## Source Credit
 
 *([Pub. L. 92–549, title I, § 103](https://www.govinfo.gov/link/plaw/92/public/549), Oct. 25, 1972, [86 Stat. 1162](https://www.govinfo.gov/link/statute/86/1162).)*
+
+## Notes
+
+Editorial Notes
+Codification In text, “chapters 1 to 11 of title 40 and division C (except sections 3302, 3307(e), 3501(b), 3509, 3906, 4710, and 4711) of subtitle I of title 41” substituted for “the Federal Property and Administrative Services Act of 1949” on authority of Pub. L. 107–217, § 5(c), Aug. 21, 2002, 116 Stat. 1303, which Act enacted Title 40, Public Buildings, Property, and Works, and Pub. L. 111–350, § 6(c), Jan. 4, 2011, 124 Stat. 3854, which Act enacted Title 41, Public Contracts.

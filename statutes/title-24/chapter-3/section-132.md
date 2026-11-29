@@ -1,13 +1,19 @@
 ---
-title: "Section 132 - Repealed. Pub. L. 85–56, title XXII, § 2202(100) , June 17, 1957 , 71 Stat. 166"
+title: "Section 132 - Repealed. Pub. L. 85–56, title XXII, § 2202(100), June 17, 1957, 71 Stat. 166"
 usc_title: 24
 usc_section: "132"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "24 U.S.C. § 132"
-generated_at: "2026-11-23T21:25:53.406Z"
+generated_at: "2026-11-29T16:07:48.802Z"
 status: "repealed"
 ---
 
-# § 132. Repealed. Pub. L. 85–56, title XXII, § 2202(100) , June 17, 1957 , 71 Stat. 166
+# § 132. Repealed. Pub. L. 85–56, title XXII, § 2202(100), June 17, 1957, 71 Stat. 166
 
+
+## Notes
+
+Section, act June 5, 1920, ch. 235, § 1, 41 Stat. 905, authorized Board of Managers of National Home for Disabled Volunteer Soldiers to make rules governing assignment of classes eligible for domiciliary care.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Jan. 1, 1958, see section 2301 of Pub. L. 85–56, title XXIII, June 17, 1957, 71 Stat. 172.

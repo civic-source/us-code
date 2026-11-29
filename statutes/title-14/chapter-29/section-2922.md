@@ -3,9 +3,9 @@ title: "Section 2922 - Child development services"
 usc_title: 14
 usc_section: "2922"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 2922"
-generated_at: "2026-11-23T21:25:35.448Z"
+generated_at: "2026-11-29T16:07:33.948Z"
 status: "active"
 ---
 
@@ -15,7 +15,7 @@ status: "active"
   - **(1)** The Commandant may make child development services available, in such priority as the Commandant considers to be appropriate and consistent with readiness and resources and in the best interests of dependents of members and civilian employees of the Coast Guard, for—
     - **(A)** members and civilian employees of the Coast Guard;
     - **(B)** surviving dependents of service members who have died on active duty, if such dependents were beneficiaries of a Coast Guard child development service at the time of the death of such members;
-    - **(C)** members of the armed forces (as defined in section 101(a) of title 10 ); and
+    - **(C)** members of the armed forces (as defined in section 101(a) of title 10); and
     - **(D)** Federal civilian employees.
   - **(2)** Child development service benefits provided under the authority of this section shall be in addition to benefits provided under other laws.
 - **(b)**
@@ -29,68 +29,19 @@ status: "active"
   - **(4)** To the maximum extent practicable, the Commandant shall ensure that, in a location in which Coast Guard family child care centers (as such term is defined in section 8239 of the Elijah E. Cummings Coast Guard Authorization Act of 2020) are necessary to meet the demand for child care for qualified families (as such term is defined in such section), not fewer than two housing units are maintained in accordance with safety inspection standards so as to accommodate family child care providers.
 - **(c)** The Secretary shall promulgate regulations to implement this section. The regulations shall establish fees to be charged for child development services provided under this section which take into consideration total family income.
 
-Memorandum of Understanding.—
-
-In general
-
-Inclusion of child development centers accessible under pilot program
-
-Electronic registration, payment, and tracking system
-
-Wait List.—
-
-In general
-
-Matters to be included
-
-Requirement to archive
-
-Study.—
-
-In general
-
-Consultation
-
-Scope of data
-
-Survey.—
-
-In general
-
-Participants.—
-
-In general
-
-Scope of participation
-
-Voluntary participation
-
-Availability
-
-In General
-
-Duration
-
-Discharge on District Basis
-
-Reservation of Child Care Slots
-
-Annual Assessment of Results
-
-“Not later than 1 year after the date of the enactment of this Act [ Jan. 1, 2021 ], the Commandant [of the Coast Guard] shall—
-
-“In this subtitle [subtitle C (§§8231–8239) of title LVXXXII [LXXXII] of div. G of Pub. L. 116–283 , enacting section 2926 of this title , amending this section and section 2923 of this title , and enacting provisions set out as notes above]:
-
-Coast guard child development center
-
-Coast guard family child care center
-
-Family child care provider
-
-Family home daycare
-
-Qualified family
-
 ## Source Credit
 
 *(Added [Pub. L. 104–324, title II, § 201(a)](https://www.govinfo.gov/link/plaw/104/public/324), Oct. 19, 1996, [110 Stat. 3906](https://www.govinfo.gov/link/statute/110/3906), § 515; amended [Pub. L. 111–281, title II, § 222](https://www.govinfo.gov/link/plaw/111/public/281), Oct. 15, 2010, [124 Stat. 2920](https://www.govinfo.gov/link/statute/124/2920); renumbered § 552 and amended [Pub. L. 113–281, title II, § 214(b)(1)(B)](https://www.govinfo.gov/link/plaw/113/public/281), Dec. 18, 2014, [128 Stat. 3033](https://www.govinfo.gov/link/statute/128/3033); renumbered § 2922 and amended [Pub. L. 115–282, title I](https://www.govinfo.gov/link/plaw/115/public/282), §§ 117(b), 123(b)(2), Dec. 4, 2018, [132 Stat. 4230](https://www.govinfo.gov/link/statute/132/4230), 4240; [Pub. L. 116–283, div. G, title LVXXXII](https://www.govinfo.gov/link/plaw/116/public/283) [LXXXII], § 8235, Jan. 1, 2021, [134 Stat. 4664](https://www.govinfo.gov/link/statute/134/4664); [Pub. L. 117–263, div. K, title CXIV](https://www.govinfo.gov/link/plaw/117/public/263), §§ 11401(a), 11402, Dec. 23, 2022, [136 Stat. 4106](https://www.govinfo.gov/link/statute/136/4106), 4109.)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 8239 of the Elijah E. Cummings Coast Guard Authorization Act of 2020, referred to in subsec. (b)(4), is section 8239 of title LVXXXII [LXXXII] of div. G of Pub. L. 116–283, Jan. 1, 2021, 134 Stat. 4665, which is set out as a note below.
+Amendments 2022—Subsec. (a). Pub. L. 117–263, § 11402, amended subsec. (a) generally. Prior to amendment, subsec. (a) read as follows: “The Commandant may make child development services available for members and civilian employees of the Coast Guard, and thereafter as space is available for members of the Armed Forces and Federal civilian employees. Child development service benefits provided under the authority of this section shall be in addition to benefits provided under other laws.” Subsec. (b)(2)(D). Pub. L. 117–263, § 11401(a), added subpar. (D). 2021—Subsec. (b)(4). Pub. L. 116–283 added par. (4). 2018—Pub. L. 115–282, § 117(b), renumbered section 552 of this title as this section. Subsec. (b)(2)(B). Pub. L. 115–282, § 123(b)(2), substituted “section 2925(b)” for “section 555(b)”. 2014—Pub. L. 113–281, § 214(b)(1)(B)(i), renumbered section 515 of this title as this section. Subsec. (b)(2)(B). Pub. L. 113–281, § 214(b)(1)(B)(ii)(I), inserted “and whether a family is participating in an initiative established under section 555(b)” after “family income”. Subsecs. (c), (d). Pub. L. 113–281, § 214(b)(1)(B)(ii)(II), (III), redesignated subsec. (d) as (c) and struck out former subsec. (c) which read as follows: “The Commandant shall provide for regular and unannounced inspections of each child development center under this section and may use Department of Defense or other training programs to ensure that all child development center employees under this section meet minimum standards of training with respect to early childhood development, activities and disciplinary techniques appropriate to children of different ages, child abuse prevention and detection, and appropriate emergency medical procedures.” Subsec. (e). Pub. L. 113–281, § 214(b)(1)(B)(ii)(II), struck out subsec. (e) which read as follows: “For purposes of this section, the term ‘child development center’ does not include a child care services facility for which space is allotted under section 616 of the Act of December 22, 1987 (40 U.S.C. 490b).” 2010—Subsec. (b). Pub. L. 111–281, § 222(1), added subsec. (b) and struck out former subsec. (b) which related to use of fees paid for services at Coast Guard child development centers. Subsecs. (d) to (g). Pub. L. 111–281, § 222(2), (3), redesignated subsecs. (f) and (g) as (d) and (e), respectively, and struck out former subsecs. (d) and (e) which read as follows: “(d) Of the amounts available to the Coast Guard each fiscal year for operating expenses (and in addition to amounts received as fees), the Secretary may use for child development services under this section an amount not to exceed the total amount the Commandant estimates will be received by the Coast Guard in the fiscal year as fees for the provision of those services. “(e) The Commandant may use appropriated funds available to the Coast Guard to provide assistance to family home day care providers so that family home day care services can be provided to uniformed service members and civilian employees of the Coast Guard at a cost comparable to the cost of services provided by Coast Guard child development centers.”
+Statutory Notes and Related Subsidiaries
+Review of Family Support Services Website and Online Tracking System Pub. L. 116–283, div. G, title LVXXXII [LXXXII], § 8232, Jan. 1, 2021, 134 Stat. 4661, provided that: “(a) Memorandum of Understanding.— “(1) In general.— The Commandant [of the Coast Guard] shall enter into a memorandum of understanding with the Secretary of Defense to enable qualified families to access the website at https://militarychildcare.com (or a successor website) for purposes of Coast Guard family access to information with respect to State-accredited child development centers and other child care support services as such services become available from the Department of Defense through such website. The memorandum shall provide for the expansion of the geographical areas covered by such website, including regions in which qualified families live that are not yet covered by the program. “(2) Inclusion of child development centers accessible under pilot program.— The information accessible pursuant to the memorandum of understanding required by paragraph (1) shall include information with respect to any child development center accessible pursuant to the pilot program under section 8234 [of Pub. L. 116–283, set out as a note below]. “(3) Electronic registration, payment, and tracking system.— Not later than 1 year after the date of the enactment of this Act [Jan. 1, 2021], the Commandant shall develop and maintain an internet website of the Coast Guard accessible to qualified families to carry out the following activities: “(A) Register children for a Coast Guard child development center. “(B) Make online child care payments to a Coast Guard child development center. “(C) Track the status of a child on the wait list of a Coast Guard child development center, including the placement and position of the child on the wait list. “(b) Wait List.— “(1) In general.— The Commandant shall maintain a record of the wait list for each Coast Guard child development center. “(2) Matters to be included.— Each record under paragraph (1) shall include the following: “(A) The total number of children of qualified families on the wait list. “(B) With respect to each child on the wait list— “(i) the age of the child; “(ii) the number of days the child has been on the wait list; “(iii) the position of the child on the wait list; “(iv) any special needs consideration; and “(v) information on whether a sibling of the child is on the wait list of, or currently enrolled in, the Coast Guard child development center concerned. “(3) Requirement to archive.— Information placed in the record of a Coast Guard child development center under paragraph (1) shall be archived for a period of not less than 10 years after the date of its placement in the record.” [For definitions of “Coast Guard child development center” and “qualified family” used in section 8232 of Pub. L. 116–283, set out above, see section 8239 of Pub. L. 116–283, set out as a note below.]
+Study and Survey on Coast Guard Child Care Needs Pub. L. 116–283, div. G, title LVXXXII [LXXXII], § 8233, Jan. 1, 2021, 134 Stat. 4662, provided that: “(a) Study.— “(1) In general.— Not later than 1 year after the date of the enactment of this Act [Jan. 1, 2021], and for each of the 2 fiscal years thereafter, the Commandant [of the Coast Guard] shall conduct a study on the child care needs of qualified families that incorporates— “(A) the results of the survey under subsection (b); and “(B) any other information the Commandant considers appropriate to ensure adequate tracking and future needs-based assessments with respect to adequate access to Coast Guard child development centers. “(2) Consultation.— In conducting a study under paragraph (1), the Commandant may consult a federally funded research and development center. “(3) Scope of data.— The data obtained through each study under paragraph (1) shall be obtained on a regional basis, including by Coast Guard unit, sector, and district. “(b) Survey.— “(1) In general.— Together with each study under subsection (a), and annually as the Commandant considers appropriate, the Commandant shall carry out a survey of individuals described in paragraph (2) on access to Coast Guard child development centers. “(2) Participants.— “(A) In general.— The Commandant shall seek the participation in the survey of the following Coast Guard individuals: “(i) Commanding officers, regardless of whether the commanding officers have children. “(ii) Regular and reserve personnel. “(iii) Spouses of individuals described in clauses (i) and (ii). “(B) Scope of participation.— Individuals described in clauses (i) through (iii) of subparagraph (A) shall be surveyed regardless of whether such individuals use or have access to Coast Guard child development centers or other Federal child care facilities. “(C) Voluntary participation.— Participation of any individual described in subparagraph (A) in a survey shall be on a voluntary basis. “(c) Availability.— On request, the Commandant shall submit to the Committee on Commerce, Science, and Transportation of the Senate and the Committee on Transportation and Infrastructure of the House of Representatives the results of any study or survey under this section.” [For definitions of “Coast Guard child development center” and “qualified family” used in section 8233 of Pub. L. 116–283, set out above, see section 8239 of Pub. L. 116–283, set out as a note below.]
+Pilot Program To Expand Access to Child Care Pub. L. 116–283, div. G, title LVXXXII [LXXXII], § 8234, Jan. 1, 2021, 134 Stat. 4663, provided that: “(a) In General.— Commencing not later than 60 days after the date on which the report under section 8231 [of Pub. L. 116–283, 134 Stat. 4659] is submitted, the Commandant [of the Coast Guard] shall carry out a pilot program, based on the recommendations provided in such report, to expand access to public or private child development centers for qualified families. “(b) Duration.— The duration of the pilot program under subsection (a) shall be not more than 3 years beginning on the date on which the pilot program is established. “(c) Discharge on District Basis.— The Commandant— “(1) may carry out the pilot program on a district basis; and “(2) shall include in the pilot program remote and urban locations. “(d) Reservation of Child Care Slots.— As part of the pilot program, the Commandant shall seek to enter into one or more memoranda of understanding with one or more child development centers to reserve slots for qualified families in locations in which— “(1) the Coast Guard lacks a Coast Guard child development center; or “(2) the wait lists for the nearest Coast Guard child development center or Department of Defense child development center, where applicable, indicate that qualified families may not be accommodated. “(e) Annual Assessment of Results.— As part of any study conducted pursuant to section 8233(a) [of Pub. L. 116–283, set out as a note above] after the end of the 1-year period beginning with the commencement of the pilot program, the Commandant shall also undertake a current assessment of the impact of the pilot program on access to child development centers for qualified families. The Commandant shall include the results of any such assessment in the results of the most current study or survey submitted pursuant to section 8233(a).” [For definitions of “Coast Guard child development center” and “qualified family” used in section 8234 of Pub. L. 116–283, set out above, see section 8239 of Pub. L. 116–283, set out as a note below.]
+Expanding Opportunities for Family Child Care Pub. L. 116–283, div. G, title LVXXXII [LXXXII], § 8238, Jan. 1, 2021, 134 Stat. 4665, provided that: “Not later than 1 year after the date of the enactment of this Act [Jan. 1, 2021], the Commandant [of the Coast Guard] shall— “(1) establish a procedure to allow Coast Guard family child care centers to occur at off-base housing, including off-base housing owned or subsidized by the Coast Guard; and “(2) establish a procedure to ensure that all requirements with respect to such family child care programs are met, including home inspections.” [For definition of “Coast Guard family child care center” used in section 8238 of Pub. L. 116–283, set out above, see section 8239 of Pub. L. 116–283, set out as a note below.]
+Use of Coast Guard and Military Child Development Centers Pub. L. 108–293, title II, § 225, Aug. 9, 2004, 118 Stat. 1040, provided that: “The Secretary of Defense and the Secretary of the department in which the Coast Guard is operating, when operating other than as a service in the Navy, may agree to provide child care services to members of the armed forces, with reimbursement, in Coast Guard and military child development centers supported in whole or in part with appropriated funds. For purposes of military child development centers operated under the authority of subchapter II of chapter 88 of title 10, United States Code, the child of a member of the Coast Guard shall be considered the same as the child of a member of any of the other armed forces.”
+Definitions Pub. L. 116–283, div. G, title LVXXXII [LXXXII], § 8239, Jan. 1, 2021, 134 Stat. 4665, provided that: “In this subtitle [subtitle C (§§8231–8239) of title LVXXXII [LXXXII] of div. G of Pub. L. 116–283, enacting section 2926 of this title, amending this section and section 2923 of this title, and enacting provisions set out as notes above]: “(1) Coast guard child development center.— The term ‘Coast Guard child development center’ has the meaning given that term in section 2921(3) of title 14, United States Code. “(2) Coast guard family child care center.— The term ‘Coast Guard family child care center’ means a location at which family home daycare is provided. “(3) Family child care provider.— The term ‘family child care provider’ means an individual who provides family home daycare. “(4) Family home daycare.— The term ‘family home daycare’ has the meaning given that term in section 2921(5) of title 14, United States Code. “(5) Qualified family.— The term ‘qualified family’ means any regular, reserve, or retired member of the Coast Guard, and any civilian employee of the Coast Guard, with one or more dependents.”

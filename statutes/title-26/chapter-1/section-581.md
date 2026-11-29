@@ -3,9 +3,9 @@ title: "Section 581 - Definition of bank"
 usc_title: 26
 usc_section: "581"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 581"
-generated_at: "2026-11-23T21:26:06.341Z"
+generated_at: "2026-11-29T16:08:01.767Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ For purposes of sections 582 and 584, the term “bank” means a bank or trust 
 ## Source Credit
 
 *(Aug. 16, 1954, ch. 736, 68A Stat. 202; [Pub. L. 87–722, § 5](https://www.govinfo.gov/link/plaw/87/public/722), Sept. 28, 1962, [76 Stat. 670](https://www.govinfo.gov/link/statute/76/670); [Pub. L. 94–455, title XIX, § 1901(c)(5)](https://www.govinfo.gov/link/plaw/94/public/455), Oct. 4, 1976, [90 Stat. 1803](https://www.govinfo.gov/link/statute/90/1803).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1976—Pub. L. 94–455 substituted “or of any State” for “of any State, or of any Territory” after “District of Columbia)” and struck out “, Territorial,” after “examination by State”. 1962—Pub. L. 87–722 substituted “authority of the Comptroller of the Currency” for “section 11(k) of the Federal Reserve Act (38 Stat. 262; 12 U.S.C. 248(k))”.

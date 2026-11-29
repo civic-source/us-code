@@ -3,9 +3,9 @@ title: "Section 9451 - Cadets: deficiencies in conduct or studies; effect of fai
 usc_title: 10
 usc_section: "9451"
 chapter: 953
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 9451"
-generated_at: "2026-11-23T21:25:33.000Z"
+generated_at: "2026-11-29T16:07:31.800Z"
 status: "active"
 ---
 
@@ -17,9 +17,9 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 9351(a) 9351(b) 9351(c) | 10:1104. 10:1103. 10:1092b (1st proviso). | Aug. 11, 1916, ch. 314 (3d, 4th, and 5th provisos under “Permanent Establishment”), 39 Stat. 493 . |
+| 9351(a) 9351(b) 9351(c) | 10:1104. 10:1103. 10:1092b (1st proviso). | Aug. 11, 1916, ch. 314 (3d, 4th, and 5th provisos under “Permanent Establishment”), 39 Stat. 493. |
 |  |  | R.S. 1325. |
-|  |  | June 30, 1950, ch. 421, § 2 (1st proviso), 64 Stat. 304 . |
+|  |  | June 30, 1950, ch. 421, § 2 (1st proviso), 64 Stat. 304. |
 
 
 Historical and Revision Notes
@@ -41,3 +41,11 @@ June 30, 1950, ch. 421, § 2
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 566, § 9351; renumbered § 9451, [Pub. L. 115–232, div. A, title VIII, § 806(a)(3)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1832](https://www.govinfo.gov/link/statute/132/1832).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 9351(a) 9351(b) 9351(c) 10:1104. 10:1103. 10:1092b (1st proviso). Aug. 11, 1916, ch. 314 (3d, 4th, and 5th provisos under “Permanent Establishment”), 39 Stat. 493. R.S. 1325. June 30, 1950, ch. 421, § 2 (1st proviso), 64 Stat. 304. In subsection (a), 10:1104 (last 20 words) is omitted as superseded by section 8287(d) of this title. In subsection (b), the words “is entitled to” are substituted for the words “shall have the right to apply”. The words “of equal scope and difficulty in that subject” are substituted for the words “by compliance with the requirements existing at the time of the first examination”. In subsection (c), the words “by reason of sickness, or deficiency in his studies, or other cause” are omitted as surplusage.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 9351 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

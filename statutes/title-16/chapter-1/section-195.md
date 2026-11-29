@@ -3,9 +3,9 @@ title: "Section 195 - Control; regulations; leases; sale and removal of timber"
 usc_title: 16
 usc_section: "195"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 195"
-generated_at: "2026-11-23T21:25:51.389Z"
+generated_at: "2026-11-29T16:07:46.584Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ Rocky Mountain National Park shall be under the executive control of the Secreta
 ## Source Credit
 
 *(Jan. 26, 1915, ch. 19, § 4, [38 Stat. 800](https://www.govinfo.gov/link/statute/38/800); June 12, 1917, ch. 27, § 1, [40 Stat. 152](https://www.govinfo.gov/link/statute/40/152); Mar. 1, 1919, ch. 88, [40 Stat. 1270](https://www.govinfo.gov/link/statute/40/1270).)*
+
+## Notes
+
+1 So in original.
+Editorial Notes
+Codification Section, with the exception of the last sentence, was from section 4 of act Jan. 26, 1915. The last sentence was from section 1 of act June 12, 1917.
+Amendments 1919—Act Mar. 1, 1919, ch. 88, struck out “Provided, That no appropriation for the maintenance, supervision, or improvement of said park in excess of $10,000 annually shall be made unless the same shall have first been expressly authorized by law” after “automobiles therein:”.
+Statutory Notes and Related Subsidiaries
+Obligation of Fees for Transportation Services at Zion or Rocky Mountain National Parks Pub. L. 108–7, div. F, title I, § 140, Feb. 20, 2003, 117 Stat. 244, provided that: “In fiscal year 2003 and each fiscal year thereafter, notwithstanding any other provision of law, with respect to a service contract for the provision solely of transportation services at Zion National Park or Rocky Mountain National Park, the Secretary of the Interior may obligate the expenditure of fees expected to be received in that fiscal year before the fees are received, so long as total obligations do not exceed fee collections retained at Zion National Park or Rocky Mountain National Park, respectively, by the end of that fiscal year.”
+Expenditure of Funds Outside Authorized Boundary of Rocky Mountain National Park Pub. L. 104–333, div. I, title VIII, § 810, Nov. 12, 1996, 110 Stat. 4189, provided that: “The Secretary of the Interior is authorized to collect and expend donated funds and expend appropriated funds for the operation and maintenance of a visitor center to be constructed for visitors to and administration of Rocky Mountain National Park with private funds on privately owned lands located outside the boundary of the park.”

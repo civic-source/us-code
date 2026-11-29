@@ -3,9 +3,9 @@ title: "Section 4301 - Designation of chapter"
 usc_title: 50
 usc_section: "4301"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 4301"
-generated_at: "2026-11-23T21:26:39.092Z"
+generated_at: "2026-11-29T16:08:29.064Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ This chapter shall be known as the “Trading with the enemy 1 1 So in original.
 ## Source Credit
 
 *(Oct. 6, 1917, ch. 106, § 1, [40 Stat. 411](https://www.govinfo.gov/link/statute/40/411).)*
+
+## Notes
+
+1 So in original.
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning act Oct. 6, 1917, ch. 106, 40 Stat. 411, known as the Trading with the enemy Act, also known as the Trading with the Enemy Act, which is classified principally to this chapter. For complete classification of this Act to the Code, see Tables.
+Codification Section was formerly classified to section 1 of the former Appendix to this title prior to editorial reclassification and renumbering as this section.

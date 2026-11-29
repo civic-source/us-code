@@ -3,9 +3,9 @@ title: "Section 16 - Address information reviewed by States and local government
 usc_title: 13
 usc_section: "16"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "13 U.S.C. § 16"
-generated_at: "2026-11-23T21:25:34.403Z"
+generated_at: "2026-11-29T16:07:33.225Z"
 status: "active"
 ---
 
@@ -26,9 +26,16 @@ status: "active"
   - **(4)** For the purposes of paragraph (1), in a case in which a local unit of general purpose government is within another local unit of general purpose government and is not independent of the enclosing unit, the census liaison shall be designated by the local unit of general purpose government which is within the enclosing local unit of general purpose government.
   - **(5)** A census liaison may not use information made available under paragraph (1) for any purpose other than the purpose specified in paragraph (1).
 - **(c)** For the purposes of this section—
-  - **(1)** the term “local unit of general purpose government” has the meaning given such term by section 184(1) of this title ; and
+  - **(1)** the term “local unit of general purpose government” has the meaning given such term by section 184(1) of this title; and
   - **(2)** the term “State” includes the District of Columbia, the Commonwealth of Puerto Rico, the Commonwealth of the Northern Mariana Islands, American Samoa, Guam, the Virgin Islands, and any other territory or possession of the United States.
 
 ## Source Credit
 
 *(Added [Pub. L. 103–430, § 2(a)](https://www.govinfo.gov/link/plaw/103/public/430), Oct. 31, 1994, [108 Stat. 4393](https://www.govinfo.gov/link/statute/108/4393).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 3 of the Census Address List Improvement Act of 1994, referred to in subsec. (a)(3), is section 3 of Pub. L. 103–430, set out below.
+Statutory Notes and Related Subsidiaries
+Development of Appeals Process by Administrator of Office of Information and Regulatory Affairs Pub. L. 103–430, § 3, Oct. 31, 1994, 108 Stat. 4394, provided that: “The Administrator of the Office of Information and Regulatory Affairs, acting through the Chief Statistician and in consultation with the Bureau of the Census, shall develop an appeals process for those States and local units of general purpose government which desire to appeal determinations of the Bureau of the Census pursuant to section 16(a)(2) or (b)(3) of title 13, United States Code. Appeals under such process shall be resolved before the decennial census date. The Chief Statistician shall publish the proposed appeals process for a period of public comment before finalizing such process.”

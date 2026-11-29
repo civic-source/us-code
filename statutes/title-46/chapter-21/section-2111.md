@@ -3,9 +3,9 @@ title: "Section 2111 - Pay for overtime services"
 usc_title: 46
 usc_section: "2111"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 2111"
-generated_at: "2026-11-23T21:26:37.032Z"
+generated_at: "2026-11-29T16:08:26.940Z"
 status: "active"
 ---
 
@@ -33,3 +33,9 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 507](https://www.govinfo.gov/link/statute/97/507).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 2111 46:382b Section 2111 provides for the payment of overtime rates for work performed by civilian officers and employees of the Coast Guard for certain specified activities.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of authorities, functions, personnel, and assets of the Coast Guard, including the authorities and functions of the Secretary of Transportation relating thereto, to the Department of Homeland Security, and for treatment of related references, see sections 468(b), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.

@@ -3,9 +3,9 @@ title: "Section 1693q - Relation to State laws"
 usc_title: 15
 usc_section: "1693q"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1693q"
-generated_at: "2026-11-23T21:25:39.891Z"
+generated_at: "2026-11-29T16:07:38.317Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ This subchapter does not annul, alter, or affect the laws of any State relating 
 ## Source Credit
 
 *([Pub. L. 90–321, title IX, § 922](https://www.govinfo.gov/link/plaw/90/public/321), formerly § 919, as added [Pub. L. 95–630, title XX, § 2001](https://www.govinfo.gov/link/plaw/95/public/630), Nov. 10, 1978, [92 Stat. 3741](https://www.govinfo.gov/link/statute/92/3741); renumbered § 920 and amended [Pub. L. 111–24, title IV](https://www.govinfo.gov/link/plaw/111/public/24), §§ 401(1), 402, May 22, 2009, [123 Stat. 1751](https://www.govinfo.gov/link/statute/123/1751), 1754; renumbered § 921, renumbered § 922, and amended [Pub. L. 111–203, title X](https://www.govinfo.gov/link/plaw/111/public/203), §§ 1073(a)(3), 1075(a)(1), 1084(1), July 21, 2010, [124 Stat. 2060](https://www.govinfo.gov/link/statute/124/2060), 2068, 2081.)*
+
+## Notes
+
+Editorial Notes
+Codification Another section 922 of Pub. L. 90–321 is classified to section 1693r of this title. Renumbering of section 919 of Pub. L. 90–321 as section 920 by section 401(1) of Pub. L. 111–24 was executed prior to the renumberings of section 920 of Pub. L. 90–321 as section 921 and then as section 922 by sections 1073(a)(3) and 1075(a)(1) of Pub. L. 111–203 as the probable intent of Congress, notwithstanding section 403 of Pub. L. 111–24, set out as an Effective Date note under section 1693l–1 of this title and section 4 of Pub. L. 111–203, set out as an Effective Date note under section 5301 of Title 12, Banks and Banking, which provided that the renumbering by Pub. L. 111–24 was effective 15 months after May 22, 2009, and the renumberings by Pub. L. 111–203 were effective 1 day after July 21, 2010.
+Prior Provisions A prior section 922 of Pub. L. 90–321 was renumbered section 923 and is classified as an Effective Date note under section 1693 of this title.
+Amendments 2010—Pub. L. 111–203, § 1084(1), substituted “Bureau” for “Board” wherever appearing. 2009—Pub. L. 111–24, § 402, inserted “dormancy fees, inactivity charges or fees, service fees, or expiration dates of gift certificates, store gift cards, or general-use prepaid cards,” after “electronic fund transfers,”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2010 Amendment Amendment by section 1084(1) of Pub. L. 111–203 effective on the designated transfer date, see section 1100H of Pub. L. 111–203, set out as a note under section 552a of Title 5, Government Organization and Employees.
+Effective Date of 2009 Amendment Amendment by Pub. L. 111–24 effective 15 months after May 22, 2009, see section 403 of Pub. L. 111–24, set out as an Effective Date note under section 1693l–1 of this title.

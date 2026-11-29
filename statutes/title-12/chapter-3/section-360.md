@@ -3,9 +3,9 @@ title: "Section 360 - Receiving checks and drafts on deposit at par; charges for
 usc_title: 12
 usc_section: "360"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 360"
-generated_at: "2026-11-23T21:25:36.788Z"
+generated_at: "2026-11-29T16:07:35.439Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Every Federal reserve bank shall receive on deposit at par from depository insti
 ## Source Credit
 
 *(Dec. 23, 1913, ch. 6, § 16 (par.), [38 Stat. 265](https://www.govinfo.gov/link/statute/38/265); Aug. 23, 1935, ch. 614, title II, § 203(a), [49 Stat. 704](https://www.govinfo.gov/link/statute/49/704); [Pub. L. 96–221, title I, § 105(c)](https://www.govinfo.gov/link/plaw/96/public/221), Mar. 31, 1980, [94 Stat. 140](https://www.govinfo.gov/link/statute/94/140).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of the twelfth par. (formerly the thirteenth par.) of section 16 of act Dec. 23, 1913. For classification to this title of other pars. of section 16, see Codification note set out under section 411 of this title.
+Amendments 1980—Pub. L. 96–221, which directed amendment of “[t]he thirteenth paragraph of section 16 of the Federal Reserve Act (12 U.S.C. 360)” by substituting “depository institutions” for “member banks” wherever appearing and “depository institution” for “member bank” wherever appearing and by inserting “and other items, including negotiable orders of withdrawal and share drafts” after “checks” wherever appearing, was executed to this section to reflect the probable intent of Congress.
+Statutory Notes and Related Subsidiaries
+Change of Name Section 203(a) of act Aug. 23, 1935, changed name of Federal Reserve Board to Board of Governors of the Federal Reserve System.
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–221 effective on first day of sixth month which begins after Mar. 31, 1980, see section 108 of Pub. L. 96–221, set out as a note under section 248 of this title.

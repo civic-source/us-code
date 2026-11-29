@@ -3,9 +3,9 @@ title: "Section 8864 - Delivery of property on stipulation"
 usc_title: 10
 usc_section: "8864"
 chapter: 883
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8864"
-generated_at: "2026-11-23T21:25:32.963Z"
+generated_at: "2026-11-29T16:07:31.736Z"
 status: "active"
 ---
 
@@ -20,7 +20,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 7664 | 34 U.S.C. 1142 . | R.S. 4626. |
+| 7664 | 34 U.S.C. 1142. | R.S. 4626. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,11 @@ Historical and Revision Notes
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 479, § 7664; renumbered § 8864, [Pub. L. 115–232, div. A, title VIII, § 807(d)(9)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1837](https://www.govinfo.gov/link/statute/132/1837).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 7664 34 U.S.C. 1142. R.S. 4626. 34 U.S.C. 1142 and this section reflect the Act of March 3, 1899, ch. 413, § 13, 30 Stat. 1007, which repealed laws authorizing distribution of prize proceeds to captors, and the Act of May 29, 1920, ch. 214, § 1, 41 Stat. 654, which requires substitution of “Treasurer of the United States or public depositary” for “assistant treasurer”.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 7664 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

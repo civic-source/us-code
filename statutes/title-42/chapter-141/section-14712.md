@@ -3,11 +3,16 @@ title: "Section 14712 - Repealed or Transferred"
 usc_title: 42
 usc_section: "14712"
 chapter: 141
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 14712"
-generated_at: "2026-11-23T21:26:33.642Z"
+generated_at: "2026-11-29T16:08:23.932Z"
 status: "repealed"
 ---
 
 # § 14712. Repealed or Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 105–303, title I, § 104, Oct. 28, 1998, 112 Stat. 2852, which related to promotion of United States Global Positioning System standards, was repealed in part and transferred in part. Subsec. (b) was repealed and reenacted as section 50112 of Title 51, National and Commercial Space Programs, by Pub. L. 111–314, §§ 3, 6, Dec. 18, 2010, 124 Stat. 3328, 3444, which Act enacted Title 51. Subsec. (a) was transferred and is set out as a note under section 50112 of Title 51.

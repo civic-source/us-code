@@ -3,9 +3,9 @@ title: "Section 1260 - Supreme Court of the Virgin Islands; certiorari"
 usc_title: 28
 usc_section: "1260"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1260"
-generated_at: "2026-11-23T21:26:01.081Z"
+generated_at: "2026-11-29T16:07:57.688Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Final judgments or decrees rendered by the Supreme Court of the Virgin Islands m
 ## Source Credit
 
 *(Added [Pub. L. 112–226, § 2(a)](https://www.govinfo.gov/link/plaw/112/public/226), Dec. 28, 2012, [126 Stat. 1606](https://www.govinfo.gov/link/statute/126/1606).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 112–226, § 3, Dec. 28, 2012, 126 Stat. 1607, provided that: “The amendments made by this Act [enacting this section and amending section 1613 of Title 48, Territories and Insular Possessions] apply to cases commenced on or after the date of the enactment of this Act [Dec. 28, 2012].”

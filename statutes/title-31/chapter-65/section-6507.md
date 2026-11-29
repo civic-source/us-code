@@ -3,9 +3,9 @@ title: "Section 6507 - Congressional review of grant programs"
 usc_title: 31
 usc_section: "6507"
 chapter: 65
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 6507"
-generated_at: "2026-11-23T21:26:10.641Z"
+generated_at: "2026-11-29T16:08:05.063Z"
 status: "active"
 ---
 
@@ -17,12 +17,12 @@ status: "active"
   - **(3)** whether a change in the purpose, direction, or administration of the original program, or in procedures and requirements applicable to the program, should be made; and
   - **(4)** the extent to which the program is adequate to meet the growing and changing needs that it was designed to support.
 - **(b)**
-  - **(1)** A study under subsection (a) of this section of a grant program authorized by a law of the United States enacted before October 16, 1968 , shall be conducted before the end of each 4th calendar year after the year during which a study of the program was last conducted under this section.
-  - **(2)** A study under subsection (a) of this section of a grant program authorized by a law of the United States enacted after October 16, 1968 , shall be conducted before the end of the 4th calendar year after the year of enactment of the law and before the end of each 4th calendar year thereafter.
+  - **(1)** A study under subsection (a) of this section of a grant program authorized by a law of the United States enacted before October 16, 1968, shall be conducted before the end of each 4th calendar year after the year during which a study of the program was last conducted under this section.
+  - **(2)** A study under subsection (a) of this section of a grant program authorized by a law of the United States enacted after October 16, 1968, shall be conducted before the end of the 4th calendar year after the year of enactment of the law and before the end of each 4th calendar year thereafter.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 6507(a) | 42:4241(a). | Oct. 16, 1968 , Pub. L. 90–577, § 601 , 82 Stat. 1106 . |
+| 6507(a) | 42:4241(a). | Oct. 16, 1968, Pub. L. 90–577, § 601, 82 Stat. 1106. |
 | 6507(b) | 42:4241(b). |  |
 
 
@@ -41,3 +41,7 @@ Pub. L. 90–577, § 601
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 1009](https://www.govinfo.gov/link/statute/96/1009).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 6507(a) 42:4241(a). Oct. 16, 1968, Pub. L. 90–577, § 601, 82 Stat. 1106. 6507(b) 42:4241(b). In the section, the words “law of the United States” are substituted for “Act of Congress” for clarity. The word “grants” is substituted for “grants-in-aid”, and the words “grant program” are substituted for “grant-in-aid program”, for consistency in the chapter. In subsection (a), before clause (1), the words “grant program” are substituted for “program under which such grants-in-aid are made” for consistency in the chapter and to eliminate unnecessary words. The words “committees of Congress” are substituted for “Committee of the Senate and the House of Representatives” for consistency in the revised title and with other titles of the United States Code. The words “The committees may conduct” are added for clarity. The word “report” is substituted for “advise” for clarity. In clause (2), the word “assistance” is substituted for “financial assistance from the United States” because of the definition in section 6501(1) of the revised title. In subsection (b), the words “prior to the expiration of the fourth calendar year beginning after October 16, 1968, and thereafter” are omitted as executed.

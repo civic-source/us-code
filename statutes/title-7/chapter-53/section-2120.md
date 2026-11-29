@@ -3,9 +3,9 @@ title: "Section 2120 - Cotton; investigation of new uses; cooperation with State
 usc_title: 7
 usc_section: "2120"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2120"
-generated_at: "2026-11-23T21:25:28.275Z"
+generated_at: "2026-11-29T16:07:26.391Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of Agriculture and the Secretary of Commerce are authorized to eng
 ## Source Credit
 
 *(Apr. 12, 1928, ch. 362, [45 Stat. 426](https://www.govinfo.gov/link/statute/45/426).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 423 of this title prior to editorial reclassification and renumbering as this section. Section is comprised of act Apr. 12, 1928, ch. 362, and was not enacted as part of the Cotton Research and Promotion Act which comprises this chapter.

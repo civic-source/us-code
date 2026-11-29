@@ -1,13 +1,18 @@
 ---
-title: "Section 957 - Repealed. Aug. 10, 1956, ch. 1041, § 53 , 70A Stat. 641"
+title: "Section 957 - Repealed. Aug. 10, 1956, ch. 1041, § 53, 70A Stat. 641"
 usc_title: 22
 usc_section: "957"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 957"
-generated_at: "2026-11-23T21:25:58.391Z"
+generated_at: "2026-11-29T16:07:53.303Z"
 status: "repealed"
 ---
 
-# §§ 956, 957. Repealed. Aug. 10, 1956, ch. 1041, § 53 , 70A Stat. 641
+# §§ 956, 957. Repealed. Aug. 10, 1956, ch. 1041, § 53, 70A Stat. 641
 
+
+## Notes
+
+Section 956, act Aug. 13, 1946, ch. 957, title V, § 561, 60 Stat. 1011, related to detail of military and naval personnel as inspectors or supervisors of buildings, or as couriers. See section 713 of Title 10, Armed Forces.
+Section 957, act Aug. 13, 1946, ch. 957, title V, § 562, 60 Stat. 1011, authorized the Secretary of the Navy to assign enlisted men of the Navy and Marine Corps to serve as custodians at an embassy, legation, or consulate. See section 5983 of Title 10, Armed Forces.

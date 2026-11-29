@@ -3,9 +3,9 @@ title: "Section 10541 - National Guard and reserve component equipment: annual r
 usc_title: 10
 usc_section: "10541"
 chapter: 1013
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 10541"
-generated_at: "2026-11-23T21:25:33.028Z"
+generated_at: "2026-11-29T16:07:31.842Z"
 status: "active"
 ---
 
@@ -26,7 +26,7 @@ status: "active"
   - **(6)** A narrative explanation of the plan of the Secretary concerned to provide equipment needed to fill the war-time requirement for each major item of equipment to all units of the Selected Reserve, including an explanation of the plan to equip units of the Selected Reserve that are short of major items of equipment at the outset of war.
   - **(7)** For each item of major equipment reported under paragraph (3) in a report for one of the three previous years under this section as an item expected to be procured for the Selected Reserve or to be transferred to the Selected Reserve, the quantity of such equipment actually procured for or transferred to the Selected Reserve.
   - **(8)** A statement of the current status of the compatibility of equipment between the Army reserve components and active forces of the Army, the effect of that level of incompatibility on combat effectiveness, and a plan to achieve full equipment compatibility.
-  - **(9)** An assessment of the extent to which the National Guard possesses the equipment required to perform the responsibilities of the National Guard pursuant to sections 251, 252, 253, 12304(b), and 12406 of this title in response to an emergency or major disaster (as such terms are defined in section 102 of the Robert T. Stafford Disaster Relief and Emergency Assistance Act ( 42 U.S.C. 5122 )). Such assessment shall—
+  - **(9)** An assessment of the extent to which the National Guard possesses the equipment required to perform the responsibilities of the National Guard pursuant to sections 251, 252, 253, 12304(b), and 12406 of this title in response to an emergency or major disaster (as such terms are defined in section 102 of the Robert T. Stafford Disaster Relief and Emergency Assistance Act (42 U.S.C. 5122)). Such assessment shall—
     - **(A)** identify any shortfall in equipment provided to the National Guard by the Department of Defense throughout the United States and the territories and possessions of the United States that is likely to affect the ability of the National Guard to perform such responsibilities;
     - **(B)** evaluate the effect of any such shortfall on the capacity of the National Guard to perform such responsibilities in response to an emergency or major disaster that occurs in the United States or a territory or possession of the United States; and
     - **(C)** identify the requirements and investment strategies for equipment provided to the National Guard by the Department of Defense that are necessary to plan for a reduction or elimination of any such shortfall.
@@ -48,3 +48,13 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 101–510, div. A, title XIV, § 1483(a)](https://www.govinfo.gov/link/plaw/101/public/510), Nov. 5, 1990, [104 Stat. 1714](https://www.govinfo.gov/link/statute/104/1714), § 115b; amended [Pub. L. 102–484, div. A, title XI, § 1134](https://www.govinfo.gov/link/plaw/102/public/484), Oct. 23, 1992, [106 Stat. 2541](https://www.govinfo.gov/link/statute/106/2541); renumbered § 10541 and amended [Pub. L. 103–337, div. A, title XVI, § 1661(d)(2)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2982](https://www.govinfo.gov/link/statute/108/2982); [Pub. L. 110–181, div. A, title III, § 351(a)](https://www.govinfo.gov/link/plaw/110/public/181), title XVIII, § 1826, Jan. 28, 2008, [122 Stat. 70](https://www.govinfo.gov/link/statute/122/70), 503; [Pub. L. 112–81, div. A, title X, § 1070](https://www.govinfo.gov/link/plaw/112/public/81), Dec. 31, 2011, [125 Stat. 1592](https://www.govinfo.gov/link/statute/125/1592); [Pub. L. 115–232, div. A, title I, § 111(a)](https://www.govinfo.gov/link/plaw/115/public/232), title XII, § 1204(b)(1)(B), Aug. 13, 2018, [132 Stat. 1660](https://www.govinfo.gov/link/statute/132/1660), 2017.)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 115(a)(2), (3) of this title, prior to repeal by Pub. L. 101–510, § 1483(a).
+Amendments 2018—Subsec. (b)(9). Pub. L. 115–232, § 1204(b)(1)(B), substituted “sections 251, 252, 253,” for “sections 331, 332, 333,” in introductory provisions. Subsec. (b)(10). Pub. L. 115–232, § 111(a), added par. (10). 2011—Subsec. (a). Pub. L. 112–81 substituted “March 15” for “February 15”. 2008—Subsec. (b)(9). Pub. L. 110–181, § 351(a), added par. (9). Subsec. (d). Pub. L. 110–181, § 1826, added subsec. (d). 1994—Pub. L. 103–337 renumbered section 115b of this title as this section and substituted “National Guard and reserve component equipment: annual report to Congress” for “Annual report on National Guard and reserve component equipment” as section catchline. 1992—Subsec. (b)(8). Pub. L. 102–484 added par. (8).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Pub. L. 115–232, div. A, title I, § 111(b), Aug. 13, 2018, 132 Stat. 1660, provided that: “The amendment made by subsection (a) [amending this section] shall apply with respect to reports required to be submitted under section 10541 of title 10, United States Code, after the date of the enactment of this Act [Aug. 13, 2018].”
+Effective Date of 2008 Amendment Pub. L. 110–181, div. A, title III, § 351(c)(1), Jan. 28, 2008, 122 Stat. 70, provided that: “The amendment made by subsection (a) [amending this section] shall apply with respect to reports submitted after the date of the enactment of this Act [Jan. 28, 2008].”
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–337 effective Dec. 1, 1994, except as otherwise provided, see section 1691 of Pub. L. 103–337, set out as an Effective Date note under section 10001 of this title.

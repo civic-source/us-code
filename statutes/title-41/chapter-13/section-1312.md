@@ -3,16 +3,16 @@ title: "Section 1312 - Functions"
 usc_title: 41
 usc_section: "1312"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "41 U.S.C. § 1312"
-generated_at: "2026-11-23T21:26:18.779Z"
+generated_at: "2026-11-29T16:08:13.059Z"
 status: "active"
 ---
 
 # § 1312. Functions
 
-- **(a)** The Chief Acquisition Officers Council is the principal interagency forum for monitoring and improving the Federal acquisition system.
-- **(b)** The Council shall perform functions that include the following:
+- **(a)** Principal Forum.— The Chief Acquisition Officers Council is the principal interagency forum for monitoring and improving the Federal acquisition system.
+- **(b)** Functions.— The Council shall perform functions that include the following:
   - **(1)** Develop recommendations for the Director of the Office of Management and Budget on Federal acquisition policies and requirements.
   - **(2)** Share experiences, ideas, best practices, and innovative approaches related to Federal acquisition.
   - **(3)** Assist the Administrator in the identification, development, and coordination of multiagency projects and other innovative initiatives to improve Federal acquisition.
@@ -23,13 +23,9 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1312(a) | 41:414b(d). | Pub. L. 93–400, § 16A(d) , (e), as added Pub. L. 108–136, title XIV, § 1422(a) , Nov. 24, 2003 , 117 Stat. 1668 . |
+| 1312(a) | 41:414b(d). | Pub. L. 93–400, § 16A(d), (e), as added Pub. L. 108–136, title XIV, § 1422(a), Nov. 24, 2003, 117 Stat. 1668. |
 | 1312(b) | 41:414b(e). |  |
 
-
-Principal Forum
-
-Functions
 
 Historical and Revision Notes
 
@@ -48,3 +44,7 @@ Nov. 24, 2003
 ## Source Credit
 
 *([Pub. L. 111–350, § 3](https://www.govinfo.gov/link/plaw/111/public/350), Jan. 4, 2011, [124 Stat. 3694](https://www.govinfo.gov/link/statute/124/3694).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 1312(a) 41:414b(d). Pub. L. 93–400, § 16A(d), (e), as added Pub. L. 108–136, title XIV, § 1422(a), Nov. 24, 2003, 117 Stat. 1668. 1312(b) 41:414b(e).

@@ -3,19 +3,19 @@ title: "Section 273 - Professional responsibility and quality review"
 usc_title: 6
 usc_section: "273"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 273"
-generated_at: "2026-11-23T21:25:25.773Z"
+generated_at: "2026-11-29T16:07:24.009Z"
 status: "active"
 ---
 
 # § 273. Professional responsibility and quality review
 
-- **(a)** The Director of the Bureau of Citizenship and Immigration Services shall be responsible for—
+- **(a)** In general The Director of the Bureau of Citizenship and Immigration Services shall be responsible for—
   - **(1)** conducting investigations of noncriminal allegations of misconduct, corruption, and fraud involving any employee of the Bureau of Citizenship and Immigration Services that are not subject to investigation by the Inspector General for the Department;
   - **(2)** inspecting the operations of the Bureau of Citizenship and Immigration Services and providing assessments of the quality of the operations of such bureau as a whole and each of its components; and
   - **(3)** providing an analysis of the management of the Bureau of Citizenship and Immigration Services.
-- **(b)** In providing assessments in accordance with subsection (a)(2) with respect to a decision of the Bureau of Citizenship and Immigration Services, or any of its components, consideration shall be given to—
+- **(b)** Special considerations In providing assessments in accordance with subsection (a)(2) with respect to a decision of the Bureau of Citizenship and Immigration Services, or any of its components, consideration shall be given to—
   - **(1)** the accuracy of the findings of fact and conclusions of law used in rendering the decision;
   - **(2)** any fraud or misrepresentation associated with the decision; and
   - **(3)** the efficiency with which the decision was rendered.
@@ -23,3 +23,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 107–296, title IV, § 453](https://www.govinfo.gov/link/plaw/107/public/296), Nov. 25, 2002, [116 Stat. 2199](https://www.govinfo.gov/link/statute/116/2199).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the date on which the transfer of functions specified under section 251 of this title takes effect, see section 455 of Pub. L. 107–296, set out as a note under section 271 of this title.

@@ -3,17 +3,27 @@ title: "Section 405a - Regulations pertaining to frequency or due dates of payme
 usc_title: 42
 usc_section: "405a"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 405a"
-generated_at: "2026-11-23T21:26:31.008Z"
+generated_at: "2026-11-29T16:08:21.705Z"
 status: "active"
 ---
 
 # § 405a. Regulations pertaining to frequency or due dates of payments and reports under voluntary agreements covering State and local employees; effective date
 
-Notwithstanding any other provision of law, no regulation and no modification of any regulation, promulgated by the Secretary of Health and Human Services, after January 2, 1976 , shall become effective prior to the end of the eighteen-month period which begins with the first day of the first calendar month which begins after the date on which such regulation or modification of a regulation is published in the Federal Register, if and insofar as such regulation or modification of a regulation pertains, directly or indirectly, to the frequency or due dates for payments and reports required under section 418(e) 1 1 See References in Text note below. of this title.
+Notwithstanding any other provision of law, no regulation and no modification of any regulation, promulgated by the Secretary of Health and Human Services, after January 2, 1976, shall become effective prior to the end of the eighteen-month period which begins with the first day of the first calendar month which begins after the date on which such regulation or modification of a regulation is published in the Federal Register, if and insofar as such regulation or modification of a regulation pertains, directly or indirectly, to the frequency or due dates for payments and reports required under section 418(e) 1 1 See References in Text note below. of this title.
 
 
 ## Source Credit
 
 *([Pub. L. 94–202, § 7](https://www.govinfo.gov/link/plaw/94/public/202), Jan. 2, 1976, [89 Stat. 1137](https://www.govinfo.gov/link/statute/89/1137); [Pub. L. 96–88, title V, § 509(b)](https://www.govinfo.gov/link/plaw/96/public/88), Oct. 17, 1979, [93 Stat. 695](https://www.govinfo.gov/link/statute/93/695).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Subsec. (e) of section 418 of this title, referred to in text, which related to payments and reports by States, was repealed, and subsec. (f) of section 418 of this title was redesignated as subsec. (e), by Pub. L. 99–509, title IX, § 9002(c)(1), Oct. 21, 1986, 100 Stat. 1971.
+Codification Section was not enacted as part of the Social Security Act which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Change of Name “Secretary of Health and Human Services” substituted in text for “Secretary of Health, Education, and Welfare” pursuant to section 509(b) of Pub. L. 96–88, which is classified to section 3508(b) of Title 20, Education.
+Time for Making Social Security Contributions With Respect to Covered State and Local Employees Pub. L. 96–265, title V, § 503(c), June 9, 1980, 94 Stat. 471, provided that: “The provisions of section 7 of Public Law 94–202 [42 U.S.C. 405a] shall not be applicable to any regulation which becomes effective on or after July 1, 1980, and which is designed to carry out the purposes of subsection (a) of this section [amending section 418 of this title].”

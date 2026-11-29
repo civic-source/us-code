@@ -3,19 +3,19 @@ title: "Section 8574 - Strategy to counter role of the People’s Republic of Ch
 usc_title: 22
 usc_section: "8574"
 chapter: 92
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 8574"
-generated_at: "2026-11-23T21:25:58.748Z"
+generated_at: "2026-11-29T16:07:53.952Z"
 status: "active"
 ---
 
 # § 8574. Strategy to counter role of the People’s Republic of China in evasion of sanctions with respect to Iran
 
-- **(a)** Not later than 120 days after April 24, 2024 , the Secretary of State, in consultation with the heads of other appropriate Federal agencies, shall submit to the appropriate congressional committees a written strategy, and provide to those committees an accompanying briefing, on the role of the People’s Republic of China in evasion of sanctions imposed by the United States with respect to Iranian-origin petroleum products that includes an assessment of options—
+- **(a)** In general Not later than 120 days after April 24, 2024, the Secretary of State, in consultation with the heads of other appropriate Federal agencies, shall submit to the appropriate congressional committees a written strategy, and provide to those committees an accompanying briefing, on the role of the People’s Republic of China in evasion of sanctions imposed by the United States with respect to Iranian-origin petroleum products that includes an assessment of options—
   - **(1)** to strengthen the enforcement of such sanctions; and
   - **(2)** to expand sanctions designations targeting the involvement of the People’s Republic of China in the production, transportation, storage, refining, and sale of Iranian-origin petroleum products.
-- **(b)** The strategy required by subsection (a) shall include—
-  - **(1)** a description and assessment of the use of sanctions in effect before April 24, 2024 , to target individuals and entities of the People’s Republic of China that are directly or indirectly associated with smuggling of Iranian-origin petroleum products;
+- **(b)** Elements The strategy required by subsection (a) shall include—
+  - **(1)** a description and assessment of the use of sanctions in effect before April 24, 2024, to target individuals and entities of the People’s Republic of China that are directly or indirectly associated with smuggling of Iranian-origin petroleum products;
   - **(2)** an assessment of—
     - **(A)** Iranian-owned entities operating in the People’s Republic of China and involved in petroleum refining supply chains;
     - **(B)** the People’s Republic of China’s role in global petroleum refining supply chains;
@@ -49,8 +49,13 @@ status: "active"
     - **(E)** the effectiveness of the use of sanctions with respect to insurers of entities that own or operate vessels involved in smuggling Iranian-origin petroleum products;
     - **(F)** the personnel and resources needed to enforce sanctions with respect to Iranian-origin petroleum products; and
     - **(G)** the impact of smuggled illicit Iranian-origin petroleum products on global energy markets.
-- **(c)** The strategy required by subsection (a) shall be submitted in unclassified form, but may include a classified index.
+- **(c)** Form The strategy required by subsection (a) shall be submitted in unclassified form, but may include a classified index.
 
 ## Source Credit
 
 *([Pub. L. 118–50, div. J, § 5](https://www.govinfo.gov/link/plaw/118/public/50), Apr. 24, 2024, [138 Stat. 967](https://www.govinfo.gov/link/statute/138/967).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Stop Harboring Iranian Petroleum Act, also known as the SHIP Act, and not as part of the Comprehensive Iran Sanctions, Accountability, and Divestment Act of 2010 which comprises this chapter.

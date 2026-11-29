@@ -3,9 +3,9 @@ title: "Section 453 - Regulations"
 usc_title: 22
 usc_section: "453"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 453"
-generated_at: "2026-11-23T21:25:58.387Z"
+generated_at: "2026-11-29T16:07:53.293Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The President may, from time to time, promulgate such rules and regulations, not
 ## Source Credit
 
 *(Nov. 4, 1939, ch. 2, § 13, [54 Stat. 11](https://www.govinfo.gov/link/statute/54/11).)*
+
+## Notes
+
+Executive Documents
+Delegation of Powers Power to make rules and regulations under this subchapter delegated to Secretary of State by Proc. No. 2374, promulgated Nov. 4, 1939, 4 F.R. 4493, 54 Stat. 2671. See proclamations preceding section 1 of Title 50, War and National Defense.

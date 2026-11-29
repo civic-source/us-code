@@ -3,9 +3,9 @@ title: "Section 817 - Art. 17. Jurisdiction of courts-martial in general"
 usc_title: 10
 usc_section: "817"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 817"
-generated_at: "2026-11-23T21:25:32.328Z"
+generated_at: "2026-11-29T16:07:30.474Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 817(a) 817(b) | 50:577(a). 50:577(b). | May 5, 1950, ch. 169, § 1 (Art. 17), 64 Stat. 114 . |
+| 817(a) 817(b) | 50:577(a). 50:577(b). | May 5, 1950, ch. 169, § 1 (Art. 17), 64 Stat. 114. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 43.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 817(a) 817(b) 50:577(a). 50:577(b). May 5, 1950, ch. 169, § 1 (Art. 17), 64 Stat. 114. In subsection (a), the word “has” is substituted for the words “shall have”. In subsection (b), the word “after” is substituted for the words “subsequent to”. The words “the provisions of” are omitted as surplusage. The words “department that includes the” are inserted before the words “armed force”, since the review is carried out by the department and not by the armed force.

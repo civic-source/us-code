@@ -1,13 +1,17 @@
 ---
-title: "Section 468b - Repealed. Pub. L. 113–287, § 7 , Dec. 19, 2014 , 128 Stat. 3272"
+title: "Section 468b - Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
 usc_title: 16
 usc_section: "468b"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 468b"
-generated_at: "2026-11-23T21:25:51.636Z"
+generated_at: "2026-11-29T16:07:46.850Z"
 status: "repealed"
 ---
 
-# § 468b. Repealed. Pub. L. 113–287, § 7 , Dec. 19, 2014 , 128 Stat. 3272
+# § 468b. Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272
 
+
+## Notes
+
+Section, acts Oct. 26, 1949, ch. 755, § 3, 63 Stat. 928; July 28, 1953, ch. 255, 67 Stat. 228, related to administration of National Trust and composition of board of trustees. See section 312104 of Title 54, National Park Service and Related Programs.

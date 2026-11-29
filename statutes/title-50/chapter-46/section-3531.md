@@ -3,15 +3,15 @@ title: "Section 3531 - Sexual assault and sexual harassment within the Agency"
 usc_title: 50
 usc_section: "3531"
 chapter: 46
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3531"
-generated_at: "2026-11-23T21:26:39.061Z"
+generated_at: "2026-11-29T16:08:29.018Z"
 status: "active"
 ---
 
 # § 3531. Sexual assault and sexual harassment within the Agency
 
-- **(a)** The Director shall carry out the following responsibilities:
+- **(a)** Responsibilities of Director The Director shall carry out the following responsibilities:
   - **(1)** Establishing professional and uniform training for employees assigned to working with all aspects of the response of the Agency to allegations of sexual assault and sexual harassment.
   - **(2)** Developing and implementing policies and procedures to protect the confidentiality of employees who report sexual assault or sexual harassment and to mitigate negative effects on the reputation or career of such an employee as a result of such a report.
   - **(3)** Developing and implementing documented standards for—
@@ -32,15 +32,15 @@ status: "active"
       - **(ii)** shall be provided at an appropriate time during the first 5 days of any extended or residential training course.
   - **(8)** Developing and implementing, in consultation with the Victim Advocacy Specialists of the Federal Bureau of Investigation, appropriate training requirements, policies, and procedures applicable to all employees whose professional responsibilities include interaction with people making reports alleging sexual assault or sexual harassment.
   - **(9)** Developing and implementing procedures under which current and former employees of the Agency who have reported an allegation of sexual assault or sexual harassment may obtain documents and records related to such a report, as appropriate and upon request.
-  - **(10)** Developing and implementing procedures under which an employee who makes a restricted or unrestricted report containing an allegation of a sexual assault or sexual harassment may transfer out of the current assignment or location of the employee, upon the request of the employee making the report. Such procedures shall be consistent with the privilege established in section 3532 of this title .
+  - **(10)** Developing and implementing procedures under which an employee who makes a restricted or unrestricted report containing an allegation of a sexual assault or sexual harassment may transfer out of the current assignment or location of the employee, upon the request of the employee making the report. Such procedures shall be consistent with the privilege established in section 3532 of this title.
   - **(11)** Developing policies and procedures for the Special Victim Investigator, as applicable, to facilitate outside engagement requests of employees reporting allegations of sexual assault or sexual harassment as described in sections 3532 and 3533 of this title.
   - **(12)** Coordinating the response of the Agency to allegations of sexual assault and sexual harassment.
-- **(b)** Not less frequently than once every 180 days, the Director shall submit to the Select Committee on Intelligence of the Senate and the Permanent Select Committee on Intelligence of the House of Representatives a report on the activities of all Agency offices responsible for preventing, investigating, adjudicating, and addressing claims of sexual assault or sexual harassment. The Director shall personally review, approve, and submit each report under this subsection on a nondelegable basis. Each such report shall include—
+- **(b)** Semiannual report Not less frequently than once every 180 days, the Director shall submit to the Select Committee on Intelligence of the Senate and the Permanent Select Committee on Intelligence of the House of Representatives a report on the activities of all Agency offices responsible for preventing, investigating, adjudicating, and addressing claims of sexual assault or sexual harassment. The Director shall personally review, approve, and submit each report under this subsection on a nondelegable basis. Each such report shall include—
   - **(1)** for the period covered by the report—
     - **(A)** the number of new allegations of sexual assault and sexual harassment reported to any Agency office, disaggregated by restricted and unrestricted reports;
     - **(B)** the number of new or ongoing cases in which the Sexual Harassment/Assault Response and Prevention Office has provided victim advocacy services;
     - **(C)** a description of all training activities related to sexual assault and sexual harassment carried out Agency-wide, and the number of such trainings conducted; and
-  - **(2)** for the period beginning on December 22, 2023 , and ending on the last day of the period covered by the report—
+  - **(2)** for the period beginning on December 22, 2023, and ending on the last day of the period covered by the report—
     - **(A)** the total number of allegations of sexual assault and sexual harassment;
     - **(B)** the disposition of each report of such an allegation;
     - **(C)** any corrective action taken in response to each such report;
@@ -49,13 +49,13 @@ status: "active"
       - **(i)** the number of such requests that were granted;
       - **(ii)** the number of such requests that were denied; and
       - **(iii)** for any such request that was denied, the position of the individual who denied the request and the reason for denial.
-- **(c)**
-  - **(1)** The policies developed pursuant to this section shall apply to each of the following:
+- **(c)** Applicability
+  - **(1)** In general The policies developed pursuant to this section shall apply to each of the following:
     - **(A)** Any employee of the Agency.
-    - **(B)** Any person other than an Agency employee who alleges they were sexually assaulted or harassed at a facility associated with the Agency or during the performance of a function associated with the Agency. If such person is an employee of an industrial contractor, the contracting officer for the relevant contract shall coordinate with the contractually identified representative for the prime contractor in a manner consistent with section 3532 of this title .
-  - **(2)** The policies developed pursuant to this section for handling allegations of sexual harassment shall be in addition to the requirements of part 1614 of title 29, Code of Federal Regulations, or successor regulations.
-- **(d)**
-  - **(1)** Not less frequently than once every 365 days, the Director shall—
+    - **(B)** Any person other than an Agency employee who alleges they were sexually assaulted or harassed at a facility associated with the Agency or during the performance of a function associated with the Agency. If such person is an employee of an industrial contractor, the contracting officer for the relevant contract shall coordinate with the contractually identified representative for the prime contractor in a manner consistent with section 3532 of this title.
+  - **(2)** Relation to existing regulations The policies developed pursuant to this section for handling allegations of sexual harassment shall be in addition to the requirements of part 1614 of title 29, Code of Federal Regulations, or successor regulations.
+- **(d)** Annual Agency climate assessment
+  - **(1)** Requirement Not less frequently than once every 365 days, the Director shall—
     - **(A)** complete an Agency climate assessment—
       - **(i)** that does not request any information that would make an Agency employee or the position of an Agency employee identifiable;
       - **(ii)** for the purposes of—
@@ -63,18 +63,18 @@ status: "active"
         - **(II)** examining the prevalence of sexual assault and sexual harassment occurring among the Agency’s workforce; and
       - **(iii)** that includes an opportunity for Agency employees to express the opinions of the employees regarding the manner and extent to which the Agency responds to allegations of sexual assault and complaints of sexual harassment, and the effectiveness of such response; and
     - **(B)** submit to the appropriate congressional committees the findings of the Director with respect to the climate assessment completed pursuant to subparagraph (A).
-  - **(2)** In this subsection, the term “appropriate congressional committees” means—
+  - **(2)** Appropriate congressional committees defined In this subsection, the term “appropriate congressional committees” means—
     - **(A)** the Select Committee on Intelligence and the Subcommittee on Defense of the Committee on Appropriations of the Senate; and
     - **(B)** the Permanent Select Committee on Intelligence and the Subcommittee on Defense of the Committee on Appropriations of the House of Representatives.
-
-Sense of Congress
-
-Deadline for implementation
-
-Report
-
-Appropriate congressional committees defined
 
 ## Source Credit
 
 *(June 20, 1949, ch. 227, § 30, as added [Pub. L. 118–31, div. G, title III, § 7339(b)](https://www.govinfo.gov/link/plaw/118/public/31), Dec. 22, 2023, [137 Stat. 1052](https://www.govinfo.gov/link/statute/137/1052); amended [Pub. L. 119–60, div. F, title LXV, § 6503](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1627](https://www.govinfo.gov/link/statute/139/1627).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2025—Subsec. (d). Pub. L. 119–60 added subsec. (d).
+Statutory Notes and Related Subsidiaries
+Reporting and Investigating Allegations of Sexual Assault and Sexual Harassment Within the Central Intelligence Agency Pub. L. 118–31, div. G, title III, § 7339(a), Dec. 22, 2023, 137 Stat. 1051, provided that: “(a) Sense of Congress.— It is the sense of Congress that— “(1) sexual assault and sexual harassment arise from, and are often indicative of, an environment where toxic, provocative, and sometimes significantly inappropriate behavior is tolerated; “(2) when supervisors and senior leaders at headquarters and in the field are among the offenders and facilitate a work climate in which toxic and disrespectful behavior is tolerated, harassment and even assault will often go unaddressed and unpunished; “(3) while establishing clear policies and procedures and enhancing training are necessary first steps toward protecting victims and establishing stronger internal mechanisms for preventing and responding to future sexual assault and sexual harassment within the Central Intelligence Agency, comprehensive culture change driven by Agency leadership will be necessary to accomplish impactful and enduring improvement; and “(4) it is vital for the Central Intelligence Agency to maintain an independent and neutral person with whom all employees at all levels, supervisors and non-supervisors, may speak confidentially, informally, and off-the-record about work-related concerns or questions.”
+Implementation and Reporting Requirements Pub. L. 118–31, div. G, title III, § 7339(e), Dec. 22, 2023, 137 Stat. 1061, provided that: “(1) Deadline for implementation.— Not later than 180 days after the date of the enactment of this Act [Dec. 22, 2023], the Director of the Central Intelligence Agency shall— “(A) complete an Agency climate assessment— “(i) which does not request any information that would make an Agency employee or an Agency employee’s position identifiable; “(ii) for the purposes of— “(I) preventing and responding to sexual assault and sexual harassment; and “(II) examining the prevalence of sexual assault and sexual harassment occurring among the Agency’s workforce; and “(iii) that includes an opportunity for Agency employees to express their opinions regarding the manner and extent to which the Agency responds to allegations of sexual assault and complaints of sexual harassment, and the effectiveness of such response; “(B) submit to the appropriate congressional committees the findings of the Director with respect to the climate assessment completed pursuant to subparagraph (A); “(C) establish and implement the policies required under sections 30 and 31 of the Central Intelligence Agency Act of 1949 [50 U.S.C. 3531 and 3532], as added by subsections (b) and (c), respectively; “(D) consolidate the responsibilities of the Director under section 30 of the Central Intelligence Agency Act of 1949 [50 U.S.C. 3531] in a single Office, as determined by the Director; and “(E) establish the Special Victim Investigator, as required by section 32 of the Central Intelligence Agency Act of 1949 [50 U.S.C. 3533], as added by subsection (d). “(2) Report.— Not later than 90 days after the date of the enactment of this Act, and not less frequently than once every 90 days thereafter for 2 years, the Director of the Central Intelligence Agency shall submit to the appropriate congressional committees a report on the implementation of this section and the amendments made by this section. The Director shall personally review, approve, and submit each report under this paragraph on a nondelegable basis. “(3) Appropriate congressional committees defined.— In this subsection, the term ‘appropriate congressional committees’ means— “(A) the Select Committee on Intelligence and the Subcommittee on Defense of the Committee on Appropriations of the Senate; and “(B) the Permanent Select Committee on Intelligence and the Subcommittee on Defense of the Committee on Appropriations of the House of Representatives.”

@@ -3,17 +3,22 @@ title: "Section 7994 - Study"
 usc_title: 7
 usc_section: "7994"
 chapter: 106
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 7994"
-generated_at: "2026-11-23T21:25:28.462Z"
+generated_at: "2026-11-29T16:07:26.647Z"
 status: "active"
 ---
 
 # § 7994. Study
 
-  - **(1)** The Secretary shall conduct a study on the effects on the limitation on producers to move quota to a farm other than the farm to which the quota was initially assigned under part I of subtitle B of title III of the Agricultural Adjustment Act of 1938 ( 7 U.S.C. 1311 et seq.).
-  - **(2)** Not later than 90 days after May 13, 2002 , the Secretary shall submit to the Committee on Agriculture of the House of Representatives and the Committee on Agriculture, Nutrition, and Forestry of the Senate a report on the results of the study.
+- **(1)** In general The Secretary shall conduct a study on the effects on the limitation on producers to move quota to a farm other than the farm to which the quota was initially assigned under part I of subtitle B of title III of the Agricultural Adjustment Act of 1938 (7 U.S.C. 1311 et seq.).
+- **(2)** Report Not later than 90 days after May 13, 2002, the Secretary shall submit to the Committee on Agriculture of the House of Representatives and the Committee on Agriculture, Nutrition, and Forestry of the Senate a report on the results of the study.
 
 ## Source Credit
 
 *([Pub. L. 107–171, title I, § 1611(b)](https://www.govinfo.gov/link/plaw/107/public/171), May 13, 2002, [116 Stat. 219](https://www.govinfo.gov/link/statute/116/219).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Agricultural Adjustment Act of 1938, referred to in par. (1), is act Feb. 16, 1938, ch. 30, 52 Stat. 31. Part I of subtitle B of title III of the Act was classified generally to subpart I (§ 1311 et seq.) of part B of subchapter II of chapter 35 of this title prior to repeal by Pub. L. 108–357, title VI, § 611(a), Oct. 22, 2004, 118 Stat. 1522. For complete classification of this Act to the Code, see section 1281 of this title and Tables.

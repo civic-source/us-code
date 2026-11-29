@@ -3,9 +3,9 @@ title: "Section 1321 - Hydrographic Surveys; foreign surveys"
 usc_title: 44
 usc_section: "1321"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 1321"
-generated_at: "2026-11-23T21:26:18.390Z"
+generated_at: "2026-11-29T16:08:14.115Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Appropriations made for the preparation or publication of foreign hydrographic s
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1269](https://www.govinfo.gov/link/statute/82/1269).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 265 (R.S. § 3686; Jan. 12, 1895, ch. 23, § 78, 28 Stat. 621).

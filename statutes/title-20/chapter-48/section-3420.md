@@ -3,9 +3,9 @@ title: "Section 3420 - Office of English Language Acquisition, Language Enhancem
 usc_title: 20
 usc_section: "3420"
 chapter: 48
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 3420"
-generated_at: "2026-11-23T21:25:47.406Z"
+generated_at: "2026-11-29T16:07:44.549Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ There shall be in the Department an Office of English Language Acquisition, Lang
 ## Source Credit
 
 *([Pub. L. 96–88, title II, § 209](https://www.govinfo.gov/link/plaw/96/public/88), formerly § 210, Oct. 17, 1979, [93 Stat. 675](https://www.govinfo.gov/link/statute/93/675); renumbered § 209, [Pub. L. 103–382, title II, § 271(a)(2)](https://www.govinfo.gov/link/plaw/103/public/382), Oct. 20, 1994, [108 Stat. 3929](https://www.govinfo.gov/link/statute/108/3929); amended [Pub. L. 107–110, title X, § 1072(b)](https://www.govinfo.gov/link/plaw/107/public/110), (c)(2)(A), (d), Jan. 8, 2002, [115 Stat. 2089](https://www.govinfo.gov/link/statute/115/2089).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 209 of Pub. L. 96–88 was renumbered section 208 and was classified to section 3419 of this title, prior to repeal by Pub. L. 107–279.
+Amendments 2002—Pub. L. 107–110, § 1072(d), substituted “Director of English Language Acquisition, Language Enhancement, and Academic Achievement for Limited English Proficient Students” for “Director of Bilingual Education and Minority Languages Affairs”. Pub. L. 107–110, § 1072(b), (c)(2)(A), substituted “Office of English Language Acquisition, Language Enhancement, and Academic Achievement for Limited English Proficient Students” for “Office of Bilingual Education and Minority Languages Affairs” in section catchline and in text.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2002 Amendment Amendment by Pub. L. 107–110 effective Jan. 8, 2002, except with respect to certain noncompetitive programs and competitive programs, see section 5 of Pub. L. 107–110, set out as an Effective Date note under section 6301 of this title.

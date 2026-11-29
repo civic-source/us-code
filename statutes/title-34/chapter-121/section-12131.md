@@ -3,23 +3,29 @@ title: "Section 12131 - Ounce of Prevention Council"
 usc_title: 34
 usc_section: "12131"
 chapter: 121
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 12131"
-generated_at: "2026-11-23T21:26:09.727Z"
+generated_at: "2026-11-29T16:08:05.681Z"
 status: "active"
 ---
 
 # § 12131. Ounce of Prevention Council
 
-- **(a)**
-  - **(1)** There is established an Ounce of Prevention Council (referred to in this subchapter as the “Council”), the members of which—
+- **(a)** Establishment
+  - **(1)** In general There is established an Ounce of Prevention Council (referred to in this subchapter as the “Council”), the members of which—
     - **(A)** shall include the Attorney General, the Secretary of Education, the Secretary of Health and Human Services, the Secretary of Housing and Urban Development, the Secretary of Labor, the Secretary of Agriculture, the Secretary of the Treasury, the Secretary of the Interior, and the Director of the Office of National Drug Control Policy; and
     - **(B)** may include other officials of the executive branch as directed by the President.
-  - **(2)** The President shall designate the Chair of the Council from among its members (referred to in this subchapter as the “Chair”).
-  - **(3)** The Council may employ any necessary staff to carry out its functions, and may delegate any of its functions or powers to a member or members of the Council.
-- **(b)** For any program authorized under the Violent Crime Control and Law Enforcement Act of 1994, the Ounce of Prevention Council Chair, only at the request of the Council member with jurisdiction over that program, may coordinate that program, in whole or in part, through the Council.
-- **(c)** In addition to the program coordination provided in subsection (b), the Council shall be responsible for such functions as coordinated planning, development of a comprehensive crime prevention program catalogue, provision of assistance to communities and community-based organizations seeking information regarding crime prevention programs and integrated program service delivery, and development of strategies for program integration and grant simplification. The Council shall have the authority to audit the expenditure of funds received by grantees under programs administered by or coordinated through the Council. In consultation with the Council, the Chair may issue regulations and guidelines to carry out this part and programs administered by or coordinated through the Council.
+  - **(2)** Chair The President shall designate the Chair of the Council from among its members (referred to in this subchapter as the “Chair”).
+  - **(3)** Staff The Council may employ any necessary staff to carry out its functions, and may delegate any of its functions or powers to a member or members of the Council.
+- **(b)** Program coordination For any program authorized under the Violent Crime Control and Law Enforcement Act of 1994, the Ounce of Prevention Council Chair, only at the request of the Council member with jurisdiction over that program, may coordinate that program, in whole or in part, through the Council.
+- **(c)** Administrative responsibilities and powers In addition to the program coordination provided in subsection (b), the Council shall be responsible for such functions as coordinated planning, development of a comprehensive crime prevention program catalogue, provision of assistance to communities and community-based organizations seeking information regarding crime prevention programs and integrated program service delivery, and development of strategies for program integration and grant simplification. The Council shall have the authority to audit the expenditure of funds received by grantees under programs administered by or coordinated through the Council. In consultation with the Council, the Chair may issue regulations and guidelines to carry out this part and programs administered by or coordinated through the Council.
 
 ## Source Credit
 
 *([Pub. L. 103–322, title III, § 30101](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 1836](https://www.govinfo.gov/link/statute/108/1836).)*
+
+## Notes
+
+Editorial Notes
+References in Text This subchapter, referred to in subsec. (a)(1), (2), was in the original “this title”, meaning title III of Pub. L. 103–322, Sept. 13, 1994, 108 Stat. 1836. For complete classification of title III to the Code, see Tables. The Violent Crime Control and Law Enforcement Act of 1994, referred to in subsec. (b), is Pub. L. 103–322, Sept. 13, 1994, 108 Stat. 1796. For complete classification of this Act to the Code, see Short Title of 1994 Act note set out under section 10101 of this title and Tables.
+Codification Section was formerly classified to section 13741 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

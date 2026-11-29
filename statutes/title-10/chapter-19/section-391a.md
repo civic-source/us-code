@@ -3,20 +3,20 @@ title: "Section 391a - Annual reports on support by military departments for Uni
 usc_title: 10
 usc_section: "391a"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 391a"
-generated_at: "2026-11-23T21:25:32.260Z"
+generated_at: "2026-11-29T16:07:30.322Z"
 status: "active"
 ---
 
 # § 391a. Annual reports on support by military departments for United States Cyber Command
 
-- **(a)** Not later than 15 days after the date on which the Secretary of Defense submits to Congress the defense budget materials (as defined in section 239 of this title ) for a fiscal year, the Commander of the United States Cyber Command shall submit to the congressional defense committees a report containing the following:
+- **(a)** Reports.— Not later than 15 days after the date on which the Secretary of Defense submits to Congress the defense budget materials (as defined in section 239 of this title) for a fiscal year, the Commander of the United States Cyber Command shall submit to the congressional defense committees a report containing the following:
   - **(1)** An evaluation of whether each military department is meeting the requirements established by the Commander and validated by the Office of the Secretary of Defense, and is effectively implementing the plan required by section 1534 of the National Defense Authorization Act for Fiscal Year 2023, and the requirements established pursuant to section 1533 of such Act.
   - **(2)** For each military department evaluated under paragraph (1)—
     - **(A)** a certification that the military department is meeting such requirements; or
     - **(B)** a detailed explanation regarding how the military department is not meeting such requirements.
-- **(b)** Each evaluation under subsection (a)(1) shall include, with respect to the military department being evaluated, the following:
+- **(b)** Elements of Evaluation.— Each evaluation under subsection (a)(1) shall include, with respect to the military department being evaluated, the following:
   - **(1)** The adequacy of the policies, procedures, and execution of manning, training, and equipping personnel for employment within the Cyber Mission Force.
   - **(2)** The sufficiency and robustness of training curricula for personnel to be assigned to either the Cyber Mission Force or units within the cyberspace operations forces, and the compliance by the military department with training standards.
   - **(3)** The adequacy of the policies and procedures relating to the assignment and assignment length of members of the Army, Navy, Air Force, Marine Corps, or Space Force to the Cyber Mission Force.
@@ -28,10 +28,13 @@ status: "active"
   - **(9)** The adequacy of actions taken during the period of evaluation by the military department to respond to findings from any previous years’ evaluations.
   - **(10)** Any other element determined relevant by the Commander.
 
-Reports
-
-Elements of Evaluation
-
 ## Source Credit
 
 *(Added [Pub. L. 117–263, div. A, title XV, § 1502(a)](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 2879](https://www.govinfo.gov/link/statute/136/2879).)*
+
+## Notes
+
+Editorial Notes
+References in Text Sections 1533 and 1534 of the National Defense Authorization Act for Fiscal Year 2023, referred to in subsec. (a)(1), are sections 1533 and 1534 of Pub. L. 117–263, also known as the James M. Inhofe National Defense Authorization Act for Fiscal Year 2023, which are set out as notes under section 167b of this title.
+Statutory Notes and Related Subsidiaries
+First Report Pub. L. 117–263, div. A, title XV, § 1502(b), Dec. 23, 2022, 136 Stat. 2880, provided that: “The Commander of the United States Cyber Command shall submit to the congressional defense committees [Committees on Armed Services and Appropriations of the Senate and the House of Representatives] the first report under section 391a of title 10, United States Code, as added by subsection (a), as soon as practicable after the date of the submission of the defense budget materials for fiscal year 2024.”

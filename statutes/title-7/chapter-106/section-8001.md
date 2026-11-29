@@ -3,17 +3,22 @@ title: "Section 8001 - Producer retention of erroneously paid loan deficiency pa
 usc_title: 7
 usc_section: "8001"
 chapter: 106
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 8001"
-generated_at: "2026-11-23T21:25:28.463Z"
+generated_at: "2026-11-29T16:07:26.648Z"
 status: "active"
 ---
 
 # § 8001. Producer retention of erroneously paid loan deficiency payments and marketing loan gains
 
-Notwithstanding any other provision of law, the Secretary and the Commodity Credit Corporation shall not require producers in Erie County, Pennsylvania, to repay loan deficiency payments and marketing loan gains erroneously paid or determined to have been earned by the Commodity Credit Corporation for certain 1998 and 1999 crops under subtitle C of title I of the Federal Agriculture Improvement and Reform Act of 1996 ( 7 U.S.C. 7231 et seq.). In the case of a producer who has already made the repayment on or before May 13, 2002 , the Commodity Credit Corporation shall reimburse the producer for the full amount of the repayment.
+Notwithstanding any other provision of law, the Secretary and the Commodity Credit Corporation shall not require producers in Erie County, Pennsylvania, to repay loan deficiency payments and marketing loan gains erroneously paid or determined to have been earned by the Commodity Credit Corporation for certain 1998 and 1999 crops under subtitle C of title I of the Federal Agriculture Improvement and Reform Act of 1996 (7 U.S.C. 7231 et seq.). In the case of a producer who has already made the repayment on or before May 13, 2002, the Commodity Credit Corporation shall reimburse the producer for the full amount of the repayment.
 
 
 ## Source Credit
 
 *([Pub. L. 107–171, title I, § 1618](https://www.govinfo.gov/link/plaw/107/public/171), May 13, 2002, [116 Stat. 223](https://www.govinfo.gov/link/statute/116/223).)*
+
+## Notes
+
+Editorial Notes
+References in Text Federal Agriculture Improvement and Reform Act of 1996, referred to in text, is Pub. L. 104–127, Apr. 4, 1996, 110 Stat. 888. Subtitle C of title I of the Act is classified generally to subchapter III (§ 7231 et seq.) of chapter 100 of this title. For complete classification of this Act to the Code, see Short Title note set out under section 7201 of this title and Tables.

@@ -3,23 +3,23 @@ title: "Section 1 - Certification of small business concerns owned and controlle
 usc_title: 15
 usc_section: "1"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1"
-generated_at: "2026-11-23T21:25:39.701Z"
+generated_at: "2026-11-29T16:07:38.125Z"
 status: "active"
 ---
 
 # § 657f–1. Certification of small business concerns owned and controlled by veterans
 
-- **(a)** With respect to the program established under section 8127 of title 38 , the Administrator shall—
+- **(a)** In general With respect to the program established under section 8127 of title 38, the Administrator shall—
   - **(1)** certify the status of a concern as a small business concern owned and controlled by veterans; and
   - **(2)** require the periodic recertification of such status.
-- **(b)**
-  - **(1)** In carrying out this section, the Administrator shall establish procedures relating to—
+- **(b)** Enforcement; penalties
+  - **(1)** Verification of eligibility In carrying out this section, the Administrator shall establish procedures relating to—
     - **(A)** the filing, investigation, and disposition by the Administration of any challenge to the eligibility of a small business concern to receive assistance under section 657f of this title (including a challenge, filed by an interested party, relating to the veracity of a certification made or information provided to the Administration by a small business concern under subsection (a)); and
     - **(B)** verification by the Administrator of the accuracy of any certification made or information provided to the Administration by a small business concern under subsection (a).
-  - **(2)** The procedures established under paragraph (1) shall provide for a program of examinations by the Administrator of any small business concern making a certification or providing information to the Administrator under subsection (a), to determine the veracity of any statements or information provided as part of such certification or otherwise provided under subsection (a).
+  - **(2)** Examination of applicants The procedures established under paragraph (1) shall provide for a program of examinations by the Administrator of any small business concern making a certification or providing information to the Administrator under subsection (a), to determine the veracity of any statements or information provided as part of such certification or otherwise provided under subsection (a).
 
 ## Source Credit
 
-*([Pub. L. 85–536, § 2[36A]](https://www.govinfo.gov/link/plaw/85/public/536), as added [Pub. L. 116–283, div. A, title VIII, § 862(e)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3781](https://www.govinfo.gov/link/statute/134/3781).)*
+*([Pub. L. 85–536, § 2\[36A\]](https://www.govinfo.gov/link/plaw/85/public/536), as added [Pub. L. 116–283, div. A, title VIII, § 862(e)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3781](https://www.govinfo.gov/link/statute/134/3781).)*

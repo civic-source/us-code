@@ -1,13 +1,17 @@
 ---
-title: "Section 218 - Repealed. Pub. L. 89–554, § 8(a) , Sept. 6, 1966 , 80 Stat. 632"
+title: "Section 218 - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 632"
 usc_title: 50
 usc_section: "218"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 218"
-generated_at: "2026-11-23T21:26:38.901Z"
+generated_at: "2026-11-29T16:08:28.734Z"
 status: "repealed"
 ---
 
-# § 218. Repealed. Pub. L. 89–554, § 8(a) , Sept. 6, 1966 , 80 Stat. 632
+# § 218. Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 632
 
+
+## Notes
+
+Section, R.S. § 5314; act Mar. 2, 1929, ch. 510, § 1, 45 Stat. 1496, related to authority of President in collection of duties to change ports of entry in case of insurrection.

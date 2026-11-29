@@ -3,9 +3,9 @@ title: "Section 61 - Definitions"
 usc_title: 21
 usc_section: "61"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 61"
-generated_at: "2026-11-23T21:25:55.948Z"
+generated_at: "2026-11-29T16:07:51.115Z"
 status: "active"
 ---
 
@@ -20,3 +20,8 @@ Whenever used in this chapter—
 ## Source Credit
 
 *(Mar. 4, 1923, ch. 262, § 1, [42 Stat. 1486](https://www.govinfo.gov/link/statute/42/1486).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Act July 12, 1943, ch. 221, title II, 57 Stat. 499, provided in part that act Mar. 4, 1923, which enacted this chapter, may be cited as the “Filled Milk Act”.

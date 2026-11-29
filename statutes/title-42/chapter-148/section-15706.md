@@ -3,27 +3,27 @@ title: "Section 15706 - Authorization of appropriations"
 usc_title: 42
 usc_section: "15706"
 chapter: 148
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 15706"
-generated_at: "2026-11-23T21:26:33.673Z"
+generated_at: "2026-11-29T16:08:23.951Z"
 status: "active"
 ---
 
 # § 15706. Authorization of appropriations
 
-- **(a)** There are authorized to be appropriated to the Federal Emergency Management Agency for carrying out this chapter—
+- **(a)** Federal Emergency Management Agency There are authorized to be appropriated to the Federal Emergency Management Agency for carrying out this chapter—
   - **(1)** $5,332,000 for fiscal year 2015;
   - **(2)** $5,332,000 for fiscal year 2016; and
   - **(3)** $5,332,000 for fiscal year 2017.
-- **(b)** There are authorized to be appropriated to the National Science Foundation for carrying out this chapter—
+- **(b)** National Science Foundation There are authorized to be appropriated to the National Science Foundation for carrying out this chapter—
   - **(1)** $9,682,000 for fiscal year 2015;
   - **(2)** $9,682,000 for fiscal year 2016; and
   - **(3)** $9,682,000 for fiscal year 2017.
-- **(c)** There are authorized to be appropriated to the National Institute of Standards and Technology for carrying out this chapter—
+- **(c)** National Institute of Standards and Technology There are authorized to be appropriated to the National Institute of Standards and Technology for carrying out this chapter—
   - **(1)** $4,120,000 for fiscal year 2015;
   - **(2)** $4,120,000 for fiscal year 2016; and
   - **(3)** $4,120,000 for fiscal year 2017.
-- **(d)** There are authorized to be appropriated to the National Oceanic and Atmospheric Administration for carrying out this chapter—
+- **(d)** National Oceanic and Atmospheric Administration There are authorized to be appropriated to the National Oceanic and Atmospheric Administration for carrying out this chapter—
   - **(1)** $2,266,000 for fiscal year 2015;
   - **(2)** $2,266,000 for fiscal year 2016; and
   - **(3)** $2,266,000 for fiscal year 2017.
@@ -31,3 +31,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 108–360, title II, § 207](https://www.govinfo.gov/link/plaw/108/public/360), Oct. 25, 2004, [118 Stat. 1679](https://www.govinfo.gov/link/statute/118/1679); [Pub. L. 114–52, § 5](https://www.govinfo.gov/link/plaw/114/public/52), Sept. 30, 2015, [129 Stat. 500](https://www.govinfo.gov/link/statute/129/500).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this title”, meaning title II of Pub. L. 108–360, Oct. 25, 2004, 118 Stat. 1675, which is classified principally to this chapter. For complete classification of title II to the Code, see Short Title note set out under section 15701 of this title and Tables.
+Amendments 2015—Pub. L. 114–52 amended section generally. Prior to amendment, section authorized appropriations for fiscal years 2006 to 2008.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of all functions, personnel, assets, components, authorities, grant programs, and liabilities of the Federal Emergency Management Agency, including the functions of the Under Secretary for Federal Emergency Management relating thereto, to the Federal Emergency Management Agency, see section 315(a)(1) of Title 6, Domestic Security.

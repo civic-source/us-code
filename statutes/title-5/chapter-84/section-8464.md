@@ -3,9 +3,9 @@ title: "Section 8464 - Commencement and termination of annuities of employees an
 usc_title: 5
 usc_section: "8464"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8464"
-generated_at: "2026-11-23T21:25:23.432Z"
+generated_at: "2026-11-29T16:07:21.586Z"
 status: "active"
 ---
 
@@ -25,4 +25,11 @@ status: "active"
 
 ## Source Credit
 
-*(Added [Pub. L. 99–335, title I, § 101(a)](https://www.govinfo.gov/link/plaw/99/public/335), June 6, 1986, [100 Stat. 574](https://www.govinfo.gov/link/statute/100/574); amended [Pub. L. 105–261, div. A, title XI, § 1109(c)(2)](https://www.govinfo.gov/link/plaw/105/public/261), Oct. 17, 1998, [112 Stat. 2145](https://www.govinfo.gov/link/statute/112/2145); [Pub. L. 106–58, title VI, § 651(b)](https://www.govinfo.gov/link/plaw/106/public/58), Sept. 29, 1999, [113 Stat. 480](https://www.govinfo.gov/link/statute/113/480); [Pub. L. 106–398, § 1 [[div. A]](https://www.govinfo.gov/link/plaw/106/public/398), title XI, § 1152(c)(2)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–323; [Pub. L. 107–107, div. A, title X, § 1048(f)(2)](https://www.govinfo.gov/link/plaw/107/public/107), Dec. 28, 2001, [115 Stat. 1228](https://www.govinfo.gov/link/statute/115/1228).)*
+*(Added [Pub. L. 99–335, title I, § 101(a)](https://www.govinfo.gov/link/plaw/99/public/335), June 6, 1986, [100 Stat. 574](https://www.govinfo.gov/link/statute/100/574); amended [Pub. L. 105–261, div. A, title XI, § 1109(c)(2)](https://www.govinfo.gov/link/plaw/105/public/261), Oct. 17, 1998, [112 Stat. 2145](https://www.govinfo.gov/link/statute/112/2145); [Pub. L. 106–58, title VI, § 651(b)](https://www.govinfo.gov/link/plaw/106/public/58), Sept. 29, 1999, [113 Stat. 480](https://www.govinfo.gov/link/statute/113/480); [Pub. L. 106–398, § 1 \[\[div. A\]](https://www.govinfo.gov/link/plaw/106/public/398), title XI, § 1152(c)(2)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–323; [Pub. L. 107–107, div. A, title X, § 1048(f)(2)](https://www.govinfo.gov/link/plaw/107/public/107), Dec. 28, 2001, [115 Stat. 1228](https://www.govinfo.gov/link/statute/115/1228).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2001—Subsec. (a)(1)(A)(i). Pub. L. 107–107 amended directory language of Pub. L. 106–398. See 2000 Amendment note below. 2000—Subsec. (a)(1)(A)(i). Pub. L. 106–398, as amended by Pub. L. 107–107, substituted “, (b)(1)(B), or (d)” for “or (b)(1)(B)”. 1999—Subsec. (a)(1)(A)(i). Pub. L. 106–58 repealed Pub. L. 105–261, § 1109(c)(2). See 1998 Amendment note below. 1998—Subsec. (a)(1)(A)(i). Pub. L. 105–261, § 1109(c)(2), which directed substitution of “, (b)(1)(B), or (d)” for “or (b)(1)(B)”, was repealed by Pub. L. 106–58.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2001 Amendment Pub. L. 107–107, div. A, title X, § 1048(f), Dec. 28, 2001, 115 Stat. 1228, provided that the amendment made by section 1048(f)(2) is effective as of Oct. 30, 2000, and as if included in the Floyd D. Spence National Defense Authorization Act for Fiscal Year 2001, as enacted into law by Pub. L. 106–398.

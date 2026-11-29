@@ -3,20 +3,26 @@ title: "Section 3846 - Regulations"
 usc_title: 16
 usc_section: "3846"
 chapter: 58
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 3846"
-generated_at: "2026-11-23T21:25:52.001Z"
+generated_at: "2026-11-29T16:07:47.403Z"
 status: "active"
 ---
 
 # § 3846. Regulations
 
-- **(a)** The Secretary shall promulgate such regulations as are necessary to implement programs under this chapter, including such regulations as the Secretary determines to be necessary to ensure a fair and reasonable application of the limitations established under section 3844(f) of this title .
-- **(b)** The promulgation of regulations and administration of programs under this chapter—
+- **(a)** In general The Secretary shall promulgate such regulations as are necessary to implement programs under this chapter, including such regulations as the Secretary determines to be necessary to ensure a fair and reasonable application of the limitations established under section 3844(f) of this title.
+- **(b)** Rulemaking procedure The promulgation of regulations and administration of programs under this chapter—
   - **(1)** shall be carried out without regard to chapter 35 of title 44 (commonly known as the Paperwork Reduction Act); and
   - **(2)** shall be made as an interim rule effective on publication with an opportunity for notice and comment.
-- **(c)** In promulgating regulations under this section, the Secretary shall use the authority provided under section 808 of title 5 .
+- **(c)** Congressional review of agency rulemaking In promulgating regulations under this section, the Secretary shall use the authority provided under section 808 of title 5.
 
 ## Source Credit
 
 *([Pub. L. 99–198, title XII, § 1246](https://www.govinfo.gov/link/plaw/99/public/198), as added [Pub. L. 113–79, title II, § 2608](https://www.govinfo.gov/link/plaw/113/public/79), Feb. 7, 2014, [128 Stat. 761](https://www.govinfo.gov/link/statute/128/761).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsecs. (a) and (b), was in the original “this title”, meaning title XII of Pub. L. 99–198, which enacted this chapter and former section 2005a of this title and amended sections 590g, 2004, 2005, 2006, and 2009 of this title, sections 4207 and 4209 of Title 7, Agriculture, and provisions set out as a note under section 1981 of Title 7.
+Prior Provisions A prior section 3846, Pub. L. 99–198, title XII, § 1246, as added Pub. L. 101–624, title XIV, § 1444, Nov. 28, 1990, 104 Stat. 3602, directed Secretary to report to Congress on erodible land and wetland conservation program, prior to repeal by Pub. L. 104–66, title I, § 1011(a), Dec. 21, 1995, 109 Stat. 709.

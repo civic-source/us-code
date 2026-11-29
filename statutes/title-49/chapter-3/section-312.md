@@ -3,20 +3,20 @@ title: "Section 312 - Alternative timing system"
 usc_title: 49
 usc_section: "312"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 312"
-generated_at: "2026-11-23T21:26:40.590Z"
+generated_at: "2026-11-29T16:08:30.747Z"
 status: "active"
 ---
 
 # § 312. Alternative timing system
 
-- **(a)** Subject to the availability of appropriations, the Secretary of Transportation shall provide for the establishment, sustainment, and operation of a resilient, 1 1 So in original. The comma probably should not appear. and reliable alternative timing system—
+- **(a)** In General.— Subject to the availability of appropriations, the Secretary of Transportation shall provide for the establishment, sustainment, and operation of a resilient,1 1 So in original. The comma probably should not appear. and reliable alternative timing system—
   - **(1)** to reduce critical dependencies and provide a complement to and backup for the timing component of the Global Positioning System (referred to in this section as “GPS”); and
   - **(2)** to ensure the availability of uncorrupted and non-degraded timing signals for military and civilian users in the event that GPS timing signals are corrupted, degraded, unreliable, or otherwise unavailable.
-- **(b)**
-  - **(1)** Not later than 180 days after the date of enactment of the National Timing Resilience and Security Act of 2018, the Secretary of Transportation shall establish requirements for the procurement of the system required by subsection (a) as a complement to and backup for the timing component of GPS in accordance with the timing requirements study required by section 1618 of the National Defense Authorization Act for Fiscal Year 2017 ( Public Law 114–328 ; 130 Stat. 2595 ).
-  - **(2)** The Secretary of Transportation shall ensure, to the maximum extent practicable, that the system established under subsection (a) will—
+- **(b)** Establishment of Requirements.—
+  - **(1)** In general.— Not later than 180 days after the date of enactment of the National Timing Resilience and Security Act of 2018, the Secretary of Transportation shall establish requirements for the procurement of the system required by subsection (a) as a complement to and backup for the timing component of GPS in accordance with the timing requirements study required by section 1618 of the National Defense Authorization Act for Fiscal Year 2017 (Public Law 114–328; 130 Stat. 2595).
+  - **(2)** Requirements.— The Secretary of Transportation shall ensure, to the maximum extent practicable, that the system established under subsection (a) will—
     - **(A)** be wireless;
     - **(B)** be terrestrial;
     - **(C)** provide wide-area coverage;
@@ -30,18 +30,18 @@ status: "active"
     - **(K)** be capable of adaptation and expansion to provide position and navigation capabilities;
     - **(L)** incorporate the recommendations from any GPS back-up demonstration program initiated and completed by the Secretary, in coordination with other Federal agencies, before the date specified in subsection (c)(1); and
     - **(M)** incorporate such other elements as the Secretary considers appropriate.
-- **(c)**
-  - **(1)** Not later than 180 days after the date of enactment of the National Timing Resilience and Security Act of 2018, the Secretary of Transportation shall submit to the Committee on Commerce, Science, and Transportation of the Senate and the Committee on Transportation and Infrastructure of the House of Representatives a report setting forth the following:
+- **(c)** Implementation Plan.—
+  - **(1)** Plan required.— Not later than 180 days after the date of enactment of the National Timing Resilience and Security Act of 2018, the Secretary of Transportation shall submit to the Committee on Commerce, Science, and Transportation of the Senate and the Committee on Transportation and Infrastructure of the House of Representatives a report setting forth the following:
     - **(A)** A plan to develop, construct, and operate the system required by subsection (a).
     - **(B)** A description and assessment of the advantages of a system to provide a follow-on complementary and backup positioning and navigation capability to the timing component of GPS.
-  - **(2)** The system required by subsection (a) shall be in operation by not later than 2 years after the date of enactment of the National Timing Resilience and Security Act of 2018.
-  - **(3)** The system required by subsection (a) shall be designed to be fully operational for not less than 20 years.
-- **(d)**
-  - **(1)** If the Secretary of Transportation determines that any LORAN infrastructure, including the underlying real property and any spectrum associated with LORAN, in the possession of the Coast Guard is required by the Department of Transportation for the purpose of establishing the system required by subsection (a), the Commandant shall transfer such property, spectrum, and equipment to the Secretary.
-  - **(2)** This subsection shall not be construed to limit the application of or otherwise affect section 120(h) of the Comprehensive Environmental Response, Compensation, and Liability Act of 1980 ( 42 U.S.C. 9620(h) ) with respect to the Federal Government facilities described in paragraph (1).
-- **(e)**
-  - **(1)** The Secretary of Transportation may enter into a cooperative agreement (as that term is described in section 6305 of title 31 ) with an entity upon such terms and conditions as the Secretary of Transportation determines will fulfill the purpose and requirements of this section and be in the public interest.
-  - **(2)** The cooperative agreement under paragraph (1) shall, at a minimum, require the Secretary of Transportation to—
+  - **(2)** Deadline for commencement of operation.— The system required by subsection (a) shall be in operation by not later than 2 years after the date of enactment of the National Timing Resilience and Security Act of 2018.
+  - **(3)** Minimum duration of operational capability.— The system required by subsection (a) shall be designed to be fully operational for not less than 20 years.
+- **(d)** LORAN Facilities.—
+  - **(1)** In general.— If the Secretary of Transportation determines that any LORAN infrastructure, including the underlying real property and any spectrum associated with LORAN, in the possession of the Coast Guard is required by the Department of Transportation for the purpose of establishing the system required by subsection (a), the Commandant shall transfer such property, spectrum, and equipment to the Secretary.
+  - **(2)** CERCLA not affected.— This subsection shall not be construed to limit the application of or otherwise affect section 120(h) of the Comprehensive Environmental Response, Compensation, and Liability Act of 1980 (42 U.S.C. 9620(h)) with respect to the Federal Government facilities described in paragraph (1).
+- **(e)** Cooperative Agreement.—
+  - **(1)** In general.— The Secretary of Transportation may enter into a cooperative agreement (as that term is described in section 6305 of title 31) with an entity upon such terms and conditions as the Secretary of Transportation determines will fulfill the purpose and requirements of this section and be in the public interest.
+  - **(2)** Requirements.— The cooperative agreement under paragraph (1) shall, at a minimum, require the Secretary of Transportation to—
     - **(A)** authorize the entity to sell timing and other services to commercial and non-commercial third parties, subject to any national security requirements determined by the Secretary, in consultation with the Secretary of Defense;
     - **(B)** require the entity to develop, construct, and operate at private expense the backup timing system in accordance with this section;
     - **(C)** allow the entity to make any investments in technologies necessary over the life of such agreement to meet future requirements for advanced timing resilience and technologies;
@@ -50,47 +50,22 @@ status: "active"
       - **(i)** to assume all financial risk for the completion and operational capability of the system, after the Secretary provides any LORAN facilities necessary for the system under subsection (d), if required for the alternative timing system; and
       - **(ii)** to furnish performance and payment bonds in connection with the system in a reasonable amount as determined by the Secretary; and
     - **(F)** require the entity to make any investments in technologies necessary over the life of the agreement to meet future requirements for advanced timing resiliency.
-  - **(3)** The Secretary shall use competitive procedures similar to those authorized under section 2667 of title 10 in selecting an entity to enter into a cooperative agreement pursuant to this subsection.
-  - **(4)** The Secretary may not purchase timing system services from the entity for use by the Department of Transportation or for provision to other Federal and non-Federal governmental agencies until the system achieves operational status, and then only if the necessary funds for such purchases are provided for in subsequent yearly appropriations acts made available to the Secretary for each and every year in which such purchases are made.
-  - **(5)** The Secretary may not enter into a cooperative agreement under this subsection unless the Secretary determines that the cooperative agreement is in the best financial interest of the Federal Government. The Secretary shall notify the Committee on Committee on 2 2 So in original. Commerce, Science, and Transportation of the Senate and the Committee on Transportation and Infrastructure of the House of Representatives of such determination not later than 30 days after the date of the determination.
-  - **(6)** In this subsection the term “entity” means a non-Federal entity with the demonstrated technical expertise and requisite administrative and financial resources to meet any terms and conditions established by the Secretary for purposes of this subsection.
-
-In General
-
-Establishment of Requirements.—
-
-In general
-
-Requirements
-
-Implementation Plan.—
-
-Plan required
-
-Deadline for commencement of operation
-
-Minimum duration of operational capability
-
-LORAN Facilities.—
-
-In general
-
-CERCLA not affected
-
-Cooperative Agreement.—
-
-In general
-
-Requirements
-
-Competition required
-
-Authorization to purchase services
-
-Determination requirement
-
-Definition
+  - **(3)** Competition required.— The Secretary shall use competitive procedures similar to those authorized under section 2667 of title 10 in selecting an entity to enter into a cooperative agreement pursuant to this subsection.
+  - **(4)** Authorization to purchase services.— The Secretary may not purchase timing system services from the entity for use by the Department of Transportation or for provision to other Federal and non-Federal governmental agencies until the system achieves operational status, and then only if the necessary funds for such purchases are provided for in subsequent yearly appropriations acts made available to the Secretary for each and every year in which such purchases are made.
+  - **(5)** Determination requirement.— The Secretary may not enter into a cooperative agreement under this subsection unless the Secretary determines that the cooperative agreement is in the best financial interest of the Federal Government. The Secretary shall notify the Committee on Committee on 2 2 So in original. Commerce, Science, and Transportation of the Senate and the Committee on Transportation and Infrastructure of the House of Representatives of such determination not later than 30 days after the date of the determination.
+  - **(6)** Definition.— In this subsection the term “entity” means a non-Federal entity with the demonstrated technical expertise and requisite administrative and financial resources to meet any terms and conditions established by the Secretary for purposes of this subsection.
 
 ## Source Credit
 
 *(Added [Pub. L. 115–282, title V, § 514(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4276](https://www.govinfo.gov/link/statute/132/4276); amended [Pub. L. 116–283, div. G, title LVXXXV](https://www.govinfo.gov/link/plaw/116/public/283) [LXXXV], § 8507(d)(2), Jan. 1, 2021, [134 Stat. 4754](https://www.govinfo.gov/link/statute/134/4754); [Pub. L. 117–103, div. L, title I, § 109A](https://www.govinfo.gov/link/plaw/117/public/103), Mar. 15, 2022, [136 Stat. 691](https://www.govinfo.gov/link/statute/136/691).)*
+
+## Notes
+
+1 So in original. The comma probably should not appear.
+2 So in original.
+Editorial Notes
+References in Text The date of enactment of the National Timing Resilience and Security Act of 2018, referred to in subsecs. (b)(1) and (c)(1), (2), is the date of enactment of section 514 of Pub. L. 115–282, which was approved Dec. 4, 2018. Section 1618 of the National Defense Authorization Act for Fiscal Year 2017, referred to in subsec. (b)(1), is section 1618 of Pub. L. 114–328, div. A, title XVI, Dec. 23, 2016, 130 Stat. 2595, which is not classified to the Code.
+Amendments 2022—Subsec. (a). Pub. L. 117–103 struck out “land-based,” after “operation of a”. 2021—Pub. L. 116–283 made technical correction to directory language of Pub. L. 115–282, § 514(b), which enacted this section.
+Effective Date of 2021 Amendment Section 8507(d) of div. G of Pub. L. 116–283 effective as if included in Pub. L. 115–282, see section 8507(d)(7) of Pub. L. 116–283, set out as a note under section 1226 of Title 33, Navigation and Navigable Waters.
+Statutory Notes and Related Subsidiaries
+Short Title For short title of section 514 of Pub. L. 115–282, which enacted this section, as the “National Timing Resilience and Security Act of 2018”, see section 514(a) of Pub. L. 115–282, set out as a Short Title of 2018 Amendment note under section 101 of this title.

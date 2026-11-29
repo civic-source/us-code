@@ -3,9 +3,9 @@ title: "Section 181 - Under Secretary for Science and Technology"
 usc_title: 6
 usc_section: "181"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 181"
-generated_at: "2026-11-23T21:25:25.758Z"
+generated_at: "2026-11-29T16:07:23.986Z"
 status: "active"
 ---
 

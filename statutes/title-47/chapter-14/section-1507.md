@@ -3,22 +3,22 @@ title: "Section 1507 - Unlicensed spectrum policy"
 usc_title: 47
 usc_section: "1507"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 1507"
-generated_at: "2026-11-23T21:26:36.108Z"
+generated_at: "2026-11-29T16:08:27.725Z"
 status: "active"
 ---
 
 # § 1507. Unlicensed spectrum policy
 
-- **(a)** It is the policy of the United States—
+- **(a)** Statement of policy It is the policy of the United States—
   - **(1)** to maximize the benefit to the people of the United States of the spectrum resources of the United States;
   - **(2)** to advance innovation and investment in wireless broadband services; and
   - **(3)** to promote spectrum policy that makes available on an unlicensed basis radio frequency bands to address consumer demand for unlicensed wireless broadband operations.
-- **(b)** The Commission shall ensure that the efforts of the Commission related to spectrum allocation and assignment made available on an unlicensed basis radio frequency bands to address demand for unlicensed wireless broadband operations if doing so is, after taking into account the future needs of homeland security, national security, and other spectrum users—
+- **(b)** Commission responsibilities The Commission shall ensure that the efforts of the Commission related to spectrum allocation and assignment made available on an unlicensed basis radio frequency bands to address demand for unlicensed wireless broadband operations if doing so is, after taking into account the future needs of homeland security, national security, and other spectrum users—
   - **(1)** reasonable; and
   - **(2)** in the public interest.
-- **(c)** Nothing in this section confers any additional rights on unlicensed users or users licensed by rule under part 96 of title 47, Code of Federal Regulations, to protection from harmful interference.
+- **(c)** Rule of construction Nothing in this section confers any additional rights on unlicensed users or users licensed by rule under part 96 of title 47, Code of Federal Regulations, to protection from harmful interference.
 
 ## Source Credit
 

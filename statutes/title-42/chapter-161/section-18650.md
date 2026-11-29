@@ -3,9 +3,9 @@ title: "Section 18650 - Increased collaboration with teachers and scientists"
 usc_title: 42
 usc_section: "18650"
 chapter: 161
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 18650"
-generated_at: "2026-11-23T21:26:33.833Z"
+generated_at: "2026-11-29T16:08:24.105Z"
 status: "active"
 ---
 

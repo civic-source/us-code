@@ -3,9 +3,9 @@ title: "Section 67 - Individual liability of shareholders; compromises; authorit
 usc_title: 12
 usc_section: "67"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 67"
-generated_at: "2026-11-23T21:25:36.767Z"
+generated_at: "2026-11-29T16:07:35.402Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Any receiver of a national banking association is authorized, with the approval 
 ## Source Credit
 
 *(Feb. 25, 1930, ch. 58, [46 Stat. 74](https://www.govinfo.gov/link/statute/46/74).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Application to District of Columbia Provisions of this section were made applicable to banks, etc., in the District of Columbia by act Mar. 4, 1933, ch. 274, § 4, 47 Stat. 1567.
+Executive Documents
+Exception as to Transfer of Functions Functions vested by any provision of law in Comptroller of the Currency, referred to in this section, not included in transfer to Secretary of the Treasury, see note set out under section 1 of this title.

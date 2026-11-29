@@ -3,11 +3,16 @@ title: "Section 711d - Omitted"
 usc_title: 25
 usc_section: "711d"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 711d"
-generated_at: "2026-11-23T21:25:54.589Z"
+generated_at: "2026-11-29T16:07:50.150Z"
 status: "omitted"
 ---
 
 # § 711d. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 95–195, § 6, Nov. 18, 1977, 91 Stat. 1417, which related to tribal constitution and bylaws, was omitted from the Code as being of special and not general application.

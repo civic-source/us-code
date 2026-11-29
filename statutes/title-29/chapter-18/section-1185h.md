@@ -3,9 +3,9 @@ title: "Section 1185h - Maintenance of price comparison tool"
 usc_title: 29
 usc_section: "1185h"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 1185h"
-generated_at: "2026-11-23T21:26:02.275Z"
+generated_at: "2026-11-29T16:07:56.805Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ A group health plan or a health insurance issuer offering group health insurance
 ## Source Credit
 
 *([Pub. L. 93–406, title I, § 719](https://www.govinfo.gov/link/plaw/93/public/406), as added [Pub. L. 116–260, div. BB, title I, § 114(c)(1)](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 2874](https://www.govinfo.gov/link/statute/134/2874).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section applicable with respect to plan years beginning on or after Jan. 1, 2022, see section 114(d) of div. BB of Pub. L. 116–260, set out as a note under section 9819 of Title 26, Internal Revenue Code.

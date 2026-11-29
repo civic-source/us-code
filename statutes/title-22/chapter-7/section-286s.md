@@ -3,16 +3,16 @@ title: "Section 286s - Consideration of basic human needs in economic adjustment
 usc_title: 22
 usc_section: "286s"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 286s"
-generated_at: "2026-11-23T21:25:58.364Z"
+generated_at: "2026-11-29T16:07:53.251Z"
 status: "active"
 ---
 
 # § 286s. Consideration of basic human needs in economic adjustment programs supported by Fund
 
-- **(a)** The President shall instruct the Secretary of the Treasury, the Secretary of State, and other appropriate Federal officials to use all appropriate means to encourage countries, in formulating economic adjustment programs to deal with their balance of payments difficulties, to design those programs so as to safeguard, to the maximum feasible extent, jobs, investment, real per capita income, policies to reduce the gap in wealth between rich and poor, and social programs such as health, housing, and education.
-- **(b)** To ensure the effectiveness of economic adjustment programs supported by Fund resources and the reinforcement of those programs by longer term efforts to promote sustained growth and improved living conditions—
+- **(a)** Formulation and design of programs The President shall instruct the Secretary of the Treasury, the Secretary of State, and other appropriate Federal officials to use all appropriate means to encourage countries, in formulating economic adjustment programs to deal with their balance of payments difficulties, to design those programs so as to safeguard, to the maximum feasible extent, jobs, investment, real per capita income, policies to reduce the gap in wealth between rich and poor, and social programs such as health, housing, and education.
+- **(b)** Changes in Fund guidelines, policies, and decisions; review prior to approval of standby arrangements; coordination among institutions; coordination between Fund and Bank; periodic analyses To ensure the effectiveness of economic adjustment programs supported by Fund resources and the reinforcement of those programs by longer term efforts to promote sustained growth and improved living conditions—
   - **(1)** United States representatives to the Fund shall recommend and shall work for changes in Fund guidelines, policies, and decisions that would—
     - **(A)** permit stand-by arrangements to be extended beyond three years, as necessary to enable Fund members to implement their economic adjustment programs successfully;
     - **(B)** provide that in approving any economic adjustment program the Fund shall take into account the effect such program will have on jobs, investment, real per capita income, the gap in wealth between the rich and poor, and social programs such as health, housing, and education, in order to seek to minimize the adverse impact of those adjustment programs on basic human needs; and
@@ -32,3 +32,10 @@ status: "active"
 ## Source Credit
 
 *(July 31, 1945, ch. 339, § 33, as added [Pub. L. 96–389, § 2(a)](https://www.govinfo.gov/link/plaw/96/public/389), Oct. 7, 1980, [94 Stat. 1551](https://www.govinfo.gov/link/statute/94/1551); amended [Pub. L. 101–240, title V, § 541(d)(1)](https://www.govinfo.gov/link/plaw/101/public/240), Dec. 19, 1989, [103 Stat. 2518](https://www.govinfo.gov/link/statute/103/2518).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1989—Subsec. (c). Pub. L. 101–240 struck out subsec. (c) which required inclusion of statement detailing progress made in carrying out subsecs. (a) and (b) requirements in Council’s annual report to Congress.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 96–389, § 12, Oct. 7, 1980, 94 Stat. 1555, provided that: “This Act [enacting this section and sections 286e–1g and 286t to 286x of this title, amending sections 286e–1g, 286e–8, and 286e–9 of this title and section 27 of former Title 31, Money and Finance, and enacting provisions set out as notes under sections 286a and 286t of this title and section 822a of former Title 31] shall take effect on its date of enactment [Oct. 7, 1980], except that funds may not be appropriated under any authorization contained in this Act for any period prior to October 1, 1980.”

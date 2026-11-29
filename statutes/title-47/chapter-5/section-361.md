@@ -3,9 +3,9 @@ title: "Section 361 - Control by Commission; review of decisions"
 usc_title: 47
 usc_section: "361"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 361"
-generated_at: "2026-11-23T21:26:36.012Z"
+generated_at: "2026-11-29T16:08:27.656Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Nothing in this subchapter shall be interpreted as lessening in any degree the c
 ## Source Credit
 
 *(June 19, 1934, ch. 652, title III, § 363, formerly § 361, as added May 20, 1937, ch. 229, § 10(b), [50 Stat. 196](https://www.govinfo.gov/link/statute/50/196); renumbered § 363, Aug. 13, 1954, ch. 729, § 2(a)(1), [68 Stat. 706](https://www.govinfo.gov/link/statute/68/706).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective May 20, 1937, see section 16 of act May 20, 1937, set out as a note under section 351 of this title.

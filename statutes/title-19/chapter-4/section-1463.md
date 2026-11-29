@@ -3,9 +3,9 @@ title: "Section 1463 - Sealed vessels and vehicles 1 1 See Codification note bel
 usc_title: 19
 usc_section: "1463"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1463"
-generated_at: "2026-11-23T21:25:42.710Z"
+generated_at: "2026-11-29T16:07:42.367Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ To avoid unnecessary inspection of merchandise imported from a contiguous countr
 ## Source Credit
 
 *(June 17, 1930, ch. 497, title IV, § 463, [46 Stat. 718](https://www.govinfo.gov/link/statute/46/718).)*
+
+## Notes
+
+1 See Codification note below.
+Editorial Notes
+Codification As enacted by act June 17, 1930, the catchline for this section was “Same—sealed vessels and vehicles”, as this section was intended to be read as a continuation of the provisions introduced in section 1459 of this title. When first enacted, section 1459 of this title related to arrival in the United States from a contiguous country but has since been amended by Pub. L. 99–570 to relate to arrival more generally.
+Prior Provisions Provisions similar to those in this section were contained in act Sept. 21, 1922, ch. 356, title IV, § 463, 42 Stat. 957. That section was superseded by section 463 of act June 17, 1930, comprising this section, and repealed by section 651(a)(1) of the 1930 act. Provisions somewhat similar to those in this section, and further provisions requiring the vessel, car, or vehicle sealed to proceed without unnecessary delay to the port of destination and be there inspected, and providing that nothing contained therein should exempt the vessel, car, or vehicle from examinations to prevent frauds, were contained in R.S. § 3102, and provisions authorizing and requiring the Secretary of the Treasury to make regulations for sealing vessels, cars, etc., were contained in section 3103, prior to repeal by act Sept. 21, 1922, ch. 356, title IV, § 642, 42 Stat. 989.

@@ -3,9 +3,9 @@ title: "Section 8542 - President; assistants"
 usc_title: 10
 usc_section: "8542"
 chapter: 855
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8542"
-generated_at: "2026-11-23T21:25:32.927Z"
+generated_at: "2026-11-29T16:07:31.680Z"
 status: "active"
 ---
 
@@ -39,7 +39,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 7042 | 34 U.S.C. 1076a . | July 31, 1947, ch. 420, § 2 , 61 Stat. 705 . |
+| 7042 | 34 U.S.C. 1076a. | July 31, 1947, ch. 420, § 2, 61 Stat. 705. |
 
 
 Historical and Revision Notes
@@ -55,3 +55,14 @@ July 31, 1947, ch. 420, § 2
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 437, § 7042; [Pub. L. 96–513, title V, § 503(53)](https://www.govinfo.gov/link/plaw/96/public/513), Dec. 12, 1980, [94 Stat. 2915](https://www.govinfo.gov/link/statute/94/2915); [Pub. L. 108–375, div. A, title V, § 557(a)(3)](https://www.govinfo.gov/link/plaw/108/public/375), Oct. 28, 2004, [118 Stat. 1915](https://www.govinfo.gov/link/statute/118/1915); [Pub. L. 109–163, div. A, title V](https://www.govinfo.gov/link/plaw/109/public/163), §§ 523(b), 524, Jan. 6, 2006, [119 Stat. 3244](https://www.govinfo.gov/link/statute/119/3244), 3245; [Pub. L. 109–364, div. A, title V, § 508](https://www.govinfo.gov/link/plaw/109/public/364), Oct. 17, 2006, [120 Stat. 2180](https://www.govinfo.gov/link/statute/120/2180); [Pub. L. 111–383, div. A, title X, § 1075(b)(49)](https://www.govinfo.gov/link/plaw/111/public/383), Jan. 7, 2011, [124 Stat. 4371](https://www.govinfo.gov/link/statute/124/4371); renumbered § 8542, [Pub. L. 115–232, div. A, title VIII, § 807(c)(1)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1836](https://www.govinfo.gov/link/statute/132/1836); [Pub. L. 117–263, div. A, title V, § 554(a)(2)(C)](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 2594](https://www.govinfo.gov/link/statute/136/2594).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 7042 34 U.S.C. 1076a. July 31, 1947, ch. 420, § 2, 61 Stat. 705. In subsection (a) the word “Regular” is omitted as covered by the term “active list”. In subsection (b) the words “line and staff” and “as may be necessary” are omitted as surplusage. The word “grades” is substituted for the word “ranks”. The words “advanced instruction and technical education” are substituted for the words “training * * * in the practical and theoretical duties of commissioned naval officers”.
+Editorial Notes
+Prior Provisions A prior section 8542, act Aug. 10, 1956, ch. 1041, 70A Stat. 527, authorized President to detail certain officers as chief and assistant chief of staff of wings of Air National Guard in Federal service, prior to repeal by Pub. L. 103–337, div. A, title XVI, § 1662(g)(2), Oct. 5, 1994, 108 Stat. 2996, effective Dec. 1, 1994. See section 12502(b) of this title.
+Amendments 2022—Subsec. (a)(4)(A)(ii)(II). Pub. L. 117–263 substituted “selected for the position of Provost and Chief Academic Officer” for “permanently appointed to the position of Provost and Academic Dean”. 2018—Pub. L. 115–232 renumbered section 7042 of this title as this section. 2011—Subsec. (a)(1)(A). Pub. L. 111–383 struck out comma after “captain”. 2006—Subsec. (a). Pub. L. 109–364 amended subsec. (a) generally. Prior to amendment, subsec. (a) related to assignment of an officer of the Navy in a grade not below the grade of captain or an appropriately qualified civilian individual to the position of President of the Naval Postgraduate School. Pub. L. 109–163, § 524, amended subsec. (a) generally. Prior to amendment, subsec. (a) read as follows: “The Secretary of the Navy shall detail as President of the Naval Postgraduate School an officer on the active-duty list in the line of the Navy eligible for command at sea not below the grade of captain. The President has military command of the Postgraduate School.” Subsec. (b)(1). Pub. L. 109–163, § 523(b), substituted “and professional and technical education of students and the provision of research opportunities for students” for “and technical education of students”. 2004—Pub. L. 108–375 substituted “President” for “Superintendent” wherever appearing in section catchline and text. 1980—Subsec. (a). Pub. L. 96–513 substituted “active-duty list” for “active list”.
+Statutory Notes and Related Subsidiaries
+Change of Name Pub. L. 108–375, div. A, title V, § 557(a)(1), (2), Oct. 28, 2004, 118 Stat. 1915, provided that: “(1) The position of Superintendent of the Naval Postgraduate School is redesignated as President of the Naval Postgraduate School. “(2) Any reference to the Superintendent of the Naval Postgraduate School in any law, rule, regulation, document, record, or other paper of the United States shall be deemed to be a reference to the President of the Naval Postgraduate School.”
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–513 effective Sept. 15, 1981, see section 701 of Pub. L. 96–513, set out as a note under section 101 of this title.

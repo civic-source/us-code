@@ -3,11 +3,16 @@ title: "Section 606 - Transferred"
 usc_title: 8
 usc_section: "606"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 606"
-generated_at: "2026-11-23T21:25:25.099Z"
+generated_at: "2026-11-29T16:07:23.278Z"
 status: "transferred"
 ---
 
 # § 606. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section transferred to section 1421l of Title 48, Territories and Insular Possessions. That section was later repealed. See section 1407 of this title.

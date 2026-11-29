@@ -3,26 +3,26 @@ title: "Section 9511 - Establishment"
 usc_title: 20
 usc_section: "9511"
 chapter: 76
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 9511"
-generated_at: "2026-11-23T21:25:47.656Z"
+generated_at: "2026-11-29T16:07:44.729Z"
 status: "active"
 ---
 
 # § 9511. Establishment
 
-- **(a)** There shall be in the Department the Institute of Education Sciences, to be administered by a Director (as described in section 9514 of this title ) and, to the extent set forth in section 9516 of this title , a board of directors.
-- **(b)**
-  - **(1)** The mission of the Institute is to provide national leadership in expanding fundamental knowledge and understanding of education from early childhood through postsecondary study, in order to provide parents, educators, students, researchers, policymakers, and the general public with reliable information about—
+- **(a)** Establishment There shall be in the Department the Institute of Education Sciences, to be administered by a Director (as described in section 9514 of this title) and, to the extent set forth in section 9516 of this title, a board of directors.
+- **(b)** Mission
+  - **(1)** In general The mission of the Institute is to provide national leadership in expanding fundamental knowledge and understanding of education from early childhood through postsecondary study, in order to provide parents, educators, students, researchers, policymakers, and the general public with reliable information about—
     - **(A)** the condition and progress of education in the United States, including early childhood education and special education;
     - **(B)** educational practices that support learning and improve academic achievement and access to educational opportunities for all students; and
     - **(C)** the effectiveness of Federal and other education programs.
-  - **(2)** In carrying out the mission described in paragraph (1), the Institute shall compile statistics, develop products, and conduct research, evaluations, and wide dissemination activities in areas of demonstrated national need (including in technology areas) that are supported by Federal funds appropriated to the Institute and ensure that such activities—
+  - **(2)** Carrying out mission In carrying out the mission described in paragraph (1), the Institute shall compile statistics, develop products, and conduct research, evaluations, and wide dissemination activities in areas of demonstrated national need (including in technology areas) that are supported by Federal funds appropriated to the Institute and ensure that such activities—
     - **(A)** conform to high standards of quality, integrity, and accuracy; and
     - **(B)** are objective, secular, neutral, and nonideological and are free of partisan political influence and racial, cultural, gender, or regional bias.
-- **(c)** The Institute shall consist of the following:
-  - **(1)** The Office of the Director (as described in section 9514 of this title ).
-  - **(2)** The National Board for Education Sciences (as described in section 9516 of this title ).
+- **(c)** Organization The Institute shall consist of the following:
+  - **(1)** The Office of the Director (as described in section 9514 of this title).
+  - **(2)** The National Board for Education Sciences (as described in section 9516 of this title).
   - **(3)** The National Education Centers, which include—
     - **(A)** the National Center for Education Research (as described in part B);
     - **(B)** the National Center for Education Statistics (as described in part C);
@@ -32,3 +32,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 107–279, title I, § 111](https://www.govinfo.gov/link/plaw/107/public/279), Nov. 5, 2002, [116 Stat. 1944](https://www.govinfo.gov/link/statute/116/1944); [Pub. L. 108–446, title II, § 201(b)(2)(A)](https://www.govinfo.gov/link/plaw/108/public/446), (B), Dec. 3, 2004, [118 Stat. 2802](https://www.govinfo.gov/link/statute/118/2802).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2004—Subsec. (b)(1)(A). Pub. L. 108–446, § 201(b)(2)(A), inserted “and special education” after “early childhood education”. Subsec. (c)(3)(D). Pub. L. 108–446, § 201(b)(2)(B), added subpar. (D).

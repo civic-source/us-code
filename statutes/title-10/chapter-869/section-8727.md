@@ -3,20 +3,20 @@ title: "Section 8727 - Cooperative or unit plans in the naval petroleum reserves
 usc_title: 10
 usc_section: "8727"
 chapter: 869
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8727"
-generated_at: "2026-11-23T21:25:32.946Z"
+generated_at: "2026-11-29T16:07:31.715Z"
 status: "active"
 ---
 
 # § 8727. Cooperative or unit plans in the naval petroleum reserves
 
-The Secretary, with the consent of the President, may make agreements, with respect to lands inside the naval petroleum reserves, of the same type as the Secretary of the Interior may make under section 17(m) of the Act of February 25, 1920 ( 30 U.S.C. 226(m) ). No such agreement made by the Secretary may extend the term of any lease unless the agreement so provides.
+The Secretary, with the consent of the President, may make agreements, with respect to lands inside the naval petroleum reserves, of the same type as the Secretary of the Interior may make under section 17(m) of the Act of February 25, 1920 (30 U.S.C. 226(m)). No such agreement made by the Secretary may extend the term of any lease unless the agreement so provides.
 
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 7427 | 30 U.S.C. 236b (last 46 words). | Aug. 8, 1946, ch. 916, § 13 (29th through 85th words) 60 Stat. 958 . |
+| 7427 | 30 U.S.C. 236b (last 46 words). | Aug. 8, 1946, ch. 916, § 13 (29th through 85th words) 60 Stat. 958. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,14 @@ William J. Clinton.
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 460, § 7427; [Pub. L. 94–258, title II, § 201(8)](https://www.govinfo.gov/link/plaw/94/public/258), Apr. 5, 1976, [90 Stat. 309](https://www.govinfo.gov/link/statute/90/309); [Pub. L. 96–513, title V, § 513(33)](https://www.govinfo.gov/link/plaw/96/public/513), Dec. 12, 1980, [94 Stat. 2934](https://www.govinfo.gov/link/statute/94/2934); [Pub. L. 100–456, div. A, title XII, § 1233(g)(3)](https://www.govinfo.gov/link/plaw/100/public/456), Sept. 29, 1988, [102 Stat. 2058](https://www.govinfo.gov/link/statute/102/2058); renumbered § 8727, [Pub. L. 115–232, div. A, title VIII, § 807(d)(5)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1836](https://www.govinfo.gov/link/statute/132/1836).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 7427 30 U.S.C. 236b (last 46 words). Aug. 8, 1946, ch. 916, § 13 (29th through 85th words) 60 Stat. 958.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 7427 of this title as this section. 1988—Pub. L. 100–456 substituted “section 17(m)” for “section 17(j)” and “30 U.S.C. 226(m)” for “30 U.S.C. 226(j)”. 1980—Pub. L. 96–513 substituted “section 17(j) of the Act of February 25, 1920 (30 U.S.C. 226(j))” for “section 226e of title 30”. 1976—Pub. L. 94–258 struck out “of the Navy” after “Secretary” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–513 effective Dec. 12, 1980, see section 701(b)(3) of Pub. L. 96–513, set out as a note under section 101 of this title.
+Executive Documents
+Ex. Ord. No. 12929. Delegation of Authority Regarding Naval Petroleum and Oil Shale Reserves Ex. Ord. No. 12929, Sept. 29, 1994, 59 F.R. 50473, provided: By the authority vested in me as President by the Constitution and the laws of the United States of America, including section 301 of title 3 and sections 7427 and 7428 [now 8727 and 8728] of title 10, United States Code, and in order to meet the goals and requirements of the Naval Petroleum and Oil Shale Reserves, it is hereby ordered as follows: The functions vested in the President by sections 7427 and 7428 [now 8727 and 8728] of title 10 of the United States Code are delegated to the Secretary of Energy. William J. Clinton. Temporary delegations of functions of President under this section were contained in the following prior Executive Orders: Ex. Ord. No. 12784, Dec. 19, 1991, 56 F.R. 66339. Ex. Ord. No. 12659, Dec. 15, 1988, 53 F.R. 50911.

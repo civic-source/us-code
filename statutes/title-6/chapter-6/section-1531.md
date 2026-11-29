@@ -3,24 +3,24 @@ title: "Section 1531 - Apprehension and prosecution of international cyber crimi
 usc_title: 6
 usc_section: "1531"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 1531"
-generated_at: "2026-11-23T21:25:25.882Z"
+generated_at: "2026-11-29T16:07:24.129Z"
 status: "active"
 ---
 
 # § 1531. Apprehension and prosecution of international cyber criminals
 
-- **(a)** In this section, the term “international cyber criminal” means an individual—
+- **(a)** International cyber criminal defined In this section, the term “international cyber criminal” means an individual—
   - **(1)** who is believed to have committed a cybercrime or intellectual property crime against the interests of the United States or the citizens of the United States; and
   - **(2)** for whom—
     - **(A)** an arrest warrant has been issued by a judge in the United States; or
     - **(B)** an international wanted notice (commonly referred to as a “Red Notice”) has been circulated by Interpol.
-- **(b)** The Secretary of State, or designee, shall consult with the appropriate government official of each country from which extradition is not likely due to the lack of an extradition treaty with the United States or other reasons, in which one or more international cyber criminals are physically present, to determine what actions the government of such country has taken—
+- **(b)** Consultations for noncooperation The Secretary of State, or designee, shall consult with the appropriate government official of each country from which extradition is not likely due to the lack of an extradition treaty with the United States or other reasons, in which one or more international cyber criminals are physically present, to determine what actions the government of such country has taken—
   - **(1)** to apprehend and prosecute such criminals; and
   - **(2)** to prevent such criminals from carrying out cybercrimes or intellectual property crimes against the interests of the United States or its citizens.
-- **(c)**
-  - **(1)** The Secretary of State shall submit to the appropriate congressional committees an annual report that includes—
+- **(c)** Annual report
+  - **(1)** In general The Secretary of State shall submit to the appropriate congressional committees an annual report that includes—
     - **(A)** the number of international cyber criminals located in other countries, disaggregated by country, and indicating from which countries extradition is not likely due to the lack of an extradition treaty with the United States or other reasons;
     - **(B)** the nature and number of significant discussions by an official of the Department of State on ways to thwart or prosecute international cyber criminals with an official of another country, including the name of each such country; and
     - **(C)** for each international cyber criminal who was extradited to the United States during the most recently completed calendar year—
@@ -28,8 +28,8 @@ status: "active"
       - **(ii)** the crimes for which he or she was charged;
       - **(iii)** his or her previous country of residence; and
       - **(iv)** the country from which he or she was extradited into the United States.
-  - **(2)** The report required by this subsection shall be in unclassified form to the maximum extent possible, but may include a classified annex.
-  - **(3)** For purposes of this subsection, the term “appropriate congressional committees” means—
+  - **(2)** Form The report required by this subsection shall be in unclassified form to the maximum extent possible, but may include a classified annex.
+  - **(3)** Appropriate congressional committees For purposes of this subsection, the term “appropriate congressional committees” means—
     - **(A)** the Committee on Foreign Relations, the Committee on Appropriations, the Committee on Homeland Security and Governmental Affairs, the Committee on Banking, Housing, and Urban Affairs, the Select Committee on Intelligence, and the Committee on the Judiciary of the Senate; and
     - **(B)** the Committee on Foreign Affairs, the Committee on Appropriations, the Committee on Homeland Security, the Committee on Financial Services, the Permanent Select Committee on Intelligence, and the Committee on the Judiciary of the House of Representatives.
 

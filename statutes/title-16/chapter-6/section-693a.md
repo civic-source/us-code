@@ -3,15 +3,15 @@ title: "Section 693a - Rules and regulations for administration of Ouachita Nati
 usc_title: 16
 usc_section: "693a"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 693a"
-generated_at: "2026-11-23T21:25:51.724Z"
+generated_at: "2026-11-29T16:07:46.967Z"
 status: "active"
 ---
 
 # § 693a. Rules and regulations for administration of Ouachita National Forest; violations; penalties
 
-The Secretary of Agriculture shall execute the provisions of this section and section 693 of this title , and he is authorized to prescribe all general rules and regulations for the administration of such game sanctuaries and refuges, and violation of such rules and regulations shall be punished by fine of not more than $500 or imprisonment for not more than six months or both.
+The Secretary of Agriculture shall execute the provisions of this section and section 693 of this title, and he is authorized to prescribe all general rules and regulations for the administration of such game sanctuaries and refuges, and violation of such rules and regulations shall be punished by fine of not more than $500 or imprisonment for not more than six months or both.
 
 
 ## Source Credit

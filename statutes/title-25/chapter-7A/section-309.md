@@ -3,9 +3,9 @@ title: "Section 309 - Vocational training program; eligibility; contracts or agr
 usc_title: 25
 usc_section: "309"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 309"
-generated_at: "2026-11-23T21:25:54.557Z"
+generated_at: "2026-11-29T16:07:50.107Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In order to help adult Indians who reside on or near Indian reservations to obta
 ## Source Credit
 
 *(Aug. 3, 1956, ch. 930, § 1, [70 Stat. 986](https://www.govinfo.gov/link/statute/70/986); [Pub. L. 88–230, § 1(a)](https://www.govinfo.gov/link/plaw/88/public/230), Dec. 23, 1963, [77 Stat. 471](https://www.govinfo.gov/link/statute/77/471).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1963—Pub. L. 88–230 authorized Secretary of the Interior to undertake a program for nurses’ training for periods not exceeding 36 months and to enter into contracts with accredited schools of nursing offering a 3-year course of study leading to a diploma in nursing.

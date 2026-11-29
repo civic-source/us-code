@@ -3,9 +3,9 @@ title: "Section 715e - Examination of title; easements and reservations"
 usc_title: 16
 usc_section: "715e"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 715e"
-generated_at: "2026-11-23T21:25:51.733Z"
+generated_at: "2026-11-29T16:07:46.980Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary of the Interior may do all things and make all expenditures necess
 ## Source Credit
 
 *(Feb. 18, 1929, ch. 257, § 6, [45 Stat. 1223](https://www.govinfo.gov/link/statute/45/1223); June 15, 1935, ch. 261, title III, § 301, [49 Stat. 381](https://www.govinfo.gov/link/statute/49/381); 1939 Reorg. Plan No. II, § 4(f), eff. July 1, 1939, 4 F.R. 2731, [53 Stat. 1433](https://www.govinfo.gov/link/statute/53/1433); [Pub. L. 91–393, § 6](https://www.govinfo.gov/link/plaw/91/public/393), Sept. 1, 1970, [84 Stat. 835](https://www.govinfo.gov/link/statute/84/835).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1970—Pub. L. 91–393 inserted “or his designee” after “Attorney General”. 1935—Act June 15, 1935, inserted “under said sections or any other Act for the acquisition by the Secretary of Agriculture of areas for wildlife refuges” and “or as refuges for wildlife”, and inserted clause beginning “as are set out in such deed or lease or, if deemed necessary” etc.
+Executive Documents
+Transfer of Functions Transfer of functions of Secretary of Agriculture to Secretary of the Interior by Reorg. Plan No. II of 1939, see Transfer of Functions note set out under section 715a of this title.

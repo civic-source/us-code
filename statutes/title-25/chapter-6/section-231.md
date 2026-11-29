@@ -3,19 +3,24 @@ title: "Section 231 - Enforcement of State laws affecting health and education; 
 usc_title: 25
 usc_section: "231"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 231"
-generated_at: "2026-11-23T21:25:54.550Z"
+generated_at: "2026-11-29T16:07:50.101Z"
 status: "active"
 ---
 
 # § 231. Enforcement of State laws affecting health and education; entry of State employees on Indian lands
 
-  - **(1)** for the purpose of making inspection of health and educational conditions and enforcing sanitation and quarantine regulations or
-  - **(2)** to enforce the penalties of State compulsory school attendance laws against Indian children, and parents, or other persons in loco parentis except that this subparagraph
-  - **(2)** shall not apply to Indians of any tribe in which a duly constituted governing body exists until such body has adopted a resolution consenting to such application.
+The Secretary of the Interior, under such rules and regulations as he may prescribe, shall permit the agents and employees of any State to enter upon Indian tribal lands, reservations, or allotments therein (1) for the purpose of making inspection of health and educational conditions and enforcing sanitation and quarantine regulations or (2) to enforce the penalties of State compulsory school attendance laws against Indian children, and parents, or other persons in loco parentis except that this subparagraph (2) shall not apply to Indians of any tribe in which a duly constituted governing body exists until such body has adopted a resolution consenting to such application.
 
 
 ## Source Credit
 
 *(Feb. 15, 1929, ch. 216, [45 Stat. 1185](https://www.govinfo.gov/link/statute/45/1185); Aug. 9, 1946, ch. 930, [60 Stat. 962](https://www.govinfo.gov/link/statute/60/962).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1946—Act Aug. 9, 1946, permitted proper State officers to invoke penalties of State compulsory school attendance against Indian children, their parents, or other persons in loco parentis.
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out in the Appendix to Title 5, Government Organization and Employees.

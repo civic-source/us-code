@@ -3,9 +3,9 @@ title: "Section 2711 - Consultation on removal actions"
 usc_title: 33
 usc_section: "2711"
 chapter: 40
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 2711"
-generated_at: "2026-11-23T21:26:11.463Z"
+generated_at: "2026-11-29T16:08:06.789Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The President shall consult with the affected trustees designated under section 
 ## Source Credit
 
 *([Pub. L. 101–380, title I, § 1011](https://www.govinfo.gov/link/plaw/101/public/380), Aug. 18, 1990, [104 Stat. 498](https://www.govinfo.gov/link/statute/104/498).)*
+
+## Notes
+
+Executive Documents
+Delegation of Functions Functions of President under this section delegated to Administrator of Environmental Protection Agency for inland zone and to Secretary of Department in which Coast Guard is operating for coastal zone by section 3 of Ex. Ord. No. 12777, Oct. 18, 1991, 56 F.R. 54757, set out as a note under section 1321 of this title.

@@ -3,9 +3,9 @@ title: "Section 5024 - Use of locally generated contributions in National Senior
 usc_title: 42
 usc_section: "5024"
 chapter: 66
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5024"
-generated_at: "2026-11-23T21:26:32.710Z"
+generated_at: "2026-11-29T16:08:23.175Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ Whenever locally generated contributions made to National Senior Service Corps p
 ## Source Credit
 
 *([Pub. L. 93–113, title II, § 224](https://www.govinfo.gov/link/plaw/93/public/113), as added [Pub. L. 98–288, § 16(a)](https://www.govinfo.gov/link/plaw/98/public/288), May 21, 1984, [98 Stat. 194](https://www.govinfo.gov/link/statute/98/194); amended [Pub. L. 99–551, § 10(b)(1)](https://www.govinfo.gov/link/plaw/99/public/551), Oct. 27, 1986, [100 Stat. 3077](https://www.govinfo.gov/link/statute/100/3077); [Pub. L. 101–204, title IX, § 902(6)](https://www.govinfo.gov/link/plaw/101/public/204), Dec. 7, 1989, [103 Stat. 1826](https://www.govinfo.gov/link/statute/103/1826); [Pub. L. 103–82, title III, § 341(b)(3)](https://www.govinfo.gov/link/plaw/103/public/82), Sept. 21, 1993, [107 Stat. 904](https://www.govinfo.gov/link/statute/107/904); [Pub. L. 103–304, § 3(b)(9)](https://www.govinfo.gov/link/plaw/103/public/304), Aug. 23, 1994, [108 Stat. 1568](https://www.govinfo.gov/link/statute/108/1568); [Pub. L. 111–13, title II, § 2146(c)](https://www.govinfo.gov/link/plaw/111/public/13), Apr. 21, 2009, [123 Stat. 1589](https://www.govinfo.gov/link/statute/123/1589).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 93–113, Oct. 1, 1973, 87 Stat. 394, known as the Domestic Volunteer Service Act of 1973, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 4950 of this title and Tables.
+Amendments 2009—Pub. L. 111–13 substituted “Service” for “Volunteer” in section catchline and “Service Corps” for “Volunteer Corps” in text. 1994—Pub. L. 103–304 substituted “National Senior Volunteer Corps projects” for “volunteer projects for older Americans”. 1993—Pub. L. 103–82 amended section catchline and in text directed substitution of “National Senior Volunteer Corps projects” for “volunteer projects for Older Americans”, which could not be executed because the phrase “volunteer projects for Older Americans” did not appear in text. 1989—Pub. L. 101–204 substituted “projects” for “programs”. 1986—Pub. L. 99–551 amended directory language of Pub. L. 98–288 to correct an error, and did not involve any change in text.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2009 Amendment Amendment by Pub. L. 111–13 effective Oct. 1, 2009, see section 6101(a) of Pub. L. 111–13, set out as a note under section 4950 of this title.
+Effective Date of 1993 Amendment Amendment by Pub. L. 103–82 effective Oct. 1, 1993, see section 392 of Pub. L. 103–82, set out as a note under section 4951 of this title.
+Effective Date of 1986 Amendment Amendment by Pub. L. 99–551 effective Oct. 1, 1986, except as otherwise provided, see section 11 of Pub. L. 99–551, set out as an Effective Date note under section 4950 of this title.

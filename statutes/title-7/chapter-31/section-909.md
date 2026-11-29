@@ -3,9 +3,9 @@ title: "Section 909 - Administration on nonpolitical basis; dismissal of officer
 usc_title: 7
 usc_section: "909"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 909"
-generated_at: "2026-11-23T21:25:27.997Z"
+generated_at: "2026-11-29T16:07:26.084Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ This chapter shall be administered entirely on a nonpartisan basis, and in the a
 ## Source Credit
 
 *(May 20, 1936, ch. 432, title I, § 9, [49 Stat. 1366](https://www.govinfo.gov/link/statute/49/1366); Oct. 28, 1949, ch. 776, § 2, [63 Stat. 948](https://www.govinfo.gov/link/statute/63/948); [Pub. L. 103–354, title II, § 235(a)(13)](https://www.govinfo.gov/link/plaw/103/public/354), Oct. 13, 1994, [108 Stat. 3221](https://www.govinfo.gov/link/statute/108/3221).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Pub. L. 103–354 substituted “Secretary” for “Administrator” wherever appearing. 1949—Act Oct. 28, 1949, inserted “title I,” in credit of act May 20, 1936.

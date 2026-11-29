@@ -3,15 +3,15 @@ title: "Section 228c - Federal preemption of State and local requirements"
 usc_title: 7
 usc_section: "228c"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 228c"
-generated_at: "2026-11-23T21:25:27.936Z"
+generated_at: "2026-11-29T16:07:26.020Z"
 status: "active"
 ---
 
 # § 228c. Federal preemption of State and local requirements
 
-No requirement of any State or territory of the United States, or any subdivision thereof, or the District of Columbia, with respect to bonding of packers or prompt payment by packers for livestock purchases may be enforced upon any packer operating in compliance with the bonding provisions under section 204 of this title , and prompt payment provisions of section 228b of this title , respectively: Provided , That this section shall not preclude a State from enforcing a requirement, with respect to payment for livestock purchased by a packer at a stockyard subject to this chapter, which is not in conflict with this chapter or regulations thereunder: Provided further , That this section shall not preclude a State from enforcing State law or regulations with respect to any packer not subject to this chapter or section 204 of this title .
+No requirement of any State or territory of the United States, or any subdivision thereof, or the District of Columbia, with respect to bonding of packers or prompt payment by packers for livestock purchases may be enforced upon any packer operating in compliance with the bonding provisions under section 204 of this title, and prompt payment provisions of section 228b of this title, respectively: Provided, That this section shall not preclude a State from enforcing a requirement, with respect to payment for livestock purchased by a packer at a stockyard subject to this chapter, which is not in conflict with this chapter or regulations thereunder: Provided further, That this section shall not preclude a State from enforcing State law or regulations with respect to any packer not subject to this chapter or section 204 of this title.
 
 
 ## Source Credit

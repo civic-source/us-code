@@ -3,9 +3,9 @@ title: "Section 209 - Attendance of witnesses"
 usc_title: 29
 usc_section: "209"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 209"
-generated_at: "2026-11-23T21:26:02.174Z"
+generated_at: "2026-11-29T16:07:56.596Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ For the purpose of any hearing or investigation provided for in this chapter, th
 ## Source Credit
 
 *(June 25, 1938, ch. 676, § 9, [52 Stat. 1065](https://www.govinfo.gov/link/statute/52/1065); 1946 Reorg. Plan No. 2, § 1(b), eff. July 16, 1946, 11 F.R. 7873, [60 Stat. 1095](https://www.govinfo.gov/link/statute/60/1095).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Definition of “Administrator” The term “Administrator” as meaning the Administrator of the Wage and Hour Division, see section 204 of this title.
+Executive Documents
+Transfer of Functions Functions relating to enforcement and administration of equal pay provisions vested by this section in Secretary of Labor and Administrator of Wage and Hour Division of Department of Labor transferred to Equal Employment Opportunity Commission by Reorg. Plan No. 1 of 1978, § 1, 43 F.R. 19807, 92 Stat. 3781, set out in the Appendix to Title 5, Government Organization and Employees, effective Jan. 1, 1979, as provided by section 1–101 of Ex. Ord. No. 12106, Dec. 28, 1978, 44 F.R. 1053. Functions of all other officers of Department of Labor and functions of all agencies and employees of that Department, with exception of functions vested by Administrative Procedure Act (now covered by sections 551 et seq. and 701 et seq. of Title 5, Government Organization and Employees) in hearing examiners employed by Department, transferred to Secretary of Labor, with power vested in him to authorize their performance or performance of any of his functions by any of those officers, agencies, and employees, by Reorg. Plan No. 6 of 1950, §§ 1, 2, 15 F.R. 3174, 64 Stat. 1263, set out in the Appendix to Title 5. “Secretary of Labor” substituted in text for “Chief of the Children’s Bureau” by 1946 Reorg. Plan No. 2. See Transfer of Functions note set out under section 203 of this title.

@@ -3,16 +3,16 @@ title: "Section 398 - Federal interference or control"
 usc_title: 47
 usc_section: "398"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 398"
-generated_at: "2026-11-23T21:26:36.020Z"
+generated_at: "2026-11-29T16:08:27.663Z"
 status: "active"
 ---
 
 # § 398. Federal interference or control
 
-- **(a)** Nothing contained in this part shall be deemed (1) to amend any other provision of, or requirement under, this chapter; or (2) except to the extent authorized in subsection (b), to authorize any department, agency, officer, or employee of the United States to exercise any direction, supervision, or control over public telecommunications, or over the Corporation or any of its grantees or contractors, or over the charter or bylaws of the Corporation, or over the curriculum, program of instruction, or personnel of any educational institution, school system, or public telecommunications entity.
-- **(b)**
+- **(a)** Prohibition Nothing contained in this part shall be deemed (1) to amend any other provision of, or requirement under, this chapter; or (2) except to the extent authorized in subsection (b), to authorize any department, agency, officer, or employee of the United States to exercise any direction, supervision, or control over public telecommunications, or over the Corporation or any of its grantees or contractors, or over the charter or bylaws of the Corporation, or over the curriculum, program of instruction, or personnel of any educational institution, school system, or public telecommunications entity.
+- **(b)** Equal opportunity employment
   - **(1)** Equal opportunity in employment shall be afforded to all persons by the Public Broadcasting Service and National Public Radio (or any successor organization) and by all public telecommunications entities receiving funds pursuant to subpart C 1 1 See References in Text note below. (hereinafter in this subsection referred to as “recipients”), in accordance with the equal employment opportunity regulations of the Commission, and no person shall be subjected to discrimination in employment by any recipient on the grounds of race, color, religion, national origin, or sex.
   - **(2)**
     - **(A)** The Secretary is authorized and directed to enforce this subsection and to prescribe such rules and regulations as may be necessary to carry out the functions of the Secretary under this subsection.
@@ -25,8 +25,20 @@ status: "active"
   - **(5)** Whenever the Secretary makes a final determination, pursuant to the rules and regulations which the Secretary shall prescribe, that a recipient is not in compliance with paragraph (1), the Secretary shall, within 10 days after such determination, notify the recipient in writing of such determination and request the recipient to secure compliance. Unless the recipient within 120 days after receipt of such written notice—
     - **(A)** demonstrates to the Secretary that the violation has been corrected; or
     - **(B)** enters into a compliance agreement approved by the Secretary;
-- **(c)** Nothing in this section shall be construed to authorize any department, agency, officer, or employee of the United States to exercise any direction, supervision, or control over the content or distribution of public telecommunications programs and services, or over the curriculum or program of instruction of any educational institution or school system.
+
+    the Secretary shall direct the Corporation to reduce or suspend any further payments of funds under this part to the recipient and the Corporation shall comply with such directive. Resumption of payments shall take place only when the Secretary certifies to the Corporation that the recipient has entered into a compliance agreement approved by the Secretary. A recipient whose funds have been reduced or suspended under this paragraph may apply at any time to the Secretary for such certification.
+
+- **(c)** Control over content or distribution of programs Nothing in this section shall be construed to authorize any department, agency, officer, or employee of the United States to exercise any direction, supervision, or control over the content or distribution of public telecommunications programs and services, or over the curriculum or program of instruction of any educational institution or school system.
 
 ## Source Credit
 
 *(June 19, 1934, ch. 652, title III, § 398, formerly § 397, as added [Pub. L. 87–447](https://www.govinfo.gov/link/plaw/87/public/447), May 1, 1962, [76 Stat. 67](https://www.govinfo.gov/link/statute/76/67); renumbered § 398 and amended [Pub. L. 90–129, title I, § 103(g)](https://www.govinfo.gov/link/plaw/90/public/129), title II, § 201(3), (5), Nov. 7, 1967, [81 Stat. 367](https://www.govinfo.gov/link/statute/81/367), 368; [Pub. L. 95–567, title III, § 309](https://www.govinfo.gov/link/plaw/95/public/567), Nov. 2, 1978, [92 Stat. 2420](https://www.govinfo.gov/link/statute/92/2420); [Pub. L. 100–626, § 9(b)](https://www.govinfo.gov/link/plaw/100/public/626), Nov. 7, 1988, [102 Stat. 3211](https://www.govinfo.gov/link/statute/102/3211); [Pub. L. 115–141, div. P, title IV, § 402(i)(9)](https://www.govinfo.gov/link/plaw/115/public/141), Mar. 23, 2018, [132 Stat. 1090](https://www.govinfo.gov/link/statute/132/1090).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text This part, referred to in subsecs. (a) and (b)(5), commences with section 390 of this title. This chapter, referred to in subsec. (a), was in the original “this Act”, meaning act June 19, 1934, ch. 652, 48 Stat. 1064, known as the Communications Act of 1934, which is classified principally to this chapter. For complete classification of this Act to the Code, see section 609 of this title and Tables. Subpart C, referred to in subsec. (b)(1), (3)(A), was redesignated subpart D by Pub. L. 101–437, title II, § 203(a)(2), Oct. 17, 1990, 104 Stat. 998.
+Amendments 2018—Subsec. (b)(4). Pub. L. 115–141 struck out “The Corporation shall submit a summary of such report to the President and the Congress as part of the report required in section 396(i) of this title.” after “by the Secretary.”. 1988—Subsec. (b)(1). Pub. L. 100–626, § 9(b), inserted “in accordance with the equal employment opportunity regulations of the Commission,” before “and no person”. 1978—Pub. L. 95–567 designated existing provisions as subsec. (a), substituted “public telecommunications entity” and “public telecommunications” for “educational broadcasting station or system” and “educational television or radio broadcasting”, respectively, and added subsecs. (b) and (c). 1967—Pub. L. 90–129, §§ 103(g), 201(5), inserted “or radio” and “, or over the Corporation or any of its grantees or contractors, or over the charter or bylaws of the Corporation,” before and after “broadcasting”, where first appearing, respectively.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1978 Amendment Amendment by Pub. L. 95–567 effective Nov. 2, 1978, see section 403 of Pub. L. 95–567, set out as a note under section 390 of this title.

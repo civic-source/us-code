@@ -1,13 +1,17 @@
 ---
-title: "Section 1405y - Repealed. Pub. L. 89–554, § 8(a) , Sept. 6, 1966 , 80 Stat. 649 , 650, 654, 657"
+title: "Section 1405y - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 649, 650, 654, 657"
 usc_title: 48
 usc_section: "1405y"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1405y"
-generated_at: "2026-11-23T21:26:37.989Z"
+generated_at: "2026-11-29T16:08:26.195Z"
 status: "repealed"
 ---
 
-# § 1405y. Repealed. Pub. L. 89–554, § 8(a) , Sept. 6, 1966 , 80 Stat. 649 , 650, 654, 657
+# § 1405y. Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 649, 650, 654, 657
 
+
+## Notes
+
+Section, acts June 22, 1936, ch. 699, § 26, 49 Stat. 1813; Aug. 5, 1939, ch. 430, 53 Stat. 1203; June 25, 1948, ch. 646, § 28, 62 Stat. 991; Feb. 10, 1954, ch. 6, § 3(a), 68 Stat. 12, related to appointment of a judge of district court, a special judge, district attorney, and court officers.

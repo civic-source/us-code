@@ -1,13 +1,19 @@
 ---
-title: "Section 1901 - Repealed. Pub. L. 103–272, § 7(b) , July 5, 1994 , 108 Stat. 1379"
+title: "Section 1901 - Repealed. Pub. L. 103–272, § 7(b), July 5, 1994, 108 Stat. 1379"
 usc_title: 15
 usc_section: "1901"
 chapter: 46
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1901"
-generated_at: "2026-11-23T21:25:39.899Z"
+generated_at: "2026-11-29T16:07:38.326Z"
 status: "repealed"
 ---
 
-# § 1901. Repealed. Pub. L. 103–272, § 7(b) , July 5, 1994 , 108 Stat. 1379
+# § 1901. Repealed. Pub. L. 103–272, § 7(b), July 5, 1994, 108 Stat. 1379
 
+
+## Notes
+
+Section, Pub. L. 92–513, § 2, Oct. 20, 1972, 86 Stat. 947; Pub. L. 94–163, title III, § 301, Dec. 22, 1975, 89 Stat. 901; Pub. L. 96–425, § 8(a)(2), Oct. 10, 1980, 94 Stat. 1828; Pub. L. 98–547, title I, § 101(b), Oct. 25, 1984, 98 Stat. 2767, defined terms for purposes of this chapter, except subchapter V of this chapter. See sections 32101, 32301, and 32502 of Title 49, Transportation.
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 92–513, § 1, Oct. 20, 1972, 86 Stat. 947, provided that Pub. L. 92–513 (enacting this chapter) could be cited as the “Motor Vehicle Information and Cost Savings Act”, prior to repeal by Pub. L. 103–272, § 7(b), July 5, 1994, 108 Stat. 1379.

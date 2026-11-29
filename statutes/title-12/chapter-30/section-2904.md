@@ -3,9 +3,9 @@ title: "Section 2904 - Report to Congress"
 usc_title: 12
 usc_section: "2904"
 chapter: 30
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 2904"
-generated_at: "2026-11-23T21:25:37.114Z"
+generated_at: "2026-11-29T16:07:35.872Z"
 status: "active"
 ---
 

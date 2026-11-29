@@ -3,9 +3,9 @@ title: "Section 4559 - Certification of indebtedness of employees of House; with
 usc_title: 2
 usc_section: "4559"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 4559"
-generated_at: "2026-11-23T21:25:21.308Z"
+generated_at: "2026-11-29T16:07:19.899Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whenever an employee of the House of Representatives becomes indebted to the Hou
 ## Source Credit
 
 *([Pub. L. 85–492](https://www.govinfo.gov/link/plaw/85/public/492), July 2, 1958, [72 Stat. 293](https://www.govinfo.gov/link/statute/72/293); [Pub. L. 104–186, title II, § 204(42)](https://www.govinfo.gov/link/plaw/104/public/186), Aug. 20, 1996, [110 Stat. 1736](https://www.govinfo.gov/link/statute/110/1736).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 89a of this title prior to editorial reclassification and renumbering as this section.
+Amendments 1996—Pub. L. 104–186 substituted “and fails to pay the indebtedness, the chairman of the committee or the elected officer of the House of Representatives that has jurisdiction over the activity under which the indebtedness arises may certify to the Chief Administrative Officer of the House of Representatives the amount of the indebtedness” for “, or to the trust fund account in the office of the Sergeant at Arms of the House of Representatives, and such employee fails to pay such indebtedness, the chairman of the committee, or the elected officer, of the House of Representatives having jurisdiction of the activity under which such indebtedness arose, is authorized to certify to the Clerk of the House of Representatives the amount of such indebtedness” in first sentence and “Chief Administrative Officer” for “Clerk” in second and last sentences.

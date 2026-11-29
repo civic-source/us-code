@@ -3,21 +3,26 @@ title: "Section 18501 - Exclusion of payments from State eugenics compensation p
 usc_title: 42
 usc_section: "18501"
 chapter: 160
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 18501"
-generated_at: "2026-11-23T21:26:33.824Z"
+generated_at: "2026-11-29T16:08:24.096Z"
 status: "active"
 ---
 
 # § 18501. Exclusion of payments from State eugenics compensation programs from consideration in determining eligibility for, or the amount of, Federal public benefits
 
-- **(a)** Notwithstanding any other provision of law, payments made under a State eugenics compensation program shall not be considered as income or resources in determining eligibility for, or the amount of, any Federal public benefit.
-- **(b)** For purposes of this section:
-  - **(1)** The term “Federal public benefit” means—
+- **(a)** In general Notwithstanding any other provision of law, payments made under a State eugenics compensation program shall not be considered as income or resources in determining eligibility for, or the amount of, any Federal public benefit.
+- **(b)** Definitions For purposes of this section:
+  - **(1)** Federal public benefit The term “Federal public benefit” means—
     - **(A)** any grant, contract, loan, professional license, or commercial license provided by an agency of the United States or by appropriated funds of the United States; and
     - **(B)** any retirement, welfare, health, disability, public or assisted housing, postsecondary education, food assistance, unemployment benefit, or any other similar benefit for which payments or assistance are provided to an individual, household, or family eligibility unit by an agency of the United States or by appropriated funds of the United States.
-  - **(2)** The term “State eugenics compensation program” means a program established by State law that is intended to compensate individuals who were sterilized under the authority of the State.
+  - **(2)** State eugenics compensation program The term “State eugenics compensation program” means a program established by State law that is intended to compensate individuals who were sterilized under the authority of the State.
 
 ## Source Credit
 
 *([Pub. L. 114–241, § 2](https://www.govinfo.gov/link/plaw/114/public/241), Oct. 7, 2016, [130 Stat. 976](https://www.govinfo.gov/link/statute/130/976).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 114–241, § 1, Oct. 7, 2016, 130 Stat. 976, provided that: “This Act [enacting this chapter] may be cited as the ‘Treatment of Certain Payments in Eugenics Compensation Act’.”

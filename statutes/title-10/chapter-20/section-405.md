@@ -3,25 +3,26 @@ title: "Section 405 - Use of Department of Defense funds for United States share
 usc_title: 10
 usc_section: "405"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 405"
-generated_at: "2026-11-23T21:25:32.264Z"
+generated_at: "2026-11-29T16:07:30.332Z"
 status: "active"
 ---
 
 # § 405. Use of Department of Defense funds for United States share of costs of United Nations peacekeeping activities: limitation
 
-- **(a)** Funds available to the Department of Defense may not be used to make a financial contribution (directly or through another department or agency of the United States) to the United Nations—
+- **(a)** Prohibition on Use of Funds.— Funds available to the Department of Defense may not be used to make a financial contribution (directly or through another department or agency of the United States) to the United Nations—
   - **(1)** for the costs of a United Nations peacekeeping activity; or
   - **(2)** for any United States arrearage to the United Nations.
-- **(b)** The prohibition in subsection (a) applies to voluntary contributions, as well as to contributions pursuant to assessment by the United Nations for the United States share of the costs of a peacekeeping activity.
-
-Prohibition on Use of Funds
-
-Application of Prohibition
-
-“No funds available to the Department of Defense may be used—
+- **(b)** Application of Prohibition.— The prohibition in subsection (a) applies to voluntary contributions, as well as to contributions pursuant to assessment by the United Nations for the United States share of the costs of a peacekeeping activity.
 
 ## Source Credit
 
 *(Added [Pub. L. 104–106, div. A, title XIII, § 1301(a)](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 473](https://www.govinfo.gov/link/statute/110/473).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 405 was renumbered section 401(e) of this title.
+Statutory Notes and Related Subsidiaries
+Use of Department of Defense Funds for United Nations Forces Pub. L. 105–261, div. A, title XII, § 1231(b), Oct. 17, 1998, 112 Stat. 2155, provided that: “No funds available to the Department of Defense may be used— “(1) for a monetary contribution to the United Nations for the establishment of a standing international force under the United Nations; or “(2) to assign or detail any member of the Armed Forces to duty with a United Nations Stand By Force.”

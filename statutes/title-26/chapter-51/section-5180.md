@@ -3,17 +3,25 @@ title: "Section 5180 - Signs"
 usc_title: 26
 usc_section: "5180"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 5180"
-generated_at: "2026-11-23T21:26:06.705Z"
+generated_at: "2026-11-29T16:08:02.278Z"
 status: "active"
 ---
 
 # § 5180. Signs
 
-- **(a)** Every person engaged in distilled spirits operations shall place and keep conspicuously on the outside of his place of business a sign showing the name of such person and denoting the business, or businesses, in which engaged. The sign required by this subsection shall be in such form and contain such information as the Secretary shall by regulations prescribe.
-- **(b)** For penalty and forfeiture relating to failure to post sign or improperly posting such sign, see section 5681.
+- **(a)** Requirements Every person engaged in distilled spirits operations shall place and keep conspicuously on the outside of his place of business a sign showing the name of such person and denoting the business, or businesses, in which engaged. The sign required by this subsection shall be in such form and contain such information as the Secretary shall by regulations prescribe.
+- **(b)** Penalty For penalty and forfeiture relating to failure to post sign or improperly posting such sign, see section 5681.
 
 ## Source Credit
 
 *(Added [Pub. L. 85–859, title II, § 201](https://www.govinfo.gov/link/plaw/85/public/859), Sept. 2, 1958, [72 Stat. 1355](https://www.govinfo.gov/link/statute/72/1355); amended [Pub. L. 94–455, title XIX, § 1906(b)(13)(A)](https://www.govinfo.gov/link/plaw/94/public/455), Oct. 4, 1976, [90 Stat. 1834](https://www.govinfo.gov/link/statute/90/1834); [Pub. L. 96–39, title VIII, § 807(a)(19)](https://www.govinfo.gov/link/plaw/96/public/39), July 26, 1979, [93 Stat. 283](https://www.govinfo.gov/link/statute/93/283).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 5180, act Aug. 16, 1954, ch. 736, 68A Stat. 632, consisted of provisions similar to those comprising this section, prior to the general revision of this chapter by Pub. L. 85–859. Provisions similar to those comprising this section were contained in prior section 5274, act Aug. 16, 1954, ch. 736, 68A Stat. 651, prior to the general revision of this chapter by Pub. L. 85–859.
+Amendments 1979—Subsec. (a). Pub. L. 96–39 substituted “distilled spirits operation” for “distilling, bonded warehousing, rectifying, or bottling of distilled spirits”. 1976—Subsec. (a). Pub. L. 94–455 struck out “or his delegate” after “Secretary”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1979 Amendment Amendment by Pub. L. 96–39 effective Jan. 1, 1980, see section 810 of Pub. L. 96–39, set out as a note under section 5001 of this title.

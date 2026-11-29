@@ -3,38 +3,32 @@ title: "Section 1488 - Removal of remains"
 usc_title: 10
 usc_section: "1488"
 chapter: 75
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1488"
-generated_at: "2026-11-23T21:25:32.492Z"
+generated_at: "2026-11-29T16:07:30.832Z"
 status: "active"
 ---
 
 # § 1488. Removal of remains
 
-- **(a)** If a cemetery on a military reservation, including an installation cemetery, has been or is to be discontinued, the Secretary concerned may provide for the removal of remains from that cemetery to any other cemetery.
-- **(b)** With respect to any deceased member of an armed force under the jurisdiction of the Secretary concerned whose last service terminated honorably by death or otherwise, the Secretary may also provide for the removal of the remains from a place of temporary interment, or from an abandoned grave or cemetery, to a national cemetery.
-- **(c)**
+- **(a)** Removal Upon Discontinuance of Installation Cemetery.— If a cemetery on a military reservation, including an installation cemetery, has been or is to be discontinued, the Secretary concerned may provide for the removal of remains from that cemetery to any other cemetery.
+- **(b)** Removal From Temporary Interment or Abandoned Grave or Cemetery.— With respect to any deceased member of an armed force under the jurisdiction of the Secretary concerned whose last service terminated honorably by death or otherwise, the Secretary may also provide for the removal of the remains from a place of temporary interment, or from an abandoned grave or cemetery, to a national cemetery.
+- **(c)** Removal of Remains of Certain Members With No Known Next of Kin.—
   - **(1)** The Secretary of the Army may authorize the removal of the remains of a covered member of the armed forces who is buried in an Army National Military Cemetery from the Army National Military Cemetery for transfer to any other cemetery.
   - **(2)** The Secretary of the Army, with the concurrence of the Secretary of Veterans Affairs, may authorize the removal of the remains of a covered member of the armed forces who is buried in a cemetery of the National Cemetery System from that cemetery for transfer to any Army National Military Cemetery.
   - **(3)** A removal of remains may not be authorized under this subsection unless the individual seeking the removal of the remains—
     - **(A)** demonstrates to the satisfaction of the Secretary of the Army that the member of the armed forces concerned has no known next of kin or other person who is interested in maintaining the place of burial; and
     - **(B)** undertakes full responsibility for all expenses of the removal of the remains and the reburial of the remains at another cemetery as authorized by this subsection.
   - **(4)** In this subsection:
-    - **(A)** The term “Army National Military Cemetery” means a cemetery specified in section 7721(b) of this title .
+    - **(A)** The term “Army National Military Cemetery” means a cemetery specified in section 7721(b) of this title.
     - **(B)** The term “covered member of the armed forces” means a member of the armed forces who—
       - **(i)** has been awarded the Medal of Honor; and
       - **(ii)** has no known next of kin.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1488 | 5:2160 (as applicable to armed forces). | July 15, 1954, ch. 507, § 10 (as applicable to armed forces), 68 Stat. 480 . |
+| 1488 | 5:2160 (as applicable to armed forces). | July 15, 1954, ch. 507, § 10 (as applicable to armed forces), 68 Stat. 480. |
 
-
-Removal Upon Discontinuance of Installation Cemetery
-
-Removal From Temporary Interment or Abandoned Grave or Cemetery
-
-Removal of Remains of Certain Members With No Known Next of Kin
 
 Historical and Revision Notes
 
@@ -47,3 +41,11 @@ July 15, 1954, ch. 507, § 10
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 115; [Pub. L. 113–291, div. A, title V, § 594](https://www.govinfo.gov/link/plaw/113/public/291), Dec. 19, 2014, [128 Stat. 3395](https://www.govinfo.gov/link/statute/128/3395); [Pub. L. 115–232, div. A, title VIII, § 809(a)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1840](https://www.govinfo.gov/link/statute/132/1840).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 1488 5:2160 (as applicable to armed forces). July 15, 1954, ch. 507, § 10 (as applicable to armed forces), 68 Stat. 480. The words “national cemeteries, other installation cemeteries, or” are omitted as surplusage.
+Editorial Notes
+Amendments 2018—Subsec. (c)(4)(A). Pub. L. 115–232 substituted “section 7721(b)” for “section 4721(b)”. 2014—Pub. L. 113–291 designated first sentence of existing provisions as subsec. (a) and inserted heading, designated second sentence of existing provisions as subsec. (b), inserted heading, and substituted “the jurisdiction of the Secretary concerned” for “his jurisdiction”, and added subsec. (c).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

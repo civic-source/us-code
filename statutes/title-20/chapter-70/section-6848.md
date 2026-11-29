@@ -3,9 +3,9 @@ title: "Section 6848 - Programs for Native Americans and Puerto Rico"
 usc_title: 20
 usc_section: "6848"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 6848"
-generated_at: "2026-11-23T21:25:47.540Z"
+generated_at: "2026-11-29T16:07:44.646Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Notwithstanding any other provision of this part, programs authorized under this
 ## Source Credit
 
 *([Pub. L. 89–10, title III, § 3127](https://www.govinfo.gov/link/plaw/89/public/10), formerly § 3128, as added [Pub. L. 107–110, title III, § 301](https://www.govinfo.gov/link/plaw/107/public/110), Jan. 8, 2002, [115 Stat. 1705](https://www.govinfo.gov/link/statute/115/1705); renumbered § 3127, [Pub. L. 114–95, title III, § 3001(2)(B)](https://www.govinfo.gov/link/plaw/114/public/95), Dec. 10, 2015, [129 Stat. 1953](https://www.govinfo.gov/link/statute/129/1953).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3127 of Pub. L. 89–10 was renumbered section 3126 and is classified to section 6847 of this title.

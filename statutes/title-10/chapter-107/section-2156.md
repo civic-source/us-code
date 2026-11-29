@@ -3,20 +3,16 @@ title: "Section 2156 - Joint Forces Staff College: duration of principal course 
 usc_title: 10
 usc_section: "2156"
 chapter: 107
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2156"
-generated_at: "2026-11-23T21:25:32.561Z"
+generated_at: "2026-11-29T16:07:30.968Z"
 status: "active"
 ---
 
 # § 2156. Joint Forces Staff College: duration of principal course of instruction
 
-- **(a)** The duration of the principal course of instruction offered at the Joint Forces Staff College may not be less than 10 weeks of resident instruction.
-- **(b)** In this section, the term “principal course of instruction” means any course of instruction offered at the Joint Forces Staff College as Phase II joint professional military education.
-
-Duration
-
-Definition
+- **(a)** Duration.— The duration of the principal course of instruction offered at the Joint Forces Staff College may not be less than 10 weeks of resident instruction.
+- **(b)** Definition.— In this section, the term “principal course of instruction” means any course of instruction offered at the Joint Forces Staff College as Phase II joint professional military education.
 
 ## Source Credit
 

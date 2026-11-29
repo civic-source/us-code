@@ -1,13 +1,19 @@
 ---
-title: "Section 5111 - Repealed. Pub. L. 103–149, § 4(a)(2) , Nov. 23, 1993 , 107 Stat. 1505"
+title: "Section 5111 - Repealed. Pub. L. 103–149, § 4(a)(2), Nov. 23, 1993, 107 Stat. 1505"
 usc_title: 22
 usc_section: "5111"
 chapter: 60
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 5111"
-generated_at: "2026-11-23T21:25:58.656Z"
+generated_at: "2026-11-29T16:07:53.805Z"
 status: "repealed"
 ---
 
-# § 5111. Repealed. Pub. L. 103–149, § 4(a)(2) , Nov. 23, 1993 , 107 Stat. 1505
+# § 5111. Repealed. Pub. L. 103–149, § 4(a)(2), Nov. 23, 1993, 107 Stat. 1505
 
+
+## Notes
+
+Section, Pub. L. 99–440, title VI, § 601, Oct. 2, 1986, 100 Stat. 1112, authorized President to issue rules, regulations, licenses, and orders as necessary to carry out this chapter.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective June 8, 1994, date on which President certified to Congress that interim government, elected on nonracial basis through free and fair elections, had taken office in South Africa, see section 4(a)(2) of Pub. L. 103–149, set out in a Repeal of Chapter; South African Democratic Transition Support note under section 5001 of this title.

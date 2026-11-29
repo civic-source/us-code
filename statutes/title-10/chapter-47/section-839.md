@@ -3,9 +3,9 @@ title: "Section 839 - Art. 39. Sessions"
 usc_title: 10
 usc_section: "839"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 839"
-generated_at: "2026-11-23T21:25:32.334Z"
+generated_at: "2026-11-29T16:07:30.486Z"
 status: "active"
 ---
 
@@ -25,7 +25,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 839 | 50:614. | May 5, 1950, ch. 169, § 1 (Art. 39), 64 Stat. 121 . |
+| 839 | 50:614. | May 5, 1950, ch. 169, § 1 (Art. 39), 64 Stat. 121. |
 
 
 Historical and Revision Notes
@@ -39,3 +39,14 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 51; [Pub. L. 90–632, § 2(15)](https://www.govinfo.gov/link/plaw/90/public/632), Oct. 24, 1968, [82 Stat. 1338](https://www.govinfo.gov/link/statute/82/1338); [Pub. L. 101–510, div. A, title V, § 541(a)](https://www.govinfo.gov/link/plaw/101/public/510), Nov. 5, 1990, [104 Stat. 1565](https://www.govinfo.gov/link/statute/104/1565); [Pub. L. 109–163, div. A, title V, § 556](https://www.govinfo.gov/link/plaw/109/public/163), Jan. 6, 2006, [119 Stat. 3266](https://www.govinfo.gov/link/statute/119/3266); [Pub. L. 111–84, div. A, title XVIII, § 1803(a)(2)](https://www.govinfo.gov/link/plaw/111/public/84), Oct. 28, 2009, [123 Stat. 2612](https://www.govinfo.gov/link/statute/123/2612); [Pub. L. 114–328, div. E, title LVII, § 5222](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2909](https://www.govinfo.gov/link/statute/130/2909); [Pub. L. 115–91, div. A, title X, § 1081(c)(1)(D)](https://www.govinfo.gov/link/plaw/115/public/91), Dec. 12, 2017, [131 Stat. 1598](https://www.govinfo.gov/link/statute/131/1598).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 839 50:614. May 5, 1950, ch. 169, § 1 (Art. 39), 64 Stat. 121. The word “When” is substituted for the word “Whenever”. The words “deliberates or votes” are substituted for the words “is to deliberate or vote”. The word “may” is substituted for the word “shall”. The word “shall” is inserted before the words “be in the presence” for clarity.
+Editorial Notes
+Amendments 2017—Subsec. (a)(4). Pub. L. 115–91 substituted “under section 853(b)(1) of this title (article 53(b)(1))” for “in non-capital cases unless the accused requests sentencing by members under section 825 of this title (article 25)”. 2016—Subsec. (a)(3). Pub. L. 114–328, § 5222(1)(A), struck out “if permitted by regulations of the Secretary concerned,” before “holding” and “and” after “accused;”. Subsec. (a)(4), (5). Pub. L. 114–328, § 5222(1)(B), (C), added par. (4) and redesignated former par. (4) as (5). Subsec. (c). Pub. L. 114–328, § 5222(2), struck out “, in cases in which a military judge has been detailed to the court,” after “the trial counsel, and”. 2009—Subsec. (d). Pub. L. 111–84 added subsec. (d). 2006—Pub. L. 109–163 redesignated concluding provisions of subsec. (a) as subsec. (b), substituted “Proceedings under subsection (a) shall be conducted” for “These proceedings shall be conducted”, inserted at end “If authorized by regulations of the Secretary concerned, and if at least one defense counsel is physically in the presence of the accused, the presence required by this subsection may otherwise be established by audiovisual technology (such as videoteleconferencing technology).”, and redesignated former subsec. (b) as (c). 1990—Subsec. (a). Pub. L. 101–510 inserted at end “These proceedings may be conducted notwithstanding the number of members of the court and without regard to section 829 of this title (article 29).” 1968—Pub. L. 90–632 added subsec. (a), designated existing provisions as subsec. (b), substituted “military judge” for “law officer”, and struck out provisions authorizing the court after voting on the findings in a general court-martial to request the law officer and the reporter to appear before the court to put the findings in proper form.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2017 Amendment Amendment by Pub. L. 115–91 effective immediately after the amendments made by div. E (§§ 5001–5542) of Pub. L. 114–328 take effect as provided for in section 5542 of that Act (10 U.S.C. 801 note), see section 1081(c)(4) of Pub. L. 115–91, set out as a note under section 801 of this title.
+Effective Date of 2016 Amendment Amendment by Pub. L. 114–328 effective on Jan. 1, 2019, as designated by the President, with implementing regulations and provisions relating to applicability to various situations, see section 5542 of Pub. L. 114–328 and Ex. Ord. No. 13825, set out as notes under section 801 of this title.
+Effective Date of 1990 Amendment Pub. L. 101–510, div. A, title V, § 541(e), Nov. 5, 1990, 104 Stat. 1565, provided that: “The amendments made by subsections (a) through (d) [amending this section and section 841 of this title] shall apply only to a court-martial convened on or after the date of the enactment of this Act [Nov. 5, 1990].”
+Effective Date of 1968 Amendment Amendment by Pub. L. 90–632 effective first day of tenth month following October 1968, see section 4 of Pub. L. 90–632, set out as a note under section 801 of this title.

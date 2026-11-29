@@ -3,9 +3,9 @@ title: "Section 396 - Additional lands; acceptance of title"
 usc_title: 16
 usc_section: "396"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 396"
-generated_at: "2026-11-23T21:25:51.420Z"
+generated_at: "2026-11-29T16:07:46.616Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of the Interior is authorized, in his discretion and upon submissi
 ## Source Credit
 
 *(June 20, 1938, ch. 530, § 2, [52 Stat. 784](https://www.govinfo.gov/link/statute/52/784).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Hawaiʻi Volcanoes National Park Designation of portion of Hawaii National Park situated on island of Hawaii as Hawaiʻi Volcanoes National Park, effective Sept. 22, 1961, see section 391d of this title.

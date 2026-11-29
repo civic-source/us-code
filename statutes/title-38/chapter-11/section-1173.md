@@ -3,16 +3,16 @@ title: "Section 1173 - Formal evaluation of recommendations"
 usc_title: 38
 usc_section: "1173"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 1173"
-generated_at: "2026-11-23T21:26:16.591Z"
+generated_at: "2026-11-29T16:08:10.710Z"
 status: "active"
 ---
 
 # § 1173. Formal evaluation of recommendations
 
-- **(a)** The Secretary shall establish a process to conduct a formal evaluation with respect to each recommendation made by the Working Group under section 1172 of this title .
-- **(b)** The Secretary shall ensure that each formal evaluation under subsection (a) covers the following:
+- **(a)** Formal Evaluations.— The Secretary shall establish a process to conduct a formal evaluation with respect to each recommendation made by the Working Group under section 1172 of this title.
+- **(b)** Evidence, Data, and Factors.— The Secretary shall ensure that each formal evaluation under subsection (a) covers the following:
   - **(1)** Scientific evidence, based on the review of available scientific literature, including human, toxicological, animal, and methodological studies, and other factors.
   - **(2)** Claims data, based on the review of claim rate, grant rate, and service connection prevalence, and other factors.
   - **(3)** Other factors the Secretary determines appropriate, such as—
@@ -22,7 +22,7 @@ status: "active"
     - **(D)** whether such health effects are combat- or deployment-related;
     - **(E)** the ubiquity or rarity of the health effects; and
     - **(F)** any time frame during which a health effect must become manifest.
-- **(c)**
+- **(c)** Conduct of Evaluations.—
   - **(1)** The Secretary shall ensure that each formal evaluation under subsection (a)—
     - **(A)** reviews scientific evidence in a manner that—
       - **(i)** conforms to principles of scientific and data integrity;
@@ -35,15 +35,7 @@ status: "active"
     - **(B)** The “equipoise and above” category, where the evidence is sufficient to conclude that a positive association is at least as likely as not, but not sufficient to conclude that a positive association exists.
     - **(C)** The “below equipoise” category, where the evidence is not sufficient to conclude that a positive association is at least as likely as not, or is not sufficient to make a scientifically informed judgment.
     - **(D)** The “against” category, where the evidence suggests the lack of a positive association.
-- **(d)** Not later than 120 days after the date on which a formal evaluation is commenced, the element of the Department that conducts the evaluation shall submit to the Secretary a recommendation with respect to establishing a presumption of service connection for the toxic exposure and illness, or modifying an existing presumption of service connection, covered by the evaluation.
-
-Formal Evaluations
-
-Evidence, Data, and Factors
-
-Conduct of Evaluations
-
-Recommendation for Establishing a Presumption of Service Connection
+- **(d)** Recommendation for Establishing a Presumption of Service Connection.— Not later than 120 days after the date on which a formal evaluation is commenced, the element of the Department that conducts the evaluation shall submit to the Secretary a recommendation with respect to establishing a presumption of service connection for the toxic exposure and illness, or modifying an existing presumption of service connection, covered by the evaluation.
 
 ## Source Credit
 

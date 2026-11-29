@@ -3,9 +3,9 @@ title: "Section 6108 - Authority for judicial orders of restitution"
 usc_title: 38
 usc_section: "6108"
 chapter: 61
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 6108"
-generated_at: "2026-11-23T21:26:16.829Z"
+generated_at: "2026-11-29T16:08:11.050Z"
 status: "active"
 ---
 
@@ -19,3 +19,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 108–454, title V, § 504(b)(1)](https://www.govinfo.gov/link/plaw/108/public/454), Dec. 10, 2004, [118 Stat. 3621](https://www.govinfo.gov/link/statute/118/3621).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the first day of the seventh month beginning after Dec. 10, 2004, see section 507(a) of Pub. L. 108–454, set out as an Effective Date of 2004 Amendment note under section 5312 of this title.

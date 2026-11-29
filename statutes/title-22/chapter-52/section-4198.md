@@ -3,9 +3,9 @@ title: "Section 4198 - Bond as administrator or guardian; action on bond"
 usc_title: 22
 usc_section: "4198"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4198"
-generated_at: "2026-11-23T21:25:58.635Z"
+generated_at: "2026-11-29T16:07:53.777Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ No consular officer of the United States shall accept an appointment from any fo
 ## Source Credit
 
 *(June 30, 1902, ch. 1331, § 1, [32 Stat. 546](https://www.govinfo.gov/link/statute/32/546).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of the Foreign Service Act of 1980 which comprises this chapter. Section was formerly classified to section 1178 of this title, and prior thereto to section 78 of this title.

@@ -3,15 +3,15 @@ title: "Section 20152 - Notification of grade crossing problems"
 usc_title: 49
 usc_section: "20152"
 chapter: 201
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 20152"
-generated_at: "2026-11-23T21:26:40.708Z"
+generated_at: "2026-11-29T16:08:30.943Z"
 status: "active"
 ---
 
 # § 20152. Notification of grade crossing problems
 
-- **(a)** Not later than 18 months after the date of enactment of the Rail Safety Improvement Act of 2008, the Secretary of Transportation shall require each railroad carrier to—
+- **(a)** In General.— Not later than 18 months after the date of enactment of the Rail Safety Improvement Act of 2008, the Secretary of Transportation shall require each railroad carrier to—
   - **(1)** establish and maintain a toll-free telephone service for rights-of-way over which it dispatches trains, to directly receive calls reporting—
     - **(A)** malfunctions of signals, crossing gates, and other devices to promote safety at the grade crossing of railroad tracks on those rights-of-way and public or private roads;
     - **(B)** disabled vehicles blocking railroad tracks at such grade crossings;
@@ -24,12 +24,14 @@ status: "active"
     - **(A)** a toll-free telephone number to be used for placing calls described in paragraph (1) to the railroad carrier dispatching trains on that right-of-way;
     - **(B)** an explanation of the purpose of that toll-free telephone number; and
     - **(C)** the grade crossing number assigned for that crossing by the National Highway-Rail Crossing Inventory established by the Department of Transportation.
-- **(b)** The Secretary may waive the requirement that the telephone service be toll-free for Class II and Class III rail carriers if the Secretary determines that toll-free service would be cost prohibitive or unnecessary.
-
-In General
-
-Waiver
+- **(b)** Waiver.— The Secretary may waive the requirement that the telephone service be toll-free for Class II and Class III rail carriers if the Secretary determines that toll-free service would be cost prohibitive or unnecessary.
 
 ## Source Credit
 
 *(Added [Pub. L. 103–440, title III, § 301(a)](https://www.govinfo.gov/link/plaw/103/public/440), Nov. 2, 1994, [108 Stat. 4626](https://www.govinfo.gov/link/statute/108/4626); amended [Pub. L. 104–287, § 5(50)](https://www.govinfo.gov/link/plaw/104/public/287), Oct. 11, 1996, [110 Stat. 3393](https://www.govinfo.gov/link/statute/110/3393); [Pub. L. 110–432, div. A, title II, § 205(a)](https://www.govinfo.gov/link/plaw/110/public/432), Oct. 16, 2008, [122 Stat. 4872](https://www.govinfo.gov/link/statute/122/4872).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of enactment of the Rail Safety Improvement Act of 2008, referred to in subsec. (a), is the date of enactment of div. A of Pub. L. 110–432, which was approved Oct. 16, 2008.
+Amendments 2008—Pub. L. 110–432 amended section catchline and text generally. Prior to amendment, section related to a pilot program to demonstrate a system to provide emergency notification of grade crossing problems. 1996—Subsec. (b). Pub. L. 104–287 substituted “November 2, 1994” for “the date of enactment of this section” and “November 2, 1994, an evaluation” for “that date an evaluation”.

@@ -3,9 +3,9 @@ title: "Section 1860 - Bids at land sales"
 usc_title: 18
 usc_section: "1860"
 chapter: 91
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1860"
-generated_at: "2026-11-23T21:25:44.099Z"
+generated_at: "2026-11-29T16:07:41.215Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Whoever bargains, contracts, or agrees, or attempts to bargain, contract, or agr
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 789](https://www.govinfo.gov/link/statute/62/789).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 113 (Mar. 4, 1909, ch. 321, § 59, 35 Stat. 1099). Imprisonment provision was reduced from “two years” to “one year,” thus placing the offense in the category of misdemeanors which may be prosecuted on information. The lesser punishment seems adequate. Minor changes were made in phraseology and arrangement.

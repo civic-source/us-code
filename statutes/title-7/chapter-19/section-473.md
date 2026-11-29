@@ -3,9 +3,9 @@ title: "Section 473 - Persons required to furnish information; request; failure 
 usc_title: 7
 usc_section: "473"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 473"
-generated_at: "2026-11-23T21:25:27.960Z"
+generated_at: "2026-11-29T16:07:26.045Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ It shall be the duty of every owner, president, treasurer, secretary, director, 
 ## Source Credit
 
 *(Mar. 3, 1927, ch. 337, § 3, [44 Stat. 1373](https://www.govinfo.gov/link/statute/44/1373); [Pub. L. 86–507, § 1(3)](https://www.govinfo.gov/link/plaw/86/public/507), June 11, 1960, [74 Stat. 200](https://www.govinfo.gov/link/statute/74/200); [Pub. L. 91–375](https://www.govinfo.gov/link/plaw/91/public/375), §§ 4(a), 6(o), Aug. 12, 1970, [84 Stat. 773](https://www.govinfo.gov/link/statute/84/773), 783.)*
+
+## Notes
+
+Editorial Notes
+Amendments 1960—Pub. L. 86–507 inserted “or by certified mail” after “registered mail”, and “or receipt for certified mail” after “registry receipt.”
+Statutory Notes and Related Subsidiaries
+Change of Name “United States Postal Service” substituted in text for “Post Office Department” pursuant to Pub. L. 91–375, §§ 4(a), 6(o), Aug. 12, 1970, 84 Stat. 773, 783, which are set out as notes preceding section 101 of Title 39, Postal Service, and under section 201 of Title 39, respectively, which abolished Post Office Department, transferred its functions to United States Postal Service, and provided that references in other laws to Post Office Department shall be considered a reference to United States Postal Service.

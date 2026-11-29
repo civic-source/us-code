@@ -3,34 +3,29 @@ title: "Section 497 - Notification required for reduction, consolidation, or wit
 usc_title: 10
 usc_section: "497"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 497"
-generated_at: "2026-11-23T21:25:32.274Z"
+generated_at: "2026-11-29T16:07:30.353Z"
 status: "active"
 ---
 
 # § 497. Notification required for reduction, consolidation, or withdrawal of nuclear forces based in Europe
 
-- **(a)** Upon any decision to reduce, consolidate, or withdraw the nuclear forces of the United States that are based in Europe, the President shall transmit to the appropriate congressional committees a notification containing—
+- **(a)** Notification.— Upon any decision to reduce, consolidate, or withdraw the nuclear forces of the United States that are based in Europe, the President shall transmit to the appropriate congressional committees a notification containing—
   - **(1)** justification for such reduction, consolidation, or withdrawal; and
-  - **(2)** an assessment of how member states of the North Atlantic Treaty Organization, in light of such reduction, consolidation, or withdrawal, assess the credibility of the deterrence capability of the United States in support of its commitments undertaken pursuant to article 5 of the North Atlantic Treaty, signed at Washington, District of Columbia, on April 4, 1949 , and entered into force on August 24, 1949 ( 63 Stat. 2241 ; TIAS 1964).
-- **(b)**
-  - **(1)** The President shall transmit the notification required by subsection (a) by not later than 120 days before the date on which the President commences a reduction, consolidation, or withdrawal of the nuclear forces of the United States that are based in Europe described in such notification.
-  - **(2)** The limitation in paragraph (1) shall not apply to a reduction, consolidation, or withdrawal of nuclear weapons of the United States that are based in Europe made to ensure the safety, security, reliability, and credibility of such weapons.
-- **(c)** In this section, the term “appropriate congressional committees” means—
+  - **(2)** an assessment of how member states of the North Atlantic Treaty Organization, in light of such reduction, consolidation, or withdrawal, assess the credibility of the deterrence capability of the United States in support of its commitments undertaken pursuant to article 5 of the North Atlantic Treaty, signed at Washington, District of Columbia, on April 4, 1949, and entered into force on August 24, 1949 (63 Stat. 2241; TIAS 1964).
+- **(b)** Prior Notification Required.—
+  - **(1)** In general.— The President shall transmit the notification required by subsection (a) by not later than 120 days before the date on which the President commences a reduction, consolidation, or withdrawal of the nuclear forces of the United States that are based in Europe described in such notification.
+  - **(2)** Exception.— The limitation in paragraph (1) shall not apply to a reduction, consolidation, or withdrawal of nuclear weapons of the United States that are based in Europe made to ensure the safety, security, reliability, and credibility of such weapons.
+- **(c)** Appropriate Congressional Committees Defined.— In this section, the term “appropriate congressional committees” means—
   - **(1)** the Committees on Armed Services of the House of Representatives and the Senate; and
   - **(2)** the Committee on Foreign Affairs of the House of Representatives and the Committee on Foreign Relations of the Senate.
-
-Notification
-
-Prior Notification Required.—
-
-In general
-
-Exception
-
-Appropriate Congressional Committees Defined
 
 ## Source Credit
 
 *(Added [Pub. L. 112–239, div. A, title X, § 1037(b)(1)](https://www.govinfo.gov/link/plaw/112/public/239), Jan. 2, 2013, [126 Stat. 1926](https://www.govinfo.gov/link/statute/126/1926); amended [Pub. L. 117–81, div. A, title XVI, § 1635](https://www.govinfo.gov/link/plaw/117/public/81), Dec. 27, 2021, [135 Stat. 2091](https://www.govinfo.gov/link/statute/135/2091).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Subsec. (b)(1). Pub. L. 117–81 substituted “120 days” for “60 days”.

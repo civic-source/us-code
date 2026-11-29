@@ -3,15 +3,15 @@ title: "Section 9201 - Findings; purposes"
 usc_title: 22
 usc_section: "9201"
 chapter: 99
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 9201"
-generated_at: "2026-11-23T21:25:58.764Z"
+generated_at: "2026-11-29T16:07:53.979Z"
 status: "active"
 ---
 
 # § 9201. Findings; purposes
 
-- **(a)** Congress finds the following:
+- **(a)** Findings Congress finds the following:
   - **(1)** The Government of North Korea—
     - **(A)** has repeatedly violated its commitments to the complete, verifiable, and irreversible dismantlement of its nuclear weapons programs; and
     - **(B)** has willfully violated multiple United Nations Security Council resolutions calling for North Korea to cease development, testing, and production of weapons of mass destruction.
@@ -25,10 +25,10 @@ status: "active"
   - **(4)** North Korea has—
     - **(A)** unilaterally withdrawn from the Agreement Concerning a Military Armistice in Korea, signed at Panmunjom July 27, 1953 (commonly referred to as the “Korean War Armistice Agreement”); and
     - **(B)** committed provocations against South Korea—
-      - **(i)** by sinking the warship Cheonan and killing 46 of her crew on March 26, 2010 ;
-      - **(ii)** by shelling Yeonpyeong Island and killing 4 South Korean civilians on November 23, 2010 ;
-      - **(iii)** by its involvement in the “DarkSeoul” cyberattacks against the financial and communications interests of South Korea on March 20, 2013 ; and
-      - **(iv)** by planting land mines near a guard post in the South Korean portion of the demilitarized zone that maimed 2 South Korean soldiers on August 4, 2015 .
+      - **(i)** by sinking the warship Cheonan and killing 46 of her crew on March 26, 2010;
+      - **(ii)** by shelling Yeonpyeong Island and killing 4 South Korean civilians on November 23, 2010;
+      - **(iii)** by its involvement in the “DarkSeoul” cyberattacks against the financial and communications interests of South Korea on March 20, 2013; and
+      - **(iv)** by planting land mines near a guard post in the South Korean portion of the demilitarized zone that maimed 2 South Korean soldiers on August 4, 2015.
   - **(5)** North Korea maintains a system of brutal political prison camps that contain as many as 200,000 men, women, and children, who are—
     - **(A)** kept in atrocious living conditions with insufficient food, clothing, and medical care; and
     - **(B)** under constant fear of torture or arbitrary execution.
@@ -49,12 +49,23 @@ status: "active"
   - **(10)** The Government of North Korea has sponsored acts of international terrorism, including—
     - **(A)** attempts to assassinate defectors and human rights activists; and
     - **(B)** the shipment of weapons to terrorists and state sponsors of terrorism.
-- **(b)** The purposes of this chapter are—
+- **(b)** Purposes The purposes of this chapter are—
   - **(1)** to use nonmilitary means to address the crisis described in subsection (a);
   - **(2)** to provide diplomatic leverage to negotiate necessary changes in the conduct of the Government of North Korea;
   - **(3)** to ease the suffering of the people of North Korea; and
-  - **(4)** to reaffirm the purposes set forth in section 7802 of this title .
+  - **(4)** to reaffirm the purposes set forth in section 7802 of this title.
 
 ## Source Credit
 
 *([Pub. L. 114–122, § 2](https://www.govinfo.gov/link/plaw/114/public/122), Feb. 18, 2016, [130 Stat. 94](https://www.govinfo.gov/link/statute/130/94).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsec. (b), was in the original “this Act”, meaning Pub. L. 114–122, Feb. 18, 2016, 130 Stat. 93, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note below and Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 114–122, title IV, § 406, Feb. 18, 2016, 130 Stat. 116, provided that: “Except as otherwise provided in this Act, this Act [see Short Title note below] and the amendments made by this Act shall take effect on the date of the enactment of this Act [Feb. 18, 2016].”
+Short Title of 2019 Amendment Pub. L. 116–92, div. F, title LXXI, § 7101, Dec. 20, 2019, 133 Stat. 2244, provided that: “This title [enacting subchapter V of this chapter and sections 262p–13, 286yy, 9221b, and 9221c of this title, amending sections 7103, 9202, 9212, 9214, 9223, 9224, 9228, 9241, and 9251 of this title and section 312 of Title 31, Money and Finance, repealing sections 262p–13 and 286yy of this title, and enacting provisions set out as notes under sections 262p–13, 286yy, and 7101 of this title and section 3305 of Title 12, Banks and Banking] may be cited as the ‘Otto Warmbier North Korea Nuclear Sanctions and Enforcement Act of 2019’.”
+Short Title of 2017 Amendment Pub. L. 115–44, title III, § 301, Aug. 2, 2017, 131 Stat. 940, provided that: “This title [enacting sections 9221a, 9225, 9241a, 9241b of this title and section 1232c of Title 33, Navigation and Navigable Waters, amending sections 2708, 9202, 9214, 9223, 9228, and 9241 of this title and sections 1223 and 1232 of Title 33, repealing section 9225 of this title, and enacting provisions set out as notes under sections 9202, 9214, and 9241 of this title] may be cited as the ‘Korean Interdiction and Modernization of Sanctions Act’.”
+Short Title Pub. L. 114–122, § 1(a), Feb. 18, 2016, 130 Stat. 93, provided that: “This Act [enacting this chapter and amending section 7814 of this title and sections 981, 983, and 1956 of Title 18, Crimes and Criminal Procedure] may be cited as the ‘North Korea Sanctions and Policy Enhancement Act of 2016’.”
+Rule of Construction for Pub. L. 115–232 Nothing in Pub. L. 115–232 [see Tables for classification] to be construed to authorize the use of force against North Korea, see section 1295 of Pub. L. 115–232, set out as a note under section 8784 of this title.

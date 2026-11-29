@@ -3,9 +3,9 @@ title: "Section 494 - Supervision and control of project"
 usc_title: 50
 usc_section: "494"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 494"
-generated_at: "2026-11-23T21:26:38.906Z"
+generated_at: "2026-11-29T16:08:28.743Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The provisions of this chapter shall be subject to the duties and authority of t
 ## Source Credit
 
 *(Mar. 30, 1949, ch. 41, § 4, [63 Stat. 18](https://www.govinfo.gov/link/statute/63/18); Aug. 10, 1949, ch. 412, § 12(a), [63 Stat. 591](https://www.govinfo.gov/link/statute/63/591).)*
+
+## Notes
+
+Editorial Notes
+References in Text The National Security Act of 1947, referred to in text, is act July 26, 1947, ch. 343, 61 Stat. 495, which is classified principally to chapter 44 (§ 3001 et seq.) of this title. For complete classification of this Act to the Code, see Tables.
+Statutory Notes and Related Subsidiaries
+Change of Name “Department of Defense” substituted in text for “National Military Establishment” on authority of act Aug. 10, 1949, ch. 412, § 12(a), 63 Stat. 591.

@@ -3,15 +3,15 @@ title: "Section 1524 - Posthumous commissions and warrants: determination of dat
 usc_title: 10
 usc_section: "1524"
 chapter: 77
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1524"
-generated_at: "2026-11-23T21:25:32.497Z"
+generated_at: "2026-11-29T16:07:30.841Z"
 status: "active"
 ---
 
 # § 1524. Posthumous commissions and warrants: determination of date of death
 
-For the purposes of sections 1521 and 1522 of this title, in any case where the date of death is established or determined under section 551–558 of title 37 , the date of death is the date the Secretary concerned receives evidence that the person is dead, or the date the finding of death is made under section 555 of title 37 .
+For the purposes of sections 1521 and 1522 of this title, in any case where the date of death is established or determined under section 551–558 of title 37, the date of death is the date the Secretary concerned receives evidence that the person is dead, or the date the finding of death is made under section 555 of title 37.
 
 
 ## Source Credit

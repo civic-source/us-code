@@ -3,17 +3,23 @@ title: "Section 797 - Publication and sale of photographs of defense installatio
 usc_title: 18
 usc_section: "797"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 797"
-generated_at: "2026-11-23T21:25:43.993Z"
+generated_at: "2026-11-29T16:07:41.119Z"
 status: "active"
 ---
 
 # § 797. Publication and sale of photographs of defense installations
 
-On and after thirty days from the date upon which the President defines any vital military or naval installation or equipment as being within the category contemplated under section 795 of this title , whoever reproduces, publishes, sells, or gives away any photograph, sketch, picture, drawing, map, or graphical representation of the vital military or naval installations or equipment so defined, without first obtaining permission of the commanding officer of the military or naval post, camp, or station concerned, or higher authority, unless such photograph, sketch, picture, drawing, map, or graphical representation has clearly indicated thereon that it has been censored by the proper military or naval authority, shall be fined under this title or imprisoned not more than one year, or both.
+On and after thirty days from the date upon which the President defines any vital military or naval installation or equipment as being within the category contemplated under section 795 of this title, whoever reproduces, publishes, sells, or gives away any photograph, sketch, picture, drawing, map, or graphical representation of the vital military or naval installations or equipment so defined, without first obtaining permission of the commanding officer of the military or naval post, camp, or station concerned, or higher authority, unless such photograph, sketch, picture, drawing, map, or graphical representation has clearly indicated thereon that it has been censored by the proper military or naval authority, shall be fined under this title or imprisoned not more than one year, or both.
 
 
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 738](https://www.govinfo.gov/link/statute/62/738); [Pub. L. 103–322, title XXXIII, § 330016(1)(H)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on sections 45 and 45b, of title 50, U.S.C., 1940 ed., War and National Defense (Jan. 12, 1938, ch. 2, §§ 1, 3, 52 Stat. 3). Punishment provision of section 45 of title 50, U.S.C., 1940 ed., War and National Defense, is repeated. Words “upon conviction” were deleted as surplusage since punishment cannot be imposed until a conviction is secured. Minor changes were made in phraseology.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $1,000”.

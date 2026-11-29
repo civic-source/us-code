@@ -1,13 +1,19 @@
 ---
-title: "Section 789 - Repealed. Pub. L. 104–106, div. D, title XLIII, § 4304(b)(2) , Feb. 10, 1996 , 110 Stat. 664"
+title: "Section 789 - Repealed. Pub. L. 104–106, div. D, title XLIII, § 4304(b)(2), Feb. 10, 1996, 110 Stat. 664"
 usc_title: 15
 usc_section: "789"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 789"
-generated_at: "2026-11-23T21:25:39.765Z"
+generated_at: "2026-11-29T16:07:38.182Z"
 status: "repealed"
 ---
 
-# § 789. Repealed. Pub. L. 104–106, div. D, title XLIII, § 4304(b)(2) , Feb. 10, 1996 , 110 Stat. 664
+# § 789. Repealed. Pub. L. 104–106, div. D, title XLIII, § 4304(b)(2), Feb. 10, 1996, 110 Stat. 664
 
+
+## Notes
+
+Section, Pub. L. 93–275, § 33, as added Pub. L. 95–70, § 10, July 21, 1977, 91 Stat. 279, related to organizational conflicts of interest of persons contracting to perform research, development, or evaluation activities or technical and management support services.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal For effective date and applicability of repeal, see section 4401 of Pub. L. 104–106, set out as an Effective Date of 1996 Amendment note under section 2220 of Title 10, Armed Forces.

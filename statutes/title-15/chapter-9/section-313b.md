@@ -3,9 +3,9 @@ title: "Section 313b - Institute for Aviation Weather Prediction"
 usc_title: 15
 usc_section: "313b"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 313b"
-generated_at: "2026-11-23T21:25:39.629Z"
+generated_at: "2026-11-29T16:07:38.016Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Administrator of the National Oceanic and Atmospheric Administration shall e
 ## Source Credit
 
 *([Pub. L. 102–588, title II, § 222](https://www.govinfo.gov/link/plaw/102/public/588), Nov. 4, 1992, [106 Stat. 5119](https://www.govinfo.gov/link/statute/106/5119).)*
+
+## Notes
+
+1 So in original. Probably should be followed by a comma.
+Statutory Notes and Related Subsidiaries
+Similar Provisions Similar provisions were contained in Pub. L. 102–567, title I, § 112, Oct. 29, 1992, 106 Stat. 4278.

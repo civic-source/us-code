@@ -3,9 +3,9 @@ title: "Section 4041 - Bureau of Prisons; director and employees"
 usc_title: 18
 usc_section: "4041"
 chapter: 303
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 4041"
-generated_at: "2026-11-23T21:25:44.233Z"
+generated_at: "2026-11-29T16:07:41.380Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ The Bureau of Prisons shall be in charge of a director appointed by and serving 
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 849](https://www.govinfo.gov/link/statute/62/849); [Pub. L. 107–273, div. A, title III, § 302(1)](https://www.govinfo.gov/link/plaw/107/public/273), Nov. 2, 2002, [116 Stat. 1781](https://www.govinfo.gov/link/statute/116/1781).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 753 (May 14, 1930, ch. 274, § 1, 46 Stat. 325). The entire second sentence was omitted as executed. All powers and authority originally vested in the former Superintendent of Prisons are now possessed by the Bureau of Prisons. Minor changes of phraseology were made.
+Editorial Notes
+Amendments 2002—Pub. L. 107–273 struck out “at a salary of $10,000 a year” after “under the Attorney General”.
+Statutory Notes and Related Subsidiaries
+Augmentation Pub. L. 118–71, § 2(c), July 25, 2024, 138 Stat. 1501, provided that: “On and after the effective date of this Act [see Effective Date of 2024 Amendment note set out under section 413 of Title 5, Government Organization and Employees], the Bureau of Prisons shall implement the directive in the second sentence on the topic ‘Augmentation’ in the matter under the heading ‘SALARIES AND EXPENSES’ under the heading ‘FEDERAL PRISON SYSTEM’ in the joint explanatory statement accompanying Public Law 117–328 [set forth in House Appropriations Committee Print 117th Congress, Book 1—Consolidated Appropriations Act, 2023, div. B, p. 296].”
+Compensation of Director Compensation of Director, see section 5315 of Title 5, Government Organization and Employees.

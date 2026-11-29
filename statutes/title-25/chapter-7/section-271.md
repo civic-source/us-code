@@ -3,9 +3,9 @@ title: "Section 271 - Employment of instructors for Indians"
 usc_title: 25
 usc_section: "271"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 271"
-generated_at: "2026-11-23T21:25:54.551Z"
+generated_at: "2026-11-29T16:07:50.102Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The President may, in every case where he shall judge improvement in the habits 
 ## Source Credit
 
 *(R.S. § 2071.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 2071 derived from act Mar. 3, 1819, ch. 85, 3 Stat. 516.

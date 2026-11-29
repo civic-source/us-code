@@ -3,16 +3,16 @@ title: "Section 644a - Small Business Procurement Advisory Council"
 usc_title: 15
 usc_section: "644a"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 644a"
-generated_at: "2026-11-23T21:25:39.684Z"
+generated_at: "2026-11-29T16:07:38.105Z"
 status: "active"
 ---
 
 # § 644a. Small Business Procurement Advisory Council
 
-- **(a)** There is hereby established an interagency council to be known as the “Small Business Procurement Advisory Council” (hereinafter in this section referred to as the “Council”).
-- **(b)** The duties of the Council are—
+- **(a)** Establishment There is hereby established an interagency council to be known as the “Small Business Procurement Advisory Council” (hereinafter in this section referred to as the “Council”).
+- **(b)** Duties The duties of the Council are—
   - **(1)** to develop positions on proposed procurement regulations affecting the small business community;
   - **(2)** to submit comments reflecting such positions to appropriate regulatory authorities;
   - **(3)** to conduct reviews of each Office of Small and Disadvantaged Business Utilization established under section 644(k) of this title to determine the compliance of each Office with requirements under such section;
@@ -21,14 +21,20 @@ status: "active"
     - **(A)** the comments submitted under paragraph (2) during the 1-year period ending on the date on which the report is submitted, including any outcomes related to the comments;
     - **(B)** the results of reviews conducted under paragraph (3) during such 1-year period; and
     - **(C)** best practices identified under paragraph (4) during such 1-year period.
-- **(c)** The Council shall be composed of the following members:
+- **(c)** Membership The Council shall be composed of the following members:
   - **(1)** The Administrator of the Small Business Administration (or the designee of the Administrator).
   - **(2)** The Director of the Minority Business Development Agency.
   - **(3)** The head of each Office of Small and Disadvantaged Business Utilization in each Federal agency having procurement powers.
-- **(d)** The Council shall be chaired by the Administrator of the Small Business Administration (or the designee of the Administrator).
-- **(e)** The Council shall meet at the call of the chairman as necessary to consider proposed procurement regulations affecting the small business community.
-- **(f)** The Federal Acquisition Regulatory Council and other appropriate regulatory authorities shall consider comments submitted in a timely manner pursuant to subsection (b)(2).
+- **(d)** Chairman The Council shall be chaired by the Administrator of the Small Business Administration (or the designee of the Administrator).
+- **(e)** Meetings The Council shall meet at the call of the chairman as necessary to consider proposed procurement regulations affecting the small business community.
+- **(f)** Consideration of Council comments The Federal Acquisition Regulatory Council and other appropriate regulatory authorities shall consider comments submitted in a timely manner pursuant to subsection (b)(2).
 
 ## Source Credit
 
 *([Pub. L. 103–355, title VII, § 7104](https://www.govinfo.gov/link/plaw/103/public/355), Oct. 13, 1994, [108 Stat. 3369](https://www.govinfo.gov/link/statute/108/3369); [Pub. L. 112–239, div. A, title XVI, § 1692](https://www.govinfo.gov/link/plaw/112/public/239), Jan. 2, 2013, [126 Stat. 2089](https://www.govinfo.gov/link/statute/126/2089).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly set out as a note under section 644 of this title. Section was enacted as part of the Federal Acquisition Streamlining Act of 1994, and not as part of the Small Business Act which comprises this chapter.
+Amendments 2013—Subsec. (b)(3) to (5). Pub. L. 112–239, § 1692(a), added pars. (3) to (5). Subsec. (c)(3). Pub. L. 112–239, § 1692(b), struck out “(established under section 644(k) of this title)” after “Utilization”. Subsec. (d). Pub. L. 112–239, § 1692(c), inserted “(or the designee of the Administrator)” after “Small Business Administration”.

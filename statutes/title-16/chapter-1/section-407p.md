@@ -3,9 +3,9 @@ title: "Section 407p - Establishment of advisory commission; composition, appoin
 usc_title: 16
 usc_section: "407p"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 407p"
-generated_at: "2026-11-23T21:25:51.429Z"
+generated_at: "2026-11-29T16:07:46.628Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of the Interior is authorized, in his discretion, to establish a s
 ## Source Credit
 
 *(June 28, 1948, ch. 687, § 4, [62 Stat. 1062](https://www.govinfo.gov/link/statute/62/1062).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Termination of Advisory Commissions Advisory commissions in existence on Jan. 5, 1973, to terminate not later than the expiration of the 2-year period following Jan. 5, 1973, unless, in the case of a commission established by the President or an officer of the Federal Government, such commission is renewed by appropriate action prior to the expiration of such 2-year period, or in the case of a commission established by the Congress, its duration is otherwise provided for by law. See sections 1001(2) and 1013 of Title 5, Government Organization and Employees.

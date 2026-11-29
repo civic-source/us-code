@@ -3,9 +3,9 @@ title: "Section 5144 - Providing impressions of portraits and vignettes"
 usc_title: 31
 usc_section: "5144"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 5144"
-generated_at: "2026-11-23T21:26:10.615Z"
+generated_at: "2026-11-29T16:08:05.021Z"
 status: "active"
 ---
 
@@ -13,16 +13,16 @@ status: "active"
 
 The Secretary of the Treasury may provide impressions from an engraved portrait or vignette in the possession of the Bureau of Engraving and Printing. An impression shall be provided—
 
-  - **(1)** at the request of—
-    - **(A)** a member of Congress;
-    - **(B)** a head of an agency;
-    - **(C)** an art association; or
-    - **(D)** a library; and
-  - **(2)** for a charge and under conditions the Secretary decides are necessary to protect the public interest.
+- **(1)** at the request of—
+  - **(A)** a member of Congress;
+  - **(B)** a head of an agency;
+  - **(C)** an art association; or
+  - **(D)** a library; and
+- **(2)** for a charge and under conditions the Secretary decides are necessary to protect the public interest.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 5144 | 31:174. | Dec. 22, 1879, ch. 2 , 21 Stat. 59 . |
+| 5144 | 31:174. | Dec. 22, 1879, ch. 2, 21 Stat. 59. |
 
 
 Historical and Revision Notes
@@ -36,3 +36,7 @@ Dec. 22, 1879, ch. 2
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 991](https://www.govinfo.gov/link/statute/96/991).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 5144 31:174. Dec. 22, 1879, ch. 2, 21 Stat. 59. In the section, before clause (1), the word “engraved” is added before “portrait” because of the restatement. The words “in the possession” are substituted for “which is now, or may be a part of the engraved stock” to eliminate unnecessary words. The words “An impression shall be provided” are added because of the restatement. In clause (1)(A), the words “member of Congress” are substituted for “Senator, Representative, or Delegate in Congress” for consistency. In clause (1)(B), the word “agency” is substituted for “department or bureau” because of section 101 of the revised title and for consistency in the revised title. In clause (2), the words “for a charge and under conditions the Secretary decides are” are substituted for “at such rates and under such conditions as he may deem” for consistency.

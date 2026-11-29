@@ -3,9 +3,9 @@ title: "Section 935 - Acquisition of real property; construction and operation o
 usc_title: 16
 usc_section: "935"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 935"
-generated_at: "2026-11-23T21:25:51.793Z"
+generated_at: "2026-11-29T16:07:47.069Z"
 status: "active"
 ---
 
@@ -20,3 +20,8 @@ In order to carry out the obligations of the United States under the Convention,
 ## Source Credit
 
 *(June 4, 1956, ch. 358, § 6, [70 Stat. 243](https://www.govinfo.gov/link/statute/70/243).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+United States Fish and Wildlife Service; Work on Sea Lamprey Program; Reimbursements Pub. L. 101–512, title I, Nov. 5, 1990, 104 Stat. 1918, provided in part that: “beginning October 1, 1990, and thereafter, the United States Fish and Wildlife Service can perform work for the Great Lakes Fishery Commission, authorized by 16 U.S.C. 931–939c, Great Lakes Fisheries [Fishery] Act of 1956, on the sea lamprey program on a reimbursable basis: Provided further, That such reimbursements are to be treated as Intragovernmental funds as defined in the publication titled ‘A Glossary of Terms Used in the Federal Budget Process’.”

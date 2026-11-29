@@ -3,9 +3,9 @@ title: "Section 553 - Terminations"
 usc_title: 6
 usc_section: "553"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 553"
-generated_at: "2026-11-23T21:25:25.804Z"
+generated_at: "2026-11-29T16:07:24.053Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Except as otherwise provided in this chapter, whenever all the functions vested 
 ## Source Credit
 
 *([Pub. L. 107–296, title XV, § 1513](https://www.govinfo.gov/link/plaw/107/public/296), Nov. 25, 2002, [116 Stat. 2311](https://www.govinfo.gov/link/statute/116/2311).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 107–296, Nov. 25, 2002, 116 Stat. 2135, known as the Homeland Security Act of 2002, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 101 of this title and Tables. Levels II, III, IV, and V, of the Executive Schedule, referred to in text, are set out in sections 5313, 5314, 5315, and 5316, respectively, of Title 5, Government Organization and Employees.

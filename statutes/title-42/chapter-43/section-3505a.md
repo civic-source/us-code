@@ -3,9 +3,9 @@ title: "Section 3505a - Office of Population Affairs; establishment; Deputy Assi
 usc_title: 42
 usc_section: "3505a"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3505a"
-generated_at: "2026-11-23T21:26:32.564Z"
+generated_at: "2026-11-29T16:08:23.043Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 91–572, § 3](https://www.govinfo.gov/link/plaw/91/public/572), Dec. 24, 1970, [84 Stat. 1504](https://www.govinfo.gov/link/statute/84/1504); [Pub. L. 96–88, title V, § 509(b)](https://www.govinfo.gov/link/plaw/96/public/88), Oct. 17, 1979, [93 Stat. 695](https://www.govinfo.gov/link/statute/93/695).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name “Department of Health and Human Services” substituted for “Department of Health, Education, and Welfare” in subsec. (a) pursuant to section 509(b) of Pub. L. 96–88, which is classified to section 3508(b) of Title 20, Education.

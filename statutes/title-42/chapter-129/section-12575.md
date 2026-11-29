@@ -1,13 +1,21 @@
 ---
-title: "Section 12575 - Repealed. Pub. L. 111–13, title I, § 1304 , Apr. 21, 2009 , 123 Stat. 1500"
+title: "Section 12575 - Repealed. Pub. L. 111–13, title I, § 1304, Apr. 21, 2009, 123 Stat. 1500"
 usc_title: 42
 usc_section: "12575"
 chapter: 129
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 12575"
-generated_at: "2026-11-23T21:26:33.491Z"
+generated_at: "2026-11-29T16:08:23.824Z"
 status: "repealed"
 ---
 
-# § 12575. Repealed. Pub. L. 111–13, title I, § 1304 , Apr. 21, 2009 , 123 Stat. 1500
+# § 12575. Repealed. Pub. L. 111–13, title I, § 1304, Apr. 21, 2009, 123 Stat. 1500
 
+
+## Notes
+
+Section, Pub. L. 101–610, title I, § 125, as added Pub. L. 103–82, title I, § 101(b), Sept. 21, 1993, 107 Stat. 795, related to training and technical assistance.
+A prior section 12575, Pub. L. 101–610, title I, § 145, Nov. 16, 1990, 104 Stat. 3153; Pub. L. 102–10, § 6(a), Mar. 12, 1991, 105 Stat. 31, related to eligibility for part-time, full-time, and special senior service in national and community service program, prior to the general amendment of subtitle D of title I of Pub. L. 101–610 (former part D of this subchapter) by Pub. L. 103–82.
+A prior section 125 of Pub. L. 101–610 was renumbered section 199E, and is classified to section 12655d of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Oct. 1, 2009, see section 6101(a) of Pub. L. 111–13, set out as an Effective Date of 2009 Amendment note under section 4950 of this title.

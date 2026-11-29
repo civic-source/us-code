@@ -3,9 +3,9 @@ title: "Section 406 - Penalty for wrongful construction of bridges, piers, etc.;
 usc_title: 33
 usc_section: "406"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 406"
-generated_at: "2026-11-23T21:26:11.297Z"
+generated_at: "2026-11-29T16:08:06.506Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Every person and every corporation that shall violate any of the provisions of s
 ## Source Credit
 
 *(Mar. 3, 1899, ch. 425, § 12, [30 Stat. 1151](https://www.govinfo.gov/link/statute/30/1151); Feb. 20, 1900, ch. 23, § 2, [31 Stat. 32](https://www.govinfo.gov/link/statute/31/32); Mar. 3, 1911, ch. 231, § 291, [36 Stat. 1167](https://www.govinfo.gov/link/statute/36/1167); July 26, 1947, ch. 343, title II, § 205(a), [61 Stat. 501](https://www.govinfo.gov/link/statute/61/501).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is from act Mar. 3, 1899, popularly known as the “Rivers and Harbors Appropriation Act of 1899”.
+Amendments 1911—Act Mar. 3, 1911, transferred to the District Courts the enforcement powers formerly lodged in the Circuit Courts. 1900—Act Feb. 20, 1900, substituted “section eleven” for “section fourteen” where first appearing, which for codification purposes, was translated as “section 404 of this title”.
+Statutory Notes and Related Subsidiaries
+Change of Name Department of War designated Department of the Army and title of Secretary of War changed to Secretary of the Army by section 205(a) of act July 26, 1947, ch. 343, title II, 61 Stat. 501. Section 205(a) of act July 26, 1947, was repealed by section 53 of act Aug. 10, 1956, ch. 1041, 70A Stat. 641. Section 1 of act Aug. 10, 1956, enacted “Title 10, Armed Forces” which in sections 3010 to 3013 continued Department of the Army under administrative supervision of Secretary of the Army.
+Transfer of Functions Functions, powers, and duties of Secretary of the Army and other offices and officers of Department of the Army under section 401 of this title to extent that they relate generally to location and clearances of bridges and causeways in navigable waters of United States transferred to and vested in Secretary of Transportation by Pub. L. 89–670, § 6(g)(6)(A), Oct. 15, 1966, 80 Stat. 941, which created Department of Transportation. Pub. L. 97–449 amended section 401 of this title to reflect transfer made by section 6(g)(6)(A) of Pub. L. 89–670, and repealed section 6(g)(6)(A).

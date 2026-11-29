@@ -3,15 +3,15 @@ title: "Section 9524 - Grants and cooperative agreements"
 usc_title: 15
 usc_section: "9524"
 chapter: 120
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 9524"
-generated_at: "2026-11-23T21:25:40.148Z"
+generated_at: "2026-11-29T16:07:38.593Z"
 status: "active"
 ---
 
 # § 9524. Grants and cooperative agreements
 
-- **(a)** An MBDA Business Center (referred to in this part as a “Center”), with respect to the Federal financial assistance award made to operate the Center under the MBDA Business Center Program—
+- **(a)** Requirements An MBDA Business Center (referred to in this part as a “Center”), with respect to the Federal financial assistance award made to operate the Center under the MBDA Business Center Program—
   - **(1)** shall—
     - **(A)** provide to minority business enterprises programs and services determined to be appropriate by the Under Secretary, which may include—
       - **(i)** referral services to meet the needs of minority business enterprises; and
@@ -26,20 +26,20 @@ status: "active"
       - **(i)** client fees;
       - **(ii)** membership fees; and
       - **(iii)** any other appropriate fees proposed by the Center in the application submitted by the Center under subsection (e).
-- **(b)** Subject to subsection (g)(3), the term of an MBDA Business Center agreement shall be not less than 3 years.
-- **(c)**
-  - **(1)** The amount of financial assistance provided by the Under Secretary under an MBDA Business Center agreement shall be not less than $250,000 for the term of the agreement.
-  - **(2)**
-    - **(A)** A Center shall match not less than ⅓ of the amount of the financial assistance awarded to the Center under the terms of the applicable MBDA Business Center agreement, unless the Under Secretary determines that a waiver of that requirement is necessary after a demonstration by the Center of a substantial need for that waiver.
-    - **(B)** A Center may meet the matching requirement under subparagraph (A) by using—
+- **(b)** Term Subject to subsection (g)(3), the term of an MBDA Business Center agreement shall be not less than 3 years.
+- **(c)** Financial assistance
+  - **(1)** In general The amount of financial assistance provided by the Under Secretary under an MBDA Business Center agreement shall be not less than $250,000 for the term of the agreement.
+  - **(2)** Matching requirement
+    - **(A)** In general A Center shall match not less than ⅓ of the amount of the financial assistance awarded to the Center under the terms of the applicable MBDA Business Center agreement, unless the Under Secretary determines that a waiver of that requirement is necessary after a demonstration by the Center of a substantial need for that waiver.
+    - **(B)** Form of funds A Center may meet the matching requirement under subparagraph (A) by using—
       - **(i)** cash or in-kind contributions, without regard to whether the contribution is made by a third party; or
       - **(ii)** Federal funds received from other Federal programs.
-  - **(3)** A Center shall use—
+  - **(3)** Use of financial assistance and program income A Center shall use—
     - **(A)** all financial assistance awarded to the Center under the applicable MBDA Business Center agreement to carry out subsection (a); and
     - **(B)** all income that the Center generates in carrying out subsection (a)—
       - **(i)** to meet the matching requirement under paragraph (2) of this subsection; and
       - **(ii)** if the Center meets the matching requirement under paragraph (2) of this subsection, to carry out subsection (a).
-- **(d)** The Under Secretary shall—
+- **(d)** Criteria for selection The Under Secretary shall—
   - **(1)** establish criteria that—
     - **(A)** the Under Secretary shall use in determining whether to enter into an MBDA Business Center agreement with an eligible entity; and
     - **(B)** may include criteria relating to whether an eligible entity is located in—
@@ -49,7 +49,7 @@ status: "active"
   - **(2)** make the criteria and standards established under paragraph (1) publicly available, including—
     - **(A)** on the website of the Agency; and
     - **(B)** in each Notice of Funding Opportunity soliciting MBDA Business Center agreements.
-- **(e)** An eligible entity desiring to enter into an MBDA Business Center agreement shall submit to the Under Secretary an application that includes—
+- **(e)** Applications An eligible entity desiring to enter into an MBDA Business Center agreement shall submit to the Under Secretary an application that includes—
   - **(1)** a statement of—
     - **(A)** how the eligible entity will carry out subsection (a); and
     - **(B)** any experience or plans of the eligible entity with respect to—
@@ -60,16 +60,16 @@ status: "active"
       - **(ii)** supporting minority business enterprises in increasing the size of the workforces of those enterprises, including, with respect to a minority business enterprise that does not have employees, aiding the minority business enterprise in becoming an enterprise that has employees; and
       - **(iii)** advocating for minority business enterprises; and
   - **(2)** the budget and corresponding budget narrative that the eligible entity will use in carrying out subsection (a) during the term of the applicable MBDA Business Center agreement.
-- **(f)** If the Under Secretary grants an application of an eligible entity submitted under subsection (e), the Under Secretary shall notify the eligible entity that the application has been granted not later than 150 days after the last day on which an application may be submitted under that subsection.
-- **(g)**
-  - **(1)** Not later than 180 days after November 15, 2021 , and biennially thereafter, the Under Secretary shall conduct a programmatic financial examination of each Center.
-  - **(2)** The Under Secretary may provide financial support, by contract or otherwise, to an association, not less than 51 percent of the members of which are Centers, to—
+- **(f)** Notification If the Under Secretary grants an application of an eligible entity submitted under subsection (e), the Under Secretary shall notify the eligible entity that the application has been granted not later than 150 days after the last day on which an application may be submitted under that subsection.
+- **(g)** Program examination; accreditation; extensions
+  - **(1)** Examination Not later than 180 days after November 15, 2021, and biennially thereafter, the Under Secretary shall conduct a programmatic financial examination of each Center.
+  - **(2)** Accreditation The Under Secretary may provide financial support, by contract or otherwise, to an association, not less than 51 percent of the members of which are Centers, to—
     - **(A)** pursue matters of common concern with respect to Centers; and
     - **(B)** develop an accreditation program with respect to Centers.
-  - **(3)**
-    - **(A)** The Under Secretary may extend the term under subsection (b) of an MBDA Business Center agreement to which a Center is a party, if the Center consents to the extension.
-    - **(B)** If the Under Secretary extends the term of an MBDA Business Center agreement under paragraph (1), the Under Secretary shall, in the same manner and amount in which financial assistance was provided during the initial term of the agreement, provide financial assistance under the agreement during the extended term of the agreement.
-- **(h)** The Under Secretary may take actions to ensure that the Agency is substantially involved in the activities of Centers in carrying out subsection (a), including by—
+  - **(3)** Extensions
+    - **(A)** In general The Under Secretary may extend the term under subsection (b) of an MBDA Business Center agreement to which a Center is a party, if the Center consents to the extension.
+    - **(B)** Financial assistance If the Under Secretary extends the term of an MBDA Business Center agreement under paragraph (1), the Under Secretary shall, in the same manner and amount in which financial assistance was provided during the initial term of the agreement, provide financial assistance under the agreement during the extended term of the agreement.
+- **(h)** MBDA involvement The Under Secretary may take actions to ensure that the Agency is substantially involved in the activities of Centers in carrying out subsection (a), including by—
   - **(1)** providing to each Center training relating to the MBDA Business Center Program;
   - **(2)** requiring that the operator and staff of each Center—
     - **(A)** attend—
@@ -80,13 +80,13 @@ status: "active"
   - **(3)** facilitating connections between Centers and—
     - **(A)** Federal agencies other than the Agency, as appropriate; and
     - **(B)** other institutions or entities that use Federal resources, such as—
-      - **(i)** small business development centers, as that term is defined in section 632(t) of this title ;
-      - **(ii)** women’s business centers described in section 656 of this title ;
+      - **(i)** small business development centers, as that term is defined in section 632(t) of this title;
+      - **(ii)** women’s business centers described in section 656 of this title;
       - **(iii)** eligible entities, as that term is defined in section 2411 2 2 See References in Text note below. of title 10, that provide services under the program carried out under chapter 142 2 of that title; and
-      - **(iv)** entities participating in the Hollings Manufacturing Extension Partnership Program established under section 278k of this title ;
+      - **(iv)** entities participating in the Hollings Manufacturing Extension Partnership Program established under section 278k of this title;
   - **(4)** monitoring projects carried out by each Center; and
   - **(5)** establishing and enforcing administrative and reporting requirements for each Center to carry out subsection (a).
-- **(i)** The Under Secretary shall issue and publish regulations that establish minimum standards regarding verification of minority business enterprise status for clients of entities operating under the MBDA Business Center Program.
+- **(i)** Regulations The Under Secretary shall issue and publish regulations that establish minimum standards regarding verification of minority business enterprise status for clients of entities operating under the MBDA Business Center Program.
 
 (aa) large-scale contracts, grants, or procurements;
 
@@ -101,3 +101,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 117–58, div. K, title I, § 100114](https://www.govinfo.gov/link/plaw/117/public/58), Nov. 15, 2021, [135 Stat. 1452](https://www.govinfo.gov/link/statute/135/1452).)*
+
+## Notes
+
+1 So in original. See References in Text note below.
+2 See References in Text note below.
+Editorial Notes
+References in Text Section ___101(1), referred to in subsec. (a)(1)(A)(ii), probably means par. (1) of section 100101 of Pub. L. 117–58, which is classified to section 9511 of this title. Section 2411 of title 10, referred to in subsec. (h)(3)(B)(iii), was renumbered section 4951 of Title 10, Armed Forces, by Pub. L. 116–283, div. A, title XVIII, § 1872(a)(1)(B), (2), Jan. 1, 2021, 134 Stat. 4287, as amended by Pub. L. 117–81, div. A, title XVII, § 1701(m)(1)(A), (3), Dec. 27, 2021, 135 Stat. 2144, 2145. Chapter 142 of that title, referred to in subsec. (h)(3)(B)(iii), was repealed by Pub. L. 116–283, div. A, title XVIII, § 1872(b)(1), Jan. 1, 2021, 134 Stat. 4289, effective Jan. 1, 2022, in conjunction with the transfer and reorganization of acquisition provisions in Title 10, Armed Forces, by Pub. L. 116–283, div. A, title XVIII, Jan. 1, 2022, 134 Stat. 4149.

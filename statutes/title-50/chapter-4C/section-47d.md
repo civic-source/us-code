@@ -3,9 +3,9 @@ title: "Section 47d - Hearings; rules and regulations; conclusiveness of determi
 usc_title: 50
 usc_section: "47d"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 47d"
-generated_at: "2026-11-23T21:26:38.892Z"
+generated_at: "2026-11-29T16:08:28.698Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *(July 15, 1955, ch. 372, § 5, [69 Stat. 366](https://www.govinfo.gov/link/statute/69/366); [Pub. L. 93–377, § 1(b)](https://www.govinfo.gov/link/plaw/93/public/377), Aug. 17, 1974, [88 Stat. 473](https://www.govinfo.gov/link/statute/88/473).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1974—Pub. L. 93–377 designated existing provisions as subsec. (a), substituted “Attorney General” for “Board as administering agent”, and added subsec. (b).

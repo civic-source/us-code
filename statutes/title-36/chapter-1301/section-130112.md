@@ -3,9 +3,9 @@ title: "Section 130112 - Annual report"
 usc_title: 36
 usc_section: "130112"
 chapter: 1301
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 130112"
-generated_at: "2026-11-23T21:26:13.626Z"
+generated_at: "2026-11-29T16:08:09.389Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Not later than March 1 of each year, the corporation shall submit a report to Co
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 130112 | 36:78n. | June 17, 1959 , Pub. L. 86–47, § 15 , 73 Stat. 79 . |
+| 130112 | 36:78n. | June 17, 1959, Pub. L. 86–47, § 15, 73 Stat. 79. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,9 @@ Pub. L. 86–47, § 15
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1373](https://www.govinfo.gov/link/statute/112/1373).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 130112 36:78n. June 17, 1959, Pub. L. 86–47, § 15, 73 Stat. 79.
+Statutory Notes and Related Subsidiaries
+Termination of Reporting Requirements For termination, effective May 15, 2000, of reporting provisions in this section, see section 3003 of Pub. L. 104–66, set out as a note under section 1113 of Title 31, Money and Finance, and page 201 of House Document No. 103–7.

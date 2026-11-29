@@ -3,19 +3,22 @@ title: "Section 2265 - Access to broadband internet access service for certain m
 usc_title: 10
 usc_section: "2265"
 chapter: 134
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2265"
-generated_at: "2026-11-23T21:25:32.589Z"
+generated_at: "2026-11-29T16:07:31.025Z"
 status: "active"
 ---
 
 # § 2265. Access to broadband internet access service for certain members of the armed forces
 
-The Secretary of a military department may provide, to a member of the armed forces who resides in military unaccompanied housing (as defined in section 2871 of this title ) within the United States, broadband internet access service, at no cost to such member.
+The Secretary of a military department may provide, to a member of the armed forces who resides in military unaccompanied housing (as defined in section 2871 of this title) within the United States, broadband internet access service, at no cost to such member.
 
-
-“Not later than 90 days after the date of enactment of this Act [ Dec. 23, 2024 ], the Secretary of Defense shall issue policy and guidance for implementation of section 2265 of title 10 , United States Code, as added by this section, that—
 
 ## Source Credit
 
 *(Added [Pub. L. 118–159, div. A, title VI, § 651(a)](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 1938](https://www.govinfo.gov/link/statute/138/1938).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Guidance Pub. L. 118–159, div. A, title VI, § 651(b), Dec. 23, 2024, 138 Stat. 1938, provided that: “Not later than 90 days after the date of enactment of this Act [Dec. 23, 2024], the Secretary of Defense shall issue policy and guidance for implementation of section 2265 of title 10, United States Code, as added by this section, that— “(1) meets or exceeds any speed benchmark established for broadband internet access service by the Federal Communications Commission under section 706 of the Telecommunications Act of 1996 (47 U.S.C. 1302); “(2) maximizes access to such service in individual rooms and spaces; and “(3) allows reasonable internet access, subject to appropriate restrictions applicable to other internet access provided by the Secretary to members of the Armed Forces.”

@@ -3,18 +3,18 @@ title: "Section 2577a - Arms control verification"
 usc_title: 22
 usc_section: "2577a"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2577a"
-generated_at: "2026-11-23T21:25:58.510Z"
+generated_at: "2026-11-29T16:07:53.565Z"
 status: "active"
 ---
 
 # § 2577a. Arms control verification
 
-- **(a)** The President should establish a working group—
+- **(a)** Establishment of working group The President should establish a working group—
   - **(1)** to examine verification approaches to a strategic arms reduction agreement and other arms control agreements; and
-  - **(2)** to assess the relevance for such agreements of the verification provisions of the Treaty Between the United States and the Union of Soviet Socialist Republics on the Elimination of Their Intermediate-Range and Shorter-Range Missiles (signed at Washington, December 8, 1987 ).
-- **(b)**
+  - **(2)** to assess the relevance for such agreements of the verification provisions of the Treaty Between the United States and the Union of Soviet Socialist Republics on the Elimination of Their Intermediate-Range and Shorter-Range Missiles (signed at Washington, December 8, 1987).
+- **(b)** Information and data base
   - **(1)** The Agency shall allocate sufficient resources to develop and maintain a comprehensive information and data base on verification concepts, research, technologies, and systems. The Agency shall collect, maintain, analyze, and disseminate information pertaining to arms control verification and monitoring, including information regarding—
     - **(A)** all current United States bilateral and multilateral arms treaties; and
     - **(B)** proposed, prospective, and potential bilateral or multilateral arms treaties in the areas of nuclear, conventional, chemical, and space weapons.
@@ -24,3 +24,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 101–216, title I, § 105](https://www.govinfo.gov/link/plaw/101/public/216), Dec. 11, 1989, [103 Stat. 1854](https://www.govinfo.gov/link/statute/103/1854).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Arms Control and Disarmament Amendments Act of 1989, and not as part of the Arms Control and Disarmament Act which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions “Agency”, referred to in subsec. (b), meaning the United States Arms Control and Disarmament Agency, abolished and functions transferred to Secretary of State, see sections 6511 and 6512 of this title.

@@ -3,16 +3,16 @@ title: "Section 13 - Setting priorities for standards adoption"
 usc_title: 42
 usc_section: "13"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 13"
-generated_at: "2026-11-23T21:26:30.943Z"
+generated_at: "2026-11-29T16:08:21.645Z"
 status: "active"
 ---
 
 # § 300jj–13. Setting priorities for standards adoption
 
-- **(a)**
-  - **(1)** Not later than 6 months after the date on which the HIT Advisory Committee first meets, the National Coordinator shall periodically convene the HIT Advisory Committee to—
+- **(a)** Identifying priorities
+  - **(1)** In general Not later than 6 months after the date on which the HIT Advisory Committee first meets, the National Coordinator shall periodically convene the HIT Advisory Committee to—
     - **(A)** identify priority uses of health information technology, focusing on priorities—
       - **(i)** arising from the implementation of the incentive programs for the meaningful use of certified EHR technology, the Merit-based Incentive Payment System, Alternative Payment Models, the Hospital Value-Based Purchasing Program, and any other value-based payment program determined appropriate by the Secretary;
       - **(ii)** related to the quality of patient care;
@@ -26,15 +26,20 @@ status: "active"
       - **(x)** other priorities determined appropriate by the Secretary;
     - **(B)** identify existing standards and implementation specifications that support the use and exchange of electronic health information needed to meet the priorities identified in subparagraph (A); and
     - **(C)** publish a report summarizing the findings of the analysis conducted under subparagraphs (A) and (B) and make appropriate recommendations.
-  - **(2)** In identifying such standards and implementation specifications under paragraph (1)(B), the HIT Advisory Committee shall prioritize standards and implementation specifications developed by consensus-based standards development organizations.
-  - **(3)** In consultation with the consensus-based entity described in section 1395aaa of this title and other appropriate Federal agencies, the analysis of existing standards under paragraph (1)(B) shall include an evaluation of the need for a core set of common data elements and associated value sets to enhance the ability of certified health information technology to capture, use, and exchange structured electronic health information.
-- **(b)**
-  - **(1)** Beginning 5 years after December 13, 2016 , and every 3 years thereafter, the National Coordinator shall convene stakeholders to review the existing set of adopted standards and implementation specifications and make recommendations with respect to whether to—
+  - **(2)** Prioritization In identifying such standards and implementation specifications under paragraph (1)(B), the HIT Advisory Committee shall prioritize standards and implementation specifications developed by consensus-based standards development organizations.
+  - **(3)** Guidelines for review of existing standards and specifications In consultation with the consensus-based entity described in section 1395aaa of this title and other appropriate Federal agencies, the analysis of existing standards under paragraph (1)(B) shall include an evaluation of the need for a core set of common data elements and associated value sets to enhance the ability of certified health information technology to capture, use, and exchange structured electronic health information.
+- **(b)** Review of adopted standards
+  - **(1)** In general Beginning 5 years after December 13, 2016, and every 3 years thereafter, the National Coordinator shall convene stakeholders to review the existing set of adopted standards and implementation specifications and make recommendations with respect to whether to—
     - **(A)** maintain the use of such standards and implementation specifications; or
     - **(B)** phase out such standards and implementation specifications.
-  - **(2)** The HIT Advisory Committee, in collaboration with the National Institute for Standards and Technology, shall annually and through the use of public input, review and publish priorities for the use of health information technology, standards, and implementation specifications to support those priorities.
-- **(c)** Nothing in this section shall be construed to prevent the use or adoption of novel standards that improve upon the existing health information technology infrastructure and facilitate the secure exchange of health information.
+  - **(2)** Priorities The HIT Advisory Committee, in collaboration with the National Institute for Standards and Technology, shall annually and through the use of public input, review and publish priorities for the use of health information technology, standards, and implementation specifications to support those priorities.
+- **(c)** Rule of construction Nothing in this section shall be construed to prevent the use or adoption of novel standards that improve upon the existing health information technology infrastructure and facilitate the secure exchange of health information.
 
 ## Source Credit
 
 *(July 1, 1944, ch. 373, title XXX, § 3003, as added [Pub. L. 114–255, div. A, title IV, § 4003(f)](https://www.govinfo.gov/link/plaw/114/public/255), Dec. 13, 2016, [130 Stat. 1175](https://www.govinfo.gov/link/statute/130/1175).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 300jj–13, act July 1, 1944, ch. 373, title XXX, § 3003, as added Pub. L. 111–5, div. A, title XIII, § 13101, Feb. 17, 2009, 123 Stat. 238, related to the establishment, duties, and membership of the HIT Standards Committee, prior to repeal by Pub. L. 114–255, div. A, title IV, § 4003(e)(1), Dec. 13, 2016, 130 Stat. 1168.

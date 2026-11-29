@@ -3,30 +3,30 @@ title: "Section 51319 - Sexual assault response coordinators and sexual assault 
 usc_title: 46
 usc_section: "51319"
 chapter: 513
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 51319"
-generated_at: "2026-11-23T21:26:37.234Z"
+generated_at: "2026-11-29T16:08:27.110Z"
 status: "active"
 ---
 
 # § 51319. Sexual assault response coordinators and sexual assault victim advocates
 
-- **(a)**
-  - **(1)** The United States Merchant Marine Academy shall employ or contract with at least 1 full-time sexual assault response coordinator who shall reside at or near the Academy. The Secretary of Transportation may assign additional full-time or part-time sexual assault response coordinators at the Academy as necessary.
-  - **(2)** Each sexual assault response coordinator shall be selected based on—
+- **(a)** Sexual Assault Response Coordinators.—
+  - **(1)** Requirement for coordinators.— The United States Merchant Marine Academy shall employ or contract with at least 1 full-time sexual assault response coordinator who shall reside at or near the Academy. The Secretary of Transportation may assign additional full-time or part-time sexual assault response coordinators at the Academy as necessary.
+  - **(2)** Selection criteria.— Each sexual assault response coordinator shall be selected based on—
     - **(A)** experience and a demonstrated ability to effectively provide victim services related to sexual harassment, dating violence, domestic violence, sexual assault, and stalking; and
     - **(B)** protection of the individual under applicable law to provide privileged communication.
-  - **(3)** A sexual assault response coordinator shall, to the extent authorized under applicable law, provide confidential services to a cadet at the Academy who reports being a victim of, or witness to, sexual harassment, dating violence, domestic violence, sexual assault, or stalking.
-  - **(4)**
-    - **(A)** Not later than 90 days after the date of the enactment of the National Defense Authorization Act for Fiscal Year 2018, the Maritime Administrator, in consultation with the Director of the Maritime Administration Office of Civil Rights, shall develop a process to verify that each sexual assault response coordinator has completed proper training.
-    - **(B)** The training referred to in subparagraph (A) shall include training in—
+  - **(3)** Confidentiality.— A sexual assault response coordinator shall, to the extent authorized under applicable law, provide confidential services to a cadet at the Academy who reports being a victim of, or witness to, sexual harassment, dating violence, domestic violence, sexual assault, or stalking.
+  - **(4)** Training.—
+    - **(A)** Verification.— Not later than 90 days after the date of the enactment of the National Defense Authorization Act for Fiscal Year 2018, the Maritime Administrator, in consultation with the Director of the Maritime Administration Office of Civil Rights, shall develop a process to verify that each sexual assault response coordinator has completed proper training.
+    - **(B)** Training requirements.— The training referred to in subparagraph (A) shall include training in—
       - **(i)** working with victims of sexual harassment, dating violence, domestic violence, sexual assault, and stalking;
       - **(ii)** the policies, procedures, and resources of the Academy related to responding to sexual harassment, dating violence, domestic violence, sexual assault, and stalking; and
       - **(iii)** national, State, and local victim services and resources available to victims of sexual harassment, dating violence, domestic violence, sexual assault, and stalking.
-    - **(C)** A sexual assault response coordinator shall complete the training referred to in subparagraphs (A) and (B) not later than—
+    - **(C)** Completion of training.— A sexual assault response coordinator shall complete the training referred to in subparagraphs (A) and (B) not later than—
       - **(i)** 270 days after enactment of the National Defense Authorization Act for Fiscal Year 2018; or
       - **(ii)** 180 days after starting in the role of sexual assault response coordinator.
-  - **(5)** A sexual assault response coordinator shall—
+  - **(5)** Duties.— A sexual assault response coordinator shall—
     - **(A)** confidentially receive a report from a victim of sexual harassment, dating violence, domestic violence, sexual assault, or stalking;
     - **(B)** inform the victim of—
       - **(i)** the victim’s rights under applicable law;
@@ -46,93 +46,39 @@ status: "active"
       - **(iii)** notwithstanding clause (i) or clause (ii), there is risk of imminent harm to other individuals;
     - **(G)** assist the victim in contacting and reporting an incident of sexual harassment, dating violence, domestic violence, sexual assault, or stalking to the Academy or law enforcement, if requested to do so by the victim who has been fully and accurately informed about what procedures shall occur if information is shared; and
     - **(H)** submit to the Director of the Maritime Administration Office of Civil Rights an annual report summarizing how the resources supplied to the coordinator were used during the prior year, including the number of victims assisted by the coordinator.
-- **(b)**
-  - **(1)**
-    - **(A)** Each sexual assault response coordinator shall—
+- **(b)** Oversight.—
+  - **(1)** In general.—
+    - **(A)** Reporting.— Each sexual assault response coordinator shall—
       - **(i)** report directly to the Superintendent; and
       - **(ii)** have concurrent reporting responsibility to the Executive Director of the Maritime Administration on matters related to the Maritime Administration and the Department of Transportation and upon belief that the Academy leadership is acting inappropriately regarding sexual assault prevention and response matters.
-    - **(B)** The Maritime Administration Office of Civil Rights shall provide support to the sexual assault response coordinator at the Academy on all sexual harassment, dating violence, domestic violence, sexual assault, or stalking prevention matters.
-  - **(2)** Any request by a victim for an accommodation, as described in subsection (a)(5)(E), made by a sexual assault response coordinator shall not trigger an investigation by the Academy, even if such coordinator deals only with matters relating to sexual harassment, dating violence, domestic violence, sexual assault, or stalking.
-  - **(3)** A sexual assault response coordinator, victim advocate, or companion may not be disciplined, penalized, or otherwise retaliated against by the Academy for representing the interests of the victim, even if such interests are in conflict with the interests of the Academy.
-- **(c)**
-  - **(1)** The Secretary shall designate an attorney (to be known as the “Special Victims Advisor”) for the purpose of providing legal assistance to any cadet of the Academy who is the victim of an alleged sex-related offense regarding administrative and criminal proceedings related to such offense, regardless of whether the report of that offense is restricted or unrestricted.
-  - **(2)** The Secretary shall ensure that the attorney designated as the Special Victims Advisor has knowledge of the Uniform Code of Military Justice, as well as criminal and civil law.
-  - **(3)** Any communications between a victim of an alleged sex-related offense and the Special Victim Advisor, when acting in their capacity as such, shall have the same protection that applicable law provides for confidential attorney-client communications.
-- **(d)**
-  - **(1)** The Secretary, acting through the Superintendent of the Academy, shall designate from among volunteers 1 or more permanent employees of the Academy to serve as advocates for victims of sexual assaults involving cadets of the Academy or other Academy personnel.
-  - **(2)** Each victim advocate designated under this subsection shall—
+    - **(B)** Support.— The Maritime Administration Office of Civil Rights shall provide support to the sexual assault response coordinator at the Academy on all sexual harassment, dating violence, domestic violence, sexual assault, or stalking prevention matters.
+  - **(2)** Prohibition on investigation by the academy.— Any request by a victim for an accommodation, as described in subsection (a)(5)(E), made by a sexual assault response coordinator shall not trigger an investigation by the Academy, even if such coordinator deals only with matters relating to sexual harassment, dating violence, domestic violence, sexual assault, or stalking.
+  - **(3)** Prohibition on retaliation.— A sexual assault response coordinator, victim advocate, or companion may not be disciplined, penalized, or otherwise retaliated against by the Academy for representing the interests of the victim, even if such interests are in conflict with the interests of the Academy.
+- **(c)** Special Victims Advisor.—
+  - **(1)** In general.— The Secretary shall designate an attorney (to be known as the “Special Victims Advisor”) for the purpose of providing legal assistance to any cadet of the Academy who is the victim of an alleged sex-related offense regarding administrative and criminal proceedings related to such offense, regardless of whether the report of that offense is restricted or unrestricted.
+  - **(2)** Special victims advisory.— The Secretary shall ensure that the attorney designated as the Special Victims Advisor has knowledge of the Uniform Code of Military Justice, as well as criminal and civil law.
+  - **(3)** Privileged communications.— Any communications between a victim of an alleged sex-related offense and the Special Victim Advisor, when acting in their capacity as such, shall have the same protection that applicable law provides for confidential attorney-client communications.
+- **(d)** Volunteer Sexual Assault Victim Advocates.—
+  - **(1)** In general.— The Secretary, acting through the Superintendent of the Academy, shall designate from among volunteers 1 or more permanent employees of the Academy to serve as advocates for victims of sexual assaults involving cadets of the Academy or other Academy personnel.
+  - **(2)** Training; other duties.— Each victim advocate designated under this subsection shall—
     - **(A)** have or receive training in matters relating to sexual assault and the comprehensive policy developed under section 51318; and
     - **(B)** serve as a victim advocate voluntarily, in addition to the individual’s other duties as an employee of the Academy.
-  - **(3)** While performing the duties of a victim advocate under this subsection, a designated employee shall—
+  - **(3)** Primary duties.— While performing the duties of a victim advocate under this subsection, a designated employee shall—
     - **(A)** support victims of sexual assault by informing them of the rights and resources available to them as victims;
     - **(B)** identify additional resources to ensure the safety of victims of sexual assault; and
     - **(C)** connect victims of sexual assault to companions, as described in paragraph (4).
-  - **(4)**
-    - **(A)** At least 1 victim advocate designated under this subsection, or a sexual assault response coordinator designated under subsection (a), while performing the duties of a victim advocate, shall act as a companion to a victim described in paragraph (1) in navigating investigative, medical, mental, and emotional health, and recovery processes relating to sexual assault.
-    - **(B)** If requested by the victim, an alternate victim advocate shall be designated under this subsection to act as a companion to the victim, as described in subparagraph (A).
-  - **(5)** The Secretary may enter into formal relationships with other entities to make available additional victim advocates or to implement paragraphs (3) and (4).
-- **(e)** The Administrator of the Maritime Administration may appoint qualified candidates to positions under subsections (a) and (d) of this section without regard to sections 3309 through 3319 of title 5.
-
-Sexual Assault Response Coordinators.—
-
-Requirement for coordinators
-
-Selection criteria
-
-Confidentiality
-
-Training.—
-
-Verification
-
-Training requirements
-
-Completion of training
-
-Duties
-
-Oversight.—
-
-In general.—
-
-Reporting
-
-Support
-
-Prohibition on investigation by the academy
-
-Prohibition on retaliation
-
-Special Victims Advisor.—
-
-In general
-
-Special victims advisory
-
-Privileged communications
-
-Volunteer Sexual Assault Victim Advocates.—
-
-In general
-
-Training; other duties
-
-Primary duties
-
-Companions.—
-
-In general
-
-Alternate victim advocates
-
-Formal relationships with other entities
-
-Unfilled Vacancies
-
-Sexual Assault Response Coordinators
-
-Hotline
+  - **(4)** Companions.—
+    - **(A)** In general.— At least 1 victim advocate designated under this subsection, or a sexual assault response coordinator designated under subsection (a), while performing the duties of a victim advocate, shall act as a companion to a victim described in paragraph (1) in navigating investigative, medical, mental, and emotional health, and recovery processes relating to sexual assault.
+    - **(B)** Alternate victim advocates.— If requested by the victim, an alternate victim advocate shall be designated under this subsection to act as a companion to the victim, as described in subparagraph (A).
+  - **(5)** Formal relationships with other entities.— The Secretary may enter into formal relationships with other entities to make available additional victim advocates or to implement paragraphs (3) and (4).
+- **(e)** Unfilled Vacancies.— The Administrator of the Maritime Administration may appoint qualified candidates to positions under subsections (a) and (d) of this section without regard to sections 3309 through 3319 of title 5.
 
 ## Source Credit
 
 *(Added [Pub. L. 114–328, div. C, title XXXV, § 3511(a)](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2785](https://www.govinfo.gov/link/statute/130/2785); amended [Pub. L. 115–91, div. C, title XXXV, § 3515(a)](https://www.govinfo.gov/link/plaw/115/public/91), (b) (formerly § 3515(c)), Dec. 12, 2017, [131 Stat. 1924](https://www.govinfo.gov/link/statute/131/1924), 1927, § 3515(b) renumbered § 3515(c), [Pub. L. 117–263, div. C, title XXXV, § 3513(c)(2)](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 22, 2022, [136 Stat. 3068](https://www.govinfo.gov/link/statute/136/3068); [Pub. L. 117–263, div. C, title XXXV, § 3531(e)](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 3088](https://www.govinfo.gov/link/statute/136/3088).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of the enactment of the National Defense Authorization Act for Fiscal Year 2018 and enactment of the National Defense Authorization Act for Fiscal Year 2018, referred to in subsec. (a)(4)(A), (C)(i), are the date of enactment of Pub. L. 115–91, which was approved Dec. 12, 2017.
+Amendments 2022—Subsecs. (c), (d). Pub. L. 117–263, § 3531(e)(1), (2), added subsec. (c) and redesignated former subsec. (c) as (d). Subsec. (e). Pub. L. 117–263, § 3531(e)(3), added subsec. (e). 2017—Subsecs. (a) to (c). Pub. L. 115–91, § 3515(a), added subsecs. (a) and (b), redesignated former subsec. (b) as (c), and struck out former subsec. (a) which read as follows: “Sexual Assault Response Coordinators.—The United States Merchant Marine Academy shall employ or contract with at least 1 full-time sexual assault response coordinator who shall reside at or near the Academy. The Secretary of Transportation may assign additional full-time or part-time sexual assault response coordinators at the Academy as necessary.” Subsec. (c)(5), (6). Pub. L. 115–91, § 3515(b), formerly § 3515(c), as renumbered by Pub. L. 117–263, § 3513(c)(2), redesignated par. (6) as (5), substituted “paragraphs (3) and (4)” for “paragraphs (3), (4), and (5)”, and struck out former par. (5) which read as follows: “Hotline.—The Secretary shall establish a 24-hour hotline through which the victim of a sexual assault described in paragraph (1) can receive victim support services.”

@@ -3,9 +3,9 @@ title: "Section 2313 - Transfer of functions"
 usc_title: 42
 usc_section: "2313"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2313"
-generated_at: "2026-11-23T21:26:32.413Z"
+generated_at: "2026-11-29T16:08:22.925Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The President is authorized to delegate the duties and responsibilities placed o
 ## Source Credit
 
 *(Aug. 4, 1955, ch. 543, ch. 10, § 101, [69 Stat. 482](https://www.govinfo.gov/link/statute/69/482).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Atomic Energy Commission abolished and functions transferred by sections 5814 and 5841 of this title. See also Transfer of Functions notes set out under those sections.
+Executive Documents
+Executive Order No. 10657 Ex. Ord. No. 10657, eff. Feb. 14, 1956, 21 F.R. 1063, as amended by Ex. Ord. No. 10734, eff. Oct. 17, 1957, 22 F.R. 8275; Ex. Ord. No. 11105, eff. Apr. 18, 1963, 28 F.R. 3909, which related to the transfer of certain functions of the Atomic Energy Commission under this chapter to the Housing and Home Finance Administrator, was revoked by Ex. Ord. No. 12553, Feb. 25, 1986, 51 F.R. 7237.
+Executive Order No. 11105 Ex. Ord. No. 11105, eff. Apr. 18, 1963, 28 F.R. 3909, which provided for the transfer of certain functions of the Atomic Energy Commission under this chapter to the Housing and Home Finance Administrator, was revoked by Ex. Ord. No. 12553, Feb. 25, 1986, 51 F.R. 7237.

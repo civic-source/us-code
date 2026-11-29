@@ -3,9 +3,9 @@ title: "Section 177 - American Registry of Pathology"
 usc_title: 10
 usc_section: "177"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 177"
-generated_at: "2026-11-23T21:25:32.232Z"
+generated_at: "2026-11-29T16:07:30.250Z"
 status: "active"
 ---
 
@@ -31,3 +31,9 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 94–361, title VIII, § 811(b)](https://www.govinfo.gov/link/plaw/94/public/361), July 14, 1976, [90 Stat. 934](https://www.govinfo.gov/link/statute/90/934); amended [Pub. L. 98–525, title XIV, § 1405(5)](https://www.govinfo.gov/link/plaw/98/public/525), Oct. 19, 1984, [98 Stat. 2622](https://www.govinfo.gov/link/statute/98/2622); [Pub. L. 112–239, div. A, title V, § 585](https://www.govinfo.gov/link/plaw/112/public/239), Jan. 2, 2013, [126 Stat. 1768](https://www.govinfo.gov/link/statute/126/1768).)*
+
+## Notes
+
+Editorial Notes
+References in Text The District of Columbia Nonprofit Corporation Act, referred to in subsec. (a)(1), (4), is Pub. L. 87–569, Aug. 6, 1962, 76 Stat. 265, which is not classified to the Code.
+Amendments 2013—Subsec. (a)(2). Pub. L. 112–239, § 585(1)(A), substituted “the professional societies and organizations that support the activities of the American Registry of Pathology” for “those professional societies and organizations which sponsor individual registries of pathology at the Armed Forces Institute of Pathology” and struck out at end “Each such sponsor shall appoint one member to the Board for a term of four years.” Subsec. (a)(3). Pub. L. 112–239, § 585(1)(B), struck out “with the concurrence of the Director of the Armed Forces Institute of Pathology” after “shall be appointed by the Board”. Subsec. (b). Pub. L. 112–239, § 585(2), redesignated pars. (2) to (5) as (1) to (4), respectively, and struck out former par. (1) which read as follows: “enter into contracts with the Armed Forces Institute of Pathology for the provision of such services and personnel as may be necessary to carry out their cooperative enterprises;”. Subsec. (d). Pub. L. 112–239, § 585(3), substituted “annually to its Board and supporting organizations referred to in subsection (a)(2)” for “to the Director and the Board of Governors of the Armed Forces Institute of Pathology and to the sponsors referred to in subsection (a)(2) annually, and at such other times as it deems desirable,”. 1984—Subsec. (a)(1). Pub. L. 98–525 substituted “sec. 29–501” for “sec. 29–1001”.

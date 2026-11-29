@@ -3,16 +3,16 @@ title: "Section 6623 - Interagency public access committee"
 usc_title: 42
 usc_section: "6623"
 chapter: 79
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6623"
-generated_at: "2026-11-23T21:26:32.968Z"
+generated_at: "2026-11-29T16:08:23.384Z"
 status: "active"
 ---
 
 # § 6623. Interagency public access committee
 
-- **(a)** The Director shall establish a working group under the National Science and Technology Council with the responsibility to coordinate Federal science agency research and policies related to the dissemination and long-term stewardship of the results of unclassified research, including digital data and peer-reviewed scholarly publications, supported wholly, or in part, by funding from the Federal science agencies.
-- **(b)** The working group shall—
+- **(a)** Establishment The Director shall establish a working group under the National Science and Technology Council with the responsibility to coordinate Federal science agency research and policies related to the dissemination and long-term stewardship of the results of unclassified research, including digital data and peer-reviewed scholarly publications, supported wholly, or in part, by funding from the Federal science agencies.
+- **(b)** Responsibilities The working group shall—
   - **(1)** identify the specific objectives and public interests that need to be addressed by any policies coordinated under (a);
   - **(2)** take into account inherent variability among Federal science agencies and scientific disciplines in the nature of research, types of data, and dissemination models;
   - **(3)** coordinate the development or designation of standards for research data, the structure of full text and metadata, navigation tools, and other applications to maximize interoperability across Federal science agencies, across science and engineering disciplines, and between research data and scholarly publications, taking into account existing consensus standards, including international standards;
@@ -23,16 +23,24 @@ status: "active"
   - **(8)** take into consideration the distinction between scholarly publications and digital data;
   - **(9)** take into consideration the role that scientific publishers play in the peer review process in ensuring the integrity of the record of scientific research, including the investments and added value that they make; and
   - **(10)** examine Federal agency practices and procedures for providing research reports to the agencies charged with locating and preserving unclassified research.
-- **(c)** Nothing in this section shall be construed to undermine any right under the provisions of title 17 or 35.
-- **(d)** Nothing defined in section (b) shall be construed to affect existing law with respect to Federal science agencies’ policies related to public access.
-- **(e)** Not later than 1 year after January 4, 2011 , the Director shall transmit a report to Congress describing—
+- **(c)** Patent or copyright law Nothing in this section shall be construed to undermine any right under the provisions of title 17 or 35.
+- **(d)** Application with existing law Nothing defined in section (b) shall be construed to affect existing law with respect to Federal science agencies’ policies related to public access.
+- **(e)** Report to Congress Not later than 1 year after January 4, 2011, the Director shall transmit a report to Congress describing—
   - **(1)** the specific objectives and public interest identified under (b)(1);
   - **(2)** any priorities established under subsection (b)(7);
   - **(3)** the impact the policies described under (a) have had on the science and engineering enterprise and the stakeholders, including the financial impact on research budgets;
   - **(4)** the status of any Federal science agency policies related to public access to the results of federally funded research; and
   - **(5)** how any policies developed or being developed by Federal science agencies, as described in subsection (a), incorporate input from the non-Federal stakeholders described in subsection (b)(6).
-- **(f)** For the purposes of this section, the term “Federal science agency” means any Federal agency with an annual extramural research expenditure of over $100,000,000.
+- **(f)** Federal science agency defined For the purposes of this section, the term “Federal science agency” means any Federal agency with an annual extramural research expenditure of over $100,000,000.
 
 ## Source Credit
 
 *([Pub. L. 111–358, title I, § 103](https://www.govinfo.gov/link/plaw/111/public/358), Jan. 4, 2011, [124 Stat. 3986](https://www.govinfo.gov/link/statute/124/3986).)*
+
+## Notes
+
+1 So in original. Probably should be “non-federally”.
+Editorial Notes
+Codification Section was enacted as part of the America COMPETES Reauthorization Act of 2010, also known as the America Creating Opportunities to Meaningfully Promote Excellence in Technology, Education, and Science Reauthorization Act of 2010, and not as part of the National Science and Technology Policy, Organization, and Priorities Act of 1976 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Definition For definition of “Director” as used in this section, see section 2 of Pub. L. 111–358, set out as a note under section 6621 of this title.

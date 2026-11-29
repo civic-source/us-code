@@ -3,17 +3,24 @@ title: "Section 2431 - Exception of products of certain countries or areas"
 usc_title: 19
 usc_section: "2431"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 2431"
-generated_at: "2026-11-23T21:25:42.804Z"
+generated_at: "2026-11-29T16:07:42.542Z"
 status: "active"
 ---
 
 # § 2431. Exception of products of certain countries or areas
 
-Except as otherwise provided in this subchapter, the President shall continue to deny nondiscriminatory treatment to the products of any country, the products of which were not eligible for the rates set forth in rate column numbered 1 of the Tariff Schedules of the United States on January 3, 1975 .
+Except as otherwise provided in this subchapter, the President shall continue to deny nondiscriminatory treatment to the products of any country, the products of which were not eligible for the rates set forth in rate column numbered 1 of the Tariff Schedules of the United States on January 3, 1975.
 
 
 ## Source Credit
 
 *([Pub. L. 93–618, title IV, § 401](https://www.govinfo.gov/link/plaw/93/public/618), Jan. 3, 1975, [88 Stat. 2056](https://www.govinfo.gov/link/statute/88/2056).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Tariff Schedules of the United States, referred to in text, to be treated as a reference to the Harmonized Tariff Schedule pursuant to section 3012 of this title. The Harmonized Tariff Schedule is not set out in the Code. See Publication of Harmonized Tariff Schedule note set out under section 1202 of this title.
+Statutory Notes and Related Subsidiaries
+Report on Effect of Subchapter; Recommendations Pub. L. 95–501, title VI, § 604, Oct. 21, 1978, 92 Stat. 1692, which provided that within six months after Oct. 21, 1978, the Secretary of Agriculture submit to Congress a report detailing the effect on United States agriculture of this subchapter, including a recommendation as to whether the provisions of this subchapter should be repealed or amended, was omitted in the general revision of Pub. L. 95–501 by Pub. L. 101–624, title XV, § 1531, Nov. 28, 1990, 104 Stat. 3668. See chapter 87 (§ 5601 et seq.) of Title 7, Agriculture.

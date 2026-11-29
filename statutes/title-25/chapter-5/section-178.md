@@ -3,9 +3,9 @@ title: "Section 178 - Fees on behalf of Indian parties in contests under public 
 usc_title: 25
 usc_section: "178"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 178"
-generated_at: "2026-11-23T21:25:54.547Z"
+generated_at: "2026-11-29T16:07:50.095Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In contests initiated by or against Indians, to an entry, filing or other claims
 ## Source Credit
 
 *(Mar. 3, 1893, ch. 209, § 1, [27 Stat. 631](https://www.govinfo.gov/link/statute/27/631); 1946 Reorg. Plan No. 3, § 403, eff. July 16, 1946, 11 F.R. 7876, [60 Stat. 1100](https://www.govinfo.gov/link/statute/60/1100).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out in the Appendix to Title 5, Government Organization and Employees. “Secretary of the Interior or such officer as he may designate” substituted in text for “Commissioner of the General Land Office” on authority of section 403(d) and (e) of Reorg. Plan No. 3 of 1946, set out in the Appendix to Title 5, which abolished office of Commissioner of General Land Office and transferred functions of General Land Office to Secretary of the Interior or such officers and agencies of Department of the Interior as he may designate.

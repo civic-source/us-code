@@ -3,11 +3,16 @@ title: "Section 311 - Omitted"
 usc_title: 48
 usc_section: "311"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 311"
-generated_at: "2026-11-23T21:26:37.965Z"
+generated_at: "2026-11-29T16:08:26.153Z"
 status: "omitted"
 ---
 
 # §§ 310, 311. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Sections 310 and 311, relating to Territory of Alaska, were omitted in view of admission of Alaska into the Union. Section 310, act May 26, 1900, ch. 586, 31 Stat. 206, allowed conduct of commercial business over military telegraph and cable lines. Section 311, act May 23, 1941, ch. 130, § 1, 55 Stat. 190, allowed payment of charges for interconnection between radio-telephone facilities of Alaska Communication System and commercial facilities to be made out of receipts of the Alaska Communication System.

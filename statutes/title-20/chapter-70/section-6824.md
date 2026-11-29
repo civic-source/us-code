@@ -3,18 +3,18 @@ title: "Section 6824 - Within-State allocations"
 usc_title: 20
 usc_section: "6824"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 6824"
-generated_at: "2026-11-23T21:25:47.537Z"
+generated_at: "2026-11-29T16:07:44.644Z"
 status: "active"
 ---
 
 # § 6824. Within-State allocations
 
-- **(a)** After making the reservation required under subsection (d)(1), each State educational agency receiving a grant under section 6821(c)(2) of this title shall award subgrants for a fiscal year by allocating in a timely manner to each eligible entity in the State having a plan approved under section 6826 of this title an amount that bears the same relationship to the amount received under the grant and remaining after making such reservation as the population of English learners in schools served by the eligible entity bears to the population of English learners in schools served by all eligible entities in the State.
-- **(b)** A State educational agency shall not award a subgrant from an allocation made under subsection (a) if the amount of such subgrant would be less than $10,000.
-- **(c)** Whenever a State educational agency determines that an amount from an allocation made to an eligible entity under subsection (a) for a fiscal year will not be used by the entity for the purpose for which the allocation was made, the agency shall, in accordance with such rules as it determines to be appropriate, reallocate such amount, consistent with such subsection, to other eligible entities in the State that the agency determines will use the amount to carry out that purpose.
-- **(d)** A State educational agency receiving a grant under this subpart for a fiscal year—
+- **(a)** In general After making the reservation required under subsection (d)(1), each State educational agency receiving a grant under section 6821(c)(2) of this title shall award subgrants for a fiscal year by allocating in a timely manner to each eligible entity in the State having a plan approved under section 6826 of this title an amount that bears the same relationship to the amount received under the grant and remaining after making such reservation as the population of English learners in schools served by the eligible entity bears to the population of English learners in schools served by all eligible entities in the State.
+- **(b)** Limitation A State educational agency shall not award a subgrant from an allocation made under subsection (a) if the amount of such subgrant would be less than $10,000.
+- **(c)** Reallocation Whenever a State educational agency determines that an amount from an allocation made to an eligible entity under subsection (a) for a fiscal year will not be used by the entity for the purpose for which the allocation was made, the agency shall, in accordance with such rules as it determines to be appropriate, reallocate such amount, consistent with such subsection, to other eligible entities in the State that the agency determines will use the amount to carry out that purpose.
+- **(d)** Required reservation A State educational agency receiving a grant under this subpart for a fiscal year—
   - **(1)** shall reserve not more than 15 percent of the agency’s allotment under section 6821(c)(2) of this title to award subgrants to eligible entities in the State that have experienced a significant increase, as compared to the average of the 2 preceding fiscal years, in the percentage or number of immigrant children and youth, who have enrolled, during the fiscal year for which the subgrant is made, in public and nonpublic elementary schools and secondary schools in the geographic areas under the jurisdiction of, or served by, such entities; and
   - **(2)** in awarding subgrants under paragraph (1)—
     - **(A)** shall equally consider eligible entities that satisfy the requirement of such paragraph but have limited or no experience in serving immigrant children and youth; and
@@ -23,3 +23,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 89–10, title III, § 3114](https://www.govinfo.gov/link/plaw/89/public/10), as added [Pub. L. 107–110, title III, § 301](https://www.govinfo.gov/link/plaw/107/public/110), Jan. 8, 2002, [115 Stat. 1696](https://www.govinfo.gov/link/statute/115/1696); amended [Pub. L. 114–95, title III, § 3003(e)](https://www.govinfo.gov/link/plaw/114/public/95), Dec. 10, 2015, [129 Stat. 1958](https://www.govinfo.gov/link/statute/129/1958).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3114 of Pub. L. 89–10 was classified to section 6814 of this title, prior to the general amendment of this subchapter by Pub. L. 107–110.
+Amendments 2015—Subsec. (a). Pub. L. 114–95, § 3003(e)(1), added subsec. (a) and struck out former subsec. (a). Prior to amendment, text read as follows: “After making the reservation required under subsection (d)(1) of this section, each State educational agency receiving a grant under section 6821(c)(3) of this title shall award subgrants for a fiscal year by allocating to each eligible entity in the State having a plan approved under section 6826 of this title an amount that bears the same relationship to the amount received under the grant and remaining after making such reservation as the population of limited English proficient children in schools served by the eligible entity bears to the population of limited English proficient children in schools served by all eligible entities in the State.” Subsec. (d)(1). Pub. L. 114–95, § 3003(e)(2), substituted “section 6821(c)(2)” for “section 6821(c)(3)” and struck out “preceding the fiscal year” before “for which the subgrant is made”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2015 Amendment Amendment by Pub. L. 114–95 effective Dec. 10, 2015, except with respect to certain noncompetitive programs and competitive programs, see section 5 of Pub. L. 114–95, set out as a note under section 6301 of this title.

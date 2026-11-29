@@ -3,9 +3,9 @@ title: "Section 1598 - Notice of intention to prosecute"
 usc_title: 7
 usc_section: "1598"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1598"
-generated_at: "2026-11-23T21:25:28.124Z"
+generated_at: "2026-11-29T16:07:26.211Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Before any violation of this chapter is reported by the Secretary of Agriculture
 ## Source Credit
 
 *(Aug. 9, 1939, ch. 615, title IV, § 408, [53 Stat. 1286](https://www.govinfo.gov/link/statute/53/1286).)*
+
+## Notes
+
+1 So in original. Probably should be “present”.
+Statutory Notes and Related Subsidiaries
+Effective Date See section 1610 of this title.

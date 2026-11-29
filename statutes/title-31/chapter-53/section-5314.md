@@ -3,9 +3,9 @@ title: "Section 5314 - Records and reports on foreign financial agency transacti
 usc_title: 31
 usc_section: "5314"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 5314"
-generated_at: "2026-11-23T21:26:10.619Z"
+generated_at: "2026-11-29T16:08:05.030Z"
 status: "active"
 ---
 
@@ -26,7 +26,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 5314(a) | 31:1121(a). | Oct. 26, 1970 , Pub. L. 91–508 , §§ 241, 242, 84 Stat. 1124 . |
+| 5314(a) | 31:1121(a). | Oct. 26, 1970, Pub. L. 91–508, §§ 241, 242, 84 Stat. 1124. |
 | 5314(b) | 31:1122. |  |
 | 5314(c) | 31:1121(b). |  |
 
@@ -48,3 +48,9 @@ Pub. L. 91–508
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 997](https://www.govinfo.gov/link/statute/96/997).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 5314(a) 31:1121(a). Oct. 26, 1970, Pub. L. 91–508, §§ 241, 242, 84 Stat. 1124. 5314(b) 31:1122. 5314(c) 31:1121(b). In subsection (a), before clause (1), the words “currency or other”, “legitimately”, “by regulation”, and “directly or indirectly” are omitted as surplus. The words “for any person” are substituted for “on behalf of himself or another” to eliminate unnecessary words. The words “and to the extent” are substituted for “and in such detail” for clarity. In clauses (1) and (2), the words “participants” and “participant” are substituted for “parties” for consistency. In clause (2), the words “to the transaction or relationship” are omitted as surplus. In clause (3), the words “if one or more of the parties are not acting solely as principals” are omitted as surplus. In clause (4), the words “including the amounts of money, credit, or other property involved” are omitted as surplus. In subsection (b), the words “or a regulation under this section” are added because of the restatement. The words “or does not apply” and “uniform” in clause (2) are omitted as surplus. In clause (5), the words “carry out” are substituted for “the application of” for consistency. In subsection (c), the words “produce or otherwise . . . the contents of” and “in compliance with a subpena or summons duly authorized and issued or . . . may otherwise be” are omitted as surplus. The words “under a regulation” are added because of the restatement.
+Statutory Notes and Related Subsidiaries
+Compliance With Reporting Requirements Pub. L. 107–56, title III, § 361(b), Oct. 26, 2001, 115 Stat. 332, provided that: “The Secretary of the Treasury shall study methods for improving compliance with the reporting requirements established in section 5314 of title 31, United States Code, and shall submit a report on such study to the Congress by the end of the 6-month period beginning on the date of enactment of this Act [Oct. 26, 2001] and each 1-year period thereafter. The initial report shall include historical data on compliance with such reporting requirements.”

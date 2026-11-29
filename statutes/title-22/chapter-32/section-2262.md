@@ -3,11 +3,16 @@ title: "Section 2262 - Transferred"
 usc_title: 22
 usc_section: "2262"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2262"
-generated_at: "2026-11-23T21:25:58.451Z"
+generated_at: "2026-11-29T16:07:53.443Z"
 status: "transferred"
 ---
 
 # § 2262. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 87–195, pt. I, § 494, formerly § 452, as added Pub. L. 93–333, § 2(2), July 8, 1974, 88 Stat. 290; renumbered Pub. L. 94–161, title I, § 101(4), Dec. 20, 1975, 89 Stat. 850, authorizing appropriations for disaster relief in Pakistan and Nicaragua, was transferred to section 2292c of this title, prior to repeal by Pub. L. 112–74, div. I, title VII, § 7034(l), Dec. 23, 2011, 125 Stat. 1216.

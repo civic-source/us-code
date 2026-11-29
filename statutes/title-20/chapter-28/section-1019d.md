@@ -3,15 +3,15 @@ title: "Section 1019d - Self-certification form for private education loans"
 usc_title: 20
 usc_section: "1019d"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1019d"
-generated_at: "2026-11-23T21:25:47.016Z"
+generated_at: "2026-11-29T16:07:44.244Z"
 status: "active"
 ---
 
 # § 1019d. Self-certification form for private education loans
 
-- **(a)** The Secretary, in consultation with the Board of Governors of the Federal Reserve System, shall develop the self-certification form for private education loans that shall be used to satisfy the requirements of section 1638(e)(3) of title 15 . Such form shall—
+- **(a)** In general The Secretary, in consultation with the Board of Governors of the Federal Reserve System, shall develop the self-certification form for private education loans that shall be used to satisfy the requirements of section 1638(e)(3) of title 15. Such form shall—
   - **(1)** be developed in a standardized format;
   - **(2)** be made available to the applicant by the relevant institution of higher education, in written or electronic form, upon request of the applicant;
   - **(3)** contain only disclosures that—
@@ -24,8 +24,16 @@ status: "active"
     - **(B)** the applicant’s estimated financial assistance, including amounts of financial assistance used to replace the student aid index, as determined by the institution, in accordance with subchapter IV, for students who have completed the Free Application for Federal Student Aid; and
     - **(C)** the difference between the amounts under subparagraphs (A) and (B), as applicable; and
   - **(5)** include a place for the applicant’s signature, in written or electronic form.
-- **(b)** Nothing in this section shall be construed to create a private right of action against an institution of higher education with respect to the form developed under subsection (a).
+- **(b)** Limit on liability Nothing in this section shall be construed to create a private right of action against an institution of higher education with respect to the form developed under subsection (a).
 
 ## Source Credit
 
 *([Pub. L. 89–329, title I, § 155](https://www.govinfo.gov/link/plaw/89/public/329), as added [Pub. L. 110–315, title X, § 1021(b)](https://www.govinfo.gov/link/plaw/110/public/315), Aug. 14, 2008, [122 Stat. 3487](https://www.govinfo.gov/link/statute/122/3487); amended [Pub. L. 111–39, title I, § 101(b)(7)](https://www.govinfo.gov/link/plaw/111/public/39), July 1, 2009, [123 Stat. 1935](https://www.govinfo.gov/link/statute/123/1935); [Pub. L. 116–260, div. FF, title VII, § 704(1)](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 3199](https://www.govinfo.gov/link/statute/134/3199).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2020—Subsec. (a)(4)(B). Pub. L. 116–260 substituted “the student aid index” for “the expected family contribution”. 2009—Subsec. (a)(4). Pub. L. 111–39 added par. (4) and struck out former par. (4) which read as follows: “include a place to provide information on— “(A) the applicant’s cost of attendance at the institution of higher education, as determined by the institution under Part F of subchapter IV; “(B) the applicant’s expected family contribution, as determined under Part F of subchapter IV, as applicable, for students who have completed the free application for Federal student aid; “(C) the applicant’s estimated financial assistance, as determined by the institution, in accordance with subchapter IV, as applicable; “(D) the difference between the amounts under subparagraphs (A) and (C), as applicable; and “(E) the sum of the amounts under subparagraphs (B) and (D), as applicable; and”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2020 Amendment Amendment by Pub. L. 116–260 effective July 1, 2024, except as otherwise expressly provided, and applicable with respect to award year 2024–2025 and each subsequent award year, as determined under this chapter, see section 701(b) of Pub. L. 116–260, set out as a note under section 1001 of this title.
+Effective Date of 2009 Amendment Amendment by Pub. L. 111–39 effective as if enacted on the date of enactment of Pub. L. 110–315 (Aug. 14, 2008), see section 3 of Pub. L. 111–39, set out as a note under section 1001 of this title.

@@ -3,9 +3,9 @@ title: "Section 2454 - Supply catalog: new or obsolete items"
 usc_title: 10
 usc_section: "2454"
 chapter: 145
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2454"
-generated_at: "2026-11-23T21:25:32.612Z"
+generated_at: "2026-11-29T16:07:31.083Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 2454(a) 2454(b) | 5:173e (less last 5 words of 1st proviso). 5:173e (last 5 words of 1st proviso). | July 1, 1952, ch. 539, § 7 , 66 Stat. 320 ; 1953 Reorg. Plan No. 6, § 1(a) (as applicable to Defense Supply Management Agency), eff. June 30, 1953 , 67 Stat. 638 . |
+| 2454(a) 2454(b) | 5:173e (less last 5 words of 1st proviso). 5:173e (last 5 words of 1st proviso). | July 1, 1952, ch. 539, § 7, 66 Stat. 320; 1953 Reorg. Plan No. 6, § 1(a) (as applicable to Defense Supply Management Agency), eff. June 30, 1953, 67 Stat. 638. |
 
 
 Historical and Revision Notes
@@ -36,3 +36,7 @@ June 30, 1953
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 140.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 2454(a) 2454(b) 5:173e (less last 5 words of 1st proviso). 5:173e (last 5 words of 1st proviso). July 1, 1952, ch. 539, § 7, 66 Stat. 320; 1953 Reorg. Plan No. 6, § 1(a) (as applicable to Defense Supply Management Agency), eff. June 30, 1953, 67 Stat. 638. In subsection (a), the words “After any part * * * is distributed” are substituted for the words “Following the publication and promulgation * * * or portions thereof”. The words “and with respect to the kinds of items covered by that part” are inserted for clarity. The word “recurrent” is substituted for the word “repetitive”. The words “the departments, bureaus, and services of” are omitted as surplusage. The second sentence of the revised subsection is substituted for 5:173e (1st proviso, less last 5 words; and 2d proviso). In subsection (b), the words “at any time” are inserted for clarity.

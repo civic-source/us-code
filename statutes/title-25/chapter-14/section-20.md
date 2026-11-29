@@ -3,11 +3,16 @@ title: "Section 20 - Omitted"
 usc_title: 25
 usc_section: "20"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 20"
-generated_at: "2026-11-23T21:25:54.587Z"
+generated_at: "2026-11-29T16:07:50.142Z"
 status: "omitted"
 ---
 
 # § 640d–20. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 93–531, § 21, Dec. 22, 1974, 88 Stat. 1722, which related to the use and right of access to religious shrines on the reservation of the other tribe, was omitted from the Code as being of special and not general application.

@@ -3,16 +3,16 @@ title: "Section 8108 - Warnings to homeowners of foreclosure rescue scams"
 usc_title: 42
 usc_section: "8108"
 chapter: 90
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 8108"
-generated_at: "2026-11-23T21:26:33.183Z"
+generated_at: "2026-11-29T16:08:23.584Z"
 status: "active"
 ---
 
 # § 8108. Warnings to homeowners of foreclosure rescue scams
 
-- **(a)** Notwithstanding any other provision of law, of any amounts made available for any fiscal year pursuant to section 1701x(a)(4)(F) of title 12 (as added by section 1444), 1 1 See References in Text note below. 10 percent shall be used only for assistance to the Neighborhood Reinvestment Corporation for activities, in consultation with servicers of residential mortgage loans, to provide notice to borrowers under such loans who are delinquent with respect to payments due under such loans that makes such borrowers aware of the dangers of fraudulent activities associated with foreclosure.
-- **(b)** The Neighborhood Reinvestment Corporation, in consultation with servicers of residential mortgage loans, shall use the amounts provided pursuant to subsection (a) to carry out activities to inform borrowers under residential mortgage loans—
+- **(a)** Assistance to NRC Notwithstanding any other provision of law, of any amounts made available for any fiscal year pursuant to section 1701x(a)(4)(F) of title 12 (as added by section 1444),1 1 See References in Text note below. 10 percent shall be used only for assistance to the Neighborhood Reinvestment Corporation for activities, in consultation with servicers of residential mortgage loans, to provide notice to borrowers under such loans who are delinquent with respect to payments due under such loans that makes such borrowers aware of the dangers of fraudulent activities associated with foreclosure.
+- **(b)** Notice The Neighborhood Reinvestment Corporation, in consultation with servicers of residential mortgage loans, shall use the amounts provided pursuant to subsection (a) to carry out activities to inform borrowers under residential mortgage loans—
   - **(1)** that the foreclosure process is complex and can be confusing;
   - **(2)** that the borrower may be approached during the foreclosure process by persons regarding saving their home and they should use caution in any such dealings;
   - **(3)** that there are Federal Government and nonprofit agencies that may provide information about the foreclosure process, including the Department of Housing and Urban Development;
@@ -22,3 +22,12 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 111–203, title XIV, § 1452](https://www.govinfo.gov/link/plaw/111/public/203), July 21, 2010, [124 Stat. 2177](https://www.govinfo.gov/link/statute/124/2177).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 1444, referred to in subsec. (a), means section 1444 of Pub. L. 111–203.
+Codification Section was enacted as part of the Expand and Preserve Home Ownership Through Counseling Act and also as part of the Mortgage Reform and Anti-Predatory Lending Act and as part of the Dodd-Frank Wall Street Reform and Consumer Protection Act, and not as part of the Neighborhood Reinvestment Corporation Act which comprises this subchapter.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the date on which final regulations implementing such section take effect, or on the date that is 18 months after the designated transfer date if such regulations have not been issued by that date, see section 1400(c) of Pub. L. 111–203, set out as an Effective Date of 2010 Amendment note under section 1601 of Title 15, Commerce and Trade.

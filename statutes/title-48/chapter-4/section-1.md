@@ -1,13 +1,17 @@
 ---
-title: "Section 1 - Repealed. June 27, 1952, ch. 477 , title IV, § 403(a)(14), 66 Stat. 279"
+title: "Section 1 - Repealed. June 27, 1952, ch. 477, title IV, § 403(a)(14), 66 Stat. 279"
 usc_title: 48
 usc_section: "1"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1"
-generated_at: "2026-11-23T21:26:37.971Z"
+generated_at: "2026-11-29T16:08:26.170Z"
 status: "repealed"
 ---
 
-# § 733a–1. Repealed. June 27, 1952, ch. 477 , title IV, § 403(a)(14), 66 Stat. 279
+# § 733a–1. Repealed. June 27, 1952, ch. 477, title IV, § 403(a)(14), 66 Stat. 279
 
+
+## Notes
+
+Section, act Mar. 2, 1917, ch. 145, § 5b, as added June 25, 1948, ch. 649, 62 Stat. 1015, related to nonapplication of section 804(c) of Title 8, Aliens and Nationality.

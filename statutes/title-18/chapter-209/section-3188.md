@@ -3,9 +3,9 @@ title: "Section 3188 - Time of commitment pending extradition"
 usc_title: 18
 usc_section: "3188"
 chapter: 209
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3188"
-generated_at: "2026-11-23T21:25:44.191Z"
+generated_at: "2026-11-29T16:07:41.327Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Whenever any person who is committed for rendition to a foreign government to re
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 824](https://www.govinfo.gov/link/statute/62/824).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 654 (R.S. § 5273). Changes in phraseology only were made.

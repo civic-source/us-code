@@ -1,13 +1,17 @@
 ---
-title: "Section 2428 - Repealed. Pub. L. 97–113, title VII, § 734(a)(1) , Dec. 29, 1981 , 95 Stat. 1560"
+title: "Section 2428 - Repealed. Pub. L. 97–113, title VII, § 734(a)(1), Dec. 29, 1981, 95 Stat. 1560"
 usc_title: 22
 usc_section: "2428"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2428"
-generated_at: "2026-11-23T21:25:58.493Z"
+generated_at: "2026-11-29T16:07:53.528Z"
 status: "repealed"
 ---
 
-# § 2428. Repealed. Pub. L. 97–113, title VII, § 734(a)(1) , Dec. 29, 1981 , 95 Stat. 1560
+# § 2428. Repealed. Pub. L. 97–113, title VII, § 734(a)(1), Dec. 29, 1981, 95 Stat. 1560
 
+
+## Notes
+
+Section, Pub. L. 87–195, pt. III, § 668, as added Pub. L. 94–329, title IV, § 411, June 30, 1976, 90 Stat. 760, required annual reports respecting the Republic of Korea’s armed forces modernization and self-sufficiency program, the role of the United States in the security of the Republic of Korea, and prospects for a withdrawal of United States forces from the country. See section 2375 of this title.

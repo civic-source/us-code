@@ -3,9 +3,9 @@ title: "Section 30304 - Contributory negligence"
 usc_title: 46
 usc_section: "30304"
 chapter: 303
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 30304"
-generated_at: "2026-11-23T21:26:37.156Z"
+generated_at: "2026-11-29T16:08:27.048Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ In an action under this chapter, contributory negligence of the decedent is not 
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 30304 | 46 App.:766. | Mar. 30, 1920, ch. 111, § 6 , 41 Stat. 537 . |
+| 30304 | 46 App.:766. | Mar. 30, 1920, ch. 111, § 6, 41 Stat. 537. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ Mar. 30, 1920, ch. 111, § 6
 ## Source Credit
 
 *([Pub. L. 109–304, § 6(c)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1511](https://www.govinfo.gov/link/statute/120/1511).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 30304 46 App.:766. Mar. 30, 1920, ch. 111, § 6, 41 Stat. 537.

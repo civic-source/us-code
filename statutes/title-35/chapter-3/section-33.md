@@ -3,9 +3,9 @@ title: "Section 33 - Unauthorized representation as practitioner"
 usc_title: 35
 usc_section: "33"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "35 U.S.C. § 33"
-generated_at: "2026-11-23T21:26:08.600Z"
+generated_at: "2026-11-29T16:08:04.282Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Whoever, not being recognized to practice before the Patent and Trademark Office
 ## Source Credit
 
 *(July 19, 1952, ch. 950, [66 Stat. 796](https://www.govinfo.gov/link/statute/66/796); [Pub. L. 93–596, § 1](https://www.govinfo.gov/link/plaw/93/public/596), Jan. 2, 1975, [88 Stat. 1949](https://www.govinfo.gov/link/statute/88/1949).)*
+
+## Notes
+
+Historical and Revision Notes Based on Title 35, U.S.C., 1946 ed., § 11a (May 9, 1938, ch. 188, 52 Stat. 342). This is a criminal statute. The language has been considerably simplified and the upper limit of the penalty is increased.
+Editorial Notes
+Amendments 1975—Pub. L. 93–596 substituted “Patent and Trademark Office” for “Patent Office”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1975 Amendment Amendment by Pub. L. 93–596 effective Jan. 2, 1975, see section 4 of Pub. L. 93–596, set out as a under section 1111 of Title 15, Commerce and Trade.

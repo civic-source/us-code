@@ -3,9 +3,9 @@ title: "Section 31343 - Recording and discharging notices of claim of maritime l
 usc_title: 46
 usc_section: "31343"
 chapter: 313
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 31343"
-generated_at: "2026-11-23T21:26:37.177Z"
+generated_at: "2026-11-29T16:08:27.065Z"
 status: "active"
 ---
 
@@ -46,3 +46,13 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 100–710, title I, § 102(c)](https://www.govinfo.gov/link/plaw/100/public/710), Nov. 23, 1988, [102 Stat. 4748](https://www.govinfo.gov/link/statute/102/4748); [Pub. L. 107–295, title II, § 205(a)(1)](https://www.govinfo.gov/link/plaw/107/public/295), Nov. 25, 2002, [116 Stat. 2095](https://www.govinfo.gov/link/statute/116/2095); [Pub. L. 111–281, title IX, § 913(a)(1)](https://www.govinfo.gov/link/plaw/111/public/281), Oct. 15, 2010, [124 Stat. 3017](https://www.govinfo.gov/link/statute/124/3017); [Pub. L. 116–283, div. G, title LVXXXIII](https://www.govinfo.gov/link/plaw/116/public/283) [LXXXIII], § 8333, Jan. 1, 2021, [134 Stat. 4705](https://www.govinfo.gov/link/statute/134/4705).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 31343 46:925 Section 31343 provides that any person claiming a lien on a vessel covered by a preferred mortgage may record a notice of lien. This notice must state the nature of the lien, date it was established; the amount; and the name and address of the person claiming a lien, and it must be acknowledged. The Secretary must record a notice of lien if it complies with these requirements. When any part of the indebtedness is discharged, the claimant shall provide the Secretary with a written, acknowledged certificate of discharge of the indebtedness, and the Secretary shall record the certificate. This section makes no substantive change to law. Section 31343(c) provides that, on the full and final discharge of an indebtedness that is the basis for a claim, the person having the claim shall provide the Secretary with an acknowledged certificate of discharge on the request of the Secretary or owner of the vessel. This subsection makes a substantive change to law by not requiring partial discharges to be filed, as well as making the filing of discharge certificates only at the request of the Secretary or owner of the vessel.
+house floor statement Subsection (d) of this section requires a person claiming a lien on a vessel covered by a preferred mortgage under section 31322(d) to record and discharge the lien as provided by the law of the State in which the vessel is titled.
+Editorial Notes
+Amendments 2021—Subsec. (e). Pub. L. 116–283 designated existing provisions as par. (1) and added par. (2). 2010—Subsec. (a). Pub. L. 111–281 struck out “of Transportation” after “Secretary” in introductory provisions. 2002—Pub. L. 107–295, § 205(a)(1)(A), substituted “notices of claim of maritime lien” for “liens on preferred mortgage vessels” in section catchline. Subsec. (a). Pub. L. 107–295, § 205(a)(1)(B), substituted “documented, or for which an application for documentation has been filed, under chapter 121” for “covered by a preferred mortgage filed or recorded under this chapter” in introductory provisions. Subsec. (b). Pub. L. 107–295, § 205(a)(1)(C), amended subsec. (b) generally. Prior to amendment, subsec. (b) read as follows: “The Secretary shall record a notice complying with subsection (a) of this section.” Subsec. (c). Pub. L. 107–295, § 205(a)(1)(D), amended subsec. (c) generally. Prior to amendment, subsec. (c) read as follows: “On full and final discharge of the indebtedness that is the basis for a claim recorded under subsection (b) of this section, on request of the Secretary or owner, the person having the claim shall provide the Secretary with an acknowledged certificate of discharge of the indebtedness. The Secretary shall record the certificate.” Subsecs. (e), (f). Pub. L. 107–295, § 205(a)(1)(E), added subsecs. (e) and (f).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2002 Amendment Amendment by Pub. L. 107–295 effective Jan. 1, 2003, see section 205(e) of Pub. L. 107–295, set out as a note under section 31325 of this title.
+Effective Date Section effective Jan. 1, 1989, with certain exceptions and qualifications, see section 107 of Pub. L. 100–710, set out as a note under section 31301 of this title.

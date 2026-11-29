@@ -3,9 +3,9 @@ title: "Section 5346 - Job grading system"
 usc_title: 5
 usc_section: "5346"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 5346"
-generated_at: "2026-11-23T21:25:23.248Z"
+generated_at: "2026-11-29T16:07:21.343Z"
 status: "active"
 ---
 
@@ -23,6 +23,17 @@ status: "active"
   - **(2)** decide whether the position has been placed in the proper occupation and grade; and
   - **(3)** approve, disapprove, or modify, in accordance with its decision, the action of the employing agency in placing the position in an occupation and grade.
 
+  The Office shall certify to the agency concerned its action under paragraph (3) of this subsection. The agency shall act in accordance with the certificate, and the certificate is binding on all administrative, certifying, payroll, disbursing, and accounting officials.
+
+
 ## Source Credit
 
 *(Added [Pub. L. 90–206, title II, § 223(a)](https://www.govinfo.gov/link/plaw/90/public/206), Dec. 16, 1967, [81 Stat. 641](https://www.govinfo.gov/link/statute/81/641), § 5345; renumbered § 5346 and amended [Pub. L. 92–392, § 1(a)](https://www.govinfo.gov/link/plaw/92/public/392), Aug. 19, 1972, [86 Stat. 570](https://www.govinfo.gov/link/statute/86/570); [Pub. L. 95–454, title IX, § 906(a)(2)](https://www.govinfo.gov/link/plaw/95/public/454), (3), Oct. 13, 1978, [92 Stat. 1224](https://www.govinfo.gov/link/statute/92/1224).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1978—Subsecs. (a) to (c). Pub. L. 95–454 substituted “Office of Personnel Management” and “Office” for “Civil Service Commission” and “Commission”, respectively, wherever appearing. 1972—Subsecs. (a), (b). Pub. L. 92–392 added subsecs. (a) and (b). Subsec. (c). Pub. L. 92–392 designated existing provisions as subsec. (c) and substituted in introductory text “Commission”, “a prevailing rate of employee” and “in placing his position in an occupation and grade” for “Civil Service Commission”, “an employee subject to section 5341(a) of this title” and “in classifying his position”, respectively, in par. (2) “placed in the proper occupation and grade” for “properly classified”, in par. (3) “in placing the position in an occupation and grade” for “in classifying the position” and in last sentence “subsection” for “section”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1978 Amendment Amendment by Pub. L. 95–454 effective 90 days after Oct. 13, 1978, see section 907 of Pub. L. 95–454, set out as a note under section 1101 of this title.
+Effective Date of 1972 Amendment Amendment by Pub. L. 92–392 effective on first day of first applicable pay period beginning on or after 90th day after Aug. 19, 1972, see section 15(a) of Pub. L. 92–392, set out as an Effective Date note under section 5341 of this title.

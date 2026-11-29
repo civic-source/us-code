@@ -3,16 +3,16 @@ title: "Section 1709 - Comprehensive policy on reporting and tracking sexual ass
 usc_title: 38
 usc_section: "1709"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 1709"
-generated_at: "2026-11-23T21:26:16.624Z"
+generated_at: "2026-11-29T16:08:10.758Z"
 status: "active"
 ---
 
 # § 1709. Comprehensive policy on reporting and tracking sexual assault incidents and other safety incidents
 
-- **(a)**
-  - **(1)** Not later than September 30, 2012 , the Secretary shall develop and implement a centralized and comprehensive policy on the reporting and tracking of sexual assault incidents and other safety incidents that occur at each medical facility of the Department, including—
+- **(a)** Policy Required.—
+  - **(1)** Not later than September 30, 2012, the Secretary shall develop and implement a centralized and comprehensive policy on the reporting and tracking of sexual assault incidents and other safety incidents that occur at each medical facility of the Department, including—
     - **(A)** suspected, alleged, attempted, or confirmed cases of sexual assault, regardless of whether such assaults lead to prosecution or conviction;
     - **(B)** criminal and purposefully unsafe acts;
     - **(C)** alcohol or substance abuse related acts (including by employees of the Department); and
@@ -20,7 +20,7 @@ status: "active"
   - **(2)** In developing and implementing a policy under paragraph (1), the Secretary shall consider the effects of such policy on—
     - **(A)** the use by veterans of mental health care and substance abuse treatments; and
     - **(B)** the ability of the Department to refer veterans to such care or treatment.
-- **(b)** The policy required by subsection (a) shall cover each of the following:
+- **(b)** Scope.— The policy required by subsection (a) shall cover each of the following:
   - **(1)** For purposes of reporting and tracking sexual assault incidents and other safety incidents, definitions of the terms—
     - **(A)** “safety incident”;
     - **(B)** “sexual assault”; and
@@ -44,21 +44,13 @@ status: "active"
     - **(B)** a centralized reporting, tracking, and monitoring system for such incidents.
   - **(8)** Consistent procedures and systems for law enforcement officials of the Department with respect to investigating, tracking, and closing reported sexual assault incidents and other safety incidents.
   - **(9)** Clear and consistent guidance for the clinical management of the treatment of sexual assaults that are reported more than 72 hours after the assault.
-- **(c)** The Secretary shall review and revise the policy required by subsection (a) on a periodic basis as the Secretary considers appropriate and in accordance with best practices.
-- **(d)**
+- **(c)** Updates to Policy.— The Secretary shall review and revise the policy required by subsection (a) on a periodic basis as the Secretary considers appropriate and in accordance with best practices.
+- **(d)** Annual Report.—
   - **(1)** Not later than 60 days after the date on which the Secretary develops the policy required by subsection (a) and not later than October 1 of each year thereafter, the Secretary shall submit to the Committee on Veterans’ Affairs of the Senate and the Committee on Veterans’ Affairs of the House of Representatives a report on the implementation of the policy.
   - **(2)** The report required by paragraph (1) shall include—
     - **(A)** the number and type of sexual assault incidents and other safety incidents reported by each medical facility of the Department;
     - **(B)** a detailed description of the implementation of the policy required by subsection (a), including any revisions made to such policy from the previous year; and
     - **(C)** the effectiveness of such policy on improving the safety and security of the medical facilities of the Department, including the performance measures used to evaluate such effectiveness.
-
-Policy Required
-
-Scope
-
-Updates to Policy
-
-Annual Report
 
 ## Source Credit
 

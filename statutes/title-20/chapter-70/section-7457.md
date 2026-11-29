@@ -3,28 +3,28 @@ title: "Section 7457 - Native American language resource centers"
 usc_title: 20
 usc_section: "7457"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 7457"
-generated_at: "2026-11-23T21:25:47.587Z"
+generated_at: "2026-11-29T16:07:44.679Z"
 status: "active"
 ---
 
 # § 7457. Native American language resource centers
 
-- **(a)** The purpose of this Act is to further align the resources provided by the Department of Education with the policies set forth in the Native American Languages Act ( 25 U.S.C. 2901 et seq.) through establishment of a program within the Department of Education to support 1 or more Native American language resource centers.
-- **(b)** The Secretary of Education is authorized to make a grant to, or enter into a contract with, an eligible entity for the purpose of—
+- **(a)** Purpose The purpose of this Act is to further align the resources provided by the Department of Education with the policies set forth in the Native American Languages Act (25 U.S.C. 2901 et seq.) through establishment of a program within the Department of Education to support 1 or more Native American language resource centers.
+- **(b)** In general The Secretary of Education is authorized to make a grant to, or enter into a contract with, an eligible entity for the purpose of—
   - **(1)** establishing, strengthening, and operating a Native American language resource center; and
   - **(2)** staffing the center with individuals with relevant expertise and experience, including staff who speak American Indian and Alaska Native languages and the Native Hawaiian language and have worked in language education in the American Indian and Alaska Native languages and the Native Hawaiian language in a preschool, elementary school, secondary school, adult education, or higher education program.
-- **(c)** The Native American language resource center established under subsection (b) shall carry out activities to—
+- **(c)** Authorized activities The Native American language resource center established under subsection (b) shall carry out activities to—
   - **(1)** improve the capacity to teach and learn Native American languages;
   - **(2)** further Native American language use and acquisition;
   - **(3)** preserve, protect, and promote the rights and freedom of Native Americans to use, practice, and develop Native American languages in furtherance of—
-    - **(A)** the policies set forth in the Native American Languages Act ( 25 U.S.C. 2901 et seq.); and
+    - **(A)** the policies set forth in the Native American Languages Act (25 U.S.C. 2901 et seq.); and
     - **(B)** the United States trust responsibility to Native American communities;
   - **(4)** address the effects of past discrimination and ongoing inequities experienced by Native American language speakers;
   - **(5)** support the revitalization and reclamation of Native American languages; and
   - **(6)** support the use of Native American languages as a medium of instruction for a wide variety of age levels, academic content areas, and types of schools, including Native American language medium education.
-- **(d)** The Native American language resource center established under subsection (b) may also carry out activities—
+- **(d)** Additional authorized activities The Native American language resource center established under subsection (b) may also carry out activities—
   - **(1)** to encourage and support the use of Native American languages within educational systems in the same manner as other world languages, including by encouraging State educational agencies, local educational agencies, and institutions of higher education to offer Native American language courses the same full academic credit as courses in other world languages;
   - **(2)** to support the development, adoption, and use of educational outcome metrics aligned with the Native American language of instruction, including assessments, qualifications, and processes based on promising practices in Native American language medium education;
   - **(3)** to provide assistance to Native American language programs seeking Federal resources;
@@ -43,16 +43,22 @@ status: "active"
     - **(B)** gathering and sharing technical assistance, promising practices, and experiences;
   - **(9)** for the operation of intensive programs, including summer institutes, to train Native American language speakers, to provide professional development, and to improve Native American language instruction through preservice and in-service language training for teachers; and
   - **(10)** that otherwise support the Native American language resource center established under subsection (b) to carry out the activities required in subsection (c).
-- **(e)** In this section:
-  - **(1)** The terms “elementary school”, “local educational agency”, “secondary school”, and “State educational agency” have the meanings given the terms in section 7801 of this title .
-  - **(2)** The term “eligible entity” means—
+- **(e)** Definitions In this section:
+  - **(1)** ESEA definitions The terms “elementary school”, “local educational agency”, “secondary school”, and “State educational agency” have the meanings given the terms in section 7801 of this title.
+  - **(2)** Eligible entity The term “eligible entity” means—
     - **(A)** an institution of higher education;
     - **(B)** an entity within an institution of higher education with dedicated expertise in Native American language and culture education; or
     - **(C)** a consortium that includes 1 or more institutions of higher education or 1 or more entities described in subparagraph (B).
-  - **(3)** The term “institution of higher education” has the meaning given the term in section 1001 of this title .
-  - **(4)** The terms “Native American” and “Native American language” have the meanings given those terms in section 103 of the Native American Languages Act ( 25 U.S.C. 2902 ).
-- **(f)** There are authorized to be appropriated to carry out this section, $3,000,000 for each fiscal year.
+  - **(3)** Institution of higher education The term “institution of higher education” has the meaning given the term in section 1001 of this title.
+  - **(4)** Native American; Native American language The terms “Native American” and “Native American language” have the meanings given those terms in section 103 of the Native American Languages Act (25 U.S.C. 2902).
+- **(f)** Authorization of appropriations There are authorized to be appropriated to carry out this section, $3,000,000 for each fiscal year.
 
 ## Source Credit
 
 *([Pub. L. 117–335, § 2](https://www.govinfo.gov/link/plaw/117/public/335), Jan. 5, 2023, [136 Stat. 6143](https://www.govinfo.gov/link/statute/136/6143).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in subsec. (a), is Pub. L. 117–335, Jan. 5, 2023, 136 Stat. 6143, known as the Native American Language Resource Center Act of 2022, which enacted this section and provisions set out as a note under section 6301 of this title. The Native American Languages Act, referred to in subsecs. (a) and (c)(3)(A), is title I of Pub. L. 101–477, Oct. 30, 1990, 104 Stat. 1153, which is classified generally to chapter 31 (§ 2901 et seq.) of Title 25, Indians. For complete classification of this Act to the Code, see Short Title note set out under section 2901 of Title 25 and Tables.
+Codification Section was enacted as part of the Native American Language Resource Center Act of 2022, and not as part of the Elementary and Secondary Education Act of 1965 which comprises this chapter.

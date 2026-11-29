@@ -3,9 +3,9 @@ title: "Section 7081 - Dental Corps: Chief, functions"
 usc_title: 10
 usc_section: "7081"
 chapter: 707
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 7081"
-generated_at: "2026-11-23T21:25:32.840Z"
+generated_at: "2026-11-29T16:07:31.526Z"
 status: "active"
 ---
 
@@ -22,3 +22,13 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 95–485, title VIII, § 805(b)(1)](https://www.govinfo.gov/link/plaw/95/public/485), Oct. 20, 1978, [92 Stat. 1621](https://www.govinfo.gov/link/statute/92/1621), § 3081; amended [Pub. L. 99–433, title V, § 502(f)(3)](https://www.govinfo.gov/link/plaw/99/public/433), Oct. 1, 1986, [100 Stat. 1042](https://www.govinfo.gov/link/statute/100/1042); renumbered § 7081, [Pub. L. 115–232, div. A, title VIII, § 808(a)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1838](https://www.govinfo.gov/link/statute/132/1838); [Pub. L. 116–92, div. A, title VII, § 714](https://www.govinfo.gov/link/plaw/116/public/92), Dec. 20, 2019, [133 Stat. 1446](https://www.govinfo.gov/link/statute/133/1446).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 3039 of this title, referred to in subsec. (a), was repealed by Pub. L. 114–328, div. A, title V, § 502(n)(1), Dec. 23, 2016, 130 Stat. 2103.
+Prior Provisions A prior section 7081 was renumbered section 8581 of this title.
+Amendments 2019—Subsec. (d). Pub. L. 116–92 substituted “commissioned officer of the Army Medical Department” for “Dental Corps Officer”. 2018—Pub. L. 115–232 renumbered section 3081 of this title as this section. 1986—Subsec. (a). Pub. L. 99–433 substituted “section 3039” for “section 3040”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

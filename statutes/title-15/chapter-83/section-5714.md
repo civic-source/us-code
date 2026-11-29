@@ -3,9 +3,9 @@ title: "Section 5714 - Definitions"
 usc_title: 15
 usc_section: "5714"
 chapter: 83
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 5714"
-generated_at: "2026-11-23T21:25:40.015Z"
+generated_at: "2026-11-29T16:07:38.481Z"
 status: "active"
 ---
 
@@ -13,11 +13,16 @@ status: "active"
 
 For purposes of this subchapter:
 
-  - **(1)** The term “pay-per-call services” has the meaning provided in section 228(i) of title 47 , except that the Commission by rule may, notwithstanding subparagraphs (B) and (C) of section 228(i)(1) of title 47 , extend such definition to other similar services providing audio information or audio entertainment if the Commission determines that such services are susceptible to the unfair and deceptive practices that are prohibited by the rules prescribed pursuant to section 5711(a) of this title .
-  - **(2)** The term “attorney general” means the chief legal officer of a State.
-  - **(3)** The term “State” means any State of the United States, the District of Columbia, Puerto Rico, the Northern Mariana Islands, and any territory or possession of the United States.
-  - **(4)** The term “Commission” means the Federal Trade Commission.
+- **(1)** The term “pay-per-call services” has the meaning provided in section 228(i) of title 47, except that the Commission by rule may, notwithstanding subparagraphs (B) and (C) of section 228(i)(1) of title 47, extend such definition to other similar services providing audio information or audio entertainment if the Commission determines that such services are susceptible to the unfair and deceptive practices that are prohibited by the rules prescribed pursuant to section 5711(a) of this title.
+- **(2)** The term “attorney general” means the chief legal officer of a State.
+- **(3)** The term “State” means any State of the United States, the District of Columbia, Puerto Rico, the Northern Mariana Islands, and any territory or possession of the United States.
+- **(4)** The term “Commission” means the Federal Trade Commission.
 
 ## Source Credit
 
 *([Pub. L. 102–556, title II, § 204](https://www.govinfo.gov/link/plaw/102/public/556), Oct. 28, 1992, [106 Stat. 4191](https://www.govinfo.gov/link/statute/106/4191); [Pub. L. 104–104, title VII, § 701(b)(1)](https://www.govinfo.gov/link/plaw/104/public/104), Feb. 8, 1996, [110 Stat. 147](https://www.govinfo.gov/link/statute/110/147).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1996—Par. (1). Pub. L. 104–104 amended par. (1) generally. Prior to amendment, par. (1) read as follows: “The term ‘pay-per-call services’ has the meaning provided in section 228 of title 47.”

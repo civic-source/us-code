@@ -3,9 +3,9 @@ title: "Section 322 - Desert lands defined; question how determined"
 usc_title: 43
 usc_section: "322"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 322"
-generated_at: "2026-11-23T21:26:19.754Z"
+generated_at: "2026-11-29T16:08:13.656Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ All lands exclusive of timber lands and mineral lands which will not, without ir
 ## Source Credit
 
 *(Mar. 3, 1877, ch. 107, §§ 2, 3, [19 Stat. 377](https://www.govinfo.gov/link/statute/19/377); 1946 Reorg. Plan No. 3, § 403, eff. July 16, 1946, 11 F.R. 7876, [60 Stat. 1100](https://www.govinfo.gov/link/statute/60/1100).)*
+
+## Notes
+
+Editorial Notes
+Codification The first paragraph of this section is from section 2 of act Mar. 3, 1877. The second paragraph of this section is from the last clause of section 3 of act Mar. 3, 1877. The first clause of section 3 is incorporated in section 323 of this title.
+Statutory Notes and Related Subsidiaries
+Section as Unaffected by Submerged Lands Act Provisions of this section as not amended, modified or repealed by the Submerged Lands Act, see section 1303 of this title.
+Executive Documents
+Transfer of Functions “Secretary of the Interior or such officer as he may designate” substituted for “Commissioner of the General Land Office” on authority of section 403 of Reorg. Plan No. 3 of 1946, which abolished General Land Office and Commissioner thereof and transferred functions of General Land Office to a new agency in Department of the Interior to be known as Bureau of Land Management. See section 403 of Reorg. Plan No. 3 of 1946, set out as a note under section 1 of this title.

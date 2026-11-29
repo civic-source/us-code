@@ -3,9 +3,9 @@ title: "Section 1745 - Nursing home care, adult day health care, and medications
 usc_title: 38
 usc_section: "1745"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 1745"
-generated_at: "2026-11-23T21:26:16.665Z"
+generated_at: "2026-11-29T16:08:10.813Z"
 status: "active"
 ---
 
@@ -22,7 +22,7 @@ status: "active"
   - **(4)**
     - **(A)** An agreement under this section may be authorized by the Secretary or any Department official authorized by the Secretary, and any such action is not an award for purposes of such laws that would otherwise require the use of competitive procedures for the furnishing of hospital care, medical services, and extended care services.
     - **(B)**
-      - **(i)** Except as provided in the agreement itself, in clause (ii), and unless otherwise provided in this section or regulations prescribed pursuant to this section, a State home that enters into an agreement under this section is not subject to, in the carrying out of the agreement, any provision of law to which providers of services and suppliers under the Medicare program under title XVIII of the Social Security Act ( 42 U.S.C. 1395 et seq.) are not subject.
+      - **(i)** Except as provided in the agreement itself, in clause (ii), and unless otherwise provided in this section or regulations prescribed pursuant to this section, a State home that enters into an agreement under this section is not subject to, in the carrying out of the agreement, any provision of law to which providers of services and suppliers under the Medicare program under title XVIII of the Social Security Act (42 U.S.C. 1395 et seq.) are not subject.
       - **(ii)** A State home that enters into an agreement under this section is subject to—
         - **(I)** all provisions of law regarding integrity, ethics, or fraud, or that subject a person to civil or criminal penalties;
         - **(II)** all provisions of law that protect against employment discrimination or that otherwise ensure equal employment opportunities; and
@@ -50,3 +50,14 @@ status: "active"
 ## Source Credit
 
 *(Added and amended [Pub. L. 109–461, title II, § 211(a)(1)](https://www.govinfo.gov/link/plaw/109/public/461), (2), (b)(1), Dec. 22, 2006, [120 Stat. 3418](https://www.govinfo.gov/link/statute/120/3418), 3419; [Pub. L. 112–154, title I, § 105(a)](https://www.govinfo.gov/link/plaw/112/public/154), Aug. 6, 2012, [126 Stat. 1170](https://www.govinfo.gov/link/statute/126/1170); [Pub. L. 115–159, § 2(a)](https://www.govinfo.gov/link/plaw/115/public/159), Mar. 27, 2018, [132 Stat. 1244](https://www.govinfo.gov/link/statute/132/1244); [Pub. L. 115–182, title I, § 103(a)](https://www.govinfo.gov/link/plaw/115/public/182), June 6, 2018, [132 Stat. 1408](https://www.govinfo.gov/link/statute/132/1408); [Pub. L. 115–251, title II, § 211(a)(9)](https://www.govinfo.gov/link/plaw/115/public/251), Sept. 29, 2018, [132 Stat. 3175](https://www.govinfo.gov/link/statute/132/3175); [Pub. L. 117–328, div. U, title I, § 162(b)](https://www.govinfo.gov/link/plaw/117/public/328), Dec. 29, 2022, [136 Stat. 5430](https://www.govinfo.gov/link/statute/136/5430).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Social Security Act, referred to in subsec. (a)(4)(B)(i), is act Aug. 14, 1935, ch. 531, 49 Stat. 620. Title XVIII of the Act is classified generally to subchapter XVIII (§ 1395 et seq.) of chapter 7 of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see section 1305 of Title 42 and Tables.
+Amendments 2022—Subsec. (b)(3). Pub. L. 117–328 added par. (3). 2018—Pub. L. 115–159, § 2(a)(2), inserted “, adult day health care,” after “home care” in section catchline. Subsec. (a)(1). Pub. L. 115–182, § 103(a)(1), substituted “(or an agreement)” for “(or agreement under section 1720(c)(1) of this title)” in introductory provisions. Subsec. (a)(4). Pub. L. 115–182, § 103(a)(2), added par. (4). Subsec. (a)(4)(B)(ii)(III). Pub. L. 115–251 substituted “this subchapter” for “subchapter V of chapter 17 of this title”. Subsec. (d). Pub. L. 115–159, § 2(a)(1), added subsec. (d). 2012—Subsec. (a)(1). Pub. L. 112–154, § 105(a)(1), substituted in introductory provisions “The Secretary shall enter into a contract (or agreement under section 1720(c)(1) of this title) with each State home for payment by the Secretary for nursing home care provided in the home” for “The Secretary shall pay each State home for nursing home care at the rate determined under paragraph (2)”. Subsec. (a)(2). Pub. L. 112–154, § 105(a)(2), added par. (2) and struck out former par. (2) which read as follows: “The rate determined under this paragraph with respect to a State home is the lesser of— “(A) the applicable or prevailing rate payable in the geographic area in which the State home is located, as determined by the Secretary, for nursing home care furnished in a non-Department nursing home (as that term is defined in section 1720(e)(2) of this title); or “(B) a rate not to exceed the daily cost of care, as determined by the Secretary, following a report to the Secretary by the director of the State home.” 2006—Subsec. (b). Pub. L. 109–461, § 211(a)(2), added subsec. (b). Subsec. (c). Pub. L. 109–461, § 211(b)(1), added subsec. (c).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Pub. L. 115–182, title I, § 103(b), June 6, 2018, 132 Stat. 1409, provided that: “The amendment made by subsection (a) [amending this section] shall apply to care provided on or after the effective date of regulations issued by the Secretary of Veterans Affairs to carry out this section.” Final rule implementing section 103 of Pub. L. 115–182 effective Jan. 13, 2020, see 84 F.R. 67868.
+Effective Date of 2012 Amendment Amendment by Pub. L. 112–154 applicable to care provided on or after the date that is 180 days after Aug. 6, 2012, with certain exceptions, see section 105(c) of Pub. L. 112–154, set out as a note under 1720 of this title.
+Effective Date Section and amendment by section 211(a)(2) of Pub. L. 109–461 effective 90 days after Dec. 22, 2006, see section 211(a)(5) of Pub. L. 109–461, set out as an Effective Date of 2006 Amendment note under section 1710 of this title.
+Initial Rate Pub. L. 115–159, § 2(b), Mar. 27, 2018, 132 Stat. 1245, provided that: “Before the Secretary of Veterans Affairs establishes a payment rate under subsection (d)(2)(A) of section 1745 of such title [meaning title 38, United States Code], as added by subsection (a), the Secretary shall pay to a State home that has entered into an agreement with the Secretary for medical supervision model adult day health care (as defined in subsection (d)(4) of such section) an amount equal to 65 percent of the rate the Secretary would pay under subsection (a)(2) of such section to the State home for nursing home care provided to the veteran.”

@@ -3,21 +3,21 @@ title: "Section 10204 - Subseabed disposal"
 usc_title: 42
 usc_section: "10204"
 chapter: 108
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 10204"
-generated_at: "2026-11-23T21:26:33.351Z"
+generated_at: "2026-11-29T16:08:23.723Z"
 status: "active"
 ---
 
 # § 10204. Subseabed disposal
 
-- **(a)**
-- **(b)**
+- **(a)** Repealed. Pub. L. 104–66, title I, § 1051(d), Dec. 21, 1995, 109 Stat. 716
+- **(b)** Office of Subseabed Disposal Research
   - **(1)** There is hereby established an Office of Subseabed Disposal Research within the Office of Science of the Department of Energy. The Office shall be headed by the Director, who shall be a member of the Senior Executive Service appointed by the Director of the Office of Science, and compensated at a rate determined by applicable law.
-  - **(2)** The Director of the Office of Subseabed Disposal Research shall be responsible for carrying out research, development, and demonstration activities on all aspects of subseabed disposal of high-level radioactive waste and spent nuclear fuel, subject to the general supervision of the Secretary. The Director of the Office shall be directly responsible to the Director of the Office of Science, and the first such Director shall be appointed within 30 days of December 22, 1987 .
+  - **(2)** The Director of the Office of Subseabed Disposal Research shall be responsible for carrying out research, development, and demonstration activities on all aspects of subseabed disposal of high-level radioactive waste and spent nuclear fuel, subject to the general supervision of the Secretary. The Director of the Office shall be directly responsible to the Director of the Office of Science, and the first such Director shall be appointed within 30 days of December 22, 1987.
   - **(3)** In carrying out his responsibilities under this chapter, the Secretary may make grants to, or enter into contracts with, the Subseabed Consortium described in subsection (d) of this section, and other persons.
   - **(4)**
-    - **(A)** Within 60 days of December 22, 1987 , the Secretary shall establish a university-based Subseabed Consortium involving leading oceanographic universities and institutions, national laboratories, and other organizations to investigate the technical and institutional feasibility of subseabed disposal.
+    - **(A)** Within 60 days of December 22, 1987, the Secretary shall establish a university-based Subseabed Consortium involving leading oceanographic universities and institutions, national laboratories, and other organizations to investigate the technical and institutional feasibility of subseabed disposal.
     - **(B)** The Subseabed Consortium shall develop a research plan and budget to achieve the following objectives by 1995:
       - **(i)** demonstrate the capacity to identify and characterize potential subseabed disposal sites;
       - **(ii)** develop conceptual designs for a subseabed disposal system, including estimated costs and institutional requirements; and
@@ -26,4 +26,10 @@ status: "active"
 
 ## Source Credit
 
-*([Pub. L. 97–425, title II, § 224](https://www.govinfo.gov/link/plaw/97/public/425), as added [Pub. L. 100–202, § 101(d) [title III]](https://www.govinfo.gov/link/plaw/100/public/202), Dec. 22, 1987, [101 Stat. 1329–104](https://www.govinfo.gov/link/statute/101/1329), 1329–121; [Pub. L. 100–203, title V, § 5063](https://www.govinfo.gov/link/plaw/100/public/203), Dec. 22, 1987, [101 Stat. 1330–253](https://www.govinfo.gov/link/statute/101/1330); amended [Pub. L. 104–66, title I, § 1051(d)](https://www.govinfo.gov/link/plaw/104/public/66), Dec. 21, 1995, [109 Stat. 716](https://www.govinfo.gov/link/statute/109/716); [Pub. L. 105–245, title III, § 309(b)(2)(E)](https://www.govinfo.gov/link/plaw/105/public/245), Oct. 7, 1998, [112 Stat. 1853](https://www.govinfo.gov/link/statute/112/1853).)*
+*([Pub. L. 97–425, title II, § 224](https://www.govinfo.gov/link/plaw/97/public/425), as added [Pub. L. 100–202, § 101(d) \[title III\]](https://www.govinfo.gov/link/plaw/100/public/202), Dec. 22, 1987, [101 Stat. 1329–104](https://www.govinfo.gov/link/statute/101/1329), 1329–121; [Pub. L. 100–203, title V, § 5063](https://www.govinfo.gov/link/plaw/100/public/203), Dec. 22, 1987, [101 Stat. 1330–253](https://www.govinfo.gov/link/statute/101/1330); amended [Pub. L. 104–66, title I, § 1051(d)](https://www.govinfo.gov/link/plaw/104/public/66), Dec. 21, 1995, [109 Stat. 716](https://www.govinfo.gov/link/statute/109/716); [Pub. L. 105–245, title III, § 309(b)(2)(E)](https://www.govinfo.gov/link/plaw/105/public/245), Oct. 7, 1998, [112 Stat. 1853](https://www.govinfo.gov/link/statute/112/1853).)*
+
+## Notes
+
+Editorial Notes
+Codification Pub. L. 100–202 and Pub. L. 100–203 added identical sections.
+Amendments 1998—Subsec. (b)(1). Pub. L. 105–245 which directed the substitution of “Science” for “Energy Research”, was executed by making the substitution in two places to reflect the probable intent of Congress. Subsec. (b)(2). Pub. L. 105–245 substituted “Office of Science” for “Office of Energy Research”. 1995—Subsec. (a). Pub. L. 104–66 struck out subsec. (a) which required Secretary of Energy to report to Congress on subseabed disposal of spent nuclear fuel and high-level radioactive waste. Subsec. (b)(5). Pub. L. 104–66 struck out par. (5) which read as follows: “The Director of the Office of Subseabed Disposal Research shall annually prepare and submit a report to the Congress on the activities and expenditures of the Office.”

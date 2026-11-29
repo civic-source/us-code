@@ -3,16 +3,16 @@ title: "Section 3602 - Asbestos Hazards School Safety Task Force"
 usc_title: 20
 usc_section: "3602"
 chapter: 49
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 3602"
-generated_at: "2026-11-23T21:25:47.418Z"
+generated_at: "2026-11-29T16:07:44.557Z"
 status: "active"
 ---
 
 # § 3602. Asbestos Hazards School Safety Task Force
 
-- **(a)**
-  - **(1)** There is established a task force to be known as the Asbestos Hazards School Safety Task Force (hereinafter in this chapter referred to as “Task Force”). The Task Force shall be composed of ten members, who shall be appointed by the Secretary within 30 days after June 14, 1980 , as follows:
+- **(a)** Establishment; composition; membership; chairman; appointment; vacancies
+  - **(1)** There is established a task force to be known as the Asbestos Hazards School Safety Task Force (hereinafter in this chapter referred to as “Task Force”). The Task Force shall be composed of ten members, who shall be appointed by the Secretary within 30 days after June 14, 1980, as follows:
     - **(A)** One representative of the Department of Education, recommended by the Secretary of Education.
     - **(B)** One representative of the Department of Health and Human Services.
     - **(C)** One representative of the National Cancer Institute.
@@ -20,18 +20,21 @@ status: "active"
     - **(E)** One representative of the National Institute of Environmental Health Sciences.
     - **(F)** One representative of the Occupational Safety and Health Administration, recommended by the Secretary of Labor.
     - **(G)** Four representatives from among organizations concerned with education and health.
+
+    Members of the Task Force shall be individuals who have knowledge of the medical problems associated with exposure to asbestos, or individuals who are familiar with procedures for the following activities: the containment or removal of asbestos from buildings; the replacement of asbestos materials removed from school buildings with other appropriate building materials; and the restoration of such buildings to conditions comparable to those existing before such containment or removal was carried out.
+
   - **(2)** The Secretary shall designate a chairman of the Task Force from among its members.
   - **(3)** Members shall be appointed for the life of the Task Force. Any vacancy in the Task Force shall be filled in the same manner in which the original appointment was made.
-- **(b)**
+- **(b)** Meetings; quorum; hearings
   - **(1)** The Task Force shall meet, no later than 30 days after the appointment of its members, at the call of the chairman of the Task Force.
   - **(2)** Five members of the Task Force shall constitute a quorum for purposes of conducting the business of the Task Force, but a lesser number may hold hearings.
-- **(c)**
+- **(c)** Compensation; travel expenses
   - **(1)** Members of the Task Force who are not full-time officers or employees of the Federal Government shall receive compensation at a rate determined by the Secretary, but not to exceed the daily equivalent of the maximum annual rate of pay in effect for grade GS–16 of the General Schedule, for each day (including traveltime) during which they are engaged in the performance of the duties of the Task Force.
-  - **(2)** While away from their homes or regular places of business in the performance of the duties of the Task Force, all members of the Task Force shall be allowed travel expenses, including per diem in lieu of subsistence, in the same manner as persons employed intermittently in the Government service are allowed expenses under section 5703 of title 5 .
-- **(d)**
+  - **(2)** While away from their homes or regular places of business in the performance of the duties of the Task Force, all members of the Task Force shall be allowed travel expenses, including per diem in lieu of subsistence, in the same manner as persons employed intermittently in the Government service are allowed expenses under section 5703 of title 5.
+- **(d)** Availability of Department of Education personnel; use of mails
   - **(1)** Upon request of the Task Force, the Secretary shall make available to the Task Force personnel of the Department of Education to assist the Task Force in carrying out its duties.
   - **(2)** The Task Force may use the United States mails in the same manner and upon the same conditions as other departments and agencies of the United States.
-- **(e)** The duties of the Task Force shall include—
+- **(e)** Duties The duties of the Task Force shall include—
   - **(1)** the compilation of medical, scientific, and technical information explaining—
     - **(A)** the health and safety hazards associated with asbestos materials; and
     - **(B)** the means of identifying, sampling, and testing materials suspected of emitting asbestos fibers;
@@ -41,8 +44,16 @@ status: "active"
   - **(5)** providing the Secretary with assistance in formulating standards and procedures under section 3606 of this title by—
     - **(A)** submitting to the Secretary relevant information concerning the results of the review made under paragraph (4) of this subsection; and
     - **(B)** recommending such modifications to the guidelines referred to in such paragraph as the Task Force considers appropriate.
-- **(f)** The Task Force shall cease to exist at the end of the 180-day period beginning on the date that the authority of the Secretary to make loans under section 3605 of this title has expired.
+
+  In carrying out its duties under this subsection, the Task Force shall avoid, to the maximum extent practicable, duplicating similar activities undertaken by the Environmental Protection Agency.
+
+- **(f)** Termination The Task Force shall cease to exist at the end of the 180-day period beginning on the date that the authority of the Secretary to make loans under section 3605 of this title has expired.
 
 ## Source Credit
 
 *([Pub. L. 96–270, § 3](https://www.govinfo.gov/link/plaw/96/public/270), June 14, 1980, [94 Stat. 488](https://www.govinfo.gov/link/statute/94/488).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+References in Other Laws to GS–16, 17, or 18 Pay Rates References in laws to the rates of pay for GS–16, 17, or 18, or to maximum rates of pay under the General Schedule, to be considered references to rates payable under specified sections of Title 5, Government Organization and Employees, see section 529 [title I, § 101(c)(1)] of Pub. L. 101–509, set out in a note under section 5376 of Title 5.

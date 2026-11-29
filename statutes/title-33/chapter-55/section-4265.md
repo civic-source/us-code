@@ -3,18 +3,18 @@ title: "Section 4265 - Consideration of marine debris in negotiating internation
 usc_title: 33
 usc_section: "4265"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 4265"
-generated_at: "2026-11-23T21:26:11.497Z"
+generated_at: "2026-11-29T16:08:06.836Z"
 status: "active"
 ---
 
 # § 4265. Consideration of marine debris in negotiating international agreements
 
-In negotiating any relevant international agreement with any country or countries after December 18, 2020 , the President shall, as appropriate—
+In negotiating any relevant international agreement with any country or countries after December 18, 2020, the President shall, as appropriate—
 
-  - **(1)** consider the impact of land-based sources of plastic waste and other solid waste from that country on the marine and aquatic environment; and
-  - **(2)** ensure that the agreement strengthens efforts to eliminate land-based sources of plastic waste and other solid waste from that country that impact the marine and aquatic environment.
+- **(1)** consider the impact of land-based sources of plastic waste and other solid waste from that country on the marine and aquatic environment; and
+- **(2)** ensure that the agreement strengthens efforts to eliminate land-based sources of plastic waste and other solid waste from that country that impact the marine and aquatic environment.
 
 ## Source Credit
 

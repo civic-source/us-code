@@ -3,39 +3,29 @@ title: "Section 20131 - Public access to information"
 usc_title: 51
 usc_section: "20131"
 chapter: 201
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "51 U.S.C. § 20131"
-generated_at: "2026-11-23T21:26:42.526Z"
+generated_at: "2026-11-29T16:08:33.318Z"
 status: "active"
 ---
 
 # § 20131. Public access to information
 
-- **(a)** Information obtained or developed by the Administrator in the performance of the Administrator’s functions under this chapter shall be made available for public inspection, except information—
+- **(a)** Public Inspection.— Information obtained or developed by the Administrator in the performance of the Administrator’s functions under this chapter shall be made available for public inspection, except information—
   - **(1)** authorized or required by Federal statute to be withheld;
   - **(2)** classified to protect the national security; or
   - **(3)** described in subsection (b).
-- **(b)**
-  - **(1)** The Administrator, for a period of up to 5 years after the development of information described in paragraph (2), may provide appropriate protections against the dissemination of such information, including exemption from subchapter II of chapter 5 of title 5.
-  - **(2)** Information referred to in paragraph (1) is information that results from activities conducted under an agreement entered into under subsections (e) and (f) of section 20113 of this title , and that would be a trade secret or commercial or financial information that is privileged or confidential under the meaning of section 552(b)(4) of title 5 if the information had been obtained from a non-Federal party participating in such an agreement.
-- **(c)** Nothing in this chapter authorizes the withholding of information by the Administrator from the duly authorized committees of Congress.
+- **(b)** Special Handling of Trade Secret or Confidential Information.—
+  - **(1)** In general.— The Administrator, for a period of up to 5 years after the development of information described in paragraph (2), may provide appropriate protections against the dissemination of such information, including exemption from subchapter II of chapter 5 of title 5.
+  - **(2)** Information described.— Information referred to in paragraph (1) is information that results from activities conducted under an agreement entered into under subsections (e) and (f) of section 20113 of this title, and that would be a trade secret or commercial or financial information that is privileged or confidential under the meaning of section 552(b)(4) of title 5 if the information had been obtained from a non-Federal party participating in such an agreement.
+- **(c)** Committees of Congress.— Nothing in this chapter authorizes the withholding of information by the Administrator from the duly authorized committees of Congress.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 20131(a) | 42 U.S.C. 2454(a) (words before proviso). | Pub. L. 85–568, title III, § 303 , July 29, 1958 , 72 Stat. 433 ; Pub. L. 102–588, title V, § 509 , Nov. 4, 1992 , 106 Stat. 5129 . |
-| 20131(b) | 42 U.S.C. 2454(b) . |  |
+| 20131(a) | 42 U.S.C. 2454(a) (words before proviso). | Pub. L. 85–568, title III, § 303, July 29, 1958, 72 Stat. 433; Pub. L. 102–588, title V, § 509, Nov. 4, 1992, 106 Stat. 5129. |
+| 20131(b) | 42 U.S.C. 2454(b). |  |
 | 20131(c) | 42 U.S.C. 2454(a) (proviso). |  |
 
-
-Public Inspection
-
-Special Handling of Trade Secret or Confidential Information.—
-
-In general
-
-Information described
-
-Committees of Congress
 
 Historical and Revision Notes
 
@@ -66,3 +56,7 @@ Nov. 4, 1992
 ## Source Credit
 
 *([Pub. L. 111–314, § 3](https://www.govinfo.gov/link/plaw/111/public/314), Dec. 18, 2010, [124 Stat. 3338](https://www.govinfo.gov/link/statute/124/3338).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 20131(a) 42 U.S.C. 2454(a) (words before proviso). Pub. L. 85–568, title III, § 303, July 29, 1958, 72 Stat. 433; Pub. L. 102–588, title V, § 509, Nov. 4, 1992, 106 Stat. 5129. 20131(b) 42 U.S.C. 2454(b). 20131(c) 42 U.S.C. 2454(a) (proviso).

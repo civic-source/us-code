@@ -3,9 +3,9 @@ title: "Section 1113 - Annual reports: exclusion of irrelevant matter"
 usc_title: 44
 usc_section: "1113"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 1113"
-generated_at: "2026-11-23T21:26:18.386Z"
+generated_at: "2026-11-29T16:08:14.111Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Executive officers, before transmitting their annual reports, shall carefully ex
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1263](https://www.govinfo.gov/link/statute/82/1263).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 219 (part) (Jan. 12, 1895, ch. 23, § 94, 28 Stat. 623). This section incorporates only the second clause of former section 219. The balance will be found in section 1102 of the revision.

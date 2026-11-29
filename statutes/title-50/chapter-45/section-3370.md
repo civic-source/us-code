@@ -3,20 +3,20 @@ title: "Section 3370 - Supply Chain and Counterintelligence Risk Management Task
 usc_title: 50
 usc_section: "3370"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3370"
-generated_at: "2026-11-23T21:26:39.047Z"
+generated_at: "2026-11-29T16:08:28.996Z"
 status: "active"
 ---
 
 # § 3370. Supply Chain and Counterintelligence Risk Management Task Force
 
-- **(a)** In this section, the term “appropriate congressional committees” means the following:
+- **(a)** Appropriate congressional committees defined In this section, the term “appropriate congressional committees” means the following:
   - **(1)** The congressional intelligence committees.
   - **(2)** The Committee on Armed Services and the Committee on Homeland Security and Governmental Affairs of the Senate.
   - **(3)** The Committee on Armed Services, the Committee on Homeland Security, and the Committee on Oversight and Reform of the House of Representatives.
-- **(b)** The Director of National Intelligence shall establish a Supply Chain and Counterintelligence Risk Management Task Force to standardize information sharing between the intelligence community and the acquisition community of the United States Government with respect to the supply chain and counterintelligence risks.
-- **(c)** The Supply Chain and Counterintelligence Risk Management Task Force established under subsection (b) shall be composed of—
+- **(b)** Requirement to establish The Director of National Intelligence shall establish a Supply Chain and Counterintelligence Risk Management Task Force to standardize information sharing between the intelligence community and the acquisition community of the United States Government with respect to the supply chain and counterintelligence risks.
+- **(c)** Members The Supply Chain and Counterintelligence Risk Management Task Force established under subsection (b) shall be composed of—
   - **(1)** a representative of the Defense Security Service of the Department of Defense;
   - **(2)** a representative of the General Services Administration;
   - **(3)** a representative of the Office of Federal Procurement Policy of the Office of Management and Budget;
@@ -24,9 +24,15 @@ status: "active"
   - **(5)** a representative of the Federal Bureau of Investigation;
   - **(6)** the Director of the National Counterintelligence and Security Center; and
   - **(7)** any other members the Director of National Intelligence determines appropriate.
-- **(d)** Each member of the Supply Chain and Counterintelligence Risk Management Task Force established under subsection (b) shall have a security clearance at the top secret level and be able to access sensitive compartmented information.
-- **(e)** The Supply Chain and Counterintelligence Risk Management Task Force established under subsection (b) shall submit to the appropriate congressional committees an annual report that describes the activities of the Task Force during the previous year, including identification of the supply chain, cybersecurity, and counterintelligence risks shared with the acquisition community of the United States Government by the intelligence community.
+- **(d)** Security clearances Each member of the Supply Chain and Counterintelligence Risk Management Task Force established under subsection (b) shall have a security clearance at the top secret level and be able to access sensitive compartmented information.
+- **(e)** Annual report The Supply Chain and Counterintelligence Risk Management Task Force established under subsection (b) shall submit to the appropriate congressional committees an annual report that describes the activities of the Task Force during the previous year, including identification of the supply chain, cybersecurity, and counterintelligence risks shared with the acquisition community of the United States Government by the intelligence community.
 
 ## Source Credit
 
 *([Pub. L. 116–92, div. E, title LXIII, § 6306](https://www.govinfo.gov/link/plaw/116/public/92), Dec. 20, 2019, [133 Stat. 2188](https://www.govinfo.gov/link/statute/133/2188).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Oversight and Reform of House of Representatives changed to Committee on Oversight and Accountability of House of Representatives by House Resolution No. 5, One Hundred Eighteenth Congress, Jan. 9, 2023.
+Definitions For definitions of “congressional intelligence committees” and “intelligence community” as used in this section, see section 5003 of div. E of Pub. L. 116–92, set out as a note under section 3003 of this title.

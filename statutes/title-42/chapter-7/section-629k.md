@@ -3,23 +3,29 @@ title: "Section 629k - Reduction of administrative burden"
 usc_title: 42
 usc_section: "629k"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 629k"
-generated_at: "2026-11-23T21:26:31.112Z"
+generated_at: "2026-11-29T16:08:21.812Z"
 status: "active"
 ---
 
 # § 629k. Reduction of administrative burden
 
-- **(a)** The Secretary shall reduce the burden of administering this part imposed on the recipients of funds under this part, by—
+- **(a)** In general The Secretary shall reduce the burden of administering this part imposed on the recipients of funds under this part, by—
   - **(1)** reviewing and revising administrative data collection instruments and forms to eliminate duplication and streamline reporting requirements for the recipients while collecting all data required under this part;
   - **(2)** in coordination with activities required under the Paperwork Reduction Act, conducting an analysis of the total number of hours reported by the recipients to comply with paperwork requirements and exploring, in consultation with the recipients, how to reduce the number of hours required for the compliance by at least 15 percent;
   - **(3)** collecting input from the recipients with respect to fiscal and oversight requirements and making changes to ensure consistency with standards and guidelines for other Federal formula grant programs based on the input; and
   - **(4)** respecting the sovereignty of Indian tribes when complying with this subsection.
-- **(b)** Subsection (a) of this section shall not apply to any reporting or data collection otherwise required by law that would affect the ability of the Secretary to monitor and ensure compliance with State plans approved under this part or ensure that funds are expended consistent with this part.
-
-“Within 2 years after the date of the enactment of this Act [ Jan. 4, 2025 ], the Secretary of Health and Human Services shall—
+- **(b)** Limitation on applicability Subsection (a) of this section shall not apply to any reporting or data collection otherwise required by law that would affect the ability of the Secretary to monitor and ensure compliance with State plans approved under this part or ensure that funds are expended consistent with this part.
 
 ## Source Credit
 
 *(Aug. 14, 1935, ch. 531, title IV, § 441, as added [Pub. L. 118–258, title I, § 106(f)(1)](https://www.govinfo.gov/link/plaw/118/public/258), Jan. 4, 2025, [138 Stat. 2952](https://www.govinfo.gov/link/statute/138/2952).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Paperwork Reduction Act, referred to in subsec. (a)(2), probably means chapter 35 (§ 3501 et seq.) of Title 44, Public Printing and Documents. See Short Title note set out under section 3501 of Title 44.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 2025, and applicable to payments under this part for calendar quarters beginning on or after such date, with delay permitted if either State legislation or tribal action is required to meet additional requirements, see section 117 of Pub. L. 118–258, set out as an Effective Date of 2025 Amendment note under section 622 of this title.
+Implementation Pub. L. 118–258, title I, § 106(f)(2), Jan. 4, 2025, 138 Stat. 2953, provided that: “Within 2 years after the date of the enactment of this Act [Jan. 4, 2025], the Secretary of Health and Human Services shall— “(A) comply with section 441 of the Social Security Act [42 U.S.C. 629k], as added by the amendment made by paragraph (1); and “(B) notify each recipient of funds under part B of title IV of the Social Security Act [42 U.S.C. 620 et seq.] of any change made by the Secretary pursuant to such section affecting the recipient.”

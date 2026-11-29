@@ -3,9 +3,9 @@ title: "Section 3004 - Head of an agency"
 usc_title: 10
 usc_section: "3004"
 chapter: 201
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 3004"
-generated_at: "2026-11-23T21:25:32.711Z"
+generated_at: "2026-11-29T16:07:31.283Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ In this part, the term “head of an agency” means the Secretary of Defense, t
 ## Source Credit
 
 *(Added and amended [Pub. L. 116–283, div. A, title XVIII, § 1806(a)(1)](https://www.govinfo.gov/link/plaw/116/public/283), (6), Jan. 1, 2021, [134 Stat. 4152](https://www.govinfo.gov/link/statute/134/4152), 4153.)*
+
+## Notes
+
+Editorial Notes
+Codification The text of par. (1) of section 2302 of this title, which was transferred to this section and amended by Pub. L. 116–283, § 1806(a)(6), was based on act Aug. 10, 1956, ch. 1041, 70A Stat. 127; Pub. L. 85–568, title III, § 301(b), July 29, 1958, 72 Stat. 432; 96–513, title V, § 511(74), Dec. 12, 1980, 94 Stat. 2926; Pub. L. 98–369, div. B, title VII, § 2722(a), July 18, 1984, 98 Stat. 1186; Pub. L. 100–26, § 7(k)(2), Apr. 21, 1987, 101 Stat. 284; Pub. L. 107–296, title XVII, § 1704(b)(1), Nov. 25, 2002, 116 Stat. 2314.
+Amendments 2021—Pub. L. 116–283, § 1806(a)(6), transferred par. (1) of section 2302 of this title to this section, realigned margin, struck out par. (1) designation at beginning, and substituted “In this part, the term” for “The term”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section and amendment by Pub. L. 116–283 effective Jan. 1, 2022, with additional provisions for delayed implementation and applicability of existing law, see section 1801(d) of Pub. L. 116–283, set out as an Effective Date of 2021 Amendment note preceding section 3001 of this title.

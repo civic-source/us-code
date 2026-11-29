@@ -1,13 +1,17 @@
 ---
-title: "Section 93 - Repealed. May 29, 1928, ch. 901, § 1(92) , 45 Stat. 993"
+title: "Section 93 - Repealed. May 29, 1928, ch. 901, § 1(92), 45 Stat. 993"
 usc_title: 21
 usc_section: "93"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 93"
-generated_at: "2026-11-23T21:25:55.949Z"
+generated_at: "2026-11-29T16:07:51.115Z"
 status: "repealed"
 ---
 
-# § 93. Repealed. May 29, 1928, ch. 901, § 1(92) , 45 Stat. 993
+# § 93. Repealed. May 29, 1928, ch. 901, § 1(92), 45 Stat. 993
 
+
+## Notes
+
+Section, act Mar. 4, 1907, ch. 2907, 34 Stat. 1265, related to statement in annual estimates as to persons employed, their compensation and expenses.

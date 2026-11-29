@@ -3,9 +3,9 @@ title: "Section 5035 - Detention prior to disposition"
 usc_title: 18
 usc_section: "5035"
 chapter: 403
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 5035"
-generated_at: "2026-11-23T21:25:44.248Z"
+generated_at: "2026-11-29T16:07:41.401Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ A juvenile alleged to be delinquent may be detained only in a juvenile facility 
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 858](https://www.govinfo.gov/link/statute/62/858); [Pub. L. 93–415, title V, § 505](https://www.govinfo.gov/link/plaw/93/public/415), Sept. 7, 1974, [88 Stat. 1135](https://www.govinfo.gov/link/statute/88/1135).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 925 (June 16, 1938, ch. 486, § 5, 52, Stat. 765). Minor changes were made in arrangement and phraseology.
+Editorial Notes
+Amendments 1974—Pub. L. 93–415 amended section generally, substituting “Detention prior to disposition”, for “Arrest, detention and bail” in section catchline, striking out provisions relating to discretionary power of arresting officer or marshal to confine juvenile in jail, provisions relating to bail and default of bail, and inserting provisions relating to mandatory separation of juvenile from adjudicated delinquents, and provisions relating to the physical conditions of confining facility.
+Statutory Notes and Related Subsidiaries
+Repeals Pub. L. 93–415, title V, § 505, Sept. 7, 1974, 88 Stat. 1135, cited as a credit to this section, was repealed by Pub. L. 115–385, title III, § 307, Dec. 21, 2018, 132 Stat. 5152.

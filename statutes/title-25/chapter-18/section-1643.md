@@ -3,17 +3,24 @@ title: "Section 1643 - Amount and use of funds reimbursed through medicare and m
 usc_title: 25
 usc_section: "1643"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 1643"
-generated_at: "2026-11-23T21:25:54.625Z"
+generated_at: "2026-11-29T16:07:50.201Z"
 status: "active"
 ---
 
 # § 1643. Amount and use of funds reimbursed through medicare and medicaid available to Indian Health Service
 
-The Secretary shall submit to the President, for inclusion in the report required to be transmitted to the Congress under section 1671 of this title , an accounting on the amount and use of funds made available to the Service pursuant to this subchapter as a result of reimbursements through titles XVIII and XIX of the Social Security Act, as amended [ 42 U.S.C. 1395 et seq., 1396 et seq.].
+The Secretary shall submit to the President, for inclusion in the report required to be transmitted to the Congress under section 1671 of this title, an accounting on the amount and use of funds made available to the Service pursuant to this subchapter as a result of reimbursements through titles XVIII and XIX of the Social Security Act, as amended [42 U.S.C. 1395 et seq., 1396 et seq.].
 
 
 ## Source Credit
 
 *([Pub. L. 94–437, title IV, § 403](https://www.govinfo.gov/link/plaw/94/public/437), Sept. 30, 1976, [90 Stat. 1410](https://www.govinfo.gov/link/statute/90/1410); [Pub. L. 102–573, title IV, § 402](https://www.govinfo.gov/link/plaw/102/public/573), Oct. 29, 1992, [106 Stat. 4566](https://www.govinfo.gov/link/statute/106/4566).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Social Security Act, referred to in text, is act Aug. 14, 1935, ch. 531, 49 Stat. 620. Titles XVIII and XIX of the Act are classified generally to subchapters XVIII (§ 1395 et seq.) and XIX (§ 1396 et seq.) of chapter 7 of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see section 1305 of Title 42 and Tables.
+Codification Section was formerly set out as a note under section 1671 of this title.
+Amendments 1992—Pub. L. 102–573 substituted “The Secretary shall submit to the President, for inclusion in the report required to be transmitted to the Congress under section 1671 of this title,” for “The Secretary shall include in his annual report required by section 1671 of this title”.

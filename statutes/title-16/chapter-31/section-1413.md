@@ -3,18 +3,18 @@ title: "Section 1413 - Regulatory authority of Secretary"
 usc_title: 16
 usc_section: "1413"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1413"
-generated_at: "2026-11-23T21:25:51.871Z"
+generated_at: "2026-11-29T16:07:47.172Z"
 status: "active"
 ---
 
 # § 1413. Regulatory authority of Secretary
 
-- **(a)**
+- **(a)** Regulations
   - **(1)** The Secretary shall issue regulations, and revise those regulations as may be appropriate, to implement the International Dolphin Conservation Program.
   - **(2)**
-    - **(A)** The Secretary shall issue regulations to authorize and govern the taking of marine mammals in the eastern tropical Pacific Ocean, including any species of marine mammal designated as depleted under this chapter but not listed as endangered or threatened under the Endangered Species Act ( 16 U.S.C. 1531 et seq.), by vessels of the United States participating in the International Dolphin Conservation Program.
+    - **(A)** The Secretary shall issue regulations to authorize and govern the taking of marine mammals in the eastern tropical Pacific Ocean, including any species of marine mammal designated as depleted under this chapter but not listed as endangered or threatened under the Endangered Species Act (16 U.S.C. 1531 et seq.), by vessels of the United States participating in the International Dolphin Conservation Program.
     - **(B)** Regulations issued under this section shall include provisions—
       - **(i)** requiring observers on each vessel;
       - **(ii)** requiring use of the backdown procedure or other procedures equally or more effective in avoiding mortality of, or serious injury to, marine mammals in fishing operations;
@@ -28,9 +28,9 @@ status: "active"
       - **(x)** allowing for the authorization and conduct of experimental fishing operations, under such terms and conditions as the Secretary may prescribe, for the purpose of testing proposed improvements in fishing techniques and equipment that may reduce or eliminate dolphin mortality or serious injury do not require the encirclement of dolphins in the course of commercial yellowfin tuna fishing;
       - **(xi)** authorizing fishing within the area covered by the International Dolphin Conservation Program by vessels of the United States without the use of special equipment or nets if the vessel takes an observer and does not intentionally deploy nets on, or encircle, dolphins, under such terms and conditions as the Secretary may prescribe; and
       - **(xii)** containing such other restrictions and requirements as the Secretary determines are necessary to implement the International Dolphin Conservation Program with respect to vessels of the United States.
-    - **(C)** The Secretary may make such adjustments as may be appropriate to requirements of subparagraph (B) that pertain to fishing gear, vessel equipment, and fishing practices to the extent the adjustments are consistent with the International Dolphin Conservation Program.
-- **(b)** In developing any regulation under this section, the Secretary shall consult with the Secretary of State, the Marine Mammal Commission, and the United States Commissioners to the Inter-American Tropical Tuna Commission appointed under section 952 of this title .
-- **(c)**
+    - **(C)** Adjustments to requirements.— The Secretary may make such adjustments as may be appropriate to requirements of subparagraph (B) that pertain to fishing gear, vessel equipment, and fishing practices to the extent the adjustments are consistent with the International Dolphin Conservation Program.
+- **(b)** Consultation In developing any regulation under this section, the Secretary shall consult with the Secretary of State, the Marine Mammal Commission, and the United States Commissioners to the Inter-American Tropical Tuna Commission appointed under section 952 of this title.
+- **(c)** Emergency regulations
   - **(1)** If the Secretary determines, on the basis of the best scientific information available (including research conducted under section 1414a of this title and information obtained under the International Dolphin Conservation Program) that the incidental mortality and serious injury of marine mammals authorized under this subchapter is having, or is likely to have, a significant adverse impact on a marine mammal stock or species, the Secretary shall—
     - **(A)** notify the Inter-American Tropical Tuna Commission of his or her determination, along with recommendations to the Commission as to actions necessary to reduce incidental mortality and serious injury and mitigate such adverse impact; and
     - **(B)** prescribe emergency regulations to reduce incidental mortality and serious injury and mitigate such adverse impact.
@@ -45,8 +45,14 @@ status: "active"
     - **(B)** indicate whether, in their judgment, the actions taken address the problem adequately; and
     - **(C)** if they indicate that the actions taken do not address the problem adequately, include recommendations of such additional action to be taken as may be necessary.
 
-Adjustments to requirements
-
 ## Source Credit
 
 *([Pub. L. 92–522, title III, § 303](https://www.govinfo.gov/link/plaw/92/public/522), as added [Pub. L. 105–42, § 6(c)](https://www.govinfo.gov/link/plaw/105/public/42), Aug. 15, 1997, [111 Stat. 1131](https://www.govinfo.gov/link/statute/111/1131).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Endangered Species Act, referred to in subsec. (a)(2)(A), probably means the Endangered Species Act of 1973, Pub. L. 93–205, Dec. 28, 1973, 87 Stat. 884, which is classified generally to chapter 35 (§ 1531 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 1531 of this title and Tables.
+Prior Provisions A prior section 1413, Pub. L. 92–522, title III, § 303, as added Pub. L. 102–523, § 2(a), Oct. 26, 1992, 106 Stat. 3426, related to research programs prior to repeal by Pub. L. 105–42, § 6(c), Aug. 15, 1997, 111 Stat. 1130. A prior section 303 of Pub. L. 92–522 was renumbered section 403 and is classified to section 1421b of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date For effective date of section, see section 8 of Pub. L. 105–42, set out as an Effective Date of 1997 Amendment note under section 1362 of this title.

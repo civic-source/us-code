@@ -3,29 +3,34 @@ title: "Section 6755 - Bylaws, standards, and disciplinary actions"
 usc_title: 15
 usc_section: "6755"
 chapter: 93
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 6755"
-generated_at: "2026-11-23T21:25:40.032Z"
+generated_at: "2026-11-29T16:07:38.503Z"
 status: "active"
 ---
 
 # § 6755. Bylaws, standards, and disciplinary actions
 
-- **(a)**
-  - **(1)** The Association shall adopt procedures for the adoption of bylaws and standards that are similar to procedures under subchapter II of chapter 5 of title 5 (commonly known as the “Administrative Procedure Act”).
-  - **(2)** The Board shall submit to the President, through the Department of the Treasury, and the States (including State insurance regulators), and shall publish on the website of the Association, all proposed bylaws and standards of the Association, or any proposed amendment to the bylaws or standards of the Association, accompanied by a concise general statement of the basis and purpose of such proposal.
-  - **(3)** Any proposed bylaw or standard of the Association, and any proposed amendment to the bylaws or standards of the Association, shall take effect, after notice under paragraph (2) and opportunity for public comment, on such date as the Association may designate, unless suspended under section 6759(c) of this title .
-  - **(4)** Nothing in this section shall be construed to subject the Board or the Association to the requirements of subchapter II of chapter 5 of title 5 (commonly known as the “Administrative Procedure Act”).
-- **(b)**
-  - **(1)** In any proceeding to determine whether membership shall be denied, suspended, revoked, or not renewed, or to determine whether a member of the Association should be placed on probation (referred to in this section as a “disciplinary action”) or whether to assess fines or monetary penalties, the Association shall bring specific charges, notify the member of the charges, give the member an opportunity to defend against the charges, and keep a record.
-  - **(2)** A determination to take disciplinary action shall be supported by a statement setting forth—
+- **(a)** Adoption and amendment of bylaws and standards
+  - **(1)** Procedures The Association shall adopt procedures for the adoption of bylaws and standards that are similar to procedures under subchapter II of chapter 5 of title 5 (commonly known as the “Administrative Procedure Act”).
+  - **(2)** Copy required to be filed The Board shall submit to the President, through the Department of the Treasury, and the States (including State insurance regulators), and shall publish on the website of the Association, all proposed bylaws and standards of the Association, or any proposed amendment to the bylaws or standards of the Association, accompanied by a concise general statement of the basis and purpose of such proposal.
+  - **(3)** Effective date Any proposed bylaw or standard of the Association, and any proposed amendment to the bylaws or standards of the Association, shall take effect, after notice under paragraph (2) and opportunity for public comment, on such date as the Association may designate, unless suspended under section 6759(c) of this title.
+  - **(4)** Rule of construction Nothing in this section shall be construed to subject the Board or the Association to the requirements of subchapter II of chapter 5 of title 5 (commonly known as the “Administrative Procedure Act”).
+- **(b)** Disciplinary action by the Association
+  - **(1)** Specification of charges In any proceeding to determine whether membership shall be denied, suspended, revoked, or not renewed, or to determine whether a member of the Association should be placed on probation (referred to in this section as a “disciplinary action”) or whether to assess fines or monetary penalties, the Association shall bring specific charges, notify the member of the charges, give the member an opportunity to defend against the charges, and keep a record.
+  - **(2)** Supporting statement A determination to take disciplinary action shall be supported by a statement setting forth—
     - **(A)** any act or practice in which the member has been found to have been engaged;
     - **(B)** the specific provision of this subchapter or standard of the Association that any such act or practice is deemed to violate; and
     - **(C)** the sanction imposed and the reason for the sanction.
-  - **(3)** Board members appointed pursuant to section 6754(c)(3) of this title may not—
+  - **(3)** Ineligibility of private sector representatives Board members appointed pursuant to section 6754(c)(3) of this title may not—
     - **(A)** participate in any disciplinary action or be counted toward establishing a quorum during a disciplinary action; and
     - **(B)** have access to confidential information concerning any disciplinary action.
 
 ## Source Credit
 
 *([Pub. L. 106–102, title III, § 325](https://www.govinfo.gov/link/plaw/106/public/102), as added [Pub. L. 114–1, title II, § 202(a)](https://www.govinfo.gov/link/plaw/114/public/1), Jan. 12, 2015, [129 Stat. 23](https://www.govinfo.gov/link/statute/129/23).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to this section were contained in section 6758 of this title, prior to the general amendment of this subchapter by Pub. L. 114–1. A prior section 6755, Pub. L. 106–102, title III, § 325, Nov. 12, 1999, 113 Stat. 1424, related to membership in the Association, prior to the general amendment of this subchapter by Pub. L. 114–1. See section 6753 of this title.

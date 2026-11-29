@@ -3,19 +3,22 @@ title: "Section 16491 - Energy production incentives"
 usc_title: 42
 usc_section: "16491"
 chapter: 149
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 16491"
-generated_at: "2026-11-23T21:26:33.744Z"
+generated_at: "2026-11-29T16:08:24.017Z"
 status: "active"
 ---
 
 # § 16491. Energy production incentives
 
-- **(a)** A State may provide to any entity—
+- **(a)** In general A State may provide to any entity—
   - **(1)** a credit against any tax or fee owed to the State under a State law, or
   - **(2)** any other tax incentive,
-- **(b)** Subsection (a) shall apply with respect to the production in the State of electricity from coal mined in the State and used in a facility, if such production meets all applicable Federal and State laws and if such facility uses scrubbers or other forms of clean coal technology.
-- **(c)** Any action taken by a State in accordance with this section with respect to a tax or fee payable, or incentive applicable, for any period beginning after August 8, 2005 , shall—
+
+  determined by the State to be appropriate, in the amount calculated under and in accordance with a formula determined by the State, for production described in subsection (b) in the State by the entity that receives such credit or such incentive.
+
+- **(b)** Eligible entities Subsection (a) shall apply with respect to the production in the State of electricity from coal mined in the State and used in a facility, if such production meets all applicable Federal and State laws and if such facility uses scrubbers or other forms of clean coal technology.
+- **(c)** Effect on interstate commerce Any action taken by a State in accordance with this section with respect to a tax or fee payable, or incentive applicable, for any period beginning after August 8, 2005, shall—
   - **(1)** be considered to be a reasonable regulation of commerce; and
   - **(2)** not be considered to impose an undue burden on interstate commerce or to otherwise impair, restrain, or discriminate, against interstate commerce.
 

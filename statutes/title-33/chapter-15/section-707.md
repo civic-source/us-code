@@ -3,9 +3,9 @@ title: "Section 707 - Sumner Dam and Lake Sumner; declaration of purpose; report
 usc_title: 33
 usc_section: "707"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 707"
-generated_at: "2026-11-23T21:26:11.336Z"
+generated_at: "2026-11-29T16:08:06.574Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Sumner Dam and Lake Sumner on the Pecos River, New Mexico, is authorized and
 ## Source Credit
 
 *(Aug. 11, 1939, ch. 699, § 7, [53 Stat. 1417](https://www.govinfo.gov/link/statute/53/1417); July 26, 1947, ch. 343, title II, § 205(a), [61 Stat. 501](https://www.govinfo.gov/link/statute/61/501); [Pub. L. 93–447](https://www.govinfo.gov/link/plaw/93/public/447), Oct. 17, 1974, [88 Stat. 1363](https://www.govinfo.gov/link/statute/88/1363).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1974—Pub. L. 93–447 substituted “Sumner Dam and Lake Sumner” for “Alamogordo Dam and Reservoir” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Change of Name Department of War designated Department of the Army and title of Secretary of War changed to Secretary of the Army by section 205(a) of act July 26, 1947, ch. 343, title II, 61 Stat. 501. Section 205(a) of act July 26, 1947, was repealed by section 53 of act Aug. 10, 1956, ch. 1041, 70A Stat. 641. Section 1 of act Aug. 10, 1956, enacted “Title 10, Armed Forces” which in sections 3010 to 3013 continued Department of the Army under administrative supervision of Secretary of the Army.
+Alamogordo Dam and Reservoir Redesignated as Sumner Dam and Lake Sumner Pub. L. 93–447, Oct. 17, 1974, 88 Stat. 1363, provided: “That the Alamogordo Dam and Reservoir, New Mexico, referred to in the Act of August 11, 1939 (53 Stat. 1414) [which enacted this section], are redesignated as Sumner Dam and Lake Sumner, respectively. Any law, regulation, map, document, record, or other paper of the United States in which such dam or reservoir is referred to shall be held to refer to such dam as Sumner Dam or such reservoir as Lake Sumner.”

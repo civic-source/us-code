@@ -1,13 +1,18 @@
 ---
-title: "Section 1422b - Repealed. Pub. L. 110–289, div. A, title II, § 1204(1) , July 30, 2008 , 122 Stat. 2785"
+title: "Section 1422b - Repealed. Pub. L. 110–289, div. A, title II, § 1204(1), July 30, 2008, 122 Stat. 2785"
 usc_title: 12
 usc_section: "1422b"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1422b"
-generated_at: "2026-11-23T21:25:36.819Z"
+generated_at: "2026-11-29T16:07:35.487Z"
 status: "repealed"
 ---
 
-# §§ 1422a, 1422b. Repealed. Pub. L. 110–289, div. A, title II, § 1204(1) , July 30, 2008 , 122 Stat. 2785
+# §§ 1422a, 1422b. Repealed. Pub. L. 110–289, div. A, title II, § 1204(1), July 30, 2008, 122 Stat. 2785
 
+
+## Notes
+
+Section 1422a, act July 22, 1932, ch. 522, § 2A, as added Pub. L. 101–73, title VII, § 702(a), Aug. 9, 1989, 103 Stat. 413; amended Pub. L. 102–550, title XIII, § 1391, title XVI, § 1608, Oct. 28, 1992, 106 Stat. 4009, 4089, established the Federal Housing Finance Board.
+Section 1422b, act July 22, 1932, ch. 522, § 2B, as added Pub. L. 101–73, title VII, § 702(a), Aug. 9, 1989, 103 Stat. 414; amended Pub. L. 106–102, title VI, § 606(e)(1), Nov. 12, 1999, 113 Stat. 1454, related to powers and duties of the Federal Housing Finance Board.

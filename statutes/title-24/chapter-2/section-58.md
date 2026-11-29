@@ -1,13 +1,17 @@
 ---
-title: "Section 58 - Repealed. Aug. 10, 1956, ch. 1041, § 53 , 70A Stat. 641"
+title: "Section 58 - Repealed. Aug. 10, 1956, ch. 1041, § 53, 70A Stat. 641"
 usc_title: 24
 usc_section: "58"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "24 U.S.C. § 58"
-generated_at: "2026-11-23T21:25:53.405Z"
+generated_at: "2026-11-29T16:07:48.800Z"
 status: "repealed"
 ---
 
-# § 58. Repealed. Aug. 10, 1956, ch. 1041, § 53 , 70A Stat. 641
+# § 58. Repealed. Aug. 10, 1956, ch. 1041, § 53, 70A Stat. 641
 
+
+## Notes
+
+Section, acts June 4, 1897, ch. 2, § 1, 30 Stat. 54; June 28, 1950, ch. 383, title IV, § 402(d), 64 Stat. 272, provided for sale of medical and hospital supplies to the Soldiers’ Home [now United States Soldiers’ and Airmen’s Home] in the District of Columbia. See sections 4624 and 9624 of Title 10, Armed Forces.

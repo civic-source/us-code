@@ -1,13 +1,17 @@
 ---
-title: "Section 2372 - Repealed. Pub. L. 97–113, title VII, § 725(a) , Dec. 29, 1981 , 95 Stat. 1553"
+title: "Section 2372 - Repealed. Pub. L. 97–113, title VII, § 725(a), Dec. 29, 1981, 95 Stat. 1553"
 usc_title: 22
 usc_section: "2372"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2372"
-generated_at: "2026-11-23T21:25:58.480Z"
+generated_at: "2026-11-29T16:07:53.498Z"
 status: "repealed"
 ---
 
-# § 2372. Repealed. Pub. L. 97–113, title VII, § 725(a) , Dec. 29, 1981 , 95 Stat. 1553
+# § 2372. Repealed. Pub. L. 97–113, title VII, § 725(a), Dec. 29, 1981, 95 Stat. 1553
 
+
+## Notes
+
+Section, Pub. L. 87–195, pt. III, § 620B, as added Pub. L. 95–92, § 11, Aug. 4, 1977, 91 Stat. 619; amended Pub. L. 95–384, § 12(c)(1), Sept. 26, 1978, 92 Stat. 737, prohibited assistance and sales to Argentina.

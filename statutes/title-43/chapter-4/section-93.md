@@ -3,9 +3,9 @@ title: "Section 93 - Deposit of moneys deposited by unknown parties"
 usc_title: 43
 usc_section: "93"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 93"
-generated_at: "2026-11-23T21:26:19.744Z"
+generated_at: "2026-11-29T16:08:13.643Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Amounts that appear in the accounts of a district land office as “Moneys depos
 ## Source Credit
 
 *(Mar. 2, 1907, ch. 2562, § 3, [34 Stat. 1245](https://www.govinfo.gov/link/statute/34/1245); Oct. 28, 1921, ch. 114, § 1, [42 Stat. 208](https://www.govinfo.gov/link/statute/42/208); Mar. 3, 1925, ch. 462, [43 Stat. 1145](https://www.govinfo.gov/link/statute/43/1145); 1946 Reorg. Plan No. 3, § 403, eff. July 16, 1946, 11 F.R. 7876, [60 Stat. 1100](https://www.govinfo.gov/link/statute/60/1100).)*
+
+## Notes
+
+Editorial Notes
+Codification This section, as originally enacted, related to receivers of public moneys for land districts. The office of receiver was consolidated with that of register by acts Mar. 3, 1925, and Oct. 28, 1921, under which the office of receiver was abolished. See, also, Transfer of Functions note below.
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out under section 1451 of this title. Words “the accounts of a district land office” substituted for “a register’s accounts” and “officer designated by the Secretary of the Interior” substituted for “register” on authority of section 403 of 1946 Reorg. Plan No. 3 of 1946. See note set out under section 1 of this title.

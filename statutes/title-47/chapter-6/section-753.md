@@ -3,9 +3,9 @@ title: "Section 753 - Implementation of policy"
 usc_title: 47
 usc_section: "753"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 753"
-generated_at: "2026-11-23T21:26:36.065Z"
+generated_at: "2026-11-29T16:08:27.696Z"
 status: "active"
 ---
 
@@ -21,3 +21,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 87–624, title V, § 504](https://www.govinfo.gov/link/plaw/87/public/624), as added [Pub. L. 95–564](https://www.govinfo.gov/link/plaw/95/public/564), Nov. 1, 1978, [92 Stat. 2394](https://www.govinfo.gov/link/statute/92/2394).)*
+
+## Notes
+
+Editorial Notes
+Codification Subsecs. (a)(2), (4) and (c) of this section ceased to be effective Mar. 17, 2000, pursuant to section 765d(1) of this title. Subsec. (a)(2), (4) directed the Secretary of Commerce to ensure availability and utilization of the maritime satellite telecommunications services provided by INMARSAT for general governmental purposes and to determine the needs of users of the maritime satellite telecommunications system and to communicate that information to INMARSAT. Subsec. (c) assigned functions to the Commission. Subsecs. (b) and (d) of this section ceased to be effective June 14, 2005, pursuant to section 765d(3) of this title. Subsec. (b) directed the President to supervise and issue instructions to the communications satellite corporation regarding activities with foreign governments, international entities, and INMARSAT. Subsec. (d) authorized the Federal Communications Commission to issue instructions to the corporation with respect to regulatory matters within the Commission’s jurisdiction.

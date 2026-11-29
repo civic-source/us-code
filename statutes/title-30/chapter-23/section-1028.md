@@ -3,17 +3,17 @@ title: "Section 1028 - Hot dry rock geothermal energy"
 usc_title: 30
 usc_section: "1028"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 1028"
-generated_at: "2026-11-23T21:26:00.415Z"
+generated_at: "2026-11-29T16:07:55.851Z"
 status: "active"
 ---
 
 # § 1028. Hot dry rock geothermal energy
 
-- **(a)** In this section, the term “enhanced geothermal systems” has the meaning given the term in section 17191 of title 42 .
-- **(b)** The Secretary of the Interior, acting through the United States Geological Survey, and in consultation with the Secretary of Energy, shall establish a cooperative Government-private sector program with respect to hot dry rock geothermal energy resources on public lands (as such term is defined in section 1702(e) of title 43 ) and lands managed by the Department of Agriculture, other than any such public or other lands that are withdrawn from geothermal leasing. Such program shall include, but shall not be limited to, activities to identify, select, and classify those areas throughout the United States that have a high potential for hot dry rock geothermal energy production and activities to develop and disseminate information regarding the utilization of such areas for hot dry rock energy production. Such information may include information regarding field test processes and techniques for assuring that hot dry rock geothermal energy development projects are developed in an economically feasible manner without adverse environmental consequences. Utilizing the information developed by the Secretary, together with information developed in connection with other related programs carried out by other Federal agencies, the Secretary, acting through the United States Geological Survey, may also enter into contracts and cooperative agreements with any public or private entity to provide assistance to any such entity to enable such entity to carry out additional projects with respect to the utilization of hot dry rock geothermal energy resources which will further the purposes of this section.
-- **(c)** The Secretary of the Interior, acting through the United States Geological Survey, and in consultation with the Secretary of Energy, shall update the 2008 United States geothermal resource assessment carried out by the United States Geological Survey, including—
+- **(a)** Definition of enhanced geothermal systems In this section, the term “enhanced geothermal systems” has the meaning given the term in section 17191 of title 42.
+- **(b)** USGS program The Secretary of the Interior, acting through the United States Geological Survey, and in consultation with the Secretary of Energy, shall establish a cooperative Government-private sector program with respect to hot dry rock geothermal energy resources on public lands (as such term is defined in section 1702(e) of title 43) and lands managed by the Department of Agriculture, other than any such public or other lands that are withdrawn from geothermal leasing. Such program shall include, but shall not be limited to, activities to identify, select, and classify those areas throughout the United States that have a high potential for hot dry rock geothermal energy production and activities to develop and disseminate information regarding the utilization of such areas for hot dry rock energy production. Such information may include information regarding field test processes and techniques for assuring that hot dry rock geothermal energy development projects are developed in an economically feasible manner without adverse environmental consequences. Utilizing the information developed by the Secretary, together with information developed in connection with other related programs carried out by other Federal agencies, the Secretary, acting through the United States Geological Survey, may also enter into contracts and cooperative agreements with any public or private entity to provide assistance to any such entity to enable such entity to carry out additional projects with respect to the utilization of hot dry rock geothermal energy resources which will further the purposes of this section.
+- **(c)** Update to geothermal resource assessment The Secretary of the Interior, acting through the United States Geological Survey, and in consultation with the Secretary of Energy, shall update the 2008 United States geothermal resource assessment carried out by the United States Geological Survey, including—
   - **(1)** with respect to areas previously identified by the Department of Energy or the United States Geological Survey as having significant potential for hydrothermal energy or enhanced geothermal systems energy, by focusing on—
     - **(A)** improving the resolution of resource potential at systematic temperatures and depths, including temperatures and depths appropriate for power generation and direct use applications;
     - **(B)** quantifying the total potential to coproduce geothermal energy and minerals;
@@ -22,8 +22,14 @@ status: "active"
       - **(i)** maps that indicate key subsurface parameters for electric and direct use resources; and
       - **(ii)** risk maps for induced seismicity based on geologic, geographic, and operational parameters; and
   - **(2)** to the maximum extent practicable, by coordinating with relevant State officials and institutions of higher education to expand geothermal assessments, including enhanced geothermal systems assessments, to include assessments for the Commonwealth of Puerto Rico and the States of Alaska and Hawaii.
-- **(d)** There are authorized to be appropriated such sums as may be necessary to carry out this section.
+- **(d)** Authorization of appropriations There are authorized to be appropriated such sums as may be necessary to carry out this section.
 
 ## Source Credit
 
 *([Pub. L. 102–486, title XXV, § 2501](https://www.govinfo.gov/link/plaw/102/public/486), Oct. 24, 1992, [106 Stat. 3101](https://www.govinfo.gov/link/statute/106/3101); [Pub. L. 116–260, div. Z, title III, § 3002(m)](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 2496](https://www.govinfo.gov/link/statute/134/2496).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Energy Policy Act of 1992, and not as part of the Geothermal Steam Act of 1970 which comprises this chapter.
+Amendments 2020—Subsec. (a). Pub. L. 116–260, § 3002(m)(2), added subsec. (a). Former subsec. (a) redesignated (b). Subsec. (b). Pub. L. 116–260, § 3002(m)(1), redesignated subsec. (a) as (b). Former subsec. (b) redesignated (d). Subsec. (c). Pub. L. 116–260, § 3002(m)(3), added subsec. (c). Subsec. (d). Pub. L. 116–260, § 3002(m)(1), (4), redesignated subsec. (b) as (d) and substituted “necessary” for “necesary”.

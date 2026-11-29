@@ -3,28 +3,27 @@ title: "Section 7112 - Expedited treatment of certain claims"
 usc_title: 38
 usc_section: "7112"
 chapter: 71
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7112"
-generated_at: "2026-11-23T21:26:16.835Z"
+generated_at: "2026-11-29T16:08:11.058Z"
 status: "active"
 ---
 
 # § 7112. Expedited treatment of certain claims
 
-- **(a)** The Secretary shall take such actions as may be necessary to provide for the expeditious treatment by the Board of any claim that is remanded to the Secretary by the Court of Appeals for Veterans Claims.
-- **(b)** The Board shall promptly determine whether a notice of disagreement filed with the Board is a covered case.
-- **(c)** In this section:
+- **(a)** Remanded Claims.— The Secretary shall take such actions as may be necessary to provide for the expeditious treatment by the Board of any claim that is remanded to the Secretary by the Court of Appeals for Veterans Claims.
+- **(b)** Claims Involving Military Sexual Trauma.— The Board shall promptly determine whether a notice of disagreement filed with the Board is a covered case.
+- **(c)** Definitions.— In this section:
   - **(1)** The term “covered case” means a case—
     - **(A)** that concerns a claim for compensation based on military sexual trauma; and
-    - **(B)** for which the appellant has requested a hearing in the notice of disagreement filed with the Board pursuant to section 7105 of this title .
-  - **(2)** The term “military sexual trauma” has the meaning given that term in section 1166 of this title .
-
-Remanded Claims
-
-Claims Involving Military Sexual Trauma
-
-Definitions
+    - **(B)** for which the appellant has requested a hearing in the notice of disagreement filed with the Board pursuant to section 7105 of this title.
+  - **(2)** The term “military sexual trauma” has the meaning given that term in section 1166 of this title.
 
 ## Source Credit
 
 *(Added [Pub. L. 108–183, title VII, § 707(b)(1)](https://www.govinfo.gov/link/plaw/108/public/183), Dec. 16, 2003, [117 Stat. 2673](https://www.govinfo.gov/link/statute/117/2673); amended [Pub. L. 117–300, § 2(a)(1)](https://www.govinfo.gov/link/plaw/117/public/300), (2)(A), Dec. 27, 2022, [136 Stat. 4379](https://www.govinfo.gov/link/statute/136/4379), 4380.)*
+
+## Notes
+
+Editorial Notes
+Amendments 2022—Pub. L. 117–300 substituted “certain” for “remanded” in section catchline, designated existing provisions as subsec. (a) and inserted heading, and added subsecs. (b) and (c).

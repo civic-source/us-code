@@ -3,15 +3,15 @@ title: "Section 421 - Contracts by Government agencies for defense articles, ser
 usc_title: 22
 usc_section: "421"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 421"
-generated_at: "2026-11-23T21:25:58.386Z"
+generated_at: "2026-11-29T16:07:53.292Z"
 status: "active"
 ---
 
 # § 421. Contracts by Government agencies for defense articles, services, etc., for foreign governments in interests of United States
 
-The President may, from time to time, when he deems it in the interest of national defense, authorize the head of any department or agency of the Government, to enter into contracts for the procurement of defense articles, information, or services for the government of any country whose defense the President deems vital to the defense of the United States, to the extent that such government agrees to pay the United States for such defense articles, information, or services prior to the receipt thereof and to make such payments from time to time as the President may require to protect the interests of the United States; and, upon payment of the full cost, the President may dispose of such articles, information, or services to such government: Provided , That the total amount of the outstanding contracts under this section, less the amounts which have been paid to the United States under such contracts, shall at no time exceed $600,000,000.
+The President may, from time to time, when he deems it in the interest of national defense, authorize the head of any department or agency of the Government, to enter into contracts for the procurement of defense articles, information, or services for the government of any country whose defense the President deems vital to the defense of the United States, to the extent that such government agrees to pay the United States for such defense articles, information, or services prior to the receipt thereof and to make such payments from time to time as the President may require to protect the interests of the United States; and, upon payment of the full cost, the President may dispose of such articles, information, or services to such government: Provided, That the total amount of the outstanding contracts under this section, less the amounts which have been paid to the United States under such contracts, shall at no time exceed $600,000,000.
 
 
 ## Source Credit

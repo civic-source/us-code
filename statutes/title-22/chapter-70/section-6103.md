@@ -3,18 +3,18 @@ title: "Section 6103 - Separation of Government personnel during fellowships"
 usc_title: 22
 usc_section: "6103"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 6103"
-generated_at: "2026-11-23T21:25:58.679Z"
+generated_at: "2026-11-29T16:07:53.846Z"
 status: "active"
 ---
 
 # § 6103. Separation of Government personnel during fellowships
 
-- **(a)** Under such terms and conditions as the agency head may direct, any agency of the United States Government may separate from Government service for a specified period any officer or employee of that agency who accepts a fellowship under the program established by this chapter and is not detailed under section 6104 of this title .
-- **(b)** Any fellow who is not a detailee, at the end of the fellowship, is entitled to be reemployed in the same manner as if covered by section 3582 of title 5 .
-- **(c)** Notwithstanding section 8347( o ), 8713, or 8914 of title 5 and in accordance with regulations of the Office of Personnel Management, an employee, while serving as a fellow who is not a detailee, is entitled to the same rights and benefits as if covered by section 3582 of title 5 . The Center shall reimburse the employing agency for any costs incurred under section 3582 of title 5 .
-- **(d)** Funds are available under this section to the extent and in the amounts provided in appropriation Acts.
+- **(a)** Separation Under such terms and conditions as the agency head may direct, any agency of the United States Government may separate from Government service for a specified period any officer or employee of that agency who accepts a fellowship under the program established by this chapter and is not detailed under section 6104 of this title.
+- **(b)** Reemployment Any fellow who is not a detailee, at the end of the fellowship, is entitled to be reemployed in the same manner as if covered by section 3582 of title 5.
+- **(c)** Rights and benefits Notwithstanding section 8347(o), 8713, or 8914 of title 5 and in accordance with regulations of the Office of Personnel Management, an employee, while serving as a fellow who is not a detailee, is entitled to the same rights and benefits as if covered by section 3582 of title 5. The Center shall reimburse the employing agency for any costs incurred under section 3582 of title 5.
+- **(d)** Compliance with Budget Act Funds are available under this section to the extent and in the amounts provided in appropriation Acts.
 
 ## Source Credit
 

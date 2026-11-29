@@ -3,17 +3,23 @@ title: "Section 503 - Printing in veterans’ hospitals"
 usc_title: 44
 usc_section: "503"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 503"
-generated_at: "2026-11-23T21:26:18.378Z"
+generated_at: "2026-11-29T16:08:14.102Z"
 status: "active"
 ---
 
 # § 503. Printing in veterans’ hospitals
 
-- **(a)** Notwithstanding section 501 of this title , the Secretary of Veterans Affairs may use the equipment described in subsection (b) for printing and binding that the Secretary finds advisable for the use of the Department of Veterans Affairs.
+- **(a)** Notwithstanding section 501 of this title, the Secretary of Veterans Affairs may use the equipment described in subsection (b) for printing and binding that the Secretary finds advisable for the use of the Department of Veterans Affairs.
 - **(b)** The equipment referred to in subsection (a) is the printing and binding equipment that the various hospitals and homes of the Department of Veterans Affairs use for occupational therapy.
 
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1243](https://www.govinfo.gov/link/statute/82/1243); [Pub. L. 102–54, § 13(r)](https://www.govinfo.gov/link/plaw/102/public/54), June 13, 1991, [105 Stat. 282](https://www.govinfo.gov/link/statute/105/282).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 111b (June 16, 1933, ch. 101, § 1, 48 Stat. 302; Feb. 2, 1935, ch. 3, § 1, 49 Stat. 18; Mar. 19, 1936, ch. 156, § 1, 49 Stat. 1182).
+Editorial Notes
+Amendments 1991—Pub. L. 102–54 amended section generally. Prior to amendment, section read as follows: “Notwithstanding section 501 of this title, the Administrator of Veterans’ Affairs may utilize the printing and binding equipment that the various hospitals and homes of the Veterans’ Administration use for occupational therapy, for printing and binding which he finds advisable for the use of the Veterans’ Administration.”

@@ -3,9 +3,9 @@ title: "Section 2008k - Making and servicing of loans by personnel of State, cou
 usc_title: 7
 usc_section: "2008k"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2008k"
-generated_at: "2026-11-23T21:25:28.227Z"
+generated_at: "2026-11-29T16:07:26.316Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary shall use personnel of a State, county or area committee establish
 ## Source Credit
 
 *([Pub. L. 87–128, title III, § 376](https://www.govinfo.gov/link/plaw/87/public/128), as added [Pub. L. 107–171, title V, § 5320](https://www.govinfo.gov/link/plaw/107/public/171), May 13, 2002, [116 Stat. 349](https://www.govinfo.gov/link/statute/116/349).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this title”, meaning title III of Pub. L. 87–128, Aug. 8, 1961, 75 Stat. 307, known as the Consolidated Farm and Rural Development Act, which is classified principally to this chapter. For complete classification of title III to the Code, see Short Title note set out under section 1921 of this title and Tables.

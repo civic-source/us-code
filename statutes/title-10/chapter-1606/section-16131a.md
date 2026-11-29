@@ -3,9 +3,9 @@ title: "Section 16131a - Accelerated payment of educational assistance"
 usc_title: 10
 usc_section: "16131a"
 chapter: 1606
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 16131a"
-generated_at: "2026-11-23T21:25:33.071Z"
+generated_at: "2026-11-29T16:07:31.904Z"
 status: "active"
 ---
 
@@ -14,7 +14,7 @@ status: "active"
 - **(a)** The educational assistance allowance payable under section 16131 of this title with respect to an eligible person described in subsection (b) may, upon the election of such eligible person, be paid on an accelerated basis in accordance with this section.
 - **(b)** An eligible person described in this subsection is a person entitled to educational assistance under this chapter who is—
   - **(1)** enrolled in an approved program of education not exceeding two years in duration and not leading to an associate, bachelors, masters, or other degree, subject to subsection (g); and
-  - **(2)** charged tuition and fees for the program of education that, when divided by the number of months (and fractions thereof) in the enrollment period, exceeds the amount equal to 200 percent of the monthly rate of educational assistance allowance otherwise payable with respect to the person under section 16131 of this title .
+  - **(2)** charged tuition and fees for the program of education that, when divided by the number of months (and fractions thereof) in the enrollment period, exceeds the amount equal to 200 percent of the monthly rate of educational assistance allowance otherwise payable with respect to the person under section 16131 of this title.
 - **(c)**
   - **(1)** The amount of the accelerated payment of educational assistance payable with respect to an eligible person making an election under subsection (a) for a program of education shall be the lesser of—
     - **(A)** the amount equal to 60 percent of the established charges for the program of education; or
@@ -37,3 +37,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 110–181, div. A, title V, § 528(a)(1)](https://www.govinfo.gov/link/plaw/110/public/181), Jan. 28, 2008, [122 Stat. 105](https://www.govinfo.gov/link/statute/122/105).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 110–181, div. A, title V, § 528(a)(3), Jan. 28, 2008, 122 Stat. 107, provided that: “The amendments made by this subsection [enacting this section] shall take effect on October 1, 2008, and shall only apply to initial enrollments in approved programs of education after such date.”

@@ -3,9 +3,9 @@ title: "Section 110308 - Service of process"
 usc_title: 36
 usc_section: "110308"
 chapter: 1103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 110308"
-generated_at: "2026-11-23T21:26:13.614Z"
+generated_at: "2026-11-29T16:08:09.386Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The corporation shall have a designated agent in its headquarters in the Distric
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 110308 | 36:915(b). | Sept. 2, 1958 , Pub. L. 85–903, § 5(b) , 72 Stat. 1739 . |
+| 110308 | 36:915(b). | Sept. 2, 1958, Pub. L. 85–903, § 5(b), 72 Stat. 1739. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Pub. L. 85–903, § 5(b)
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1370](https://www.govinfo.gov/link/statute/112/1370).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 110308 36:915(b). Sept. 2, 1958, Pub. L. 85–903, § 5(b), 72 Stat. 1739. The words “at all times” are omitted as unnecessary.

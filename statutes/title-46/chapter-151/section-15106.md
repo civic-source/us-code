@@ -3,20 +3,20 @@ title: "Section 15106 - National Offshore Safety Advisory Committee"
 usc_title: 46
 usc_section: "15106"
 chapter: 151
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 15106"
-generated_at: "2026-11-23T21:26:37.152Z"
+generated_at: "2026-11-29T16:08:27.045Z"
 status: "active"
 ---
 
 # § 15106. National Offshore Safety Advisory Committee
 
-- **(a)** There is established a National Offshore Safety Advisory Committee (in this section referred to as the “Committee”).
-- **(b)** The Committee shall advise the Secretary on matters relating to activities directly involved with, or in support of, the exploration of offshore mineral and energy resources, to the extent that such matters are within the jurisdiction of the Coast Guard.
-- **(c)**
-  - **(1)** The Committee shall consist of 15 members appointed by the Secretary in accordance with this section and section 15109 of this chapter.
-  - **(2)** Each member of the Committee shall have particular expertise, knowledge, and experience in matters relating to the function of the Committee.
-  - **(3)** Members of the Committee shall be appointed as follows:
+- **(a)** Establishment.— There is established a National Offshore Safety Advisory Committee (in this section referred to as the “Committee”).
+- **(b)** Function.— The Committee shall advise the Secretary on matters relating to activities directly involved with, or in support of, the exploration of offshore mineral and energy resources, to the extent that such matters are within the jurisdiction of the Coast Guard.
+- **(c)** Membership.—
+  - **(1)** In general.— The Committee shall consist of 15 members appointed by the Secretary in accordance with this section and section 15109 of this chapter.
+  - **(2)** Expertise.— Each member of the Committee shall have particular expertise, knowledge, and experience in matters relating to the function of the Committee.
+  - **(3)** Representation.— Members of the Committee shall be appointed as follows:
     - **(A)** 2 members shall represent entities engaged in the production of petroleum.
     - **(B)** 2 members shall represent entities engaged in offshore drilling.
     - **(C)** 2 members shall represent entities engaged in the support, by offshore supply vessels or other vessels, of offshore operations.
@@ -29,18 +29,11 @@ status: "active"
     - **(J)** 1 member shall represent entities engaged in offshore oil exploration and production on the Outer Continental Shelf adjacent to Alaska.
     - **(K)** 1 member shall represent the general public (but not a specific environmental group).
 
-Establishment
-
-Function
-
-Membership.—
-
-In general
-
-Expertise
-
-Representation
-
 ## Source Credit
 
 *(Added [Pub. L. 115–282, title VI, § 601(a)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4284](https://www.govinfo.gov/link/statute/132/4284); amended [Pub. L. 116–283, div. G, title LVXXXIII](https://www.govinfo.gov/link/plaw/116/public/283) [LXXXIII], § 8331(a), Jan. 1, 2021, [134 Stat. 4702](https://www.govinfo.gov/link/statute/134/4702).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Subsec. (c)(3)(C). Pub. L. 116–283, § 8331(a)(1), substituted “operations” for “mineral and oil operations, including geophysical services”. Subsec. (c)(3)(D). Pub. L. 116–283, § 8331(a)(2), struck out “exploration and recovery” before “facilities.” Subsec. (c)(3)(E). Pub. L. 116–283, § 8331(a)(3), substituted “providing diving services to the offshore industry” for “engaged in diving services related to offshore construction, inspection, and maintenance”. Subsec. (c)(3)(F). Pub. L. 116–283, § 8331(a)(4), substituted “providing safety and training services to the offshore industry” for “engaged in safety and training services related to offshore exploration and construction”. Subsec. (c)(3)(G). Pub. L. 116–283, § 8331(a)(5), substituted “providing subsea engineering, construction, or remotely operated vehicle support to the offshore industry” for “engaged in pipelaying services related to offshore construction”. Subsec. (c)(3)(H). Pub. L. 116–283, § 8331(a)(6), struck out “mineral and energy” before “industry.” Subsec. (c)(3)(I). Pub. L. 116–283, § 8331(a)(7), inserted “and entities providing environmental protection, compliance, or response services to the offshore industry” after “national environmental entities”. Subsec. (c)(3)(J). Pub. L. 116–283, § 8331(a)(8), substituted “entities engaged in offshore oil exploration and production on the Outer Continental Shelf adjacent to Alaska” for “deepwater ports”.

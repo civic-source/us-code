@@ -3,40 +3,31 @@ title: "Section 47138 - Pilot program for purchase of airport development rights
 usc_title: 49
 usc_section: "47138"
 chapter: 471
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 47138"
-generated_at: "2026-11-23T21:26:40.987Z"
+generated_at: "2026-11-29T16:08:31.420Z"
 status: "active"
 ---
 
 # § 47138. Pilot program for purchase of airport development rights
 
-- **(a)** The Secretary of Transportation shall establish a pilot program to support the purchase, by a State or political subdivision of a State, of development rights associated with, or directly affecting the use of, privately owned public use airports located in that State. Under the program, the Secretary may make a grant to a State or political subdivision of a State from funds apportioned under section 47114 for the purchase of such rights.
-- **(b)**
-  - **(1)** The Secretary may not make a grant under subsection (a) unless the grant is made—
+- **(a)** In General.— The Secretary of Transportation shall establish a pilot program to support the purchase, by a State or political subdivision of a State, of development rights associated with, or directly affecting the use of, privately owned public use airports located in that State. Under the program, the Secretary may make a grant to a State or political subdivision of a State from funds apportioned under section 47114 for the purchase of such rights.
+- **(b)** Grant Requirements.—
+  - **(1)** In general.— The Secretary may not make a grant under subsection (a) unless the grant is made—
     - **(A)** to enable the State or political subdivision to purchase development rights in order to ensure that the airport property will continue to be available for use as a public airport; and
     - **(B)** subject to a requirement that the State or political subdivision acquire an easement or other appropriate covenant requiring that the airport shall remain a public use airport in perpetuity.
-  - **(2)** The amount of a grant under the program may not exceed 90 percent of the costs of acquiring the development rights.
-- **(c)** The Secretary shall prescribe standards for grants under subsection (a), including—
+  - **(2)** Matching requirement.— The amount of a grant under the program may not exceed 90 percent of the costs of acquiring the development rights.
+- **(c)** Grant Standards.— The Secretary shall prescribe standards for grants under subsection (a), including—
   - **(1)** grant application and approval procedures; and
   - **(2)** requirements for the content of the instrument recording the purchase of the development rights.
-- **(d)** Any development rights purchased under the program shall remain the property of the State or political subdivision unless the Secretary approves the transfer or disposal of the development rights after making a determination that the transfer or disposal of that right is in the public interest.
-- **(e)** The Secretary may not make a grant under the pilot program for the purchase of development rights at more than 10 airports.
-
-In General
-
-Grant Requirements.—
-
-In general
-
-Matching requirement
-
-Grant Standards
-
-Release of Purchased Rights and Covenant
-
-Limitation
+- **(d)** Release of Purchased Rights and Covenant.— Any development rights purchased under the program shall remain the property of the State or political subdivision unless the Secretary approves the transfer or disposal of the development rights after making a determination that the transfer or disposal of that right is in the public interest.
+- **(e)** Limitation.— The Secretary may not make a grant under the pilot program for the purchase of development rights at more than 10 airports.
 
 ## Source Credit
 
 *(Added [Pub. L. 108–176, title I, § 152(a)](https://www.govinfo.gov/link/plaw/108/public/176), Dec. 12, 2003, [117 Stat. 2506](https://www.govinfo.gov/link/statute/117/2506).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section applicable only to fiscal years beginning after Sept. 30, 2003, except as otherwise specifically provided, see section 3 of Pub. L. 108–176, set out as an Effective Date of 2003 Amendment note under section 106 of this title.

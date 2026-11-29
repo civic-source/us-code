@@ -3,9 +3,9 @@ title: "Section 852 - Exemption from registration"
 usc_title: 50
 usc_section: "852"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 852"
-generated_at: "2026-11-23T21:26:38.909Z"
+generated_at: "2026-11-29T16:08:28.749Z"
 status: "active"
 ---
 
@@ -27,3 +27,11 @@ The registration requirements of section 851 of this title do not apply to any p
 ## Source Credit
 
 *(Aug. 1, 1956, ch. 849, § 3, [70 Stat. 899](https://www.govinfo.gov/link/statute/70/899).)*
+
+## Notes
+
+1 So in original. Probably should not be capitalized.
+Editorial Notes
+Codification Section was not enacted as part of the Internal Security Act of 1950 which comprises subchapters I to III of this chapter.
+Statutory Notes and Related Subsidiaries
+Change of Name Reference to the Director of Central Intelligence or the Director of the Central Intelligence Agency in the Director’s capacity as the head of the intelligence community deemed to be a reference to the Director of National Intelligence. Reference to the Director of Central Intelligence or the Director of the Central Intelligence Agency in the Director’s capacity as the head of the Central Intelligence Agency deemed to be a reference to the Director of the Central Intelligence Agency. See section 1081(a), (b) of Pub. L. 108–458, set out as a note under section 3001 of this title.

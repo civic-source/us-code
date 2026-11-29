@@ -3,15 +3,15 @@ title: "Section 3313 - Compliance with certificate of inspection"
 usc_title: 46
 usc_section: "3313"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 3313"
-generated_at: "2026-11-23T21:26:37.046Z"
+generated_at: "2026-11-29T16:08:26.953Z"
 status: "active"
 ---
 
 # § 3313. Compliance with certificate of inspection
 
-- **(a)** During the term of a vessel’s certificate of inspection, the vessel must be in compliance with its conditions, unless relieved by a suspension or an exemption granted under section 3306(e) of this title .
+- **(a)** During the term of a vessel’s certificate of inspection, the vessel must be in compliance with its conditions, unless relieved by a suspension or an exemption granted under section 3306(e) of this title.
 - **(b)** When a vessel is not in compliance with its certificate or fails to meet a standard prescribed by this part or a regulation prescribed under this part—
   - **(1)** the owner, charterer, managing operator, agent, master, or individual in charge shall be ordered in writing to correct the noted deficiencies promptly;
   - **(2)** the Secretary may permit any repairs to be made at a place most convenient to the owner, charterer, or managing operator when the Secretary decides the repairs can be made with safety to those on board and the vessel;
@@ -32,3 +32,9 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 515](https://www.govinfo.gov/link/statute/97/515).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 3313 46:390c 46:391a(8) 46:435 Section 3313 requires a vessel to be maintained in a condition so as to always be in compliance with the applicable laws and regulations. Here the master, owner, or other responsible party is required to maintain the vessel to inspection standards and to correct all deficiencies observed. When a vessel is not in compliance with its certificate the responsible parties shall be ordered in writing to correct the deficiencies promptly. The section provides flexibility as to when and where these deficiencies may be corrected consistent with the safety of the vessel and crew. The section provides authority to require the vessel to cease operating or, if necessary, to suspend or revoke its certificate of inspection when found not to be in compliance with its certificate or regulations. The owner or master, or other responsible party must be given written notice and may appeal this action within 30 days of receiving the notice.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Apr. 15, 1984, see section 2(g)(1) of Pub. L. 98–89, set out as a note under section 3101 of this title.

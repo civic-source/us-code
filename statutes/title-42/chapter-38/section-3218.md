@@ -3,21 +3,28 @@ title: "Section 3218 - Records and audits"
 usc_title: 42
 usc_section: "3218"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3218"
-generated_at: "2026-11-23T21:26:32.548Z"
+generated_at: "2026-11-29T16:08:23.031Z"
 status: "active"
 ---
 
 # § 3218. Records and audits
 
-- **(a)** Each recipient of assistance under this chapter shall keep such records as the Secretary shall require, including records that fully disclose—
+- **(a)** Recordkeeping and disclosure requirements Each recipient of assistance under this chapter shall keep such records as the Secretary shall require, including records that fully disclose—
   - **(1)** the amount and the disposition by the recipient of the proceeds of the assistance;
   - **(2)** the total cost of the project in connection with which the assistance is given or used;
   - **(3)** the amount and nature of the portion of the cost of the project provided by other sources; and
   - **(4)** such other records as will facilitate an effective audit.
-- **(b)** The Secretary, the Inspector General of the Department, and the Comptroller General of the United States, or any duly authorized representative, shall have access for the purpose of audit and examination to any books, documents, papers, and records of the recipient that relate to assistance received under this chapter.
+- **(b)** Access to books for examination and audit The Secretary, the Inspector General of the Department, and the Comptroller General of the United States, or any duly authorized representative, shall have access for the purpose of audit and examination to any books, documents, papers, and records of the recipient that relate to assistance received under this chapter.
 
 ## Source Credit
 
 *([Pub. L. 89–136, title VI, § 608](https://www.govinfo.gov/link/plaw/89/public/136), as added [Pub. L. 105–393, title I, § 102(a)](https://www.govinfo.gov/link/plaw/105/public/393), Nov. 13, 1998, [112 Stat. 3616](https://www.govinfo.gov/link/statute/112/3616).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3218, Pub. L. 89–136, title VII, § 708, Aug. 26, 1965, 79 Stat. 573, authorized delegation of functions and transfer of funds, prior to repeal by Pub. L. 105–393, § 102(b)(3).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Feb. 11, 1999, see section 105 of Pub. L. 105–393, set out as a note under section 3121 of this title.

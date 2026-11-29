@@ -1,13 +1,19 @@
 ---
-title: "Section 5045 - Repealed. Pub. L. 98–288, § 20(a) , May 21, 1984 , 98 Stat. 195"
+title: "Section 5045 - Repealed. Pub. L. 98–288, § 20(a), May 21, 1984, 98 Stat. 195"
 usc_title: 42
 usc_section: "5045"
 chapter: 66
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5045"
-generated_at: "2026-11-23T21:26:32.713Z"
+generated_at: "2026-11-29T16:08:23.186Z"
 status: "repealed"
 ---
 
-# § 5045. Repealed. Pub. L. 98–288, § 20(a) , May 21, 1984 , 98 Stat. 195
+# § 5045. Repealed. Pub. L. 98–288, § 20(a), May 21, 1984, 98 Stat. 195
 
+
+## Notes
+
+Section, Pub. L. 93–113, title IV, § 405, Oct. 1, 1973, 87 Stat. 409; Pub. L. 94–293, § 5(a), May 27, 1976, 90 Stat. 526; Pub. L. 96–470, title I, § 113, Oct. 19, 1980, 94 Stat. 2240; Pub. L. 96–533, title VI, § 602(b), Dec. 16, 1980, 94 Stat. 3156, provided for a National Voluntary Service Advisory Council.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Pub. L. 98–288, § 20(a), May 21, 1984, 98 Stat. 195, provided that the repeal of this section is effective Jan. 1, 1986.

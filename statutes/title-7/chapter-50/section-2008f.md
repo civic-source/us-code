@@ -3,20 +3,25 @@ title: "Section 2008f - Crop insurance requirement"
 usc_title: 7
 usc_section: "2008f"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2008f"
-generated_at: "2026-11-23T21:25:28.227Z"
+generated_at: "2026-11-29T16:07:26.313Z"
 status: "active"
 ---
 
 # § 2008f. Crop insurance requirement
 
-- **(a)** As a condition of obtaining any benefit (including a direct loan, loan guarantee, or payment) described in subsection (b), a borrower must obtain at least catastrophic risk protection insurance coverage under section 1508 of this title for the crop and crop year for which the benefit is sought, if the coverage is offered by the Corporation.
-- **(b)** Subsection (a) shall apply to—
-  - **(1)** a farm ownership loan (FO) under section 1923 of this title ;
-  - **(2)** an operating loan (OL) under section 1942 of this title ; and
-  - **(3)** an emergency loan (EM) under section 1961 of this title .
+- **(a)** In general As a condition of obtaining any benefit (including a direct loan, loan guarantee, or payment) described in subsection (b), a borrower must obtain at least catastrophic risk protection insurance coverage under section 1508 of this title for the crop and crop year for which the benefit is sought, if the coverage is offered by the Corporation.
+- **(b)** Applicable benefits Subsection (a) shall apply to—
+  - **(1)** a farm ownership loan (FO) under section 1923 of this title;
+  - **(2)** an operating loan (OL) under section 1942 of this title; and
+  - **(3)** an emergency loan (EM) under section 1961 of this title.
 
 ## Source Credit
 
 *([Pub. L. 87–128, title III, § 371](https://www.govinfo.gov/link/plaw/87/public/128), as added [Pub. L. 103–354, title I, § 119(b)](https://www.govinfo.gov/link/plaw/103/public/354), Oct. 13, 1994, [108 Stat. 3208](https://www.govinfo.gov/link/statute/108/3208).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 13, 1994, and applicable to provision of crop insurance under Federal Crop Insurance Act (7 U.S.C. 1501 et seq.) beginning with 1995 crop year, with such Act, as in effect on the day before Oct. 13, 1994, to continue to apply with respect to 1994 crop year, see section 120 of Pub. L. 103–354, set out as an Effective Date of 1994 Amendment note under section 1502 of this title.

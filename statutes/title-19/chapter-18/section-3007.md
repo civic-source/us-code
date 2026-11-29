@@ -3,22 +3,28 @@ title: "Section 3007 - Publication of Harmonized Tariff Schedule"
 usc_title: 19
 usc_section: "3007"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 3007"
-generated_at: "2026-11-23T21:25:42.833Z"
+generated_at: "2026-11-29T16:07:42.595Z"
 status: "active"
 ---
 
 # § 3007. Publication of Harmonized Tariff Schedule
 
-- **(a)** The Commission shall compile and publish, at appropriate intervals, and keep up to date the Harmonized Tariff Schedule and related information in the form of printed copy; and, if, in its judgment, such format would serve the public interest and convenience—
+- **(a)** In general The Commission shall compile and publish, at appropriate intervals, and keep up to date the Harmonized Tariff Schedule and related information in the form of printed copy; and, if, in its judgment, such format would serve the public interest and convenience—
   - **(1)** in the form of microfilm images; or
   - **(2)** in the form of electronic media.
-- **(b)** Publications under subsection (a), in whatever format, shall contain—
+- **(b)** Content Publications under subsection (a), in whatever format, shall contain—
   - **(1)** the then current Harmonized Tariff Schedule;
-  - **(2)** statistical annotations and related statistical information formulated under section 1484(f) of this title ; and
+  - **(2)** statistical annotations and related statistical information formulated under section 1484(f) of this title; and
   - **(3)** such other matters as the Commission considers to be necessary or appropriate to carry out the purposes enumerated in the Preamble to the Convention.
 
 ## Source Credit
 
 *([Pub. L. 100–418, title I, § 1207](https://www.govinfo.gov/link/plaw/100/public/418), Aug. 23, 1988, [102 Stat. 1151](https://www.govinfo.gov/link/statute/102/1151); [Pub. L. 104–295, § 21(e)(10)](https://www.govinfo.gov/link/plaw/104/public/295), Oct. 11, 1996, [110 Stat. 3531](https://www.govinfo.gov/link/statute/110/3531).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Harmonized Tariff Schedule, referred to in subsecs. (a) and (b)(1), is not set out in the Code. See Publication of Harmonized Tariff Schedule note set out under section 1202 of this title.
+Amendments 1996—Subsec. (b)(2). Pub. L. 104–295 substituted “1484(f)” for “1484(e)”.

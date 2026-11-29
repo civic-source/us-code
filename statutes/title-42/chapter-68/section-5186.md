@@ -3,9 +3,9 @@ title: "Section 5186 - Emergency public transportation"
 usc_title: 42
 usc_section: "5186"
 chapter: 68
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5186"
-generated_at: "2026-11-23T21:26:32.764Z"
+generated_at: "2026-11-29T16:08:23.230Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The President is authorized to provide temporary public transportation service i
 ## Source Credit
 
 *([Pub. L. 93–288, title IV, § 419](https://www.govinfo.gov/link/plaw/93/public/288), formerly § 416, May 22, 1974, [88 Stat. 158](https://www.govinfo.gov/link/statute/88/158); renumbered § 419, [Pub. L. 100–707, title I, § 106(j)](https://www.govinfo.gov/link/plaw/100/public/707), Nov. 23, 1988, [102 Stat. 4705](https://www.govinfo.gov/link/statute/102/4705).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 419 of Pub. L. 93–288 was classified to section 5189 of this title prior to repeal by Pub. L. 100–707.

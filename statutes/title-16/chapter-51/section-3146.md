@@ -3,9 +3,9 @@ title: "Section 3146 - Transportation alternatives portion of study"
 usc_title: 16
 usc_section: "3146"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 3146"
-generated_at: "2026-11-23T21:25:51.961Z"
+generated_at: "2026-11-29T16:07:47.345Z"
 status: "active"
 ---
 
@@ -13,9 +13,9 @@ status: "active"
 
 In studying oil and gas alternative transportation systems, the Secretary shall consult with the Secretary of Transportation and shall consider—
 
-  - **(1)** the extent to which environmentally and economically feasible alternative routes could be established;
-  - **(2)** the prospective oil and gas production potential of this area of Alaska for each alternative transportation route; and
-  - **(3)** the environmental and economic costs and other values associated with such alternative routes.
+- **(1)** the extent to which environmentally and economically feasible alternative routes could be established;
+- **(2)** the prospective oil and gas production potential of this area of Alaska for each alternative transportation route; and
+- **(3)** the environmental and economic costs and other values associated with such alternative routes.
 
 ## Source Credit
 

@@ -3,37 +3,46 @@ title: "Section 7902 - Reduction of greenhouse gas intensity"
 usc_title: 22
 usc_section: "7902"
 chapter: 86
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 7902"
-generated_at: "2026-11-23T21:25:58.730Z"
+generated_at: "2026-11-29T16:07:53.927Z"
 status: "active"
 ---
 
 # § 7902. Reduction of greenhouse gas intensity
 
-- **(a)**
-  - **(1)** The Department of State shall act as the lead agency for integrating into United States foreign policy the goal of reducing greenhouse gas intensity in developing countries.
-  - **(2)**
-    - **(A)** Not later than 180 days after August 8, 2005 , the Secretary of State shall submit to the appropriate authorizing and appropriating committees of Congress an initial report, based on the most recent information available to the Secretary from reliable public sources, that identifies the 25 developing countries that are the largest greenhouse gas emitters, including for each country—
+- **(a)** Lead agency
+  - **(1)** In general The Department of State shall act as the lead agency for integrating into United States foreign policy the goal of reducing greenhouse gas intensity in developing countries.
+  - **(2)** Reports
+    - **(A)** Initial report Not later than 180 days after August 8, 2005, the Secretary of State shall submit to the appropriate authorizing and appropriating committees of Congress an initial report, based on the most recent information available to the Secretary from reliable public sources, that identifies the 25 developing countries that are the largest greenhouse gas emitters, including for each country—
       - **(i)** an estimate of the quantity and types of energy used;
       - **(ii)** an estimate of the greenhouse gas intensity of the energy, manufacturing, agricultural, and transportation sectors;
       - **(iii)** a description 1 1 So in original. Probably should be “description of”. the progress of any significant projects undertaken to reduce greenhouse gas intensity;
       - **(iv)** a description of the potential for undertaking projects to reduce greenhouse gas intensity;
       - **(v)** a description of any obstacles to the reduction of greenhouse gas intensity; and
       - **(vi)** a description of the best practices learned by the Agency for International Development from conducting previous pilot and demonstration projects to reduce greenhouse gas intensity.
-    - **(B)** Not later than 18 months after the date on which the initial report is submitted under subparagraph (A), the Secretary shall submit to the appropriate authorizing and appropriating committees of Congress, based on the best information available to the Secretary, an update of the information provided in the initial report.
-    - **(C)**
-      - **(i)** The Secretary of State shall use the initial report submitted under subparagraph (A) to establish baselines for the developing countries identified in the report with respect to the information provided under clauses (i) and (ii) of that subparagraph.
-      - **(ii)** The Secretary of State shall use the annual reports prepared under subparagraph (B) and any other information available to the Secretary to track the progress of the developing countries with respect to reducing greenhouse gas intensity.
-- **(b)** The Secretary of State, in coordination with Administrator of the United States Agency for International Development, shall (directly or through agreements with the World Bank, the International Monetary Fund, the United States International Development Finance Corporation, and other development institutions) provide assistance to developing countries specifically for projects to reduce greenhouse gas intensity, including projects to—
+    - **(B)** Update Not later than 18 months after the date on which the initial report is submitted under subparagraph (A), the Secretary shall submit to the appropriate authorizing and appropriating committees of Congress, based on the best information available to the Secretary, an update of the information provided in the initial report.
+    - **(C)** Use
+      - **(i)** Initial report The Secretary of State shall use the initial report submitted under subparagraph (A) to establish baselines for the developing countries identified in the report with respect to the information provided under clauses (i) and (ii) of that subparagraph.
+      - **(ii)** Annual reports The Secretary of State shall use the annual reports prepared under subparagraph (B) and any other information available to the Secretary to track the progress of the developing countries with respect to reducing greenhouse gas intensity.
+- **(b)** Projects The Secretary of State, in coordination with Administrator of the United States Agency for International Development, shall (directly or through agreements with the World Bank, the International Monetary Fund, the United States International Development Finance Corporation, and other development institutions) provide assistance to developing countries specifically for projects to reduce greenhouse gas intensity, including projects to—
   - **(1)** leverage, through bilateral agreements, funds for reduction of greenhouse gas intensity;
   - **(2)** increase private investment in projects and activities to reduce greenhouse gas intensity; and
   - **(3)** expedite the deployment of technology to reduce greenhouse gas intensity.
-- **(c)** In providing assistance under subsection (b), the Secretary of State shall focus on—
+- **(c)** Focus In providing assistance under subsection (b), the Secretary of State shall focus on—
   - **(1)** promoting the rule of law, property rights, contract protection, and economic freedom; and
   - **(2)** increasing capacity, infrastructure, and training.
-- **(d)** In providing assistance under subsection (b), the Secretary of State shall give priority to projects in the 25 developing countries identified in the report submitted under subsection (a)(2)(A).
+- **(d)** Priority In providing assistance under subsection (b), the Secretary of State shall give priority to projects in the 25 developing countries identified in the report submitted under subsection (a)(2)(A).
 
 ## Source Credit
 
 *([Pub. L. 101–240, title VII, § 732](https://www.govinfo.gov/link/plaw/101/public/240), as added [Pub. L. 109–58, title XVI, § 1611](https://www.govinfo.gov/link/plaw/109/public/58), Aug. 8, 2005, [119 Stat. 1113](https://www.govinfo.gov/link/statute/119/1113); amended [Pub. L. 115–254, div. F, title VI, § 1470(q)](https://www.govinfo.gov/link/plaw/115/public/254), Oct. 5, 2018, [132 Stat. 3518](https://www.govinfo.gov/link/statute/132/3518).)*
+
+## Notes
+
+1 So in original. Probably should be “description of”.
+Editorial Notes
+Amendments 2018—Subsec. (b). Pub. L. 115–254 substituted “United States International Development Finance Corporation” for “Overseas Private Investment Corporation” in introductory provisions.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–254 effective at the end of the transition period, as defined in section 9681 of this title, see section 1470(w) of Pub. L. 115–254, set out as a note under section 905 of Title 2, The Congress.
+Effective Date Section effective Oct. 1, 2005, except as otherwise provided, see section 739 of Pub. L. 101–240, set out as a note under section 7901 of this title.

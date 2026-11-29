@@ -3,20 +3,16 @@ title: "Section 140404 - Governing body"
 usc_title: 36
 usc_section: "140404"
 chapter: 1404
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 140404"
-generated_at: "2026-11-23T21:26:13.636Z"
+generated_at: "2026-11-29T16:08:09.395Z"
 status: "active"
 ---
 
 # § 140404. Governing body
 
-- **(a)** The composition of the board of directors of the corporation, and the responsibilities of the board, are as provided in the articles of incorporation and bylaws of the corporation.
-- **(b)** The positions of officers of the corporation, and the election of the officers, are as provided in the articles of incorporation and bylaws.
-
-Board of Directors
-
-Officers
+- **(a)** Board of Directors.— The composition of the board of directors of the corporation, and the responsibilities of the board, are as provided in the articles of incorporation and bylaws of the corporation.
+- **(b)** Officers.— The positions of officers of the corporation, and the election of the officers, are as provided in the articles of incorporation and bylaws.
 
 ## Source Credit
 

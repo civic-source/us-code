@@ -3,17 +3,25 @@ title: "Section 10901 - Authority of Secretary to make grants"
 usc_title: 42
 usc_section: "10901"
 chapter: 115
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 10901"
-generated_at: "2026-11-23T21:26:33.390Z"
+generated_at: "2026-11-29T16:08:23.748Z"
 status: "active"
 ---
 
 # § 10901. Authority of Secretary to make grants
 
-The Secretary is authorized to make a grant for any fiscal year to any State receiving a grant under title XX of the Social Security Act [ 42 U.S.C. 1397 et seq.] for such fiscal year to enable such State to award scholarships to eligible individuals within the State who are candidates for the Child Development Associate credential.
+The Secretary is authorized to make a grant for any fiscal year to any State receiving a grant under title XX of the Social Security Act [42 U.S.C. 1397 et seq.] for such fiscal year to enable such State to award scholarships to eligible individuals within the State who are candidates for the Child Development Associate credential.
 
 
 ## Source Credit
 
 *([Pub. L. 99–425, title VI, § 602](https://www.govinfo.gov/link/plaw/99/public/425), Sept. 30, 1986, [100 Stat. 976](https://www.govinfo.gov/link/statute/100/976).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Social Security Act, referred to in text, is act Aug. 14, 1935, ch. 531, 49 Stat. 620. Title XX of the Social Security Act is classified principally to subchapter XX (§ 1397 et seq.) of chapter 7 of this title. For complete classification of this Act to the Code, see section 1305 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1986, see section 1001 of Pub. L. 99–425, set out as an Effective Date of 1986 Amendment note under section 8621 of this title.
+Short Title Pub. L. 99–425, title VI, § 601, Sept. 30, 1986, 100 Stat. 976, provided that: “This title [enacting this chapter] may be cited as the ‘Child Development Associate Scholarship Assistance Act of 1985’.”

@@ -3,9 +3,9 @@ title: "Section 9628 - Airplane parts and accessories: civilian flying schools"
 usc_title: 10
 usc_section: "9628"
 chapter: 969
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 9628"
-generated_at: "2026-11-23T21:25:33.011Z"
+generated_at: "2026-11-29T16:07:31.814Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Secretary of the Air Force may sell, to civilian flying schools at which per
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 9628 | 10:298c. | Feb. 12, 1940, ch. 27 , Title I (proviso under “Air Corps”), 54 Stat. 25 . |
+| 9628 | 10:298c. | Feb. 12, 1940, ch. 27, Title I (proviso under “Air Corps”), 54 Stat. 25. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ Feb. 12, 1940, ch. 27
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 581.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 9628 10:298c. Feb. 12, 1940, ch. 27, Title I (proviso under “Air Corps”), 54 Stat. 25. The words “under the provisions of the Act of April 3, 1939 (53 Stat. 555)”, are omitted as obsolete, since training formerly performed under that act is now performed under section 9301 of this title. The words “personnel of the Departments” are substituted for the words “flying cadets”, since the authority is reciprocal, and to conform to section 9656 of this title. The words “flying cadet” are omitted as obsolete. 10:298c (last 28 words) is omitted to reflect Title IV of the National Security Act of 1947, as amended (63 Stat. 585), which authorized the Secretary of Defense to prescribe regulations governing the use and sale of certain inventories at cost, including applicable administrative expenses. (See opinion of the Assistant General Counsel (Fiscal Matters) of the Office of the Secretary of Defense, January 4, 1955.)

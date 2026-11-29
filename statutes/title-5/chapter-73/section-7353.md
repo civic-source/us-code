@@ -3,9 +3,9 @@ title: "Section 7353 - Gifts to Federal employees"
 usc_title: 5
 usc_section: "7353"
 chapter: 73
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 7353"
-generated_at: "2026-11-23T21:25:23.340Z"
+generated_at: "2026-11-29T16:07:21.468Z"
 status: "active"
 ---
 
@@ -31,14 +31,15 @@ status: "active"
     - **(E)** in the case of legislative branch officers and employees other than those specified in subparagraphs (A) and (B), the committee referred to in either such subparagraph to which reports filed by such officers and employees under subchapter I of chapter 131 of this title are transmitted under such subchapter, except that the authority of this section may be delegated by such committee with respect to such officers and employees; and
   - **(2)** the term “officer or employee” means an individual holding an appointive or elective position in the executive, legislative, or judicial branch of Government, other than a Member of Congress.
 
-Definitions
-
-Gift
-
-Judicial officer
-
-Prohibition on Acceptance of Honorary Club Memberships
-
 ## Source Credit
 
 *(Added [Pub. L. 101–194, title III, § 303(a)](https://www.govinfo.gov/link/plaw/101/public/194), Nov. 30, 1989, [103 Stat. 1746](https://www.govinfo.gov/link/statute/103/1746); amended [Pub. L. 101–280, § 4(d)](https://www.govinfo.gov/link/plaw/101/public/280), May 4, 1990, [104 Stat. 158](https://www.govinfo.gov/link/statute/104/158); [Pub. L. 107–347, title II, § 209(g)(1)(C)](https://www.govinfo.gov/link/plaw/107/public/347), Dec. 17, 2002, [116 Stat. 2932](https://www.govinfo.gov/link/statute/116/2932); [Pub. L. 117–286, § 4(c)(9)](https://www.govinfo.gov/link/plaw/117/public/286), Dec. 27, 2022, [136 Stat. 4354](https://www.govinfo.gov/link/statute/136/4354).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2022—Subsec. (d)(1)(E). Pub. L. 117–286 substituted “subchapter I of chapter 131 of this title are transmitted under such subchapter,” for “title I of the Ethics in Government Act of 1978 are transmitted under such title,”. 2002—Subsec. (b)(4). Pub. L. 107–347 added par. (4). 1990—Subsec. (a). Pub. L. 101–280, § 4(d)(1)(A), substituted “branch” for “branches” in introductory provisions. Subsec. (a)(1). Pub. L. 101–280, § 4(d)(1)(B), substituted “by, the” for “by the” and “entity” for “agency”. Subsec. (c). Pub. L. 101–280, § 4(d)(2), substituted “A Member of Congress or an officer or employee” for “An employee”. Subsec. (d)(1)(B). Pub. L. 101–280, § 4(d)(3)(A)(i), substituted “officers,” for “officers”. Subsec. (d)(1)(E). Pub. L. 101–280, § 4(d)(3)(A)(ii), amended subpar. (E) generally. Prior to amendment, subpar. (E) read as follows: “the ethics committee with which the officer or employee is required to file financial disclosure forms, for all legislative branch officers and employees other than those specified in subparagraphs (A) and (B), except that such authority may be delegated; and”. Subsec. (d)(2). Pub. L. 101–280, § 4(d)(3)(B), substituted “Government,” for “Government”.
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Standards of Official Conduct of House of Representatives changed to Committee on Ethics of House of Representatives by House Resolution No. 5, One Hundred Twelfth Congress, Jan. 5, 2011.
+Effective Date of 2002 Amendment Amendment by Pub. L. 107–347 effective 120 days after Dec. 17, 2002, see section 402(a) of Pub. L. 107–347, set out as an Effective Date note under section 3601 of Title 44, Public Printing and Documents.
+Limitation on Acceptance of Honorary Club Memberships Pub. L. 110–402, § 2, Oct. 13, 2008, 122 Stat. 4255, as amended by Pub. L. 117–286, § 4(c)(10), Dec. 27, 2022, 136 Stat. 4354, provided that: “(a) Definitions.— In this section: “(1) Gift.— The term ‘gift’ has the meaning given under section 13101(5) of title 5, United States Code. “(2) Judicial officer.— The term ‘judicial officer’ has the meaning given under section 13101(10) of title 5, United States Code. “(b) Prohibition on Acceptance of Honorary Club Memberships.— A judicial officer may not accept a gift of an honorary club membership with a value of more than $50 in any calendar year.”

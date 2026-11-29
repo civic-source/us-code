@@ -3,9 +3,9 @@ title: "Section 130506 - Exclusive right to name and emblems"
 usc_title: 36
 usc_section: "130506"
 chapter: 1305
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 130506"
-generated_at: "2026-11-23T21:26:13.631Z"
+generated_at: "2026-11-29T16:08:09.392Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The corporation has the exclusive right to use and to allow others to use the na
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 130506 | 36:1086. | July 16, 1964 , Pub. L. 88–378, § 16 , 78 Stat. 328 . |
+| 130506 | 36:1086. | July 16, 1964, Pub. L. 88–378, § 16, 78 Stat. 328. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Pub. L. 88–378, § 16
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1378](https://www.govinfo.gov/link/statute/112/1378).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 130506 36:1086. July 16, 1964, Pub. L. 88–378, § 16, 78 Stat. 328. The word “sole” is omitted as included in “exclusive”. The words “or refuse” are omitted as unnecessary. The words “This section does not affect any vested rights” are substituted for “No powers or privileges hereby granted shall, however, interfere or conflict with established or vested rights” for consistency in the revised title and to eliminate unnecessary words.

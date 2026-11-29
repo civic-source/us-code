@@ -3,9 +3,9 @@ title: "Section 2430i - Annual reports to Congress"
 usc_title: 22
 usc_section: "2430i"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2430i"
-generated_at: "2026-11-23T21:25:58.494Z"
+generated_at: "2026-11-29T16:07:53.530Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The annual reports submitted pursuant to section 1738m of title 7 shall include 
 ## Source Credit
 
 *([Pub. L. 87–195](https://www.govinfo.gov/link/plaw/87/public/195), pt. IV, § 710, as added [Pub. L. 102–549, title VI, § 602(a)](https://www.govinfo.gov/link/plaw/102/public/549), Oct. 28, 1992, [106 Stat. 3669](https://www.govinfo.gov/link/statute/106/3669); amended [Pub. L. 110–246, title III, § 3001(b)(1)(A)](https://www.govinfo.gov/link/plaw/110/public/246), (2)(Q), June 18, 2008, [122 Stat. 1820](https://www.govinfo.gov/link/statute/122/1820).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 710 of Pub. L. 87–195, pt. IV, Sept. 4, 1961, 75 Stat. 465, amended section 276 of this title and enacted provisions set out as a note under section 276 of this title, prior to repeal by Pub. L. 87–565, pt. IV, § 401, Aug. 1, 1962, 76 Stat. 263, except insofar as section 710 affected section 276.
+Amendments 2008—Pub. L. 110–246 made technical amendment to reference in original act which appears in text as reference to section 1738m of title 7.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2008 Amendment Amendment by Pub. L. 110–246 effective May 22, 2008, see section 4(b) of Pub. L. 110–246, set out as an Effective Date note under section 8701 of Title 7, Agriculture.

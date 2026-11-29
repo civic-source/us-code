@@ -3,11 +3,16 @@ title: "Section 4551 - Transferred"
 usc_title: 42
 usc_section: "4551"
 chapter: 60
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4551"
-generated_at: "2026-11-23T21:26:32.676Z"
+generated_at: "2026-11-29T16:08:23.143Z"
 status: "transferred"
 ---
 
 # § 4551. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 91–616, title I, § 101, Dec. 31, 1970, 84 Stat. 1848; Pub. L. 93–282, title II, § 203(a), May 14, 1974, 88 Stat. 135; Pub. L. 96–180, § 3, Jan. 2, 1980, 93 Stat. 1302; Pub. L. 97–35, title IX, § 966(a), Aug. 13, 1981, 95 Stat. 595, which established the National Institute on Alcohol Abuse and Alcoholism, was redesignated section 502 of the Public Health Service Act by Pub. L. 98–24, § 2(b)(3), Apr. 26, 1983, 97 Stat. 177, and is classified to section 290aa–1 of this title.

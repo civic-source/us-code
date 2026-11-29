@@ -3,9 +3,9 @@ title: "Section 43 - Certification of coverage"
 usc_title: 42
 usc_section: "43"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 43"
-generated_at: "2026-11-23T21:26:30.904Z"
+generated_at: "2026-11-29T16:08:21.618Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The provisions of section 2701(e) 1 1 See References in Text note below. shall a
 ## Source Credit
 
 *(July 1, 1944, ch. 373, title XXVII, § 2743, as added [Pub. L. 104–191, title I, § 111(a)](https://www.govinfo.gov/link/plaw/104/public/191), Aug. 21, 1996, [110 Stat. 1983](https://www.govinfo.gov/link/statute/110/1983).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 2701 of this Act, referred to in text, is a reference to section 2701 of act July 1, 1944. Section 2701, which was classified to section 300gg of this title, was renumbered section 2704, effective for plan years beginning on or after Jan. 1, 2014, with certain exceptions, and amended, by Pub. L. 111–148, title I, §§ 1201(2), 1563(c)(1), formerly § 1562(c)(1), title X, § 10107(b)(1), Mar. 23, 2010, 124 Stat. 154, 264, 911, and was transferred to section 300gg–3 of this title. A new section 2701 of act July 1, 1944, related to fair health insurance premiums, was added, effective for plan years beginning on or after Jan. 1, 2014, and amended, by Pub. L. 111–148, title I, § 1201(4), title X, § 10103(a), Mar. 23, 2010, 124 Stat. 155, 892, and is classified to section 300gg of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section applicable with respect to health insurance coverage offered, sold, issued, renewed, in effect, or operated in the individual market after June 30, 1997, regardless of when a period of creditable coverage occurs, and provisions of section 102(c)(2) of Pub. L. 104–191, set out as a note under section 300gg of this title, applicable to this section in the same manner as it applies to section 300gg(e) of this title, see section 111(b) of Pub. L. 104–191, set out as a note under section 300gg–41 of this title.

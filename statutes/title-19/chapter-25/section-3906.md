@@ -3,9 +3,9 @@ title: "Section 3906 - Statement of policy"
 usc_title: 19
 usc_section: "3906"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 3906"
-generated_at: "2026-11-23T21:25:42.869Z"
+generated_at: "2026-11-29T16:07:42.684Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Congress supports the policy that the President shall take appropriate steps
 ## Source Credit
 
 *([Pub. L. 108–19, § 7](https://www.govinfo.gov/link/plaw/108/public/19), Apr. 25, 2003, [117 Stat. 634](https://www.govinfo.gov/link/statute/117/634).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date For effective date of this section, see section 15 of Pub. L. 108–19, set out as a note under section 3901 of this title.

@@ -3,9 +3,9 @@ title: "Section 3132 - Availability of appropriations for procurement of technic
 usc_title: 10
 usc_section: "3132"
 chapter: 207
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 3132"
-generated_at: "2026-11-23T21:25:32.714Z"
+generated_at: "2026-11-29T16:07:31.292Z"
 status: "active"
 ---
 
@@ -16,11 +16,11 @@ Funds appropriated to the Department of Defense for the procurement of technical
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 2394 | 31:649c(1). | Aug. 10, 1956, ch. 1041, § 40(1) , 70A Stat. 636 ; Nov. 17, 1971 , Pub. L. 92–156, § 201(b) , 85 Stat. 424 . |
+| 2394 | 31:649c(1). | Aug. 10, 1956, ch. 1041, § 40(1), 70A Stat. 636; Nov. 17, 1971, Pub. L. 92–156, § 201(b), 85 Stat. 424. |
 
-| 1982 Act (Pub. L . 97–295) | Col 2 | Col 3 |
+| 1982 Act (Pub. L. 97–295) | Col 2 | Col 3 |
 | --- | --- | --- |
-| 2395 | 10:2394. | Sept. 13, 1982 , Pub. L. 97–258, § 2(b)(4)(B) , 96 Stat. 1053 . |
+| 2395 | 10:2394. | Sept. 13, 1982, Pub. L. 97–258, § 2(b)(4)(B), 96 Stat. 1053. |
 
 
 Historical and Revision Notes
@@ -52,3 +52,12 @@ Pub. L. 97–258, § 2(b)(4)(B)
 ## Source Credit
 
 *(Added [Pub. L. 97–258, § 2(b)(4)(B)](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 1052](https://www.govinfo.gov/link/statute/96/1052), § 2394; renumbered § 2395 and amended [Pub. L. 97–295, § 1(28)(A)](https://www.govinfo.gov/link/plaw/97/public/295), Oct. 12, 1982, [96 Stat. 1291](https://www.govinfo.gov/link/statute/96/1291); renumbered § 3132, [Pub. L. 116–283, div. A, title XVIII, § 1809(c)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 4161](https://www.govinfo.gov/link/statute/134/4161).)*
+
+## Notes
+
+Historical and Revision Notes 1982 Act (Pub. L. 97–258) Revised section Source (U.S. Code) Source (Statutes at Large) 2394 31:649c(1). Aug. 10, 1956, ch. 1041, § 40(1), 70A Stat. 636; Nov. 17, 1971, Pub. L. 92–156, § 201(b), 85 Stat. 424. The words “Unless otherwise provided in the appropriation Act concerned” are omitted as unnecessary and for consistency. The word “Funds” is substituted for “moneys” for consistency in title 10. The word “military” is added before “public” for clarity. The words “including moneys appropriated to the Department of the Navy for the procurement and construction of guided missiles” are omitted as included in “technical military equipment”.
+1982 Act (Pub. L. 97–295) Revised section Source (U.S. Code) Source (Statutes at Large) 2395 10:2394. Sept. 13, 1982, Pub. L. 97–258, § 2(b)(4)(B), 96 Stat. 1053. This redesignates 10:2394 (enacted by Pub. L. 97–258) as 10:2395 because of the enactment of another 10:2394 by Pub. L. 97–214, § 6(a)(1), July 12, 1982, 96 Stat. 171, and amends the section generally to eliminate the words “and the construction of military public works” because of section 10(b)(5) of the Military Construction Codification Act (Pub. L. 97–214, July 12, 1982, 96 Stat. 176) which struck corresponding words from the source statute for 10:2394 subsequent to Apr. 15, 1982, the cut-off date prescribed by section 4(a) of Pub. L. 97–258, section 2(b)(4)(B) of which enacted 10:2394.
+Editorial Notes
+Amendments 2021—Pub. L. 116–283 renumbered section 2395 of this title as this section. 1982—Pub. L. 97–295 struck out “and the construction of military public works” after “supplies”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2021 Amendment Amendment by Pub. L. 116–283 effective Jan. 1, 2022, with additional provisions for delayed implementation and applicability of existing law, see section 1801(d) of Pub. L. 116–283, set out as a note preceding section 3001 of this title.

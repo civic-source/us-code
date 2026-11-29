@@ -3,9 +3,9 @@ title: "Section 823 - Art. 23. Who may convene special courts-martial"
 usc_title: 10
 usc_section: "823"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 823"
-generated_at: "2026-11-23T21:25:32.329Z"
+generated_at: "2026-11-29T16:07:30.476Z"
 status: "active"
 ---
 
@@ -25,7 +25,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 823(a) 823(b) | 50:587(a). 50:587(b). | May 5, 1950, ch. 169, § 1 (Art. 23), 64 Stat. 115 . |
+| 823(a) 823(b) | 50:587(a). 50:587(b). | May 5, 1950, ch. 169, § 1 (Art. 23), 64 Stat. 115. |
 
 
 Historical and Revision Notes
@@ -41,3 +41,12 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 44; [Pub. L. 116–283, div. A, title IX, § 924(b)(21)(B)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3824](https://www.govinfo.gov/link/statute/134/3824); [Pub. L. 117–81, div. A, title V, § 534(b)](https://www.govinfo.gov/link/plaw/117/public/81), title X, § 1081(a)(13), Dec. 27, 2021, [135 Stat. 1696](https://www.govinfo.gov/link/statute/135/1696), 1920.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 823(a) 823(b) 50:587(a). 50:587(b). May 5, 1950, ch. 169, § 1 (Art. 23), 64 Stat. 115. In subsection (a)(7), the words “Secretary concerned” are substituted for the words “Secretary of a Department”. In subsection (b), the word “If” is substituted for the word “When”. The words “if considered” are substituted for the words “when deemed”.
+Editorial Notes
+Amendments 2021—Subsec. (a)(2). Pub. L. 117–81, § 1081(a)(13), inserted comma after “Army”. Pub. L. 116–283, § 924(b)(21)(B)(i), substituted “Air Force or Space Force military installation” for “Air Force base” and “the Air Force, or the Space Force” for “or the Air Force”. Subsec. (a)(4). Pub. L. 116–283, § 924(b)(21)(B)(ii), inserted “or a corresponding unit of the Space Force” after “Air Force”. Subsec. (b). Pub. L. 117–81, § 534(b), designated existing provisions as par. (1) and added par. (2).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2021 Amendment Amendment by section 534(b) of Pub. L. 117–81 effective on the date that is two years after Dec. 27, 2021, and applicable with respect to offenses that occur after that date, with provisions for delayed effect and applicability if regulations are not prescribed by the President before the date that is two years after Dec. 27, 2021, see section 539C of Pub. L. 117–81, set out as a note under section 801 of this title.
+Transfer of Functions For transfer of authorities, functions, personnel, and assets of the Coast Guard, including the authorities and functions of the Secretary of Transportation relating thereto, to the Department of Homeland Security, and for treatment of related references, see sections 468(b), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.

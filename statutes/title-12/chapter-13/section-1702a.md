@@ -1,13 +1,17 @@
 ---
-title: "Section 1702a - Repealed. June 28, 1955, ch. 189, § 12(c)(14) , 69 Stat. 182"
+title: "Section 1702a - Repealed. June 28, 1955, ch. 189, § 12(c)(14), 69 Stat. 182"
 usc_title: 12
 usc_section: "1702a"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1702a"
-generated_at: "2026-11-23T21:25:36.866Z"
+generated_at: "2026-11-29T16:07:35.560Z"
 status: "repealed"
 ---
 
-# § 1702a. Repealed. June 28, 1955, ch. 189, § 12(c)(14) , 69 Stat. 182
+# § 1702a. Repealed. June 28, 1955, ch. 189, § 12(c)(14), 69 Stat. 182
 
+
+## Notes
+
+Section, act June 27, 1934, ch. 847, title II, § 228, as added Aug. 2, 1954, ch. 649, title I, § 126, 68 Stat. 809, authorized Commissioner to establish one position in GS–18, four in GS–17, and eight in GS–16 in Federal Housing Administration.

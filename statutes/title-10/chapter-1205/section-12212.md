@@ -3,9 +3,9 @@ title: "Section 12212 - Officers: Air National Guard of the United States"
 usc_title: 10
 usc_section: "12212"
 chapter: 1205
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 12212"
-generated_at: "2026-11-23T21:25:33.039Z"
+generated_at: "2026-11-29T16:07:31.858Z"
 status: "active"
 ---
 
@@ -17,7 +17,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 8351(a) 8351(b) 8351(c) | 50:1113 (less (a)). 50:1115(a) (last 39 words). 50:1114 (2d sentence). 50:1123 (less (a)). | July 9, 1952, ch. 608 , §§ 703 (less (a)), 704 (2d sentence), 705(a) (last 39 words), 713 (less (a)), 66 Stat. 502–504 . |
+| 8351(a) 8351(b) 8351(c) | 50:1113 (less (a)). 50:1115(a) (last 39 words). 50:1114 (2d sentence). 50:1123 (less (a)). | July 9, 1952, ch. 608, §§ 703 (less (a)), 704 (2d sentence), 705(a) (last 39 words), 713 (less (a)), 66 Stat. 502–504. |
 
 
 Historical and Revision Notes
@@ -35,3 +35,11 @@ July 9, 1952, ch. 608
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 519, § 8351; renumbered § 12212, [Pub. L. 103–337, div. A, title XVI, § 1662(c)(3)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2990](https://www.govinfo.gov/link/statute/108/2990); [Pub. L. 104–106, div. A, title XV, § 1501(b)(13)(A)](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 496](https://www.govinfo.gov/link/statute/110/496).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 8351(a) 8351(b) 8351(c) 50:1113 (less (a)). 50:1115(a) (last 39 words). 50:1114 (2d sentence). 50:1123 (less (a)). July 9, 1952, ch. 608, §§ 703 (less (a)), 704 (2d sentence), 705(a) (last 39 words), 713 (less (a)), 66 Stat. 502–504. In subsection (a), the words “as a Reserve” are substituted for the words “as Reserve officers of the appropriate Armed Force of the United States” and “as a Reserve officer of the Armed Force of the United States concerned” in 50:1113(b). The words “federally recognized appointments” and “in the same grade and branch”, in 50:1113(b), are omitted as surplusage. The words “those officers who do not hold appointments as reserve officers of the appropriate Armed Force of the United States”, in 50:1113(b), are omitted as covered by the second sentence of the revised subsection. In subsection (c), the words “active duty” are substituted for the words “active military service of the United States”. The words “and branch” are omitted as surplusage. The words “of the Air National Guard of the United States” are inserted for clarity.
+Editorial Notes
+Amendments 1996—Pub. L. 104–106 inserted “the” after “National Guard of” in section catchline. 1994—Pub. L. 103–337 renumbered section 8351 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–106 effective as if included in the Reserve Officer Personnel Management Act, title XVI of Pub. L. 103–337, as enacted on Oct. 5, 1994, see section 1501(f)(3) of Pub. L. 104–106, set out as a note under section 113 of this title.

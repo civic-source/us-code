@@ -3,9 +3,9 @@ title: "Section 3383 - Definitions"
 usc_title: 22
 usc_section: "3383"
 chapter: 48
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 3383"
-generated_at: "2026-11-23T21:25:58.585Z"
+generated_at: "2026-11-29T16:07:53.706Z"
 status: "active"
 ---
 
@@ -13,20 +13,20 @@ status: "active"
 
 In this subchapter:
 
-  - **(1)** The term “agency head” means, in the case of the executive branch of United States Government or a legislative branch agency described in paragraph (2), the head of the respective agency.
-  - **(2)** The term “agency of the United States Government” includes the Government Accountability Office, the Congressional Budget Office, and the Congressional Research Service of the legislative branch, as well as any agency of the executive branch.
-  - **(3)** The term “appropriate committees of Congress” means—
-    - **(A)** the Committee on Foreign Relations of the Senate;
-    - **(B)** the Committee on Appropriations of the Senate;
-    - **(C)** the Committee on Foreign Affairs of the House of Representatives; and
-    - **(D)** the Committee on Appropriations of the House of Representatives.
-  - **(4)** The term “detailee” means—
-    - **(A)** an employee of an agency of the United States Government on loan to the American Institute in Taiwan, without a change of position from the agency at which the employee is employed; and
-    - **(B)** a legislative branch employee from the Government Accountability Office, Congressional Budget Office, or the Congressional Research Service.
-  - **(5)** The term “implementing partner” means any United States organization described in section 501(c)(3) of title 26 that—
-    - **(A)** performs logistical, administrative, and other functions, as determined by the Department of State and the American Institute of Taiwan in support of the Taiwan Fellowship Program; and
-    - **(B)** enters into a cooperative agreement with the American Institute in Taiwan to administer the Taiwan Fellowship Program.
-  - **(6)** The term “Program” means the Taiwan Fellowship Program established pursuant to section 3384 of this title .
+- **(1)** Agency head The term “agency head” means, in the case of the executive branch of United States Government or a legislative branch agency described in paragraph (2), the head of the respective agency.
+- **(2)** Agency of the United States Government The term “agency of the United States Government” includes the Government Accountability Office, the Congressional Budget Office, and the Congressional Research Service of the legislative branch, as well as any agency of the executive branch.
+- **(3)** Appropriate committees of Congress The term “appropriate committees of Congress” means—
+  - **(A)** the Committee on Foreign Relations of the Senate;
+  - **(B)** the Committee on Appropriations of the Senate;
+  - **(C)** the Committee on Foreign Affairs of the House of Representatives; and
+  - **(D)** the Committee on Appropriations of the House of Representatives.
+- **(4)** Detailee The term “detailee” means—
+  - **(A)** an employee of an agency of the United States Government on loan to the American Institute in Taiwan, without a change of position from the agency at which the employee is employed; and
+  - **(B)** a legislative branch employee from the Government Accountability Office, Congressional Budget Office, or the Congressional Research Service.
+- **(5)** Implementing partner The term “implementing partner” means any United States organization described in section 501(c)(3) of title 26 that—
+  - **(A)** performs logistical, administrative, and other functions, as determined by the Department of State and the American Institute of Taiwan in support of the Taiwan Fellowship Program; and
+  - **(B)** enters into a cooperative agreement with the American Institute in Taiwan to administer the Taiwan Fellowship Program.
+- **(6)** Program The term “Program” means the Taiwan Fellowship Program established pursuant to section 3384 of this title.
 
 ## Source Credit
 

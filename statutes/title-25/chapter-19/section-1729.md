@@ -3,11 +3,16 @@ title: "Section 1729 - Omitted"
 usc_title: 25
 usc_section: "1729"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 1729"
-generated_at: "2026-11-23T21:25:54.639Z"
+generated_at: "2026-11-29T16:07:50.221Z"
 status: "omitted"
 ---
 
 # § 1729. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 96–420, § 10, Oct. 10, 1980, 94 Stat. 1796; Pub. L. 99–514, § 2, Oct. 22, 1986, 100 Stat. 2095, which related to capital gains on transfers of land, was omitted from the Code as being of special and not general application.

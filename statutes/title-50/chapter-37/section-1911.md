@@ -3,18 +3,25 @@ title: "Section 1911 - Additional annual authorization of appropriations"
 usc_title: 50
 usc_section: "1911"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 1911"
-generated_at: "2026-11-23T21:26:38.951Z"
+generated_at: "2026-11-29T16:08:28.839Z"
 status: "active"
 ---
 
 # § 1911. Additional annual authorization of appropriations
 
-- **(a)** In addition to amounts that may be made available to the Secretary under the Fund for a fiscal year, there is authorized to be appropriated to the Secretary for each fiscal year, beginning with fiscal year 2020, $16,000,000, to carry out the grant program for the National Flagship Language Initiative under section 1902(a)(1)(D) of this title .
-- **(b)** In addition to amounts that may be made available to the Secretary under the Fund for a fiscal year, the Director of National Intelligence shall transfer to the Secretary from amounts appropriated for the Intelligence Community Management Account for each of fiscal years 2005 through 2021 $6,000,000 to carry out the grant program for the National Flagship Language Initiative under section 1902(a)(1)(D) of this title .
-- **(c)** Amounts made available under this section shall remain available until expended.
+- **(a)** In general In addition to amounts that may be made available to the Secretary under the Fund for a fiscal year, there is authorized to be appropriated to the Secretary for each fiscal year, beginning with fiscal year 2020, $16,000,000, to carry out the grant program for the National Flagship Language Initiative under section 1902(a)(1)(D) of this title.
+- **(b)** Funding from Intelligence Community Management Account for fiscal years beginning with fiscal year 2005 In addition to amounts that may be made available to the Secretary under the Fund for a fiscal year, the Director of National Intelligence shall transfer to the Secretary from amounts appropriated for the Intelligence Community Management Account for each of fiscal years 2005 through 2021 $6,000,000 to carry out the grant program for the National Flagship Language Initiative under section 1902(a)(1)(D) of this title.
+- **(c)** Availability of appropriated funds Amounts made available under this section shall remain available until expended.
 
 ## Source Credit
 
 *([Pub. L. 102–183, title VIII, § 811](https://www.govinfo.gov/link/plaw/102/public/183), as added [Pub. L. 107–306, title III, § 333(b)](https://www.govinfo.gov/link/plaw/107/public/306), Nov. 27, 2002, [116 Stat. 2397](https://www.govinfo.gov/link/statute/116/2397); amended [Pub. L. 108–487, title VI, § 602(b)](https://www.govinfo.gov/link/plaw/108/public/487), Dec. 23, 2004, [118 Stat. 3953](https://www.govinfo.gov/link/statute/118/3953); [Pub. L. 116–92, div. A, title XVI, § 1623](https://www.govinfo.gov/link/plaw/116/public/92), Dec. 20, 2019, [133 Stat. 1735](https://www.govinfo.gov/link/statute/133/1735); [Pub. L. 116–260, div. W, title VI, § 619(b)](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 2401](https://www.govinfo.gov/link/statute/134/2401).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2020—Subsec. (a). Pub. L. 116–260, § 619(b)(1), which directed substitution of “$16,000,000” for “$10,000,000”, could not be executed because “$10,000,000” did not appear in text after the amendment by Pub. L. 116–92. See 2019 Amendment note below. Subsec. (b). Pub. L. 116–260, § 619(b)(2), substituted “for each of fiscal years 2005 through 2021” for “for each fiscal year, beginning with fiscal year 2005,”. 2019—Subsec. (a). Pub. L. 116–92, which directed amendment of section 811(a) of the Fair Chance Act (50 U.S.C. 1911(a)) by substituting “fiscal year 2020” for “fiscal year 2003” and “$16,000,000” for “$10,000,000”, was executed to subsec. (a) of this section, which is section 811 of the David L. Boren National Security Education Act of 1991, to reflect the probable intent of Congress. 2004—Subsecs. (b), (c). Pub. L. 108–487 added subsecs. (b) and (c) and struck out heading and text of former subsec. (b). Text read as follows: “Amounts appropriated pursuant to the authorization of appropriations under subsection (a) shall remain available until expended.”
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the date the Secretary of Defense submits the report required under section 334 of Pub. L. 107–306 and notifies the appropriate committees of Congress that the programs carried out under this chapter are being managed in a fiscally and programmatically sound manner, see section 333(c) of Pub. L. 107–306, set out as an Effective Date of 2002 Amendment note under section 1902 of this title.

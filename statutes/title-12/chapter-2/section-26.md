@@ -3,9 +3,9 @@ title: "Section 26 - Comptroller to determine if association can commence busine
 usc_title: 12
 usc_section: "26"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 26"
-generated_at: "2026-11-23T21:25:36.763Z"
+generated_at: "2026-11-29T16:07:35.396Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Whenever a certificate is transmitted to the Comptroller of the Currency, as pro
 ## Source Credit
 
 *(R.S. § 5168; [Pub. L. 86–230, § 2](https://www.govinfo.gov/link/plaw/86/public/230), Sept. 8, 1959, [73 Stat. 457](https://www.govinfo.gov/link/statute/73/457).)*
+
+## Notes
+
+Editorial Notes
+References in Text Title 62 of the Revised Statutes, referred to in text, was in the original “this Title” meaning title LXII of the Revised Statutes, consisting of R.S. §§ 5133 to 5244, which are classified this section and to sections 16, 21, 22 to 24a, 25a, 25b, 27, 29, 35 to 37, 39, 43, 52, 53, 55 to 57, 59 to 62, 66, 71, 72 to 76, 81, 83 to 86, 90, 91, 93, 93a, 94, 141 to 144, 161, 164, 181, 182, 192 to 194, 196, 215c, 481 to 485, 501, 541, 548, and 582 of this title. See, also, sections 8, 333, 334, 475, 656, 709, 1004, and 1005 of Title 18, Crimes and Criminal Procedure. For complete classification of R.S. §§ 5133 to 5244 to the Code, see Tables.
+Codification R.S. § 5168 derived from act June 3, 1864, ch. 106, § 17, 13 Stat. 104, which was the National Bank Act. See section 38 of this title.
+Amendments 1959—Pub. L. 86–230 substituted “all” for “at least 50 per centum” before “of its capital stock”.
+Executive Documents
+Exception as to Transfer of Functions Functions vested by any provision of law in Comptroller of the Currency, referred to in this section, not included in transfer of functions to Secretary of the Treasury, see note set out under section 1 of this title.

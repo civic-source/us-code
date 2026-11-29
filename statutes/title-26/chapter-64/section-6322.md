@@ -3,9 +3,9 @@ title: "Section 6322 - Period of lien"
 usc_title: 26
 usc_section: "6322"
 chapter: 64
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 6322"
-generated_at: "2026-11-23T21:26:06.845Z"
+generated_at: "2026-11-29T16:08:02.411Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Unless another date is specifically fixed by law, the lien imposed by section 63
 ## Source Credit
 
 *(Aug. 16, 1954, ch. 736, 68A Stat. 779; [Pub. L. 89–719, title I, § 113(a)](https://www.govinfo.gov/link/plaw/89/public/719), Nov. 2, 1966, [80 Stat. 1146](https://www.govinfo.gov/link/statute/80/1146).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1966—Pub. L. 89–719 inserted “(or a judgment against the taxpayer arising out of such liability)”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1966 Amendment Amendment by Pub. L. 89–719 applicable after Nov. 2, 1966, regardless of when title or lien of United States arose or when lien or interest of another person was acquired, with certain exceptions, see section 114(a)–(c) of Pub. L. 89–719, set out as a note under section 6323 of this title.

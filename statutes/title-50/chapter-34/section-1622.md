@@ -3,22 +3,25 @@ title: "Section 1622 - National emergencies"
 usc_title: 50
 usc_section: "1622"
 chapter: 34
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 1622"
-generated_at: "2026-11-23T21:26:38.918Z"
+generated_at: "2026-11-29T16:08:28.772Z"
 status: "active"
 ---
 
 # § 1622. National emergencies
 
-- **(a)** Any national emergency declared by the President in accordance with this subchapter shall terminate if—
+- **(a)** Termination methods Any national emergency declared by the President in accordance with this subchapter shall terminate if—
   - **(1)** there is enacted into law a joint resolution terminating the emergency; or
   - **(2)** the President issues a proclamation terminating the emergency.
-    - **(A)** any action taken or proceeding pending not finally concluded or determined on such date;
-    - **(B)** any action or proceeding based on any act committed prior to such date; or
-    - **(C)** any rights or duties that matured or penalties that were incurred prior to such date.
-- **(b)** Not later than six months after a national emergency is declared, and not later than the end of each six-month period thereafter that such emergency continues, each House of Congress shall meet to consider a vote on a joint resolution to determine whether that emergency shall be terminated.
-- **(c)**
+
+  Any national emergency declared by the President shall be terminated on the date specified in any joint resolution referred to in clause (1) or on the date specified in a proclamation by the President terminating the emergency as provided in clause (2) of this subsection, whichever date is earlier, and any powers or authorities exercised by reason of said emergency shall cease to be exercised after such specified date, except that such termination shall not affect—
+
+  - **(A)** any action taken or proceeding pending not finally concluded or determined on such date;
+  - **(B)** any action or proceeding based on any act committed prior to such date; or
+  - **(C)** any rights or duties that matured or penalties that were incurred prior to such date.
+- **(b)** Termination review of national emergencies by Congress Not later than six months after a national emergency is declared, and not later than the end of each six-month period thereafter that such emergency continues, each House of Congress shall meet to consider a vote on a joint resolution to determine whether that emergency shall be terminated.
+- **(c)** Joint resolution; referral to Congressional committees; conference committee in event of disagreement; filing of report; termination procedure deemed part of rules of House and Senate
   - **(1)** A joint resolution to terminate a national emergency declared by the President shall be referred to the appropriate committee of the House of Representatives or the Senate, as the case may be. One such joint resolution shall be reported out by such committee together with its recommendations within fifteen calendar days after the day on which such resolution is referred to such committee, unless such House shall otherwise determine by the yeas and nays.
   - **(2)** Any joint resolution so reported shall become the pending business of the House in question (in the case of the Senate the time for debate shall be equally divided between the proponents and the opponents) and shall be voted on within three calendar days after the day on which such resolution is reported, unless such House shall otherwise determine by yeas and nays.
   - **(3)** Such a joint resolution passed by one House shall be referred to the appropriate committee of the other House and shall be reported out by such committee together with its recommendations within fifteen calendar days after the day on which such resolution is referred to such committee and shall thereupon become the pending business of such House and shall be voted upon within three calendar days after the day on which such resolution is reported, unless such House shall otherwise determine by yeas and nays.
@@ -26,8 +29,13 @@ status: "active"
   - **(5)** Paragraphs (1)–(4) of this subsection, subsection (b) of this section, and section 1651(b) of this title are enacted by Congress—
     - **(A)** as an exercise of the rulemaking power of the Senate and the House of Representatives, respectively, and as such they are deemed a part of the rules of each House, respectively, but applicable only with respect to the procedure to be followed in the House in the case of resolutions described by this subsection; and they supersede other rules only to the extent that they are inconsistent therewith; and
     - **(B)** with full recognition of the constitutional right of either House to change the rules (so far as relating to the procedure of that House) at any time, in the same manner, and to the same extent as in the case of any other rule of that House.
-- **(d)** Any national emergency declared by the President in accordance with this subchapter, and not otherwise previously terminated, shall terminate on the anniversary of the declaration of that emergency if, within the ninety-day period prior to each anniversary date, the President does not publish in the Federal Register and transmit to the Congress a notice stating that such emergency is to continue in effect after such anniversary.
+- **(d)** Automatic termination of national emergency; continuation notice from President to Congress; publication in Federal Register Any national emergency declared by the President in accordance with this subchapter, and not otherwise previously terminated, shall terminate on the anniversary of the declaration of that emergency if, within the ninety-day period prior to each anniversary date, the President does not publish in the Federal Register and transmit to the Congress a notice stating that such emergency is to continue in effect after such anniversary.
 
 ## Source Credit
 
 *([Pub. L. 94–412, title II, § 202](https://www.govinfo.gov/link/plaw/94/public/412), Sept. 14, 1976, [90 Stat. 1255](https://www.govinfo.gov/link/statute/90/1255); [Pub. L. 99–93, title VIII, § 801](https://www.govinfo.gov/link/plaw/99/public/93), Aug. 16, 1985, [99 Stat. 448](https://www.govinfo.gov/link/statute/99/448).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1985—Subsecs. (a) to (c). Pub. L. 99–93 substituted “there is enacted into law a joint resolution terminating the emergency” for “Congress terminates the emergency by concurrent resolution” in par. (1) of subsec. (a), and substituted “joint resolution” for “concurrent resolution” wherever appearing in second sentence of subsec. (a), subsec. (b), and pars. (1) to (4) of subsec. (c).

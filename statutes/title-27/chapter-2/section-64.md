@@ -1,13 +1,17 @@
 ---
-title: "Section 64 - Repealed. Aug. 27, 1935, ch. 740 , title I, § 1, 49 Stat. 872"
+title: "Section 64 - Repealed. Aug. 27, 1935, ch. 740, title I, § 1, 49 Stat. 872"
 usc_title: 27
 usc_section: "64"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "27 U.S.C. § 64"
-generated_at: "2026-11-23T21:26:00.002Z"
+generated_at: "2026-11-29T16:07:55.276Z"
 status: "repealed"
 ---
 
-# § 64. Repealed. Aug. 27, 1935, ch. 740 , title I, § 1, 49 Stat. 872
+# § 64. Repealed. Aug. 27, 1935, ch. 740, title I, § 1, 49 Stat. 872
 
+
+## Notes
+
+Section, act Oct. 28, 1919, ch. 85, title II, § 36, 41 Stat. 318, provided that invalidity of any provision of this title would not be construed to render invalid other provisions of this title.

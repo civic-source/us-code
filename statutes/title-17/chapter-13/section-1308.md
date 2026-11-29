@@ -3,9 +3,9 @@ title: "Section 1308 - Exclusive rights"
 usc_title: 17
 usc_section: "1308"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "17 U.S.C. § 1308"
-generated_at: "2026-11-23T21:25:41.739Z"
+generated_at: "2026-11-29T16:07:40.270Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 The owner of a design protected under this chapter has the exclusive right to—
 
-  - **(1)** make, have made, or import, for sale or for use in trade, any useful article embodying that design; and
-  - **(2)** sell or distribute for sale or for use in trade any useful article embodying that design.
+- **(1)** make, have made, or import, for sale or for use in trade, any useful article embodying that design; and
+- **(2)** sell or distribute for sale or for use in trade any useful article embodying that design.
 
 ## Source Credit
 

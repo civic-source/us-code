@@ -3,18 +3,26 @@ title: "Section 6037 - Television broadcasting to Cuba"
 usc_title: 22
 usc_section: "6037"
 chapter: 69
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 6037"
-generated_at: "2026-11-23T21:25:58.675Z"
+generated_at: "2026-11-29T16:07:53.841Z"
 status: "active"
 ---
 
 # § 6037. Television broadcasting to Cuba
 
-- **(a)** The Director of the International Broadcasting Bureau shall implement a conversion of television broadcasting to Cuba under the Television Marti Service to ultra high frequency (UHF) broadcasting.
-- **(b)** Not later than 45 days after March 12, 1996 , and every three months thereafter until the conversion described in subsection (a) is fully implemented, the Director of the International Broadcasting Bureau shall submit a report to the appropriate congressional committees on the progress made in carrying out subsection (a).
-- **(c)** Upon transmittal of a determination under section 6063(c)(3) of this title , the Television Broadcasting to Cuba Act ( 22 U.S.C. 1465aa and following) and the Radio Broadcasting to Cuba Act ( 22 U.S.C. 1465 and following) are repealed.
+- **(a)** Conversion to UHF The Director of the International Broadcasting Bureau shall implement a conversion of television broadcasting to Cuba under the Television Marti Service to ultra high frequency (UHF) broadcasting.
+- **(b)** Periodic reports Not later than 45 days after March 12, 1996, and every three months thereafter until the conversion described in subsection (a) is fully implemented, the Director of the International Broadcasting Bureau shall submit a report to the appropriate congressional committees on the progress made in carrying out subsection (a).
+- **(c)** Termination of broadcasting authorities Upon transmittal of a determination under section 6063(c)(3) of this title, the Television Broadcasting to Cuba Act (22 U.S.C. 1465aa and following) and the Radio Broadcasting to Cuba Act (22 U.S.C. 1465 and following) are repealed.
 
 ## Source Credit
 
 *([Pub. L. 104–114, title I, § 107](https://www.govinfo.gov/link/plaw/104/public/114), Mar. 12, 1996, [110 Stat. 798](https://www.govinfo.gov/link/statute/110/798); [Pub. L. 105–277, div. G](https://www.govinfo.gov/link/plaw/105/public/277), subdiv. A, title XIII, § 1335(r), Oct. 21, 1998, [112 Stat. 2681–790](https://www.govinfo.gov/link/statute/112/2681).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Television Broadcasting to Cuba Act, referred to in subsec. (c), is part D of title II of Pub. L. 101–246, Feb. 16, 1990, 104 Stat. 58, which is classified principally to subchapter V–B (§ 1465aa et seq.) of chapter 18 of this title. For complete classification of this Act to the Code, see Short Title note set out under section 1465aa of this title and Tables. The Radio Broadcasting to Cuba Act, referred to in subsec. (c), is Pub. L. 98–111, Oct. 4, 1983, 97 Stat. 749, which is classified generally to subchapter V–A (§ 1465 et seq.) of chapter 18 of this title. For complete classification of this Act to the Code, see Short Title note set out under section 1465 of this title and Tables.
+Amendments 1998—Subsecs. (a), (b). Pub. L. 105–277 substituted “Director of the International Broadcasting Bureau” for “Director of the United States Information Agency”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1998 Amendment Amendment by Pub. L. 105–277 effective Oct. 1, 1999, see section 1301 of Pub. L. 105–277, set out as an Effective Date note under section 6531 of this title.

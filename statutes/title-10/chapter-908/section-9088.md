@@ -3,18 +3,18 @@ title: "Section 9088 - Duty assignments after officer training course"
 usc_title: 10
 usc_section: "9088"
 chapter: 908
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 9088"
-generated_at: "2026-11-23T21:25:32.979Z"
+generated_at: "2026-11-29T16:07:31.766Z"
 status: "active"
 ---
 
 # § 9088. Duty assignments after officer training course
 
-- **(a)** The Secretary of the Air Force shall ensure that members of the Space Force who complete an initial Space Force officer training course are assigned—
+- **(a)** Requirement.— The Secretary of the Air Force shall ensure that members of the Space Force who complete an initial Space Force officer training course are assigned—
   - **(1)** in a manner that sustains acquisition billet manning levels comparably to operational billet manning levels; and
   - **(2)** to Space Force billets allocated to the National Reconnaissance Office at a manning level that is sufficient to maintain effective operation of the National Reconnaissance Office.
-- **(b)** Not later than 60 days after the date of the enactment of the National Defense Authorization Act for Fiscal Year 2026, and not later than October 31 of each year through 2030, the Secretary of the Air Force shall submit to the Committees on Armed Forces of the Senate and the House of Representatives a report describing—
+- **(b)** Report.— Not later than 60 days after the date of the enactment of the National Defense Authorization Act for Fiscal Year 2026, and not later than October 31 of each year through 2030, the Secretary of the Air Force shall submit to the Committees on Armed Forces of the Senate and the House of Representatives a report describing—
   - **(1)** the number and percentage of authorized and assigned Space Force officer billets, by grade and year group, within—
     - **(A)** acquisition career fields; and
     - **(B)** operational career fields;
@@ -22,10 +22,11 @@ status: "active"
   - **(3)** any identified shortfalls or imbalances in acquisition manning relative to operational manning in the Space Force; and
   - **(4)** actions taken or planned to achieve and sustain comparable manning levels for billets in acquisition and operations for Space Force officers.
 
-Requirement
-
-Report
-
 ## Source Credit
 
 *(Added [Pub. L. 119–60, div. A, title XVI, § 1601(a)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1172](https://www.govinfo.gov/link/statute/139/1172).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of the enactment of the National Defense Authorization Act for Fiscal Year 2026, referred to in subsec. (b), is the date of enactment of Pub. L. 119–60, which was approved Dec. 18, 2025.

@@ -3,16 +3,16 @@ title: "Section 422 - Authority to accept certain uncompensated services"
 usc_title: 24
 usc_section: "422"
 chapter: 10
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "24 U.S.C. § 422"
-generated_at: "2026-11-23T21:25:53.416Z"
+generated_at: "2026-11-29T16:07:48.825Z"
 status: "active"
 ---
 
 # § 422. Authority to accept certain uncompensated services
 
-- **(a)** Subject to subsection (b) and notwithstanding section 1342 of title 31 , the Chief Operating Officer or the Administrator of a facility of the Retirement Home may accept from any person voluntary personal services or gratuitous services.
-- **(b)**
+- **(a)** Authority to accept services Subject to subsection (b) and notwithstanding section 1342 of title 31, the Chief Operating Officer or the Administrator of a facility of the Retirement Home may accept from any person voluntary personal services or gratuitous services.
+- **(b)** Requirements and limitations
   - **(1)** The Chief Operating Officer or the Administrator of a facility accepting the services shall notify the person offering the services of the scope of the services accepted.
   - **(2)** The Chief Operating Officer or Administrator shall—
     - **(A)** supervise the person providing the services to the same extent as that official would supervise a compensated employee providing similar services; and
@@ -20,17 +20,22 @@ status: "active"
   - **(3)** A person providing services accepted under subsection (a) may not—
     - **(A)** serve in a policymaking position of the Retirement Home; or
     - **(B)** be compensated for the services by the Retirement Home.
-- **(c)** The Chief Operating Officer or the Administrator of a facility of the Retirement Home may recruit and train persons to provide services authorized to be accepted under subsection (a).
-- **(d)**
+- **(c)** Authority to recruit and train persons providing services The Chief Operating Officer or the Administrator of a facility of the Retirement Home may recruit and train persons to provide services authorized to be accepted under subsection (a).
+- **(d)** Status of persons providing services
   - **(1)** Subject to paragraph (3), while providing services accepted under subsection (a) or receiving training under subsection (c), a person shall be considered to be an employee of the Federal Government only for purposes of the following provisions of law:
     - **(A)** Subchapter I of chapter 81 of title 5 (relating to compensation for work-related injuries).
     - **(B)** Chapter 171 of title 28 (relating to claims for damages or loss).
   - **(2)** A person providing services accepted under subsection (a) shall be considered to be an employee of the Federal Government under paragraph (1) only with respect to services that are within the scope of the services accepted.
   - **(3)** For purposes of determining the compensation for work-related injuries payable under chapter 81 of title 5 (pursuant to this subsection) to a person providing services accepted under subsection (a), the monthly pay of the person for such services shall be deemed to be the amount determined by multiplying—
     - **(A)** the average monthly number of hours that the person provided the services, by
-    - **(B)** the minimum wage determined in accordance with section 206(a)(1) of title 29 .
-- **(e)** The Chief Operating Officer or the Administrator of a facility accepting services under subsection (a) may provide for reimbursement of a person for incidental expenses incurred by the person in providing the services accepted under subsection (a). The Chief Operating Officer or Administrator shall determine which expenses qualify for reimbursement under this subsection.
+    - **(B)** the minimum wage determined in accordance with section 206(a)(1) of title 29.
+- **(e)** Reimbursement of incidental expenses The Chief Operating Officer or the Administrator of a facility accepting services under subsection (a) may provide for reimbursement of a person for incidental expenses incurred by the person in providing the services accepted under subsection (a). The Chief Operating Officer or Administrator shall determine which expenses qualify for reimbursement under this subsection.
 
 ## Source Credit
 
 *([Pub. L. 101–510, div. A, title XV, § 1522](https://www.govinfo.gov/link/plaw/101/public/510), as added [Pub. L. 104–201, div. A, title X, § 1052(a)](https://www.govinfo.gov/link/plaw/104/public/201), Sept. 23, 1996, [110 Stat. 2649](https://www.govinfo.gov/link/statute/110/2649); amended [Pub. L. 107–107, div. A, title XIV, § 1404(b)(4)](https://www.govinfo.gov/link/plaw/107/public/107), Dec. 28, 2001, [115 Stat. 1260](https://www.govinfo.gov/link/statute/115/1260); [Pub. L. 112–81, div. A, title V, § 564(b)(1)](https://www.govinfo.gov/link/plaw/112/public/81), Dec. 31, 2011, [125 Stat. 1424](https://www.govinfo.gov/link/statute/125/1424).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2011—Pub. L. 112–81 substituted “Administrator” for “Director” wherever appearing. 2001—Subsec. (a). Pub. L. 107–107, § 1404(b)(4)(A), substituted “Chief Operating Officer or the Director of a facility” for “Chairman of the Retirement Home Board or the Director of each establishment” and struck out “unless the acceptance of the voluntary services is disapproved by the Retirement Home Board” before period at end. Subsec. (b)(1). Pub. L. 107–107, § 1404(b)(4)(B), substituted “Chief Operating Officer or the Director of a facility” for “Chairman of the Retirement Home Board or the Director of the establishment” and inserted “offering the services” after “notify the person”. Subsec. (b)(2). Pub. L. 107–107, § 1404(b)(4)(C), substituted “Chief Operating Officer” for “Chairman” in introductory provisions. Subsec. (c). Pub. L. 107–107, § 1404(b)(4)(D), substituted “Chief Operating Officer or the Director of a facility” for “Chairman of the Retirement Home Board or the Director of an establishment”. Subsec. (e). Pub. L. 107–107, § 1404(b)(4)(E), substituted “Chief Operating Officer or the Director of a facility” for “Chairman of the Retirement Board or the Director of the establishment” and “Chief Operating Officer or Director” for “Chairman or Director”.

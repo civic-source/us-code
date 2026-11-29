@@ -3,9 +3,9 @@ title: "Section 3192a - Restrictions on use of appropriated funds"
 usc_title: 16
 usc_section: "3192a"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 3192a"
-generated_at: "2026-11-23T21:25:51.964Z"
+generated_at: "2026-11-29T16:07:47.349Z"
 status: "active"
 ---
 
@@ -16,4 +16,9 @@ Notwithstanding any other provision of law, none of the funds provided in this A
 
 ## Source Credit
 
-*([Pub. L. 105–277, div. A, § 101(e) [title I, § 127]](https://www.govinfo.gov/link/plaw/105/public/277), Oct. 21, 1998, [112 Stat. 2681–231](https://www.govinfo.gov/link/statute/112/2681), 2681–261.)*
+*([Pub. L. 105–277, div. A, § 101(e) \[title I, § 127\]](https://www.govinfo.gov/link/plaw/105/public/277), Oct. 21, 1998, [112 Stat. 2681–231](https://www.govinfo.gov/link/statute/112/2681), 2681–261.)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of Department of the Interior and Related Agencies Appropriations Act, 1999, and also as part of the Omnibus Consolidated and Emergency Supplemental Appropriations Act, 1999, and not as part of Alaska National Interest Lands Conservation Act which comprises this chapter.

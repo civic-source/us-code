@@ -3,9 +3,9 @@ title: "Section 10708 - Sale of property"
 usc_title: 46
 usc_section: "10708"
 chapter: 107
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 10708"
-generated_at: "2026-11-23T21:26:37.117Z"
+generated_at: "2026-11-29T16:08:27.015Z"
 status: "active"
 ---
 
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 574](https://www.govinfo.gov/link/statute/97/574).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 10708 46:628 Section 10708 permits a district court to sell a deceased seaman’s property and treat the proceeds as wages.

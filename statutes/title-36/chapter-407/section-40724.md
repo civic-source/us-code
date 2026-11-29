@@ -3,9 +3,9 @@ title: "Section 40724 - Priority of youth participation"
 usc_title: 36
 usc_section: "40724"
 chapter: 407
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 40724"
-generated_at: "2026-11-23T21:26:13.571Z"
+generated_at: "2026-11-29T16:08:09.352Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ In carrying out the Civilian Marksmanship Program, the corporation shall give pr
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 40724 | 36:5502(b). | Feb. 10, 1996 , Pub. L. 104–106, title XVI, § 1612(b) , 110 Stat. 516 . |
+| 40724 | 36:5502(b). | Feb. 10, 1996, Pub. L. 104–106, title XVI, § 1612(b), 110 Stat. 516. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Pub. L. 104–106, title XVI, § 1612(b)
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1338](https://www.govinfo.gov/link/statute/112/1338).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 40724 36:5502(b). Feb. 10, 1996, Pub. L. 104–106, title XVI, § 1612(b), 110 Stat. 516.

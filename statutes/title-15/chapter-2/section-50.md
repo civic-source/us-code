@@ -3,9 +3,9 @@ title: "Section 50 - Offenses and penalties"
 usc_title: 15
 usc_section: "50"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 50"
-generated_at: "2026-11-23T21:25:39.484Z"
+generated_at: "2026-11-29T16:07:37.808Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ Any person who shall neglect or refuse to attend and testify, or to answer any l
 ## Source Credit
 
 *(Sept. 26, 1914, ch. 311, § 10, [38 Stat. 723](https://www.govinfo.gov/link/statute/38/723); June 25, 1948, ch. 646, § 1, [62 Stat. 909](https://www.govinfo.gov/link/statute/62/909); [Pub. L. 93–637, title II, § 203(c)](https://www.govinfo.gov/link/plaw/93/public/637), Jan. 4, 1975, [88 Stat. 2199](https://www.govinfo.gov/link/statute/88/2199); [Pub. L. 96–252, § 6](https://www.govinfo.gov/link/plaw/96/public/252), May 28, 1980, [94 Stat. 376](https://www.govinfo.gov/link/statute/94/376).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1980—First par. Pub. L. 96–252 inserted “any” after “produce” and “an order of a district court of the United States directing compliance with” after “obedience to”. 1975—Second par. Pub. L. 93–637, § 203(c)(1), substituted “person, partnership, or corporation” for “corporation” wherever appearing. Third par. Pub. L. 93–637, § 203(c)(2), substituted “If any persons, partnership, or corporation” for “If any corporation”, and “in the case of a corporation or partnership in the district where the corporation or partnership has its principal office or in any district in which it shall do business, and in the case of any person in the district where such person resides or has his principal place of business” for “in the district where the corporation has its principal office or in any district in which it shall do business”.
+Statutory Notes and Related Subsidiaries
+Change of Name Act June 25, 1948, eff. Sept. 1, 1948, substituted “United States attorneys” for “district attorneys”. See section 541 et seq. of Title 28, Judiciary and Judicial Procedure.
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–252 effective May 28, 1980, see section 23 of Pub. L. 96–252, set out as a note under section 45 of this title.
+Executive Documents
+Transfer of Functions For transfer of functions of Federal Trade Commission, with certain exceptions, to Chairman of such Commission, see Reorg. Plan No. 8 of 1950, § 1, eff. May 24, 1950, 15 F.R. 3175, 64 Stat. 1264, set out under section 41 of this title.

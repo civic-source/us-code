@@ -1,13 +1,17 @@
 ---
-title: "Section 41735 - Repealed. Pub. L. 118–63, title V, § 561(g) , May 16, 2024 , 138 Stat. 1216 ]"
+title: "Section 41735 - Repealed. Pub. L. 118–63, title V, § 561(g), May 16, 2024, 138 Stat. 1216]"
 usc_title: 49
 usc_section: "41735"
 chapter: 417
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 41735"
-generated_at: "2026-11-23T21:26:40.864Z"
+generated_at: "2026-11-29T16:08:31.213Z"
 status: "repealed"
 ---
 
-# [§ 41735. Repealed. Pub. L. 118–63, title V, § 561(g) , May 16, 2024 , 138 Stat. 1216 ]
+# [§ 41735. Repealed. Pub. L. 118–63, title V, § 561(g), May 16, 2024, 138 Stat. 1216]
 
+
+## Notes
+
+Section, Pub. L. 103–272, § 1(e), July 5, 1994, 108 Stat. 1148, related to enhanced essential air service.

@@ -3,9 +3,9 @@ title: "Section 1514 - Administrative division of apportionments"
 usc_title: 31
 usc_section: "1514"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 1514"
-generated_at: "2026-11-23T21:26:10.556Z"
+generated_at: "2026-11-29T16:08:04.924Z"
 status: "active"
 ---
 
@@ -18,8 +18,8 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1514(a) | 31:665(g)(2d sentence). | R.S. § 3679(g)(2d sentence); Mar. 3, 1905, ch. 1484, § 4 (1st par.), 33 Stat. 1257 ; Feb. 27, 1906, ch. 510, § 3 , 34 Stat. 48 ; restated Sept. 6, 1950, ch. 896, § 1211 , 64 Stat. 767 ; Reorg. Plan No. 2 of 1970, eff. July 1, 1970 , § 102(a), 84 Stat. 2085 ; Jan. 3, 1975 , Pub. L. 93–618, § 175(a)(2) , 88 Stat. 2011 . |
-| 1514(b) | 31:665(g)(last sentence). | R.S. § 3679(g)(last sentence); added Aug. 1, 1956, ch. 814, § 3 , 70 Stat. 783 . |
+| 1514(a) | 31:665(g)(2d sentence). | R.S. § 3679(g)(2d sentence); Mar. 3, 1905, ch. 1484, § 4(1st par.), 33 Stat. 1257; Feb. 27, 1906, ch. 510, § 3, 34 Stat. 48; restated Sept. 6, 1950, ch. 896, § 1211, 64 Stat. 767; Reorg. Plan No. 2 of 1970, eff. July 1, 1970, § 102(a), 84 Stat. 2085; Jan. 3, 1975, Pub. L. 93–618, § 175(a)(2), 88 Stat. 2011. |
+| 1514(b) | 31:665(g)(last sentence). | R.S. § 3679(g)(last sentence); added Aug. 1, 1956, ch. 814, § 3, 70 Stat. 783. |
 
 
 Historical and Revision Notes
@@ -57,3 +57,7 @@ Aug. 1, 1956, ch. 814, § 3
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 930](https://www.govinfo.gov/link/statute/96/930).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 1514(a) 31:665(g)(2d sentence). R.S. § 3679(g)(2d sentence); Mar. 3, 1905, ch. 1484, § 4(1st par.), 33 Stat. 1257; Feb. 27, 1906, ch. 510, § 3, 34 Stat. 48; restated Sept. 6, 1950, ch. 896, § 1211, 64 Stat. 767; Reorg. Plan No. 2 of 1970, eff. July 1, 1970, § 102(a), 84 Stat. 2085; Jan. 3, 1975, Pub. L. 93–618, § 175(a)(2), 88 Stat. 2011. 1514(b) 31:665(g)(last sentence). R.S. § 3679(g)(last sentence); added Aug. 1, 1956, ch. 814, § 3, 70 Stat. 783. In the section, the words “(except the Commission)” are added because the International Trade Commission is covered specifically by the source provisions restated in this section. In subsection (a), the word “official” is substituted for “officer” for consistency in the revised title. The words “judicial branch” are substituted for “judiciary”, and the words “District of Columbia government” are substituted for “District of Columbia”, for consistency. The word “President” is substituted for “Director of the Office of Management and Budget” because sections 101 and 102(a) of Reorganization Plan No. 2 of 1970 (eff. July 1, 1970, 84 Stat. 2085) designated the Bureau of the Budget as the Office of Management and Budget and transferred all functions of the Bureau to the President. In subsection (b), the words “dividing” and “division” are substituted for “subdivision” for consistency in the revised section. The word “appropriations” is substituted for “appropriations or funds” because of the definition of “appropriation” in section 1511 of the revised title.

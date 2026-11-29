@@ -3,9 +3,9 @@ title: "Section 7110 - Exhibiting licenses"
 usc_title: 46
 usc_section: "7110"
 chapter: 71
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 7110"
-generated_at: "2026-11-23T21:26:37.077Z"
+generated_at: "2026-11-29T16:08:26.986Z"
 status: "active"
 ---
 
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 541](https://www.govinfo.gov/link/statute/97/541).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 7109 46:229f 46:232 Section 7110 requires licensed individuals to display the license in a conspicuous place on the vessel within 48 hours after they are employed.

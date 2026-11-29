@@ -3,20 +3,20 @@ title: "Section 8304 - Reports"
 usc_title: 16
 usc_section: "8304"
 chapter: 102
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 8304"
-generated_at: "2026-11-23T21:25:52.076Z"
+generated_at: "2026-11-29T16:07:47.507Z"
 status: "active"
 ---
 
 # § 8304. Reports
 
-- **(a)** Not later than 1 year after December 11, 2024 , and annually thereafter, the Secretary, acting through the Director of the Service, shall submit to the Committees on Appropriations and Natural Resources of the House of Representatives and the Committees on Appropriations and Environment and Public Works of the Senate, and make available to the public on the website of the Service, a report on the Coastal Program carried out under this chapter.
-- **(b)** Each report submitted under subsection (a) shall assess on regional and nationwide bases—
+- **(a)** In general Not later than 1 year after December 11, 2024, and annually thereafter, the Secretary, acting through the Director of the Service, shall submit to the Committees on Appropriations and Natural Resources of the House of Representatives and the Committees on Appropriations and Environment and Public Works of the Senate, and make available to the public on the website of the Service, a report on the Coastal Program carried out under this chapter.
+- **(b)** Requirements Each report submitted under subsection (a) shall assess on regional and nationwide bases—
   - **(1)** Coastal Program work on coastal ecosystems;
   - **(2)** progress made by the Coastal Program toward identifying the leading threats to priority coastal landscapes and conservation actions to address those threats; and
   - **(3)** prospects for, and success of, protecting, restoring, and enhancing coastal ecosystems.
-- **(c)** Each report submitted under subsection (a) shall include—
+- **(c)** Inclusions Each report submitted under subsection (a) shall include—
   - **(1)** quantitative information on coastal landscapes protected, restored, or enhanced;
   - **(2)** funds appropriated to the Coastal Program that have been expended or leveraged;
   - **(3)** a description of adaptive management practices implemented; and

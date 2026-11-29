@@ -3,16 +3,16 @@ title: "Section 40725 - National Forensic Science Commission"
 usc_title: 34
 usc_section: "40725"
 chapter: 407
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 40725"
-generated_at: "2026-11-23T21:26:09.838Z"
+generated_at: "2026-11-29T16:08:05.777Z"
 status: "active"
 ---
 
 # § 40725. National Forensic Science Commission
 
-- **(a)** The Attorney General shall appoint a National Forensic Science Commission (in this section referred to as the “Commission”), composed of persons experienced in criminal justice issues, including persons from the forensic science and criminal justice communities, to carry out the responsibilities under subsection (b).
-- **(b)** The Commission shall—
+- **(a)** Appointment The Attorney General shall appoint a National Forensic Science Commission (in this section referred to as the “Commission”), composed of persons experienced in criminal justice issues, including persons from the forensic science and criminal justice communities, to carry out the responsibilities under subsection (b).
+- **(b)** Responsibilities The Commission shall—
   - **(1)** assess the present and future resource needs of the forensic science community;
   - **(2)** make recommendations to the Attorney General for maximizing the use of forensic technologies and techniques to solve crimes and protect the public;
   - **(3)** identify potential scientific advances that may assist law enforcement in using forensic technologies and techniques to protect the public;
@@ -26,12 +26,17 @@ status: "active"
     - **(C)** the timely removal and destruction of obsolete, expunged, or inaccurate DNA information; and
     - **(D)** that any other necessary measures are taken to protect privacy; and
   - **(9)** provide a forum for the exchange and dissemination of ideas and information in furtherance of the objectives described in paragraphs (1) through (8).
-- **(c)** The Attorney General shall—
+- **(c)** Personnel; procedures The Attorney General shall—
   - **(1)** designate the Chair of the Commission from among its members;
   - **(2)** designate any necessary staff to assist in carrying out the functions of the Commission; and
   - **(3)** establish procedures and guidelines for the operations of the Commission.
-- **(d)** There are authorized to be appropriated $500,000 for each of fiscal years 2005 through 2009 to carry out this section.
+- **(d)** Authorization of appropriations There are authorized to be appropriated $500,000 for each of fiscal years 2005 through 2009 to carry out this section.
 
 ## Source Credit
 
 *([Pub. L. 108–405, title III, § 306](https://www.govinfo.gov/link/plaw/108/public/405), Oct. 30, 2004, [118 Stat. 2274](https://www.govinfo.gov/link/statute/118/2274).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 14136c of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

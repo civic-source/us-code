@@ -3,9 +3,9 @@ title: "Section 3118 - Right of taking as addition to existing rights"
 usc_title: 40
 usc_section: "3118"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 3118"
-generated_at: "2026-11-23T21:26:14.851Z"
+generated_at: "2026-11-29T16:08:08.566Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The right to take possession and title in advance of final judgment in condemnat
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 3118 | 40:258d. | Feb. 26, 1931, ch. 307, § 4 , 46 Stat. 1422 . |
+| 3118 | 40:258d. | Feb. 26, 1931, ch. 307, § 4, 46 Stat. 1422. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ Feb. 26, 1931, ch. 307, § 4
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1147](https://www.govinfo.gov/link/statute/116/1147).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 3118 40:258d. Feb. 26, 1931, ch. 307, § 4, 46 Stat. 1422. The words “State, territory, or possession of the United States” are substituted for “State or Territory” for consistency in the revised title and with other titles of the United States Code.

@@ -3,9 +3,9 @@ title: "Section 381 - Use of public vessels to suppress piracy"
 usc_title: 33
 usc_section: "381"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 381"
-generated_at: "2026-11-23T21:26:11.295Z"
+generated_at: "2026-11-29T16:08:06.504Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The President is authorized to employ so many of the public armed vessels as in 
 ## Source Credit
 
 *(R.S. § 4293.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 4293 derived from acts Mar. 3, 1819, ch. 77, § 1, 3 Stat. 510; Jan. 30, 1823, ch. 7, 3 Stat. 721.

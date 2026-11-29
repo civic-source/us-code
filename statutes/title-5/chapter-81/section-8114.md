@@ -3,9 +3,9 @@ title: "Section 8114 - Computation of pay"
 usc_title: 5
 usc_section: "8114"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8114"
-generated_at: "2026-11-23T21:25:23.350Z"
+generated_at: "2026-11-29T16:07:21.483Z"
 status: "active"
 ---
 
@@ -30,8 +30,8 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 762 . | Sept. 7, 1916, ch. 458, § 12 , 39 Stat. 746 . |
-|  |  | Oct. 14, 1949, ch. 691, § 203 , 63 Stat. 862 . |
+|  | 5 U.S.C. 762. | Sept. 7, 1916, ch. 458, § 12, 39 Stat. 746. |
+|  |  | Oct. 14, 1949, ch. 691, § 203, 63 Stat. 862. |
 
 
 Historical and Revision Notes
@@ -49,3 +49,11 @@ Oct. 14, 1949, ch. 691, § 203
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 540](https://www.govinfo.gov/link/statute/80/540); [Pub. L. 89–737, § 1(1)](https://www.govinfo.gov/link/plaw/89/public/737), Nov. 2, 1966, [80 Stat. 1164](https://www.govinfo.gov/link/statute/80/1164).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 762. Sept. 7, 1916, ch. 458, § 12, 39 Stat. 746. Oct. 14, 1949, ch. 691, § 203, 63 Stat. 862. In subsection (d)(4), the words “the minimum rate of basic pay for GS–15” are substituted for “the basic rate of annual compensation specified under the Classification Act of 1949, as amended, for positions in grade GS–15 at the bottom of such grade”. In former section 762, the words “Classification Act of 1949” were substituted for “Classification Act of 1923” on authority of § 1106(a) of the Act of Oct. 28, 1949, ch. 782, 63 Stat. 972. Administration of this subchapter was transferred to the Secretary of Labor by section 1 of 1950 Reorg. Plan No. 19, 64 Stat. 1271 (see section 8145). Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+Amendments 1966—Subsec. (e). Pub. L. 89–737 inserted reference to premium pay under section 5545(c)(1) of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1966 Amendment Pub. L. 89–737, § 4, Nov. 2, 1966, 80 Stat. 1164, which provided that the amendments made by this Act [amending this section and sections 8331 and 8704 of this title] apply with respect to premium pay payable from and after the first day of the first pay period which begins after the date of enactment of this Act [Nov. 2, 1966], was repealed by Pub. L. 90–83, § 10(b), Sept. 11, 1967, 81 Stat. 223.

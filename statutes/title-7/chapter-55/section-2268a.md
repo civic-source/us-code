@@ -3,17 +3,22 @@ title: "Section 2268a - Acquisition of land; options"
 usc_title: 7
 usc_section: "2268a"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2268a"
-generated_at: "2026-11-23T21:25:28.290Z"
+generated_at: "2026-11-29T16:07:26.417Z"
 status: "active"
 ---
 
 # § 2268a. Acquisition of land; options
 
-- **(a)** The Department of Agriculture is authorized to acquire land, or interest therein, by purchase, exchange or otherwise, as may be necessary to carry out its authorized work: Provided , That no acquisition shall be made under this authority unless provision is made therefor in the applicable appropriation or other law.
-- **(b)** Appropriations for the Department of Agriculture which are available for the purchase of land may be expended for options to purchase land: Provided , That not to exceed $1 may be expended for each option to purchase any particular tract or tracts of land unless otherwise provided in appropriation or other law.
+- **(a)** The Department of Agriculture is authorized to acquire land, or interest therein, by purchase, exchange or otherwise, as may be necessary to carry out its authorized work: Provided, That no acquisition shall be made under this authority unless provision is made therefor in the applicable appropriation or other law.
+- **(b)** Appropriations for the Department of Agriculture which are available for the purchase of land may be expended for options to purchase land: Provided, That not to exceed $1 may be expended for each option to purchase any particular tract or tracts of land unless otherwise provided in appropriation or other law.
 
 ## Source Credit
 
 *(Aug. 3, 1956, ch. 950, § 11, [70 Stat. 1034](https://www.govinfo.gov/link/statute/70/1034).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 428a of this title prior to editorial reclassification and renumbering as this section.

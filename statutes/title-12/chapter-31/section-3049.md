@@ -3,15 +3,15 @@ title: "Section 3049 - Authorization of appropriations for administration; avail
 usc_title: 12
 usc_section: "3049"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 3049"
-generated_at: "2026-11-23T21:25:37.119Z"
+generated_at: "2026-11-29T16:07:35.876Z"
 status: "active"
 ---
 
 # § 3049. Authorization of appropriations for administration; availability of amounts
 
-There are authorized to be appropriated to the Office $2,000,000 for the fiscal year ending September 30, 1979 , and for each of the two succeeding fiscal years, such sums as may be necessary for the administration of this subchapter. Any sums so appropriated shall remain available until expended.
+There are authorized to be appropriated to the Office $2,000,000 for the fiscal year ending September 30, 1979, and for each of the two succeeding fiscal years, such sums as may be necessary for the administration of this subchapter. Any sums so appropriated shall remain available until expended.
 
 
 ## Source Credit

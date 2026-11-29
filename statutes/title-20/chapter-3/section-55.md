@@ -3,9 +3,9 @@ title: "Section 55 - Acceptance of other sums"
 usc_title: 20
 usc_section: "55"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 55"
-generated_at: "2026-11-23T21:25:46.914Z"
+generated_at: "2026-11-29T16:07:44.151Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Secretary of the Treasury is authorized and directed to receive into the Tre
 ## Source Credit
 
 *(R.S. § 5591; Mar. 12, 1894, ch. 36, [28 Stat. 41](https://www.govinfo.gov/link/statute/28/41).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 5591 derived from act Feb. 5, 1867, ch. 34, § 1, 14 Stat. 391.
+Amendments 1894—Act Mar. 12, 1894, made limitation on deposits into the Treasury inapplicable to receipt of gifts, bequests and devises and dispositions of money or other property.

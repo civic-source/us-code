@@ -3,11 +3,16 @@ title: "Section 683 - Omitted"
 usc_title: 25
 usc_section: "683"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 683"
-generated_at: "2026-11-23T21:25:54.588Z"
+generated_at: "2026-11-29T16:07:50.146Z"
 status: "omitted"
 ---
 
 # § 683. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, act June 19, 1952, ch. 445, § 3, 66 Stat. 140, which provided that payments made under former sections 681 to 683 of this title would not be held to be “other income and resources”, was omitted from the Code as being of special and not general application.

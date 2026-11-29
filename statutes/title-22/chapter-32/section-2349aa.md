@@ -3,9 +3,9 @@ title: "Section 2349aa - General authority"
 usc_title: 22
 usc_section: "2349aa"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2349aa"
-generated_at: "2026-11-23T21:25:58.472Z"
+generated_at: "2026-11-29T16:07:53.482Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ Notwithstanding any other provision of law that restricts assistance to foreign 
 ## Source Credit
 
 *([Pub. L. 87–195](https://www.govinfo.gov/link/plaw/87/public/195), pt. II, § 571, as added [Pub. L. 98–151, § 101(b)(2)](https://www.govinfo.gov/link/plaw/98/public/151), Nov. 14, 1983, [97 Stat. 972](https://www.govinfo.gov/link/statute/97/972); amended [Pub. L. 104–164, title I, § 121(a)](https://www.govinfo.gov/link/plaw/104/public/164), July 21, 1996, [110 Stat. 1428](https://www.govinfo.gov/link/statute/110/1428).)*
+
+## Notes
+
+Editorial Notes
+Codification Section 571 of Pub. L. 87–195 is based on section 201 of title II of H.R. 2992, Ninety-eighth Congress, as reported May 17, 1983, and enacted into law by Pub. L. 98–151.
+Amendments 1996—Pub. L. 104–164 substituted “Notwithstanding any other provision of law that restricts assistance to foreign countries (other than sections 2304 and 2371 of this title)” for “Subject to the provisions of this part”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section 203 of title II of H.R. 2992, as enacted into permanent law by Pub. L. 98–151, § 101(b)(2), Nov. 14, 1983, 97 Stat. 972, provided that: “This title [enacting this part and amending sections 2304 and 2403 of this title] shall take effect on the date of enactment of this Act [Nov. 14, 1983].”
+Executive Documents
+Delegation of Functions For delegation of functions of President under this section, see Ex. Ord. No. 12163, Sept. 29, 1979, 44 F.R. 56673, as amended, set out as a note under section 2381 of this title.

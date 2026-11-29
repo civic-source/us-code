@@ -3,9 +3,9 @@ title: "Section 112 - Control; regulations; prehistoric ruins"
 usc_title: 16
 usc_section: "112"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 112"
-generated_at: "2026-11-23T21:25:51.380Z"
+generated_at: "2026-11-29T16:07:46.576Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Mesa Verde National Park shall be under the exclusive control of the Secretary o
 ## Source Credit
 
 *(June 29, 1906, ch. 3607, § 2, [34 Stat. 617](https://www.govinfo.gov/link/statute/34/617).)*
+
+## Notes
+
+Editorial Notes
+Codification As enacted by act June 29, 1906, this section began with a clause naming the park which was stricken out and inserted as the last sentence of section 111 of this title.

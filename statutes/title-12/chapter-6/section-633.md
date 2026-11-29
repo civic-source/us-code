@@ -3,19 +3,29 @@ title: "Section 633 - Potential liability on foreign accounts"
 usc_title: 12
 usc_section: "633"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 633"
-generated_at: "2026-11-23T21:25:36.805Z"
+generated_at: "2026-11-29T16:07:35.461Z"
 status: "active"
 ---
 
 # § 633. Potential liability on foreign accounts
 
-- **(a)** A member bank shall not be required to repay any deposit made at a foreign branch of the bank if the branch cannot repay the deposit due to—
+- **(a)** Exceptions from repayment requirement A member bank shall not be required to repay any deposit made at a foreign branch of the bank if the branch cannot repay the deposit due to—
   - **(1)** an act of war, insurrection, or civil strife; or
   - **(2)** an action by a foreign government or instrumentality (whether de jure or de facto) in the country in which the branch is located;
-- **(b)** The Board and the Comptroller of the Currency may jointly prescribe such regulations as they deem necessary to implement this section.
+
+  unless the member bank has expressly agreed in writing to repay the deposit under those circumstances.
+
+- **(b)** Regulations The Board and the Comptroller of the Currency may jointly prescribe such regulations as they deem necessary to implement this section.
 
 ## Source Credit
 
 *(Dec. 23, 1913, ch. 6, § 25C, as added [Pub. L. 103–325, title III, § 326(a)](https://www.govinfo.gov/link/plaw/103/public/325), Sept. 23, 1994, [108 Stat. 2229](https://www.govinfo.gov/link/statute/108/2229).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as section 25C of the Federal Reserve Act, and not as part of section 25A of that Act which comprises this subchapter.
+Statutory Notes and Related Subsidiaries
+Existing Claims Not Affected Pub. L. 103–325, title III, § 326(c), Sept. 23, 1994, 108 Stat. 2229, provided that: “Section 25C of the Federal Reserve Act [this section] (as added by subsection (a)) shall not be applied retroactively and shall not be construed to affect or apply to any claim or cause of action addressed by that section arising from events or circumstances that occurred before the date of enactment of this Act [Sept. 23, 1994].”

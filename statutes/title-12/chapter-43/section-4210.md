@@ -3,17 +3,23 @@ title: "Section 4210 - Sources of payments to declarants"
 usc_title: 12
 usc_section: "4210"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 4210"
-generated_at: "2026-11-23T21:25:37.171Z"
+generated_at: "2026-11-29T16:07:35.918Z"
 status: "active"
 ---
 
 # § 4210. Sources of payments to declarants
 
-Notwithstanding any other law, an award under this chapter 1 1 See References in Text note below. may be paid to a declarant, or to an individual providing information, from the amounts recovered through civil actions based in whole or in part on the information provided in a valid declaration under this chapter. 1
+Notwithstanding any other law, an award under this chapter 1 1 See References in Text note below. may be paid to a declarant, or to an individual providing information, from the amounts recovered through civil actions based in whole or in part on the information provided in a valid declaration under this chapter.1
 
 
 ## Source Credit
 
 *([Pub. L. 101–647, title XXV, § 2570](https://www.govinfo.gov/link/plaw/101/public/647), Nov. 29, 1990, [104 Stat. 4899](https://www.govinfo.gov/link/statute/104/4899).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this title”, and was translated as reading “this subtitle”, meaning subtitle H of title XXV of Pub. L. 101–647, known as the Financial Institutions Anti-Fraud Enforcement Act of 1990, which is classified principally to this chapter, as the probable intent of Congress. For complete classification of subtitle H to the Code, see Short Title note set out under section 4201 of this title and Tables.

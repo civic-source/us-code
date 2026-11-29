@@ -3,9 +3,9 @@ title: "Section 2009 - Definitions"
 usc_title: 7
 usc_section: "2009"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2009"
-generated_at: "2026-11-23T21:25:28.233Z"
+generated_at: "2026-11-29T16:07:26.320Z"
 status: "active"
 ---
 
@@ -13,9 +13,18 @@ status: "active"
 
 In this subchapter:
 
-  - **(1)** The term “State” means each of the 50 States, the District of Columbia, the Commonwealth of Puerto Rico, Guam, the Virgin Islands of the United States, American Samoa, the Commonwealth of the Northern Mariana Islands, the Trust Territory of the Pacific Islands, and the Federated States of Micronesia.
-  - **(2)** The term “State director” means, with respect to a State, the Director of the Rural Economic and Community Development State Office.
+- **(1)** State The term “State” means each of the 50 States, the District of Columbia, the Commonwealth of Puerto Rico, Guam, the Virgin Islands of the United States, American Samoa, the Commonwealth of the Northern Mariana Islands, the Trust Territory of the Pacific Islands, and the Federated States of Micronesia.
+- **(2)** State director The term “State director” means, with respect to a State, the Director of the Rural Economic and Community Development State Office.
 
 ## Source Credit
 
 *([Pub. L. 87–128, title III, § 381A](https://www.govinfo.gov/link/plaw/87/public/128), as added [Pub. L. 104–127, title VII, § 761](https://www.govinfo.gov/link/plaw/104/public/127), Apr. 4, 1996, [110 Stat. 1139](https://www.govinfo.gov/link/statute/110/1139); amended [Pub. L. 107–171, title VI, § 6020(b)(2)](https://www.govinfo.gov/link/plaw/107/public/171), May 13, 2002, [116 Stat. 363](https://www.govinfo.gov/link/statute/116/363).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2002—Pub. L. 107–171 redesignated pars. (2) and (3) as (1) and (2), respectively, and struck out heading and text of former par. (1). Text read as follows: “The terms ‘rural’ and ‘rural area’ mean, subject to section 1926(a)(7) of this title, a city, town, or unincorporated area that has a population of 50,000 inhabitants or less, other than an urbanized area immediately adjacent to a city, town, or unincorporated area that has a population in excess of 50,000 inhabitants.”
+Statutory Notes and Related Subsidiaries
+Definition of Rural Areas for Certain Business and Community Facilities Programs Pub. L. 106–78, title VII, § 730, Oct. 22, 1999, 113 Stat. 1164, provided that: “Notwithstanding section 381A of the Consolidated Farm and Rural Development Act (7 U.S.C. 2009), in fiscal year 2000 and thereafter, the definitions of rural areas for certain business programs administered by the Rural Business-Cooperative Service and the community facilities programs administered by the Rural Housing Service shall be those provided for in statute and regulations prior to the enactment of Public Law 104–127 [Apr. 4, 1996].” Similar provisions were contained in Pub. L. 105–277, div. A, § 101(a) [title VII, § 735], Oct. 21, 1998, 112 Stat. 2681, 2681–29, prior to repeal by Pub. L. 107–171, title VI, § 6020(b)(3), May 13, 2002, 116 Stat. 363.
+Executive Documents
+Termination of Trust Territory of the Pacific Islands For termination of Trust Territory of the Pacific Islands, see note set out preceding section 1681 of Title 48, Territories and Insular Possessions.

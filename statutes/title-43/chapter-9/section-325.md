@@ -3,9 +3,9 @@ title: "Section 325 - Resident citizenship of State as qualification for entry"
 usc_title: 43
 usc_section: "325"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 325"
-generated_at: "2026-11-23T21:26:19.754Z"
+generated_at: "2026-11-29T16:08:13.657Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Excepting in the State of Nevada, no person shall be entitled to make entry of d
 ## Source Credit
 
 *(Mar. 3, 1877, ch. 107, § 8, as added Mar. 3, 1891, ch. 561, § 2, [26 Stat. 1097](https://www.govinfo.gov/link/statute/26/1097); amended Jan. 6, 1921, ch. 12, [41 Stat. 1086](https://www.govinfo.gov/link/statute/41/1086).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of the second clause of section 8 of act Mar. 3, 1877, as added by act Mar. 3, 1891. The first clause of section 8 of act Mar. 3, 1877, is incorporated in section 323 of this title. Act Jan. 6, 1921, inserted introductory exception phrase.
+Statutory Notes and Related Subsidiaries
+Section as Unaffected by Submerged Lands Act Provisions of this section as not amended, modified or repealed by the Submerged Lands Act, see section 1303 of this title.

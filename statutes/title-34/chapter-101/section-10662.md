@@ -3,9 +3,9 @@ title: "Section 10662 - Funding"
 usc_title: 34
 usc_section: "10662"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 10662"
-generated_at: "2026-11-23T21:26:09.686Z"
+generated_at: "2026-11-29T16:08:05.643Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ There are authorized to be appropriated to carry out this subchapter $99,000,000
 ## Source Credit
 
 *([Pub. L. 90–351, title I, § 2997](https://www.govinfo.gov/link/plaw/90/public/351), as added [Pub. L. 109–177, title VII, § 754](https://www.govinfo.gov/link/plaw/109/public/177), Mar. 9, 2006, [120 Stat. 274](https://www.govinfo.gov/link/statute/120/274).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 3797cc–1 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

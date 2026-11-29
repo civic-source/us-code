@@ -3,18 +3,18 @@ title: "Section 1636g - Suspension authority regarding specific terms of price r
 usc_title: 7
 usc_section: "1636g"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1636g"
-generated_at: "2026-11-23T21:25:28.143Z"
+generated_at: "2026-11-29T16:07:26.227Z"
 status: "active"
 ---
 
 # § 1636g. Suspension authority regarding specific terms of price reporting requirements
 
-- **(a)** The Secretary may suspend any requirement of this subchapter if the Secretary determines that application of the requirement is inconsistent with the purposes of this subchapter.
-- **(b)**
-  - **(1)** A suspension under subsection (a) shall be for a period of not more than 240 days.
-  - **(2)** If an Act of Congress concerning the requirement that is the subject of the suspension under subsection (a) is not enacted by the end of the period of the suspension established under paragraph (1), the Secretary shall implement the requirement.
+- **(a)** In general The Secretary may suspend any requirement of this subchapter if the Secretary determines that application of the requirement is inconsistent with the purposes of this subchapter.
+- **(b)** Suspension procedure
+  - **(1)** Period A suspension under subsection (a) shall be for a period of not more than 240 days.
+  - **(2)** Action by Congress If an Act of Congress concerning the requirement that is the subject of the suspension under subsection (a) is not enacted by the end of the period of the suspension established under paragraph (1), the Secretary shall implement the requirement.
 
 ## Source Credit
 

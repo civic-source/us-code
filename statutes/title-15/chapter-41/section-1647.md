@@ -3,22 +3,25 @@ title: "Section 1647 - Home equity plans"
 usc_title: 15
 usc_section: "1647"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1647"
-generated_at: "2026-11-23T21:25:39.860Z"
+generated_at: "2026-11-29T16:07:38.274Z"
 status: "active"
 ---
 
 # § 1647. Home equity plans
 
-- **(a)** In the case of extensions of credit under an open end consumer credit plan which are subject to a variable rate and are secured by a consumer’s principal dwelling, the index or other rate of interest to which changes in the annual percentage rate are related shall be based on an index or rate of interest which is publicly available and is not under the control of the creditor.
-- **(b)** A creditor may not unilaterally terminate any account under an open end consumer credit plan under which extensions of credit are secured by a consumer’s principal dwelling and require the immediate repayment of any outstanding balance at such time, except in the case of—
+- **(a)** Index requirement In the case of extensions of credit under an open end consumer credit plan which are subject to a variable rate and are secured by a consumer’s principal dwelling, the index or other rate of interest to which changes in the annual percentage rate are related shall be based on an index or rate of interest which is publicly available and is not under the control of the creditor.
+- **(b)** Grounds for acceleration of outstanding balance A creditor may not unilaterally terminate any account under an open end consumer credit plan under which extensions of credit are secured by a consumer’s principal dwelling and require the immediate repayment of any outstanding balance at such time, except in the case of—
   - **(1)** fraud or material misrepresentation on the part of the consumer in connection with the account;
   - **(2)** failure by the consumer to meet the repayment terms of the agreement for any outstanding balance; or
   - **(3)** any other action or failure to act by the consumer which adversely affects the creditor’s security for the account or any right of the creditor in such security.
-- **(c)**
-  - **(1)** No open end consumer credit plan under which extensions of credit are secured by a consumer’s principal dwelling may contain a provision which permits a creditor to change unilaterally any term required to be disclosed under section 1637a(a) of this title or any other term, except a change in insignificant terms such as the address of the creditor for billing purposes.
-  - **(2)** Notwithstanding the provisions of subsection 1 1 So in original. Probably should be “paragraph”. (1), a creditor may make any of the following changes:
+
+  This subsection does not apply to reverse mortgage transactions.
+
+- **(c)** Change in terms
+  - **(1)** In general No open end consumer credit plan under which extensions of credit are secured by a consumer’s principal dwelling may contain a provision which permits a creditor to change unilaterally any term required to be disclosed under section 1637a(a) of this title or any other term, except a change in insignificant terms such as the address of the creditor for billing purposes.
+  - **(2)** Certain changes not precluded Notwithstanding the provisions of subsection 1 1 So in original. Probably should be “paragraph”. (1), a creditor may make any of the following changes:
     - **(A)** Change the index and margin applicable to extensions of credit under such plan if the index used by the creditor is no longer available and the substitute index and margin would result in a substantially similar interest rate.
     - **(B)** Prohibit additional extensions of credit or reduce the credit limit applicable to an account under the plan during any period in which the value of the consumer’s principal dwelling which secures any outstanding balance is significantly less than the original appraisal value of the dwelling.
     - **(C)** Prohibit additional extensions of credit or reduce the credit limit applicable to the account during any period in which the creditor has reason to believe that the consumer will be unable to comply with the repayment requirements of the account due to a material change in the consumer’s financial circumstances.
@@ -27,15 +30,25 @@ status: "active"
       - **(i)** the creditor is precluded by government action from imposing the annual percentage rate provided for in the account agreement; or
       - **(ii)** any government action is in effect which adversely affects the priority of the creditor’s security interest in the account to the extent that the value of the creditor’s secured interest in the property is less than 120 percent of the amount of the credit limit applicable to the account.
     - **(F)** Any change that will benefit the consumer.
-  - **(3)** Upon the request of the consumer and at the time an agreement is entered into by a consumer to open an account under an open end consumer credit plan under which extensions of credit are secured by the consumer’s principal dwelling, the consumer shall be given a list of the categories of contract obligations which are deemed by the creditor to be material obligations of the consumer under the agreement for purposes of paragraph (2)(D).
-  - **(4)**
-    - **(A)** For purposes of paragraph (2)(F), a change shall be deemed to benefit the consumer if the change is unequivocally beneficial to the borrower and the change is beneficial through the entire term of the agreement.
-    - **(B)** The Bureau may, by regulation, determine categories of changes that benefit the consumer.
-- **(d)** If any term or condition described in section 1637a(a) of this title which is disclosed to a consumer in connection with an application to open an account under an open end consumer credit plan described in such section (other than a variable feature of the plan) changes before the account is opened, and if, as a result of such change, the consumer elects not to enter into the plan agreement, the creditor shall refund all fees paid by the consumer in connection with such application.
-- **(e)**
-  - **(1)** No nonrefundable fee may be imposed by a creditor or any other person in connection with any application by a consumer to establish an account under any open end consumer credit plan which provides for extensions of credit which are secured by a consumer’s principal dwelling before the end of the 3-day period beginning on the date such consumer receives the disclosure required under section 1637a(a) of this title and the pamphlet required under section 1637a(e) of this title with respect to such application.
-  - **(2)** For purposes of determining when a nonrefundable fee may be imposed in accordance with this subsection if the disclosures and pamphlet referred to in paragraph (1) are mailed to the consumer, the date of the receipt of the disclosures by such consumer shall be deemed to be 3 business days after the date of mailing by the creditor.
+  - **(3)** Material obligations Upon the request of the consumer and at the time an agreement is entered into by a consumer to open an account under an open end consumer credit plan under which extensions of credit are secured by the consumer’s principal dwelling, the consumer shall be given a list of the categories of contract obligations which are deemed by the creditor to be material obligations of the consumer under the agreement for purposes of paragraph (2)(D).
+  - **(4)** Consumer benefit
+    - **(A)** In general For purposes of paragraph (2)(F), a change shall be deemed to benefit the consumer if the change is unequivocally beneficial to the borrower and the change is beneficial through the entire term of the agreement.
+    - **(B)** Bureau categorization The Bureau may, by regulation, determine categories of changes that benefit the consumer.
+- **(d)** Terms changed after application If any term or condition described in section 1637a(a) of this title which is disclosed to a consumer in connection with an application to open an account under an open end consumer credit plan described in such section (other than a variable feature of the plan) changes before the account is opened, and if, as a result of such change, the consumer elects not to enter into the plan agreement, the creditor shall refund all fees paid by the consumer in connection with such application.
+- **(e)** Additional requirements relating to refunds and imposition of nonrefundable fees
+  - **(1)** In general No nonrefundable fee may be imposed by a creditor or any other person in connection with any application by a consumer to establish an account under any open end consumer credit plan which provides for extensions of credit which are secured by a consumer’s principal dwelling before the end of the 3-day period beginning on the date such consumer receives the disclosure required under section 1637a(a) of this title and the pamphlet required under section 1637a(e) of this title with respect to such application.
+  - **(2)** Constructive receipt For purposes of determining when a nonrefundable fee may be imposed in accordance with this subsection if the disclosures and pamphlet referred to in paragraph (1) are mailed to the consumer, the date of the receipt of the disclosures by such consumer shall be deemed to be 3 business days after the date of mailing by the creditor.
 
 ## Source Credit
 
 *([Pub. L. 90–321, title I, § 137](https://www.govinfo.gov/link/plaw/90/public/321), as added [Pub. L. 100–709, § 3](https://www.govinfo.gov/link/plaw/100/public/709), Nov. 23, 1988, [102 Stat. 4731](https://www.govinfo.gov/link/statute/102/4731); amended [Pub. L. 103–325, title I, § 154(c)](https://www.govinfo.gov/link/plaw/103/public/325), Sept. 23, 1994, [108 Stat. 2197](https://www.govinfo.gov/link/statute/108/2197); [Pub. L. 111–203, title X, § 1100A(2)](https://www.govinfo.gov/link/plaw/111/public/203), July 21, 2010, [124 Stat. 2107](https://www.govinfo.gov/link/statute/124/2107).)*
+
+## Notes
+
+1 So in original. Probably should be “paragraph”.
+Editorial Notes
+Amendments 2010—Subsec. (c)(4)(B). Pub. L. 111–203 substituted “Bureau” for “Board” in heading and text. 1994—Subsec. (b). Pub. L. 103–325 inserted at end “This subsection does not apply to reverse mortgage transactions.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 2010 Amendment Amendment by Pub. L. 111–203 effective on the designated transfer date, see section 1100H of Pub. L. 111–203, set out as a note under section 552a of Title 5, Government Organization and Employees.
+Effective Date For effective date of section, see Regulations; Effective Date note below.
+Regulations; Effective Date For provisions relating to promulgation of regulations to implement amendment by Pub. L. 100–709 [enacting this section], and effective date of such amendment in connection with those regulations, see section 7 of Pub. L. 100–709, set out as a note under section 1637a of this title.

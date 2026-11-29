@@ -3,15 +3,15 @@ title: "Section 16355 - National Laboratory designation"
 usc_title: 42
 usc_section: "16355"
 chapter: 149
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 16355"
-generated_at: "2026-11-23T21:26:33.735Z"
+generated_at: "2026-11-29T16:08:24.005Z"
 status: "active"
 ---
 
 # § 16355. National Laboratory designation
 
-After August 8, 2005 , the Secretary shall not designate a facility that is not listed in section 15801(3) of this title as a National Laboratory.
+After August 8, 2005, the Secretary shall not designate a facility that is not listed in section 15801(3) of this title as a National Laboratory.
 
 
 ## Source Credit

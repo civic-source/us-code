@@ -3,9 +3,9 @@ title: "Section 3629 - Reduced rates for voter registration purposes"
 usc_title: 39
 usc_section: "3629"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "39 U.S.C. § 3629"
-generated_at: "2026-11-23T21:26:12.788Z"
+generated_at: "2026-11-29T16:08:08.140Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Postal Service shall make available to a State or local voting registration 
 ## Source Credit
 
 *(Added [Pub. L. 103–31, § 8(h)(1)](https://www.govinfo.gov/link/plaw/103/public/31), May 20, 1993, [107 Stat. 86](https://www.govinfo.gov/link/statute/107/86).)*
+
+## Notes
+
+Editorial Notes
+References in Text The National Voter Registration Act of 1993, referred to in text, is Pub. L. 103–31, May 20, 1993, 107 Stat. 77, which was formerly classified principally to subchapter I–H (§ 1973gg et seq.) of chapter 20 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering in Title 52, Voting and Elections, and is now classified principally to chapter 205 (§ 20501 et seq.) of Title 52. For complete classification of this Act to the Code, see Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective (1) with respect to a State that, on May 20, 1993, has a provision in the constitution of the State that would preclude compliance with section 20501 et seq. of Title 52, Voting and Elections, unless the State maintained separate Federal and State official lists of eligible voters, on the later of Jan. 1, 1996, or the date that is 120 days after the date by which, under the constitution of the State as in effect on May 20, 1993, it would be legally possible to adopt and place into effect any amendments to the constitution of the State that are necessary to permit compliance with section 20501 et seq. of Title 52 without requiring a special election, and (2) with respect to a State not described above, on Jan. 1, 1995, see section 13 of Pub. L. 103–31, set out as a note under section 20501 of Title 52.

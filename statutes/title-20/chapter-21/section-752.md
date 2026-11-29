@@ -1,13 +1,17 @@
 ---
-title: "Section 752 - Repealed. Pub. L. 91–230, title IV, § 401(c)(6) , (h)(2), Apr. 13, 1970 , 84 Stat. 173 , 174"
+title: "Section 752 - Repealed. Pub. L. 91–230, title IV, § 401(c)(6), (h)(2), Apr. 13, 1970, 84 Stat. 173, 174"
 usc_title: 20
 usc_section: "752"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 752"
-generated_at: "2026-11-23T21:25:46.964Z"
+generated_at: "2026-11-29T16:07:44.199Z"
 status: "repealed"
 ---
 
-# § 752. Repealed. Pub. L. 91–230, title IV, § 401(c)(6) , (h)(2), Apr. 13, 1970 , 84 Stat. 173 , 174
+# § 752. Repealed. Pub. L. 91–230, title IV, § 401(c)(6), (h)(2), Apr. 13, 1970, 84 Stat. 173, 174
 
+
+## Notes
+
+Section, Pub. L. 88–204, title IV, § 402, Dec. 16, 1963, 77 Stat. 377, related to Federal administration as to higher education facilities, providing in subsecs. (a) and (b) for delegation of functions by Commissioner and for utilization of services and facilities of other agencies and payment for services in advance or by way of reimbursement, now superseded by section 1231 of this title, and in subsec. (c) for appointment of advisory committees and for compensation ($75 per day limitation) and travel expenses of members of such advisory committees.

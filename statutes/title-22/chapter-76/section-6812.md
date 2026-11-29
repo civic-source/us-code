@@ -3,20 +3,20 @@ title: "Section 6812 - African crisis response initiative and HIV/AIDS training"
 usc_title: 22
 usc_section: "6812"
 chapter: 76
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 6812"
-generated_at: "2026-11-23T21:25:58.698Z"
+generated_at: "2026-11-29T16:07:53.877Z"
 status: "active"
 ---
 
 # § 6812. African crisis response initiative and HIV/AIDS training
 
-- **(a)** Congress finds that—
+- **(a)** Findings Congress finds that—
   - **(1)** the spread of HIV/AIDS constitutes a threat to security in Africa;
   - **(2)** civil unrest and war may contribute to the spread of the disease to different parts of the continent;
   - **(3)** the percentage of soldiers in African militaries who are infected with HIV/AIDS is unknown, but estimates range in some countries as high as 40 percent; and
   - **(4)** it is in the interests of the United States to assist the countries of Africa in combating the spread of HIV/AIDS.
-- **(b)** In undertaking education and training programs for military establishments in African countries, the United States shall ensure that classroom training under the African Crisis Response Initiative includes military-based education on the prevention of the spread of AIDS.
+- **(b)** Education on the prevention of the spread of AIDS In undertaking education and training programs for military establishments in African countries, the United States shall ensure that classroom training under the African Crisis Response Initiative includes military-based education on the prevention of the spread of AIDS.
 
 ## Source Credit
 

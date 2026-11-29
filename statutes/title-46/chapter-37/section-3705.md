@@ -3,9 +3,9 @@ title: "Section 3705 - Crude oil tanker minimum standards"
 usc_title: 46
 usc_section: "3705"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 3705"
-generated_at: "2026-11-23T21:26:37.055Z"
+generated_at: "2026-11-29T16:08:26.962Z"
 status: "active"
 ---
 
@@ -46,3 +46,9 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 523](https://www.govinfo.gov/link/statute/97/523); [Pub. L. 115–232, div. C, title XXXV, § 3544(b)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 2325](https://www.govinfo.gov/link/statute/132/2325).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 3705(a) 46:391a(7)(A) 3705(b) 46:391a(7)(D) 3705(c) 46:391a(7)(E) 3705(d) 46:391a(7)(F) 3705(e) 46:391a(7)(M) Section 3705 requires compliance with certain minimum standards by a crude oil tanker, which is self-propelled. In general, the minimum required standards are consistent with those international standards that have been adopted as Protocols to the 1974 Safety of Life at Sea Convention and the 1973 Marine Pollution Convention. Section 3705(a) requires new crude oil tankers of 20,000 deadweight tons or above to have protectively located segregated ballast tanks, a crude oil washing system, and a specified cargo tank protection system. Section 3705(b) requires existing crude oil tankers of 40,000 deadweight tons or above to have segregated ballast tanks or a crude oil washing system. Compliance may be delayed until June 1, 1985 for smaller tankers that have dedicated clean ballast tanks. Section 3705(c) requires existing crude oil tankers of 20,000 deadweight tons or above, but less than 40,000 deadweight tons, that are 15 years or older, to have segregated ballast tanks or a crude oil washing system by January 1, 1985 or if less than 15 years old, by the date on which it reaches 15 years of age. Section 3705(d) requires existing crude oil tankers of 20,000 deadweight tons or above, to install an inert gas system. An exemption for crude oil tankers of less than 40,000 deadweight tons not fitted with high-capacity tank washing machines may be granted by the Secretary, only if it is demonstrated that compliance would be unreasonable and impracticable due to the vessel’s design characteristics. Section 3705(e) requires existing crude oil tankers of 20,000 deadweight tons or above, engaged in the transfer of oil from Outer Continental Shelf oil exploitation or production facilities, to have segregated ballast tanks or be operated with dedicated clean ballast tanks or special ballast arrangements.
+Editorial Notes
+Amendments 2018—Subsec. (b). Pub. L. 115–232, § 3544(b)(1), struck out par. (1) designation after “(b)”, redesignated subpars. (A) and (B) of former par. (1) as pars. (1) and (2), respectively, and struck out former par. (2) which read as follows: “Compliance with paragraph (1) of this subsection may be delayed until June 1, 1985, for any tanker of less than 70,000 deadweight tons that has dedicated clean ballast tanks.” Subsec. (c). Pub. L. 115–232, § 3544(b)(2), struck out “before January 2, 1986, or the date on which the tanker reaches 15 years of age, whichever is later” before period at end.

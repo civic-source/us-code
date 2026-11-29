@@ -3,9 +3,9 @@ title: "Section 6 - Application heard as motion"
 usc_title: 9
 usc_section: "6"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "9 U.S.C. § 6"
-generated_at: "2026-11-23T21:25:24.635Z"
+generated_at: "2026-11-29T16:07:22.794Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Any application to the court hereunder shall be made and heard in the manner pro
 ## Source Credit
 
 *(July 30, 1947, ch. 392, [61 Stat. 671](https://www.govinfo.gov/link/statute/61/671).)*
+
+## Notes
+
+Derivation Act Feb. 12, 1925, ch. 213, § 6, 43 Stat. 884.

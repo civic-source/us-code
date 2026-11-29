@@ -1,13 +1,17 @@
 ---
-title: "Section 4283 - Repealed. Pub. L. 101–508, title XI, § 11213(e)(1) , Nov. 5, 1990 , 104 Stat. 1388–436 ]"
+title: "Section 4283 - Repealed. Pub. L. 101–508, title XI, § 11213(e)(1), Nov. 5, 1990, 104 Stat. 1388–436]"
 usc_title: 26
 usc_section: "4283"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 4283"
-generated_at: "2026-11-23T21:26:06.618Z"
+generated_at: "2026-11-29T16:08:02.202Z"
 status: "repealed"
 ---
 
-# [§ 4283. Repealed. Pub. L. 101–508, title XI, § 11213(e)(1) , Nov. 5, 1990 , 104 Stat. 1388–436 ]
+# [§ 4283. Repealed. Pub. L. 101–508, title XI, § 11213(e)(1), Nov. 5, 1990, 104 Stat. 1388–436]
 
+
+## Notes
+
+Section, added Pub. L. 100–223, title IV, § 405(a), Dec. 30, 1987, 101 Stat. 1533; amended Pub. L. 101–239, title VII, § 7501(a)–(b)(2), Dec. 19, 1989, 103 Stat. 2361, provided for reduction in aviation-related taxes in certain cases.

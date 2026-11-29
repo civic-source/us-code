@@ -3,9 +3,9 @@ title: "Section 1769 - Existing right-of-way or right-of-use unaffected; excepti
 usc_title: 43
 usc_section: "1769"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 1769"
-generated_at: "2026-11-23T21:26:19.883Z"
+generated_at: "2026-11-29T16:08:13.834Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 94–579, title V, § 509](https://www.govinfo.gov/link/plaw/94/public/579), Oct. 21, 1976, [90 Stat. 2781](https://www.govinfo.gov/link/statute/90/2781).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions See note set out under section 1763 of this title.

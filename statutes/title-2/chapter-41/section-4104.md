@@ -3,9 +3,9 @@ title: "Section 4104 - American goods to be preferred in purchases for Senate an
 usc_title: 2
 usc_section: "4104"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 4104"
-generated_at: "2026-11-23T21:25:21.294Z"
+generated_at: "2026-11-29T16:07:19.885Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Secretary of the Senate and the Chief Administrative Officer of the House of
 ## Source Credit
 
 *(R.S. § 69; [Pub. L. 104–186, title II, § 204(57)](https://www.govinfo.gov/link/plaw/104/public/186), Aug. 20, 1996, [110 Stat. 1738](https://www.govinfo.gov/link/statute/110/1738).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 109 of this title prior to editorial reclassification and renumbering as this section. R.S. § 69 derived from act June 17, 1844, ch. 105, § 1, 5 Stat. 681.
+Amendments 1996—Pub. L. 104–186 substituted “Chief Administrative Officer” for “Clerk”.

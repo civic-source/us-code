@@ -3,9 +3,9 @@ title: "Section 9681 - Definitions"
 usc_title: 22
 usc_section: "9681"
 chapter: 103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 9681"
-generated_at: "2026-11-23T21:25:58.785Z"
+generated_at: "2026-11-29T16:07:54.012Z"
 status: "active"
 ---
 
@@ -13,11 +13,16 @@ status: "active"
 
 In this subchapter:
 
-  - **(1)** The term “agency” includes any entity, organizational unit, program, or function.
-  - **(2)** The term “transition period” means the period—
-    - **(A)** beginning on October 5, 2018 ; and
-    - **(B)** ending on the effective date of the reorganization plan required by section 9682(e) of this title .
+- **(1)** Agency The term “agency” includes any entity, organizational unit, program, or function.
+- **(2)** Transition period The term “transition period” means the period—
+  - **(A)** beginning on October 5, 2018; and
+  - **(B)** ending on the effective date of the reorganization plan required by section 9682(e) of this title.
 
 ## Source Credit
 
 *([Pub. L. 115–254, div. F, title VI, § 1461](https://www.govinfo.gov/link/plaw/115/public/254), Oct. 5, 2018, [132 Stat. 3510](https://www.govinfo.gov/link/statute/132/3510).)*
+
+## Notes
+
+Editorial Notes
+References in Text This subchapter, referred to in text, was in the original “this title”, meaning title VI (§§ 1461–1470) of div. F of Pub. L. 115–254, Oct. 5, 2018, 132 Stat. 3510, which is classified principally to this subchapter and which repealed title IV of chapter 2 of part I of the Foreign Assistance Act of 1961 (22 U.S.C. 2191 et seq.), other than subsections (g), (l), (m), and (n) of section 237 thereof (22 U.S.C. 2197(g), (l), (m), (n)), among other amendments. For complete classification of title VI to the Code, see Tables.

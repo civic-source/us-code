@@ -3,9 +3,9 @@ title: "Section 9206 - Rules of construction"
 usc_title: 5
 usc_section: "9206"
 chapter: 92
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 9206"
-generated_at: "2026-11-23T21:25:23.461Z"
+generated_at: "2026-11-29T16:07:21.630Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 Nothing in this chapter may be construed to—
 
-  - **(1)** authorize any officer or employee of an agency to request the disclosure of information described under subparagraphs (B) and (C) of section 9201(4); or
-  - **(2)** create a private right of action for any person.
+- **(1)** authorize any officer or employee of an agency to request the disclosure of information described under subparagraphs (B) and (C) of section 9201(4); or
+- **(2)** create a private right of action for any person.
 
 ## Source Credit
 

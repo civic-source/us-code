@@ -3,9 +3,9 @@ title: "Section 1963 - Authority for payment of interest on settlements"
 usc_title: 38
 usc_section: "1963"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 1963"
-generated_at: "2026-11-23T21:26:16.679Z"
+generated_at: "2026-11-29T16:08:10.832Z"
 status: "active"
 ---
 
@@ -19,3 +19,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 100–687, div. B, title XIV, § 1401(a)(2)](https://www.govinfo.gov/link/plaw/100/public/687), Nov. 18, 1988, [102 Stat. 4128](https://www.govinfo.gov/link/statute/102/4128), § 763; renumbered § 1963 and amended [Pub. L. 102–83](https://www.govinfo.gov/link/plaw/102/public/83), §§ 4(b)(1), (2)(E), 5(a), Aug. 6, 1991, [105 Stat. 404–406](https://www.govinfo.gov/link/statute/105/404).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1991—Pub. L. 102–83 renumbered section 763 of this title as this section and substituted “Secretary” for “Administrator” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective with respect to insurance policies maturing after Nov. 18, 1988, see section 1401(a)(3) of Pub. L. 100–687, set out as a note under section 1928 of this title.

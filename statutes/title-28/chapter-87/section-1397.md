@@ -3,9 +3,9 @@ title: "Section 1397 - Interpleader"
 usc_title: 28
 usc_section: "1397"
 chapter: 87
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1397"
-generated_at: "2026-11-23T21:26:01.088Z"
+generated_at: "2026-11-29T16:07:57.702Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Any civil action of interpleader or in the nature of interpleader under section 
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 936](https://www.govinfo.gov/link/statute/62/936).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 41(26) (Mar. 3, 1911, ch. 231, § 24, par. 26, as added Jan. 20, 1936, ch. 13, § 1, 49 Stat. 1096). Provisions of section 41(26) of title 28, U.S.C., 1940 ed., relating to jurisdiction are the basis of section 1335 of this title and other provisions thereof are incorporated in section 2361 of this title. Words “civil action” were substituted for “suit,” in view of Rule 2 of the Federal Rules of Civil Procedure. Changes were made in phraseology.

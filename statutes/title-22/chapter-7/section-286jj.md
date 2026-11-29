@@ -3,9 +3,9 @@ title: "Section 286jj - Partial guarantees in connection with debt reduction for
 usc_title: 22
 usc_section: "286jj"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 286jj"
-generated_at: "2026-11-23T21:25:58.365Z"
+generated_at: "2026-11-29T16:07:53.253Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of the Treasury shall instruct the United States Executive Directo
 ## Source Credit
 
 *([Pub. L. 100–461, title V, § 555](https://www.govinfo.gov/link/plaw/100/public/461), Oct. 1, 1988, [102 Stat. 2268–36](https://www.govinfo.gov/link/statute/102/2268).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is based on section 5 of H.R. 4645, One Hundredth Congress, as reported Sept. 28, 1988, and enacted into law by Pub. L. 100–461. Section was not enacted as part of act July 31, 1945, ch. 339, 59 Stat. 512, known as the Bretton Woods Agreements Act, which comprises this subchapter.

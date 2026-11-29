@@ -3,9 +3,9 @@ title: "Section 20131 - Restricted access to rolling equipment"
 usc_title: 49
 usc_section: "20131"
 chapter: 201
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 20131"
-generated_at: "2026-11-23T21:26:40.705Z"
+generated_at: "2026-11-29T16:08:30.938Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Secretary of Transportation shall prescribe regulations and issue orders tha
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 20131 | 45:431(g) (1st sentence cl. (1)). | Oct. 16, 1970 , Pub. L. 91–458 , 84 Stat. 971 , § 202(g) (1st sentence cl. (1)); added July 8, 1976 , Pub. L. 94–348, § 5(b) , 90 Stat. 820 . |
+| 20131 | 45:431(g) (1st sentence cl. (1)). | Oct. 16, 1970, Pub. L. 91–458, 84 Stat. 971, § 202(g) (1st sentence cl. (1)); added July 8, 1976, Pub. L. 94–348, § 5(b), 90 Stat. 820. |
 
 
 Historical and Revision Notes
@@ -38,3 +38,7 @@ Pub. L. 94–348, § 5(b)
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(e)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 872](https://www.govinfo.gov/link/statute/108/872).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 20131 45:431(g) (1st sentence cl. (1)). Oct. 16, 1970, Pub. L. 91–458, 84 Stat. 971, § 202(g) (1st sentence cl. (1)); added July 8, 1976, Pub. L. 94–348, § 5(b), 90 Stat. 820. The words “within 180 days after July 8, 1976” are omitted as expired.

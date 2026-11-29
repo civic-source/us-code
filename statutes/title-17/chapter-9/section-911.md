@@ -3,9 +3,9 @@ title: "Section 911 - Civil actions"
 usc_title: 17
 usc_section: "911"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "17 U.S.C. § 911"
-generated_at: "2026-11-23T21:25:41.731Z"
+generated_at: "2026-11-29T16:07:40.265Z"
 status: "active"
 ---
 
@@ -26,3 +26,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 98–620, title III, § 302](https://www.govinfo.gov/link/plaw/98/public/620), Nov. 8, 1984, [98 Stat. 3353](https://www.govinfo.gov/link/statute/98/3353); amended [Pub. L. 101–553, § 2(b)(2)](https://www.govinfo.gov/link/plaw/101/public/553), Nov. 15, 1990, [104 Stat. 2750](https://www.govinfo.gov/link/statute/104/2750).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1990—Subsec. (g). Pub. L. 101–553 added subsec. (g).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1990 Amendment Amendment by Pub. L. 101–553 effective with respect to violations that occur on or after Nov. 15, 1990, see section 3 of Pub. L. 101–553, set out as a note under section 501 of this title.

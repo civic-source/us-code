@@ -3,15 +3,15 @@ title: "Section 1011a - Protection of student speech and association rights"
 usc_title: 20
 usc_section: "1011a"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1011a"
-generated_at: "2026-11-23T21:25:46.999Z"
+generated_at: "2026-11-29T16:07:44.233Z"
 status: "active"
 ---
 
 # § 1011a. Protection of student speech and association rights
 
-- **(a)**
+- **(a)** Protection of rights
   - **(1)** It is the sense of Congress that no student attending an institution of higher education on a full- or part-time basis should, on the basis of participation in protected speech or protected association, be excluded from participation in, be denied the benefits of, or be subjected to discrimination or official sanction under any education program, activity, or division of the institution directly or indirectly receiving financial assistance under this chapter, whether or not such program, activity, or division is sponsored or officially sanctioned by the institution.
   - **(2)** It is the sense of Congress that—
     - **(A)** the diversity of institutions and educational missions is one of the key strengths of American higher education;
@@ -20,16 +20,22 @@ status: "active"
     - **(D)** students should not be intimidated, harassed, discouraged from speaking out, or discriminated against;
     - **(E)** students should be treated equally and fairly; and
     - **(F)** nothing in this paragraph shall be construed to modify, change, or infringe upon any constitutionally protected religious liberty, freedom, expression, or association.
-- **(b)** Nothing in this section shall be construed—
+- **(b)** Construction Nothing in this section shall be construed—
   - **(1)** to discourage the imposition of an official sanction on a student that has willfully participated in the disruption or attempted disruption of a lecture, class, speech, presentation, or performance made or scheduled to be made under the auspices of the institution of higher education, provided that the imposition of such sanction is done objectively and fairly; or
   - **(2)** to prevent an institution of higher education from taking appropriate and effective action to prevent violations of State liquor laws, to discourage binge drinking and other alcohol abuse, to protect students from sexual harassment including assault and date rape, to prevent hazing, or to regulate unsanitary or unsafe conditions in any student residence.
-- **(c)** For the purposes of this section:
-  - **(1)** The term “official sanction”—
+- **(c)** Definitions For the purposes of this section:
+  - **(1)** Official sanction The term “official sanction”—
     - **(A)** means expulsion, suspension, probation, censure, condemnation, reprimand, or any other disciplinary, coercive, or adverse action taken by an institution of higher education or administrative unit of the institution; and
     - **(B)** includes an oral or written warning made by an official of an institution of higher education acting in the official capacity of the official.
-  - **(2)** The term “protected association” means the joining, assembling, and residing with others that is protected under the first and 14th amendments to the Constitution, or would be protected if the institution of higher education involved were subject to those amendments.
-  - **(3)** The term “protected speech” means speech that is protected under the first and 14th amendments to the Constitution, or would be protected if the institution of higher education involved were subject to those amendments.
+  - **(2)** Protected association The term “protected association” means the joining, assembling, and residing with others that is protected under the first and 14th amendments to the Constitution, or would be protected if the institution of higher education involved were subject to those amendments.
+  - **(3)** Protected speech The term “protected speech” means speech that is protected under the first and 14th amendments to the Constitution, or would be protected if the institution of higher education involved were subject to those amendments.
 
 ## Source Credit
 
 *([Pub. L. 89–329, title I, § 112](https://www.govinfo.gov/link/plaw/89/public/329), as added [Pub. L. 105–244, title I, § 101(a)](https://www.govinfo.gov/link/plaw/105/public/244), Oct. 7, 1998, [112 Stat. 1591](https://www.govinfo.gov/link/statute/112/1591); amended [Pub. L. 110–315, title I, § 104](https://www.govinfo.gov/link/plaw/110/public/315), Aug. 14, 2008, [122 Stat. 3090](https://www.govinfo.gov/link/statute/122/3090).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 1011a, Pub. L. 89–329, title I, § 122, as added Pub. L. 102–325, title I, § 101, July 23, 1992, 106 Stat. 462, authorized grants to States, prior to the general amendment of this subchapter by Pub. L. 105–244.
+Amendments 2008—Subsec. (a). Pub. L. 110–315, § 104(1), designated existing provisions as par. (1) and added par. (2). Subsec. (b)(1). Pub. L. 110–315, § 104(2), inserted “, provided that the imposition of such sanction is done objectively and fairly” after “higher education”.

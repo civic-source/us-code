@@ -3,9 +3,9 @@ title: "Section 1397d - Limitation on use of grants; waiver"
 usc_title: 42
 usc_section: "1397d"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1397d"
-generated_at: "2026-11-23T21:26:31.928Z"
+generated_at: "2026-11-29T16:08:22.546Z"
 status: "active"
 ---
 
@@ -23,9 +23,20 @@ status: "active"
   - **(9)** for payment for any item or service (other than an emergency item or service) furnished—
     - **(A)** by an individual or entity during the period when such individual or entity is excluded under this division or subchapter V, XVIII, or XIX pursuant to section 1320a–7, 1320a–7a, 1320c–5, or 1395u(j)(2) of this title, or
     - **(B)** at the medical direction or on the prescription of a physician during the period when the physician is excluded under this division or subchapter V, XVIII, or XIX pursuant to section 1320a–7, 1320a–7a, 1320c–5, or 1395u(j)(2) of this title and when the person furnishing such item or service knew or had reason to know of the exclusion (after a reasonable time period after reasonable notice has been furnished to the person); or
-  - **(10)** in a manner inconsistent with the Assisted Suicide Funding Restriction Act of 1997 [ 42 U.S.C. 14401 et seq.].
+  - **(10)** in a manner inconsistent with the Assisted Suicide Funding Restriction Act of 1997 [42 U.S.C. 14401 et seq.].
 - **(b)** The Secretary may waive the limitation contained in subsection (a)(1) and (4) upon the State’s request for such a waiver if he finds that the request describes extraordinary circumstances to justify the waiver and that permitting the waiver will contribute to the State’s ability to carry out the purposes of this division.
 
 ## Source Credit
 
 *(Aug. 14, 1935, ch. 531, title XX, § 2005, as added [Pub. L. 97–35, title XXIII, § 2352(a)](https://www.govinfo.gov/link/plaw/97/public/35), Aug. 13, 1981, [95 Stat. 869](https://www.govinfo.gov/link/statute/95/869); amended [Pub. L. 100–93, § 8(i)](https://www.govinfo.gov/link/plaw/100/public/93), Aug. 18, 1987, [101 Stat. 695](https://www.govinfo.gov/link/statute/101/695); [Pub. L. 100–203, title IV, § 4118(e)(13)](https://www.govinfo.gov/link/plaw/100/public/203), Dec. 22, 1987, as added [Pub. L. 100–360, title IV, § 411(k)(10)(D)](https://www.govinfo.gov/link/plaw/100/public/360), July 1, 1988, [102 Stat. 796](https://www.govinfo.gov/link/statute/102/796); [Pub. L. 100–485, title VI, § 608(d)(26)(K)(ii)](https://www.govinfo.gov/link/plaw/100/public/485), Oct. 13, 1988, [102 Stat. 2422](https://www.govinfo.gov/link/statute/102/2422); [Pub. L. 105–12, § 9(c)](https://www.govinfo.gov/link/plaw/105/public/12), Apr. 30, 1997, [111 Stat. 27](https://www.govinfo.gov/link/statute/111/27); [Pub. L. 111–148, title VI, § 6703(d)(1)(B)](https://www.govinfo.gov/link/plaw/111/public/148), Mar. 23, 2010, [124 Stat. 803](https://www.govinfo.gov/link/statute/124/803).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Assisted Suicide Funding Restriction Act of 1997, referred to in subsec. (a)(10), is Pub. L. 105–12, Apr. 30, 1997, 111 Stat. 23, which is classified principally to chapter 138 (§ 14401 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 14401 of this title and Tables.
+Prior Provisions A prior section 1397d, act Aug. 14, 1935, ch. 531, title XX, § 2005, as added Jan. 4, 1975, Pub. L. 93–647, § 2, 88 Stat. 2347; amended June 17, 1980, Pub. L. 96–272, title II, § 206(d), 94 Stat. 525, related to effective date of implementing regulations, prior to the general revision of this subchapter by section 2352(a) of Pub. L. 97–35.
+Amendments 2010—Pub. L. 111–148, which directed substitution of “this division” for “this subchapter” wherever appearing in subtitle 1 of title XX of act Aug. 14, 1935, was executed by making the substitution wherever appearing in this section, which is in subtitle A of title XX act Aug. 14, 1935, to reflect the probable intent of Congress. 1997—Subsec. (a)(10). Pub. L. 105–12 added par. (10). 1988—Subsec. (a)(9)(A), (B). Pub. L. 100–360, § 411(k)(10)(D), as amended by Pub. L. 100–485, § 608(d)(26)(K)(ii), added Pub. L. 100–203, § 4118(e)(13), see 1987 Amendment note below. 1987—Subsec. (a)(9). Pub. L. 100–93 added par. (9). Subsec. (a)(9)(A), (B). Pub. L. 100–203, § 4118(e)(13), as added by Pub. L. 100–360, § 411(k)(10)(D), as amended by Pub. L. 100–485, § 608(d)(26)(K)(ii), substituted “under this subchapter or subchapter V, XVIII, or XIX pursuant to section 1320a–7, 1320a–7a, 1320c–5, or 1395u(j)(2) of this title” for “pursuant to section 1320a–7 of this title or section 1320a–7a of this title from participation in the program under this subchapter”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1997 Amendment Amendment by Pub. L. 105–12 effective Apr. 30, 1997, and applicable to Federal payments made pursuant to obligations incurred after Apr. 30, 1997, for items and services provided on or after such date, subject to also being applicable with respect to contracts entered into, renewed, or extended after Apr. 30, 1997, as well as contracts entered into before Apr. 30, 1997, to the extent permitted under such contracts, see section 11 of Pub. L. 105–12, set out as an Effective Date note under section 14401 of this title.
+Effective Date of 1988 Amendments Amendment by Pub. L. 100–485 effective as if included in the enactment of the Medicare Catastrophic Coverage Act of 1988, Pub. L. 100–360, see section 608(g)(1) of Pub. L. 100–485, set out as a note under section 704 of this title. Except as specifically provided in section 411 of Pub. L. 100–360, amendment by Pub. L. 100–360, as it relates to a provision in the Omnibus Budget Reconciliation Act of 1987, Pub. L. 100–203, effective as if included in the enactment of that provision in Pub. L. 100–203, see section 411(a) of Pub. L. 100–360, set out as a Reference to OBRA; Effective Date note under section 106 of Title 1, General Provisions.
+Effective Date of 1987 Amendment Amendment by Pub. L. 100–93 effective at end of fourteen-day period beginning Aug. 18, 1987, and inapplicable to administrative proceedings commenced before end of such period, see section 15(a) of Pub. L. 100–93, set out as a note under section 1320a–7 of this title.

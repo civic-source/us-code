@@ -3,9 +3,9 @@ title: "Section 12503 - Information available to the system"
 usc_title: 46
 usc_section: "12503"
 chapter: 125
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 12503"
-generated_at: "2026-11-23T21:26:37.142Z"
+generated_at: "2026-11-29T16:08:27.035Z"
 status: "active"
 ---
 
@@ -31,3 +31,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 100–710, title I, § 101(a)](https://www.govinfo.gov/link/plaw/100/public/710), Nov. 23, 1988, [102 Stat. 4736](https://www.govinfo.gov/link/statute/102/4736); amended [Pub. L. 101–225, title III, § 302(2)](https://www.govinfo.gov/link/plaw/101/public/225), Dec. 12, 1989, [103 Stat. 1922](https://www.govinfo.gov/link/statute/103/1922); [Pub. L. 101–595, title VI, § 603(10)](https://www.govinfo.gov/link/plaw/101/public/595), Nov. 16, 1990, [104 Stat. 2993](https://www.govinfo.gov/link/statute/104/2993); [Pub. L. 109–304, § 15(24)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1704](https://www.govinfo.gov/link/statute/120/1704).)*
+
+## Notes
+
+Historical and Revision Notes Revised section 12503 Subsection (a) of section 12503 allows a State or approved State delegee to make vessel identification information available to the Secretary. Participation in the system is voluntary on the part of a State. A benefit to boat purchasers and financiers in States with approved titling systems participating in this system is that vessel mortgages or financing instruments made in those States are deemed to be preferred mortgages under chapter 313 of title 46, United States Code (as codified and enacted by this Act). Under subsection (a), the Secretary may prescribe the manner and form in which the information is made available by the States. In this regard, the Committee intends that the Secretary employ the most efficient, up-to-date computer technology in maintaining information made available from the States to avoid duplication of effort in maintaining information and to reduce the costs of the system. In addition to the vessel identification information made available by States under paragraphs (1)–(6), the Secretary and a State may agree that the State make available other information. For example, the purpose for which a vessel is routinely used would be valuable information for the system. The Committee intends that most of the information in the system will become available directly and exclusively from the States to the greatest extent possible. However, under subsection (b), the Secretary may accept information from others under conditions and in a manner and form prescribed by the Secretary. Thus, if the Secretary discovers a valuable and reliable source of data that can be conveniently made available to the system, the Secretary can approve it. Under paragraph (c)(1), the Secretary must maintain information on a State-titled vessel with a preferred mortgage that moves to a nonparticipating, nontitle State, until the mortgage is discharged or the vessel is sold. Under paragraph (c)(2), the Secretary must accept information submitted under section 31321 of title 46 (as enacted by this Act) concerning a discharge of a preferred mortgage on a vessel title under State law. This would be necessary if the vessel moves to a nonparticipating State, and information on that vessel would not be provided to the system by that State. This subsection will allow the Secretary to keep the vessel information system current on these matters and purge files no longer required to be maintained.
+Editorial Notes
+Amendments 2006—Subsec. (a). Pub. L. 109–304 substituted “delegate” for “delegee” in introductory provisions. 1990—Subsec. (a)(2)(A). Pub. L. 101–595 amended subpar. (A) generally. Prior to amendment, subpar. (A) read as follows: “the owner’s social security number; or”. 1989—Subsec. (a)(2). Pub. L. 101–225 amended par. (2) generally, adding subpars. (A) and (B).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1989, with certain exceptions and qualifications, see section 107 of Pub. L. 100–710, set out as a note under section 31301 of this title.

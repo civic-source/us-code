@@ -3,15 +3,15 @@ title: "Section 677g - Sunset"
 usc_title: 6
 usc_section: "677g"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 677g"
-generated_at: "2026-11-23T21:25:25.836Z"
+generated_at: "2026-11-29T16:07:24.088Z"
 status: "active"
 ---
 
 # § 677g. Sunset
 
-The authorities granted to the Secretary or the Director under this part shall expire on the date that is 7 years after November 15, 2021 .
+The authorities granted to the Secretary or the Director under this part shall expire on the date that is 7 years after November 15, 2021.
 
 
 ## Source Credit

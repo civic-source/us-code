@@ -3,9 +3,9 @@ title: "Section 8154 - Exchange of medical information"
 usc_title: 38
 usc_section: "8154"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 8154"
-generated_at: "2026-11-23T21:26:16.910Z"
+generated_at: "2026-11-29T16:08:11.142Z"
 status: "active"
 ---
 
@@ -18,3 +18,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 89–785, title II, § 203](https://www.govinfo.gov/link/plaw/89/public/785), Nov. 7, 1966, [80 Stat. 1374](https://www.govinfo.gov/link/statute/80/1374), § 5054; amended [Pub. L. 94–424, § 1(1)](https://www.govinfo.gov/link/plaw/94/public/424), Sept. 28, 1976, [90 Stat. 1332](https://www.govinfo.gov/link/statute/90/1332); [Pub. L. 94–581, title II](https://www.govinfo.gov/link/plaw/94/public/581), §§ 206(d), 210(e)(12), Oct. 21, 1976, [90 Stat. 2859](https://www.govinfo.gov/link/statute/90/2859), 2865; [Pub. L. 96–151, title I, § 102(a)](https://www.govinfo.gov/link/plaw/96/public/151), Dec. 20, 1979, [93 Stat. 1092](https://www.govinfo.gov/link/statute/93/1092); [Pub. L. 97–251, § 9](https://www.govinfo.gov/link/plaw/97/public/251), Sept. 8, 1982, [96 Stat. 716](https://www.govinfo.gov/link/statute/96/716); renumbered § 8154, [Pub. L. 102–40, title IV, § 402(b)(1)](https://www.govinfo.gov/link/plaw/102/public/40), May 7, 1991, [105 Stat. 238](https://www.govinfo.gov/link/statute/105/238); [Pub. L. 102–83, § 4(a)(3)](https://www.govinfo.gov/link/plaw/102/public/83), (4), (b)(1), (2)(E), Aug. 6, 1991, [105 Stat. 404](https://www.govinfo.gov/link/statute/105/404), 405.)*
+
+## Notes
+
+Editorial Notes
+Amendments 1991—Pub. L. 102–40 renumbered section 5054 of this title as this section. Pub. L. 102–83, § 4(b)(1), (2)(E), substituted “Secretary” for “Administrator” wherever appearing. Pub. L. 102–83, § 4(a)(3), (4), substituted “Department” for “Veterans’ Administration” wherever appearing. 1982—Subsec. (b). Pub. L. 97–251 inserted “(including State home facilities furnishing domiciliary, nursing home, or hospital care to veterans)” after “by the surrounding medical community”. 1979—Subsec. (c). Pub. L. 96–151 added subsec. (c). 1976—Subsec. (b). Pub. L. 94–581 substituted “by the surrounding” for “by surrounding” and “which the Administrator determines” for “which he determines”. Pub. L. 94–424 inserted provision that any proceeds to the Government received therefrom shall be credited to the applicable Veterans’ Administration medical appropriation.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1976 Amendment Amendment by Pub. L. 94–581 effective Oct. 21, 1976, see section 211 of Pub. L. 94–581, set out as a note under section 111 of this title.

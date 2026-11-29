@@ -3,9 +3,9 @@ title: "Section 122 - Discontinuance of land offices by Secretary of the Interio
 usc_title: 43
 usc_section: "122"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 122"
-generated_at: "2026-11-23T21:26:19.745Z"
+generated_at: "2026-11-29T16:08:13.645Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Whenever the quantity of public land remaining unsold in any land district is re
 ## Source Credit
 
 *(R.S. § 2248.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 2248 derived from act June 12, 1840, ch. 36, § 2, 5 Stat. 385.
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out under section 1451 of this title.

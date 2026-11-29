@@ -3,9 +3,9 @@ title: "Section 8432b - Contributions of persons who perform military service"
 usc_title: 5
 usc_section: "8432b"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8432b"
-generated_at: "2026-11-23T21:25:23.422Z"
+generated_at: "2026-11-29T16:07:21.574Z"
 status: "active"
 ---
 
@@ -26,6 +26,9 @@ status: "active"
   - **(4)** The Executive Director shall prescribe the time, form, and manner in which an employee may specify—
     - **(A)** the total amount such employee wishes to contribute under this subsection with respect to any particular period referred to in paragraph (2)(B); and
     - **(B)** the period of time over which the employee wishes to make contributions under this subsection.
+
+    The employing agency may place a maximum limit on the period of time referred to in subparagraph (B), which cannot be shorter than two times the period referred to in paragraph (2)(B) and not longer than four times such period.
+
 - **(c)**
   - **(1)** If an employee makes contributions under subsection (b), the employing agency shall make contributions to the Thrift Savings Fund on such employee’s behalf—
     - **(A)** in the same manner as would be required under section 8432(c)(2) if the employee contributions were being made under section 8432(a); and
@@ -53,10 +56,16 @@ status: "active"
     - **(B)** An election under this paragraph shall be made within such period of time after restoration or reemployment (as the case may be) and otherwise in such manner as the Executive Director prescribes.
 - **(i)** The Executive Director shall prescribe regulations to carry out this section.
 
-Effective Date; Applicability
-
-Rules for Applying Amendments to Employees Restored or Reemployed Before Effective Date
-
 ## Source Credit
 
 *(Added [Pub. L. 103–353, § 4(a)(1)](https://www.govinfo.gov/link/plaw/103/public/353), Oct. 13, 1994, [108 Stat. 3170](https://www.govinfo.gov/link/statute/108/3170); amended [Pub. L. 106–65, div. A, title VI, § 661(a)(3)(A)](https://www.govinfo.gov/link/plaw/106/public/65), (C), Oct. 5, 1999, [113 Stat. 671](https://www.govinfo.gov/link/statute/113/671); [Pub. L. 114–92, div. A, title VI, § 632(e)(2)](https://www.govinfo.gov/link/plaw/114/public/92), Nov. 25, 2015, [129 Stat. 847](https://www.govinfo.gov/link/statute/129/847); [Pub. L. 115–84, § 2(e)](https://www.govinfo.gov/link/plaw/115/public/84), Nov. 17, 2017, [131 Stat. 1273](https://www.govinfo.gov/link/statute/131/1273).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2017—Subsec. (h)(2)(A). Pub. L. 115–84 substituted “subsection (d) or (f) of section 8433” for “section 8433(d), or paragraph (1) or (2) of section 8433(h)”. 2015—Subsec. (c)(2)(B). Pub. L. 114–92 struck out “(including pursuant to an agreement under section 211(d) of title 37)” before “with respect to the period”. 1999—Subsec. (b)(2)(B). Pub. L. 106–65, § 661(a)(3)(A), inserted “or 8440e” after “section 8432(a)”. Subsec. (c). Pub. L. 106–65, § 661(a)(3)(C), designated existing provisions as par. (1), redesignated former pars. (1) and (2) as subpars. (A) and (B), respectively, of par. (1), and added par. (2).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2017 Amendment Pub. L. 115–84, § 2(g), Nov. 17, 2017, 131 Stat. 1273, provided that: “The amendments made by this section [amending this section and section 8433 of this title] shall take effect on the date on which the regulations prescribed under subsection (f) [section 2(f) of Pub. L. 115–84, set out as a Regulations note under section 8433 of this title] take effect [Sept. 15, 2019; see 84 F.R. 46419].”
+Effective Date of 2015 Amendment; Implementation Amendment by Pub. L. 114–92 effective Jan. 1, 2018, with certain implementation requirements, see section 635 of Pub. L. 114–92, set out as a note under section 8432 of this title.
+Effective Date of 1999 Amendment Amendment by Pub. L. 106–65 effective 180 days after Oct. 30, 2000, unless postponed, see section 663 of Pub. L. 106–65, as amended, set out as an Effective Date note under section 8440e of this title.
+Effective Date Pub. L. 103–353, § 4(e), (f), Oct. 13, 1994, 108 Stat. 3172, 3173, provided that: “(e) Effective Date; Applicability.— This section [enacting this section and amending sections 8351, 8432, and 8433 of this title] and the amendments made by this section— “(1) shall take effect on the date of enactment of this Act [Oct. 13, 1994]; and “(2) shall apply to any employee whose release from military service, discharge from hospitalization, or other similar event making the individual eligible to seek restoration or reemployment under chapter 43 of title 38, United States Code, occurs on or after August 2, 1990. “(f) Rules for Applying Amendments to Employees Restored or Reemployed Before Effective Date.— In the case of any employee (described in subsection (e)(2)) who is reemployed or restored (in the circumstances described in section 8432b(a) of title 5, United States Code, as amended by this section) before the date of enactment of this Act [Oct. 13, 1994], the amendments made by this section [enacting this section and amending sections 8351, 8432, and 8433 of this title] shall apply to such employee, in accordance with their terms, subject to the following: “(1) The employee shall be deemed not to have been reemployed or restored until— “(A) the date of enactment of this Act, or “(B) the first day following such employee’s reemployment or restoration on which such employee is or was eligible to make an election relating to contributions to the Thrift Savings Fund, whichever occurs or occurred first. “(2) If the employee changed agencies during the period between the date of actual reemployment or restoration and the date of enactment of this Act, the employing agency as of such date of enactment shall be considered the reemploying or restoring agency. “(3) (A) For purposes of any computation under section 8432b of such title, pay shall be determined in accordance with subsection (e) of such section, except that, with respect to the period described in subparagraph (B), actual pay attributable to such period shall be used. “(B) The period described in this subparagraph is the period beginning on the first day of the first applicable pay period beginning on or after the date of the employee’s actual reemployment or restoration and ending on the day before the date determined under paragraph (1). “(4) Deem section 8432b(b)(2)(A) of such title to be amended by striking ‘ending on the day before the date of restoration or reemployment (as applicable)’ and inserting ‘ending on the date determined under section 4(f)(1) of the Uniformed Services Employment and Reemployment Rights Act of 1994’.”

@@ -3,9 +3,9 @@ title: "Section 21 - Mineral lands reserved"
 usc_title: 30
 usc_section: "21"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 21"
-generated_at: "2026-11-23T21:26:00.360Z"
+generated_at: "2026-11-29T16:07:55.761Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In all cases lands valuable for minerals shall be reserved from sale, except as 
 ## Source Credit
 
 *(R.S. § 2318.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 2318 derived from act July 4, 1866, ch. 166, § 5, 14 Stat. 86.

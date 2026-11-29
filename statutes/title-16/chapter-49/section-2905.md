@@ -3,33 +3,33 @@ title: "Section 2905 - Reimbursement of State costs for developing, revising, an
 usc_title: 16
 usc_section: "2905"
 chapter: 49
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 2905"
-generated_at: "2026-11-23T21:25:51.957Z"
+generated_at: "2026-11-29T16:07:47.338Z"
 status: "active"
 ---
 
 # § 2905. Reimbursement of State costs for developing, revising, and implementing conservation plans and implementing certain nongame fish and wildlife conservation actions
 
-- **(a)** Any State may apply to the Secretary for reimbursement under this section for costs incurred by the State for the following:
+- **(a)** In general Any State may apply to the Secretary for reimbursement under this section for costs incurred by the State for the following:
   - **(1)** The development of a conservation plan.
   - **(2)** The revision of an approved conservation plan.
   - **(3)** The implementation of nongame fish and wildlife conservation actions approved under section 2904(c) and (d) of this title.
   - **(4)** The implementation of conservation actions specified in an approved conservation plan.
-  - **(5)** The coordination, consolidation, or implementation of the conservation plan or conservation actions approved under this chapter with other related plans or actions developed pursuant to the Act of September 2, 1937 ( 16 U.S.C. 669e(a)(1) ), commonly referred to as the Pittman-Robertson Wildlife Restoration Act [ 16 U.S.C. 669 et seq.] and the Act of August 9, 1950 ( 16 U.S.C. 777c(a)(1) ), commonly referred to as the Dingell-Johnson Sport Fish Restoration Act [ 16 U.S.C. 777 et seq.].
-- **(b)** Application for reimbursement under this section shall be made in such manner as the Secretary shall by regulation prescribe and shall contain such information as is necessary to enable the Secretary to determine whether the State meets the eligibility requirements set forth in subsection (c).
-- **(c)** No State is eligible for reimbursement under this section unless the Secretary finds that the costs, for which reimbursement is sought, have been incurred by the State as follows:
-  - **(1)** If reimbursement is sought under subsection (a)(1), such costs have been incurred in developing a conservation plan that meets the requirements set forth in section 2903 of this title .
+  - **(5)** The coordination, consolidation, or implementation of the conservation plan or conservation actions approved under this chapter with other related plans or actions developed pursuant to the Act of September 2, 1937 (16 U.S.C. 669e(a)(1)), commonly referred to as the Pittman-Robertson Wildlife Restoration Act [16 U.S.C. 669 et seq.] and the Act of August 9, 1950 (16 U.S.C. 777c(a)(1)), commonly referred to as the Dingell-Johnson Sport Fish Restoration Act [16 U.S.C. 777 et seq.].
+- **(b)** Applications Application for reimbursement under this section shall be made in such manner as the Secretary shall by regulation prescribe and shall contain such information as is necessary to enable the Secretary to determine whether the State meets the eligibility requirements set forth in subsection (c).
+- **(c)** Eligibility No State is eligible for reimbursement under this section unless the Secretary finds that the costs, for which reimbursement is sought, have been incurred by the State as follows:
+  - **(1)** If reimbursement is sought under subsection (a)(1), such costs have been incurred in developing a conservation plan that meets the requirements set forth in section 2903 of this title.
   - **(2)** If reimbursement is sought under subsection (a)(2), such costs have been incurred in revising the plan in a manner consistent with such requirements.
   - **(3)** If reimbursement is sought under subsection (a)(3), such costs have been incurred in implementing the conservation actions as approved by the Secretary.
   - **(4)** If reimbursement is sought under subsection (a)(4), such costs have been incurred in implementing conservation actions specified in, and in a manner consistent with, the approved conservation plan.
-  - **(5)** If reimbursement is sought under subsection (a)(5), such costs have been incurred in consolidating, coordinating or implementing conservation plans and actions approved under this chapter with approved plans and actions under the Act of August 9, 1950 ( 16 U.S.C. 777c(a)(1) ), commonly referred to as the Dingell-Johnson Sport Fish Restoration Act [ 16 U.S.C. 777 et seq.] and the Act of September 2, 1937 ( 16 U.S.C. 669e(a)(1) ), commonly referred to as the Pittman-Robertson Wildlife Restoration Act [ 16 U.S.C. 669 et seq.] in a manner consistent with sections 2901 and 2903 of this title.
-- **(d)** Subject to the limitations in subsection (c) and the terms and conditions imposed under section 2906 of this title , and to the availability of funds appropriated under section 2910 of this title , the Secretary shall reimburse each State which the Secretary finds to be eligible therefor under subsection (c).
-- **(e)**
+  - **(5)** If reimbursement is sought under subsection (a)(5), such costs have been incurred in consolidating, coordinating or implementing conservation plans and actions approved under this chapter with approved plans and actions under the Act of August 9, 1950 (16 U.S.C. 777c(a)(1)), commonly referred to as the Dingell-Johnson Sport Fish Restoration Act [16 U.S.C. 777 et seq.] and the Act of September 2, 1937 (16 U.S.C. 669e(a)(1)), commonly referred to as the Pittman-Robertson Wildlife Restoration Act [16 U.S.C. 669 et seq.] in a manner consistent with sections 2901 and 2903 of this title.
+- **(d)** Reimbursement Subject to the limitations in subsection (c) and the terms and conditions imposed under section 2906 of this title, and to the availability of funds appropriated under section 2910 of this title, the Secretary shall reimburse each State which the Secretary finds to be eligible therefor under subsection (c).
+- **(e)** Limitations
   - **(1)** The total amount of the reimbursement paid to any State under this section with respect to any fiscal year may not exceed the allocation available to the State under section 2907 of this title for such year.
   - **(2)** No reimbursement may be paid under this section to any State for any cost incurred by the State during any fiscal year—
-    - **(A)** after September 30, 1991 , in developing a conservation plan;
-    - **(B)** after September 30, 1986 , for costs incurred in implementing certain nongame fish and wildlife actions approved under section 2904(d) of this title ;
+    - **(A)** after September 30, 1991, in developing a conservation plan;
+    - **(B)** after September 30, 1986, for costs incurred in implementing certain nongame fish and wildlife actions approved under section 2904(d) of this title;
     - **(C)** in which less than 80 percent of the costs to be reimbursed are for the principal benefit of nongame fish and wildlife or the users of nongame fish and wildlife;
     - **(D)** in implementing an approved conservation plan, unless the cost was incurred in implementing actions approved under section 2904(c) or (d) of this title;
     - **(E)** in implementing an approved conservation plan covering only nongame fish and wildlife, or any nongame fish and wildlife conservation action approved under section 2904(c) or (d) of this title, to the extent that more than 10 percent of such costs are paid for with moneys collected during such year by the State—
@@ -41,8 +41,8 @@ status: "active"
   - **(3)** The amount of the reimbursement paid to any State under this section with respect to any fiscal year—
     - **(A)** may not exceed 75 percent for the development of a conservation plan except that during fiscal years 1982, 1983, and 1984 such amount shall not exceed 90 percent;
     - **(B)** for the implementation of nongame fish and wildlife conservation actions approved under section 2904(c) or (d) of this title, may not exceed 75 percent of the cost of implementing the action during such fiscal year, except that if such action is undertaken by two or more States such amount shall not exceed 90 percent;
-    - **(C)** during and after the fiscal year in which the conservation plan of the State is approved under section 2904(a) of this title , may not exceed 75 percent of the cost of implementing and revising the conservation plan during such fiscal year, or if two or more States cooperate in implementing or revising such plan, such cost shall not exceed 90 percent, and
-    - **(D)** after September 30, 1991 , may not exceed—
+    - **(C)** during and after the fiscal year in which the conservation plan of the State is approved under section 2904(a) of this title, may not exceed 75 percent of the cost of implementing and revising the conservation plan during such fiscal year, or if two or more States cooperate in implementing or revising such plan, such cost shall not exceed 90 percent, and
+    - **(D)** after September 30, 1991, may not exceed—
       - **(i)** 50 percent of the cost of implementing and revising the plan during the fiscal year, if the approved conservation plan of the State covers only nongame fish and wildlife, or
       - **(ii)** 75 percent of the cost of implementing and revising the plan during such fiscal year, if the approved conservation plan of the State coordinates and consolidates planning for fish and wildlife.
   - **(4)**
@@ -55,3 +55,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 96–366, § 6](https://www.govinfo.gov/link/plaw/96/public/366), Sept. 29, 1980, [94 Stat. 1325](https://www.govinfo.gov/link/statute/94/1325).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Pittman-Robertson Wildlife Restoration Act, referred to in subsecs. (a)(5) and (c)(5), is act Sept. 2, 1937, ch. 899, 50 Stat. 917, also known as the Federal Aid in Wildlife Restoration Act, which is classified generally to chapter 5B (§ 669 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 669 of this title and Tables. The Dingell-Johnson Sport Fish Restoration Act, referred to in subsecs. (a)(5) and (c)(5), is act Aug. 9, 1950, ch. 658, 64 Stat. 430, also known as the Federal Aid in Fish Restoration Act and the Fish Restoration and Management Projects Act, which is classified generally to chapter 10B (§ 777 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 777 of this title and Tables. 16 U.S.C 777c(a)(1), referred to in subsecs. (a)(5) and (c)(5), probably is a reference to section 6(a)(1) of act Aug. 9, 1950, ch. 658, 64 Stat. 432, which is classified to section 777e(a)(1) of this title.

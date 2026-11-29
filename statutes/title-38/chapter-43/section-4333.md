@@ -3,9 +3,9 @@ title: "Section 4333 - Outreach"
 usc_title: 38
 usc_section: "4333"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 4333"
-generated_at: "2026-11-23T21:26:16.810Z"
+generated_at: "2026-11-29T16:08:11.016Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary, the Secretary of Defense, and the Secretary of Veterans Affairs s
 ## Source Credit
 
 *(Added [Pub. L. 103–353, § 2(a)](https://www.govinfo.gov/link/plaw/103/public/353), Oct. 13, 1994, [108 Stat. 3169](https://www.govinfo.gov/link/statute/108/3169).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 4333 was renumbered section 7633 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective with respect to reemployments initiated on or after the first day after the 60-day period beginning Oct. 13, 1994, with transition rules, see section 8 of Pub. L. 103–353, set out as a note under section 4301 of this title.

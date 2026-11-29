@@ -3,19 +3,24 @@ title: "Section 9 - Capital increase"
 usc_title: 22
 usc_section: "9"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 9"
-generated_at: "2026-11-23T21:25:58.378Z"
+generated_at: "2026-11-29T16:07:53.283Z"
 status: "active"
 ---
 
 # § 290l–9. Capital increase
 
-- **(a)**
-  - **(1)** The United States Governor of the Bank may subscribe on behalf of the United States up to 90,044 additional callable shares of the capital stock of the Bank in accordance with Resolution No. 128 as adopted by the Board of Governors of the Bank on May 14, 2010 .
+- **(a)** Subscription authorized
+  - **(1)** The United States Governor of the Bank may subscribe on behalf of the United States up to 90,044 additional callable shares of the capital stock of the Bank in accordance with Resolution No. 128 as adopted by the Board of Governors of the Bank on May 14, 2010.
   - **(2)** Any subscription by the United States to additional capital stock of the Bank shall be effective only to such extent and in such amounts as are provided in advance in appropriations Acts.
-- **(b)** In order to pay for the increase in the United States subscription to the Bank under subsection (a), there are authorized to be appropriated, without fiscal year limitation, up to $1,252,331,952 for payment by the Secretary of the Treasury.
+- **(b)** Limitations on authorization of appropriations In order to pay for the increase in the United States subscription to the Bank under subsection (a), there are authorized to be appropriated, without fiscal year limitation, up to $1,252,331,952 for payment by the Secretary of the Treasury.
 
 ## Source Credit
 
 *([Pub. L. 101–513, title V, § 562(c)(12)](https://www.govinfo.gov/link/plaw/101/public/513), as added [Pub. L. 112–74, div. I, title VII, § 7081(e)](https://www.govinfo.gov/link/plaw/112/public/74), Dec. 23, 2011, [125 Stat. 1260](https://www.govinfo.gov/link/statute/125/1260).)*
+
+## Notes
+
+Editorial Notes
+Codification Pub. L. 112–74, div. I, title VII, § 7081(e), Dec. 23, 2011, 125 Stat. 1260, which directed amendment of section 562(c) of Pub. L. 101–513 (22 U.S.C. 290l et seq.) by adding at the end a new par. (12), was executed to the second of two subsecs. (c) by adding this section, to reflect the probable intent of Congress. The first subsec. (c) of section 562 is set out as a note under section 2293 of this title. Subsecs. (a) and (b) were in the original (A) and (B), respectively, and pars. (1) and (2) of subsec. (a) were in the original (i) and (ii), respectively, and were editorially redesignated for purposes of codification.

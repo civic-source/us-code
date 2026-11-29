@@ -3,22 +3,27 @@ title: "Section 8808 - Report on use of certain Iranian seaports by foreign vess
 usc_title: 22
 usc_section: "8808"
 chapter: 95
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 8808"
-generated_at: "2026-11-23T21:25:58.756Z"
+generated_at: "2026-11-29T16:07:53.967Z"
 status: "active"
 ---
 
 # § 8808. Report on use of certain Iranian seaports by foreign vessels and use of foreign airports by sanctioned Iranian air carriers
 
-- **(a)** Not later than 180 days after January 2, 2013 , and annually thereafter through 2016, the President shall submit to the appropriate congressional committees a report that contains—
+- **(a)** In general Not later than 180 days after January 2, 2013, and annually thereafter through 2016, the President shall submit to the appropriate congressional committees a report that contains—
   - **(1)** a list of large or otherwise significant vessels that have entered seaports in Iran controlled by the Tidewater Middle East Company during the period specified in subsection (b) and the owners and operators of those vessels; and
   - **(2)** a list of all airports at which aircraft owned or controlled by an Iranian air carrier on which sanctions have been imposed by the United States have landed during the period specified in subsection (b).
-- **(b)** The period specified in this subsection is—
+- **(b)** Period specified The period specified in this subsection is—
   - **(1)** in the case of the first report submitted under subsection (a), the 180-day period preceding the submission of the report; and
   - **(2)** in the case of any subsequent report submitted under that subsection, the year preceding the submission of the report.
-- **(c)** Each report required by subsection (a) shall be submitted in unclassified form, but may include a classified annex.
+- **(c)** Form of report Each report required by subsection (a) shall be submitted in unclassified form, but may include a classified annex.
 
 ## Source Credit
 
 *([Pub. L. 112–239, div. A, title XII, § 1252](https://www.govinfo.gov/link/plaw/112/public/239), Jan. 2, 2013, [126 Stat. 2017](https://www.govinfo.gov/link/statute/126/2017).)*
+
+## Notes
+
+Executive Documents
+Delegation of Functions For delegation of certain functions and authorities vested in the President by this section, see Memorandum of President of the United States, June 3, 2013, 78 F.R. 35545, set out as a note under section 8801 of this title.

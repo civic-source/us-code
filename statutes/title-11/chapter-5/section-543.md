@@ -3,9 +3,9 @@ title: "Section 543 - Turnover of property by a custodian"
 usc_title: 11
 usc_section: "543"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 543"
-generated_at: "2026-11-23T21:25:34.925Z"
+generated_at: "2026-11-29T16:07:33.554Z"
 status: "active"
 ---
 
@@ -26,3 +26,14 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 95–598](https://www.govinfo.gov/link/plaw/95/public/598), Nov. 6, 1978, [92 Stat. 2595](https://www.govinfo.gov/link/statute/92/2595); [Pub. L. 98–353, title III, § 458](https://www.govinfo.gov/link/plaw/98/public/353), July 10, 1984, [98 Stat. 376](https://www.govinfo.gov/link/statute/98/376); [Pub. L. 103–394, title V, § 501(d)(17)](https://www.govinfo.gov/link/plaw/103/public/394), Oct. 22, 1994, [108 Stat. 4146](https://www.govinfo.gov/link/statute/108/4146).)*
+
+## Notes
+
+Historical and Revision Notes
+legislative statements Section 543(a) is a modification of similar provisions contained in the House bill and the Senate amendment. The provision clarifies that a custodian may always act as is necessary to preserve property of the debtor. Section 543(c)(3) excepts from surcharge a custodian that is an assignee for the benefit of creditors, who was appointed or took possession before 120 days before the date of the filing of the petition, whichever is later. The provision also prevents a custodian from being surcharged in connection with payments made in accordance with applicable law.
+senate report no. 95–989 This section requires a custodian appointed before the bankruptcy case to deliver to the trustee and to account for property that has come into his possession, custody, or control as a custodian. “Property of the debtor” in section (a) includes property that was property of the debtor at the time the custodian took the property, but the title to which passed to the custodian. The section requires the court to protect any obligations incurred by the custodian, provide for the payment of reasonable compensation for services rendered and costs and expenses incurred by the custodian, and to surcharge the custodian for any improper or excessive disbursement, unless it has been approved by a court of competent jurisdiction. Subsection (d) reinforces the general abstention policy in section 305 by permitting the bankruptcy court to authorize the custodianship to proceed notwithstanding this section.
+Editorial Notes
+Amendments 1994—Subsec. (d)(1). Pub. L. 103–394 struck out comma after “section”. 1984—Subsec. (a). Pub. L. 98–353, § 458(a), inserted “, product, offspring, rents, or profits” after “proceeds”. Subsec. (b)(1). Pub. L. 98–353, § 458(b)(1), inserted “held by or” after “debtor”, and “, product, offspring, rents, or profits” after “proceeds”. Subsec. (b)(2). Pub. L. 98–353, § 458(b)(2), inserted “, product, offspring, rents, or profits” after “proceeds”. Subsec. (c)(1). Pub. L. 98–353, § 458(c)(1), inserted “or proceeds, product, offspring, rents, or profits of such property” after “property”. Subsec. (c)(3). Pub. L. 98–353, § 458(c)(2), inserted “that has been” before “approved”. Subsec. (d). Pub. L. 98–353, § 458(d), designated existing provisions as par. (1) and added par. (2).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–394 effective Oct. 22, 1994, and not applicable with respect to cases commenced under this title before Oct. 22, 1994, see section 702 of Pub. L. 103–394, set out as a note under section 101 of this title.
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–353 effective with respect to cases filed 90 days after July 10, 1984, see section 552(a) of Pub. L. 98–353, set out as a note under section 101 of this title.

@@ -3,9 +3,9 @@ title: "Section 4200 - Certification of invoices generally"
 usc_title: 22
 usc_section: "4200"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4200"
-generated_at: "2026-11-23T21:25:58.636Z"
+generated_at: "2026-11-29T16:07:53.777Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ No consular officer shall certify any invoice unless he is satisfied that the pe
 ## Source Credit
 
 *(R.S. § 1715.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 1715 derived from act Aug. 18, 1856, ch. 127, § 27, 11 Stat. 62. Section was not enacted as part of the Foreign Service Act of 1980 which comprises this chapter. Section was formerly classified to section 1180 of this title, and prior thereto to section 83 of this title.

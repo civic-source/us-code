@@ -3,9 +3,9 @@ title: "Section 2152 - Voluntary retirement after twenty years’ service"
 usc_title: 14
 usc_section: "2152"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 2152"
-generated_at: "2026-11-23T21:25:35.421Z"
+generated_at: "2026-11-29T16:07:33.923Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Any regular commissioned officer who has completed twenty years’ active servic
 ## Source Credit
 
 *(Added [Pub. L. 88–130, § 1(10)(C)](https://www.govinfo.gov/link/plaw/88/public/130), Sept. 24, 1963, [77 Stat. 187](https://www.govinfo.gov/link/statute/77/187), § 291; amended [Pub. L. 99–348, title II, § 205(b)(5)](https://www.govinfo.gov/link/plaw/99/public/348), July 1, 1986, [100 Stat. 700](https://www.govinfo.gov/link/statute/100/700); renumbered § 2152, [Pub. L. 115–282, title I, § 112(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4216](https://www.govinfo.gov/link/statute/132/4216); [Pub. L. 116–283, div. A, title IX, § 927(b)(1)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3831](https://www.govinfo.gov/link/statute/134/3831).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Pub. L. 116–283 substituted “Marine Corps, or Space Force” for “or Marine Corps”. 2018—Pub. L. 115–282 renumbered section 291 of this title as this section. 1986—Pub. L. 99–348 struck out “, with retired pay of the grade with which retired” after “from active service”.
+Statutory Notes and Related Subsidiaries
+Retired Pay on or Prior to September 24, 1963 Savings provisions in section 5(g) of Pub. L. 88–130 providing that Pub. L. 88–130 does not affect the retired pay of anyone retired on or prior to Sept. 24, 1963, are set out as a note under section 2101 of this title.

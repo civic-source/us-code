@@ -3,9 +3,9 @@ title: "Section 1309 - Preservation, sale, or collection of wrecked, abandoned, 
 usc_title: 40
 usc_section: "1309"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 1309"
-generated_at: "2026-11-23T21:26:14.844Z"
+generated_at: "2026-11-29T16:08:08.561Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Administrator of General Services may make contracts and provisions for the 
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1309 | 40:310. | R.S. § 3755; Pub. L. 89–30, § 4 , June 2, 1965 , 79 Stat. 119 . |
+| 1309 | 40:310. | R.S. § 3755; Pub. L. 89–30, § 4, June 2, 1965, 79 Stat. 119. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ June 2, 1965
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1137](https://www.govinfo.gov/link/statute/116/1137).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 1309 40:310. R.S. § 3755; Pub. L. 89–30, § 4, June 2, 1965, 79 Stat. 119. The words “or of any moneys, dues, and other interests lately in the possession of or due to the so-called Confederate States, or their agents, and now belonging to the United States, which are now withheld or retained by any person, corporation or municipality whatever, and which ought to have come into the possession and custody of, or been collected or received by, the United States” in section 3755 of the Revised Statues [sic] and “debts, dues, or interests, which shall not be paid from such moneys as shall be realized and received from the property so collected, under each specific agreement” are omitted as obsolete.

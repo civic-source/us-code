@@ -3,17 +3,17 @@ title: "Section 6311 - Authorization of appropriations; regulations"
 usc_title: 7
 usc_section: "6311"
 chapter: 92
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 6311"
-generated_at: "2026-11-23T21:25:28.388Z"
+generated_at: "2026-11-29T16:07:26.555Z"
 status: "active"
 ---
 
 # § 6311. Authorization of appropriations; regulations
 
-- **(a)** There are authorized to be appropriated for each fiscal year such funds as are necessary to carry out this chapter.
-- **(b)** Funds appropriated under subsection (a) shall not be available for payment of the expenses or expenditures of the Board or the Committee in administering any provision of any order issued under this chapter.
-- **(c)** The Secretary may issue such regulations as are necessary to carry out this chapter, including regulations relating to the assessment of late payment charges.
+- **(a)** In general There are authorized to be appropriated for each fiscal year such funds as are necessary to carry out this chapter.
+- **(b)** Administrative expenses Funds appropriated under subsection (a) shall not be available for payment of the expenses or expenditures of the Board or the Committee in administering any provision of any order issued under this chapter.
+- **(c)** Regulations The Secretary may issue such regulations as are necessary to carry out this chapter, including regulations relating to the assessment of late payment charges.
 
 ## Source Credit
 

@@ -3,9 +3,9 @@ title: "Section 2636 - Termination"
 usc_title: 29
 usc_section: "2636"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 2636"
-generated_at: "2026-11-23T21:26:02.318Z"
+generated_at: "2026-11-29T16:07:56.868Z"
 status: "active"
 ---
 

@@ -3,11 +3,16 @@ title: "Section 743 - Omitted"
 usc_title: 25
 usc_section: "743"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 743"
-generated_at: "2026-11-23T21:25:54.590Z"
+generated_at: "2026-11-29T16:07:50.152Z"
 status: "omitted"
 ---
 
 # § 743. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, act Sept. 1, 1954, ch. 1207, § 3, 68 Stat. 1100, which related to membership roll, was omitted from the Code as being of special and not general application.

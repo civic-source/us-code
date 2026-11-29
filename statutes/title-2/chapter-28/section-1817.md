@@ -3,9 +3,9 @@ title: "Section 1817 - Transfer of discontinued apparatus to other branches"
 usc_title: 2
 usc_section: "1817"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 1817"
-generated_at: "2026-11-23T21:25:21.244Z"
+generated_at: "2026-11-29T16:07:19.843Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ The Architect of the Capitol may transfer apparatus, appliances, equipments, and
 ## Source Credit
 
 *(June 26, 1912, ch. 182, § 11, [37 Stat. 184](https://www.govinfo.gov/link/statute/37/184); Mar. 3, 1921, ch. 124, [41 Stat. 1291](https://www.govinfo.gov/link/statute/41/1291); May 29, 1928, ch. 901, § 1(120), [45 Stat. 995](https://www.govinfo.gov/link/statute/45/995); Oct. 31, 1951, ch. 654, § 3(17), [65 Stat. 708](https://www.govinfo.gov/link/statute/65/708).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was classified to section 171 of former Title 40, prior to the enactment of Title 40, Public Buildings, Property, and Works, by Pub. L. 107–217, § 1, Aug. 21, 2002, 116 Stat. 1062. Section is based on section 11 of act June 26, 1912, popularly known as the “District of Columbia Appropriation Act June 26, 1912, fiscal year 1913”.
+Prior Provisions Act Mar. 2, 1911, ch. 192, § 9, 36 Stat. 1011.
+Amendments 1951—Act Oct. 31, 1951, struck out “with the approval of the Secretary of the Interior,” after “whenever,”. 1928—Act May 29, 1928, struck out provision that required a transfer statement to be submitted in the annual report to Congress by the Superintendent of the Capitol Building and Grounds.
+Statutory Notes and Related Subsidiaries
+Change of Name Change of name of Architect of the Capitol, functions abolished, transferred, etc., by prior acts, see Prior Provisions and Change of Name notes set out under former section 1801 of this title.

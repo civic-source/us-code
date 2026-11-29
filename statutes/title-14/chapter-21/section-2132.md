@@ -3,25 +3,21 @@ title: "Section 2132 - Designation of officers with particular expertise in mili
 usc_title: 14
 usc_section: "2132"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 2132"
-generated_at: "2026-11-23T21:25:35.418Z"
+generated_at: "2026-11-29T16:07:33.920Z"
 status: "active"
 ---
 
 # § 2132. Designation of officers with particular expertise in military justice or healthcare
 
-- **(a)** The Secretary may designate a limited number of officers of the Coast Guard as having particular expertise in—
+- **(a)** Secretary Designation.— The Secretary may designate a limited number of officers of the Coast Guard as having particular expertise in—
   - **(1)** military justice; or
   - **(2)** healthcare.
-- **(b)** An individual designated under this section—
+- **(b)** Promotion and Grade.— An individual designated under this section—
   - **(1)** shall not be included on the active duty promotion list;
   - **(2)** shall be promoted under section 2126; and
   - **(3)** may not be promoted to a grade higher than captain.
-
-Secretary Designation
-
-Promotion and Grade
 
 ## Source Credit
 

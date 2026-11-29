@@ -1,13 +1,18 @@
 ---
-title: "Section 4553 - Repealed. Pub. L. 98–24, § 2(c)(1) , Apr. 26, 1983 , 97 Stat. 182"
+title: "Section 4553 - Repealed. Pub. L. 98–24, § 2(c)(1), Apr. 26, 1983, 97 Stat. 182"
 usc_title: 42
 usc_section: "4553"
 chapter: 60
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4553"
-generated_at: "2026-11-23T21:26:32.676Z"
+generated_at: "2026-11-29T16:08:23.143Z"
 status: "repealed"
 ---
 
-# §§ 4552, 4553. Repealed. Pub. L. 98–24, § 2(c)(1) , Apr. 26, 1983 , 97 Stat. 182
+# §§ 4552, 4553. Repealed. Pub. L. 98–24, § 2(c)(1), Apr. 26, 1983, 97 Stat. 182
 
+
+## Notes
+
+Section 4552, Pub. L. 91–616, title I, § 102, Dec. 31, 1970, 84 Stat. 1848; Pub. L. 93–282, title II, § 203(b)(1), (2)(A), May 14, 1974, 88 Stat. 136; Pub. L. 96–180, § 4, Jan. 2, 1980, 93 Stat. 1302; Pub. L. 97–35, title IX, § 966(b), Aug. 13, 1981, 95 Stat. 595, required reports and recommendations by the Secretary to the Congress and to the President on programs of alcohol abuse and alcoholism. See section 290aa–4 of this title.
+Section 4553, Pub. L. 91–616, title I, § 103, as added Pub. L. 93–282, title I, § 131, May 14, 1974, 88 Stat. 133; amended Pub. L. 96–180, § 5, Jan. 2, 1980, 93 Stat. 1302; Pub. L. 97–35, title IX, § 966(c), Aug. 13, 1981, 95 Stat. 595, established the Interagency Committee on Federal Activities for Alcohol Abuse and Alcoholism.

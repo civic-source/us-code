@@ -3,9 +3,9 @@ title: "Section 6831 - Congressional findings and purpose"
 usc_title: 42
 usc_section: "6831"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6831"
-generated_at: "2026-11-23T21:26:32.979Z"
+generated_at: "2026-11-29T16:08:23.391Z"
 status: "active"
 ---
 
@@ -24,3 +24,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 94–385, title III, § 302](https://www.govinfo.gov/link/plaw/94/public/385), Aug. 14, 1976, [90 Stat. 1144](https://www.govinfo.gov/link/statute/90/1144); [Pub. L. 97–35, title X, § 1041(a)](https://www.govinfo.gov/link/plaw/97/public/35), Aug. 13, 1981, [95 Stat. 621](https://www.govinfo.gov/link/statute/95/621).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1981—Subsecs. (a)(2), (b)(2). Pub. L. 97–35 inserted “voluntary” before “performance standards”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1981 Amendment Amendment by Pub. L. 97–35 effective Aug. 13, 1981, see section 1038 of Pub. L. 97–35, set out as a note under section 6240 of this title.
+Short Title For short title of this subchapter as the “Energy Conservation Standards for New Buildings Act of 1976”, see section 301 of Pub. L. 94–385, set out as a note under section 6801 of this title.

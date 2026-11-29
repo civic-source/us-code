@@ -3,9 +3,9 @@ title: "Section 4901 - Congressional findings and declaration of policy"
 usc_title: 7
 usc_section: "4901"
 chapter: 80
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 4901"
-generated_at: "2026-11-23T21:25:28.355Z"
+generated_at: "2026-11-29T16:07:26.507Z"
 status: "active"
 ---
 
@@ -23,3 +23,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 99–198, title XVI, § 1642](https://www.govinfo.gov/link/plaw/99/public/198), Dec. 23, 1985, [99 Stat. 1622](https://www.govinfo.gov/link/statute/99/1622); [Pub. L. 103–189, § 8(k)(1)](https://www.govinfo.gov/link/plaw/103/public/189), (2), Dec. 14, 1993, [107 Stat. 2263](https://www.govinfo.gov/link/statute/107/2263).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1993—Subsec. (a)(5). Pub. L. 103–189, § 8(k)(1), substituted “handling, and importing” for “and handling”. Subsec. (b). Pub. L. 103–189, § 8(k)(2), inserted “, or imported into the United States,” after “harvested in the United States” and struck out “produced in the United States” after “foreign markets for watermelons”.
+Statutory Notes and Related Subsidiaries
+Short Title of 1993 Amendment Pub. L. 103–189, § 1(a), Dec. 14, 1993, 107 Stat. 2259, provided that: “This Act [amending this section and sections 4902 to 4904, 4906, 4908, and 4911 to 4914 of this title] may be cited as the ‘Watermelon Research and Promotion Improvement Act of 1993’.”
+Short Title Pub. L. 99–198, title XVI, § 1641, Dec. 23, 1985, 99 Stat. 1622, provided that: “This subtitle [subtitle C (§§ 1641–1657) of Pub. L. 99–198, enacting this chapter] may be cited as the ‘Watermelon Research and Promotion Act’.”

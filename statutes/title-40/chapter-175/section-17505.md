@@ -3,28 +3,24 @@ title: "Section 17505 - Presidential report"
 usc_title: 40
 usc_section: "17505"
 chapter: 175
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 17505"
-generated_at: "2026-11-23T21:26:14.984Z"
+generated_at: "2026-11-29T16:08:08.657Z"
 status: "active"
 ---
 
 # § 17505. Presidential report
 
-- **(a)** The President shall include with the budget transmitted under section 1105 of title 31 for each fiscal year, or in a separate written report to Congress for that fiscal year, a summary and analysis of the statements most recently submitted by the heads of executive agencies pursuant to section 17504(a) of this title .
-- **(b)** Each summary and analysis shall include a review, for the fiscal year preceding the fiscal year in which the budget is submitted, the current fiscal year, and the fiscal year for which the budget is submitted, of the cost savings that have been achieved, that are estimated will be achieved, and that could be achieved, in the acquisition, maintenance, leasing, operation, and disposal of motor vehicles by executive agencies through—
+- **(a)** Summary and Analysis of Agency Statements.— The President shall include with the budget transmitted under section 1105 of title 31 for each fiscal year, or in a separate written report to Congress for that fiscal year, a summary and analysis of the statements most recently submitted by the heads of executive agencies pursuant to section 17504(a) of this title.
+- **(b)** Contents of Summary and Analysis.— Each summary and analysis shall include a review, for the fiscal year preceding the fiscal year in which the budget is submitted, the current fiscal year, and the fiscal year for which the budget is submitted, of the cost savings that have been achieved, that are estimated will be achieved, and that could be achieved, in the acquisition, maintenance, leasing, operation, and disposal of motor vehicles by executive agencies through—
   - **(1)** the use of a qualified private fleet management firm or another private contractor;
   - **(2)** increased reliance by executive agencies on the Interagency Fleet Management System the Administrator of General Services operates; or
   - **(3)** other existing motor vehicle management systems.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 17505 | 40:904. | Pub. L. 99–272, title XV, § 15304 , Apr. 7, 1986 , 100 Stat. 336 . |
+| 17505 | 40:904. | Pub. L. 99–272, title XV, § 15304, Apr. 7, 1986, 100 Stat. 336. |
 
-
-Summary and Analysis of Agency Statements
-
-Contents of Summary and Analysis
 
 Historical and Revision Notes
 
@@ -39,3 +35,7 @@ Apr. 7, 1986
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1284](https://www.govinfo.gov/link/statute/116/1284).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 17505 40:904. Pub. L. 99–272, title XV, § 15304, Apr. 7, 1986, 100 Stat. 336. The text of 40:904(b) is omitted as executed.

@@ -3,22 +3,29 @@ title: "Section 2321 - Operation and maintenance of navigation and hydroelectric
 usc_title: 33
 usc_section: "2321"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 2321"
-generated_at: "2026-11-23T21:26:11.444Z"
+generated_at: "2026-11-29T16:08:06.763Z"
 status: "active"
 ---
 
 # § 2321. Operation and maintenance of navigation and hydroelectric facilities
 
-- **(a)** Activities currently performed by personnel under the direction of the Secretary in connection with the operation and maintenance of navigation or hydroelectric power generating facilities at Corps of Engineers water resources projects are to be considered as inherently governmental functions and not commercial activities.
-- **(b)** This section does not prohibit contracting out major maintenance or other functions which are currently contracted out or studying services not directly connected with project maintenance and operations.
-- **(c)** This section does not—
-  - **(1)** apply to a navigation facility that was under contract on or before October 23, 2018 , with a non-Federal interest to perform operations or maintenance; and
-  - **(2)** prohibit the Secretary from contracting out commercial activities after October 23, 2018 , at a navigation facility.
-
-“During the 6-year period beginning on the date of enactment of this Act [ Jan. 4, 2025 ], with respect to a water resources development project owned, operated, or managed by the Corps of Engineers, the Secretary [of the Army] is authorized to use remote operation activities at a navigation or hydroelectric power generating facility at such project as a replacement for activities performed, as of the date of enactment of this Act, by personnel under the direction of the Secretary at such project, only after the Secretary provides written notice to the Committee on Transportation and Infrastructure of the House of Representatives and the Committee on Environment and Public Works of the Senate that—
+- **(a)** In general Activities currently performed by personnel under the direction of the Secretary in connection with the operation and maintenance of navigation or hydroelectric power generating facilities at Corps of Engineers water resources projects are to be considered as inherently governmental functions and not commercial activities.
+- **(b)** Major maintenance contracts allowed This section does not prohibit contracting out major maintenance or other functions which are currently contracted out or studying services not directly connected with project maintenance and operations.
+- **(c)** Exclusion This section does not—
+  - **(1)** apply to a navigation facility that was under contract on or before October 23, 2018, with a non-Federal interest to perform operations or maintenance; and
+  - **(2)** prohibit the Secretary from contracting out commercial activities after October 23, 2018, at a navigation facility.
 
 ## Source Credit
 
 *([Pub. L. 101–640, title III, § 314](https://www.govinfo.gov/link/plaw/101/public/640), Nov. 28, 1990, [104 Stat. 4641](https://www.govinfo.gov/link/statute/104/4641); [Pub. L. 115–270, title I, § 1151(a)](https://www.govinfo.gov/link/plaw/115/public/270), Oct. 23, 2018, [132 Stat. 3787](https://www.govinfo.gov/link/statute/132/3787).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Water Resources Development Act of 1990, and not as part of the Water Resources Development Act of 1986 which comprises this chapter.
+Amendments 2018—Pub. L. 115–270 inserted “navigation and” before “hydroelectric facilities” in section catchline, designated first sentence as subsec. (a), inserted heading, and inserted “navigation or” before “hydroelectric”, designated second sentence as subsec. (b) and inserted heading, and added subsec. (c).
+Statutory Notes and Related Subsidiaries
+Remote Operations at Corps Dams Pub. L. 118–272, div. A, title I, § 1149, Jan. 4, 2025, 138 Stat. 3039, provided that: “During the 6-year period beginning on the date of enactment of this Act [Jan. 4, 2025], with respect to a water resources development project owned, operated, or managed by the Corps of Engineers, the Secretary [of the Army] is authorized to use remote operation activities at a navigation or hydroelectric power generating facility at such project as a replacement for activities performed, as of the date of enactment of this Act, by personnel under the direction of the Secretary at such project, only after the Secretary provides written notice to the Committee on Transportation and Infrastructure of the House of Representatives and the Committee on Environment and Public Works of the Senate that— “(1) use of the remote operation activities— “(A) does not affect activities described in section 314 of the Water Resources Development Act of 1990 (33 U.S.C. 2321); “(B) will address any cyber and physical security risks to such project in accordance with applicable Federal law and agency guidance; and “(C) is necessary to increase the availability and capacity, as applicable, of such project, including a project on a lower use waterway; and “(2) the remote operation activities were developed under a public process that included engagement with such personnel and other stakeholders who may be affected by the use of such activities.”
+“Secretary” Defined Secretary means the Secretary of the Army, see section 2 of Pub. L. 101–640, set out as a note under section 2201 of this title.

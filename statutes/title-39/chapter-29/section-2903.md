@@ -3,15 +3,15 @@ title: "Section 2903 - Use of funds from sale of property"
 usc_title: 39
 usc_section: "2903"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "39 U.S.C. § 2903"
-generated_at: "2026-11-23T21:26:12.778Z"
+generated_at: "2026-11-29T16:08:08.126Z"
 status: "active"
 ---
 
 # § 2903. Use of funds from sale of property
 
-In the event that the Postal Service permanently ceases operations, any funds derived from the sale of any real property owned by the Postal Service shall be used to pay any outstanding liability with respect to the salaries and expenses of any Postal Service employee. The balance of any remaining funds shall be deposited into the Postal Service Retiree Health Benefits Fund established under section 8909a of title 5 .
+In the event that the Postal Service permanently ceases operations, any funds derived from the sale of any real property owned by the Postal Service shall be used to pay any outstanding liability with respect to the salaries and expenses of any Postal Service employee. The balance of any remaining funds shall be deposited into the Postal Service Retiree Health Benefits Fund established under section 8909a of title 5.
 
 
 ## Source Credit

@@ -1,13 +1,17 @@
 ---
-title: "Section 11522 - Repealed. Pub. L. 107–314, div. A, title VIII, § 825(b)(1) , Dec. 2, 2002 , 116 Stat. 2615 ]"
+title: "Section 11522 - Repealed. Pub. L. 107–314, div. A, title VIII, § 825(b)(1), Dec. 2, 2002, 116 Stat. 2615]"
 usc_title: 40
 usc_section: "11522"
 chapter: 115
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 11522"
-generated_at: "2026-11-23T21:26:14.951Z"
+generated_at: "2026-11-29T16:08:08.636Z"
 status: "repealed"
 ---
 
-# [§ 11522. Repealed. Pub. L. 107–314, div. A, title VIII, § 825(b)(1) , Dec. 2, 2002 , 116 Stat. 2615 ]
+# [§ 11522. Repealed. Pub. L. 107–314, div. A, title VIII, § 825(b)(1), Dec. 2, 2002, 116 Stat. 2615]
 
+
+## Notes
+
+Section, Pub. L. 107–217, Aug. 21, 2002, 116 Stat. 1247, related to a pilot program to test the feasibility of using solutions-based contracting for the acquisition of information technology. Subsequent to repeal, Pub. L. 107–347, title II, § 210(h)(3)(A), Dec. 17, 2002, 116 Stat. 2938, directed that this section be renumbered section 11521 of this title.

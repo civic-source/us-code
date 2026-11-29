@@ -3,9 +3,9 @@ title: "Section 2332 - Priorities; uniformity; preferences; impairment of rights
 usc_title: 42
 usc_section: "2332"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2332"
-generated_at: "2026-11-23T21:26:32.415Z"
+generated_at: "2026-11-29T16:08:22.926Z"
 status: "active"
 ---
 
@@ -26,3 +26,8 @@ The Commission shall establish, by rule or regulation, a detailed system of reas
 ## Source Credit
 
 *(Aug. 4, 1955, ch. 543, ch. 4, § 42, [69 Stat. 475](https://www.govinfo.gov/link/statute/69/475).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Atomic Energy Commission abolished and functions transferred by sections 5814 and 5841 of this title. See also Transfer of Functions notes set out under those sections.

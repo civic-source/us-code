@@ -3,16 +3,16 @@ title: "Section 1922B - Service-disabled veterans insurance"
 usc_title: 38
 usc_section: "1922B"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 1922B"
-generated_at: "2026-11-23T21:26:16.674Z"
+generated_at: "2026-11-29T16:08:10.827Z"
 status: "active"
 ---
 
 # § 1922B. Service-disabled veterans insurance
 
-- **(a)**
-  - **(1)** Beginning January 1, 2023 , the Secretary shall carry out a service-disabled veterans insurance program under which a veteran is granted insurance by the United States against the death of such individual occurring while such insurance is in force.
+- **(a)** Insurance.—
+  - **(1)** Beginning January 1, 2023, the Secretary shall carry out a service-disabled veterans insurance program under which a veteran is granted insurance by the United States against the death of such individual occurring while such insurance is in force.
   - **(2)** The Secretary may only issue whole-life policies under the insurance program under paragraph (1).
   - **(3)** The Secretary may not grant insurance to a veteran under paragraph (1) unless—
     - **(A)** the veteran submits the application for such insurance before the veteran attains 81 years of age; or
@@ -44,10 +44,10 @@ status: "active"
   - **(6)**
     - **(A)** Administrative support financed by the appropriations for “General Operating Expenses, Department of Veterans Affairs” and “Information Technology Systems, Department of Veterans Affairs” for the insurance program under paragraph (1) shall be paid from premiums credited to the fund under paragraph (5).
     - **(B)** Such payment for administrative support shall be reimbursed for that fiscal year from funds that are available on such insurance after claims have been paid.
-- **(b)** A veteran is eligible to enroll in the insurance program under subsection (a)(1) if the veteran has a service-connected disability, without regard to—
+- **(b)** Eligibility.— A veteran is eligible to enroll in the insurance program under subsection (a)(1) if the veteran has a service-connected disability, without regard to—
   - **(1)** whether such disability is compensable under chapter 11 of this title; or
   - **(2)** whether the veteran meets standards of good health required for other life insurance policies.
-- **(c)**
+- **(c)** Enrollment and Waiting Period.—
   - **(1)** An eligible veteran may enroll in the insurance program under subsection (a)(1) at any time.
   - **(2)** The life insurance policy of a veteran who enrolls in the insurance program under subsection (a)(1) does not go into force unless—
     - **(A)** a period of two years elapses following the date of such enrollment; and
@@ -60,11 +60,11 @@ status: "active"
         - **(II)** may adjust such rate during such year based on program experience, except that the interest rate may not be less than zero percent;
       - **(ii)** for the second and each subsequent year of the program, shall calculate such interest at an annual rate equal to the rate of return on the revolving fund under subsection (a)(5) for the calendar year preceding the year of the veteran’s death, except that the interest rate may not be less than zero percent; and
       - **(iii)** on an annual basis, shall publish on the internet website of the Department the average interest rate calculated under clause (ii) for the preceding calendar year.
-- **(d)**
+- **(d)** Premiums.—
   - **(1)** The Secretary shall establish a schedule of basic premium rates by age per $10,000 of insurance under subsection (a)(1) consistent with basic premium rates generally charged for guaranteed acceptance life insurance policies by private life insurance companies.
   - **(2)** The Secretary may adjust such schedule after the first policy year in a manner consistent with the general practice of guaranteed acceptance life insurance policies issued by private life insurance companies.
   - **(3)** Section 1912 of this title shall not apply to life insurance policies under subsection (a)(1), and the Secretary may not otherwise waive premiums for such insurance policies.
-- **(e)**
+- **(e)** Beneficiaries.—
   - **(1)** A veteran who enrolls in the insurance program under subsection (a)(1) may designate a beneficiary of the life insurance policy.
   - **(2)** If a veteran enrolled in the insurance program under subsection (a)(1) does not designate a beneficiary under paragraph (1) before the veteran dies, or if a designated beneficiary predeceases the veteran, the Secretary shall determine the beneficiary in the following order:
     - **(A)** The surviving spouse of the veteran.
@@ -72,35 +72,21 @@ status: "active"
     - **(C)** The parents of the veteran or the survivors of the parents.
     - **(D)** The duly appointed executor or administrator of the estate of the veteran.
     - **(E)** Other next of kin of the veteran entitled under the laws of domicile of the veteran at the time of the death of the veteran.
-- **(f)**
+- **(f)** Claims.—
   - **(1)** If the deceased veteran designated a beneficiary under subsection (e)(1)—
     - **(A)** the designated beneficiary is the only person who may file a claim for payment under subsection (g) during the one-year period beginning on the date of the death of the veteran; and
     - **(B)** if the designated beneficiary does not file a claim for the payment during the period described in paragraph (1), or if payment to the designated beneficiary within that period is prohibited by Federal statute or regulation, a beneficiary described in subsection (e)(2) may file a claim for such payment during the one-year period following the period described in subparagraph (A) as if the designated beneficiary had predeceased the veteran.
   - **(2)** If the deceased veteran did not designate a beneficiary under subsection (e)(1), or if the designated beneficiary predeceased the veteran, a beneficiary described in subsection (e)(2) may file a claim for payment under subsection (g) during the two-year period beginning on the date of the death of the veteran.
   - **(3)** If, on the date that is two years after the date of the death of the veteran, no claim for payment has been filed by any beneficiary pursuant to paragraph (1) or (2), and the Secretary has not received notice that any such claim will be so filed during the subsequent one-year period, the Secretary may make the payment to a claimant whom the Secretary determines to be equitably entitled to such payment.
-- **(g)**
+- **(g)** Payments.—
   - **(1)** In a case described in subsection (f)—
     - **(A)** in paragraph (1)(A), the Secretary shall pay the designated beneficiary not later than 90 days after the designated beneficiary files a complete and valid claim for payment;
     - **(B)** in paragraph (1)(B) or (2), the Secretary shall make any payment not later than one year after the end of the period described in the applicable such paragraph, if the Secretary receives a complete and valid claim for payment in accordance with the applicable such paragraph; or
     - **(C)** in paragraph (3), the Secretary shall make any payment not later than one year after the end of the period described in such paragraph, if the Secretary receives a complete and valid claim for payment.
   - **(2)** In a case where the Secretary has not made an insurance payment under this section during the applicable period specified in paragraph (1) by reason of a beneficiary not yet having filed a claim, or the Secretary not yet making a determination under subsection (f)(3), the Secretary may make the payment after such applicable period.
-  - **(3)** Notwithstanding section 1917 of this title , the Secretary shall make an insurance payment under this section in a lump sum.
+  - **(3)** Notwithstanding section 1917 of this title, the Secretary shall make an insurance payment under this section in a lump sum.
   - **(4)** The Secretary may not make an insurance payment under this section if such payment will escheat to a State.
   - **(5)** Any payment under this subsection shall be a bar to recovery by any other person.
-
-Insurance
-
-Eligibility
-
-Enrollment and Waiting Period
-
-Premiums
-
-Beneficiaries
-
-Claims
-
-Payments
 
 ## Source Credit
 

@@ -3,15 +3,15 @@ title: "Section 16422 - Advanced transmission technologies"
 usc_title: 42
 usc_section: "16422"
 chapter: 149
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 16422"
-generated_at: "2026-11-23T21:26:33.742Z"
+generated_at: "2026-11-29T16:08:24.014Z"
 status: "active"
 ---
 
 # § 16422. Advanced transmission technologies
 
-- **(a)** In this section, the term “advanced transmission technology” means a technology that increases the capacity, efficiency, or reliability of an existing or new transmission facility, including—
+- **(a)** Definition of advanced transmission technology In this section, the term “advanced transmission technology” means a technology that increases the capacity, efficiency, or reliability of an existing or new transmission facility, including—
   - **(1)** high-temperature lines (including superconducting cables);
   - **(2)** underground cables;
   - **(3)** advanced conductor technology (including advanced composite conductors, high-temperature low-sag conductors, and fiber optic temperature sensing conductors);
@@ -31,8 +31,13 @@ status: "active"
   - **(17)** power electronics and related software (including real time monitoring and analytical software);
   - **(18)** mobile transformers and mobile substations; and
   - **(19)** any other technologies the Commission considers appropriate.
-- **(b)** In carrying out the Federal Power Act ( 16 U.S.C. 791a et seq.) and the Public Utility Regulatory Policies Act of 1978 ( 16 U.S.C. 2601 et seq.), the Commission shall encourage, as appropriate, the deployment of advanced transmission technologies.
+- **(b)** Authority In carrying out the Federal Power Act (16 U.S.C. 791a et seq.) and the Public Utility Regulatory Policies Act of 1978 (16 U.S.C. 2601 et seq.), the Commission shall encourage, as appropriate, the deployment of advanced transmission technologies.
 
 ## Source Credit
 
 *([Pub. L. 109–58, title XII, § 1223](https://www.govinfo.gov/link/plaw/109/public/58), Aug. 8, 2005, [119 Stat. 953](https://www.govinfo.gov/link/statute/119/953).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Federal Power Act, referred to in subsec. (b), is act June 10, 1920, ch. 285, 41 Stat. 1063, which is classified generally to chapter 12 (§ 791a et seq.) of Title 16, Conservation. For complete classification of this Act to the Code, see section 791a of Title 16 and Tables. The Public Utility Regulatory Policies Act of 1978, referred to in subsec. (b), is Pub. L. 95–617, Nov. 9, 1978, 92 Stat. 3117. For complete classification of this Act to the Code, see Short Title note set out under section 2601 of Title 16, Conservation, and Tables.

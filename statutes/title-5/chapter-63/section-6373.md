@@ -3,9 +3,9 @@ title: "Section 6373 - Authority to participate in both programs"
 usc_title: 5
 usc_section: "6373"
 chapter: 63
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 6373"
-generated_at: "2026-11-23T21:25:23.330Z"
+generated_at: "2026-11-29T16:07:21.444Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 100–566, § 2(a)](https://www.govinfo.gov/link/plaw/100/public/566), Oct. 31, 1988, [102 Stat. 2843](https://www.govinfo.gov/link/statute/102/2843); amended [Pub. L. 103–103, § 5(a)(1)](https://www.govinfo.gov/link/plaw/103/public/103), Oct. 8, 1993, [107 Stat. 1023](https://www.govinfo.gov/link/statute/107/1023).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1993—Pub. L. 103–103 substituted “Authority to participate in both programs” for “Limitation on employee participation” in section catchline and amended text generally. Prior to amendment, text read as follows: “An employee in a unit of an agency that establishes a leave bank program under the provisions of this subchapter may not participate in a leave transfer program under the provisions of subchapter III.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 1993 Amendment Amendment by Pub. L. 103–103 effective as of the 120th day after Oct. 8, 1993, or such earlier date as the Office of Personnel Management may by regulation prescribe, see section 6 of Pub. L. 103–103, set out as a note under section 6331 of this title.

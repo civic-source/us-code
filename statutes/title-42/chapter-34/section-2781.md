@@ -1,13 +1,19 @@
 ---
-title: "Section 2781 - Repealed. Pub. L. 97–35, title VI, § 683(a) , Aug. 13, 1981 , 95 Stat. 519"
+title: "Section 2781 - Repealed. Pub. L. 97–35, title VI, § 683(a), Aug. 13, 1981, 95 Stat. 519"
 usc_title: 42
 usc_section: "2781"
 chapter: 34
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2781"
-generated_at: "2026-11-23T21:26:32.433Z"
+generated_at: "2026-11-29T16:08:22.942Z"
 status: "repealed"
 ---
 
-# § 2781. Repealed. Pub. L. 97–35, title VI, § 683(a) , Aug. 13, 1981 , 95 Stat. 519
+# § 2781. Repealed. Pub. L. 97–35, title VI, § 683(a), Aug. 13, 1981, 95 Stat. 519
 
+
+## Notes
+
+Section, Pub. L. 88–452, title II, § 201, Aug. 20, 1964, 78 Stat. 516; Pub. L. 90–222, title I, § 104, Dec. 23, 1967, 81 Stat. 690; Pub. L. 94–341, § 2(a)(6), July 6, 1976, 90 Stat. 803, set forth Congressional statement of purpose for urban and rural community action programs.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Oct. 1, 1981, see section 9912(a) of this title, prior to the general amendment of chapter 106 (§ 9901 et seq.) of this title by Pub. L. 105–285.

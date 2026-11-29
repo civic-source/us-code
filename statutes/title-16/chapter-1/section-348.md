@@ -3,9 +3,9 @@ title: "Section 348 - Entries under land laws not affected"
 usc_title: 16
 usc_section: "348"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 348"
-generated_at: "2026-11-23T21:25:51.414Z"
+generated_at: "2026-11-29T16:07:46.610Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Nothing herein contained shall affect any valid existing claim, location, or ent
 ## Source Credit
 
 *(Feb. 26, 1917, ch. 121, § 2, [39 Stat. 938](https://www.govinfo.gov/link/statute/39/938).)*
+
+## Notes
+
+Editorial Notes
+References in Text Herein, referred to in text, is act Feb. 26, 1917, which is classified to sections 347 to 350, 351 to 353, and 354 of this title. For complete classification of this Act to the Code, see Tables.

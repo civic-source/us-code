@@ -3,9 +3,9 @@ title: "Section 8418 - Survivor elections; deposit; offsets"
 usc_title: 5
 usc_section: "8418"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8418"
-generated_at: "2026-11-23T21:25:23.414Z"
+generated_at: "2026-11-29T16:07:21.567Z"
 status: "active"
 ---
 
@@ -23,3 +23,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 99–335, title I, § 101(a)](https://www.govinfo.gov/link/plaw/99/public/335), June 6, 1986, [100 Stat. 530](https://www.govinfo.gov/link/statute/100/530); amended [Pub. L. 103–66, title XI, § 11004(b)](https://www.govinfo.gov/link/plaw/103/public/66), Aug. 10, 1993, [107 Stat. 412](https://www.govinfo.gov/link/statute/107/412).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1993—Subsec. (a)(1). Pub. L. 103–66, § 11004(b)(1), struck out “, before the expiration of the 2-year period involved,” after “into the Fund”. Subsec. (b). Pub. L. 102–66, § 11004(b)(2), amended subsec. (b) generally. Prior to amendment, subsec. (b) read as follows: “If the electing individual does not make the deposit required under subsection (a), the Office shall collect such amount by offset against such individual’s annuity, up to a maximum of 25 percent of the net annuity otherwise payable, and the individual is deemed to consent to such offset.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 1993 Amendment Amendment by Pub. L. 103–66 effective on first day of first month beginning at least 30 days after Aug. 10, 1993, and applicable to all deposits required under section 8339(j)(3) or (5), 8339(k)(2), or 8418 of this title, on which no payment has been made prior to such effective date, with provision for partial deposit, see section 11004(c) of Pub. L. 103–66, set out as a note under section 8339 of this title.

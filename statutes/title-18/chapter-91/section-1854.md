@@ -3,9 +3,9 @@ title: "Section 1854 - Trees boxed for pitch or turpentine"
 usc_title: 18
 usc_section: "1854"
 chapter: 91
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1854"
-generated_at: "2026-11-23T21:25:44.099Z"
+generated_at: "2026-11-29T16:07:41.215Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever cuts, chips, chops, or boxes any tree upon any lands belonging to the Un
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 788](https://www.govinfo.gov/link/statute/62/788); [Pub. L. 104–294, title VI, § 601(a)(8)](https://www.govinfo.gov/link/plaw/104/public/294), Oct. 11, 1996, [110 Stat. 3498](https://www.govinfo.gov/link/statute/110/3498).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 105 (Mar. 4, 1909, ch. 321, § 51, 35 Stat. 1098). Reference to persons aiding, encouraging, or causing was deleted as unnecessary since such persons are made principals by section 2 of this title. Maximum fine was increased from $500 to $1,000 to conform to other comparable sections of this chapter. (See sections 1851 and 1852 of this title.) Minor changes also were made in phraseology.
+Editorial Notes
+Amendments 1996—Pub. L. 104–294 substituted “fined under this title” for “fined not more than $1,000” in last par.

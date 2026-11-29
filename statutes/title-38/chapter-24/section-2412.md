@@ -3,21 +3,21 @@ title: "Section 2412 - Lease of land and buildings"
 usc_title: 38
 usc_section: "2412"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 2412"
-generated_at: "2026-11-23T21:26:16.708Z"
+generated_at: "2026-11-29T16:08:10.876Z"
 status: "active"
 ---
 
 # § 2412. Lease of land and buildings
 
-- **(a)** The Secretary may lease any undeveloped land and unused or underutilized buildings, or parts or parcels thereof, belonging to the United States and part of the National Cemetery Administration.
-- **(b)** The term of a lease under subsection (a) may not exceed 10 years.
-- **(c)**
-  - **(1)** A lease under subsection (a) to any public or nonprofit organization may be made without regard to the provisions of section 3709 of the Revised Statutes ( 41 U.S.C. 5 ). 1 1 See References in Text note below.
+- **(a)** Lease Authorized.— The Secretary may lease any undeveloped land and unused or underutilized buildings, or parts or parcels thereof, belonging to the United States and part of the National Cemetery Administration.
+- **(b)** Term.— The term of a lease under subsection (a) may not exceed 10 years.
+- **(c)** Lease to Public or Nonprofit Organizations.—
+  - **(1)** A lease under subsection (a) to any public or nonprofit organization may be made without regard to the provisions of section 3709 of the Revised Statutes (41 U.S.C. 5).1 1 See References in Text note below.
   - **(2)** Notwithstanding section 1302 of title 40 or any other provision of law, a lease under subsection (a) to any public or nonprofit organization may provide for the maintenance, protection, or restoration of the leased property by the lessee, as a part or all of the consideration for the lease.
-- **(d)** Before entering into a lease under subsection (a), the Secretary shall give appropriate public notice of the intention of the Secretary to enter into the lease in a newspaper of general circulation in the community in which the lands or buildings concerned are located.
-- **(e)**
+- **(d)** Notice.— Before entering into a lease under subsection (a), the Secretary shall give appropriate public notice of the intention of the Secretary to enter into the lease in a newspaper of general circulation in the community in which the lands or buildings concerned are located.
+- **(e)** National Cemetery Administration Facilities Operation Fund.—
   - **(1)** There is established on the book of the Treasury an account to be known as the “National Cemetery Administration Facilities Operation Fund” (in this section referred to as the “Fund”).
   - **(2)** The Fund shall consist of the following:
     - **(A)** Proceeds from the lease of land or buildings under this section.
@@ -26,16 +26,12 @@ status: "active"
   - **(3)** Amounts in the Fund shall be available to cover costs incurred by the National Cemetery Administration in the operation and maintenance of property of the Administration.
   - **(4)** Amounts in the Fund shall remain available until expended.
 
-Lease Authorized
-
-Term
-
-Lease to Public or Nonprofit Organizations
-
-Notice
-
-National Cemetery Administration Facilities Operation Fund
-
 ## Source Credit
 
 *(Added [Pub. L. 108–454, title VI, § 602(a)](https://www.govinfo.gov/link/plaw/108/public/454), Dec. 10, 2004, [118 Stat. 3623](https://www.govinfo.gov/link/statute/118/3623).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 3709 of the Revised Statutes, referred to in subsec. (c)(1), was classified to section 5 of former Title 41, Public Contracts, and was repealed and restated in section 6101 of Title 41, Public Contracts, by Pub. L. 111–350, §§ 3, 7(b), Jan. 4, 2011, 124 Stat. 3677, 3855.

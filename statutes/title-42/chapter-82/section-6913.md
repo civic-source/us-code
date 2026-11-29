@@ -3,9 +3,9 @@ title: "Section 6913 - Resource Recovery and Conservation Panels"
 usc_title: 42
 usc_section: "6913"
 chapter: 82
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6913"
-generated_at: "2026-11-23T21:26:32.995Z"
+generated_at: "2026-11-29T16:08:23.406Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Administrator shall provide teams of personnel, including Federal, State, an
 ## Source Credit
 
 *([Pub. L. 89–272, title II, § 2003](https://www.govinfo.gov/link/plaw/89/public/272), as added [Pub. L. 94–580, § 2](https://www.govinfo.gov/link/plaw/94/public/580), Oct. 21, 1976, [90 Stat. 2804](https://www.govinfo.gov/link/statute/90/2804); amended [Pub. L. 95–609, § 7(e)](https://www.govinfo.gov/link/plaw/95/public/609), Nov. 8, 1978, [92 Stat. 3081](https://www.govinfo.gov/link/statute/92/3081).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1978—Pub. L. 95–609 inserted “Federal agencies,” after “to provide”.
+Executive Documents
+Transfer of Functions For transfer of certain enforcement functions of Administrator or other official of Environmental Protection Agency under this chapter to Federal Inspector, Office of Federal Inspector for the Alaska Natural Gas Transportation System, and subsequent transfer to Secretary of Energy, then to Federal Coordinator for Alaska Natural Gas Transportation Projects, see note set out under section 6903 of this title.

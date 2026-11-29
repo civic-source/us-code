@@ -3,9 +3,9 @@ title: "Section 53209 - Authorization of appropriations"
 usc_title: 46
 usc_section: "53209"
 chapter: 532
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 53209"
-generated_at: "2026-11-23T21:26:37.254Z"
+generated_at: "2026-11-29T16:08:27.131Z"
 status: "active"
 ---
 

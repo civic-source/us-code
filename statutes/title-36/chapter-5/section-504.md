@@ -3,31 +3,25 @@ title: "Section 504 - Installation and removal of electrical facilities"
 usc_title: 36
 usc_section: "504"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 504"
-generated_at: "2026-11-23T21:26:13.482Z"
+generated_at: "2026-11-29T16:08:09.278Z"
 status: "active"
 ---
 
 # § 504. Installation and removal of electrical facilities
 
-- **(a)** The Mayor of the District of Columbia may allow the Inaugural Committee to install suitable overhead conductors and electrical facilities, with adequate supports. The official in charge of a park or reservation in the District of Columbia in which it is necessary to place wires shall supervise the placing and removal of those wires.
-- **(b)** The conductors and supports shall be removed not later than 5 days after the end of the inaugural period.
-- **(c)** The United States Government and the District of Columbia may not incur any expense or damage from the installation, operation, or removal of a temporary overhead conductor or electrical facility. The Inaugural Committee shall indemnify and hold harmless the District of Columbia and the appropriate department, agency, or instrumentality of the Government against any loss or damage, and against any liability arising, from any act of the Inaugural Committee or any agent, licensee, servant, or employee of the Inaugural Committee in connection with the installation, operation, or removal of a temporary overhead conductor or electrical facility.
+- **(a)** Installation.— The Mayor of the District of Columbia may allow the Inaugural Committee to install suitable overhead conductors and electrical facilities, with adequate supports. The official in charge of a park or reservation in the District of Columbia in which it is necessary to place wires shall supervise the placing and removal of those wires.
+- **(b)** Removal.— The conductors and supports shall be removed not later than 5 days after the end of the inaugural period.
+- **(c)** Indemnification.— The United States Government and the District of Columbia may not incur any expense or damage from the installation, operation, or removal of a temporary overhead conductor or electrical facility. The Inaugural Committee shall indemnify and hold harmless the District of Columbia and the appropriate department, agency, or instrumentality of the Government against any loss or damage, and against any liability arising, from any act of the Inaugural Committee or any agent, licensee, servant, or employee of the Inaugural Committee in connection with the installation, operation, or removal of a temporary overhead conductor or electrical facility.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 504(a) | 36:725 (1st, 2d sentences). | Aug. 6, 1956, ch. 974, § 5 (1st–3d, last sentences), 70 Stat. 1050 . |
-|  | 36:730. | Aug. 6, 1956, ch. 974, § 10 , as added Jan. 30, 1968 , Pub. L. 90–251, § 4 , 82 Stat. 4 . |
+| 504(a) | 36:725 (1st, 2d sentences). | Aug. 6, 1956, ch. 974, § 5 (1st–3d, last sentences), 70 Stat. 1050. |
+|  | 36:730. | Aug. 6, 1956, ch. 974, § 10, as added Jan. 30, 1968, Pub. L. 90–251, § 4, 82 Stat. 4. |
 | 504(b) | 36:725 (3d sentence). |  |
 | 504(c) | 36:725 (last sentence). |  |
 
-
-Installation
-
-Removal
-
-Indemnification
 
 Historical and Revision Notes
 
@@ -52,3 +46,7 @@ Pub. L. 90–251, § 4
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1264](https://www.govinfo.gov/link/statute/112/1264).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 504(a) 36:725 (1st, 2d sentences). Aug. 6, 1956, ch. 974, § 5 (1st–3d, last sentences), 70 Stat. 1050. 36:730. Aug. 6, 1956, ch. 974, § 10, as added Jan. 30, 1968, Pub. L. 90–251, § 4, 82 Stat. 4. 504(b) 36:725 (3d sentence). 504(c) 36:725 (last sentence). In subsection (a), the words “lighting or other” and “for illumination or other purposes” are omitted as unnecessary. In subsection (c), the words “illumination or other” are omitted as unnecessary. The words “department, agency, or instrumentality” are substituted for “agency” for consistency in the revised title and with other titles of the United States Code. The words “or agencies” are omitted because of 1:1. The words “in connection with the installation, operation, or removal of a temporary overhead conductor or electrical facility” are added for clarity.

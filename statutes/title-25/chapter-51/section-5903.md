@@ -3,18 +3,18 @@ title: "Section 5903 - Establishment of Realty Ombudsman position"
 usc_title: 25
 usc_section: "5903"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 5903"
-generated_at: "2026-11-23T21:25:54.741Z"
+generated_at: "2026-11-29T16:07:50.376Z"
 status: "active"
 ---
 
 # § 5903. Establishment of Realty Ombudsman position
 
-- **(a)** The Director shall establish within the Division of Real Estate Services of the Bureau the position of Realty Ombudsman, who shall report directly to the Secretary of the Interior.
-- **(b)** The Realty Ombudsman shall—
-  - **(1)** ensure that the applicable Bureau offices are meeting the mortgage review and processing deadlines established by section 5902(a) of this title ;
-  - **(2)** ensure that the applicable Bureau offices comply with the notices required under subsections (a) and (b) of section 5902 of this title ;
+- **(a)** In general The Director shall establish within the Division of Real Estate Services of the Bureau the position of Realty Ombudsman, who shall report directly to the Secretary of the Interior.
+- **(b)** Functions The Realty Ombudsman shall—
+  - **(1)** ensure that the applicable Bureau offices are meeting the mortgage review and processing deadlines established by section 5902(a) of this title;
+  - **(2)** ensure that the applicable Bureau offices comply with the notices required under subsections (a) and (b) of section 5902 of this title;
   - **(3)** serve as a liaison to other Federal agencies, including by—
     - **(A)** ensuring the Bureau is responsive to all of the inquiries from the relevant Federal agencies; and
     - **(B)** helping to facilitate communications between the relevant Federal agencies and the Bureau on matters relating to mortgages on Indian land;

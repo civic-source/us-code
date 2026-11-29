@@ -1,13 +1,17 @@
 ---
-title: "Section 1405x - Repealed. Pub. L. 97–357, title III, § 307 , Oct. 19, 1982 , 96 Stat. 1709"
+title: "Section 1405x - Repealed. Pub. L. 97–357, title III, § 307, Oct. 19, 1982, 96 Stat. 1709"
 usc_title: 48
 usc_section: "1405x"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1405x"
-generated_at: "2026-11-23T21:26:37.989Z"
+generated_at: "2026-11-29T16:08:26.195Z"
 status: "repealed"
 ---
 
-# § 1405x. Repealed. Pub. L. 97–357, title III, § 307 , Oct. 19, 1982 , 96 Stat. 1709
+# § 1405x. Repealed. Pub. L. 97–357, title III, § 307, Oct. 19, 1982, 96 Stat. 1709
 
+
+## Notes
+
+Section, act June 22, 1936, ch. 699, § 25, 49 Stat. 1813, related to vesting of judicial power in District Court of Virgin Islands, organization and conduct of a Superior Court, and appeals from Superior Court.

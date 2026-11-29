@@ -3,9 +3,9 @@ title: "Section 6450 - Preclusion of judicial review"
 usc_title: 22
 usc_section: "6450"
 chapter: 73
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 6450"
-generated_at: "2026-11-23T21:25:58.690Z"
+generated_at: "2026-11-29T16:07:53.866Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ No court shall have jurisdiction to review any Presidential determination or age
 ## Source Credit
 
 *([Pub. L. 105–292, title IV, § 410](https://www.govinfo.gov/link/plaw/105/public/292), Oct. 27, 1998, [112 Stat. 2809](https://www.govinfo.gov/link/statute/112/2809).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 105–292, Oct. 27, 1998, 112 Stat. 2787, known as the International Religious Freedom Act of 1998, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 6401 of this title and Tables.

@@ -3,11 +3,16 @@ title: "Section 2504 - Renumbered § 4814]"
 usc_title: 10
 usc_section: "2504"
 chapter: 148
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2504"
-generated_at: "2026-11-23T21:25:32.623Z"
+generated_at: "2026-11-29T16:07:31.108Z"
 status: "renumbered"
 ---
 
 # [§ 2504. Renumbered § 4814]
 
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 2504, added Pub. L. 102–484, div. D, title XLII, § 4214(a), Oct. 23, 1992, 106 Stat. 2666, established Center for Study of Defense Economic Adjustment, prior to repeal by Pub. L. 103–160, div. A, title XIII, § 1312(a)(1), Nov. 30, 1993, 107 Stat. 1786. Another prior section 2504 was renumbered section 4851 of this title.

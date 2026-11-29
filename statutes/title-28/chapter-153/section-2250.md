@@ -3,9 +3,9 @@ title: "Section 2250 - Indigent petitioner entitled to documents without cost"
 usc_title: 28
 usc_section: "2250"
 chapter: 153
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 2250"
-generated_at: "2026-11-23T21:26:01.121Z"
+generated_at: "2026-11-29T16:07:57.753Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ If on any application for a writ of habeas corpus an order has been made permitt
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 966](https://www.govinfo.gov/link/statute/62/966).)*
+
+## Notes
+
+Historical and Revision Notes Derived from H.R. 4232, Seventy-ninth Congress, first session. It conforms to the prevailing practice.

@@ -3,9 +3,9 @@ title: "Section 1714 - Legal services"
 usc_title: 42
 usc_section: "1714"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1714"
-generated_at: "2026-11-23T21:26:32.111Z"
+generated_at: "2026-11-29T16:08:22.696Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ No claim for legal services or for any other services rendered in respect of a c
 ## Source Credit
 
 *(Dec. 2, 1942, ch. 668, title II, § 204, [56 Stat. 1034](https://www.govinfo.gov/link/statute/56/1034).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions For transfer of functions to Secretary of Labor, see note set out under section 1711 of this title.

@@ -3,9 +3,9 @@ title: "Section 7275 - Medal of honor; distinguished-service cross; distinguishe
 usc_title: 10
 usc_section: "7275"
 chapter: 737
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 7275"
-generated_at: "2026-11-23T21:25:32.845Z"
+generated_at: "2026-11-29T16:07:31.536Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The President may delegate his authority to award the medal of honor, distinguis
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 3745 | 10:1410. | July 9, 1918, ch. 143 (16th par., less words after semicolon, under “Ordnance Department”), 40 Stat. 872 . |
+| 3745 | 10:1410. | July 9, 1918, ch. 143 (16th par., less words after semicolon, under “Ordnance Department”), 40 Stat. 872. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,11 @@ July 9, 1918, ch. 143
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 216, § 3745; renumbered § 7275, [Pub. L. 115–232, div. A, title VIII, § 808(b)(11)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1838](https://www.govinfo.gov/link/statute/132/1838).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 3745 10:1410. July 9, 1918, ch. 143 (16th par., less words after semicolon, under “Ordnance Department”), 40 Stat. 872. The words “under such conditions, regulations, and limitations as he shall prescribe” are omitted as surplusage. The words “his authority” are substituted for the words “the power conferred upon him by sections 1403, 1406–1408, 1409–1412, 1416, 1420, 1422, 1423, and 1424 of this title”.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 3745 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

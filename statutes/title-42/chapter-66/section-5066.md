@@ -3,17 +3,24 @@ title: "Section 5066 - Provisions under the National and Community Service Act o
 usc_title: 42
 usc_section: "5066"
 chapter: 66
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5066"
-generated_at: "2026-11-23T21:26:32.717Z"
+generated_at: "2026-11-29T16:08:23.189Z"
 status: "active"
 ---
 
 # § 5066. Provisions under the National and Community Service Act of 1990
 
-The Corporation shall carry out this chapter in accordance with the provisions of this chapter and the relevant provisions of the National and Community Service Act of 1990 ( 42 U.S.C. 12501 et seq.), particularly the provisions of section 122 and subtitle F of title I of the National and Community Service Act of 1990 ( 42 U.S.C. 12572 , 12631 et seq.) relating to the national service laws.
+The Corporation shall carry out this chapter in accordance with the provisions of this chapter and the relevant provisions of the National and Community Service Act of 1990 (42 U.S.C. 12501 et seq.), particularly the provisions of section 122 and subtitle F of title I of the National and Community Service Act of 1990 (42 U.S.C. 12572, 12631 et seq.) relating to the national service laws.
 
 
 ## Source Credit
 
 *([Pub. L. 93–113, title IV, § 426](https://www.govinfo.gov/link/plaw/93/public/113), as added [Pub. L. 111–13, title II, § 2156](https://www.govinfo.gov/link/plaw/111/public/13), Apr. 21, 2009, [123 Stat. 1592](https://www.govinfo.gov/link/statute/123/1592).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 93–113, Oct. 1, 1973, 87 Stat. 394, known as the Domestic Volunteer Service Act of 1973, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 4950 of this title and Tables. The National and Community Service Act of 1990, referred to in text, is Pub. L. 101–610, Nov. 16, 1990, 104 Stat. 3127. Subtitle F of title I of the Act is classified principally to division F (§ 12631 et seq.) of subchapter I of chapter 129 of this title. For complete classification of this Act to the Code, see Short Title note set out under section 12501 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 2009, see section 6101(a) of Pub. L. 111–13, set out as an Effective Date of 2009 Amendment note under section 4950 of this title.

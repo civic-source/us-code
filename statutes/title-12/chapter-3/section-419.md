@@ -3,9 +3,9 @@ title: "Section 419 - Delivery of notes prior to delivery to banks"
 usc_title: 12
 usc_section: "419"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 419"
-generated_at: "2026-11-23T21:25:36.794Z"
+generated_at: "2026-11-29T16:07:35.449Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ When such notes have been prepared, the notes shall be delivered to the Board of
 ## Source Credit
 
 *(Dec. 23, 1913, ch. 6, § 16 (par.), [38 Stat. 267](https://www.govinfo.gov/link/statute/38/267); May 29, 1920, ch. 214, § 1, [41 Stat. 654](https://www.govinfo.gov/link/statute/41/654); [Pub. L. 103–325, title VI, § 602(g)(4)](https://www.govinfo.gov/link/plaw/103/public/325), Sept. 23, 1994, [108 Stat. 2293](https://www.govinfo.gov/link/statute/108/2293).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning act Dec. 23, 1913, ch. 6, 38 Stat. 251, as amended, known as the Federal Reserve Act. For complete classification of this Act to the Code, see References in Text note set out under section 226 of this title and Tables.
+Codification Section is comprised of the eighth par. (formerly the ninth par.) of section 16 of act Dec. 23, 1913. For classification to this title of other pars. of section 16, see Codification note set out under section 411 of this title. On authority of act May 29, 1920, which abolished offices of Assistant Treasurers and distributed their functions, “designated depositary” substituted for “subtreasury” in 1926 ed. of the Code.
+Amendments 1994—Pub. L. 103–325, which directed general amendment of “[t]he 9th undesignated paragraph of section 16 of the Federal Reserve Act (12 U.S.C. 419)”, was executed to this section to reflect the probable intent of Congress. Prior to amendment, section read as follows: “When such notes have been prepared, they shall be deposited in the Treasury, or in the designated depositary or mint of the United States nearest the place of business of each Federal reserve bank and shall be held for the use of such bank subject to the order of the Comptroller of the Currency for their delivery, as provided by this chapter.”

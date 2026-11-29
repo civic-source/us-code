@@ -3,22 +3,22 @@ title: "Section 5112 - Highway routing of hazardous material"
 usc_title: 49
 usc_section: "5112"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 5112"
-generated_at: "2026-11-23T21:26:40.618Z"
+generated_at: "2026-11-29T16:08:30.791Z"
 status: "active"
 ---
 
 # § 5112. Highway routing of hazardous material
 
-- **(a)**
+- **(a)** Application.—
   - **(1)** This section applies to a motor vehicle only if the vehicle is transporting hazardous material in commerce for which placarding of the vehicle is required under regulations prescribed under this chapter. However, the Secretary by regulation may extend application of this section or a standard prescribed under subsection (b) of this section to—
     - **(A)** any use of a vehicle under this paragraph to transport any hazardous material in commerce; and
     - **(B)** any motor vehicle used to transport hazardous material in commerce.
-  - **(2)** Except as provided by subsection (d) of this section and section 5125(c) of this title , each State and Indian tribe may establish, maintain, and enforce—
+  - **(2)** Except as provided by subsection (d) of this section and section 5125(c) of this title, each State and Indian tribe may establish, maintain, and enforce—
     - **(A)** designations of specific highway routes over which hazardous material may and may not be transported by motor vehicle; and
     - **(B)** limitations and requirements related to highway routing.
-- **(b)**
+- **(b)** Standards for States and Indian Tribes.—
   - **(1)** The Secretary, in consultation with the States, shall prescribe by regulation standards for States and Indian tribes to use in carrying out subsection (a) of this section. The standards shall include—
     - **(A)** a requirement that a highway routing designation, limitation, or requirement of a State or Indian tribe shall enhance public safety in the area subject to the jurisdiction of the State or tribe and in areas of the United States not subject to the jurisdiction of the State or tribe and directly affected by the designation, limitation, or requirement;
     - **(B)** minimum procedural requirements to ensure public participation when the State or Indian tribe is establishing a highway routing designation, limitation, or requirement;
@@ -46,16 +46,16 @@ status: "active"
       - **(xi)** delays in transportation; and
       - **(xii)** other factors the Secretary considers appropriate.
   - **(2)** The Secretary may not assign a specific weight that a State or Indian tribe shall use when considering the factors under paragraph (1)(I) of this subsection.
-- **(c)**
-  - **(1)** In coordination with the States, the Secretary shall update and publish periodically a list of currently effective hazardous material highway route designations.
-  - **(2)**
-    - **(A)** Each State shall submit to the Secretary, in a form and manner to be determined by the Secretary and in accordance with subparagraph (B)—
+- **(c)** List of Route Designations.—
+  - **(1)** In general.— In coordination with the States, the Secretary shall update and publish periodically a list of currently effective hazardous material highway route designations.
+  - **(2)** State responsibilities.—
+    - **(A)** In general.— Each State shall submit to the Secretary, in a form and manner to be determined by the Secretary and in accordance with subparagraph (B)—
       - **(i)** the name of the State agency responsible for hazardous material highway route designations; and
       - **(ii)** a list of the State’s currently effective hazardous material highway route designations.
-    - **(B)** Each State shall submit the information described in subparagraph (A)(ii)—
+    - **(B)** Frequency.— Each State shall submit the information described in subparagraph (A)(ii)—
       - **(i)** at least once every 2 years; and
       - **(ii)** not later than 60 days after a hazardous material highway route designation is established, amended, or discontinued.
-- **(d)**
+- **(d)** Dispute Resolution.—
   - **(1)** The Secretary shall prescribe regulations for resolving a dispute related to through highway routing or to an agreement with a proposed highway route designation, limitation, or requirement between or among States, political subdivisions of different States, or Indian tribes.
   - **(2)** A State or Indian tribe involved in a dispute under this subsection may petition the Secretary to resolve the dispute. The Secretary shall resolve the dispute not later than one year after receiving the petition. The resolution shall provide the greatest level of highway safety without being an unreasonable burden on commerce and shall ensure compliance with standards prescribed under subsection (b) of this section.
   - **(3)**
@@ -63,12 +63,12 @@ status: "active"
       - **(i)** the day the Secretary issues a final decision; or
       - **(ii)** the last day of the one-year period beginning on the day the Secretary receives the petition.
     - **(B)** A State or Indian tribe adversely affected by a decision of the Secretary under this subsection may bring a civil action for judicial review of the decision in an appropriate district court of the United States not later than 89 days after the day the decision becomes final.
-- **(e)** This section and regulations prescribed under this section do not affect sections 31111 and 31113 of this title or section 127 of title 23 .
-- **(f)** The Secretary is not required to amend or again prescribe regulations related to highway routing designations over which radioactive material may and may not be transported by motor vehicles, and limitations and requirements related to the routing, that were in effect on November 16, 1990 .
+- **(e)** Relationship to Other Laws.— This section and regulations prescribed under this section do not affect sections 31111 and 31113 of this title or section 127 of title 23.
+- **(f)** Existing Radioactive Material Routing Regulations.— The Secretary is not required to amend or again prescribe regulations related to highway routing designations over which radioactive material may and may not be transported by motor vehicles, and limitations and requirements related to the routing, that were in effect on November 16, 1990.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 5112(a)(1) | 49 App.:1804(b)(7). | Jan. 3, 1975 , Pub. L. 93–633, § 105(b)(1) –(3), (5)–(9), (c), 88 Stat. 2157 ; restated Nov. 16, 1990 , Pub. L. 101–615, § 4 , 104 Stat. 3248 , 3251. |
+| 5112(a)(1) | 49 App.:1804(b)(7). | Jan. 3, 1975, Pub. L. 93–633, § 105(b)(1)–(3), (5)–(9), (c), 88 Stat. 2157; restated Nov. 16, 1990, Pub. L. 101–615, § 4, 104 Stat. 3248, 3251. |
 | 5112(a)(2) | 49 App.:1804(b)(1). |  |
 | 5112(b)(1) | 49 App.:1804(b)(2), (3). |  |
 | 5112(b)(2) | 49 App.:1804(b)(9). |  |
@@ -77,26 +77,6 @@ status: "active"
 | 5112(e) | 49 App.:1804(b)(6). |  |
 | 5112(f) | 49 App.:1804(b)(8). |  |
 
-
-Application
-
-Standards for States and Indian Tribes
-
-List of Route Designations.—
-
-In general
-
-State responsibilities.—
-
-In general
-
-Frequency
-
-Dispute Resolution
-
-Relationship to Other Laws
-
-Existing Radioactive Material Routing Regulations
 
 Historical and Revision Notes
 
@@ -131,3 +111,12 @@ Pub. L. 101–615, § 4
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(d)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 769](https://www.govinfo.gov/link/statute/108/769); [Pub. L. 109–59, title VII, § 7126](https://www.govinfo.gov/link/plaw/109/public/59), Aug. 10, 2005, [119 Stat. 1909](https://www.govinfo.gov/link/statute/119/1909); [Pub. L. 112–141, div. C, title III, § 33013(a)](https://www.govinfo.gov/link/plaw/112/public/141), July 6, 2012, [126 Stat. 839](https://www.govinfo.gov/link/statute/126/839).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 5112(a)(1) 49 App.:1804(b)(7). Jan. 3, 1975, Pub. L. 93–633, § 105(b)(1)–(3), (5)–(9), (c), 88 Stat. 2157; restated Nov. 16, 1990, Pub. L. 101–615, § 4, 104 Stat. 3248, 3251. 5112(a)(2) 49 App.:1804(b)(1). 5112(b)(1) 49 App.:1804(b)(2), (3). 5112(b)(2) 49 App.:1804(b)(9). 5112(c) 49 App.:1804(c). 5112(d) 49 App.:1804(b)(5). 5112(e) 49 App.:1804(b)(6). 5112(f) 49 App.:1804(b)(8). In subsection (a)(1), the words “in the area which is subject to the jurisdiction of such State or Indian tribe” are omitted as surplus. In subsection (b)(1), before clause (A), the words “Not later than 18 months after November 16, 1990” are omitted as obsolete. In clause (H)(i), the words “prescribed under this subsection” are added for clarity. In subsection (d)(1), the words “within 18 months of November 16, 1990” are omitted as obsolete. The words “over a matter” are omitted as surplus. In subsection (d)(3), the word “civil” is added for consistency in the revised title and with other titles of the United States Code. In subsection (e), the words “superseding or otherwise”, “application of”, “relating to vehicle weight limitations”, and “relating to vehicle length and vehicle width limitations, respectively” are omitted as surplus. In subsection (f), the word “modify” is omitted as surplus and for consistency in the revised title. The words “issued by the Department of Transportation before November 16, 1990, and” are omitted as obsolete.
+Editorial Notes
+Amendments 2012—Subsec. (c). Pub. L. 112–141 designated existing provisions as par. (1), inserted heading, and added par. (2). 2005—Subsec. (a)(1). Pub. L. 109–59 substituted “Secretary” for “Secretary of Transportation” in introductory provisions.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2012 Amendment Amendment by Pub. L. 112–141 effective Oct. 1, 2012, see section 3(a) of Pub. L. 112–141, set out as an Effective and Termination Dates of 2012 Amendment note under section 101 of Title 23, Highways.
+Study of Hazardous Materials Transportation by Motor Carriers Near Federal Prisons Pub. L. 103–311, title I, § 121, Aug. 26, 1994, 108 Stat. 1681, directed Secretary of Transportation to submit to Congress, not later than 1 year after Aug. 26, 1994, report on results of study to determine safety considerations of transporting hazardous materials by motor carriers in close proximity to Federal prisons, particularly those housing maximum security prisoners, which was to include evaluation of ability of such facilities and designated local planning agencies to safely evacuate such prisoners in event of emergency and any special training, equipment, or personnel that would be required by such facility and designated local emergency planning agencies to carry out such evacuation.

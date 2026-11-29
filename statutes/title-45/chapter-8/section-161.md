@@ -3,9 +3,9 @@ title: "Section 161 - Effect of partial invalidity of chapter"
 usc_title: 45
 usc_section: "161"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "45 U.S.C. § 161"
-generated_at: "2026-11-23T21:26:19.187Z"
+generated_at: "2026-11-29T16:08:14.362Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ If any provision of this chapter, or the application thereof to any person or ci
 ## Source Credit
 
 *(May 20, 1926, ch. 347, § 11, [44 Stat. 587](https://www.govinfo.gov/link/statute/44/587).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Separability; Repeal of Inconsistent Provisions Act June 21, 1934, ch. 691, § 8, 48 Stat. 1197, provided that: “If any section, subsection, sentence, clause, or phrase of this Act [amending sections 151 to 158, 160, and 162 of this title] is for any reason held to be unconstitutional, such decision shall not affect the validity of the remaining portions of this Act. All Acts or parts of Acts inconsistent with the provisions of this Act are hereby repealed.”

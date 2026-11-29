@@ -3,9 +3,9 @@ title: "Section 9 - Powers and duties of Secretaries of the Interior and Agricul
 usc_title: 16
 usc_section: "9"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 9"
-generated_at: "2026-11-23T21:25:51.695Z"
+generated_at: "2026-11-29T16:07:46.930Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Secretary of the Interior and the Secretary of Agriculture are authorized to
 ## Source Credit
 
 *(Aug. 11, 1939, ch. 717, § 11, as added Oct. 14, 1940, ch. 861, [54 Stat. 1125](https://www.govinfo.gov/link/statute/54/1125).)*
+
+## Notes
+
+1 So in original.
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out in the Appendix to Title 5, Government Organization and Employees.

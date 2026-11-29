@@ -3,9 +3,9 @@ title: "Section 117a - Per capita distribution of funds to tribe members"
 usc_title: 25
 usc_section: "117a"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 117a"
-generated_at: "2026-11-23T21:25:54.536Z"
+generated_at: "2026-11-29T16:07:50.090Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Funds which are held in trust by the Secretary of the Interior (hereinafter refe
 ## Source Credit
 
 *([Pub. L. 98–64, § 1](https://www.govinfo.gov/link/plaw/98/public/64), Aug. 2, 1983, [97 Stat. 365](https://www.govinfo.gov/link/statute/97/365).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 98–64, Aug. 2, 1983, 97 Stat. 365, which enacted sections 117a to 117c and repealed section 117 of this title and repealed section 19 (per capita payments provisions) of act June 28, 1898, ch. 517, 30 Stat. 502, is popularly known as the “Per Capita Act”.

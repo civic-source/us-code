@@ -1,13 +1,19 @@
 ---
-title: "Section 1451a - Repealed. Pub. L. 103–66, title XIII, § 13811(b)(1) , Aug. 10, 1993 , 107 Stat. 670"
+title: "Section 1451a - Repealed. Pub. L. 103–66, title XIII, § 13811(b)(1), Aug. 10, 1993, 107 Stat. 670"
 usc_title: 19
 usc_section: "1451a"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1451a"
-generated_at: "2026-11-23T21:25:42.706Z"
+generated_at: "2026-11-29T16:07:42.365Z"
 status: "repealed"
 ---
 
-# § 1451a. Repealed. Pub. L. 103–66, title XIII, § 13811(b)(1) , Aug. 10, 1993 , 107 Stat. 670
+# § 1451a. Repealed. Pub. L. 103–66, title XIII, § 13811(b)(1), Aug. 10, 1993, 107 Stat. 670
 
+
+## Notes
+
+Section, act June 3, 1944, ch. 233, § 2, 58 Stat. 270, provided that certain extra compensation of customs officers and employees assigned to performance of inspectional services in connection with traffic over highways, toll bridges, etc. on Sundays or holidays prior to June 3, 1944, was to be payable by the U.S. without reimbursement by the applicant for such services and that any reimbursement which had accrued and been collected since Jan. 6, 1941, was to be refunded.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal applicable to customs inspectional services provided on or after Jan. 1, 1994, see section 13811(c) of Pub. L. 103–66, set out as an Effective Date of 1993 Amendment note under section 267 of this title.

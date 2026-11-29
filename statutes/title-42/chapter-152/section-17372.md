@@ -3,18 +3,18 @@ title: "Section 17372 - Annual national energy security strategy report"
 usc_title: 42
 usc_section: "17372"
 chapter: 152
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 17372"
-generated_at: "2026-11-23T21:26:33.790Z"
+generated_at: "2026-11-29T16:08:24.061Z"
 status: "active"
 ---
 
 # § 17372. Annual national energy security strategy report
 
-- **(a)**
-  - **(1)** Subject to paragraph (2), on the date on which the President submits to Congress the budget for the following fiscal year under section 1105 of title 31 , the President shall submit to Congress a comprehensive report on the national energy security of the United States.
-  - **(2)** In addition to the reports required under paragraph (1), the President shall submit a comprehensive report on the national energy security of the United States by not later than 150 days after the date on which the President assumes the office of President after a presidential election.
-- **(b)** Each report under this section shall describe the national energy security strategy of the United States, including a comprehensive description of—
+- **(a)** Reports
+  - **(1)** In general Subject to paragraph (2), on the date on which the President submits to Congress the budget for the following fiscal year under section 1105 of title 31, the President shall submit to Congress a comprehensive report on the national energy security of the United States.
+  - **(2)** New Presidents In addition to the reports required under paragraph (1), the President shall submit a comprehensive report on the national energy security of the United States by not later than 150 days after the date on which the President assumes the office of President after a presidential election.
+- **(b)** Contents Each report under this section shall describe the national energy security strategy of the United States, including a comprehensive description of—
   - **(1)** the worldwide interests, goals, and objectives of the United States that are vital to the national energy security of the United States;
   - **(2)** the foreign policy, worldwide commitments, and national defense capabilities of the United States necessary—
     - **(A)** to deter political manipulation of world energy resources; and
@@ -24,10 +24,15 @@ status: "active"
     - **(B)** to achieve the goals and objectives described in paragraph (1);
   - **(4)** the adequacy of the capabilities of the United States to protect the national energy security of the United States, including an evaluation of the balance among the capabilities of all elements of the national authority of the United States to support the implementation of the national energy security strategy; and
   - **(5)** such other information as the President determines to be necessary to inform Congress on matters relating to the national energy security of the United States.
-- **(c)** Each national energy security strategy report shall be submitted to Congress in—
+- **(c)** Classified and unclassified form Each national energy security strategy report shall be submitted to Congress in—
   - **(1)** a classified form; and
   - **(2)** an unclassified form.
 
 ## Source Credit
 
 *([Pub. L. 110–140, title IX, § 933](https://www.govinfo.gov/link/plaw/110/public/140), Dec. 19, 2007, [121 Stat. 1740](https://www.govinfo.gov/link/statute/121/1740).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the date that is 1 day after Dec. 19, 2007, see section 1601 of Pub. L. 110–140, set out as a note under section 1824 of Title 2, The Congress.

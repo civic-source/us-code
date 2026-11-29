@@ -3,9 +3,9 @@ title: "Section 1529 - Collection of fees on behalf of other agencies"
 usc_title: 19
 usc_section: "1529"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1529"
-generated_at: "2026-11-23T21:25:42.724Z"
+generated_at: "2026-11-29T16:07:42.396Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Customs Service shall be reimbursed from the fees collected for the cost and
 ## Source Credit
 
 *(June 17, 1930, ch. 497, title IV, § 529, as added [Pub. L. 103–182, title VI, § 669](https://www.govinfo.gov/link/plaw/103/public/182), Dec. 8, 1993, [107 Stat. 2216](https://www.govinfo.gov/link/statute/107/2216).)*
+
+## Notes
+
+1 So in original. Probably should be capitalized.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of functions, personnel, assets, and liabilities of the United States Customs Service of the Department of the Treasury, including functions of the Secretary of the Treasury relating thereto, to the Secretary of Homeland Security, and for treatment of related references, see sections 203(1), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6. For establishment of U.S. Customs and Border Protection in the Department of Homeland Security, treated as if included in Pub. L. 107–296 as of Nov. 25, 2002, see section 211 of Title 6, as amended generally by Pub. L. 114–125, and section 802(b) of Pub. L. 114–125, set out as a note under section 211 of Title 6.

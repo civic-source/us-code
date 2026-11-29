@@ -3,9 +3,9 @@ title: "Section 1736g - Coordination of foreign assistance programs"
 usc_title: 7
 usc_section: "1736g"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1736g"
-generated_at: "2026-11-23T21:25:28.169Z"
+generated_at: "2026-11-29T16:07:26.254Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ To the maximum extent practicable, assistance for a foreign country under subcha
 ## Source Credit
 
 *(July 10, 1954, ch. 469, title IV, § 413, as added [Pub. L. 96–53, title II, § 210](https://www.govinfo.gov/link/plaw/96/public/53), Aug. 14, 1979, [93 Stat. 370](https://www.govinfo.gov/link/statute/93/370); amended [Pub. L. 101–624, title XV, § 1512](https://www.govinfo.gov/link/plaw/101/public/624), Nov. 28, 1990, [104 Stat. 3656](https://www.govinfo.gov/link/statute/104/3656); [Pub. L. 104–127, title II, § 221](https://www.govinfo.gov/link/plaw/104/public/127), Apr. 4, 1996, [110 Stat. 958](https://www.govinfo.gov/link/statute/110/958); [Pub. L. 110–246, title III, § 3022](https://www.govinfo.gov/link/plaw/110/public/246), June 18, 2008, [122 Stat. 1829](https://www.govinfo.gov/link/statute/122/1829); [Pub. L. 113–79, title III, § 3015](https://www.govinfo.gov/link/plaw/113/public/79), Feb. 7, 2014, [128 Stat. 778](https://www.govinfo.gov/link/statute/128/778).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2014—Pub. L. 113–79 struck out subsec. (a) designation and heading before “To the maximum” and struck out subsec. (b) which required a report to Congress regarding efforts to improve procurement planning not later than 90 days after June 18, 2008. 2008—Pub. L. 110–246 designated existing provisions as subsec. (a), inserted heading, and added subsec. (b). 1996—Pub. L. 104–127 substituted “subchapter III–A” for “this chapter” in two places. 1990—Pub. L. 101–624 amended section generally, substituting present provisions for provisions requiring, to maximum extent practicable, availability of commodities on multiyear basis.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2008 Amendment Amendment by Pub. L. 110–246 effective May 22, 2008, see section 4(b) of Pub. L. 110–246, set out as an Effective Date note under section 8701 of this title.
+Effective Date of 1990 Amendment Amendment by Pub. L. 101–624 effective Jan. 1, 1991, see section 1513 of Pub. L. 101–624, set out as a note under section 1691 of this title.
+Effective Date Section effective Oct. 1, 1979, see section 512(a) of Pub. L. 96–53, set out as an Effective Date of 1979 Amendment note under section 2151 of Title 22, Foreign Relations and Intercourse.

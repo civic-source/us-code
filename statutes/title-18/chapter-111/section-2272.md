@@ -3,9 +3,9 @@ title: "Section 2272 - Destruction of vessel by owner"
 usc_title: 18
 usc_section: "2272"
 chapter: 111
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 2272"
-generated_at: "2026-11-23T21:25:44.132Z"
+generated_at: "2026-11-29T16:07:41.252Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Whoever, upon the high seas or on any other waters within the admiralty and mari
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 803](https://www.govinfo.gov/link/statute/62/803).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 491 (Mar. 4, 1909, ch. 321, § 300, 35 Stat. 1147).

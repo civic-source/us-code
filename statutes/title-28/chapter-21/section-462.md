@@ -3,9 +3,9 @@ title: "Section 462 - Court accommodations"
 usc_title: 28
 usc_section: "462"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 462"
-generated_at: "2026-11-23T21:26:01.042Z"
+generated_at: "2026-11-29T16:07:57.612Z"
 status: "active"
 ---
 
@@ -21,3 +21,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 97–164, title I, § 115(c)(1)](https://www.govinfo.gov/link/plaw/97/public/164), Apr. 2, 1982, [96 Stat. 31](https://www.govinfo.gov/link/statute/96/31); amended [Pub. L. 100–702, title X, § 1015](https://www.govinfo.gov/link/plaw/100/public/702), Nov. 19, 1988, [102 Stat. 4669](https://www.govinfo.gov/link/statute/102/4669); [Pub. L. 102–572, title IX, § 902(b)(1)](https://www.govinfo.gov/link/plaw/102/public/572), Oct. 29, 1992, [106 Stat. 4516](https://www.govinfo.gov/link/statute/106/4516).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1992—Subsec. (d). Pub. L. 102–572 substituted “United States Court of Federal Claims” for “United States Claims Court”. 1988—Subsec. (c). Pub. L. 100–702 substituted “within the circuit other than where regular sessions of court are authorized by law to be held,” for “where Federal facilities are available”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1992 Amendment Amendment by Pub. L. 102–572 effective Oct. 29, 1992, see section 911 of Pub. L. 102–572, set out as a note under section 171 of this title.
+Effective Date Section effective Oct. 1, 1982, see section 402 of Pub. L. 97–164, set out as an Effective Date of 1982 Amendment note under section 171 of this title.

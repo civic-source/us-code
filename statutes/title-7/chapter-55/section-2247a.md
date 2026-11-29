@@ -3,9 +3,9 @@ title: "Section 2247a - Farm or food products; sale of samples, practical forms,
 usc_title: 7
 usc_section: "2247a"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2247a"
-generated_at: "2026-11-23T21:25:28.287Z"
+generated_at: "2026-11-29T16:07:26.413Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Secretary of Agriculture is authorized to sell samples, illustrations, pract
 ## Source Credit
 
 *(Sept. 21, 1944, ch. 412, title IV, § 401(a), [58 Stat. 738](https://www.govinfo.gov/link/statute/58/738).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 415e of this title prior to editorial reclassification and renumbering as this section.
+Prior Provisions Provisions similar to those in this section were contained in the following Department of Agriculture appropriation acts: June 28, 1944, ch. 296, 58 Stat. 454. July 12, 1943, ch. 215, 57 Stat. 421. July 22, 1942, ch. 516, 56 Stat. 688. July 1, 1941, ch. 267, 55 Stat. 431. June 25, 1940, ch. 421, 54 Stat. 555. June 30, 1939, ch. 253, title I, 53 Stat. 968.

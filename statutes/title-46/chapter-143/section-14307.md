@@ -3,9 +3,9 @@ title: "Section 14307 - Inspection of foreign vessels"
 usc_title: 46
 usc_section: "14307"
 chapter: 143
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 14307"
-generated_at: "2026-11-23T21:26:37.149Z"
+generated_at: "2026-11-29T16:08:27.043Z"
 status: "active"
 ---
 
@@ -23,3 +23,7 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 99–509, title V, § 5101(3)](https://www.govinfo.gov/link/plaw/99/public/509), Oct. 21, 1986, [100 Stat. 1922](https://www.govinfo.gov/link/statute/100/1922).)*
+
+## Notes
+
+Historical and Revision Notes Revised section 14307 Source: International Convention on Tonnage Measurement of Ships. Section 14307(a) authorizes the Secretary to inspect a vessel of a foreign country to verify that the vessel has an International Tonnage Certificate and that the main characteristics of the vessel correspond to the information in the certificate. Section 14307(a) also authorizes the Secretary to inspect a vessel from a foreign country that is not a party to the Convention in order to verify that the vessel has been measured under laws and regulations similar to those of this chapter. Section 14307(b) requires that if the Secretary inspects a vessel of a country that is a party to the Convention and finds that the vessel does not have an International Tonnage Certificate or that the main characteristics of the vessel differ from those stated on the certificate or other records in a way that increases the gross or net tonnage of the vessel, the Secretary must inform the country whose flag the vessel is flying. Section 14307(c) provides that if the Secretary finds that a vessel of a country not a party to the Convention has been measured under laws and regulations similar to those of this chapter, that the vessel shall be deemed to have been issued an International Tonnage Certificate. It also provides that the Secretary may measure the vessel if the Secretary finds that the vessel has not been measured under laws and regulations similar to those of this chapter. Section 14307(d) provides that an inspection under this section shall be conducted in a way that does not delay a vessel of a country that is a party to the Convention.

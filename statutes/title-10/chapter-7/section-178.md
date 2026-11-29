@@ -3,9 +3,9 @@ title: "Section 178 - The Henry M. Jackson Foundation for the Advancement of Mil
 usc_title: 10
 usc_section: "178"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 178"
-generated_at: "2026-11-23T21:25:32.232Z"
+generated_at: "2026-11-29T16:07:30.251Z"
 status: "active"
 ---
 
@@ -36,10 +36,14 @@ status: "active"
 - **(h)** A person who is a full-time or part-time employee of the Foundation may not be an employee (full-time or part-time) of the Federal Government.
 - **(i)** The Council shall transmit to the President annually, and at such other times as the Council considers desirable, a report on the operations, activities, and accomplishments of the Foundation.
 
-In general
-
-Construction for current members
-
 ## Source Credit
 
 *(Added [Pub. L. 98–36, § 2(a)](https://www.govinfo.gov/link/plaw/98/public/36), May 27, 1983, [97 Stat. 200](https://www.govinfo.gov/link/statute/97/200); amended [Pub. L. 98–132, § 2(a)(1)](https://www.govinfo.gov/link/plaw/98/public/132), Oct. 17, 1983, [97 Stat. 849](https://www.govinfo.gov/link/statute/97/849); [Pub. L. 101–189, div. A, title VII, § 726(b)(2)](https://www.govinfo.gov/link/plaw/101/public/189), Nov. 29, 1989, [103 Stat. 1480](https://www.govinfo.gov/link/statute/103/1480); [Pub. L. 104–106, div. A, title XV, § 1502(a)(2)](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 502](https://www.govinfo.gov/link/statute/110/502); [Pub. L. 106–65, div. A, title X, § 1067(1)](https://www.govinfo.gov/link/plaw/106/public/65), Oct. 5, 1999, [113 Stat. 774](https://www.govinfo.gov/link/statute/113/774); [Pub. L. 115–232, div. A, title VII, § 739](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1822](https://www.govinfo.gov/link/statute/132/1822); [Pub. L. 116–92, div. A, title VII, § 733(a)](https://www.govinfo.gov/link/plaw/116/public/92), (b), Dec. 20, 2019, [133 Stat. 1461](https://www.govinfo.gov/link/statute/133/1461).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2019—Subsec. (c)(1)(C). Pub. L. 116–92, § 733(a), amended subpar. (C) generally. Prior to amendment, subpar. (C) read as follows: “six members appointed by the ex officio members of the Council designated in clauses (A) and (B).” Subsec. (c)(2). Pub. L. 116–92, § 733(b), substituted “except that any person” for “except that— “(A) any person”, substituted period at end for “; and”, and struck out subpar. (B) which read as follows: “the terms of office of members first taking office shall expire, as designated by the ex officio members of the Council at the time of the appointment, two at the end of two years and two at the end of four years.” 2018—Subsec. (c)(1)(C). Pub. L. 115–232 substituted “six members” for “four members”. 1999—Subsec. (c)(1)(A). Pub. L. 106–65 substituted “and the Committee on Armed Services” for “and the Committee on National Security”. 1996—Subsec. (c)(1)(A). Pub. L. 104–106 substituted “Committee on Armed Services of the Senate and the Committee on National Security of the House of Representatives” for “Committees on Armed Services of the Senate and the House of Representatives”. 1989—Subsec. (g)(1). Pub. L. 101–189 inserted “, accept grants from, and make grants to” after “contracts with”. 1983—Pub. L. 98–132, § 2(a)(1)(A), inserted “The Henry M. Jackson” before “Foundation” in section catchline. Subsec. (a). Pub. L. 98–132, § 2(a)(1)(B), inserted “Henry M. Jackson”.
+Statutory Notes and Related Subsidiaries
+Change of Name Pub. L. 98–132, § 1, Oct. 17, 1983, 97 Stat. 849, provided: “That (a) the Foundation for the Advancement of Military Medicine established pursuant to section 178 of title 10, United States Code, shall be designated and hereafter known as the ‘Henry M. Jackson Foundation for the Advancement of Military Medicine’, in honor of the late Henry M. Jackson, United States Senator from the State of Washington. Any reference to the Foundation for the Advancement of Military Medicine in any law, regulation, document, record, or other paper of the United States shall be held and considered to be a reference to the ‘Henry M. Jackson Foundation for the Advancement of Military Medicine’. “(b) The Council of Directors referred to in subsection (c) of section 178 of such title shall take such action as is necessary under the Corporations and Associations Articles of the State of Maryland to amend the corporate name of the Foundation for the Advancement of Military Medicine established under such section to reflect the designation made by the first sentence of subsection (a).”
+Effective Date of 2019 Amendment; Construction Pub. L. 116–92, div. A, title VII, § 733(c), Dec. 20, 2019, 133 Stat. 1461, provided that: “(1) In general.— The amendments made by this section [amending this section] shall take effect on the date of the enactment of this Act [Dec. 20, 2019]. “(2) Construction for current members.— Nothing in the amendments made by this section shall be construed to terminate or otherwise alter the appointment or term of service of members of the Henry M. Jackson Foundation for the Advancement of Military Medicine who are so serving on the date of the enactment of this Act pursuant to an appointment under paragraph (1)(C) or (2) of section 178(c) of title 10, United States Code, made before that date.”

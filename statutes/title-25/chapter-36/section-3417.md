@@ -3,17 +3,23 @@ title: "Section 3417 - Assignment of Federal personnel to State Indian economic 
 usc_title: 25
 usc_section: "3417"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 3417"
-generated_at: "2026-11-23T21:25:54.692Z"
+generated_at: "2026-11-29T16:07:50.303Z"
 status: "active"
 ---
 
 # § 3417. Assignment of Federal personnel to State Indian economic development programs
 
-Any State with an economic development program targeted to Indian tribes shall be eligible to receive, at no cost to the State, such Federal personnel assignments as the Secretary, in accordance with the applicable provisions of the Intergovernmental Personnel Act of 1970 [ 42 U.S.C. 4701 et seq.], may deem appropriate to help ensure the success of such program.
+Any State with an economic development program targeted to Indian tribes shall be eligible to receive, at no cost to the State, such Federal personnel assignments as the Secretary, in accordance with the applicable provisions of the Intergovernmental Personnel Act of 1970 [42 U.S.C. 4701 et seq.], may deem appropriate to help ensure the success of such program.
 
 
 ## Source Credit
 
 *([Pub. L. 102–477, § 16](https://www.govinfo.gov/link/plaw/102/public/477), formerly § 18, Oct. 23, 1992, [106 Stat. 2306](https://www.govinfo.gov/link/statute/106/2306); renumbered § 16, [Pub. L. 115–93](https://www.govinfo.gov/link/plaw/115/public/93), 16(b), Dec. 18, 2017, [131 Stat. 2036](https://www.govinfo.gov/link/statute/131/2036).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Intergovernmental Personnel Act of 1970, referred to in text, is Pub. L. 91–648, Jan. 5, 1971, 84 Stat. 1909, which enacted sections 3371 to 3376 of Title 5, Government Organization and Employees, and chapter 62 (§ 4701 et seq.) of Title 42, The Public Health and Welfare, amended section 1304 of Title 5 and section 246 of Title 42, repealed sections 1881 to 1888 of Title 7, Agriculture, and section 869b of Title 20, Education, and enacted provisions set out as notes under section 3371 of Title 5. For complete classification of this Act to the Code, see Short Title note set out under section 4701 of Title 42 and Tables.
+Prior Provisions A prior section 16 of Pub. L. 102–477 was classified to section 3415 of this title, prior to repeal by Pub. L. 115–93.

@@ -3,9 +3,9 @@ title: "Section 10706 - Seamen dying in the United States"
 usc_title: 46
 usc_section: "10706"
 chapter: 107
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 10706"
-generated_at: "2026-11-23T21:26:37.117Z"
+generated_at: "2026-11-29T16:08:27.014Z"
 status: "active"
 ---
 
@@ -26,3 +26,9 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 573](https://www.govinfo.gov/link/statute/97/573); [Pub. L. 103–206, title IV, § 419](https://www.govinfo.gov/link/plaw/103/public/206), Dec. 20, 1993, [107 Stat. 2438](https://www.govinfo.gov/link/statute/107/2438).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 10706 46:625 Section 10706 provides for the disposal by the master of the property and wages of deceased seamen who have died in the United States.
+Editorial Notes
+Amendments 1993—Pub. L. 103–206 substituted “to a district court of the United States within one week of the seaman’s death. If the seaman’s death occurs at sea, such money, property, or wages shall be delivered to a district court or a consular officer within one week of the vessel’s arrival at the first port call after the seaman’s death.” for “as provided by regulations prescribed by the Secretary.”.

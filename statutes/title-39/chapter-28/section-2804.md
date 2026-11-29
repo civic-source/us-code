@@ -3,15 +3,15 @@ title: "Section 2804 - Program performance reports"
 usc_title: 39
 usc_section: "2804"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "39 U.S.C. § 2804"
-generated_at: "2026-11-23T21:26:12.777Z"
+generated_at: "2026-11-29T16:08:08.126Z"
 status: "active"
 ---
 
 # § 2804. Program performance reports
 
-- **(a)** The Postal Service shall prepare a report on program performance for each fiscal year, which shall be included in the annual comprehensive statement presented under section 2401(e) of this title .
+- **(a)** The Postal Service shall prepare a report on program performance for each fiscal year, which shall be included in the annual comprehensive statement presented under section 2401(e) of this title.
 - **(b)**
   - **(1)** The program performance report shall set forth the performance indicators established in the Postal Service performance plan, along with the actual program performance achieved compared with the performance goals expressed in the plan for that fiscal year.
   - **(2)** If performance goals are specified by descriptive statements of a minimally effective program activity and a successful program activity, the results of such program shall be described in relationship to those categories, including whether the performance failed to meet the criteria of either category.
@@ -28,3 +28,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 103–62, § 7](https://www.govinfo.gov/link/plaw/103/public/62), Aug. 3, 1993, [107 Stat. 294](https://www.govinfo.gov/link/statute/107/294); amended [Pub. L. 109–435, title X, § 1010(d)(2)](https://www.govinfo.gov/link/plaw/109/public/435), Dec. 20, 2006, [120 Stat. 3261](https://www.govinfo.gov/link/statute/120/3261).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2006—Subsec. (a). Pub. L. 109–435 substituted “section 2401(e)” for “section 2401(g)”.

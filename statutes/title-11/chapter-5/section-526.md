@@ -3,9 +3,9 @@ title: "Section 526 - Restrictions on debt relief agencies"
 usc_title: 11
 usc_section: "526"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 526"
-generated_at: "2026-11-23T21:25:34.922Z"
+generated_at: "2026-11-29T16:07:33.552Z"
 status: "active"
 ---
 
@@ -42,3 +42,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 109–8, title II, § 227(a)](https://www.govinfo.gov/link/plaw/109/public/8), Apr. 20, 2005, [119 Stat. 67](https://www.govinfo.gov/link/statute/119/67); amended [Pub. L. 111–327, § 2(a)(20)](https://www.govinfo.gov/link/plaw/111/public/327), Dec. 22, 2010, [124 Stat. 3560](https://www.govinfo.gov/link/statute/124/3560).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Federal Rules of Bankruptcy Procedure, referred to in subsec. (c)(2)(C), are set out in the Appendix to this title.
+Amendments 2010—Subsec. (a)(2). Pub. L. 111–327, § 2(a)(20)(A), substituted “that is untrue or” for “that is untrue and”. Subsec. (a)(4). Pub. L. 111–327, § 2(a)(20)(B), inserted “a” after “preparer”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 180 days after Apr. 20, 2005, and not applicable with respect to cases commenced under this title before such effective date, except as otherwise provided, see section 1501 of Pub. L. 109–8, set out as an Effective Date of 2005 Amendment note under section 101 of this title.

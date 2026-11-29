@@ -3,9 +3,9 @@ title: "Section 1654 - Arming or serving on privateers"
 usc_title: 18
 usc_section: "1654"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1654"
-generated_at: "2026-11-23T21:25:44.082Z"
+generated_at: "2026-11-29T16:07:41.199Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, being a citizen of the United States, without the limits thereof, fits 
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 774](https://www.govinfo.gov/link/statute/62/774); [Pub. L. 103–322, title XXXIII, § 330016(1)(L)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 494 (Mar. 4, 1909, ch. 321, § 303, 35 Stat. 1147). Reference to persons procuring or aiding was omitted as unnecessary in view of definition of “principal” in section 2 of this title. Mandatory punishment provisions were rephrased in the alternative. The last sentence relating to venue was omitted as unnecessary in view of the general provision to the same effect in section 3238 of this title. Minor changes were made in phraseology and arrangement.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $10,000” in last par.

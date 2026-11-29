@@ -3,9 +3,9 @@ title: "Section 141 - Special sessions; places; notice"
 usc_title: 28
 usc_section: "141"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 141"
-generated_at: "2026-11-23T21:26:01.022Z"
+generated_at: "2026-11-29T16:07:57.580Z"
 status: "active"
 ---
 
@@ -34,3 +34,9 @@ status: "active"
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 897](https://www.govinfo.gov/link/statute/62/897); [Pub. L. 88–139, § 1](https://www.govinfo.gov/link/plaw/88/public/139), Oct. 16, 1963, [77 Stat. 248](https://www.govinfo.gov/link/statute/77/248); [Pub. L. 109–63, § 2(b)](https://www.govinfo.gov/link/plaw/109/public/63), Sept. 9, 2005, [119 Stat. 1994](https://www.govinfo.gov/link/statute/119/1994); [Pub. L. 109–162, title XI, § 1198(a)](https://www.govinfo.gov/link/plaw/109/public/162), Jan. 5, 2006, [119 Stat. 3132](https://www.govinfo.gov/link/statute/119/3132).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 15 (Mar. 3, 1911, ch. 231, § 11, 36 Stat. 1089). Section was rewritten to include provision that notice of special terms should conform to rules approved by the judicial council of the circuit, thus insuring a uniform practice among the courts for convening special terms. Changes of phraseology were made.
+Editorial Notes
+Amendments 2006—Subsec. (b)(5). Pub. L. 109–162 added par. (5). 2005—Pub. L. 109–63 designated first and second undesignated pars. as pars. (1) and (2), respectively, of subsec. (a) and added subsec. (b). 1963—Pub. L. 88–139 substituted “sessions” for “terms” and “session” for “term” wherever appearing in text and section catchline, and struck out “pursuant to rules approved by the judicial council of the circuit” after “court orders” in text.

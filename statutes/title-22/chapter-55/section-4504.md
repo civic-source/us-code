@@ -3,9 +3,9 @@ title: "Section 4504 - Authority to make payments; purposes"
 usc_title: 22
 usc_section: "4504"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4504"
-generated_at: "2026-11-23T21:25:58.646Z"
+generated_at: "2026-11-29T16:07:53.788Z"
 status: "active"
 ---
 
@@ -34,3 +34,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 98–164, title VIII, § 805](https://www.govinfo.gov/link/plaw/98/public/164), Nov. 22, 1983, [97 Stat. 1048](https://www.govinfo.gov/link/statute/97/1048); [Pub. L. 103–199, title III, § 302(6)](https://www.govinfo.gov/link/plaw/103/public/199), Dec. 17, 1993, [107 Stat. 2323](https://www.govinfo.gov/link/statute/107/2323).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1993—Subsec. (b)(2)(A), (B). Pub. L. 103–199, § 302(6)(A), substituted “studies on the countries of Eastern Europe and the independent states of the former Soviet Union” for “Soviet and Eastern European studies”. Subsec. (b)(3)(A). Pub. L. 103–199, § 302(6)(B), (C), substituted “independent states of the former Soviet Union and the countries of Eastern Europe and related fields” for “fields of Soviet and Eastern European studies and related studies” and “those states and countries” for “the Soviet Union and Eastern European countries”. Subsec. (b)(3)(B). Pub. L. 103–199, § 302(6)(B), which directed the substitution of “independent states of the former Soviet Union and the countries of Eastern Europe and related fields” for “fields of Soviet and Eastern European studies and related studies”, was executed by making the substitution for “fields of Soviet and East European studies and related studies”, to reflect the probable intent of Congress. Subsec. (b)(4). Pub. L. 103–199, § 302(6)(D), substituted “independent states of the former Soviet Union” for “Union of Soviet Socialist Republics” and “those states and countries” for “the Union of Soviet Socialist Republics and Eastern European countries”. Subsec. (b)(5). Pub. L. 103–199, § 302(6)(E), substituted “training in the languages of the independent states of the former Soviet Union and the countries of Eastern Europe” for “language training in Russian and Eastern European languages” and inserted before period at end “and, as appropriate, studies of other languages of the independent states of the former Soviet Union”. Subsec. (b)(6). Pub. L. 103–199, § 302(6)(A), substituted “studies on the countries of Eastern Europe and the independent states of the former Soviet Union” for “Soviet and Eastern European studies”.
+Statutory Notes and Related Subsidiaries
+Definitions In subsec. (b)(2)–(6), independent states of the former Soviet Union has the meaning given in section 5801 of this title, see section 3 of Pub. L. 103–199, set out as a note under section 5801 of this title.

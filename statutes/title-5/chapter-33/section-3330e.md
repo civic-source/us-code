@@ -3,9 +3,9 @@ title: "Section 3330e - Review of official personnel file of former Federal empl
 usc_title: 5
 usc_section: "3330e"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 3330e"
-generated_at: "2026-11-23T21:25:23.156Z"
+generated_at: "2026-11-29T16:07:21.247Z"
 status: "active"
 ---
 
@@ -18,3 +18,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 114–328, div. A, title XI, § 1136(a)](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2460](https://www.govinfo.gov/link/statute/130/2460).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 114–328, div. A, title XI, § 1136(b), Dec. 23, 2016, 130 Stat. 2460, provided that: “The amendment made by subsection (a) [enacting this section] shall apply to any former Government employee (as described in section 3330e of title 5, United States Code, as added by such subsection) appointed or reinstated on or after the date that is 180 days after the date of enactment of this Act [Dec. 23, 2016].”

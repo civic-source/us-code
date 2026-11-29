@@ -1,13 +1,17 @@
 ---
-title: "Section 83 - Repealed. Aug. 10, 1956, ch. 1041, § 53 , 70A Stat. 641"
+title: "Section 83 - Repealed. Aug. 10, 1956, ch. 1041, § 53, 70A Stat. 641"
 usc_title: 24
 usc_section: "83"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "24 U.S.C. § 83"
-generated_at: "2026-11-23T21:25:53.405Z"
+generated_at: "2026-11-29T16:07:48.801Z"
 status: "repealed"
 ---
 
-# § 83. Repealed. Aug. 10, 1956, ch. 1041, § 53 , 70A Stat. 641
+# § 83. Repealed. Aug. 10, 1956, ch. 1041, § 53, 70A Stat. 641
 
+
+## Notes
+
+Section, acts Feb. 8, 1889, ch. 116, 25 Stat. 657; May 26, 1900, ch. 586, 31 Stat. 216, authorized issuance of obsolete cannon or ordnance. See sections 4686 and 9686 of Title 10, Armed Forces.

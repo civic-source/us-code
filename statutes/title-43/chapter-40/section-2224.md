@@ -3,16 +3,16 @@ title: "Section 2224 - Recommendations"
 usc_title: 43
 usc_section: "2224"
 chapter: 40
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 2224"
-generated_at: "2026-11-23T21:26:19.892Z"
+generated_at: "2026-11-29T16:08:13.850Z"
 status: "active"
 ---
 
 # § 2224. Recommendations
 
-- **(a)** The Secretary shall submit each plan prepared pursuant to section 2222 of this title to the Congress, together with the Secretary’s recommendations, including recommendations for authorizing legislation, if needed.
-- **(b)** A contingency plan under subsection (a) for the State of Washington, Oregon, Idaho, or Montana, may be approved by the Secretary only at the request of the Governor of the affected State in coordination with the other States in the region and the Administrator of the Bonneville Power Administration.
+- **(a)** Approval The Secretary shall submit each plan prepared pursuant to section 2222 of this title to the Congress, together with the Secretary’s recommendations, including recommendations for authorizing legislation, if needed.
+- **(b)** Pacific Northwest region A contingency plan under subsection (a) for the State of Washington, Oregon, Idaho, or Montana, may be approved by the Secretary only at the request of the Governor of the affected State in coordination with the other States in the region and the Administrator of the Bonneville Power Administration.
 
 ## Source Credit
 

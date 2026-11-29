@@ -3,9 +3,9 @@ title: "Section 1347 - Restoration of plans"
 usc_title: 29
 usc_section: "1347"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 1347"
-generated_at: "2026-11-23T21:26:02.293Z"
+generated_at: "2026-11-29T16:07:56.829Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Whenever the corporation determines that a plan which is to be terminated under 
 ## Source Credit
 
 *([Pub. L. 93–406, title IV, § 4047](https://www.govinfo.gov/link/plaw/93/public/406), Sept. 2, 1974, [88 Stat. 1028](https://www.govinfo.gov/link/statute/88/1028); [Pub. L. 99–272, title XI, § 11016(a)(3)](https://www.govinfo.gov/link/plaw/99/public/272), Apr. 7, 1986, [100 Stat. 268](https://www.govinfo.gov/link/statute/100/268); [Pub. L. 101–239, title VII, § 7893(g)(1)](https://www.govinfo.gov/link/plaw/101/public/239), Dec. 19, 1989, [103 Stat. 2447](https://www.govinfo.gov/link/statute/103/2447).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1989—Pub. L. 101–239 struck out “under this subtitle” before “should not be terminated”. 1986—Pub. L. 99–272 inserted “under section 1341 or 1342 of this title” after “terminated” in four places and substituted “section 1341 or 1342 of this title the corporation” for “section 1342 of this title the corporation”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1989 Amendment Amendment by Pub. L. 101–239 effective as if included in the provision of the Single-Employer Pension Plan Amendments Act of 1986, Pub. L. 99–272, title XI, to which such amendment relates, see section 7893(h) of Pub. L. 101–239, set out as a note under section 1002 of this title.
+Effective Date of 1986 Amendment Amendment by Pub. L. 99–272 effective Jan. 1, 1986, with certain exceptions, see section 11019 of Pub. L. 99–272, set out as a note under section 1341 of this title.

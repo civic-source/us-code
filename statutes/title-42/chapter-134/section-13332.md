@@ -3,9 +3,9 @@ title: "Section 13332 - Coal-fired diesel engines"
 usc_title: 42
 usc_section: "13332"
 chapter: 134
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 13332"
-generated_at: "2026-11-23T21:26:33.594Z"
+generated_at: "2026-11-29T16:08:23.900Z"
 status: "active"
 ---
 
@@ -13,12 +13,12 @@ status: "active"
 
 The Secretary shall conduct a program of research, development, demonstration, and commercial application for utilizing coal-derived liquid or gaseous fuels, including ultra-clean coal-water slurries, in diesel engines. The program shall address—
 
-  - **(1)** required engine retrofit technology;
-  - **(2)** coal-fuel production technology;
-  - **(3)** emission control requirements;
-  - **(4)** the testing of low-Btu highly reactive fuels;
-  - **(5)** fuel delivery and storage systems requirements; and
-  - **(6)** other infrastructure required to support commercial deployment.
+- **(1)** required engine retrofit technology;
+- **(2)** coal-fuel production technology;
+- **(3)** emission control requirements;
+- **(4)** the testing of low-Btu highly reactive fuels;
+- **(5)** fuel delivery and storage systems requirements; and
+- **(6)** other infrastructure required to support commercial deployment.
 
 ## Source Credit
 

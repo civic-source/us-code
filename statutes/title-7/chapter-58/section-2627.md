@@ -3,15 +3,15 @@ title: "Section 2627 - Authorization"
 usc_title: 7
 usc_section: "2627"
 chapter: 58
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2627"
-generated_at: "2026-11-23T21:25:28.303Z"
+generated_at: "2026-11-29T16:07:26.435Z"
 status: "active"
 ---
 
 # § 2627. Authorization
 
-There is hereby made available from the funds provided by section 612c of this title such sums as are necessary to carry out the provisions of this chapter: Provided , That no such sum shall be used for the payment of any expenses or expenditures of the board in administering any provision of any plan issued under authority of this chapter.
+There is hereby made available from the funds provided by section 612c of this title such sums as are necessary to carry out the provisions of this chapter: Provided, That no such sum shall be used for the payment of any expenses or expenditures of the board in administering any provision of any plan issued under authority of this chapter.
 
 
 ## Source Credit

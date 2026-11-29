@@ -3,9 +3,9 @@ title: "Section 285cc - Eighth replenishment"
 usc_title: 22
 usc_section: "285cc"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 285cc"
-generated_at: "2026-11-23T21:25:58.359Z"
+generated_at: "2026-11-29T16:07:53.244Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 89–369, § 32](https://www.govinfo.gov/link/plaw/89/public/369), as added [Pub. L. 109–102, title V, § 599C(c)](https://www.govinfo.gov/link/plaw/109/public/102), Nov. 14, 2005, [119 Stat. 2243](https://www.govinfo.gov/link/statute/119/2243).)*
+
+## Notes
+
+Editorial Notes
+Codification Pub. L. 109–102, title V, § 599C(c), Nov. 14, 2005, 119 Stat. 2243, which directed that this section be added at the end of “the Asian Development Fund Act, Public Law 92–245, as amended (22 U.S.C. 285 et seq.)”, was executed by adding this section at the end of the Asian Development Bank Act, Pub. L. 89–369, which is classified to this subchapter, to reflect the probable intent of Congress.

@@ -3,21 +3,21 @@ title: "Section 4303 - Office of Native American Business Development"
 usc_title: 25
 usc_section: "4303"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 4303"
-generated_at: "2026-11-23T21:25:54.715Z"
+generated_at: "2026-11-29T16:07:50.335Z"
 status: "active"
 ---
 
 # § 4303. Office of Native American Business Development
 
-- **(a)**
-  - **(1)** There is established within the Office of the Secretary an office known as the Office of Native American Business Development.
-  - **(2)** The Office shall be headed by a Director, appointed by the Secretary, whose title shall be the Director of Native American Business Development. The Director shall be compensated at a rate not to exceed level V of the Executive Schedule under section 5316 of title 5 .
-- **(b)**
-  - **(1)** The Secretary, acting through the Director, shall ensure the coordination of Federal programs that provide assistance, including financial and technical assistance, to eligible entities for increased business, the expansion of trade by eligible entities, and economic development on Indian lands.
-  - **(2)** The Secretary, acting through the Director, shall coordinate Federal programs relating to Indian economic development, including any such program of the Department of the Interior, the Small Business Administration, the Department of Labor, or any other Federal agency charged with Indian economic development responsibilities.
-  - **(3)** In carrying out the duties described in paragraph (1), the Secretary, acting through the Director, shall ensure the coordination of, or, as appropriate, carry out—
+- **(a)** In general
+  - **(1)** Establishment There is established within the Office of the Secretary an office known as the Office of Native American Business Development.
+  - **(2)** Director The Office shall be headed by a Director, appointed by the Secretary, whose title shall be the Director of Native American Business Development. The Director shall be compensated at a rate not to exceed level V of the Executive Schedule under section 5316 of title 5.
+- **(b)** Duties of the Secretary
+  - **(1)** In general The Secretary, acting through the Director, shall ensure the coordination of Federal programs that provide assistance, including financial and technical assistance, to eligible entities for increased business, the expansion of trade by eligible entities, and economic development on Indian lands.
+  - **(2)** Interagency coordination The Secretary, acting through the Director, shall coordinate Federal programs relating to Indian economic development, including any such program of the Department of the Interior, the Small Business Administration, the Department of Labor, or any other Federal agency charged with Indian economic development responsibilities.
+  - **(3)** Activities In carrying out the duties described in paragraph (1), the Secretary, acting through the Director, shall ensure the coordination of, or, as appropriate, carry out—
     - **(A)** Federal programs designed to provide legal, accounting, or financial assistance to eligible entities;
     - **(B)** market surveys;
     - **(C)** the development of promotional materials;
@@ -26,26 +26,32 @@ status: "active"
     - **(F)** the participation of appropriate Federal agencies or eligible entities in trade fairs;
     - **(G)** any activity that is not described in subparagraphs (A) through (F) that is related to the development of appropriate markets; and
     - **(H)** any other activity that the Secretary, in consultation with the Director, determines to be appropriate to carry out this section.
-  - **(4)** In conjunction with the activities described in paragraph (3), the Secretary, acting through the Director, shall provide—
+  - **(4)** Assistance In conjunction with the activities described in paragraph (3), the Secretary, acting through the Director, shall provide—
     - **(A)** financial assistance, technical assistance, and administrative services to eligible entities to assist those entities with—
       - **(i)** identifying and taking advantage of business development opportunities; and
       - **(ii)** compliance with appropriate laws and regulatory practices; and
     - **(B)** such other assistance as the Secretary, in consultation with the Director, determines to be necessary for the development of business opportunities for eligible entities to enhance the economies of Indian Tribes.
-  - **(5)** In carrying out the duties and activities described in paragraphs (3) and (4), the Secretary, acting through the Director, shall give priority to activities that—
+  - **(5)** Priorities In carrying out the duties and activities described in paragraphs (3) and (4), the Secretary, acting through the Director, shall give priority to activities that—
     - **(A)** provide the greatest degree of economic benefits to Indians; and
     - **(B)** foster long-term stable economies of Indian Tribes.
-  - **(6)** The Secretary may not provide under this section assistance for any activity related to the operation of a gaming activity on Indian lands pursuant to the Indian Gaming Regulatory Act [ 25 U.S.C. 2701 et seq.].
-- **(c)**
-  - **(1)** The Director shall serve as—
+  - **(6)** Prohibition The Secretary may not provide under this section assistance for any activity related to the operation of a gaming activity on Indian lands pursuant to the Indian Gaming Regulatory Act [25 U.S.C. 2701 et seq.].
+- **(c)** Duties of Director
+  - **(1)** In general The Director shall serve as—
     - **(A)** the program and policy advisor to the Secretary with respect to the trust and governmental relationship between the United States and Indian Tribes; and
     - **(B)** the point of contact for Indian Tribes, Tribal organizations, and Indians regarding—
       - **(i)** policies and programs of the Department of Commerce; and
       - **(ii)** other matters relating to economic development and doing business in Indian lands.
-  - **(2)** The Director shall coordinate with all offices and agencies within the Department of Commerce to ensure that each office and agency has an accountable process to ensure—
+  - **(2)** Departmental coordination The Director shall coordinate with all offices and agencies within the Department of Commerce to ensure that each office and agency has an accountable process to ensure—
     - **(A)** meaningful and timely coordination and assistance, as required by this chapter; and
     - **(B)** consultation with Indian Tribes regarding the policies, programs, assistance, and activities of the offices and agencies.
-  - **(3)** There are authorized to be appropriated to carry out this section not more than $2,000,000 for each fiscal year.
+  - **(3)** Office operations There are authorized to be appropriated to carry out this section not more than $2,000,000 for each fiscal year.
 
 ## Source Credit
 
 *([Pub. L. 106–464, § 4](https://www.govinfo.gov/link/plaw/106/public/464), Nov. 7, 2000, [114 Stat. 2015](https://www.govinfo.gov/link/statute/114/2015); [Pub. L. 116–261, § 3(c)](https://www.govinfo.gov/link/plaw/116/public/261), (e)(2), Dec. 30, 2020, [134 Stat. 3308](https://www.govinfo.gov/link/statute/134/3308), 3311.)*
+
+## Notes
+
+Editorial Notes
+References in Text The Indian Gaming Regulatory Act, referred to in subsec. (b)(6), is Pub. L. 100–497, Oct. 17, 1988, 102 Stat. 2467, as amended, which is classified principally to chapter 29 (§ 2701 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 2701 of this title and Tables.
+Amendments 2020—Subsec. (a)(1). Pub. L. 116–261, § 3(c)(1)(A), substituted “Office of the Secretary” for “Department of Commerce” and struck out “(referred to in this chapter as the ‘Office’)” before period at end. Subsec. (a)(2). Pub. L. 116–261, § 3(c)(1)(B), struck out “(referred to in this chapter as the ‘Director’)” after “Development”. Subsec. (b)(4)(B), (5)(B). Pub. L. 116–261, § 3(e)(2), substituted “Tribes” for “tribes”. Subsec. (c). Pub. L. 116–261, § 3(c)(2), added subsec. (c).

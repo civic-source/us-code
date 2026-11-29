@@ -3,9 +3,9 @@ title: "Section 739 - Duties on foreign imports; books and pamphlets in English 
 usc_title: 48
 usc_section: "739"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 739"
-generated_at: "2026-11-23T21:26:37.972Z"
+generated_at: "2026-11-29T16:08:26.172Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The same tariffs, customs, and duties shall be levied, collected, and paid upon 
 ## Source Credit
 
 *(Apr. 12, 1900, ch. 191, § 2, [31 Stat. 77](https://www.govinfo.gov/link/statute/31/77); Aug. 5, 1909, ch. 6, § 1, [36 Stat. 71](https://www.govinfo.gov/link/statute/36/71), 74; May 17, 1932, ch. 190, [47 Stat. 158](https://www.govinfo.gov/link/statute/47/158).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of the Puerto Rican Federal Relations Act which comprises this chapter.
+Amendments 1909—Act Aug. 5, 1909, placed coffee in the bean or ground, imported into Puerto Rico, formerly subject to a duty of 5 cents, on the duty free list.
+Statutory Notes and Related Subsidiaries
+Change of Name “Puerto Rico” substituted in text for “Porto Rico” pursuant to act May 17, 1932, which is classified to section 731a of this title.

@@ -3,11 +3,16 @@ title: "Section 1735 - Omitted"
 usc_title: 25
 usc_section: "1735"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 1735"
-generated_at: "2026-11-23T21:25:54.639Z"
+generated_at: "2026-11-29T16:07:50.222Z"
 status: "omitted"
 ---
 
 # § 1735. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 96–420, § 16, Oct. 10, 1980, 94 Stat. 1797, which related to construction of this subchapter and construction in the State of Maine of Federal laws enacted after Oct. 10, 1980, for the benefit of Indians, was omitted from the Code as being of special and not general application.

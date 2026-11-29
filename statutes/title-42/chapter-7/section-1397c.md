@@ -3,9 +3,9 @@ title: "Section 1397c - State reporting requirements"
 usc_title: 42
 usc_section: "1397c"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1397c"
-generated_at: "2026-11-23T21:26:31.928Z"
+generated_at: "2026-11-29T16:08:22.546Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Prior to expenditure by a State of payments made to it under section 1397a of th
 ## Source Credit
 
 *(Aug. 14, 1935, ch. 531, title XX, § 2004, as added [Pub. L. 97–35, title XXIII, § 2352(a)](https://www.govinfo.gov/link/plaw/97/public/35), Aug. 13, 1981, [95 Stat. 869](https://www.govinfo.gov/link/statute/95/869); amended [Pub. L. 111–148, title VI, § 6703(d)(1)(B)](https://www.govinfo.gov/link/plaw/111/public/148), Mar. 23, 2010, [124 Stat. 803](https://www.govinfo.gov/link/statute/124/803).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 1397c, act Aug. 14, 1935, ch. 531, title XX, § 2004, as added Jan. 4, 1975, Pub. L. 93–647, § 2, 88 Stat. 2346; amended June 17, 1980, Pub. L. 96–272, title II, § 206(a), (b), 94 Stat. 525, related to services program planning, prior to the general revision of this subchapter by section 2352(a) of Pub. L. 97–35.
+Amendments 2010—Pub. L. 111–148, which directed substitution of “this division” for “this subchapter” wherever appearing in subtitle 1 of title XX of act Aug. 14, 1935, was executed by making the substitution in two places in this section, which is in subtitle A of title XX act Aug. 14, 1935, to reflect the probable intent of Congress.

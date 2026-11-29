@@ -3,9 +3,9 @@ title: "Section 401 - Establishment of research laboratory; duties"
 usc_title: 30
 usc_section: "401"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 401"
-generated_at: "2026-11-23T21:26:00.381Z"
+generated_at: "2026-11-29T16:07:55.810Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary of the Interior, acting through the United States Bureau of Mines,
 ## Source Credit
 
 *(Mar. 25, 1948, ch. 146, § 1, [62 Stat. 85](https://www.govinfo.gov/link/statute/62/85).)*
+
+## Notes
+
+Editorial Notes
+Transfer of Functions For provisions relating to closure and transfer of functions of the United States Bureau of Mines, see note set out under section 1 of this title.
+Statutory Notes and Related Subsidiaries
+Appropriations Act Mar. 25, 1948, ch. 146, § 5, 62 Stat. 85, provided that: “In order to carry out the purposes of this Act [enacting this chapter] there is hereby authorized to be appropriated, out of any money in the Treasury not otherwise appropriated, the sum of (a) $750,000 for the erection and equipment of a building or buildings, including plumbing, lighting, heating, general service, and experimental equipment and apparatus, the necessary roads, walks, and ground improvement, and land for the site of the building if no land is donated; and (b) $250,000 annually for the maintenance and operation of the experimental station, including personal services, supplies, equipment, and expenses of travel and subsistence.”

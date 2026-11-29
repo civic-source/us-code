@@ -3,22 +3,22 @@ title: "Section 2357c - Purposes and authority"
 usc_title: 50
 usc_section: "2357c"
 chapter: 40
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 2357c"
-generated_at: "2026-11-23T21:26:38.965Z"
+generated_at: "2026-11-29T16:08:28.862Z"
 status: "active"
 ---
 
 # § 2357c. Purposes and authority
 
-- **(a)**
-  - **(1)** The primary purpose of the coordination mechanism established pursuant to section 2357b of this title should be—
+- **(a)** Purposes
+  - **(1)** In general The primary purpose of the coordination mechanism established pursuant to section 2357b of this title should be—
     - **(A)** to exercise continuing responsibility for coordinating worldwide United States nonproliferation and threat reduction efforts to ensure that they effectively implement United States policy; and
     - **(B)** to enhance the ability of participating departments and agencies to anticipate growing nonproliferation areas of concern.
-  - **(2)** The coordination mechanism established pursuant to section 2357b of this title should have primary continuing responsibility within the executive branch of the Government for—
+  - **(2)** Program monitoring and coordination The coordination mechanism established pursuant to section 2357b of this title should have primary continuing responsibility within the executive branch of the Government for—
     - **(A)** United States nonproliferation and threat reduction efforts, and particularly such efforts in the independent states of the former Soviet Union; and
     - **(B)** coordinating the implementation of United States policy with respect to such efforts.
-- **(b)** In carrying out the responsibilities described in subsection (a), the coordination mechanism established pursuant to section 2357b of this title should have, at a minimum, the authority to—
+- **(b)** Authority In carrying out the responsibilities described in subsection (a), the coordination mechanism established pursuant to section 2357b of this title should have, at a minimum, the authority to—
   - **(1)** establish such subcommittees and working groups as it deems necessary;
   - **(2)** direct the preparation of analyses on issues and problems relating to coordination within and among United States departments and agencies on nonproliferation and threat reduction efforts;
   - **(3)** direct the preparation of analyses on issues and problems relating to coordination between the United States public and private sectors on nonproliferation and threat reduction efforts, including coordination between public and private spending on nonproliferation and threat reduction programs and coordination between public spending and private investment in defense conversion activities of the independent states of the former Soviet Union;

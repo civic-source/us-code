@@ -3,25 +3,21 @@ title: "Section 30916 - Recovery by the United States for salvage services"
 usc_title: 46
 usc_section: "30916"
 chapter: 309
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 30916"
-generated_at: "2026-11-23T21:26:37.166Z"
+generated_at: "2026-11-29T16:08:27.056Z"
 status: "active"
 ---
 
 # § 30916. Recovery by the United States for salvage services
 
-- **(a)** The United States, and the crew of a merchant vessel owned or operated by the United States, or a federally-owned corporation, may bring a civil action to recover for salvage services provided by the vessel and crew.
-- **(b)** Any amount recovered under this section by the United States for its own benefit, and not for the benefit of the crew, shall be deposited in the Treasury to the credit of the department of the United States Government, or the corporation, having control of the possession or operation of the vessel.
+- **(a)** Civil Action.— The United States, and the crew of a merchant vessel owned or operated by the United States, or a federally-owned corporation, may bring a civil action to recover for salvage services provided by the vessel and crew.
+- **(b)** Deposit of Amounts Recovered.— Any amount recovered under this section by the United States for its own benefit, and not for the benefit of the crew, shall be deposited in the Treasury to the credit of the department of the United States Government, or the corporation, having control of the possession or operation of the vessel.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 30916 | 46 App.:750. | Mar. 9, 1920, ch. 95, § 10 , 41 Stat. 528 ; Pub. L. 97–31, § 12(25)(D) , Aug. 6, 1981 , 95 Stat. 155 . |
+| 30916 | 46 App.:750. | Mar. 9, 1920, ch. 95, § 10, 41 Stat. 528; Pub. L. 97–31, § 12(25)(D), Aug. 6, 1981, 95 Stat. 155. |
 
-
-Civil Action
-
-Deposit of Amounts Recovered
 
 Historical and Revision Notes
 
@@ -40,3 +36,7 @@ Aug. 6, 1981
 ## Source Credit
 
 *([Pub. L. 109–304, § 6(c)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1520](https://www.govinfo.gov/link/statute/120/1520).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 30916 46 App.:750. Mar. 9, 1920, ch. 95, § 10, 41 Stat. 528; Pub. L. 97–31, § 12(25)(D), Aug. 6, 1981, 95 Stat. 155. In subsection (a), the words “may bring a civil action to recover” are substituted for “shall have the right to collect and sue” for consistency in this chapter and to eliminate unnecessary words.

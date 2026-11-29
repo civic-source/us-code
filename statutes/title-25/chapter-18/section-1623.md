@@ -3,17 +3,22 @@ title: "Section 1623 - Special rules relating to Indians"
 usc_title: 25
 usc_section: "1623"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 1623"
-generated_at: "2026-11-23T21:25:54.621Z"
+generated_at: "2026-11-29T16:07:50.196Z"
 status: "active"
 ---
 
 # § 1623. Special rules relating to Indians
 
-- **(a)** For provisions prohibiting cost sharing for Indians enrolled in any qualified health plan in the individual market through an Exchange, see section 18071(d) of title 42 .
-- **(b)** Health programs operated by the Indian Health Service, Indian tribes, tribal organizations, and Urban Indian organizations (as those terms are defined in section 1603 of this title ) shall be the payer of last resort for services provided by such Service, tribes, or organizations to individuals eligible for services through such programs, notwithstanding any Federal, State, or local law to the contrary.
+- **(a)** No Cost-sharing for Indians with income at or below 300 percent of poverty enrolled in coverage through a State Exchange For provisions prohibiting cost sharing for Indians enrolled in any qualified health plan in the individual market through an Exchange, see section 18071(d) of title 42.
+- **(b)** Payer of last resort Health programs operated by the Indian Health Service, Indian tribes, tribal organizations, and Urban Indian organizations (as those terms are defined in section 1603 of this title) shall be the payer of last resort for services provided by such Service, tribes, or organizations to individuals eligible for services through such programs, notwithstanding any Federal, State, or local law to the contrary.
 
 ## Source Credit
 
 *([Pub. L. 111–148, title II, § 2901(a)](https://www.govinfo.gov/link/plaw/111/public/148), (b), Mar. 23, 2010, [124 Stat. 333](https://www.govinfo.gov/link/statute/124/333).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of subsecs. (a) and (b) of section 2901 of Pub. L. 111–148. Subsections (c) and (d) of section 2901 amended sections 1396a and 1320b–9, respectively, of Title 42, The Public Health and Welfare. Section was enacted as part of the Patient Protection and Affordable Care Act, and not as part of the Indian Health Care Improvement Act which comprises this chapter.

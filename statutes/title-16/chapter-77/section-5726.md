@@ -3,16 +3,16 @@ title: "Section 5726 - Yukon River salmon stock restoration and enhancement proj
 usc_title: 16
 usc_section: "5726"
 chapter: 77
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 5726"
-generated_at: "2026-11-23T21:25:52.034Z"
+generated_at: "2026-11-29T16:07:47.448Z"
 status: "active"
 ---
 
 # § 5726. Yukon River salmon stock restoration and enhancement projects
 
-- **(a)** The Secretary of the Interior, in consultation with the Secretary of Commerce, may carry out projects to restore or enhance salmon stocks originating from the Yukon River in Canada and the United States.
-- **(b)** If there is in effect an agreement between the Government of the United States and the Government of Canada for the conservation of salmon stocks originating from the Yukon River in Canada that includes provisions governing projects authorized under this section, then—
+- **(a)** In general The Secretary of the Interior, in consultation with the Secretary of Commerce, may carry out projects to restore or enhance salmon stocks originating from the Yukon River in Canada and the United States.
+- **(b)** Cooperation with Canada If there is in effect an agreement between the Government of the United States and the Government of Canada for the conservation of salmon stocks originating from the Yukon River in Canada that includes provisions governing projects authorized under this section, then—
   - **(1)** projects under this section shall be carried out in accordance with that agreement; and
   - **(2)** amounts available for projects under this section—
     - **(A)** shall be expended in accordance with the agreement; and

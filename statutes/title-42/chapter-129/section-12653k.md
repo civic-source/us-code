@@ -3,19 +3,19 @@ title: "Section 12653k - Funds"
 usc_title: 42
 usc_section: "12653k"
 chapter: 129
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 12653k"
-generated_at: "2026-11-23T21:26:33.527Z"
+generated_at: "2026-11-29T16:08:23.853Z"
 status: "active"
 ---
 
 # § 12653k. Funds
 
-- **(a)** Congress finds the following:
+- **(a)** Findings Congress finds the following:
   - **(1)** Social entrepreneurs and other nonprofit community organizations are developing innovative and effective solutions to national and local challenges.
   - **(2)** Increased public and private investment in replicating and expanding proven effective solutions, and supporting new solutions, developed by social entrepreneurs and other nonprofit community organizations could allow those entrepreneurs and organizations to replicate and expand proven initiatives, and support new initiatives, in communities.
   - **(3)** A network of Social Innovation Funds could leverage Federal investments to increase State, local, business, and philanthropic resources to replicate and expand proven solutions and invest in supporting new innovations to tackle specific identified community challenges.
-- **(b)** The purposes of this section are—
+- **(b)** Purposes The purposes of this section are—
   - **(1)** to recognize and increase the impact of social entrepreneurs and other nonprofit community organizations in tackling national and local challenges;
   - **(2)** to stimulate the development of a network of Social Innovation Funds that will increase private and public investment in nonprofit community organizations that are effectively addressing national and local challenges to allow such organizations to replicate and expand proven initiatives or support new initiatives;
   - **(3)** to assess the effectiveness of such Funds in—
@@ -23,17 +23,17 @@ status: "active"
     - **(B)** providing resources to replicate and expand effective initiatives; and
     - **(C)** seeding experimental initiatives focused on improving outcomes in the areas described in subsection (f)(3); and
   - **(4)** to strengthen the infrastructure to identify, invest in, replicate, and expand initiatives with effective solutions to national and local challenges.
-- **(c)** In this section:
-  - **(1)** The term “community organization” means a nonprofit organization that carries out innovative, effective initiatives to address community challenges.
-  - **(2)** The term “covered entity” means—
+- **(c)** Definitions In this section:
+  - **(1)** Community organization The term “community organization” means a nonprofit organization that carries out innovative, effective initiatives to address community challenges.
+  - **(2)** Covered entity The term “covered entity” means—
     - **(A)** an existing grantmaking institution (existing as of the date on which the institution applies for a grant under this section); or
     - **(B)** a partnership between—
       - **(i)** such an existing grantmaking institution; and
       - **(ii)** an additional grantmaking institution, a State Commission, or a chief executive officer of a unit of general local government.
-  - **(3)** The term “issue area” means an area described in subsection (f)(3).
-- **(d)** From the amounts appropriated to carry out this section that are not reserved under subsections ( l ) and (m), the Corporation shall establish a Social Innovation Funds grant program to make grants on a competitive basis to eligible entities for Social Innovation Funds.
-- **(e)** The Corporation shall make such grants for periods of 5 years, and may renew the grants for additional periods of 5 years, in amounts of not less than $1,000,000 and not more than $10,000,000 per year.
-- **(f)** To be eligible to receive a grant under subsection (d), an entity shall—
+  - **(3)** Issue area The term “issue area” means an area described in subsection (f)(3).
+- **(d)** Program From the amounts appropriated to carry out this section that are not reserved under subsections (l) and (m), the Corporation shall establish a Social Innovation Funds grant program to make grants on a competitive basis to eligible entities for Social Innovation Funds.
+- **(e)** Periods; amounts The Corporation shall make such grants for periods of 5 years, and may renew the grants for additional periods of 5 years, in amounts of not less than $1,000,000 and not more than $10,000,000 per year.
+- **(f)** Eligibility To be eligible to receive a grant under subsection (d), an entity shall—
   - **(1)** be a covered entity;
   - **(2)** propose to focus on—
     - **(A)** serving a specific local geographical area; or
@@ -55,7 +55,7 @@ status: "active"
         - **(II)** support new initiatives with a substantial likelihood of significant impact; or
       - **(ii)** partner with a research organization to carry out rigorous evaluations to assess the effectiveness of such initiatives; and
   - **(5)** have appropriate policies, as determined by the Corporation, that protect against conflict of interest, self-dealing, and other improper practices.
-- **(g)** To be eligible to receive a grant under subsection (d) for national leveraging capital, an eligible entity shall submit an application to the Corporation at such time, in such manner, and containing such information as the Corporation may specify, including, at a minimum—
+- **(g)** Application To be eligible to receive a grant under subsection (d) for national leveraging capital, an eligible entity shall submit an application to the Corporation at such time, in such manner, and containing such information as the Corporation may specify, including, at a minimum—
   - **(1)** an assurance that the eligible entity will—
     - **(A)** use the funds received through that capital in order to make subgrants to community organizations that will use the funds to replicate or expand proven initiatives, or support new initiatives, in low-income communities;
     - **(B)** in making decisions about subgrants for communities, consult with a diverse cross section of community representatives in the decisions, including individuals from the public, nonprofit private, and for-profit private sectors; and
@@ -91,26 +91,26 @@ status: "active"
     - **(C)** submitting regular reports to the Corporation, including information on the initiatives of the community organizations, and the replication or expansion of such initiatives;
   - **(10)** a commitment to use data and evaluations to improve the eligible entity’s own model and to improve the initiatives funded by the eligible entity; and
   - **(11)** a commitment to cooperate with any evaluation activities undertaken by the Corporation.
-- **(h)** In selecting eligible entities to receive grants under subsection (d), the Corporation shall—
+- **(h)** Selection criteria In selecting eligible entities to receive grants under subsection (d), the Corporation shall—
   - **(1)** select eligible entities on a competitive basis;
   - **(2)** select eligible entities on the basis of the quality of their selection process, as described in subsection (g)(5), the capacity of the eligible entities to manage Social Innovation Funds, and the potential of the eligible entities to sustain the Funds after the conclusion of the grant period;
   - **(3)** include among the grant recipients eligible entities that propose to provide subgrants to serve communities (such as rural low-income communities) that the eligible entities can demonstrate are significantly philanthropically underserved;
   - **(4)** select a geographically diverse set of eligible entities; and
   - **(5)** take into account broad community perspectives and support.
-- **(i)**
-  - **(1)** The Corporation may not make a grant to an eligible entity under subsection (d) for a Social Innovation Fund unless the entity agrees that, with respect to the cost described in subsection (d) for that Fund, the entity will make available matching funds in an amount equal to not less than $1 for every $1 of funds provided under the grant.
-  - **(2)**
-    - **(A)** The eligible entity shall provide the matching funds in cash. The eligible entity shall provide the matching funds from State, local, or private sources, which may include State or local agencies, businesses, private philanthropic organizations, or individuals.
-    - **(B)**
-      - **(i)** In a case in which a State Commission, a local government office, or both entities are a part of the eligible entity, the State involved, the local government involved, or both entities, respectively, shall contribute not less than 30 percent and not more than 50 percent of the matching funds.
-      - **(ii)** In this subparagraph, the term “local government office” means the office of the chief executive officer of a unit of general local government.
-  - **(3)** The Corporation may reduce by 50 percent the matching funds required by paragraph (1) for an eligible entity serving a community (such as a rural low-income community) that the eligible entity can demonstrate is significantly philanthropically underserved.
-- **(j)**
-  - **(1)** An eligible entity receiving a grant under subsection (d) is authorized to use the funds made available through the grant to award, on a competitive basis, subgrants to expand or replicate proven initiatives, or support new initiatives with a substantial likelihood of success, to—
+- **(i)** Matching funds for grants
+  - **(1)** In general The Corporation may not make a grant to an eligible entity under subsection (d) for a Social Innovation Fund unless the entity agrees that, with respect to the cost described in subsection (d) for that Fund, the entity will make available matching funds in an amount equal to not less than $1 for every $1 of funds provided under the grant.
+  - **(2)** Additional requirements
+    - **(A)** Type and sources The eligible entity shall provide the matching funds in cash. The eligible entity shall provide the matching funds from State, local, or private sources, which may include State or local agencies, businesses, private philanthropic organizations, or individuals.
+    - **(B)** Eligible entities including State Commissions or local government offices
+      - **(i)** In general In a case in which a State Commission, a local government office, or both entities are a part of the eligible entity, the State involved, the local government involved, or both entities, respectively, shall contribute not less than 30 percent and not more than 50 percent of the matching funds.
+      - **(ii)** Local government office In this subparagraph, the term “local government office” means the office of the chief executive officer of a unit of general local government.
+  - **(3)** Reduction The Corporation may reduce by 50 percent the matching funds required by paragraph (1) for an eligible entity serving a community (such as a rural low-income community) that the eligible entity can demonstrate is significantly philanthropically underserved.
+- **(j)** Subgrants
+  - **(1)** Subgrants authorized An eligible entity receiving a grant under subsection (d) is authorized to use the funds made available through the grant to award, on a competitive basis, subgrants to expand or replicate proven initiatives, or support new initiatives with a substantial likelihood of success, to—
     - **(A)** community organizations serving low-income communities within the specific local geographical area described in the eligible entity’s application in accordance with subsection (g)(3)(A); or
     - **(B)** community organizations addressing a specific issue area described in the eligible entity’s application in accordance with subsection (g)(3)(B), in low-income communities in the geographical areas described in the application.
-  - **(2)** The eligible entity shall make such subgrants for periods of not less than 3 and not more than 5 years, and may renew the subgrants for such periods, in amounts of not less than $100,000 per year.
-  - **(3)** To be eligible to receive a subgrant from an eligible entity under this section, including receiving a payment for that subgrant each year, a community organization shall submit an application to an eligible entity that serves the specific local geographical area, or geographical areas, that the community organization proposes to serve, at such time, in such manner, and containing such information as the eligible entity may require, including—
+  - **(2)** Periods; amounts The eligible entity shall make such subgrants for periods of not less than 3 and not more than 5 years, and may renew the subgrants for such periods, in amounts of not less than $100,000 per year.
+  - **(3)** Applications To be eligible to receive a subgrant from an eligible entity under this section, including receiving a payment for that subgrant each year, a community organization shall submit an application to an eligible entity that serves the specific local geographical area, or geographical areas, that the community organization proposes to serve, at such time, in such manner, and containing such information as the eligible entity may require, including—
     - **(A)** a description of the initiative the community organization carries out and plans to replicate or expand, or of the new initiative the community organization intends to support, using funds received from the eligible entity, and how the initiative relates to the issue areas in which the eligible entity has committed to work in the eligible entity’s application, in accordance with subsection (g)(4)(A);
     - **(B)** data on the measurable outcomes the community organization has improved, and information on the measurable outcomes the community organization seeks to improve by replicating or expanding a proven initiative or supporting a new initiative, which shall be among the measurable outcomes that the eligible entity identified in the eligible entity’s application, in accordance with subsection (g)(4)(C);
     - **(C)** an identification of the community in which the community organization proposes to carry out an initiative, which shall be within a local geographical area described in the eligible entity’s application in accordance with subparagraph (A) or (B) of subsection (g)(3), as applicable;
@@ -121,29 +121,36 @@ status: "active"
     - **(F)** specific evidence of how the community organization will meet the requirements for providing matching funds specified in subsection (k);
     - **(G)** a description of how the community organization will sustain the replicated or expanded initiative after the conclusion of the subgrant period; and
     - **(H)** any other information the eligible entity may require, including information necessary for the eligible entity to fulfill the requirements of subsection (g)(5).
-- **(k)**
-  - **(1)** An eligible entity may not make a subgrant to a community organization under this section for an initiative described in subsection (j)(3)(A) unless the organization agrees that, with respect to the cost of carrying out that initiative, the organization will make available, on an annual basis, matching funds in an amount equal to not less than $1 for every $1 of funds provided under the subgrant. If the community organization fails to make such matching funds available for a fiscal year, the eligible entity shall not make payments for the remaining fiscal years of the subgrant period, notwithstanding any other provision of this part.
-  - **(2)** The community organization shall provide the matching funds in cash. The community organization shall provide the matching funds from State, local, or private sources, which may include funds from State or local agencies or private sector funding.
-- **(l)**
-  - **(1)** The Corporation may use not more than 10 percent of the funds appropriated for this section to award grants to community organizations serving low-income communities or addressing a specific issue area in geographical areas that have the highest need in that issue area, to enable such community organizations to replicate or expand proven initiatives or support new initiatives.
-  - **(2)** A grant awarded under this subsection shall be subject to the same terms and conditions as a subgrant awarded under subsection (j).
-  - **(3)** Paragraphs (2) and (3) of subsection (j) and subsection (k) shall apply to a community organization receiving or applying for a grant under this subsection in the same manner as such subsections apply to a community organization receiving or applying for a subgrant under subsection (j), except that references to a subgrant shall mean a grant and references to an eligible entity shall mean the Corporation.
-- **(m)**
-  - **(1)** The Corporation may reserve not more than 5 percent of the funds appropriated for this section for a fiscal year to support, directly or through contract with an independent entity, research and evaluation activities to evaluate the eligible entities and community organizations receiving grants under subsections (d) and ( l ) and the initiatives supported by the grants.
-  - **(2)**
-    - **(A)**
-      - **(i)** The entity carrying out this subsection shall collect data and conduct or support research with respect to the eligible entities and community organizations receiving grants under subsections (d) and ( l ), and the initiatives supported by such eligible entities and community organizations, to determine the success of the program carried out under this section in replicating, expanding, and supporting initiatives, including—
+- **(k)** Matching funds for subgrants
+  - **(1)** In general An eligible entity may not make a subgrant to a community organization under this section for an initiative described in subsection (j)(3)(A) unless the organization agrees that, with respect to the cost of carrying out that initiative, the organization will make available, on an annual basis, matching funds in an amount equal to not less than $1 for every $1 of funds provided under the subgrant. If the community organization fails to make such matching funds available for a fiscal year, the eligible entity shall not make payments for the remaining fiscal years of the subgrant period, notwithstanding any other provision of this part.
+  - **(2)** Types and sources The community organization shall provide the matching funds in cash. The community organization shall provide the matching funds from State, local, or private sources, which may include funds from State or local agencies or private sector funding.
+- **(l)** Direct support
+  - **(1)** Program authorized The Corporation may use not more than 10 percent of the funds appropriated for this section to award grants to community organizations serving low-income communities or addressing a specific issue area in geographical areas that have the highest need in that issue area, to enable such community organizations to replicate or expand proven initiatives or support new initiatives.
+  - **(2)** Terms and conditions A grant awarded under this subsection shall be subject to the same terms and conditions as a subgrant awarded under subsection (j).
+  - **(3)** Application; matching funds Paragraphs (2) and (3) of subsection (j) and subsection (k) shall apply to a community organization receiving or applying for a grant under this subsection in the same manner as such subsections apply to a community organization receiving or applying for a subgrant under subsection (j), except that references to a subgrant shall mean a grant and references to an eligible entity shall mean the Corporation.
+- **(m)** Research and evaluation
+  - **(1)** In general The Corporation may reserve not more than 5 percent of the funds appropriated for this section for a fiscal year to support, directly or through contract with an independent entity, research and evaluation activities to evaluate the eligible entities and community organizations receiving grants under subsections (d) and (l) and the initiatives supported by the grants.
+  - **(2)** Research and evaluation activities
+    - **(A)** Research and reports
+      - **(i)** In general The entity carrying out this subsection shall collect data and conduct or support research with respect to the eligible entities and community organizations receiving grants under subsections (d) and (l), and the initiatives supported by such eligible entities and community organizations, to determine the success of the program carried out under this section in replicating, expanding, and supporting initiatives, including—
         - **(I)** the success of the initiatives in improving measurable outcomes; and
         - **(II)** the success of the program in increasing philanthropic investments in philanthropically underserved communities.
-      - **(ii)** The Corporation shall submit periodic reports to the authorizing committees including—
+      - **(ii)** Reports The Corporation shall submit periodic reports to the authorizing committees including—
         - **(I)** the data collected and the results of the research under this subsection;
         - **(II)** information on lessons learned about best practices from the activities carried out under this section, to improve those activities; and
         - **(III)** a list of all eligible entities and community organizations receiving funds under this section.
-      - **(iii)** The Corporation shall annually post the list described in clause (ii)(III) on the Corporation’s website.
-    - **(B)** The Corporation shall, directly or through contract, provide technical assistance to the eligible entities and community organizations that receive grants under subsections (d) and ( l ).
-    - **(C)** The Corporation shall, directly or through contract, maintain a clearinghouse for information on best practices resulting from initiatives supported by the eligible entities and community organizations.
-    - **(D)** Of the funds appropriated under section 12681(a)(4)(E) of this title for a fiscal year, not more than 5 percent may be used to carry out this subsection.
+      - **(iii)** Public information The Corporation shall annually post the list described in clause (ii)(III) on the Corporation’s website.
+    - **(B)** Technical assistance The Corporation shall, directly or through contract, provide technical assistance to the eligible entities and community organizations that receive grants under subsections (d) and (l).
+    - **(C)** Knowledge management The Corporation shall, directly or through contract, maintain a clearinghouse for information on best practices resulting from initiatives supported by the eligible entities and community organizations.
+    - **(D)** Reservation Of the funds appropriated under section 12681(a)(4)(E) of this title for a fiscal year, not more than 5 percent may be used to carry out this subsection.
 
 ## Source Credit
 
 *([Pub. L. 101–610, title I, § 198K](https://www.govinfo.gov/link/plaw/101/public/610), as added [Pub. L. 111–13, title I, § 1807](https://www.govinfo.gov/link/plaw/111/public/13), Apr. 21, 2009, [123 Stat. 1564](https://www.govinfo.gov/link/statute/123/1564).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 12653k, Pub. L. 101–610, title I, § 195K, as added Pub. L. 102–484, div. A, title X, § 1092(a)(1), Oct. 23, 1992, 106 Stat. 2531, which set out other departments’ responsibilities to the Corps, was renumbered section 162 of Pub. L. 101–610 and transferred to section 12622 of this title. Prior sections 12653l to 12653n were renumbered by section 104(b) of Pub. L. 103–82 and transferred as follows: Section 12653l, Pub. L. 101–610, title I, § 195L, as added Pub. L. 102–484, div. A, title X, § 1092(a)(1), Oct. 23, 1992, 106 Stat. 2532, which related to Advisory Board for the Corps, was renumbered section 163 of Pub. L. 101–610 and transferred to section 12623 of this title. Section 12653m, Pub. L. 101–610, title I, § 195M, as added Pub. L. 102–484, div. A, title X, § 1092(a)(1), Oct. 23, 1992, 106 Stat. 2532, which provided for annual evaluations of Corps programs, was renumbered section 164 of Pub. L. 101–610 and transferred to section 12624 of this title. Section 12653n, Pub. L. 101–610, title I, § 195N, as added Pub. L. 102–484, div. A, title X, § 1092(a)(1), Oct. 23, 1992, 106 Stat. 2532, which limited funding for Corps programs, was renumbered section 165 of Pub. L. 101–610 and transferred to section 12625 of this title, prior to repeal by Pub. L. 111–13, title I, § 1515, Apr. 21, 2009, 123 Stat. 1528.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 2009, see section 6101(a) of Pub. L. 111–13, set out as an Effective Date of 2009 Amendment note under section 4950 of this title.

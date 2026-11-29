@@ -3,9 +3,9 @@ title: "Section 7317 - Thirty years or more: regular enlisted members"
 usc_title: 10
 usc_section: "7317"
 chapter: 741
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 7317"
-generated_at: "2026-11-23T21:25:32.848Z"
+generated_at: "2026-11-29T16:07:31.542Z"
 status: "active"
 ---
 
@@ -16,8 +16,8 @@ A regular enlisted member of the Army who has at least 30 years of service compu
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 3917 | 10:947 (less proviso). 10:947a (less last 11 words). | Mar. 2, 1907, ch. 2515, § 1 (1st 35 words), 34 Stat. 1217 . |
-|  |  | Feb. 14, 1885, ch. 67 (less 43d through 53d words); restated Sept. 30, 1890, ch. 1125 (less 43d through 53d words), 26 Stat. 504 . |
+| 3917 | 10:947 (less proviso). 10:947a (less last 11 words). | Mar. 2, 1907, ch. 2515, § 1 (1st 35 words), 34 Stat. 1217. |
+|  |  | Feb. 14, 1885, ch. 67 (less 43d through 53d words); restated Sept. 30, 1890, ch. 1125 (less 43d through 53d words), 26 Stat. 504. |
 
 
 Historical and Revision Notes
@@ -37,3 +37,12 @@ Sept. 30, 1890, ch. 1125
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 226, § 3917; renumbered § 7317 and amended [Pub. L. 115–232, div. A, title VIII](https://www.govinfo.gov/link/plaw/115/public/232), §§ 808(b)(12), 809(a), Aug. 13, 2018, [132 Stat. 1838](https://www.govinfo.gov/link/statute/132/1838), 1840.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 3917 10:947 (less proviso). 10:947a (less last 11 words). Mar. 2, 1907, ch. 2515, § 1 (1st 35 words), 34 Stat. 1217. Feb. 14, 1885, ch. 67 (less 43d through 53d words); restated Sept. 30, 1890, ch. 1125 (less 43d through 53d words), 26 Stat. 504. The word “regular” is inserted to conform to an opinion of the Judge Advocate General of the Army (JAGA, 1953/2301, 23 Mar. 1953). The words “upon his request” are substituted for the words “upon making application to the President”, in 10:947, and “by application to the President”, in 10:947a. The words “either as a private or noncommissioned officer, or both”, in 10:947a, are omitted as surplusage. The words “shall be retired” are substituted for the words “be placed upon the retired list”, in 10:947, and “be placed on the retired list heretofore created”, in 10:947a. The words “computed under section 3925 of this title” are inserted for clarity. The 21 words before the proviso and the proviso of the Act of February 14, 1885, as restated, are not contained in 10:947a. They are also omitted from the revised section, since the proviso is executed and the 21 words before the proviso are omitted as covered by formula E of section 3991 of this title.
+Editorial Notes
+Prior Provisions A prior section 7317 was renumbered section 8687 of this title.
+Amendments 2018—Pub. L. 115–232, § 809(a), substituted “section 7325” for “section 3925”. Pub. L. 115–232, § 808(b)(12), renumbered section 3917 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

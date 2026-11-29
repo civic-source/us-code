@@ -3,15 +3,15 @@ title: "Section 2807 - Uniform allowance"
 usc_title: 25
 usc_section: "2807"
 chapter: 30
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 2807"
-generated_at: "2026-11-23T21:25:54.678Z"
+generated_at: "2026-11-29T16:07:50.282Z"
 status: "active"
 ---
 
 # § 2807. Uniform allowance
 
-Notwithstanding the limitation in section 5901(a) of title 5 , the Secretary may provide a uniform allowance for uniformed law enforcement officers under section 2803 of this title of not more than $400 a year.
+Notwithstanding the limitation in section 5901(a) of title 5, the Secretary may provide a uniform allowance for uniformed law enforcement officers under section 2803 of this title of not more than $400 a year.
 
 
 ## Source Credit

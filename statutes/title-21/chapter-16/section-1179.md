@@ -3,21 +3,26 @@ title: "Section 1179 - National Drug Abuse Training Center"
 usc_title: 21
 usc_section: "1179"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 1179"
-generated_at: "2026-11-23T21:25:56.274Z"
+generated_at: "2026-11-29T16:07:51.398Z"
 status: "active"
 ---
 
 # § 1179. National Drug Abuse Training Center
 
-- **(a)** The Director shall establish a National Drug Abuse Training Center (hereinafter in this section referred to as the “Center”) to develop, conduct, and support a full range of training programs relating to drug abuse prevention functions. The Director shall consult with the National Advisory Council for Drug Abuse Prevention regarding the general policies of the Center. The Director may supervise the operation of the Center initially, but shall transfer the supervision of the operation of the Center to the National Institute on Drug Abuse not later than December 31, 1974 .
-- **(b)** The Center shall conduct or arrange for training programs, seminars, meetings, conferences, and other related activities, including the furnishing of training and educational materials for use by others.
-- **(c)** The services and facilities of the Center shall, in accordance with regulations prescribed by the Director, be available to (1) Federal, State, and local governmental officials, and their respective staffs, (2) medical and paramedical personnel, and educators, and (3) other persons, including drug dependent persons, requiring training or education in drug abuse prevention.
-- **(d)**
-  - **(1)** For the purpose of carrying out this section, there are authorized to be appropriated $1,000,000 for the fiscal year ending June 30, 1972 , $3,000,000 for the fiscal year ending June 30, 1973 , $5,000,000 for the fiscal year ending June 30, 1974 , and $6,000,000 for the fiscal year ending June 30, 1975 .
+- **(a)** Establishment; functions; general policies; transfer of supervision The Director shall establish a National Drug Abuse Training Center (hereinafter in this section referred to as the “Center”) to develop, conduct, and support a full range of training programs relating to drug abuse prevention functions. The Director shall consult with the National Advisory Council for Drug Abuse Prevention regarding the general policies of the Center. The Director may supervise the operation of the Center initially, but shall transfer the supervision of the operation of the Center to the National Institute on Drug Abuse not later than December 31, 1974.
+- **(b)** Activities and material The Center shall conduct or arrange for training programs, seminars, meetings, conferences, and other related activities, including the furnishing of training and educational materials for use by others.
+- **(c)** Persons eligible for services and facilities The services and facilities of the Center shall, in accordance with regulations prescribed by the Director, be available to (1) Federal, State, and local governmental officials, and their respective staffs, (2) medical and paramedical personnel, and educators, and (3) other persons, including drug dependent persons, requiring training or education in drug abuse prevention.
+- **(d)** Authorization of appropriations; fiscal year availability
+  - **(1)** For the purpose of carrying out this section, there are authorized to be appropriated $1,000,000 for the fiscal year ending June 30, 1972, $3,000,000 for the fiscal year ending June 30, 1973, $5,000,000 for the fiscal year ending June 30, 1974, and $6,000,000 for the fiscal year ending June 30, 1975.
   - **(2)** Sums appropriated under this subsection shall remain available for obligation or expenditure in the fiscal year for which appropriated and in the fiscal year next following.
 
 ## Source Credit
 
 *([Pub. L. 92–255, title IV, § 412](https://www.govinfo.gov/link/plaw/92/public/255), Mar. 21, 1972, [86 Stat. 84](https://www.govinfo.gov/link/statute/86/84).)*
+
+## Notes
+
+Editorial Notes
+References in Text The National Advisory Council for Drug Abuse Prevention, referred to in subsec. (a), was established by section 1151 of this title, which was repealed by Pub. L. 92–255, title I, § 104, Mar. 21, 1972, 86 Stat. 67, eff. June 30, 1975.

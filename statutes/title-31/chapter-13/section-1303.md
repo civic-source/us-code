@@ -3,9 +3,9 @@ title: "Section 1303 - Effect of changes in titles of appropriations"
 usc_title: 31
 usc_section: "1303"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 1303"
-generated_at: "2026-11-23T21:26:10.545Z"
+generated_at: "2026-11-29T16:08:04.908Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Expenditures for a particular object or purpose authorized by a law (and referre
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1303 | 31:581(note). | Sept. 12, 1950, ch. 946, § 302(b) , 64 Stat. 844 . |
+| 1303 | 31:581(note). | Sept. 12, 1950, ch. 946, § 302(b), 64 Stat. 844. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ Sept. 12, 1950, ch. 946, § 302(b)
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 917](https://www.govinfo.gov/link/statute/96/917).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 1303 31:581(note). Sept. 12, 1950, ch. 946, § 302(b), 64 Stat. 844.

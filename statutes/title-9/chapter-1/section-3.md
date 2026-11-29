@@ -3,9 +3,9 @@ title: "Section 3 - Stay of proceedings where issue therein referable to arbitra
 usc_title: 9
 usc_section: "3"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "9 U.S.C. § 3"
-generated_at: "2026-11-23T21:25:24.634Z"
+generated_at: "2026-11-29T16:07:22.794Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ If any suit or proceeding be brought in any of the courts of the United States u
 ## Source Credit
 
 *(July 30, 1947, ch. 392, [61 Stat. 670](https://www.govinfo.gov/link/statute/61/670).)*
+
+## Notes
+
+Derivation Act Feb. 12, 1925, ch. 213, § 3, 43 Stat. 883.

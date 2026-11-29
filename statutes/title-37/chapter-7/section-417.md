@@ -3,9 +3,9 @@ title: "Section 417 - Uniform allowance: officers; general provisions"
 usc_title: 37
 usc_section: "417"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "37 U.S.C. § 417"
-generated_at: "2026-11-23T21:26:14.236Z"
+generated_at: "2026-11-29T16:08:11.482Z"
 status: "active"
 ---
 
@@ -20,7 +20,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 417(a) 417(b) 417(c) | 37:255(e). 37:255(d). 37:255(a) (1st proviso). | Oct. 12, 1949, ch. 681, § 305 (1st proviso of (a)), (d), (e); added Aug. 10, 1956, ch. 1041, § 20(d) (1st proviso of 1st par., 4th par., and 5th par.), 70A Stat. 629 . |
+| 417(a) 417(b) 417(c) | 37:255(e). 37:255(d). 37:255(a) (1st proviso). | Oct. 12, 1949, ch. 681, § 305 (1st proviso of (a)), (d), (e); added Aug. 10, 1956, ch. 1041, § 20(d) (1st proviso of 1st par., 4th par., and 5th par.), 70A Stat. 629. |
 
 
 Historical and Revision Notes
@@ -40,3 +40,12 @@ Aug. 10, 1956, ch. 1041, § 20(d)
 ## Source Credit
 
 *([Pub. L. 87–649](https://www.govinfo.gov/link/plaw/87/public/649), Sept. 7, 1962, [76 Stat. 478](https://www.govinfo.gov/link/statute/76/478); [Pub. L. 90–623, § 3(1)](https://www.govinfo.gov/link/plaw/90/public/623), Oct. 22, 1968, [82 Stat. 1314](https://www.govinfo.gov/link/statute/82/1314); [Pub. L. 102–25, title VII, § 702(b)(1)](https://www.govinfo.gov/link/plaw/102/public/25), (c), Apr. 6, 1991, [105 Stat. 117](https://www.govinfo.gov/link/statute/105/117); [Pub. L. 104–106, div. A, title X, § 1038(b)](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 432](https://www.govinfo.gov/link/statute/110/432); [Pub. L. 107–296, title XVII, § 1704(c)](https://www.govinfo.gov/link/plaw/107/public/296), Nov. 25, 2002, [116 Stat. 2314](https://www.govinfo.gov/link/statute/116/2314).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 417(a) 417(b) 417(c) 37:255(e). 37:255(d). 37:255(a) (1st proviso). Oct. 12, 1949, ch. 681, § 305 (1st proviso of (a)), (d), (e); added Aug. 10, 1956, ch. 1041, § 20(d) (1st proviso of 1st par., 4th par., and 5th par.), 70A Stat. 629. In subsection (a), the words “within that department” are inserted for clarity. The words “may prescribe” are substituted for the words “shall prescribe”, since the words “that he considers necessary” indicate that the prescribing of regulations is not mandatory. Subsection (b) is substituted for section 255(d) (less last sentence) of existing title 37. Section 255(d) last sentence) of existing title 37 is omitted, since the categories named therein are excluded by the words “a reserve officer”. (See revision note for section 415(a) of this revised title.)
+Editorial Notes
+Amendments 2002—Subsecs. (a), (b). Pub. L. 107–296 substituted “of Homeland Security” for “of Transportation”. 1996—Subsec. (d). Pub. L. 104–106 added subsec. (d). 1991—Subsec. (c). Pub. L. 102–25 struck out “of this section” after “subsections (a) and (b)”. 1968—Subsecs. (a), (b). Pub. L. 90–623 substituted “Secretary of Transportation” for “Secretary of the Treasury”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2002 Amendment Amendment by Pub. L. 107–296 effective on the date of transfer of the Coast Guard to the Department of Homeland Security, see section 1704(g) of Pub. L. 107–296, set out as a note under section 101 of Title 10, Armed Forces.
+Effective Date of 1968 Amendment Amendment by Pub. L. 90–623 intended to restate without substantive change the law in effect on Oct. 22, 1968, see section 6 of Pub. L. 90–623, set out as a note under section 5334 of Title 5, Government Organization and Employees.

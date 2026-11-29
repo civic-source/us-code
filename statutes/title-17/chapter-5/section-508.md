@@ -3,9 +3,9 @@ title: "Section 508 - Notification of filing and determination of actions"
 usc_title: 17
 usc_section: "508"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "17 U.S.C. § 508"
-generated_at: "2026-11-23T21:25:41.721Z"
+generated_at: "2026-11-29T16:07:40.256Z"
 status: "active"
 ---
 
@@ -18,3 +18,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 94–553, title I, § 101](https://www.govinfo.gov/link/plaw/94/public/553), Oct. 19, 1976, [90 Stat. 2586](https://www.govinfo.gov/link/statute/90/2586).)*
+
+## Notes
+
+Historical and Revision Notes
+house report no. 94–1476 Section 508, which corresponds to some extent with a provision in the patent law (35 U.S.C. 290), is intended to establish a method for notifying the Copyright Office and the public of the filing and disposition of copyright cases. The clerks of the Federal courts are to notify the Copyright Office of the filing of any copyright actions and of their final disposition, and the Copyright Office is to make these notifications a part of its public records.

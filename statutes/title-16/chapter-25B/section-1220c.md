@@ -3,9 +3,9 @@ title: "Section 1220c - Denial of applications; finality of decision"
 usc_title: 16
 usc_section: "1220c"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1220c"
-generated_at: "2026-11-23T21:25:51.838Z"
+generated_at: "2026-11-29T16:07:47.121Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ A decision by the Secretary denying any application for a 1 1 So in original. Pr
 ## Source Credit
 
 *([Pub. L. 92–402, § 6](https://www.govinfo.gov/link/plaw/92/public/402), Aug. 22, 1972, [86 Stat. 618](https://www.govinfo.gov/link/statute/86/618); [Pub. L. 98–623, title II, § 207(1)](https://www.govinfo.gov/link/plaw/98/public/623), Nov. 8, 1984, [98 Stat. 3397](https://www.govinfo.gov/link/statute/98/3397).)*
+
+## Notes
+
+1 So in original. Probably should be “an”.
+Editorial Notes
+Amendments 1984—Pub. L. 98–623 substituted “obsolete ship” for “Liberty ship”.

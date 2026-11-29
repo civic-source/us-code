@@ -3,9 +3,9 @@ title: "Section 7631 - Periodic adjustments in amount of assistance"
 usc_title: 38
 usc_section: "7631"
 chapter: 76
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7631"
-generated_at: "2026-11-23T21:26:16.887Z"
+generated_at: "2026-11-29T16:08:11.108Z"
 status: "active"
 ---
 
@@ -26,3 +26,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 100–322, title II, § 216(b)](https://www.govinfo.gov/link/plaw/100/public/322), May 20, 1988, [102 Stat. 528](https://www.govinfo.gov/link/statute/102/528), § 4331; amended [Pub. L. 101–366, title II, § 205(b)](https://www.govinfo.gov/link/plaw/101/public/366), Aug. 15, 1990, [104 Stat. 441](https://www.govinfo.gov/link/statute/104/441); renumbered § 7631 and amended [Pub. L. 102–40, title IV, § 402(b)(1)](https://www.govinfo.gov/link/plaw/102/public/40), (d)(1), May 7, 1991, [105 Stat. 238](https://www.govinfo.gov/link/statute/105/238), 239; [Pub. L. 102–54, § 14(e)(10)](https://www.govinfo.gov/link/plaw/102/public/54), June 13, 1991, [105 Stat. 287](https://www.govinfo.gov/link/statute/105/287); [Pub. L. 102–83, § 4(b)(1)](https://www.govinfo.gov/link/plaw/102/public/83), (2)(E), Aug. 6, 1991, [105 Stat. 404](https://www.govinfo.gov/link/statute/105/404), 405; [Pub. L. 107–135, title I](https://www.govinfo.gov/link/plaw/107/public/135), §§ 101(f), (g), 102(d)(1), Jan. 23, 2002, [115 Stat. 2448](https://www.govinfo.gov/link/statute/115/2448), 2449; [Pub. L. 115–182, title III, § 303(b)(1)(D)](https://www.govinfo.gov/link/plaw/115/public/182), June 6, 2018, [132 Stat. 1466](https://www.govinfo.gov/link/statute/132/1466).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Subsec. (a)(1). Pub. L. 115–182, § 303(b)(1)(D)(i), struck out “and” after “scholarship amount,” and inserted “, and the maximum specialty education loan repayment amount” after “reduction payments amount”. Subsec. (b)(7). Pub. L. 115–182, § 303(b)(1)(D)(ii), added par. (7). 2002—Subsec. (a)(1). Pub. L. 107–135, §§ 101(f)(1), 102(d)(1)(A), substituted “the maximum Selected Reserve member stipend amount, the maximum employee incentive scholarship amount, and the maximum education debt reduction payments amount” for “and the maximum Selected Reserve member stipend amount”. Subsec. (b)(1) to (3). Pub. L. 107–135, § 101(g), substituted “this section” for “this subsection” in pars. (1) to (3). Subsec. (b)(4). Pub. L. 107–135, § 101(f)(2)(B), added par. (4). Former par. (4) redesignated (6). Subsec. (b)(5). Pub. L. 107–135, § 102(d)(1)(B), added par. (5). Subsec. (b)(6). Pub. L. 107–135, § 101(f)(2)(A), redesignated par. (4) as (6). 1991—Pub. L. 102–40, § 402(b)(1), renumbered section 4331 of this title as this section. Subsec. (a)(1). Pub. L. 102–83 substituted “Secretary” for “Administrator”. Subsec. (b)(1). Pub. L. 102–40, § 402(d)(1), substituted “7613(b)” for “4313(b)”. Subsec. (b)(2). Pub. L. 102–40, § 402(d)(1), substituted “7622(e)” for “4322(e)”. Subsec. (b)(3). Pub. L. 102–40, § 402(d)(1), substituted “7653” for “4353”. Subsec. (b)(4). Pub. L. 102–54 amended subsec. (b)(4) as in effect immediately before the enactment of Pub. L. 102–40 by substituting “chapter 53” for “chapter 51”. 1990—Subsec. (a)(1). Pub. L. 101–366, § 205(b)(1), substituted “stipend amount,” for “stipend amount and” and “reimbursement amount, and the maximum Selected Reserve member stipend amount” for “reimbursement amount”. Subsec. (b)(3), (4). Pub. L. 101–366, § 205(b)(2), added par. (3) and redesignated former par. (3) as (4).
+Statutory Notes and Related Subsidiaries
+Adjustment of Maximum Education Debt Reduction Payments Amount Pub. L. 107–135, title I, § 102(d)(2), Jan. 23, 2002, 115 Stat. 2449, prohibited an increase of the maximum education debt reduction payments amount in calendar year 2002.
+Transition Pub. L. 100–322, title II, § 216(d), May 20, 1988, 102 Stat. 530, provided that: “Section 4331 [now 7631] of title 38, United States Code, as added by subsection (b), shall not apply with respect to a school year ending during fiscal year 1988.”

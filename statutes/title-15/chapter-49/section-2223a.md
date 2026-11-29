@@ -3,9 +3,9 @@ title: "Section 2223a - Review"
 usc_title: 15
 usc_section: "2223a"
 chapter: 49
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 2223a"
-generated_at: "2026-11-23T21:25:39.920Z"
+generated_at: "2026-11-29T16:07:38.360Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Administrator of the United States Fire Administration (hereafter in section
 ## Source Credit
 
 *([Pub. L. 101–446, § 2](https://www.govinfo.gov/link/plaw/101/public/446), Oct. 22, 1990, [104 Stat. 1045](https://www.govinfo.gov/link/statute/104/1045).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Firefighters’ Safety Study Act, and not as part of the Federal Fire Prevention and Control Act of 1974 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 101–446, § 1, Oct. 22, 1990, 104 Stat. 1045, provided that: “This Act [enacting this section and sections 2223b to 2223e of this title] may be cited as the ‘Firefighters’ Safety Study Act’.”

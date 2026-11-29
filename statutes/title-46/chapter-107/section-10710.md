@@ -3,9 +3,9 @@ title: "Section 10710 - Unclaimed money, property, and wages"
 usc_title: 46
 usc_section: "10710"
 chapter: 107
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 10710"
-generated_at: "2026-11-23T21:26:37.118Z"
+generated_at: "2026-11-29T16:08:27.015Z"
 status: "active"
 ---
 
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 574](https://www.govinfo.gov/link/statute/97/574).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 10710 46:628 Section 10710 provides that if no claim is made to a deceased seaman’s property and wages within six years, the court shall sell the property and deposit the proceeds into the Treasury trust fund receipt account “Unclaimed Moneys of Individuals Whose Whereabouts are Unknown”.

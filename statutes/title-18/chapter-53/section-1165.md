@@ -3,9 +3,9 @@ title: "Section 1165 - Hunting, trapping, or fishing on Indian land"
 usc_title: 18
 usc_section: "1165"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1165"
-generated_at: "2026-11-23T21:25:44.050Z"
+generated_at: "2026-11-29T16:07:41.174Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Whoever, without lawful authority or permission, willfully and knowingly goes up
 ## Source Credit
 
 *(Added [Pub. L. 86–634, § 2](https://www.govinfo.gov/link/plaw/86/public/634), July 12, 1960, [74 Stat. 469](https://www.govinfo.gov/link/statute/74/469); amended [Pub. L. 103–322, title XXXIII, § 330016(1)(D)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2146](https://www.govinfo.gov/link/statute/108/2146).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $200”.

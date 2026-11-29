@@ -3,9 +3,9 @@ title: "Section 2006 - Relationship between the Treasury and the Postal Service"
 usc_title: 39
 usc_section: "2006"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "39 U.S.C. § 2006"
-generated_at: "2026-11-23T21:26:12.775Z"
+generated_at: "2026-11-29T16:08:08.122Z"
 status: "active"
 ---
 
@@ -20,3 +20,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 91–375](https://www.govinfo.gov/link/plaw/91/public/375), Aug. 12, 1970, [84 Stat. 741](https://www.govinfo.gov/link/statute/84/741); [Pub. L. 109–435, title IV, § 401(b)(4)](https://www.govinfo.gov/link/plaw/109/public/435), Dec. 20, 2006, [120 Stat. 3225](https://www.govinfo.gov/link/statute/120/3225).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2006—Subsec. (a). Pub. L. 109–435, § 401(b)(4)(A), inserted “or 2011” after “section 2005” in first sentence. Subsec. (b). Pub. L. 109–435, § 401(b)(4)(B), inserted “under section 2005” before “in such amounts” in first sentence and before “in excess of such amount.” in second sentence. Subsec. (c). Pub. L. 109–435, § 401(b)(4)(C), inserted “or 2011(e)(4)(E)” after “section 2005(d)(5)”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective July 1, 1971, pursuant to Resolution No. 71–9 of the Board of Governors. See section 15(a) of Pub. L. 91–375, set out as a note preceding section 101 of this title.

@@ -3,9 +3,9 @@ title: "Section 150504 - Membership"
 usc_title: 36
 usc_section: "150504"
 chapter: 1505
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 150504"
-generated_at: "2026-11-23T21:26:13.650Z"
+generated_at: "2026-11-29T16:08:09.404Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The membership of the corporation consists of the members of the State and terri
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 150504 | 36:405. | Apr. 3, 1952, ch. 131, § 5 , 66 Stat. 39 . |
+| 150504 | 36:405. | Apr. 3, 1952, ch. 131, § 5, 66 Stat. 39. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ Apr. 3, 1952, ch. 131, § 5
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1389](https://www.govinfo.gov/link/statute/112/1389).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 150504 36:405. Apr. 3, 1952, ch. 131, § 5, 66 Stat. 39. The word “consists” is substituted for “shall be made up of” to eliminate unnecessary words. The word “various” is omitted as unnecessary.

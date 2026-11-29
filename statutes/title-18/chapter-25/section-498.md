@@ -3,9 +3,9 @@ title: "Section 498 - Military or naval discharge certificates"
 usc_title: 18
 usc_section: "498"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 498"
-generated_at: "2026-11-23T21:25:43.967Z"
+generated_at: "2026-11-29T16:07:41.093Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Whoever forges, counterfeits, or falsely alters any certificate of discharge fro
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 712](https://www.govinfo.gov/link/statute/62/712); [Pub. L. 103–322, title XXXIII, § 330016(1)(K)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+1 See 1994 Amendment note below.
+Historical and Revision Notes Based on title 18, U.S.C., 1940, ed., § 136 (Mar. 4, 1917, ch. 180, 39 Stat. 1182). Reference to any person causing, procuring, aiding or assisting was omitted as unnecessary as such persons are made principals by section 2 of this title. At the end of this section words “in the discretion of the court” were omitted as unnecessary, as the punishment provisions, being framed in the alternative by the use of the disjunctive “or,” vest in the court the power to impose a fine or prison sentence in its discretion. Changes in phraseology were made.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322, which directed the amendment of this section by substituting “fined under this title” for “fined not more than $5,000”, was executed by making the substitution for “fined not more than $1,000”, to reflect the probable intent of Congress.

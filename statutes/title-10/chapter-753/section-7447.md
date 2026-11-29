@@ -3,9 +3,9 @@ title: "Section 7447 - Cadets; nominees: effect of redistricting of States"
 usc_title: 10
 usc_section: "7447"
 chapter: 753
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 7447"
-generated_at: "2026-11-23T21:25:32.859Z"
+generated_at: "2026-11-29T16:07:31.563Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ If as a result of redistricting a State the domicile of a cadet, or a nominee, n
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 4347 | 10:1091–1. | July 7, 1943, ch. 193 , 57 Stat. 383 . |
+| 4347 | 10:1091–1. | July 7, 1943, ch. 193, 57 Stat. 383. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,11 @@ July 7, 1943, ch. 193
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 243, § 4347; renumbered § 7447, [Pub. L. 115–232, div. A, title VIII, § 808(c)(1)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1839](https://www.govinfo.gov/link/statute/132/1839).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 4347 10:1091–1. July 7, 1943, ch. 193, 57 Stat. 383. The word “domicile” is substituted for the words “place of residence” to conform to opinions of the Judge Advocate General of the Army (R. 29, 83; J.A.G. 351.11, Feb. 10, 1925). The words “a * * * other than that from which he was nominated” are substituted for the word “another”. The words “were appointed with respect to”, “of the former district”, “as additional numbers”, “at such academy for the Representative”, “temporarily”, and “in attendance at such academy under an appointment from such former district” are omitted as surplusage. The words “the district in which his domicile so falls” are substituted for the words “of the latter district”. The words “to include him” are substituted for 10:1091–1 (18 words before proviso). The words “However, the number as so increased” are substituted for 10:1091–1 (1st 13 words of proviso). The words “if he fails to become a cadet” are inserted for clarity.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 4347 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

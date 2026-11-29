@@ -3,9 +3,9 @@ title: "Section 285e - Purpose of Institute"
 usc_title: 42
 usc_section: "285e"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 285e"
-generated_at: "2026-11-23T21:26:30.497Z"
+generated_at: "2026-11-29T16:08:21.315Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The general purpose of the National Institute on Aging (hereafter in this subpar
 ## Source Credit
 
 *(July 1, 1944, ch. 373, title IV, § 443, as added [Pub. L. 99–158, § 2](https://www.govinfo.gov/link/plaw/99/public/158), Nov. 20, 1985, [99 Stat. 854](https://www.govinfo.gov/link/statute/99/854).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Study of Malnutrition in Elderly Pub. L. 103–43, title XIX, § 1902, June 10, 1993, 107 Stat. 201, directed Secretary of Health and Human Services, acting through National Institute on Aging, to conduct a 3-year study on health benefits and cost-effectiveness of nutrition screening and intervention activities of the elderly, and a 3-year study to determine extent of malnutrition in elderly individuals in hospitals and long-term care facilities and in elderly individuals who are living independently, provided for creation of advisory panel to oversee studies, provided for submission to Congress of reports containing findings of such studies, and provided for termination of advisory panel 3 years after June 10, 1993.
+Study of Personnel for Health Needs of Elderly Section 8 of Pub. L. 99–158 directed Secretary to conduct a study on the adequacy and availability of personnel to meet the current and projected health needs (including needs for home and community-based care) of elderly Americans through the year 2020, and report the results of the study, with recommendations, to Congress by Mar. 1, 1987.

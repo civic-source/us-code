@@ -3,19 +3,25 @@ title: "Section 1710a - Requirement for disclosure of Federal sponsorship of all
 usc_title: 21
 usc_section: "1710a"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 1710a"
-generated_at: "2026-11-23T21:25:56.292Z"
+generated_at: "2026-11-29T16:07:51.415Z"
 status: "active"
 ---
 
 # § 1710a. Requirement for disclosure of Federal sponsorship of all Federal advertising or other communication materials
 
-- **(a)** Each advertisement or other communication paid for by the Office, either directly or through a contract awarded by the Office, shall include a prominent notice informing the target audience that the advertisement or other communication is paid for by the Office.
-- **(b)** In this section, the term “advertisement or other communication” includes—
+- **(a)** Requirement Each advertisement or other communication paid for by the Office, either directly or through a contract awarded by the Office, shall include a prominent notice informing the target audience that the advertisement or other communication is paid for by the Office.
+- **(b)** Advertisement or other communication In this section, the term “advertisement or other communication” includes—
   - **(1)** an advertisement disseminated in any form, including print or by any electronic means; and
   - **(2)** a communication by an individual in any form, including speech, print, or by any electronic means.
 
 ## Source Credit
 
 *([Pub. L. 105–277, div. C, title VII, § 712](https://www.govinfo.gov/link/plaw/105/public/277), as added [Pub. L. 109–469, title XI, § 1118](https://www.govinfo.gov/link/plaw/109/public/469), Dec. 29, 2006, [120 Stat. 3546](https://www.govinfo.gov/link/statute/120/3546); amended [Pub. L. 105–277, div. C](https://www.govinfo.gov/link/plaw/105/public/277). title VII, § 715, Oct. 21, 1998, [112 Stat. 2681–693](https://www.govinfo.gov/link/statute/112/2681); [Pub. L. 109–469, title VI, § 602](https://www.govinfo.gov/link/plaw/109/public/469), Dec. 29, 2006, [120 Stat. 3533](https://www.govinfo.gov/link/statute/120/3533); [Pub. L. 115–271, title VIII, § 8202(a)](https://www.govinfo.gov/link/plaw/115/public/271), (b)(2), Oct. 24, 2018, [132 Stat. 4110](https://www.govinfo.gov/link/statute/132/4110).)*
+
+## Notes
+
+Editorial Notes
+Codification Another section 712 of title VII of div. C of Pub. L. 105–277 amended former section 1509 of this title.
+Amendments 2018—Pub. L. 115–271, § 8202(b)(2), repealed Pub. L. 105–277, § 715. See 1998 Amendment note below. Pub. L. 115–271, § 8202(a), revived and restored this section as in effect on Sept. 29, 2003, and as amended by Pub. L. 109–469 and Pub. L. 112–166. See Reauthorization of the Office of National Drug Control Policy note set out under section 1701 of this title. 2006—Pub. L. 109–469, § 602, amended Pub. L. 105–277, § 715, which provided for the repeal of this section. See 1998 Amendment note below. 1998—Pub. L. 105–277, § 715, as amended by Pub. L. 109–469, § 602, which provided for the repeal of this section effective Sept. 30, 2010, was repealed by Pub. L. 115–271, § 8202(b)(2). See former section 1712 of this title.

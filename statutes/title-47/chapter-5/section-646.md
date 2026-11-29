@@ -3,22 +3,29 @@ title: "Section 646 - Other provisions"
 usc_title: 47
 usc_section: "646"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 646"
-generated_at: "2026-11-23T21:26:36.064Z"
+generated_at: "2026-11-29T16:08:27.694Z"
 status: "active"
 ---
 
 # § 646. Other provisions
 
-- **(a)** Notwithstanding any other provision of law, the initial rule making required under section 642(a)(1) of this title shall be exempt from review by the Office of Management and Budget.
-- **(b)** Subchapter I of chapter 35 of title 44 (commonly known as the “Paperwork Reduction Act”) shall not apply to any rule making or other action by the Commission required under this subchapter.
-- **(c)** Except, with respect to an entity that is not the Universal Service Administrative Company, as provided in section 642(a)(2)(B) of this title , section 642(b)(1)(A)(ii) of this title , and subsections (c), (d), and (e) of section 644 of this title , the Commission—
+- **(a)** OMB Notwithstanding any other provision of law, the initial rule making required under section 642(a)(1) of this title shall be exempt from review by the Office of Management and Budget.
+- **(b)** PRA Subchapter I of chapter 35 of title 44 (commonly known as the “Paperwork Reduction Act”) shall not apply to any rule making or other action by the Commission required under this subchapter.
+- **(c)** Execution of responsibilities Except, with respect to an entity that is not the Universal Service Administrative Company, as provided in section 642(a)(2)(B) of this title, section 642(b)(1)(A)(ii) of this title, and subsections (c), (d), and (e) of section 644 of this title, the Commission—
   - **(1)** including the offices of the Commission, shall carry out the responsibilities assigned to the Commission under this subchapter; and
   - **(2)** may not delegate any of the responsibilities assigned to the Commission under this subchapter to any third party, including the Universal Service Administrative Company.
-- **(d)** Each fiscal year, the Commission shall submit to the Committee on Commerce, Science, and Transportation of the Senate and the Committee on Energy and Commerce of the House of Representatives a report that summarizes the implementation of this subchapter and associated enforcement activities conducted during the previous fiscal year.
-- **(e)** If the Commission, before March 23, 2020 , has taken an action that, in whole or in part, implements this subchapter, the Commission shall not be required to revisit such action to the extent that such action is consistent with this subchapter.
+- **(d)** Reporting Each fiscal year, the Commission shall submit to the Committee on Commerce, Science, and Transportation of the Senate and the Committee on Energy and Commerce of the House of Representatives a report that summarizes the implementation of this subchapter and associated enforcement activities conducted during the previous fiscal year.
+- **(e)** Rule of construction If the Commission, before March 23, 2020, has taken an action that, in whole or in part, implements this subchapter, the Commission shall not be required to revisit such action to the extent that such action is consistent with this subchapter.
 
 ## Source Credit
 
 *(June 19, 1934, ch. 652, title VIII, § 806, as added [Pub. L. 116–130, § 2](https://www.govinfo.gov/link/plaw/116/public/130), Mar. 23, 2020, [134 Stat. 238](https://www.govinfo.gov/link/statute/134/238); amended [Pub. L. 117–58, div. F, title I, § 60102(h)(2)(E)(ii)](https://www.govinfo.gov/link/plaw/117/public/58), Nov. 15, 2021, [135 Stat. 1198](https://www.govinfo.gov/link/statute/135/1198).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Subsec. (b). Pub. L. 117–58 substituted “any rule making or other action by the Commission required under this subchapter” for “the initial rule making required under section 642(a)(1) of this title”.
+Statutory Notes and Related Subsidiaries
+Implementation For requirement to implement amendment made by section 60102(h)(2)(E)(ii) of Pub. L. 117–58 as soon as possible after Nov. 15, 2021, see section 1702(h)(2)(E)(iii) of this title.

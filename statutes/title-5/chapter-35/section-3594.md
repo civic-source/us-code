@@ -3,18 +3,21 @@ title: "Section 3594 - Guaranteed placement in other personnel systems"
 usc_title: 5
 usc_section: "3594"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 3594"
-generated_at: "2026-11-23T21:25:23.174Z"
+generated_at: "2026-11-29T16:07:21.266Z"
 status: "active"
 ---
 
 # § 3594. Guaranteed placement in other personnel systems
 
-- **(a)** A career appointee who was appointed from a civil service position held under a career or career-conditional appointment (or an appointment of equivalent tenure, as determined by the Office of Personnel Management) and who, for reasons other than misconduct, neglect of duty, or malfeasance, is removed from the Senior Executive Service during the probationary period under section 3393(d) of this title , shall be entitled to be placed in a civil service position (other than a Senior Executive Service position) in any agency.
-- **(b)** A career appointee who has completed the probationary period under section 3393(d) of this title , and who—
+- **(a)** A career appointee who was appointed from a civil service position held under a career or career-conditional appointment (or an appointment of equivalent tenure, as determined by the Office of Personnel Management) and who, for reasons other than misconduct, neglect of duty, or malfeasance, is removed from the Senior Executive Service during the probationary period under section 3393(d) of this title, shall be entitled to be placed in a civil service position (other than a Senior Executive Service position) in any agency.
+- **(b)** A career appointee who has completed the probationary period under section 3393(d) of this title, and who—
   - **(1)** is removed from the Senior Executive Service for less than fully successful executive performance as determined under subchapter II of chapter 43 of this title; or
-  - **(2)** is removed from the Senior Executive Service under paragraph (4) or (5) of section 3595(b) of this title ;
+  - **(2)** is removed from the Senior Executive Service under paragraph (4) or (5) of section 3595(b) of this title;
+
+  shall be entitled to be placed in a civil service position (other than a Senior Executive Service position) in any agency.
+
 - **(c)**
   - **(1)** For purposes of subsections (a) and (b) of this section—
     - **(A)** the position in which any career appointee is placed under such subsections shall be a continuing position at GS–15 of the General Schedule or classified above GS–15 pursuant to section 5108, or an equivalent position, and, in the case of a career appointee referred to in subsection (a) of this section, the career appointee shall be entitled to an appointment of a tenure equivalent to the tenure of the appointment held in the position from which the career appointee was appointed;
@@ -27,4 +30,16 @@ status: "active"
 
 ## Source Credit
 
-*(Added [Pub. L. 95–454, title IV, § 404(b)](https://www.govinfo.gov/link/plaw/95/public/454), Oct. 13, 1978, [92 Stat. 1166](https://www.govinfo.gov/link/statute/92/1166); amended [Pub. L. 98–615, title III, § 303(b)](https://www.govinfo.gov/link/plaw/98/public/615), Nov. 8, 1984, [98 Stat. 3217](https://www.govinfo.gov/link/statute/98/3217); [Pub. L. 101–194, title V, § 506(b)(5)](https://www.govinfo.gov/link/plaw/101/public/194), Nov. 30, 1989, [103 Stat. 1758](https://www.govinfo.gov/link/statute/103/1758); [Pub. L. 101–509, title V, § 529 [title I, § 101(b)(9)(E)]](https://www.govinfo.gov/link/plaw/101/public/509), Nov. 5, 1990, [104 Stat. 1427](https://www.govinfo.gov/link/statute/104/1427), 1441; [Pub. L. 102–378, § 2(16)](https://www.govinfo.gov/link/plaw/102/public/378), Oct. 2, 1992, [106 Stat. 1347](https://www.govinfo.gov/link/statute/106/1347); [Pub. L. 107–296, title XIII, § 1321(a)(2)(C)](https://www.govinfo.gov/link/plaw/107/public/296), Nov. 25, 2002, [116 Stat. 2297](https://www.govinfo.gov/link/statute/116/2297).)*
+*(Added [Pub. L. 95–454, title IV, § 404(b)](https://www.govinfo.gov/link/plaw/95/public/454), Oct. 13, 1978, [92 Stat. 1166](https://www.govinfo.gov/link/statute/92/1166); amended [Pub. L. 98–615, title III, § 303(b)](https://www.govinfo.gov/link/plaw/98/public/615), Nov. 8, 1984, [98 Stat. 3217](https://www.govinfo.gov/link/statute/98/3217); [Pub. L. 101–194, title V, § 506(b)(5)](https://www.govinfo.gov/link/plaw/101/public/194), Nov. 30, 1989, [103 Stat. 1758](https://www.govinfo.gov/link/statute/103/1758); [Pub. L. 101–509, title V, § 529 \[title I, § 101(b)(9)(E)\]](https://www.govinfo.gov/link/plaw/101/public/509), Nov. 5, 1990, [104 Stat. 1427](https://www.govinfo.gov/link/statute/104/1427), 1441; [Pub. L. 102–378, § 2(16)](https://www.govinfo.gov/link/plaw/102/public/378), Oct. 2, 1992, [106 Stat. 1347](https://www.govinfo.gov/link/statute/106/1347); [Pub. L. 107–296, title XIII, § 1321(a)(2)(C)](https://www.govinfo.gov/link/plaw/107/public/296), Nov. 25, 2002, [116 Stat. 2297](https://www.govinfo.gov/link/statute/116/2297).)*
+
+## Notes
+
+Editorial Notes
+References in Text GS–15 of the General Schedule, referred to in subsec. (c)(1)(A), is set out under section 5332 of this title.
+Amendments 2002—Subsec. (b)(1). Pub. L. 107–296, § 1321(a)(2)(C)(i), inserted “or” at end. Subsec. (b)(2). Pub. L. 107–296, § 1321(a)(2)(C)(ii), struck out “or” at end. Subsec. (b)(3). Pub. L. 107–296, § 1321(a)(2)(C)(iii), struck out par. (3) which read as follows: “is removed from the Senior Executive Service for failure to be recertified under section 3393a;”. 1992—Subsec. (c)(1)(A). Pub. L. 102–378 substituted “section 5108,” for “section 5108,,”. 1990—Subsec. (c)(1)(A). Pub. L. 101–509 substituted “at GS–15 of the General Schedule or classified above GS–15 pursuant to section 5108,” for “at GS–15 or above of the General Schedule”. 1989—Subsec. (b)(3). Pub. L. 101–194 added par. (3). 1984—Subsec. (b). Pub. L. 98–615 inserted provision relating to career appointees removed from the Senior Executive Service under section 3595(b)(4) or (5) of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2002 Amendment Amendment by Pub. L. 107–296 effective 60 days after Nov. 25, 2002, see section 4 of Pub. L. 107–296, set out as an Effective Date note under section 101 of Title 6, Domestic Security.
+Effective Date of 1990 Amendment Amendment by Pub. L. 101–509 effective on such date as the President shall determine, but not earlier than 90 days, and not later than 180 days, after Nov. 5, 1990, see section 529 [title III, § 305] of Pub. L. 101–509, set out as a note under section 5301 of this title.
+Effective Date of 1989 Amendment Amendment by Pub. L. 101–194 effective Jan. 1, 1991, see section 506(d) of Pub. L. 101–194, set out as a note under section 3151 of this title.
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–615 effective following expiration of 90-day period beginning on Nov. 8, 1984, see section 307 of Pub. L. 98–615, set out as a note under section 3393 of this title.
+Effective Date Section effective 9 months after Oct. 13, 1978, and congressional review of provisions of sections 401 through 412 of Pub. L. 95–454, see section 415(a)(1), (b), of Pub. L. 95–454, set out as a note under section 3131 of this title.

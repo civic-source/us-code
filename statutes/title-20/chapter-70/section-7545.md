@@ -3,9 +3,9 @@ title: "Section 7545 - Administrative provisions"
 usc_title: 20
 usc_section: "7545"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 7545"
-generated_at: "2026-11-23T21:25:47.594Z"
+generated_at: "2026-11-29T16:07:44.684Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Not more than 5 percent of funds provided to an award recipient under this part 
 ## Source Credit
 
 *([Pub. L. 89–10, title VI, § 6305](https://www.govinfo.gov/link/plaw/89/public/10), formerly title VII, § 7305, as added [Pub. L. 107–110, title VII, § 701](https://www.govinfo.gov/link/plaw/107/public/110), Jan. 8, 2002, [115 Stat. 1946](https://www.govinfo.gov/link/statute/115/1946); renumbered title VI, § 6305, and amended [Pub. L. 114–95, title VI](https://www.govinfo.gov/link/plaw/114/public/95), §§ 6001(a), (b)(1), 6004(d), Dec. 10, 2015, [129 Stat. 2046](https://www.govinfo.gov/link/statute/129/2046), 2071.)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 7545, Pub. L. 89–10, title VII, § 7305, as added Pub. L. 103–382, title I, § 101, Oct. 20, 1994, 108 Stat. 3741, related to State applications, prior to the general amendment of former subchapter VII of this chapter by Pub. L. 107–110.
+Amendments 2015—Pub. L. 114–95, § 6004(d), amended section generally. Prior to amendment, section set out various administrative provisions relating to applications for grants and awards under this part, consisting of subsecs. (a) to (d).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2015 Amendment Amendment by Pub. L. 114–95 effective Dec. 10, 2015, except with respect to certain noncompetitive programs and competitive programs, see section 5 of Pub. L. 114–95, set out as a note under section 6301 of this title.

@@ -3,9 +3,9 @@ title: "Section 725 - Regulations, etc., by Secretary of the Interior"
 usc_title: 16
 usc_section: "725"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 725"
-generated_at: "2026-11-23T21:25:51.738Z"
+generated_at: "2026-11-29T16:07:46.988Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Except where it is specifically provided otherwise, the Secretary of the Interio
 ## Source Credit
 
 *(June 7, 1924, ch. 346, § 5, [43 Stat. 651](https://www.govinfo.gov/link/statute/43/651); 1939 Reorg. Plan No. II, § 4(e), (f), eff. July 1, 1939, 4 F.R. 2731, [53 Stat. 1433](https://www.govinfo.gov/link/statute/53/1433).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions Enforcement functions of Secretary or other official in Department of the Interior related to compliance with approval to cross national wildlife refuges under this chapter with respect to pre-construction, construction, and initial operation of transportation system for Canadian and Alaskan natural gas transferred to Federal Inspector, Office of Federal Inspector for Alaska Natural Gas Transportation System, until first anniversary of date of initial operation of Alaska Natural Gas Transportation System, see Reorg. Plan No. 1 of 1979, §§ 102(e), 203(a), 44 F.R. 33663, 33666, 93 Stat. 1373, 1376, effective July 1, 1979, set out in the Appendix to Title 5, Government Organization and Employees. Office of Federal Inspector for the Alaska Natural Gas Transportation System abolished and functions and authority vested in Inspector transferred to Secretary of Energy by section 3012(b) of Pub. L. 102–486, set out as an Abolition of Office of Federal Inspector note under section 719e of Title 15, Commerce and Trade. Functions and authority vested in Secretary of Energy subsequently transferred to Federal Coordinator for Alaska Natural Gas Transportation Projects by section 720d(f) of Title 15. Transfer of functions of Secretary of Agriculture and Secretary of Commerce to Secretary of the Interior by Reorg. Plan No. II of 1939, see Transfer of Functions note set out under section 723 of this title.

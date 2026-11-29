@@ -3,9 +3,9 @@ title: "Section 880 - Art. 80. Attempts"
 usc_title: 10
 usc_section: "880"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 880"
-generated_at: "2026-11-23T21:25:32.345Z"
+generated_at: "2026-11-29T16:07:30.508Z"
 status: "active"
 ---
 
@@ -17,7 +17,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 880(a) 880(b) | 50:674(a). 50:674(b). | May 5, 1950, ch. 169, § 1 (Art. 80), 64 Stat. 134 . |
+| 880(a) 880(b) | 50:674(a). 50:674(b). | May 5, 1950, ch. 169, § 1 (Art. 80), 64 Stat. 134. |
 | 880(c) | 50:674(c). |  |
 
 
@@ -36,3 +36,7 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 65.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 880(a) 880(b) 50:674(a). 50:674(b). May 5, 1950, ch. 169, § 1 (Art. 80), 64 Stat. 134. 880(c) 50:674(c). In subsection (a), the words “even though” are substituted for the word “but” for clarity.

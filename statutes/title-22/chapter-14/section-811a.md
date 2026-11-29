@@ -1,13 +1,19 @@
 ---
-title: "Section 811a - Repealed. Pub. L. 103–236, title I, § 162(a) , Apr. 30, 1994 , 108 Stat. 405"
+title: "Section 811a - Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405"
 usc_title: 22
 usc_section: "811a"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 811a"
-generated_at: "2026-11-23T21:25:58.390Z"
+generated_at: "2026-11-29T16:07:53.300Z"
 status: "repealed"
 ---
 
-# § 811a. Repealed. Pub. L. 103–236, title I, § 162(a) , Apr. 30, 1994 , 108 Stat. 405
+# § 811a. Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30, 1994, 108 Stat. 405
 
+
+## Notes
+
+Section, act May 26, 1949, ch. 143, § 3, 63 Stat. 111, related to administration of Foreign Service by Secretary of State and to delegation of authority to Secretary of State, with respect to such administration. See section 3921 et seq. of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal applicable with respect to officials, offices, and bureaus of Department of State when executive orders, regulations, or departmental directives implementing the amendments by sections 161 and 162 of Pub. L. 103–236 become effective, or 90 days after Apr. 30, 1994, whichever comes earlier, see section 161(b) of Pub. L. 103–236, as amended, set out as an Effective Date of 1994 Amendment note under section 2651a of this title.

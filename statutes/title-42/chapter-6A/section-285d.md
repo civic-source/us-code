@@ -3,9 +3,9 @@ title: "Section 285d - Purpose of Institute"
 usc_title: 42
 usc_section: "285d"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 285d"
-generated_at: "2026-11-23T21:26:30.494Z"
+generated_at: "2026-11-29T16:08:21.313Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The general purpose of the National Institute of Arthritis and Musculoskeletal a
 ## Source Credit
 
 *(July 1, 1944, ch. 373, title IV, § 435, as added [Pub. L. 99–158, § 2](https://www.govinfo.gov/link/plaw/99/public/158), Nov. 20, 1985, [99 Stat. 848](https://www.govinfo.gov/link/statute/99/848); amended [Pub. L. 103–43, title VII, § 701(a)](https://www.govinfo.gov/link/plaw/103/public/43), June 10, 1993, [107 Stat. 162](https://www.govinfo.gov/link/statute/107/162).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1993—Pub. L. 103–43 substituted “(including sports-related disorders), with particular attention to the effect of these diseases on children” for “, including sports-related disorders”.

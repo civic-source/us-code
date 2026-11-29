@@ -3,9 +3,9 @@ title: "Section 1011 - Authority of Railroad Retirement Board"
 usc_title: 45
 usc_section: "1011"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "45 U.S.C. § 1011"
-generated_at: "2026-11-23T21:26:19.236Z"
+generated_at: "2026-11-29T16:08:14.434Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 96–254, title I, § 114](https://www.govinfo.gov/link/plaw/96/public/254), May 30, 1980, [94 Stat. 405](https://www.govinfo.gov/link/statute/94/405).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this title”, meaning title I (§ 101 et seq.) of Pub. L. 96–254, May 30, 1980, 94 Stat. 399, known as the Rock Island Railroad Transition and Employee Assistance Act, which is classified principally to this chapter. For complete classification of title I to the Code, see Short Title note set out under section 1001 of this title and Tables.

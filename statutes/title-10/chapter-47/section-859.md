@@ -3,9 +3,9 @@ title: "Section 859 - Art. 59. Error of law; lesser included offense"
 usc_title: 10
 usc_section: "859"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 859"
-generated_at: "2026-11-23T21:25:32.340Z"
+generated_at: "2026-11-29T16:07:30.497Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 859(a) 859(b) | 50:646(a). 50:646(b). | May 5, 1950, ch. 169, § 1 (Art. 59), 64 Stat. 127 . |
+| 859(a) 859(b) | 50:646(a). 50:646(b). | May 5, 1950, ch. 169, § 1 (Art. 59), 64 Stat. 127. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 57.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 859(a) 859(b) 50:646(a). 50:646(b). May 5, 1950, ch. 169, § 1 (Art. 59), 64 Stat. 127. The word “may” is substituted for the word “shall”.

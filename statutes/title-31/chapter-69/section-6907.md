@@ -3,9 +3,9 @@ title: "Section 6907 - State legislation requiring reallocation or redistributio
 usc_title: 31
 usc_section: "6907"
 chapter: 69
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 6907"
-generated_at: "2026-11-23T21:26:10.651Z"
+generated_at: "2026-11-29T16:08:05.072Z"
 status: "active"
 ---
 
@@ -18,3 +18,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 98–63, title I](https://www.govinfo.gov/link/plaw/98/public/63), July 30, 1983, [97 Stat. 324](https://www.govinfo.gov/link/statute/97/324); amended [Pub. L. 103–272, § 4(f)(1)(U)(ii)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1362](https://www.govinfo.gov/link/statute/108/1362).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Pub. L. 103–272 inserted section catchline.

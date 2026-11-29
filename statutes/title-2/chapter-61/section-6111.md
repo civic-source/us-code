@@ -3,9 +3,9 @@ title: "Section 6111 - Compensation of President pro tempore of Senate"
 usc_title: 2
 usc_section: "6111"
 chapter: 61
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 6111"
-generated_at: "2026-11-23T21:25:21.340Z"
+generated_at: "2026-11-29T16:07:19.934Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whenever there is no Vice President, the President of the Senate for the time be
 ## Source Credit
 
 *(R.S. § 36.)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 32 of this title prior to editorial reclassification and renumbering as this section. R.S. § 36 derived from act Aug. 16, 1856, ch. 123, § 2, 11 Stat. 48.
+Cross References Compensation of Vice President, see section 104 of Title 3, The President.

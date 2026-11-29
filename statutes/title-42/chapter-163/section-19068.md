@@ -3,25 +3,25 @@ title: "Section 19068 - Advancing IoT for Precision Agriculture Capabilities Act
 usc_title: 42
 usc_section: "19068"
 chapter: 163
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 19068"
-generated_at: "2026-11-23T21:26:33.867Z"
+generated_at: "2026-11-29T16:08:24.132Z"
 status: "active"
 ---
 
 # § 19068. Advancing IoT for Precision Agriculture Capabilities Act
 
-- **(a)** This section may be cited as the “Advancing IoT for Precision Agriculture Act of 2021”.
-- **(b)** It is the purpose of this section to promote scientific research and development opportunities for connected technologies that advance precision agriculture capabilities.
-- **(c)** In making awards under the sensor systems and networked systems programs of the Foundation, the Director shall include in consideration of portfolio balance research and development on sensor connectivity in environments of intermittent connectivity and intermittent computation—
+- **(a)** Short title This section may be cited as the “Advancing IoT for Precision Agriculture Act of 2021”.
+- **(b)** Purpose It is the purpose of this section to promote scientific research and development opportunities for connected technologies that advance precision agriculture capabilities.
+- **(c)** Foundation directive on agricultural sensor research In making awards under the sensor systems and networked systems programs of the Foundation, the Director shall include in consideration of portfolio balance research and development on sensor connectivity in environments of intermittent connectivity and intermittent computation—
   - **(1)** to improve the reliable use of advance sensing systems in rural and agricultural areas; and
   - **(2)** that considers—
     - **(A)** direct gateway access for locally stored data;
     - **(B)** attenuation of signal transmission;
     - **(C)** loss of signal transmission; and
     - **(D)** at-scale performance for wireless power.
-- **(d)**
-- **(e)** Not later than 18 months after August 9, 2022 , the Comptroller General of the United States shall provide—
+- **(d)** Omitted
+- **(e)** GAO review Not later than 18 months after August 9, 2022, the Comptroller General of the United States shall provide—
   - **(1)** a technology assessment of precision agriculture technologies, such as the existing use of—
     - **(A)** sensors, scanners, radio-frequency identification, and related technologies that can monitor soil properties, irrigation conditions, and plant physiology;
     - **(B)** sensors, scanners, radio-frequency identification, and related technologies that can monitor livestock activity and health;
@@ -31,8 +31,13 @@ status: "active"
     - **(F)** control systems design and connectivity, such as smart irrigation control systems;
     - **(G)** Global Positioning System-based applications; and
     - **(H)** data management software and advanced analytics that can assist decision making and improve agricultural outcomes; and
-  - **(2)** a review of Federal programs that provide support for precision agriculture research, development, adoption, education, or training, in existence on August 9, 2022 .
+  - **(2)** a review of Federal programs that provide support for precision agriculture research, development, adoption, education, or training, in existence on August 9, 2022.
 
 ## Source Credit
 
 *([Pub. L. 117–167, div. B, title III, § 10361](https://www.govinfo.gov/link/plaw/117/public/167), Aug. 9, 2022, [136 Stat. 1567](https://www.govinfo.gov/link/statute/136/1567).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of section 10361 of Pub. L. 117–167. Subsec. (d) of section 10361 of Pub. L. 117–167 amended section 1862i of this title.

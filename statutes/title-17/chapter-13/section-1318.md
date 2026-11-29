@@ -3,9 +3,9 @@ title: "Section 1318 - Copies of records"
 usc_title: 17
 usc_section: "1318"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "17 U.S.C. § 1318"
-generated_at: "2026-11-23T21:25:41.740Z"
+generated_at: "2026-11-29T16:07:40.271Z"
 status: "active"
 ---
 

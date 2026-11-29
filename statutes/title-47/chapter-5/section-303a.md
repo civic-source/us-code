@@ -3,23 +3,28 @@ title: "Section 303a - Standards for children’s television programming"
 usc_title: 47
 usc_section: "303a"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 303a"
-generated_at: "2026-11-23T21:26:35.979Z"
+generated_at: "2026-11-29T16:08:27.626Z"
 status: "active"
 ---
 
 # § 303a. Standards for children’s television programming
 
-- **(a)** The Commission shall, within 30 days after October 18, 1990 , initiate a rulemaking proceeding to prescribe standards applicable to commercial television broadcast licensees with respect to the time devoted to commercial matter in conjunction with children’s television programming. The Commission shall, within 180 days after October 18, 1990 , complete the rulemaking proceeding and prescribe final standards that meet the requirements of subsection (b).
-- **(b)** Except as provided in subsection (c), the standards prescribed under subsection (a) shall include the requirement that each commercial television broadcast licensee shall limit the duration of advertising in children’s television programming to not more than 10.5 minutes per hour on weekends and not more than 12 minutes per hour on weekdays.
-- **(c)** After January 1, 1993 , the Commission—
+- **(a)** Establishment The Commission shall, within 30 days after October 18, 1990, initiate a rulemaking proceeding to prescribe standards applicable to commercial television broadcast licensees with respect to the time devoted to commercial matter in conjunction with children’s television programming. The Commission shall, within 180 days after October 18, 1990, complete the rulemaking proceeding and prescribe final standards that meet the requirements of subsection (b).
+- **(b)** Advertising duration limitations Except as provided in subsection (c), the standards prescribed under subsection (a) shall include the requirement that each commercial television broadcast licensee shall limit the duration of advertising in children’s television programming to not more than 10.5 minutes per hour on weekends and not more than 12 minutes per hour on weekdays.
+- **(c)** Review of advertising duration limitations; modification After January 1, 1993, the Commission—
   - **(1)** may review and evaluate the advertising duration limitations required by subsection (b); and
   - **(2)** may, after notice and public comment and a demonstration of the need for modification of such limitations, modify such limitations in accordance with the public interest.
-- **(d)** As used in this section, the term “commercial television broadcast licensee” includes a cable operator, as defined in section 522 of this title .
-
-“The Congress finds that—
+- **(d)** “Commercial television broadcast licensee” defined As used in this section, the term “commercial television broadcast licensee” includes a cable operator, as defined in section 522 of this title.
 
 ## Source Credit
 
 *([Pub. L. 101–437, title I, § 102](https://www.govinfo.gov/link/plaw/101/public/437), Oct. 17, 1990, [104 Stat. 996](https://www.govinfo.gov/link/statute/104/996).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Children’s Television Act of 1990, and not as part of the Communications Act of 1934 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Congressional Findings Pub. L. 101–437, title I, § 101, Oct. 17, 1990, 104 Stat. 996, provided that: “The Congress finds that— “(1) it has been clearly demonstrated that television can assist children to learn important information, skills, values, and behavior, while entertaining them and exciting their curiosity to learn about the world around them; “(2) as part of their obligation to serve the public interest, television station operators and licensees should provide programming that serves the special needs of children; “(3) the financial support of advertisers assists in the provision of programming to children; “(4) special safeguards are appropriate to protect children from overcommercialization on television; “(5) television station operators and licensees should follow practices in connection with children’s television programming and advertising that take into consideration the characteristics of this child audience; and “(6) it is therefore necessary that the Federal Communications Commission (hereinafter referred to as the ‘Commission’) take the actions required by this title [enacting sections 303a and 303b of this title].”

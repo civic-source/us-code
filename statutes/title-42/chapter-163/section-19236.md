@@ -3,17 +3,22 @@ title: "Section 19236 - Nondiscrimination"
 usc_title: 42
 usc_section: "19236"
 chapter: 163
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 19236"
-generated_at: "2026-11-23T21:26:33.880Z"
+generated_at: "2026-11-29T16:08:24.142Z"
 status: "active"
 ---
 
 # § 19236. Nondiscrimination
 
-In carrying out requirements under this part, each Federal research agency shall ensure that policies and activities developed and implemented pursuant to this part are carried out in a manner that does not target, stigmatize, or discriminate against individuals on the basis of race, ethnicity, or national origin, consistent with title VI of the Civil Rights Act of 1964 ( 42 U.S.C. 2000d et seq.).
+In carrying out requirements under this part, each Federal research agency shall ensure that policies and activities developed and implemented pursuant to this part are carried out in a manner that does not target, stigmatize, or discriminate against individuals on the basis of race, ethnicity, or national origin, consistent with title VI of the Civil Rights Act of 1964 (42 U.S.C. 2000d et seq.).
 
 
 ## Source Credit
 
 *([Pub. L. 117–167, div. B, title VI, § 10637](https://www.govinfo.gov/link/plaw/117/public/167), Aug. 9, 2022, [136 Stat. 1669](https://www.govinfo.gov/link/statute/136/1669).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Civil Rights Act of 1964, referred to in text, is Pub. L. 88–352, July 2, 1964, 78 Stat. 241. Title VI of the Act is classified generally to subchapter V (§ 2000d et seq.) of chapter 21 of this title. For complete classification of this Act to the Code, see Short Title note set out under section 2000a of this title and Tables.

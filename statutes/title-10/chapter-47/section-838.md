@@ -3,9 +3,9 @@ title: "Section 838 - Art. 38. Duties of trial counsel and defense counsel"
 usc_title: 10
 usc_section: "838"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 838"
-generated_at: "2026-11-23T21:25:32.334Z"
+generated_at: "2026-11-29T16:07:30.486Z"
 status: "active"
 ---
 
@@ -33,7 +33,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 838(a) 838(b) 838(c) | 50:613(a). 50:613(b). 50:613(c). | May 5, 1950, ch. 169, § 1 (Art. 38), 64 Stat. 120 . |
+| 838(a) 838(b) 838(c) | 50:613(a). 50:613(b). 50:613(c). | May 5, 1950, ch. 169, § 1 (Art. 38), 64 Stat. 120. |
 | 838(d) | 50:613(d). |  |
 | 838(e) | 50:613(e). |  |
 
@@ -57,3 +57,16 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 50; [Pub. L. 90–632, § 2(14)](https://www.govinfo.gov/link/plaw/90/public/632), Oct. 24, 1968, [82 Stat. 1338](https://www.govinfo.gov/link/statute/82/1338); [Pub. L. 97–81, § 4(b)](https://www.govinfo.gov/link/plaw/97/public/81), Nov. 20, 1981, [95 Stat. 1088](https://www.govinfo.gov/link/statute/95/1088); [Pub. L. 98–209, § 3(e)](https://www.govinfo.gov/link/plaw/98/public/209), Dec. 6, 1983, [97 Stat. 1394](https://www.govinfo.gov/link/statute/97/1394); [Pub. L. 104–106, div. A, title XV, § 1502(a)(1)](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 502](https://www.govinfo.gov/link/statute/110/502); [Pub. L. 106–65, div. A, title X, § 1067(1)](https://www.govinfo.gov/link/plaw/106/public/65), Oct. 5, 1999, [113 Stat. 774](https://www.govinfo.gov/link/statute/113/774); [Pub. L. 113–66, div. A, title XVII, § 1702(c)(3)(C)](https://www.govinfo.gov/link/plaw/113/public/66), Dec. 26, 2013, [127 Stat. 957](https://www.govinfo.gov/link/statute/127/957); [Pub. L. 114–328, div. E, title LVII, § 5221](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2909](https://www.govinfo.gov/link/statute/130/2909); [Pub. L. 115–91, div. A, title V, § 531(c)](https://www.govinfo.gov/link/plaw/115/public/91), Dec. 12, 2017, [131 Stat. 1384](https://www.govinfo.gov/link/statute/131/1384).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 838(a) 838(b) 838(c) 50:613(a). 50:613(b). 50:613(c). May 5, 1950, ch. 169, § 1 (Art. 38), 64 Stat. 120. 838(d) 50:613(d). 838(e) 50:613(e). In subsection (b), the word “has” is substituted for the words “shall have”. The word “under” is substituted for the words “pursuant to”. The word “duly” is omitted as surplusage. The words “detailed” and “who were detailed” are substituted for the word “appointed”, since the filling of the position involved is not appointment to an office in the constitutional sense. In subsection (c), the word “considers” is substituted for the words “may deem”.
+Editorial Notes
+Amendments 2017—Subsec. (c)(2). Pub. L. 115–91 substituted “section 860, 860a, or 860b of this title (article 60, 60a, or 60b)” for “section 860 of this title (article 60)”. 2016—Subsec. (e). Pub. L. 114–328 struck out “, under the direction of the defense counsel or when he is qualified to be the defense counsel as required by section 827 of this title (article 27),” after “court-martial may”. 2013—Subsec. (b)(1). Pub. L. 113–66 substituted “a preliminary hearing under section 832” for “an investigation under section 832”. 1999—Subsec. (b)(7). Pub. L. 106–65 substituted “and the Committee on Armed Services” for “and the Committee on National Security”. 1996—Subsec. (b)(7). Pub. L. 104–106 substituted “Committee on Armed Services of the Senate and the Committee on National Security of the House of Representatives” for “Committees on Armed Services of the Senate and House of Representatives”. 1983—Subsec. (b)(6). Pub. L. 98–209, § 3(e)(1), substituted “the person authorized under regulations prescribed under section 827 of this title (article 27) to detail counsel” for “a convening authority”. Subsec. (b)(7). Pub. L. 98–209, § 3(e)(2), inserted provision that such regulations may not prescribe any limitation based on the reasonable availability of counsel solely on the grounds that the counsel selected by the accused is from an armed force other than the armed force of which the accused is a member. Subsec. (c). Pub. L. 98–209, § 3(e)(3), designated existing provisions as par. (1), made minor changes in phraseology and punctuation, and added pars. (2) and (3). 1981—Subsec. (b). Pub. L. 97–81 revised subsec. (b) by dividing its provisions into seven numbered paragraphs and inserted provisions relating to the right to counsel at an investigation under section 832 of this title (article 32), authorizing the promulgation of regulations relating to the “reasonable availability” of military counsel, and authorizing the detailing of additional military counsel for the accused under specified circumstances. 1968—Subsec. (b). Pub. L. 90–632 substituted “military judge or by the president of a court-martial without a military judge” for “president of the court”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2017 Amendment Amendment by Pub. L. 115–91 effective immediately after the amendments made by div. E (§§ 5001–5542) of Pub. L. 114–328 take effect as provided for in section 5542 of that Act (10 U.S.C. 801 note), see section 531(p) of Pub. L. 115–91, set out as a note under section 801 of this title.
+Effective Date of 2016 Amendment Amendment by Pub. L. 114–328 effective on Jan. 1, 2019, as designated by the President, with implementing regulations and provisions relating to applicability to various situations, see section 5542 of Pub. L. 114–328 and Ex. Ord. No. 13825, set out as notes under section 801 of this title.
+Effective Date of 2013 Amendment Amendment by Pub. L. 113–66 effective on the later of Dec. 26, 2014, or the date of the enactment of the Carl Levin and Howard P. “Buck” McKeon National Defense Authorization Act for Fiscal Year 2015 (Dec. 19, 2014) and applicable with respect to preliminary hearings conducted on or after that effective date, see section 1702(d)(1) of Pub. L. 113–66, set out as a note under section 802 of this title.
+Effective Date of 1983 Amendment Amendment by Pub. L. 98–209 effective first day of eighth calendar month after Dec. 6, 1983, but not to affect the designation or detail of a military judge or military counsel to a court-martial before that date, see section 12(a)(1), (2) of Pub. L. 98–209, set out as a note under section 801 of this title.
+Effective Date of 1981 Amendment Amendment by Pub. L. 97–81 to take effect at end of 60-day period beginning on Nov. 20, 1981, and to apply to trials by courts-martial in which all charges are referred to trial on or after that date, see section 7(a) and (b)(4) of Pub. L. 97–81, set out as an Effective Date note under section 706 of this title.
+Effective Date of 1968 Amendment Amendment by Pub. L. 90–632 effective on first day of tenth month following October 1968, see section 4 of Pub. L. 90–632, set out as a note under section 801 of this title.

@@ -3,9 +3,9 @@ title: "Section 2385 - Advocating overthrow of Government"
 usc_title: 18
 usc_section: "2385"
 chapter: 115
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 2385"
-generated_at: "2026-11-23T21:25:44.153Z"
+generated_at: "2026-11-29T16:07:41.272Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Whoever knowingly or willfully advocates, abets, advises, or teaches the duty, n
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 808](https://www.govinfo.gov/link/statute/62/808); July 24, 1956, ch. 678, § 2, [70 Stat. 623](https://www.govinfo.gov/link/statute/70/623); [Pub. L. 87–486](https://www.govinfo.gov/link/plaw/87/public/486), June 19, 1962, [76 Stat. 103](https://www.govinfo.gov/link/statute/76/103); [Pub. L. 103–322, title XXXIII, § 330016(1)(N)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2148](https://www.govinfo.gov/link/statute/108/2148).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., §§ 10, 11, 13 (June 28, 1940, ch. 439, title I, §§ 2, 3, 5, 54 Stat. 670, 671). Section consolidates sections 10, 11, and 13 of title 18, U.S.C., 1940 ed. Section 13 of title 18, U.S.C., 1940 ed., which contained the punishment provisions applicable to sections 10 and 11 of title 18, U.S.C., 1940 ed., was combined with section 11 of title 18, U.S.C., 1940 ed., and added to this section. In first paragraph, words “the Government of the United States or the government of any State, Territory, District or possession thereof, or the government of any political subdivision therein” were substituted for “any government in the United States”. In second and third paragraphs, word “such” was inserted after “any” and before “government”, and words “in the United States” which followed “government” were omitted. In view of these changes, the provisions of subsection (b) of section 10 of title 18, U.S.C., 1940 ed., which defined the term “government in the United States” were omitted as unnecessary. Reference to conspiracy to commit any of the prohibited acts was omitted as covered by the general conspiracy provision, incorporated in section 371 of this title. (See reviser’s note under that section.) Words “upon conviction thereof” which preceded “be fined” were omitted as surplusage, as punishment cannot be imposed until a conviction is secured. The phraseology was considerably changed to effect consolidation but without any change of substance.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $20,000” in fourth and fifth pars. 1962—Pub. L. 87–486 defined the terms “organizes” and “organize”. 1956—Act July 24, 1956, substituted “$20,000” for “$10,000”, and “twenty years” for “ten years” in the paragraph prescribing penalties applicable to advocating overthrow of government and inserted provisions relating to conspiracy to commit any offense named in this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1956 Amendment Amendment by act July 24, 1956, as applicable only with respect to offenses committed on and after July 24, 1956, see section 3 of act July 24, 1956, set out as a note under section 2384 of this title.

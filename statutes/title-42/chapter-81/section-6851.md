@@ -3,9 +3,9 @@ title: "Section 6851 - Congressional findings and purpose"
 usc_title: 42
 usc_section: "6851"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6851"
-generated_at: "2026-11-23T21:26:32.982Z"
+generated_at: "2026-11-29T16:08:23.394Z"
 status: "active"
 ---
 
@@ -23,7 +23,7 @@ status: "active"
     - **(C)** increase, directly and indirectly, job opportunities and national economic output;
   - **(4)** the primary responsibility for the implementation of such major programs should be lodged with the governments of the States; the diversity of conditions among the various States and regions of the Nation is sufficiently great that a wholly federally administered program would not be as effective as one which is tailored to meet local requirements and to respond to local opportunities; the State should be allowed flexibility within which to fashion such programs, subject to general Federal guidelines and monitoring sufficient to protect the financial investments of consumers and the financial interest of the United States and to insure that the measures undertaken in fact result in significant energy and cost savings which would probably not otherwise occur;
   - **(5)** to the extent that direct Federal administration is more economical and efficient, direct Federal financial incentives and assistance should be extended through existing and proven Federal programs rather than through new programs that would necessitate new and separate administrative bureaucracies; and
-  - **(6)** such programs should be designed and administered to supplement, and not to supplant or in any other way conflict with, State energy conservation programs under part C of title III of the Energy Policy and Conservation Act [ 42 U.S.C. 6321 et seq.]; the emergency energy conservation program carried out by community action agencies pursuant to section 2809(a)(12) 1 1 See References in Text note below. of this title; and other forms of assistance and encouragement for energy conservation.
+  - **(6)** such programs should be designed and administered to supplement, and not to supplant or in any other way conflict with, State energy conservation programs under part C of title III of the Energy Policy and Conservation Act [42 U.S.C. 6321 et seq.]; the emergency energy conservation program carried out by community action agencies pursuant to section 2809(a)(12) 1 1 See References in Text note below. of this title; and other forms of assistance and encouragement for energy conservation.
 - **(b)** It is, therefore, the purpose of this subchapter to encourage and facilitate the implementation of energy conservation measures and renewable-resource energy measures in dwelling units, nonresidential buildings, and industrial plants, through—
   - **(1)** supplemental State energy conservation plans; and
   - **(2)** Federal financial incentives and assistance.
@@ -31,3 +31,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 94–385, title IV, § 402](https://www.govinfo.gov/link/plaw/94/public/385), Aug. 14, 1976, [90 Stat. 1150](https://www.govinfo.gov/link/statute/90/1150).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text The Energy Policy and Conservation Act, referred to in subsec. (a)(5), is Pub. L. 94–163, Dec. 22, 1975, 89 Stat. 871. Part C of title III of the Energy Policy and Conservation Act is classified generally to part B (§ 6321 et seq.) of subchapter III of chapter 77 of this title. For complete classification of this Act to the Code, see Short Title note set out under section 6201 of this title and Tables. Section 2809(a)(12) of this title, referred to in subsec. (a)(6), which was redesignated as section 2809(a)(5) by Pub. L. 95–568, § 5(a)(2)(E), Nov. 2, 1978, 92 Stat. 2426, was subsequently repealed by Pub. L. 97–35, title VI, § 683(a), Aug. 13, 1981, 95 Stat. 519. This subchapter, referred to in subsec. (b), was in the original “this title,” meaning title IV of Pub. L. 94–385, known as the Energy Conservation in Existing Buildings Act of 1976, which enacted this subchapter, section 6327 of this title, and section 1701z–8 of Title 12, Banks and Banking, amended sections 6323, 6325, and 6326 of this title, and enacted provisions set out as a note under section 6801 of this title. For complete classification of this Act to the Code, see Short Title note set out under section 6801 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Short Title For short title of title IV of Pub. L. 94–385, which is classified principally to this subchapter, as the “Energy Conservation in Existing Buildings Act of 1976”, see section 401 of Pub. L. 94–385, set out as a note under section 6801 of this title.

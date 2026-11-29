@@ -3,9 +3,9 @@ title: "Section 3326 - Limitation of expenditure of funds appropriated for Depar
 usc_title: 50
 usc_section: "3326"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3326"
-generated_at: "2026-11-23T21:26:39.032Z"
+generated_at: "2026-11-29T16:08:28.973Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ During the current fiscal year and hereafter, none of the funds appropriated for
 ## Source Credit
 
 *([Pub. L. 102–172, title VIII, § 8089](https://www.govinfo.gov/link/plaw/102/public/172), Nov. 26, 1991, [105 Stat. 1193](https://www.govinfo.gov/link/statute/105/1193).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified as a note under section 414 of this title prior to editorial reclassification as this section.

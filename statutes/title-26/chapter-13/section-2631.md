@@ -3,18 +3,29 @@ title: "Section 2631 - GST exemption"
 usc_title: 26
 usc_section: "2631"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 2631"
-generated_at: "2026-11-23T21:26:06.541Z"
+generated_at: "2026-11-29T16:08:02.085Z"
 status: "active"
 ---
 
 # § 2631. GST exemption
 
-- **(a)** For purposes of determining the inclusion ratio, every individual shall be allowed a GST exemption amount which may be allocated by such individual (or his executor) to any property with respect to which such individual is the transferor.
-- **(b)** Any allocation under subsection (a), once made, shall be irrevocable.
-- **(c)** For purposes of subsection (a), the GST exemption amount for any calendar year shall be equal to the basic exclusion amount under section 2010(c) for such calendar year.
+- **(a)** General rule For purposes of determining the inclusion ratio, every individual shall be allowed a GST exemption amount which may be allocated by such individual (or his executor) to any property with respect to which such individual is the transferor.
+- **(b)** Allocations irrevocable Any allocation under subsection (a), once made, shall be irrevocable.
+- **(c)** GST exemption amount For purposes of subsection (a), the GST exemption amount for any calendar year shall be equal to the basic exclusion amount under section 2010(c) for such calendar year.
 
 ## Source Credit
 
 *(Added [Pub. L. 99–514, title XIV, § 1431(a)](https://www.govinfo.gov/link/plaw/99/public/514), Oct. 22, 1986, [100 Stat. 2721](https://www.govinfo.gov/link/statute/100/2721); amended [Pub. L. 105–34, title V, § 501(d)](https://www.govinfo.gov/link/plaw/105/public/34), Aug. 5, 1997, [111 Stat. 846](https://www.govinfo.gov/link/statute/111/846); [Pub. L. 105–206, title VI, § 6007(a)(1)](https://www.govinfo.gov/link/plaw/105/public/206), July 22, 1998, [112 Stat. 806](https://www.govinfo.gov/link/statute/112/806); [Pub. L. 107–16, title V, § 521(c)](https://www.govinfo.gov/link/plaw/107/public/16), June 7, 2001, [115 Stat. 72](https://www.govinfo.gov/link/statute/115/72); [Pub. L. 111–312, title III, § 303(b)(2)](https://www.govinfo.gov/link/plaw/111/public/312), Dec. 17, 2010, [124 Stat. 3303](https://www.govinfo.gov/link/statute/124/3303).)*
+
+## Notes
+
+Inflation Adjusted Items for Certain Years For inflation adjustment of certain items in this section, see Revenue Procedures listed in a table under section 1 of this title.
+Editorial Notes
+Amendments 2010—Subsec. (c). Pub. L. 111–312 substituted “the basic exclusion amount” for “the applicable exclusion amount”. 2001—Subsec. (a). Pub. L. 107–16, § 521(c)(1), substituted “amount” for “of $1,000,000”. Subsec. (c). Pub. L. 107–16, § 521(c)(2), amended heading and text of subsec. (c) generally, substituting provisions relating to the GST exemption amount for any calendar year for provisions which related to inflation adjustment of the $1,000,000 amount contained in subsec. (a) in the case of any calendar year after 1998 and applicability of any increase for any such calendar year. 1998—Subsec. (c). Pub. L. 105–206 reenacted heading without change and amended text generally. Prior to amendment, text read as follows: “In the case of an individual who dies in any calendar year after 1998, the $1,000,000 amount contained in subsection (a) shall be increased by an amount equal to— “(1) $1,000,000, multiplied by “(2) the cost-of-living adjustment determined under section 1(f)(3) for such calendar year by substituting ‘calendar year 1997’ for ‘calendar year 1992’ in subparagraph (B) thereof. If any amount as adjusted under the preceding sentence is not a multiple of $10,000, such amount shall be rounded to the next lowest multiple of $10,000.” 1997—Subsec. (c). Pub. L. 105–34 added subsec. (c).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2010 Amendment Amendment by Pub. L. 111–312 applicable to generation-skipping transfers after Dec. 31, 2010, see section 303(c)(2) of Pub. L. 111–312, set out as a note under section 2010 of this title.
+Effective Date of 2001 Amendment Amendment by Pub. L. 107–16 applicable to estates of decedents dying, and generation-skipping transfers, after Dec. 31, 2003, see section 521(e)(3) of Pub. L. 107–16, set out as a note under section 2010 of this title.
+Effective Date of 1998 Amendment Amendment by Pub. L. 105–206 effective, except as otherwise provided, as if included in the provisions of the Taxpayer Relief Act of 1997, Pub. L. 105–34, to which such amendment relates, see section 6024 of Pub. L. 105–206, set out as a note under section 1 of this title.
+Effective Date Section applicable to generation-skipping transfers (within the meaning of section 2611 of this title) made after Oct. 22, 1986, except as otherwise provided, see section 1433 of Pub. L. 99–514, set out as a note under section 2601 of this title.

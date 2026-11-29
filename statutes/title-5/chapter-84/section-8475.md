@@ -3,9 +3,9 @@ title: "Section 8475 - Investment policies"
 usc_title: 5
 usc_section: "8475"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8475"
-generated_at: "2026-11-23T21:25:23.434Z"
+generated_at: "2026-11-29T16:07:21.589Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 The Board shall develop investment policies under section 8472(f)(1) of this title which provide for—
 
-  - **(1)** prudent investments suitable for accumulating funds for payment of retirement income; and
-  - **(2)** low administrative costs.
+- **(1)** prudent investments suitable for accumulating funds for payment of retirement income; and
+- **(2)** low administrative costs.
 
 ## Source Credit
 

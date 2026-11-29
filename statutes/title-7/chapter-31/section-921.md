@@ -3,9 +3,9 @@ title: "Section 921 - Congressional declaration of policy"
 usc_title: 7
 usc_section: "921"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 921"
-generated_at: "2026-11-23T21:25:28.000Z"
+generated_at: "2026-11-29T16:07:26.086Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ It is declared to be the policy of the Congress that adequate telephone service 
 ## Source Credit
 
 *(Oct. 28, 1949, ch. 776, § 1, [63 Stat. 948](https://www.govinfo.gov/link/statute/63/948).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is composed of the first sentence of section 1 of act Oct. 28, 1949. The second sentence of section 1 of that act, which provided that: “In order to effectuate this policy, the Rural Electrification Act of 1936 [this chapter] is amended as hereinafter provided” , is omitted from the Code. Section was not enacted as part of title II of the Rural Electrification Act of 1936 which comprises subchapter II of this chapter.

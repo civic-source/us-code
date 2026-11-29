@@ -3,17 +3,25 @@ title: "Section 1309 - Amounts disregarded not to be taken into account in deter
 usc_title: 42
 usc_section: "1309"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1309"
-generated_at: "2026-11-23T21:26:31.235Z"
+generated_at: "2026-11-29T16:08:21.913Z"
 status: "active"
 ---
 
 # § 1309. Amounts disregarded not to be taken into account in determining eligibility of other individuals
 
-Any amount which is disregarded (or set aside for future needs) in determining the eligibility of and amount of the aid or assistance for any individual under a State plan approved under subchapter I, X, XIV, XVI, or XIX, 1 1 So in original. The comma probably should not appear. shall not be taken into consideration in determining the eligibility of and amount of aid or assistance for any other individual under a State plan approved under any other of such subchapters.
+Any amount which is disregarded (or set aside for future needs) in determining the eligibility of and amount of the aid or assistance for any individual under a State plan approved under subchapter I, X, XIV, XVI, or XIX,1 1 So in original. The comma probably should not appear. shall not be taken into consideration in determining the eligibility of and amount of aid or assistance for any other individual under a State plan approved under any other of such subchapters.
 
 
 ## Source Credit
 
 *(Aug. 14, 1935, ch. 531, title XI, § 1109, as added July 18, 1952, ch. 945, § 7, [66 Stat. 778](https://www.govinfo.gov/link/statute/66/778); amended [Pub. L. 87–543, title I, § 141(c)](https://www.govinfo.gov/link/plaw/87/public/543), July 25, 1962, [76 Stat. 205](https://www.govinfo.gov/link/statute/76/205); [Pub. L. 89–97, title I, § 121(c)(2)](https://www.govinfo.gov/link/plaw/89/public/97), July 30, 1965, [79 Stat. 352](https://www.govinfo.gov/link/statute/79/352); [Pub. L. 90–248, title II, § 241(c)(2)](https://www.govinfo.gov/link/plaw/90/public/248), Jan. 2, 1968, [81 Stat. 917](https://www.govinfo.gov/link/statute/81/917); [Pub. L. 104–193, title I, § 108(g)(1)](https://www.govinfo.gov/link/plaw/104/public/193), Aug. 22, 1996, [110 Stat. 2168](https://www.govinfo.gov/link/statute/110/2168).)*
+
+## Notes
+
+1 So in original. The comma probably should not appear.
+Editorial Notes
+Amendments 1996—Pub. L. 104–193 struck out “or part A of subchapter IV,” after “subchapter I, X, XIV, XVI, or XIX,”. 1968—Pub. L. 90–248 struck out “IV,” after “I,” and inserted “, or part A of subchapter IV,” after “XIX”. 1965—Pub. L. 89–97 substituted requirement that amounts disregarded be not taken into account in determining eligibility of other individuals, for former provisions which had provided that: “Notwithstanding the provisions of sections 302(a)(10)(A), 602(a)(7), 1202(a)(8), 1352(a)(8), and 1382(a)(14) of this title, a State plan approved under subchapter I, IV, X, XIV, or XVI of this chapter may until June 30, 1954, and thereafter shall provide that where earned income has been disregarded in determining the need of an individual receiving aid to the blind under a State plan approved under subchapter X of this chapter, the earned income so disregarded (but not in excess of the amount specified in section 1202(a)(8) of this title) shall not be taken into consideration in determining the need of any other individual for assistance under a State plan approved under subchapter I, IV, X, XIV, or XVI of this chapter”. 1962—Pub. L. 87–543 substituted reference to section 302(a)(10)(A) for 302(a)(7) and inserted references to section 1382(a)(14) and subchapter XVI.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–193 effective July 1, 1997, with transition rules relating to State options to accelerate such date, rules relating to claims, actions, and proceedings commenced before such date, rules relating to closing out of accounts for terminated or substantially modified programs and continuance in office of Assistant Secretary for Family Support, and provisions relating to termination of entitlement under AFDC program, see section 116 of Pub. L. 104–193, as amended, set out as an Effective Date note under section 601 of this title.

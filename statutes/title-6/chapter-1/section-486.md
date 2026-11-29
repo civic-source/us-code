@@ -3,9 +3,9 @@ title: "Section 486 - Limitation of liability"
 usc_title: 6
 usc_section: "486"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 486"
-generated_at: "2026-11-23T21:25:25.801Z"
+generated_at: "2026-11-29T16:07:24.048Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ A person who has completed a security awareness training course approved by or o
 ## Source Credit
 
 *([Pub. L. 109–90, title V, § 541](https://www.govinfo.gov/link/plaw/109/public/90), Oct. 18, 2005, [119 Stat. 2089](https://www.govinfo.gov/link/statute/119/2089).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Department of Homeland Security Appropriations Act, 2006, and not as part of the Homeland Security Act of 2002 which comprises this chapter.

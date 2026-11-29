@@ -3,9 +3,9 @@ title: "Section 202 - Common carriers; limitations of lease or permit"
 usc_title: 30
 usc_section: "202"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 202"
-generated_at: "2026-11-23T21:26:00.372Z"
+generated_at: "2026-11-29T16:07:55.799Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ No company or corporation operating a common-carrier railroad shall be given or 
 ## Source Credit
 
 *(Feb. 25, 1920, ch. 85, § 2(c), [41 Stat. 438](https://www.govinfo.gov/link/statute/41/438); June 13, 1944, ch. 244, [58 Stat. 275](https://www.govinfo.gov/link/statute/58/275); June 3, 1948, ch. 379, § 1, [62 Stat. 289](https://www.govinfo.gov/link/statute/62/289).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of subsec. (c) of section 2 of act Feb. 25, 1920, as amended by section 1 of act June 3, 1948. Subsecs. (a) and (b) of section 2 of act Feb. 25, 1920, are classified to section 201 of this title. Subsec. (d) of said section 2, as added by Pub. L. 94–377, § 5(b), Aug. 4, 1976, 90 Stat. 1086, is classified to section 202a of this title.
+Amendments 1948—Act June 3, 1948, reenacted this section without change except to make it subsec. (c) of section 2 of act Feb. 25, 1920. 1944—Act June 13, 1944, inserted “more than ten thousand two hundred and forty acres in the aggregate nor” before “more than one permit”, substituted “railroad lines served or to be served from such coal deposits” for “railroad line within the State in which such property is situated,”, and prohibited a railroad from holding a permit or lease for lands in any State in which it did not operate main or branch lines.

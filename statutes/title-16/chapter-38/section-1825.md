@@ -3,15 +3,15 @@ title: "Section 1825 - Import prohibitions"
 usc_title: 16
 usc_section: "1825"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1825"
-generated_at: "2026-11-23T21:25:51.916Z"
+generated_at: "2026-11-29T16:07:47.237Z"
 status: "active"
 ---
 
 # § 1825. Import prohibitions
 
-- **(a)** If the Secretary of State determines that—
+- **(a)** Determinations by Secretary of State If the Secretary of State determines that—
   - **(1)** he has been unable, within a reasonable period of time, to conclude with any foreign nation an international fishery agreement allowing fishing vessels of the United States equitable access to fisheries over which that nation asserts exclusive fishery management authority, including fisheries for tuna species, as recognized by the United States, in accordance with fishing activities of such vessels, if any, and under terms not more restrictive than those established under sections 1821(c) and (d) and 1824(b)(7) and (10) of this title, because such nation has (A) refused to commence negotiations, or (B) failed to negotiate in good faith;
   - **(2)** any foreign nation is not allowing fishing vessels of the United States to engage in fishing for tuna species in accordance with an applicable international fishery agreement, whether or not such nation is a party thereto;
   - **(3)** any foreign nation is not complying with its obligations under any existing international fishery agreement concerning fishing by fishing vessels of the United States in any fishery over which that nation asserts exclusive fishery management authority; or
@@ -19,14 +19,24 @@ status: "active"
     - **(A)** in violation of an applicable international fishery agreement;
     - **(B)** without authorization under an agreement between the United States and such nation; or
     - **(C)** as a consequence of a claim of jurisdiction which is not recognized by the United States;
-- **(b)** Upon receipt of any certification from the Secretary of State under subsection (a), the Secretary of the Treasury shall immediately take such action as may be necessary and appropriate to prohibit the importation into the United States—
+
+  he shall certify such determination to the Secretary of the Treasury.
+
+- **(b)** Prohibitions Upon receipt of any certification from the Secretary of State under subsection (a), the Secretary of the Treasury shall immediately take such action as may be necessary and appropriate to prohibit the importation into the United States—
   - **(1)** of all fish and fish products from the fishery involved, if any; and
   - **(2)** upon recommendation of the Secretary of State, such other fish or fish products, from any fishery of the foreign nation concerned, which the Secretary of State finds to be appropriate to carry out the purposes of this section.
-- **(c)** If the Secretary of State finds that the reasons for the imposition of any import prohibition under this section no longer prevail, the Secretary of State shall notify the Secretary of the Treasury, who shall promptly remove such import prohibition.
-- **(d)** As used in this section—
+- **(c)** Removal of prohibition If the Secretary of State finds that the reasons for the imposition of any import prohibition under this section no longer prevail, the Secretary of State shall notify the Secretary of the Treasury, who shall promptly remove such import prohibition.
+- **(d)** Definitions As used in this section—
   - **(1)** The term “fish” includes any highly migratory species.
   - **(2)** The term “fish products” means any article which is produced from or composed of (in whole or in part) any fish.
 
 ## Source Credit
 
 *([Pub. L. 94–265, title II, § 205](https://www.govinfo.gov/link/plaw/94/public/265), Apr. 13, 1976, [90 Stat. 345](https://www.govinfo.gov/link/statute/90/345); [Pub. L. 101–627, title I, § 105(b)(1)](https://www.govinfo.gov/link/plaw/101/public/627), Nov. 28, 1990, [104 Stat. 4440](https://www.govinfo.gov/link/statute/104/4440).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1990—Subsec. (a)(1). Pub. L. 101–627, § 105(b)(1)(A), inserted “including fisheries for tuna species,” after “authority,” and struck out “traditional” after “in accordance with”. Subsec. (a)(2). Pub. L. 101–627, § 105(b)(1)(B), substituted “tuna” for “highly migratory”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1990 Amendment Pub. L. 101–627, title I, § 105(b)(2), Nov. 28, 1990, 104 Stat. 4440, provided that: “The amendments made by this subsection [amending this section] shall take effect on January 1, 1992.”

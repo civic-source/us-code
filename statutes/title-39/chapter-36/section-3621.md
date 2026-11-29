@@ -3,15 +3,15 @@ title: "Section 3621 - Applicability; definitions"
 usc_title: 39
 usc_section: "3621"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "39 U.S.C. § 3621"
-generated_at: "2026-11-23T21:26:12.786Z"
+generated_at: "2026-11-29T16:08:08.137Z"
 status: "active"
 ---
 
 # § 3621. Applicability; definitions
 
-- **(a)** This subchapter shall apply with respect to—
+- **(a)** Applicability.— This subchapter shall apply with respect to—
   - **(1)** first-class mail letters and sealed parcels;
   - **(2)** first-class mail cards;
   - **(3)** periodicals;
@@ -22,16 +22,18 @@ status: "active"
   - **(8)** library mail;
   - **(9)** special services; and
   - **(10)** single-piece international mail,
-- **(b)** Mail matter referred to in subsection (a) shall, for purposes of this subchapter, be considered to have the meaning given to such mail matter under the mail classification schedule.
 
-Applicability
+  subject to any changes the Postal Regulatory Commission may make under section 3642.
 
-Rule of Construction
-
-In general
-
-Exception
+- **(b)** Rule of Construction.— Mail matter referred to in subsection (a) shall, for purposes of this subchapter, be considered to have the meaning given to such mail matter under the mail classification schedule.
 
 ## Source Credit
 
 *(Added [Pub. L. 109–435, title II, § 201(a)](https://www.govinfo.gov/link/plaw/109/public/435), Dec. 20, 2006, [120 Stat. 3200](https://www.govinfo.gov/link/statute/120/3200).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3621, Pub. L. 91–375, Aug. 12, 1970, 84 Stat. 760, authorized the Governors to fix rates and classes, prior to repeal by Pub. L. 109–435, title II, § 201(a), Dec. 20, 2006, 120 Stat. 3200.
+Statutory Notes and Related Subsidiaries
+Ratemaking Limitations Pub. L. 103–123, title VII, § 704(b)(2), Oct. 28, 1993, 107 Stat. 1270, provided that: “(A) In general.— Except as provided in subparagraph (B), rates of postage may not be established, under subchapter II [now I] of chapter 36 of title 39, United States Code, in a manner designed to allow the United States Postal Service to receive through revenues any portion of the additional revenues (referred to in section 2401(d) of such title, as amended by paragraph (1)(E)) for which amounts are authorized to be appropriated under such section 2401(d). “(B) Exception.— If Congress fails to appropriate an amount authorized under section 2401(d) of title 39, United States Code (as amended by paragraph (1)(E)), rates for the various classes of mail may be adjusted in accordance with the provisions of subchapter II [now I] of chapter 36 of such title (excluding section 3627 thereof) such that the resulting increase in revenues will equal the amount that Congress so failed to appropriate.”

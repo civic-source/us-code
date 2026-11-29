@@ -3,9 +3,9 @@ title: "Section 5942 - Wheat and feed grains research; regional and national res
 usc_title: 7
 usc_section: "5942"
 chapter: 88
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 5942"
-generated_at: "2026-11-23T21:25:28.378Z"
+generated_at: "2026-11-29T16:07:26.545Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In order to reduce fertilizer and herbicide usage in excess of production needs,
 ## Source Credit
 
 *([Pub. L. 91–524, title VIII, § 810](https://www.govinfo.gov/link/plaw/91/public/524), as added [Pub. L. 93–86, § 1(27)(B)](https://www.govinfo.gov/link/plaw/93/public/86), Aug. 10, 1973, [87 Stat. 238](https://www.govinfo.gov/link/statute/87/238).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 428b of this title prior to editorial reclassification and renumbering as this section. Section was enacted as part of the Agricultural Act of 1970, and not as part of subtitle H of title XVI of the Food, Agriculture, Conservation, and Trade Act of 1990 which comprises this subchapter.

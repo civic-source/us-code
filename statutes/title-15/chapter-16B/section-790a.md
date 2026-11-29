@@ -3,9 +3,9 @@ title: "Section 790a - National Energy Information System; information required 
 usc_title: 15
 usc_section: "790a"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 790a"
-generated_at: "2026-11-23T21:25:39.765Z"
+generated_at: "2026-11-29T16:07:38.182Z"
 status: "active"
 ---
 
@@ -15,7 +15,7 @@ status: "active"
   - **(1)** the Federal Energy Administration in carrying out its lawful functions;
   - **(2)** the Congress;
   - **(3)** other officers and employees of the United States in whom have been vested, or to whom have been delegated energy-related policy decisionmaking responsibilities; and
-  - **(4)** the States to the extent required by the Natural Gas Act [ 15 U.S.C. 717 et seq.] and the Federal Power Act [ 16 U.S.C. 791a et seq.].
+  - **(4)** the States to the extent required by the Natural Gas Act [15 U.S.C. 717 et seq.] and the Federal Power Act [16 U.S.C. 791a et seq.].
 - **(b)** At a minimum, the System shall contain such energy information as is necessary to carry out the Administration’s statistical and forecasting activities, and shall include, at the earliest date and to the maximum extent practical subject to the resources available and the Director’s ordering of those resources to meet the responsibilities of his Office, such energy information as is required to define and permit analysis of—
   - **(1)** the institutional structure of the energy supply system including patterns of ownership and control of mineral fuel and nonmineral energy resources and the production, distribution, and marketing of mineral fuels and electricity;
   - **(2)** the consumption of mineral fuels, nonmineral energy resources, and electricity by such classes, sectors, and regions as may be appropriate for the purposes of this chapter;
@@ -28,3 +28,12 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 93–275, § 52](https://www.govinfo.gov/link/plaw/93/public/275), as added [Pub. L. 94–385, title I, § 142](https://www.govinfo.gov/link/plaw/94/public/385), Aug. 14, 1976, [90 Stat. 1135](https://www.govinfo.gov/link/statute/90/1135); amended [Pub. L. 95–91, title VII, § 709(a)(3)](https://www.govinfo.gov/link/plaw/95/public/91), Aug. 4, 1977, [91 Stat. 608](https://www.govinfo.gov/link/statute/91/608).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Natural Gas Act, referred to in subsec. (a)(4), is act June 21, 1938, ch. 556, 52 Stat. 821, which is classified generally to chapter 15B (§ 717 et seq.) of this title. For complete classification of this Act to the Code, see section 717w of this title and Tables. The Federal Power Act, referred to in subsec. (a)(4), is act June 10, 1920, ch. 285, 41 Stat. 1063, which is classified generally to chapter 12 (§ 791a et seq.) of Title 16, Conservation. For complete classification of this Act to the Code, see section 791a of Title 16 and Tables.
+Amendments 1977—Subsec. (a)(4). Pub. L. 95–91 added par. (4).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 150 days after Aug. 14, 1976, see section 143 of Pub. L. 94–385, set out as a note under section 790 of this title.
+Transfer of Functions Functions assigned to Director of Office of Energy Information and Analysis under this subchapter vested in Administrator of Energy Information Administration within Department of Energy by section 7135(c) of Title 42, The Public Health and Welfare. Federal Energy Administration terminated and functions vested by law in Administrator thereof transferred to Secretary of Energy (unless otherwise specifically provided) by sections 7151(a) and 7293 of Title 42.

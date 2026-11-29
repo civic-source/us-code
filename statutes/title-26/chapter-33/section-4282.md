@@ -3,20 +3,31 @@ title: "Section 4282 - Transportation by air for other members of affiliated gro
 usc_title: 26
 usc_section: "4282"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 4282"
-generated_at: "2026-11-23T21:26:06.618Z"
+generated_at: "2026-11-29T16:08:02.202Z"
 status: "active"
 ---
 
 # § 4282. Transportation by air for other members of affiliated group
 
-- **(a)** Under regulations prescribed by the Secretary, if—
+- **(a)** General rule Under regulations prescribed by the Secretary, if—
   - **(1)** one member of an affiliated group is the owner or lessee of an aircraft, and
   - **(2)** such aircraft is not available for hire by persons who are not members of such group,
-- **(b)** For purposes of subsection (a), the determination of whether an aircraft is available for hire by persons who are not members of an affiliated group shall be made on a flight-by-flight basis.
-- **(c)** For purposes of subsection (a), the term “affiliated group” has the meaning assigned to such term by section 1504(a), except that all corporations shall be treated as includible corporations (without any exclusion under section 1504(b)).
+
+  no tax shall be imposed under section 4261 or 4271 upon any payment received by one member of the affiliated group from another member of such group for services furnished to such other member in connection with the use of such aircraft.
+
+- **(b)** Availability for hire For purposes of subsection (a), the determination of whether an aircraft is available for hire by persons who are not members of an affiliated group shall be made on a flight-by-flight basis.
+- **(c)** Affiliated group For purposes of subsection (a), the term “affiliated group” has the meaning assigned to such term by section 1504(a), except that all corporations shall be treated as includible corporations (without any exclusion under section 1504(b)).
 
 ## Source Credit
 
 *(Added [Pub. L. 91–258, title II, § 205(a)(1)](https://www.govinfo.gov/link/plaw/91/public/258), May 21, 1970, [84 Stat. 241](https://www.govinfo.gov/link/statute/84/241); amended [Pub. L. 94–455, title XIX, § 1906(b)(13)(A)](https://www.govinfo.gov/link/plaw/94/public/455), Oct. 4, 1976, [90 Stat. 1834](https://www.govinfo.gov/link/statute/90/1834); [Pub. L. 104–188, title I, § 1609(f)](https://www.govinfo.gov/link/plaw/104/public/188), Aug. 20, 1996, [110 Stat. 1842](https://www.govinfo.gov/link/statute/110/1842).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 4282, act Aug. 16, 1954, ch. 736, 68A Stat. 508, defined “fair charge” in connection with tax on transportation of oil by pipeline, prior to repeal by Pub. L. 85–475, § 4(a), June 30, 1958, 72 Stat. 260. For effective date of repeal, see section 4(c) of Pub. L. 85–475, set out as an Effective Date of 1958 Amendment note under section 6415 of this title.
+Amendments 1996—Subsecs. (b), (c). Pub. L. 104–188 added subsec. (b) and redesignated former subsec. (b) as (c). 1976—Subsec. (a). Pub. L. 94–455 struck out “or his delegate” after “Secretary”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–188 effective on 7th calendar day after Aug. 20, 1996, see section 1609(i) of Pub. L. 104–188, set out as a note under section 4041 of this title.

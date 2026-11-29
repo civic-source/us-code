@@ -3,9 +3,9 @@ title: "Section 207 - Restrictions on sales; written orders or prescriptions"
 usc_title: 21
 usc_section: "207"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 207"
-generated_at: "2026-11-23T21:25:55.964Z"
+generated_at: "2026-11-29T16:07:51.126Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ It shall be unlawful for any person, firm, or corporation whose permanent allegi
 ## Source Credit
 
 *(Mar. 3, 1915, ch. 74, § 6, [38 Stat. 819](https://www.govinfo.gov/link/statute/38/819).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of part of section 6 of act Mar. 3, 1915. Remainder of such section 6 is classified to section 208 of this title.

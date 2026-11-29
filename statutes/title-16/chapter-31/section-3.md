@@ -3,22 +3,22 @@ title: "Section 3 - Reports to Congress"
 usc_title: 16
 usc_section: "3"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 3"
-generated_at: "2026-11-23T21:25:51.874Z"
+generated_at: "2026-11-29T16:07:47.176Z"
 status: "active"
 ---
 
 # § 1421f–3. Reports to Congress
 
-- **(a)** In this section, the term “appropriate committees of Congress” means—
+- **(a)** Definition of appropriate committees of Congress In this section, the term “appropriate committees of Congress” means—
   - **(1)** the Committee on Commerce, Science, and Transportation of the Senate;
   - **(2)** the Committee on Environment and Public Works of the Senate;
   - **(3)** the Committee on Natural Resources of the House of Representatives; and
   - **(4)** the Committee on Science, Space, and Technology of the House of Representatives.
-- **(b)**
-  - **(1)** Not later than 2 years after December 23, 2022 , the Administrator of the National Oceanic and Atmospheric Administration, in consultation with the Marine Mammal Commission, the Secretary of the Interior, and the National Ocean Research Leadership Council, shall submit to the appropriate committees of Congress a report describing the status of the Health MAP.
-  - **(2)** The report under paragraph (1) shall include—
+- **(b)** Health MAP status report
+  - **(1)** In general Not later than 2 years after December 23, 2022, the Administrator of the National Oceanic and Atmospheric Administration, in consultation with the Marine Mammal Commission, the Secretary of the Interior, and the National Ocean Research Leadership Council, shall submit to the appropriate committees of Congress a report describing the status of the Health MAP.
+  - **(2)** Requirements The report under paragraph (1) shall include—
     - **(A)** a detailed evaluation of the data made publicly available through the Health MAP;
     - **(B)** a detailed list of any gaps in data collected pursuant to the Health MAP, a description of the reasons for those gaps, and recommended actions to close those gaps;
     - **(C)** an analysis of the effectiveness of using the website of the Observation System as the platform to collect, organize, visualize, archive, and disseminate marine mammal stranding and health data;
@@ -31,21 +31,21 @@ status: "active"
       - **(ii)** standards that could be used to improve data quality, accessibility, transmission, interoperability, and sharing;
       - **(iii)** any other strategies that would contribute to the effectiveness and usefulness of the Health MAP; and
       - **(iv)** the funding levels needed to maintain and improve the Health MAP.
-- **(c)**
-  - **(1)** Not later than 5 years after the date on which the report required under subsection (b)(1) is submitted, and every 10 years thereafter, the Administrator of the National Oceanic and Atmospheric Administration, in consultation with the Marine Mammal Commission and the Director of the United States Fish and Wildlife Service, shall—
+- **(c)** Data gap analysis
+  - **(1)** In general Not later than 5 years after the date on which the report required under subsection (b)(1) is submitted, and every 10 years thereafter, the Administrator of the National Oceanic and Atmospheric Administration, in consultation with the Marine Mammal Commission and the Director of the United States Fish and Wildlife Service, shall—
     - **(A)** make publicly available a report on the data gap analysis described in paragraph (2); and
     - **(B)** provide a briefing to the appropriate committees of Congress concerning that data gap analysis.
-  - **(2)** The data gap analysis under paragraph (1) shall include—
+  - **(2)** Requirements The data gap analysis under paragraph (1) shall include—
     - **(A)** an overview of existing participants within a marine mammal stranding network;
     - **(B)** an identification of coverage needs and participant gaps within a network;
     - **(C)** an identification of data and reporting gaps from members of a network; and
     - **(D)** an analysis of how stranding and health data are shared and made available to scientists, academics, State, local, and Tribal governments, and the public.
-- **(d)**
-  - **(1)** Not later than 1 year after December 23, 2022 , the Administrator of the National Oceanic and Atmospheric Administration, the Director of the United States Fish and Wildlife Service, and the Director of the United States Geologic Survey, in consultation with the Marine Mammal Commission, shall—
+- **(d)** Marine mammal response capabilities in the Arctic
+  - **(1)** In general Not later than 1 year after December 23, 2022, the Administrator of the National Oceanic and Atmospheric Administration, the Director of the United States Fish and Wildlife Service, and the Director of the United States Geologic Survey, in consultation with the Marine Mammal Commission, shall—
     - **(A)** make publicly available a report describing the response capabilities for sick and injured marine mammals in the Arctic regions of the United States; and
     - **(B)** provide a briefing to the appropriate committees of Congress on that report.
-  - **(2)** The term “Arctic” has the meaning given the term in section 4111 of title 15 .
-  - **(3)** The report under paragraph (1) shall include—
+  - **(2)** Arctic The term “Arctic” has the meaning given the term in section 4111 of title 15.
+  - **(3)** Requirements The report under paragraph (1) shall include—
     - **(A)** a description, developed in consultation with the Fish and Wildlife Service of the Department of the Interior, of all marine mammal stranding agreements in place for the Arctic region of the United States, including species covered, response capabilities, facilities and equipment, and data collection and analysis capabilities;
     - **(B)** a list of State and local government agencies that have personnel trained to respond to marine mammal strandings in the Arctic region of the United States;
     - **(C)** an assessment of potential response and data collection partners and sources of local information and knowledge, including Alaska Native people and villages;

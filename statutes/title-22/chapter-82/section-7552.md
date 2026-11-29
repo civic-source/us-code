@@ -3,9 +3,9 @@ title: "Section 7552 - Sense of Congress regarding protecting Afghanistan’s Pr
 usc_title: 22
 usc_section: "7552"
 chapter: 82
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 7552"
-generated_at: "2026-11-23T21:25:58.718Z"
+generated_at: "2026-11-29T16:07:53.910Z"
 status: "active"
 ---
 
@@ -13,9 +13,9 @@ status: "active"
 
 It is the sense of Congress that—
 
-  - **(1)** any United States physical protection force provided for the personal security of the President of Afghanistan should be composed of United States diplomatic security, law-enforcement, or military personnel, and should not utilize private contracted personnel to provide actual physical protection services;
-  - **(2)** United States allies should be invited to volunteer active-duty military or law enforcement personnel to participate in such a protection force; and
-  - **(3)** such a protection force should be limited in duration and should be succeeded by qualified Afghan security forces as soon as practicable.
+- **(1)** any United States physical protection force provided for the personal security of the President of Afghanistan should be composed of United States diplomatic security, law-enforcement, or military personnel, and should not utilize private contracted personnel to provide actual physical protection services;
+- **(2)** United States allies should be invited to volunteer active-duty military or law enforcement personnel to participate in such a protection force; and
+- **(3)** such a protection force should be limited in duration and should be succeeded by qualified Afghan security forces as soon as practicable.
 
 ## Source Credit
 

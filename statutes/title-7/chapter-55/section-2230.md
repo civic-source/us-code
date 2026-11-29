@@ -3,9 +3,9 @@ title: "Section 2230 - Employees in Alaska; subsistence, equipment, and supplies
 usc_title: 7
 usc_section: "2230"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2230"
-generated_at: "2026-11-23T21:25:28.286Z"
+generated_at: "2026-11-29T16:07:26.411Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ The Secretary of Agriculture is authorized to furnish subsistence to employees o
 ## Source Credit
 
 *(Feb. 16, 1931, ch. 200, [46 Stat. 1162](https://www.govinfo.gov/link/statute/46/1162).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 543a of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 6, 1966, 80 Stat. 378.
+Statutory Notes and Related Subsidiaries
+Repeal Insofar as the provisions of this section relating to subsistence may conflict with those of sections 821 to 823, and 827 to 833 of former Title 5, which are now covered by sections 102, 105, 2105, 2106, 5701, 5705, 5707 and 5708 of Title 5, Government Organization and Employees, they were repealed by section 829 of former Title 5, which is now covered by section 5708 of Title 5.
+Executive Documents
+Admission of Alaska as State Admission of Alaska into the Union was accomplished Jan. 3, 1959, on issuance of Proc. No. 3269, Jan. 3, 1959, 24 F.R. 81, 73 Stat. c16, as required by sections 1 and 8(c) of Pub. L. 85–508, July 7, 1958, 72 Stat 339, set out as notes preceding section 21 of Title 48, Territories and Insular Possessions.

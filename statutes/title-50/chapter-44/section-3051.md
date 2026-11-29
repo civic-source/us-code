@@ -1,13 +1,20 @@
 ---
-title: "Section 3051 - Repealed. Pub. L. 111–259, title III, § 347(c) , Oct. 7, 2010 , 124 Stat. 2698"
+title: "Section 3051 - Repealed. Pub. L. 111–259, title III, § 347(c), Oct. 7, 2010, 124 Stat. 2698"
 usc_title: 50
 usc_section: "3051"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3051"
-generated_at: "2026-11-23T21:26:39.003Z"
+generated_at: "2026-11-29T16:08:28.923Z"
 status: "repealed"
 ---
 
-# § 3051. Repealed. Pub. L. 111–259, title III, § 347(c) , Oct. 7, 2010 , 124 Stat. 2698
+# § 3051. Repealed. Pub. L. 111–259, title III, § 347(c), Oct. 7, 2010, 124 Stat. 2698
 
+
+## Notes
+
+Section, act July 26, 1947, ch. 343, title I, § 114A, as added Pub. L. 107–306, title VIII, § 823(a), Nov. 27, 2002, 116 Stat. 2427; amended Pub. L. 108–136, div. A, title IX, § 921(g), Nov. 24, 2003, 117 Stat. 1570; Pub. L. 108–458, title I, § 1071(a)(4), Dec. 17, 2004, 118 Stat. 3690, related to annual report on improvement of financial statements for auditing purposes.
+Section was formerly classified to section 404i–1 of this title and repealed prior to editorial reclassification and renumbering as this section.
+Statutory Notes and Related Subsidiaries
+Correcting Long-Standing Material Weaknesses Pub. L. 111–259, title III, § 368, Oct. 7, 2010, 124 Stat. 2705, which provided that senior intelligence management officials be designated to correct long-standing, correctable material weaknesses of certain intelligence elements, was repealed by Pub. L. 116–92, div. E, title LXVII, § 6726(a), Dec. 20, 2019, 133 Stat. 2236.

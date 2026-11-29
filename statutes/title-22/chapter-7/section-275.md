@@ -3,9 +3,9 @@ title: "Section 275 - International Hydrographic Bureau"
 usc_title: 22
 usc_section: "275"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 275"
-generated_at: "2026-11-23T21:25:58.338Z"
+generated_at: "2026-11-29T16:07:53.220Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ To enable the United States to become a member of the International Hydrographic
 ## Source Credit
 
 *(Mar. 2, 1921, ch. 113, [41 Stat. 1215](https://www.govinfo.gov/link/statute/41/1215).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Annual Appropriations Annual appropriations to meet the obligations of membership in various international organizations were contained in acts listed in a note set out under section 269a of this title.

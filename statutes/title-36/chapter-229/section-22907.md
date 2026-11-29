@@ -3,38 +3,28 @@ title: "Section 22907 - Restrictions"
 usc_title: 36
 usc_section: "22907"
 chapter: 229
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 22907"
-generated_at: "2026-11-23T21:26:13.542Z"
+generated_at: "2026-11-29T16:08:09.330Z"
 status: "active"
 ---
 
 # § 22907. Restrictions
 
-- **(a)** The corporation may not issue stock or declare or pay a dividend.
-- **(b)** The corporation or a director or officer as such may not contribute to, support, or participate in any political activity or in any manner attempt to influence legislation.
-- **(c)** The income or assets of the corporation may not inure to the benefit of, or be distributed to, a director, officer, or member during the life of the charter granted by this chapter. This subsection does not prevent the payment of reasonable compensation to an officer or reimbursement for actual necessary expenses in amounts approved by the board of directors.
-- **(d)** The corporation may not make a loan to a director, officer, or employee.
-- **(e)** The corporation may not claim congressional approval or the authority of the United States Government for any of its activities.
+- **(a)** Stock and Dividends.— The corporation may not issue stock or declare or pay a dividend.
+- **(b)** Political Activities.— The corporation or a director or officer as such may not contribute to, support, or participate in any political activity or in any manner attempt to influence legislation.
+- **(c)** Distribution of Income or Assets.— The income or assets of the corporation may not inure to the benefit of, or be distributed to, a director, officer, or member during the life of the charter granted by this chapter. This subsection does not prevent the payment of reasonable compensation to an officer or reimbursement for actual necessary expenses in amounts approved by the board of directors.
+- **(d)** Loans.— The corporation may not make a loan to a director, officer, or employee.
+- **(e)** Claim of Governmental Approval or Authority.— The corporation may not claim congressional approval or the authority of the United States Government for any of its activities.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 22907(a) | 36:3908(d). | Nov. 6, 1986 , Pub. L. 99–604, § 8(a) –(e), 100 Stat. 3447 . |
+| 22907(a) | 36:3908(d). | Nov. 6, 1986, Pub. L. 99–604, § 8(a)–(e), 100 Stat. 3447. |
 | 22907(b) | 36:3908(c). |  |
 | 22907(c) | 36:3908(a). |  |
 | 22907(d) | 36:3908(b). |  |
 | 22907(e) | 36:3908(e). |  |
 
-
-Stock and Dividends
-
-Political Activities
-
-Distribution of Income or Assets
-
-Loans
-
-Claim of Governmental Approval or Authority
 
 Historical and Revision Notes
 
@@ -57,3 +47,7 @@ Pub. L. 99–604, § 8(a)
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1310](https://www.govinfo.gov/link/statute/112/1310).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 22907(a) 36:3908(d). Nov. 6, 1986, Pub. L. 99–604, § 8(a)–(e), 100 Stat. 3447. 22907(b) 36:3908(c). 22907(c) 36:3908(a). 22907(d) 36:3908(b). 22907(e) 36:3908(e). In subsection (a), the words “any shares of” are omitted as unnecessary. In subsection (b), the words “as such” are substituted for “acting as such officer or director” for consistency in the revised title. In subsection (c), the words “inure to the benefit of” are substituted for “shall insure [sic] to”, and the words “charter granted by this chapter” are substituted for “this charter”, for clarity and consistency in the revised title.

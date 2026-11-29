@@ -3,9 +3,9 @@ title: "Section 3599 - Counsel for financially unable defendants"
 usc_title: 18
 usc_section: "3599"
 chapter: 228
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3599"
-generated_at: "2026-11-23T21:25:44.213Z"
+generated_at: "2026-11-29T16:07:41.358Z"
 status: "active"
 ---
 
@@ -15,6 +15,9 @@ status: "active"
   - **(1)** Notwithstanding any other provision of law to the contrary, in every criminal action in which a defendant is charged with a crime which may be punishable by death, a defendant who is or becomes financially unable to obtain adequate representation or investigative, expert, or other reasonably necessary services at any time either—
     - **(A)** before judgment; or
     - **(B)** after the entry of a judgment imposing a sentence of death but before the execution of that judgment;
+
+    shall be entitled to the appointment of one or more attorneys and the furnishing of such other services in accordance with subsections (b) through (f).
+
   - **(2)** In any post conviction proceeding under section 2254 or 2255 of title 28, United States Code, seeking to vacate or set aside a death sentence, any defendant who is or becomes financially unable to obtain adequate representation or investigative, expert, or other reasonably necessary services shall be entitled to the appointment of one or more attorneys and the furnishing of such other services in accordance with subsections (b) through (f).
 - **(b)** If the appointment is made before judgment, at least one attorney so appointed must have been admitted to practice in the court in which the prosecution is to be tried for not less than five years, and must have had not less than three years experience in the actual trial of felony prosecutions in that court.
 - **(c)** If the appointment is made after judgment, at least one attorney so appointed must have been admitted to practice in the court of appeals for not less than five years, and must have had not less than three years experience in the handling of appeals in that court in felony cases.
@@ -29,3 +32,12 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 109–177, title II, § 222(a)](https://www.govinfo.gov/link/plaw/109/public/177), Mar. 9, 2006, [120 Stat. 231](https://www.govinfo.gov/link/statute/120/231); amended [Pub. L. 110–406, § 12(c)](https://www.govinfo.gov/link/plaw/110/public/406), Oct. 13, 2008, [122 Stat. 4294](https://www.govinfo.gov/link/statute/122/4294).)*
+
+## Notes
+
+1 So in original. Probably should be “section”.
+2 So in original. Probably should be “this”.
+3 So in original. Probably should be “5303”.
+4 So in original. Probably should be “subsection”.
+Editorial Notes
+Amendments 2008—Subsec. (g)(2). Pub. L. 110–406 inserted “or senior” after “active” in second sentence.

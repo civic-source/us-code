@@ -1,13 +1,17 @@
 ---
-title: "Section 16711 - Repealed. Pub. L. 111–314, § 6 , Dec. 18, 2010 , 124 Stat. 3444"
+title: "Section 16711 - Repealed. Pub. L. 111–314, § 6, Dec. 18, 2010, 124 Stat. 3444"
 usc_title: 42
 usc_section: "16711"
 chapter: 150
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 16711"
-generated_at: "2026-11-23T21:26:33.752Z"
+generated_at: "2026-11-29T16:08:24.025Z"
 status: "repealed"
 ---
 
-# § 16711. Repealed. Pub. L. 111–314, § 6 , Dec. 18, 2010 , 124 Stat. 3444
+# § 16711. Repealed. Pub. L. 111–314, § 6, Dec. 18, 2010, 124 Stat. 3444
 
+
+## Notes
+
+Section, Pub. L. 109–155, title IV, § 411, Dec. 30, 2005, 119 Stat. 2923, related to governmental interest in aeronautics research. See section 40102 of Title 51, National and Commercial Space Programs.

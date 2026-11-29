@@ -3,9 +3,9 @@ title: "Section 5112 - Loading restrictions"
 usc_title: 46
 usc_section: "5112"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 5112"
-generated_at: "2026-11-23T21:26:37.071Z"
+generated_at: "2026-11-29T16:08:26.980Z"
 status: "active"
 ---
 
@@ -21,3 +21,7 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 99–509, title V, § 5101(2)](https://www.govinfo.gov/link/plaw/99/public/509), Oct. 21, 1986, [100 Stat. 1917](https://www.govinfo.gov/link/statute/100/1917).)*
+
+## Notes
+
+Historical and Revision Notes Revised section 5112 Source: Section (U.S. Code) 46 App. U.S.C. 86g, 88c, 88e. Section 5112(a) prohibits a vessel from being loaded in a manner that submerges its load line. Section 5112(b) requires that whenever the loading or stability conditions of a vessel change, the master or individual in charge of the vessel must record in the official logbook the position of the load line and the draft of the vessel. Section 5112(c) is a new provision that provides that a vessel may be operated only if the loading distribution, stability, and margin of strength are adequate for the intended voyage or movement. Section 5112(d) provides that subsections (a) and (b) do not apply to a submersible vessel.

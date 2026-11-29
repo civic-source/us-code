@@ -3,9 +3,9 @@ title: "Section 1846 - Congressional oversight"
 usc_title: 50
 usc_section: "1846"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 1846"
-generated_at: "2026-11-23T21:26:38.941Z"
+generated_at: "2026-11-29T16:08:28.825Z"
 status: "active"
 ---
 
@@ -15,7 +15,7 @@ status: "active"
 - **(b)** On a semiannual basis, the Attorney General shall also provide to the committees referred to in subsection (a) a report setting forth with respect to the preceding 6-month period—
   - **(1)** the total number of applications made for orders approving the use of pen registers or trap and trace devices under this subchapter;
   - **(2)** the total number of such orders either granted, modified, or denied;
-  - **(3)** the total number of pen registers and trap and trace devices whose installation and use was authorized by the Attorney General on an emergency basis under section 1843 of this title , and the total number of subsequent orders approving or denying the installation and use of such pen registers and trap and trace devices;
+  - **(3)** the total number of pen registers and trap and trace devices whose installation and use was authorized by the Attorney General on an emergency basis under section 1843 of this title, and the total number of subsequent orders approving or denying the installation and use of such pen registers and trap and trace devices;
   - **(4)** each department or agency on behalf of which the Attorney General or a designated attorney for the Government has made an application for an order authorizing or approving the installation and use of a pen register or trap and trace device under this subchapter;
   - **(5)** for each department or agency described in paragraph (4), each number described in paragraphs (1), (2), and (3); and
   - **(6)** a good faith estimate of the total number of subjects who were targeted by the installation and use of a pen register or trap and trace device under an order or emergency authorization issued under this subchapter, rounded to the nearest 500, including—
@@ -26,3 +26,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 95–511, title IV, § 406](https://www.govinfo.gov/link/plaw/95/public/511), as added [Pub. L. 105–272, title VI, § 601(2)](https://www.govinfo.gov/link/plaw/105/public/272), Oct. 20, 1998, [112 Stat. 2410](https://www.govinfo.gov/link/statute/112/2410); amended [Pub. L. 109–177, title I](https://www.govinfo.gov/link/plaw/109/public/177), §§ 109(b), 128(b), Mar. 9, 2006, [120 Stat. 204](https://www.govinfo.gov/link/statute/120/204), 229; [Pub. L. 114–23, title VI, § 605(c)](https://www.govinfo.gov/link/plaw/114/public/23), June 2, 2015, [129 Stat. 298](https://www.govinfo.gov/link/statute/129/298); [Pub. L. 115–118, title I, § 107(b)](https://www.govinfo.gov/link/plaw/115/public/118), title II, § 205(a)(3), Jan. 19, 2018, [132 Stat. 14](https://www.govinfo.gov/link/statute/132/14), 21.)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Subsec. (b). Pub. L. 115–118, § 205(a)(3), struck out “and to the Committees on the Judiciary of the House of Representatives and the Senate” after “to the committees referred to in subsection (a)” in introductory provisions. Subsec. (b)(6). Pub. L. 115–118, § 107(b)(1), added par. (6). Subsec. (c). Pub. L. 115–118, § 107(b)(2), added subsec. (c). 2015—Subsec. (b)(4), (5). Pub. L. 114–23 added pars. (4) and (5). 2006—Subsec. (a). Pub. L. 109–177, § 128(b), inserted “, and the Committee on the Judiciary of the House of Representatives and the Committee on the Judiciary of the Senate,” after “Select Committee on Intelligence of the Senate”. Subsec. (b)(3). Pub. L. 109–177, § 109(b), added par. (3).

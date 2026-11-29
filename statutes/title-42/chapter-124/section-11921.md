@@ -3,9 +3,9 @@ title: "Section 11921 - Statement of purpose"
 usc_title: 42
 usc_section: "11921"
 chapter: 124
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 11921"
-generated_at: "2026-11-23T21:26:33.446Z"
+generated_at: "2026-11-29T16:08:23.795Z"
 status: "active"
 ---
 

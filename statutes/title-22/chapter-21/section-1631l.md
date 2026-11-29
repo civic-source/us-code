@@ -3,18 +3,21 @@ title: "Section 1631l - Determination of expenses and time for filing suit, noti
 usc_title: 22
 usc_section: "1631l"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1631l"
-generated_at: "2026-11-23T21:25:58.406Z"
+generated_at: "2026-11-29T16:07:53.339Z"
 status: "active"
 ---
 
 # § 1631l. Determination of expenses and time for filing suit, notice of claim and debt claim
 
-Prior to covering the net proceeds of liquidation of any property into the Treasury pursuant to section 1631a(a) of this title , the designee of the President under this subchapter shall determine—
+Prior to covering the net proceeds of liquidation of any property into the Treasury pursuant to section 1631a(a) of this title, the designee of the President under this subchapter shall determine—
 
-  - **(1)** the amount of his administrative expenses attributable to the performance of his functions under this subchapter with respect to such property and the proceeds thereof. The amount so determined, together with an amount not exceeding that expended or incurred for the conservation, preservation, or maintenance of such property and the proceeds thereof, and for taxes in respect of same, shall be deducted and retained by the designee from the proceeds otherwise covered into the Treasury; and
-  - **(2)** that the time for the institution of a suit under section 1631f(a) of this title , for the filing of a notice of claim under section 1631f(b) of this title , and for the filing of debt claims under section 1631g of this title has elapsed.
+- **(1)** the amount of his administrative expenses attributable to the performance of his functions under this subchapter with respect to such property and the proceeds thereof. The amount so determined, together with an amount not exceeding that expended or incurred for the conservation, preservation, or maintenance of such property and the proceeds thereof, and for taxes in respect of same, shall be deducted and retained by the designee from the proceeds otherwise covered into the Treasury; and
+- **(2)** that the time for the institution of a suit under section 1631f(a) of this title, for the filing of a notice of claim under section 1631f(b) of this title, and for the filing of debt claims under section 1631g of this title has elapsed.
+
+The determinations of the designee under this section shall be final and conclusive.
+
 
 ## Source Credit
 

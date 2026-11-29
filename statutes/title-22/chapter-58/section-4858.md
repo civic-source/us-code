@@ -3,17 +3,23 @@ title: "Section 4858 - Training to improve perimeter security at United States d
 usc_title: 22
 usc_section: "4858"
 chapter: 58
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4858"
-generated_at: "2026-11-23T21:25:58.653Z"
+generated_at: "2026-11-29T16:07:53.798Z"
 status: "active"
 ---
 
 # § 4858. Training to improve perimeter security at United States diplomatic missions abroad
 
-- **(a)** It is the sense of Congress that the President should use the authority under chapter 8 of title II of the Foreign Assistance Act of 1961 [ 22 U.S.C. 2349aa et seq.] (relating to antiterrorism assistance) to improve perimeter security of United States diplomatic missions abroad.
-- **(b)**
+- **(a)** Training It is the sense of Congress that the President should use the authority under chapter 8 of title II of the Foreign Assistance Act of 1961 [22 U.S.C. 2349aa et seq.] (relating to antiterrorism assistance) to improve perimeter security of United States diplomatic missions abroad.
+- **(b)** Repealed. Pub. L. 103–236, title I, § 139(20), Apr. 30, 1994, 108 Stat. 398; Pub. L. 103–415, § 1(c), Oct. 25, 1994, 108 Stat. 4299
 
 ## Source Credit
 
 *([Pub. L. 99–399, title IV, § 408](https://www.govinfo.gov/link/plaw/99/public/399), Aug. 27, 1986, [100 Stat. 866](https://www.govinfo.gov/link/statute/100/866); [Pub. L. 103–236, title I, § 139(20)](https://www.govinfo.gov/link/plaw/103/public/236), Apr. 30, 1994, [108 Stat. 398](https://www.govinfo.gov/link/statute/108/398); [Pub. L. 103–415, § 1(c)](https://www.govinfo.gov/link/plaw/103/public/415), Oct. 25, 1994, [108 Stat. 4299](https://www.govinfo.gov/link/statute/108/4299).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Foreign Assistance Act of 1961, referred to in subsec. (a), is Pub. L. 87–195, Sept. 4, 1961, 75 Stat. 424. Chapter 8 of title II of that Act probably means chapter 8 of part II of that Act, which is classified generally to part VIII (§ 2349aa et seq.) of subchapter II of chapter 32 of this title. For complete classification of this Act to the Code, see Short Title note set out under section 2151 of this title and Tables.
+Amendments 1994—Subsec. (b). Pub. L. 103–236, as amended by Pub. L. 103–415, struck out heading and text of subsec. (b). Text read as follows: “Not later than October 1 of each year, the President shall submit a report to the Congress on the progress and problems of improving perimeter security of United States diplomatic missions abroad.”

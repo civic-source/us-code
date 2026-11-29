@@ -3,9 +3,9 @@ title: "Section 2300 - Study of Corps capabilities"
 usc_title: 33
 usc_section: "2300"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 2300"
-generated_at: "2026-11-23T21:26:11.440Z"
+generated_at: "2026-11-29T16:08:06.757Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary shall study and evaluate the measures necessary to increase the ca
 ## Source Credit
 
 *([Pub. L. 99–662, title IX, § 936](https://www.govinfo.gov/link/plaw/99/public/662), Nov. 17, 1986, [100 Stat. 4197](https://www.govinfo.gov/link/statute/100/4197).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+GAO Review of Civil Works Program Pub. L. 100–676, § 44, Nov. 17, 1988, 102 Stat. 4041, provided that the Comptroller General was to conduct a review of the Civil Works Program of the United States Army Corps of Engineers and to transmit the review to Congress with any recommendations the Comptroller General may make.

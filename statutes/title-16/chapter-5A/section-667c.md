@@ -3,9 +3,9 @@ title: "Section 667c - Publication of designating order"
 usc_title: 16
 usc_section: "667c"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 667c"
-generated_at: "2026-11-23T21:25:51.707Z"
+generated_at: "2026-11-29T16:07:46.941Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Whenever any real property is transferred pursuant to sections 667b to 667d of t
 ## Source Credit
 
 *(May 19, 1948, ch. 310, § 2, [62 Stat. 241](https://www.govinfo.gov/link/statute/62/241); June 30, 1949, ch. 288, title I, § 105, [63 Stat. 381](https://www.govinfo.gov/link/statute/63/381).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Functions, records, property, etc., of War Assets Administration transferred to General Services Administration, functions of War Assets Administrator transferred to Administrator of General Services, and War Assets Administration and office of War Assets Administrator abolished by section 105 of act June 30, 1949. Transfer of functions effective July 1, 1949, see section 605, formerly § 505, of act June 30, 1949, ch. 288, 63 Stat. 403; renumbered by act Sept. 5, 1950, ch. 849, § 6(a), (b), 64 Stat. 583.

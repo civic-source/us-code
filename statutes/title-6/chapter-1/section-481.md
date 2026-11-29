@@ -3,16 +3,16 @@ title: "Section 481 - Short title; findings; and sense of Congress"
 usc_title: 6
 usc_section: "481"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 481"
-generated_at: "2026-11-23T21:25:25.799Z"
+generated_at: "2026-11-29T16:07:24.045Z"
 status: "active"
 ---
 
 # § 481. Short title; findings; and sense of Congress
 
-- **(a)** This part may be cited as the “Homeland Security Information Sharing Act”.
-- **(b)** Congress finds the following:
+- **(a)** Short title This part may be cited as the “Homeland Security Information Sharing Act”.
+- **(b)** Findings Congress finds the following:
   - **(1)** The Federal Government is required by the Constitution to provide for the common defense, which includes terrorist attack.
   - **(2)** The Federal Government relies on State and local personnel to protect against terrorist attack.
   - **(3)** The Federal Government collects, creates, manages, and protects classified and sensitive but unclassified information to enhance homeland security.
@@ -25,8 +25,15 @@ status: "active"
   - **(10)** Federal, State, and local governments and intelligence, law enforcement, and other emergency preparation and response agencies must act in partnership to maximize the benefits of information gathering and analysis to prevent and respond to terrorist attacks.
   - **(11)** Information systems, including the National Law Enforcement Telecommunications System and the Terrorist Threat Warning System, have been established for rapid sharing of classified and sensitive but unclassified information among Federal, State, and local entities.
   - **(12)** Increased efforts to share homeland security information should avoid duplicating existing information systems.
-- **(c)** It is the sense of Congress that Federal, State, and local entities should share homeland security information to the maximum extent practicable, with special emphasis on hard-to-reach urban and rural communities.
+- **(c)** Sense of Congress It is the sense of Congress that Federal, State, and local entities should share homeland security information to the maximum extent practicable, with special emphasis on hard-to-reach urban and rural communities.
 
 ## Source Credit
 
 *([Pub. L. 107–296, title VIII, § 891](https://www.govinfo.gov/link/plaw/107/public/296), Nov. 25, 2002, [116 Stat. 2252](https://www.govinfo.gov/link/statute/116/2252).)*
+
+## Notes
+
+Editorial Notes
+References in Text This part, referred to in subsec. (a), was in the original “This subtitle”, meaning subtitle I (§§ 891–899) of title VIII of Pub. L. 107–296, Nov. 25, 2002, 116 Stat. 2252, which enacted this part, amended section 2517 of Title 18, Crimes and Criminal Procedure, Rule 6 of the Federal Rules of Criminal Procedure, set out in the Appendix to Title 18, and sections 1806, 1825, and 3365 of Title 50, War and National Defense, and amended provisions set out as a note under section 2517 of Title 18. For complete classification of subtitle I to the Code, see Tables.
+Statutory Notes and Related Subsidiaries
+Reports to Congress Pub. L. 110–28, title III, May 25, 2007, 121 Stat. 139, provided in part: “That starting July 1, 2007, the Secretary of Homeland Security shall submit quarterly reports to the Committees on Appropriations of the Senate and the House of Representatives detailing the information required in House Report 110–107.”

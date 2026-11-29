@@ -3,9 +3,9 @@ title: "Section 9773 - Acquisition and construction: installations and depots"
 usc_title: 10
 usc_section: "9773"
 chapter: 979
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 9773"
-generated_at: "2026-11-23T21:25:33.016Z"
+generated_at: "2026-11-29T16:07:31.817Z"
 status: "active"
 ---
 
@@ -35,7 +35,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 9773(a) 9773(b) | 10:1343a (1st sentence). 10:1343a (2d sentence). | Aug. 12, 1935, ch. 511 , §§ 1–3, 49 Stat. 610 . |
+| 9773(a) 9773(b) | 10:1343a (1st sentence). 10:1343a (2d sentence). | Aug. 12, 1935, ch. 511, §§ 1–3, 49 Stat. 610. |
 | 9773(c) | 10:1343a (less 1st and 2d sentences). |  |
 | 9773(d) | 10:1343b. |  |
 | 9773(e) | 10:1343c (last sentence). |  |
@@ -63,14 +63,14 @@ Aug. 12, 1935, ch. 511
 
 9773(g)
 
-Plan Required
-
-Air Base Air Defense Site Requirements
-
-Fielding Requirement
-
-Report
-
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 588; [Pub. L. 109–163, div. A, title X, § 1057(a)(3)](https://www.govinfo.gov/link/plaw/109/public/163), Jan. 6, 2006, [119 Stat. 3440](https://www.govinfo.gov/link/statute/119/3440); [Pub. L. 116–283, div. A, title IX, § 923(e)(17)(A)](https://www.govinfo.gov/link/plaw/116/public/283), (B), Jan. 1, 2021, [134 Stat. 3818](https://www.govinfo.gov/link/statute/134/3818), 3819.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 9773(a) 9773(b) 10:1343a (1st sentence). 10:1343a (2d sentence). Aug. 12, 1935, ch. 511, §§ 1–3, 49 Stat. 610. 9773(c) 10:1343a (less 1st and 2d sentences). 9773(d) 10:1343b. 9773(e) 10:1343c (last sentence). 9773(f) 10:1343c (1st sentence). 9773(g) 10:1343c (2d sentence). In subsection (a), the word “shall” is substituted for the words “is authorized and directed to”. The words “Territories, Commonwealths,” are substituted for the word “Alaska” to make it clear that the section covers all territory of the United States. The words “Air Force” are substituted for the words “General Headquarters Air Force and the Air Corps components of our overseas garrisons”. In subsection (b), the words “to provide”, “to permit”, “in addition”, and “incident to the concentration of” are omitted as surplusage. In subsection (c), the introductory clause is substituted for 10:1343a (1st 41 words of 3d sentence). The words “to locate” are substituted for the words “there shall be provided”. The words “aviation of the United States” are substituted for the words “our own aviation”. The words, “Territories, Commonwealths,” are inserted to conform to subsection (a). The words “The stations shall be suitably located”, “of the set-up”, “by responsible personnel”, “there shall be provided”, “General Headquarters”, “in peace and war”, “such close and distant * * * over land and sea”, and “The stations and depots shall be located with a view”, and 10:1343a (4th clause of 3d sentence) are omitted as surplusage. In subsection (d), clause (3) is substituted for 10: 1343b (last 26 words). 10:1043b (24 words before 1st proviso) is omitted as surplusage. In subsection (f), the word “shall” is substituted for the words “is further authorized and directed to”. The word “provide” is substituted for the words “construct, install, and equip, or complete the construction, installation, and equipment”. The words “technical buildings and utilities” are omitted as covered by the words “buildings” and “utilities”. The words “sewer, water, power, station and aerodrome lighting” are omitted as covered by the word “utilities”. The words “communication systems” are substituted for the words “telephone and signal communications”. The words “appurtenances to the foregoing” are substituted for the words “other essentials”.
+Editorial Notes
+Amendments 2021—Pub. L. 116–283, § 923(e)(17)(B), amended section catchline generally. Prior to amendment, catchline read as follows: “Acquisition and construction: air bases and depots”. Subsec. (a). Pub. L. 116–283, § 923(e)(17)(A)(i), substituted “permanent Air Force and Space Force military installations” for “permanent air bases” and “existing installations” for “existing air bases”, and inserted “or the Space Force” after “training of the Air Force”. Subsec. (b). Pub. L. 116–283, § 923(e)(17)(A)(ii), substituted “installations” for “air bases” in introductory provisions. Subsec. (b)(7). Pub. L. 116–283, § 923(e)(17)(A)(ii), (iii), substituted “installations” for “air bases” and inserted “or Space Force” after “Air Force”. Subsec. (c). Pub. L. 116–283, § 923(e)(17)(A)(ii), substituted “installations” for “air bases” in two places in introductory provisions. Subsec. (c)(1). Pub. L. 116–283, § 923(e)(17)(A)(iv)(I), inserted “or Space Force” after “Air Force”. Subsec. (c)(3), (4). Pub. L. 116–283, § 923(e)(17)(A)(iv)(II), inserted “or the Space Force” after “the Air Force”. Subsec. (f). Pub. L. 116–283, § 923(e)(17)(A)(v), substituted “installation” for “air base”. 2006—Subsecs. (a), (c)(4). Pub. L. 109–163 struck out “Territories,” before “Commonwealths, possessions,”.
+Statutory Notes and Related Subsidiaries
+Plan and Requirements for Fielding Air Base Air Defense Sites at Air Force Installations Pub. L. 118–159, div. A, title I, § 152, Dec. 23, 2024, 138 Stat. 1813, provided that: “(a) Plan Required.— The Secretary of the Air Force, in consultation with the Commander of the United States Northern Command, the Commander of United States European Command, and the Commander of United States Indo-Pacific Command, shall develop and implement a plan to support the fielding of air base air defense sites at Air Force installations and other priority sites identified by the Secretary. “(b) Air Base Air Defense Site Requirements.— Each air base air defense site fielded under the plan required under subsection (a) shall have the following capabilities: “(1) Expeditionary mobile protection for dispersed air bases. “(2) Fixed protection for primary air bases. “(3) Ground-based protection systems that incorporate kinetic and non-kinetic capabilities. “(4) Counter-unmanned aircraft systems. “(5) Counter-fixed and Counter-rotary wing aircraft capabilities. “(6) Counter-cruise missile capabilities. “(7) Interoperability with joint command and control networks. “(8) 360-degree active and passive sensors. “(9) Systems and software that enable reduced staffing. “(c) Fielding Requirement.— Pursuant to the plan developed under subsection (a), the Secretary shall— “(1) by not later than September 30, 2027, field a total of not fewer than four air base air defense sites, of which not fewer than two such sites shall be located in the United States; and “(2) in each of fiscal years 2028 through 2031, field at least four air base air defense sites per year, of which not fewer than two of the sites fielded each year shall be located in the United States. “(d) Report.— Not later than March 1, 2025, the Secretary of the Air Force shall submit to the congressional defense committees [Committees on Armed Services and Appropriations of the Senate and the House of Representatives] a report on the plan required under subsection (a).”

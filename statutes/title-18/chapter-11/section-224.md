@@ -3,9 +3,9 @@ title: "Section 224 - Bribery in sporting contests"
 usc_title: 18
 usc_section: "224"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 224"
-generated_at: "2026-11-23T21:25:43.954Z"
+generated_at: "2026-11-29T16:07:41.077Z"
 status: "active"
 ---
 
@@ -21,3 +21,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 88–316, § 1(a)](https://www.govinfo.gov/link/plaw/88/public/316), June 6, 1964, [78 Stat. 203](https://www.govinfo.gov/link/statute/78/203); amended [Pub. L. 103–322, title XXXIII, § 330016(1)(L)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Subsec. (a). Pub. L. 103–322 substituted “fined under this title” for “fined not more than $10,000”.

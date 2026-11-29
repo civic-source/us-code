@@ -3,11 +3,16 @@ title: "Section 1196 - Transferred"
 usc_title: 43
 usc_section: "1196"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 1196"
-generated_at: "2026-11-23T21:26:19.825Z"
+generated_at: "2026-11-29T16:08:13.751Z"
 status: "transferred"
 ---
 
 # § 1196. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 1196 was editorially reclassified as section 425 of Title 25, Indians.

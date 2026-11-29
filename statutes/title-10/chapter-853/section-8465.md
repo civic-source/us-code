@@ -3,9 +3,9 @@ title: "Section 8465 - Failure to report violation: dismissal"
 usc_title: 10
 usc_section: "8465"
 chapter: 853
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8465"
-generated_at: "2026-11-23T21:25:32.923Z"
+generated_at: "2026-11-29T16:07:31.674Z"
 status: "active"
 ---
 
@@ -17,7 +17,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 6965 | 34 U.S.C. 1068 . | Apr. 9, 1906, ch. 1370, § 5 , 34 Stat. 105 . |
+| 6965 | 34 U.S.C. 1068. | Apr. 9, 1906, ch. 1370, § 5, 34 Stat. 105. |
 
 
 Historical and Revision Notes
@@ -33,3 +33,11 @@ Apr. 9, 1906, ch. 1370, § 5
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 433, § 6965; renumbered § 8465, [Pub. L. 115–232, div. A, title VIII, § 807(c)(1)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1836](https://www.govinfo.gov/link/statute/132/1836).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 6965 34 U.S.C. 1068. Apr. 9, 1906, ch. 1370, § 5, 34 Stat. 105. In subsection (a) the words “each officer stationed at the Naval Academy, each midshipman officer, each midshipman petty officer, and each civilian member of the teaching staff of the Academy shall” are substituted for the words “it shall be the duty of every professor, assistant professor, academic officer, or any cadet officer or cadet petty officer, or instructor, as well as every other officer stationed at the United States Naval Academy to” to state the current applicability of the provision. The words “commission of hazing” are substituted for the words “violation * * * of any of the provisions of this Act”. In subsection (b) the words “for neglect of duty” are omitted inasmuch as the Uniform Code of Military Justice sets out the offenses for which persons subject to the Code may be tried.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 6965 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

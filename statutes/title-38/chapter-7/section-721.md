@@ -3,15 +3,15 @@ title: "Section 721 - Recoupment of bonuses or awards paid to employees of Depar
 usc_title: 38
 usc_section: "721"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 721"
-generated_at: "2026-11-23T21:26:16.563Z"
+generated_at: "2026-11-29T16:08:10.675Z"
 status: "active"
 ---
 
 # § 721. Recoupment of bonuses or awards paid to employees of Department
 
-- **(a)** Notwithstanding any other provision of law, the Secretary may issue an order directing an employee of the Department to repay the amount, or a portion of the amount, of any award or bonus paid to the employee under title 5, including under chapters 45 or 53 of such title, or this title if—
+- **(a)** In General.— Notwithstanding any other provision of law, the Secretary may issue an order directing an employee of the Department to repay the amount, or a portion of the amount, of any award or bonus paid to the employee under title 5, including under chapters 45 or 53 of such title, or this title if—
   - **(1)** the Secretary determines that the individual engaged in misconduct or poor performance prior to payment of the award or bonus, and that such award or bonus would not have been paid, in whole or in part, had the misconduct or poor performance been known prior to payment; and
   - **(2)** before such repayment, the employee is afforded—
     - **(A)** notice of the proposed order; and
@@ -19,14 +19,17 @@ status: "active"
   - **(3)** the Secretary issues the order—
     - **(A)** in the case of a proposed order to which an individual responds under paragraph (2)(B), not later than five business days after receiving the response of the individual; or
     - **(B)** in the case of a proposed order to which an individual does not respond, not later than 15 business days after the Secretary provides notice to the individual under paragraph (2)(A).
-- **(b)**
+- **(b)** Appeal of Order of Secretary.—
   - **(1)** Upon the issuance of an order by the Secretary under subsection (a) with respect to an individual, the individual shall have an opportunity to appeal the order to the Director of the Office of Personnel Management before the date that is seven business days after the date of such issuance.
   - **(2)** The Director shall make a final decision with respect to an appeal under paragraph (1) within 30 business days after receiving such appeal.
-
-In General
-
-Appeal of Order of Secretary
 
 ## Source Credit
 
 *(Added [Pub. L. 115–41, title II, § 204(a)](https://www.govinfo.gov/link/plaw/115/public/41), June 23, 2017, [131 Stat. 875](https://www.govinfo.gov/link/statute/131/875).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Prior sections 721 and 722 were renumbered sections 1921 and 1922 of this title, respectively.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 115–41, title II, § 204(c), June 23, 2017, 131 Stat. 876, provided that: “Section 721 of title 38, United States Code, as added by subsection (a), shall apply with respect to an award or bonus paid by the Secretary of Veterans Affairs to an employee of the Department of Veterans Affairs on or after the date of the enactment of this Act [June 23, 2017].”

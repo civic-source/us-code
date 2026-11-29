@@ -1,13 +1,17 @@
 ---
-title: "Section 2152a - Repealed. Pub. L. 108–484, § 8(a) , Dec. 23, 2004 , 118 Stat. 3931"
+title: "Section 2152a - Repealed. Pub. L. 108–484, § 8(a), Dec. 23, 2004, 118 Stat. 3931"
 usc_title: 22
 usc_section: "2152a"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2152a"
-generated_at: "2026-11-23T21:25:58.440Z"
+generated_at: "2026-11-29T16:07:53.417Z"
 status: "repealed"
 ---
 
-# § 2152a. Repealed. Pub. L. 108–484, § 8(a) , Dec. 23, 2004 , 118 Stat. 3931
+# § 2152a. Repealed. Pub. L. 108–484, § 8(a), Dec. 23, 2004, 118 Stat. 3931
 
+
+## Notes
+
+Section, Pub. L. 87–195, pt. I, § 131, as added Pub. L. 106–309, title I, § 105, Oct. 17, 2000, 114 Stat. 1082; amended Pub. L. 108–31, § 3, June 17, 2003, 117 Stat. 776, related to microenterprise development grant assistance.

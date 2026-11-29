@@ -3,19 +3,26 @@ title: "Section 18a - Annual study on boil water advisories"
 usc_title: 42
 usc_section: "18a"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 18a"
-generated_at: "2026-11-23T21:26:30.755Z"
+generated_at: "2026-11-29T16:08:21.511Z"
 status: "active"
 ---
 
 # § 300j–18a. Annual study on boil water advisories
 
-- **(a)** Not later than 1 year after November 15, 2021 , and annually thereafter, the Administrator shall conduct a study on the prevalence of boil water advisories issued in the United States.
-- **(b)**
-  - **(1)** The Administrator shall submit to Congress a report describing the results of the most recent study conducted under subsection (a) as part of the annual budget request transmitted to Congress under section 1105(a) of title 31 .
-  - **(2)** In the annual report required under paragraph (1), the Administrator shall include a description of the reasons for which boil water advisories were issued during the year covered by the report.
+- **(a)** In general Not later than 1 year after November 15, 2021, and annually thereafter, the Administrator shall conduct a study on the prevalence of boil water advisories issued in the United States.
+- **(b)** Report
+  - **(1)** In general The Administrator shall submit to Congress a report describing the results of the most recent study conducted under subsection (a) as part of the annual budget request transmitted to Congress under section 1105(a) of title 31.
+  - **(2)** Requirement In the annual report required under paragraph (1), the Administrator shall include a description of the reasons for which boil water advisories were issued during the year covered by the report.
 
 ## Source Credit
 
 *([Pub. L. 117–58, div. E, title I, § 50115](https://www.govinfo.gov/link/plaw/117/public/58), Nov. 15, 2021, [135 Stat. 1157](https://www.govinfo.gov/link/statute/135/1157).)*
+
+## Notes
+
+Editorial Notes
+Codification Section enacted as part of the Drinking Water and Wastewater Infrastructure Act of 2021 and also as part of the Infrastructure Investment and Jobs Act, and not as part of the Public Health Service Act which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Definition of Administrator Pub. L. 117–58, div. E, § 50002, Nov. 15, 2021, 135 Stat. 1135, provided that: “In this division [see Short Title of 2021 Amendment note set out under section 1251 of Title 33, Navigation and Navigable Waters], the term ‘Administrator’ means the Administrator of the Environmental Protection Agency.”

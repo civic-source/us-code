@@ -3,9 +3,9 @@ title: "Section 8001 - Congressional findings"
 usc_title: 42
 usc_section: "8001"
 chapter: 89
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 8001"
-generated_at: "2026-11-23T21:26:33.175Z"
+generated_at: "2026-11-29T16:08:23.573Z"
 status: "active"
 ---
 
@@ -13,10 +13,16 @@ status: "active"
 
 The Congress finds that—
 
-  - **(1)** congregate housing, coordinated with the delivery of supportive services, offers an innovative, proven, and cost-effective means of enabling temporarily disabled or handicapped individuals to maintain their dignity and independence and to avoid costly and unnecessary institutionalization;
-  - **(2)** a large and growing number of elderly and handicapped residents of public housing projects and of nonprofit projects for the elderly and handicapped face premature and unnecessary institutionalization because of the absence of or deficiencies in the availability, adequacy, coordination, or delivery of the supportive services required for the successful development of adequate numbers of congregate housing projects; and
-  - **(3)** supplemental supportive services, available on a secure and continuing basis, are essential to a successful congregate housing program.
+- **(1)** congregate housing, coordinated with the delivery of supportive services, offers an innovative, proven, and cost-effective means of enabling temporarily disabled or handicapped individuals to maintain their dignity and independence and to avoid costly and unnecessary institutionalization;
+- **(2)** a large and growing number of elderly and handicapped residents of public housing projects and of nonprofit projects for the elderly and handicapped face premature and unnecessary institutionalization because of the absence of or deficiencies in the availability, adequacy, coordination, or delivery of the supportive services required for the successful development of adequate numbers of congregate housing projects; and
+- **(3)** supplemental supportive services, available on a secure and continuing basis, are essential to a successful congregate housing program.
 
 ## Source Credit
 
 *([Pub. L. 95–557, title IV, § 402](https://www.govinfo.gov/link/plaw/95/public/557), Oct. 31, 1978, [92 Stat. 2104](https://www.govinfo.gov/link/statute/92/2104).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title of 2011 Amendment Pub. L. 111–374, § 1(a), Jan. 4, 2011, 124 Stat. 4089, provided that: “This Act [amending section 8013 of this title and enacting provisions set out as a note under section 8013 of this title] may be cited as the ‘Frank Melville Supportive Housing Investment Act of 2010’.”
+Short Title Pub. L. 95–557, title IV, § 401, Oct. 31, 1978, 92 Stat. 2104, provided that: “This title [enacting this chapter and amending section 1437e of this title] may be cited as the ‘Congregate Housing Services Act of 1978’.”

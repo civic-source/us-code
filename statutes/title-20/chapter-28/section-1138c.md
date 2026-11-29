@@ -3,17 +3,17 @@ title: "Section 1138c - Special projects"
 usc_title: 20
 usc_section: "1138c"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1138c"
-generated_at: "2026-11-23T21:25:47.254Z"
+generated_at: "2026-11-29T16:07:44.433Z"
 status: "active"
 ---
 
 # § 1138c. Special projects
 
-- **(a)** The Secretary is authorized to make grants to institutions of higher education, or consortia thereof, and such other public agencies and nonprofit organizations as the Secretary deems necessary for innovative projects concerning one or more areas of particular national need identified by the Secretary.
-- **(b)** No grant shall be made under this part unless an application is made at such time, in such manner, and contains or is accompanied by such information as the Secretary may require.
-- **(c)** Areas of national need shall include, at a minimum, the following:
+- **(a)** Grant authority The Secretary is authorized to make grants to institutions of higher education, or consortia thereof, and such other public agencies and nonprofit organizations as the Secretary deems necessary for innovative projects concerning one or more areas of particular national need identified by the Secretary.
+- **(b)** Application No grant shall be made under this part unless an application is made at such time, in such manner, and contains or is accompanied by such information as the Secretary may require.
+- **(c)** Areas of national need Areas of national need shall include, at a minimum, the following:
   - **(1)** Institutional restructuring to improve learning and promote productivity, efficiency, quality improvement, and cost reduction.
   - **(2)** Improvements in academic instruction and student learning, including efforts designed to assess the learning gains made by postsecondary students.
   - **(3)** Articulation between two- and four-year institutions of higher education, including developing innovative methods for ensuring the successful transfer of students from two- to four-year institutions of higher education.
@@ -30,3 +30,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 89–329, title VII, § 744](https://www.govinfo.gov/link/plaw/89/public/329), as added [Pub. L. 105–244, title VII, § 701](https://www.govinfo.gov/link/plaw/105/public/244), Oct. 7, 1998, [112 Stat. 1798](https://www.govinfo.gov/link/statute/112/1798); amended [Pub. L. 110–315, title VII, § 707(f)](https://www.govinfo.gov/link/plaw/110/public/315), (h)(3), Aug. 14, 2008, [122 Stat. 3359](https://www.govinfo.gov/link/statute/122/3359), 3361; [Pub. L. 111–39, title VII, § 701(3)](https://www.govinfo.gov/link/plaw/111/public/39), July 1, 2009, [123 Stat. 1954](https://www.govinfo.gov/link/statute/123/1954).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to this section were contained in section 1135a–11 of this title, prior to repeal by Pub. L. 105–244. A prior section 1138c, Pub. L. 89–329, title XI, § 1144, as added Pub. L. 102–325, title XI, § 1101, July 23, 1992, 106 Stat. 789; amended Pub. L. 103–382, title III, § 391(e)(10), Oct. 20, 1994, 108 Stat. 4023, related to applications for grants, prior to repeal by Pub. L. 105–244, § 3, title VII, § 702, Oct. 7, 1998, 112 Stat. 1585, 1803, effective Oct. 1, 1998. A prior section 744 of Pub. L. 89–329 was classified to section 1132c–3 of this title, prior to the general amendment of this subchapter by Pub. L. 96–374.
+Amendments 2009—Subsec. (c)(6)(C). Pub. L. 111–39 inserted “of the National Academies” after “Institute of Medicine”. 2008—Subsec. (a). Pub. L. 110–315, § 707(h)(3), substituted “Secretary” for “Director” wherever appearing. Subsec. (c). Pub. L. 110–315, § 707(f), amended subsec. (c) generally. Prior to amendment, text read as follows: “Areas of national need shall initially include, but shall not be limited to, the following: “(1) Institutional restructuring to improve learning and promote productivity, efficiency, quality improvement, and cost and price control. “(2) Articulation between 2- and 4-year institutions of higher education, including developing innovative methods for ensuring the successful transfer of students from 2- to 4-year institutions of higher education. “(3) Evaluation and dissemination of model programs. “(4) International cooperation and student exchange among postsecondary educational institutions.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 2009 Amendment Amendment by Pub. L. 111–39 effective as if enacted on the date of enactment of Pub. L. 110–315 (Aug. 14, 2008), see section 3 of Pub. L. 111–39, set out as a note under section 1001 of this title.

@@ -3,16 +3,16 @@ title: "Section 3006 - Review committee"
 usc_title: 25
 usc_section: "3006"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 3006"
-generated_at: "2026-11-23T21:25:54.681Z"
+generated_at: "2026-11-29T16:07:50.286Z"
 status: "active"
 ---
 
 # § 3006. Review committee
 
-- **(a)** Within 120 days after November 16, 1990 , the Secretary shall establish a committee to monitor and review the implementation of the inventory and identification process and repatriation activities required under sections 3003, 3004 and 3005 of this title.
-- **(b)**
+- **(a)** Establishment Within 120 days after November 16, 1990, the Secretary shall establish a committee to monitor and review the implementation of the inventory and identification process and repatriation activities required under sections 3003, 3004 and 3005 of this title.
+- **(b)** Membership
   - **(1)** The Committee 1 1 So in original. Probably should not be capitalized. established under subsection (a) shall be composed of 7 members,
     - **(A)** 3 of whom shall be appointed by the Secretary from nominations submitted by Indian tribes, Native Hawaiian organizations, and traditional Native American religious leaders with at least 2 of such persons being traditional Indian religious leaders;
     - **(B)** 3 of whom shall be appointed by the Secretary from nominations submitted by national museum organizations and scientific organizations; and
@@ -20,7 +20,7 @@ status: "active"
   - **(2)** The Secretary may not appoint Federal officers or employees to the committee.
   - **(3)** In the event vacancies shall occur, such vacancies shall be filled by the Secretary in the same manner as the original appointment within 90 days of the occurrence of such vacancy.
   - **(4)** Members of the committee established under subsection (a) shall serve without pay, but shall be reimbursed at a rate equal to the daily rate for GS–18 of the General Schedule for each day (including travel time) for which the member is actually engaged in committee business. Each member shall receive travel expenses, including per diem in lieu of subsistence, in accordance with sections 5702 and 5703 of title 5.
-- **(c)** The committee established under subsection (a) shall be responsible for—
+- **(c)** Responsibilities The committee established under subsection (a) shall be responsible for—
   - **(1)** designating one of the members of the committee as chairman;
   - **(2)** monitoring the inventory and identification process conducted under sections 3003 and 3004 of this title to ensure a fair, objective consideration and assessment of all available relevant information and evidence;
   - **(3)** upon the request of any affected party, reviewing and making findings related to—
@@ -32,15 +32,24 @@ status: "active"
   - **(7)** consulting with the Secretary in the development of regulations to carry out this chapter;
   - **(8)** performing such other related functions as the Secretary may assign to the committee; and
   - **(9)** making recommendations, if appropriate, regarding future care of cultural items which are to be repatriated.
-- **(d)** Any records and findings made by the review committee pursuant to this chapter relating to the identity or cultural affiliation of any cultural items and the return of such items may be admissible in any action brought under section 3013 of this title .
-- **(e)** The committee shall make the recommendations under paragraph 2 2 So in original. Probably should be “subsection”. (c)(5) in consultation with Indian tribes and Native Hawaiian organizations and appropriate scientific and museum groups.
-- **(f)** The Secretary shall ensure that the committee established under subsection (a) and the members of the committee have reasonable access to Native American cultural items under review and to associated scientific and historical documents.
-- **(g)** The Secretary shall—
+- **(d)** Admissibility of records and findings Any records and findings made by the review committee pursuant to this chapter relating to the identity or cultural affiliation of any cultural items and the return of such items may be admissible in any action brought under section 3013 of this title.
+- **(e)** Recommendations and report The committee shall make the recommendations under paragraph 2 2 So in original. Probably should be “subsection”. (c)(5) in consultation with Indian tribes and Native Hawaiian organizations and appropriate scientific and museum groups.
+- **(f)** Access The Secretary shall ensure that the committee established under subsection (a) and the members of the committee have reasonable access to Native American cultural items under review and to associated scientific and historical documents.
+- **(g)** Duties of Secretary The Secretary shall—
   - **(1)** establish such rules and regulations for the committee as may be necessary, and
   - **(2)** provide reasonable administrative and staff support necessary for the deliberations of the committee.
-- **(h)** The committee established under subsection (a) shall submit an annual report to the Congress on the progress made, and any barriers encountered, in implementing this section during the previous year.
-- **(i)** The committee established under subsection (a) shall terminate at the end of the 120-day period beginning on the day the Secretary certifies, in a report submitted to Congress, that the work of the committee has been completed.
+- **(h)** Annual report The committee established under subsection (a) shall submit an annual report to the Congress on the progress made, and any barriers encountered, in implementing this section during the previous year.
+- **(i)** Termination The committee established under subsection (a) shall terminate at the end of the 120-day period beginning on the day the Secretary certifies, in a report submitted to Congress, that the work of the committee has been completed.
 
 ## Source Credit
 
 *([Pub. L. 101–601, § 8](https://www.govinfo.gov/link/plaw/101/public/601), Nov. 16, 1990, [104 Stat. 3055](https://www.govinfo.gov/link/statute/104/3055).)*
+
+## Notes
+
+1 So in original. Probably should not be capitalized.
+2 So in original. Probably should be “subsection”.
+Editorial Notes
+References in Text This chapter, referred to in subsecs. (c)(7) and (d), was in the original “this Act”, meaning Pub. L. 101–601, Nov. 16, 1990, 104 Stat. 3048, known as the Native American Graves Protection and Repatriation Act, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 3001 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+References in Other Laws to GS–16, 17, or 18 Pay Rates References in laws to the rates of pay for GS–16, 17, or 18, or to maximum rates of pay under the General Schedule, to be considered references to rates payable under specified sections of Title 5, Government Organization and Employees, see section 529 [title I, § 101(c)(1)] of Pub. L. 101–509, set out in a note under section 5376 of Title 5.

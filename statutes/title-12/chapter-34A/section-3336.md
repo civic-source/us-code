@@ -3,15 +3,15 @@ title: "Section 3336 - Procedures for establishing appraisal standards and requi
 usc_title: 12
 usc_section: "3336"
 chapter: 34
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 3336"
-generated_at: "2026-11-23T21:25:37.131Z"
+generated_at: "2026-11-29T16:07:35.886Z"
 status: "active"
 ---
 
 # § 3336. Procedures for establishing appraisal standards and requiring use of certified and licensed appraisers
 
-Appraisal standards and requirements for using State certified and licensed appraisers in federally related transactions pursuant to this chapter shall be prescribed in accordance with procedures set forth in section 553 of title 5 , including the publication of notice and receipt of written comments or the holding of public hearings with respect to any standards or requirements proposed to be established.
+Appraisal standards and requirements for using State certified and licensed appraisers in federally related transactions pursuant to this chapter shall be prescribed in accordance with procedures set forth in section 553 of title 5, including the publication of notice and receipt of written comments or the holding of public hearings with respect to any standards or requirements proposed to be established.
 
 
 ## Source Credit

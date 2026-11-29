@@ -3,9 +3,9 @@ title: "Section 174 - Advisory personnel: research and development"
 usc_title: 10
 usc_section: "174"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 174"
-generated_at: "2026-11-23T21:25:32.231Z"
+generated_at: "2026-11-29T16:07:30.249Z"
 status: "active"
 ---
 
@@ -20,7 +20,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 174(a) | 5:235b (1st sentence). 5:475g (1st sentence). 5:628b (1st sentence). | July 16, 1952, ch. 882 , §§ 1, 7 (as applicable to § 1), 66 Stat. 725 , 726. |
+| 174(a) | 5:235b (1st sentence). 5:475g (1st sentence). 5:628b (1st sentence). | July 16, 1952, ch. 882, §§ 1, 7 (as applicable to § 1), 66 Stat. 725, 726. |
 | 174(b) | 5:235b (less 1st sentence). 5:475g (less 1st sentence). 5:628b (less 1st sentence). |  |
 | 174(c) | 5:235h (as applicable to 5:235b). 5:475m (as applicable to 5:475g). 5:628h (as applicable to 5:628b). |  |
 
@@ -40,3 +40,11 @@ July 16, 1952, ch. 882
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 9; [Pub. L. 104–106, div. A, title X, § 1061(e)(1)](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 443](https://www.govinfo.gov/link/statute/110/443).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 174(a) 5:235b (1st sentence). 5:475g (1st sentence). 5:628b (1st sentence). July 16, 1952, ch. 882, §§ 1, 7 (as applicable to § 1), 66 Stat. 725, 726. 174(b) 5:235b (less 1st sentence). 5:475g (less 1st sentence). 5:628b (less 1st sentence). 174(c) 5:235h (as applicable to 5:235b). 5:475m (as applicable to 5:475g). 5:628h (as applicable to 5:628b). In subsection (a), the words “the conduct of” are omitted as surplusage. In subsection (b), the words “or panel” are inserted for clarity. The words “Secretary concerned” are substituted for the words “appointing authority”.
+Editorial Notes
+Amendments 1996—Subsec. (b). Pub. L. 104–106 substituted “Other members and part-time advisers shall (except as otherwise specifically authorized by law) serve without compensation for such service.” for “Other members and part-time advisers may serve without compensation or may be paid not more than $50 for each day of service, as the Secretary concerned determines.”
+Statutory Notes and Related Subsidiaries
+Termination of Advisory Committees Advisory committees in existence on Jan. 5, 1973, to terminate not later than the expiration of the 2-year period following Jan. 5, 1973, unless, in the case of a committee established by the President or an officer of the Federal Government, such committee is renewed by appropriate action prior to the expiration of such 2-year period, or in the case of a committee established by the Congress, its duration is otherwise provided by law. See section 1013 of Title 5, Government Organization and Employees.

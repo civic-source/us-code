@@ -3,9 +3,9 @@ title: "Section 5514 - Regulations"
 usc_title: 42
 usc_section: "5514"
 chapter: 71
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5514"
-generated_at: "2026-11-23T21:26:32.815Z"
+generated_at: "2026-11-29T16:08:23.286Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Administrator and the Secretary in consultation with the Director of the Nat
 ## Source Credit
 
 *([Pub. L. 93–409, § 16](https://www.govinfo.gov/link/plaw/93/public/409), Sept. 3, 1974, [88 Stat. 1078](https://www.govinfo.gov/link/statute/88/1078); [Pub. L. 93–438, title I, § 104(f)](https://www.govinfo.gov/link/plaw/93/public/438), title III, § 301(h), Oct. 11, 1974, [88 Stat. 1238](https://www.govinfo.gov/link/statute/88/1238), 1250; [Pub. L. 95–91, title III, § 301(a)](https://www.govinfo.gov/link/plaw/95/public/91), title VII, §§ 703, 707, Aug. 4, 1977, [91 Stat. 577](https://www.govinfo.gov/link/statute/91/577), 606, 607; [Pub. L. 100–418, title V, § 5115(c)](https://www.govinfo.gov/link/plaw/100/public/418), Aug. 23, 1988, [102 Stat. 1433](https://www.govinfo.gov/link/statute/102/1433).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1988—Pub. L. 100–418 substituted “National Institute of Standards and Technology” for “National Bureau of Standards”.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions “Secretary of Energy” substituted in text for “Director”, meaning Director of the National Science Foundation, pursuant to sections 104(f) and 301(h) of Pub. L. 93–438, which are classified to sections 5814(f) and 5871(h) of this title and which transferred functions of National Science Foundation relating to or utilized in connection with solar heating and cooling development to Administrator of Energy Research and Development Administration, and pursuant to sections 301(a), 703, and 707 of Pub. L. 95–91, which are classified to sections 7151(a), 7293, and 7297 of this title and which terminated Energy Research and Development Administration and transferred its functions and functions of Administrator thereof (with certain exceptions) to Secretary of Energy.

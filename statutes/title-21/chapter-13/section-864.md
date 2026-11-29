@@ -3,9 +3,9 @@ title: "Section 864 - Anhydrous ammonia"
 usc_title: 21
 usc_section: "864"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 864"
-generated_at: "2026-11-23T21:25:56.251Z"
+generated_at: "2026-11-29T16:07:51.375Z"
 status: "active"
 ---
 
@@ -14,7 +14,10 @@ status: "active"
 - **(a)** It is unlawful for any person—
   - **(1)** to steal anhydrous ammonia, or
   - **(2)** to transport stolen anhydrous ammonia across State lines,
-- **(b)** Any person who violates subsection (a) shall be imprisoned or fined, or both, in accordance with section 843(d) of this title as if such violation were a violation of a provision of section 843 of this title .
+
+  knowing, intending, or having reasonable cause to believe that such anhydrous ammonia will be used to manufacture a controlled substance in violation of this part.
+
+- **(b)** Any person who violates subsection (a) shall be imprisoned or fined, or both, in accordance with section 843(d) of this title as if such violation were a violation of a provision of section 843 of this title.
 
 ## Source Credit
 

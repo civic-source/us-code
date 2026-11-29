@@ -3,9 +3,9 @@ title: "Section 12632 - Extension of authorizations of appropriations for fiscal
 usc_title: 34
 usc_section: "12632"
 chapter: 121
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 12632"
-generated_at: "2026-11-23T21:26:09.763Z"
+generated_at: "2026-11-29T16:08:05.711Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ If, in making an appropriation under any provision of this Act or amendment made
 ## Source Credit
 
 *([Pub. L. 103–322, title XXXI, § 310003](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2105](https://www.govinfo.gov/link/statute/108/2105).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is Pub. L. 103–322, Sept. 13, 1994, 108 Stat. 1796, known as the Violent Crime Control and Law Enforcement Act of 1994. For complete classification of this Act to the Code, see Short Title of 1994 Act note set out under section 10101 of this title and Tables.
+Codification Section was formerly classified to section 14213 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

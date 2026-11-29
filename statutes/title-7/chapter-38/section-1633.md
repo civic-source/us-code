@@ -3,9 +3,9 @@ title: "Section 1633 - Cooperation with State agencies in administration and enf
 usc_title: 7
 usc_section: "1633"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1633"
-generated_at: "2026-11-23T21:25:28.137Z"
+generated_at: "2026-11-29T16:07:26.223Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In order to avoid duplication of functions, facilities, and personnel, and to at
 ## Source Credit
 
 *([Pub. L. 87–718](https://www.govinfo.gov/link/plaw/87/public/718), Sept. 28, 1962, [76 Stat. 663](https://www.govinfo.gov/link/statute/76/663).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 450 of this title prior to editorial reclassification and renumbering as this section. Section was enacted as Pub. L. 87–718, popularly known as the Talmadge-Aiken Act, and not as part of the Agricultural Marketing Act of 1946 which comprises this chapter.

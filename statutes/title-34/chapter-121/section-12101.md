@@ -3,9 +3,9 @@ title: "Section 12101 - Definitions"
 usc_title: 34
 usc_section: "12101"
 chapter: 121
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 12101"
-generated_at: "2026-11-23T21:26:09.719Z"
+generated_at: "2026-11-29T16:08:05.677Z"
 status: "active"
 ---
 
@@ -13,12 +13,18 @@ status: "active"
 
 Unless otherwise provided, for purposes of this part—
 
-  - **(1)** the term “indeterminate sentencing” means a system by which—
-    - **(A)** the court may impose a sentence of a range defined by statute; and
-    - **(B)** an administrative agency, generally the parole board, or the court, controls release within the statutory range;
-  - **(2)** the term “part 1 violent crime” means murder and nonnegligent manslaughter, forcible rape, robbery, and aggravated assault as reported to the Federal Bureau of Investigation for purposes of the Uniform Crime Reports; and
-  - **(3)** the term “State” means a State of the United States, the District of Columbia, the Commonwealth of Puerto Rico, the United States Virgin Islands, American Samoa, Guam, and the Northern Mariana Islands.
+- **(1)** the term “indeterminate sentencing” means a system by which—
+  - **(A)** the court may impose a sentence of a range defined by statute; and
+  - **(B)** an administrative agency, generally the parole board, or the court, controls release within the statutory range;
+- **(2)** the term “part 1 violent crime” means murder and nonnegligent manslaughter, forcible rape, robbery, and aggravated assault as reported to the Federal Bureau of Investigation for purposes of the Uniform Crime Reports; and
+- **(3)** the term “State” means a State of the United States, the District of Columbia, the Commonwealth of Puerto Rico, the United States Virgin Islands, American Samoa, Guam, and the Northern Mariana Islands.
 
 ## Source Credit
 
-*([Pub. L. 103–322, title II, § 20101](https://www.govinfo.gov/link/plaw/103/public/322), as added [Pub. L. 104–134, title I, § 101[(a)]](https://www.govinfo.gov/link/plaw/104/public/134) [title I, § 114(a)], Apr. 26, 1996, [110 Stat. 1321](https://www.govinfo.gov/link/statute/110/1321), 1321–15; renumbered title I, [Pub. L. 104–140, § 1(a)](https://www.govinfo.gov/link/plaw/104/public/140), May 2, 1996, [110 Stat. 1327](https://www.govinfo.gov/link/statute/110/1327).)*
+*([Pub. L. 103–322, title II, § 20101](https://www.govinfo.gov/link/plaw/103/public/322), as added [Pub. L. 104–134, title I, § 101\[(a)\]](https://www.govinfo.gov/link/plaw/104/public/134) [title I, § 114(a)], Apr. 26, 1996, [110 Stat. 1321](https://www.govinfo.gov/link/statute/110/1321), 1321–15; renumbered title I, [Pub. L. 104–140, § 1(a)](https://www.govinfo.gov/link/plaw/104/public/140), May 2, 1996, [110 Stat. 1327](https://www.govinfo.gov/link/statute/110/1327).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 13701 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Prior Provisions A prior section 20101 of Pub. L. 103–322, title II, Sept. 13, 1994, 108 Stat. 1815, related to grants for correctional facilities prior to the general amendment of subtitle A of title II of Pub. L. 103–322 by Pub. L. 104–134.

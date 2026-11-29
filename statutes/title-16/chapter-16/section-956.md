@@ -3,9 +3,9 @@ title: "Section 956 - Inspection of returns, records, or other reports"
 usc_title: 16
 usc_section: "956"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 956"
-generated_at: "2026-11-23T21:25:51.796Z"
+generated_at: "2026-11-29T16:07:47.074Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any person authorized to carry out enforcement activities under this chapter and
 ## Source Credit
 
 *(Sept. 7, 1950, ch. 907, § 7, [64 Stat. 778](https://www.govinfo.gov/link/statute/64/778); [Pub. L. 87–814, § 3](https://www.govinfo.gov/link/plaw/87/public/814), Oct. 15, 1962, [76 Stat. 924](https://www.govinfo.gov/link/statute/76/924).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1962—Pub. L. 87–814 substituted provisions respecting inspection of returns, records, or other reports for provisions authorizing a fine not exceeding $1,000 and proceedings for injunction against fishing for or possessing the kind of fish covered by the convention for failure to make, keep, furnish, or refusal to permit inspection of returns, records, or reports or for furnishing a false return, record, or report.

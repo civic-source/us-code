@@ -3,9 +3,9 @@ title: "Section 3522 - Agency plans; approval"
 usc_title: 5
 usc_section: "3522"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 3522"
-generated_at: "2026-11-23T21:25:23.171Z"
+generated_at: "2026-11-29T16:07:21.263Z"
 status: "active"
 ---
 
@@ -23,3 +23,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 107–296, title XIII, § 1313(a)(1)(A)](https://www.govinfo.gov/link/plaw/107/public/296), Nov. 25, 2002, [116 Stat. 2292](https://www.govinfo.gov/link/statute/116/2292).)*
+
+## Notes
+
+1 So in original. Probably should be “and”.
+2 So in original. Probably should be “Director”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 60 days after Nov. 25, 2002, see section 1313(a)(4) of Pub. L. 107–296, set out as a note under section 3521 of this title.

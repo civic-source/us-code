@@ -3,22 +3,22 @@ title: "Section 626 - Research, training, or demonstration projects"
 usc_title: 42
 usc_section: "626"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 626"
-generated_at: "2026-11-23T21:26:31.098Z"
+generated_at: "2026-11-29T16:08:21.801Z"
 status: "active"
 ---
 
 # § 626. Research, training, or demonstration projects
 
-- **(a)** There are hereby authorized to be appropriated for each fiscal year such sums as the Congress may determine—
+- **(a)** Authorization of appropriations There are hereby authorized to be appropriated for each fiscal year such sums as the Congress may determine—
   - **(1)** for grants by the Secretary—
     - **(A)** to public or other nonprofit institutions of higher learning, and to public or other nonprofit agencies and organizations engaged in research or child-welfare activities, for special research or demonstration projects in the field of child welfare which are of regional or national significance and for special projects for the demonstration of new methods or facilities which show promise of substantial contribution to the advancement of child welfare;
     - **(B)** to State or local public agencies responsible for administering, or supervising the administration of, the plan under this part, for projects for the demonstration of the utilization of research (including findings resulting therefrom) in the field of child welfare in order to encourage experimental and special types of welfare services; and
     - **(C)** to public or other nonprofit institutions of higher learning for special projects for training personnel for work in the field of child welfare, including traineeships described in section 628a 1 1 See References in Text note below. of this title with such stipends and allowances as may be permitted by the Secretary; and
   - **(2)** for contracts or jointly financed cooperative arrangements with States and public and other organizations and agencies for the conduct of research, special projects, or demonstration projects relating to such matters.
-- **(b)** Payments of grants or under contracts or cooperative arrangements under this section may be made in advance or by way of reimbursement, and in such installments, as the Secretary may determine; and shall be made on such conditions as the Secretary finds necessary to carry out the purposes of the grants, contracts, or other arrangements.
-- **(c)** The Secretary may approve an application for a grant to a public or nonprofit institution for higher learning to provide traineeships with stipends under subsection (a)(1)(C) only if the application—
+- **(b)** Payments; advances or reimbursements; installments; conditions Payments of grants or under contracts or cooperative arrangements under this section may be made in advance or by way of reimbursement, and in such installments, as the Secretary may determine; and shall be made on such conditions as the Secretary finds necessary to carry out the purposes of the grants, contracts, or other arrangements.
+- **(c)** Child welfare traineeships The Secretary may approve an application for a grant to a public or nonprofit institution for higher learning to provide traineeships with stipends under subsection (a)(1)(C) only if the application—
   - **(1)** provides assurances that each individual who receives a stipend with such traineeship (in this section referred to as a “recipient”) will enter into an agreement with the institution under which the recipient agrees—
     - **(A)** to participate in training at a public or private nonprofit child welfare agency on a regular basis (as determined by the Secretary) for the period of the traineeship;
     - **(B)** to be employed for a period of years equivalent to the period of the traineeship, in a public or private nonprofit child welfare agency in any State, within a period of time (determined by the Secretary in accordance with regulations) after completing the postsecondary education for which the traineeship was awarded;
@@ -32,3 +32,15 @@ status: "active"
 ## Source Credit
 
 *(Aug. 14, 1935, ch. 531, title IV, § 426, as added [Pub. L. 90–248, title II, § 240(c)](https://www.govinfo.gov/link/plaw/90/public/248), Jan. 2, 1968, [81 Stat. 915](https://www.govinfo.gov/link/statute/81/915); amended [Pub. L. 100–203, title IX, § 9137](https://www.govinfo.gov/link/plaw/100/public/203), Dec. 22, 1987, [101 Stat. 1330–319](https://www.govinfo.gov/link/statute/101/1330); [Pub. L. 103–432, title II, § 205(b)](https://www.govinfo.gov/link/plaw/103/public/432), Oct. 31, 1994, [108 Stat. 4457](https://www.govinfo.gov/link/statute/108/4457); [Pub. L. 109–288](https://www.govinfo.gov/link/plaw/109/public/288), §§ 6(f)(2), 11(b), Sept. 28, 2006, [120 Stat. 1247](https://www.govinfo.gov/link/statute/120/1247), 1255.)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 628a of this title, referred to in subsec. (a)(1)(C), was transferred and redesignated as subsec. (c) of this section by Pub. L. 109–288, § 6(f)(2), Sept. 28, 2006, 120 Stat. 1247.
+Codification Section 628a of this title, which was transferred and redesignated as subsec. (c) of this section by Pub. L. 109–288, was based on act Aug. 14, 1935, ch. 531, title IV, § 429, as added Pub. L. 103–432, title II, § 205(a), Oct. 31, 1994, 108 Stat. 4456.
+Amendments 2006—Subsec. (b). Pub. L. 109–288, § 11(b), redesignated subsec. (c) as (b) and struck out former subsec. (b) which related to appropriations for demonstration projects for development of alternate care arrangements for infants not requiring hospitalization. Subsec. (c). Pub. L. 109–288, § 6(f)(2), amended section as amended by Pub. L. 109–288, § 11(b), by transferring section 628a of this title and redesignating it as subsec. (c) of this section. See Codification note above. Pub. L. 109–288, § 11(b), redesignated subsec. (c) as (b). 1994—Subsec. (a)(1)(C). Pub. L. 103–432 inserted “described in section 628a of this title” after “including traineeships”. 1987—Subsecs. (b), (c). Pub. L. 100–203 added subsec. (b) and redesignated former subsec. (b) as (c).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2006 Amendment Amendment by Pub. L. 109–288 effective Oct. 1, 2006, and applicable to payments under this part and part E of this subchapter for calendar quarters beginning on or after such date, without regard to whether implementing regulations have been promulgated, and with delay permitted if State legislation is required to meet additional requirements, see section 12(a), (b) of Pub. L. 109–288, set out as a note under section 621 of this title.
+Effective Date of 1994 Amendment Pub. L. 103–432, title II, § 205(c), Oct. 31, 1994, 108 Stat. 4457, provided that: “The amendments made by this section [enacting section 628a of this title and amending this section] shall apply to grants awarded on or after October 1, 1995.”
+Appropriations or Grants Pub. L. 90–248, title II, § 240(g), Jan. 2, 1968, 81 Stat. 916, provided that any appropriations or grants made pursuant to section 726 of this title, as in effect prior to Jan. 2, 1968, were to be deemed to have been appropriated or made under this section.

@@ -3,17 +3,17 @@ title: "Section 4025a - Portability of professional licenses of servicemembers a
 usc_title: 50
 usc_section: "4025a"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 4025a"
-generated_at: "2026-11-23T21:26:39.084Z"
+generated_at: "2026-11-29T16:08:29.053Z"
 status: "active"
 ---
 
 # § 4025a. Portability of professional licenses of servicemembers and their spouses
 
-- **(a)** If a servicemember or the spouse of a servicemember has a covered license and relocates residence because such servicemember receives military orders for military service in a State other than the State of the licensing authority that issued the covered license, such covered license shall be considered valid for the scope of practice in the State of the new residence if such servicemember or spouse submits to the licensing authority of such State an application described in subsection (c).
-- **(b)** If a licensing authority is required to consider a covered license valid under subsection (a) but cannot carry out such requirement during the 30 days after receiving an application described in subsection (c), the licensing authority may issue to the applicant a temporary license that confers the same rights, privileges, and responsibilities as a permanent license.
-- **(c)** An application described in this subsection includes the following:
+- **(a)** In general If a servicemember or the spouse of a servicemember has a covered license and relocates residence because such servicemember receives military orders for military service in a State other than the State of the licensing authority that issued the covered license, such covered license shall be considered valid for the scope of practice in the State of the new residence if such servicemember or spouse submits to the licensing authority of such State an application described in subsection (c).
+- **(b)** Temporary licenses If a licensing authority is required to consider a covered license valid under subsection (a) but cannot carry out such requirement during the 30 days after receiving an application described in subsection (c), the licensing authority may issue to the applicant a temporary license that confers the same rights, privileges, and responsibilities as a permanent license.
+- **(c)** Application An application described in this subsection includes the following:
   - **(1)** Proof of military orders described in subsection (a).
   - **(2)** If the applicant is the spouse of a servicemember, a copy of the marriage certificate.
   - **(3)** A notarized affidavit affirming, under the penalty of law, that—
@@ -22,11 +22,11 @@ status: "active"
     - **(C)** the applicant has read and understands the requirements to receive a license, and the scope of practice, of the State of the licensing authority;
     - **(D)** the applicant certifies that the applicant meets and shall comply with requirements described in subparagraph (C); and
     - **(E)** the applicant is in good standing in all States in which the applicant holds or has held a license.
-- **(d)** A licensing authority that receives an application described in subsection (b) may conduct a background check of the applicant before carrying out subsection (a) or (b).
-- **(e)** If a servicemember or spouse of a servicemember has a covered license to operate in multiple States pursuant to an interstate compact described in section 1784 of title 10 —
+- **(d)** Background checks A licensing authority that receives an application described in subsection (b) may conduct a background check of the applicant before carrying out subsection (a) or (b).
+- **(e)** Interstate compacts If a servicemember or spouse of a servicemember has a covered license to operate in multiple States pursuant to an interstate compact described in section 1784 of title 10—
   - **(1)** the servicemember or spouse of a servicemember shall be subject to the requirements of such compact or the applicable provisions of law of the applicable State; and
   - **(2)** this section shall not apply to such servicemember or spouse of a servicemember.
-- **(f)** In this section:
+- **(f)** Definitions In this section:
   - **(1)** The term “covered license” means a professional license that, with respect to a scope of practice—
     - **(A)** is in good standing with the licensing authority that issued such license;
     - **(B)** has not been revoked or had discipline imposed by any State;
@@ -36,9 +36,14 @@ status: "active"
   - **(3)** The term “licensing authority” means any State board, commission, department, or agency that—
     - **(A)** is established in the State for the primary purpose of regulating the entry of persons into or the conduct of persons within, a particular profession; and
     - **(B)** is authorized to issue licenses.
-  - **(4)** The term “military orders” has the meaning given such term in section 3955 of this title .
+  - **(4)** The term “military orders” has the meaning given such term in section 3955 of this title.
   - **(5)** The term “scope of practice” means the defined parameters of various duties or services that may be provided by an individual under a license.
 
 ## Source Credit
 
 *(Oct. 17, 1940, ch. 888, title VII, § 705A, as added [Pub. L. 117–333, § 19(a)](https://www.govinfo.gov/link/plaw/117/public/333), Jan. 5, 2023, [136 Stat. 6137](https://www.govinfo.gov/link/statute/136/6137); amended [Pub. L. 118–159, div. A, title V, § 587](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 1912](https://www.govinfo.gov/link/statute/138/1912).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2024—Pub. L. 118–159 amended section generally. Prior to amendment, section related to portability of professional licenses of servicemembers and their spouses.

@@ -3,20 +3,20 @@ title: "Section 15103 - National Merchant Marine Personnel Advisory Committee"
 usc_title: 46
 usc_section: "15103"
 chapter: 151
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 15103"
-generated_at: "2026-11-23T21:26:37.151Z"
+generated_at: "2026-11-29T16:08:27.044Z"
 status: "active"
 ---
 
 # § 15103. National Merchant Marine Personnel Advisory Committee
 
-- **(a)** There is established a National Merchant Marine Personnel Advisory Committee (in this section referred to as the “Committee”).
-- **(b)** The Committee shall advise the Secretary on matters relating to personnel in the United States merchant marine, including the training, qualifications, certification, documentation, and fitness of mariners.
-- **(c)**
-  - **(1)** The Committee shall consist of 19 members appointed by the Secretary in accordance with this section and section 15109 of this chapter.
-  - **(2)** Each member of the Committee shall have particular expertise, knowledge, and experience in matters relating to the function of the Committee.
-  - **(3)** Members of the Committee shall be appointed as follows:
+- **(a)** Establishment.— There is established a National Merchant Marine Personnel Advisory Committee (in this section referred to as the “Committee”).
+- **(b)** Function.— The Committee shall advise the Secretary on matters relating to personnel in the United States merchant marine, including the training, qualifications, certification, documentation, and fitness of mariners.
+- **(c)** Membership.—
+  - **(1)** In general.— The Committee shall consist of 19 members appointed by the Secretary in accordance with this section and section 15109 of this chapter.
+  - **(2)** Expertise.— Each member of the Committee shall have particular expertise, knowledge, and experience in matters relating to the function of the Committee.
+  - **(3)** Representation.— Members of the Committee shall be appointed as follows:
     - **(A)** 9 members shall represent mariners and, of the 9—
       - **(i)** each shall—
         - **(I)** be a citizen of the United States; and
@@ -42,18 +42,6 @@ status: "active"
       - **(ii)** 3 shall be marine educators who represent other maritime training institutions and, of the 3, 1 shall represent the small vessel industry.
     - **(C)** 2 members shall represent shipping companies employed in ship operation management.
     - **(D)** 2 members shall represent the general public.
-
-Establishment
-
-Function
-
-Membership.—
-
-In general
-
-Expertise
-
-Representation
 
 (aa) 1 shall represent labor; and
 

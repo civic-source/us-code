@@ -3,9 +3,9 @@ title: "Section 1803 - Health care"
 usc_title: 38
 usc_section: "1803"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 1803"
-generated_at: "2026-11-23T21:26:16.667Z"
+generated_at: "2026-11-29T16:08:10.817Z"
 status: "active"
 ---
 
@@ -25,9 +25,17 @@ status: "active"
   - **(5)** The term “nursing home care” means care and treatment for a disability furnished to an individual who has been admitted to a nursing home as a resident.
   - **(6)** The term “outpatient care” means care and treatment of a disability, and preventive health services, furnished to an individual other than hospital care or nursing home care.
   - **(7)** The term “preventive care” means care and treatment furnished to prevent disability or illness, including periodic examinations, immunizations, patient health education, and such other services as the Secretary determines necessary to provide effective and economical preventive health care.
-  - **(8)** The term “habilitative and rehabilitative care” means such professional, counseling, and guidance services and treatment programs (other than vocational training under section 1804 of this title ) as are necessary to develop, maintain, or restore, to the maximum extent practicable, the functioning of a disabled person.
+  - **(8)** The term “habilitative and rehabilitative care” means such professional, counseling, and guidance services and treatment programs (other than vocational training under section 1804 of this title) as are necessary to develop, maintain, or restore, to the maximum extent practicable, the functioning of a disabled person.
   - **(9)** The term “respite care” means care furnished on an intermittent basis for a limited period to an individual who resides primarily in a private residence when such care will help the individual to continue residing in such private residence.
 
 ## Source Credit
 
 *(Added [Pub. L. 104–204, title IV, § 421(b)(1)](https://www.govinfo.gov/link/plaw/104/public/204), Sept. 26, 1996, [110 Stat. 2923](https://www.govinfo.gov/link/statute/110/2923); amended [Pub. L. 105–368, title X, § 1005(b)(4)](https://www.govinfo.gov/link/plaw/105/public/368), Nov. 11, 1998, [112 Stat. 3365](https://www.govinfo.gov/link/statute/112/3365); [Pub. L. 110–387, title IV, § 408(a)](https://www.govinfo.gov/link/plaw/110/public/387), Oct. 10, 2008, [122 Stat. 4130](https://www.govinfo.gov/link/statute/122/4130).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 1803 was renumbered section 3703 of this title.
+Amendments 2008—Subsec. (a). Pub. L. 110–387 substituted “health care under this section” for “such health care as the Secretary determines is needed by the child for the spina bifida or any disability that is associated with such condition”. 1998—Subsec. (c)(2). Pub. L. 105–368 substituted “furnishing health care services that the Secretary determines are authorized” for “who furnishes health care that the Secretary determines authorized”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2008 Amendment Pub. L. 110–387, title IV, § 408(b), Oct. 10, 2008, 122 Stat. 4130, provided that: “The amendment made by subsection (a) [amending this section] shall apply with respect to care furnished after the date of the enactment of this Act [Oct. 10, 2008].”

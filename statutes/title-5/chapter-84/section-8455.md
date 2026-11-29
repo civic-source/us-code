@@ -3,9 +3,9 @@ title: "Section 8455 - Recovery; restoration of earning capacity"
 usc_title: 5
 usc_section: "8455"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8455"
-generated_at: "2026-11-23T21:25:23.431Z"
+generated_at: "2026-11-29T16:07:21.585Z"
 status: "active"
 ---
 
@@ -19,6 +19,9 @@ status: "active"
   - **(2)** If an annuitant whose annuity is terminated under subsection (a)(2)—
     - **(A)** is not reemployed in a position subject to this chapter; and
     - **(B)** has not recovered from the disability for which that individual was retired;
+
+    the annuity of such individual shall be restored at the applicable rate under section 8452 effective the first of the year following any calendar year in which such individual’s income from wages or self-employment or both is less than 80 percent of the current rate of pay of the position occupied immediately before retirement.
+
   - **(3)** If an annuitant whose annuity is terminated because of a medical finding that the individual has recovered from disability is not reemployed in a position in which such individual is subject to this chapter, the annuity of such individual shall be restored at the applicable rate under section 8452 effective from the date on which the Office determines that there has been a recurrence of the disability.
   - **(4)** Paragraphs (2) and (3) shall not apply in the case of an annuitant receiving an annuity from the Fund under subchapter II of this chapter.
 

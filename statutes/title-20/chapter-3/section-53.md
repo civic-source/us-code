@@ -3,9 +3,9 @@ title: "Section 53 - Protection of property"
 usc_title: 20
 usc_section: "53"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 53"
-generated_at: "2026-11-23T21:25:46.914Z"
+generated_at: "2026-11-29T16:07:44.151Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ All laws for the protection of public property in the city of Washington shall a
 ## Source Credit
 
 *(R.S. § 5589.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 5589 derived from act Aug. 10, 1846, ch. 178, § 5, 9 Stat. 104.

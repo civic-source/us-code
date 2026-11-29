@@ -3,15 +3,15 @@ title: "Section 10705 - Democratic and economic development and prosperity initi
 usc_title: 22
 usc_section: "10705"
 chapter: 114
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 10705"
-generated_at: "2026-11-23T21:25:58.802Z"
+generated_at: "2026-11-29T16:07:54.035Z"
 status: "active"
 ---
 
 # § 10705. Democratic and economic development and prosperity initiatives
 
-- **(a)** The Secretary of State, through ongoing and new programs, should develop an initiative that—
+- **(a)** Anti-corruption initiative The Secretary of State, through ongoing and new programs, should develop an initiative that—
   - **(1)** seeks to expand technical assistance in each Western Balkans country, taking into account local conditions and contingent on the agreement of the host country government to develop new national anti-corruption strategies;
   - **(2)** seeks to share best practices with, and provide training, including through the use of embedded advisors, to civilian law enforcement agencies and judicial institutions, and other relevant administrative bodies, of the Western Balkans countries, to improve the efficiency, transparency, and accountability of such agencies and institutions;
   - **(3)** strengthens existing national anti-corruption strategies—
@@ -19,11 +19,11 @@ status: "active"
     - **(B)** to strengthen regulatory and legislative oversight of critical governance areas, such as freedom of information and public procurement, including by strengthening cyber defenses and ICT infrastructure networks;
   - **(4)** includes the Western Balkans countries in the European Democratic Resilience Initiative of the Department of State, or any equivalent successor initiative, and considers the Western Balkans as a recipient of anti-corruption funding for such initiative; and
   - **(5)** seeks to promote the important role of an independent media in countering corruption through engagements with governments of Western Balkan countries and providing training opportunities for journalists on investigative reporting.
-- **(b)**
-  - **(1)** It is the sense of Congress that—
+- **(b)** Prioritizing cyber resilience, regional economic connectivity, and economic competitiveness
+  - **(1)** Sense of Congress It is the sense of Congress that—
     - **(A)** promoting stronger economic, civic, and political relationships among Western Balkans countries will enable countries to better utilize existing resources and maximize their economic security and democratic resilience by reinforcing cyber defenses and increasing economic activity among other countries in the region; and
     - **(B)** United States private investments in and assistance toward creating a more integrated region ensures political stability and security for the region.
-  - **(2)** Not later than 180 days after December 18, 2025 , the Secretary of State, in coordination with the heads of other relevant Federal departments and agencies, shall submit to the appropriate committees of Congress a regional economic development and democratic resilience strategy for the Western Balkans that—
+  - **(2)** 5-year strategy for economic development and democratic resilience in Western Balkans Not later than 180 days after December 18, 2025, the Secretary of State, in coordination with the heads of other relevant Federal departments and agencies, shall submit to the appropriate committees of Congress a regional economic development and democratic resilience strategy for the Western Balkans that—
     - **(A)** takes into account the efforts of the European Union, European nations, and other multilateral financing institutions;
     - **(B)** considers the full set of tools and resources available from the relevant agencies;
     - **(C)** includes efforts to ensure coordination with multilateral and bilateral partners, such as the European Union, the World Bank, and other relevant assistance frameworks;
@@ -37,10 +37,10 @@ status: "active"
     - **(G)** considers ways to support small- and medium-sized businesses, including youth-owned and women-owned enterprises;
     - **(H)** considers ways to promote government and civil society policies and programs that combat corruption and encourage transparency (including by supporting independent media by promoting the safety and security of journalists), free and fair competition, sound governance, judicial reform, environmental stewardship, and business environments conducive to sustainable and inclusive economic growth; and
     - **(I)** includes a public diplomacy strategy that describes the actions that will be taken by relevant agencies to increase support for the United States relationship by citizens of Western Balkans countries.
-  - **(3)** Not later than 90 days after December 18, 2025 , the Secretary of State shall provide a briefing to the appropriate committees of Congress that describes the progress made towards developing the strategy required under paragraph (2).
-- **(c)**
-  - **(1)** The Secretary of State, in coordination with the heads of other relevant Federal departments and agencies, may coordinate a regional economic connectivity and development initiative for the region comprised of each Western Balkans country and any European Union member country that shares a border with a Western Balkans country (referred to in this subsection as the “Western Balkans region”) in accordance with this subsection.
-  - **(2)** The initiative authorized under paragraph (1) shall—
+  - **(3)** Briefing Not later than 90 days after December 18, 2025, the Secretary of State shall provide a briefing to the appropriate committees of Congress that describes the progress made towards developing the strategy required under paragraph (2).
+- **(c)** Regional economic connectivity and development initiative
+  - **(1)** Authorization The Secretary of State, in coordination with the heads of other relevant Federal departments and agencies, may coordinate a regional economic connectivity and development initiative for the region comprised of each Western Balkans country and any European Union member country that shares a border with a Western Balkans country (referred to in this subsection as the “Western Balkans region”) in accordance with this subsection.
+  - **(2)** Initiative elements The initiative authorized under paragraph (1) shall—
     - **(A)** promote private sector growth and competitiveness and increase the capacity of businesses, particularly small and medium-sized enterprises, in the Western Balkans region;
     - **(B)** aim to increase intraregional exports to countries in the Balkans and European Union member states;
     - **(C)** aim to increase United States economic activity and investments in countries in the Western Balkans;
@@ -57,7 +57,7 @@ status: "active"
       - **(i)** programming, including grants, cooperative agreements, and other forms of assistance;
       - **(ii)** expanding awareness of the availability of loans and other financial instruments from the United States Government; and
       - **(iii)** coordinating access to existing instruments to promote economic activity and investment that are available through allies and partners in the Western Balkans region, including the European Union and international financial institutions.
-  - **(3)** The initiative authorized under paragraph (1) should facilitate and prioritize support for regional infrastructure projects, including—
+  - **(3)** Support for regional infrastructure projects The initiative authorized under paragraph (1) should facilitate and prioritize support for regional infrastructure projects, including—
     - **(A)** transportation projects that build roads, bridges, railways and other physical infrastructure to facilitate travel of goods and people throughout the Western Balkans region;
     - **(B)** technical support and the promotion of investments needed to meet United States and European Union standards for air travel, including screening and information sharing;
     - **(C)** the development of telecommunications networks with trusted providers;
@@ -71,15 +71,15 @@ status: "active"
     - **(I)** technical assistance and generating private investment in projects that promote connectivity and energy-sharing in the Western Balkans region;
     - **(J)** technical assistance to support regional collaboration on environmental protection that includes governmental, political, civic, and business stakeholders; and
     - **(K)** technical assistance to develop financing options and help create linkages with potential financing institutions and investors.
-  - **(4)** All programming under the initiative authorized under paragraph (1) should—
+  - **(4)** Requirements All programming under the initiative authorized under paragraph (1) should—
     - **(A)** be open to the participation of Albania, Bosnia and Herzegovina, Kosovo, Montenegro, North Macedonia, and Serbia;
     - **(B)** be consistent with European Union accession requirements;
     - **(C)** be focused on retaining talent within the Western Balkans;
     - **(D)** promote government policies in Western Balkans countries that encourage free and fair competition, sound governance, environmental protection, and business environments that are conducive to sustainable and inclusive economic growth; and
     - **(E)** include a public diplomacy strategy to inform local and regional audiences in the Western Balkans region about the initiative, including specific programs and projects.
-- **(d)**
-  - **(1)** Not later than 1 year after December 18, 2025 , subject to the availability of appropriations, the Chief Executive Officer of the United States International Development Finance Corporation, in collaboration with the Secretary of State, should consider including a regional office with responsibilities for the Western Balkans within the Corporation’s plans to open new regional offices.
-  - **(2)** Not later than 180 days after December 18, 2025 , the Chief Executive Officer of the United States International Development Finance Corporation and the Secretary of State should submit a joint report to the appropriate committees of Congress that includes—
+- **(d)** United States International Development Finance Corporation
+  - **(1)** Appointments Not later than 1 year after December 18, 2025, subject to the availability of appropriations, the Chief Executive Officer of the United States International Development Finance Corporation, in collaboration with the Secretary of State, should consider including a regional office with responsibilities for the Western Balkans within the Corporation’s plans to open new regional offices.
+  - **(2)** Joint report Not later than 180 days after December 18, 2025, the Chief Executive Officer of the United States International Development Finance Corporation and the Secretary of State should submit a joint report to the appropriate committees of Congress that includes—
     - **(A)** an assessment of the benefits of providing sovereign loan guarantees to countries in the Western Balkans to support infrastructure and energy diversification projects;
     - **(B)** an outline of additional resources, such as tools, funding, and personnel, which may be required to offer sovereign loan guarantees in the Western Balkans; and
     - **(C)** an assessment of how the United States International Development Finance Corporation, in coordination with the United States Trade and Development Agency and the Export-Import Bank of the United States, can deploy its insurance products in support of bonds or other instruments issued to raise capital through United States financial markets in the Western Balkans.

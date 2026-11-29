@@ -3,16 +3,16 @@ title: "Section 350 - Workforce health and medical support"
 usc_title: 6
 usc_section: "350"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 350"
-generated_at: "2026-11-23T21:25:25.786Z"
+generated_at: "2026-11-29T16:07:24.030Z"
 status: "active"
 ---
 
 # § 350. Workforce health and medical support
 
-- **(a)** The Under Secretary for Management shall be responsible for workforce-focused health and medical activities of the Department. The Under Secretary for Management may further delegate responsibility for those activities, as appropriate.
-- **(b)** The Under Secretary for Management, in coordination with the Chief Medical Officer, shall—
+- **(a)** In general The Under Secretary for Management shall be responsible for workforce-focused health and medical activities of the Department. The Under Secretary for Management may further delegate responsibility for those activities, as appropriate.
+- **(b)** Responsibilities The Under Secretary for Management, in coordination with the Chief Medical Officer, shall—
   - **(1)** provide oversight and coordinate the medical and health activities of the Department for the human and animal personnel of the Department;
   - **(2)** establish medical, health, veterinary, and occupational health exposure policy, guidance, strategies, and initiatives for the human and animal personnel of the Department;
   - **(3)** as deemed appropriate by the Under Secretary, provide medical liaisons to the components of the Department, on a reimbursable basis, to provide subject matter expertise on occupational medical and public health issues;

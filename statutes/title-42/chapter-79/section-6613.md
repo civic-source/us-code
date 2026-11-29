@@ -3,9 +3,9 @@ title: "Section 6613 - Functions of the Director"
 usc_title: 42
 usc_section: "6613"
 chapter: 79
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6613"
-generated_at: "2026-11-23T21:26:32.964Z"
+generated_at: "2026-11-29T16:08:23.381Z"
 status: "active"
 ---
 
@@ -21,3 +21,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 94–282, title II, § 204](https://www.govinfo.gov/link/plaw/94/public/282), May 11, 1976, [90 Stat. 463](https://www.govinfo.gov/link/statute/90/463); [Pub. L. 107–296, title XVII, § 1712(1)](https://www.govinfo.gov/link/plaw/107/public/296), Nov. 25, 2002, [116 Stat. 2320](https://www.govinfo.gov/link/statute/116/2320).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2002—Subsec. (b)(1). Pub. L. 107–296 inserted “homeland security,” after “national security,”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2002 Amendment Amendment by Pub. L. 107–296 effective 60 days after Nov. 25, 2002, see section 4 of Pub. L. 107–296, set out as an Effective Date note under section 101 of Title 6, Domestic Security.

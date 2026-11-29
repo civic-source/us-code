@@ -3,9 +3,9 @@ title: "Section 9623 - Definitions"
 usc_title: 20
 usc_section: "9623"
 chapter: 76
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 9623"
-generated_at: "2026-11-23T21:25:47.673Z"
+generated_at: "2026-11-29T16:07:44.740Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 In this subchapter:
 
-  - **(1)** The term “Director” means the Director of the Institute of Education Sciences.
-  - **(2)** The term “State” means each of the 50 States, the District of Columbia, and the Commonwealth of Puerto Rico.
+- **(1)** The term “Director” means the Director of the Institute of Education Sciences.
+- **(2)** The term “State” means each of the 50 States, the District of Columbia, and the Commonwealth of Puerto Rico.
 
 ## Source Credit
 

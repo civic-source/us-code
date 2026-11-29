@@ -3,17 +3,28 @@ title: "Section 7158 - Naval reactor and military application programs"
 usc_title: 42
 usc_section: "7158"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 7158"
-generated_at: "2026-11-23T21:26:33.052Z"
+generated_at: "2026-11-29T16:08:23.442Z"
 status: "active"
 ---
 
 # § 7158. Naval reactor and military application programs
 
-The Division of Naval Reactors established pursuant to section 2035 of this title , and responsible for research, design, development, health, and safety matters pertaining to naval nuclear propulsion plants and assigned civilian power reactor programs is transferred to the Department under the Under Secretary for Nuclear Security, and such organizational unit shall be deemed to be an organizational unit established by this chapter.
+The Division of Naval Reactors established pursuant to section 2035 of this title, and responsible for research, design, development, health, and safety matters pertaining to naval nuclear propulsion plants and assigned civilian power reactor programs is transferred to the Department under the Under Secretary for Nuclear Security, and such organizational unit shall be deemed to be an organizational unit established by this chapter.
 
 
 ## Source Credit
 
 *([Pub. L. 95–91, title III, § 309](https://www.govinfo.gov/link/plaw/95/public/91), Aug. 4, 1977, [91 Stat. 581](https://www.govinfo.gov/link/statute/91/581); [Pub. L. 106–65, div. C, title XXXII, § 3294(c)](https://www.govinfo.gov/link/plaw/106/public/65), Oct. 5, 1999, [113 Stat. 970](https://www.govinfo.gov/link/statute/113/970).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 95–91, Aug. 4, 1977, 91 Stat. 565, known as the Department of Energy Organization Act, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 7101 of this title and Tables.
+Amendments 1999—Pub. L. 106–65 struck out subsec. (a) designation before “The Division of Naval Reactors”, substituted “Under Secretary for Nuclear Security” for “Assistant Secretary to whom the Secretary has assigned the function listed in section 7133(a)(2)(E) of this title”, and struck out subsec. (b) which read as follows: “The Division of Military Application, established by section 2035 of this title, and the functions of the Energy Research and Development Administration with respect to the Military Liaison Committee, established by section 2037 of this title, are transferred to the Department under the Assistant Secretary to whom the Secretary has assigned those functions listed in section 7133(a)(5) of this title, and such organizational units shall be deemed to be organizational units established by this chapter.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 1999 Amendment Amendment by Pub. L. 106–65 effective Mar. 1, 2000, see section 3299 of Pub. L. 106–65, set out as an Effective Date note under section 2401 of Title 50, War and National Defense.
+Transfer of Functions Pub. L. 98–525, title XVI, § 1634, Oct. 19, 1984, 98 Stat. 2649, which was formerly set out as a note under this section, was renumbered section 4101 of Pub. L. 107–314 by Pub. L 108–136, div. C, title XXXI, § 3141(d)(2), Nov. 24, 2003, 117 Stat. 1757, and classified to section 2511 of Title 50, War and National Defense, and was repealed and restated as section 6102 of Title 10, Armed Forces, by Pub. L. 119–60, div. C, title XXXI, § 3111(a), (b)(1), Dec. 18, 2025, 139 Stat. 1340, 1458.
+Executive Documents
+Transfer of Functions All national security functions and activities performed immediately before Oct. 5, 1999, by the Office of Naval Reactors transferred to the Administrator for Nuclear Security of the National Nuclear Security Administration of the Department of Energy, and the Deputy Administrator for Naval Reactors of the Administration to be assigned the responsibilities, authorities, and accountability for all functions of the Office of Naval Reactors under Executive Order No. 12344, set out as a note under section 6102 of Title 10, Armed Forces, see sections 2406 and 2481 of Title 50, War and National Defense.

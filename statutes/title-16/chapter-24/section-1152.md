@@ -3,9 +3,9 @@ title: "Section 1152 - Prohibitions"
 usc_title: 16
 usc_section: "1152"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1152"
-generated_at: "2026-11-23T21:25:51.834Z"
+generated_at: "2026-11-29T16:07:47.116Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ It is unlawful, except as provided in this chapter or by regulation of the Secre
 ## Source Credit
 
 *([Pub. L. 89–702, title I, § 102](https://www.govinfo.gov/link/plaw/89/public/702), Nov. 2, 1966, [80 Stat. 1091](https://www.govinfo.gov/link/statute/80/1091); [Pub. L. 98–129, § 2](https://www.govinfo.gov/link/plaw/98/public/129), Oct. 14, 1983, [97 Stat. 836](https://www.govinfo.gov/link/statute/97/836); [Pub. L. 103–199, title VI, § 602(2)](https://www.govinfo.gov/link/plaw/103/public/199), Dec. 17, 1993, [107 Stat. 2327](https://www.govinfo.gov/link/statute/107/2327).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1993—Pub. L. 103–199 substituted “Russia” for “the Union of Soviet Socialist Republics”. 1983—Pub. L. 98–129 amended section generally, substituting provisions enumerating the activities prohibited under this chapter, which were previously contained in section 1151 of this title, for provisions authorizing sealing by Aleuts, Eskimos, and Indians. See section 1153 of this title.

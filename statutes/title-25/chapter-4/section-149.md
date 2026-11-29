@@ -3,22 +3,22 @@ title: "Section 149 - Indian Water Rights Settlement Completion Fund"
 usc_title: 25
 usc_section: "149"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 149"
-generated_at: "2026-11-23T21:25:54.538Z"
+generated_at: "2026-11-29T16:07:50.092Z"
 status: "active"
 ---
 
 # § 149. Indian Water Rights Settlement Completion Fund
 
-- **(a)** There is established in the Treasury of the United States a fund to be known as the “Indian Water Rights Settlement Completion Fund” (referred to in this section as the “Fund”).
-- **(b)**
-  - **(1)** On the later of October 1, 2021 , and November 15, 2021 , out of any funds in the Treasury not otherwise appropriated, the Secretary of the Treasury shall deposit in the Fund $2,500,000,000, to remain available until expended.
-  - **(2)** Amounts deposited in the Fund under paragraph (1) shall be available to the Secretary of the Interior, without further appropriation or fiscal year limitation, for the uses described in subsection (c).
-- **(c)** Subject to subsection (d), amounts deposited in the Fund under subsection (b) shall be used by the Secretary of the Interior for transfers to funds or accounts authorized to receive discretionary appropriations, or to satisfy other obligations identified by the Secretary of the Interior, under an Indian water settlement approved and authorized by an Act of Congress before November 15, 2021 .
-- **(d)**
-  - **(1)** Transfers authorized under subsection (c) shall be made in such amounts as are determined by the Secretary of the Interior to be appropriate to satisfy the obligations of the United States, including appropriate indexing, pursuant to the applicable Indian water settlement.
-  - **(2)** The Secretary of the Interior shall have the discretion to determine the sequence and timing of transfers from the Fund under subsection (c) in order to substantially complete the eligible Indian water settlements as expeditiously as practicable.
+- **(a)** Establishment There is established in the Treasury of the United States a fund to be known as the “Indian Water Rights Settlement Completion Fund” (referred to in this section as the “Fund”).
+- **(b)** Deposits
+  - **(1)** In general On the later of October 1, 2021, and November 15, 2021, out of any funds in the Treasury not otherwise appropriated, the Secretary of the Treasury shall deposit in the Fund $2,500,000,000, to remain available until expended.
+  - **(2)** Availability Amounts deposited in the Fund under paragraph (1) shall be available to the Secretary of the Interior, without further appropriation or fiscal year limitation, for the uses described in subsection (c).
+- **(c)** Uses Subject to subsection (d), amounts deposited in the Fund under subsection (b) shall be used by the Secretary of the Interior for transfers to funds or accounts authorized to receive discretionary appropriations, or to satisfy other obligations identified by the Secretary of the Interior, under an Indian water settlement approved and authorized by an Act of Congress before November 15, 2021.
+- **(d)** Scope of transfers
+  - **(1)** In general Transfers authorized under subsection (c) shall be made in such amounts as are determined by the Secretary of the Interior to be appropriate to satisfy the obligations of the United States, including appropriate indexing, pursuant to the applicable Indian water settlement.
+  - **(2)** Sequence and timing The Secretary of the Interior shall have the discretion to determine the sequence and timing of transfers from the Fund under subsection (c) in order to substantially complete the eligible Indian water settlements as expeditiously as practicable.
 
 ## Source Credit
 

@@ -3,9 +3,9 @@ title: "Section 128 - Forfeitures or seizures of guns, traps, teams, etc., for v
 usc_title: 16
 usc_section: "128"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 128"
-generated_at: "2026-11-23T21:25:51.382Z"
+generated_at: "2026-11-29T16:07:46.578Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ All guns, traps, teams, horses, or means of transportation of every nature or de
 ## Source Credit
 
 *(Aug. 21, 1916, ch. 368, § 5, [39 Stat. 523](https://www.govinfo.gov/link/statute/39/523).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is act Aug. 21, 1916, which is classified to sections 124 to 134 of this title. For complete classification of this Act to the Code, see Tables.

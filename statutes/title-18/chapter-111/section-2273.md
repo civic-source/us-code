@@ -3,9 +3,9 @@ title: "Section 2273 - Destruction of vessel by nonowner"
 usc_title: 18
 usc_section: "2273"
 chapter: 111
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 2273"
-generated_at: "2026-11-23T21:25:44.132Z"
+generated_at: "2026-11-29T16:07:41.252Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Whoever, not being an owner, upon the high seas or on any other waters within th
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 804](https://www.govinfo.gov/link/statute/62/804).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 492 (Mar. 4, 1909, ch. 321, § 301, 35 Stat. 1147). Words “with intent to destroy the same, sets fire to any such vessel, or otherwise” following “willfully” and preceding “attempts” were omitted as surplusage.

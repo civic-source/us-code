@@ -3,9 +3,9 @@ title: "Section 14951 - Recognition of Convention adoptions"
 usc_title: 42
 usc_section: "14951"
 chapter: 143
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 14951"
-generated_at: "2026-11-23T21:26:33.647Z"
+generated_at: "2026-11-29T16:08:23.937Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Subject to Article 24 of the Convention, adoptions concluded between two other C
 ## Source Credit
 
 *([Pub. L. 106–279, title V, § 501](https://www.govinfo.gov/link/plaw/106/public/279), Oct. 6, 2000, [114 Stat. 843](https://www.govinfo.gov/link/statute/114/843).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective upon entry into force for the United States of the Convention on Protection of Children and Co-operation in Respect of Intercountry Adoption, pursuant to Article 46(2)(a) of the Convention, with transition rule, see section 505(a)(2), (b) of Pub. L. 106–279, set out as an Effective Dates; Transition Rule note under section 14901 of this title.

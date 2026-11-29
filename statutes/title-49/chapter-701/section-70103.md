@@ -3,24 +3,24 @@ title: "Section 70103 - National Multimodal Freight Network"
 usc_title: 49
 usc_section: "70103"
 chapter: 701
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 70103"
-generated_at: "2026-11-23T21:26:41.037Z"
+generated_at: "2026-11-29T16:08:31.490Z"
 status: "active"
 ---
 
 # § 70103. National Multimodal Freight Network
 
-- **(a)** The Assistant Secretary for Multimodal Freight (referred to in this section as the “Assistant Secretary”) shall establish a National Multimodal Freight Network in accordance with this section—
+- **(a)** In General.— The Assistant Secretary for Multimodal Freight (referred to in this section as the “Assistant Secretary”) shall establish a National Multimodal Freight Network in accordance with this section—
   - **(1)** to assist States in strategically directing resources toward improved system performance for the efficient movement of freight on the Network;
   - **(2)** to inform freight transportation planning;
   - **(3)** to assist in the prioritization of Federal investment; and
-  - **(4)** to assess and support Federal investments to achieve the national multimodal freight policy goals described in section 70101(b) of this title and the national highway freight program goals described in section 167 of title 23 .
-- **(b)**
-  - **(1)** The Assistant Secretary, after soliciting input from stakeholders, including multimodal freight system users, transportation providers, metropolitan planning organizations, local governments, ports, airports, railroads, and States, through a public process to identify critical freight facilities and corridors, including critical commerce corridors, that are vital to achieve the national multimodal freight policy goals described in section 70101(b) of this title and the national highway freight program goals described in section 167 of title 23 , and after providing notice and an opportunity for comment on a draft system, shall designate a National Multimodal Freight Network with the goal of—
+  - **(4)** to assess and support Federal investments to achieve the national multimodal freight policy goals described in section 70101(b) of this title and the national highway freight program goals described in section 167 of title 23.
+- **(b)** Designation of National Multimodal Freight Network.—
+  - **(1)** In general.— The Assistant Secretary, after soliciting input from stakeholders, including multimodal freight system users, transportation providers, metropolitan planning organizations, local governments, ports, airports, railroads, and States, through a public process to identify critical freight facilities and corridors, including critical commerce corridors, that are vital to achieve the national multimodal freight policy goals described in section 70101(b) of this title and the national highway freight program goals described in section 167 of title 23, and after providing notice and an opportunity for comment on a draft system, shall designate a National Multimodal Freight Network with the goal of—
     - **(A)** improving network and intermodal connectivity; and
     - **(B)** using measurable data as part of the assessment of the significance of freight movement, including the consideration of points of origin, destinations, and linking components of domestic and international supply chains.
-  - **(2)** In designating or redesignating the National Multimodal Freight Network, the Assistant Secretary shall consider—
+  - **(2)** Factors.— In designating or redesignating the National Multimodal Freight Network, the Assistant Secretary shall consider—
     - **(A)** origins and destinations of freight movement within, to, and from the United States;
     - **(B)** volume, value, tonnage, and the strategic importance of freight;
     - **(C)** access to border crossings, airports, seaports, and pipelines;
@@ -33,18 +33,18 @@ status: "active"
     - **(J)** facilities and transportation corridors identified by a multi-State coalition, a State, a State freight advisory committee, or a metropolitan planning organization, using national or local data, as having critical freight importance to the region;
     - **(K)** major distribution centers, inland intermodal facilities, and first- and last-mile facilities; and
     - **(L)** the significance of goods movement, including consideration of global and domestic supply chains.
-  - **(3)** In designating or redesignating the National Multimodal Freight Network, the Assistant Secretary shall—
+  - **(3)** Considerations.— In designating or redesignating the National Multimodal Freight Network, the Assistant Secretary shall—
     - **(A)** use, to the extent practicable, measurable data to assess the significance of goods movement, including the consideration of points of origin, destinations, and linking components of the United States global and domestic supply chains;
     - **(B)** consider—
       - **(i)** the factors described in paragraph (2); and
       - **(ii)** any changes in the economy that affect freight transportation network demand; and
     - **(C)** provide to the States an opportunity to submit proposed designations from the States in accordance with paragraph (4).
-  - **(4)**
-    - **(A)** Each State that proposes additional designations for the National Multimodal Freight Network shall—
+  - **(4)** State input.—
+    - **(A)** In general.— Each State that proposes additional designations for the National Multimodal Freight Network shall—
       - **(i)** consider nominations for additional designations from metropolitan planning organizations and State freight advisory committees, as applicable, within the State;
       - **(ii)** consider nominations for additional designations from owners and operators of port, rail, pipeline, and airport facilities; and
       - **(iii)** ensure that additional designations are consistent with the State transportation improvement program or freight plan.
-    - **(B)** As part of the designations under subparagraph (A), a State may designate a freight facility or corridor within the borders of the State as a critical rural freight facility or corridor if the facility or corridor—
+    - **(B)** Critical rural freight facilities and corridors.— As part of the designations under subparagraph (A), a State may designate a freight facility or corridor within the borders of the State as a critical rural freight facility or corridor if the facility or corridor—
       - **(i)** is a rural principal arterial;
       - **(ii)** provides access or service to energy exploration, development, installation, or production areas;
       - **(iii)** provides access or service to—
@@ -56,45 +56,25 @@ status: "active"
       - **(iv)** connects to an international port of entry;
       - **(v)** provides access to a significant air, rail, water, or other freight facility in the State; or
       - **(vi)** has been determined by the State to be vital to improving the efficient movement of freight of importance to the economy of the State.
-    - **(C)**
-      - **(i)** A State may propose additional designations to the National Multimodal Freight Network in the State in an amount that is not more than 30 percent of the total mileage designated by the Under Secretary in the State.
-      - **(ii)** The Under Secretary shall determine how to apply the limitation under clause (i) to the components of the National Multimodal Freight Network.
-    - **(D)** A State shall submit to the Under Secretary—
+    - **(C)** Limitation.—
+      - **(i)** In general.— A State may propose additional designations to the National Multimodal Freight Network in the State in an amount that is not more than 30 percent of the total mileage designated by the Under Secretary in the State.
+      - **(ii)** Determination by under secretary.— The Under Secretary shall determine how to apply the limitation under clause (i) to the components of the National Multimodal Freight Network.
+    - **(D)** Submission and certification.— A State shall submit to the Under Secretary—
       - **(i)** a list of any additional designations proposed to be added under this paragraph; and
       - **(ii)** a certification that—
         - **(I)** the State has satisfied the requirements of subparagraph (A); and
         - **(II)** the designations referred to in clause (i) address the factors for designation described in this subsection.
-    - **(E)** The Secretary shall accept from a State a designation under subparagraph (D) only if the Secretary determines that the designation meets the applicable requirements of subparagraph (A).
-- **(c)** Not later than 5 years after the initial designation under subsection (b), and every 5 years thereafter, the Assistant Secretary, using the designation factors described in subsection (b), shall redesignate the National Multimodal Freight Network.
-
-In General
-
-Designation of National Multimodal Freight Network.—
-
-In general
-
-Factors
-
-Considerations
-
-State input.—
-
-In general
-
-Critical rural freight facilities and corridors
-
-Limitation.—
-
-In general
-
-Determination by under secretary
-
-Submission and certification
-
-Condition for acceptance
-
-Redesignation of National Multimodal Freight Network
+    - **(E)** Condition for acceptance.— The Secretary shall accept from a State a designation under subparagraph (D) only if the Secretary determines that the designation meets the applicable requirements of subparagraph (A).
+- **(c)** Redesignation of National Multimodal Freight Network.— Not later than 5 years after the initial designation under subsection (b), and every 5 years thereafter, the Assistant Secretary, using the designation factors described in subsection (b), shall redesignate the National Multimodal Freight Network.
 
 ## Source Credit
 
 *(Added [Pub. L. 114–94, div. A, title VIII, § 8001(a)](https://www.govinfo.gov/link/plaw/114/public/94), Dec. 4, 2015, [129 Stat. 1607](https://www.govinfo.gov/link/statute/129/1607); amended [Pub. L. 117–58, div. B, title I](https://www.govinfo.gov/link/plaw/117/public/58), §§ 21101(d)(3), 21103, Nov. 15, 2021, [135 Stat. 656](https://www.govinfo.gov/link/statute/135/656), 657.)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 70103 was transferred and renumbered as section 50903 of Title 51, National and Commercial Space Programs. Prior sections 70104 to 70121 were transferred and renumbered as sections 50904 to 50923 of Title 51, National and Commercial Space Programs.
+Amendments 2021—Subsec. (a). Pub. L. 117–58, § 21101(d)(3)(A), substituted “Assistant Secretary for Multimodal Freight (referred to in this section as the ‘Assistant Secretary’)” for “Under Secretary of Transportation for Policy” in introductory provisions. Subsec. (b). Pub. L. 117–58, § 21101(d)(3)(D)(i), substituted “Designation of National Multimodal Freight Network” for “Final Network” in heading. Pub. L. 117–58, § 21101(d)(3)(B), (C), redesignated subsec. (c) as (b) and struck out former subsec. (b) which required the establishment of an interim National Multimodal Freight Network no later than 180 days after Dec. 4, 2015. Subsec. (b)(1). Pub. L. 117–58, § 21101(d)(3)(D)(ii), substituted “The Assistant Secretary” for “Not later than 1 year after the date of enactment of this section, the Under Secretary” in introductory provisions. Subsec. (b)(2), (3). Pub. L. 117–58, § 21101(d)(3)(D)(iii), (iv), substituted “Assistant Secretary” for “Under Secretary” in introductory provisions. Subsec. (b)(3)(C). Pub. L. 117–58, § 21103(1), added subpar. (C) and struck out former subpar. (C) which read as follows: “provide the States with an opportunity to submit proposed designations in accordance with paragraph (4).” Subsec. (b)(4)(C)(i). Pub. L. 117–58, § 21103(2)(A), substituted “30 percent” for “20 percent”. Subsec. (b)(4)(E). Pub. L. 117–58, § 21103(2)(B), added subpar. (E). Subsecs. (c), (d). Pub. L. 117–58, § 21101(d)(3)(C), (E), redesignated subsec. (d) as (c), substituted “subsection (b)” for “subsection (c)” in two places, and substituted “Assistant Secretary” for “Under Secretary”. Former subsec. (c) redesignated (b).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 2015, see section 1003 of Pub. L. 114–94, set out as an Effective Date of 2015 Amendment note under section 5313 of Title 5, Government Organization and Employees.

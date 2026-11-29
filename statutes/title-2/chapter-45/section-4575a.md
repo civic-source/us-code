@@ -3,17 +3,24 @@ title: "Section 4575a - Change in maximum rates of pay for statutory employees"
 usc_title: 2
 usc_section: "4575a"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 4575a"
-generated_at: "2026-11-23T21:25:21.313Z"
+generated_at: "2026-11-29T16:07:19.910Z"
 status: "active"
 ---
 
 # § 4575a. Change in maximum rates of pay for statutory employees
 
-      - **(i)** For any position for which the Secretary of the Senate disburses the pay for the position and for which the specific amount of the rate of pay for the particular position is fixed by statute on the day before the effective date of the amendments made by this section, on and after such effective date the amount of the rate of pay for such position shall be fixed by the President pro tempore in an amount not to exceed the maximum rate of pay in effect under section 4575(f) of this title .
-      - **(ii)** For any position for which the Secretary of the Senate disburses the pay for the position and for which the maximum rate of pay for the particular position is fixed by statute on the day before the effective date of the amendments made by this section, on and after such effective date the maximum rate of pay for such position shall be fixed by the President pro tempore, which shall not exceed the maximum rate of pay in effect under section 4575(f) of this title .
+- **(i)** Fixed salary positions For any position for which the Secretary of the Senate disburses the pay for the position and for which the specific amount of the rate of pay for the particular position is fixed by statute on the day before the effective date of the amendments made by this section, on and after such effective date the amount of the rate of pay for such position shall be fixed by the President pro tempore in an amount not to exceed the maximum rate of pay in effect under section 4575(f) of this title.
+- **(ii)** Positions with maximums For any position for which the Secretary of the Senate disburses the pay for the position and for which the maximum rate of pay for the particular position is fixed by statute on the day before the effective date of the amendments made by this section, on and after such effective date the maximum rate of pay for such position shall be fixed by the President pro tempore, which shall not exceed the maximum rate of pay in effect under section 4575(f) of this title.
 
 ## Source Credit
 
 *([Pub. L. 116–94, div. E, title II, § 212(a)(1)(B)](https://www.govinfo.gov/link/plaw/116/public/94), Dec. 20, 2019, [133 Stat. 2774](https://www.govinfo.gov/link/statute/133/2774).)*
+
+## Notes
+
+Editorial Notes
+References in Text The effective date of the amendments made by this section, referred to in text, is the effective date of section 212 of Pub. L. 116–94, which is set out in a note below.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the later of the first day of the first applicable pay period beginning on or after Jan. 1, 2020, or the first day of the first applicable pay period beginning on or after Dec. 20, 2019, see section 212(c) of Pub. L. 116–94, set out as an Effective Date of 2019 Amendment note under section 282b of this title.

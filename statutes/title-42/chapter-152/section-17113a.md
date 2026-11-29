@@ -3,44 +3,44 @@ title: "Section 17113a - Low-emissions steel manufacturing research program"
 usc_title: 42
 usc_section: "17113a"
 chapter: 152
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 17113a"
-generated_at: "2026-11-23T21:26:33.765Z"
+generated_at: "2026-11-29T16:08:24.039Z"
 status: "active"
 ---
 
 # § 17113a. Low-emissions steel manufacturing research program
 
-- **(a)** The purpose of this section is to encourage the research and development of innovative technologies aimed at—
+- **(a)** Purpose The purpose of this section is to encourage the research and development of innovative technologies aimed at—
   - **(1)** increasing the technological and economic competitiveness of industry and manufacturing in the United States; and
   - **(2)** achieving significant net nonwater greenhouse emissions reductions in the production processes for iron, steel, and steel mill products.
-- **(b)** In this section:
-  - **(1)** The term “commercially available steelmaking” means the current production method of iron, steel, and steel mill products.
-  - **(2)** The term “critical material” has the meaning given such term in section 1606 of title 30 .
-  - **(3)** The term “critical mineral” has the meaning given such term in section 1606 of title 30 .
-  - **(4)** The term “eligible entity” means—
+- **(b)** Definitions In this section:
+  - **(1)** Commercially available steelmaking The term “commercially available steelmaking” means the current production method of iron, steel, and steel mill products.
+  - **(2)** Critical material The term “critical material” has the meaning given such term in section 1606 of title 30.
+  - **(3)** Critical mineral The term “critical mineral” has the meaning given such term in section 1606 of title 30.
+  - **(4)** Eligible entity The term “eligible entity” means—
     - **(A)** an institution of higher education;
     - **(B)** an appropriate State or Federal entity, including a federally funded research and development center of the Department;
     - **(C)** a nonprofit research institution;
     - **(D)** a private entity;
     - **(E)** any other relevant entity the Secretary determines appropriate; and
     - **(F)** a partnership or consortium of two or more entities described in subparagraphs (A) through (E).
-  - **(5)** The term “institution of higher education” has the meaning given the term in section 1001 of title 20 .
-  - **(6)** The term “low-emissions steel manufacturing” means advanced or commercially available steelmaking with the reduction, to the maximum extent practicable, of net nonwater greenhouse gas emissions to the atmosphere from the production of iron, steel, and steel mill products.
-- **(c)** Not later than 180 days after August 9, 2022 , the Secretary shall establish a program of research, development, demonstration, and commercial application of advanced tools, technologies, and methods for low-emissions steel manufacturing.
-- **(d)** In carrying out the program under subsection (c), the Secretary shall—
+  - **(5)** Institution of higher education The term “institution of higher education” has the meaning given the term in section 1001 of title 20.
+  - **(6)** Low-emissions steel manufacturing The term “low-emissions steel manufacturing” means advanced or commercially available steelmaking with the reduction, to the maximum extent practicable, of net nonwater greenhouse gas emissions to the atmosphere from the production of iron, steel, and steel mill products.
+- **(c)** In general Not later than 180 days after August 9, 2022, the Secretary shall establish a program of research, development, demonstration, and commercial application of advanced tools, technologies, and methods for low-emissions steel manufacturing.
+- **(d)** Requirements In carrying out the program under subsection (c), the Secretary shall—
   - **(1)** coordinate this program with the programs and activities authorized in title VI of division Z of the Consolidated Appropriations Act, 2021;
   - **(2)** coordinate across all relevant program offices of the Department, including the Office of Science, Office of Energy Efficiency and Renewable Energy, the Office of Fossil Energy, and the Office of Nuclear Energy;
   - **(3)** leverage, to the extent practicable, the research infrastructure of the Department, including scientific computing user facilities, x-ray light sources, neutron scattering facilities, and nanoscale science research centers; and
   - **(4)** conduct research, development, and demonstration of low-emissions steel manufacturing technologies that have the potential to increase domestic production and employment in advanced and commercially available steelmaking.
-- **(e)**
-  - **(1)** Not later than 180 days after August 9, 2022 , the Secretary shall develop a 5-year strategic plan identifying research, development, demonstration, and commercial application goals for the program established in subsection (c). The Secretary shall submit this plan to the Committee on Science, Space, and Technology of the House of Representatives and the Committee on Energy and Natural Resources of the Senate.
-  - **(2)** The strategic plan submitted under paragraph (1) shall—
+- **(e)** Strategic plan
+  - **(1)** In general Not later than 180 days after August 9, 2022, the Secretary shall develop a 5-year strategic plan identifying research, development, demonstration, and commercial application goals for the program established in subsection (c). The Secretary shall submit this plan to the Committee on Science, Space, and Technology of the House of Representatives and the Committee on Energy and Natural Resources of the Senate.
+  - **(2)** Contents The strategic plan submitted under paragraph (1) shall—
     - **(A)** identify programs at the Department related to low-emissions steel manufacturing that support the research, development, demonstration, and commercial application activities described in this section, and the demonstration projects under subsection (h);
     - **(B)** establish technological and programmatic goals to achieve the requirements of subsection (d); and
     - **(C)** include timelines for the accomplishment of goals developed under the plan.
-  - **(3)** Not less than once every two years, the Secretary shall submit to the Committee on Science, Space, and Technology of the House of Representatives and the Committee on Energy and Natural Resources of the Senate an updated version of the plan under paragraph (1).
-- **(f)** In carrying out the program established in subsection (c), the Secretary shall focus on—
+  - **(3)** Updates to plan Not less than once every two years, the Secretary shall submit to the Committee on Science, Space, and Technology of the House of Representatives and the Committee on Energy and Natural Resources of the Senate an updated version of the plan under paragraph (1).
+- **(f)** Focus areas In carrying out the program established in subsection (c), the Secretary shall focus on—
   - **(1)** medium- and high-temperature heat generation technologies used for low-emissions steel manufacturing, which may include—
     - **(A)** alternative fuels, including hydrogen and biomass;
     - **(B)** alternative reducing agents, including hydrogen;
@@ -69,27 +69,32 @@ status: "active"
   - **(6)** high-performance computing to develop advanced materials and manufacturing processes contributing to the focus areas described in paragraphs (1) through (5), including—
     - **(A)** modeling, simulation, and optimization of the design of energy efficient and sustainable products; and
     - **(B)** the use of digital prototyping and additive manufacturing to enhance product design.
-- **(g)** The Secretary, in consultation with the Director of the National Institute of Standards and Technology, shall support the development of standardized testing and technical validation of advanced and commercially available steelmaking and low-emissions steel manufacturing through collaboration with one or more National Laboratories, and one or more eligible entities.
-- **(h)**
-  - **(1)** Not later than 180 days after August 9, 2022 , the Secretary, in carrying out the program established in subsection (c), and in collaboration with industry partners, institutions of higher education, and the National Laboratories, shall support an initiative for the demonstration of low-emissions steel manufacturing, as identified by the Secretary, that uses either—
+- **(g)** Testing and validation The Secretary, in consultation with the Director of the National Institute of Standards and Technology, shall support the development of standardized testing and technical validation of advanced and commercially available steelmaking and low-emissions steel manufacturing through collaboration with one or more National Laboratories, and one or more eligible entities.
+- **(h)** Demonstration
+  - **(1)** Establishment Not later than 180 days after August 9, 2022, the Secretary, in carrying out the program established in subsection (c), and in collaboration with industry partners, institutions of higher education, and the National Laboratories, shall support an initiative for the demonstration of low-emissions steel manufacturing, as identified by the Secretary, that uses either—
     - **(A)** a single technology; or
     - **(B)** a combination of multiple technologies.
-  - **(2)** Under the initiative established under paragraph (1), the Secretary shall select eligible entities to carry out demonstration projects and to the maximum extent practicable—
+  - **(2)** Selection requirements Under the initiative established under paragraph (1), the Secretary shall select eligible entities to carry out demonstration projects and to the maximum extent practicable—
     - **(A)** encourage regional diversity among eligible entities, including participation by rural States;
     - **(B)** encourage technological diversity among eligible entities; and
     - **(C)** ensure that specific projects selected—
       - **(i)** expand on the existing technology demonstration programs of the Department; and
       - **(ii)** prioritize projects that leverage matching funds from non-Federal sources.
-  - **(3)** The Secretary shall submit to the Committee on Science, Space, and Technology of the House of Representatives and the Committee on Energy and Natural Resources of the Senate—
+  - **(3)** Reports The Secretary shall submit to the Committee on Science, Space, and Technology of the House of Representatives and the Committee on Energy and Natural Resources of the Senate—
     - **(A)** not less frequently than once every two years for the duration of the demonstration initiative under this subsection, a report describing the performance of the initiative; and
     - **(B)** if the initiative established under this subsection is terminated, an assessment of the success of, and education provided by, the measures carried out by recipients of financial assistance under the initiative.
-- **(i)**
-  - **(1)** In carrying out this section the Secretary shall consider—
-    - **(A)** leveraging the resources of relevant existing Manufacturing USA Institutes described in section 278s(d) of title 15 ;
+- **(i)** Additional coordination
+  - **(1)** Manufacturing U.S.A. In carrying out this section the Secretary shall consider—
+    - **(A)** leveraging the resources of relevant existing Manufacturing USA Institutes described in section 278s(d) of title 15;
     - **(B)** integrating program activities into a relevant existing Manufacturing USA Institute; or
     - **(C)** establishing a new institute focused on low-emissions steel manufacturing.
-  - **(2)** In carrying out this section, the Secretary shall coordinate with other Federal agencies that are carrying out research and development initiatives to increase industrial competitiveness and achieve significant net nonwater greenhouse emissions reductions through low-emissions steel manufacturing, including the Department of Defense, Department of Transportation, and the National Institute of Standards and Technology.
+  - **(2)** Other Federal agencies In carrying out this section, the Secretary shall coordinate with other Federal agencies that are carrying out research and development initiatives to increase industrial competitiveness and achieve significant net nonwater greenhouse emissions reductions through low-emissions steel manufacturing, including the Department of Defense, Department of Transportation, and the National Institute of Standards and Technology.
 
 ## Source Credit
 
 *([Pub. L. 110–140, title IV, § 454A](https://www.govinfo.gov/link/plaw/110/public/140), as added [Pub. L. 117–167, div. B, title VI, § 10751(a)](https://www.govinfo.gov/link/plaw/117/public/167), Aug. 9, 2022, [136 Stat. 1722](https://www.govinfo.gov/link/statute/136/1722).)*
+
+## Notes
+
+Editorial Notes
+References in Text Title VI of division Z of the Consolidated Appropriations Act, 2021, referred to in subsec. (d)(1), is title VI of div. Z of Pub. L. 116–260, Dec. 27, 2020, 134 Stat. 2552, which enacted sections 17113 and 17114 to 17115a of this title, amended section 6351 of this title, and enacted provisions set out as a note under section 17113 of this title. For complete classification of title VI to the Code, see Tables.

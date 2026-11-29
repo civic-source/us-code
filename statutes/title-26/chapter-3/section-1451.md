@@ -1,13 +1,17 @@
 ---
-title: "Section 1451 - Repealed. Pub. L. 98–369, div. A, title IV, § 474(r)(29)(A) , July 18, 1984 , 98 Stat. 844 ]"
+title: "Section 1451 - Repealed. Pub. L. 98–369, div. A, title IV, § 474(r)(29)(A), July 18, 1984, 98 Stat. 844]"
 usc_title: 26
 usc_section: "1451"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 1451"
-generated_at: "2026-11-23T21:26:06.515Z"
+generated_at: "2026-11-29T16:08:02.043Z"
 status: "repealed"
 ---
 
-# [§ 1451. Repealed. Pub. L. 98–369, div. A, title IV, § 474(r)(29)(A) , July 18, 1984 , 98 Stat. 844 ]
+# [§ 1451. Repealed. Pub. L. 98–369, div. A, title IV, § 474(r)(29)(A), July 18, 1984, 98 Stat. 844]
 
+
+## Notes
+
+Section, acts Aug. 16, 1954, ch. 736, 68A Stat. 359; Oct. 4, 1976, Pub. L. 94–455, title XIX, § 1906(b)(13)(A), 90 Stat. 1834, related to tax-free covenant bonds. The repeal was not applicable with respect to obligations issued before Jan. 1, 1984, pursuant to section 475(b) of Pub. L. 98–369, set out as an Effective Date of 1984 Amendment note under section 33 of this title.

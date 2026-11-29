@@ -3,9 +3,9 @@ title: "Section 7117 - Duty to bargain in good faith; compelling need; duty to c
 usc_title: 5
 usc_section: "7117"
 chapter: 71
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 7117"
-generated_at: "2026-11-23T21:25:23.335Z"
+generated_at: "2026-11-29T16:07:21.454Z"
 status: "active"
 ---
 
@@ -47,3 +47,9 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 95–454, title VII, § 701](https://www.govinfo.gov/link/plaw/95/public/454), Oct. 13, 1978, [92 Stat. 1205](https://www.govinfo.gov/link/statute/92/1205).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 90 days after Oct. 13, 1978, see section 907 of Pub. L. 95–454, set out as an Effective Date of 1978 Amendment note under section 1101 of this title.
+Partial Suspension of Federal Service Labor-Management Relations Subsec. (b) of this section suspended with regard to any regulation governing the implementation by the United States Forces, and subsec. (c) of this section suspended with respect to any matter proposed for bargaining which would substantially impair the implementation by the United States Forces, of any treaty or agreement, including any minutes or understandings thereto, between the United States and the Government of the host nation, see section 1(b), (c) of Ex. Ord. No. 12391, Nov. 4, 1982, 47 F.R. 50457, set out as a note under section 7103 of this title.

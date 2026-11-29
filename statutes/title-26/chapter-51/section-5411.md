@@ -3,9 +3,9 @@ title: "Section 5411 - Use of brewery"
 usc_title: 26
 usc_section: "5411"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 5411"
-generated_at: "2026-11-23T21:26:06.725Z"
+generated_at: "2026-11-29T16:08:02.293Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ The brewery shall be used under regulations prescribed by the Secretary only for
 ## Source Credit
 
 *(Added [Pub. L. 85–859, title II, § 201](https://www.govinfo.gov/link/plaw/85/public/859), Sept. 2, 1958, [72 Stat. 1389](https://www.govinfo.gov/link/statute/72/1389); amended [Pub. L. 91–673, § 3(c)](https://www.govinfo.gov/link/plaw/91/public/673), Jan. 12, 1971, [84 Stat. 2057](https://www.govinfo.gov/link/statute/84/2057); [Pub. L. 94–455, title XIX, § 1906(b)(13)(A)](https://www.govinfo.gov/link/plaw/94/public/455), Oct. 4, 1976, [90 Stat. 1834](https://www.govinfo.gov/link/statute/90/1834).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 5411, act Aug. 16, 1954, ch. 736, 68A Stat. 675, consisted of provisions similar to those comprising this section, prior to the general revision of this chapter by Pub. L. 85–859.
+Amendments 1976—Pub. L. 94–455 struck out “or his delegate” after “Secretary” wherever appearing. 1971—Pub. L. 91–673 struck out requirement of separate facilities for bottling of beer and cereal beverages and permitted use of brewery for packaging and storing beer and other cereal beverages.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1971 Amendment Amendment by Pub. L. 91–673 effective on first day of first calendar month which begins more than 90 days after Jan. 12, 1971, see section 5 of Pub. L. 91–673, set out as a note under section 5056 of this title.
+Effective Date Section effective July 1, 1959, see section 210(a)(1) of Pub. L. 85–859, set out as a note under section 5001 of this title.

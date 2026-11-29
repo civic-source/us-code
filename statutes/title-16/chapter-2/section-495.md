@@ -3,9 +3,9 @@ title: "Section 495 - Leases of lands for sanitariums or hotels"
 usc_title: 16
 usc_section: "495"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 495"
-generated_at: "2026-11-23T21:25:51.650Z"
+generated_at: "2026-11-29T16:07:46.866Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary of Agriculture is authorized, under such rules and regulations as 
 ## Source Credit
 
 *(Feb. 28, 1899, ch. 221, § 1, [30 Stat. 908](https://www.govinfo.gov/link/statute/30/908); Feb. 1, 1905, ch. 288, § 1, [33 Stat. 628](https://www.govinfo.gov/link/statute/33/628).)*
+
+## Notes
+
+Editorial Notes
+Codification “National forest” substituted in text for “forest reserves” on authority of act Mar. 4, 1907, ch. 2907, 34 Stat. 1269, which provided that forest reserves shall hereafter be known as national forests.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Act Feb. 1, 1905 transferred certain functions with regard to administration of national forests from Secretary of the Interior to Secretary of Agriculture.

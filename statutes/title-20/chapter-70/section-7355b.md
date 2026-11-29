@@ -3,9 +3,9 @@ title: "Section 7355b - Rule of construction"
 usc_title: 20
 usc_section: "7355b"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 7355b"
-generated_at: "2026-11-23T21:25:47.577Z"
+generated_at: "2026-11-29T16:07:44.672Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 48109 - Submission of budget information and legislative recomme
 usc_title: 49
 usc_section: "48109"
 chapter: 481
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 48109"
-generated_at: "2026-11-23T21:26:41.002Z"
+generated_at: "2026-11-29T16:08:31.445Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ When the Administrator of the Federal Aviation Administration submits to the Sec
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 48109 | 49 App.:2205(f). | Sept. 3, 1982 , Pub. L. 97–248, § 506(f) , 96 Stat. 679 . |
+| 48109 | 49 App.:2205(f). | Sept. 3, 1982, Pub. L. 97–248, § 506(f), 96 Stat. 679. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,9 @@ Pub. L. 97–248, § 506(f)
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(e)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1297](https://www.govinfo.gov/link/statute/108/1297); [Pub. L. 104–287, § 5(9)](https://www.govinfo.gov/link/plaw/104/public/287), Oct. 11, 1996, [110 Stat. 3389](https://www.govinfo.gov/link/statute/110/3389).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 48109 49 App.:2205(f). Sept. 3, 1982, Pub. L. 97–248, § 506(f), 96 Stat. 679. The words “Director of the Office of Management and Budget” are substituted for “Office of Management and Budget” because of 31:502(a). The words “or transmits . . . budget estimate, budget request, supplemental budget estimate, or other” and “thereof” are omitted as surplus.
+Editorial Notes
+Amendments 1996—Pub. L. 104–287 substituted “Transportation and Infrastructure” for “Public Works and Transportation”.

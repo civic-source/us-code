@@ -3,9 +3,9 @@ title: "Section 1512 - Authorization of appropriations for interest payments"
 usc_title: 25
 usc_section: "1512"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 1512"
-generated_at: "2026-11-23T21:25:54.609Z"
+generated_at: "2026-11-29T16:07:50.180Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ There are authorized to be appropriated for fiscal year 1985, and for each fisca
 ## Source Credit
 
 *([Pub. L. 93–262, title III, § 302](https://www.govinfo.gov/link/plaw/93/public/262), Apr. 12, 1974, [88 Stat. 82](https://www.govinfo.gov/link/statute/88/82); [Pub. L. 98–449, § 8](https://www.govinfo.gov/link/plaw/98/public/449), Oct. 4, 1984, [98 Stat. 1725](https://www.govinfo.gov/link/statute/98/1725).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1984—Pub. L. 98–449 amended section generally, substituting provisions authorizing appropriations for payment of interest under this subchapter for provisions authorizing appropriations for the Indian Loan Guarantee and Insurance Fund, interest subsidies and administrative expenses.

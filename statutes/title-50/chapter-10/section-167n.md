@@ -3,15 +3,15 @@ title: "Section 167n - Helium gas resource assessment"
 usc_title: 50
 usc_section: "167n"
 chapter: 10
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 167n"
-generated_at: "2026-11-23T21:26:38.899Z"
+generated_at: "2026-11-29T16:08:28.730Z"
 status: "active"
 ---
 
 # § 167n. Helium gas resource assessment
 
-- **(a)** Not later than 2 years after October 2, 2013 , the Secretary, acting through the Director of the United States Geological Survey, shall—
+- **(a)** In general Not later than 2 years after October 2, 2013, the Secretary, acting through the Director of the United States Geological Survey, shall—
   - **(1)** in coordination with appropriate heads of State geological surveys—
     - **(A)** complete a national helium gas assessment that identifies and quantifies the quantity of helium, including the isotope helium-3, in each reservoir, including assessments of the constituent gases found in each helium resource, such as carbon dioxide, nitrogen, and natural gas; and
     - **(B)** make available the modern seismic and geophysical log data for characterization of the Bush Dome Reservoir;
@@ -21,8 +21,13 @@ status: "active"
     - **(B)** a 10-year forecast of domestic demand for helium across all sectors, including scientific and medical research, commercial, manufacturing, space technologies, cryogenics, and national defense; and
     - **(C)** an inventory of medical, scientific, industrial, commercial, and other uses of helium in the United States, including Federal uses, that identifies the nature of the helium use, the amounts required, the technical and commercial viability of helium recapture and recycling in that use, and the availability of material substitutes wherever possible; and
   - **(4)** submit to the Committee on Energy and Natural Resources of the Senate and the Committee on Natural Resources of the House of Representatives a report describing the results of the assessments required under this paragraph.
-- **(b)** There is authorized to be appropriated to carry out this section $1,000,000.
+- **(b)** Authorization of appropriations There is authorized to be appropriated to carry out this section $1,000,000.
 
 ## Source Credit
 
 *(Mar. 3, 1925, ch. 426, § 16, as added [Pub. L. 113–40, § 6(3)](https://www.govinfo.gov/link/plaw/113/public/40), Oct. 2, 2013, [127 Stat. 542](https://www.govinfo.gov/link/statute/127/542).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 167n, act Mar. 3, 1925, ch. 426, § 16, as added Pub. L. 86–777, § 2, Sept. 13, 1960, 74 Stat. 923, directed the Secretary of the Interior to make annual reports to Congress, prior to repeal by Pub. L. 105–362, title IX, § 901(q), Nov. 10, 1998, 112 Stat. 3291.

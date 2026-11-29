@@ -3,9 +3,9 @@ title: "Section 841 - Art. 41. Challenges"
 usc_title: 10
 usc_section: "841"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 841"
-generated_at: "2026-11-23T21:25:32.334Z"
+generated_at: "2026-11-29T16:07:30.487Z"
 status: "active"
 ---
 
@@ -21,7 +21,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 841(a) 841(b) | 50:616(a). 50:616(b). | May 5, 1950, ch. 169, § 1 (Art. 41), 64 Stat. 121 . |
+| 841(a) 841(b) | 50:616(a). 50:616(b). | May 5, 1950, ch. 169, § 1 (Art. 41), 64 Stat. 121. |
 
 
 Historical and Revision Notes
@@ -36,4 +36,14 @@ May 5, 1950, ch. 169, § 1
 
 ## Source Credit
 
-*(Aug. 10, 1956, ch. 1041, 70A Stat. 51; [Pub. L. 90–632, § 2(17)](https://www.govinfo.gov/link/plaw/90/public/632), Oct. 24, 1968, [82 Stat. 1339](https://www.govinfo.gov/link/statute/82/1339); [Pub. L. 101–510, div. A, title V, § 541(b)](https://www.govinfo.gov/link/plaw/101/public/510) –(d), Nov. 5, 1990, [104 Stat. 1565](https://www.govinfo.gov/link/statute/104/1565); [Pub. L. 111–383, div. A, title X, § 1075(b)(13)](https://www.govinfo.gov/link/plaw/111/public/383), Jan. 7, 2011, [124 Stat. 4369](https://www.govinfo.gov/link/statute/124/4369); [Pub. L. 114–328, div. E, title LVII, § 5224](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2909](https://www.govinfo.gov/link/statute/130/2909).)*
+*(Aug. 10, 1956, ch. 1041, 70A Stat. 51; [Pub. L. 90–632, § 2(17)](https://www.govinfo.gov/link/plaw/90/public/632), Oct. 24, 1968, [82 Stat. 1339](https://www.govinfo.gov/link/statute/82/1339); [Pub. L. 101–510, div. A, title V, § 541(b)](https://www.govinfo.gov/link/plaw/101/public/510)–(d), Nov. 5, 1990, [104 Stat. 1565](https://www.govinfo.gov/link/statute/104/1565); [Pub. L. 111–383, div. A, title X, § 1075(b)(13)](https://www.govinfo.gov/link/plaw/111/public/383), Jan. 7, 2011, [124 Stat. 4369](https://www.govinfo.gov/link/statute/124/4369); [Pub. L. 114–328, div. E, title LVII, § 5224](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2909](https://www.govinfo.gov/link/statute/130/2909).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 841(a) 841(b) 50:616(a). 50:616(b). May 5, 1950, ch. 169, § 1 (Art. 41), 64 Stat. 121. In subsection (a), the word “may” is substituted for the word “shall” before the words “not receive”. In subsection (b), the word “the” is inserted before the word “trial”. The word “is” is substituted for the words “shall be”. The word “may” is substituted for the word “shall”.
+Editorial Notes
+Amendments 2016—Subsec. (a)(1). Pub. L. 114–328, § 5224(1), struck out “, or, if none, the court,” before “shall determine”. Subsec. (a)(2). Pub. L. 114–328, § 5224(2), struck out “minimum” after “below the”. Subsec. (b)(2). Pub. L. 114–328, § 5224(3), struck out “minimum” after “below the”. 2011—Subsec. (c). Pub. L. 111–383 substituted “trial counsel” for “trail counsel”. 1990—Subsec. (a). Pub. L. 101–510, § 541(b), designated existing provision as par. (1) and added par. (2). Subsec. (b). Pub. L. 101–510, § 541(c), amended subsec. (b) generally. Prior to amendment, subsec. (b) read as follows: “Each accused and the trial counsel is entitled to one peremptory challenge, but the military judge may not be challenged except for cause.” Subsec. (c). Pub. L. 101–510, § 541(d), added subsec. (c). 1968—Subsec. (a). Pub. L. 90–632, § 2(17)(A), (B), inserted reference to the military judge and struck out references to the law officer of a general court-martial. Subsec. (b). Pub. L. 90–632, § 2(17)(C), substituted “military judge” for “law officer”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2016 Amendment Amendment by Pub. L. 114–328 effective on Jan. 1, 2019, as designated by the President, with implementing regulations and provisions relating to applicability to various situations, see section 5542 of Pub. L. 114–328 and Ex. Ord. No. 13825, set out as notes under section 801 of this title.
+Effective Date of 1990 Amendment Amendment by Pub. L. 101–510 applicable only to court-martial convened on or after Nov. 5, 1990, see section 541(e) of Pub. L. 101–510, set out as a note under section 839 of this title.
+Effective Date of 1968 Amendment Amendment by Pub. L. 90–632 effective first day of tenth month following October 1968, see section 4 of Pub. L. 90–632, set out as a note under section 801 of this title.

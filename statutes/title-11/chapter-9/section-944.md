@@ -3,17 +3,17 @@ title: "Section 944 - Effect of confirmation"
 usc_title: 11
 usc_section: "944"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 944"
-generated_at: "2026-11-23T21:25:34.946Z"
+generated_at: "2026-11-29T16:07:33.576Z"
 status: "active"
 ---
 
 # § 944. Effect of confirmation
 
 - **(a)** The provisions of a confirmed plan bind the debtor and any creditor, whether or not—
-  - **(1)** a proof of such creditor’s claim is filed or deemed filed under section 501 of this title ;
-  - **(2)** such claim is allowed under section 502 of this title ; or
+  - **(1)** a proof of such creditor’s claim is filed or deemed filed under section 501 of this title;
+  - **(2)** such claim is allowed under section 502 of this title; or
   - **(3)** such creditor has accepted the plan.
 - **(b)** Except as provided in subsection (c) of this section, the debtor is discharged from all debts as of the time when—
   - **(1)** the plan is confirmed;
@@ -28,3 +28,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 95–598](https://www.govinfo.gov/link/plaw/95/public/598), Nov. 6, 1978, [92 Stat. 2624](https://www.govinfo.gov/link/statute/92/2624).)*
+
+## Notes
+
+Historical and Revision Notes
+senate report no. 95–989 [Section 947] Subsection (a) [enacted as section 944(a)] makes the provisions of a confirmed plan binding on the debtor and creditors. It is derived from section 95(a) of chapter 9 [section 415(a) of former title 11]. Subsections (b) and (c) [enacted as section 944(b) and (c)] provide for the discharge of a municipality. The discharge is essentially the same as that granted under section 95(b) of the Bankruptcy Act [section 415(b) of former title 11].

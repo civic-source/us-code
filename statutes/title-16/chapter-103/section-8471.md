@@ -3,9 +3,9 @@ title: "Section 8471 - Definitions"
 usc_title: 16
 usc_section: "8471"
 chapter: 103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 8471"
-generated_at: "2026-11-23T21:25:52.080Z"
+generated_at: "2026-11-29T16:07:47.512Z"
 status: "active"
 ---
 
@@ -13,12 +13,12 @@ status: "active"
 
 In this subchapter:
 
-  - **(1)** The term “accessible trail” means a trail that meets the requirements for a trail under the Architectural Barriers Act accessibility guidelines.
-  - **(2)** The term “Architectural Barriers Act accessibility guidelines” means the accessibility guidelines set forth in appendices C and D to part 1191 of title 36, Code of Federal Regulations (or successor regulations).
-  - **(3)** The term “assistive technology” means any item, piece of equipment, or product system, whether acquired commercially, modified, or customized, that is used to increase, maintain, or improve functional capabilities of individuals with disabilities, particularly with participating in outdoor recreation activities.
-  - **(4)** The term “Gold Star Family member” means an individual described in section 3.3 of Department of Defense Instruction 1348.36.
-  - **(5)** The term “outdoor constructed feature” has the meaning given such term in appendix C to part 1191 of title 36, Code of Federal Regulations (or successor regulations).
-  - **(6)** The term “veterans organization” means a service provider with outdoor recreation experience that serves members of the Armed Forces, veterans, or Gold Star Family members.
+- **(1)** Accessible trail The term “accessible trail” means a trail that meets the requirements for a trail under the Architectural Barriers Act accessibility guidelines.
+- **(2)** Architectural Barriers Act accessibility guidelines The term “Architectural Barriers Act accessibility guidelines” means the accessibility guidelines set forth in appendices C and D to part 1191 of title 36, Code of Federal Regulations (or successor regulations).
+- **(3)** Assistive technology The term “assistive technology” means any item, piece of equipment, or product system, whether acquired commercially, modified, or customized, that is used to increase, maintain, or improve functional capabilities of individuals with disabilities, particularly with participating in outdoor recreation activities.
+- **(4)** Gold Star Family member The term “Gold Star Family member” means an individual described in section 3.3 of Department of Defense Instruction 1348.36.
+- **(5)** Outdoor constructed feature The term “outdoor constructed feature” has the meaning given such term in appendix C to part 1191 of title 36, Code of Federal Regulations (or successor regulations).
+- **(6)** Veterans organization The term “veterans organization” means a service provider with outdoor recreation experience that serves members of the Armed Forces, veterans, or Gold Star Family members.
 
 ## Source Credit
 

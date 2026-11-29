@@ -3,17 +3,22 @@ title: "Section 5207 - Status as executive agency"
 usc_title: 20
 usc_section: "5207"
 chapter: 63
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 5207"
-generated_at: "2026-11-23T21:25:47.462Z"
+generated_at: "2026-11-29T16:07:44.590Z"
 status: "active"
 ---
 
 # § 5207. Status as executive agency
 
-Notwithstanding any other provision of law, on and after August 2, 2002 , for purposes of section 501 of title 40 (relating to Federal sources of supply, including lodging providers, airlines and other transportation providers), the Eisenhower Exchange Fellowship Program shall be deemed an executive agency for the purposes of carrying out the provisions of section 5201 of this title , and the employees of and participants in the Eisenhower Exchange Fellowship Program shall be eligible to have access to such sources of supply on the same basis as employees of an executive agency have such access.
+Notwithstanding any other provision of law, on and after August 2, 2002, for purposes of section 501 of title 40 (relating to Federal sources of supply, including lodging providers, airlines and other transportation providers), the Eisenhower Exchange Fellowship Program shall be deemed an executive agency for the purposes of carrying out the provisions of section 5201 of this title, and the employees of and participants in the Eisenhower Exchange Fellowship Program shall be eligible to have access to such sources of supply on the same basis as employees of an executive agency have such access.
 
 
 ## Source Credit
 
 *([Pub. L. 107–206, title I, § 1203](https://www.govinfo.gov/link/plaw/107/public/206), Aug. 2, 2002, [116 Stat. 888](https://www.govinfo.gov/link/statute/116/888).)*
+
+## Notes
+
+Editorial Notes
+Codification “Section 501 of title 40” substituted for “section 201(a) of the Federal Property and Administrative Services Act of 1949” on authority of Pub. L. 107–217, § 5(c), Aug. 21, 2002, 116 Stat. 1303, the first section of which enacted Title 40, Public Buildings, Property, and Works. Section was enacted as part of the 2002 Supplemental Appropriations Act for Further Recovery From and Response To Terrorist Attacks on the United States, and not as part of the Eisenhower Exchange Fellowship Act of 1990 which comprises this chapter.

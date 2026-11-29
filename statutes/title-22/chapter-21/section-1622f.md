@@ -3,9 +3,9 @@ title: "Section 1622f - Administrative support and services to Foreign Claims Se
 usc_title: 22
 usc_section: "1622f"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1622f"
-generated_at: "2026-11-23T21:25:58.404Z"
+generated_at: "2026-11-29T16:07:53.335Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Attorney General shall provide necessary administrative support and services
 ## Source Credit
 
 *([Pub. L. 96–209, title I, § 106](https://www.govinfo.gov/link/plaw/96/public/209), Mar. 14, 1980, [94 Stat. 97](https://www.govinfo.gov/link/statute/94/97).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of the International Claims Settlement Act of 1949 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Mar. 14, 1980, see title VI of Pub. L. 96–209, set out as a note under section 1622a of this title.

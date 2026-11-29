@@ -3,9 +3,9 @@ title: "Section 1885 - Congressional statement of findings and declaration of po
 usc_title: 42
 usc_section: "1885"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1885"
-generated_at: "2026-11-23T21:26:32.236Z"
+generated_at: "2026-11-29T16:08:22.793Z"
 status: "active"
 ---
 
@@ -16,4 +16,14 @@ status: "active"
 
 ## Source Credit
 
-*([Pub. L. 96–516, § 32](https://www.govinfo.gov/link/plaw/96/public/516), Dec. 12, 1980, [94 Stat. 3010](https://www.govinfo.gov/link/statute/94/3010); [Pub. L. 99–159, title I, § 111(b)(2)](https://www.govinfo.gov/link/plaw/99/public/159) –(5), Nov. 22, 1985, [99 Stat. 892](https://www.govinfo.gov/link/statute/99/892); [Pub. L. 107–368, § 16](https://www.govinfo.gov/link/plaw/107/public/368), Dec. 19, 2002, [116 Stat. 3059](https://www.govinfo.gov/link/statute/116/3059).)*
+*([Pub. L. 96–516, § 32](https://www.govinfo.gov/link/plaw/96/public/516), Dec. 12, 1980, [94 Stat. 3010](https://www.govinfo.gov/link/statute/94/3010); [Pub. L. 99–159, title I, § 111(b)(2)](https://www.govinfo.gov/link/plaw/99/public/159)–(5), Nov. 22, 1985, [99 Stat. 892](https://www.govinfo.gov/link/statute/99/892); [Pub. L. 107–368, § 16](https://www.govinfo.gov/link/plaw/107/public/368), Dec. 19, 2002, [116 Stat. 3059](https://www.govinfo.gov/link/statute/116/3059).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Science and Engineering Equal Opportunities Act, and not as part of the National Science Foundation Act of 1950 which comprises this chapter.
+Amendments 2002—Subsec. (a). Pub. L. 107–368, § 16(1), substituted “backgrounds, including persons with disabilities” for “backgrounds”. Subsec. (b). Pub. L. 107–368, § 16(2), inserted “, including persons with disabilities,” after “backgrounds” and substituted “, minorities, and persons with disabilities” for “and minorities” in two places. 1985—Subsec. (a). Pub. L. 99–159, § 111(b)(2), substituted “engineering” for “technology” and “scientific and engineering talents and skills” for “scientific talent and technical skills”. Subsec. (b). Pub. L. 99–159, § 111(b)(3)–(5), inserted “, engineering,” after “skills in science”, substituted “engineering” for “technical”, “scientific and engineering literacy” for “scientific literacy”, and “engineering” for “technology” wherever appearing, and inserted “and engineering” after “highest quality science”.
+Statutory Notes and Related Subsidiaries
+Short Title For short title of sections 31 et seq. of Pub. L. 96–516 as the “Science and Engineering Equal Opportunities Act”, see section 31 of Pub. L. 96–516, as amended, set out as a Short Title of 1980 Amendment note under section 1861 of this title.
+Severability of Science and Engineering Equal Opportunities Act Pub. L. 96–516, § 38, Dec. 12, 1980, 94 Stat. 3014, provided that: “If a provision of this Act [enacting sections 1885 to 1885d of this title and provisions set out as notes under sections 1861 and 1885 of this title] is held invalid, the validity of the other provisions of the Act shall not be affected. If an application of a provision of this Act to a person or circumstance is held invalid, the validity of the application of the provisions to another person or circumstance shall not be affected.”
+Reports to Congress Concerning National Policy Development of Promotion, Etc., of Equal Opportunity for Women and Minorities in Science and Technology, and Impacts of Science and Technology on Women and Minorities Pub. L. 96–516, § 35, Dec. 12, 1980, 94 Stat. 3012, directed President, with assistance of Director of Office of Science and Technology Policy and Director of Foundation, to prepare and transmit before Jan. 20, 1982, a report to Congress proposing a comprehensive national policy and program, including budgetary and legislative recommendations, for promotion of equal opportunity for women and minorities in science and technology, and directed President, with assistance of Director of Office of Science and Technology Policy, heads of appropriate executive departments, and Director of the Foundation to prepare and transmit before Jan. 1, 1983, a report to Congress proposing a comprehensive policy, including budgetary and legislative recommendations, concerning direct and indirect impacts of science and technology on women and minorities.

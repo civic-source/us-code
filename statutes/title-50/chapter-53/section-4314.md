@@ -3,9 +3,9 @@ title: "Section 4314 - False manifest; refusal of clearance; reports of gold or 
 usc_title: 50
 usc_section: "4314"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 4314"
-generated_at: "2026-11-23T21:26:39.096Z"
+generated_at: "2026-11-29T16:08:29.069Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ During the present war, whenever there is reasonable cause to believe that the m
 ## Source Credit
 
 *(Oct. 6, 1917, ch. 106, § 14, [40 Stat. 424](https://www.govinfo.gov/link/statute/40/424).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 14 of the former Appendix to this title prior to editorial reclassification and renumbering as this section.
+Executive Documents
+Transfer of Functions All offices of collector of customs, comptroller of customs, surveyor of customs, and appraiser of merchandise in Bureau of Customs of Department of the Treasury to which appointments were required to be made by President with advice and consent of Senate ordered abolished with such offices to be terminated not later than Dec. 31, 1966, and functions vested by statute in officers, agencies, or employees of the Bureau of Customs of the Department of the Treasury transferred to the Secretary of the Treasury by Reorg. Plan No. 1 of 1965, eff. May 25, 1965, 30 F.R. 7035, 79 Stat. 1317, set out in the Appendix to Title 5, Government Organization and Employees.

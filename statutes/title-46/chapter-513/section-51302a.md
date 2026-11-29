@@ -3,20 +3,16 @@ title: "Section 51302a - Nomination in event of death, resignation, or expulsion
 usc_title: 46
 usc_section: "51302a"
 chapter: 513
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 51302a"
-generated_at: "2026-11-23T21:26:37.226Z"
+generated_at: "2026-11-29T16:08:27.104Z"
 status: "active"
 ---
 
 # § 51302a. Nomination in event of death, resignation, or expulsion from office of Senator otherwise authorized to nominate
 
-- **(a)** In the event a Senator does not submit nominations for cadets for an academic year in accordance with section 51302(b)(1) of this title due to death, resignation from office, or expulsion from office, and the date of the swearing-in of the Senator’s successor as Senator occurs after the date of the deadline for submittal of nominations for cadets for the academic year, the nominations for cadets otherwise authorized to be made by the Senator pursuant to such section shall be made instead by the other Senator from the State concerned.
-- **(b)** Any nomination for cadets made by a Senator pursuant to this section is not a reallocation of a nomination. Such nominations are made in lieu of a Senator not submitting nominations for cadets for an academic year in accordance with section 51302 of this title due to death, resignation from office, or expulsion from office and the date of the swearing-in of the Senator’s successor occurs after the date of the deadline for submittal of nominations for cadets for the academic year.
-
-Senators
-
-Construction of Authority
+- **(a)** Senators.— In the event a Senator does not submit nominations for cadets for an academic year in accordance with section 51302(b)(1) of this title due to death, resignation from office, or expulsion from office, and the date of the swearing-in of the Senator’s successor as Senator occurs after the date of the deadline for submittal of nominations for cadets for the academic year, the nominations for cadets otherwise authorized to be made by the Senator pursuant to such section shall be made instead by the other Senator from the State concerned.
+- **(b)** Construction of Authority.— Any nomination for cadets made by a Senator pursuant to this section is not a reallocation of a nomination. Such nominations are made in lieu of a Senator not submitting nominations for cadets for an academic year in accordance with section 51302 of this title due to death, resignation from office, or expulsion from office and the date of the swearing-in of the Senator’s successor occurs after the date of the deadline for submittal of nominations for cadets for the academic year.
 
 ## Source Credit
 

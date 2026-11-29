@@ -3,9 +3,9 @@ title: "Section 611 - “Basic agricultural commodity” defined; exclusion of c
 usc_title: 7
 usc_section: "611"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 611"
-generated_at: "2026-11-23T21:25:27.986Z"
+generated_at: "2026-11-29T16:07:26.070Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ As used in this chapter, the term “basic agricultural commodity” means wheat
 ## Source Credit
 
 *(May 12, 1933, ch. 25, title I, § 11, [48 Stat. 38](https://www.govinfo.gov/link/statute/48/38); Apr. 7, 1934, ch. 103, §§ 1, 3(b), 4, 5, [48 Stat. 528](https://www.govinfo.gov/link/statute/48/528); May 9, 1934, ch. 263, § 1, [48 Stat. 670](https://www.govinfo.gov/link/statute/48/670); Aug. 24, 1935, ch. 641, § 61, [49 Stat. 782](https://www.govinfo.gov/link/statute/49/782).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1935—Act Aug. 24, 1935, inserted “, potatoes” after “rice” and last sentence defining potatoes. 1934—Act May 9, 1934, inserted “, sugar beets and sugarcane” after “tobacco”. Act Apr. 7, 1934, inserted “, cattle” after “hogs”, “, peanuts” after “tobacco”, “, rye, flax, barley” after “wheat”, and “, grain sorghums” after “field corn”.

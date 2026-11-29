@@ -3,9 +3,9 @@ title: "Section 1617 - United States attorney; appointment; duties"
 usc_title: 48
 usc_section: "1617"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1617"
-generated_at: "2026-11-23T21:26:38.016Z"
+generated_at: "2026-11-29T16:08:26.224Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The President shall, by and with the advice and consent of the Senate, appoint a
 ## Source Credit
 
 *(July 22, 1954, ch. 558, § 27, [68 Stat. 507](https://www.govinfo.gov/link/statute/68/507); [Pub. L. 85–851, § 9](https://www.govinfo.gov/link/plaw/85/public/851), Aug. 28, 1958, [72 Stat. 1095](https://www.govinfo.gov/link/statute/72/1095); [Pub. L. 86–289, § 4](https://www.govinfo.gov/link/plaw/86/public/289), Sept. 16, 1959, [73 Stat. 569](https://www.govinfo.gov/link/statute/73/569); [Pub. L. 92–24](https://www.govinfo.gov/link/plaw/92/public/24), June 2, 1971, [85 Stat. 76](https://www.govinfo.gov/link/statute/85/76); [Pub. L. 98–454, title VII, § 708](https://www.govinfo.gov/link/plaw/98/public/454), Oct. 5, 1984, [98 Stat. 1741](https://www.govinfo.gov/link/statute/98/1741).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1984—Pub. L. 98–454 substituted “courts established by local law” for “inferior courts of the Virgin Islands” wherever appearing and struck out provisions relating to vacancies in the office of United States attorney for the Virgin Islands. 1971—Pub. L. 92–24 substituted “chapter 35” for “chapter 31” and struck out “except that the Attorney General shall not appoint more than one assistant United States attorney for the Virgin Islands” after “shall apply”. 1959—Pub. L. 86–289 substituted provisions making chapter 31 of title 28 applicable to United States attorney and by provisions specifying his duties, for provisions which prescribed his term of office and provided for his compensation, provided for appointment and compensation of his assistant and employees, and provided that he or his assistant conduct all legal proceedings in which the United States Government or the government of the Virgin Islands is a party in the District Court and inferior courts. 1958—Pub. L. 85–851 substituted “United States attorney” for “district attorney” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–454 effective on ninetieth day following Oct. 5, 1984, see section 1005 of Pub. L. 98–454, set out as a note under section 1424 of this title.

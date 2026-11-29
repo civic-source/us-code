@@ -3,24 +3,28 @@ title: "Section 16211 - Distributed energy and electric energy systems"
 usc_title: 42
 usc_section: "16211"
 chapter: 149
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 16211"
-generated_at: "2026-11-23T21:26:33.706Z"
+generated_at: "2026-11-29T16:08:23.982Z"
 status: "active"
 ---
 
 # § 16211. Distributed energy and electric energy systems
 
-- **(a)** The Secretary shall carry out programs of research, development, demonstration, and commercial application on distributed energy resources and systems reliability and efficiency, to improve the reliability and efficiency of distributed energy resources and systems, integrating advanced energy technologies with grid connectivity, including activities described in this part. The programs shall address advanced energy technologies and systems and advanced grid reliability technologies.
-- **(b)**
-  - **(1)** There are authorized to be appropriated to the Secretary to carry out distributed energy and electric energy systems activities, including activities authorized under this part—
+- **(a)** In general The Secretary shall carry out programs of research, development, demonstration, and commercial application on distributed energy resources and systems reliability and efficiency, to improve the reliability and efficiency of distributed energy resources and systems, integrating advanced energy technologies with grid connectivity, including activities described in this part. The programs shall address advanced energy technologies and systems and advanced grid reliability technologies.
+- **(b)** Authorization of appropriations
+  - **(1)** Distributed energy and electric energy systems activities There are authorized to be appropriated to the Secretary to carry out distributed energy and electric energy systems activities, including activities authorized under this part—
     - **(A)** $240,000,000 for fiscal year 2007;
     - **(B)** $255,000,000 for fiscal year 2008; and
     - **(C)** $273,000,000 for fiscal year 2009.
-  - **(2)** There are authorized to be appropriated to the Secretary to carry out the Power Delivery Research Initiative under subsection 1 1 So in original. Probably should be “section”. 16215(e) of this title such sums as may be necessary for each of fiscal years 2007 through 2009.
-- **(c)** From amounts authorized under subsection (b), $20,000,000 for each of fiscal years 2007 and 2008 shall be available to carry out activities under section 16213 of this title .
-- **(d)** From amounts authorized under subsection (b), $2,000,000 for fiscal year 2007 shall be available to carry out activities under section 16215(g) of this title .
+  - **(2)** Power delivery research initiative There are authorized to be appropriated to the Secretary to carry out the Power Delivery Research Initiative under subsection 1 1 So in original. Probably should be “section”. 16215(e) of this title such sums as may be necessary for each of fiscal years 2007 through 2009.
+- **(c)** Micro-cogeneration energy technology From amounts authorized under subsection (b), $20,000,000 for each of fiscal years 2007 and 2008 shall be available to carry out activities under section 16213 of this title.
+- **(d)** High-voltage transmission lines From amounts authorized under subsection (b), $2,000,000 for fiscal year 2007 shall be available to carry out activities under section 16215(g) of this title.
 
 ## Source Credit
 
 *([Pub. L. 109–58, title IX, § 921](https://www.govinfo.gov/link/plaw/109/public/58), Aug. 8, 2005, [119 Stat. 864](https://www.govinfo.gov/link/statute/119/864).)*
+
+## Notes
+
+1 So in original. Probably should be “section”.

@@ -3,9 +3,9 @@ title: "Section 191 - Geographic scope of censuses"
 usc_title: 13
 usc_section: "191"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "13 U.S.C. § 191"
-generated_at: "2026-11-23T21:25:34.408Z"
+generated_at: "2026-11-29T16:07:33.232Z"
 status: "active"
 ---
 
@@ -18,3 +18,12 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 85–207, § 14](https://www.govinfo.gov/link/plaw/85/public/207), Aug. 28, 1957, [71 Stat. 483](https://www.govinfo.gov/link/statute/71/483); amended [Pub. L. 94–521, § 9](https://www.govinfo.gov/link/plaw/94/public/521), Oct. 17, 1976, [90 Stat. 2463](https://www.govinfo.gov/link/statute/90/2463).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1976—Subsec. (a). Pub. L. 94–521 struck out “(other than censuses of population)” after “this chapter” and “Alaska, Hawaii” after “the District of Columbia”, inserted “the Commonwealth of the Northern Mariana Islands” after “Guam”, and struck out provision that censuses of population shall include all geographic areas referred to in first sentence of subsec. (a). Subsec. (b). Pub. L. 94–521 inserted “the Commonwealth of the Northern Mariana Islands” after “Guam”, and substituted “use census information” for “utilize or adopt census data” and “if such information was obtained” for “when such data are obtained”. Subsec. (c). Pub. L. 94–521 substituted “If, pursuant to a determination by the Secretary under subsection (a) of this section” for “When, under determination by the Secretary as provided in paragraph (a) above”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1976 Amendment Amendment by Pub. L. 94–521 effective Oct. 17, 1976, see section 17 of Pub. L. 94–521, set out as a note under section 1 of this title.
+Executive Documents
+Admission of Alaska and Hawaii to Statehood Alaska was admitted into the Union on Jan. 3, 1959, on issuance of Proc. No. 3269, Jan. 3, 1959, 24 F.R. 81, 73 Stat. c16, and Hawaii was admitted into the Union on Aug. 21, 1959, on issuance of Proc. No. 3309, Aug. 21, 1959, 24 F.R. 6868, 73 Stat. c74. For Alaska Statehood Law, see Pub. L. 85–508, July 7, 1958, 72 Stat. 339, set out as a note preceding section 21 of Title 48, Territories and Insular Possessions. For Hawaii Statehood Law, see Pub. L. 86–3, Mar. 18, 1959, 73 Stat. 4, set out as a note preceding section 491 of Title 48.

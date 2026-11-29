@@ -3,15 +3,15 @@ title: "Section 3107 - Individualized vocational rehabilitation plan"
 usc_title: 38
 usc_section: "3107"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 3107"
-generated_at: "2026-11-23T21:26:16.726Z"
+generated_at: "2026-11-29T16:08:10.894Z"
 status: "active"
 ---
 
 # § 3107. Individualized vocational rehabilitation plan
 
-- **(a)** The Secretary shall formulate an individualized written plan of vocational rehabilitation for a veteran described in section 3106(b) of this title . Such plan shall be developed with such veteran and shall include, but not be limited to (1) a statement of long-range rehabilitation goals for such veteran and intermediate rehabilitation objectives related to achieving such goals, (2) a statement of the specific services (which shall include counseling in all cases) and assistance to be provided under this chapter, (3) the projected date for the initiation and the anticipated duration of each such service, and (4) objective criteria and an evaluation procedure and schedule for determining whether such objectives and goals are being achieved.
+- **(a)** The Secretary shall formulate an individualized written plan of vocational rehabilitation for a veteran described in section 3106(b) of this title. Such plan shall be developed with such veteran and shall include, but not be limited to (1) a statement of long-range rehabilitation goals for such veteran and intermediate rehabilitation objectives related to achieving such goals, (2) a statement of the specific services (which shall include counseling in all cases) and assistance to be provided under this chapter, (3) the projected date for the initiation and the anticipated duration of each such service, and (4) objective criteria and an evaluation procedure and schedule for determining whether such objectives and goals are being achieved.
 - **(b)**
   - **(1)** The Secretary shall review at least annually the plan formulated under subsection (a) of this section for a veteran and shall afford such veteran the opportunity to participate in each such review.
   - **(2)** On the basis of such review, the Secretary shall—
@@ -27,3 +27,13 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 96–466, title I, § 101(a)](https://www.govinfo.gov/link/plaw/96/public/466), Oct. 17, 1980, [94 Stat. 2177](https://www.govinfo.gov/link/statute/94/2177), § 1507; amended [Pub. L. 101–237, title IV, § 423(b)(1)(A)](https://www.govinfo.gov/link/plaw/101/public/237), Dec. 18, 1989, [103 Stat. 2092](https://www.govinfo.gov/link/statute/103/2092); renumbered § 3107 and amended [Pub. L. 102–83, § 5(a)](https://www.govinfo.gov/link/plaw/102/public/83), (c)(1), Aug. 6, 1991, [105 Stat. 406](https://www.govinfo.gov/link/statute/105/406); [Pub. L. 104–275, title I, § 101(f)(2)(A)](https://www.govinfo.gov/link/plaw/104/public/275), Oct. 9, 1996, [110 Stat. 3325](https://www.govinfo.gov/link/statute/110/3325); [Pub. L. 119–72, § 2](https://www.govinfo.gov/link/plaw/119/public/72), Jan. 20, 2026, [139 Stat. 2001](https://www.govinfo.gov/link/statute/139/2001).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Prior section 3107 was renumbered section 5307 of this title.
+Amendments 2026—Subsec. (b). Pub. L. 119–72 designated existing provisions as par. (1), struck out at end “On the basis of such review, the Secretary shall (1) redevelop such plan with such veteran if the Secretary determines, under regulations which the Secretary shall prescribe, that redevelopment of such plan is appropriate, or (2) disapprove redevelopment of such plan if the Secretary determines, under such regulations, that redevelopment of such plan is not appropriate.”, and added par. (2). 1996—Subsec. (c)(2). Pub. L. 104–275 substituted “3106(f)” for “3106(e)”. 1991—Pub. L. 102–83, § 5(a), renumbered section 1507 of this title as this section. Subsecs. (a), (c)(2). Pub. L. 102–83, § 5(c)(1), substituted “3106(b)” for “1506(b)” in subsec. (a) and “3106(e)” for “1506(e)” in subsec. (c)(2). 1989—Subsecs. (a), (b), (c)(3). Pub. L. 101–237 substituted “Secretary” for “Administrator” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Apr. 1, 1981, see section 802(a)(1) of Pub. L. 96–466, set out as a note under section 3100 of this title.
+Individualized Written Plans and Extensions of Eligibility and Vocational Rehabilitation Program Periods for Veterans in Programs on March 31, 1981 Pub. L. 96–466, title I, § 101(d), Oct. 17, 1980, 94 Stat. 2186, provided that with respect to veterans participating in a program of vocational rehabilitation under this chapter on Mar. 31, 1981, individualized written plans of vocational rehabilitation were to be formulated under this section as determined by Administrator, and authorized extensions of periods of vocational rehabilitation without regard to certain requirements for determinations of serious employment handicaps.
+Veterans Pursuing Program of Vocational Rehabilitation Under Former Section 1507 of This Title During the period beginning on Oct. 1, 1980, and ending on Mar. 31, 1981, the provisions of section 3112 [formerly 1512] of this title, as added by Pub. L. 96–466, title I, § 101(a), Oct. 17, 1980, 94 Stat. 2181, shall apply to veterans pursuing a program of vocational rehabilitation training under this chapter in the same manner as former section 1507 of this title applied to veterans pursuing such a program under this chapter on Sept. 30, 1980, see section 802(a)(4) of Pub. L. 96–466, set out as an Effective Date note under section 3100 of this title.

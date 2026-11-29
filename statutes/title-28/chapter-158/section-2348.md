@@ -3,9 +3,9 @@ title: "Section 2348 - Representation in proceeding; intervention"
 usc_title: 28
 usc_section: "2348"
 chapter: 158
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 2348"
-generated_at: "2026-11-23T21:26:01.125Z"
+generated_at: "2026-11-29T16:07:57.769Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Attorney General is responsible for and has control of the interests of the 
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 1038 . | Dec. 29, 1950, ch. 1189, § 8 , 64 Stat. 1131 . |
+|  | 5 U.S.C. 1038. | Dec. 29, 1950, ch. 1189, § 8, 64 Stat. 1131. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ Dec. 29, 1950, ch. 1189, § 8
 ## Source Credit
 
 *(Added [Pub. L. 89–554, § 4(e)](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 623](https://www.govinfo.gov/link/statute/80/623).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 1038. Dec. 29, 1950, ch. 1189, § 8, 64 Stat. 1131. In the first sentence, the words “is responsible for and has control” are substituted for “shall be responsible for and have charge and control”. In the last sentence, the word “may” is substituted for “shall”. The word “aforesaid” following “any party or intervenor” is omitted as unnecessary. The words “any intervenor” and “inaction” are substituted for “said intervenor or intervenors” and “nonaction”, respectively.

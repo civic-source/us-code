@@ -3,9 +3,9 @@ title: "Section 8478a - Investigative authority"
 usc_title: 5
 usc_section: "8478a"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8478a"
-generated_at: "2026-11-23T21:25:23.437Z"
+generated_at: "2026-11-29T16:07:21.591Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any authority available to the Secretary of Labor under section 504 of the Emplo
 ## Source Credit
 
 *(Added [Pub. L. 99–556, title I, § 110(a)](https://www.govinfo.gov/link/plaw/99/public/556), Oct. 27, 1986, [100 Stat. 3132](https://www.govinfo.gov/link/statute/100/3132).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 504 of the Employee Retirement Income Security Act of 1974, referred to in text, is classified to section 1134 of Title 29, Labor.

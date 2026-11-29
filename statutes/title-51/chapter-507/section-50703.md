@@ -3,9 +3,9 @@ title: "Section 50703 - Annual report"
 usc_title: 51
 usc_section: "50703"
 chapter: 507
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "51 U.S.C. § 50703"
-generated_at: "2026-11-23T21:26:42.549Z"
+generated_at: "2026-11-29T16:08:33.362Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Secretary of Commerce shall submit an annual report on the activities of the
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 50703 | 15 U.S.C. 1535 . | Pub. L. 101–611, title I, § 115(b) , Nov. 16, 1990 , 104 Stat. 3201 . |
+| 50703 | 15 U.S.C. 1535. | Pub. L. 101–611, title I, § 115(b), Nov. 16, 1990, 104 Stat. 3201. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,9 @@ Nov. 16, 1990
 ## Source Credit
 
 *([Pub. L. 111–314, § 3](https://www.govinfo.gov/link/plaw/111/public/314), Dec. 18, 2010, [124 Stat. 3408](https://www.govinfo.gov/link/statute/124/3408).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 50703 15 U.S.C. 1535. Pub. L. 101–611, title I, § 115(b), Nov. 16, 1990, 104 Stat. 3201. The words “The Secretary of Commerce shall submit an annual report” are substituted for “Commencing in fiscal year 1992, and every fiscal year thereafter, the Secretary of Commerce shall submit . . . a report” to eliminate unnecessary words. The word “Office”, meaning the Office of Space Commercialization, is substituted for “Office of Space Commerce” to correct an error in the law. The words “Committee on Science and Technology” are substituted for “Committee on Science, Space, and Technology” on authority of section 1(a)(10) of Public Law 104–14 (2 U.S.C. note prec. 21), Rule X(1)(n) of the Rules of the House of Representatives, adopted by House Resolution No. 5 (106th Congress, January 6, 1999), and Rule X(1)(o) of the Rules of the House of Representatives, adopted by House Resolution No. 6 (110th Congress, January 5, 2007).
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Science and Technology of House of Representatives changed to Committee on Science, Space, and Technology of House of Representatives by House Resolution No. 5, One Hundred Twelfth Congress, Jan. 5, 2011.

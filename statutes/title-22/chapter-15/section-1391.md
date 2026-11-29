@@ -3,9 +3,9 @@ title: "Section 1391 - Transfer of property and rights to Philippine Commonwealt
 usc_title: 22
 usc_section: "1391"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1391"
-generated_at: "2026-11-23T21:25:58.394Z"
+generated_at: "2026-11-29T16:07:53.314Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ All the property and rights which may have been acquired in the Philippine Islan
 ## Source Credit
 
 *(Mar. 24, 1934, ch. 84, § 5, [48 Stat. 459](https://www.govinfo.gov/link/statute/48/459).)*
+
+## Notes
+
+Editorial Notes
+References in Text Treaties mentioned in the first section of this Act, referred to in text, were treaty of peace between the United States and Spain of December 10, 1898, and treaty between Spain and the United States concluded at Washington, Nov. 7, 1900. The first section of this Act, referred to in text, is section 1 of act Mar. 24, 1934, which was classified to section 1231 of Title 48, Territories and Insular Possessions, and was omitted from the Code. Since their independence, the Philippine Islands have been a republic, and are no longer designated as a “Commonwealth”, referred to in text. See note below.
+Prior Provisions Provisions similar to those in this section were contained in act Jan. 17, 1933, ch. 11, § 5, 47 Stat. 764.
+Statutory Notes and Related Subsidiaries
+Separability Act Mar. 24, 1934, ch. 84, § 16, 48 Stat. 464, provided: “If any provision of this Act [enacting this section and sections 1281a, 1393 to 1395 of this title, amending sections 1231 to 1234, 1237 to 1239, 1241 to 1243, 1245, 1247, and 1248 of Title 48, Territories and Insular Possessions] is declared unconstitutional or the applicability thereof to any person or circumstances is held invalid, the validity of the remainder of the act and the applicability of such provisions and circumstances shall not be affected thereby.”
+Executive Documents
+Philippine Independence Philippine Islands granted independence by Proc. No. 2695, which is set out as a note under section 1394 of this title.

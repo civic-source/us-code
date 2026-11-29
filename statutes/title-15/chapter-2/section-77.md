@@ -3,9 +3,9 @@ title: "Section 77 - Discrimination against neutral Americans in time of war"
 usc_title: 15
 usc_section: "77"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 77"
-generated_at: "2026-11-23T21:25:39.500Z"
+generated_at: "2026-11-29T16:07:37.821Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Whenever, during the existence of a war in which the United States is not engage
 ## Source Credit
 
 *(Sept. 8, 1916, ch. 463, title VIII, § 806, [39 Stat. 799](https://www.govinfo.gov/link/statute/39/799).)*
+
+## Notes
+
+Executive Documents
+Delegation of Functions For delegation to Secretary of Homeland Security of authority vested in President by this section, see section 1(j), (k) of Ex. Ord. No. 10637, Sept. 16, 1955, 20 F.R. 7025, set out as a note under section 301 of Title 3, The President.

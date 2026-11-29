@@ -3,11 +3,16 @@ title: "Section 606 - Omitted"
 usc_title: 25
 usc_section: "606"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 606"
-generated_at: "2026-11-23T21:25:54.586Z"
+generated_at: "2026-11-29T16:07:50.139Z"
 status: "omitted"
 ---
 
 # § 606. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, act Aug. 9, 1946, ch. 933, § 6, 60 Stat. 969, which provided that new members enrolled after Aug. 9, 1946, be ineligible for back pay and annuities out of tribal funds, was omitted from the Code as being of special and not general application.

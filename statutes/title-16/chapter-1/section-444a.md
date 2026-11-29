@@ -3,9 +3,9 @@ title: "Section 444a - Ascertainment of value of lands offered for exchange; evi
 usc_title: 16
 usc_section: "444a"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 444a"
-generated_at: "2026-11-23T21:25:51.530Z"
+generated_at: "2026-11-29T16:07:46.733Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The value of all patented lands within said monument offered for exchange, and t
 ## Source Credit
 
 *(May 14, 1930, ch. 271, § 2, [46 Stat. 278](https://www.govinfo.gov/link/statute/46/278).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Disestablishment of Petrified Forest National Monument Disestablishment of Petrified Forest National Monument upon establishment of Petrified Forest National Park, see section 119 of this title.

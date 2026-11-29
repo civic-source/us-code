@@ -3,9 +3,9 @@ title: "Section 2532 - Ownership during testing"
 usc_title: 7
 usc_section: "2532"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2532"
-generated_at: "2026-11-23T21:25:28.299Z"
+generated_at: "2026-11-29T16:07:26.430Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ An owner who, with notice that release is for testing only, releases possession 
 ## Source Credit
 
 *([Pub. L. 91–577, title III, § 102](https://www.govinfo.gov/link/plaw/91/public/577), Dec. 24, 1970, [84 Stat. 1554](https://www.govinfo.gov/link/statute/84/1554); [Pub. L. 103–349, § 8(d)(2)](https://www.govinfo.gov/link/plaw/103/public/349), Oct. 6, 1994, [108 Stat. 3141](https://www.govinfo.gov/link/statute/108/3141).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Pub. L. 103–349 inserted “or tuber propagable” after “sexually reproducible” in two places.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–349 effective 180 days after Oct. 6, 1994, see section 15 of Pub. L. 103–349, set out as a note under section 2401 of this title.

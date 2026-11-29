@@ -3,17 +3,25 @@ title: "Section 5521 - Compensation of Chaplain of House"
 usc_title: 2
 usc_section: "5521"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 5521"
-generated_at: "2026-11-23T21:25:21.333Z"
+generated_at: "2026-11-29T16:07:19.928Z"
 status: "active"
 ---
 
 # § 5521. Compensation of Chaplain of House
 
-The maximum per year gross rate of compensation of the Chaplain of the House of Representatives shall not exceed the greater of $173,900 or the rate of pay in effect for such position under an order issued by the Speaker of the House of Representatives pursuant to the authority of section 4532 of this title .
+The maximum per year gross rate of compensation of the Chaplain of the House of Representatives shall not exceed the greater of $173,900 or the rate of pay in effect for such position under an order issued by the Speaker of the House of Representatives pursuant to the authority of section 4532 of this title.
 
 
 ## Source Credit
 
 *([Pub. L. 116–94, div. E, title II, § 212(b)(3)(D)](https://www.govinfo.gov/link/plaw/116/public/94), Dec. 20, 2019, [133 Stat. 2777](https://www.govinfo.gov/link/statute/133/2777).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is based on section 3 of House Resolution No. 661, Ninety-fifth Congress, July 29, 1977, as enacted by Pub. L. 116–94.
+Prior Provisions A prior section 5521, Pub. L. 95–391, title I, § 111, Sept. 30, 1978, 92 Stat. 777; Pub. L. 111–145, § 3(a)(4), Mar. 4, 2010, 124 Stat. 52; Pub. L. 111–248, § 3(b), Sept. 30, 2010, 124 Stat. 2626, related to the per annum gross rate of compensation of the Chaplain of House, prior to repeal by Pub. L. 116–94, div. E, title II, § 212(b)(3)(D), Dec. 20, 2019, 133 Stat. 2777. Text was based on section 3 of House Resolution No. 661, Ninety-fifth Congress, July 29, 1977, which was enacted into permanent law by Pub. L. 95–391.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the later of the first day of the first applicable pay period beginning on or after Jan. 1, 2020, or the first day of the first applicable pay period beginning on or after Dec. 20, 2019, see section 212(c) of Pub. L. 116–94, set out as a note under section 282b of this title.

@@ -3,17 +3,26 @@ title: "Section 7705c - Acceptance of gifts"
 usc_title: 42
 usc_section: "7705c"
 chapter: 86
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 7705c"
-generated_at: "2026-11-23T21:26:33.171Z"
+generated_at: "2026-11-29T16:08:23.567Z"
 status: "active"
 ---
 
 # § 7705c. Acceptance of gifts
 
-- **(a)** In furtherance of the purposes of this chapter, the Administrator of the Federal Emergency Management Agency may accept and use bequests, gifts, or donations of services, money, or property, notwithstanding section 1342 of title 31 .
-- **(b)** The Administrator of the Federal Emergency Management Agency shall establish by regulation criteria for determining whether to accept bequests, gifts, or donations of services, money, or property. Such criteria shall take into consideration whether the acceptance of the bequest, gift, or donation would reflect unfavorably on the Director’s 1 1 So in original. Probably should be “Administrator’s”. ability to carry out his responsibilities in a fair and objective manner, or would compromise the integrity of, or the appearance of the integrity of, the Program or any official involved in administering the Program.
+- **(a)** Authority In furtherance of the purposes of this chapter, the Administrator of the Federal Emergency Management Agency may accept and use bequests, gifts, or donations of services, money, or property, notwithstanding section 1342 of title 31.
+- **(b)** Criteria The Administrator of the Federal Emergency Management Agency shall establish by regulation criteria for determining whether to accept bequests, gifts, or donations of services, money, or property. Such criteria shall take into consideration whether the acceptance of the bequest, gift, or donation would reflect unfavorably on the Director’s 1 1 So in original. Probably should be “Administrator’s”. ability to carry out his responsibilities in a fair and objective manner, or would compromise the integrity of, or the appearance of the integrity of, the Program or any official involved in administering the Program.
 
 ## Source Credit
 
 *([Pub. L. 95–124, § 9](https://www.govinfo.gov/link/plaw/95/public/124), as added [Pub. L. 101–614, § 9](https://www.govinfo.gov/link/plaw/101/public/614), Nov. 16, 1990, [104 Stat. 3238](https://www.govinfo.gov/link/statute/104/3238); amended [Pub. L. 115–307, § 8(a)(2)](https://www.govinfo.gov/link/plaw/115/public/307), Dec. 11, 2018, [132 Stat. 4417](https://www.govinfo.gov/link/statute/132/4417).)*
+
+## Notes
+
+1 So in original. Probably should be “Administrator’s”.
+Editorial Notes
+Codification In subsec. (a), “section 1342 of title 31” was substituted for “section 3679 of the Revised Statutes (31 U.S.C. 1342)” on authority of Pub. L. 97–258, § 4(b), Sept. 13, 1982, 96 Stat. 1067, the first section of which enacted Title 31, Money and Finance.
+Amendments 2018—Pub. L. 115–307 substituted “Administrator of the Federal Emergency Management Agency” for “Director of the Agency” in subsecs. (a) and (b).
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of all functions, personnel, assets, components, authorities, grant programs, and liabilities of the Federal Emergency Management Agency, including the functions of the Under Secretary for Federal Emergency Management relating thereto, to the Federal Emergency Management Agency, see section 315(a)(1) of Title 6, Domestic Security. For transfer of functions, personnel, assets, and liabilities of the Federal Emergency Management Agency, including the functions of the Director of the Federal Emergency Management Agency relating thereto, to the Secretary of Homeland Security, and for treatment of related references, see former section 313(1) and sections 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.

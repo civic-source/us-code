@@ -3,16 +3,16 @@ title: "Section 399a - Office of the Chief Scientist"
 usc_title: 21
 usc_section: "399a"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 399a"
-generated_at: "2026-11-23T21:25:56.195Z"
+generated_at: "2026-11-29T16:07:51.323Z"
 status: "active"
 ---
 
 # § 399a. Office of the Chief Scientist
 
-- **(a)** The Secretary shall establish within the Office of the Commissioner an office to be known as the Office of the Chief Scientist. The Secretary shall appoint a Chief Scientist to lead such Office.
-- **(b)** The Office of the Chief Scientist shall—
+- **(a)** Establishment; appointment The Secretary shall establish within the Office of the Commissioner an office to be known as the Office of the Chief Scientist. The Secretary shall appoint a Chief Scientist to lead such Office.
+- **(b)** Duties of the Office The Office of the Chief Scientist shall—
   - **(1)** oversee, coordinate, and ensure quality and regulatory focus of the intramural research programs of the Food and Drug Administration;
   - **(2)** track and, to the extent necessary, coordinate intramural research awards made by each center of the Administration or science-based office within the Office of the Commissioner, and ensure that there is no duplication of research efforts supported by the Reagan-Udall Foundation for the Food and Drug Administration;
   - **(3)** develop and advocate for a budget to support intramural research;

@@ -3,19 +3,19 @@ title: "Section 10504 - Chief of National Guard Bureau: annual reports"
 usc_title: 10
 usc_section: "10504"
 chapter: 1011
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 10504"
-generated_at: "2026-11-23T21:25:33.027Z"
+generated_at: "2026-11-29T16:07:31.840Z"
 status: "active"
 ---
 
 # § 10504. Chief of National Guard Bureau: annual reports
 
-- **(a)**
+- **(a)** Annual Report on State of the National Guard.—
   - **(1)** The Chief of the National Guard Bureau shall submit to the Secretary of Defense, through the Secretaries of the Army and the Air Force, an annual report on the state of the National Guard and the ability of the National Guard to meet its missions.
   - **(2)** The annual report required by paragraph (1) shall be prepared in conjunction with the Secretary of the Army and the Secretary of the Air Force and may be submitted in classified and unclassified versions.
-- **(b)** The Secretary of Defense shall transmit the annual report of the Chief of the National Guard Bureau to Congress, together with such comments on the report as the Secretary considers appropriate. The report shall be transmitted at the same time each year that the annual report of the Secretary under section 113(c) of this title is submitted to Congress.
-- **(c)**
+- **(b)** Submission of Report to Congress.— The Secretary of Defense shall transmit the annual report of the Chief of the National Guard Bureau to Congress, together with such comments on the report as the Secretary considers appropriate. The report shall be transmitted at the same time each year that the annual report of the Secretary under section 113(c) of this title is submitted to Congress.
+- **(c)** Annual Report on Non-federalized Service National Guard Personnel, Training, and Equipment Requirements.—
   - **(1)** Not later than January 31 of each of calendar years 2018 through 2020, the Chief of the National Guard Bureau, in coordination with the Secretary of Defense, shall submit to the recipients described in paragraph (3) a report that identifies the personnel, training, and equipment required by the non-Federalized National Guard—
     - **(A)** to support civilian authorities in connection with natural and man-made disasters during the covered period; and
     - **(B)** to carry out prevention, protection, mitigation, response, and recovery activities relating to such disasters during the covered period.
@@ -40,12 +40,13 @@ status: "active"
     - **(I)** The Commander of the United States Cyber Command.
   - **(4)** In this subsection, the term “covered period” means the fiscal year beginning after the date on which a report is submitted under paragraph (1).
 
-Annual Report on State of the National Guard
-
-Submission of Report to Congress
-
-Annual Report on Non-federalized Service National Guard Personnel, Training, and Equipment Requirements
-
 ## Source Credit
 
 *(Added [Pub. L. 103–337, div. A, title IX, § 904(a)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2825](https://www.govinfo.gov/link/statute/108/2825); amended [Pub. L. 115–91, div. A, title III, § 333(a)](https://www.govinfo.gov/link/plaw/115/public/91), (b)(1), Dec. 12, 2017, [131 Stat. 1354–1356](https://www.govinfo.gov/link/statute/131/1354); [Pub. L. 115–232, div. A, title X, § 1081(a)(30)](https://www.govinfo.gov/link/plaw/115/public/232), title XII, § 1251(b)(1), Aug. 13, 2018, [132 Stat. 1985](https://www.govinfo.gov/link/statute/132/1985), 2053.)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Subsec. (a). Pub. L. 115–232, § 1081(a)(30)(A), inserted “(1)” before “The Chief”. Subsecs. (b), (c). Pub. L. 115–232, § 1081(a)(30)(B), redesignated subsec. (b), relating to annual report on non-Federalized service National Guard personnel, training, and equipment requirements, as (c). Subsec. (c)(3)(H). Pub. L. 115–232, § 1251(b)(1), substituted “United States Indo-Pacific Command” for “United States Pacific Command”. 2017—Pub. L. 115–91, § 333(b)(1), amended section catchline generally. Prior to amendment, catchline read as follows: “Chief of National Guard Bureau: annual report”. Subsec. (a). Pub. L. 115–91, § 333(a)(1)(A), substituted “Report on State of the National Guard” for “Report” in heading. Subsec. (a)(2). Pub. L. 115–91, § 333(a)(1)(B), designated second sentence of subsec. (a) as par. (2) and substituted “The annual report required by paragraph (1)” for “The report”. Subsec. (b). Pub. L. 115–91, § 333(a)(2), added subsec. (b) relating to annual report on non-Federalized service National Guard personnel, training, and equipment requirements.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective at end of 90-day period beginning on Oct. 5, 1994, see section 904(d) of Pub. L. 103–337, set out as a note under section 10501 of this title.

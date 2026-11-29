@@ -3,9 +3,9 @@ title: "Section 18238 - Army National Guard of United States; Air National Guard
 usc_title: 10
 usc_section: "18238"
 chapter: 1803
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 18238"
-generated_at: "2026-11-23T21:25:33.080Z"
+generated_at: "2026-11-29T16:07:31.916Z"
 status: "active"
 ---
 
@@ -16,11 +16,11 @@ A unit of the Army National Guard of the United States or the Air National Guard
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 2238 | 50:883(b). | Sept. 11, 1950, ch. 945, § 4(b) , 64 Stat. 830 . |
+| 2238 | 50:883(b). | Sept. 11, 1950, ch. 945, § 4(b), 64 Stat. 830. |
 
 | 1958 Act | Col 2 | Col 3 |
 | --- | --- | --- |
-| 2238 | 50:883(b). | Aug. 9, 1955, ch. 662, § 1(c) , 69 Stat. 593 . |
+| 2238 | 50:883(b). | Aug. 9, 1955, ch. 662, § 1(c), 69 Stat. 593. |
 
 
 Historical and Revision Notes
@@ -44,3 +44,12 @@ Aug. 9, 1955, ch. 662, § 1(c)
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 123, § 2238; [Pub. L. 85–861, § 1(43)](https://www.govinfo.gov/link/plaw/85/public/861), Sept. 2, 1958, [72 Stat. 1457](https://www.govinfo.gov/link/statute/72/1457); [Pub. L. 97–214, § 3(d)(4)](https://www.govinfo.gov/link/plaw/97/public/214), July 12, 1982, [96 Stat. 170](https://www.govinfo.gov/link/statute/96/170); renumbered § 18238, [Pub. L. 103–337, div. A, title XVI, § 1664(b)(2)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 3010](https://www.govinfo.gov/link/statute/108/3010).)*
+
+## Notes
+
+Historical and Revision Notes 1956 Act Revised section Source (U.S. Code) Source (Statutes at Large) 2238 50:883(b). Sept. 11, 1950, ch. 945, § 4(b), 64 Stat. 830. The words “from any community or area” are omitted as surplusage. The word “relocated” is substituted for the words “location * * * be changed”. The words “Territory, or Puerto Rico, or the commanding general of the National Guard of the District of Columbia” are inserted to reflect 50:886(b), since the source statute applied to the District of Columbia and there is no “governor” of the District of Columbia. The words “as the case may be” are substituted for the words “within which such unit is situated”. The words “with regard to such withdrawal or change of location” are omitted as surplusage.
+1958 Act Revised section Source (U.S. Code) Source (Statutes at Large) 2238 50:883(b). Aug. 9, 1955, ch. 662, § 1(c), 69 Stat. 593. The words “shall have been consulted” and “such withdrawal or change of location” are omitted as surplusage.
+Editorial Notes
+Amendments 1994—Pub. L. 103–337 renumbered section 2238 of this title as this section. 1982—Pub. L. 97–214 substituted “or, in the case of the District of Columbia, the commanding general of the National Guard of the District of Columbia” for “or Territory, or Puerto Rico, or the commanding general of the District of Columbia, as the case may be”. 1958—Pub. L. 85–861 required the consent of the governor, or the commanding general of the National Guard of the District of Columbia, prior to relocation or withdrawal.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1982 Amendment Amendment by Pub. L. 97–214 effective Oct. 1, 1982, and applicable to military construction projects, and to construction and acquisition of military family housing authorized before, on, or after such date, see section 12(a) of Pub. L. 97–214, set out as an Effective Date note under section 2801 of this title.

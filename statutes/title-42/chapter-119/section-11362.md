@@ -3,9 +3,9 @@ title: "Section 11362 - Discharge coordination policy"
 usc_title: 42
 usc_section: "11362"
 chapter: 119
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 11362"
-generated_at: "2026-11-23T21:26:33.414Z"
+generated_at: "2026-11-29T16:08:23.769Z"
 status: "active"
 ---
 
@@ -16,4 +16,4 @@ The Secretary may not provide a grant under this subchapter for any governmental
 
 ## Source Credit
 
-*([Pub. L. 100–77, title IV, § 406](https://www.govinfo.gov/link/plaw/100/public/77), formerly § 402, as added [Pub. L. 106–377, § 1(a)(1) [title II, § 229(a)]](https://www.govinfo.gov/link/plaw/106/public/377), Oct. 27, 2000, [114 Stat. 1441](https://www.govinfo.gov/link/statute/114/1441), 1441A–30; renumbered § 406, [Pub. L. 111–22, div. B, title I, § 1101(2)](https://www.govinfo.gov/link/plaw/111/public/22), May 20, 2009, [123 Stat. 1669](https://www.govinfo.gov/link/statute/123/1669).)*
+*([Pub. L. 100–77, title IV, § 406](https://www.govinfo.gov/link/plaw/100/public/77), formerly § 402, as added [Pub. L. 106–377, § 1(a)(1) \[title II, § 229(a)\]](https://www.govinfo.gov/link/plaw/106/public/377), Oct. 27, 2000, [114 Stat. 1441](https://www.govinfo.gov/link/statute/114/1441), 1441A–30; renumbered § 406, [Pub. L. 111–22, div. B, title I, § 1101(2)](https://www.govinfo.gov/link/plaw/111/public/22), May 20, 2009, [123 Stat. 1669](https://www.govinfo.gov/link/statute/123/1669).)*

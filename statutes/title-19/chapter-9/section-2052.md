@@ -3,9 +3,9 @@ title: "Section 2052 - Assistance from other Federal agencies; facilities and pe
 usc_title: 19
 usc_section: "2052"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 2052"
-generated_at: "2026-11-23T21:25:42.765Z"
+generated_at: "2026-11-29T16:07:42.464Z"
 status: "active"
 ---
 

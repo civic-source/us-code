@@ -3,9 +3,9 @@ title: "Section 4207 - Profits from dealings with discharged seamen; prohibition
 usc_title: 22
 usc_section: "4207"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4207"
-generated_at: "2026-11-23T21:25:58.636Z"
+generated_at: "2026-11-29T16:07:53.778Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ No consular officer, nor any person under any consular officer shall make any ch
 ## Source Credit
 
 *(R.S. § 1719; Apr. 5, 1906, ch. 1366, § 3, [34 Stat. 100](https://www.govinfo.gov/link/statute/34/100).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 1719 derived from act Aug. 18, 1856, ch. 127, § 20, 11 Stat. 59. Reference to “commercial agency” was omitted in view of the abolition of the grade of commercial agent by act Apr. 5, 1906. Section was not enacted as part of the Foreign Service Act of 1980 which comprises this chapter. Section was formerly classified to section 1187 of this title, and prior thereto to section 90 of this title.

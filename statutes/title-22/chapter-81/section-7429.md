@@ -3,9 +3,9 @@ title: "Section 7429 - Withholdings"
 usc_title: 22
 usc_section: "7429"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 7429"
-generated_at: "2026-11-23T21:25:58.716Z"
+generated_at: "2026-11-29T16:07:53.906Z"
 status: "active"
 ---
 

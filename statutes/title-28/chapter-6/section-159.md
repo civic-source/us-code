@@ -3,19 +3,19 @@ title: "Section 159 - Bankruptcy statistics"
 usc_title: 28
 usc_section: "159"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 159"
-generated_at: "2026-11-23T21:26:01.031Z"
+generated_at: "2026-11-29T16:07:57.587Z"
 status: "active"
 ---
 
 # § 159. Bankruptcy statistics
 
-- **(a)** The clerk of the district court, or the clerk of the bankruptcy court if one is certified pursuant to section 156(b) of this title , shall collect statistics regarding debtors who are individuals with primarily consumer debts seeking relief under chapters 7, 11, and 13 of title 11. Those statistics shall be in a standardized format prescribed by the Director of the Administrative Office of the United States Courts (referred to in this section as the “Director”).
+- **(a)** The clerk of the district court, or the clerk of the bankruptcy court if one is certified pursuant to section 156(b) of this title, shall collect statistics regarding debtors who are individuals with primarily consumer debts seeking relief under chapters 7, 11, and 13 of title 11. Those statistics shall be in a standardized format prescribed by the Director of the Administrative Office of the United States Courts (referred to in this section as the “Director”).
 - **(b)** The Director shall—
   - **(1)** compile the statistics referred to in subsection (a);
   - **(2)** make the statistics available to the public; and
-  - **(3)** not later than July 1, 2008 , and annually thereafter, prepare, and submit to Congress a report concerning the information collected under subsection (a) that contains an analysis of the information.
+  - **(3)** not later than July 1, 2008, and annually thereafter, prepare, and submit to Congress a report concerning the information collected under subsection (a) that contains an analysis of the information.
 - **(c)** The compilation required under subsection (b) shall—
   - **(1)** be itemized, by chapter, with respect to title 11;
   - **(2)** be presented in the aggregate and for each district; and
@@ -42,3 +42,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 109–8, title VI, § 601(a)](https://www.govinfo.gov/link/plaw/109/public/8), Apr. 20, 2005, [119 Stat. 119](https://www.govinfo.gov/link/statute/119/119); amended [Pub. L. 111–327, § 2(c)(2)](https://www.govinfo.gov/link/plaw/111/public/327), Dec. 22, 2010, [124 Stat. 3563](https://www.govinfo.gov/link/statute/124/3563).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Federal Rules of Bankruptcy Procedure, referred to in subsec. (c)(3)(H), are set out in the Appendix to Title 11, Bankruptcy.
+Amendments 2010—Subsec. (c)(3)(H). Pub. L. 111–327 inserted “the” after “against”.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 109–8, title VI, § 601(c), Apr. 20, 2005, 119 Stat. 120, provided that: “The amendments made by this section [enacting this section] shall take effect 18 months after the date of enactment of this Act [Apr. 20, 2005].”

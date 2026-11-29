@@ -3,9 +3,9 @@ title: "Section 6340 - Inapplicability of certain provisions"
 usc_title: 5
 usc_section: "6340"
 chapter: 63
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 6340"
-generated_at: "2026-11-23T21:25:23.329Z"
+generated_at: "2026-11-29T16:07:21.442Z"
 status: "active"
 ---
 

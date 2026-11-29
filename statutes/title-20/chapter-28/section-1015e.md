@@ -3,29 +3,29 @@ title: "Section 1015e - State higher education information system pilot program"
 usc_title: 20
 usc_section: "1015e"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1015e"
-generated_at: "2026-11-23T21:25:47.009Z"
+generated_at: "2026-11-29T16:07:44.240Z"
 status: "active"
 ---
 
 # § 1015e. State higher education information system pilot program
 
-- **(a)** It is the purpose of this section to carry out a pilot program to assist not more than five States to develop State-level postsecondary student data systems to—
+- **(a)** Purpose It is the purpose of this section to carry out a pilot program to assist not more than five States to develop State-level postsecondary student data systems to—
   - **(1)** improve the capacity of States and institutions of higher education to generate more comprehensive and comparable data, in order to develop better-informed educational policy at the State level and to evaluate the effectiveness of institutional performance while protecting the confidentiality of students’ personally identifiable information; and
   - **(2)** identify how to best minimize the data-reporting burden placed on institutions of higher education, particularly smaller institutions, and to maximize and improve the information institutions receive from the data systems, in order to assist institutions in improving educational practice and postsecondary outcomes.
-- **(b)** In this section, the term “eligible entity” means—
+- **(b)** Definition of eligible entity In this section, the term “eligible entity” means—
   - **(1)** a State higher education system; or
   - **(2)** a consortium of State higher education systems, or a consortium of individual institutions of higher education, that is broadly representative of institutions in different sectors and geographic locations.
-- **(c)**
-  - **(1)** The Secretary shall award grants, on a competitive basis, to not more than five eligible entities to enable the eligible entities to—
+- **(c)** Competitive grants
+  - **(1)** Grants authorized The Secretary shall award grants, on a competitive basis, to not more than five eligible entities to enable the eligible entities to—
     - **(A)** design, test, and implement systems of postsecondary student data that provide the maximum benefits to States, institutions of higher education, and State policymakers; and
     - **(B)** examine the costs and burdens involved in implementing a State-level postsecondary student data system.
-  - **(2)** A grant awarded under this section shall be for a period of not more than three years.
-- **(d)** An eligible entity desiring a grant under this section shall submit an application to the Secretary at such time, in such manner, and containing such information as the Secretary may reasonably require, including a description of—
+  - **(2)** Duration A grant awarded under this section shall be for a period of not more than three years.
+- **(d)** Application requirements An eligible entity desiring a grant under this section shall submit an application to the Secretary at such time, in such manner, and containing such information as the Secretary may reasonably require, including a description of—
   - **(1)** how the eligible entity will ensure that student privacy is protected and that individually identifiable information about students, the students’ achievements, and the students’ families remains confidential in accordance with section 1232g of this title (commonly known as the “Family Educational Rights and Privacy Act of 1974”); and
   - **(2)** how the activities funded by the grant will be supported after the three-year grant period.
-- **(e)** A grant awarded under this section shall be used to—
+- **(e)** Use of funds A grant awarded under this section shall be used to—
   - **(1)** design, develop, and implement the components of a comprehensive postsecondary student data system with the capacity to transmit student information within a State;
   - **(2)** improve the capacity of institutions of higher education to analyze and use student data;
   - **(3)** select and define common data elements, data quality, and other elements that will enable the data system to—
@@ -34,11 +34,18 @@ status: "active"
     - **(C)** provide State policymakers with improved information to monitor and guide efforts to improve student outcomes and success in higher education;
   - **(4)** estimate costs and burdens at the institutional level for the reporting system for different types of institutions; and
   - **(5)** test the feasibility of protocols and standards for maintaining data privacy and data access.
-- **(f)** Not later than six months after the end of the projects funded by grants awarded under this section, the Secretary shall—
+- **(f)** Evaluation; reports Not later than six months after the end of the projects funded by grants awarded under this section, the Secretary shall—
   - **(1)** conduct a comprehensive evaluation of the pilot program authorized by this section; and
   - **(2)** report the Secretary’s findings, as well as recommendations regarding the implementation of State-level postsecondary student data systems, to the authorizing committees.
-- **(g)** There are authorized to be appropriated to carry out this section such sums as may be necessary for fiscal year 2009 and each of the five succeeding fiscal years.
+- **(g)** Authorization of appropriations There are authorized to be appropriated to carry out this section such sums as may be necessary for fiscal year 2009 and each of the five succeeding fiscal years.
 
 ## Source Credit
 
 *([Pub. L. 89–329, title I, § 136](https://www.govinfo.gov/link/plaw/89/public/329), as added [Pub. L. 110–315, title I, § 115](https://www.govinfo.gov/link/plaw/110/public/315), Aug. 14, 2008, [122 Stat. 3111](https://www.govinfo.gov/link/statute/122/3111); amended [Pub. L. 111–39, title I, § 101(b)(4)](https://www.govinfo.gov/link/plaw/111/public/39), July 1, 2009, [123 Stat. 1935](https://www.govinfo.gov/link/statute/123/1935).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2009—Subsec. (d)(1). Pub. L. 111–39 substituted “(commonly known as the ‘Family Educational Rights and Privacy Act of 1974’)” for “(Family Educational Rights and Privacy Act of 1974)”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2009 Amendment Amendment by Pub. L. 111–39 effective as if enacted on the date of enactment of Pub. L. 110–315 (Aug. 14, 2008), see section 3 of Pub. L. 111–39, set out as a note under section 1001 of this title.

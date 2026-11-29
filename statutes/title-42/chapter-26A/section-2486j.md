@@ -1,13 +1,17 @@
 ---
-title: "Section 2486j - Repealed. Pub. L. 105–362, title XI, § 1101(a) , Nov. 10, 1998 , 112 Stat. 3292"
+title: "Section 2486j - Repealed. Pub. L. 105–362, title XI, § 1101(a), Nov. 10, 1998, 112 Stat. 3292"
 usc_title: 42
 usc_section: "2486j"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2486j"
-generated_at: "2026-11-23T21:26:32.424Z"
+generated_at: "2026-11-29T16:08:22.933Z"
 status: "repealed"
 ---
 
-# § 2486j. Repealed. Pub. L. 105–362, title XI, § 1101(a) , Nov. 10, 1998 , 112 Stat. 3292
+# § 2486j. Repealed. Pub. L. 105–362, title XI, § 1101(a), Nov. 10, 1998, 112 Stat. 3292
 
+
+## Notes
+
+Section, Pub. L. 100–147, title II, § 212, Oct. 30, 1987, 101 Stat. 875, related to reports by Administrator to Congress and the President on national space grant and fellowship program and comments and recommendations by Director of Management and Budget and Director of Office of Science and Technology Policy to be included in such reports.

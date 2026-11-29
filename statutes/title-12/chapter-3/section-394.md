@@ -3,9 +3,9 @@ title: "Section 394 - Federal reserve banks as depositaries for and fiscal agent
 usc_title: 12
 usc_section: "394"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 394"
-generated_at: "2026-11-23T21:25:36.793Z"
+generated_at: "2026-11-29T16:07:35.447Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Federal Reserve banks are authorized, with the approval of the Secretary of 
 ## Source Credit
 
 *(Apr. 27, 1934, ch. 168, § 8, [48 Stat. 646](https://www.govinfo.gov/link/statute/48/646).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Abolition of Home Owners’ Loan Corporation For dissolution and abolishment of Home Owners’ Loan Corporation, referred to in this section, by act June 30, 1953, ch. 170, § 21, 67 Stat. 126, see note set out under section 1463 of this title.

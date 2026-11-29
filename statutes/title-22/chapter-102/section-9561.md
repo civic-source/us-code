@@ -3,9 +3,9 @@ title: "Section 9561 - Definitions"
 usc_title: 22
 usc_section: "9561"
 chapter: 102
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 9561"
-generated_at: "2026-11-23T21:25:58.779Z"
+generated_at: "2026-11-29T16:07:54.004Z"
 status: "active"
 ---
 
@@ -13,16 +13,22 @@ status: "active"
 
 In this subchapter:
 
-  - **(1)** The term “early-stage project support” includes—
-    - **(A)** feasibility studies;
-    - **(B)** resource evaluations;
-    - **(C)** project appraisal and costing;
-    - **(D)** pilot projects;
-    - **(E)** commercial support, such as trade missions, reverse trade missions, technical workshops, international buyer programs, and international partner searchers to link suppliers to projects;
-    - **(F)** technical assistance and other guidance to improve the local regulatory environment and market frameworks to encourage transparent competition and enhance energy security; and
-    - **(G)** long-term energy sector planning.
-  - **(2)** The term “late-stage project support” includes debt financing, insurance, and transaction advisory services.
+- **(1)** Early-stage project support The term “early-stage project support” includes—
+  - **(A)** feasibility studies;
+  - **(B)** resource evaluations;
+  - **(C)** project appraisal and costing;
+  - **(D)** pilot projects;
+  - **(E)** commercial support, such as trade missions, reverse trade missions, technical workshops, international buyer programs, and international partner searchers to link suppliers to projects;
+  - **(F)** technical assistance and other guidance to improve the local regulatory environment and market frameworks to encourage transparent competition and enhance energy security; and
+  - **(G)** long-term energy sector planning.
+- **(2)** Late-stage project support The term “late-stage project support” includes debt financing, insurance, and transaction advisory services.
 
 ## Source Credit
 
 *([Pub. L. 116–94, div. P, title XX, § 2002](https://www.govinfo.gov/link/plaw/116/public/94), Dec. 20, 2019, [133 Stat. 3223](https://www.govinfo.gov/link/statute/133/3223).)*
+
+## Notes
+
+Editorial Notes
+References in Text This subchapter, referred to in text, was in the original “this title”, meaning title XX of div. P of Pub. L. 116–94, Dec. 20, 2019, 133 Stat. 3222, which is classified generally to this subchapter. For complete classification of title XX to the Code, see Short Title note set out under section 9501 of this title and Tables.
+Codification Section was enacted as part of the European Energy Security and Diversification Act of 2019, and also as part of the Further Consolidated Appropriations Act, 2020, and not as part of the Countering Russian Influence in Europe and Eurasia Act of 2017 which comprises this chapter.

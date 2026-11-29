@@ -3,9 +3,9 @@ title: "Section 273 - Lease of lands not covered by permits or leases; acreage; 
 usc_title: 30
 usc_section: "273"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 273"
-generated_at: "2026-11-23T21:26:00.379Z"
+generated_at: "2026-11-29T16:07:55.807Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Lands known to contain valuable deposits of sulphur and not covered by permits o
 ## Source Credit
 
 *(Apr. 17, 1926, ch. 158, § 3, [44 Stat. 301](https://www.govinfo.gov/link/statute/44/301).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of act Feb. 25, 1920, ch. 85, 41 Stat. 437, known as the Mineral Leasing Act, which comprises this chapter.

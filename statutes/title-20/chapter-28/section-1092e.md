@@ -3,25 +3,30 @@ title: "Section 1092e - College access initiative"
 usc_title: 20
 usc_section: "1092e"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1092e"
-generated_at: "2026-11-23T21:25:47.208Z"
+generated_at: "2026-11-29T16:07:44.397Z"
 status: "active"
 ---
 
 # § 1092e. College access initiative
 
-- **(a)** The Secretary shall direct each guaranty agency with which the Secretary has an agreement under section 1078(c) of this title to provide to the Secretary the information necessary for the development of Internet web links and access for students and families to a comprehensive listing of the postsecondary education opportunities, programs, publications, Internet web sites, and other services available in the States for which such agency serves as the designated guarantor.
-- **(b)**
-  - **(1)** Each guaranty agency with which the Secretary has an agreement under section 1078(c) of this title shall develop a plan, and undertake the activity necessary, to gather the information required under subsection (a) and to make such information available to the public and to the Secretary in a form and manner as prescribed by the Secretary.
-  - **(2)** Each guaranty agency shall undertake such activities as are necessary to promote access to postsecondary education for students through providing information on college planning, career preparation, and paying for college. The guaranty agency shall publicize such information and coordinate such activities with other entities that either provide or distribute such information in the States for which such guaranty agency serves as the designated guarantor.
-  - **(3)** The activities required by this section may be funded from the guaranty agency’s Operating Fund established pursuant to section 1072b of this title and, to the extent funds remain, from earnings on the restricted account established pursuant to section 1072(h)(4) of this title .
-  - **(4)** Nothing in this subsection shall be construed to require a guaranty agency to duplicate any efforts under way on February 8, 2006 , that meet the requirements of this section.
-- **(c)**
-  - **(1)** The Secretary shall ensure the availability of the information provided, by the guaranty agencies in accordance with this section, to students, parents, and other interested individuals, through Internet web links or other methods prescribed by the Secretary.
-  - **(2)** The guaranty agencies shall ensure that the information required by this section is available without charge in printed format for students and parents requesting such information.
-  - **(3)** Not later than 270 days after February 8, 2006 , the Secretary and guaranty agencies shall publicize the availability of the information required by this section, with special emphasis on ensuring that populations that are traditionally underrepresented in postsecondary education are made aware of the availability of such information.
+- **(a)** State-by-State information The Secretary shall direct each guaranty agency with which the Secretary has an agreement under section 1078(c) of this title to provide to the Secretary the information necessary for the development of Internet web links and access for students and families to a comprehensive listing of the postsecondary education opportunities, programs, publications, Internet web sites, and other services available in the States for which such agency serves as the designated guarantor.
+- **(b)** Guaranty agency activities
+  - **(1)** Plan and activity required Each guaranty agency with which the Secretary has an agreement under section 1078(c) of this title shall develop a plan, and undertake the activity necessary, to gather the information required under subsection (a) and to make such information available to the public and to the Secretary in a form and manner as prescribed by the Secretary.
+  - **(2)** Activities Each guaranty agency shall undertake such activities as are necessary to promote access to postsecondary education for students through providing information on college planning, career preparation, and paying for college. The guaranty agency shall publicize such information and coordinate such activities with other entities that either provide or distribute such information in the States for which such guaranty agency serves as the designated guarantor.
+  - **(3)** Funding The activities required by this section may be funded from the guaranty agency’s Operating Fund established pursuant to section 1072b of this title and, to the extent funds remain, from earnings on the restricted account established pursuant to section 1072(h)(4) of this title.
+  - **(4)** Rule of construction Nothing in this subsection shall be construed to require a guaranty agency to duplicate any efforts under way on February 8, 2006, that meet the requirements of this section.
+- **(c)** Access to information
+  - **(1)** Secretary’s responsibility The Secretary shall ensure the availability of the information provided, by the guaranty agencies in accordance with this section, to students, parents, and other interested individuals, through Internet web links or other methods prescribed by the Secretary.
+  - **(2)** Guaranty agency responsibility The guaranty agencies shall ensure that the information required by this section is available without charge in printed format for students and parents requesting such information.
+  - **(3)** Publicity Not later than 270 days after February 8, 2006, the Secretary and guaranty agencies shall publicize the availability of the information required by this section, with special emphasis on ensuring that populations that are traditionally underrepresented in postsecondary education are made aware of the availability of such information.
 
 ## Source Credit
 
 *([Pub. L. 89–329, title IV, § 485D](https://www.govinfo.gov/link/plaw/89/public/329), as added [Pub. L. 109–171, title VIII, § 8023](https://www.govinfo.gov/link/plaw/109/public/171), Feb. 8, 2006, [120 Stat. 179](https://www.govinfo.gov/link/statute/120/179).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective July 1, 2006, except as otherwise provided, see section 8001(c) of Pub. L. 109–171, set out as an Effective Date of 2006 Amendment note under section 1002 of this title.

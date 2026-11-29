@@ -3,9 +3,9 @@ title: "Section 8733 - Lease of land acquired for park, parkway, or playground p
 usc_title: 40
 usc_section: "8733"
 chapter: 87
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 8733"
-generated_at: "2026-11-23T21:26:14.923Z"
+generated_at: "2026-11-29T16:08:08.613Z"
 status: "active"
 ---
 
@@ -13,13 +13,13 @@ status: "active"
 
 The Secretary of the Interior may lease, for not more than five years, land or an existing building or structure on land acquired for park, parkway, or playground purposes, and may renew the lease for an additional five years. A lease or renewal under this section is—
 
-  - **(1)** subject to the approval of the National Capital Planning Commission;
-  - **(2)** subject to the need for the immediate use of the land, building, or structure in other ways by the public; and
-  - **(3)** on terms the Administrator decides.
+- **(1)** subject to the approval of the National Capital Planning Commission;
+- **(2)** subject to the need for the immediate use of the land, building, or structure in other ways by the public; and
+- **(3)** on terms the Administrator decides.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 8733 | 40:72b. | Dec. 22, 1928, ch. 48, § 2 , 45 Stat. 1070 . |
+| 8733 | 40:72b. | Dec. 22, 1928, ch. 48, § 2, 45 Stat. 1070. |
 
 
 Historical and Revision Notes
@@ -33,3 +33,7 @@ Dec. 22, 1928, ch. 48, § 2
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1225](https://www.govinfo.gov/link/statute/116/1225).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 8733 40:72b. Dec. 22, 1928, ch. 48, § 2, 45 Stat. 1070. The words “Administrator of General Services” are substituted for “Director of Public Buildings and Public Parks of the National Capital” [subsequently changed to “Director of the National Park Service” because of section 2 of Executive Order No. 6166 (eff. June 10, 1933) and the Act of March 2, 1934 (ch. 38, 48 Stat. 389), and “Public Buildings Administrator” because of sections 301 and 303 of Reorganization Plan No. I of 1939 (eff. July 1, 1939, 53 Stat. 1426, 1427)] because of section 103(a) of the Federal Property and Administrative Services Act of 1949 (ch. 288, 63 Stat. 380), which is restated as section 303(c) [303(b)] of the revised title. The words “National Capital Planning Commission” are substituted for “National Capital Park and Planning Commission” because of section 9 of the Act of June 6, 1924 (ch. 270), as added by section 1 of the Act of July 19, 1952 (ch. 949, 66 Stat. 790). See section 8711(f) of the revised title.

@@ -3,9 +3,9 @@ title: "Section 1381a - Basic entitlement to benefits"
 usc_title: 42
 usc_section: "1381a"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1381a"
-generated_at: "2026-11-23T21:26:31.328Z"
+generated_at: "2026-11-29T16:08:21.984Z"
 status: "active"
 ---
 
@@ -17,3 +17,15 @@ Every aged, blind, or disabled individual who is determined under part A to be e
 ## Source Credit
 
 *(Aug. 14, 1935, ch. 531, title XVI, § 1602, as added [Pub. L. 92–603, title III, § 301](https://www.govinfo.gov/link/plaw/92/public/603), Oct. 30, 1972, [86 Stat. 1465](https://www.govinfo.gov/link/statute/86/1465); amended [Pub. L. 98–369, div. B, title VI, § 2663(j)(2)(E)](https://www.govinfo.gov/link/plaw/98/public/369), July 18, 1984, [98 Stat. 1170](https://www.govinfo.gov/link/statute/98/1170); [Pub. L. 103–296, title I, § 107(a)(1)](https://www.govinfo.gov/link/plaw/103/public/296), Aug. 15, 1994, [108 Stat. 1477](https://www.govinfo.gov/link/statute/108/1477).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 1602 of act Aug. 14, 1935, ch. 531, title XVI, as added July 25, 1962, Pub. L. 87–543, title I, § 141(a), 76 Stat. 198; amended Oct. 13, 1964, Pub. L. 88–650, § 5(b), 78 Stat. 1078; July 30, 1965, Pub. L. 89–97, title II, § 221(d)(3), title IV, § 403(e), 79 Stat. 358, 418; Jan. 2, 1968, Pub. L. 90–248, title II, §§ 210(a)(5), 213(a)(4), 241(d), 81 Stat. 896, 898, 917, formerly classified to section 1382 of this title, set forth the required contents of State plans for aid to the aged, blind, or disabled, and for medical assistance for the aged, prior to the general amendment of title XVI of the Social Security Act by Pub. L. 92–603, § 301. Text of former section 1602 of act Aug. 14, 1935, is set out under section 1382 of this title.
+Amendments 1994—Pub. L. 103–296 substituted “Commissioner of Social Security” for “Secretary of Health and Human Services”. 1984—Pub. L. 98–369 substituted “Health and Human Services” for “Health, Education, and Welfare”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–296 effective Mar. 31, 1995, see section 110(a) of Pub. L. 103–296, set out as a note under section 401 of this title.
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–369 effective July 18, 1984, but not to be construed as changing or affecting any right, liability, status, or interpretation which existed (under the provisions of law involved) before that date, see section 2664(b) of Pub. L. 98–369, set out as a note under section 401 of this title.
+Effective Date Pub. L. 92–603, title III, § 301, Oct. 30, 1972, 86 Stat. 1465, provided that this section is effective Jan. 1, 1974.
+Application to Northern Mariana Islands For applicability of this section to the Northern Mariana Islands, see section 502(a)(1) of the Covenant to Establish a Commonwealth of the Northern Mariana Islands in Political Union with the United States of America and Proc. No. 4534, Oct. 24, 1977, 42 F.R. 6593, set out as notes under section 1801 of Title 48, Territories and Insular Possessions.
+Puerto Rico, Guam, and Virgin Islands Enactment of provisions of Pub. L. 92–603, eff. Jan. 1, 1974, not applicable to Puerto Rico, Guam, and the Virgin Islands, see section 303(b) of Pub. L. 92–603, set out as a note under section 301 of this title.

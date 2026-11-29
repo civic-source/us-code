@@ -1,13 +1,17 @@
 ---
-title: "Section 333a - Repealed. Pub. L. 101–647, title XIX, § 1905 , Nov. 29, 1990 , 104 Stat. 4853"
+title: "Section 333a - Repealed. Pub. L. 101–647, title XIX, § 1905, Nov. 29, 1990, 104 Stat. 4853"
 usc_title: 21
 usc_section: "333a"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 333a"
-generated_at: "2026-11-23T21:25:55.977Z"
+generated_at: "2026-11-29T16:07:51.139Z"
 status: "repealed"
 ---
 
-# § 333a. Repealed. Pub. L. 101–647, title XIX, § 1905 , Nov. 29, 1990 , 104 Stat. 4853
+# § 333a. Repealed. Pub. L. 101–647, title XIX, § 1905, Nov. 29, 1990, 104 Stat. 4853
 
+
+## Notes
+
+Section, Pub. L. 100–690, title II, § 2401, Nov. 18, 1988, 102 Stat. 4230, related to forfeiture and illegal trafficking in steroids or human growth hormones.

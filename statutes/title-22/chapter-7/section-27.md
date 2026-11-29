@@ -3,15 +3,15 @@ title: "Section 27 - Execution of agreements"
 usc_title: 22
 usc_section: "27"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 27"
-generated_at: "2026-11-23T21:25:58.347Z"
+generated_at: "2026-11-29T16:07:53.227Z"
 status: "active"
 ---
 
 # § 277d–27. Execution of agreements
 
-The United States Commissioner, International Boundary and Water Commission, United States and Mexico, is authorized to carry out those measures agreed upon for execution by the United States in the agreements concluded pursuant to section 277d–26 of this title .
+The United States Commissioner, International Boundary and Water Commission, United States and Mexico, is authorized to carry out those measures agreed upon for execution by the United States in the agreements concluded pursuant to section 277d–26 of this title.
 
 
 ## Source Credit

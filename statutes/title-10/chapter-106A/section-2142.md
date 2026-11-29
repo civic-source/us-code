@@ -3,9 +3,9 @@ title: "Section 2142 - Educational assistance program: eligibility"
 usc_title: 10
 usc_section: "2142"
 chapter: 106
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2142"
-generated_at: "2026-11-23T21:25:32.560Z"
+generated_at: "2026-11-29T16:07:30.966Z"
 status: "active"
 ---
 
@@ -18,7 +18,7 @@ status: "active"
     - **(A)** A member who is discharged or otherwise released from active duty before completing two years of active service of an enlistment which is the basis for entitlement to educational assistance under this chapter or who is discharged or otherwise released from active duty under other than honorable conditions is not entitled to educational assistance under this chapter.
     - **(B)** Entitlement to educational assistance under this chapter may not be used until a member has completed two years of active service of the enlistment which is the basis for entitlement to such educational assistance.
 - **(b)** In establishing requirements for eligibility for an educational assistance program under this chapter, the Secretary concerned shall limit eligibility to persons who—
-  - **(1)** enlist or reenlist for service on active duty as a member of the Army, Navy, Air Force, or Marine Corps after September 30, 1980 , and before October 1, 1981 ;
+  - **(1)** enlist or reenlist for service on active duty as a member of the Army, Navy, Air Force, or Marine Corps after September 30, 1980, and before October 1, 1981;
   - **(2)** are graduates from a secondary school; and
   - **(3)** meet such other requirements as the Secretary may consider appropriate for the purposes of this chapter and the needs of the armed forces.
 

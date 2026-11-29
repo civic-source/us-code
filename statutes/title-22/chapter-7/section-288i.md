@@ -3,9 +3,9 @@ title: "Section 288i - Liaison Office of the People’s Republic of China; exten
 usc_title: 22
 usc_section: "288i"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 288i"
-generated_at: "2026-11-23T21:25:58.372Z"
+generated_at: "2026-11-29T16:07:53.273Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Under such terms and conditions as he shall determine and consonant with the pur
 ## Source Credit
 
 *([Pub. L. 93–22](https://www.govinfo.gov/link/plaw/93/public/22), Apr. 20, 1973, [87 Stat. 24](https://www.govinfo.gov/link/statute/87/24).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of the International Organizations Immunities Act which comprises this subchapter.
+Executive Documents
+Executive Order No. 11771 Ex. Ord. No. 11771, Mar. 18, 1974, 39 F.R. 10415, which extended diplomatic privileges and immunities to the Liaison Office of the People’s Republic of China in Washington, D.C., was revoked by Ex. Ord. No. 12553, Feb. 25, 1986, 51 F.R. 7237.

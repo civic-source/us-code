@@ -3,9 +3,9 @@ title: "Section 367 - Actions of other authorities: Review"
 usc_title: 35
 usc_section: "367"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "35 U.S.C. § 367"
-generated_at: "2026-11-23T21:26:08.634Z"
+generated_at: "2026-11-29T16:08:04.325Z"
 status: "active"
 ---
 
@@ -16,4 +16,13 @@ status: "active"
 
 ## Source Credit
 
-*(Added [Pub. L. 94–131, § 1](https://www.govinfo.gov/link/plaw/94/public/131), Nov. 14, 1975, [89 Stat. 687](https://www.govinfo.gov/link/statute/89/687); amended [Pub. L. 98–622, title IV, § 403(a)](https://www.govinfo.gov/link/plaw/98/public/622), Nov. 8, 1984, [98 Stat. 3392](https://www.govinfo.gov/link/statute/98/3392); [Pub. L. 106–113, div. B, § 1000(a)(9) [title IV, § 4732(a)(10)(A)]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1536](https://www.govinfo.gov/link/statute/113/1536), 1501A–582; [Pub. L. 107–273, div. C, title III, § 13206(b)(1)(B)](https://www.govinfo.gov/link/plaw/107/public/273), Nov. 2, 2002, [116 Stat. 1906](https://www.govinfo.gov/link/statute/116/1906).)*
+*(Added [Pub. L. 94–131, § 1](https://www.govinfo.gov/link/plaw/94/public/131), Nov. 14, 1975, [89 Stat. 687](https://www.govinfo.gov/link/statute/89/687); amended [Pub. L. 98–622, title IV, § 403(a)](https://www.govinfo.gov/link/plaw/98/public/622), Nov. 8, 1984, [98 Stat. 3392](https://www.govinfo.gov/link/statute/98/3392); [Pub. L. 106–113, div. B, § 1000(a)(9) \[title IV, § 4732(a)(10)(A)\]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1536](https://www.govinfo.gov/link/statute/113/1536), 1501A–582; [Pub. L. 107–273, div. C, title III, § 13206(b)(1)(B)](https://www.govinfo.gov/link/plaw/107/public/273), Nov. 2, 2002, [116 Stat. 1906](https://www.govinfo.gov/link/statute/116/1906).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2002—Subsec. (a). Pub. L. 107–273 made technical correction to directory language of Pub. L. 106–113. See 1999 Amendment note below. 1999—Subsec. (a). Pub. L. 106–113, as amended by Pub. L. 107–273, substituted “Director” for “Commissioner”. 1984—Subsec. (a). Pub. L. 98–622 substituted “Patent and Trademark Office” for “Patent Office”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1999 Amendment Amendment by Pub. L. 106–113 effective 4 months after Nov. 29, 1999, see section 1000(a)(9) [title IV, § 4731] of Pub. L. 106–113, set out as a note under section 1 of this title.
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–622 effective Nov. 8, 1984, see section 406(a) of Pub. L. 98–622, set out as a note under section 351 of this title.
+Effective Date Section effective Jan. 24, 1978, and applicable to international and national applications filed on and after that date, see section 11 of Pub. L. 94–131, set out as a note under section 351 of this title.

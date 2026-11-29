@@ -3,9 +3,9 @@ title: "Section 2073 - Rules of procedure and evidence; method of prescribing"
 usc_title: 28
 usc_section: "2073"
 chapter: 131
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 2073"
-generated_at: "2026-11-23T21:26:01.118Z"
+generated_at: "2026-11-29T16:07:57.746Z"
 status: "active"
 ---
 
@@ -21,20 +21,18 @@ status: "active"
 - **(d)** In making a recommendation under this section or under section 2072 or 2075, the body making that recommendation shall provide a proposed rule, an explanatory note on the rule, and a written report explaining the body’s action, including any minority or other separate views.
 - **(e)** Failure to comply with this section does not invalidate a rule prescribed under section 2072 or 2075 of this title.
 
-In General.—
-
-Disclosure
-
-Information
-
-Purpose
-
-“Within a reasonable period of time after the date of enactment of this Act [ Apr. 20, 2005 ], the Judicial Conference of the United States shall prescribe in accordance with rule 9009 of the Federal Rules of Bankruptcy Procedure [11 U.S.C. App.] official standard form disclosure statements and plans of reorganization for small business debtors (as defined in section 101 of title 11 , United States Code, as amended by this Act), designed to achieve a practical balance between—
-
-Proposal of Rules and Forms
-
-Purpose
-
 ## Source Credit
 
 *(Added [Pub. L. 100–702, title IV, § 401(a)](https://www.govinfo.gov/link/plaw/100/public/702), Nov. 19, 1988, [102 Stat. 4649](https://www.govinfo.gov/link/statute/102/4649); amended [Pub. L. 103–394, title I, § 104(e)](https://www.govinfo.gov/link/plaw/103/public/394), Oct. 22, 1994, [108 Stat. 4110](https://www.govinfo.gov/link/statute/108/4110).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 2073, acts June 25, 1948, ch. 646, 62 Stat. 961; May 24, 1949, ch. 139, § 104, 63 Stat. 104; May 10, 1950, ch. 174, § 3, 64 Stat. 158, empowered the Supreme Court to prescribe, by general rules, the practice and procedure in admiralty and maritime cases in the district courts, prior to repeal by Pub. L. 89–773, § 2, Nov. 6, 1966, 80 Stat. 1323.
+Amendments 1994—Subsec. (a)(2). Pub. L. 103–394, § 104(e)(1), substituted “sections 2072 and 2075” for “section 2072”. Subsecs. (d), (e). Pub. L. 103–394, § 104(e)(2), inserted “or 2075” after “2072”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–394 effective Oct. 22, 1994, and not applicable with respect to cases commenced under Title 11, Bankruptcy, before Oct. 22, 1994, see section 702 of Pub. L. 103–394, set out as a note under section 101 of Title 11.
+Effective Date Section effective Dec. 1, 1988, see section 407 of Pub. L. 100–702, set out as an Effective Date of 1988 Amendment note under section 2071 of this title.
+More Complete Information Regarding Assets of the Estate Pub. L. 109–8, title IV, § 419, Apr. 20, 2005, 119 Stat. 109, provided that: “(a) In General.— “(1) Disclosure.— The Judicial Conference of the United States, in accordance with section 2075 of title 28 of the United States Code and after consideration of the views of the Director of the Executive Office for United States Trustees, shall propose amended Federal Rules of Bankruptcy Procedure and in accordance with rule 9009 of the Federal Rules of Bankruptcy Procedure [11 U.S.C. App.] shall prescribe official bankruptcy forms directing debtors under chapter 11 of title 11 of United States Code, to disclose the information described in paragraph (2) by filing and serving periodic financial and other reports designed to provide such information. “(2) Information.— The information referred to in paragraph (1) is the value, operations, and profitability of any closely held corporation, partnership, or of any other entity in which the debtor holds a substantial or controlling interest. “(b) Purpose.— The purpose of the rules and reports under subsection (a) shall be to assist parties in interest taking steps to ensure that the debtor’s interest in any entity referred to in subsection (a)(2) is used for the payment of allowed claims against debtor.”
+Standard Form Disclosure Statement and Plan Pub. L. 109–8, title IV, § 433, Apr. 20, 2005, 119 Stat. 110, provided that: “Within a reasonable period of time after the date of enactment of this Act [Apr. 20, 2005], the Judicial Conference of the United States shall prescribe in accordance with rule 9009 of the Federal Rules of Bankruptcy Procedure [11 U.S.C. App.] official standard form disclosure statements and plans of reorganization for small business debtors (as defined in section 101 of title 11, United States Code, as amended by this Act), designed to achieve a practical balance between— “(1) the reasonable needs of the courts, the United States trustee, creditors, and other parties in interest for reasonably complete information; and “(2) economy and simplicity for debtors.”
+Uniform Reporting Rules and Forms for Small Business Cases Pub. L. 109–8, title IV, § 435, Apr. 20, 2005, 119 Stat. 111, provided that: “(a) Proposal of Rules and Forms.— The Judicial Conference of the United States shall propose in accordance with section 2073 of title 28 of the United States Code amended Federal Rules of Bankruptcy Procedure, and shall prescribe in accordance with rule 9009 of the Federal Rules of Bankruptcy Procedure [11 U.S.C. App.] official bankruptcy forms, directing small business debtors to file periodic financial and other reports containing information, including information relating to— “(1) the debtor’s profitability; “(2) the debtor’s cash receipts and disbursements; and “(3) whether the debtor is timely filing tax returns and paying taxes and other administrative expenses when due. “(b) Purpose.— The rules and forms proposed under subsection (a) shall be designed to achieve a practical balance among— “(1) the reasonable needs of the bankruptcy court, the United States trustee, creditors, and other parties in interest for reasonably complete information; “(2) a small business debtor’s interest that required reports be easy and inexpensive to complete; and “(3) the interest of all parties that the required reports help such debtor to understand such debtor’s financial condition and plan the [sic] such debtor’s future.”

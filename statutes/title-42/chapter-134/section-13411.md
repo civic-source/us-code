@@ -3,15 +3,15 @@ title: "Section 13411 - Enhanced oil recovery"
 usc_title: 42
 usc_section: "13411"
 chapter: 134
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 13411"
-generated_at: "2026-11-23T21:26:33.603Z"
+generated_at: "2026-11-29T16:08:23.905Z"
 status: "active"
 ---
 
 # § 13411. Enhanced oil recovery
 
-- **(a)** The Secretary shall conduct a 5-year program, in accordance with sections 13541 and 13542 of this title, on technologies to increase the recoverability of domestic oil resources to—
+- **(a)** Program direction The Secretary shall conduct a 5-year program, in accordance with sections 13541 and 13542 of this title, on technologies to increase the recoverability of domestic oil resources to—
   - **(1)** improve reservoir characterization;
   - **(2)** improve analysis and field verification;
   - **(3)** field test and demonstrate enhanced oil recovery processes, including advanced processes, in reservoirs the Secretary considers to be of high priority, ranked primarily on the basis of oil recovery potential and risk of abandonment;
@@ -22,14 +22,14 @@ status: "active"
   - **(8)** improve techniques for meeting environmental requirements;
   - **(9)** improve data bases of reservoir and environmental conditions; and
   - **(10)** lower lifting costs on stripper wells by utilizing advanced renewable energy technologies such as small wind turbines and others.
-- **(b)**
-  - **(1)** The near-term priorities of the program include preserving access to high potential reservoirs, identifying available technologies that can extend the lifetime of wells and of stripper well property, and developing environmental field operations for waste disposal and injection practices.
-  - **(2)** The mid-term priorities of the program include developing and testing identified but unproven technologies, and transferring those technologies for widespread use.
-  - **(3)** The long-term priorities of the program include developing advanced techniques to recover oil not recoverable by other techniques.
-- **(c)** Within 180 days after October 24, 1992 , the Secretary shall prepare and submit to the Congress a plan for carrying out under this section the accelerated field testing of technologies to achieve the priorities stated in subsection (b). In preparing the plan, the Secretary shall consult with appropriate representatives of industry, institutions of higher education, Federal agencies, including national laboratories, and professional and technical societies, and with the Advisory Board established under section 13522 of this title .
-- **(d)** Within 1 year after October 24, 1992 , the Secretary shall solicit proposals for conducting activities under this section.
-- **(e)** In carrying out the provisions of this section, the Secretary shall consult representatives of the oil and gas industry with respect to innovative research and development proposals to improve oil and gas recovery and shall consider relevant technical data from industry and other research and information centers and institutes.
-- **(f)** There are authorized to be appropriated to the Secretary for carrying out this section, including advanced extraction and process technology, $57,250,000 for fiscal year 1993 and $70,000,000 for fiscal year 1994.
+- **(b)** Program goals
+  - **(1)** Near-term priorities The near-term priorities of the program include preserving access to high potential reservoirs, identifying available technologies that can extend the lifetime of wells and of stripper well property, and developing environmental field operations for waste disposal and injection practices.
+  - **(2)** Mid-term priorities The mid-term priorities of the program include developing and testing identified but unproven technologies, and transferring those technologies for widespread use.
+  - **(3)** Long-term priorities The long-term priorities of the program include developing advanced techniques to recover oil not recoverable by other techniques.
+- **(c)** Accelerated program plan Within 180 days after October 24, 1992, the Secretary shall prepare and submit to the Congress a plan for carrying out under this section the accelerated field testing of technologies to achieve the priorities stated in subsection (b). In preparing the plan, the Secretary shall consult with appropriate representatives of industry, institutions of higher education, Federal agencies, including national laboratories, and professional and technical societies, and with the Advisory Board established under section 13522 of this title.
+- **(d)** Proposals Within 1 year after October 24, 1992, the Secretary shall solicit proposals for conducting activities under this section.
+- **(e)** Consultation In carrying out the provisions of this section, the Secretary shall consult representatives of the oil and gas industry with respect to innovative research and development proposals to improve oil and gas recovery and shall consider relevant technical data from industry and other research and information centers and institutes.
+- **(f)** Authorization of appropriations There are authorized to be appropriated to the Secretary for carrying out this section, including advanced extraction and process technology, $57,250,000 for fiscal year 1993 and $70,000,000 for fiscal year 1994.
 
 ## Source Credit
 

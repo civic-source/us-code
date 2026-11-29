@@ -3,9 +3,9 @@ title: "Section 60504 - Reciprocal privileges for recreational vessels"
 usc_title: 46
 usc_section: "60504"
 chapter: 605
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 60504"
-generated_at: "2026-11-23T21:26:37.339Z"
+generated_at: "2026-11-29T16:08:27.196Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ When the President is satisfied that yachts owned by residents of the United Sta
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 60503 | 46 App.:104. | May 28, 1908, ch. 212, § 5 , 35 Stat. 425 ; Aug. 5, 1909, ch. 6, § 37 (3d par.), 36 Stat. 112 ; June 26, 1948, ch. 673 , 62 Stat. 1051 . |
+| 60503 | 46 App.:104. | May 28, 1908, ch. 212, § 5, 35 Stat. 425; Aug. 5, 1909, ch. 6, § 37 (3d par.), 36 Stat. 112; June 26, 1948, ch. 673, 62 Stat. 1051. |
 
 
 Historical and Revision Notes
@@ -38,3 +38,7 @@ June 26, 1948, ch. 673
 ## Source Credit
 
 *([Pub. L. 109–304, § 9(b)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1680](https://www.govinfo.gov/link/statute/120/1680).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 60503 46 App.:104. May 28, 1908, ch. 212, § 5, 35 Stat. 425; Aug. 5, 1909, ch. 6, § 37 (3d par.), 36 Stat. 112; June 26, 1948, ch. 673, 62 Stat. 1051. The Secretary of Homeland Security is substituted for the Commissioner of Customs because the functions of the Customs Service and of the Secretary of the Treasury relating thereto were transferred to the Secretary of Homeland Security by section 403(1) of the Homeland Security Act of 2002 (Pub. L. 107–296, 116 Stat. 2178). The functions of the Commissioner of Customs previously were vested in the Secretary of the Treasury under section 321(c) of title 31. For prior related transfers of functions, see the transfer of functions note under 46 App. U.S.C. 104.

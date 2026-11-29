@@ -3,17 +3,15 @@ title: "Section 1643h - Applicability of administrative provisions of subchapter
 usc_title: 22
 usc_section: "1643h"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1643h"
-generated_at: "2026-11-23T21:25:58.409Z"
+generated_at: "2026-11-29T16:07:53.343Z"
 status: "active"
 ---
 
 # § 1643h. Applicability of administrative provisions of subchapter I
 
-- **(d)** (e), (h), and
-- **(j)** of section 1623 of this title ; subsection
-- **(f)** of section 1626 of this title .
+To the extent they are not inconsistent with the provisions of this subchapter, the following provisions of subchapter I of this chapter shall be applicable to this subchapter: Subsections (b), (c), (d) (e), (h), and (j) of section 1623 of this title; subsection (f) of section 1626 of this title.
 
 
 ## Source Credit

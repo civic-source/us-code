@@ -3,9 +3,9 @@ title: "Section 5721 - Inventories"
 usc_title: 26
 usc_section: "5721"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 5721"
-generated_at: "2026-11-23T21:26:06.741Z"
+generated_at: "2026-11-29T16:08:02.310Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Every manufacturer or importer of tobacco products, processed tobacco, or cigare
 ## Source Credit
 
 *(Aug. 16, 1954, ch. 736, 68A Stat. 713; [Pub. L. 85–859, title II, § 202](https://www.govinfo.gov/link/plaw/85/public/859), Sept. 2, 1958, [72 Stat. 1422](https://www.govinfo.gov/link/statute/72/1422); [Pub. L. 94–455, title XIX, § 1906(b)(13)(A)](https://www.govinfo.gov/link/plaw/94/public/455), Oct. 4, 1976, [90 Stat. 1834](https://www.govinfo.gov/link/statute/90/1834); [Pub. L. 105–33, title IX, § 9302(h)(2)(A)](https://www.govinfo.gov/link/plaw/105/public/33), Aug. 5, 1997, [111 Stat. 674](https://www.govinfo.gov/link/statute/111/674); [Pub. L. 111–3, title VII, § 702(a)(2)(A)](https://www.govinfo.gov/link/plaw/111/public/3), Feb. 4, 2009, [123 Stat. 108](https://www.govinfo.gov/link/statute/123/108).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2009—Pub. L. 111–3 inserted “, processed tobacco,” after “tobacco products”. 1997—Pub. L. 105–33 inserted “or importer” after “manufacturer”. 1976—Pub. L. 94–455 struck out “or his delegate” after “Secretary”. 1958—Pub. L. 85–859 substituted “manufacturer of tobacco products or cigarette papers and tubes” for “manufacturer of articles” and “internal revenue officer” for “revenue officer”, and inserted provisions to include export warehouse proprietors.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2009 Amendment Amendment by Pub. L. 111–3 effective Apr. 1, 2009, see section 702(a)(6) of Pub. L. 111–3, set out as a note under section 5702 of this title.
+Effective Date of 1997 Amendment Amendment by Pub. L. 105–33 applicable to articles removed, as defined in section 5702(j) of this title, after Dec. 31, 1999, with transition rule, see section 9302(i) of Pub. L. 105–33, set out as a note under section 5701 of this title.
+Effective Date of 1958 Amendment Amendment by Pub. L. 85–859 effective Sept. 3, 1958, see section 210(a)(1) of Pub. L. 85–859, set out as an Effective Date note under section 5001 of this title.

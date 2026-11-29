@@ -3,9 +3,9 @@ title: "Section 1802 - Spina bifida conditions covered"
 usc_title: 38
 usc_section: "1802"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 1802"
-generated_at: "2026-11-23T21:26:16.667Z"
+generated_at: "2026-11-29T16:08:10.817Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ This subchapter applies with respect to all forms and manifestations of spina bi
 ## Source Credit
 
 *(Added [Pub. L. 104–204, title IV, § 421(b)(1)](https://www.govinfo.gov/link/plaw/104/public/204), Sept. 26, 1996, [110 Stat. 2923](https://www.govinfo.gov/link/statute/110/2923); amended [Pub. L. 106–419, title IV, § 401(e)(1)](https://www.govinfo.gov/link/plaw/106/public/419), Nov. 1, 2000, [114 Stat. 1860](https://www.govinfo.gov/link/statute/114/1860); [Pub. L. 107–14, § 8(b)(3)](https://www.govinfo.gov/link/plaw/107/public/14), June 5, 2001, [115 Stat. 36](https://www.govinfo.gov/link/statute/115/36).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 1802 was renumbered section 3702 of this title.
+Amendments 2001—Pub. L. 107–14 made technical amendment to directory language of Pub. L. 106–419. See 2000 Amendment note below. 2000—Pub. L. 106–419, as amended by Pub. L. 107–14, substituted “This subchapter” for “This chapter”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2001 Amendment Pub. L. 107–14, § 8(b), June 5, 2001, 115 Stat. 36, provided that the amendment made by section 8(b) is effective Nov. 1, 2000, and as if included in the Veterans Benefits and Health Care Improvement Act of 2000, Pub. L. 106–419, as enacted.
+Effective Date of 2000 Amendment Amendment by Pub. L. 106–419 effective on the first day of the first month beginning more than one year after Nov. 1, 2000, see section 401(g) of Pub. L. 106–419, set out as an Effective Date note under section 1811 of this title.

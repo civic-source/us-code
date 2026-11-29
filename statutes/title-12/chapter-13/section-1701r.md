@@ -3,9 +3,9 @@ title: "Section 1701r - Congressional findings respecting housing for senior cit
 usc_title: 12
 usc_section: "1701r"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1701r"
-generated_at: "2026-11-23T21:25:36.855Z"
+generated_at: "2026-11-29T16:07:35.543Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Congress finds that there is a large and growing need for suitable housing f
 ## Source Credit
 
 *([Pub. L. 87–723, § 2](https://www.govinfo.gov/link/plaw/87/public/723), Sept. 28, 1962, [76 Stat. 670](https://www.govinfo.gov/link/statute/76/670); [Pub. L. 90–19, § 19](https://www.govinfo.gov/link/plaw/90/public/19), May 25, 1967, [81 Stat. 25](https://www.govinfo.gov/link/statute/81/25).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Senior Citizens Housing Act of 1962, and not as part of the National Housing Act which comprises this chapter.
+Amendments 1967—Pub. L. 90–19 substituted “Department of Housing and Urban Development” for “Housing and Home Finance Agency” in second sentence.

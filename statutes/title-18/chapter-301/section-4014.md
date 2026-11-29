@@ -3,9 +3,9 @@ title: "Section 4014 - Testing for human immunodeficiency virus"
 usc_title: 18
 usc_section: "4014"
 chapter: 301
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 4014"
-generated_at: "2026-11-23T21:25:44.233Z"
+generated_at: "2026-11-29T16:07:41.380Z"
 status: "active"
 ---
 
@@ -22,3 +22,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 105–370, § 2(a)](https://www.govinfo.gov/link/plaw/105/public/370), Nov. 12, 1998, [112 Stat. 3374](https://www.govinfo.gov/link/statute/112/3374).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of the enactment of this section, referred to in subsec. (e), is the date of enactment of Pub. L. 105–370, which was approved Nov. 12, 1998.

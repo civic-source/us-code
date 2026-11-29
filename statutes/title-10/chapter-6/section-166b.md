@@ -3,16 +3,16 @@ title: "Section 166b - Combatant commands: funding for combating terrorism readi
 usc_title: 10
 usc_section: "166b"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 166b"
-generated_at: "2026-11-23T21:25:32.228Z"
+generated_at: "2026-11-29T16:07:30.242Z"
 status: "active"
 ---
 
 # § 166b. Combatant commands: funding for combating terrorism readiness initiatives
 
-- **(a)** From funds made available in any fiscal year for the budget account in the Department of Defense known as the “Combating Terrorism Readiness Initiatives Fund”, the Chairman of the Joint Chiefs of Staff may provide funds to the commander of a combatant command, upon the request of the commander, or, with respect to a geographic area or areas not within the area of responsibility of a commander of a combatant command, to an officer designated by the Chairman of the Joint Chiefs of Staff for such purpose. The Chairman may provide such funds for initiating any activity named in subsection (b) and for maintaining and sustaining the activity for the fiscal year in which initiated and one additional fiscal year.
-- **(b)** Activities for which funds may be provided under subsection (a) are the following:
+- **(a)** Combating Terrorism Readiness Initiatives Fund.— From funds made available in any fiscal year for the budget account in the Department of Defense known as the “Combating Terrorism Readiness Initiatives Fund”, the Chairman of the Joint Chiefs of Staff may provide funds to the commander of a combatant command, upon the request of the commander, or, with respect to a geographic area or areas not within the area of responsibility of a commander of a combatant command, to an officer designated by the Chairman of the Joint Chiefs of Staff for such purpose. The Chairman may provide such funds for initiating any activity named in subsection (b) and for maintaining and sustaining the activity for the fiscal year in which initiated and one additional fiscal year.
+- **(b)** Authorized Activities.— Activities for which funds may be provided under subsection (a) are the following:
   - **(1)** Procurement and maintenance of physical security equipment.
   - **(2)** Improvement of physical security sites.
   - **(3)** Under extraordinary circumstances—
@@ -20,19 +20,9 @@ status: "active"
     - **(B)** procurement and support of security forces and security technicians;
     - **(C)** security reviews and investigations and vulnerability assessments; and
     - **(D)** any other activity relating to physical security.
-- **(c)** The Chairman of the Joint Chiefs of Staff, in considering requests for funds in the Combating Terrorism Readiness Initiatives Fund, should give priority consideration to emergency or emergent unforeseen high-priority requirements for combating terrorism.
-- **(d)** Any amount provided by the Chairman of the Joint Chiefs of Staff for a fiscal year out of the Combating Terrorism Readiness Initiatives Fund for an activity referred to in subsection (b) shall be in addition to amounts otherwise available for that activity for that fiscal year.
-- **(e)** Funds may not be provided under this section for any activity that has been denied authorization by Congress.
-
-Combating Terrorism Readiness Initiatives Fund
-
-Authorized Activities
-
-Priority
-
-Relationship to Other Funding
-
-Limitation
+- **(c)** Priority.— The Chairman of the Joint Chiefs of Staff, in considering requests for funds in the Combating Terrorism Readiness Initiatives Fund, should give priority consideration to emergency or emergent unforeseen high-priority requirements for combating terrorism.
+- **(d)** Relationship to Other Funding.— Any amount provided by the Chairman of the Joint Chiefs of Staff for a fiscal year out of the Combating Terrorism Readiness Initiatives Fund for an activity referred to in subsection (b) shall be in addition to amounts otherwise available for that activity for that fiscal year.
+- **(e)** Limitation.— Funds may not be provided under this section for any activity that has been denied authorization by Congress.
 
 ## Source Credit
 

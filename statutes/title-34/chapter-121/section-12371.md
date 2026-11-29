@@ -3,17 +3,25 @@ title: "Section 12371 - Grants authorized"
 usc_title: 34
 usc_section: "12371"
 chapter: 121
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 12371"
-generated_at: "2026-11-23T21:26:09.741Z"
+generated_at: "2026-11-29T16:08:05.692Z"
 status: "active"
 ---
 
 # § 12371. Grants authorized
 
-The State Justice Institute may award grants for the purpose of developing, testing, presenting, and disseminating model programs to be used by States (as defined in section 10701 of title 42 ) in training judges and court personnel in the laws of the States and by Indian tribes in training tribal judges and court personnel in the laws of the tribes on rape, sexual assault, domestic violence, dating violence, and other crimes of violence motivated by the victim’s gender. Nothing shall preclude the attendance of tribal judges and court personnel at programs funded under this section for States to train judges and court personnel on the laws of the States.
+The State Justice Institute may award grants for the purpose of developing, testing, presenting, and disseminating model programs to be used by States (as defined in section 10701 of title 42) in training judges and court personnel in the laws of the States and by Indian tribes in training tribal judges and court personnel in the laws of the tribes on rape, sexual assault, domestic violence, dating violence, and other crimes of violence motivated by the victim’s gender. Nothing shall preclude the attendance of tribal judges and court personnel at programs funded under this section for States to train judges and court personnel on the laws of the States.
 
 
 ## Source Credit
 
 *([Pub. L. 103–322, title IV, § 40411](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 1942](https://www.govinfo.gov/link/statute/108/1942); [Pub. L. 106–386, div. B, title IV, § 1406(c)(2)](https://www.govinfo.gov/link/plaw/106/public/386), (d)(1), Oct. 28, 2000, [114 Stat. 1516](https://www.govinfo.gov/link/statute/114/1516).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 13991 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Amendments 2000—Pub. L. 106–386 inserted “dating violence,” after “domestic violence,” and “Nothing shall preclude the attendance of tribal judges and court personnel at programs funded under this section for States to train judges and court personnel on the laws of the States.” at end.
+Statutory Notes and Related Subsidiaries
+Short Title For short title of subtitle D of title IV of Pub. L. 103–322, which is classified to this part, as the “Equal Justice for Women in the Courts Act of 1994”, see section 40401 of Pub. L. 103–322, set out as a Short Title of 1994 Act note under section 10101 of this title.

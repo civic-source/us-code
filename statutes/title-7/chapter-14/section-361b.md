@@ -3,9 +3,9 @@ title: "Section 361b - Congressional statement of policy; researches, investigat
 usc_title: 7
 usc_section: "361b"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 361b"
-generated_at: "2026-11-23T21:25:27.949Z"
+generated_at: "2026-11-29T16:07:26.032Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ It is further the policy of the Congress to promote the efficient production, ma
 ## Source Credit
 
 *(Mar. 2, 1887, ch. 314, § 2, [24 Stat. 440](https://www.govinfo.gov/link/statute/24/440); Aug. 11, 1955, ch. 790, § 1, [69 Stat. 671](https://www.govinfo.gov/link/statute/69/671).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 363 of this title.
+Amendments 1955—Act Aug. 11, 1955, amended section generally to restate the policy of Congress.

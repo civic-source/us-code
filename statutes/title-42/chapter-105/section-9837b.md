@@ -3,23 +3,23 @@ title: "Section 9837b - Head Start collaboration; State early education and care
 usc_title: 42
 usc_section: "9837b"
 chapter: 105
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 9837b"
-generated_at: "2026-11-23T21:26:33.292Z"
+generated_at: "2026-11-29T16:08:23.681Z"
 status: "active"
 ---
 
 # § 9837b. Head Start collaboration; State early education and care
 
 - **(a)**
-  - **(1)** From amounts made available under section 9835(a)(2)(B)(vi) of this title , the Secretary shall award the collaboration grants described in paragraphs (2), (3), and (4).
+  - **(1)** From amounts made available under section 9835(a)(2)(B)(vi) of this title, the Secretary shall award the collaboration grants described in paragraphs (2), (3), and (4).
   - **(2)**
     - **(A)** The Secretary shall award, upon submission of a written request, a collaboration grant to each State and to each national administrative office serving Indian Head Start programs and migrant or seasonal Head Start programs to facilitate collaboration among Head Start agencies (including Early Head Start agencies) and entities that carry out activities designed to benefit low-income children from birth to school entry, and their families. The national administrative offices shall use the funds made available through the grants to carry out the authorities and responsibilities described in subparagraph (B) and paragraphs (3) and (4), as appropriate.
     - **(B)** Grants described in subparagraph (A) shall be used to—
       - **(i)** assist Head Start agencies to collaborate with entities involved in State and local planning processes to better meet the needs of low-income children from birth to school entry, and their families;
-      - **(ii)** assist Head Start agencies to coordinate activities with the State agency responsible for administering the State program carried out under the Child Care and Development Block Grant Act of 1990 [ 42 U.S.C. 9857 et seq.] and entities providing resource and referral services in the State, to make full-working-day and full calendar year services available to children;
+      - **(ii)** assist Head Start agencies to coordinate activities with the State agency responsible for administering the State program carried out under the Child Care and Development Block Grant Act of 1990 [42 U.S.C. 9857 et seq.] and entities providing resource and referral services in the State, to make full-working-day and full calendar year services available to children;
       - **(iii)** promote alignment of curricula used in Head Start programs and continuity of services with the Head Start Child Outcomes Framework and, as appropriate, State early learning standards;
-      - **(iv)** promote better linkages between Head Start agencies and other child and family agencies, including agencies that provide health, mental health, or family services, or other child or family supportive services, such as services provided under section 619 or part C of the Individuals with Disabilities Education Act ( 20 U.S.C. 1419 , 1431 et seq.); and
+      - **(iv)** promote better linkages between Head Start agencies and other child and family agencies, including agencies that provide health, mental health, or family services, or other child or family supportive services, such as services provided under section 619 or part C of the Individuals with Disabilities Education Act (20 U.S.C. 1419, 1431 et seq.); and
       - **(v)** carry out the activities of the State Director of Head Start Collaboration authorized in paragraph (4).
   - **(3)** In order to improve coordination and delivery of early childhood education and development to children in the State, a State that receives a collaboration grant under paragraph (2) shall—
     - **(A)** appoint or designate an individual to serve as, or carry out the responsibilities of, the State Director of Head Start Collaboration;
@@ -34,7 +34,7 @@ status: "active"
       - **(i)** enhance collaboration and coordination of Head Start services by Head Start agencies with other entities providing early childhood education and development (such as child care or services offered by museums), health care, mental health care, welfare, child protective services, education and community service activities, family literacy services, reading readiness programs (including such programs offered by public and school libraries), services relating to children with disabilities, other early childhood education and development for limited English proficient children and homeless children, and services provided for children in foster care and children referred to Head Start programs by child welfare agencies, including agencies and State officials responsible for services described in this clause;
       - **(ii)** assist Head Start agencies to develop a plan for the provision of full working-day, full calendar year services for children enrolled in Head Start programs who need such services;
       - **(iii)** assist Head Start agencies to align curricula and assessments used in Head Start programs with the Head Start Child Outcomes Framework and, as appropriate, State early learning standards;
-      - **(iv)** enable Head Start agencies to better access professional development opportunities for Head Start staff, such as by working with Head Start agencies to enable the agencies to meet the degree requirements described in section 9843a(a)(2)(A) of this title , including providing distance learning opportunities for Head Start staff, where needed to make higher education more accessible to Head Start staff; and
+      - **(iv)** enable Head Start agencies to better access professional development opportunities for Head Start staff, such as by working with Head Start agencies to enable the agencies to meet the degree requirements described in section 9843a(a)(2)(A) of this title, including providing distance learning opportunities for Head Start staff, where needed to make higher education more accessible to Head Start staff; and
       - **(v)** enable the Head Start agencies to better conduct outreach to eligible families;
     - **(C)** promote partnerships between Head Start agencies, State and local governments, and the private sector to help ensure that children from low-income families, who are in Head Start programs or are preschool age, are receiving comprehensive services to prepare the children for elementary school;
     - **(D)** consult with the chief State school officer, local educational agencies, and providers of early childhood education and development, at both the State and local levels;
@@ -56,7 +56,7 @@ status: "active"
       - **(v)** a representative of local providers of early childhood education and development services;
       - **(vi)** a representative from Head Start agencies located in the State, including migrant and seasonal Head Start programs and Indian Head Start programs;
       - **(vii)** the State Director of Head Start Collaboration;
-      - **(viii)** a representative of the State agency responsible for programs under section 619 or part C of the Individuals with Disabilities Education Act ( 20 U.S.C. 1419 , 1431 et seq.);
+      - **(viii)** a representative of the State agency responsible for programs under section 619 or part C of the Individuals with Disabilities Education Act (20 U.S.C. 1419, 1431 et seq.);
       - **(ix)** a representative of the State agency responsible for health or mental health care; and
       - **(x)** representatives of other entities determined to be relevant by the Governor of the State.
     - **(D)**
@@ -74,7 +74,7 @@ status: "active"
     - **(A)** The Secretary shall use the portion reserved under section 9835(a)(4)(A)(iii) of this title to award, on a competitive basis, one-time startup grants of not less than $500,000 to eligible States to enable such States to pay for the Federal share of developing and implementing a plan pursuant to the responsibilities included under paragraph (1)(D)(i). A State that receives funds under this paragraph shall use such funds to facilitate the development or enhancement of high-quality systems of early childhood education and care designed to improve school preparedness through one or more of the following activities—
       - **(i)** promoting school preparedness of children from birth through school entry, including activities to encourage families and caregivers to engage in highly interactive, developmentally and age-appropriate activities to improve children’s early social, emotional, and cognitive development, support the transition of young children to school, and foster parental and family involvement in the early education of young children;
       - **(ii)** supporting professional development, recruitment, and retention initiatives for early childhood educators;
-      - **(iii)** enhancing existing early childhood education and development programs and services (in existence on the date on which the grant involved is awarded), including quality improvement activities authorized under the Child Care and Development Block Grant Act of 1990 [ 42 U.S.C. 9857 et seq.]; and
+      - **(iii)** enhancing existing early childhood education and development programs and services (in existence on the date on which the grant involved is awarded), including quality improvement activities authorized under the Child Care and Development Block Grant Act of 1990 [42 U.S.C. 9857 et seq.]; and
       - **(iv)** carrying out other activities consistent with the State’s plan and application, pursuant to subparagraph (B).
     - **(B)** To be eligible to receive a grant under this paragraph, a State shall prepare and submit to the Secretary a plan and application, for a 3-year period, at such time, in such manner, and containing such information as the Secretary shall require, including—
       - **(i)** the statewide strategic report described in paragraph (1)(D)(ii), including a description of the State Advisory Council’s responsibilities under paragraph (1)(D)(i);
@@ -94,3 +94,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 97–35, title VI, § 642B](https://www.govinfo.gov/link/plaw/97/public/35), as added and amended [Pub. L. 110–134, § 11](https://www.govinfo.gov/link/plaw/110/public/134), Dec. 12, 2007, [121 Stat. 1408](https://www.govinfo.gov/link/statute/121/1408).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Child Care and Development Block Grant Act of 1990, referred to in subsecs. (a)(2)(B)(ii) and (b)(2)(A)(iii), is subchapter C (§ 658A et seq.) of chapter 8 of subtitle A of title VI of Pub. L. 97–35, as added by Pub. L. 101–508, title V, § 5082(2), Nov. 5, 1990, 104 Stat. 1388–236, which is classified generally to subchapter II–B (§ 9857 et seq.) of chapter 105 of this title. For complete classification of this Act to the Code, see section 9857(a) of this title and Tables. The Individuals with Disabilities Education Act, referred to in subsecs. (a)(2)(B)(iv) and (b)(1)(C)(viii), is title VI of Pub. L. 91–230, Apr. 13, 1970, 84 Stat. 175. Part C of the Act is classified generally to subchapter III (§ 1431 et seq.) of chapter 33 of Title 20, Education. Section 619 of the Act is classified to section 1419 of Title 20. For complete classification of this Act to the Code, see section 1400 of Title 20 and Tables.
+Amendments 2007—Subsec. (b). Pub. L. 110–134, § 11(b), added subsec. (b).

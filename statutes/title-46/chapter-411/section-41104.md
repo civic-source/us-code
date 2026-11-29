@@ -3,15 +3,15 @@ title: "Section 41104 - Common carriers"
 usc_title: 46
 usc_section: "41104"
 chapter: 411
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 41104"
-generated_at: "2026-11-23T21:26:37.193Z"
+generated_at: "2026-11-29T16:08:27.077Z"
 status: "active"
 ---
 
 # § 41104. Common carriers
 
-- **(a)** A common carrier, either alone or in conjunction with any other person, directly or indirectly, shall not—
+- **(a)** In General.— A common carrier, either alone or in conjunction with any other person, directly or indirectly, shall not—
   - **(1)** allow a person to obtain transportation for property at less than the rates or charges established by the carrier in its tariff or service contract by means of false billing, false classification, false weighing, false measurement, or any other unjust or unfair device or means;
   - **(2)** provide service in the liner trade that is—
     - **(A)** not in accordance with the rates, charges, classifications, rules, and practices contained in a tariff published or a service contract entered into under chapter 405 of this title, unless excepted or exempted under section 40103 or 40501(a)(2) of this title; or
@@ -29,19 +29,19 @@ status: "active"
   - **(8)** for service pursuant to a tariff, give any undue or unreasonable preference or advantage or impose any undue or unreasonable prejudice or disadvantage;
   - **(9)** for service pursuant to a service contract, give any undue or unreasonable preference or advantage or impose any undue or unreasonable prejudice or disadvantage with respect to any port;
   - **(10)** unreasonably refuse to deal or negotiate, including with respect to vessel space accommodations provided by an ocean common carrier;
-  - **(11)** knowingly and willfully accept cargo from or transport cargo for the account of a non-vessel-operating common carrier that does not have a tariff as required by section 40501 of this title , or an ocean transportation intermediary that does not have a bond, insurance, or other surety as required by section 40902 of this title ;
-  - **(12)** knowingly and willfully enter into a service contract with an ocean transportation intermediary that does not have a tariff as required by section 40501 of this title and a bond, insurance, or other surety as required by section 40902 of this title , or with an affiliate of such an ocean transportation intermediary;
+  - **(11)** knowingly and willfully accept cargo from or transport cargo for the account of a non-vessel-operating common carrier that does not have a tariff as required by section 40501 of this title, or an ocean transportation intermediary that does not have a bond, insurance, or other surety as required by section 40902 of this title;
+  - **(12)** knowingly and willfully enter into a service contract with an ocean transportation intermediary that does not have a tariff as required by section 40501 of this title and a bond, insurance, or other surety as required by section 40902 of this title, or with an affiliate of such an ocean transportation intermediary;
   - **(13)** continue to participate simultaneously in a rate discussion agreement and an agreement to share vessels, in the same trade, if the interplay of the authorities exercised by the specified agreements is likely, by a reduction in competition, to produce an unreasonable reduction in transportation service or an unreasonable increase in transportation cost;
   - **(14)** assess any party for a charge that is inconsistent or does not comply with all applicable provisions and regulations, including subsection (c) of section 41102 or part 545 of title 46, Code of Federal Regulations (or successor regulations);
   - **(15)** invoice any party for demurrage or detention charges unless the invoice includes information as described in subsection (d) showing that such charges comply with—
     - **(A)** all provisions of part 545 of title 46, Code of Federal Regulations (or successor regulations); and
-    - **(B)** applicable provisions and regulations, including the principles of the final rule published on May 18, 2020 , entitled “Interpretive Rule on Demurrage and Detention Under the Shipping Act” (or successor rule); or
+    - **(B)** applicable provisions and regulations, including the principles of the final rule published on May 18, 2020, entitled “Interpretive Rule on Demurrage and Detention Under the Shipping Act” (or successor rule); or
   - **(16)** for service pursuant to a service contract, give any undue or unreasonable preference or advantage or impose any undue or unreasonable prejudice or disadvantage against any commodity group or type of shipment.
-- **(b)** Notwithstanding any other provision of law, there is no private right of action to enforce the prohibition under subsection (a)(13).
-- **(c)** Participants in an agreement found by the Commission to violate subsection (a)(13) shall have 90 days from the date of such Commission finding to withdraw from the agreement as necessary to comply with that subsection.
-- **(d)**
-  - **(1)** If the Commission determines, after an investigation in response to a submission under section 41310, that an invoice under subsection (a)(15) was inaccurate or false, penalties or refunds under section 41107 shall be applied.
-  - **(2)** An invoice under subsection (a)(15), unless otherwise determined by subsequent Commission rulemaking, shall include accurate information on each of the following, as well as minimum information as determined by the Commission:
+- **(b)** Rule of Construction.— Notwithstanding any other provision of law, there is no private right of action to enforce the prohibition under subsection (a)(13).
+- **(c)** Agreement Violation.— Participants in an agreement found by the Commission to violate subsection (a)(13) shall have 90 days from the date of such Commission finding to withdraw from the agreement as necessary to comply with that subsection.
+- **(d)** Detention and Demurrage Invoice Information.—
+  - **(1)** Inaccurate invoice.— If the Commission determines, after an investigation in response to a submission under section 41310, that an invoice under subsection (a)(15) was inaccurate or false, penalties or refunds under section 41107 shall be applied.
+  - **(2)** Contents of invoice.— An invoice under subsection (a)(15), unless otherwise determined by subsequent Commission rulemaking, shall include accurate information on each of the following, as well as minimum information as determined by the Commission:
     - **(A)** Date that container is made available.
     - **(B)** The port of discharge.
     - **(C)** The container number or numbers.
@@ -55,29 +55,13 @@ status: "active"
     - **(K)** The email, telephone number, or other appropriate contact information for questions or requests for mitigation of fees.
     - **(L)** A statement that the charges are consistent with any of Federal Maritime Commission rules with respect to detention and demurrage.
     - **(M)** A statement that the common carrier’s performance did not cause or contribute to the underlying invoiced charges.
-- **(e)** If a non-vessel operating common carrier passes through to the relevant shipper an invoice made by the ocean common carrier, and the Commission finds that the non-vessel operating common carrier is not otherwise responsible for the charge, then the ocean common carrier shall be subject to refunds or penalties pursuant to subsection (d)(1).
-- **(f)** Failure to include the information required under subsection (d) on an invoice with any demurrage or detention charge shall eliminate any obligation of the charged party to pay the applicable charge.
+- **(e)** Safe Harbor.— If a non-vessel operating common carrier passes through to the relevant shipper an invoice made by the ocean common carrier, and the Commission finds that the non-vessel operating common carrier is not otherwise responsible for the charge, then the ocean common carrier shall be subject to refunds or penalties pursuant to subsection (d)(1).
+- **(f)** Elimination of Charge Obligation.— Failure to include the information required under subsection (d) on an invoice with any demurrage or detention charge shall eliminate any obligation of the charged party to pay the applicable charge.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 41104 | 46 App.:1709(b) (1)–(12). | Pub. L. 98–237, § 10(b)(1) –(12), Mar. 20, 1984 , 98 Stat. 77 ; Pub. L. 101–595, title VII, § 710(c) , Nov. 16, 1990 , 104 Stat. 2997 ; Pub. L. 102–251, title II, § 201(b) , Mar. 9, 1992 , 106 Stat. 60 ; Pub. L. 105–258, title I, § 109(a) , Oct. 14, 1998 , 112 Stat. 1909 ; Pub. L. 105–383, title IV, § 424(b) , Nov. 13, 1998 , 112 Stat. 3441 . |
+| 41104 | 46 App.:1709(b) (1)–(12). | Pub. L. 98–237, § 10(b)(1)–(12), Mar. 20, 1984, 98 Stat. 77; Pub. L. 101–595, title VII, § 710(c), Nov. 16, 1990, 104 Stat. 2997; Pub. L. 102–251, title II, § 201(b), Mar. 9, 1992, 106 Stat. 60; Pub. L. 105–258, title I, § 109(a), Oct. 14, 1998, 112 Stat. 1909; Pub. L. 105–383, title IV, § 424(b), Nov. 13, 1998, 112 Stat. 3441. |
 
-
-In General
-
-Rule of Construction
-
-Agreement Violation
-
-Detention and Demurrage Invoice Information.—
-
-Inaccurate invoice
-
-Contents of invoice
-
-Safe Harbor
-
-Elimination of Charge Obligation
 
 Historical and Revision Notes
 
@@ -113,10 +97,15 @@ Nov. 13, 1998
 
 112 Stat. 3441
 
-Rulemaking on Unfair or Unjustly Discriminatory Methods
-
-Rulemaking on Unreasonable Refusal to Deal or Negotiate With Respect to Vessel Space Accommodations
-
 ## Source Credit
 
 *([Pub. L. 109–304, § 7](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1541](https://www.govinfo.gov/link/statute/120/1541); [Pub. L. 115–282, title VII, § 708(a)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4295](https://www.govinfo.gov/link/statute/132/4295); [Pub. L. 117–146, § 7(a)](https://www.govinfo.gov/link/plaw/117/public/146), June 16, 2022, [136 Stat. 1274](https://www.govinfo.gov/link/statute/136/1274).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 41104 46 App.:1709(b) (1)–(12). Pub. L. 98–237, § 10(b)(1)–(12), Mar. 20, 1984, 98 Stat. 77; Pub. L. 101–595, title VII, § 710(c), Nov. 16, 1990, 104 Stat. 2997; Pub. L. 102–251, title II, § 201(b), Mar. 9, 1992, 106 Stat. 60; Pub. L. 105–258, title I, § 109(a), Oct. 14, 1998, 112 Stat. 1909; Pub. L. 105–383, title IV, § 424(b), Nov. 13, 1998, 112 Stat. 3441.
+Editorial Notes
+Amendments 2022—Subsec. (a). Pub. L. 117–146, § 7(a)(1)(A), substituted “shall not” for “may not” in introductory provisions. Subsec. (a)(3). Pub. L. 117–146, § 7(a)(1)(B), added par. (3) and struck out former par. (3) which read as follows: “retaliate against a shipper by refusing, or threatening to refuse, cargo space accommodations when available, or resort to other unfair or unjustly discriminatory methods because the shipper has patronized another carrier, or has filed a complaint, or for any other reason;”. Subsec. (a)(5). Pub. L. 117–146, § 7(a)(1)(C), substituted “against any commodity group or type of shipment or in the matter of rates or charges” for “in the matter of rates or charges”. Subsec. (a)(10). Pub. L. 117–146, § 7(a)(1)(D), inserted “, including with respect to vessel space accommodations provided by an ocean common carrier” after “negotiate”. Subsec. (a)(14) to (16). Pub. L. 117–146, § 7(a)(1)(E)–(G), added pars. (14) to (16). Subsecs. (d) to (f). Pub. L. 117–146, § 7(a)(2), added subsecs. (d) to (f). 2018—Subsec. (a). Pub. L. 115–282, § 708(a)(1), designated existing provisions as subsec. (a) and inserted heading. Subsec. (a)(11). Pub. L. 115–282, § 708(a)(2)(A), amended par. (11) generally. Prior to amendment, par. (11) read as follows: “knowingly and willfully accept cargo from or transport cargo for the account of an ocean transportation intermediary that does not have a tariff as required by section 40501 of this title and a bond, insurance, or other surety as required by section 40902 of this title; or”. Subsec. (a)(13). Pub. L. 115–282, § 708(a)(2)(B), (C), added par. (13). Subsecs. (b), (c). Pub. L. 115–282, § 708(a)(3), added subsecs. (b) and (c).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Pub. L. 115–282, title VII, § 708(b), Dec. 4, 2018, 132 Stat. 4296, provided that: “Section 41104(a)(13) of title 46, United States Code, as amended, shall apply to any agreement filed or with an effective date before, on, or after the date of enactment of this Act [Dec. 4, 2018].”
+Regulations Pub. L. 117–146, § 7(c), (d), June 16, 2022, 136 Stat. 1276, provided that: “(c) Rulemaking on Unfair or Unjustly Discriminatory Methods.— Not later than 60 days after the date of enactment of this Act [June 16, 2022], the Federal Maritime Commission shall initiate a rulemaking defining unfair or unjustly discriminatory methods under section 41104(a)(3) of title 46, United States Code, as amended by this section. The Federal Maritime Commission shall issue a final rule not later than 1 year after the date of enactment of this Act. “(d) Rulemaking on Unreasonable Refusal to Deal or Negotiate With Respect to Vessel Space Accommodations.— Not later than 30 days after the date of enactment of this Act, the Federal Maritime Commission, in consultation with the Commandant of the United States Coast Guard, shall initiate a rulemaking defining unreasonable refusal to deal or negotiate with respect to vessel space under section 41104(a)(10) of title 46, as amended by this section. The Federal Maritime Commission shall issue a final rule not later than 6 months after the date of enactment of this Act.”

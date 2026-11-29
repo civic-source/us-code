@@ -3,36 +3,26 @@ title: "Section 6503 - Breach or violation of required contract terms"
 usc_title: 41
 usc_section: "6503"
 chapter: 65
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "41 U.S.C. § 6503"
-generated_at: "2026-11-23T21:26:18.829Z"
+generated_at: "2026-11-29T16:08:13.129Z"
 status: "active"
 ---
 
 # § 6503. Breach or violation of required contract terms
 
-- **(a)** This section applies in case of breach or violation of a representation or stipulation included in a contract under section 6502 of this title .
-- **(b)** In addition to damages for any other breach of the contract, the party responsible for a breach or violation described in subsection (a) is liable to the Federal Government for the following liquidated damages:
+- **(a)** Applicable Breach or Violation.— This section applies in case of breach or violation of a representation or stipulation included in a contract under section 6502 of this title.
+- **(b)** Liquidated Damages.— In addition to damages for any other breach of the contract, the party responsible for a breach or violation described in subsection (a) is liable to the Federal Government for the following liquidated damages:
   - **(1)** An amount equal to the sum of $10 per day for each individual under 16 years of age and each incarcerated individual knowingly employed in the performance of the contract.
   - **(2)** An amount equal to the sum of each underpayment of wages due an employee engaged in the performance of the contract, including any underpayments arising from deductions, rebates, or refunds.
-- **(c)** In addition to the Federal Government being entitled to damages described in subsection (b), the agency of the United States that made the contract may cancel the contract and make open-market purchases or make other contracts for the completion of the original contract, charging any additional cost to the original contractor.
-- **(d)** An amount due the Federal Government because of a breach or violation described in subsection (a) may be withheld from any amounts owed the contractor under any contract under section 6502 of this title or may be recovered in a suit brought by the Attorney General.
-- **(e)** An amount withheld or recovered under subsection (d) that is based on an underpayment of wages as described in subsection (b)(2) shall be held in a special deposit account. On order of the Secretary, the amount shall be paid directly to the underpaid employee on whose account the amount was withheld or recovered. However, an employee’s claim for payment under this subsection may be entertained only if made within one year from the date of actual notice to the contractor of the withholding or recovery.
+- **(c)** Cancellation and Alternative Completion.— In addition to the Federal Government being entitled to damages described in subsection (b), the agency of the United States that made the contract may cancel the contract and make open-market purchases or make other contracts for the completion of the original contract, charging any additional cost to the original contractor.
+- **(d)** Recovery of Amounts Due.— An amount due the Federal Government because of a breach or violation described in subsection (a) may be withheld from any amounts owed the contractor under any contract under section 6502 of this title or may be recovered in a suit brought by the Attorney General.
+- **(e)** Employee Reimbursement for Underpayment of Wages.— An amount withheld or recovered under subsection (d) that is based on an underpayment of wages as described in subsection (b)(2) shall be held in a special deposit account. On order of the Secretary, the amount shall be paid directly to the underpaid employee on whose account the amount was withheld or recovered. However, an employee’s claim for payment under this subsection may be entertained only if made within one year from the date of actual notice to the contractor of the withholding or recovery.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 6503 | 41:36. | June 30, 1936, ch. 881, § 2 , 49 Stat. 2037 . |
+| 6503 | 41:36. | June 30, 1936, ch. 881, § 2, 49 Stat. 2037. |
 
-
-Applicable Breach or Violation
-
-Liquidated Damages
-
-Cancellation and Alternative Completion
-
-Recovery of Amounts Due
-
-Employee Reimbursement for Underpayment of Wages
 
 Historical and Revision Notes
 
@@ -45,3 +35,7 @@ June 30, 1936, ch. 881, § 2
 ## Source Credit
 
 *([Pub. L. 111–350, § 3](https://www.govinfo.gov/link/plaw/111/public/350), Jan. 4, 2011, [124 Stat. 3808](https://www.govinfo.gov/link/statute/124/3808).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 6503 41:36. June 30, 1936, ch. 881, § 2, 49 Stat. 2037. In subsection (b)(1), the words “individual under 16 years of age” are substituted for “male person under sixteen years of age or each female person under eighteen years of age” to reflect the interpretation of this provision subsequent to enactment of civil rights laws such as section 703 of the Civil Rights Act of 1964 (42:2000e–2), as carried out by the Department of Labor through 41 C.F.R. Part 50–201.104. The words “incarcerated individual” are substituted for “convict laborer” because of the exception to convict labor that satisfies the conditions of 18:1761(c). Section 1761 does not apply to non-incarcerated convicts. Subsection (b)(2) is substituted for “a sum equal to the amount of any deductions, rebates, refunds, or underpayment of wages due to any employee engaged in the performance of such contract” for consistency in the chapter. In subsection (c), the words “made the contract” and “make other contracts” are substituted for “entering into such contract” and “enter into other contracts”, respectively, for consistency in the revised title. In subsection (d), the words “suit brought by the Attorney General” are substituted for “suits brought in the name of the United States of America by the Attorney General thereof ” to eliminate unnecessary words.

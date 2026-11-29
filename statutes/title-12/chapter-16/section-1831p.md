@@ -3,11 +3,16 @@ title: "Section 1831p - Transferred"
 usc_title: 12
 usc_section: "1831p"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1831p"
-generated_at: "2026-11-23T21:25:37.026Z"
+generated_at: "2026-11-29T16:07:35.761Z"
 status: "transferred"
 ---
 
 # § 1831p. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section, act Sept. 21, 1950, ch. 967, § 2[39], as added Dec. 19, 1991, Pub. L. 102–242, title II, § 228, 105 Stat. 2308, which related to notice of branch closure, was renumbered section 2[42] of act Sept. 21, 1950, by Pub. L. 102–550, title XI, § 1602(a), Oct. 28, 1992, 106 Stat. 4079, and transferred to section 1831r–1 of this title.

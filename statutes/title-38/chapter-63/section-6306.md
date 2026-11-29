@@ -3,9 +3,9 @@ title: "Section 6306 - Use of other agencies"
 usc_title: 38
 usc_section: "6306"
 chapter: 63
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 6306"
-generated_at: "2026-11-23T21:26:16.831Z"
+generated_at: "2026-11-29T16:08:11.053Z"
 status: "active"
 ---
 
@@ -21,3 +21,9 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 109–233, title IV, § 402(a)](https://www.govinfo.gov/link/plaw/109/public/233), June 15, 2006, [120 Stat. 409](https://www.govinfo.gov/link/statute/120/409); amended [Pub. L. 117–205, § 2(b)(2)](https://www.govinfo.gov/link/plaw/117/public/205), Oct. 17, 2022, [136 Stat. 2233](https://www.govinfo.gov/link/statute/136/2233).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 7725 of this title prior to repeal by Pub. L. 109–233.
+Amendments 2022—Pub. L. 117–205 substituted “this subchapter” for “this chapter” wherever appearing.

@@ -3,9 +3,9 @@ title: "Section 206 - Revocation of license"
 usc_title: 21
 usc_section: "206"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 206"
-generated_at: "2026-11-23T21:25:55.964Z"
+generated_at: "2026-11-29T16:07:51.126Z"
 status: "active"
 ---
 

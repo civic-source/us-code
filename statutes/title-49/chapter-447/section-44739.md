@@ -3,20 +3,16 @@ title: "Section 44739 - Pets on airplanes"
 usc_title: 49
 usc_section: "44739"
 chapter: 447
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 44739"
-generated_at: "2026-11-23T21:26:40.907Z"
+generated_at: "2026-11-29T16:08:31.301Z"
 status: "active"
 ---
 
 # § 44739. Pets on airplanes
 
-- **(a)** It shall be unlawful for any person to place a live animal in an overhead storage compartment of an aircraft operated under part 121 of title 14, Code of Federal Regulations.
-- **(b)** The Administrator may impose a civil penalty under section 46301 for each violation of this section.
-
-Prohibition
-
-Civil Penalty
+- **(a)** Prohibition.— It shall be unlawful for any person to place a live animal in an overhead storage compartment of an aircraft operated under part 121 of title 14, Code of Federal Regulations.
+- **(b)** Civil Penalty.— The Administrator may impose a civil penalty under section 46301 for each violation of this section.
 
 ## Source Credit
 

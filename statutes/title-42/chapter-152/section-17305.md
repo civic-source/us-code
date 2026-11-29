@@ -3,18 +3,25 @@ title: "Section 17305 - Effect on other laws"
 usc_title: 42
 usc_section: "17305"
 chapter: 152
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 17305"
-generated_at: "2026-11-23T21:26:33.784Z"
+generated_at: "2026-11-29T16:08:24.058Z"
 status: "active"
 ---
 
 # § 17305. Effect on other laws
 
-- **(a)** Nothing in this part limits or affects the authority of the Federal Trade Commission to bring an enforcement action or take any other measure under the Federal Trade Commission Act ( 15 U.S.C. 41 et seq.) or any other provision of law.
-- **(b)** Nothing in this part shall be construed to modify, impair, or supersede the operation of any of the antitrust laws. For purposes of this subsection, the term “antitrust laws” shall have the meaning given it in subsection (a) of the first section of the Clayton Act ( 15 U.S.C. 12 ), except that it includes section 5 of the Federal Trade Commission Act ( 15 U.S.C. 45 ) to the extent that such section 5 applies to unfair methods of competition.
-- **(c)** Nothing in this part preempts any State law.
+- **(a)** Other authority of the Commission Nothing in this part limits or affects the authority of the Federal Trade Commission to bring an enforcement action or take any other measure under the Federal Trade Commission Act (15 U.S.C. 41 et seq.) or any other provision of law.
+- **(b)** Antitrust law Nothing in this part shall be construed to modify, impair, or supersede the operation of any of the antitrust laws. For purposes of this subsection, the term “antitrust laws” shall have the meaning given it in subsection (a) of the first section of the Clayton Act (15 U.S.C. 12), except that it includes section 5 of the Federal Trade Commission Act (15 U.S.C. 45) to the extent that such section 5 applies to unfair methods of competition.
+- **(c)** State law Nothing in this part preempts any State law.
 
 ## Source Credit
 
 *([Pub. L. 110–140, title VIII, § 815](https://www.govinfo.gov/link/plaw/110/public/140), Dec. 19, 2007, [121 Stat. 1724](https://www.govinfo.gov/link/statute/121/1724).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Federal Trade Commission Act, referred to in subsec. (a), is act Sept. 26, 1914, ch. 311, 38 Stat. 717, which is classified generally to subchapter I (§ 41 et seq.) of chapter 2 of Title 15, Commerce and Trade. For complete classification of this Act to the Code, see section 58 of Title 15 and Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the date that is 1 day after Dec. 19, 2007, see section 1601 of Pub. L. 110–140, set out as a note under section 1824 of Title 2, The Congress.

@@ -1,13 +1,17 @@
 ---
-title: "Section 3319f - Repealed. Pub. L. 115–334, title XII, § 12301(a)(1) , Dec. 20, 2018 , 132 Stat. 4950"
+title: "Section 3319f - Repealed. Pub. L. 115–334, title XII, § 12301(a)(1), Dec. 20, 2018, 132 Stat. 4950"
 usc_title: 7
 usc_section: "3319f"
 chapter: 64
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 3319f"
-generated_at: "2026-11-23T21:25:28.332Z"
+generated_at: "2026-11-29T16:07:26.477Z"
 status: "repealed"
 ---
 
-# § 3319f. Repealed. Pub. L. 115–334, title XII, § 12301(a)(1) , Dec. 20, 2018 , 132 Stat. 4950
+# § 3319f. Repealed. Pub. L. 115–334, title XII, § 12301(a)(1), Dec. 20, 2018, 132 Stat. 4950
 
+
+## Notes
+
+Section, Pub. L. 107–171, title VII, § 7405, May 13, 2002, 116 Stat. 458; Pub. L. 110–234, title VII, § 7410, May 22, 2008, 122 Stat. 1254; Pub. L. 110–246, § 4(a), title VII, § 7410, June 18, 2008, 122 Stat. 1664, 2016; Pub. L. 112–240, title VII, § 701(e)(3), Jan. 2, 2013, 126 Stat. 2364; Pub. L. 113–79, title VII, § 7409, Feb. 7, 2014, 128 Stat. 898, related to beginning farmer and rancher development program.

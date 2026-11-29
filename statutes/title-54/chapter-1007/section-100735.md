@@ -3,9 +3,9 @@ title: "Section 100735 - Civil actions for just compensation by mining claim hol
 usc_title: 54
 usc_section: "100735"
 chapter: 1007
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "54 U.S.C. § 100735"
-generated_at: "2026-11-23T21:26:42.758Z"
+generated_at: "2026-11-29T16:08:33.064Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The holder of any patented or unpatented mining claim subject to this subchapter
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 100735 | 16 U.S.C. 1910 . | Pub. L. 94–429, § 11 , Sept. 28, 1976 , 90 Stat. 1344 ; Pub. L. 98–620, title IV, § 402(21) , 98 Stat. 3358 . |
+| 100735 | 16 U.S.C. 1910. | Pub. L. 94–429, § 11, Sept. 28, 1976, 90 Stat. 1344; Pub. L. 98–620, title IV, § 402(21), 98 Stat. 3358. |
 
 
 Historical and Revision Notes
@@ -38,3 +38,7 @@ Pub. L. 98–620, title IV, § 402(21)
 ## Source Credit
 
 *([Pub. L. 113–287, § 3](https://www.govinfo.gov/link/plaw/113/public/287), Dec. 19, 2014, [128 Stat. 3110](https://www.govinfo.gov/link/statute/128/3110).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 100735 16 U.S.C. 1910. Pub. L. 94–429, § 11, Sept. 28, 1976, 90 Stat. 1344; Pub. L. 98–620, title IV, § 402(21), 98 Stat. 3358.

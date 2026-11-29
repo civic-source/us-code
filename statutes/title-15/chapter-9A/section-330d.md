@@ -3,15 +3,15 @@ title: "Section 330d - Violation; penalty"
 usc_title: 15
 usc_section: "330d"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 330d"
-generated_at: "2026-11-23T21:25:39.631Z"
+generated_at: "2026-11-29T16:07:38.019Z"
 status: "active"
 ---
 
 # § 330d. Violation; penalty
 
-Any person who knowingly and willfully violates section 330a of this title , or any rule issued thereunder, shall upon conviction thereof be fined not more than $10,000.
+Any person who knowingly and willfully violates section 330a of this title, or any rule issued thereunder, shall upon conviction thereof be fined not more than $10,000.
 
 
 ## Source Credit

@@ -3,19 +3,19 @@ title: "Section 2 - Reporting requirements"
 usc_title: 43
 usc_section: "2"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 2"
-generated_at: "2026-11-23T21:26:19.878Z"
+generated_at: "2026-11-29T16:08:13.828Z"
 status: "active"
 ---
 
 # § 1748a–2. Reporting requirements
 
-- **(a)** Not later than 180 days after the end of the fiscal year for which additional new budget authority is used, pursuant to section 901(b)(2)(F)(i) of title 2 , as added by section 102 of this division, the Secretary of the Interior or the Secretary of Agriculture (as applicable), in consultation with the Director of the Office of Management and Budget, shall—
+- **(a)** In general Not later than 180 days after the end of the fiscal year for which additional new budget authority is used, pursuant to section 901(b)(2)(F)(i) of title 2, as added by section 102 of this division, the Secretary of the Interior or the Secretary of Agriculture (as applicable), in consultation with the Director of the Office of Management and Budget, shall—
   - **(1)** prepare an annual report with respect to the additional new budget authority;
   - **(2)** submit to the Committees on Appropriations, the Budget, and Natural Resources of the House of Representatives and the Committees on Appropriations, the Budget, and Energy and Natural Resources of the Senate the annual report prepared under paragraph (1); and
   - **(3)** make the report prepared under paragraph (1) available to the public.
-- **(b)** The annual report prepared under subsection (a)(1) shall—
+- **(b)** Components The annual report prepared under subsection (a)(1) shall—
   - **(1)** document obligations and outlays of the additional new budget authority for wildfire suppression operations;
   - **(2)** identify risk-based factors that influenced management decisions with respect to wildfire suppression operations;
   - **(3)** analyze a statistically significant sample of large fires, including an analysis for each fire of—
@@ -35,3 +35,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 115–141, div. O, title I, § 104](https://www.govinfo.gov/link/plaw/115/public/141), Mar. 23, 2018, [132 Stat. 1061](https://www.govinfo.gov/link/statute/132/1061); [Pub. L. 119–74, div. C, title IV, § 439](https://www.govinfo.gov/link/plaw/119/public/74), Jan. 23, 2026, [140 Stat. 170](https://www.govinfo.gov/link/statute/140/170).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 102 of this division, referred to in subsec. (a), means section 102 of div. O of Pub. L. 115–141.
+Codification Section was enacted as part of the Wildfire Suppression Funding and Forest Management Activities Act, and also as part of the Consolidated Appropriations Act, 2018, and not as part of the Federal Land Policy and Management Act of 1976 which comprises this chapter.
+Amendments 2026—Subsec. (a). Pub. L. 119–74, § 439(1), substituted “180” for “90” in introductory provisions. Subsec. (b)(4). Pub. L. 119–74, § 439(2), inserted “, and shall include an accounting of any spending in the first two quarters of the succeeding fiscal year that is attributable to suppression operations in the fiscal year for which the report was prepared” before semicolon at end.

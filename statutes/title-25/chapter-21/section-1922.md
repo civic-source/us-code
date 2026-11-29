@@ -3,9 +3,9 @@ title: "Section 1922 - Emergency removal or placement of child; termination; app
 usc_title: 25
 usc_section: "1922"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 1922"
-generated_at: "2026-11-23T21:25:54.646Z"
+generated_at: "2026-11-29T16:07:50.242Z"
 status: "active"
 ---
 

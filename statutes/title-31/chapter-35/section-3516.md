@@ -3,9 +3,9 @@ title: "Section 3516 - Reports consolidation"
 usc_title: 31
 usc_section: "3516"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 3516"
-generated_at: "2026-11-23T21:26:10.577Z"
+generated_at: "2026-11-29T16:08:04.960Z"
 status: "active"
 ---
 
@@ -17,7 +17,7 @@ status: "active"
     - **(A)** Any report by an agency to Congress, the Office of Management and Budget, or the President under section 1116, this chapter, and chapters 9, 33, 37, 75, and 91.
     - **(B)** The following agency-specific reports:
       - **(i)** The biennial financial management improvement plan by the Secretary of Defense under section 2222 1 1 See References in Text note below. of title 10.
-      - **(ii)** The annual report of the Attorney General under section 522 of title 28 .
+      - **(ii)** The annual report of the Attorney General under section 522 of title 28.
     - **(C)** Any other statutorily required report pertaining to an agency’s financial or performance management if the head of the agency—
       - **(i)** determines that inclusion of that report will enhance the usefulness of the reported information to decision makers; and
       - **(ii)** consults in advance of inclusion of that report with the Committee on Governmental Affairs of the Senate, the Committee on Government Reform of the House of Representatives, and any other committee of Congress having jurisdiction with respect to the report proposed for inclusion.
@@ -32,20 +32,19 @@ status: "active"
     - **(A)** reflect the most recent homeland security strategy developed pursuant to section 874(b)(2) of the Homeland Security Act of 2002; and
     - **(B)** permit assessment, by the Congress and by managers within the Department, of the Department’s performance in executing such strategy.
 
-Definitions
-
-Reaching an Unqualified Audit Opinion
-
-Report to Congress on Progress of Meeting Audit Requirements
-
-Implementation of Audit Opinion Requirement
-
-Assertion of Internal Controls
-
-Findings
-
-Purposes
-
 ## Source Credit
 
 *(Added [Pub. L. 106–531, § 3(a)](https://www.govinfo.gov/link/plaw/106/public/531), Nov. 22, 2000, [114 Stat. 2537](https://www.govinfo.gov/link/statute/114/2537); amended [Pub. L. 108–330, § 4(a)](https://www.govinfo.gov/link/plaw/108/public/330), Oct. 16, 2004, [118 Stat. 1277](https://www.govinfo.gov/link/statute/118/1277).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 2222 of title 10, referred to in subsec. (a)(2)(B)(i), was repealed by Pub. L. 107–314, div. A, title X, § 1004(h)(1), Dec. 2, 2002, 116 Stat. 2631. Section 874(b)(2) of the Homeland Security Act of 2002, referred to in subsec. (f)(3)(A), is classified to section 454(b)(2) of Title 6, Domestic Security.
+Amendments 2004—Subsec. (f). Pub. L. 108–330 added subsec. (f).
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Government Reform of House of Representatives changed to Committee on Oversight and Government Reform of House of Representatives by House Resolution No. 6, One Hundred Tenth Congress, Jan. 5, 2007. Committee on Oversight and Government Reform of House of Representatives changed to Committee on Oversight and Reform of House of Representatives by House Resolution No. 6, One Hundred Sixteenth Congress, Jan. 9, 2019. Committee on Oversight and Reform of House of Representatives changed to Committee on Oversight and Accountability of House of Representatives by House Resolution No. 5, One Hundred Eighteenth Congress, Jan. 9, 2023. Committee on Governmental Affairs of Senate changed to Committee on Homeland Security and Governmental Affairs of Senate, effective Jan. 4, 2005, by Senate Resolution No. 445, One Hundred Eighth Congress, Oct. 9. 2004.
+Department of Homeland Security Audit Requirement Target Pub. L. 112–217, Dec. 20, 2012, 126 Stat. 1591, provided that: “SECTION 1. SHORT TITLE. “This Act may be cited as the ‘DHS Audit Requirement Target Act of 2012’ or the ‘DART Act’. “SEC. 2. IMPROVING FINANCIAL ACCOUNTABILITY AND MANAGEMENT. “(a) Definitions.— In this section— “(1) the term ‘Department’ means the Department of Homeland Security; “(2) the term ‘financial management systems’ has the meaning given that term under section 806 of the Federal Financial Management Improvement Act of 1996 (31 U.S.C. 3512 note); “(3) the term ‘Secretary’ means the Secretary of Homeland Security; and “(4) the term ‘unqualified opinion’ mean an unqualified opinion within the meaning given that term under generally accepted auditing standards. “(b) Reaching an Unqualified Audit Opinion.— In order to ensure compliance with the Department of Homeland Security Financial Accountability Act (Public Law 108–330; 118 Stat. 1275) [see Short Title of 2004 Amendment note set out under section 101 of Title 6, Domestic Security], and the amendments made by that Act, the Secretary shall take the necessary steps to ensure that the full set of consolidated financial statements of the Department for the fiscal year ending September 30, 2013, and each fiscal year thereafter, are ready in a timely manner and in preparation for an audit as part of preparing the performance and accountability reports required under section 3516(f) of title 31, United States Code, (including submitting the reports not later than November 15, 2013, and each year thereafter) in order to obtain an unqualified opinion on the full set of financial statements for the fiscal year. “(c) Report to Congress on Progress of Meeting Audit Requirements.— In order to ensure progress in implementing the Department of Homeland Security Financial Accountability Act (Public Law 108–330; 118 Stat. 1275), and the amendments made by that Act, during the period beginning on the date of enactment of this Act [Dec. 20, 2012] and ending on the date on which an unqualified opinion described in subsection (b) is submitted, each report submitted by the Chief Financial Officer of the Department under section 902(a)(6) of title 31, United States Code, shall include a plan— “(1) to obtain an unqualified opinion on the full set of financial statements, which shall discuss plans and resources needed to meet the deadlines under subsection (b); “(2) that addresses how the Department will eliminate material weaknesses and significant deficiencies in internal controls over financial reporting and provides deadlines for the elimination of such weaknesses and deficiencies; and “(3) to modernize the financial management systems of the Department, including timelines, goals, alternatives, and costs of the plan, which shall include consideration of alternative approaches, including modernizing the existing financial management systems and associated financial controls of the Department and establishing new financial management systems and associated financial controls.”
+Audit Opinion and Internal Controls by Secretary of Homeland Security Pub. L. 108–330, § 4(b), (c), Oct. 16, 2004, 118 Stat. 1277, provided that: “(b) Implementation of Audit Opinion Requirement.— The Secretary of Homeland Security shall include audit opinions in performance and accountability reports under section 3516(f) of title 31, United States Code, as amended by subsection (a), only for fiscal years after fiscal year 2005. “(c) Assertion of Internal Controls.— The Secretary of Homeland Security shall include in the performance and accountability report for fiscal year 2005 submitted by the Secretary under section 3516(f) of title 31, United States Code, an assertion of the internal controls that apply to financial reporting by the Department of Homeland Security.”
+Findings and Purposes Pub. L. 106–531, § 2, Nov. 22, 2000, 114 Stat. 2537, provided that: “(a) Findings.— Congress finds that— “(1) existing law imposes numerous financial and performance management reporting requirements on agencies; “(2) these separate requirements can cause duplication of effort on the part of agencies and result in uncoordinated reports containing information in a form that is not completely useful to Congress; and “(3) pilot projects conducted by agencies under the direction of the Office of Management and Budget demonstrate that single consolidated reports providing an analysis of verifiable financial and performance management information produce more useful reports with greater efficiency. “(b) Purposes.— The purposes of this Act [see Short Title of 2000 Amendment note set out under section 3501 of this title] are— “(1) to authorize and encourage the consolidation of financial and performance management reports; “(2) to provide financial and performance management information in a more meaningful and useful format for Congress, the President, and the public; “(3) to improve the quality of agency financial and performance management information; and “(4) to enhance coordination and efficiency on the part of agencies in reporting financial and performance management information.”
+Special Rule for Fiscal Years 2000 and 2001 Pub. L. 106–531, § 3(b), Nov. 22, 2000, 114 Stat. 2538, provided that: “Notwithstanding paragraph (1) of section 3516(a) of title 31, United States Code (as added by subsection (a) of this section), the head of an executive agency may submit a consolidated report under such paragraph not later than 180 days after the end of that agency’s fiscal year, with respect to fiscal years 2000 and 2001.”

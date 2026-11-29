@@ -3,25 +3,25 @@ title: "Section 167m - Information"
 usc_title: 50
 usc_section: "167m"
 chapter: 10
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 167m"
-generated_at: "2026-11-23T21:26:38.899Z"
+generated_at: "2026-11-29T16:08:28.729Z"
 status: "active"
 ---
 
 # § 167m. Information
 
-- **(a)** The Secretary, acting through the Bureau of Land Management, shall make available on the Internet information relating to the Federal Helium System that includes—
+- **(a)** Transparency The Secretary, acting through the Bureau of Land Management, shall make available on the Internet information relating to the Federal Helium System that includes—
   - **(1)** continued publication of an open market and in-kind price;
   - **(2)** aggregated projections of excess refining capacity;
   - **(3)** ownership of helium held in the Federal Helium Reserve;
   - **(4)** the volume of helium delivered to persons through the Federal Helium Pipeline;
   - **(5)** pressure constraints of the Federal Helium Pipeline;
   - **(6)** an estimate of the projected date when 3,000,000,000 standard cubic feet of crude helium will remain in the Federal Helium Reserve and the final phase described in section 167d(c) of this title will begin;
-  - **(7)** the amount of the fees charged under section 167c of this title ;
+  - **(7)** the amount of the fees charged under section 167c of this title;
   - **(8)** the scheduling of crude helium deliveries through the Federal Helium Pipeline; and
   - **(9)** other factors that will increase transparency.
-- **(b)** Not later than 90 days after October 2, 2013 , to provide the market with appropriate and timely information affecting the helium resource, the Director of the Bureau of Land Management shall establish a timely and public reporting process to provide data that affects the helium industry, including—
+- **(b)** Reporting Not later than 90 days after October 2, 2013, to provide the market with appropriate and timely information affecting the helium resource, the Director of the Bureau of Land Management shall establish a timely and public reporting process to provide data that affects the helium industry, including—
   - **(1)** annual maintenance schedules and quarterly updates, that shall include—
     - **(A)** the date and duration of planned shutdowns of the Federal Helium Pipeline;
     - **(B)** the nature of work to be undertaken on the Federal Helium System, whether routine, extended, or extraordinary;
@@ -42,3 +42,8 @@ status: "active"
 ## Source Credit
 
 *(Mar. 3, 1925, ch. 426, § 15, as added [Pub. L. 113–40, § 6(3)](https://www.govinfo.gov/link/plaw/113/public/40), Oct. 2, 2013, [127 Stat. 541](https://www.govinfo.gov/link/statute/127/541).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 167m, act Mar. 3, 1925, ch. 426, § 15, as added Pub. L. 86–777, § 2, Sept. 13, 1960, 74 Stat. 923; amended Pub. L. 104–273, § 7, Oct. 9, 1996, 110 Stat. 3319, related to a National Academy of Sciences study and report on helium, prior to repeal by Pub. L. 113–40, § 6(1), Oct. 2, 2013, 127 Stat. 540.

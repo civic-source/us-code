@@ -3,9 +3,9 @@ title: "Section 3641 - Definitions"
 usc_title: 22
 usc_section: "3641"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 3641"
-generated_at: "2026-11-23T21:25:58.590Z"
+generated_at: "2026-11-29T16:07:53.713Z"
 status: "active"
 ---
 
@@ -13,15 +13,16 @@ status: "active"
 
 As used in this part—
 
-  - **(1)** “Executive agency” has the meaning given that term in section 105 of title 5 ;
-  - **(2)** “uniformed services” has the meaning given that term in section 2101(3) of title 5 ;
-  - **(3)** “competitive service” has the meaning given that term in section 2102 of title 5 ; and
-  - **(4)** “United States”, when used in a geographic sense, means each of the several States and the District of Columbia.
-
-Consent of Congress
-
-Condition
+- **(1)** “Executive agency” has the meaning given that term in section 105 of title 5;
+- **(2)** “uniformed services” has the meaning given that term in section 2101(3) of title 5;
+- **(3)** “competitive service” has the meaning given that term in section 2102 of title 5; and
+- **(4)** “United States”, when used in a geographic sense, means each of the several States and the District of Columbia.
 
 ## Source Credit
 
 *([Pub. L. 96–70, title I, § 1201](https://www.govinfo.gov/link/plaw/96/public/70), Sept. 27, 1979, [93 Stat. 461](https://www.govinfo.gov/link/statute/93/461).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Employment of Commission Employees by Government of Panama Pub. L. 103–160, div. C, title XXXV, § 3504, Nov. 30, 1993, 107 Stat. 1965, as amended by Pub. L. 117–286, § 4(c)(32), Dec. 27, 2022, 136 Stat. 4358, provided that: “(a) Consent of Congress.— Subject to subsection (b), the Congress consents to employees of the Panama Canal Commission who are not citizens of the United States accepting civil employment with agencies and organizations affiliated with the Government of Panama (and compensation for that employment) for which the consent of Congress is required by the 8th clause of section 9 of article I of the Constitution of the United States, relating to acceptance of emolument, office, or title from a foreign State. “(b) Condition.— Employees described in subsection (a) may accept employment described in such subsection (and compensation for that employment) only if the employment is approved by the designated agency ethics official of the Panama Canal Commission designated pursuant to chapter 131 of title 5, United States Code, and by the Administrator of the Panama Canal Commission.”

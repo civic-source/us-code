@@ -3,20 +3,20 @@ title: "Section 10011 - Reports"
 usc_title: 22
 usc_section: "10011"
 chapter: 107
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 10011"
-generated_at: "2026-11-23T21:25:58.793Z"
+generated_at: "2026-11-29T16:07:54.021Z"
 status: "active"
 ---
 
 # § 10011. Reports
 
-- **(a)** Not later than 180 days after January 1, 2021 , and annually thereafter for 2 years, the President shall submit a report to the appropriate congressional committees that—
+- **(a)** Report on accountability for human rights abuses Not later than 180 days after January 1, 2021, and annually thereafter for 2 years, the President shall submit a report to the appropriate congressional committees that—
   - **(1)** summarizes reports of gross violations of human rights, including sexual and gender-based violence, committed against civilians in Sudan, including members of the Sudanese security and intelligence services or any associated militias, between December 2018 and the date of the submission of the report;
-  - **(2)** provides an update on any potential transitional justice mechanisms in Sudan to investigate, charge, and prosecute alleged perpetrators of gross violations of human rights in Sudan since June 30, 1989 , including with respect to the June 3, 2019 massacre in Khartoum;
+  - **(2)** provides an update on any potential transitional justice mechanisms in Sudan to investigate, charge, and prosecute alleged perpetrators of gross violations of human rights in Sudan since June 30, 1989, including with respect to the June 3, 2019 massacre in Khartoum;
   - **(3)** provides an analysis of whether the gross violations of human rights summarized pursuant to paragraph (1) amount to war crimes, crimes against humanity, or genocide; and
-  - **(4)** identifies specific cases since the beginning of the transitional period in which members of the Sudanese security and intelligence services have been charged and prosecuted for actions that constitute gross violations of human rights perpetrated since June 30, 1989 .
-- **(b)** Not later than 180 days after January 1, 2021 , and 1 year thereafter, the President shall submit a report to the appropriate congressional committees that—
+  - **(4)** identifies specific cases since the beginning of the transitional period in which members of the Sudanese security and intelligence services have been charged and prosecuted for actions that constitute gross violations of human rights perpetrated since June 30, 1989.
+- **(b)** Report on certain activities and finances of senior officials of the government of Sudan Not later than 180 days after January 1, 2021, and 1 year thereafter, the President shall submit a report to the appropriate congressional committees that—
   - **(1)** describes the actions and involvement of any previous or current senior officials of the Government of Sudan since the establishment of the transitional government in August 2019 in—
     - **(A)** directing, carrying out, or overseeing gross violations of human rights;
     - **(B)** directing, carrying out, or overseeing the unlawful use or recruitment of children by armed groups or armed forces in the context of conflicts in Sudan, Libya, Yemen, or other countries;
@@ -27,9 +27,14 @@ status: "active"
   - **(3)** identifies any information United States Government agencies have obtained since August 2019 regarding persons, foreign governments, and Sudanese or foreign financial institutions that knowingly facilitate, finance, or otherwise benefit from corruption or illicit economic activity in Sudan, including the export of mineral resources, and, in particular, if that trade is violating any United States restrictions that remain in place by legislation or Executive order;
   - **(4)** identifies any information United States Government agencies have obtained since August 2019 regarding senior officials of the Government of Sudan who are personally involved in the illicit trade in mineral resources, including petroleum and gold; and
   - **(5)** identifies any information United States Government agencies have obtained since August 2019 regarding individuals or foreign governments that have provided funds to individual members of the Sovereignty Council or the Cabinet outside of the Central Bank of Sudan or the Ministry of Finance.
-- **(c)** Not later than 180 days after January 1, 2021 , the President shall submit a report to the appropriate congressional committees that identifies the senior Sudanese government officials that President determines meet the criteria to be sanctionable pursuant to Executive Order No. 13400 (71 Fed. Reg. 25483; relating to blocking property of persons in connection with the conflict in Sudan’s Darfur region).
-- **(d)** The reports required under subsections (b) and (c) shall be submitted in unclassified form, but may include a classified annex.
+- **(c)** Report on sanctions pursuant to Executive Order No. 13400 Not later than 180 days after January 1, 2021, the President shall submit a report to the appropriate congressional committees that identifies the senior Sudanese government officials that President determines meet the criteria to be sanctionable pursuant to Executive Order No. 13400 (71 Fed. Reg. 25483; relating to blocking property of persons in connection with the conflict in Sudan’s Darfur region).
+- **(d)** Form The reports required under subsections (b) and (c) shall be submitted in unclassified form, but may include a classified annex.
 
 ## Source Credit
 
 *([Pub. L. 116–283, div. A, title XII, § 1270B](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3975](https://www.govinfo.gov/link/statute/134/3975).)*
+
+## Notes
+
+Editorial Notes
+References in Text Executive Order No. 13400, referred to in subsec. (c), is Ex. Ord. No. 13400, Apr. 26, 2006, 71 F.R. 25483, which is listed in a table under section 1701 of Title 50, War and National Defense.

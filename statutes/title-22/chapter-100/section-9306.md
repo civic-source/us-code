@@ -3,9 +3,9 @@ title: "Section 9306 - Emergency Food Security Program"
 usc_title: 22
 usc_section: "9306"
 chapter: 100
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 9306"
-generated_at: "2026-11-23T21:25:58.771Z"
+generated_at: "2026-11-29T16:07:53.991Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ It shall be the policy of the United States, in coordination with other donors, 
 ## Source Credit
 
 *([Pub. L. 114–195, § 7](https://www.govinfo.gov/link/plaw/114/public/195), July 20, 2016, [130 Stat. 680](https://www.govinfo.gov/link/statute/130/680); [Pub. L. 117–263, div. E, title LV, § 5588(g)(1)](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 3378](https://www.govinfo.gov/link/statute/136/3378).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of section 7 of Pub. L. 114–195. Subsec. (c)(1) of section 7 of Pub. L. 114–195 amended section 2292 of this title and subsec. (c)(2) of section 7 of Pub. L. 114–195 amended section 2292a of this title.
+Amendments 2022—Pub. L. 117–263 struck out subsec. (b) designation and heading before “It shall be” and struck out subsec. (a) which related to sense of Congress regarding challenges of providing international disaster assistance, especially in Syria.

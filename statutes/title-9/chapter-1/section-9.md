@@ -3,9 +3,9 @@ title: "Section 9 - Award of arbitrators; confirmation; jurisdiction; procedure"
 usc_title: 9
 usc_section: "9"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "9 U.S.C. § 9"
-generated_at: "2026-11-23T21:25:24.635Z"
+generated_at: "2026-11-29T16:07:22.794Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ If the parties in their agreement have agreed that a judgment of the court shall
 ## Source Credit
 
 *(July 30, 1947, ch. 392, [61 Stat. 672](https://www.govinfo.gov/link/statute/61/672).)*
+
+## Notes
+
+Derivation Act Feb. 12, 1925, ch. 213, § 9, 43 Stat. 885.

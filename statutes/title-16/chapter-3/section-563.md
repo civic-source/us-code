@@ -3,9 +3,9 @@ title: "Section 563 - Cooperation with States for fire protection on private or 
 usc_title: 16
 usc_section: "563"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 563"
-generated_at: "2026-11-23T21:25:51.676Z"
+generated_at: "2026-11-29T16:07:46.905Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of Agriculture is authorized, and on such conditions as he deems w
 ## Source Credit
 
 *(Mar. 1, 1911, ch. 186, § 2, [36 Stat. 961](https://www.govinfo.gov/link/statute/36/961).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Fiscal Year Transition Period of July 1, 1976, Through September 30, 1976, Deemed Fiscal Year for Purposes of Matching Requirements Fiscal year transition period of July 1, 1976, through Sept. 30, 1976, deemed fiscal year for purposes of this section relating to matching requirements, see section 202(1) of Pub. L. 94–274, Apr. 21, 1976, 90 Stat. 390, set out as a note under section 2652 of Title 7, Agriculture.

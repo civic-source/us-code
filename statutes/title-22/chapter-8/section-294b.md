@@ -3,9 +3,9 @@ title: "Section 294b - Support co-location with allied partner nations"
 usc_title: 22
 usc_section: "294b"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 294b"
-generated_at: "2026-11-23T21:25:58.381Z"
+generated_at: "2026-11-29T16:07:53.288Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary, following consultation which occurs a reasonable time in advance 
 ## Source Credit
 
 *([Pub. L. 118–159, div. G, title LXXII, § 7213](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 2535](https://www.govinfo.gov/link/statute/138/2535).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Definitions For definitions of “Secretary” and “appropriate congressional committees” as used in this section, see section 7002 of Pub. L. 118–159, set out as a note under section 2651 of this title.

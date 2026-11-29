@@ -3,17 +3,25 @@ title: "Section 1622g - Independence of Foreign Claims Settlement Commission of 
 usc_title: 22
 usc_section: "1622g"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1622g"
-generated_at: "2026-11-23T21:25:58.404Z"
+generated_at: "2026-11-29T16:07:53.335Z"
 status: "active"
 ---
 
 # § 1622g. Independence of Foreign Claims Settlement Commission of the United States; finality of Commission decisions
 
-Nothing in this Act shall be construed to diminish the independence of the Commission in making its determinations on claims in programs that it is authorized to administer pursuant to the powers and responsibilities conferred upon the Commission by the War Claims Act of 1948, as amended [ 50 U.S.C. 4101 et seq.], the International Claims Settlement Act of 1949, as amended [ 22 U.S.C. 1621 et seq.], and Reorganization Plan Numbered 1 of 1954. The decisions of the Commission with respect to claims shall be final and conclusive on all questions of law and fact, and shall not be subject to review by the Attorney General or any other official of the United States or by any court by mandamus or otherwise.
+Nothing in this Act shall be construed to diminish the independence of the Commission in making its determinations on claims in programs that it is authorized to administer pursuant to the powers and responsibilities conferred upon the Commission by the War Claims Act of 1948, as amended [50 U.S.C. 4101 et seq.], the International Claims Settlement Act of 1949, as amended [22 U.S.C. 1621 et seq.], and Reorganization Plan Numbered 1 of 1954. The decisions of the Commission with respect to claims shall be final and conclusive on all questions of law and fact, and shall not be subject to review by the Attorney General or any other official of the United States or by any court by mandamus or otherwise.
 
 
 ## Source Credit
 
 *([Pub. L. 96–209, title I, § 107](https://www.govinfo.gov/link/plaw/96/public/209), Mar. 14, 1980, [94 Stat. 97](https://www.govinfo.gov/link/statute/94/97).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is Pub. L. 96–209, Mar. 14, 1980, 94 Stat. 96, which enacted sections 1622a to 1622g of this title, amended section 5316 of Title 5, Government Organization and Employees, and section 4101 of Title 50, War and National Defense, and enacted provisions set out as notes under section 1622a of this title, section 363 of former Title 31, Money and Finance, and section 7546 of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see Tables. The War Claims Act of 1948, as amended, referred to in text, is act July 3, 1948, ch. 826, 62 Stat. 1240, which is classified generally to chapter 51 (§ 4101 et seq.) of Title 50, War and National Defense. For complete classification of this Act to the Code, see Tables. The International Claims Settlement Act of 1949, as amended, referred to in text, is act Mar. 10, 1950, ch. 54, 64 Stat. 12, which is classified generally to this chapter (§ 1621 et seq.). For complete classification of this Act to the Code, see Short Title note set out under section 1621 of this title and Tables. Reorganization Plan Numbered 1 of 1954, referred to in text, is Reorg. Plan No. 1 of 1954, July 1, 1954, 19 F.R. 3985, 68 Stat. 1279, which is set out as a note under section 1622 of this title.
+Codification Section was not enacted as part of the International Claims Settlement Act of 1949 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Mar. 14, 1980, see title VI of Pub. L. 96–209, set out as a note under section 1622a of this title.

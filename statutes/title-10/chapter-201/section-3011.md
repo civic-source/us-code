@@ -3,9 +3,9 @@ title: "Section 3011 - Definitions incorporated from title 41"
 usc_title: 10
 usc_section: "3011"
 chapter: 201
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 3011"
-generated_at: "2026-11-23T21:25:32.711Z"
+generated_at: "2026-11-29T16:07:31.284Z"
 status: "active"
 ---
 
@@ -13,20 +13,29 @@ status: "active"
 
 In any chapter 137 legacy provision, the following terms have the meanings provided such terms in chapter 1 of title 41:
 
-  - **(1)** The term “procurement”.
-  - **(2)** The term “procurement system”.
-  - **(3)** The term “standards”.
-  - **(4)** The term “full and open competition”.
-  - **(5)** The term “responsible source”.
-  - **(6)** The term “item”.
-  - **(7)** The term “item of supply”.
-  - **(8)** The term “supplies”.
-  - **(9)** The term “commercial product”.
-  - **(10)** The term “commercial service”.
-  - **(11)** The term “nondevelopmental item”.
-  - **(12)** The term “commercial component”.
-  - **(13)** The term “component”.
+- **(1)** The term “procurement”.
+- **(2)** The term “procurement system”.
+- **(3)** The term “standards”.
+- **(4)** The term “full and open competition”.
+- **(5)** The term “responsible source”.
+- **(6)** The term “item”.
+- **(7)** The term “item of supply”.
+- **(8)** The term “supplies”.
+- **(9)** The term “commercial product”.
+- **(10)** The term “commercial service”.
+- **(11)** The term “nondevelopmental item”.
+- **(12)** The term “commercial component”.
+- **(13)** The term “component”.
 
 ## Source Credit
 
 *(Added and amended [Pub. L. 116–283, div. A, title XVIII, § 1806(b)(1)](https://www.govinfo.gov/link/plaw/116/public/283), (2), Jan. 1, 2021, [134 Stat. 4153](https://www.govinfo.gov/link/statute/134/4153).)*
+
+## Notes
+
+Editorial Notes
+Codification The text of par. (3) of section 2302 of this title, which was transferred to this section and amended by Pub. L. 116–283, § 1806(b)(2), was based on Pub. L. 103–355, title I, § 1502(1), Oct. 13, 1994, 108 Stat. 3296; Pub. L. 104–106, div. D, title XLIII, § 4321(b)(3), Feb. 10, 1996, 110 Stat. 672; Pub. L. 111–350, § 5(b)(8), Jan. 4, 2011, 124 Stat. 3842; Pub. L. 115–232, div. A, title VIII, § 836(c)(1), Aug. 13, 2018, 132 Stat. 1864.
+Prior Provisions A prior section 3011 was renumbered section 7011 of this title. Another prior section 3011 was renumbered section 7012 of this title.
+Amendments 2021—Pub. L. 116–283, § 1806(b)(2), transferred par. (3) of section 2302 of this title to this section, realigned margin, struck out par. (3) designation at beginning, substituted “In any chapter 137 legacy provision, the following” for “The following” in introductory provisions, and redesignated subpars. (A) to (M) as pars. (1) to (13), respectively.
+Statutory Notes and Related Subsidiaries
+Effective Date Section and amendment by Pub. L. 116–283 effective Jan. 1, 2022, with additional provisions for delayed implementation and applicability of existing law, see section 1801(d) of Pub. L. 116–283, set out as an Effective Date of 2021 Amendment note preceding section 3001 of this title.

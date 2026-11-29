@@ -3,9 +3,9 @@ title: "Section 4846 - State laws superseded, and null and void"
 usc_title: 42
 usc_section: "4846"
 chapter: 63
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4846"
-generated_at: "2026-11-23T21:26:32.693Z"
+generated_at: "2026-11-29T16:08:23.161Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ It is hereby expressly declared that it is the intent of the Congress to superse
 ## Source Credit
 
 *([Pub. L. 91–695, title V, § 504](https://www.govinfo.gov/link/plaw/91/public/695), formerly § 506, as added [Pub. L. 93–151, § 7(e)](https://www.govinfo.gov/link/plaw/93/public/151), Nov. 9, 1973, [87 Stat. 568](https://www.govinfo.gov/link/statute/87/568); renumbered § 504, [Pub. L. 95–626, title II, § 208(b)](https://www.govinfo.gov/link/plaw/95/public/626), Nov. 10, 1978, [92 Stat. 3588](https://www.govinfo.gov/link/statute/92/3588).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 504 of Pub. L. 91–695 was classified to section 4844 of this title prior to repeal by Pub. L. 95–626.

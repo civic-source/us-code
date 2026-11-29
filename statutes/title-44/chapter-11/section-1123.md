@@ -3,9 +3,9 @@ title: "Section 1123 - Binding materials; bookbinding for libraries"
 usc_title: 44
 usc_section: "1123"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 1123"
-generated_at: "2026-11-23T21:26:18.387Z"
+generated_at: "2026-11-29T16:08:14.112Z"
 status: "active"
 ---
 
@@ -16,4 +16,12 @@ Binding for the departments of the Government shall be done in plain sheep or cl
 
 ## Source Credit
 
-*([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1264](https://www.govinfo.gov/link/statute/82/1264); [Pub. L. 106–113, div. B, § 1000(a)(9) [title IV, § 4732(b)(24)]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1536](https://www.govinfo.gov/link/statute/113/1536), 1501A–585.)*
+*([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1264](https://www.govinfo.gov/link/statute/82/1264); [Pub. L. 106–113, div. B, § 1000(a)(9) \[title IV, § 4732(b)(24)\]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1536](https://www.govinfo.gov/link/statute/113/1536), 1501A–585.)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 116 (Jan. 12, 1895, ch. 23, § 86, 28 Stat. 622). This section incorporates all but the first sentence of former section 116. The balance will be found in section 501 of the revision.
+Editorial Notes
+Amendments 1999—Pub. L. 106–113 struck out “the Patent Office,” after “the Surgeon General’s Office,”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1999 Amendment Amendment by Pub. L. 106–113 effective 4 months after Nov. 29, 1999, see section 1000(a)(9) [title IV, § 4731] of Pub. L. 106–113, set out as a note under section 1 of Title 35, Patents.

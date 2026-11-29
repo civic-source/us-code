@@ -1,13 +1,17 @@
 ---
-title: "Section 3911 - Repealed. Pub. L. 98–181, title I [title IV, § 474(e)], Nov. 30, 1983 , 97 Stat. 1239"
+title: "Section 3911 - Repealed. Pub. L. 98–181, title I [title IV, § 474(e)], Nov. 30, 1983, 97 Stat. 1239"
 usc_title: 42
 usc_section: "3911"
 chapter: 48
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3911"
-generated_at: "2026-11-23T21:26:32.604Z"
+generated_at: "2026-11-29T16:08:23.075Z"
 status: "repealed"
 ---
 
-# § 3911. Repealed. Pub. L. 98–181, title I [title IV, § 474(e)], Nov. 30, 1983 , 97 Stat. 1239
+# § 3911. Repealed. Pub. L. 98–181, title I [title IV, § 474(e)], Nov. 30, 1983, 97 Stat. 1239
 
+
+## Notes
+
+Section, Pub. L. 90–448, title IV, § 412, 1, 1968, 82 Stat. 516; Pub. L. 91–152, title III, § 304, Dec. 24, 1969, 83 Stat. 391; Pub. L. 91–609, title III, § 303(b), Dec. 31, 1970, 84 Stat. 1780, provided for supplementary grants under this chapter.

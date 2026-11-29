@@ -3,9 +3,9 @@ title: "Section 1103 - Certificate of necessity; estimate of cost"
 usc_title: 44
 usc_section: "1103"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 1103"
-generated_at: "2026-11-23T21:26:18.385Z"
+generated_at: "2026-11-29T16:08:14.110Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ When a department, the Supreme Court, or the Library of Congress requires printi
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1261](https://www.govinfo.gov/link/statute/82/1261); [Pub. L. 97–164, title I, § 159](https://www.govinfo.gov/link/plaw/97/public/164), Apr. 2, 1982, [96 Stat. 48](https://www.govinfo.gov/link/statute/96/48); [Pub. L. 113–235, div. H, title I, § 1301(c)(1)](https://www.govinfo.gov/link/plaw/113/public/235), Dec. 16, 2014, [128 Stat. 2537](https://www.govinfo.gov/link/statute/128/2537).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 117 (Jan. 12, 1895, ch. 23, § 93, 28 Stat. 623; June 25, 1948, ch. 646, § 32(a), 62 Stat. 991; May 24, 1949, ch. 139, sec. 127, 63 Stat. 107).
+Editorial Notes
+Amendments 2014—Pub. L. 113–235 substituted “Director of the Government Publishing Office” for “Public Printer” in two places. 1982—Pub. L. 97–164 struck out the Court of Claims from the enumeration of entities for which printing or binding may be done for the public service and struck out the chief judge of the Court of Claims from the enumeration of officials who make requisitions upon the Public Printer for printing or binding.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1982 Amendment Amendment by Pub. L. 97–164 effective Oct. 1, 1982, see section 402 of Pub. L. 97–164, set out as a note under section 171 of Title 28, Judiciary and Judicial Procedure.

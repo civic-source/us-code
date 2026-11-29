@@ -3,18 +3,23 @@ title: "Section 2296c - Border control assistance"
 usc_title: 22
 usc_section: "2296c"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2296c"
-generated_at: "2026-11-23T21:25:58.461Z"
+generated_at: "2026-11-29T16:07:53.462Z"
 status: "active"
 ---
 
 # § 2296c. Border control assistance
 
-- **(a)** The purpose of assistance under this section includes the assistance of the countries of the South Caucasus and Central Asia to secure their borders and implement effective controls necessary to prevent the trafficking of illegal narcotics and the proliferation of technology and materials related to weapons of mass destruction (as defined in section 2332a(c)(2) of title 18 ), and to contain and inhibit transnational organized criminal activities.
-- **(b)** To carry out the purpose of subsection (a), the President is authorized to provide assistance to the countries of the South Caucasus and Central Asia to support the activities described in subsection (c).
-- **(c)** Activities that may be supported by assistance under subsection (b) include assisting those countries of the South Caucasus and Central Asia in developing capabilities to maintain national border guards, coast guard, and customs controls.
+- **(a)** Purpose of assistance The purpose of assistance under this section includes the assistance of the countries of the South Caucasus and Central Asia to secure their borders and implement effective controls necessary to prevent the trafficking of illegal narcotics and the proliferation of technology and materials related to weapons of mass destruction (as defined in section 2332a(c)(2) of title 18), and to contain and inhibit transnational organized criminal activities.
+- **(b)** Authorization for assistance To carry out the purpose of subsection (a), the President is authorized to provide assistance to the countries of the South Caucasus and Central Asia to support the activities described in subsection (c).
+- **(c)** Activities supported Activities that may be supported by assistance under subsection (b) include assisting those countries of the South Caucasus and Central Asia in developing capabilities to maintain national border guards, coast guard, and customs controls.
 
 ## Source Credit
 
-*([Pub. L. 87–195](https://www.govinfo.gov/link/plaw/87/public/195), pt. I, § 499C, as added [Pub. L. 106–113, div. B, § 1000(a)(2) [title V, § 596(b)]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1535](https://www.govinfo.gov/link/statute/113/1535), 1501A–124.)*
+*([Pub. L. 87–195](https://www.govinfo.gov/link/plaw/87/public/195), pt. I, § 499C, as added [Pub. L. 106–113, div. B, § 1000(a)(2) \[title V, § 596(b)\]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1535](https://www.govinfo.gov/link/statute/113/1535), 1501A–124.)*
+
+## Notes
+
+Executive Documents
+Delegation of Functions For delegation of functions of President under this section, see Ex. Ord. No. 12163, Sept. 29, 1979, 44 F.R. 56673, as amended, set out as a note under section 2381 of this title.

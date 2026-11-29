@@ -3,32 +3,38 @@ title: "Section 6604 - Punitive damages limitations"
 usc_title: 15
 usc_section: "6604"
 chapter: 92
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 6604"
-generated_at: "2026-11-23T21:25:40.025Z"
+generated_at: "2026-11-29T16:07:38.494Z"
 status: "active"
 ---
 
 # § 6604. Punitive damages limitations
 
-- **(a)** In any Y2K action in which punitive damages are permitted by applicable law, the defendant shall not be liable for punitive damages unless the plaintiff proves by clear and convincing evidence that the applicable standard for awarding damages has been met.
-- **(b)**
-  - **(1)** Subject to the evidentiary standard established by subsection (a), punitive damages permitted under applicable law against a defendant described in paragraph (2) in a Y2K action may not exceed the lesser of—
+- **(a)** In general In any Y2K action in which punitive damages are permitted by applicable law, the defendant shall not be liable for punitive damages unless the plaintiff proves by clear and convincing evidence that the applicable standard for awarding damages has been met.
+- **(b)** Caps on punitive damages
+  - **(1)** In general Subject to the evidentiary standard established by subsection (a), punitive damages permitted under applicable law against a defendant described in paragraph (2) in a Y2K action may not exceed the lesser of—
     - **(A)** three times the amount awarded for compensatory damages; or
     - **(B)** $250,000.
-  - **(2)** A defendant described in this paragraph is a defendant—
+  - **(2)** Defendant described A defendant described in this paragraph is a defendant—
     - **(A)** who—
       - **(i)** is sued in his or her capacity as an individual; and
       - **(ii)** whose net worth does not exceed $500,000; or
     - **(B)** that is an unincorporated business, a partnership, corporation, association, or organization, with fewer than 50 full-time employees.
-  - **(3)** Paragraph (1) does not apply if the plaintiff establishes by clear and convincing evidence that the defendant acted with specific intent to injure the plaintiff.
-- **(c)** Punitive damages in a Y2K action may not be awarded against a government entity.
-- **(d)**
-  - **(1)** Subject to paragraph (2), punitive damages in a Y2K action may not be awarded against an instituion 1 1 So in original. Probably should be “institution”. of higher education as defined in section 1001(a) of title 20 .
-  - **(2)** Paragraph (1) shall not apply to an institution of higher education if the Y2K failure in the Y2K action occurred in a computer-based student financial aid system of that institution of higher education, and the institution—
+  - **(3)** No cap if injury specifically intended Paragraph (1) does not apply if the plaintiff establishes by clear and convincing evidence that the defendant acted with specific intent to injure the plaintiff.
+- **(c)** Government entities Punitive damages in a Y2K action may not be awarded against a government entity.
+- **(d)** Institutions of higher education
+  - **(1)** In general Subject to paragraph (2), punitive damages in a Y2K action may not be awarded against an instituion 1 1 So in original. Probably should be “institution”. of higher education as defined in section 1001(a) of title 20.
+  - **(2)** Exception Paragraph (1) shall not apply to an institution of higher education if the Y2K failure in the Y2K action occurred in a computer-based student financial aid system of that institution of higher education, and the institution—
     - **(A)** has passed Y2K data exchange testing with the Department of Education; or
     - **(B)** is not or was not in the process of performing data exchange testing with the Department of Education at the time the Department terminates such testing.
 
 ## Source Credit
 
-*([Pub. L. 106–37, § 5](https://www.govinfo.gov/link/plaw/106/public/37), July 20, 1999, [113 Stat. 192](https://www.govinfo.gov/link/statute/113/192); [Pub. L. 106–113, div. B, § 1000(a)(4) [title III, § 311]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1535](https://www.govinfo.gov/link/statute/113/1535), 1501A–265.)*
+*([Pub. L. 106–37, § 5](https://www.govinfo.gov/link/plaw/106/public/37), July 20, 1999, [113 Stat. 192](https://www.govinfo.gov/link/statute/113/192); [Pub. L. 106–113, div. B, § 1000(a)(4) \[title III, § 311\]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1535](https://www.govinfo.gov/link/statute/113/1535), 1501A–265.)*
+
+## Notes
+
+1 So in original. Probably should be “institution”.
+Editorial Notes
+Amendments 1999—Subsec. (d). Pub. L. 106–113 added subsec. (d).

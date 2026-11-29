@@ -3,9 +3,9 @@ title: "Section 182 - Notice of intent to dissolve"
 usc_title: 12
 usc_section: "182"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 182"
-generated_at: "2026-11-23T21:25:36.772Z"
+generated_at: "2026-11-29T16:07:35.410Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Whenever a vote is taken to go into liquidation it shall be the duty of the boar
 ## Source Credit
 
 *(R.S. § 5221; Aug. 9, 1955, ch. 626, [69 Stat. 546](https://www.govinfo.gov/link/statute/69/546).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 5221 derived from act June 3, 1864, ch. 106, § 42, 13 Stat. 112, which was the National Bank Act. See section 38 of this title.
+Amendments 1955—Act Aug. 9, 1955, struck out provisions relating to publication in a newspaper published in the City of New York, and notification to holders of national bank notes to present them for payment.
+Executive Documents
+Exception as to Transfer of Functions Functions vested by any provision of law in Comptroller of the Currency, referred to in this section, not included in transfer of functions to Secretary of the Treasury, see note set out under section 1 of this title.

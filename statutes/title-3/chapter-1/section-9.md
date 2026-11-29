@@ -3,9 +3,9 @@ title: "Section 9 - Certificates of votes for President and Vice President"
 usc_title: 3
 usc_section: "9"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "3 U.S.C. § 9"
-generated_at: "2026-11-23T21:25:20.078Z"
+generated_at: "2026-11-29T16:07:19.037Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The electors shall make and sign six certificates of all the votes given by them
 ## Source Credit
 
 *(June 25, 1948, ch. 644, [62 Stat. 674](https://www.govinfo.gov/link/statute/62/674); [Pub. L. 117–328, div. P, title I, § 104(c)(1)](https://www.govinfo.gov/link/plaw/117/public/328), Dec. 29, 2022, [136 Stat. 5236](https://www.govinfo.gov/link/statute/136/5236).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2022—Pub. L. 117–328 substituted “annex to each of the certificates of votes one of the certificates of ascertainment of appointment of electors” for “annex to each of the certificates one of the lists of the electors”.

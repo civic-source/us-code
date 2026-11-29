@@ -3,11 +3,16 @@ title: "Section 13001a - Transferred"
 usc_title: 42
 usc_section: "13001a"
 chapter: 132
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 13001a"
-generated_at: "2026-11-23T21:26:33.576Z"
+generated_at: "2026-11-29T16:08:23.888Z"
 status: "transferred"
 ---
 
 # § 13001a. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 13001a was editorially reclassified as section 20302 of Title 34, Crime Control and Law Enforcement.

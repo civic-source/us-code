@@ -3,9 +3,9 @@ title: "Section 5610 - Disposal of forfeited equipment and material for distilli
 usc_title: 26
 usc_section: "5610"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 5610"
-generated_at: "2026-11-23T21:26:06.732Z"
+generated_at: "2026-11-29T16:08:02.299Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ All boilers, stills, or other vessels, tools and implements, used in distilling 
 ## Source Credit
 
 *(Added [Pub. L. 85–859, title II, § 201](https://www.govinfo.gov/link/plaw/85/public/859), Sept. 2, 1958, [72 Stat. 1404](https://www.govinfo.gov/link/statute/72/1404); amended [Pub. L. 96–39, title VIII, § 807(a)(54)](https://www.govinfo.gov/link/plaw/96/public/39), July 26, 1979, [93 Stat. 289](https://www.govinfo.gov/link/statute/93/289).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 5610, act Aug. 16, 1954, ch. 736, 68A Stat. 685, related to penalty for using unregistered materials for producing spirits, prior to the general revision of this chapter by Pub. L. 85–859. See section 5603 of this title. Provisions similar to those comprising this section were contained in prior section 5622, act Aug. 16, 1954, ch. 736, 68A Stat. 687, prior to the general revision of this chapter by Pub. L. 85–859.
+Amendments 1979—Pub. L. 96–39 substituted “or processing” for “or rectifying”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1979 Amendment Amendment by Pub. L. 96–39 effective Jan. 1, 1980, see section 810 of Pub. L. 96–39, set out as a note under section 5001 of this title.

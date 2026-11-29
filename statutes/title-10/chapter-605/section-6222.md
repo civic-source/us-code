@@ -3,17 +3,17 @@ title: "Section 6222 - Restrictions on access to national security laboratories 
 usc_title: 10
 usc_section: "6222"
 chapter: 605
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 6222"
-generated_at: "2026-11-23T21:25:32.821Z"
+generated_at: "2026-11-29T16:07:31.497Z"
 status: "active"
 ---
 
 # § 6222. Restrictions on access to national security laboratories by foreign visitors from sensitive countries
 
-- **(a)** The Secretary of Energy and the Administrator may not admit to any facility described in paragraph (3) of subsection (c) other than areas accessible to the general public any individual who is a citizen or agent of a covered foreign nation or a nation on the current sensitive countries list unless the Secretary or Administrator first completes a background review with respect to that individual.
-- **(b)** It is the sense of Congress that the Secretary of Energy, the Director of the Federal Bureau of Investigation, and the Director of National Intelligence should ensure that background reviews carried out under this section are completed in not more than 15 days.
-- **(c)**
+- **(a)** Background Review Required.— The Secretary of Energy and the Administrator may not admit to any facility described in paragraph (3) of subsection (c) other than areas accessible to the general public any individual who is a citizen or agent of a covered foreign nation or a nation on the current sensitive countries list unless the Secretary or Administrator first completes a background review with respect to that individual.
+- **(b)** Sense of Congress Regarding Background Reviews.— It is the sense of Congress that the Secretary of Energy, the Director of the Federal Bureau of Investigation, and the Director of National Intelligence should ensure that background reviews carried out under this section are completed in not more than 15 days.
+- **(c)** Prohibition on Admittance.—
   - **(1)** With respect to an individual who is a citizen or agent of a covered foreign nation, the Secretary and the Administrator may not, except as provided in paragraph (2), admit such individual to any areas not accessible to the general public within a facility described in paragraph (3).
   - **(2)** The Secretary, acting through the Administrator, may waive the prohibition under paragraph (1) with respect to an individual who is a citizen or agent of a covered foreign nation if, not later than 30 days prior to admitting such individual to a facility described in such paragraph, the Secretary certifies to Congress that—
     - **(A)** the admittance of such individual to the facility is in the national security interests of the United States;
@@ -24,14 +24,14 @@ status: "active"
     - **(A)** a national security laboratory;
     - **(B)** a nuclear weapons production facility; or
     - **(C)** a site that directly supports the protection, development, sustainment, or disposal of technologies or materials related to the provision of nuclear propulsion for United States naval vessels.
-  - **(4)** The prohibition under paragraph (1) shall take effect on April 15, 2025 .
-- **(d)** Nothing in this section shall be construed to limit or otherwise affect the authority of the Secretary or the Administrator to—
+  - **(4)** The prohibition under paragraph (1) shall take effect on April 15, 2025.
+- **(d)** Rule of Construction.— Nothing in this section shall be construed to limit or otherwise affect the authority of the Secretary or the Administrator to—
   - **(1)** admit to a facility described in paragraph (3) of subsection (c)—
     - **(A)** a citizen or lawful permanent resident of the United States;
     - **(B)** an individual involved in an International Atomic Energy Agency (IAEA) inspection (as defined in the “Agreement between the United States and the IAEA for the Application of Safeguards in the U.S.”); or
     - **(C)** an individual involved in information exchanges in support of activities of the United States with respect to nonproliferation, counterproliferation, and counterterrorism, in accordance with international treaties or other legally-binding agreements or instruments to which the United States is a party; or
   - **(2)** admit any individual to a facility, or any portion thereof, that is not directly associated with or directly funded to perform the mission, functions, and operations of the Administration (as described in this subpart).
-- **(e)** For purposes of this section:
+- **(e)** Definitions.— For purposes of this section:
   - **(1)** The term “background review”, commonly known as an indices check, means a review of information provided by the Director of National Intelligence and the Director of the Federal Bureau of Investigation regarding personal background, including information relating to any history of criminal activity or to any evidence of espionage.
   - **(2)** The term “covered foreign nation” means—
     - **(A)** the People’s Republic of China;
@@ -40,44 +40,15 @@ status: "active"
     - **(D)** the Islamic Republic of Iran.
   - **(3)** The term “sensitive countries list” means the list prescribed by the Secretary of Energy known as the Department of Energy List of Sensitive Countries.
 
-Background Review Required
-
-Sense of Congress Regarding Background Reviews
-
-Prohibition on Admittance
-
-Rule of Construction
-
-Definitions
-
-In general
-
-Waiver
-
-Facilities described
-
-Effective date
-
-In General
-
-Requirements
-
-Roles of Secretary and Director of National Intelligence and Director of Federal Bureau of Investigation.—
-
-Role of secretary
-
-Roles of director of national intelligence and director of federal bureau of investigation
-
-Termination
-
-Report Required
-
-Definitions
-
-Appropriate congressional committees
-
-National security laboratory
-
 ## Source Credit
 
 *(Added and amended [Pub. L. 119–60, div. C, title XXXI, § 3111(a)](https://www.govinfo.gov/link/plaw/119/public/60), (d)(2), Dec. 18, 2025, [139 Stat. 1401](https://www.govinfo.gov/link/statute/139/1401), 1462.)*
+
+## Notes
+
+1 So in original.
+Editorial Notes
+Prior Provisions A prior section 6222 was renumbered section 8287 of this title. Provisions similar to those in this section were contained in section 2652 of Title 50, War and National Defense, prior to repeal by Pub. L. 119–60, § 3111(b)(1).
+Amendments 2025—Pub. L. 119–60, § 3111(d)(2)(B), realigned margins. Subsec. (c). Pub. L. 119–60, § 3111(d)(2)(A), struck out pars. (1) to (4) headings which read as follows: “In general”, “Waiver”, “Facilities described”, and “Effective date”, respectively.
+Statutory Notes and Related Subsidiaries
+Pilot Program on Conduct by Department of Energy of Background Reviews for Access by Certain Individuals to National Security Laboratories Pub. L. 115–232, div. C, title XXXI, § 3121, Aug. 13, 2018, 132 Stat. 2295, as amended by Pub. L. 119–60, div. C, title XXXI, § 3111(c)(2)(M), Dec. 18, 2025, 139 Stat. 1461, provided that: “(a) In General.— The Secretary of Energy shall establish a pilot program to assess the feasibility and advisability of conducting background reviews required by section 6222(a) of title 10, United States Code[,] within the Department of Energy. “(b) Requirements.— Under the pilot program established under subsection (a), the Secretary may admit an individual described in section 6222(a) of title 10, United States Code[,] to a facility of a national security laboratory described in that section if, in addition to the conduct of a background review under subsection (a) with respect to that individual— “(1) the Secretary determines that the admission of that individual to that facility is in the national interest and will further science, technology, and engineering capabilities in support of the mission of the Department of Energy; and “(2) a security plan is developed and implemented to mitigate the risks associated with the admission of that individual to that facility. “(c) Roles of Secretary and Director of National Intelligence and Director of Federal Bureau of Investigation.— “(1) Role of secretary.— Under the pilot program under subsection (a), the Secretary shall conduct background reviews for all individuals described in section 6222(a) of title 10, United States Code[,] seeking admission to facilities of national security laboratories described in that section. Such reviews by the Secretary shall be conducted independent of and in addition to background reviews conducted by the Director of National Intelligence and the Director of the Federal Bureau of Investigation under that section. “(2) Roles of director of national intelligence and director of federal bureau of investigation.— Notwithstanding paragraph (1), during the period during which the pilot program established under subsection (a) is being carried out, the Director of National Intelligence and the Director of the Federal Bureau of Investigation shall retain primary responsibility for the conduct of all background reviews required by section 6222(a) of title 10, United States Code. “(d) Termination.— The pilot program established under subsection (a) shall terminate on the date that is two years after the date of the enactment of this Act [Aug. 13, 2018]. “(e) Report Required.— Not later than 90 days after the date on which the pilot program established under subsection (a) terminates under subsection (d), the Secretary of Energy, in consultation with the Director of National Intelligence and the Director of the Federal Bureau of Investigation, shall submit to the appropriate congressional committees a report on the conduct of background reviews under the pilot program that includes— “(1) a comparison of the effectiveness of and timelines required for background reviews conducted by the Secretary under the pilot program and background reviews conducted by the Director of National Intelligence and the Director of the Federal Bureau of Investigation under section 6222(a) of title 10, United States Code; and “(2) the number of such reviews conducted for individuals who are citizens or agents of each country on the sensitive countries list referred to in that section. “(f) Definitions.— In this section: “(1) Appropriate congressional committees.— The term ‘appropriate congressional committees’ means— “(A) the Committee on Armed Services and the Select Committee on Intelligence of the Senate; and “(B) the Committee on Armed Services and the Permanent Select Committee on Intelligence of the House of Representatives. “(2) National security laboratory.— The term ‘national security laboratory’ has the meaning given that term in section 6101 of title 10, United States Code.”

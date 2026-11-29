@@ -3,9 +3,9 @@ title: "Section 593 - Interference by armed forces"
 usc_title: 18
 usc_section: "593"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 593"
-generated_at: "2026-11-23T21:25:43.972Z"
+generated_at: "2026-11-29T16:07:41.099Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, being an officer or member of the Armed Forces of the United States, pr
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 719](https://www.govinfo.gov/link/statute/62/719); [Pub. L. 103–322, title XXXIII, § 330016(1)(K)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., §§ 56–59 (Mar. 4, 1909, ch. 321, §§ 23–26, 35 Stat. 1092, 1093). Four sections were consolidated with only such changes of phraseology as were necessary to effect the consolidation.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $5,000” in sixth par.

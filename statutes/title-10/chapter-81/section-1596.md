@@ -3,9 +3,9 @@ title: "Section 1596 - Foreign language proficiency: special pay for proficiency
 usc_title: 10
 usc_section: "1596"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1596"
-generated_at: "2026-11-23T21:25:32.520Z"
+generated_at: "2026-11-29T16:07:30.878Z"
 status: "active"
 ---
 
@@ -17,8 +17,14 @@ status: "active"
 - **(b)** The annual rate of special pay under subsection (a) shall be determined by the Secretary of Defense.
 - **(c)** Special pay under this section may be paid in addition to any compensation authorized under section 1602 of this title for which an officer or employee is eligible.
 
-“Section 1592 [now 1596] of title 10, United States Code, as added by subsection (a), shall take effect on the first day of the first pay period beginning on or after the later of—
-
 ## Source Credit
 
-*(Added [Pub. L. 101–193, title V, § 501(a)(1)](https://www.govinfo.gov/link/plaw/101/public/193), Nov. 30, 1989, [103 Stat. 1707](https://www.govinfo.gov/link/statute/103/1707), § 1592; renumbered § 1596, [Pub. L. 101–510, div. A, title XIV, § 1484(a)](https://www.govinfo.gov/link/plaw/101/public/510), Nov. 5, 1990, [104 Stat. 1715](https://www.govinfo.gov/link/statute/104/1715); amended [Pub. L. 104–201, div. A, title XVI, § 1633(e)(2)](https://www.govinfo.gov/link/plaw/104/public/201), Sept. 23, 1996, [110 Stat. 2752](https://www.govinfo.gov/link/statute/110/2752); [Pub. L. 106–398, § 1 [[div. A]](https://www.govinfo.gov/link/plaw/106/public/398), title XI, § 1131(b)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–317.)*
+*(Added [Pub. L. 101–193, title V, § 501(a)(1)](https://www.govinfo.gov/link/plaw/101/public/193), Nov. 30, 1989, [103 Stat. 1707](https://www.govinfo.gov/link/statute/103/1707), § 1592; renumbered § 1596, [Pub. L. 101–510, div. A, title XIV, § 1484(a)](https://www.govinfo.gov/link/plaw/101/public/510), Nov. 5, 1990, [104 Stat. 1715](https://www.govinfo.gov/link/statute/104/1715); amended [Pub. L. 104–201, div. A, title XVI, § 1633(e)(2)](https://www.govinfo.gov/link/plaw/104/public/201), Sept. 23, 1996, [110 Stat. 2752](https://www.govinfo.gov/link/statute/110/2752); [Pub. L. 106–398, § 1 \[\[div. A\]](https://www.govinfo.gov/link/plaw/106/public/398), title XI, § 1131(b)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–317.)*
+
+## Notes
+
+Editorial Notes
+Amendments 2000—Pub. L. 106–398 substituted “Foreign language proficiency: special pay for proficiency beneficial for intelligence interests” for “Foreign language proficiency: special pay” as section catchline. 1996—Subsec. (c). Pub. L. 104–201 substituted “section 1602” for “section 1604(b)”. 1990—Pub. L. 101–510 renumbered the second section 1592 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–201 effective Oct. 1, 1996, see section 1635 of Pub. L. 104–201, set out as a note under section 1593 of this title.
+Effective Date Pub. L. 101–193, title V, § 501(b), Nov. 30, 1989, 103 Stat. 1708, provided that: “Section 1592 [now 1596] of title 10, United States Code, as added by subsection (a), shall take effect on the first day of the first pay period beginning on or after the later of— “(1) October 1, 1989, or “(2) the date of the enactment of this Act [Nov. 30, 1989].”

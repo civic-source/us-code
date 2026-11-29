@@ -3,48 +3,36 @@ title: "Section 40306 - Space grant college and space grant regional consortium"
 usc_title: 51
 usc_section: "40306"
 chapter: 403
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "51 U.S.C. § 40306"
-generated_at: "2026-11-23T21:26:42.542Z"
+generated_at: "2026-11-29T16:08:33.351Z"
 status: "active"
 ---
 
 # § 40306. Space grant college and space grant regional consortium
 
-- **(a)**
-  - **(1)** The Administrator may designate—
+- **(a)** Designation and Qualifications.—
+  - **(1)** Authority to designate.— The Administrator may designate—
     - **(A)** any institution of higher education as a space grant college; and
     - **(B)** any association or other alliance of 2 or more persons, other than individuals, as a space grant regional consortium.
-  - **(2)** No institution of higher education may be designated as a space grant college unless the Administrator finds that such institution—
+  - **(2)** Space grant college requirements.— No institution of higher education may be designated as a space grant college unless the Administrator finds that such institution—
     - **(A)** is maintaining a balanced program of research, education, training, and advisory services in fields related to space;
     - **(B)** will act in accordance with such guidelines as are prescribed under subsection (b)(2); and
     - **(C)** meets such other qualifications as the Administrator considers necessary or appropriate.
-  - **(3)** No association or other alliance of 2 or more persons may be designated as a space grant regional consortium unless the Administrator finds that such association or alliance—
+  - **(3)** Space grant regional consortium requirements.— No association or other alliance of 2 or more persons may be designated as a space grant regional consortium unless the Administrator finds that such association or alliance—
     - **(A)** is established for the purpose of sharing expertise, research, educational facilities or training facilities, and other capabilities in order to facilitate research, education, training, and advisory services in any field related to space;
     - **(B)** will encourage and follow a regional approach to solving problems or meeting needs relating to space, in cooperation with appropriate space grant colleges, space grant programs, and other persons in the region;
     - **(C)** will act in accordance with such guidelines as are prescribed under subsection (b)(2); and
     - **(D)** meets such other qualifications as the Administrator considers necessary or appropriate.
-- **(b)** The Administrator shall by regulation prescribe—
+- **(b)** Qualifications and Guidelines.— The Administrator shall by regulation prescribe—
   - **(1)** the qualifications required to be met under paragraphs (2)(C) and (3)(D) of subsection (a); and
   - **(2)** guidelines relating to the activities and responsibilities of space grant colleges and space grant regional consortia.
-- **(c)** The Administrator may, for cause and after an opportunity for hearing, suspend or terminate any designation under subsection (a).
+- **(c)** Suspension or Termination of Designation.— The Administrator may, for cause and after an opportunity for hearing, suspend or terminate any designation under subsection (a).
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 40306 | 42 U.S.C. 2486f . | Pub. L. 100–147, title II, § 208 , Oct. 30, 1987 , 101 Stat. 873 . |
+| 40306 | 42 U.S.C. 2486f. | Pub. L. 100–147, title II, § 208, Oct. 30, 1987, 101 Stat. 873. |
 
-
-Designation and Qualifications.—
-
-Authority to designate
-
-Space grant college requirements
-
-Space grant regional consortium requirements
-
-Qualifications and Guidelines
-
-Suspension or Termination of Designation
 
 Historical and Revision Notes
 
@@ -61,3 +49,7 @@ Oct. 30, 1987
 ## Source Credit
 
 *([Pub. L. 111–314, § 3](https://www.govinfo.gov/link/plaw/111/public/314), Dec. 18, 2010, [124 Stat. 3386](https://www.govinfo.gov/link/statute/124/3386).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 40306 42 U.S.C. 2486f. Pub. L. 100–147, title II, § 208, Oct. 30, 1987, 101 Stat. 873.

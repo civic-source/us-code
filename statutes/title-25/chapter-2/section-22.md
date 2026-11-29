@@ -1,13 +1,18 @@
 ---
-title: "Section 22 - Repealed. Pub. L. 89–554, § 8(a) , Sept. 6, 1966 , 80 Stat. 632 , 642"
+title: "Section 22 - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 632, 642"
 usc_title: 25
 usc_section: "22"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 22"
-generated_at: "2026-11-23T21:25:54.532Z"
+generated_at: "2026-11-29T16:07:50.083Z"
 status: "repealed"
 ---
 
-# §§ 21, 22. Repealed. Pub. L. 89–554, § 8(a) , Sept. 6, 1966 , 80 Stat. 632 , 642
+# §§ 21, 22. Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 632, 642
 
+
+## Notes
+
+Section 21, R.S. § 2039, related to the Board of Indian Commissioners.
+Section 22, act Aug. 24, 1912, ch. 388, § 1, 37 Stat. 521, authorized the Board of Indian Commissioners to employ and pay a secretary.

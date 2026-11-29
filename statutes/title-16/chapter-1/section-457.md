@@ -1,13 +1,17 @@
 ---
-title: "Section 457 - Repealed. Pub. L. 113–287, § 7 , Dec. 19, 2014 , 128 Stat. 3272"
+title: "Section 457 - Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
 usc_title: 16
 usc_section: "457"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 457"
-generated_at: "2026-11-23T21:25:51.543Z"
+generated_at: "2026-11-29T16:07:46.748Z"
 status: "repealed"
 ---
 
-# § 457. Repealed. Pub. L. 113–287, § 7 , Dec. 19, 2014 , 128 Stat. 3272
+# § 457. Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272
 
+
+## Notes
+
+Section, act Feb. 1, 1928, ch. 15, 45 Stat. 54, related to action for death or personal injury within national park or other place under jurisdiction of United States. See section 5001 of Title 28, Judiciary and Judicial Procedure.

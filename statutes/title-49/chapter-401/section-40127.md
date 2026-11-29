@@ -3,25 +3,23 @@ title: "Section 40127 - Prohibitions on discrimination"
 usc_title: 49
 usc_section: "40127"
 chapter: 401
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 40127"
-generated_at: "2026-11-23T21:26:40.844Z"
+generated_at: "2026-11-29T16:08:31.175Z"
 status: "active"
 ---
 
 # § 40127. Prohibitions on discrimination
 
-- **(a)** An air carrier or foreign air carrier may not subject a person in air transportation to discrimination on the basis of race, color, national origin, religion, sex, or ancestry.
-- **(b)** Notwithstanding any other provision of law, no State or local government may prohibit the use or full enjoyment of a private airport within its jurisdiction by any person on the basis of that person’s race, color, national origin, religion, sex, or ancestry.
-
-Persons in Air Transportation
-
-Use of Private Airports
-
-In General
-
-Best Practices
+- **(a)** Persons in Air Transportation.— An air carrier or foreign air carrier may not subject a person in air transportation to discrimination on the basis of race, color, national origin, religion, sex, or ancestry.
+- **(b)** Use of Private Airports.— Notwithstanding any other provision of law, no State or local government may prohibit the use or full enjoyment of a private airport within its jurisdiction by any person on the basis of that person’s race, color, national origin, religion, sex, or ancestry.
 
 ## Source Credit
 
 *(Added [Pub. L. 106–181, title VII, § 706(a)](https://www.govinfo.gov/link/plaw/106/public/181), Apr. 5, 2000, [114 Stat. 157](https://www.govinfo.gov/link/statute/114/157).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section applicable only to fiscal years beginning after Sept. 30, 1999, see section 3 of Pub. L. 106–181, set out as an Effective Date of 2000 Amendments note under section 106 of this title.
+Training Policies Regarding Racial, Ethnic, and Religious Nondiscrimination Pub. L. 115–254, div. B, title IV, § 407, Oct. 5, 2018, 132 Stat. 3330, provided that: “(a) In General.— Not later than 180 days after the date of the enactment of this Act [Oct. 5, 2018], the Comptroller General of the United States shall submit to the appropriate committees of Congress [Committee on Commerce, Science, and Transportation of the Senate and Committee on Transportation and Infrastructure of the House of Representatives] and the Secretary of Transportation a report describing— “(1) each air carrier’s training policy for its employees and contractors regarding racial, ethnic, and religious nondiscrimination; and “(2) how frequently an air carrier is required to train new employees and contractors because of turnover in positions that require such training. “(b) Best Practices.— After the date the report is submitted under subsection (a), the Secretary shall develop and disseminate to air carriers best practices necessary to improve the training policies described in subsection (a), based on the findings of the report and in consultation with— “(1) passengers of diverse racial, ethnic, and religious backgrounds; “(2) national organizations that represent impacted communities; “(3) air carriers; “(4) airport operators; and “(5) contract service providers.”

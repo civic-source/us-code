@@ -3,15 +3,15 @@ title: "Section 284a - Governor, executive director, and alternates of Associati
 usc_title: 22
 usc_section: "284a"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 284a"
-generated_at: "2026-11-23T21:25:58.356Z"
+generated_at: "2026-11-29T16:07:53.239Z"
 status: "active"
 ---
 
 # § 284a. Governor, executive director, and alternates of Association
 
-The Governor and Executive Director of the International Bank for Reconstruction and Development, and the alternate for each of them, appointed under section 286a of this title , shall serve as Governor, Executive Director and alternates, respectively, of the Association.
+The Governor and Executive Director of the International Bank for Reconstruction and Development, and the alternate for each of them, appointed under section 286a of this title, shall serve as Governor, Executive Director and alternates, respectively, of the Association.
 
 
 ## Source Credit

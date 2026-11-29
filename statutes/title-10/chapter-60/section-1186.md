@@ -3,9 +3,9 @@ title: "Section 1186 - Officer considered for removal: voluntary retirement or d
 usc_title: 10
 usc_section: "1186"
 chapter: 60
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1186"
-generated_at: "2026-11-23T21:25:32.446Z"
+generated_at: "2026-11-29T16:07:30.749Z"
 status: "active"
 ---
 
@@ -17,10 +17,17 @@ status: "active"
 - **(b)** An officer removed from active duty under section 1184 of this title shall—
   - **(1)** if eligible for voluntary retirement under any provision of law on the date of such removal, be retired in the grade and with the retired pay for which he would be eligible if retired under such provision; and
   - **(2)** if ineligible for voluntary retirement under any provision of law on the date of such removal—
-    - **(A)** be honorably discharged in the grade then held, in the case of an officer whose case was brought under subsection (a) of section 1181 of this title ; or
-    - **(B)** be discharged in the grade then held, in the case of an officer whose case was brought under subsection (b) of section 1181 of this title .
-- **(c)** An officer who is discharged under subsection (b)(2) is entitled, if eligible therefor, to separation pay under section 1174(a)(2) of this title .
+    - **(A)** be honorably discharged in the grade then held, in the case of an officer whose case was brought under subsection (a) of section 1181 of this title; or
+    - **(B)** be discharged in the grade then held, in the case of an officer whose case was brought under subsection (b) of section 1181 of this title.
+- **(c)** An officer who is discharged under subsection (b)(2) is entitled, if eligible therefor, to separation pay under section 1174(a)(2) of this title.
 
 ## Source Credit
 
 *(Added [Pub. L. 96–513, title I, § 110](https://www.govinfo.gov/link/plaw/96/public/513), Dec. 12, 1980, [94 Stat. 2874](https://www.govinfo.gov/link/statute/94/2874); amended [Pub. L. 101–510, div. A, title V, § 501(f)(1)](https://www.govinfo.gov/link/plaw/101/public/510), Nov. 5, 1990, [104 Stat. 1550](https://www.govinfo.gov/link/statute/104/1550).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1990—Subsec. (c). Pub. L. 101–510 substituted “section 1174(a)(2)” for “section 1174(b)”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Sept. 15, 1981, but the authority to prescribe regulations under this section effective on Dec. 12, 1980, see section 701 of Pub. L. 96–513, set out as an Effective Date of 1980 Amendment note under section 101 of this title.

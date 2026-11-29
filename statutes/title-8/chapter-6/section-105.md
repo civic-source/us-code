@@ -1,13 +1,17 @@
 ---
-title: "Section 105 - Repealed. June 27, 1952, ch. 477 , title IV, § 403(a)(13), 66 Stat. 279 , eff. Dec. 24, 1952"
+title: "Section 105 - Repealed. June 27, 1952, ch. 477, title IV, § 403(a)(13), 66 Stat. 279, eff. Dec. 24, 1952"
 usc_title: 8
 usc_section: "105"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 105"
-generated_at: "2026-11-23T21:25:25.096Z"
+generated_at: "2026-11-29T16:07:23.267Z"
 status: "repealed"
 ---
 
-# § 105. Repealed. June 27, 1952, ch. 477 , title IV, § 403(a)(13), 66 Stat. 279 , eff. Dec. 24, 1952
+# § 105. Repealed. June 27, 1952, ch. 477, title IV, § 403(a)(13), 66 Stat. 279, eff. Dec. 24, 1952
 
+
+## Notes
+
+Section, act Feb. 5, 1917, ch. 29, § 30, 39 Stat. 895, related to division of information.

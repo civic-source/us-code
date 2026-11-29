@@ -3,9 +3,9 @@ title: "Section 1366 - Court review"
 usc_title: 7
 usc_section: "1366"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1366"
-generated_at: "2026-11-23T21:25:28.052Z"
+generated_at: "2026-11-29T16:07:26.137Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The review by the court shall be limited to questions of law, and the findings o
 ## Source Credit
 
 *(Feb. 16, 1938, ch. 30, title III, § 366, [52 Stat. 63](https://www.govinfo.gov/link/statute/52/63); [Pub. L. 98–620, title IV, § 402(6)](https://www.govinfo.gov/link/plaw/98/public/620), Nov. 8, 1984, [98 Stat. 3357](https://www.govinfo.gov/link/statute/98/3357).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1984—Pub. L. 98–620 substituted “The court” for “At the earliest convenient time, the court, in term time or vacation,”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–620 not applicable to cases pending on Nov. 8, 1984, see section 403 of Pub. L. 98–620, set out as an Effective Date note under section 1657 of Title 28, Judiciary and Judicial Procedure.

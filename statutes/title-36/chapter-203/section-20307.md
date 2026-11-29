@@ -3,9 +3,9 @@ title: "Section 20307 - Nonapplication of audit requirements"
 usc_title: 36
 usc_section: "20307"
 chapter: 203
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 20307"
-generated_at: "2026-11-23T21:26:13.505Z"
+generated_at: "2026-11-29T16:08:09.301Z"
 status: "active"
 ---
 
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1287](https://www.govinfo.gov/link/statute/112/1287).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 20307 (no source). This section is added to except the American Academy of Arts and Letters from the application of section 10101 of the revised title, restating 36:1101–1103, which imposes audit requirements on certain federally chartered corporations. The Academy is not included in the list of corporations set out in 36:1101 to which the audit requirements apply.

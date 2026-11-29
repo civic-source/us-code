@@ -3,9 +3,9 @@ title: "Section 472 - Uttering counterfeit obligations or securities"
 usc_title: 18
 usc_section: "472"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 472"
-generated_at: "2026-11-23T21:25:43.963Z"
+generated_at: "2026-11-29T16:07:41.089Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, with intent to defraud, passes, utters, publishes, or sells, or attempt
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 705](https://www.govinfo.gov/link/statute/62/705); [Pub. L. 103–322, title XXXIII, § 330016(1)(K)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147); [Pub. L. 107–56, title III, § 374(c)](https://www.govinfo.gov/link/plaw/107/public/56), Oct. 26, 2001, [115 Stat. 340](https://www.govinfo.gov/link/statute/115/340).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 265 (Mar. 4, 1909, ch. 321, § 151, 35 Stat. 1116). Mandatory punishment provision was rephrased in the alternative. Changes in phraseology were made.
+Editorial Notes
+Amendments 2001—Pub. L. 107–56 substituted “20 years” for “fifteen years”. 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $5,000”.

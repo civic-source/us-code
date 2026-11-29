@@ -3,9 +3,9 @@ title: "Section 31113 - Reports"
 usc_title: 46
 usc_section: "31113"
 chapter: 311
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 31113"
-generated_at: "2026-11-23T21:26:37.170Z"
+generated_at: "2026-11-29T16:08:27.058Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Attorney General shall report to Congress at each session thereof all claims
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 31113 | 46 App.:790. | Mar. 3, 1925, ch. 428, § 10 , 43 Stat. 1113 ; Aug. 30, 1954, ch. 1076, § 1(26) , 68 Stat. 968 . |
+| 31113 | 46 App.:790. | Mar. 3, 1925, ch. 428, § 10, 43 Stat. 1113; Aug. 30, 1954, ch. 1076, § 1(26), 68 Stat. 968. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,7 @@ Aug. 30, 1954, ch. 1076, § 1(26)
 ## Source Credit
 
 *([Pub. L. 109–304, § 6(c)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1523](https://www.govinfo.gov/link/statute/120/1523).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 31113 46 App.:790. Mar. 3, 1925, ch. 428, § 10, 43 Stat. 1113; Aug. 30, 1954, ch. 1076, § 1(26), 68 Stat. 968.

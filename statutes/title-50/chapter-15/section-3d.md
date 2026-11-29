@@ -3,11 +3,16 @@ title: "Section 3d - Transferred"
 usc_title: 50
 usc_section: "3d"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3d"
-generated_at: "2026-11-23T21:26:38.902Z"
+generated_at: "2026-11-29T16:08:28.736Z"
 status: "transferred"
 ---
 
 # § 403–3d. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 403–3d, comprising section 103D of the National Security Act of 1947, act July 26, 1947, ch. 343, was editorially reclassified as section 3029 of this title.

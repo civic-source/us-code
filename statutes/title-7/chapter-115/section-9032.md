@@ -3,15 +3,15 @@ title: "Section 9032 - Loan rates for nonrecourse marketing assistance loans"
 usc_title: 7
 usc_section: "9032"
 chapter: 115
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 9032"
-generated_at: "2026-11-23T21:25:28.491Z"
+generated_at: "2026-11-29T16:07:26.689Z"
 status: "active"
 ---
 
 # § 9032. Loan rates for nonrecourse marketing assistance loans
 
-- **(a)** For purposes of each of the 2014 through 2018 crop years, the loan rate for a marketing assistance loan under section 9031 of this title for a loan commodity shall be equal to the following:
+- **(a)** 2014 through 2018 crop years For purposes of each of the 2014 through 2018 crop years, the loan rate for a marketing assistance loan under section 9031 of this title for a loan commodity shall be equal to the following:
   - **(1)** In the case of wheat, $2.94 per bushel.
   - **(2)** In the case of corn, $1.95 per bushel.
   - **(3)** In the case of grain sorghum, $1.95 per bushel.
@@ -41,7 +41,7 @@ status: "active"
   - **(18)** In the case of mohair, $4.20 per pound.
   - **(19)** In the case of honey, $0.69 per pound.
   - **(20)** In the case of peanuts, $355 per ton.
-- **(b)** For purposes of each of the 2019 through 2025 crop years, the loan rate for a marketing assistance loan under section 9031 of this title for a loan commodity shall be equal to the following:
+- **(b)** 2019 through 2025 crop years For purposes of each of the 2019 through 2025 crop years, the loan rate for a marketing assistance loan under section 9031 of this title for a loan commodity shall be equal to the following:
   - **(1)** In the case of wheat, $3.38 per bushel.
   - **(2)** In the case of corn, $2.20 per bushel.
   - **(3)** In the case of grain sorghum, $2.20 per bushel.
@@ -76,7 +76,7 @@ status: "active"
   - **(18)** In the case of mohair, $4.20 per pound.
   - **(19)** In the case of honey, $0.69 per pound.
   - **(20)** In the case of peanuts, $355 per ton.
-- **(c)** For purposes of each of the 2026 through 2031 crop years, the loan rate for a marketing assistance loan under section 9031 of this title for a loan commodity shall be equal to the following:
+- **(c)** 2026 through 2031 crop years For purposes of each of the 2026 through 2031 crop years, the loan rate for a marketing assistance loan under section 9031 of this title for a loan commodity shall be equal to the following:
   - **(1)** In the case of wheat, $3.72 per bushel.
   - **(2)** In the case of corn, $2.42 per bushel.
   - **(3)** In the case of grain sorghum, $2.42 per bushel.
@@ -106,11 +106,19 @@ status: "active"
   - **(18)** In the case of mohair, $5.00 per pound.
   - **(19)** In the case of honey, $1.50 per pound.
   - **(20)** In the case of peanuts, $390 per ton.
-- **(d)** The Secretary shall establish a single loan rate in each county for each kind of other oilseeds described in subsections (a)(11), (b)(11), and (c)(11).
-- **(e)**
-  - **(1)** For purposes of section 9016 (b)(2) of this title and paragraphs (1)(B)(ii) and (2)(A)(ii)(II) of section 9017(b) of this title , the loan rate for seed cotton shall be deemed to be equal to $0.30 per pound.
-  - **(2)** Nothing in this subsection authorizes any nonrecourse marketing assistance loan under this subchapter for seed cotton.
+- **(d)** Single county loan rate for other oilseeds The Secretary shall establish a single loan rate in each county for each kind of other oilseeds described in subsections (a)(11), (b)(11), and (c)(11).
+- **(e)** Seed cotton
+  - **(1)** In general For purposes of section 9016 (b)(2) of this title and paragraphs (1)(B)(ii) and (2)(A)(ii)(II) of section 9017(b) of this title, the loan rate for seed cotton shall be deemed to be equal to $0.30 per pound.
+  - **(2)** Effect Nothing in this subsection authorizes any nonrecourse marketing assistance loan under this subchapter for seed cotton.
 
 ## Source Credit
 
 *([Pub. L. 113–79, title I, § 1202](https://www.govinfo.gov/link/plaw/113/public/79), Feb. 7, 2014, [128 Stat. 675](https://www.govinfo.gov/link/statute/128/675); [Pub. L. 115–123, div. F, § 60101(a)(9)](https://www.govinfo.gov/link/plaw/115/public/123), Feb. 9, 2018, [132 Stat. 310](https://www.govinfo.gov/link/statute/132/310); [Pub. L. 115–334, title I, § 1202(a)](https://www.govinfo.gov/link/plaw/115/public/334), Dec. 20, 2018, [132 Stat. 4509](https://www.govinfo.gov/link/statute/132/4509); [Pub. L. 119–21, title I, § 10309(b)](https://www.govinfo.gov/link/plaw/119/public/21), July 4, 2025, [139 Stat. 93](https://www.govinfo.gov/link/statute/139/93).)*
+
+## Notes
+
+Editorial Notes
+Codification Provisions of law applicable to a loan commodity for the 2024 crop year pursuant to title I of Pub. L. 113–79 applicable to the 2025 crop year for that loan commodity, see section 4101(c)(1) of Pub. L. 118–158, set out in an Extension of Agricultural Programs note under section 9001 of this title. Provisions of law applicable to a loan commodity for the 2023 crop year pursuant to title I of Pub. L. 113–79 applicable to the 2024 crop year for that loan commodity, see section 102(c)(1) of Pub. L. 118–22, set out in an Extension of Agricultural Programs note under section 9001 of this title.
+Amendments 2025—Subsec. (b). Pub. L. 119–21, § 10309(b)(1), substituted “2025” for “2023” in heading and introductory provisions. Subsec. (c). Pub. L. 119–21, § 10309(b)(3), added subsec. (c). Former subsec. (c) redesignated (d). Subsec. (d). Pub. L. 119–21, § 10309(b)(2), (4), redesignated subsec. (c) as (d) and substituted “(a)(11), (b)(11), and (c)(11)” for “(a)(11) and (b)(11)”. Former subsec. (d) redesignated (e). Subsec. (e). Pub. L. 119–21, § 10309(b)(2), (5), redesignated subsec. (d) as (e) and substituted “$0.30” for “$0.25”. 2018—Subsec. (a). Pub. L. 115–334, § 1202(a)(1), substituted “2014 through 2018 crop years” for “In general” in heading. Subsec. (b). Pub. L. 115–334, § 1202(a)(3), added subsec. (b). Former subsec. (b) redesignated (c). Subsec. (c). Pub. L. 115–334, § 1202(a)(2), (4), redesignated subsec. (b) as (c) and substituted “subsections (a)(11) and (b)(11)” for “subsection (a)(11)”. Former subsec. (c) redesignated (d). Pub. L. 115–123 added subsec. (c). Subsec. (d). Pub. L. 115–334, § 1202(a)(2), redesignated subsec. (c) as (d).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–123 applicable beginning with the 2018 crop year, see section 60101(a)(13) of Pub. L. 115–123, set out as a note under section 9011 of this title.

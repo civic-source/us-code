@@ -3,20 +3,16 @@ title: "Section 9023a - Legislative Liaison of the Space Force"
 usc_title: 10
 usc_section: "9023a"
 chapter: 903
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 9023a"
-generated_at: "2026-11-23T21:25:32.972Z"
+generated_at: "2026-11-29T16:07:31.754Z"
 status: "active"
 ---
 
 # § 9023a. Legislative Liaison of the Space Force
 
-- **(a)** There is a Legislative Liaison of the Space Force.
-- **(b)** The Legislative Liaison shall perform legislative affairs functions under the direction of the Chief of Space Operations.
-
-Establishment
-
-Functions
+- **(a)** Establishment.— There is a Legislative Liaison of the Space Force.
+- **(b)** Functions.— The Legislative Liaison shall perform legislative affairs functions under the direction of the Chief of Space Operations.
 
 ## Source Credit
 

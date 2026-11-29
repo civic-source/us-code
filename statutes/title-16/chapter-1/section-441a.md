@@ -3,9 +3,9 @@ title: "Section 441a - Boundaries"
 usc_title: 16
 usc_section: "441a"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 441a"
-generated_at: "2026-11-23T21:25:51.527Z"
+generated_at: "2026-11-29T16:07:46.731Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The areas to be included in said Badlands National Park are situated in the Stat
 ## Source Credit
 
 *(Mar. 4, 1929, ch. 693, § 2, [45 Stat. 1554](https://www.govinfo.gov/link/statute/45/1554); [Pub. L. 95–625, title VI, § 611](https://www.govinfo.gov/link/plaw/95/public/625), Nov. 10, 1978, [92 Stat. 3521](https://www.govinfo.gov/link/statute/92/3521).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name “Park” substituted for “Monument” in first undesignated par. pursuant to Pub. L. 95–625, § 611, which is classified to section 441e–1 of this title and which redesignated Badlands National Monument as Badlands National Park.
+Extension of Boundaries Act June 26, 1936, ch. 842, title II, 49 Stat. 1979, provided that the boundaries of the Badlands National Monument as established by this section shall be “extended to include such lands adjacent or contiguous thereto, in the State of South Dakota, including, but not being restricted to, lands designated as submarginal by the Resettlement Administration, as may be determined by the President, by proclamation, within five years following the approval of this Act, to be necessary for the proper rounding out of the boundaries of said Monument or the administration thereof, providing the entire area of such Monument shall not exceed 250,000 acres”, and that the provisions of act Aug. 25, 1916, ch. 408, 39 Stat. 535, known as the National Park Service Organic Act (see Tables for classification), were applicable to the lands that were added to the Monument under such authority.

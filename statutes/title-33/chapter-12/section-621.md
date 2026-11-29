@@ -3,9 +3,9 @@ title: "Section 621 - By what methods river and harbor work may be authorized to
 usc_title: 33
 usc_section: "621"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 621"
-generated_at: "2026-11-23T21:26:11.323Z"
+generated_at: "2026-11-29T16:08:06.549Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any public work on canals, rivers, and harbors adopted by Congress may be prosec
 ## Source Credit
 
 *(Sept. 22, 1922, ch. 427, § 10, [42 Stat. 1043](https://www.govinfo.gov/link/statute/42/1043).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is from the Rivers and Harbors Appropriation Act of 1922.

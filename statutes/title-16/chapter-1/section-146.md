@@ -3,9 +3,9 @@ title: "Section 146 - Offenses within park"
 usc_title: 16
 usc_section: "146"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 146"
-generated_at: "2026-11-23T21:25:51.382Z"
+generated_at: "2026-11-29T16:07:46.578Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ All persons who shall unlawfully intrude upon said park, or who shall without pe
 ## Source Credit
 
 *(Jan. 9, 1903, ch. 63, § 6, [32 Stat. 766](https://www.govinfo.gov/link/statute/32/766).)*
+
+## Notes
+
+Editorial Notes
+References in Text Hereunder, referred to in text, means act Jan. 9, 1903, ch. 63, 32 Stat. 765, which is classified to sections 141, and 142 to 146 of this title. For complete classification of this Act to the Code, see Tables.

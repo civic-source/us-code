@@ -1,13 +1,20 @@
 ---
-title: "Section 293 - Repealed. Pub. L. 101–123, § 3(a) , Oct. 23, 1989 , 103 Stat. 760 ]"
+title: "Section 293 - Repealed. Pub. L. 101–123, § 3(a), Oct. 23, 1989, 103 Stat. 760]"
 usc_title: 18
 usc_section: "293"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 293"
-generated_at: "2026-11-23T21:25:43.959Z"
+generated_at: "2026-11-29T16:07:41.084Z"
 status: "repealed"
 ---
 
-# [§ 293. Repealed. Pub. L. 101–123, § 3(a) , Oct. 23, 1989 , 103 Stat. 760 ]
+# [§ 293. Repealed. Pub. L. 101–123, § 3(a), Oct. 23, 1989, 103 Stat. 760]
 
+
+## Notes
+
+Section, added Pub. L. 100–700, § 3(a), Nov. 19, 1988, 102 Stat. 4632, related to limitation on Government contract costs.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Pub. L. 101–123, § 3(b), Oct. 23, 1989, 103 Stat. 760, provided that: “The repeal made by this section [repealing this section and provisions formerly set out as a note below] shall be deemed to be effective on the date of enactment of Public Law 100–700 [Nov. 19, 1988].”
+Effective Date Pub. L. 100–700, § 3(c), Nov. 19, 1988, 102 Stat. 4633, which provided that this section was to apply to contracts entered into after Nov. 19, 1988, was repealed by Pub. L. 101–123, § 3(a), Oct. 23, 1989, 103 Stat. 760.

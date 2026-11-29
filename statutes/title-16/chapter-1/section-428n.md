@@ -3,15 +3,15 @@ title: "Section 428n - Change in name to Fort Donelson National Battlefield"
 usc_title: 16
 usc_section: "428n"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 428n"
-generated_at: "2026-11-23T21:25:51.511Z"
+generated_at: "2026-11-29T16:07:46.715Z"
 status: "active"
 ---
 
 # § 428n. Change in name to Fort Donelson National Battlefield
 
-Upon acquisition of the additional lands pursuant to authority contained in sections 428k to 428 o of this title, the Fort Donelson National Military Park shall be redesignated by the Secretary of the Interior as the Fort Donelson National Battlefield, notice thereof shall be published in the Federal Register, and any remaining balance of funds appropriated for purposes of the Fort Donelson National Military Park shall be available for the purposes of the Fort Donelson National Battlefield.
+Upon acquisition of the additional lands pursuant to authority contained in sections 428k to 428o of this title, the Fort Donelson National Military Park shall be redesignated by the Secretary of the Interior as the Fort Donelson National Battlefield, notice thereof shall be published in the Federal Register, and any remaining balance of funds appropriated for purposes of the Fort Donelson National Military Park shall be available for the purposes of the Fort Donelson National Battlefield.
 
 
 ## Source Credit

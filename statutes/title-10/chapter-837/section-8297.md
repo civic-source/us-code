@@ -3,9 +3,9 @@ title: "Section 8297 - Additional awards"
 usc_title: 10
 usc_section: "8297"
 chapter: 837
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8297"
-generated_at: "2026-11-23T21:25:32.903Z"
+generated_at: "2026-11-29T16:07:31.649Z"
 status: "active"
 ---
 
@@ -16,8 +16,8 @@ Not more than one Navy cross, distinguished-service medal, silver star medal, di
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 6247 | 34 U.S.C. 358 . | Feb. 4, 1919, ch. 14, § 5 , 40 Stat. 1056 ; renumbered § 7 and amended Aug. 7, 1942, ch. 551, § 1 , 56 Stat. 744 . |
-|  | 34 U.S.C. 364a (2d sentence). | July 2, 1926, ch. 721, § 12 (2d sentence), 44 Stat. 789 ; July 30, 1937, ch. 545, § 4 , 50 Stat. 549 . |
+| 6247 | 34 U.S.C. 358. | Feb. 4, 1919, ch. 14, § 5, 40 Stat. 1056; renumbered § 7 and amended Aug. 7, 1942, ch. 551, § 1, 56 Stat. 744. |
+|  | 34 U.S.C. 364a (2d sentence). | July 2, 1926, ch. 721, § 12 (2d sentence), 44 Stat. 789; July 30, 1937, ch. 545, § 4, 50 Stat. 549. |
 
 
 Historical and Revision Notes
@@ -47,3 +47,12 @@ July 30, 1937, ch. 545, § 4
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 390, § 6247; [Pub. L. 113–66, div. A, title V, § 561(b)](https://www.govinfo.gov/link/plaw/113/public/66), Dec. 26, 2013, [127 Stat. 766](https://www.govinfo.gov/link/statute/127/766); renumbered § 8297, [Pub. L. 115–232, div. A, title VIII, § 807(b)(13)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1836](https://www.govinfo.gov/link/statute/132/1836).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 6247 34 U.S.C. 358. Feb. 4, 1919, ch. 14, § 5, 40 Stat. 1056; renumbered § 7 and amended Aug. 7, 1942, ch. 551, § 1, 56 Stat. 744. 34 U.S.C. 364a (2d sentence). July 2, 1926, ch. 721, § 12 (2d sentence), 44 Stat. 789; July 30, 1937, ch. 545, § 4, 50 Stat. 549. The word “awarded” is substituted for the word “issued” for uniformity. The words “that would otherwise justify” are substituted for the words “sufficient to justify” for clarity. The word “service” is substituted for the word “achievement” for uniformity. The words “as he shall direct” are omitted as surplusage.
+Editorial Notes
+Prior Provisions A prior section 8297, acts Aug. 10, 1956, ch. 1041, 70A Stat. 510; Aug. 21, 1957, Pub. L. 85–155, title III, § 301(8), 71 Stat. 387; July 12, 1960, Pub. L. 86–616, § 6(1), 74 Stat. 391, provided for selection boards to recommend promotion-list officers and brigadier generals of Regular Air Force for promotion in Regular Air Force, prior to repeal by Pub. L. 96–513, title II, § 204, Dec. 12, 1980, 94 Stat. 2880, effective Sept. 15, 1981. See section 611 et seq. of this title.
+Amendments 2018—Pub. L. 115–232 renumbered section 6247 of this title as this section. 2013—Pub. L. 113–66 struck out “medal of honor,” before “Navy cross”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

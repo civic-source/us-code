@@ -3,9 +3,9 @@ title: "Section 10703 - Definitions"
 usc_title: 22
 usc_section: "10703"
 chapter: 114
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 10703"
-generated_at: "2026-11-23T21:25:58.802Z"
+generated_at: "2026-11-29T16:07:54.034Z"
 status: "active"
 ---
 
@@ -13,22 +13,22 @@ status: "active"
 
 In this chapter:
 
-  - **(1)** The term “appropriate committees of Congress” means—
-    - **(A)** the Committee on Foreign Relations of the Senate;
-    - **(B)** the Committee on Appropriations of the Senate;
-    - **(C)** the Committee on Banking, Housing, and Urban Affairs of the Senate;
-    - **(D)** the Committee on Foreign Affairs of the House of Representatives;
-    - **(E)** the Committee on Appropriations of the House of Representatives; and
-    - **(F)** the Committee on Financial Services of the House of Representatives.
-  - **(2)** The term “ICT” means information and communication technology.
-  - **(3)** The term “Western Balkans” means the region comprised of the following countries:
-    - **(A)** The Republic of Albania.
-    - **(B)** Bosnia and Herzegovina.
-    - **(C)** The Republic of Kosovo.
-    - **(D)** Montenegro.
-    - **(E)** The Republic of North Macedonia.
-    - **(F)** The Republic of Serbia.
-  - **(4)** The term “Western Balkans country” means any country listed in subparagraphs (A) through (F) of paragraph (3).
+- **(1)** Appropriate committees of Congress The term “appropriate committees of Congress” means—
+  - **(A)** the Committee on Foreign Relations of the Senate;
+  - **(B)** the Committee on Appropriations of the Senate;
+  - **(C)** the Committee on Banking, Housing, and Urban Affairs of the Senate;
+  - **(D)** the Committee on Foreign Affairs of the House of Representatives;
+  - **(E)** the Committee on Appropriations of the House of Representatives; and
+  - **(F)** the Committee on Financial Services of the House of Representatives.
+- **(2)** ICT The term “ICT” means information and communication technology.
+- **(3)** Western Balkans The term “Western Balkans” means the region comprised of the following countries:
+  - **(A)** The Republic of Albania.
+  - **(B)** Bosnia and Herzegovina.
+  - **(C)** The Republic of Kosovo.
+  - **(D)** Montenegro.
+  - **(E)** The Republic of North Macedonia.
+  - **(F)** The Republic of Serbia.
+- **(4)** Western Balkans country The term “Western Balkans country” means any country listed in subparagraphs (A) through (F) of paragraph (3).
 
 ## Source Credit
 

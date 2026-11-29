@@ -3,38 +3,46 @@ title: "Section 5361 - Reports by and examinations of nonbank financial companie
 usc_title: 12
 usc_section: "5361"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 5361"
-generated_at: "2026-11-23T21:25:37.242Z"
+generated_at: "2026-11-29T16:07:35.986Z"
 status: "active"
 ---
 
 # § 5361. Reports by and examinations of nonbank financial companies by the Board of Governors
 
-- **(a)**
-  - **(1)** The Board of Governors may require each nonbank financial company supervised by the Board of Governors, and any subsidiary thereof, to submit reports under oath, to keep the Board of Governors informed as to—
+- **(a)** Reports
+  - **(1)** In general The Board of Governors may require each nonbank financial company supervised by the Board of Governors, and any subsidiary thereof, to submit reports under oath, to keep the Board of Governors informed as to—
     - **(A)** the financial condition of the company or subsidiary, systems of the company or subsidiary for monitoring and controlling financial, operating, and other risks, and the extent to which the activities and operations of the company or subsidiary pose a threat to the financial stability of the United States; and
     - **(B)** compliance by the company or subsidiary with the requirements of this subchapter.
-  - **(2)** In carrying out subsection (a), the Board of Governors shall, to the fullest extent possible, use—
+  - **(2)** Use of existing reports and information In carrying out subsection (a), the Board of Governors shall, to the fullest extent possible, use—
     - **(A)** reports and supervisory information that a nonbank financial company or subsidiary thereof has been required to provide to other Federal or State regulatory agencies;
     - **(B)** information otherwise obtainable from Federal or State regulatory agencies;
     - **(C)** information that is otherwise required to be reported publicly; and
     - **(D)** externally audited financial statements of such company or subsidiary.
-  - **(3)** Upon the request of the Board of Governors, a nonbank financial company supervised by the Board of Governors, or a subsidiary thereof, shall promptly provide to the Board of Governors any information described in paragraph (2).
-  - **(4)**
-    - **(A)** The Board of Governors shall adopt data standards for all information that, through a collection of information, is regularly filed with or submitted to the Board of Governors under this subsection by any nonbank financial company supervised by the Board of Governors or any subsidiary thereof.
-    - **(B)** The data standards required under subparagraph (A) shall incorporate, and ensure compatibility with (to the extent feasible), all applicable data standards established in the rules promulgated under section 5334 of this title , including, to the extent practicable, by having the characteristics described in clauses (i) through (vi) of subsection (c)(1)(B) of section 5334 of this title .
-- **(b)**
-  - **(1)** Subject to paragraph (2), the Board of Governors may examine any nonbank financial company supervised by the Board of Governors and any subsidiary of such company, to inform the Board of Governors of—
+  - **(3)** Availability Upon the request of the Board of Governors, a nonbank financial company supervised by the Board of Governors, or a subsidiary thereof, shall promptly provide to the Board of Governors any information described in paragraph (2).
+  - **(4)** Data standards for reports under this subsection
+    - **(A)** In general The Board of Governors shall adopt data standards for all information that, through a collection of information, is regularly filed with or submitted to the Board of Governors under this subsection by any nonbank financial company supervised by the Board of Governors or any subsidiary thereof.
+    - **(B)** Consistency The data standards required under subparagraph (A) shall incorporate, and ensure compatibility with (to the extent feasible), all applicable data standards established in the rules promulgated under section 5334 of this title, including, to the extent practicable, by having the characteristics described in clauses (i) through (vi) of subsection (c)(1)(B) of section 5334 of this title.
+- **(b)** Examinations
+  - **(1)** In general Subject to paragraph (2), the Board of Governors may examine any nonbank financial company supervised by the Board of Governors and any subsidiary of such company, to inform the Board of Governors of—
     - **(A)** the nature of the operations and financial condition of the company and such subsidiary;
     - **(B)** the financial, operational, and other risks of the company or such subsidiary that may pose a threat to the safety and soundness of such company or subsidiary or to the financial stability of the United States;
     - **(C)** the systems for monitoring and controlling such risks; and
     - **(D)** compliance by the company or such subsidiary with the requirements of this subchapter.
-  - **(2)** For purposes of this subsection, the Board of Governors shall, to the fullest extent possible, rely on reports of examination of any subsidiary depository institution or functionally regulated subsidiary made by the primary financial regulatory agency for that subsidiary, and on information described in subsection (a)(2).
-- **(c)** The Board of Governors shall—
+  - **(2)** Use of examination reports and information For purposes of this subsection, the Board of Governors shall, to the fullest extent possible, rely on reports of examination of any subsidiary depository institution or functionally regulated subsidiary made by the primary financial regulatory agency for that subsidiary, and on information described in subsection (a)(2).
+- **(c)** Coordination with primary financial regulatory agency The Board of Governors shall—
   - **(1)** provide reasonable notice to, and consult with, the primary financial regulatory agency for any subsidiary before requiring a report or commencing an examination of such subsidiary under this section; and
   - **(2)** avoid duplication of examination activities, reporting requirements, and requests for information, to the fullest extent possible.
 
 ## Source Credit
 
 *([Pub. L. 111–203, title I, § 161](https://www.govinfo.gov/link/plaw/111/public/203), July 21, 2010, [124 Stat. 1420](https://www.govinfo.gov/link/statute/124/1420); [Pub. L. 117–263, div. E, title LVIII, § 5861(a)](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 3434](https://www.govinfo.gov/link/statute/136/3434).)*
+
+## Notes
+
+Editorial Notes
+References in Text This subchapter, referred to in subsecs. (a)(1)(B) and (b)(1)(D), was in the original “this title”, meaning title I of Pub. L. 111–203, July 21, 2010, 124 Stat. 1391, which is classified principally to this subchapter. For complete classification of title I to the Code, see Short Title note set out under section 5301 of this title and Tables.
+Amendments 2022—Subsec. (a)(4). Pub. L. 117–263 added par. (4).
+Statutory Notes and Related Subsidiaries
+Rule of Construction Regarding No New Disclosure Requirements Amendment by Pub. L. 117–263 not to be construed to require certain additional information to be collected or disclosed, see section 5864 of Pub. L. 117–263, set out as a note under section 253 of this title.

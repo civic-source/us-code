@@ -3,9 +3,9 @@ title: "Section 1692 - Foreign mail as United States mail"
 usc_title: 18
 usc_section: "1692"
 chapter: 83
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1692"
-generated_at: "2026-11-23T21:25:44.083Z"
+generated_at: "2026-11-29T16:07:41.201Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Every foreign mail, while being transported across the territory of the United S
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 776](https://www.govinfo.gov/link/statute/62/776).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 359 (Mar. 4, 1909, ch. 321, § 229, 35 Stat. 1134). Minor changes were made in phraseology and obvious surplusage omitted.

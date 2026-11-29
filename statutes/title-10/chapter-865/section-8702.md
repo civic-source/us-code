@@ -3,24 +3,26 @@ title: "Section 8702 - Acquisition and transfer of vessels and equipment"
 usc_title: 10
 usc_section: "8702"
 chapter: 865
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8702"
-generated_at: "2026-11-23T21:25:32.944Z"
+generated_at: "2026-11-29T16:07:31.710Z"
 status: "active"
 ---
 
 # § 8702. Acquisition and transfer of vessels and equipment
 
-- **(a)** The Secretary of the Navy may acquire or transfer for operation by private salvage companies such vessels and equipment as the Secretary considers necessary.
-- **(b)** Before any salvage vessel or salvage gear is transferred by the Secretary to a private party, the private party must agree in writing with the Secretary that the vessel or gear will be used to support organized offshore salvage facilities for a period of as many years as the Secretary considers appropriate.
-- **(c)** For authority for the Secretary of the Navy to advance to private salvage companies such funds as the Secretary considers necessary to provide for the immediate financing of salvage operations, see section 3808(b) of this title .
-
-Authority
-
-Agreement on Use
-
-Reference to Authority To Advance Funds for Immediate Salvage Operations
+- **(a)** Authority.— The Secretary of the Navy may acquire or transfer for operation by private salvage companies such vessels and equipment as the Secretary considers necessary.
+- **(b)** Agreement on Use.— Before any salvage vessel or salvage gear is transferred by the Secretary to a private party, the private party must agree in writing with the Secretary that the vessel or gear will be used to support organized offshore salvage facilities for a period of as many years as the Secretary considers appropriate.
+- **(c)** Reference to Authority To Advance Funds for Immediate Salvage Operations.— For authority for the Secretary of the Navy to advance to private salvage companies such funds as the Secretary considers necessary to provide for the immediate financing of salvage operations, see section 3808(b) of this title.
 
 ## Source Credit
 
 *(Added [Pub. L. 104–106, div. A, title X, § 1015](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 424](https://www.govinfo.gov/link/statute/110/424), § 7362; renumbered § 8702, [Pub. L. 115–232, div. A, title VIII, § 807(d)(3)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1836](https://www.govinfo.gov/link/statute/132/1836); amended [Pub. L. 116–283, div. A, title XVIII, § 1834(i)(5)](https://www.govinfo.gov/link/plaw/116/public/283), as added [Pub. L. 117–81, div. A, title XVII, § 1701(n)(2)](https://www.govinfo.gov/link/plaw/117/public/81), Dec. 27, 2021, [135 Stat. 2145](https://www.govinfo.gov/link/statute/135/2145); [Pub. L. 116–283, div. A, title XVIII, § 1876(c)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 4291](https://www.govinfo.gov/link/statute/134/4291); [Pub. L. 117–81, div. A, title XVII, § 1701(n)(3)](https://www.govinfo.gov/link/plaw/117/public/81), Dec. 27, 2021, [135 Stat. 2146](https://www.govinfo.gov/link/statute/135/2146).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Subsec. (c). Pub. L. 116–283, § 1876(c), which directed striking the first two words of the subsec. heading, striking the text of subsec. (c) and inserting the text of par. (2) of section 2307(g) of this title, and substituting “this subsection” for “this paragraph” in the second sentence thereof, was repealed by Pub. L. 117–81, § 1701(n)(3), effective as if included in title XVIII of Pub. L. 116–283. Pub. L. 116–283, § 1834(i)(5), as added by Pub. L. 117–81, § 1701(n)(2), which directed substitution of “section 3808(b)” for “section 2307(g)(2)” in section 8702(c), without specifying the Code title to be amended, was executed to subsec. (c) of this section to reflect the probable intent of Congress. 2018—Pub. L. 115–232 renumbered section 7362 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2021 Amendment Amendment by Pub. L. 117–81 applicable as if included in the enactment of title XVIII of Pub. L. 116–283 as enacted, see section 1701(a)(2) of Pub. L. 117–81, set out in a note preceding section 3001 of this title and note below. Amendment by Pub. L. 116–283 effective Jan. 1, 2022, with additional provisions for delayed implementation and applicability of existing law, see section 1801(d) of Pub. L. 116–283, set out as a note preceding section 3001 of this title.
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

@@ -3,19 +3,24 @@ title: "Section 1980b - Sanctions for imposition of conditions on U.S. fishing v
 usc_title: 22
 usc_section: "1980b"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1980b"
-generated_at: "2026-11-23T21:25:58.420Z"
+generated_at: "2026-11-29T16:07:53.369Z"
 status: "active"
 ---
 
 # § 1980b. Sanctions for imposition of conditions on U.S. fishing vessel found inconsistent with international law
 
-- **(a)** If the Secretary of State finds that the government of any nation imposes conditions on the operation or transit of United States fishing vessels which the United States regards as being inconsistent with international law or an international agreement, the Secretary of State shall certify that fact to the President.
-- **(b)** Upon receipt of a certification under subsection (a), the President shall direct the heads of Federal agencies to impose similar conditions on the operation or transit of fishing vessels registered under the laws of the nation which has imposed conditions on United States fishing vessels.
-- **(c)** For the purposes of this section, the term “fishing vessel” has the meaning given that term in section 2101(12) of title 46 .
-- **(d)** It is the sense of the Congress that any action taken by any Federal agency under subsection (b) should be commensurate with any conditions certified by the Secretary of State under subsection (a).
+- **(a)** Certification If the Secretary of State finds that the government of any nation imposes conditions on the operation or transit of United States fishing vessels which the United States regards as being inconsistent with international law or an international agreement, the Secretary of State shall certify that fact to the President.
+- **(b)** Sanctions Upon receipt of a certification under subsection (a), the President shall direct the heads of Federal agencies to impose similar conditions on the operation or transit of fishing vessels registered under the laws of the nation which has imposed conditions on United States fishing vessels.
+- **(c)** “Fishing vessel” defined For the purposes of this section, the term “fishing vessel” has the meaning given that term in section 2101(12) of title 46.
+- **(d)** Sanctions commensurate with conditions certified It is the sense of the Congress that any action taken by any Federal agency under subsection (b) should be commensurate with any conditions certified by the Secretary of State under subsection (a).
 
 ## Source Credit
 
 *(Aug. 27, 1954, ch. 1018, § 12, as added [Pub. L. 104–43, title IV, § 402(b)](https://www.govinfo.gov/link/plaw/104/public/43), Nov. 3, 1995, [109 Stat. 390](https://www.govinfo.gov/link/statute/109/390); amended [Pub. L. 115–232, div. C, title XXXV, § 3541(b)(4)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 2323](https://www.govinfo.gov/link/statute/132/2323).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Subsec. (c). Pub. L. 115–232 substituted “section 2101(12)” for “section 2101(11a)”.

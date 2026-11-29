@@ -3,9 +3,9 @@ title: "Section 465 - Basis for ascertaining deposits against which required bal
 usc_title: 12
 usc_section: "465"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 465"
-generated_at: "2026-11-23T21:25:36.796Z"
+generated_at: "2026-11-29T16:07:35.451Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ In estimating the reserve balances required by this chapter, member banks may de
 ## Source Credit
 
 *(Dec. 23, 1913, ch. 6, § 19(g), formerly § 19 (par. 10), [38 Stat. 270](https://www.govinfo.gov/link/statute/38/270); Aug. 15, 1914, ch. 252, [38 Stat. 692](https://www.govinfo.gov/link/statute/38/692); June 21, 1917, ch. 32, § 10, [40 Stat. 240](https://www.govinfo.gov/link/statute/40/240); Aug. 23, 1935, ch. 614, title III, § 324(b), [49 Stat. 714](https://www.govinfo.gov/link/statute/49/714); renumbered § 19(g), [Pub. L. 89–597, § 2(b)](https://www.govinfo.gov/link/plaw/89/public/597), Sept. 21, 1966, [80 Stat. 824](https://www.govinfo.gov/link/statute/80/824).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning act Dec. 23, 1913, ch. 6, 38 Stat. 251, known as the Federal Reserve Act. For complete classification of this Act to the Code, see References in Text note set out under section 226 of this title and Tables.
+Codification Section is comprised of subsec. (g), formerly tenth par., of section 19 of act Dec. 23, 1913, as redesignated by Pub. L. 89–597.
+Amendments 1935—Act Aug. 23, 1935, changed method of estimating reserve balances.

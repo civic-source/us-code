@@ -3,26 +3,33 @@ title: "Section 1726 - Compensation and terms of service"
 usc_title: 16
 usc_section: "1726"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1726"
-generated_at: "2026-11-23T21:25:51.911Z"
+generated_at: "2026-11-29T16:07:47.223Z"
 status: "active"
 ---
 
 # § 1726. Compensation and terms of service
 
-- **(a)** The Secretary shall provide each participant in the Public Lands Corps and each resource assistant with a living allowance in an amount established by the Secretary.
-- **(b)** The Secretary may provide a Corps participant with an educational credit that may be applied toward a program of postsecondary education at an institution of higher education that agrees to award the credit for participation in the Corps.
-- **(c)**
-  - **(1)** Each participant in the Corps and each resource assistant shall agree to participate in the Corps or serve as a resource assistant, as the case may be, for such term of service as may be established by the Secretary enrolling or selecting the individual.
-  - **(2)** With respect to the Indian Youth Service Corps established under section 1727b of this title , the Secretary shall establish the term of service of participants in consultation with the affected Indian tribe.
-- **(d)**
-  - **(1)** The Secretary may—
+- **(a)** Living allowances The Secretary shall provide each participant in the Public Lands Corps and each resource assistant with a living allowance in an amount established by the Secretary.
+- **(b)** Educational credit The Secretary may provide a Corps participant with an educational credit that may be applied toward a program of postsecondary education at an institution of higher education that agrees to award the credit for participation in the Corps.
+- **(c)** Terms of service
+  - **(1)** In general Each participant in the Corps and each resource assistant shall agree to participate in the Corps or serve as a resource assistant, as the case may be, for such term of service as may be established by the Secretary enrolling or selecting the individual.
+  - **(2)** Indian Youth Service Corps With respect to the Indian Youth Service Corps established under section 1727b of this title, the Secretary shall establish the term of service of participants in consultation with the affected Indian tribe.
+- **(d)** Hiring
+  - **(1)** In general The Secretary may—
     - **(A)** grant to a member of the Public Lands Corps credit for time served with the Public Lands Corps, which may be used toward future Federal hiring; and
     - **(B)** provide to a former member of the Public Lands Corps noncompetitive hiring status for a period of not more than 2 years after the date on which the member’s service with the Public Lands Corps is complete.
-  - **(2)** For purposes of section 9602 of title 5 , a former member of the Corps hired by the Secretary under paragraph (1)(B) for a time-limited appointment shall be considered to be appointed initially under open, competitive examination.
-- **(e)** The hiring and compensation standards described in this section shall apply to any individual participating in an appropriate conservation project through a qualified youth or conservation corps, including an individual placed through a contract or cooperative agreement, as approved by the Secretary.
+  - **(2)** Time-limited appointment For purposes of section 9602 of title 5, a former member of the Corps hired by the Secretary under paragraph (1)(B) for a time-limited appointment shall be considered to be appointed initially under open, competitive examination.
+- **(e)** Applicability to qualified youth or conservation corps The hiring and compensation standards described in this section shall apply to any individual participating in an appropriate conservation project through a qualified youth or conservation corps, including an individual placed through a contract or cooperative agreement, as approved by the Secretary.
 
 ## Source Credit
 
 *([Pub. L. 91–378, title II, § 207](https://www.govinfo.gov/link/plaw/91/public/378), as added [Pub. L. 103–82, title I, § 105(6)](https://www.govinfo.gov/link/plaw/103/public/82), Sept. 21, 1993, [107 Stat. 852](https://www.govinfo.gov/link/statute/107/852); amended [Pub. L. 109–154, § 2(e)](https://www.govinfo.gov/link/plaw/109/public/154), Dec. 30, 2005, [119 Stat. 2892](https://www.govinfo.gov/link/statute/119/2892); [Pub. L. 114–289, title III, § 302(3)](https://www.govinfo.gov/link/plaw/114/public/289), Dec. 16, 2016, [130 Stat. 1487](https://www.govinfo.gov/link/statute/130/1487); [Pub. L. 116–9, title IX, § 9003(e)](https://www.govinfo.gov/link/plaw/116/public/9), Mar. 12, 2019, [133 Stat. 834](https://www.govinfo.gov/link/statute/133/834).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2019—Pub. L. 116–9, § 9003(e)(1), substituted “Compensation and terms of service” for “Living allowances and terms of service” in section catchline. Subsec. (b). Pub. L. 116–9, § 9003(e)(3), added subsec. (b). Former subsec. (b) redesignated (c). Subsec. (c). Pub. L. 116–9, § 9003(e)(4), designated existing provisions as par. (1), inserted heading, and added par. (2). Pub. L. 116–9, § 9003(e)(2), redesignated subsec. (b) as (c). Former subsec. (c) redesignated (d). Subsec. (d). Pub. L. 116–9, § 9003(e)(5), designated existing provisions as par. (1) and inserted heading, redesignated former pars. (1) and (2) as subpars. (A) and (B), respectively, of par. (1) and realigned margins, and added par. (2). Pub. L. 116–9, § 9003(e)(2), redesignated subsec. (c) as (d). Subsec. (e). Pub. L. 116–9, § 9003(e)(6), added subsec. (e). 2016—Subsec. (c)(2). Pub. L. 114–289 substituted “2 years” for “120 days”. 2005—Subsec. (a). Pub. L. 109–154, § 2(e)(1), added subsec. (a) and struck out heading and text of former subsec. (a). Text read as follows: “The Secretary of the Interior and the Secretary of Agriculture shall provide each participant in the Public Lands Corps and each resource assistant with a living allowance in an amount not to exceed the maximum living allowance authorized by section 140(a)(3) of the National and Community Service Act of 1990 for participants in a national service program assisted under subtitle C of title I of such Act.” Subsec. (c). Pub. L. 109–154, § 2(e)(2), added subsec. (c).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1993, see section 123 of Pub. L. 103–82, set out as an Effective Date of 1993 Amendment note under section 1701 of this title.

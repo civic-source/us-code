@@ -3,9 +3,9 @@ title: "Section 383 - “Net income tax” defined"
 usc_title: 15
 usc_section: "383"
 chapter: 10
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 383"
-generated_at: "2026-11-23T21:25:39.633Z"
+generated_at: "2026-11-29T16:07:38.022Z"
 status: "active"
 ---
 

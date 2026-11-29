@@ -3,16 +3,16 @@ title: "Section 803a - Project grants and contracts"
 usc_title: 20
 usc_section: "803a"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 803a"
-generated_at: "2026-11-23T21:25:46.966Z"
+generated_at: "2026-11-29T16:07:44.200Z"
 status: "active"
 ---
 
 # § 803a. Project grants and contracts
 
-- **(a)** The Secretary is authorized to make grants to or contracts with institutions of higher education, or combinations of such institutions, to assist them in planning, developing, strengthening, improving, or carrying out programs or projects (1) for the preparation of graduate or professional students in the fields of city and regional planning and management, housing, and urban affairs, or (2) for research into, or development or demonstration of, improved methods of education for these professions. Such grants or contracts may include payment of all or part of the cost of programs or projects.
-- **(b)**
+- **(a)** Authorization; purposes; application The Secretary is authorized to make grants to or contracts with institutions of higher education, or combinations of such institutions, to assist them in planning, developing, strengthening, improving, or carrying out programs or projects (1) for the preparation of graduate or professional students in the fields of city and regional planning and management, housing, and urban affairs, or (2) for research into, or development or demonstration of, improved methods of education for these professions. Such grants or contracts may include payment of all or part of the cost of programs or projects.
+- **(b)** Contents; use of payments
   - **(1)** A grant or contract authorized by this section shall be made only upon application to the Secretary at such time or times and containing such information as he may prescribe, except that no such application shall be approved unless it—
     - **(A)** sets forth programs, activities, research, or development for which a grant is authorized under this section;
     - **(B)** provides for such fiscal control and fund accounting procedures as may be necessary to assure proper disbursement of and accounting for Federal funds paid to the applicant under this subsection; and
@@ -22,3 +22,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 88–560, title VIII, § 804](https://www.govinfo.gov/link/plaw/88/public/560), as added [Pub. L. 93–383, title IV, § 402(c)(2)](https://www.govinfo.gov/link/plaw/93/public/383), Aug. 22, 1974, [88 Stat. 692](https://www.govinfo.gov/link/statute/88/692).)*
+
+## Notes
+
+Editorial Notes
+Codification Pub. L. 93–383, § 402, provided for amendments to title VIII of the Housing and Urban Development Act of 1964. The amendments of the enumerated sections of such title VIII have been executed to comparable sections of title VIII of the Housing Act of 1964 as the probable intent of Congress.

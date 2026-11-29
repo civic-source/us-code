@@ -3,21 +3,21 @@ title: "Section 9545 - Report on Russian Federation influence on elections in Eu
 usc_title: 22
 usc_section: "9545"
 chapter: 102
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 9545"
-generated_at: "2026-11-23T21:25:58.778Z"
+generated_at: "2026-11-29T16:07:54.004Z"
 status: "active"
 ---
 
 # § 9545. Report on Russian Federation influence on elections in Europe and Eurasia
 
-- **(a)** Not later than 90 days after August 2, 2017 , and annually thereafter, the President shall submit to the appropriate congressional committees and leadership a report on funds provided by, or funds the use of which was directed by, the Government of the Russian Federation or any Russian person with the intention of influencing the outcome of any election or campaign in any country in Europe or Eurasia during the preceding year, including through direct support to any political party, candidate, lobbying campaign, nongovernmental organization, or civic organization.
-- **(b)** Each report required by subsection (a) shall be submitted in unclassified form but may include a classified annex.
-- **(c)** In this section:
-  - **(1)** The term “appropriate congressional committees and leadership” means—
+- **(a)** In general Not later than 90 days after August 2, 2017, and annually thereafter, the President shall submit to the appropriate congressional committees and leadership a report on funds provided by, or funds the use of which was directed by, the Government of the Russian Federation or any Russian person with the intention of influencing the outcome of any election or campaign in any country in Europe or Eurasia during the preceding year, including through direct support to any political party, candidate, lobbying campaign, nongovernmental organization, or civic organization.
+- **(b)** Form of report Each report required by subsection (a) shall be submitted in unclassified form but may include a classified annex.
+- **(c)** Definitions In this section:
+  - **(1)** Appropriate congressional committees and leadership The term “appropriate congressional committees and leadership” means—
     - **(A)** the Committee on Foreign Relations, the Committee on Banking, Housing, and Urban Affairs, the Committee on Armed Services, the Committee on Homeland Security and Governmental Affairs, the Committee on Appropriations, the Select Committee on Intelligence, and the majority and minority leaders of the Senate; and
     - **(B)** the Committee on Foreign Affairs, the Committee on Financial Services, the Committee on Armed Services, the Committee on Homeland Security, the Committee on Appropriations, the Permanent Select Committee on Intelligence, and the Speaker, the majority leader, and the minority leader of the House of Representatives.
-  - **(2)** The term “Russian person” means—
+  - **(2)** Russian person The term “Russian person” means—
     - **(A)** an individual who is a citizen or national of the Russian Federation; or
     - **(B)** an entity organized under the laws of the Russian Federation or otherwise subject to the jurisdiction of the Government of the Russian Federation.
 

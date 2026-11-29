@@ -3,9 +3,9 @@ title: "Section 1330 - Common law and other rights unaffected"
 usc_title: 17
 usc_section: "1330"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "17 U.S.C. § 1330"
-generated_at: "2026-11-23T21:25:41.742Z"
+generated_at: "2026-11-29T16:07:40.272Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 Nothing in this chapter shall annul or limit—
 
-  - **(1)** common law or other rights or remedies, if any, available to or held by any person with respect to a design which has not been registered under this chapter; or
-  - **(2)** any right under the trademark laws or any right protected against unfair competition.
+- **(1)** common law or other rights or remedies, if any, available to or held by any person with respect to a design which has not been registered under this chapter; or
+- **(2)** any right under the trademark laws or any right protected against unfair competition.
 
 ## Source Credit
 

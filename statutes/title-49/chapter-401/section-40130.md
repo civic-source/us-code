@@ -3,35 +3,28 @@ title: "Section 40130 - FAA authority to conduct criminal history record checks"
 usc_title: 49
 usc_section: "40130"
 chapter: 401
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 40130"
-generated_at: "2026-11-23T21:26:40.845Z"
+generated_at: "2026-11-29T16:08:31.180Z"
 status: "active"
 ---
 
 # § 40130. FAA authority to conduct criminal history record checks
 
-- **(a)**
-  - **(1)** The Administrator of the Federal Aviation Administration, for certification purposes of the Administration only, is authorized—
-    - **(A)** to conduct, in accordance with the established request process, a criminal history background check of an airman in the criminal repositories of the Federal Bureau of Investigation and States by submitting positive identification of the airman to a fingerprint-based repository in compliance with section 217 of the National Crime Prevention and Privacy Compact Act of 1998 ( 34 U.S.C. 40316 ); and
+- **(a)** Criminal History Background Checks.—
+  - **(1)** Access to information.— The Administrator of the Federal Aviation Administration, for certification purposes of the Administration only, is authorized—
+    - **(A)** to conduct, in accordance with the established request process, a criminal history background check of an airman in the criminal repositories of the Federal Bureau of Investigation and States by submitting positive identification of the airman to a fingerprint-based repository in compliance with section 217 of the National Crime Prevention and Privacy Compact Act of 1998 (34 U.S.C. 40316); and
     - **(B)** to receive relevant criminal history record information regarding the airman checked.
-  - **(2)** In accessing a repository referred to in paragraph (1), the Administrator shall be subject to the conditions and procedures established by the Department of Justice or the State, as appropriate, for other governmental agencies conducting background checks for noncriminal justice purposes.
-  - **(3)** The Administrator may not use the authority under paragraph (1) to conduct criminal investigations.
-  - **(4)** The Administrator may collect reimbursement to process the fingerprint-based checks under this subsection, to be used for expenses incurred, including Federal Bureau of Investigation fees, in providing these services.
-- **(b)** The Administrator shall designate, by order, employees of the Administration who may carry out the authority described in subsection (a).
-
-Criminal History Background Checks.—
-
-Access to information
-
-Release of information
-
-Limitation
-
-Reimbursement
-
-Designated Employees
+  - **(2)** Release of information.— In accessing a repository referred to in paragraph (1), the Administrator shall be subject to the conditions and procedures established by the Department of Justice or the State, as appropriate, for other governmental agencies conducting background checks for noncriminal justice purposes.
+  - **(3)** Limitation.— The Administrator may not use the authority under paragraph (1) to conduct criminal investigations.
+  - **(4)** Reimbursement.— The Administrator may collect reimbursement to process the fingerprint-based checks under this subsection, to be used for expenses incurred, including Federal Bureau of Investigation fees, in providing these services.
+- **(b)** Designated Employees.— The Administrator shall designate, by order, employees of the Administration who may carry out the authority described in subsection (a).
 
 ## Source Credit
 
 *(Added [Pub. L. 112–95, title VIII, § 802(a)](https://www.govinfo.gov/link/plaw/112/public/95), Feb. 14, 2012, [126 Stat. 118](https://www.govinfo.gov/link/statute/126/118); amended [Pub. L. 118–63, title XI, § 1101(h)](https://www.govinfo.gov/link/plaw/118/public/63), May 16, 2024, [138 Stat. 1413](https://www.govinfo.gov/link/statute/138/1413).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2024—Subsec. (a)(1)(A). Pub. L. 118–63 substituted “(34 U.S.C. 40316)” for “(42 U.S.C. 14616)”.

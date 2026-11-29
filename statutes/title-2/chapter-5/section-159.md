@@ -3,9 +3,9 @@ title: "Section 159 - Perpetual succession and suits by or against Library of Co
 usc_title: 2
 usc_section: "159"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 159"
-generated_at: "2026-11-23T21:25:21.138Z"
+generated_at: "2026-11-29T16:07:19.718Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The board shall have perpetual succession, with all the usual powers and obligat
 ## Source Credit
 
 *(Mar. 3, 1925, ch. 423, § 3, [43 Stat. 1108](https://www.govinfo.gov/link/statute/43/1108); Jan. 27, 1926, ch. 6, § 1, [44 Stat. 2](https://www.govinfo.gov/link/statute/44/2); June 25, 1936, ch. 804, [49 Stat. 1921](https://www.govinfo.gov/link/statute/49/1921); June 25, 1948, ch. 646, § 32(a), [62 Stat. 991](https://www.govinfo.gov/link/statute/62/991); May 24, 1949, ch. 139, § 127, [63 Stat. 107](https://www.govinfo.gov/link/statute/63/107).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1926—Act Jan. 27, 1926, inserted “including the power to sell” in first sentence.
+Statutory Notes and Related Subsidiaries
+Change of Name Act June 25, 1948, eff. Sept. 1, 1948, as amended by act May 24, 1949, substituted “United States District Court for the District of Columbia” for “district court of the United States for the District of Columbia”. Act June 25, 1936, provided that the Supreme Court of the District of Columbia is to be known as the District Court of the United States for the District of Columbia.

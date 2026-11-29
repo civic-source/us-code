@@ -3,9 +3,9 @@ title: "Section 3714b - Printing"
 usc_title: 22
 usc_section: "3714b"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 3714b"
-generated_at: "2026-11-23T21:25:58.595Z"
+generated_at: "2026-11-29T16:07:53.719Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 96–70, title I, § 1306](https://www.govinfo.gov/link/plaw/96/public/70), as added [Pub. L. 104–201, div. C, title XXXV, § 3540](https://www.govinfo.gov/link/plaw/104/public/201), Sept. 23, 1996, [110 Stat. 2866](https://www.govinfo.gov/link/statute/110/2866); amended [Pub. L. 105–85, div. C, title XXXV, § 3549](https://www.govinfo.gov/link/plaw/105/public/85), Nov. 18, 1997, [111 Stat. 2073](https://www.govinfo.gov/link/statute/111/2073).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1997—Subsec. (a). Pub. L. 105–85 substituted “Sections 501 through 517 and 1101 through 1123” for “Section 501”.

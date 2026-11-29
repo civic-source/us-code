@@ -3,9 +3,9 @@ title: "Section 2226 - Dissemination of fire prevention and control information"
 usc_title: 15
 usc_section: "2226"
 chapter: 49
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 2226"
-generated_at: "2026-11-23T21:25:39.921Z"
+generated_at: "2026-11-29T16:07:38.361Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Administrator of FEMA, acting through the Administrator, is authorized to ta
 ## Source Credit
 
 *([Pub. L. 93–498, § 30](https://www.govinfo.gov/link/plaw/93/public/498), as added [Pub. L. 101–391, § 3(a)](https://www.govinfo.gov/link/plaw/101/public/391), Sept. 25, 1990, [104 Stat. 748](https://www.govinfo.gov/link/statute/104/748); amended [Pub. L. 112–239, div. A, title XVIII, § 1802(b)(1)](https://www.govinfo.gov/link/plaw/112/public/239), Jan. 2, 2013, [126 Stat. 2100](https://www.govinfo.gov/link/statute/126/2100).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2013—Pub. L. 112–239 substituted “Administrator of FEMA” for “Director”.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of all functions, personnel, assets, components, authorities, grant programs, and liabilities of the Federal Emergency Management Agency, including the functions of the Under Secretary for Federal Emergency Management relating thereto, to the Federal Emergency Management Agency, see section 315(a)(1) of Title 6, Domestic Security. For transfer of functions, personnel, assets, and liabilities of the Federal Emergency Management Agency, including the functions of the Director of the Federal Emergency Management Agency relating thereto, to the Secretary of Homeland Security, and for treatment of related references, see former section 313(1) and sections 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.

@@ -3,16 +3,16 @@ title: "Section 10152 - Description"
 usc_title: 34
 usc_section: "10152"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 10152"
-generated_at: "2026-11-23T21:26:09.621Z"
+generated_at: "2026-11-29T16:08:05.586Z"
 status: "active"
 ---
 
 # § 10152. Description
 
-- **(a)**
-  - **(1)** From amounts made available to carry out this part, the Attorney General may, in accordance with the formula established under section 10156 of this title , make grants to States and units of local government, for use by the State or unit of local government to provide additional personnel, equipment, supplies, contractual support, training, technical assistance, and information systems for criminal justice or civil proceedings, including for any one or more of the following programs:
+- **(a)** Grants authorized
+  - **(1)** In general From amounts made available to carry out this part, the Attorney General may, in accordance with the formula established under section 10156 of this title, make grants to States and units of local government, for use by the State or unit of local government to provide additional personnel, equipment, supplies, contractual support, training, technical assistance, and information systems for criminal justice or civil proceedings, including for any one or more of the following programs:
     - **(A)** Law enforcement programs.
     - **(B)** Prosecution and court programs.
     - **(C)** Prevention and education programs.
@@ -30,16 +30,16 @@ status: "active"
         - **(II)** the right to be represented by counsel at no expense to the government;
         - **(III)** pre-deprivation and post-deprivation heightened evidentiary standards and proof which mean not less than the protections afforded to a similarly situated litigant in Federal court or promulgated by the State’s evidentiary body, and sufficient to ensure the full protections of the Constitution of the United States, including but not limited to the Bill of Rights, and the substantive and procedural due process rights guaranteed under the Fifth and Fourteenth Amendments to the Constitution of the United States, as applied to the States, and as interpreted by State courts and United States courts (including the Supreme Court of the United States). The heightened evidentiary standards and proof under such programs must, at all appropriate phases to prevent any violation of any constitutional right, at minimum, prevent reliance upon evidence that is unsworn or unaffirmed, irrelevant, based on inadmissible hearsay, unreliable, vague, speculative, and lacking a foundation; and
         - **(IV)** penalties for abuse of the program.
-    - **(J)** Programs to purchase and operate unmanned aircraft systems (as defined in section 44801 of title 49 ) to benefit public safety.
-    - **(K)** Programs to purchase and operate counter-UAS systems (as defined in section 44801 of title 49 ) included on the list of technologies established by subsection (d)(2)(A)(iii) section 124n(d)(2)(A)(iii) of title 6 to exercise the authority granted under subsection (a)(2) of such section.
-  - **(2)** Paragraph (1) shall be construed to ensure that a grant under that paragraph may be used for any purpose for which a grant was authorized to be used under either or both of the programs specified in section 10151(b) of this title , as those programs were in effect immediately before January 5, 2006 .
-- **(b)** A State or unit of local government may, in using a grant under this part for purposes authorized by subsection (a), use all or a portion of that grant to contract with or make one or more subawards to one or more—
+    - **(J)** Programs to purchase and operate unmanned aircraft systems (as defined in section 44801 of title 49) to benefit public safety.
+    - **(K)** Programs to purchase and operate counter-UAS systems (as defined in section 44801 of title 49) included on the list of technologies established by subsection (d)(2)(A)(iii) section 124n(d)(2)(A)(iii) of title 6 to exercise the authority granted under subsection (a)(2) of such section.
+  - **(2)** Rule of construction Paragraph (1) shall be construed to ensure that a grant under that paragraph may be used for any purpose for which a grant was authorized to be used under either or both of the programs specified in section 10151(b) of this title, as those programs were in effect immediately before January 5, 2006.
+- **(b)** Contracts and subawards A State or unit of local government may, in using a grant under this part for purposes authorized by subsection (a), use all or a portion of that grant to contract with or make one or more subawards to one or more—
   - **(1)** neighborhood or community-based organizations that are private and nonprofit; or
   - **(2)** units of local government.
-- **(c)**
+- **(c)** Program assessment component; waiver
   - **(1)** Each program funded under this part shall contain a program assessment component, developed pursuant to guidelines established by the Attorney General, in coordination with the National Institute of Justice.
   - **(2)** The Attorney General may waive the requirement of paragraph (1) with respect to a program if, in the opinion of the Attorney General, the program is not of sufficient size to justify a full program assessment.
-- **(d)** Notwithstanding any other provision of this Act, no funds provided under this part may be used, directly or indirectly, to provide any of the following matters:
+- **(d)** Prohibited uses Notwithstanding any other provision of this Act, no funds provided under this part may be used, directly or indirectly, to provide any of the following matters:
   - **(1)** Any security enhancements or any equipment to any nongovernmental entity that is not engaged in criminal justice or public safety.
   - **(2)** Unless the Attorney General certifies that extraordinary and exigent circumstances exist that make the use of such funds to provide such matters essential to the maintenance of public safety and good order—
     - **(A)** vehicles (excluding police cruisers), vessels (excluding police boats), or aircraft (excluding police helicopters);
@@ -47,10 +47,10 @@ status: "active"
     - **(C)** real estate;
     - **(D)** construction projects (other than penal or correctional institutions); or
     - **(E)** any similar matters.
-- **(e)** Not more than 10 percent of a grant made under this part may be used for costs incurred to administer such grant.
-- **(f)** The period of a grant made under this part shall be four years, except that renewals and extensions beyond that period may be granted at the discretion of the Attorney General.
-- **(g)** Subparagraph (d)(1) shall not be construed to prohibit the use, directly or indirectly, of funds provided under this part to provide security at a public event, such as a political convention or major sports event, so long as such security is provided under applicable laws and procedures.
-- **(h)** The Attorney General shall publish an annual report with respect to grants awarded for crisis intervention programs or initiatives under subsection (a)(1)(I) that contains—
+- **(e)** Administrative costs Not more than 10 percent of a grant made under this part may be used for costs incurred to administer such grant.
+- **(f)** Period The period of a grant made under this part shall be four years, except that renewals and extensions beyond that period may be granted at the discretion of the Attorney General.
+- **(g)** Rule of construction Subparagraph (d)(1) shall not be construed to prohibit the use, directly or indirectly, of funds provided under this part to provide security at a public event, such as a political convention or major sports event, so long as such security is provided under applicable laws and procedures.
+- **(h)** Annual report on crisis intervention programs The Attorney General shall publish an annual report with respect to grants awarded for crisis intervention programs or initiatives under subsection (a)(1)(I) that contains—
   - **(1)** a description of the grants awarded and the crisis intervention programs or initiatives funded by the grants, broken down by grant recipient;
   - **(2)** an evaluation of the effectiveness of the crisis intervention programs or initiatives in preventing violence and suicide;
   - **(3)** measures that have been taken by each grant recipient to safeguard the constitutional rights of an individual subject to a crisis intervention program or initiative; and
@@ -59,3 +59,13 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 90–351, title I, § 501](https://www.govinfo.gov/link/plaw/90/public/351), as added [Pub. L. 109–162, title XI, § 1111(a)(2)(C)](https://www.govinfo.gov/link/plaw/109/public/162), Jan. 5, 2006, [119 Stat. 3095](https://www.govinfo.gov/link/statute/119/3095); amended [Pub. L. 109–271, § 8(h)](https://www.govinfo.gov/link/plaw/109/public/271), Aug. 12, 2006, [120 Stat. 767](https://www.govinfo.gov/link/statute/120/767); [Pub. L. 114–255, div. B, title XIV, § 14001(a)](https://www.govinfo.gov/link/plaw/114/public/255), Dec. 13, 2016, [130 Stat. 1287](https://www.govinfo.gov/link/statute/130/1287); [Pub. L. 117–159, div. A, title II, § 12003](https://www.govinfo.gov/link/plaw/117/public/159), June 25, 2022, [136 Stat. 1325](https://www.govinfo.gov/link/statute/136/1325); [Pub. L. 119–60, div. H, title LXXXVI, § 8603](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1943](https://www.govinfo.gov/link/statute/139/1943).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in subsec. (d), is Pub. L. 90–351, June 19, 1968, 82 Stat. 197, known as the Omnibus Crime Control and Safe Streets Act of 1968. For complete classification of this Act to the Code, see Short Title note set out under section 10101 of this title and Tables.
+Codification Section was formerly classified to section 3751 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Prior Provisions A prior section 501 of title I of Pub. L. 90–351, as added and amended Pub. L. 100–690, title V, § 5104, title VI, § 6091(a), Nov. 18, 1988, 102 Stat. 4301, 4329; Pub. L. 101–647, title VI, § 601(b), Nov. 29, 1990, 104 Stat. 4823; Pub. L. 103–322, title X, § 100003, title XIV, § 140004, title XV, § 150003, title XXI, § 210302(a), Sept. 13, 1994, 108 Stat. 1996, 2032, 2035, 2065; Pub. L. 104–132, title VIII, § 822(a), Apr. 24, 1996, 110 Stat. 1317; Pub. L. 106–177, title I, § 103, Mar. 10, 2000, 114 Stat. 35; Pub. L. 106–310, div. B, title XXXVI, § 3621(b), Oct. 17, 2000, 114 Stat. 1231; Pub. L. 106–561, § 2(a), Dec. 21, 2000, 114 Stat. 2787, related to description of drug control and system improvement grant program, prior to repeal by Pub. L. 109–162, title XI, § 1111(a)(1), (d), Jan. 5, 2006, 119 Stat. 3094, 3102, applicable with respect to the first fiscal year beginning after Jan. 5, 2006, and each fiscal year thereafter. Another prior section 501 of title I of Pub. L. 90–351, formerly § 601, as added Pub. L. 96–157, § 2, Dec. 27, 1979, 93 Stat. 1195; renumbered § 501 and amended Pub. L. 98–473, title II, § 608(a), Oct. 12, 1984, 98 Stat. 2086, related to Congressional statement of purpose regarding discretionary grants, prior to repeal by Pub. L. 100–690, title VI, § 6091(a), Nov. 18, 1988, 102 Stat. 4328. Another prior section 501 of title I of Pub. L. 90–351, as added Pub. L. 96–157, § 2, Dec. 27, 1979, 93 Stat. 1192, set out Congressional statement of purpose of national priority grants, prior to repeal by Pub. L. 98–473, title II, § 607, Oct. 12, 1984, 98 Stat. 2086. Another prior section 501 of Pub. L. 90–351, title I, June 19, 1968, 82 Stat. 205; Pub. L. 93–83, § 2, Aug. 6, 1973, 87 Stat. 211; Pub. L. 94–503, title I, § 120, Oct. 15, 1976, 90 Stat. 2418, related to administrative rules, regulations, and procedures, prior to the general amendment of title I of Pub. L. 90–351 by Pub. L. 96–157.
+Amendments 2025—Subsec. (a)(1)(J), (K). Pub. L. 119–60 added subpars. (J) and (K). 2022—Subsec. (a)(1). Pub. L. 117–159, § 12003(a)(1), inserted “or civil proceedings” after “criminal justice” in introductory provisions. Subsec. (a)(1)(I). Pub. L. 117–159, § 12003(a)(2), added subpar. (I). Subsec. (h). Pub. L. 117–159, § 12003(b), added subsec. (h). 2016—Subsec. (a)(1)(H). Pub. L. 114–255 added subpar. (H). 2006—Subsec. (b)(3). Pub. L. 109–271 struck out par. (3) which read as follows: “tribal governments.”
+Statutory Notes and Related Subsidiaries
+Effective Date Section applicable with respect to the first fiscal year beginning after Jan. 5, 2006, and each fiscal year thereafter, see section 1111(d) of Pub. L. 109–162, set out as an Effective Date of 2006 Amendment note under section 10151 of this title.

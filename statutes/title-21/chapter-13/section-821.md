@@ -3,9 +3,9 @@ title: "Section 821 - Rules and regulations"
 usc_title: 21
 usc_section: "821"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 821"
-generated_at: "2026-11-23T21:25:56.228Z"
+generated_at: "2026-11-29T16:07:51.355Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Attorney General is authorized to promulgate rules and regulations and to ch
 ## Source Credit
 
 *([Pub. L. 91–513, title II, § 301](https://www.govinfo.gov/link/plaw/91/public/513), Oct. 27, 1970, [84 Stat. 1253](https://www.govinfo.gov/link/statute/84/1253); [Pub. L. 103–200, § 3(a)](https://www.govinfo.gov/link/plaw/103/public/200), Dec. 17, 1993, [107 Stat. 2336](https://www.govinfo.gov/link/statute/107/2336); [Pub. L. 108–447, div. B, title VI, § 633(b)](https://www.govinfo.gov/link/plaw/108/public/447), Dec. 8, 2004, [118 Stat. 2922](https://www.govinfo.gov/link/statute/118/2922).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2004—Pub. L. 108–447 substituted “listed chemicals” for “the registration and control of regulated persons and of regulated transactions”. 1993—Pub. L. 103–200 inserted before period at end “and to the registration and control of regulated persons and of regulated transactions”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1993 Amendment Amendment by Pub. L. 103–200 effective on date that is 120 days after Dec. 17, 1993, see section 11 of Pub. L. 103–200, set out as a note under section 802 of this title.
+Effective Date Section effective on first day of seventh calendar month that begins after Oct. 26, 1970, see section 704 of Pub. L. 91–513, set out as a note under section 801 of this title.

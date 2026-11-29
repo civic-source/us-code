@@ -3,22 +3,27 @@ title: "Section 4821 - Administrative procedure"
 usc_title: 50
 usc_section: "4821"
 chapter: 58
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 4821"
-generated_at: "2026-11-23T21:26:39.123Z"
+generated_at: "2026-11-29T16:08:29.118Z"
 status: "active"
 ---
 
 # § 4821. Administrative procedure
 
-- **(a)** Except as provided in section 4819(c)(2) or 4843(c) of this title, the functions exercised under this subchapter shall not be subject to sections 551, 553 through 559, and 701 through 706 of title 5.
-- **(b)**
-  - **(1)** The Secretary may—
-    - **(A)** appoint administrative law judges, consistent with the provisions of section 3105 of title 5 ; and
+- **(a)** In general Except as provided in section 4819(c)(2) or 4843(c) of this title, the functions exercised under this subchapter shall not be subject to sections 551, 553 through 559, and 701 through 706 of title 5.
+- **(b)** Administrative law judges
+  - **(1)** In general The Secretary may—
+    - **(A)** appoint administrative law judges, consistent with the provisions of section 3105 of title 5; and
     - **(B)** designate properly appointed administrative law judges from other Federal agencies who are provided to the Department of Commerce pursuant to a legally authorized interagency agreement.
-  - **(2)** An administrative law judge appointed or designated by the Secretary under paragraph (1) may preside only over proceedings of the Department of Commerce.
-- **(c)** The President shall notify in advance the Committee on Banking, Housing, and Urban Affairs of the Senate and the Committee on Foreign Affairs of the House of Representatives of any proposed amendments to the Export Administration Regulations with an explanation of the intent and rationale of such amendments.
+  - **(2)** Limitation An administrative law judge appointed or designated by the Secretary under paragraph (1) may preside only over proceedings of the Department of Commerce.
+- **(c)** Amendments to regulations The President shall notify in advance the Committee on Banking, Housing, and Urban Affairs of the Senate and the Committee on Foreign Affairs of the House of Representatives of any proposed amendments to the Export Administration Regulations with an explanation of the intent and rationale of such amendments.
 
 ## Source Credit
 
 *([Pub. L. 115–232, div. A, title XVII, § 1762](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 2231](https://www.govinfo.gov/link/statute/132/2231).)*
+
+## Notes
+
+Editorial Notes
+References in Text This subchapter, referred to in subsec. (a), was in the original “this part”, meaning part I (§§ 1751–1768) of subtitle B of title XVII of div. A of Pub. L. 115–232, known as the Export Controls Act of 2018, which is classified principally to this subchapter. For complete classification of part I to the Code, see section 1751 of Pub. L. 115–232, set out as a Short Title note under section 4801 of this title and Tables.

@@ -3,11 +3,16 @@ title: "Section 36 - Transferred"
 usc_title: 2
 usc_section: "36"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 36"
-generated_at: "2026-11-23T21:25:21.111Z"
+generated_at: "2026-11-29T16:07:19.675Z"
 status: "transferred"
 ---
 
 # § 36. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 36 was editorially reclassified as section 6302 of this title.

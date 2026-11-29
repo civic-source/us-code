@@ -3,9 +3,9 @@ title: "Section 287j - Participation in future United Nations borrowing; promoti
 usc_title: 22
 usc_section: "287j"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 287j"
-generated_at: "2026-11-23T21:25:58.370Z"
+generated_at: "2026-11-29T16:07:53.268Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Nothing herein shall be regarded as authorizing the United States to participate
 ## Source Credit
 
 *([Pub. L. 87–731, § 4](https://www.govinfo.gov/link/plaw/87/public/731), Oct. 2, 1962, [76 Stat. 696](https://www.govinfo.gov/link/statute/76/696).)*
+
+## Notes
+
+Editorial Notes
+Codification Section originally contained a provision instructing the Department of State to submit to the Congress, not later than Jan. 31, 1963, a report on steps taken in the 17th Session of the General Assembly of the United Nations on long term financing of the United Nations which was omitted. Section was not enacted as part of act Dec. 20, 1945, ch. 583, 59 Stat. 619, known as the United Nations Participation Act of 1945, which comprises this subchapter.

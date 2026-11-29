@@ -3,27 +3,32 @@ title: "Section 3 - Identification of pests; cooperation with Department of Agri
 usc_title: 7
 usc_section: "3"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 3"
-generated_at: "2026-11-23T21:25:27.899Z"
+generated_at: "2026-11-29T16:07:25.989Z"
 status: "active"
 ---
 
 # § 136w–3. Identification of pests; cooperation with Department of Agriculture’s program
 
-- **(a)** The Administrator, in coordination with the Secretary of Agriculture, shall identify those pests that must be brought under control. The Administrator shall also coordinate and cooperate with the Secretary of Agriculture’s research and implementation programs to develop and improve the safe use and effectiveness of chemical, biological, and alternative methods to combat and control pests that reduce the quality and economical production and distribution of agricultural products to domestic and foreign consumers.
-- **(b)**
-  - **(1)** The Administrator, in cooperation with the Secretary of Agriculture, shall identify—
+- **(a)** In general The Administrator, in coordination with the Secretary of Agriculture, shall identify those pests that must be brought under control. The Administrator shall also coordinate and cooperate with the Secretary of Agriculture’s research and implementation programs to develop and improve the safe use and effectiveness of chemical, biological, and alternative methods to combat and control pests that reduce the quality and economical production and distribution of agricultural products to domestic and foreign consumers.
+- **(b)** Pest control availability
+  - **(1)** In general The Administrator, in cooperation with the Secretary of Agriculture, shall identify—
     - **(A)** available methods of pest control by crop or animal;
     - **(B)** minor pest control problems, both in minor crops and minor or localized problems in major crops; and
     - **(C)** factors limiting the availability of specific pest control methods, such as resistance to control methods and regulatory actions limiting the availability of control methods.
-  - **(2)** The Secretary of Agriculture shall, not later than 180 days after November 28, 1990 , and annually thereafter, prepare a report and send the report to the Administrator. The report shall—
+  - **(2)** Report The Secretary of Agriculture shall, not later than 180 days after November 28, 1990, and annually thereafter, prepare a report and send the report to the Administrator. The report shall—
     - **(A)** contain the information described in paragraph (1);
     - **(B)** identify the crucial pest control needs where a shortage of control methods is indicated by the information described in paragraph (1); and
     - **(C)** describe in detail research and extension efforts designed to address the needs identified in subparagraph (B).
-- **(c)** The Administrator, in cooperation with the Secretary of Agriculture, shall develop approaches to the control of pests based on integrated pest management that respond to the needs of producers, with a special emphasis on minor pests.
-- **(d)** The Administrator, in coordination with the Secretary of Agriculture and the Secretary of Health and Human Services, shall identify pests of significant public health importance and, in coordination with the Public Health Service, develop and implement programs to improve and facilitate the safe and necessary use of chemical, biological, and other methods to combat and control such pests of public health importance.
+- **(c)** Integrated pest management The Administrator, in cooperation with the Secretary of Agriculture, shall develop approaches to the control of pests based on integrated pest management that respond to the needs of producers, with a special emphasis on minor pests.
+- **(d)** Public health pests The Administrator, in coordination with the Secretary of Agriculture and the Secretary of Health and Human Services, shall identify pests of significant public health importance and, in coordination with the Public Health Service, develop and implement programs to improve and facilitate the safe and necessary use of chemical, biological, and other methods to combat and control such pests of public health importance.
 
 ## Source Credit
 
 *(June 25, 1947, ch. 125, § 28, as added [Pub. L. 95–396, § 24(2)](https://www.govinfo.gov/link/plaw/95/public/396), Sept. 30, 1978, [92 Stat. 838](https://www.govinfo.gov/link/statute/92/838); amended [Pub. L. 101–624, title XIV, § 1495](https://www.govinfo.gov/link/plaw/101/public/624), Nov. 28, 1990, [104 Stat. 3629](https://www.govinfo.gov/link/statute/104/3629); [Pub. L. 104–127, title VIII, § 862(b)(1)](https://www.govinfo.gov/link/plaw/104/public/127), Apr. 4, 1996, [110 Stat. 1174](https://www.govinfo.gov/link/statute/110/1174); [Pub. L. 104–170, title II, § 236](https://www.govinfo.gov/link/plaw/104/public/170), Aug. 3, 1996, [110 Stat. 1509](https://www.govinfo.gov/link/statute/110/1509).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1996—Subsec. (b)(2)(A). Pub. L. 104–127 struck out “and the information required by section 5882 of this title” after “paragraph (1)”. Subsec. (d). Pub. L. 104–170 added subsec. (d). 1990—Pub. L. 101–624 designated existing provisions as subsec. (a) and added subsecs. (b) and (c).

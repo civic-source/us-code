@@ -3,15 +3,15 @@ title: "Section 2209c - Use of funds for one-year contracts to be performed in t
 usc_title: 7
 usc_section: "2209c"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2209c"
-generated_at: "2026-11-23T21:25:28.284Z"
+generated_at: "2026-11-29T16:07:26.407Z"
 status: "active"
 ---
 
 # § 2209c. Use of funds for one-year contracts to be performed in two fiscal years
 
-On and after October 28, 1991 , funds appropriated to the Department of Agriculture and the Food and Drug Administration may be used for one-year contracts which are to be performed in two fiscal years so long as the total amount for such contracts is obligated in the year for which the funds are appropriated.
+On and after October 28, 1991, funds appropriated to the Department of Agriculture and the Food and Drug Administration may be used for one-year contracts which are to be performed in two fiscal years so long as the total amount for such contracts is obligated in the year for which the funds are appropriated.
 
 
 ## Source Credit

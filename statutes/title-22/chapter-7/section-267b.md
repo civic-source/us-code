@@ -3,9 +3,9 @@ title: "Section 267b - International Joint Commission; invitation to establish; 
 usc_title: 22
 usc_section: "267b"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 267b"
-generated_at: "2026-11-23T21:25:58.331Z"
+generated_at: "2026-11-29T16:07:53.217Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ The President of the United States is requested to invite the Government of Grea
 ## Source Credit
 
 *(June 13, 1902, ch. 1079, § 4, [32 Stat. 373](https://www.govinfo.gov/link/statute/32/373).)*
+
+## Notes
+
+Establishment of Commission The International Joint Commission was organized in 1911 pursuant to article VII of the treaty of January 11, 1909, with Great Britain, 36 Stat. 2448.
+Editorial Notes
+Codification Provisions of this section relating to the payment of salaries and expenses of the International Joint Commission were omitted. For provisions relating to the payment of salaries of the United States members of the International Joint Commission, see section 268 of this title.
+Statutory Notes and Related Subsidiaries
+Water Resources Planning Jurisdiction, powers, or prerogatives of the International Joint Commission, United States and Canada, unaffected by Water Resources Planning Act, see section 1962–1 of Title 42, The Public Health and Welfare.
+Passamaquoddy Tidal Power Project Joint Res. Jan. 31, 1956, ch. 27, 70 Stat. 9, provided for the Secretary of State to request the International Joint Commission created by the treaty between the United States and Great Britain relating to boundary waters between the United States and Canada to arrange for a final survey to be made to determine the cost of construction and economic feasibility of the proposed Passamaquoddy tidal power project at Passamaquoddy Bay, authorized United States agencies to assist the Commission, authorized appropriations, and required the Secretary of State to report the results of the survey to Congress.

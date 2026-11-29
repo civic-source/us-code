@@ -3,9 +3,9 @@ title: "Section 1150b - Authorization of appropriations"
 usc_title: 12
 usc_section: "1150b"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1150b"
-generated_at: "2026-11-23T21:25:36.818Z"
+generated_at: "2026-11-29T16:07:35.486Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ There is authorized to be appropriated, out of any money in the Treasury not oth
 ## Source Credit
 
 *(Dec. 20, 1944, ch. 623, § 3, [58 Stat. 837](https://www.govinfo.gov/link/statute/58/837).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions Functions of all officers, agencies, and employees of Department of Agriculture transferred, with certain exceptions, to Secretary of Agriculture by Reorg. Plan. No. 2 of 1953, § 1, eff. June 4, 1953, 18 F.R. 3219, 67 Stat. 633, set out in the Appendix to Title 5, Government Organization and Employees.
+Exceptions From Transfer of Functions Functions of Corporations of Department of Agriculture, boards of directors and officers of such corporations, Advisory Board of Commodity Credit Corporation, and Farm Credit Administration or any agency, officer, or entity of, under, or subject to supervision of said Administration excepted from functions of officers, agencies, and employees transferred to Secretary of Agriculture by Reorg. Plan No. 2 of 1953, § 1, effective June 4, 1953, 18 F.R. 3219, 67 Stat. 633, set out in the Appendix to Title 5, Government Organization and Employees.

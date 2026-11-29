@@ -3,9 +3,9 @@ title: "Section 101321 - Service employee training"
 usc_title: 54
 usc_section: "101321"
 chapter: 1013
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "54 U.S.C. § 101321"
-generated_at: "2026-11-23T21:26:42.764Z"
+generated_at: "2026-11-29T16:08:33.072Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Secretary shall develop a comprehensive training program for employees in al
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 101321 | 16 U.S.C. 5912 . | Pub. L. 105–391, title I, § 102 , Nov. 13, 1998 , 112 Stat. 3498 . |
+| 101321 | 16 U.S.C. 5912. | Pub. L. 105–391, title I, § 102, Nov. 13, 1998, 112 Stat. 3498. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,7 @@ Nov. 13, 1998
 ## Source Credit
 
 *([Pub. L. 113–287, § 3](https://www.govinfo.gov/link/plaw/113/public/287), Dec. 19, 2014, [128 Stat. 3125](https://www.govinfo.gov/link/statute/128/3125).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 101321 16 U.S.C. 5912. Pub. L. 105–391, title I, § 102, Nov. 13, 1998, 112 Stat. 3498.

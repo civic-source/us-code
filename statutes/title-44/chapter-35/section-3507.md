@@ -3,9 +3,9 @@ title: "Section 3507 - Public information collection activities; submission to D
 usc_title: 44
 usc_section: "3507"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 3507"
-generated_at: "2026-11-23T21:26:18.430Z"
+generated_at: "2026-11-29T16:08:14.164Z"
 status: "active"
 ---
 
@@ -88,4 +88,14 @@ status: "active"
 
 ## Source Credit
 
-*(Added [Pub. L. 104–13, § 2](https://www.govinfo.gov/link/plaw/104/public/13), May 22, 1995, [109 Stat. 176](https://www.govinfo.gov/link/statute/109/176); amended [Pub. L. 104–106, div. E, title LVI, § 5605(d)](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 700](https://www.govinfo.gov/link/statute/110/700); [Pub. L. 106–398, § 1 [[div. A]](https://www.govinfo.gov/link/plaw/106/public/398), title X, § 1064(b)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–275.)*
+*(Added [Pub. L. 104–13, § 2](https://www.govinfo.gov/link/plaw/104/public/13), May 22, 1995, [109 Stat. 176](https://www.govinfo.gov/link/statute/109/176); amended [Pub. L. 104–106, div. E, title LVI, § 5605(d)](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 700](https://www.govinfo.gov/link/statute/110/700); [Pub. L. 106–398, § 1 \[\[div. A\]](https://www.govinfo.gov/link/plaw/106/public/398), title X, § 1064(b)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–275.)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3507, added Pub. L. 96–511, § 2(a), Dec. 11, 1980, 94 Stat. 2819; amended Pub. L. 99–500, § 101(m) [title VIII, § 817], Oct. 18, 1986, 100 Stat. 1783–308, 1783–338, and Pub. L. 99–591, § 101(m) [title VIII, § 817], Oct. 30, 1986, 100 Stat. 3341–308, 3341–338, related to submission to Director of public information collection request for an approval or delegation to a senior official of an agency prior to the general amendment of this chapter by Pub. L. 104–13. Another prior section 3507, Pub. L. 90–620, Oct. 22, 1968, 82 Stat. 1304, provided for cooperation of agencies in making information available, prior to the general amendment of this chapter by Pub. L. 96–511. See section 3510(a) of this title.
+Amendments 2000—Subsecs. (e)(3)(B), (h), (j). Pub. L. 106–398 substituted “subchapter” for “chapter” wherever appearing. 1996—Subsec. (j)(2). Pub. L. 104–106 substituted “180 days” for “90 days”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2000 Amendment Amendment by Pub. L. 106–398 effective 30 days after Oct. 30, 2000, see section 1 [[div. A], title X, § 1065] of Pub. L. 106–398, Oct. 30, 2000, 114 Stat. 1654, formerly set out as an Effective Date note under former section 3531 of this title.
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–106 effective 180 days after Feb. 10, 1996, see section 5701 of Pub. L. 104–106, Feb. 10, 1996, 110 Stat. 702.
+Effective Date Section effective Oct. 1, 1995, except as otherwise provided, see section 4(a) of Pub. L. 104–13, set out as a note under section 3501 of this title.

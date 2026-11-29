@@ -3,21 +3,22 @@ title: "Section 1015 - Recordation of installment payment obligations for incent
 usc_title: 37
 usc_section: "1015"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "37 U.S.C. § 1015"
-generated_at: "2026-11-23T21:26:14.273Z"
+generated_at: "2026-11-29T16:08:11.520Z"
 status: "active"
 ---
 
 # § 1015. Recordation of installment payment obligations for incentive pays and similar benefits
 
-- **(a)** In the case of any pay, allowance, bonus, or other benefit described in subsection (b) that is paid to a member of the uniformed services on an installment basis, each installment payment shall be charged to appropriations that are available for obligation at the time such payment is payable.
-- **(b)** Subsection (a) applies to any incentive pay, special pay, or bonus, or similar periodic payment of pay or allowances, or of educational benefits or stipends, that is paid to a member of the uniformed services under this title or title 10.
-
-In General
-
-Covered Pay and Benefits
+- **(a)** In General.— In the case of any pay, allowance, bonus, or other benefit described in subsection (b) that is paid to a member of the uniformed services on an installment basis, each installment payment shall be charged to appropriations that are available for obligation at the time such payment is payable.
+- **(b)** Covered Pay and Benefits.— Subsection (a) applies to any incentive pay, special pay, or bonus, or similar periodic payment of pay or allowances, or of educational benefits or stipends, that is paid to a member of the uniformed services under this title or title 10.
 
 ## Source Credit
 
 *(Added [Pub. L. 114–92, div. A, title VI, § 662(a)](https://www.govinfo.gov/link/plaw/114/public/92), Nov. 25, 2015, [129 Stat. 859](https://www.govinfo.gov/link/statute/129/859).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 1015, added Pub. L. 106–65, div. A, title VI, § 673(a)(1), Oct. 5, 1999, 113 Stat. 674, related to annual report on effects of recruitment and retention initiatives, prior to repeal by Pub. L. 109–364, div. A, title X, § 1046(b)(1), Oct. 17, 2006, 120 Stat. 2393.

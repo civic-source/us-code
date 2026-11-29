@@ -3,9 +3,9 @@ title: "Section 1040 - Recordkeeping requirements; persons required to maintain 
 usc_title: 21
 usc_section: "1040"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 1040"
-generated_at: "2026-11-23T21:25:56.268Z"
+generated_at: "2026-11-29T16:07:51.392Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ For the purpose of enforcing the provisions of this chapter and the regulations 
 ## Source Credit
 
 *([Pub. L. 91–597, § 11](https://www.govinfo.gov/link/plaw/91/public/597), Dec. 29, 1970, [84 Stat. 1627](https://www.govinfo.gov/link/statute/84/1627); [Pub. L. 96–88, title V, § 509(b)](https://www.govinfo.gov/link/plaw/96/public/88), Oct. 17, 1979, [93 Stat. 695](https://www.govinfo.gov/link/statute/93/695).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 91–597, Dec. 29, 1970, 84 Stat. 1620, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 1031 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Change of Name “Secretary of Health and Human Services” substituted in text for “Secretary of Health, Education, and Welfare” pursuant to section 509(b) of Pub. L. 96–88, which is classified to section 3508(b) of Title 20, Education.
+Effective Date For effective date of this section, see section 29 of Pub. L. 91–597, set out as a note under section 1031 of this title.

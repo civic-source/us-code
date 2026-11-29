@@ -3,15 +3,15 @@ title: "Section 608b - Marketing agreements; exemption from anti-trust laws; ins
 usc_title: 7
 usc_section: "608b"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 608b"
-generated_at: "2026-11-23T21:25:27.979Z"
+generated_at: "2026-11-29T16:07:26.063Z"
 status: "active"
 ---
 
 # § 608b. Marketing agreements; exemption from anti-trust laws; inspection requirements for handlers not subject to agreements
 
-- **(a)** In order to effectuate the declared policy of this chapter, the Secretary of Agriculture shall have the power, after due notice and opportunity for hearing, to enter into marketing agreements with processors, producers, associations of producers, and others engaged in the handling of any agricultural commodity or product thereof, only with respect to such handling as is in the current of interstate or foreign commerce or which directly burdens, obstructs, or affects, interstate or foreign commerce in such commodity or product thereof. The making of any such agreement shall not be held to be in violation of any of the antitrust laws of the United States, and any such agreement shall be deemed to be lawful: Provided , That no such agreement shall remain in force after the termination of this chapter.
+- **(a)** In order to effectuate the declared policy of this chapter, the Secretary of Agriculture shall have the power, after due notice and opportunity for hearing, to enter into marketing agreements with processors, producers, associations of producers, and others engaged in the handling of any agricultural commodity or product thereof, only with respect to such handling as is in the current of interstate or foreign commerce or which directly burdens, obstructs, or affects, interstate or foreign commerce in such commodity or product thereof. The making of any such agreement shall not be held to be in violation of any of the antitrust laws of the United States, and any such agreement shall be deemed to be lawful: Provided, That no such agreement shall remain in force after the termination of this chapter.
 - **(b)**
   - **(1)** If an agreement with the Secretary is in effect with respect to peanuts pursuant to this section—
     - **(A)** all peanuts handled by persons who have not entered into such an agreement with the Secretary shall be subject to inspection to the same extent and manner as is required by such agreement;
@@ -24,3 +24,14 @@ status: "active"
 ## Source Credit
 
 *(May 12, 1933, ch. 25, title I, § 8b, formerly § 8(2), [48 Stat. 34](https://www.govinfo.gov/link/statute/48/34); Apr. 7, 1934, ch. 103, § 7, [48 Stat. 528](https://www.govinfo.gov/link/statute/48/528); renumbered and amended Aug. 24, 1935, ch. 641, § 4, [49 Stat. 753](https://www.govinfo.gov/link/statute/49/753); June 3, 1937, ch. 296, § 1, [50 Stat. 246](https://www.govinfo.gov/link/statute/50/246); June 30, 1947, ch. 166, title II, § 206(d), [61 Stat. 208](https://www.govinfo.gov/link/statute/61/208); [Pub. L. 101–220, § 4](https://www.govinfo.gov/link/plaw/101/public/220), Dec. 12, 1989, [103 Stat. 1878](https://www.govinfo.gov/link/statute/103/1878); [Pub. L. 102–237, title I, § 115(1)](https://www.govinfo.gov/link/plaw/102/public/237), Dec. 13, 1991, [105 Stat. 1840](https://www.govinfo.gov/link/statute/105/1840); [Pub. L. 103–66, title I, § 1109(b)](https://www.govinfo.gov/link/plaw/103/public/66), Aug. 10, 1993, [107 Stat. 326](https://www.govinfo.gov/link/statute/107/326).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 1445c–3 of this title, referred to in subsec. (b)(2), was repealed by Pub. L. 104–127, title I, § 171(b)(2)(E), Apr. 4, 1996, 110 Stat. 938.
+Codification The provisions appearing in subsec. (a) of this section except the first sentence, were originally enacted as part of section 8(2) of act May 12, 1933, and formerly appeared as section 608(2) of this title.
+Amendments 1993—Subsec. (b)(1)(C). Pub. L. 103–66 added subpar. (C). 1991—Subsec. (b)(2). Pub. L. 102–237 made technical amendment to reference to section 1445c–3 of this title involving corresponding provisions of original Act. 1989—Pub. L. 101–220 designated existing provisions as subsec. (a) and added subsec. (b). 1947—Act June 30, 1947, repealed provisions providing for loans from Reconstruction Finance Corporation. 1935—Act Aug. 24, 1935, designated subsection 2 of section 8 of act May 12, 1933, as section 8b and amended first sentence generally. 1934—Act Apr. 7, 1934, empowered Secretary of Agriculture to enter into marketing agreements with individual producers.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1989 Amendment Pub. L. 101–220, § 4(c), Dec. 12, 1989, 103 Stat. 1878, provided that: “The amendment made by this section [amending this section] shall be effective with respect to the 1990 and subsequent crops of peanuts.”
+Validity of Section Affirmed Act June 3, 1937, affirmed and validated, and reenacted without change the provisions of this section. See note set out under section 601 of this title.

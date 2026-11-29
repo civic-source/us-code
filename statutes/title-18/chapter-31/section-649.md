@@ -3,9 +3,9 @@ title: "Section 649 - Custodians failing to deposit moneys; persons affected"
 usc_title: 18
 usc_section: "649"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 649"
-generated_at: "2026-11-23T21:25:43.976Z"
+generated_at: "2026-11-29T16:07:41.104Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ status: "active"
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 727](https://www.govinfo.gov/link/statute/62/727); [Pub. L. 103–322, title XXXIII, § 330016(1)(H)](https://www.govinfo.gov/link/plaw/103/public/322), (2)(G), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147), 2148; [Pub. L. 104–294, title VI, § 606(a)](https://www.govinfo.gov/link/plaw/104/public/294), Oct. 11, 1996, [110 Stat. 3511](https://www.govinfo.gov/link/statute/110/3511); [Pub. L. 108–271, § 8(b)](https://www.govinfo.gov/link/plaw/108/public/271), July 7, 2004, [118 Stat. 814](https://www.govinfo.gov/link/statute/118/814).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., §§ 177, 178 (Mar. 4, 1909, ch. 321, §§ 91, 92, 35 Stat. 1105; May 29, 1920, ch. 214, § 1, 41 Stat. 654; June 10, 1921, ch. 18, § 304, 42 Stat. 24). Sections were consolidated. Words “or agency” were inserted after “department”. See definition of “agency” in section 6 of this title. Mandatory punishment provisions made in alternative. The smaller punishment for an offense involving $100 or less was inserted. (See reviser’s notes under sections 641, 645 of this title.) Minor changes were made in phraseology.
+Editorial Notes
+Amendments 2004—Subsec. (a). Pub. L. 108–271 substituted “Government Accountability Office” for “General Accounting Office”. 1996—Subsec. (a). Pub. L. 104–294 substituted “$1,000” for “$100”. 1994—Subsec. (a). Pub. L. 103–322, § 330016(2)(G), substituted “shall be fined under this title or in a sum equal to the amount of money embezzled, whichever is greater, or imprisoned” for “shall be fined in a sum equal to the amount of money embezzled or imprisoned”. Pub. L. 103–322, § 330016(1)(H), substituted “fined under this title” for “fined not more than $1,000” after “he shall be”.
+Executive Documents
+Transfer of Functions Functions of all officers of Department of the Treasury, and functions of all agencies and employees of such Department, transferred, with certain exceptions, to Secretary of the Treasury, with power vested in him to authorize their performance or performance of any of his functions, by any of such officers, agencies, and employees, by Reorg. Plan No. 26 of 1950, §§ 1, 2, eff. July 31, 1950, 15 F.R. 4935, 64 Stat. 1280, 1281, set out in the Appendix to Title 5, Government Organization and Employees. The Treasurer of the United States, referred to in this section, is an officer of Department of the Treasury.

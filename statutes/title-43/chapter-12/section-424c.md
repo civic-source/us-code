@@ -3,9 +3,9 @@ title: "Section 424c - Issuance of patents; recitals in patents; reservations"
 usc_title: 43
 usc_section: "424c"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 424c"
-generated_at: "2026-11-23T21:26:19.780Z"
+generated_at: "2026-11-29T16:08:13.690Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ After the purchaser has paid to the United States all amounts due on the purchas
 ## Source Credit
 
 *(May 16, 1930, ch. 292, § 4, [46 Stat. 367](https://www.govinfo.gov/link/statute/46/367).)*
+
+## Notes
+
+Editorial Notes
+References in Text Sections 423 to 423g and 610 of this title, referred to in text, was in the original “the Adjustment Act of May 25, 1926”, meaning act of May 25, 1926, ch. 383, 44 Stat. 636, which enacted sections 423 to 423g and 610 of this title. Section 610 of this title was omitted from the Code. For complete classification of this Act to the Code, see Tables.

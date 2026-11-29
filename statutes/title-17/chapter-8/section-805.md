@@ -3,9 +3,9 @@ title: "Section 805 - General rule for voluntarily negotiated agreements"
 usc_title: 17
 usc_section: "805"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "17 U.S.C. § 805"
-generated_at: "2026-11-23T21:25:41.729Z"
+generated_at: "2026-11-29T16:07:40.263Z"
 status: "active"
 ---
 
@@ -13,10 +13,18 @@ status: "active"
 
 Any rates or terms under this title that—
 
-  - **(1)** are agreed to by participants to a proceeding under section 803(b)(3),
-  - **(2)** are adopted by the Copyright Royalty Judges as part of a determination under this chapter, and
-  - **(3)** are in effect for a period shorter than would otherwise apply under a determination pursuant to this chapter,
+- **(1)** are agreed to by participants to a proceeding under section 803(b)(3),
+- **(2)** are adopted by the Copyright Royalty Judges as part of a determination under this chapter, and
+- **(3)** are in effect for a period shorter than would otherwise apply under a determination pursuant to this chapter,
+
+shall remain in effect for such period of time as would otherwise apply under such determination, except that the Copyright Royalty Judges shall adjust the rates pursuant to the voluntary negotiations to reflect national monetary inflation during the additional period the rates remain in effect.
+
 
 ## Source Credit
 
 *(Added [Pub. L. 108–419, § 3(a)](https://www.govinfo.gov/link/plaw/108/public/419), Nov. 30, 2004, [118 Stat. 2360](https://www.govinfo.gov/link/statute/118/2360).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Prior sections 805 to 810 were repealed by Pub. L. 103–198, § 2(e), Dec. 17, 1993, 107 Stat. 2308. Section 805, Pub. L. 94–553, title I, § 101, Oct. 19, 1976, 90 Stat. 2598, related to staff of Copyright Royalty Tribunal. Section 806, Pub. L. 94–553, title I, § 101, Oct. 19, 1976, 90 Stat. 2598, related to administrative support of Tribunal. Section 807, Pub. L. 94–553, title I, § 101, Oct. 19, 1976, 90 Stat. 2598, related to deduction of costs of proceedings involving distribution of royalty fees. Section 808, Pub. L. 94–553, title I, § 101, Oct. 19, 1976, 90 Stat. 2598, related to reporting requirements of the Tribunal. Section 809, Pub. L. 94–553, title I, § 101, Oct. 19, 1976, 90 Stat. 2598, related to effective date of final determinations of Tribunal. Section 810, Pub. L. 94–553, title I, § 101, Oct. 19, 1976, 90 Stat. 2598, related to judicial review of final decisions of Tribunal.

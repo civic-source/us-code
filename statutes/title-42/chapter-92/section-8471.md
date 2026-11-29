@@ -3,19 +3,28 @@ title: "Section 8471 - Effect on environmental requirements"
 usc_title: 42
 usc_section: "8471"
 chapter: 92
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 8471"
-generated_at: "2026-11-23T21:26:33.203Z"
+generated_at: "2026-11-29T16:08:23.607Z"
 status: "active"
 ---
 
 # § 8471. Effect on environmental requirements
 
-- **(a)** Except as provided in section 8374 of this title , nothing in this chapter shall be construed as permitting any existing or new electric powerplant to delay or avoid compliance with applicable environmental requirements.
-- **(b)** In the case of any new or existing facility—
+- **(a)** Compliance with applicable environmental requirements Except as provided in section 8374 of this title, nothing in this chapter shall be construed as permitting any existing or new electric powerplant to delay or avoid compliance with applicable environmental requirements.
+- **(b)** Local environmental requirements In the case of any new or existing facility—
   - **(1)** which is subject to any prohibition under this chapter, and
   - **(2)** which is also subject to any requirement of any local environmental requirement which may be stricter than any Federal or State environmental requirement,
+
+  the existence of such local requirement shall not be construed to affect the validity or applicability of such prohibition to such facility, except to the extent provided under section 8322(b) or section 8352(b) of this title; and the existence of such prohibition shall not be construed to preempt such local requirement with respect to that facility.
+
 
 ## Source Credit
 
 *([Pub. L. 95–620, title VII, § 761](https://www.govinfo.gov/link/plaw/95/public/620), Nov. 9, 1978, [92 Stat. 3345](https://www.govinfo.gov/link/statute/92/3345); [Pub. L. 100–42, § 1(c)(23)](https://www.govinfo.gov/link/plaw/100/public/42), May 21, 1987, [101 Stat. 314](https://www.govinfo.gov/link/statute/101/314).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsecs. (a) and (b)(1), was in the original “this Act”, meaning Pub. L. 95–620, Nov. 9, 1978, 92 Stat. 3289, known as the Powerplant and Industrial Fuel Use Act of 1978, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 8301 of this title and Tables.
+Amendments 1987—Subsec. (a). Pub. L. 100–42 struck out “or major fuel-burning installation” after “powerplant”.

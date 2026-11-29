@@ -3,15 +3,15 @@ title: "Section 3415 - Office of Postsecondary Education"
 usc_title: 20
 usc_section: "3415"
 chapter: 48
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 3415"
-generated_at: "2026-11-23T21:25:47.406Z"
+generated_at: "2026-11-29T16:07:44.548Z"
 status: "active"
 ---
 
 # § 3415. Office of Postsecondary Education
 
-- **(a)** There shall be in the Department an Office of Postsecondary Education, to be administered by the Assistant Secretary for Postsecondary Education appointed under section 3412(b) of this title . The Assistant Secretary shall administer such functions affecting postsecondary education, both public and private, as the Secretary shall delegate, and shall serve as the principal adviser to the Secretary on matters affecting postsecondary education.
+- **(a)** There shall be in the Department an Office of Postsecondary Education, to be administered by the Assistant Secretary for Postsecondary Education appointed under section 3412(b) of this title. The Assistant Secretary shall administer such functions affecting postsecondary education, both public and private, as the Secretary shall delegate, and shall serve as the principal adviser to the Secretary on matters affecting postsecondary education.
 - **(b)** The Assistant Secretary for Postsecondary Education shall appoint a Deputy Assistant Secretary for International and Foreign Language Education to perform such functions affecting postsecondary, international, and foreign language education as the Secretary may prescribe. The Deputy Assistant Secretary for International and Foreign Language Education shall—
   - **(1)** be an individual with extensive background and experience in international and foreign language education;
   - **(2)** have responsibility for encouraging and promoting the study of foreign languages and the study of the cultures of other countries at the elementary, secondary, and postsecondary levels in the United States; and
@@ -20,3 +20,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 96–88, title II, § 205](https://www.govinfo.gov/link/plaw/96/public/88), Oct. 17, 1979, [93 Stat. 674](https://www.govinfo.gov/link/statute/93/674); [Pub. L. 110–315, title IX, § 935](https://www.govinfo.gov/link/plaw/110/public/315), Aug. 14, 2008, [122 Stat. 3460](https://www.govinfo.gov/link/statute/122/3460).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2008—Pub. L. 110–315 amended section generally. Prior to amendment, text read as follows: “There shall be in the Department an Office of Postsecondary Education, to be administered by the Assistant Secretary for Postsecondary Education appointed under section 3412(b) of this title. The Assistant Secretary shall administer such functions affecting postsecondary education, both public and private, as the Secretary shall delegate, and shall serve as the principal adviser to the Secretary on matters affecting public and private postsecondary education.”

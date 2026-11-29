@@ -3,30 +3,31 @@ title: "Section 220530 - Other amateur sports organizations"
 usc_title: 36
 usc_section: "220530"
 chapter: 2205
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 220530"
-generated_at: "2026-11-23T21:26:13.754Z"
+generated_at: "2026-11-29T16:08:09.483Z"
 status: "active"
 ---
 
 # § 220530. Other amateur sports organizations
 
-- **(a)** An applicable amateur sports organization shall—
-  - **(1)** comply with the reporting requirements of section 226 of the Victims of Child Abuse Act of 1990 ( 34 U.S.C. 20341 );
+- **(a)** In General.— An applicable amateur sports organization shall—
+  - **(1)** comply with the reporting requirements of section 226 of the Victims of Child Abuse Act of 1990 (34 U.S.C. 20341);
   - **(2)** establish reasonable procedures to limit one-on-one interactions, including communications, between an amateur athlete who is a minor and an adult (who is not the minor’s legal guardian) at a facility under the jurisdiction of the applicable amateur sports organization without being in an observable and interruptible distance from another adult, except under emergency circumstances;
   - **(3)** offer and provide consistent training to all adult members who are in regular contact with amateur athletes who are minors, and subject to parental consent, to members who are minors, regarding prevention and reporting of child abuse to allow a complainant to report easily an incident of child abuse to appropriate persons; and
   - **(4)** prohibit retaliation, by the applicable amateur sports organization, against any individual who makes—
     - **(A)** a report under paragraph (1); or
     - **(B)** any other report relating to abuse of any amateur athlete, including emotional, physical, and sexual abuse.
-- **(b)** In this section, the term “applicable amateur sports organization” means an amateur sports organization—
+- **(b)** Definition of Applicable Amateur Sports Organization.— In this section, the term “applicable amateur sports organization” means an amateur sports organization—
   - **(1)** that is not otherwise subject to the requirements under subchapter III;
   - **(2)** that participates in an interstate or international amateur athletic competition; and
   - **(3)** whose membership includes any adult who is in regular contact with an amateur athlete who is a minor.
 
-In General
-
-Definition of Applicable Amateur Sports Organization
-
 ## Source Credit
 
 *(Added [Pub. L. 115–126, title II, § 204(a)](https://www.govinfo.gov/link/plaw/115/public/126), Feb. 14, 2018, [132 Stat. 324](https://www.govinfo.gov/link/statute/132/324); amended [Pub. L. 116–189, § 7(f)](https://www.govinfo.gov/link/plaw/116/public/189), Oct. 30, 2020, [134 Stat. 960](https://www.govinfo.gov/link/statute/134/960).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2020—Subsec. (a)(2). Pub. L. 116–189, § 7(f)(1), inserted “, including communications,” after “interactions”. Subsec. (a)(4). Pub. L. 116–189, § 7(f)(2), substituted “makes—” and subpars. (A) and (B) for “makes a report under paragraph (1).”

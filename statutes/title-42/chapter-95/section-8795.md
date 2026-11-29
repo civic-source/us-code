@@ -3,11 +3,16 @@ title: "Section 8795 - Omitted"
 usc_title: 42
 usc_section: "8795"
 chapter: 95
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 8795"
-generated_at: "2026-11-23T21:26:33.214Z"
+generated_at: "2026-11-29T16:08:23.617Z"
 status: "omitted"
 ---
 
 # § 8795. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 96–294, title I, § 195, June 30, 1980, 94 Stat. 682, which authorized appropriations to purchase corporate obligations and authorized public debt status for purchases and redemptions of corporate obligations, was omitted from the Code in view of termination of United States Synthetic Fuels Corporation. See note set out under section 8791 of this title.

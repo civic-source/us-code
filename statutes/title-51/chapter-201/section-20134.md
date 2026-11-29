@@ -3,9 +3,9 @@ title: "Section 20134 - Arrest authority"
 usc_title: 51
 usc_section: "20134"
 chapter: 201
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "51 U.S.C. § 20134"
-generated_at: "2026-11-23T21:26:42.527Z"
+generated_at: "2026-11-29T16:08:33.319Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Under regulations prescribed by the Administrator and approved by the Attorney G
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 20134 | 42 U.S.C. 2456a . | Pub. L. 85–568, title III, § 304(f) , as added Pub. L. 100–685, title II, § 206 , Nov. 17, 1988 , 102 Stat. 4090 . |
+| 20134 | 42 U.S.C. 2456a. | Pub. L. 85–568, title III, § 304(f), as added Pub. L. 100–685, title II, § 206, Nov. 17, 1988, 102 Stat. 4090. |
 
 
 Historical and Revision Notes
@@ -36,3 +36,7 @@ Nov. 17, 1988
 ## Source Credit
 
 *([Pub. L. 111–314, § 3](https://www.govinfo.gov/link/plaw/111/public/314), Dec. 18, 2010, [124 Stat. 3339](https://www.govinfo.gov/link/statute/124/3339).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 20134 42 U.S.C. 2456a. Pub. L. 85–568, title III, § 304(f), as added Pub. L. 100–685, title II, § 206, Nov. 17, 1988, 102 Stat. 4090.

@@ -3,9 +3,9 @@ title: "Section 1631 - Transfer to cure want of jurisdiction"
 usc_title: 28
 usc_section: "1631"
 chapter: 99
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1631"
-generated_at: "2026-11-23T21:26:01.098Z"
+generated_at: "2026-11-29T16:07:57.723Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Whenever a civil action is filed in a court as defined in section 610 of this ti
 ## Source Credit
 
 *(Added [Pub. L. 97–164, title III, § 301(a)](https://www.govinfo.gov/link/plaw/97/public/164), Apr. 2, 1982, [96 Stat. 55](https://www.govinfo.gov/link/statute/96/55); amended [Pub. L. 115–332, § 2](https://www.govinfo.gov/link/plaw/115/public/332), Dec. 19, 2018, [132 Stat. 4487](https://www.govinfo.gov/link/statute/132/4487).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Pub. L. 115–332 inserted “(or, for cases within the jurisdiction of the United States Tax Court, to that court)” after “any other such court”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1982, see section 402 of Pub. L. 97–164, set out as an Effective Date of 1982 Amendment note under section 171 of this title.

@@ -3,9 +3,9 @@ title: "Section 1611 - Criminal liability for willful and knowing violation"
 usc_title: 15
 usc_section: "1611"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1611"
-generated_at: "2026-11-23T21:25:39.839Z"
+generated_at: "2026-11-29T16:07:38.258Z"
 status: "active"
 ---
 
@@ -13,10 +13,20 @@ status: "active"
 
 Whoever willfully and knowingly
 
-  - **(1)** gives false or inaccurate information or fails to provide information which he is required to disclose under the provisions of this subchapter or any regulation issued thereunder,
-  - **(2)** uses any chart or table authorized by the Bureau under section 1606 of this title in such a manner as to consistently understate the annual percentage rate determined under section 1606(a)(1)(A) of this title , or
-  - **(3)** otherwise fails to comply with any requirement imposed under this subchapter,
+- **(1)** gives false or inaccurate information or fails to provide information which he is required to disclose under the provisions of this subchapter or any regulation issued thereunder,
+- **(2)** uses any chart or table authorized by the Bureau under section 1606 of this title in such a manner as to consistently understate the annual percentage rate determined under section 1606(a)(1)(A) of this title, or
+- **(3)** otherwise fails to comply with any requirement imposed under this subchapter,
+
+shall be fined not more than $5,000 or imprisoned not more than one year, or both.
+
 
 ## Source Credit
 
 *([Pub. L. 90–321, title I, § 112](https://www.govinfo.gov/link/plaw/90/public/321), May 29, 1968, [82 Stat. 151](https://www.govinfo.gov/link/statute/82/151); [Pub. L. 111–203, title X, § 1100A(2)](https://www.govinfo.gov/link/plaw/111/public/203), July 21, 2010, [124 Stat. 2107](https://www.govinfo.gov/link/statute/124/2107).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2010—Par. (2). Pub. L. 111–203 substituted “Bureau” for “Board”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2010 Amendment Amendment by Pub. L. 111–203 effective on the designated transfer date, see section 1100H of Pub. L. 111–203, set out as a note under section 552a of Title 5, Government Organization and Employees.

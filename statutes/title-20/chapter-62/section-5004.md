@@ -1,13 +1,20 @@
 ---
-title: "Section 5004 - Repealed. Pub. L. 103–382, title III, § 391(i) , Oct. 20, 1994 , 108 Stat. 4023"
+title: "Section 5004 - Repealed. Pub. L. 103–382, title III, § 391(i), Oct. 20, 1994, 108 Stat. 4023"
 usc_title: 20
 usc_section: "5004"
 chapter: 62
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 5004"
-generated_at: "2026-11-23T21:25:47.460Z"
+generated_at: "2026-11-29T16:07:44.588Z"
 status: "repealed"
 ---
 
-# §§ 5001 to 5004. Repealed. Pub. L. 103–382, title III, § 391(i) , Oct. 20, 1994 , 108 Stat. 4023
+# §§ 5001 to 5004. Repealed. Pub. L. 103–382, title III, § 391(i), Oct. 20, 1994, 108 Stat. 4023
 
+
+## Notes
+
+Section 5001, Pub. L. 100–418, title VI, § 6001, Aug. 23, 1988, 102 Stat. 1469, provided that this chapter could be cited as the “Education and Training for a Competitive America Act of 1988”.
+Section 5002, Pub. L. 100–418, title VI, § 6002, Aug. 23, 1988, 102 Stat. 1469, stated findings of Congress and purpose.
+Section 5003, Pub. L. 100–418, title VI, § 6003, Aug. 23, 1988, 102 Stat. 1470, defined terms used in this chapter.
+Section 5004, Pub. L. 100–418, title VI, § 6004, Aug. 23, 1988, 102 Stat. 1470, contained general restrictions relating to grants and contracts under this chapter.

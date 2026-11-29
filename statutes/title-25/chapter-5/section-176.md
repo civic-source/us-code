@@ -3,9 +3,9 @@ title: "Section 176 - Survey of reservations"
 usc_title: 25
 usc_section: "176"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 176"
-generated_at: "2026-11-23T21:25:54.547Z"
+generated_at: "2026-11-29T16:07:50.095Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Whenever it becomes necessary to survey any Indian or other reservations, or any
 ## Source Credit
 
 *(R.S. § 2115; 1946 Reorg. Plan No. 3, § 403, eff. July 16, 1946, 11 F.R. 7876, [60 Stat. 1100](https://www.govinfo.gov/link/statute/60/1100).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 2115 derived from act Apr. 8, 1864, ch. 48, § 6, 13 Stat. 41.
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out in the Appendix to Title 5, Government Organization and Employees. “Bureau of Land Management” substituted in text for “General Land Office” pursuant to section 403 of Reorg. Plan No. 3 of 1946, set out in the Appendix to Title 5, which established the Bureau and transferred thereto the powers and duties of the General Land Office.

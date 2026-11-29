@@ -3,9 +3,9 @@ title: "Section 546 - Smuggling goods into foreign countries"
 usc_title: 18
 usc_section: "546"
 chapter: 27
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 546"
-generated_at: "2026-11-23T21:25:43.971Z"
+generated_at: "2026-11-29T16:07:41.097Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Any person owning in whole or in part any vessel of the United States who employ
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 717](https://www.govinfo.gov/link/statute/62/717); [Pub. L. 103–322, title XXXIII, § 330016(1)(K)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on section 1702 of title 19, U.S.C., 1940 ed., Customs Duties (Aug. 5, 1935, ch. 438, title I, § 2, 49 Stat. 518). Changes were made in phraseology.
+Editorial Notes
+References in Text The laws of the United States respecting the customs revenue, referred to in text, are classified generally to Title 19, Customs Duties.
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $5,000” in first par.

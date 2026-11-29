@@ -3,9 +3,9 @@ title: "Section 1079a - TRICARE program: treatment of refunds and other amounts 
 usc_title: 10
 usc_section: "1079a"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1079a"
-generated_at: "2026-11-23T21:25:32.410Z"
+generated_at: "2026-11-29T16:07:30.682Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ All refunds and other amounts collected in the administration of the TRICARE pro
 ## Source Credit
 
 *(Added [Pub. L. 104–201, div. A, title VII, § 733(a)(1)](https://www.govinfo.gov/link/plaw/104/public/201), Sept. 23, 1996, [110 Stat. 2597](https://www.govinfo.gov/link/statute/110/2597); amended [Pub. L. 114–328, div. A, title VII, § 701(j)(1)(D)](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2192](https://www.govinfo.gov/link/statute/130/2192).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in the following appropriations acts: Pub. L. 104–61, title VIII, § 8094, Dec. 1, 1995, 109 Stat. 671. Pub. L. 103–335, title VIII, § 8144, Sept. 30, 1994, 108 Stat. 2656.
+Amendments 2016—Pub. L. 114–328 substituted “TRICARE program” for “CHAMPUS” in section catchline and “the TRICARE program” for “the Civilian Health and Medical Program of the Uniformed Services” in text.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2016 Amendment Amendment by Pub. L. 114–328 applicable with respect to the provision of health care under the TRICARE program beginning on Jan. 1, 2018, see section 701(k) of Pub. L. 114–328, set out as a note under section 1072 of this title.

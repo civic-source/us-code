@@ -3,9 +3,9 @@ title: "Section 1337 - Joint advisory board; appointment; membership; functions;
 usc_title: 16
 usc_section: "1337"
 chapter: 30
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1337"
-generated_at: "2026-11-23T21:25:51.859Z"
+generated_at: "2026-11-29T16:07:47.155Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of the Interior and the Secretary of Agriculture are authorized an
 ## Source Credit
 
 *([Pub. L. 92–195, § 7](https://www.govinfo.gov/link/plaw/92/public/195), Dec. 15, 1971, [85 Stat. 650](https://www.govinfo.gov/link/statute/85/650).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Termination of Advisory Boards Advisory boards in existence on Jan. 5, 1973, to terminate not later than the expiration of the 2-year period following Jan. 5, 1973, unless, in the case of a board established by the President or an officer of the Federal Government, such board is renewed by appropriate action prior to the expiration of such 2-year period, or in the case of a board established by the Congress, its duration is otherwise provided by law. See sections 1001(2) and 1013 of Title 5, Government Organization and Employees.

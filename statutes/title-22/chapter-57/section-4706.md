@@ -3,18 +3,25 @@ title: "Section 4706 - Policy regarding other international educational programs
 usc_title: 22
 usc_section: "4706"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4706"
-generated_at: "2026-11-23T21:25:58.649Z"
+generated_at: "2026-11-29T16:07:53.792Z"
 status: "active"
 ---
 
 # § 4706. Policy regarding other international educational programs
 
-- **(a)** The Congress urges the administrator of the agency primarily responsible for administering part I of the Foreign Assistance Act of 1961 [ 22 U.S.C. 2151 et seq.], in implementing programs authorized under that part, to increase assistance for undergraduate scholarships for students of limited financial means from developing countries to study in the United States at United States institutions of higher education. To the maximum extent practicable, such scholarship assistance shall be furnished in accordance with the guidelines contained in section 4704 of this title .
-- **(b)** The Congress urges the Director of the United States Information Agency to expand opportunities for students of limited financial means from developing countries to receive financial assistance for postgraduate study at United States institutions of higher education.
-- **(c)** The Congress urges the President to take such steps as are necessary to expand the opportunities for Americans from all economic classes to study in developing countries.
+- **(a)** AID-funded programs The Congress urges the administrator of the agency primarily responsible for administering part I of the Foreign Assistance Act of 1961 [22 U.S.C. 2151 et seq.], in implementing programs authorized under that part, to increase assistance for undergraduate scholarships for students of limited financial means from developing countries to study in the United States at United States institutions of higher education. To the maximum extent practicable, such scholarship assistance shall be furnished in accordance with the guidelines contained in section 4704 of this title.
+- **(b)** USIA-funded postgraduate study in the United States The Congress urges the Director of the United States Information Agency to expand opportunities for students of limited financial means from developing countries to receive financial assistance for postgraduate study at United States institutions of higher education.
+- **(c)** Study by Americans in developing countries The Congress urges the President to take such steps as are necessary to expand the opportunities for Americans from all economic classes to study in developing countries.
 
 ## Source Credit
 
 *([Pub. L. 99–93, title VI, § 606](https://www.govinfo.gov/link/plaw/99/public/93), Aug. 16, 1985, [99 Stat. 442](https://www.govinfo.gov/link/statute/99/442).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Foreign Assistance Act of 1961, referred to in subsec. (a), is Pub. L. 87–195, Sept. 4, 1961, 75 Stat. 424. Part I of the Act is classified generally to subchapter I (§ 2151 et seq.) of chapter 32 of this title. For provisions deeming references to subchapter I to include parts IV (§ 2346 et seq.), VI (§ 2348 et seq.), and VIII (§ 2349aa et seq.) of subchapter II of chapter 32, see section 202(b) of Pub. L. 92–226, set out as a note under section 2346 of this title, and sections 2348c and 2349aa–5 of this title. For complete classification of this Act to the Code, see Short Title note set out under section 2151 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions United States Information Agency (other than Broadcasting Board of Governors and International Broadcasting Bureau) abolished and functions transferred to Secretary of State, see sections 6531 and 6532 of this title.

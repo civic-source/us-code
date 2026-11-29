@@ -3,38 +3,30 @@ title: "Section 40902 - Financial responsibility"
 usc_title: 46
 usc_section: "40902"
 chapter: 409
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 40902"
-generated_at: "2026-11-23T21:26:37.191Z"
+generated_at: "2026-11-29T16:08:27.075Z"
 status: "active"
 ---
 
 # § 40902. Financial responsibility
 
-- **(a)** A person may not advertise, hold oneself out, or act as an ocean transportation intermediary unless the person furnishes a bond, proof of insurance, or other surety—
+- **(a)** In General.— A person may not advertise, hold oneself out, or act as an ocean transportation intermediary unless the person furnishes a bond, proof of insurance, or other surety—
   - **(1)** in a form and amount determined by the Federal Maritime Commission to insure financial responsibility; and
   - **(2)** issued by a surety company found acceptable by the Secretary of the Treasury.
-- **(b)** A bond, insurance, or other surety obtained under this section—
-  - **(1)** shall be available to pay any penalty assessed under section 41109 of this title or any order for reparation issued under section 41305 of this title ;
+- **(b)** Scope of Financial Responsibility.— A bond, insurance, or other surety obtained under this section—
+  - **(1)** shall be available to pay any penalty assessed under section 41109 of this title or any order for reparation issued under section 41305 of this title;
   - **(2)** may be available to pay any claim against an ocean transportation intermediary arising from its transportation-related activities—
     - **(A)** with the consent of the insured ocean transportation intermediary and subject to review by the surety company; or
     - **(B)** when the claim is deemed valid by the surety company after the ocean transportation intermediary has failed to respond to adequate notice to address the validity of the claim; and
   - **(3)** shall be available to pay any judgment for damages against an ocean transportation intermediary arising from its transportation-related activities, if the claimant has first attempted to resolve the claim under paragraph (2) and the claim has not been resolved within a reasonable period of time.
-- **(c)** The Commission shall prescribe regulations for the purpose of protecting the interests of claimants, ocean transportation intermediaries, and surety companies with respect to the process of pursuing claims against ocean transportation intermediary bonds, insurance, or sureties through court judgments. The regulations shall provide that a judgment for monetary damages may not be enforced except to the extent that the damages claimed arise from the transportation-related activities of the insured ocean transportation intermediary, as defined by the Commission.
-- **(d)** An ocean transportation intermediary not domiciled in the United States shall designate a resident agent in the United States for receipt of service of judicial and administrative process, including subpoenas.
+- **(c)** Regulations on Court Judgments.— The Commission shall prescribe regulations for the purpose of protecting the interests of claimants, ocean transportation intermediaries, and surety companies with respect to the process of pursuing claims against ocean transportation intermediary bonds, insurance, or sureties through court judgments. The regulations shall provide that a judgment for monetary damages may not be enforced except to the extent that the damages claimed arise from the transportation-related activities of the insured ocean transportation intermediary, as defined by the Commission.
+- **(d)** Resident Agent.— An ocean transportation intermediary not domiciled in the United States shall designate a resident agent in the United States for receipt of service of judicial and administrative process, including subpoenas.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 40902 | 46 App.:1718(b). | Pub. L. 98–237, § 19(b) , Mar. 20, 1984 ; added Pub. L. 105–258, title I, § 116(4) , Oct. 14, 1998 , 112 Stat. 1913 . |
+| 40902 | 46 App.:1718(b). | Pub. L. 98–237, § 19(b), Mar. 20, 1984; added Pub. L. 105–258, title I, § 116(4), Oct. 14, 1998, 112 Stat. 1913. |
 
-
-In General
-
-Scope of Financial Responsibility
-
-Regulations on Court Judgments
-
-Resident Agent
 
 Historical and Revision Notes
 
@@ -53,3 +45,9 @@ Oct. 14, 1998
 ## Source Credit
 
 *([Pub. L. 109–304, § 7](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1538](https://www.govinfo.gov/link/statute/120/1538); [Pub. L. 115–282, title VII, § 707(c)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4295](https://www.govinfo.gov/link/statute/132/4295).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 40902 46 App.:1718(b). Pub. L. 98–237, § 19(b), Mar. 20, 1984; added Pub. L. 105–258, title I, § 116(4), Oct. 14, 1998, 112 Stat. 1913. In subsection (b), in paragraphs (2) and (3), the words “described in section 1702(17) of this Appendix” are omitted as unnecessary.
+Editorial Notes
+Amendments 2018—Subsec. (a). Pub. L. 115–282 inserted “advertise, hold oneself out, or” after “may not” in introductory provisions.

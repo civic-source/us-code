@@ -3,9 +3,9 @@ title: "Section 7285 - Practice and registration fees"
 usc_title: 38
 usc_section: "7285"
 chapter: 72
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7285"
-generated_at: "2026-11-23T21:26:16.840Z"
+generated_at: "2026-11-29T16:08:11.064Z"
 status: "active"
 ---
 
@@ -15,9 +15,16 @@ status: "active"
 - **(b)** Amounts received by the Court under subsection (a) of this section shall be available to the Court for the following purposes:
   - **(1)** Conducting investigations and proceedings, including employing independent counsel, to pursue disciplinary matters.
   - **(2)** Defraying the expenses of—
-    - **(A)** judicial conferences convened pursuant to section 7286 of this title ; and
+    - **(A)** judicial conferences convened pursuant to section 7286 of this title; and
     - **(B)** other activities and programs of the Court that are intended to support and foster communication and relationships between the Court and persons practicing before the Court or the study, understanding, public commemoration, or improvement of veterans law or of the work of the Court.
 
 ## Source Credit
 
-*(Added [Pub. L. 100–687, div. A, title III, § 301(a)](https://www.govinfo.gov/link/plaw/100/public/687), Nov. 18, 1988, [102 Stat. 4119](https://www.govinfo.gov/link/statute/102/4119), § 4085; renumbered § 7285, [Pub. L. 102–40, title IV, § 402(b)(1)](https://www.govinfo.gov/link/plaw/102/public/40), May 7, 1991, [105 Stat. 238](https://www.govinfo.gov/link/statute/105/238); amended [Pub. L. 105–368, title V, § 512(a)(1)](https://www.govinfo.gov/link/plaw/105/public/368), Nov. 11, 1998, [112 Stat. 3341](https://www.govinfo.gov/link/statute/112/3341); [Pub. L. 107–103, title VI, § 604(a)](https://www.govinfo.gov/link/plaw/107/public/103) –(c)(1), Dec. 27, 2001, [115 Stat. 999](https://www.govinfo.gov/link/statute/115/999); [Pub. L. 110–389, title VI, § 605](https://www.govinfo.gov/link/plaw/110/public/389), Oct. 10, 2008, [122 Stat. 4179](https://www.govinfo.gov/link/statute/122/4179).)*
+*(Added [Pub. L. 100–687, div. A, title III, § 301(a)](https://www.govinfo.gov/link/plaw/100/public/687), Nov. 18, 1988, [102 Stat. 4119](https://www.govinfo.gov/link/statute/102/4119), § 4085; renumbered § 7285, [Pub. L. 102–40, title IV, § 402(b)(1)](https://www.govinfo.gov/link/plaw/102/public/40), May 7, 1991, [105 Stat. 238](https://www.govinfo.gov/link/statute/105/238); amended [Pub. L. 105–368, title V, § 512(a)(1)](https://www.govinfo.gov/link/plaw/105/public/368), Nov. 11, 1998, [112 Stat. 3341](https://www.govinfo.gov/link/statute/112/3341); [Pub. L. 107–103, title VI, § 604(a)](https://www.govinfo.gov/link/plaw/107/public/103)–(c)(1), Dec. 27, 2001, [115 Stat. 999](https://www.govinfo.gov/link/statute/115/999); [Pub. L. 110–389, title VI, § 605](https://www.govinfo.gov/link/plaw/110/public/389), Oct. 10, 2008, [122 Stat. 4179](https://www.govinfo.gov/link/statute/122/4179).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2008—Subsec. (a). Pub. L. 110–389 inserted “reasonable” after “impose a” in two places and struck out “, except that such amount may not exceed $30 per year” after “by the Court”. 2001—Pub. L. 107–103, § 604(c)(1), substituted “Practice and registration fees” for “Practice fee” in section catchline. Subsec. (a). Pub. L. 107–103, § 604(a), inserted at end “The Court may also impose a registration fee on persons (other than judges of the Court) participating at judicial conferences convened pursuant to section 7286 of this title or in any other court-sponsored activity.” Subsec. (b). Pub. L. 107–103, § 604(b), substituted “for the following purposes:” and pars. (1) and (2) for “for the purposes of (1) employing independent counsel to pursue disciplinary matters, and (2) defraying administrative costs for the implementation of the standards of proficiency prescribed for practice before the Court.” 1998—Subsec. (a). Pub. L. 105–368 substituted “Court of Appeals for Veterans Claims” for “Court of Veterans Appeals”. 1991—Pub. L. 102–40 renumbered section 4085 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1998 Amendment Amendment by Pub. L. 105–368 effective on first day of first month beginning more than 90 days after Nov. 11, 1998, see section 513 of Pub. L. 105–368, set out as a note under section 7251 of this title.

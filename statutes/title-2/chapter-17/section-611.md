@@ -3,17 +3,24 @@ title: "Section 611 - Employee development program"
 usc_title: 2
 usc_section: "611"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 611"
-generated_at: "2026-11-23T21:25:21.167Z"
+generated_at: "2026-11-29T16:07:19.761Z"
 status: "active"
 ---
 
 # § 611. Employee development program
 
-- **(a)** The Director of the Congressional Budget Office may, by regulation, make applicable such provisions of section 3396 of title 5 as the Director determines necessary to establish a program providing opportunities for employees of the Office to engage in details or other temporary assignments in other agencies, study, or uncompensated work experience which will contribute to the employees’ development and effectiveness.
-- **(b)** This section shall apply to fiscal year 2003 and each fiscal year thereafter.
+- **(a)** Establishment The Director of the Congressional Budget Office may, by regulation, make applicable such provisions of section 3396 of title 5 as the Director determines necessary to establish a program providing opportunities for employees of the Office to engage in details or other temporary assignments in other agencies, study, or uncompensated work experience which will contribute to the employees’ development and effectiveness.
+- **(b)** Effective date This section shall apply to fiscal year 2003 and each fiscal year thereafter.
 
 ## Source Credit
 
 *([Pub. L. 108–7, div. H, title I, § 1101](https://www.govinfo.gov/link/plaw/108/public/7), Feb. 20, 2003, [117 Stat. 370](https://www.govinfo.gov/link/statute/117/370).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Legislative Branch Appropriations Act, 2003, which is div. H of the Consolidated Appropriations Resolution, 2003, and not as part of title II of the Congressional Budget and Impoundment Control Act of 1974 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Executive Exchange Program for the Congressional Budget Office Pub. L. 110–161, div. H, title I, § 1201, Dec. 26, 2007, 121 Stat. 2238, as amended by Pub. L. 111–68, div. A, title I, § 1201, Oct. 1, 2009, 123 Stat. 2032, which established an executive exchange program and was formerly set out as a note under this section, was transferred to section 612 of this title.

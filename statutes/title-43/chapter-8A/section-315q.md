@@ -3,9 +3,9 @@ title: "Section 315q - Withdrawal of lands for war or national defense purposes;
 usc_title: 43
 usc_section: "315q"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 315q"
-generated_at: "2026-11-23T21:26:19.752Z"
+generated_at: "2026-11-29T16:08:13.654Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Whenever use for war or national defense purposes of the public domain or other 
 ## Source Credit
 
 *(July 9, 1942, ch. 500, [56 Stat. 654](https://www.govinfo.gov/link/statute/56/654); May 28, 1948, ch. 353, § 1, [62 Stat. 277](https://www.govinfo.gov/link/statute/62/277).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as a part of act June 28, 1934, known as the Taylor Grazing Act, which comprises this subchapter.
+Amendments 1948—Act May 28, 1948, inserted “or national defense” between “war” and “purposes” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1948 Amendment Act May 28, 1948, ch. 353, § 2, 62 Stat. 277, provided that: “This amendment [amending this section] is to take effect as of July 25, 1947.”
+Termination of War and Emergencies Joint Res. July 25, 1947, ch. 327, § 3, 61 Stat. 451, provided that in the interpretation of this section, the date July 25, 1947, shall be deemed to be the date of termination of any state of war theretofore declared by Congress and of the national emergencies proclaimed by the President on September 8, 1939, and May 27, 1941.

@@ -1,13 +1,17 @@
 ---
-title: "Section 20 - Repealed. Pub. L. 116–221, § 10 , Dec. 18, 2020 , 134 Stat. 1061"
+title: "Section 20 - Repealed. Pub. L. 116–221, § 10, Dec. 18, 2020, 134 Stat. 1061"
 usc_title: 33
 usc_section: "20"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 20"
-generated_at: "2026-11-23T21:26:11.342Z"
+generated_at: "2026-11-29T16:08:06.585Z"
 status: "repealed"
 ---
 
-# § 857–20. Repealed. Pub. L. 116–221, § 10 , Dec. 18, 2020 , 134 Stat. 1061
+# § 857–20. Repealed. Pub. L. 116–221, § 10, Dec. 18, 2020, 134 Stat. 1061
 
+
+## Notes
+
+Section, Pub. L. 107–299, § 9, Nov. 26, 2002, 116 Stat. 2348, provided for coordination between the Under Secretary of Commerce for Oceans and Atmosphere and the Director of the National Science Foundation to jointly submit a report on the oceans and coastal research activities of the National Oceanic and Atmospheric Administration and of the National Science Foundation.

@@ -1,13 +1,17 @@
 ---
-title: "Section 5407 - Repealed. Pub. L. 113–287, § 7 , Dec. 19, 2014 , 128 Stat. 3272"
+title: "Section 5407 - Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
 usc_title: 16
 usc_section: "5407"
 chapter: 74
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 5407"
-generated_at: "2026-11-23T21:25:52.030Z"
+generated_at: "2026-11-29T16:07:47.443Z"
 status: "repealed"
 ---
 
-# § 5407. Repealed. Pub. L. 113–287, § 7 , Dec. 19, 2014 , 128 Stat. 3272
+# § 5407. Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272
 
+
+## Notes
+
+Section, Pub. L. 103–451, § 8, Nov. 2, 1994, 108 Stat. 4778, related to regulations. See section 308706 of Title 54, National Park Service and Related Programs.

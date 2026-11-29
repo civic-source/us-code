@@ -3,9 +3,9 @@ title: "Section 5354 - Effect of detail or affiliation; travel expenses"
 usc_title: 5
 usc_section: "5354"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 5354"
-generated_at: "2026-11-23T21:25:23.250Z"
+generated_at: "2026-11-29T16:07:21.345Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 1055 . | Aug. 4, 1947, ch. 452, § 6 , 61 Stat. 728 . |
+|  | 5 U.S.C. 1055. | Aug. 4, 1947, ch. 452, § 6, 61 Stat. 728. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ Aug. 4, 1947, ch. 452, § 6
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 472](https://www.govinfo.gov/link/statute/80/472).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 1055. Aug. 4, 1947, ch. 452, § 6, 61 Stat. 728. In subsection (b), the reference to “subchapter I of chapter 57 of this title” is substituted for the reference to “the Standardized Government Travel Regulations and the provisions of the Subsistence Expense Act of 1926, as amended” as the Subsistence Expense Act of 1926 was repealed by section 9(a) of the Travel Expense Act of 1949, 63 Stat. 167, part of which appeared in former section 842 and is carried into section 5708, and as the authority for the Standardized Government Travel Regulations in former section 840 is carried into section 5707 of subchapter I of chapter 57. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.

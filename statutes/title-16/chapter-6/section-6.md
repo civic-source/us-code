@@ -3,15 +3,15 @@ title: "Section 6 - Restriction on authority"
 usc_title: 16
 usc_section: "6"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 6"
-generated_at: "2026-11-23T21:25:51.729Z"
+generated_at: "2026-11-29T16:07:46.974Z"
 status: "active"
 ---
 
 # § 698u–6. Restriction on authority
 
-Nothing in sections 698u to 698u–7 of this title shall give the Secretary authority to regulate lands outside the land area acquired by the Secretary under section 698u–4(a) of this title .
+Nothing in sections 698u to 698u–7 of this title shall give the Secretary authority to regulate lands outside the land area acquired by the Secretary under section 698u–4(a) of this title.
 
 
 ## Source Credit

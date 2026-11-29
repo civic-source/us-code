@@ -3,9 +3,9 @@ title: "Section 850a - Art. 50a. Defense of lack of mental responsibility"
 usc_title: 10
 usc_section: "850a"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 850a"
-generated_at: "2026-11-23T21:25:32.337Z"
+generated_at: "2026-11-29T16:07:30.492Z"
 status: "active"
 ---
 
@@ -28,3 +28,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 99–661, div. A, title VIII, § 802(a)(1)](https://www.govinfo.gov/link/plaw/99/public/661), Nov. 14, 1986, [100 Stat. 3905](https://www.govinfo.gov/link/statute/100/3905); [Pub. L. 114–328, div. E, title LVII, § 5233](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2915](https://www.govinfo.gov/link/statute/130/2915).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2016—Subsec. (c). Pub. L. 114–328, in introductory provisions, struck out “, or the president of a court-martial without a military judge,” after “the military judge”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2016 Amendment Amendment by Pub. L. 114–328 effective on Jan. 1, 2019, as designated by the President, with implementing regulations and provisions relating to applicability to various situations, see section 5542 of Pub. L. 114–328 and Ex. Ord. No. 13825, set out as notes under section 801 of this title.
+Effective Date Pub. L. 99–661, div. A, title VIII, § 802(b), Nov. 14, 1986, 100 Stat. 3906, provided that: “Section 850a of title 10, United States Code, as added by subsection (a)(1), shall apply only to offenses committed on or after the date of the enactment of this Act [Nov. 14, 1986].”

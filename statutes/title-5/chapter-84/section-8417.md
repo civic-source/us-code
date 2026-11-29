@@ -3,9 +3,9 @@ title: "Section 8417 - Survivor reduction for a former spouse"
 usc_title: 5
 usc_section: "8417"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8417"
-generated_at: "2026-11-23T21:25:23.414Z"
+generated_at: "2026-11-29T16:07:21.567Z"
 status: "active"
 ---
 
@@ -22,6 +22,9 @@ status: "active"
         - **(II)** any agreement referred to in such section 8445(a) which was entered into before such date; or
       - **(ii)** would cause the total of survivor annuities payable under sections 8442 and 8445, respectively, based on the service of the employee or Member to exceed the amount which would be payable to a widow or widower of such employee or Member under such section 8442 (determined without regard to any reduction to provide for an annuity under such section 8445); and
     - **(B)** shall not be effective, in the case of an employee or Member who is then married, unless it is made with the spouse’s written consent.
+
+    The Office shall by regulation provide that subparagraph (B) may be waived for either of the reasons set forth in section 8416(a)(2).
+
 
 ## Source Credit
 

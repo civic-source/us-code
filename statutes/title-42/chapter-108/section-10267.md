@@ -3,20 +3,27 @@ title: "Section 10267 - Support services"
 usc_title: 42
 usc_section: "10267"
 chapter: 108
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 10267"
-generated_at: "2026-11-23T21:26:33.356Z"
+generated_at: "2026-11-29T16:08:23.727Z"
 status: "active"
 ---
 
 # § 10267. Support services
 
-- **(a)** To the extent permitted by law and requested by the Chairman, the Administrator of General Services shall provide the Board with necessary administrative services, facilities, and support on a reimbursable basis.
-- **(b)** The Comptroller General, the Librarian of Congress, and the Director of the Office of Technology Assessment shall, to the extent permitted by law and subject to the availability of funds, provide the Board with such facilities, support, funds and services, including staff, as may be necessary for the effective performance of the functions of the Board.
-- **(c)** Upon the request of the Chairman, the Board may secure directly from the head of any department or agency of the United States information necessary to enable it to carry out this subchapter.
-- **(d)** The Board may use the United States mails in the same manner and under the same conditions as other departments and agencies of the United States.
-- **(e)** Subject to such rules as may be prescribed by the Board, the Chairman may procure temporary and intermittent services under section 3109(b) of title 5 , but at rates for individuals not to exceed the daily equivalent of the maximum annual rate of basic pay payable for GS–18 of the General Schedule.
+- **(a)** General services To the extent permitted by law and requested by the Chairman, the Administrator of General Services shall provide the Board with necessary administrative services, facilities, and support on a reimbursable basis.
+- **(b)** Accounting, research, and technology assessment services The Comptroller General, the Librarian of Congress, and the Director of the Office of Technology Assessment shall, to the extent permitted by law and subject to the availability of funds, provide the Board with such facilities, support, funds and services, including staff, as may be necessary for the effective performance of the functions of the Board.
+- **(c)** Additional support Upon the request of the Chairman, the Board may secure directly from the head of any department or agency of the United States information necessary to enable it to carry out this subchapter.
+- **(d)** Mails The Board may use the United States mails in the same manner and under the same conditions as other departments and agencies of the United States.
+- **(e)** Experts and consultants Subject to such rules as may be prescribed by the Board, the Chairman may procure temporary and intermittent services under section 3109(b) of title 5, but at rates for individuals not to exceed the daily equivalent of the maximum annual rate of basic pay payable for GS–18 of the General Schedule.
 
 ## Source Credit
 
-*([Pub. L. 97–425, title V, § 507](https://www.govinfo.gov/link/plaw/97/public/425), as added [Pub. L. 100–202, § 101(d) [title III]](https://www.govinfo.gov/link/plaw/100/public/202), Dec. 22, 1987, [101 Stat. 1329–104](https://www.govinfo.gov/link/statute/101/1329), 1329–121; [Pub. L. 100–203, title V, § 5051](https://www.govinfo.gov/link/plaw/100/public/203), Dec. 22, 1987, [101 Stat. 1330–250](https://www.govinfo.gov/link/statute/101/1330).)*
+*([Pub. L. 97–425, title V, § 507](https://www.govinfo.gov/link/plaw/97/public/425), as added [Pub. L. 100–202, § 101(d) \[title III\]](https://www.govinfo.gov/link/plaw/100/public/202), Dec. 22, 1987, [101 Stat. 1329–104](https://www.govinfo.gov/link/statute/101/1329), 1329–121; [Pub. L. 100–203, title V, § 5051](https://www.govinfo.gov/link/plaw/100/public/203), Dec. 22, 1987, [101 Stat. 1330–250](https://www.govinfo.gov/link/statute/101/1330).)*
+
+## Notes
+
+Editorial Notes
+Codification Pub. L. 100–202 and Pub. L. 100–203 added identical sections.
+Statutory Notes and Related Subsidiaries
+References in Other Laws to GS–16, 17, or 18 Pay Rates References in laws to the rates of pay for GS–16, 17, or 18, or to maximum rates of pay under the General Schedule, to be considered references to rates payable under specified sections of Title 5, Government Organization and Employees, see section 529 [title I, § 101(c)(1)] of Pub. L. 101–509, set out in a note under section 5376 of Title 5.

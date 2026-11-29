@@ -3,9 +3,9 @@ title: "Section 2801 - Definitions"
 usc_title: 39
 usc_section: "2801"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "39 U.S.C. § 2801"
-generated_at: "2026-11-23T21:26:12.777Z"
+generated_at: "2026-11-29T16:08:08.125Z"
 status: "active"
 ---
 
@@ -13,13 +13,18 @@ status: "active"
 
 For purposes of this chapter the term—
 
-  - **(1)** “outcome measure” refers to an assessment of the results of a program activity compared to its intended purpose;
-  - **(2)** “output measure” refers to the tabulation, calculation, or recording of activity or effort and can be expressed in a quantitative or qualitative manner;
-  - **(3)** “performance goal” means a target level of performance expressed as a tangible, measurable objective, against which actual achievement shall be compared, including a goal expressed as a quantitative standard, value, or rate;
-  - **(4)** “performance indicator” refers to a particular value or characteristic used to measure output or outcome;
-  - **(5)** “program activity” means a specific activity related to the mission of the Postal Service; and
-  - **(6)** “program evaluation” means an assessment, through objective measurement and systematic analysis, of the manner and extent to which Postal Service programs achieve intended objectives.
+- **(1)** “outcome measure” refers to an assessment of the results of a program activity compared to its intended purpose;
+- **(2)** “output measure” refers to the tabulation, calculation, or recording of activity or effort and can be expressed in a quantitative or qualitative manner;
+- **(3)** “performance goal” means a target level of performance expressed as a tangible, measurable objective, against which actual achievement shall be compared, including a goal expressed as a quantitative standard, value, or rate;
+- **(4)** “performance indicator” refers to a particular value or characteristic used to measure output or outcome;
+- **(5)** “program activity” means a specific activity related to the mission of the Postal Service; and
+- **(6)** “program evaluation” means an assessment, through objective measurement and systematic analysis, of the manner and extent to which Postal Service programs achieve intended objectives.
 
 ## Source Credit
 
 *(Added [Pub. L. 103–62, § 7](https://www.govinfo.gov/link/plaw/103/public/62), Aug. 3, 1993, [107 Stat. 292](https://www.govinfo.gov/link/statute/107/292).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Construction No provision or amendment made by Pub. L. 103–62 to be construed as creating any right, privilege, benefit, or entitlement for any person who is not an officer or employee of the United States acting in such capacity, and no person not an officer or employee of the United States acting in such capacity to have standing to file any civil action in any court of the United States to enforce any provision or amendment made by Pub. L. 103–62, or to be construed as superseding any statutory requirement, see section 10 of Pub. L. 103–62, set out as a Construction of 1993 Amendment note under section 1101 of Title 31, Money and Finance.

@@ -3,9 +3,9 @@ title: "Section 1437 - Payment of annuity"
 usc_title: 10
 usc_section: "1437"
 chapter: 73
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1437"
-generated_at: "2026-11-23T21:25:32.478Z"
+generated_at: "2026-11-29T16:07:30.797Z"
 status: "active"
 ---
 
@@ -16,8 +16,11 @@ status: "active"
   - **(1)** as of the first day of the month in which the member upon whose pay the annuity is based dies, if the eligible child’s eighteenth birthday occurs in the same or a preceding month.
   - **(2)** as of the first day of the month in which the eighteenth birthday of an eligible child occurs, if the member upon whose pay the annuity is based died in a preceding month.
   - **(3)** as of the first day of the month in which a child first becomes or again becomes eligible, if that eligible child’s eighteenth birthday and the death of the member upon whose pay the annuity is based both occurred in a preceding month or months.
+
+  However, no such annuity is payable or accrues for any month before November 1, 1968.
+
 - **(c)**
-  - **(1)** Upon application of the beneficiary of a member entitled to retired or retainer pay whose retired or retainer pay has been suspended because the member has been determined to be missing, the Secretary concerned may determine for purposes of this subchapter that the member is presumed dead. Any such determination shall be made in accordance with regulations prescribed under section 1444(a) of this title . The Secretary concerned may not make a determination for purposes of this subchapter that a member is presumed dead unless he finds—
+  - **(1)** Upon application of the beneficiary of a member entitled to retired or retainer pay whose retired or retainer pay has been suspended because the member has been determined to be missing, the Secretary concerned may determine for purposes of this subchapter that the member is presumed dead. Any such determination shall be made in accordance with regulations prescribed under section 1444(a) of this title. The Secretary concerned may not make a determination for purposes of this subchapter that a member is presumed dead unless he finds—
     - **(A)** that the member has been missing for at least 30 days; and
     - **(B)** that the circumstances under which the member is missing would lead a reasonably prudent person to conclude that the member is dead.
   - **(2)** Upon a determination under paragraph (1) with respect to a member, an annuity otherwise payable under this subchapter shall be paid as if the member died on the date as of which the retired or retainer pay of the member was suspended.
@@ -30,7 +33,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1437 | 37:379. | Aug. 8, 1953, ch. 393, § 10 , 67 Stat. 504 . |
+| 1437 | 37:379. | Aug. 8, 1953, ch. 393, § 10, 67 Stat. 504. |
 
 
 Historical and Revision Notes
@@ -44,3 +47,13 @@ Aug. 8, 1953, ch. 393, § 10
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 110; [Pub. L. 90–485, § 1(7)](https://www.govinfo.gov/link/plaw/90/public/485), Aug. 13, 1968, [82 Stat. 753](https://www.govinfo.gov/link/statute/82/753); [Pub. L. 92–425, § 1(2)(A)](https://www.govinfo.gov/link/plaw/92/public/425), Sept. 21, 1972, [86 Stat. 706](https://www.govinfo.gov/link/statute/86/706); [Pub. L. 96–513, title V, § 511(57)](https://www.govinfo.gov/link/plaw/96/public/513), Dec. 12, 1980, [94 Stat. 2925](https://www.govinfo.gov/link/statute/94/2925); [Pub. L. 98–94, title IX, § 922(a)(14)(A)](https://www.govinfo.gov/link/plaw/98/public/94), Sept. 24, 1983, [97 Stat. 642](https://www.govinfo.gov/link/statute/97/642); [Pub. L. 98–525, title VI, § 642(a)(1)](https://www.govinfo.gov/link/plaw/98/public/525), Oct. 19, 1984, [98 Stat. 2545](https://www.govinfo.gov/link/statute/98/2545); [Pub. L. 99–145, title XIII, § 1303(a)(9)](https://www.govinfo.gov/link/plaw/99/public/145), Nov. 8, 1985, [99 Stat. 739](https://www.govinfo.gov/link/statute/99/739).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 1437 37:379. Aug. 8, 1953, ch. 393, § 10, 67 Stat. 504. The words “the person upon whose reduced pay the annuity is based” are substituted for the words “the retired member” since persons other than retired members may elect an annuity. The words “due and” and “or be paid” are omitted as surplusage.
+Editorial Notes
+Amendments 1985—Subsec. (c)(3)(A). Pub. L. 99–145 struck out “(notwithstanding section 144 of this title)” after “which”. 1984—Subsec. (a). Pub. L. 98–525, § 642(a)(1)(A), substituted “subsections (b) and (c),” for “subsection (b)”. Subsec. (c). Pub. L. 98–525, § 642(a)(1)(B), added subsec. (c). 1983—Subsec. (a). Pub. L. 98–94 inserted “The monthly amount of an annuity payable under this subchapter, if not a multiple of $1, shall be rounded to the next lower multiple of $1.” 1980—Subsec. (b). Pub. L. 96–513 substituted “before November 1, 1968” for “prior to the effective date of this subsection”. 1972—Subsec. (a). Pub. L. 92–425 substituted “subchapter” for “chapter”. 1968—Pub. L. 90–485 designated existing provisions as subsec. (a), inserted “Except as provided in subsection (b)”, substituted “whose pay” for “whose reduced pay”, and added subsec. (b).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1983 Amendment Amendment by Pub. L. 98–94 effective Oct. 1, 1983, see section 922(e) of Pub. L. 98–94, set out as a note under section 1401 of this title.
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–513 effective Dec. 12, 1980, see section 701(b)(3) of Pub. L. 96–513, set out as a note under section 101 of this title.
+Effective Date of 1968 Amendment For effective date of amendment by Pub. L. 90–485, see section 6 of Pub. L. 90–485, set out as a note under section 1431 of this title.

@@ -1,13 +1,17 @@
 ---
-title: "Section 7761 - Repealed. Pub. L. 113–79, title X, § 10007(c) , Feb. 7, 2014 , 128 Stat. 947"
+title: "Section 7761 - Repealed. Pub. L. 113–79, title X, § 10007(c), Feb. 7, 2014, 128 Stat. 947"
 usc_title: 7
 usc_section: "7761"
 chapter: 104
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 7761"
-generated_at: "2026-11-23T21:25:28.448Z"
+generated_at: "2026-11-29T16:07:26.634Z"
 status: "repealed"
 ---
 
-# § 7761. Repealed. Pub. L. 113–79, title X, § 10007(c) , Feb. 7, 2014 , 128 Stat. 947
+# § 7761. Repealed. Pub. L. 113–79, title X, § 10007(c), Feb. 7, 2014, 128 Stat. 947
 
+
+## Notes
+
+Section, Pub. L. 110–234, title X, § 10202, May 22, 2008, 122 Stat. 1342; Pub. L. 110–246, § 4(a), title X, § 10202, June 18, 2008, 122 Stat. 1664, 2104; Pub. L. 112–240, title VII, § 701(g)(2), Jan. 2, 2013, 126 Stat. 2366, related to the National Clean Plant Network. See section 7721(e) of this title.

@@ -3,16 +3,16 @@ title: "Section 2277 - Strategy to advance prosperity, combat corruption, streng
 usc_title: 22
 usc_section: "2277"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2277"
-generated_at: "2026-11-23T21:25:58.452Z"
+generated_at: "2026-11-29T16:07:53.444Z"
 status: "active"
 ---
 
 # § 2277. Strategy to advance prosperity, combat corruption, strengthen democratic governance, and improve civilian security in El Salvador, Guatemala, and Honduras
 
-- **(a)** Not later than 180 days after December 27, 2020 , the Secretary of State, in coordination with the Administrator of the United States Agency for International Development, and the heads of other relevant Federal agencies, shall submit to the appropriate congressional committees a 5-year strategy to advance economic prosperity, combat corruption, strengthen democratic governance, and improve civilian security in El Salvador, Guatemala, and Honduras and to curb irregular migration from the region.
-- **(b)** In developing the strategy required under this section, the Secretary of State should consider the following priorities:
+- **(a)** Elements Not later than 180 days after December 27, 2020, the Secretary of State, in coordination with the Administrator of the United States Agency for International Development, and the heads of other relevant Federal agencies, shall submit to the appropriate congressional committees a 5-year strategy to advance economic prosperity, combat corruption, strengthen democratic governance, and improve civilian security in El Salvador, Guatemala, and Honduras and to curb irregular migration from the region.
+- **(b)** Consideration In developing the strategy required under this section, the Secretary of State should consider the following priorities:
   - **(1)** Promoting economic prosperity, including by—
     - **(A)** supporting market-based solutions to eliminate constraints to inclusive economic growth;
     - **(B)** addressing the underlying causes of poverty and inequality;
@@ -37,19 +37,25 @@ status: "active"
     - **(B)** increasing the professionalization of security services, including the civilian police and military units;
     - **(C)** combating the illicit activities of transnational criminal organizations through support to fully vetted elements of attorneys general offices, appropriate government institutions, and security services; and
     - **(D)** enhancing the capacity of relevant security services and attorneys general to support counternarcotics efforts and combat human trafficking, forcible recruitment of children and youth by gangs, gender-based violence, and other illicit activities, including trafficking of wildlife, and natural resources.
-- **(c)** In developing the strategy required under this section, the Secretary of State may consult with civil society and the private sector in the United States, El Salvador, Guatemala, and Honduras.
-- **(d)** The strategy required under this section shall include annual benchmarks to track the strategy’s progress in curbing irregular migration from the region to the United States and improving conditions in El Salvador, Guatemala, and Honduras by measuring progress in key areas, including—
+- **(c)** Consultation In developing the strategy required under this section, the Secretary of State may consult with civil society and the private sector in the United States, El Salvador, Guatemala, and Honduras.
+- **(d)** Benchmarks The strategy required under this section shall include annual benchmarks to track the strategy’s progress in curbing irregular migration from the region to the United States and improving conditions in El Salvador, Guatemala, and Honduras by measuring progress in key areas, including—
   - **(1)** reducing poverty and unemployment, increasing private sector investment, responding to immediate humanitarian needs, sustainably reintegrating returnees, supporting conservation and community resilience, and addressing forced displacement in accordance with the priorities outlined in subsection (b)(1);
-  - **(2)** strengthening national justice systems and attorneys generals, 1 supporting multilateral anticorruption mechanisms, identifying and prosecuting money laundering and other financial crimes, breaking up financial holdings of organized criminal syndicates, and advancing judicial integrity and investigative capacity of local authorities in accordance with the priorities outlined in subsection (b)(2);
+  - **(2)** strengthening national justice systems and attorneys generals,1 supporting multilateral anticorruption mechanisms, identifying and prosecuting money laundering and other financial crimes, breaking up financial holdings of organized criminal syndicates, and advancing judicial integrity and investigative capacity of local authorities in accordance with the priorities outlined in subsection (b)(2);
   - **(3)** strengthening government institutions at the local and national levels to provide services and respond to citizen needs through transparent, inclusive, and democratic processes, promoting human rights, building the capacity of independent media, developing the capacity of civil society to conduct oversight, affording legal protections for human rights defenders and members of civil society, and strengthening electoral institutions in accordance with priorities outlined in subsection (b)(3); and
   - **(4)** implementing the objectives stated under the Central America Regional Security Initiative and building the capacity of civilian security services in accordance with the priorities outlined in subsection (b)(4).
-- **(e)** The strategy required under this section shall include a public diplomacy strategy for educating citizens of the region about United States assistance and its benefits to them, and informing such citizens of the dangers of irregular migration to the United States.
-- **(f)** Not later than 1 year after the submission of the strategy required under this section and annually thereafter for 4 years, the Secretary of State shall provide the appropriate congressional committees with a written description of progress made in meeting the benchmarks established in the strategy.
-- **(g)** The strategy required under this section shall be made publicly available on the website of the Department of State. If appropriate, a classified annex may be submitted to the appropriate congressional committees.
-- **(h)** In this section, the term “appropriate congressional committees” means—
+- **(e)** Public diplomacy The strategy required under this section shall include a public diplomacy strategy for educating citizens of the region about United States assistance and its benefits to them, and informing such citizens of the dangers of irregular migration to the United States.
+- **(f)** Annual progress updates Not later than 1 year after the submission of the strategy required under this section and annually thereafter for 4 years, the Secretary of State shall provide the appropriate congressional committees with a written description of progress made in meeting the benchmarks established in the strategy.
+- **(g)** Public availability The strategy required under this section shall be made publicly available on the website of the Department of State. If appropriate, a classified annex may be submitted to the appropriate congressional committees.
+- **(h)** Definition In this section, the term “appropriate congressional committees” means—
   - **(1)** the Committee on Foreign Relations and the Committee on Appropriations of the Senate; and
   - **(2)** the Committee on Foreign Affairs and the Committee on Appropriations of the House of Representatives.
 
 ## Source Credit
 
 *([Pub. L. 116–260, div. FF, title III, § 352](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 3127](https://www.govinfo.gov/link/statute/134/3127).)*
+
+## Notes
+
+1 So in original.
+Editorial Notes
+Codification Section was enacted as part of the United States – Northern Triangle Enhanced Engagement Act, and not as part of the Foreign Assistance Act of 1961 which comprises this chapter.

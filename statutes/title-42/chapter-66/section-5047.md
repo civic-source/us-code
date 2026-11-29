@@ -1,13 +1,19 @@
 ---
-title: "Section 5047 - Repealed. Pub. L. 103–82, title III, § 365 , Sept. 21, 1993 , 107 Stat. 908"
+title: "Section 5047 - Repealed. Pub. L. 103–82, title III, § 365, Sept. 21, 1993, 107 Stat. 908"
 usc_title: 42
 usc_section: "5047"
 chapter: 66
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5047"
-generated_at: "2026-11-23T21:26:32.713Z"
+generated_at: "2026-11-29T16:08:23.186Z"
 status: "repealed"
 ---
 
-# § 5047. Repealed. Pub. L. 103–82, title III, § 365 , Sept. 21, 1993 , 107 Stat. 908
+# § 5047. Repealed. Pub. L. 103–82, title III, § 365, Sept. 21, 1993, 107 Stat. 908
 
+
+## Notes
+
+Section, Pub. L. 93–113, title IV, § 407, Oct. 1, 1973, 87 Stat. 410; Pub. L. 98–288, § 21, May 21, 1984, 98 Stat. 195; Pub. L. 99–551, § 3(b), Oct. 27, 1986, 100 Stat. 3072; Pub. L. 101–204, title IV, § 401, Dec. 7, 1989, 103 Stat. 1814, required annual report on activities under section 4953 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Oct. 1, 1993, see section 392 of Pub. L. 103–82, set out as an Effective Date of 1993 Amendment note under section 4951 of this title.

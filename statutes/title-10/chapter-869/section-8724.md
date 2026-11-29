@@ -3,9 +3,9 @@ title: "Section 8724 - Protection of oil reserves; contracts for conservation"
 usc_title: 10
 usc_section: "8724"
 chapter: 869
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8724"
-generated_at: "2026-11-23T21:25:32.946Z"
+generated_at: "2026-11-29T16:07:31.715Z"
 status: "active"
 ---
 
@@ -23,7 +23,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 7424 | 34 U.S.C. 524 (4th par., less 1st proviso). | June 4, 1920, ch. 228 (4th par., less 1st proviso, of amended 3d and 4th provisos), 41 Stat. 813 ; June 30, 1938, ch. 851, § 1 , 52 Stat. 1252 ; June 17, 1944, ch. 262 , 58 Stat. 282 . |
+| 7424 | 34 U.S.C. 524 (4th par., less 1st proviso). | June 4, 1920, ch. 228 (4th par., less 1st proviso, of amended 3d and 4th provisos), 41 Stat. 813; June 30, 1938, ch. 851, § 1, 52 Stat. 1252; June 17, 1944, ch. 262, 58 Stat. 282. |
 
 
 Historical and Revision Notes
@@ -47,3 +47,12 @@ June 17, 1944, ch. 262
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 458, § 7424; [Pub. L. 87–796, § 1(4)](https://www.govinfo.gov/link/plaw/87/public/796), Oct. 11, 1962, [76 Stat. 904](https://www.govinfo.gov/link/statute/76/904); [Pub. L. 94–258, title II, § 201(5)](https://www.govinfo.gov/link/plaw/94/public/258), Apr. 5, 1976, [90 Stat. 309](https://www.govinfo.gov/link/statute/90/309); [Pub. L. 96–513, title V, § 513(32)(A)](https://www.govinfo.gov/link/plaw/96/public/513), Dec. 12, 1980, [94 Stat. 2933](https://www.govinfo.gov/link/statute/94/2933); renumbered § 8724, [Pub. L. 115–232, div. A, title VIII, § 807(d)(5)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1836](https://www.govinfo.gov/link/statute/132/1836).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 7424 34 U.S.C. 524 (4th par., less 1st proviso). June 4, 1920, ch. 228 (4th par., less 1st proviso, of amended 3d and 4th provisos), 41 Stat. 813; June 30, 1938, ch. 851, § 1, 52 Stat. 1252; June 17, 1944, ch. 262, 58 Stat. 282.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 7424 of this title as this section. 1980—Subsec. (a). Pub. L. 96–513 substituted “Naval Petroleum Reserve Numbered 1” for “naval petroleum reserve numbered 1” wherever appearing. 1976—Subsec. (a). Pub. L. 94–258 struck out “of the Navy” after “Secretary”, “and oil shale” after “petroleum” in par. (1), and “in the ground” after “conservation” in subpar. (A) of par. (1). 1962—Subsec. (a). Pub. L. 87–796 inserted provisions in cl. (1) empowering the Secretary to contract with owners and lessees of land inside or adjoining oil shale reserves.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–513 effective Dec. 12, 1980, see section 701(b)(3) of Pub. L. 96–513, set out as a note under section 101 of this title.

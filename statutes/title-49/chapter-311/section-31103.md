@@ -3,28 +3,22 @@ title: "Section 31103 - Commercial motor vehicle operators grant program"
 usc_title: 49
 usc_section: "31103"
 chapter: 311
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 31103"
-generated_at: "2026-11-23T21:26:40.773Z"
+generated_at: "2026-11-29T16:08:31.055Z"
 status: "active"
 ---
 
 # § 31103. Commercial motor vehicle operators grant program
 
-- **(a)** The Secretary shall administer a commercial motor vehicle operators grant program funded under section 31104.
-- **(b)** The purpose of the grant program is to train individuals in the safe operation of commercial motor vehicles (as defined in section 31301).
-- **(c)** In administering grants under this section, the Secretary shall award priority to grant applications for programs to train former members of the armed forces (as defined in section 101 of title 10 ) in the safe operation of such vehicles.
+- **(a)** In General.— The Secretary shall administer a commercial motor vehicle operators grant program funded under section 31104.
+- **(b)** Purpose.— The purpose of the grant program is to train individuals in the safe operation of commercial motor vehicles (as defined in section 31301).
+- **(c)** Veterans.— In administering grants under this section, the Secretary shall award priority to grant applications for programs to train former members of the armed forces (as defined in section 101 of title 10) in the safe operation of such vehicles.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 31103 | 49 App.:2303. | Jan. 6, 1983 , Pub. L. 97–424, § 403 , 96 Stat. 2156 ; Dec. 18, 1991 , Pub. L. 102–240, § 4002(d) , 105 Stat. 2142 . |
+| 31103 | 49 App.:2303. | Jan. 6, 1983, Pub. L. 97–424, § 403, 96 Stat. 2156; Dec. 18, 1991, Pub. L. 102–240, § 4002(d), 105 Stat. 2142. |
 
-
-In General
-
-Purpose
-
-Veterans
 
 Historical and Revision Notes
 
@@ -45,3 +39,14 @@ Pub. L. 102–240, § 4002(d)
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(e)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 987](https://www.govinfo.gov/link/statute/108/987); [Pub. L. 105–178, title IV, § 4003(d)](https://www.govinfo.gov/link/plaw/105/public/178), June 9, 1998, [112 Stat. 397](https://www.govinfo.gov/link/statute/112/397); [Pub. L. 109–59, title IV, § 4307(a)](https://www.govinfo.gov/link/plaw/109/public/59), Aug. 10, 2005, [119 Stat. 1774](https://www.govinfo.gov/link/statute/119/1774); [Pub. L. 112–141, div. C, title II, § 32933(c)](https://www.govinfo.gov/link/plaw/112/public/141), (d), July 6, 2012, [126 Stat. 830](https://www.govinfo.gov/link/statute/126/830); [Pub. L. 114–94, div. A, title V, § 5101(b)](https://www.govinfo.gov/link/plaw/114/public/94), Dec. 4, 2015, [129 Stat. 1523](https://www.govinfo.gov/link/statute/129/1523).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 31103 49 App.:2303. Jan. 6, 1983, Pub. L. 97–424, § 403, 96 Stat. 2156; Dec. 18, 1991, Pub. L. 102–240, § 4002(d), 105 Stat. 2142. The word “rules” is omitted as being synonymous with “regulations”.
+Editorial Notes
+Amendments 2015—Pub. L. 114–94 amended section generally. Prior to amendment, section related to United States Government’s share of costs incurred by a State. 2012—Subsec. (a). Pub. L. 112–141, § 32933(c), substituted “section 31102(b)(2)(E)” for “section 31102(b)(1)(E)”. Subsec. (b). Pub. L. 112–141, § 32933(d), struck out “authorized by section 31104(f)(2)” after “public education activities”. 2005—Subsec. (a). Pub. L. 109–59 substituted “31102(b)(1)(E)” for “31102(b)(1)(D)” and inserted before last sentence “Amounts generated under the unified carrier registration agreement under section 14504a and received by a State and used for motor carrier safety purposes may be included as part of the State’s share not provided by the United States.” 1998—Pub. L. 105–178 designated existing provisions as subsec. (a), inserted subsec. heading, inserted “improve commercial motor vehicle safety and” after “implementing programs to”, and added subsec. (b).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2015 Amendment Amendment by Pub. L. 114–94 effective Oct. 1, 2016, subject to a transition provision, see section 5101(f), (g) of Pub. L. 114–94, set out as Effective Date of 2015 Amendment and Transition notes under section 31102 of this title.
+Effective Date of 2012 Amendment Amendment by Pub. L. 112–141 effective Oct. 1, 2012, see section 3(a) of Pub. L. 112–141, set out as an Effective and Termination Dates of 2012 Amendment note under section 101 of Title 23, Highways.
+Relief for Recipients of Financial Assistance Awards for Fiscal Years 2019 and 2020 Period of availability during which a recipient may expend grant amounts under this section extended for amounts awarded for fiscal years 2019 and 2020, see section 441 of div. N of Pub. L. 116–260, set out as a note under section 31102 of this title.
+Relationship to Other Laws Except as provided in sections 14504, 14504a, and 14506 of this title, subtitle C (§§ 4301–4308) of title IV of Pub. L. 109–59 is not intended to prohibit any State or any political subdivision of any State from enacting, imposing, or enforcing any law or regulation with respect to a motor carrier, motor private carrier, broker, freight forwarder, or leasing company that is not otherwise prohibited by law, see section 4302 of Pub. L. 109–59, set out as a note under section 13902 of this title.

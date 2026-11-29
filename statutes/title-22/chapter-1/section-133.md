@@ -1,13 +1,17 @@
 ---
-title: "Section 133 - Repealed. May 7, 1926, ch. 250, § 7 , 44 Stat. 405"
+title: "Section 133 - Repealed. May 7, 1926, ch. 250, § 7, 44 Stat. 405"
 usc_title: 22
 usc_section: "133"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 133"
-generated_at: "2026-11-23T21:25:58.315Z"
+generated_at: "2026-11-29T16:07:53.185Z"
 status: "repealed"
 ---
 
-# § 133. Repealed. May 7, 1926, ch. 250, § 7 , 44 Stat. 405
+# § 133. Repealed. May 7, 1926, ch. 250, § 7, 44 Stat. 405
 
+
+## Notes
+
+Section, act Feb. 17, 1911, ch. 105, 36 Stat. 917, provided for purchase of buildings for Diplomatic and Consular Service.

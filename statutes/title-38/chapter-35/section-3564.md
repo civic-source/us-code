@@ -3,9 +3,9 @@ title: "Section 3564 - Annual adjustment of amounts of educational assistance"
 usc_title: 38
 usc_section: "3564"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 3564"
-generated_at: "2026-11-23T21:26:16.752Z"
+generated_at: "2026-11-29T16:08:10.935Z"
 status: "active"
 ---
 
@@ -19,3 +19,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 106–419, title I, § 111(f)(1)(A)](https://www.govinfo.gov/link/plaw/106/public/419), Nov. 1, 2000, [114 Stat. 1831](https://www.govinfo.gov/link/statute/114/1831); amended [Pub. L. 108–183, title III, § 304(b)](https://www.govinfo.gov/link/plaw/108/public/183), Dec. 16, 2003, [117 Stat. 2660](https://www.govinfo.gov/link/statute/117/2660).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2003—Pub. L. 108–183 designated existing provisions as subsec. (a), struck out “(rounded to the nearest dollar)” after “percentage increase”, and added subsec. (b).
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 106–419, title I, § 111(f)(3), Nov. 1, 2000, 114 Stat. 1831, as amended by Pub. L. 107–14, § 8(b)(1), June 5, 2001, 115 Stat. 36, provided that: “Sections 3564 and 3687(d) of title 38, United States Code, as added by this subsection, shall take effect on October 1, 2001.”

@@ -3,9 +3,9 @@ title: "Section 502 - Procurement of printing, binding, and blank-book work by D
 usc_title: 44
 usc_section: "502"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 502"
-generated_at: "2026-11-23T21:26:18.378Z"
+generated_at: "2026-11-29T16:08:14.102Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Printing, binding, and blank-book work authorized by law, which the Director of 
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1243](https://www.govinfo.gov/link/statute/82/1243); [Pub. L. 113–235, div. H, title I, § 1301(b)](https://www.govinfo.gov/link/plaw/113/public/235), (c), Dec. 16, 2014, [128 Stat. 2537](https://www.govinfo.gov/link/statute/128/2537).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 111a (Feb. 28, 1929, ch. 367, § 1, 45 Stat. 1400).
+Editorial Notes
+Amendments 2014—Pub. L. 113–235, § 1301(c), substituted “Director of the Government Publishing Office” for “Public Printer” in section catchline and text.
+Statutory Notes and Related Subsidiaries
+Change of Name “Government Publishing Office” substituted for “Government Printing Office” in text on authority of section 1301(b) of Pub. L. 113–235, set out as a note preceding section 301 of this title.
+Contract Goal for Disadvantaged Small Businesses in Printing-Related Services Pub. L. 100–456, div. A, title VIII, § 843, Sept. 29, 1988, 102 Stat. 2026, as amended by Pub. L. 101–574, title IV, § 401, Nov. 15, 1990, 104 Stat. 2832; Pub. L. 102–484, div. A, title VIII, §§ 801(h)(6), 806, Oct. 23, 1992, 106 Stat. 2445, 2448, required the Public Printer to establish and carry out a test program for increasing its award of contracts to small and disadvantaged businesses for the printing, binding, and related services needed by the Department of Defense for solicitations issued before October 1, 2000.

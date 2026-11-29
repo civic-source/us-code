@@ -3,9 +3,9 @@ title: "Section 518 - Acquisition of lands not defeated by rights-of-way, easeme
 usc_title: 16
 usc_section: "518"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 518"
-generated_at: "2026-11-23T21:25:51.653Z"
+generated_at: "2026-11-29T16:07:46.871Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Such acquisition by the United States shall in no case be defeated because of lo
 ## Source Credit
 
 *(Mar. 1, 1911, ch. 186, § 9, [36 Stat. 962](https://www.govinfo.gov/link/statute/36/962); Mar. 4, 1913, ch. 145, § 1 (part), [37 Stat. 855](https://www.govinfo.gov/link/statute/37/855); [Pub. L. 94–588, § 17(a)(5)](https://www.govinfo.gov/link/plaw/94/public/588), Oct. 22, 1976, [90 Stat. 2962](https://www.govinfo.gov/link/statute/90/2962).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, means act Mar. 1, 1911, ch. 186, 36 Stat. 961, popularly known as the Weeks Law, which enacted this section, former sections 513 and 514 of this title, and sections 515 to 517a, 519, 521, 552, and 563 of this title and amended sections 480 and 500 of this title. For complete classification of this Act to the Code, see Short Title note set out under section 552 of this title and Tables.
+Amendments 1976—Pub. L. 94–588 struck out “the National Forest Reservation Commission and” after “in the opinion of”. 1913—Act Mar. 4, 1913, amended act Mar. 1, 1911, generally to provide that acquisition of lands under this section would not be defeated by rights of way, easements, and reservations retained by the owner from whom title is received.

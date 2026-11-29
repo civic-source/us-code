@@ -3,9 +3,9 @@ title: "Section 343a - Naval radio station, Seawall, Maine, as addition to park"
 usc_title: 16
 usc_section: "343a"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 343a"
-generated_at: "2026-11-23T21:25:51.412Z"
+generated_at: "2026-11-29T16:07:46.608Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of the Navy is authorized to transfer to the control and jurisdict
 ## Source Credit
 
 *(May 23, 1930, ch. 315, [46 Stat. 377](https://www.govinfo.gov/link/statute/46/377).)*
+
+## Notes
+
+Editorial Notes
+Codification Recitation in this section as originally enacted of the fact that Acadia National Park was established under act Feb. 26, 1919 (40 Stat. 1178), as amended by act Jan. 19, 1929 (Public Numbered 667, Seventieth Congress), was omitted as historically obsolete.

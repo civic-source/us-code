@@ -3,9 +3,9 @@ title: "Section 409 - Suits by and against the Postal Service"
 usc_title: 39
 usc_section: "409"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "39 U.S.C. § 409"
-generated_at: "2026-11-23T21:26:12.768Z"
+generated_at: "2026-11-29T16:08:08.112Z"
 status: "active"
 ---
 
@@ -19,14 +19,17 @@ status: "active"
     - **(A)** shall be considered to be a “person”, as used in the provisions of law involved; and
     - **(B)** shall not be immune under any other doctrine of sovereign immunity from suit in Federal court by any person for any violation of any of those provisions of law by any officer or employee of the Postal Service.
   - **(2)** This subsection applies with respect to—
-    - **(A)** the Act of July 5, 1946 (commonly referred to as the “Trademark Act of 1946” ( 15 U.S.C. 1051 and following)); and
+    - **(A)** the Act of July 5, 1946 (commonly referred to as the “Trademark Act of 1946” (15 U.S.C. 1051 and following)); and
     - **(B)** the provisions of section 5 of the Federal Trade Commission Act to the extent that such section 5 applies to unfair or deceptive acts or practices.
 - **(e)**
-  - **(1)** To the extent that the Postal Service, or other Federal agency acting on behalf of or in concert with the Postal Service, engages in conduct with respect to any product which is not reserved to the United States under section 1696 of title 18 , the Postal Service or other Federal agency (as the case may be)—
+  - **(1)** To the extent that the Postal Service, or other Federal agency acting on behalf of or in concert with the Postal Service, engages in conduct with respect to any product which is not reserved to the United States under section 1696 of title 18, the Postal Service or other Federal agency (as the case may be)—
     - **(A)** shall not be immune under any doctrine of sovereign immunity from suit in Federal court by any person for any violation of Federal law by such agency or any officer or employee thereof; and
     - **(B)** shall be considered to be a person (as defined in subsection (a) of the first section of the Clayton Act) for purposes of—
       - **(i)** the antitrust laws (as defined in such subsection); and
       - **(ii)** section 5 of the Federal Trade Commission Act to the extent that such section 5 applies to unfair methods of competition.
+
+    For purposes of the preceding sentence, any private carriage of mail allowable by virtue of section 601 shall not be considered a service reserved to the United States under section 1696 of title 18.
+
   - **(2)** No damages, interest on damages, costs or attorney’s fees may be recovered, and no criminal liability may be imposed, under the antitrust laws (as so defined) from any officer or employee of the Postal Service, or other Federal agency acting on behalf of or in concert with the Postal Service, acting in an official capacity.
   - **(3)** This subsection shall not apply with respect to conduct occurring before the date of enactment of this subsection.
 - **(f)**
@@ -38,6 +41,9 @@ status: "active"
     - **(C)** permit inspection by such officials during construction or alteration of the building, in accordance with the customary schedule of inspections for construction or alteration of buildings in the locality, if such officials provide to the Postal Service—
       - **(i)** a copy of such schedule before construction of the building is begun; and
       - **(ii)** reasonable notice of their intention to conduct any inspection before conducting such inspection.
+
+      Nothing in this subsection shall impose an obligation on any State or political subdivision to take any action under the preceding sentence, nor shall anything in this subsection require the Postal Service or any of its contractors to pay for any action taken by a State or political subdivision to carry out this subsection (including reviewing plans, carrying out on-site inspections, issuing building permits, and making recommendations).
+
   - **(4)** Appropriate officials of a State or a political subdivision of a State may make recommendations to the Postal Service concerning measures necessary to meet the requirements of paragraphs (1) and (2). Such officials may also make recommendations to the Postal Service concerning measures which should be taken in the construction or alteration of the building to take into account local conditions. The Postal Service shall give due consideration to any such recommendations.
   - **(5)** In addition to consulting with local and State officials under paragraph (3), the Postal Service shall establish procedures for soliciting, assessing, and incorporating local community input on real property and land use decisions.
   - **(6)** For purposes of this subsection, the term “State” includes the District of Columbia, the Commonwealth of Puerto Rico, and a territory or possession of the United States.
@@ -46,6 +52,9 @@ status: "active"
     - **(A)** Subsection (d) or (e) of this section.
     - **(B)** Subsection (f) or (g) of section 504 (relating to administrative subpoenas by the Postal Regulatory Commission).
     - **(C)** Section 3663 (relating to appellate review).
+
+    The Postal Service may, by contract or otherwise, employ attorneys to obtain any legal representation that it is precluded from obtaining from the Department of Justice under this paragraph.
+
   - **(2)** In any circumstance not covered by paragraph (1), the Department of Justice shall, under section 411, furnish the Postal Service such legal representation as it may require, except that, with the prior consent of the Attorney General, the Postal Service may, in any such circumstance, employ attorneys by contract or otherwise to conduct litigation brought by or against the Postal Service or its officers or employees in matters affecting the Postal Service.
   - **(3)**
     - **(A)** In any action, suit, or proceeding in a court of the United States arising in whole or in part under any of the provisions of law referred to in subparagraph (B) or (C) of paragraph (1), and to which the Commission is not otherwise a party, the Commission shall be permitted to appear as a party on its own motion and as of right.
@@ -54,7 +63,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 409(e) | 31:724a (last sentence). | July 27, 1956, ch. 748 , 70 Stat. 678 , § 1302 (last sentence); added Aug. 12, 1970 , Pub. L. 91–375, § 6 ( l )(3), 84 Stat. 782 . |
+| 409(e) | 31:724a (last sentence). | July 27, 1956, ch. 748, 70 Stat. 678, § 1302 (last sentence); added Aug. 12, 1970, Pub. L. 91–375, § 6(l)(3), 84 Stat. 782. |
 
 
 Historical and Revision Notes
@@ -76,3 +85,12 @@ Pub. L. 91–375, § 6
 ## Source Credit
 
 *([Pub. L. 91–375](https://www.govinfo.gov/link/plaw/91/public/375), Aug. 12, 1970, [84 Stat. 725](https://www.govinfo.gov/link/statute/84/725); [Pub. L. 97–258, § 2(k)](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 1062](https://www.govinfo.gov/link/statute/96/1062); [Pub. L. 109–435, title IV, § 404](https://www.govinfo.gov/link/plaw/109/public/435), Dec. 20, 2006, [120 Stat. 3227](https://www.govinfo.gov/link/statute/120/3227).)*
+
+## Notes
+
+Historical and Revision Notes 1982 Act Revised section Source (U.S. Code) Source (Statutes at Large) 409(e) 31:724a (last sentence). July 27, 1956, ch. 748, 70 Stat. 678, § 1302 (last sentence); added Aug. 12, 1970, Pub. L. 91–375, § 6(l)(3), 84 Stat. 782. The words “Notwithstanding the other provisions of this section” are omitted as unnecessary.
+Editorial Notes
+References in Text The Act of July 5, 1946, referred to in subsec. (d)(2)(A), is act July 5, 1946, ch. 540, 60 Stat. 427, popularly known as the Trademark Act of 1946 and also as the Lanham Act, which is classified generally to chapter 22 (§ 1051 et seq.) of Title 15, Commerce and Trade. For complete classification of this Act to the Code, see Short Title note set out under section 1051 of Title 15 and Tables. Section 5 of the Federal Trade Commission Act, referred to in subsecs. (d)(2)(B) and (e)(1)(B)(ii), is classified to section 45 of Title 15, Commerce and Trade. The first section of the Clayton Act, referred to in subsec. (e)(1)(B), is classified to section 12 of Title 15, Commerce and Trade, and section 53 of Title 29, Labor. The date of enactment of this subsection, referred to in subsec. (e)(3), is the date of enactment of Pub. L. 109–435, which was approved Dec. 20, 2006.
+Amendments 2006—Subsec. (a). Pub. L. 109–435, § 404(b), substituted “Except as otherwise provided in this title,” for “Except as provided in section 3628 of this title,”. Subsecs. (d) to (h). Pub. L. 109–435, § 404(a), added subsecs. (d) to (h) and struck out former subsecs. (d) and (e), which read as follows: “(d) The Department of Justice shall furnish, under section 411 of this title, the Postal Service such legal representation as it may require, but with the prior consent of the Attorney General the Postal Service may employ attorneys by contract or otherwise to conduct litigation brought by or against the Postal Service or its officers or employees in matters affecting the Postal Service. “(e) A judgment against the Government of the United States arising out of activities of the Postal Service shall be paid by the Postal Service out of any funds available to the Postal Service.” 1982—Subsec. (e). Pub. L. 97–258 added subsec. (e).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective July 1, 1971, pursuant to Resolution No. 71–9 of the Board of Governors. See section 15(a) of Pub. L. 91–375, set out as a note preceding section 101 of this title.

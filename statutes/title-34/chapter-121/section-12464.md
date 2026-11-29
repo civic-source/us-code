@@ -3,16 +3,16 @@ title: "Section 12464 - Grants to support families in the justice system"
 usc_title: 34
 usc_section: "12464"
 chapter: 121
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 12464"
-generated_at: "2026-11-23T21:26:09.747Z"
+generated_at: "2026-11-29T16:08:05.697Z"
 status: "active"
 ---
 
 # § 12464. Grants to support families in the justice system
 
-- **(a)** The Attorney General may make grants to States, units of local government, courts (including juvenile courts), Indian tribal governments, nonprofit organizations, legal services providers, and victim services providers to improve the response of all aspects of the civil and criminal justice system to families with a history of domestic violence, dating violence, sexual assault, or stalking, or in cases involving allegations of child sexual abuse.
-- **(b)** A grant under this section may be used to—
+- **(a)** In general The Attorney General may make grants to States, units of local government, courts (including juvenile courts), Indian tribal governments, nonprofit organizations, legal services providers, and victim services providers to improve the response of all aspects of the civil and criminal justice system to families with a history of domestic violence, dating violence, sexual assault, or stalking, or in cases involving allegations of child sexual abuse.
+- **(b)** Use of funds A grant under this section may be used to—
   - **(1)** provide supervised visitation and safe visitation exchange of children and youth by and between parents in situations involving domestic violence, dating violence, child sexual abuse, sexual assault, or stalking;
   - **(2)** develop and promote State, local, and tribal legislation, policies, and best practices for improving civil and criminal court functions, responses, practices, and procedures in cases involving a history of domestic violence or sexual assault, or in cases involving allegations of child sexual abuse, including cases in which the victim proceeds pro se;
   - **(3)** educate court-based and court-related personnel and court-appointed personnel (including custody evaluators and guardians ad litem) and child protective services workers on the dynamics of domestic violence, dating violence, sexual assault, and stalking, including information on perpetrator behavior, evidence-based risk factors for domestic and dating violence homicide, and on issues relating to the needs of victims, including safety, security, privacy, and confidentiality, including cases in which the victim proceeds pro se;
@@ -32,14 +32,14 @@ status: "active"
       - **(iii)** in which the other parent is represented by counsel;
   - **(7)** collect data and provide training and technical assistance, including developing State, local, and tribal model codes and policies, to improve the capacity of grantees and communities to address the civil justice needs of victims of domestic violence, dating violence, sexual assault, and stalking who have legal representation, who are proceeding pro se, or who are proceeding with the assistance of a legal advocate; and
   - **(8)** improve training and education to assist judges, judicial personnel, attorneys, child welfare personnel, and legal advocates in the civil justice system.
-- **(c)**
-  - **(1)** In making grants for purposes described in paragraphs (1) through (7) of subsection (b), the Attorney General shall consider—
+- **(c)** Considerations
+  - **(1)** In general In making grants for purposes described in paragraphs (1) through (7) of subsection (b), the Attorney General shall consider—
     - **(A)** the number of families to be served by the proposed programs and services;
     - **(B)** the extent to which the proposed programs and services serve underserved populations;
     - **(C)** the extent to which the applicant demonstrates cooperation and collaboration with nonprofit, nongovernmental entities in the local community with demonstrated histories of effective work on domestic violence, dating violence, sexual assault, or stalking, including State or tribal domestic violence coalitions, State or tribal sexual assault coalitions, local shelters, and programs for domestic violence and sexual assault victims; and
     - **(D)** the extent to which the applicant demonstrates coordination and collaboration with State, tribal, and local court systems, including mechanisms for communication and referral.
-  - **(2)** In making grants under subsection (b)(8) the Attorney General shall take into account the extent to which the grantee has expertise addressing the judicial system’s handling of family violence, child custody, child abuse and neglect, adoption, foster care, supervised visitation, divorce, and parentage.
-- **(d)** The Attorney General may make a grant under this section to an applicant that—
+  - **(2)** Other grants In making grants under subsection (b)(8) the Attorney General shall take into account the extent to which the grantee has expertise addressing the judicial system’s handling of family violence, child custody, child abuse and neglect, adoption, foster care, supervised visitation, divorce, and parentage.
+- **(d)** Applicant requirements The Attorney General may make a grant under this section to an applicant that—
   - **(1)** demonstrates expertise in the areas of domestic violence, dating violence, sexual assault, stalking, or child sexual abuse, as appropriate;
   - **(2)** ensures that any fees charged to individuals for use of supervised visitation programs and services are based on the income of those individuals, unless otherwise provided by court order;
   - **(3)** for a court-based program, certifies that victims of domestic violence, dating violence, sexual assault, or stalking are not charged fees or any other costs related to the filing, petitioning, modifying, issuance, registration, enforcement, withdrawal, or dismissal of matters relating to the domestic violence, dating violence, sexual assault, or stalking;
@@ -47,12 +47,26 @@ status: "active"
   - **(5)** certifies that the organizational policies of the applicant do not require mediation or counseling involving offenders and victims being physically present in the same place, in cases where domestic violence, dating violence, sexual assault, or stalking is alleged;
   - **(6)** certifies that any person providing legal assistance through a program funded under this section has completed or will complete training on domestic violence, dating violence, sexual assault, and stalking, including child sexual abuse, and related legal issues; and
   - **(7)** certifies that any person providing custody evaluation or guardian ad litem services through a program funded under this section has completed or will complete training developed with input from and in collaboration with a tribal, State, territorial, or local domestic violence, dating violence, sexual assault, or stalking victim service provider or coalition on the dynamics of domestic violence and sexual assault, including child sexual abuse, that includes training on how to review evidence of past abuse and the use of evidenced-based theories to make recommendations on custody and visitation.
-- **(e)** There is authorized to be appropriated to carry out this section, $22,000,000 for each of fiscal years 2023 through 2027. Amounts appropriated pursuant to this subsection shall remain available until expended.
-- **(f)**
-  - **(1)** Not less than 10 percent of the total amount available under this section for each fiscal year shall be available for grants under the program authorized by section 10452 of this title . 1 1 So in original. See References in Text note below.
-  - **(2)** The requirements of this section shall not apply to funds allocated for the program described in paragraph (1).
-- **(g)** Any services provided pursuant to a grant funded under this section shall be provided in a culturally relevant manner.
+- **(e)** Authorization of appropriations There is authorized to be appropriated to carry out this section, $22,000,000 for each of fiscal years 2023 through 2027. Amounts appropriated pursuant to this subsection shall remain available until expended.
+- **(f)** Allotment for Indian tribes
+  - **(1)** In general Not less than 10 percent of the total amount available under this section for each fiscal year shall be available for grants under the program authorized by section 10452 of this title.1 1 So in original. See References in Text note below.
+  - **(2)** Applicability of part 2 2 So in original. Probably should be “section”. The requirements of this section shall not apply to funds allocated for the program described in paragraph (1).
+- **(g)** Cultural relevance Any services provided pursuant to a grant funded under this section shall be provided in a culturally relevant manner.
 
 ## Source Credit
 
 *([Pub. L. 106–386, div. B, title III, § 1301](https://www.govinfo.gov/link/plaw/106/public/386), as added [Pub. L. 113–4, title I, § 104(a)](https://www.govinfo.gov/link/plaw/113/public/4), Mar. 7, 2013, [127 Stat. 73](https://www.govinfo.gov/link/statute/127/73); amended [Pub. L. 117–103, div. W, title I, § 104](https://www.govinfo.gov/link/plaw/117/public/103), Mar. 15, 2022, [136 Stat. 851](https://www.govinfo.gov/link/statute/136/851).)*
+
+## Notes
+
+1 So in original. See References in Text note below.
+2 So in original. Probably should be “section”.
+Editorial Notes
+References in Text Section 10452 of this title, referred to in subsec. (f)(1), was in the original “section 3796gg–10 of this title”, and was translated as meaning section 2015 of Pub. L. 90–351, which was classified to section 3796gg–10 of Title 42, The Public Health and Welfare, prior to editorial reclassification as section 10452 of this title.
+Codification Section was formerly classified to section 10420 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section. Section was enacted as part of the Violence Against Women Act of 2000 and also as part of the Victims of Trafficking and Violence Protection Act of 2000, and not as part of the Violent Crime Control and Law Enforcement Act of 1994 which enacted this chapter.
+Prior Provisions A prior section 1301 of Pub. L. 106–386, div. B, title III, Oct. 28, 2000, 114 Stat. 1509; Pub. L. 109–162, § 3(b)(2), title III, § 306, title IX, § 906(d), formerly § 906(e), title XI, § 1135(b), Jan. 5, 2006, 119 Stat. 2971, 3016, 3081, 3109, renumbered § 906(d), Pub. L. 109–271, § 7(b)(2)(B), Aug. 12, 2006, 120 Stat. 764; Pub. L. 109–271, §§ 2(d), 7(d)(2), 8(b), Aug. 12, 2006, 120 Stat. 752, 766, related to safe havens for children, prior to repeal by Pub. L. 113–4, title I, § 104(a), Mar. 7, 2013, 127 Stat. 73.
+Amendments 2022—Subsec. (b)(8). Pub. L. 117–103, § 104(1), substituted “improve” for “to improve”. Subsec. (e). Pub. L. 117–103, § 104(2), substituted “2023 through 2027” for “2014 through 2018”. Subsec. (g). Pub. L. 117–103, § 104(3), added subsec. (g).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2022 Amendment Amendment by Pub. L. 117–103 not effective until Oct. 1 of the first fiscal year beginning after Mar. 15, 2022, see section 4(a) of div. W of Pub. L. 117–103, set out as an Effective Date note under section 6851 of Title 15, Commerce and Trade.
+Effective Date Section not effective until the beginning of the fiscal year following Mar. 7, 2013, see section 4 of Pub. L. 113–4, set out as an Effective Date of 2013 Amendment note under section 2261 of Title 18, Crimes and Criminal Procedure.
+Definitions For definitions of terms used in this section, see section 1002 of Pub. L. 106–386, as amended, set out as a note under section 10447 of this title.

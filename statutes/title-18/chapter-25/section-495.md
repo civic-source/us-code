@@ -3,9 +3,9 @@ title: "Section 495 - Contracts, deeds, and powers of attorney"
 usc_title: 18
 usc_section: "495"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 495"
-generated_at: "2026-11-23T21:25:43.967Z"
+generated_at: "2026-11-29T16:07:41.093Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever falsely makes, alters, forges, or counterfeits any deed, power of attorn
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 711](https://www.govinfo.gov/link/statute/62/711); [Pub. L. 103–322, title XXXIII, § 330016(1)(H)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 73 (Mar. 4, 1909, ch. 321, § 29, 35 Stat. 1094). Reference in first paragraph to persons causing, procuring, aiding or assisting was omitted as unnecessary as such persons are made principals by section 2 of this title. Mandatory punishment provision was rephrased in the alternative. Changes were made in phraseology.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $1,000”.

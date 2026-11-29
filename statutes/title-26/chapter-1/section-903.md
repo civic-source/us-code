@@ -3,9 +3,9 @@ title: "Section 903 - Credit for taxes in lieu of income, etc., taxes"
 usc_title: 26
 usc_section: "903"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 903"
-generated_at: "2026-11-23T21:26:06.428Z"
+generated_at: "2026-11-29T16:08:01.880Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ For purposes of this part and of sections 164(a) and 275(a), the term “income,
 ## Source Credit
 
 *(Aug. 16, 1954, ch. 736, 68A Stat. 287; [Pub. L. 88–272, title II, § 207(b)(8)](https://www.govinfo.gov/link/plaw/88/public/272), Feb. 26, 1964, [78 Stat. 42](https://www.govinfo.gov/link/statute/78/42); [Pub. L. 100–647, title I, § 1012(v)(9)](https://www.govinfo.gov/link/plaw/100/public/647), Nov. 10, 1988, [102 Stat. 3530](https://www.govinfo.gov/link/statute/102/3530); [Pub. L. 106–519, § 4(4)](https://www.govinfo.gov/link/plaw/106/public/519), Nov. 15, 2000, [114 Stat. 2433](https://www.govinfo.gov/link/statute/114/2433); [Pub. L. 108–357, title I, § 101(b)(7)](https://www.govinfo.gov/link/plaw/108/public/357), Oct. 22, 2004, [118 Stat. 1423](https://www.govinfo.gov/link/statute/118/1423).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2004—Pub. L. 108–357 substituted “164(a)” for “114, 164(a),”. 2000—Pub. L. 106–519 substituted “114, 164(a),” for “164(a)”. 1988—Pub. L. 100–647 substituted “this part” for “this subpart”. 1964—Pub. L. 88–272 substituted “sections 164(a) and 275(a)” for “section 164(b)”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2004 Amendment Amendment by Pub. L. 108–357 applicable to transactions after Dec. 31, 2004, see section 101(c) of Pub. L. 108–357, set out as a note under section 56 of this title.
+Effective Date of 2000 Amendment Amendment by Pub. L. 106–519 applicable to transactions after Sept. 30, 2000, with special rules relating to existing foreign sales corporations, see section 5 of Pub. L. 106–519, set out as a note under section 56 of this title.
+Effective Date of 1988 Amendment Amendment by Pub. L. 100–647 effective, except as otherwise provided, as if included in the provision of the Tax Reform Act of 1986, Pub. L. 99–514, to which such amendment relates, see section 1019(a) of Pub. L. 100–647, set out as a note under section 1 of this title.
+Effective Date of 1964 Amendment Amendment by Pub. L. 88–272 applicable to taxable years beginning after Dec. 31, 1963, see section 207(c) of Pub. L. 88–272, set out as a note under section 164 of this title.

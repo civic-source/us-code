@@ -3,9 +3,9 @@ title: "Section 1720a - Applicability of civil and criminal penalties to various
 usc_title: 30
 usc_section: "1720a"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 1720a"
-generated_at: "2026-11-23T21:26:00.445Z"
+generated_at: "2026-11-29T16:07:55.892Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Notwithstanding any other provision of law, Sections 1 1 So in original. Probabl
 ## Source Credit
 
 *([Pub. L. 111–88, div. A, title I, § 114](https://www.govinfo.gov/link/plaw/111/public/88), Oct. 30, 2009, [123 Stat. 2928](https://www.govinfo.gov/link/statute/123/2928).)*
+
+## Notes
+
+1 So in original. Probably should not be capitalized.
+2 See References in Text note below.
+Editorial Notes
+References in Text Sections 1719 and 1720 of this title, referred to in text, was in the original “Sections 109 and 110 of the Federal Oil and Gas Royalty Management Act” and was translated as meaning sections 109 and 110 of the Federal Oil and Gas Royalty Management Act of 1982, to reflect the probable intent of Congress.
+Codification Section was enacted as part of the Department of the Interior, Environment, and Related Agencies Appropriations Act, 2010, and not as part of the Federal Oil and Gas Royalty Management Act of 1982 which comprises this chapter.

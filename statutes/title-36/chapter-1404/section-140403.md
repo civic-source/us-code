@@ -3,9 +3,9 @@ title: "Section 140403 - Membership"
 usc_title: 36
 usc_section: "140403"
 chapter: 1404
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 140403"
-generated_at: "2026-11-23T21:26:13.635Z"
+generated_at: "2026-11-29T16:08:09.395Z"
 status: "active"
 ---
 

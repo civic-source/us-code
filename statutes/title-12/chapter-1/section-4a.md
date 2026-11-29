@@ -3,9 +3,9 @@ title: "Section 4a - Delegation of authority by Comptroller"
 usc_title: 12
 usc_section: "4a"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 4a"
-generated_at: "2026-11-23T21:25:36.759Z"
+generated_at: "2026-11-29T16:07:35.390Z"
 status: "active"
 ---
 

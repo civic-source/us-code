@@ -3,23 +3,25 @@ title: "Section 995 - Accountability for contractors using military working dogs
 usc_title: 10
 usc_section: "995"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 995"
-generated_at: "2026-11-23T21:25:32.373Z"
+generated_at: "2026-11-29T16:07:30.563Z"
 status: "active"
 ---
 
 # § 995. Accountability for contractors using military working dogs
 
-- **(a)** Each covered contract shall specify that the contractor is required to submit to the Under Secretary of Defense (Comptroller), on an annual basis for the duration of the covered contract, a report containing an identification of—
+- **(a)** Annual Reporting Requirement for Contractors.— Each covered contract shall specify that the contractor is required to submit to the Under Secretary of Defense (Comptroller), on an annual basis for the duration of the covered contract, a report containing an identification of—
   - **(1)** the number of military working dogs that are in the possession of the covered contractor and located outside of the continental United States in support of a military operation, if any; and
   - **(2)** the primary location of any such military working dogs.
-- **(b)** In this section the term “covered contract” means a contract that the Secretary of Defense determines involves military working dogs.
-
-Annual Reporting Requirement for Contractors
-
-Covered Contract Defined
+- **(b)** Covered Contract Defined.— In this section the term “covered contract” means a contract that the Secretary of Defense determines involves military working dogs.
 
 ## Source Credit
 
 *(Added [Pub. L. 117–263, div. A, title III, § 382(a)](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 2543](https://www.govinfo.gov/link/statute/136/2543).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 117–263, div. A, title III, § 382(b), Dec. 23, 2022, 136 Stat. 2543, provided that: “Section 995 of title 10, United States Code, as added by subsection (a), shall apply with respect to a contract entered into on or after the date of the enactment of this Act [Dec. 23, 2022].”
+Deadline for Guidance Pub. L. 117–263, div. A, title III, § 382(d), Dec. 23, 2022, 136 Stat. 2543, provided that: “Not later than 180 days after the date of the enactment of this Act [Dec. 23, 2022], the Under Secretary of Defense (Comptroller) shall issue the guidance on the annual reporting requirement under section 995 of title 10, United States Code, as added by subsection (a).”

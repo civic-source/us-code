@@ -3,17 +3,21 @@ title: "Section 1353 - Indian allotments"
 usc_title: 28
 usc_section: "1353"
 chapter: 85
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1353"
-generated_at: "2026-11-23T21:26:01.086Z"
+generated_at: "2026-11-29T16:07:57.698Z"
 status: "active"
 ---
 
 # § 1353. Indian allotments
 
-The district courts shall have original jurisdiction of any civil action involving the right of any person, in whole or in part of Indian blood or descent, to any allotment of land under any Act of Congress or treaty. The judgment in favor of any claimant to an allotment of land shall have the same effect, when properly certified to the Secretary of the Interior, as if such allotment had been allowed and approved by him; but this provision shall not apply to any lands held on or before December 21, 1911 , by either of the Five Civilized Tribes, the Osage Nation of Indians, nor to any of the lands within the Quapaw Indian Agency.
+The district courts shall have original jurisdiction of any civil action involving the right of any person, in whole or in part of Indian blood or descent, to any allotment of land under any Act of Congress or treaty. The judgment in favor of any claimant to an allotment of land shall have the same effect, when properly certified to the Secretary of the Interior, as if such allotment had been allowed and approved by him; but this provision shall not apply to any lands held on or before December 21, 1911, by either of the Five Civilized Tribes, the Osage Nation of Indians, nor to any of the lands within the Quapaw Indian Agency.
 
 
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 934](https://www.govinfo.gov/link/statute/62/934).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 41(24) (Mar. 3, 1911, ch. 231, § 24, par. 24, 36 Stat. 1094; Dec. 21, 1911, ch. 5, 37 Stat. 46). Words “any civil action” were substituted for “all actions, suits, or proceedings,” in view of Rule 2 of the Federal Rules of Civil Procedure. The sentence “The right of appeal shall be allowed to either party as in other cases” was omitted as covered by section 1291 of this title, relating to appeals to the court of appeals. Changes in phraseology were made.

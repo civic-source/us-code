@@ -3,9 +3,9 @@ title: "Section 3801 - Congressional statement of findings and declaration of po
 usc_title: 15
 usc_section: "3801"
 chapter: 64
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 3801"
-generated_at: "2026-11-23T21:25:39.983Z"
+generated_at: "2026-11-29T16:07:38.440Z"
 status: "active"
 ---
 
@@ -23,9 +23,16 @@ status: "active"
   - **(1)** provide for and support advanced and accelerated research into, and development of, methane vehicle design, and related technologies;
   - **(2)** demonstrate the economic and technological practicalities of methane-fueled vehicles for fleet use and of methane-fueled farm equipment;
   - **(3)** facilitate, and remove barriers to, the use of methane-fueled vehicles in lieu of gasoline- or diesel-powered motor vehicles where practicable;
-  - **(4)** promote the substitution of methane-fueled vehicles for gasoline- and diesel-powered vehicles currently used on farms and in fleet operations, particularly in areas where such substitution would facilitate plans to meet air quality standards set under the Clean Air Act, as amended [ 42 U.S.C. 7401 et seq.]; and
+  - **(4)** promote the substitution of methane-fueled vehicles for gasoline- and diesel-powered vehicles currently used on farms and in fleet operations, particularly in areas where such substitution would facilitate plans to meet air quality standards set under the Clean Air Act, as amended [42 U.S.C. 7401 et seq.]; and
   - **(5)** supplement, but neither supplant nor duplicate, the automotive propulsion system research and development efforts of private industry.
 
 ## Source Credit
 
 *([Pub. L. 96–512, § 2](https://www.govinfo.gov/link/plaw/96/public/512), Dec. 12, 1980, [94 Stat. 2827](https://www.govinfo.gov/link/statute/94/2827).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Clean Air Act, as amended, referred to in subsec. (b)(4), is act July 14, 1955, ch. 360, 69 Stat. 322, which is classified generally to chapter 85 (§ 7401 et seq.) of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see Short Title note set out under section 7401 of Title 42 and Tables.
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 96–512, § 1, Dec. 12, 1980, 94 Stat. 2827, provided: “That this Act [enacting this chapter] may be cited as the ‘Methane Transportation Research, Development, and Demonstration Act of 1980’.”

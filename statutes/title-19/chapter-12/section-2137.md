@@ -3,20 +3,29 @@ title: "Section 2137 - Reservation of articles for national security or other re
 usc_title: 19
 usc_section: "2137"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 2137"
-generated_at: "2026-11-23T21:25:42.774Z"
+generated_at: "2026-11-29T16:07:42.487Z"
 status: "active"
 ---
 
 # § 2137. Reservation of articles for national security or other reasons
 
-- **(a)** No proclamation shall be made pursuant to the provisions of this chapter reducing or eliminating the duty or other import restriction on any article if the President determines that such reduction or elimination would threaten to impair the national security.
-- **(b)** While there is in effect with respect to any article any action taken under section 2253 of this title , or section 1862 or 1981 of this title, the President shall reserve such article from negotiations under this subchapter (and from any action under section 2132(c) of this title ) contemplating reduction or elimination of—
-    - **(A)** any duty on such article,
-    - **(B)** any import restriction imposed under such section, or
-    - **(C)** any other import restriction, the removal of which will be likely to undermine the effect of the import restrictions referred to in subparagraph (B).
+- **(a)** National security considerations No proclamation shall be made pursuant to the provisions of this chapter reducing or eliminating the duty or other import restriction on any article if the President determines that such reduction or elimination would threaten to impair the national security.
+- **(b)** Action taken under other laws While there is in effect with respect to any article any action taken under section 2253 of this title, or section 1862 or 1981 of this title, the President shall reserve such article from negotiations under this subchapter (and from any action under section 2132(c) of this title) contemplating reduction or elimination of—
+  - **(A)** any duty on such article,
+  - **(B)** any import restriction imposed under such section, or
+  - **(C)** any other import restriction, the removal of which will be likely to undermine the effect of the import restrictions referred to in subparagraph (B).
+
+  In addition, the President shall also so reserve any other article which he determines to be appropriate, taking into consideration information and advice available pursuant to and with respect to the matters covered by sections 2151, 2152, and 2153 of this title, where applicable.
+
 
 ## Source Credit
 
 *([Pub. L. 93–618, title I, § 127(a)](https://www.govinfo.gov/link/plaw/93/public/618), (b), Jan. 3, 1975, [88 Stat. 1993](https://www.govinfo.gov/link/statute/88/1993).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsec. (a), was in the original “this Act”, meaning Pub. L. 93–618, Jan. 3, 1975, 88 Stat. 1978, which is classified principally to this chapter. For complete classification of this Act to the Code, see References in Text note set out under section 2101 of this title and Tables.
+Codification Section is comprised of subsecs. (a) and (b) of section 127 of act Jan. 3, 1975. Subsec. (c) of such section was classified to section 1863 of this title, prior to its repeal by Pub. L. 100–418, title I, § 1501(b)(2), Aug. 23, 1988, 102 Stat. 1259, and subsec. (d) amended section 1862 of this title.

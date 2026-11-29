@@ -3,17 +3,17 @@ title: "Section 17304 - Penalties"
 usc_title: 42
 usc_section: "17304"
 chapter: 152
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 17304"
-generated_at: "2026-11-23T21:26:33.784Z"
+generated_at: "2026-11-29T16:08:24.058Z"
 status: "active"
 ---
 
 # § 17304. Penalties
 
-- **(a)** In addition to any penalty applicable under the Federal Trade Commission Act ( 15 U.S.C. 41 et seq.), any supplier that violates section 17301 or 17302 of this title shall be punishable by a civil penalty of not more than $1,000,000.
-- **(b)** The penalties provided by subsection (a) shall be obtained in the same manner as civil penalties imposed under section 5 of the Federal Trade Commission Act ( 15 U.S.C. 45 ).
-- **(c)** In assessing the penalty provided by subsection (a)—
+- **(a)** Civil penalty In addition to any penalty applicable under the Federal Trade Commission Act (15 U.S.C. 41 et seq.), any supplier that violates section 17301 or 17302 of this title shall be punishable by a civil penalty of not more than $1,000,000.
+- **(b)** Method The penalties provided by subsection (a) shall be obtained in the same manner as civil penalties imposed under section 5 of the Federal Trade Commission Act (15 U.S.C. 45).
+- **(c)** Multiple offenses; mitigating factors In assessing the penalty provided by subsection (a)—
   - **(1)** each day of a continuing violation shall be considered a separate violation; and
   - **(2)** the court shall take into consideration, among other factors—
     - **(A)** the seriousness of the violation; and
@@ -22,3 +22,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 110–140, title VIII, § 814](https://www.govinfo.gov/link/plaw/110/public/140), Dec. 19, 2007, [121 Stat. 1724](https://www.govinfo.gov/link/statute/121/1724).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Federal Trade Commission Act, referred to in subsec. (a), is act Sept. 26, 1914, ch. 311, 38 Stat. 717, which is classified generally to subchapter I (§ 41 et seq.) of chapter 2 of Title 15, Commerce and Trade. For complete classification of this Act to the Code, see section 58 of Title 15 and Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the date that is 1 day after Dec. 19, 2007, see section 1601 of Pub. L. 110–140, set out as a note under section 1824 of Title 2, The Congress.

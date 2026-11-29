@@ -3,9 +3,9 @@ title: "Section 80501 - Definition"
 usc_title: 36
 usc_section: "80501"
 chapter: 805
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 80501"
-generated_at: "2026-11-23T21:26:13.602Z"
+generated_at: "2026-11-29T16:08:09.378Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ For purposes of this chapter, “State” includes the District of Columbia and 
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 80501 | 36:1613. | Dec. 4, 1980 , Pub. L. 96–497, § 14 , 94 Stat. 2597 . |
+| 80501 | 36:1613. | Dec. 4, 1980, Pub. L. 96–497, § 14, 94 Stat. 2597. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Pub. L. 96–497, § 14
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1362](https://www.govinfo.gov/link/statute/112/1362).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 80501 36:1613. Dec. 4, 1980, Pub. L. 96–497, § 14, 94 Stat. 2597. The word “includes” is substituted for “means” for consistency in the revised title. The word “several” is omitted as unnecessary. The words “the Commonwealth of Puerto Rico” are omitted as included in “the territories and possessions of the United States”.

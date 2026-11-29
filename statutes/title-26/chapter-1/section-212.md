@@ -3,9 +3,9 @@ title: "Section 212 - Expenses for production of income"
 usc_title: 26
 usc_section: "212"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 212"
-generated_at: "2026-11-23T21:26:06.090Z"
+generated_at: "2026-11-29T16:08:01.497Z"
 status: "active"
 ---
 
@@ -13,10 +13,15 @@ status: "active"
 
 In the case of an individual, there shall be allowed as a deduction all the ordinary and necessary expenses paid or incurred during the taxable year—
 
-  - **(1)** for the production or collection of income;
-  - **(2)** for the management, conservation, or maintenance of property held for the production of income; or
-  - **(3)** in connection with the determination, collection, or refund of any tax.
+- **(1)** for the production or collection of income;
+- **(2)** for the management, conservation, or maintenance of property held for the production of income; or
+- **(3)** in connection with the determination, collection, or refund of any tax.
 
 ## Source Credit
 
 *(Aug. 16, 1954, ch. 736, 68A Stat. 69.)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Denial of Deduction for Amounts Paid or Incurred on Judgments in Suits Brought To Recover Price Increases in Purchase of New Principal Residence No deductions to be allowed in computing taxable income for two-thirds of any amount paid or incurred on a judgment entered against any person in a suit brought under section 208(b) of Pub. L. 94–12, see section 208(c) of Pub. L. 94–12, set out as a note under section 44 of this title.

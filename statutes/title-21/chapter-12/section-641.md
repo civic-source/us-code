@@ -3,9 +3,9 @@ title: "Section 641 - Prohibition of subchapter I inspection of articles not int
 usc_title: 21
 usc_section: "641"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 641"
-generated_at: "2026-11-23T21:25:56.213Z"
+generated_at: "2026-11-29T16:07:51.340Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Inspection shall not be provided under subchapter I of this chapter at any estab
 ## Source Credit
 
 *(Mar. 4, 1907, ch. 2907, title II, § 201, as added [Pub. L. 90–201, § 14](https://www.govinfo.gov/link/plaw/90/public/201), Dec. 15, 1967, [81 Stat. 593](https://www.govinfo.gov/link/statute/81/593).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Subchapter effective Dec. 15, 1967, see section 20 of Pub. L. 90–201, set out as a note under section 601 of this title.

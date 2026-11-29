@@ -3,9 +3,9 @@ title: "Section 2427 - Publication"
 usc_title: 7
 usc_section: "2427"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2427"
-generated_at: "2026-11-23T21:25:28.298Z"
+generated_at: "2026-11-29T16:07:26.429Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary may establish regulations for the publication of information regar
 ## Source Credit
 
 *([Pub. L. 91–577, title II, § 57](https://www.govinfo.gov/link/plaw/91/public/577), Dec. 24, 1970, [84 Stat. 1549](https://www.govinfo.gov/link/statute/84/1549); [Pub. L. 96–574, § 13](https://www.govinfo.gov/link/plaw/96/public/574), Dec. 22, 1980, [94 Stat. 3350](https://www.govinfo.gov/link/statute/94/3350).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1980—Pub. L. 96–574 inserted “information regarding” after “publication of”.

@@ -3,9 +3,9 @@ title: "Section 11506 - Carrying sheath knives"
 usc_title: 46
 usc_section: "11506"
 chapter: 115
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 11506"
-generated_at: "2026-11-23T21:26:37.127Z"
+generated_at: "2026-11-29T16:08:27.021Z"
 status: "active"
 ---
 
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 584](https://www.govinfo.gov/link/statute/97/584).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 11506 46:710 Section 11506 prohibits a merchant seaman from carrying a sheath knife without permission of the master, and penalizes a master who does not advise a seaman of this provision.

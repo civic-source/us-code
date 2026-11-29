@@ -3,9 +3,9 @@ title: "Section 27 - Mining tunnels; right to possession of veins on line with; 
 usc_title: 30
 usc_section: "27"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 27"
-generated_at: "2026-11-23T21:26:00.360Z"
+generated_at: "2026-11-29T16:07:55.762Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Where a tunnel is run for the development of a vein or lode, or for the discover
 ## Source Credit
 
 *(R.S. § 2323.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 2323 derived from act May 10, 1872, ch. 152, § 4, 17 Stat. 92.
+Short Title This section is popularly known as the Tunnel Site Act.

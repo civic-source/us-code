@@ -3,27 +3,32 @@ title: "Section 1813 - Electronic Visa Update System fee"
 usc_title: 8
 usc_section: "1813"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 1813"
-generated_at: "2026-11-23T21:25:25.220Z"
+generated_at: "2026-11-29T16:07:23.505Z"
 status: "active"
 ---
 
 # § 1813. Electronic Visa Update System fee
 
-- **(a)** In addition to any other fee authorized by law, the Secretary of Homeland Security shall require the payment of a fee, in the amount specified in subsection (b), by any alien subject to the Electronic Visa Update System at the time of such alien’s enrollment in such system.
-- **(b)**
-  - **(1)** For fiscal year 2025, the amount specified in this subsection shall be the greater of—
+- **(a)** In general In addition to any other fee authorized by law, the Secretary of Homeland Security shall require the payment of a fee, in the amount specified in subsection (b), by any alien subject to the Electronic Visa Update System at the time of such alien’s enrollment in such system.
+- **(b)** Amount specified
+  - **(1)** In general For fiscal year 2025, the amount specified in this subsection shall be the greater of—
     - **(A)** $30; or
     - **(B)** such amount as the Secretary of Homeland Security may establish, by rule.
-  - **(2)** During fiscal year 2026 and each subsequent fiscal year, the amount specified in this subsection shall be equal to the sum of—
+  - **(2)** Annual adjustments for inflation During fiscal year 2026 and each subsequent fiscal year, the amount specified in this subsection shall be equal to the sum of—
     - **(A)** the amount of the fee required under this subsection during the most recently concluded fiscal year; and
     - **(B)** the product resulting from the multiplication of the amount referred to in subparagraph (A) by the percentage (if any) by which the Consumer Price Index for All Urban Consumers for the month of July preceding the date on which such adjustment takes effect exceeds the Consumer Price Index for All Urban Consumers for the same month of the preceding calendar year, rounded to the next lowest multiple of $0.25.
-- **(c)**
-  - **(1)**
-  - **(2)** Of the fees collected pursuant to this section, an amount equal to $5 multiplied by the number of payments collected pursuant to this section shall be deposited to the general fund of the Treasury.
-- **(d)** Fees required to be paid under this section shall not be waived or reduced.
+- **(c)** Disposition of Electronic Visa Update System fees
+  - **(1)** Omitted
+  - **(2)** Remaining fees Of the fees collected pursuant to this section, an amount equal to $5 multiplied by the number of payments collected pursuant to this section shall be deposited to the general fund of the Treasury.
+- **(d)** No fee waiver Fees required to be paid under this section shall not be waived or reduced.
 
 ## Source Credit
 
 *([Pub. L. 119–21, title X, § 100015](https://www.govinfo.gov/link/plaw/119/public/21), July 4, 2025, [139 Stat. 382](https://www.govinfo.gov/link/statute/139/382).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of section 100015 of Pub. L. 119–21. Subsec. (c)(1) of section 100015 of Pub. L. 119–21 amended section 1356 of this title.

@@ -3,9 +3,9 @@ title: "Section 3775 - Settlement of claims"
 usc_title: 22
 usc_section: "3775"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 3775"
-generated_at: "2026-11-23T21:25:58.597Z"
+generated_at: "2026-11-29T16:07:53.723Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Commission, by mutual agreement, compromise, or otherwise, may adjust and de
 ## Source Credit
 
 *([Pub. L. 96–70, title I, § 1415](https://www.govinfo.gov/link/plaw/96/public/70), Sept. 27, 1979, [93 Stat. 486](https://www.govinfo.gov/link/statute/93/486); [Pub. L. 99–209, § 4](https://www.govinfo.gov/link/plaw/99/public/209), Dec. 23, 1985, [99 Stat. 1717](https://www.govinfo.gov/link/statute/99/1717); [Pub. L. 104–106, div. C, title XXXV, § 3529(5)](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 642](https://www.govinfo.gov/link/statute/110/642).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1996—Pub. L. 104–106 struck out “appropriated or” after “out of money” in second sentence. 1985—Pub. L. 99–209 struck out the subsec. (a) designation, substituted “The Commission, by” for “Subject to subsection (b) of this section, the Commission, by” and “Such amounts may be paid only out of money appropriated or allotted for the maintenance and operation of the Panama Canal” for “Such amounts shall be payable promptly out of any moneys appropriated or allotted for the maintenance and operation of the Panama Canal”, and struck out subsec. (b) which provided that the Commission could not adjust and pay any claim for damages for injuries arising by reason of the presence of the vessel in the Panama Canal or adjacent waters outside the locks where the amount of the claim exceeded $120,000 but had to submit the claim to the Congress in a special report containing the material facts and the recommendation of the Commission thereon.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1985 Amendment Amendment by Pub. L. 99–209 applicable to any claim arising on or after Oct. 1, 1979, see section 7(a) of Pub. L. 99–209, set out as a note under section 3771 of this title.

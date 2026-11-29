@@ -3,16 +3,16 @@ title: "Section 4902 - Interagency Trade Data Advisory Committee"
 usc_title: 15
 usc_section: "4902"
 chapter: 75
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 4902"
-generated_at: "2026-11-23T21:25:40.007Z"
+generated_at: "2026-11-29T16:07:38.469Z"
 status: "active"
 ---
 
 # § 4902. Interagency Trade Data Advisory Committee
 
-- **(a)** There is established the Interagency Trade Data Advisory Committee.
-- **(b)** The Committee shall consist of—
+- **(a)** Establishment There is established the Interagency Trade Data Advisory Committee.
+- **(b)** Membership The Committee shall consist of—
   - **(1)** the United States Trade Representative;
   - **(2)** the Secretary of Agriculture;
   - **(3)** the Secretary of Defense;
@@ -27,9 +27,18 @@ status: "active"
   - **(12)** the President of the Export-Import Bank;
   - **(13)** the Chief Executive Officer of the United States International Development Finance Corporation; and
   - **(14)** such other members as may be appointed by the President from full-time officers or employees of the Federal Government.
-- **(c)** The Secretary of Commerce shall be Chairman of the Committee.
-- **(d)** Any member of the Committee may appoint a designee to serve in place of such member on the Committee.
+- **(c)** Chairman The Secretary of Commerce shall be Chairman of the Committee.
+- **(d)** Designees Any member of the Committee may appoint a designee to serve in place of such member on the Committee.
 
 ## Source Credit
 
 *([Pub. L. 100–418, title V, § 5402](https://www.govinfo.gov/link/plaw/100/public/418), Aug. 23, 1988, [102 Stat. 1463](https://www.govinfo.gov/link/statute/102/1463); [Pub. L. 115–254, div. F, title VI, § 1470(f)](https://www.govinfo.gov/link/plaw/115/public/254), Oct. 5, 2018, [132 Stat. 3516](https://www.govinfo.gov/link/statute/132/3516).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Subsec. (b)(13). Pub. L. 115–254 substituted “the Chief Executive Officer of the United States International Development Finance Corporation” for “the President of the Overseas Private Investment Corporation”.
+Statutory Notes and Related Subsidiaries
+Change of Name Reference to the Director of Central Intelligence or the Director of the Central Intelligence Agency in the Director’s capacity as the head of the intelligence community deemed to be a reference to the Director of National Intelligence. Reference to the Director of Central Intelligence or the Director of the Central Intelligence Agency in the Director’s capacity as the head of the Central Intelligence Agency deemed to be a reference to the Director of the Central Intelligence Agency. See section 1081(a), (b) of Pub. L. 108–458, set out as a note under section 3001 of Title 50, War and National Defense.
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–254 effective at the end of the transition period, as defined in section 9681 of Title 22, Foreign Relations and Intercourse, see section 1470(w) of Pub. L. 115–254, set out as a note under section 905 of Title 2, The Congress.
+Termination of Advisory Committees Advisory committees established after Jan. 5, 1973, to terminate not later than the expiration of the 2-year period beginning on the date of their establishment, unless, in the case of a committee established by the President or an officer of the Federal Government, such committee is renewed by appropriate action prior to the expiration of such 2-year period, or in the case of a committee established by the Congress, its duration is otherwise provided by law. See section 1013 of Title 5, Government Organization and Employees.

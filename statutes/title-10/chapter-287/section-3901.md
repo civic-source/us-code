@@ -3,21 +3,25 @@ title: "Section 3901 - Contracts: prohibition on competition between Department 
 usc_title: 10
 usc_section: "3901"
 chapter: 287
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 3901"
-generated_at: "2026-11-23T21:25:32.745Z"
+generated_at: "2026-11-29T16:07:31.349Z"
 status: "active"
 ---
 
 # § 3901. Contracts: prohibition on competition between Department of Defense and small businesses
 
-- **(a)** In any case in which the Secretary of Defense plans to use competitive procedures for a procurement, if the procurement is to be conducted as described in subsection (b), then the Secretary shall exclude the Department of Defense from competing in the procurement.
-- **(b)** The requirement to exclude the Department of Defense under subsection (a) applies in the case of a procurement to be conducted by excluding from competition entities in the private sector other than small business concerns in furtherance of section 8 or 15 of the Small Business Act ( 15 U.S.C. 637 or 644).
-
-Exclusion
-
-Procurement Description
+- **(a)** Exclusion.— In any case in which the Secretary of Defense plans to use competitive procedures for a procurement, if the procurement is to be conducted as described in subsection (b), then the Secretary shall exclude the Department of Defense from competing in the procurement.
+- **(b)** Procurement Description.— The requirement to exclude the Department of Defense under subsection (a) applies in the case of a procurement to be conducted by excluding from competition entities in the private sector other than small business concerns in furtherance of section 8 or 15 of the Small Business Act (15 U.S.C. 637 or 644).
 
 ## Source Credit
 
 *(Added [Pub. L. 103–160, div. A, title VIII, § 848(a)(1)](https://www.govinfo.gov/link/plaw/103/public/160), Nov. 30, 1993, [107 Stat. 1724](https://www.govinfo.gov/link/statute/107/1724), § 2304a; renumbered § 2304e, [Pub. L. 104–106, div. D, title XLIII, § 4321(b)(6)(A)](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 672](https://www.govinfo.gov/link/statute/110/672); amended [Pub. L. 115–232, div. A, title VIII, § 812(a)(2)(C)(vi)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1847](https://www.govinfo.gov/link/statute/132/1847); [Pub. L. 116–92, div. A, title XVII, § 1731(a)(39)(A)](https://www.govinfo.gov/link/plaw/116/public/92), Dec. 20, 2019, [133 Stat. 1814](https://www.govinfo.gov/link/statute/133/1814); renumbered § 3901, [Pub. L. 116–283, div. A, title XVIII, § 1838(b)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 4242](https://www.govinfo.gov/link/statute/134/4242); [Pub. L. 117–81, div. A, title XVII, § 1701(v)(2)(A)](https://www.govinfo.gov/link/plaw/117/public/81), Dec. 27, 2021, [135 Stat. 2154](https://www.govinfo.gov/link/statute/135/2154).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Pub. L. 116–283, § 1838(b), as amended by Pub. L. 117–81, § 1701(v)(2)(A), renumbered section 2304e of this title as this section. 2018—Subsec. (b). Pub. L. 115–232 substituted “other than” for “other than—”, struck out par. (1) designation before “small business”, and struck out par. (2) which read as follows: “entities described in subsection (a)(1) of section 2323 of this title in furtherance of the goal specified in that subsection.” 1996—Pub. L. 104–106 renumbered section 2304a of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2021 Amendment Amendment by Pub. L. 117–81 applicable as if included in the enactment of title XVIII of Pub. L. 116–283 as enacted, see section 1701(a)(2) of Pub. L. 117–81, set out in a note preceding section 3001 of this title and note below. Amendment by Pub. L. 116–283 effective Jan. 1, 2022, with additional provisions for delayed implementation and applicability of existing law, see section 1801(d) of Pub. L. 116–283, set out as a note preceding section 3001 of this title.
+Effective Date Pub. L. 103–160, div. A, title VIII, § 848(b), Nov. 30, 1993, 107 Stat. 1725, provided that: “Section 2304a of title 10, United States Code [now 10 U.S.C. 3901], as added by subsection (a), shall take effect on the date of the enactment of this Act [Nov. 30, 1993].”

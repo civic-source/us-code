@@ -3,20 +3,20 @@ title: "Section 18776 - Expansion of international energy data"
 usc_title: 42
 usc_section: "18776"
 chapter: 162
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 18776"
-generated_at: "2026-11-23T21:26:33.845Z"
+generated_at: "2026-11-29T16:08:24.116Z"
 status: "active"
 ---
 
 # § 18776. Expansion of international energy data
 
-- **(a)** Not later than 1 year after November 15, 2021 , the Administrator shall implement measures to expand and improve the international energy data resources of the Energy Information Administration in order to understand—
+- **(a)** In general Not later than 1 year after November 15, 2021, the Administrator shall implement measures to expand and improve the international energy data resources of the Energy Information Administration in order to understand—
   - **(1)** the production and use of energy in various countries;
   - **(2)** changing patterns of energy use internationally;
   - **(3)** the relative costs and environmental impacts of energy production and use internationally; and
   - **(4)** plans for or construction of major energy facilities or infrastructure.
-- **(b)** In carrying out subsection (a), the Administrator shall—
+- **(b)** Requirements In carrying out subsection (a), the Administrator shall—
   - **(1)** work with, and leverage the data resources of, the International Energy Agency;
   - **(2)** include detail on energy consumption by fuel, economic sector, and end use within countries for which data are available;
   - **(3)** collect relevant measures of energy use, including—
@@ -27,3 +27,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 117–58, div. D, title IV, § 40416](https://www.govinfo.gov/link/plaw/117/public/58), Nov. 15, 2021, [135 Stat. 1045](https://www.govinfo.gov/link/statute/135/1045).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Wage Rate Requirements For provisions relating to rates of wages to be paid to laborers and mechanics on projects for construction, alteration, or repair work funded under div. D or an amendment by div. D of Pub. L. 117–58, including authority of Secretary of Labor, see section 18851 of this title.

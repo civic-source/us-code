@@ -3,9 +3,9 @@ title: "Section 8132 - Adjustment after recovery from a third person"
 usc_title: 5
 usc_section: "8132"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8132"
-generated_at: "2026-11-23T21:25:23.356Z"
+generated_at: "2026-11-29T16:07:21.489Z"
 status: "active"
 ---
 
@@ -16,11 +16,11 @@ If an injury or death for which continuation of pay or compensation is payable u
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 777 . | Sept. 7, 1916, ch. 458, § 27 , 39 Stat. 747 . |
+|  | 5 U.S.C. 777. | Sept. 7, 1916, ch. 458, § 27, 39 Stat. 747. |
 
 | 1967 Act | Col 2 | Col 3 |
 | --- | --- | --- |
-| 8132 | 5 App.: 777(b) (proviso). | July 4, 1966 , Pub. L. 89–488, § 10(b) , 80 Stat. 255 . |
+| 8132 | 5 App.: 777(b) (proviso). | July 4, 1966, Pub. L. 89–488, § 10(b), 80 Stat. 255. |
 
 
 Historical and Revision Notes
@@ -46,3 +46,13 @@ Pub. L. 89–488, § 10(b)
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 547](https://www.govinfo.gov/link/statute/80/547); [Pub. L. 90–83, § 1(61)](https://www.govinfo.gov/link/plaw/90/public/83), Sept. 11, 1967, [81 Stat. 211](https://www.govinfo.gov/link/statute/81/211); [Pub. L. 93–416, § 15](https://www.govinfo.gov/link/plaw/93/public/416), Sept. 7, 1974, [88 Stat. 1147](https://www.govinfo.gov/link/statute/88/1147); [Pub. L. 117–263, div. E, title LIII, § 5305(b)(2)](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 3254](https://www.govinfo.gov/link/statute/136/3254).)*
+
+## Notes
+
+Historical and Revision Notes 1966 Act Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 777. Sept. 7, 1916, ch. 458, § 27, 39 Stat. 747. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+1967 Act Section of title 5 Source (U.S. Code) Source (Statutes at Large) 8132 5 App.: 777(b) (proviso). July 4, 1966, Pub. L. 89–488, § 10(b), 80 Stat. 255. The words “However, * * * is entitled to retain * * * plus” are substituted for “Provided, That * * * shall have the right to retain * * * and, in addition, to retain”.
+Editorial Notes
+Amendments 2022—Pub. L. 117–263 inserted “continuation of pay or” before “compensation is payable”, before “compensation from the United States”, and before “compensation paid by the United States” and substituted “on his behalf” for “in his behalf” and “If continuation of pay or compensation has not been paid to the beneficiary, the money or property shall be credited against continuation of pay or compensation payable to him by the United States for the same injury.” for “If compensation has not been paid to the beneficiary, he shall credit the money or property on compensation payable to him by the United States for the same injury.” Amendment directing insertion of “continuation of pay or” before “ ‘compensation paid by the United States” was executed to reflect the probable intent of Congress due to the extra opening quotation mark in the quoted text. 1974—Pub. L. 93–416 made minor changes in phraseology and inserted provision prohibiting a court, etc., from distributing proceeds of suit or settlement without satisfying or assuring satisfaction of the interests of the United States.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1974 Amendment Amendment by Pub. L. 93–416 effective Sept. 7, 1974, and applicable to any injury or death occurring on or after Sept. 7, 1974, see section 28(a) of Pub. L. 93–416, set out as a note under section 8101 of this title.
+Personnel Not Affected by 1967 Increase Increases authorized under amendment by Pub. L. 90–83 not applicable to specified personnel, see section 7 of Pub. L. 90–83, set out as a note under section 8103 of this title.

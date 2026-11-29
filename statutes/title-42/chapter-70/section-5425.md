@@ -1,13 +1,19 @@
 ---
-title: "Section 5425 - Repealed. Pub. L. 106–569, title VI, § 611(1) , Dec. 27, 2000 , 114 Stat. 3012"
+title: "Section 5425 - Repealed. Pub. L. 106–569, title VI, § 611(1), Dec. 27, 2000, 114 Stat. 3012"
 usc_title: 42
 usc_section: "5425"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5425"
-generated_at: "2026-11-23T21:26:32.812Z"
+generated_at: "2026-11-29T16:08:23.283Z"
 status: "repealed"
 ---
 
-# § 5425. Repealed. Pub. L. 106–569, title VI, § 611(1) , Dec. 27, 2000 , 114 Stat. 3012
+# § 5425. Repealed. Pub. L. 106–569, title VI, § 611(1), Dec. 27, 2000, 114 Stat. 3012
 
+
+## Notes
+
+Section, Pub. L. 93–383, title VI, § 626, Aug. 22, 1974, 88 Stat. 714; Pub. L. 95–557, title IX, § 901, Oct. 31, 1978, 92 Stat. 2124; Pub. L. 96–399, title III, § 308(c)(4), Oct. 8, 1980, 94 Stat. 1641; Pub. L. 97–35, title III, § 339B(c), Aug. 13, 1981, 95 Stat. 417, related to reports to Congress.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Dec. 27, 2000, except that repeal has no effect on any order or interpretative bulletin issued under this chapter and published as a proposed rule pursuant to 5 U.S.C. 553 on or before Dec. 27, 2000, see section 612 of Pub. L. 106–569, set out as an Effective Date of 2000 Amendment note under section 5401 of this title.

@@ -3,9 +3,9 @@ title: "Section 633a - Detailed justification for proposed changes in budget req
 usc_title: 15
 usc_section: "633a"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 633a"
-generated_at: "2026-11-23T21:25:39.641Z"
+generated_at: "2026-11-29T16:07:38.042Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Beginning in fiscal year 2013 and each fiscal year thereafter, the budget reques
 ## Source Credit
 
 *([Pub. L. 112–74, div. C, title V, § 532](https://www.govinfo.gov/link/plaw/112/public/74), Dec. 23, 2011, [125 Stat. 923](https://www.govinfo.gov/link/statute/125/923).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Financial Services and General Government Appropriations Act, 2012, and also as part of the Consolidated Appropriations Act, 2012, and not as part of the Small Business Act which comprises this chapter.

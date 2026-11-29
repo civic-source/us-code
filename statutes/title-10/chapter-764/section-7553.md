@@ -3,16 +3,16 @@ title: "Section 7553 - Armament Retooling and Manufacturing Support Initiative"
 usc_title: 10
 usc_section: "7553"
 chapter: 764
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 7553"
-generated_at: "2026-11-23T21:25:32.869Z"
+generated_at: "2026-11-29T16:07:31.574Z"
 status: "active"
 ---
 
 # § 7553. Armament Retooling and Manufacturing Support Initiative
 
-- **(a)** The Secretary may carry out a program to be known as the “Armament Retooling and Manufacturing Support Initiative”.
-- **(b)** The purposes of the ARMS Initiative are as follows:
+- **(a)** Authority for Initiative.— The Secretary may carry out a program to be known as the “Armament Retooling and Manufacturing Support Initiative”.
+- **(b)** Purposes.— The purposes of the ARMS Initiative are as follows:
   - **(1)** To encourage commercial firms, to the maximum extent practicable, to use eligible facilities for commercial purposes.
   - **(2)** To increase the opportunities for small businesses (including socially and economically disadvantaged small business concerns and new small businesses) to use eligible facilities for those purposes.
   - **(3)** To maintain in the United States a work force having the skills necessary to meet industrial emergency planned requirements for national security purposes.
@@ -27,22 +27,20 @@ status: "active"
     - **(D)** Other activities approved by the Secretary.
   - **(9)** To foster cooperation between the Department of the Army, property managers, commercial interests, and State and local agencies in the implementation of sustainable development strategies and investment in eligible facilities made available for purposes of the ARMS Initiative.
   - **(10)** To reduce or eliminate the cost of asset disposal that would be incurred if property at an eligible facility was declared excess to the needs of the Department of the Army.
-- **(c)** The Secretary may make any eligible facility available for the purposes of the ARMS Initiative.
-- **(d)** Section 1302 of title 40 shall not apply to uses of property or facilities in accordance with the ARMS Initiative.
-- **(e)**
+- **(c)** Availability of Facilities.— The Secretary may make any eligible facility available for the purposes of the ARMS Initiative.
+- **(d)** Consideration for Leases.— Section 1302 of title 40 shall not apply to uses of property or facilities in accordance with the ARMS Initiative.
+- **(e)** Program Support.—
   - **(1)** Funds appropriated for purposes of the ARMS Initiative may be used for administrative support and management.
   - **(2)** A full annual accounting of such expenses for each fiscal year shall be provided to the Committee on Armed Services and the Committee on Appropriations of the Senate and the Committee on Armed Services and the Committee on Appropriations of the House of Representatives not later than March 30 of the following fiscal year.
 
-Authority for Initiative
-
-Purposes
-
-Availability of Facilities
-
-Consideration for Leases
-
-Program Support
-
 ## Source Credit
 
-*(Added [Pub. L. 106–398, § 1 [[div. A]](https://www.govinfo.gov/link/plaw/106/public/398), title III, § 344(a)(1)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–68, § 4553; amended [Pub. L. 108–178, § 4(b)(5)](https://www.govinfo.gov/link/plaw/108/public/178), Dec. 15, 2003, [117 Stat. 2641](https://www.govinfo.gov/link/statute/117/2641); [Pub. L. 109–163, div. A, title III, § 323(d)](https://www.govinfo.gov/link/plaw/109/public/163), Jan. 6, 2006, [119 Stat. 3194](https://www.govinfo.gov/link/statute/119/3194); renumbered § 7553, [Pub. L. 115–232, div. A, title VIII, § 808(d)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1839](https://www.govinfo.gov/link/statute/132/1839).)*
+*(Added [Pub. L. 106–398, § 1 \[\[div. A\]](https://www.govinfo.gov/link/plaw/106/public/398), title III, § 344(a)(1)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–68, § 4553; amended [Pub. L. 108–178, § 4(b)(5)](https://www.govinfo.gov/link/plaw/108/public/178), Dec. 15, 2003, [117 Stat. 2641](https://www.govinfo.gov/link/statute/117/2641); [Pub. L. 109–163, div. A, title III, § 323(d)](https://www.govinfo.gov/link/plaw/109/public/163), Jan. 6, 2006, [119 Stat. 3194](https://www.govinfo.gov/link/statute/119/3194); renumbered § 7553, [Pub. L. 115–232, div. A, title VIII, § 808(d)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1839](https://www.govinfo.gov/link/statute/132/1839).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 4553 of this title as this section. 2006—Subsec. (b)(3). Pub. L. 109–163 struck out “in manufacturing processes that are” after “having the skills”. 2003—Subsec. (d). Pub. L. 108–178 substituted “Section 1302 of title 40” for “Section 321 of the Act of June 30, 1932 (40 U.S.C. 303b),”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Effective Date of 2003 Amendment Amendment by Pub. L. 108–178 effective Aug. 21, 2002, see section 5 of Pub. L. 108–178, set out as a note under section 5334 of Title 5, Government Organization and Employees.

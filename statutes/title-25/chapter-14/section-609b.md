@@ -3,11 +3,16 @@ title: "Section 609b - Omitted"
 usc_title: 25
 usc_section: "609b"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 609b"
-generated_at: "2026-11-23T21:25:54.586Z"
+generated_at: "2026-11-29T16:07:50.140Z"
 status: "omitted"
 ---
 
 # § 609b. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 91–413, § 1, Sept. 25, 1970, 84 Stat. 865, which related to authorized uses of funds appropriated to pay certain judgments to the Yakima Tribes of the Yakima Reservation, was omitted from the Code as being of special and not general application.

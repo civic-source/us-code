@@ -1,13 +1,20 @@
 ---
-title: "Section 688 - Repealed. Pub. L. 95–625, title III, § 314(g) , Nov. 10, 1978 , 92 Stat. 3483"
+title: "Section 688 - Repealed. Pub. L. 95–625, title III, § 314(g), Nov. 10, 1978, 92 Stat. 3483"
 usc_title: 16
 usc_section: "688"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 688"
-generated_at: "2026-11-23T21:25:51.722Z"
+generated_at: "2026-11-29T16:07:46.965Z"
 status: "repealed"
 ---
 
-# § 688. Repealed. Pub. L. 95–625, title III, § 314(g) , Nov. 10, 1978 , 92 Stat. 3483
+# § 688. Repealed. Pub. L. 95–625, title III, § 314(g), Nov. 10, 1978, 92 Stat. 3483
 
+
+## Notes
+
+Section, acts July 3, 1926, ch. 744, § 6, 44 Stat. 821; June 25, 1948, ch. 645, § 13, 62 Stat. 861, related to designation of Sequoia National Game Refuge. See section 45f(b)(2) of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Pub. L. 95–625, title III, § 314(g), Nov. 10, 1978, 92 Stat. 3483, provided in part that the repeal of this section and section 45a–3 of this title is effective upon the transfer of abolished Sequoia National Game Refuge by the Secretary of Agriculture to the administrative jurisdiction of the Secretary of the Interior under section 45f(b)(2) of this title.
+Wild Animal Protection Pub. L. 95–625, title III, § 314(g), Nov. 10, 1978, 92 Stat. 3483, provided in part that repeal of this section should not be construed to prohibit or prevent the Secretary of the Interior from exercising any authority applicable to the national parks respecting protection of birds, game, or other wild animals.

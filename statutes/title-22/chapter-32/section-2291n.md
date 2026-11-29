@@ -3,21 +3,29 @@ title: "Section 2291n - Exchange program on demand reduction matters relating to
 usc_title: 22
 usc_section: "2291n"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2291n"
-generated_at: "2026-11-23T21:25:58.457Z"
+generated_at: "2026-11-29T16:07:53.455Z"
 status: "active"
 ---
 
 # § 2291n. Exchange program on demand reduction matters relating to illicit use of covered synthetic drugs
 
-- **(a)** The Secretary of State shall establish or continue and strengthen, as appropriate, an exchange program for governmental and nongovernmental personnel in the United States and in foreign countries to provide educational and professional development on demand reduction matters relating to the illicit use of covered synthetic drugs and other drugs.
-- **(b)** The program required by subsection (a)—
+- **(a)** In general The Secretary of State shall establish or continue and strengthen, as appropriate, an exchange program for governmental and nongovernmental personnel in the United States and in foreign countries to provide educational and professional development on demand reduction matters relating to the illicit use of covered synthetic drugs and other drugs.
+- **(b)** Program requirements The program required by subsection (a)—
   - **(1)** shall be limited to individuals who have expertise and experience in matters described in subsection (a);
   - **(2)** in the case of inbound exchanges, may be carried out as part of exchange programs and international visitor programs administered by the Bureau of Educational and Cultural Affairs of the Department of State, including the International Visitor Leadership Program, in coordination with the Bureau of International Narcotics and Law Enforcement Affairs; and
   - **(3)** shall include outbound exchanges for governmental or nongovernmental personnel in the United States.
-- **(c)** There is authorized to be appropriated to the Secretary of State to carry out this section $1,000,000 for each of fiscal years 2023 through 2027.
+- **(c)** Authorization of appropriations There is authorized to be appropriated to the Secretary of State to carry out this section $1,000,000 for each of fiscal years 2023 through 2027.
 
 ## Source Credit
 
 *([Pub. L. 117–263, div. E, title LV, § 5554](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 3342](https://www.govinfo.gov/link/statute/136/3342).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Fighting Emerging Narcotics Through Additional Nations to Yield Lasting Results Act, also known as the FENTANYL Results Act, and also as part of the James M. Inhofe National Defense Authorization Act for Fiscal Year 2023, and not as part of the Foreign Assistance Act of 1961 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Rule of Construction Nothing in subtitle C (§§ 5551–5558) of title LV of div. E of Pub. L. 117–263, or the amendments made by that subtitle, to be construed as affecting the prioritization of extradition requests, see section 5557 of Pub. L. 117–263, set out as a note under section 2291l of this title.
+Definitions For definition of “covered synthetic drug” as used in this section, see section 5558 of Pub. L. 117–263, set out as a note under section 2291l of this title.

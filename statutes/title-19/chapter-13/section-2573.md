@@ -3,9 +3,9 @@ title: "Section 2573 - Reports to Congress on operation of agreement"
 usc_title: 19
 usc_section: "2573"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 2573"
-generated_at: "2026-11-23T21:25:42.817Z"
+generated_at: "2026-11-29T16:07:42.569Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ As soon as practicable after the close of the 3-year period beginning on the dat
 ## Source Credit
 
 *([Pub. L. 96–39, title IV, § 453](https://www.govinfo.gov/link/plaw/96/public/39), July 26, 1979, [93 Stat. 250](https://www.govinfo.gov/link/statute/93/250); [Pub. L. 103–182, title III, § 351(b)(2)(A)](https://www.govinfo.gov/link/plaw/103/public/182), Dec. 8, 1993, [107 Stat. 2122](https://www.govinfo.gov/link/statute/107/2122); [Pub. L. 103–465, title III, § 351(f)](https://www.govinfo.gov/link/plaw/103/public/465), Dec. 8, 1994, [108 Stat. 4957](https://www.govinfo.gov/link/statute/108/4957); [Pub. L. 104–295, § 21(b)(1)](https://www.govinfo.gov/link/plaw/104/public/295), Oct. 11, 1996, [110 Stat. 3529](https://www.govinfo.gov/link/statute/110/3529).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1996—Pub. L. 104–295 amended directory language of Pub. L. 103–182. See 1993 Amendment note below. 1994—Pub. L. 103–465 inserted “through 2001” after “succeeding 3-year period”. 1993—Pub. L. 103–182, as amended by Pub. L. 104–295, substituted “Trade Representative” for “Special Representative”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–465 effective on the date on which the WTO Agreement enters into force with respect to the United States (Jan. 1, 1995), see section 352 of Pub. L. 103–465, set out as a note under section 2531 of this title.

@@ -3,11 +3,16 @@ title: "Section 201 - Omitted"
 usc_title: 22
 usc_section: "201"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 201"
-generated_at: "2026-11-23T21:25:58.315Z"
+generated_at: "2026-11-29T16:07:53.186Z"
 status: "omitted"
 ---
 
 # § 201. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, acts Feb. 27, 1925, ch. 364, title I, 43 Stat. 1025; Apr. 29, 1926, ch. 195, title I, 44 Stat. 341; Feb. 24, 1927, ch. 189, title I, 44 Stat. 1192; Feb. 15, 1928, ch. 57, title I, 45 Stat. 76, related to expenses of judge and district attorney at sessions other than in Shanghai. By the Treaty of Jan. 11, 1943, 57 Stat., pt. 2, 767, between the United States and the Republic of China, the United States relinquished all of its extraterritorial rights in China.

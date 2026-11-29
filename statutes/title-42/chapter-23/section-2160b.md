@@ -3,9 +3,9 @@ title: "Section 2160b - Authority to suspend nuclear cooperation with nations wh
 usc_title: 42
 usc_section: "2160b"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2160b"
-generated_at: "2026-11-23T21:26:32.350Z"
+generated_at: "2026-11-29T16:08:22.882Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The President may suspend nuclear cooperation under this chapter with any nation
 ## Source Credit
 
 *(Aug. 1, 1946, ch. 724, title I, § 132, as added [Pub. L. 99–399, title VI, § 602](https://www.govinfo.gov/link/plaw/99/public/399), Aug. 27, 1986, [100 Stat. 875](https://www.govinfo.gov/link/statute/100/875); renumbered title I, [Pub. L. 102–486, title IX, § 902(a)(8)](https://www.govinfo.gov/link/plaw/102/public/486), Oct. 24, 1992, [106 Stat. 2944](https://www.govinfo.gov/link/statute/106/2944).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning act Aug. 1, 1946, ch. 724, as added by act Aug. 30, 1954, ch. 1073, § 1, 68 Stat. 919, known as the Atomic Energy Act of 1954, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 2011 of this title and Tables.

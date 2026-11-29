@@ -3,9 +3,9 @@ title: "Section 1006b - Cancellation of entry or purchase upon loan default; ent
 usc_title: 7
 usc_section: "1006b"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1006b"
-generated_at: "2026-11-23T21:25:28.019Z"
+generated_at: "2026-11-29T16:07:26.104Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Any entry or purchase contract land with respect to which a loan is made under t
 ## Source Credit
 
 *(Oct. 19, 1949, ch. 697, § 2, [63 Stat. 883](https://www.govinfo.gov/link/statute/63/883).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 1017 of this title, referred to in text, was repealed by Pub. L. 87–128, title III, § 341(a), Aug. 8, 1961, 75 Stat. 318.
+Codification Section was not enacted as part of the Bankhead-Jones Farm Tenant Act, which constitutes a major part of this chapter.

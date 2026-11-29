@@ -3,9 +3,9 @@ title: "Section 216 - Proceedings to enforce orders; injunction"
 usc_title: 7
 usc_section: "216"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 216"
-generated_at: "2026-11-23T21:25:27.932Z"
+generated_at: "2026-11-29T16:07:26.017Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ If any stockyard owner, market agency, or dealer fails to obey any order of the 
 ## Source Credit
 
 *(Aug. 15, 1921, ch. 64, title III, § 315, [42 Stat. 167](https://www.govinfo.gov/link/statute/42/167).)*
+
+## Notes
+
+Court Rules
+Federal Rules of Civil Procedure Injunctions, see rule 65, Title 28, Appendix, Judiciary and Judicial Procedure.

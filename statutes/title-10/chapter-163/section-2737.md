@@ -3,9 +3,9 @@ title: "Section 2737 - Property loss; personal injury or death: incident to use 
 usc_title: 10
 usc_section: "2737"
 chapter: 163
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2737"
-generated_at: "2026-11-23T21:25:32.668Z"
+generated_at: "2026-11-29T16:07:31.217Z"
 status: "active"
 ---
 
@@ -14,9 +14,15 @@ status: "active"
 - **(a)** Under such regulations as the Secretary concerned may prescribe, he or his designee may settle and pay, in an amount not more than $1,000, a claim against the United States, not cognizable under any other provision of law, for—
   - **(1)** damage to, or loss of, property; or
   - **(2)** personal injury or death;
+
+  caused by a civilian official or employee of a military department or the Coast Guard, or a member of the armed forces, incident to the use of a vehicle of the United States at any place, or any other property of the United States on a Government installation.
+
 - **(b)** Under such regulations as the Secretary of Defense may prescribe, he or his designee has the same authority as the Secretary of a military department with respect to a claim, not cognizable under any other provision of law, for—
   - **(1)** damage to, or loss of, property; or
   - **(2)** personal injury or death;
+
+  caused by a civilian official or employee of the Department of Defense not covered by subsection (a), incident to the use of a vehicle of the United States at any place, or any other property of the United States on a Government installation.
+
 - **(c)** A claim may not be allowed under subsection (a) or (b) if the damage to, or loss of, property, or the personal injury or death was caused wholly or partly by a negligent or wrongful act of the claimant, his agent, or his employee.
 - **(d)** A claim for personal injury or death under this section may not be allowed for more than the cost of reasonable medical, hospital, and burial expenses actually incurred, and not otherwise furnished or paid by the United States.
 - **(e)** No claim may be allowed under this section unless it is presented in writing within two years after it accrues.
@@ -27,3 +33,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 87–769, § 1(1)(A)](https://www.govinfo.gov/link/plaw/87/public/769), Oct. 9, 1962, [76 Stat. 767](https://www.govinfo.gov/link/statute/76/767), § 2736; renumbered § 2737, [Pub. L. 89–718, § 21(a)](https://www.govinfo.gov/link/plaw/89/public/718), Nov. 2, 1966, [80 Stat. 1118](https://www.govinfo.gov/link/statute/80/1118).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of authorities, functions, personnel, and assets of the Coast Guard, including the authorities and functions of the Secretary of Transportation relating thereto, to the Department of Homeland Security, and for treatment of related references, see sections 468(b), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.

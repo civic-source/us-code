@@ -3,9 +3,9 @@ title: "Section 494 - Pecuniary penalty for nonpayment of operation charge"
 usc_title: 43
 usc_section: "494"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 494"
-generated_at: "2026-11-23T21:26:19.786Z"
+generated_at: "2026-11-29T16:08:13.698Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ If any operation or maintenance charge is unpaid on the 1st day of the third cal
 ## Source Credit
 
 *(Aug. 13, 1914, ch. 247, § 6, [38 Stat. 688](https://www.govinfo.gov/link/statute/38/688); Dec. 5, 1924, ch. 4, § 4, subsec. H, [43 Stat. 703](https://www.govinfo.gov/link/statute/43/703).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of part of first sentence of section 6 of act Aug. 13, 1914. Remainder of first sentence of such section 6 is classified to sections 479, 493 and 495 of this title; second and third sentences of such section 6 are classified to sections 496 and 497 of this title, respectively. Act Dec. 5, 1924, reduced the additional penalty from 1 per centum to one-half of 1 per centum.

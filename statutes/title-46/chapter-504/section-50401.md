@@ -3,21 +3,21 @@ title: "Section 50401 - United States Committee on the Marine Transportation Sys
 usc_title: 46
 usc_section: "50401"
 chapter: 504
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 50401"
-generated_at: "2026-11-23T21:26:37.220Z"
+generated_at: "2026-11-29T16:08:27.099Z"
 status: "active"
 ---
 
 # § 50401. United States Committee on the Marine Transportation System
 
-- **(a)** There is established a United States Committee on the Marine Transportation System (in this section referred to as the “Committee”).
-- **(b)** The Committee shall serve as a Federal interagency coordinating committee for the purpose of—
+- **(a)** Establishment.— There is established a United States Committee on the Marine Transportation System (in this section referred to as the “Committee”).
+- **(b)** Purpose.— The Committee shall serve as a Federal interagency coordinating committee for the purpose of—
   - **(1)** assessing the adequacy of the marine transportation system (including ports, waterways, channels, and their intermodal connections);
   - **(2)** promoting the integration of the marine transportation system with other modes of transportation and other uses of the marine environment; and
   - **(3)** coordinating, improving the coordination of, and making recommendations with regard to Federal policies that impact the marine transportation system.
-- **(c)**
-  - **(1)** The Committee shall consist of—
+- **(c)** Membership.—
+  - **(1)** In general.— The Committee shall consist of—
     - **(A)** the Secretary of Transportation;
     - **(B)** the Secretary of Defense;
     - **(C)** the Secretary of Homeland Security;
@@ -33,50 +33,30 @@ status: "active"
     - **(M)** the Chairman of the Federal Maritime Commission;
     - **(N)** the Chairman of the Joint Chiefs of Staff; and
     - **(O)** the head of any other Federal agency who a majority of the voting members of the Committee determines can further the purpose and activities of the Committee.
-  - **(2)** The Committee may include as many nonvoting members as a majority of the voting members of the Committee determines is appropriate to further the purpose and activities of the Committee.
-- **(d)**
-  - **(1)**
-    - **(A)** There is hereby established, within the Committee, a Coordinating Board. Each member of the Committee may select a senior level representative to serve on such Board. The Board shall assist the Committee in carrying out its purpose and activities.
-    - **(B)** There shall be a Chair of the Coordinating Board. The Chair of the Coordinating Board shall rotate each year among the Secretary of Transportation, the Secretary of Defense, the Secretary of Homeland Security, and the Secretary of Commerce. The order of rotation shall be determined by a majority of the voting members of the Committee.
-  - **(2)** The Secretary of Transportation, in consultation with the Secretary of Defense, the Secretary of Homeland Security, and the Secretary of Commerce, shall appoint an Executive Director of the Committee.
-  - **(3)** Notwithstanding any other provision of law, the head of a Federal department or agency who is a member of the Committee may—
+  - **(2)** Nonvoting members.— The Committee may include as many nonvoting members as a majority of the voting members of the Committee determines is appropriate to further the purpose and activities of the Committee.
+- **(d)** Support.—
+  - **(1)** Coordinating board.—
+    - **(A)** In general.— There is hereby established, within the Committee, a Coordinating Board. Each member of the Committee may select a senior level representative to serve on such Board. The Board shall assist the Committee in carrying out its purpose and activities.
+    - **(B)** Chair.— There shall be a Chair of the Coordinating Board. The Chair of the Coordinating Board shall rotate each year among the Secretary of Transportation, the Secretary of Defense, the Secretary of Homeland Security, and the Secretary of Commerce. The order of rotation shall be determined by a majority of the voting members of the Committee.
+  - **(2)** Executive director.— The Secretary of Transportation, in consultation with the Secretary of Defense, the Secretary of Homeland Security, and the Secretary of Commerce, shall appoint an Executive Director of the Committee.
+  - **(3)** Transfers.— Notwithstanding any other provision of law, the head of a Federal department or agency who is a member of the Committee may—
     - **(A)** provide, on a reimbursable or nonreimbursable basis, facilities, equipment, services, personnel, and other support services to carry out the activities of the Committee; and
     - **(B)** transfer funds to another Federal department or agency in order to carry out the activities of the Committee.
-- **(e)** Not later than one year after the date of enactment of this Act and every 5 years thereafter, the Committee shall provide to the Committee on Commerce, Science, and Transportation and the Committee on Environment and Public Works of the Senate and the Committee on Transportation and Infrastructure of the House of Representatives a report that includes—
+- **(e)** Marine Transportation System Assessment and Strategy.— Not later than one year after the date of enactment of this Act and every 5 years thereafter, the Committee shall provide to the Committee on Commerce, Science, and Transportation and the Committee on Environment and Public Works of the Senate and the Committee on Transportation and Infrastructure of the House of Representatives a report that includes—
   - **(1)** steps taken to implement actions recommended in the document titled “National Strategy for the Marine Transportation System: A Framework for Action” and dated July 2008;
   - **(2)** a conditions and performance analysis of the marine transportation system;
   - **(3)** a discussion of the challenges the marine transportation system faces in meeting user demand, including estimates of investment levels required to ensure system infrastructure meets such demand;
   - **(4)** a plan, with recommended actions, for improving the marine transportation system to meet current and future challenges;
   - **(5)** steps taken to implement actions recommended in previous reports required under this subsection; and
   - **(6)** a compendium of the Federal programs engaged in the maritime transportation system.
-- **(f)** In carrying out its purpose and activities, the Committee may consult with marine transportation system-related advisory committees, interested parties, and the public.
-
-Establishment
-
-Purpose
-
-Membership.—
-
-In general
-
-Nonvoting members
-
-Support.—
-
-Coordinating board.—
-
-In general
-
-Chair
-
-Executive director
-
-Transfers
-
-Marine Transportation System Assessment and Strategy
-
-Consultation
+- **(f)** Consultation.— In carrying out its purpose and activities, the Committee may consult with marine transportation system-related advisory committees, interested parties, and the public.
 
 ## Source Credit
 
 *(Added [Pub. L. 112–213, title III, § 310(a)](https://www.govinfo.gov/link/plaw/112/public/213), Dec. 20, 2012, [126 Stat. 1567](https://www.govinfo.gov/link/statute/126/1567), § 55502; renumbered § 55501, [Pub. L. 113–281, title III, § 301(2)](https://www.govinfo.gov/link/plaw/113/public/281), Dec. 18, 2014, [128 Stat. 3042](https://www.govinfo.gov/link/statute/128/3042); amended [Pub. L. 116–283, div. G, title LVXXXIII](https://www.govinfo.gov/link/plaw/116/public/283) [LXXXIII], § 8315, Jan. 1, 2021, [134 Stat. 4699](https://www.govinfo.gov/link/statute/134/4699); renumbered § 50401 and amended, [Pub. L. 117–81, div. C, title XXXV, § 3512(a)(3)](https://www.govinfo.gov/link/plaw/117/public/81), (4), Dec. 27, 2021, [135 Stat. 2239](https://www.govinfo.gov/link/statute/135/2239).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of enactment of this Act, referred to in subsec. (e), probably means the date of enactment of Pub. L. 112–213, which enacted this section and was approved Dec. 20, 2012.
+Amendments 2021—Pub. L. 117–81, § 3512(a)(4), amended section catchline generally, substituting “United States Committee on the Marine Transportation System” for “United States Committee on the Marine Transportation System”. Pub. L. 117–81, § 3512(a)(3), renumbered section 55501 of this title as this section. Subsec. (e)(2). Pub. L. 116–283, § 8315(1), substituted “a conditions and performance analysis” for “an assessment of the condition”. Subsec. (e)(6). Pub. L. 116–283, § 8315(2)–(4), added par. (6). 2014—Pub. L. 113–281 renumbered section 55502 of this title as this section.

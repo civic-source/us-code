@@ -3,15 +3,15 @@ title: "Section 2707 - Authorizations"
 usc_title: 16
 usc_section: "2707"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 2707"
-generated_at: "2026-11-23T21:25:51.955Z"
+generated_at: "2026-11-29T16:07:47.335Z"
 status: "active"
 ---
 
 # § 2707. Authorizations
 
-There are hereby authorized to be appropriated for each of the fiscal years ending September 30, 1978 , September 30, 1979 , and September 30, 1980 , not to exceed $10,000,000 for loans to be made pursuant to section 2702 of this title , such funds to remain available until expended. There are hereby authorized to be appropriated for each of the fiscal years ending September 30, 1978 , September 30, 1979 , September 30, 1980 , not to exceed $100,000,000 for loans to be made pursuant to section 2703 of this title , such funds to remain available until expended.
+There are hereby authorized to be appropriated for each of the fiscal years ending September 30, 1978, September 30, 1979, and September 30, 1980, not to exceed $10,000,000 for loans to be made pursuant to section 2702 of this title, such funds to remain available until expended. There are hereby authorized to be appropriated for each of the fiscal years ending September 30, 1978, September 30, 1979, September 30, 1980, not to exceed $100,000,000 for loans to be made pursuant to section 2703 of this title, such funds to remain available until expended.
 
 
 ## Source Credit

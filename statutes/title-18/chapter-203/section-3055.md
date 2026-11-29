@@ -3,9 +3,9 @@ title: "Section 3055 - Officers’ powers to suppress Indian liquor traffic"
 usc_title: 18
 usc_section: "3055"
 chapter: 203
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3055"
-generated_at: "2026-11-23T21:25:44.174Z"
+generated_at: "2026-11-29T16:07:41.304Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ The chief special officer for the suppression of the liquor traffic among Indian
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 817](https://www.govinfo.gov/link/statute/62/817).)*
+
+## Notes
+
+Historical and Revision Notes Based on section 250 of title 25, U.S.C., 1940 ed., Indians (Aug. 24, 1912, ch. 388, § 1, 37 Stat. 519). The only change was to delete the words at the beginning of the section, “The powers conferred by section 504 of title 28 upon marshals and their deputies are conferred upon.” and the addition, at the end of the section, of the phrase expressing such powers beginning with the words “may execute all warrants”.

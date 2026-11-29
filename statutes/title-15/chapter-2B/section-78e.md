@@ -3,18 +3,22 @@ title: "Section 78e - Transactions on unregistered exchanges"
 usc_title: 15
 usc_section: "78e"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 78e"
-generated_at: "2026-11-23T21:25:39.527Z"
+generated_at: "2026-11-29T16:07:37.881Z"
 status: "active"
 ---
 
 # § 78e. Transactions on unregistered exchanges
 
-  - **(1)** is registered as national securities exchange under section 78f of this title , or
-  - **(2)** is exempted from such registration upon application by the exchange because, in the opinion of the Commission, by reason of the limited volume of transactions effected on such exchange, it is not practicable and not necessary or appropriate in the public interest or for the protection of investors to require such registration.
+It shall be unlawful for any broker, dealer, or exchange, directly or indirectly, to make use of the mails or any means or instrumentality of interstate commerce for the purpose of using any facility of an exchange within or subject to the jurisdiction of the United States to effect any transaction in a security, or to report any such transaction, unless such exchange (1) is registered as national securities exchange under section 78f of this title, or (2) is exempted from such registration upon application by the exchange because, in the opinion of the Commission, by reason of the limited volume of transactions effected on such exchange, it is not practicable and not necessary or appropriate in the public interest or for the protection of investors to require such registration.
 
 
 ## Source Credit
 
 *(June 6, 1934, ch. 404, title I, § 5, [48 Stat. 885](https://www.govinfo.gov/link/statute/48/885).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions For transfer of functions of Securities and Exchange Commission, with certain exceptions, to Chairman of such Commission, see Reorg. Plan No. 10 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3175, 64 Stat. 1265, set out under section 78d of this title.

@@ -1,13 +1,19 @@
 ---
-title: "Section 1094 - Repealed. Pub. L. 94–350, title V, § 516 , July 12, 1976 , 90 Stat. 845"
+title: "Section 1094 - Repealed. Pub. L. 94–350, title V, § 516, July 12, 1976, 90 Stat. 845"
 usc_title: 22
 usc_section: "1094"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1094"
-generated_at: "2026-11-23T21:25:58.392Z"
+generated_at: "2026-11-29T16:07:53.306Z"
 status: "repealed"
 ---
 
-# § 1094. Repealed. Pub. L. 94–350, title V, § 516 , July 12, 1976 , 90 Stat. 845
+# § 1094. Repealed. Pub. L. 94–350, title V, § 516, July 12, 1976, 90 Stat. 845
 
+
+## Notes
+
+Section, act Aug. 13, 1946, ch. 957, title VIII, § 854, 60 Stat. 1024, provided for credit while on military leave. See section 4045 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Oct. 1, 1976, see Pub. L. 94–350, title V, § 524(a), July 12, 1976, 90 Stat. 848.

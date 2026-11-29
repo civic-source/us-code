@@ -3,9 +3,9 @@ title: "Section 2682 - Liquidation and disposal of broadcasting facilities"
 usc_title: 22
 usc_section: "2682"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2682"
-generated_at: "2026-11-23T21:25:58.528Z"
+generated_at: "2026-11-29T16:07:53.624Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Whenever the Secretary finds that the operation of the facilities authorized by 
 ## Source Credit
 
 *(July 9, 1949, ch. 301, § 2, [63 Stat. 408](https://www.govinfo.gov/link/statute/63/408).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 170b of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 6, 1966, 80 Stat. 378.

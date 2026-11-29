@@ -3,9 +3,9 @@ title: "Section 7710 - Authorization of appropriations"
 usc_title: 16
 usc_section: "7710"
 chapter: 96
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 7710"
-generated_at: "2026-11-23T21:25:52.070Z"
+generated_at: "2026-11-29T16:07:47.498Z"
 status: "active"
 ---
 

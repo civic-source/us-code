@@ -3,9 +3,9 @@ title: "Section 1987 - Penalties"
 usc_title: 38
 usc_section: "1987"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 1987"
-generated_at: "2026-11-23T21:26:16.685Z"
+generated_at: "2026-11-29T16:08:10.842Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 85–857](https://www.govinfo.gov/link/plaw/85/public/857), Sept. 2, 1958, [72 Stat. 1167](https://www.govinfo.gov/link/statute/72/1167), § 787; [Pub. L. 99–576, title VII, § 701(47)](https://www.govinfo.gov/link/plaw/99/public/576), Oct. 28, 1986, [100 Stat. 3294](https://www.govinfo.gov/link/statute/100/3294); renumbered § 1987, [Pub. L. 102–83, § 5(a)](https://www.govinfo.gov/link/plaw/102/public/83), Aug. 6, 1991, [105 Stat. 406](https://www.govinfo.gov/link/statute/105/406).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1991—Pub. L. 102–83 renumbered section 787 of this title as this section. 1986—Subsec. (a). Pub. L. 99–576 substituted “any” for “himself or any other”.

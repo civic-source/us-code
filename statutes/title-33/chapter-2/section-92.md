@@ -1,13 +1,20 @@
 ---
-title: "Section 92 - Repealed. Oct. 11, 1951, ch. 495, § 5 , 65 Stat. 407"
+title: "Section 92 - Repealed. Oct. 11, 1951, ch. 495, § 5, 65 Stat. 407"
 usc_title: 33
 usc_section: "92"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 92"
-generated_at: "2026-11-23T21:26:11.289Z"
+generated_at: "2026-11-29T16:08:06.499Z"
 status: "repealed"
 ---
 
-# §§ 91, 92. Repealed. Oct. 11, 1951, ch. 495, § 5 , 65 Stat. 407
+# §§ 91, 92. Repealed. Oct. 11, 1951, ch. 495, § 5, 65 Stat. 407
 
+
+## Notes
+
+Section 91, acts Aug. 19, 1890, ch. 802, § 1, 26 Stat. 325; June 10, 1896, ch. 401, § 1, 29 Stat. 381, related to sound signals for fog.
+Section 92, act Aug. 19, 1890, ch. 802, § 1, 26 Stat. 325, related to speed in fog.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Jan. 1, 1954, see note set out under sections 61 to 63 of this title.

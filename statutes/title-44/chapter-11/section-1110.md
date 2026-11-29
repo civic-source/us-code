@@ -3,9 +3,9 @@ title: "Section 1110 - Daily examination of Congressional Record for immediate o
 usc_title: 44
 usc_section: "1110"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 1110"
-generated_at: "2026-11-23T21:26:18.386Z"
+generated_at: "2026-11-29T16:08:14.111Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The heads of executive departments, independent agencies and establishments, res
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1262](https://www.govinfo.gov/link/statute/82/1262); [Pub. L. 113–235, div. H, title I, § 1301(c)(1)](https://www.govinfo.gov/link/plaw/113/public/235), Dec. 16, 2014, [128 Stat. 2537](https://www.govinfo.gov/link/statute/128/2537).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 215 (Jan. 12, 1895, ch. 23, § 90, 28 Stat. 623; June 20, 1936, ch. 630, title IX, § 14, 49 Stat. 1553).
+Editorial Notes
+Amendments 2014—Pub. L. 113–235 substituted “Director of the Government Publishing Office” for “Public Printer” wherever appearing.

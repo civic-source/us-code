@@ -3,9 +3,9 @@ title: "Section 1330 - Collection of penalties and expenses"
 usc_title: 8
 usc_section: "1330"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 1330"
-generated_at: "2026-11-23T21:25:25.176Z"
+generated_at: "2026-11-29T16:07:23.436Z"
 status: "active"
 ---
 
@@ -23,9 +23,20 @@ status: "active"
       - **(ii)** the maintenance and updating of a system to identify and track criminal aliens, deportable aliens, inadmissible aliens, and aliens illegally entering the United States; and
       - **(iii)** for the repair, maintenance, or construction on the United States border, in areas experiencing high levels of apprehensions of illegal aliens, of structures to deter illegal entry into the United States.
     - **(B)** The amounts which are required to be refunded under subparagraph (A) shall be refunded at least quarterly on the basis of estimates made by the Attorney General of the expenses referred to in subparagraph (A). Proper adjustments shall be made in the amounts subsequently refunded under subparagraph (A) to the extent prior estimates were in excess of, or less than, the amount required to be refunded under subparagraph (A).
-    - **(C)** The amounts required to be refunded from the Immigration Enforcement Account for fiscal year 1996 and thereafter shall be refunded in accordance with estimates made in the budget request of the Attorney General for those fiscal years. Any proposed changes in the amounts designated in such budget requests shall only be made after notification to the Committees on Appropriations of the House of Representatives and the Senate in accordance with section 605 of Public Law 104–134 .
+    - **(C)** The amounts required to be refunded from the Immigration Enforcement Account for fiscal year 1996 and thereafter shall be refunded in accordance with estimates made in the budget request of the Attorney General for those fiscal years. Any proposed changes in the amounts designated in such budget requests shall only be made after notification to the Committees on Appropriations of the House of Representatives and the Senate in accordance with section 605 of Public Law 104–134.
     - **(D)** The Attorney General shall prepare and submit annually to the Congress statements of financial condition of the Immigration Enforcement Account, including beginning account balance, revenues, withdrawals, and ending account balance and projection for the ensuing fiscal year.
 
 ## Source Credit
 
 *(June 27, 1952, ch. 477, title II, ch. 8, § 280, [66 Stat. 230](https://www.govinfo.gov/link/statute/66/230); [Pub. L. 101–649, title V, § 542(a)](https://www.govinfo.gov/link/plaw/101/public/649), Nov. 29, 1990, [104 Stat. 5057](https://www.govinfo.gov/link/statute/104/5057); [Pub. L. 103–416, title II, § 219(s)](https://www.govinfo.gov/link/plaw/103/public/416), Oct. 25, 1994, [108 Stat. 4317](https://www.govinfo.gov/link/statute/108/4317); [Pub. L. 104–208, div. C, title III](https://www.govinfo.gov/link/plaw/104/public/208), §§ 308(g)(4)(C), 382(a), Sept. 30, 1996, [110 Stat. 3009–623](https://www.govinfo.gov/link/statute/110/3009), 3009–651.)*
+
+## Notes
+
+Editorial Notes
+References in Text Sections 203(b) and 543(a) of the Immigration Act of 1990, referred to in subsec. (b)(2)(A), are sections 203(b) and 543(a) of Pub. L. 101–649. Section 203(b) of the Act amended section 1281 of this title. Section 543(a) of the Act amended sections 1221, former 1227, 1229 (now 1224), 1284, 1285, 1286, 1287, 1321, 1322, and 1323 of this title. Section 605 of Public Law 104–134, referred to in subsec. (b)(3)(C), is section 101[(a)] [title VI, § 605] of Pub. L. 104–134, title I, Apr. 26, 1996, 110 Stat. 1321, 1321–63, which is not classified to the Code.
+Amendments 1996—Subsec. (a). Pub. L. 104–208, § 308(g)(4)(C), substituted “1224, 1253(c)(2)” for “1227, 1229, 1253”. Subsec. (b). Pub. L. 104–208, § 382(a), amended subsec. (b) generally. Prior to amendment, subsec. (b) read as follows: “Notwithstanding section 3302 of title 31, the increase in penalties collected resulting from the amendments made by sections 203(b), 543(a), and 544 of the Immigration Act of 1990 shall be credited to the appropriation— “(1) for the Immigration and Naturalization Service for activities that enhance enforcement of provisions of this subchapter, including— “(A) the identification, investigation, and apprehension of criminal aliens, “(B) the implementation of the system described in section 1252(a)(3)(A) of this title, and “(C) for the repair, maintenance, or construction on the United States border, in areas experiencing high levels of apprehensions of illegal aliens, of structures to deter illegal entry into the United States; and “(2) for the Executive Office for Immigration Review in the Department of Justice for the purpose of removing the backlogs in the preparation of transcripts of deportation proceedings conducted under section 1252 of this title.” 1994—Subsec. (b)(1)(C). Pub. L. 103–416 substituted “maintenance” for “maintainance”. 1990—Pub. L. 101–649 designated existing provisions as subsec. (a) and added subsec. (b).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1996 Amendment Amendment by section 308(g)(4)(C) of Pub. L. 104–208 effective, with certain transitional provisions, on the first day of the first month beginning more than 180 days after Sept. 30, 1996, see section 309 of Pub. L. 104–208, set out as a note under section 1101 of this title. Pub. L. 104–208, div. C, title III, § 382(c), Sept. 30, 1996, 110 Stat. 3009–651, provided that: “The amendments made by this section [amending this section and section 1356 of this title] shall apply to fines and penalties collected on or after the date of the enactment of this Act [Sept. 30, 1996].”
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–416 effective as if included in the enactment of the Immigration Act of 1990, Pub. L. 101–649, see section 219(dd) of Pub. L. 103–416, set out as a note under section 1101 of this title.
+Effective Date of 1990 Amendment Pub. L. 101–649, title V, § 542(b), Nov. 29, 1990, 104 Stat. 5057, provided that: “The amendment made by subsection (a) [amending this section] shall apply to fines and penalties collected on or after January 1, 1991.”
+Abolition of Immigration and Naturalization Service and Transfer of Functions For abolition of Immigration and Naturalization Service, transfer of functions, and treatment of related references, see note set out under section 1551 of this title.

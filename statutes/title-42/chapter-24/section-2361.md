@@ -3,9 +3,9 @@ title: "Section 2361 - Contract to purchase by priority purchaser"
 usc_title: 42
 usc_section: "2361"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2361"
-generated_at: "2026-11-23T21:26:32.417Z"
+generated_at: "2026-11-29T16:08:22.927Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Commission may, in the sale of any single-family or duplex house to a priori
 ## Source Credit
 
 *(Aug. 4, 1955, ch. 543, ch. 6, § 61, [69 Stat. 478](https://www.govinfo.gov/link/statute/69/478).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Atomic Energy Commission abolished and functions transferred by sections 5814 and 5841 of this title. See also Transfer of Functions notes set out under those sections.

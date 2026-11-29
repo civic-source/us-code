@@ -3,9 +3,9 @@ title: "Section 522 - Report of business and statistics"
 usc_title: 28
 usc_section: "522"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 522"
-generated_at: "2026-11-23T21:26:01.049Z"
+generated_at: "2026-11-29T16:07:57.628Z"
 status: "active"
 ---
 
@@ -19,7 +19,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 333 . | R.S. § 384. |
+|  | 5 U.S.C. 333. | R.S. § 384. |
 
 
 Historical and Revision Notes
@@ -29,3 +29,16 @@ Historical and Revision Notes
 ## Source Credit
 
 *(Added [Pub. L. 89–554, § 4(c)](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 615](https://www.govinfo.gov/link/statute/80/615); amended [Pub. L. 94–273, § 19](https://www.govinfo.gov/link/plaw/94/public/273), Apr. 21, 1976, [90 Stat. 379](https://www.govinfo.gov/link/statute/90/379); [Pub. L. 107–273, div. A, title II, § 204(b)](https://www.govinfo.gov/link/plaw/107/public/273), Nov. 2, 2002, [116 Stat. 1776](https://www.govinfo.gov/link/statute/116/1776).)*
+
+## Notes
+
+1 So in original. Probably should be followed by “the”.
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 333. R.S. § 384. The words “The Attorney General . . . shall report” are substituted for “It shall be the duty of the Attorney General to make . . . a report”. The word “beginning” is substituted for “commencement”. The words “pertaining to the Department that he considers proper” are substituted for “appertaining thereto that he may deem proper”. The words “and a detailed statement of the amounts used for defraying the expenses of the United States courts in each judicial district” are omitted as obsolete in view of the creation of the Administrative Office of the United States Courts by the Act of Aug. 7, 1939, ch. 501, § 1, 53 Stat. 1223 (Chapter 41 of this title). In paragraph (3), the words “involving the United States” are inserted for clarity. The function of reporting on all cases pending in the United States courts is now vested in the Administrative Office of the United States Courts, see 28 U.S.C. 604.
+Editorial Notes
+References in Text The date of enactment of 21st Century Department of Justice Appropriations Authorization Act, referred to in subsec. (b), is the date of enactment of Pub. L. 107–273, which was approved Nov. 2, 2002.
+Amendments 2002—Pub. L. 107–273 designated existing provisions as subsec. (a) and added subsec. (b). 1976—Pub. L. 94–273 substituted “by April 1 of each year” for “at the beginning of each regular session of Congress”.
+Statutory Notes and Related Subsidiaries
+Report to Congress on Banking Law Offenses Pub. L. 101–647, title XXV, § 2546, Nov. 29, 1990, 104 Stat. 4885, which requires the Attorney General to report to Congress quarterly, after Dec. 31, 1991, on the nature and number of proceedings in progress with respect to banking law offenses, was editorially reclassified as section 41306 of Title 34, Crime Control and Law Enforcement.
+Congressional Oversight Pub. L. 100–700, § 6, Nov. 19, 1988, 102 Stat. 4634, which required the Attorney General to report annually to Congress on referrals of fraud cases and related matters, terminated, effective May 15, 2000, pursuant to section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance. See, also, page 120 of House Document No. 103–7.
+Report to Congress on Robberies and Burglaries Involving Controlled Substances Pub. L. 98–305, § 4, May 31, 1984, 98 Stat. 222, provided that for each of the first three years after May 31, 1984, the Attorney General would submit an annual report to Congress with respect to the enforcement activities of the Attorney General relating to the offenses created by section 2118 of Title 18.
+Report to Congress on Sexual Exploitation of Children Pub. L. 98–292, § 9, May 21, 1984, 98 Stat. 206, which requires the Attorney General to report to Congress annually on prosecutions, convictions, and forfeitures under chapter 110 of Title 18, Crimes and Criminal Procedure, relating to sexual exploitation and other abuse of children, was editorially reclassified as section 41301 of Title 34, Crime Control and Law Enforcement.

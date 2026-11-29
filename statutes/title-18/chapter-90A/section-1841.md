@@ -3,9 +3,9 @@ title: "Section 1841 - Protection of unborn children"
 usc_title: 18
 usc_section: "1841"
 chapter: 90
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1841"
-generated_at: "2026-11-23T21:25:44.098Z"
+generated_at: "2026-11-29T16:07:41.214Z"
 status: "active"
 ---
 
@@ -22,8 +22,8 @@ status: "active"
     - **(D)** Notwithstanding any other provision of law, the death penalty shall not be imposed for an offense under this section.
 - **(b)** The provisions referred to in subsection (a) are the following:
   - **(1)** Sections 36, 37, 43, 111, 112, 113, 114, 115, 229, 242, 245, 247, 248, 351, 831, 844(d), (f), (h)(1), and (i), 924(j), 930, 1111, 1112, 1113, 1114, 1116, 1118, 1119, 1120, 1121, 1153(a), 1201(a), 1203, 1365(a), 1501, 1503, 1505, 1512, 1513, 1751, 1864, 1951, 1952 (a)(1)(B), (a)(2)(B), and (a)(3)(B), 1958, 1959, 1992, 2113, 2114, 2116, 2118, 2119, 2191, 2231, 2241(a), 2245, 2261, 2261A, 2280, 2281, 2332, 2332a, 2332b, 2340A, and 2441 of this title.
-  - **(2)** Section 408(e) of the Controlled Substances Act of 1970 ( 21 U.S.C. 848(e) ).
-  - **(3)** Section 202 of the Atomic Energy Act of 1954 ( 42 U.S.C. 2283 ).
+  - **(2)** Section 408(e) of the Controlled Substances Act of 1970 (21 U.S.C. 848(e)).
+  - **(3)** Section 202 of the Atomic Energy Act of 1954 (42 U.S.C. 2283).
 - **(c)** Nothing in this section shall be construed to permit the prosecution—
   - **(1)** of any person for conduct relating to an abortion for which the consent of the pregnant woman, or a person authorized by law to act on her behalf, has been obtained or for which such consent is implied by law;
   - **(2)** of any person for any medical treatment of the pregnant woman or her unborn child; or
@@ -33,3 +33,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 108–212, § 2(a)](https://www.govinfo.gov/link/plaw/108/public/212), Apr. 1, 2004, [118 Stat. 568](https://www.govinfo.gov/link/statute/118/568).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 202 of the Atomic Energy Act of 1954 (42 U.S.C. 2283), referred to in subsec. (b)(3), probably means section 235 of the Atomic Energy Act of 1954, act Aug. 1, 1946, ch. 724, title I, as added by Pub. L. 96–295, title II, § 202(a), June 30, 1980, 94 Stat. 786, which is classified to section 2283 of Title 42, The Public Health and Welfare. Section 202 of the Atomic Energy Act of 1954, which related to the authority of the Joint Committee on Atomic Energy, was classified to section 2252 of Title 42 and was repealed by act Aug. 1, 1946, ch. 724, title I, § 302(a), as added Pub. L. 95–110, § 1, Sept. 20, 1977, 91 Stat. 884; renumbered title I, Pub. L. 102–486, title IX, § 902(a)(8), Oct. 24, 1992, 106 Stat. 2944.
+Statutory Notes and Related Subsidiaries
+Short Title of 2004 Amendment Pub. L. 108–212, § 1, Apr. 1, 2004, 118 Stat. 568, provided that: “This Act [enacting this chapter and section 919a of Title 10, Armed Forces] may be cited as the ‘Unborn Victims of Violence Act of 2004’ or ‘Laci and Conner’s Law’.”

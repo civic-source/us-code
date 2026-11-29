@@ -1,13 +1,18 @@
 ---
-title: "Section 1621w - Repealed. Pub. L. 111–148, title X, § 10221(a) , Mar. 23, 2010 , 124 Stat. 935"
+title: "Section 1621w - Repealed. Pub. L. 111–148, title X, § 10221(a), Mar. 23, 2010, 124 Stat. 935"
 usc_title: 25
 usc_section: "1621w"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 1621w"
-generated_at: "2026-11-23T21:25:54.621Z"
+generated_at: "2026-11-29T16:07:50.194Z"
 status: "repealed"
 ---
 
-# § 1621w. Repealed. Pub. L. 111–148, title X, § 10221(a) , Mar. 23, 2010 , 124 Stat. 935
+# § 1621w. Repealed. Pub. L. 111–148, title X, § 10221(a), Mar. 23, 2010, 124 Stat. 935
 
+
+## Notes
+
+Section, Pub. L. 94–437, title II, § 224, as added Pub. L. 102–573, title II, § 217(a), Oct. 29, 1992, 106 Stat. 4559, authorized appropriations to carry out this subchapter through fiscal year 2000.
+The repeal is based on section 101(b)(5) of title I of S. 1790, One Hundred Eleventh Congress, as reported by the Committee on Indian Affairs of the Senate in Dec. 2009, which was enacted into law by section 10221(a) of Pub. L. 111–148.

@@ -3,15 +3,15 @@ title: "Section 1962 - Copies to the States"
 usc_title: 25
 usc_section: "1962"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 1962"
-generated_at: "2026-11-23T21:25:54.647Z"
+generated_at: "2026-11-29T16:07:50.243Z"
 status: "active"
 ---
 
 # § 1962. Copies to the States
 
-Within sixty days after November 8, 1978 , the Secretary shall send to the Governor, chief justice of the highest court of appeal, and the attorney general of each State a copy of this chapter, together with committee reports and an explanation of the provisions of this chapter.
+Within sixty days after November 8, 1978, the Secretary shall send to the Governor, chief justice of the highest court of appeal, and the attorney general of each State a copy of this chapter, together with committee reports and an explanation of the provisions of this chapter.
 
 
 ## Source Credit

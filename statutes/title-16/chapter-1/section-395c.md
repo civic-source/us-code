@@ -3,9 +3,9 @@ title: "Section 395c - Hunting and fishing; general rules and regulations; prote
 usc_title: 16
 usc_section: "395c"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 395c"
-generated_at: "2026-11-23T21:25:51.419Z"
+generated_at: "2026-11-29T16:07:46.616Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ All hunting or the killing, wounding, or capturing at any time of any wild bird 
 ## Source Credit
 
 *(Apr. 19, 1930, ch. 200, § 4, [46 Stat. 227](https://www.govinfo.gov/link/statute/46/227).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is act Apr. 19, 1930, which is classified to sections 395 to 395j of this title. For complete classification of this Act to the Code, see Tables.
+Statutory Notes and Related Subsidiaries
+Hawaiʻi Volcanoes National Park Designation of portion of Hawaii National Park situated on island of Hawaii as Hawaiʻi Volcanoes National Park, effective Sept. 22, 1961, see section 391d of this title.
+Haleakala̅ National Park Establishment of detached portion of Hawaii National Park lying on island of Maui as Haleakala̅ National Park, effective July 1, 1961, see section 396b of this title.

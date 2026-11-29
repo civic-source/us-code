@@ -3,9 +3,9 @@ title: "Section 837a - Limitation of sale, delivery, and exchange of electric en
 usc_title: 16
 usc_section: "837a"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 837a"
-generated_at: "2026-11-23T21:25:51.782Z"
+generated_at: "2026-11-29T16:07:47.058Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Subject to the provisions of this chapter, the sale, delivery, and exchange of e
 ## Source Credit
 
 *([Pub. L. 88–552, § 2](https://www.govinfo.gov/link/plaw/88/public/552), Aug. 31, 1964, [78 Stat. 756](https://www.govinfo.gov/link/statute/78/756).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Functions of Secretary of the Interior with respect to Bonneville Power Administration transferred to Secretary of Energy by section 7152(a)(1)(D), (2) of Title 42, The Public Health and Welfare, with Bonneville Power Administration to be preserved as a distinct organizational entity within Department of Energy and headed by an Administrator.

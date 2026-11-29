@@ -3,9 +3,9 @@ title: "Section 707 - Violations and penalties; forfeitures"
 usc_title: 16
 usc_section: "707"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 707"
-generated_at: "2026-11-23T21:25:51.732Z"
+generated_at: "2026-11-29T16:07:46.979Z"
 status: "active"
 ---
 
@@ -21,3 +21,12 @@ status: "active"
 ## Source Credit
 
 *(July 3, 1918, ch. 128, § 6, [40 Stat. 756](https://www.govinfo.gov/link/statute/40/756); June 20, 1936, ch. 634, § 2, [49 Stat. 1556](https://www.govinfo.gov/link/statute/49/1556); [Pub. L. 86–732](https://www.govinfo.gov/link/plaw/86/public/732), Sept. 8, 1960, [74 Stat. 866](https://www.govinfo.gov/link/statute/74/866); [Pub. L. 99–645, title V, § 501](https://www.govinfo.gov/link/plaw/99/public/645), Nov. 10, 1986, [100 Stat. 3590](https://www.govinfo.gov/link/statute/100/3590); [Pub. L. 105–312, title I, § 103](https://www.govinfo.gov/link/plaw/105/public/312), Oct. 30, 1998, [112 Stat. 2956](https://www.govinfo.gov/link/statute/112/2956).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1998—Subsec. (a). Pub. L. 105–312, § 103(1), substituted “$15,000” for “$500”. Subsecs. (c), (d). Pub. L. 105–312, § 103(2), (3), added subsec. (c) and redesignated former subsec. (c) as (d). 1986—Subsec. (b). Pub. L. 99–645 substituted “shall knowingly” for “shall” in introductory provisions. 1960—Pub. L. 86–732 designated existing provisions as subsec. (a), inserted “Except as otherwise provided in this section”, and added subsecs. (b) and (c). 1936—Act June 20, 1936, substituted “conventions” for “convention”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1936 Amendment Act June 20, 1936, ch. 634, § 2, 49 Stat. 1556, provided in part that the amendment by section 2 is effective as of the day aforesaid (June 30, 1937). See note under section 703 of this title.
+Executive Documents
+Transfer of Functions For transfer of certain enforcement functions of Secretary or other official in Department of the Interior under this subchapter to Federal Inspector, Office of Federal Inspector for the Alaska Natural Gas Transportation System, and subsequent transfer to Secretary of Energy, then to Federal Coordinator for Alaska Natural Gas Transportation Projects, see Transfer of Functions note set out under section 706 of this title.

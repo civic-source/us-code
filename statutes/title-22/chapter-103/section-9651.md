@@ -3,16 +3,16 @@ title: "Section 9651 - Establishment of risk and audit committees"
 usc_title: 22
 usc_section: "9651"
 chapter: 103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 9651"
-generated_at: "2026-11-23T21:25:58.783Z"
+generated_at: "2026-11-29T16:07:54.010Z"
 status: "active"
 ---
 
 # § 9651. Establishment of risk and audit committees
 
-- **(a)** To assist the Board to fulfill its duties and responsibilities under section 9621(a) of this title , the Corporation shall establish a risk committee and an audit committee.
-- **(b)** Subject to the direction of the Board, the risk committee established under subsection (a) shall have oversight responsibility of—
+- **(a)** In general To assist the Board to fulfill its duties and responsibilities under section 9621(a) of this title, the Corporation shall establish a risk committee and an audit committee.
+- **(b)** Duties and responsibilities of risk committee Subject to the direction of the Board, the risk committee established under subsection (a) shall have oversight responsibility of—
   - **(1)** formulating risk management policies of the operations of the Corporation;
   - **(2)** reviewing and providing guidance on operation of the Corporation’s global risk management framework;
   - **(3)** developing policies for enterprise risk management, monitoring, and management of strategic, reputational, regulatory, operational, developmental, environmental, social, and financial risks;
@@ -21,7 +21,7 @@ status: "active"
     - **(A)** knowingly engaging in acts of corruption;
     - **(B)** knowingly providing material or financial support for terrorism, drug trafficking, or human trafficking; or
     - **(C)** responsible for ordering or otherwise directing serious or gross violations of human rights.
-- **(c)** Subject to the direction of the Board, the audit committee established under subsection (a) shall have the oversight responsibility of—
+- **(c)** Duties and responsibilities of audit committee Subject to the direction of the Board, the audit committee established under subsection (a) shall have the oversight responsibility of—
   - **(1)** the integrity of the Corporation’s financial reporting and systems of internal controls regarding finance and accounting;
   - **(2)** the integrity of the Corporation’s financial statements;
   - **(3)** the performance of the Corporation’s internal audit function; and

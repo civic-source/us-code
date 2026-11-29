@@ -3,15 +3,15 @@ title: "Section 2471 - Authorization of appropriations"
 usc_title: 15
 usc_section: "2471"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 2471"
-generated_at: "2026-11-23T21:25:39.928Z"
+generated_at: "2026-11-29T16:07:38.370Z"
 status: "active"
 ---
 
 # § 2471. Authorization of appropriations
 
-There are authorized to be appropriated to carry out the purposes of this chapter, not to exceed $6,250,000 for the fiscal year ending June 30, 1976 , and the subsequent transition period ending September 30, 1976 ; not to exceed $5,000,000 for the fiscal year ending September 30, 1977 ; and not to exceed $5,000,000 for the fiscal year ending September 30, 1978 . Funds appropriated for any fiscal year shall remain available for obligation until expended.
+There are authorized to be appropriated to carry out the purposes of this chapter, not to exceed $6,250,000 for the fiscal year ending June 30, 1976, and the subsequent transition period ending September 30, 1976; not to exceed $5,000,000 for the fiscal year ending September 30, 1977; and not to exceed $5,000,000 for the fiscal year ending September 30, 1978. Funds appropriated for any fiscal year shall remain available for obligation until expended.
 
 
 ## Source Credit

@@ -3,9 +3,9 @@ title: "Section 5109A - Revision of decisions on grounds of clear and unmistakab
 usc_title: 38
 usc_section: "5109A"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 5109A"
-generated_at: "2026-11-23T21:26:16.815Z"
+generated_at: "2026-11-29T16:08:11.025Z"
 status: "active"
 ---
 
@@ -20,3 +20,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 105–111, § 1(a)(1)](https://www.govinfo.gov/link/plaw/105/public/111), Nov. 21, 1997, [111 Stat. 2271](https://www.govinfo.gov/link/statute/111/2271).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 105–111, § 1(c)(1), Nov. 21, 1997, 111 Stat. 2272, provided that: “Sections 5109A and 7111 of title 38, United States Code, as added by this section, apply to any determination made before, on, or after the date of the enactment of this Act [Nov. 21, 1997].”

@@ -1,13 +1,19 @@
 ---
-title: "Section 5406 - Repealed. Pub. L. 106–34, § 4(a) , June 8, 1999 , 113 Stat. 121"
+title: "Section 5406 - Repealed. Pub. L. 106–34, § 4(a), June 8, 1999, 113 Stat. 121"
 usc_title: 15
 usc_section: "5406"
 chapter: 80
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 5406"
-generated_at: "2026-11-23T21:25:40.011Z"
+generated_at: "2026-11-29T16:07:38.475Z"
 status: "repealed"
 ---
 
-# §§ 5404 to 5406. Repealed. Pub. L. 106–34, § 4(a) , June 8, 1999 , 113 Stat. 121
+# §§ 5404 to 5406. Repealed. Pub. L. 106–34, § 4(a), June 8, 1999, 113 Stat. 121
 
+
+## Notes
+
+Section 5404, Pub. L. 101–592, § 5, Nov. 16, 1990, 104 Stat. 2945; Pub. L. 104–113, § 11(d), Mar. 7, 1996, 110 Stat. 780, required testing and certification of fasteners.
+Section 5405, Pub. L. 101–592, § 6, Nov. 16, 1990, 104 Stat. 2947; Pub. L. 104–113, § 11(e), Mar. 7, 1996, 110 Stat. 781, provided for laboratory accreditation.
+Section 5406, Pub. L. 101–592, § 7, Nov. 16, 1990, 104 Stat. 2948; Pub. L. 104–113, § 11(f), Mar. 7, 1996, 110 Stat. 781, related to sale of domestic and imported fasteners subsequent to manufacture.

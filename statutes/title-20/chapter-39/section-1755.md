@@ -3,9 +3,9 @@ title: "Section 1755 - Additional priority of remedies after finding of de jure 
 usc_title: 20
 usc_section: "1755"
 chapter: 39
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1755"
-generated_at: "2026-11-23T21:25:47.363Z"
+generated_at: "2026-11-29T16:07:44.504Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Notwithstanding any other provision of law, after June 30, 1974 no court of the 
 ## Source Credit
 
 *([Pub. L. 93–380, title II, § 256](https://www.govinfo.gov/link/plaw/93/public/380), Aug. 21, 1974, [88 Stat. 520](https://www.govinfo.gov/link/statute/88/520).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on and after sixtieth day after Aug. 21, 1974, see section 2(c) of Pub. L. 93–380, set out as a note under section 1221–1 of this title.

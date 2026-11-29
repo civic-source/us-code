@@ -3,20 +3,27 @@ title: "Section 6992i - General provisions"
 usc_title: 42
 usc_section: "6992i"
 chapter: 82
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6992i"
-generated_at: "2026-11-23T21:26:33.042Z"
+generated_at: "2026-11-29T16:08:23.434Z"
 status: "active"
 ---
 
 # § 6992i. General provisions
 
-- **(a)**
+- **(a)** Consultation
   - **(1)** In promulgating regulations under this subchapter, the Administrator shall consult with the affected States and may consult with other interested parties.
   - **(2)** The Administrator shall also consult with the International Joint Commission to determine how to monitor the disposal of medical waste emanating from Canada.
-- **(b)** In the case of the regulations required by this subchapter to be promulgated within 9 months after November 1, 1988 , the Administrator may promulgate such regulations in interim final form without prior opportunity for public comment, but the Administrator shall provide an opportunity for public comment on the interim final rule. The promulgation of such regulations shall not be subject to the Paperwork Reduction Act of 1980. 1 1 See References in Text note below.
-- **(c)** Nothing in this subchapter shall affect the authority of the Administrator to regulate medical waste, including medical waste listed under section 6992a of this title , under subchapter III of this chapter.
+- **(b)** Public comment In the case of the regulations required by this subchapter to be promulgated within 9 months after November 1, 1988, the Administrator may promulgate such regulations in interim final form without prior opportunity for public comment, but the Administrator shall provide an opportunity for public comment on the interim final rule. The promulgation of such regulations shall not be subject to the Paperwork Reduction Act of 1980.1 1 See References in Text note below.
+- **(c)** Relationship to subchapter III Nothing in this subchapter shall affect the authority of the Administrator to regulate medical waste, including medical waste listed under section 6992a of this title, under subchapter III of this chapter.
 
 ## Source Credit
 
 *([Pub. L. 89–272, title II, § 11009](https://www.govinfo.gov/link/plaw/89/public/272), formerly § 11010, as added [Pub. L. 100–582, § 2(a)](https://www.govinfo.gov/link/plaw/100/public/582), Nov. 1, 1988, [102 Stat. 2957](https://www.govinfo.gov/link/statute/102/2957); renumbered § 11009, [Pub. L. 105–362, title V, § 501(h)(1)(B)](https://www.govinfo.gov/link/plaw/105/public/362), Nov. 10, 1998, [112 Stat. 3284](https://www.govinfo.gov/link/statute/112/3284).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text The Paperwork Reduction Act of 1980, referred to in subsec. (b), is Pub. L. 96–511, Dec. 11, 1980, 94 Stat. 2812, which was classified principally to chapter 35 (§ 3501 et seq.) of Title 44, Public Printing and Documents, prior to the general amendment of that chapter by Pub. L. 104–13, § 2, May 22, 1995, 109 Stat. 163. For complete classification of this Act to the Code, see Short Title of 1980 Amendment note set out under section 101 of Title 44 and Tables.
+Prior Provisions A prior section 11009 of Pub. L. 89–272 was renumbered section 11008 and is classified to section 6992h of this title.

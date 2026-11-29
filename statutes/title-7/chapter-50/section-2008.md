@@ -3,9 +3,9 @@ title: "Section 2008 - Rural development and farm loan program activities"
 usc_title: 7
 usc_section: "2008"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2008"
-generated_at: "2026-11-23T21:25:28.226Z"
+generated_at: "2026-11-29T16:07:26.313Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Secretary may not complete a study of, or enter into a contract with a priva
 ## Source Credit
 
 *([Pub. L. 87–128, title III, § 365](https://www.govinfo.gov/link/plaw/87/public/128), as added [Pub. L. 110–234, title V, § 5306](https://www.govinfo.gov/link/plaw/110/public/234), May 22, 2008, [122 Stat. 1153](https://www.govinfo.gov/link/statute/122/1153), and [Pub. L. 110–246, § 4(a)](https://www.govinfo.gov/link/plaw/110/public/246), title V, § 5306, June 18, 2008, [122 Stat. 1664](https://www.govinfo.gov/link/statute/122/1664), 1915.)*
+
+## Notes
+
+Editorial Notes
+Codification Pub. L. 110–234 and Pub. L. 110–246 enacted identical sections. Pub. L. 110–234 was repealed by section 4(a) of Pub. L. 110–246.
+Prior Provisions A prior section 2008, Pub. L. 87–128, title III, § 365, as added Pub. L. 101–624, title XXIII, § 2316(a), Nov. 28, 1990, 104 Stat. 4000; amended Pub. L. 102–237, title VII, § 701(e), Dec. 13, 1991, 105 Stat. 1879, related to system for delivery of certain rural development programs, prior to repeal by Pub. L. 104–127, title VII, § 753(a), Apr. 4, 1996, 110 Stat. 1131.
+Statutory Notes and Related Subsidiaries
+Effective Date Enactment of this section and repeal of Pub. L. 110–234 by Pub. L. 110–246 effective May 22, 2008, the date of enactment of Pub. L. 110–234, see section 4 of Pub. L. 110–246, set out as a note under section 8701 of this title.

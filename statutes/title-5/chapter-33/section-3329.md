@@ -3,16 +3,16 @@ title: "Section 3329 - Appointments of military reserve technicians to positions
 usc_title: 5
 usc_section: "3329"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 3329"
-generated_at: "2026-11-23T21:25:23.154Z"
+generated_at: "2026-11-29T16:07:21.244Z"
 status: "active"
 ---
 
 # § 3329. Appointments of military reserve technicians to positions in the competitive service
 
 - **(a)** For the purpose of this section, the term “military reserve technician” has the meaning given the term “military technician (dual status)” by section 8401(30).
-- **(b)** The Secretary of Defense shall take such steps as may be necessary to ensure that, except as provided in subsection (d), any military reserve technician who is involuntarily separated from technician service, after completing at least 15 years of such service and 20 years of service creditable under section 12732 of title 10 , by reason of ceasing to satisfy the condition described in section 8401(30)(B) 1 1 See References in Text note below. shall, if appropriate written application is submitted within 1 year after the date of separation, be provided placement consideration in a position described in subsection (c) through a priority placement program of the Department of Defense.
+- **(b)** The Secretary of Defense shall take such steps as may be necessary to ensure that, except as provided in subsection (d), any military reserve technician who is involuntarily separated from technician service, after completing at least 15 years of such service and 20 years of service creditable under section 12732 of title 10, by reason of ceasing to satisfy the condition described in section 8401(30)(B) 1 1 See References in Text note below. shall, if appropriate written application is submitted within 1 year after the date of separation, be provided placement consideration in a position described in subsection (c) through a priority placement program of the Department of Defense.
 - **(c)**
   - **(1)** The position for which placement consideration shall be provided to a former military technician under subsection (b) shall be a position—
     - **(A)** in either the competitive service or the excepted service;
@@ -26,4 +26,12 @@ status: "active"
 
 ## Source Credit
 
-*(Added [Pub. L. 102–484, div. A, title V, § 544(a)](https://www.govinfo.gov/link/plaw/102/public/484), Oct. 23, 1992, [106 Stat. 2415](https://www.govinfo.gov/link/statute/106/2415); amended [Pub. L. 104–106, div. A, title X, § 1037(a)](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 431](https://www.govinfo.gov/link/statute/110/431); [Pub. L. 105–85, div. A, title XI, § 1103](https://www.govinfo.gov/link/plaw/105/public/85), Nov. 18, 1997, [111 Stat. 1923](https://www.govinfo.gov/link/statute/111/1923); [Pub. L. 106–398, § 1 [[div. A]](https://www.govinfo.gov/link/plaw/106/public/398), title X, § 1087(f)(1)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–293.)*
+*(Added [Pub. L. 102–484, div. A, title V, § 544(a)](https://www.govinfo.gov/link/plaw/102/public/484), Oct. 23, 1992, [106 Stat. 2415](https://www.govinfo.gov/link/statute/106/2415); amended [Pub. L. 104–106, div. A, title X, § 1037(a)](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 431](https://www.govinfo.gov/link/statute/110/431); [Pub. L. 105–85, div. A, title XI, § 1103](https://www.govinfo.gov/link/plaw/105/public/85), Nov. 18, 1997, [111 Stat. 1923](https://www.govinfo.gov/link/statute/111/1923); [Pub. L. 106–398, § 1 \[\[div. A\]](https://www.govinfo.gov/link/plaw/106/public/398), title X, § 1087(f)(1)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–293.)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 8401(30) of this title, referred to in subsecs. (a) and (b), was amended generally by Pub. L. 106–65, div. A, title V, § 522(c)(2), Oct. 5, 1999, 113 Stat. 597, and, as so amended, no longer contains a subpar. (B).
+Codification Another section 3329 was renumbered section 3330 of this title.
+Amendments 2000—Subsec. (a). Pub. L. 106–398, § 1 [[div. A], title X, § 1087(f)(1)(A)], substituted “the term ‘military technician (dual status)’ ” for “such term”. Subsec. (b). Pub. L. 106–398, § 1 [[div. A], title X, § 1087(f)(1)(B)], substituted “section 12732 of title 10” for “section 1332 of title 10”. 1997—Subsec. (b). Pub. L. 105–85 struck out “a position described in subsection (c) not later than 6 months after the date of the application” after “program of the Department of Defense”. 1996—Subsec. (b). Pub. L. 104–106, § 1037(a)(1), substituted “be provided placement consideration in a position described in subsection (c) through a priority placement program of the Department of Defense” for “be offered”. Subsec. (c). Pub. L. 104–106, § 1037(a)(2), added subsec. (c) and struck out former subsec. (c) which read as follows: “The position to be offered shall be a position— “(1) in the competitive service; “(2) within the Department of Defense; “(3) for which the individual is qualified; and “(4) the rate of basic pay for which is not less than the rate last received for technician service before separation.”

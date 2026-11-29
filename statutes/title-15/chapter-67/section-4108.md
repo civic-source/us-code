@@ -3,15 +3,15 @@ title: "Section 4108 - Arctic research plan"
 usc_title: 15
 usc_section: "4108"
 chapter: 67
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 4108"
-generated_at: "2026-11-23T21:25:39.988Z"
+generated_at: "2026-11-29T16:07:38.447Z"
 status: "active"
 ---
 
 # § 4108. Arctic research plan
 
-- **(a)** The Interagency Committee, in consultation with the Commission, the Governor of the State of Alaska, the residents of the Arctic, the private sector, and public interest groups, shall prepare a comprehensive 5-year program plan (hereinafter referred to as the “Plan”) for the overall Federal effort in Arctic research. The Plan shall be prepared and submitted to the President for transmittal to the Congress within one year after July 31, 1984 , and shall be revised biennially thereafter.
+- **(a)** The Interagency Committee, in consultation with the Commission, the Governor of the State of Alaska, the residents of the Arctic, the private sector, and public interest groups, shall prepare a comprehensive 5-year program plan (hereinafter referred to as the “Plan”) for the overall Federal effort in Arctic research. The Plan shall be prepared and submitted to the President for transmittal to the Congress within one year after July 31, 1984, and shall be revised biennially thereafter.
 - **(b)** The Plan shall contain but need not be limited to the following elements:
   - **(1)** an assessment of national needs and problems regarding the Arctic and the research necessary to address those needs or problems;
   - **(2)** a statement of the goals and objectives of the Interagency Committee for national Arctic research;
@@ -22,3 +22,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 98–373, title I, § 109](https://www.govinfo.gov/link/plaw/98/public/373), July 31, 1984, [98 Stat. 1247](https://www.govinfo.gov/link/statute/98/1247).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Termination of Reporting Requirements For termination, effective May 15, 2000, of provisions of law requiring submittal to Congress of any annual, semiannual, or other regular periodic report listed in House Document No. 103–7 (in which the biennial revision required under subsec. (a) of this section is listed on page 174), see section 3003 of Pub. L. 104–66, as amended, and section 1(a)(4) [div. A, § 1402] of Pub. L. 106–554, set out as notes under section 1113 of Title 31, Money and Finance.
+Executive Documents
+Delegation of Functions Functions of President under subsec. (a) delegated to Director of the National Science Foundation, see Memorandum of President of the United States, Feb. 17, 2005, 70 F.R. 9841, set out as a note under section 4107 of this title.

@@ -1,13 +1,17 @@
 ---
-title: "Section 467 - Repealed. Pub. L. 113–287, § 7 , Dec. 19, 2014 , 128 Stat. 3272"
+title: "Section 467 - Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
 usc_title: 16
 usc_section: "467"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 467"
-generated_at: "2026-11-23T21:25:51.636Z"
+generated_at: "2026-11-29T16:07:46.849Z"
 status: "repealed"
 ---
 
-# § 467. Repealed. Pub. L. 113–287, § 7 , Dec. 19, 2014 , 128 Stat. 3272
+# § 467. Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272
 
+
+## Notes
+
+Section, act Aug. 21, 1935, ch. 593, § 7, 49 Stat. 668, related to conflict of laws.

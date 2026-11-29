@@ -3,9 +3,9 @@ title: "Section 1487 - Temporary interment"
 usc_title: 10
 usc_section: "1487"
 chapter: 75
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1487"
-generated_at: "2026-11-23T21:25:32.492Z"
+generated_at: "2026-11-29T16:07:30.832Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Whenever necessary for the temporary interment of remains pending transportation
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1487 | 5:2159 (as applicable to armed forces). | July 15, 1954, ch. 507, § 9 (as applicable to armed forces), 68 Stat. 480 . |
+| 1487 | 5:2159 (as applicable to armed forces). | July 15, 1954, ch. 507, § 9 (as applicable to armed forces), 68 Stat. 480. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ July 15, 1954, ch. 507, § 9
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 115.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 1487 5:2159 (as applicable to armed forces). July 15, 1954, ch. 507, § 9 (as applicable to armed forces), 68 Stat. 480. The words “as authorized by this chapter, section 103a(c) of this Title, and section 224 of Title 42”, “by purchase or otherwise”, “care and”, and “single or multiple” are omitted as surplusage. The word “continental” is omitted as covered by the definition of “United States” in section 101(1) of this title.

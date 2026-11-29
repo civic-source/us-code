@@ -3,9 +3,9 @@ title: "Section 421 - Acquisition of lands for irrigation project; eminent domai
 usc_title: 43
 usc_section: "421"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 421"
-generated_at: "2026-11-23T21:26:19.776Z"
+generated_at: "2026-11-29T16:08:13.686Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Where, in carrying out the provisions of this Act, it becomes necessary to acqui
 ## Source Credit
 
 *(June 17, 1902, ch. 1093, § 7, [32 Stat. 389](https://www.govinfo.gov/link/statute/32/389).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is act June 17, 1902, popularly known as the Reclamation Act, which is classified generally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 371 of this Title and Tables.
+Statutory Notes and Related Subsidiaries
+Section as Unaffected by Submerged Lands Act Provisions of this section as not amended, modified, or repealed by the Submerged Lands Act, see section 1303 of this title.

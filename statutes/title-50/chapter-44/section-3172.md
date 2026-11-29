@@ -3,9 +3,9 @@ title: "Section 3172 - Extension of stay"
 usc_title: 50
 usc_section: "3172"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3172"
-generated_at: "2026-11-23T21:26:39.020Z"
+generated_at: "2026-11-29T16:08:28.960Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Whenever the President determines and reports to Congress in accordance with sec
 ## Source Credit
 
 *(July 26, 1947, ch. 343, title IX, § 902, as added [Pub. L. 104–93, title III, § 303(a)](https://www.govinfo.gov/link/plaw/104/public/93), Jan. 6, 1996, [109 Stat. 964](https://www.govinfo.gov/link/statute/109/964).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 441a of this title prior to editorial reclassification and renumbering as this section.

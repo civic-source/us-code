@@ -3,9 +3,9 @@ title: "Section 549a - Review of navigation, flood control, and water supply pro
 usc_title: 33
 usc_section: "549a"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 549a"
-generated_at: "2026-11-23T21:26:11.314Z"
+generated_at: "2026-11-29T16:08:06.536Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Secretary of the Army, acting through the Chief of Engineers, is authorized 
 ## Source Credit
 
 *([Pub. L. 91–611, title II, § 216](https://www.govinfo.gov/link/plaw/91/public/611), Dec. 31, 1970, [84 Stat. 1830](https://www.govinfo.gov/link/statute/84/1830).)*
+
+## Notes
+
+1 So in original. Probably should be “due to”.
+Editorial Notes
+Codification Section is from Pub. L. 91–611, popularly known as the “Flood Control Act of 1970”.

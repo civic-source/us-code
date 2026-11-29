@@ -3,9 +3,9 @@ title: "Section 171 - Declaration of purpose and policy"
 usc_title: 29
 usc_section: "171"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 171"
-generated_at: "2026-11-23T21:26:02.169Z"
+generated_at: "2026-11-29T16:07:56.585Z"
 status: "active"
 ---
 
@@ -20,3 +20,9 @@ It is the policy of the United States that—
 ## Source Credit
 
 *(June 23, 1947, ch. 120, title II, § 201, [61 Stat. 152](https://www.govinfo.gov/link/statute/61/152).)*
+
+## Notes
+
+Executive Documents
+Executive Order No. 11482 Ex. Ord. No. 11482, Sept. 22, 1969, 34 F.R. 14723, which related to the Construction Industry Collective Bargaining Commission, was revoked by Ex. Ord. No. 12110, Dec. 28, 1978, 44 F.R. 1069, formerly set out as a note under section 1013 of Title 5, Government Organization and Employees.
+Executive Order No. 11849 Ex. Ord. No. 11849, Apr. 1, 1975, 40 F.R. 14887, which related to the Collective Bargaining Committee in Construction, was revoked by Ex. Ord. No. 12110, Dec. 28, 1978, 44 F.R. 1069, formerly set out as a note under section 1013 of Title 5, Government Organization and Employees.

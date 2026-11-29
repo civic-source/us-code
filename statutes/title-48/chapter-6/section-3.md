@@ -1,13 +1,20 @@
 ---
-title: "Section 3 - Repealed. Sept. 26, 1950, ch. 1049, § 13(2) , 64 Stat. 1043"
+title: "Section 3 - Repealed. Sept. 26, 1950, ch. 1049, § 13(2), 64 Stat. 1043"
 usc_title: 48
 usc_section: "3"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 3"
-generated_at: "2026-11-23T21:26:37.980Z"
+generated_at: "2026-11-29T16:08:26.190Z"
 status: "repealed"
 ---
 
-# §§ 1323 to 1323–3. Repealed. Sept. 26, 1950, ch. 1049, § 13(2) , 64 Stat. 1043
+# §§ 1323 to 1323–3. Repealed. Sept. 26, 1950, ch. 1049, § 13(2), 64 Stat. 1043
 
+
+## Notes
+
+Section 1323, acts Aug. 24, 1912, ch. 390, § 6, 37 Stat. 563; Aug. 12, 1949, ch. 422, § 2, 63 Stat. 601, related to establishment and operation of various facilities.
+Section 1323–1, acts Aug. 24, 1912, ch. 390, § 6, 37 Stat. 563; Aug. 12, 1949, ch. 422, § 2, 63 Stat. 601, related to organization and conduct of facilities as business operations.
+Section 1323–2, act June 19, 1934, ch. 667, § 1, as added Aug. 12, 1949, ch. 422, § 2, 63 Stat. 602, related to receipts, sales, and services.
+Section 1323–3, act June 19, 1934, ch. 667, § 1, as added Aug. 12, 1949, ch. 422, § 2, 63 Stat. 602, related to exemption of operations of postal service.

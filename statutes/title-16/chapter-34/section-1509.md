@@ -1,13 +1,19 @@
 ---
-title: "Section 1509 - Repealed. Pub. L. 95–313, § 16(a)(7) , formerly § 13(a)(7), July 1, 1978 , 92 Stat. 374 ; renumbered § 16(a)(7), Pub. L. 101–624, title XII, § 1215(1) , Nov. 28, 1990 , 104 Stat. 3525"
+title: "Section 1509 - Repealed. Pub. L. 95–313, § 16(a)(7), formerly § 13(a)(7), July 1, 1978, 92 Stat. 374; renumbered § 16(a)(7), Pub. L. 101–624, title XII, § 1215(1), Nov. 28, 1990, 104 Stat. 3525"
 usc_title: 16
 usc_section: "1509"
 chapter: 34
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1509"
-generated_at: "2026-11-23T21:25:51.892Z"
+generated_at: "2026-11-29T16:07:47.200Z"
 status: "repealed"
 ---
 
-# § 1509. Repealed. Pub. L. 95–313, § 16(a)(7) , formerly § 13(a)(7), July 1, 1978 , 92 Stat. 374 ; renumbered § 16(a)(7), Pub. L. 101–624, title XII, § 1215(1) , Nov. 28, 1990 , 104 Stat. 3525
+# § 1509. Repealed. Pub. L. 95–313, § 16(a)(7), formerly § 13(a)(7), July 1, 1978, 92 Stat. 374; renumbered § 16(a)(7), Pub. L. 101–624, title XII, § 1215(1), Nov. 28, 1990, 104 Stat. 3525
 
+
+## Notes
+
+Section, Pub. L. 91–524, title X, § 1009, as added Pub. L. 93–86, § 1(28), Aug. 10, 1973, 87 Stat. 245, set forth provisions relating to establishment, funding requirements, etc., for the forestry incentives program.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Section repealed effective Oct. 1, 1978, see section 17 of Pub. L. 95–313, set out as an Effective Date note under section 2101 of this title.

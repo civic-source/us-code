@@ -3,43 +3,36 @@ title: "Section 8111B - Shared medical facilities with Department of Defense"
 usc_title: 38
 usc_section: "8111B"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 8111B"
-generated_at: "2026-11-23T21:26:16.902Z"
+generated_at: "2026-11-29T16:08:11.128Z"
 status: "active"
 ---
 
 # § 8111B. Shared medical facilities with Department of Defense
 
-- **(a)** The Secretary of Veterans Affairs may enter into agreements with the Secretary of Defense for the planning, design, and construction, or the leasing, of facilities to be operated as shared medical facilities.
-- **(b)**
-  - **(1)** The Secretary of Veterans Affairs may transfer to the Department of Defense amounts appropriated to the Department of Veterans Affairs for “Construction, minor projects” for use for the planning, design, or construction of a shared medical facility if the estimated share of the project costs of the Department of Veterans Affairs does not exceed the amount specified in section 8104(a)(3)(A) of this title .
+- **(a)** Agreements.— The Secretary of Veterans Affairs may enter into agreements with the Secretary of Defense for the planning, design, and construction, or the leasing, of facilities to be operated as shared medical facilities.
+- **(b)** Transfer of Funds by Secretary of Veterans Affairs.—
+  - **(1)** The Secretary of Veterans Affairs may transfer to the Department of Defense amounts appropriated to the Department of Veterans Affairs for “Construction, minor projects” for use for the planning, design, or construction of a shared medical facility if the estimated share of the project costs of the Department of Veterans Affairs does not exceed the amount specified in section 8104(a)(3)(A) of this title.
   - **(2)** The Secretary of Veterans Affairs may transfer to the Department of Defense amounts appropriated to the Department of Veterans Affairs for “Construction, major projects” for use for the planning, design, or construction of a shared medical facility if—
-    - **(A)** the estimated share of the project costs of the Department of Veterans Affairs exceeds the amount specified in section 8104(a)(3)(A) of this title ; and
+    - **(A)** the estimated share of the project costs of the Department of Veterans Affairs exceeds the amount specified in section 8104(a)(3)(A) of this title; and
     - **(B)** the other requirements of section 8104 of this title have been met with respect to amounts identified for transfer.
-  - **(3)** The Secretary of Veterans Affairs may transfer to the Department of Defense amounts appropriated to the “Medical Facilities” account of the Department of Veterans Affairs for the purpose of leasing space for a shared medical facility if the estimated share of the Department of Veterans Affairs for the lease costs does not exceed the amount specified in section 8104(a)(3)(B) of this title .
-- **(c)**
-  - **(1)** Any amount transferred to the Secretary of Veterans Affairs by the Secretary of Defense for necessary expenses for the planning, design, or construction of a shared medical facility, if the estimated share of the project costs of the Department of Veterans Affairs does not exceed the amount specified in section 8104(a)(3)(A) of this title , may be credited to the “Construction, minor projects” account of the Department of Veterans Affairs and used for the necessary expenses of constructing such shared medical facility.
-  - **(2)** Any amount transferred to the Secretary of Veterans Affairs by the Secretary of Defense for necessary expenses for the planning, design, or construction of a shared medical facility, if the estimated share of the project costs of the Department of Veterans Affairs exceeds the amount specified in section 8104(a)(3)(A) of this title , may be credited to the “Construction, major projects” account of the Department of Veterans Affairs and used for the necessary expenses of constructing such shared medical facility if the other requirements of section 8104 of this title have been met with respect to amounts identified for transfer.
+  - **(3)** The Secretary of Veterans Affairs may transfer to the Department of Defense amounts appropriated to the “Medical Facilities” account of the Department of Veterans Affairs for the purpose of leasing space for a shared medical facility if the estimated share of the Department of Veterans Affairs for the lease costs does not exceed the amount specified in section 8104(a)(3)(B) of this title.
+- **(c)** Transfer of Funds to Secretary of Veterans Affairs.—
+  - **(1)** Any amount transferred to the Secretary of Veterans Affairs by the Secretary of Defense for necessary expenses for the planning, design, or construction of a shared medical facility, if the estimated share of the project costs of the Department of Veterans Affairs does not exceed the amount specified in section 8104(a)(3)(A) of this title, may be credited to the “Construction, minor projects” account of the Department of Veterans Affairs and used for the necessary expenses of constructing such shared medical facility.
+  - **(2)** Any amount transferred to the Secretary of Veterans Affairs by the Secretary of Defense for necessary expenses for the planning, design, or construction of a shared medical facility, if the estimated share of the project costs of the Department of Veterans Affairs exceeds the amount specified in section 8104(a)(3)(A) of this title, may be credited to the “Construction, major projects” account of the Department of Veterans Affairs and used for the necessary expenses of constructing such shared medical facility if the other requirements of section 8104 of this title have been met with respect to amounts identified for transfer.
   - **(3)** Any amount transferred to the Secretary of Veterans Affairs by the Secretary of Defense for the purpose of leasing space for a shared medical facility may be credited to the “Medical Facilities” account of the Department of Veterans Affairs and may be used for such purpose.
-- **(d)** Any amount transferred to the Secretary of Defense under subsection (b) and any amount transferred to the Secretary of Veterans Affairs under subsection (c) shall be merged with and available for the same purposes and the same period as the appropriation or fund to which transferred.
-- **(e)** Amounts may be transferred pursuant to the authority under this section only to the extent and in the amounts provided in advance in appropriations Acts.
-- **(f)** In this section, the term “shared medical facility”—
+- **(d)** Merger of Amounts Transferred.— Any amount transferred to the Secretary of Defense under subsection (b) and any amount transferred to the Secretary of Veterans Affairs under subsection (c) shall be merged with and available for the same purposes and the same period as the appropriation or fund to which transferred.
+- **(e)** Appropriation in Advance.— Amounts may be transferred pursuant to the authority under this section only to the extent and in the amounts provided in advance in appropriations Acts.
+- **(f)** Shared Medical Facility Defined.— In this section, the term “shared medical facility”—
   - **(1)** means a building or buildings, or a campus, intended to be used by both the Department of Veterans Affairs and the Department of Defense for the provision of health care services, whether under the jurisdiction of the Secretary of Veterans Affairs or the Secretary of Defense, and whether or not located on a military installation or on real property under the jurisdiction of the Secretary of Veterans Affairs; and
   - **(2)** includes any necessary building and auxiliary structure, garage, parking facility, mechanical equipment, abutting and covered sidewalks, and accommodations for attending personnel.
-
-Agreements
-
-Transfer of Funds by Secretary of Veterans Affairs
-
-Transfer of Funds to Secretary of Veterans Affairs
-
-Merger of Amounts Transferred
-
-Appropriation in Advance
-
-Shared Medical Facility Defined
 
 ## Source Credit
 
 *(Added [Pub. L. 117–81, div. A, title VII, § 714(b)(1)](https://www.govinfo.gov/link/plaw/117/public/81), Dec. 27, 2021, [135 Stat. 1786](https://www.govinfo.gov/link/statute/135/1786); amended [Pub. L. 117–168, title VII, § 706(b)](https://www.govinfo.gov/link/plaw/117/public/168), Aug. 10, 2022, [136 Stat. 1800](https://www.govinfo.gov/link/statute/136/1800).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2022—Subsec. (a). Pub. L. 117–168, § 706(b)(1), inserted “, or the leasing,” after “design, and construction”. Subsec. (b)(3). Pub. L. 117–168, § 706(b)(2), added par. (3). Subsec. (c)(3). Pub. L. 117–168, § 706(b)(3), added par. (3).

@@ -3,28 +3,35 @@ title: "Section 4807 - Annual report"
 usc_title: 15
 usc_section: "4807"
 chapter: 74
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 4807"
-generated_at: "2026-11-23T21:25:40.007Z"
+generated_at: "2026-11-29T16:07:38.469Z"
 status: "active"
 ---
 
 # § 4807. Annual report
 
-- **(a)** The Council shall annually on March 1 submit to the President, the Senate Governmental Affairs Committee, and the appropriate Committees of the House of Representatives and the Senate a report setting forth—
+- **(a)** Submission of report The Council shall annually on March 1 submit to the President, the Senate Governmental Affairs Committee, and the appropriate Committees of the House of Representatives and the Senate a report setting forth—
   - **(1)** the goals to achieve a more competitive United States economy;
   - **(2)** the policies needed to meet such goals;
   - **(3)** a summary of existing policies of the Federal Government or State and local governments significantly affecting the competitiveness of the United States economy; and
   - **(4)** a summary of significant economic and technological developments, in the United States and abroad, affecting the competitive position of United States industries.
-- **(b)** The report submitted under subsection (a) shall—
+- **(b)** Contents of report The report submitted under subsection (a) shall—
   - **(1)** identify and describe actual or foreseeable developments, in the United States and abroad, which—
     - **(A)** create a significant likelihood of a competitive challenge to, or of substantial dislocation in, an established United States industry;
     - **(B)** present significant opportunities for United States industries to compete in new geographical markets or product markets, or to expand the position of such industries in established markets; or
     - **(C)** create a significant risk that United States industries shall be unable to compete successfully in significant markets;
   - **(2)** specify the industry sectors affected by the developments described in the report under paragraph (1); and
   - **(3)** contain a statement of the findings and recommendations of the Council during the previous fiscal year, including any recommendations of the Council for (a) such legislative or administrative actions as the Council considers appropriate, and (b) including the elimination, consolidation, reorganization of government agencies especially such agencies that specifically deal with research, science, technology, and international trade.
-- **(c)** The Council shall consult with each committee to which a report is submitted under this section and after such consultation, each such committee shall submit to its respective House a report setting forth the views and recommendations of such committee with respect to the report of the Council.
+- **(c)** Report by Congressional committees The Council shall consult with each committee to which a report is submitted under this section and after such consultation, each such committee shall submit to its respective House a report setting forth the views and recommendations of such committee with respect to the report of the Council.
 
 ## Source Credit
 
 *([Pub. L. 100–418, title V, § 5208](https://www.govinfo.gov/link/plaw/100/public/418), Aug. 23, 1988, [102 Stat. 1461](https://www.govinfo.gov/link/statute/102/1461); [Pub. L. 101–382, title I, § 133(d)](https://www.govinfo.gov/link/plaw/101/public/382), Aug. 20, 1990, [104 Stat. 649](https://www.govinfo.gov/link/statute/104/649).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1990—Subsec. (a). Pub. L. 101–382 substituted “on March 1” for “prepare and”.
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Governmental Affairs of Senate changed to Committee on Homeland Security and Governmental Affairs of Senate, effective Jan. 4, 2005, by Senate Resolution No. 445, One Hundred Eighth Congress, Oct. 9, 2004.

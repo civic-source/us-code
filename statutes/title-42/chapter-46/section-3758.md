@@ -3,11 +3,17 @@ title: "Section 3758 - Omitted"
 usc_title: 42
 usc_section: "3758"
 chapter: 46
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3758"
-generated_at: "2026-11-23T21:26:32.593Z"
+generated_at: "2026-11-29T16:08:23.064Z"
 status: "omitted"
 ---
 
 # § 3758. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 90–351, title I, § 509, formerly § 508, as added Pub. L. 109–162, title XI, § 1111(a)(2)(C), Jan. 5, 2006, 119 Stat. 3101; amended Pub. L. 110–294, § 1, July 30, 2008, 122 Stat. 2971; renumbered § 509, Pub. L. 117–325, § 2(c)(1), Dec. 27, 2022, 136 Stat. 4444, which authorized appropriations for fiscal years 2006 through 2012, was omitted as obsolete.
+Prior Provisions For prior sections 3758 and 3759 of this title, see notes set out preceding section 3750 of this title.

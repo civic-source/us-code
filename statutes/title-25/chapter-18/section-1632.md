@@ -3,46 +3,49 @@ title: "Section 1632 - Safe water and sanitary waste disposal facilities"
 usc_title: 25
 usc_section: "1632"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 1632"
-generated_at: "2026-11-23T21:25:54.622Z"
+generated_at: "2026-11-29T16:07:50.197Z"
 status: "active"
 ---
 
 # § 1632. Safe water and sanitary waste disposal facilities
 
-- **(a)** The Congress hereby finds and declares that—
+- **(a)** Congressional findings The Congress hereby finds and declares that—
   - **(1)** the provision of safe water supply systems and sanitary sewage and solid waste disposal systems is primarily a health consideration and function;
   - **(2)** Indian people suffer an inordinately high incidence of disease, injury, and illness directly attributable to the absence or inadequacy of such systems;
   - **(3)** the long-term cost to the United States of treating and curing such disease, injury, and illness is substantially greater than the short-term cost of providing such systems and other preventive health measures;
   - **(4)** many Indian homes and communities still lack safe water supply systems and sanitary sewage and solid waste disposal systems; and
   - **(5)** it is in the interest of the United States, and it is the policy of the United States, that all Indian communities and Indian homes, new and existing, be provided with safe and adequate water supply systems and sanitary sewage waste disposal systems as soon as possible.
-- **(b)**
-  - **(1)** In furtherance of the findings and declarations made in subsection (a), Congress reaffirms the primary responsibility and authority of the Service to provide the necessary sanitation facilities and services as provided in section 2004a of title 42 .
-  - **(2)** The Secretary, acting through the Service, is authorized to provide under section 2004a of title 42 —
+- **(b)** Authority; assistance; transfer of funds
+  - **(1)** In furtherance of the findings and declarations made in subsection (a), Congress reaffirms the primary responsibility and authority of the Service to provide the necessary sanitation facilities and services as provided in section 2004a of title 42.
+  - **(2)** The Secretary, acting through the Service, is authorized to provide under section 2004a of title 42—
     - **(A)** financial and technical assistance to Indian tribes and communities in the establishment, training, and equipping of utility organizations to operate and maintain Indian sanitation facilities;
     - **(B)** ongoing technical assistance and training in the management of utility organizations which operate and maintain sanitation facilities; and
     - **(C)** operation and maintenance assistance for, and emergency repairs to, tribal sanitation facilities when necessary to avoid a health hazard or to protect the Federal investment in sanitation facilities.
   - **(3)** Notwithstanding any other provision of law—
-    - **(A)** the Secretary of Housing and Urban Affairs is authorized to transfer funds appropriated under the Housing and Community Development Act of 1974 ( 42 U.S.C. 5301 , et seq.) to the Secretary of Health and Human Services, and
-    - **(B)** the Secretary of Health and Human Services is authorized to accept and use such funds for the purpose of providing sanitation facilities and services for Indians under section 2004a of title 42 .
-- **(c)** Beginning in fiscal year 1990, the Secretary, acting through the Service, shall develop and begin implementation of a 10-year plan to provide safe water supply and sanitation sewage and solid waste disposal facilities to existing Indian homes and communities and to new and renovated Indian homes.
-- **(d)** The financial and technical capability of an Indian tribe or community to safely operate and maintain a sanitation facility shall not be a prerequisite to the provision or construction of sanitation facilities by the Secretary.
-- **(e)**
+    - **(A)** the Secretary of Housing and Urban Affairs is authorized to transfer funds appropriated under the Housing and Community Development Act of 1974 (42 U.S.C. 5301, et seq.) to the Secretary of Health and Human Services, and
+    - **(B)** the Secretary of Health and Human Services is authorized to accept and use such funds for the purpose of providing sanitation facilities and services for Indians under section 2004a of title 42.
+- **(c)** 10-year plan Beginning in fiscal year 1990, the Secretary, acting through the Service, shall develop and begin implementation of a 10-year plan to provide safe water supply and sanitation sewage and solid waste disposal facilities to existing Indian homes and communities and to new and renovated Indian homes.
+- **(d)** Tribal capability The financial and technical capability of an Indian tribe or community to safely operate and maintain a sanitation facility shall not be a prerequisite to the provision or construction of sanitation facilities by the Secretary.
+- **(e)** Amount of assistance
   - **(1)** The Secretary is authorized to provide financial assistance to Indian tribes and communities in an amount equal to the Federal share of the costs of operating, managing, and maintaining the facilities provided under the plan described in subsection (c).
   - **(2)** For the purposes of paragraph (1), the term “Federal share” means 80 percent of the costs described in paragraph (1).
   - **(3)** With respect to Indian tribes with fewer than 1,000 enrolled members, the non-Federal portion of the costs of operating, managing, and maintaining such facilities may be provided, in part, through cash donations or in kind property, fairly evaluated.
-- **(f)** Programs administered by Indian tribes or tribal organizations under the authority of the Indian Self-Determination Act [ 25 U.S.C. 5321 et seq.] shall be eligible for—
+- **(f)** Eligibility of programs administered by Indian tribes Programs administered by Indian tribes or tribal organizations under the authority of the Indian Self-Determination Act [25 U.S.C. 5321 et seq.] shall be eligible for—
   - **(1)** any funds appropriated pursuant to this section, and
   - **(2)** any funds appropriated for the purpose of providing water supply or sewage disposal services,
-- **(g)**
-  - **(1)** The Secretary shall submit to the President, for inclusion in each report required to be transmitted to the Congress under section 1671 of this title , a report which sets forth—
+
+  on an equal basis with programs that are administered directly by the Service.
+
+- **(g)** Annual report; sanitation deficiency levels
+  - **(1)** The Secretary shall submit to the President, for inclusion in each report required to be transmitted to the Congress under section 1671 of this title, a report which sets forth—
     - **(A)** the current Indian sanitation facility priority system of the Service;
     - **(B)** the methodology for determining sanitation deficiencies;
     - **(C)** the level of sanitation deficiency for each sanitation facilities project of each Indian tribe or community;
     - **(D)** the amount of funds necessary to raise all Indian tribes and communities to a level I sanitation deficiency; and
     - **(E)** the amount of funds necessary to raise all Indian tribes and communities to zero sanitation deficiency.
-  - **(2)** In preparing each report required under paragraph (1) (other than the initial report), the Secretary shall consult with Indian tribes and tribal organizations (including those tribes or tribal organizations operating health care programs or facilities under any contract entered into with the Service under the Indian Self-Determination Act [ 25 U.S.C. 5321 et seq.]) to determine the sanitation needs of each tribe.
+  - **(2)** In preparing each report required under paragraph (1) (other than the initial report), the Secretary shall consult with Indian tribes and tribal organizations (including those tribes or tribal organizations operating health care programs or facilities under any contract entered into with the Service under the Indian Self-Determination Act [25 U.S.C. 5321 et seq.]) to determine the sanitation needs of each tribe.
   - **(3)** The methodology used by the Secretary in determining sanitation deficiencies for purposes of paragraph (1) shall be applied uniformly to all Indian tribes and communities.
   - **(4)** For purposes of this subsection, the sanitation deficiency levels for an Indian tribe or community are as follows:
     - **(A)** level I is an Indian tribe or community with a sanitation system—
@@ -61,3 +64,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 94–437, title III, § 302](https://www.govinfo.gov/link/plaw/94/public/437), Sept. 30, 1976, [90 Stat. 1407](https://www.govinfo.gov/link/statute/90/1407); [Pub. L. 100–713, title III, § 302](https://www.govinfo.gov/link/plaw/100/public/713), Nov. 23, 1988, [102 Stat. 4814](https://www.govinfo.gov/link/statute/102/4814); [Pub. L. 102–573, title III](https://www.govinfo.gov/link/plaw/102/public/573), §§ 302, 307(b)(1), Oct. 29, 1992, [106 Stat. 4560](https://www.govinfo.gov/link/statute/106/4560), 4564.)*
+
+## Notes
+
+Editorial Notes
+References in Text The Housing and Community Development Act of 1974, referred to in subsec. (b)(3)(A), is Pub. L. 93–383, Aug. 22, 1974, 88 Stat. 633. For complete classification of this Act to the Code, see Short Title note set out under section 5301 of Title 42, The Public Health and Welfare, and Tables. The Indian Self-Determination Act, referred to in subsecs. (f) and (g)(2), is title I of Pub. L. 93–638, Jan. 4, 1975, 88 Stat. 2206, which is classified principally to subchapter I (§ 5321 et seq.) of chapter 46 of this title. For complete classification of this Act to the Code, see Short Title note set out under section 5301 of this title and Tables.
+Amendments 1992—Subsec. (e). Pub. L. 102–573, § 302(1), amended subsec. (e) generally. Prior to amendment, subsec. (e) read as follows: “The provisions of this section shall not diminish the primary responsibility of the Indian family, community, or tribe to establish, collect, and utilize reasonable user fees, or otherwise set aside funding, for the purpose of operating and maintaining sanitation facilities.” Subsec. (f)(1). Pub. L. 102–573, § 302(2), substituted “this section” for “subsection (h)”. Subsec. (g)(1). Pub. L. 102–573, § 302(3)(A), substituted “The Secretary shall submit to the President, for inclusion in each report required to be transmitted to the Congress under section 1671 of this title, a report” for “The Secretary shall submit to the Congress an annual report”. Subsec. (g)(2) to (6). Pub. L. 102–573, § 302(3)(B), redesignated pars. (3) to (6) as (2) to (5), respectively, and struck out former par. (2) which read as follows: “The first report required under paragraph (1) shall be submitted by no later than the date that is 180 days after November 23, 1988, and, beginning in 1990, each subsequent annual report shall be submitted by the date that is 60 days after the date on which the President submits the budget to the Congress under section 1105 of title 31.” Subsec. (h). Pub. L. 102–573, § 307(b)(1), struck out subsec. (h) which authorized appropriations to carry out subsec. (b)(2) for fiscal years 1990 to 1992. 1988—Pub. L. 100–713 amended section generally, substituting subsecs. (a) to (h) relating to safe water and sanitary waste disposal facilities for former subsecs. (a) to (c) relating to construction of safe water and sanitary waste disposal facilities.

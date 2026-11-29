@@ -3,9 +3,9 @@ title: "Section 456 - Definitions"
 usc_title: 22
 usc_section: "456"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 456"
-generated_at: "2026-11-23T21:25:58.387Z"
+generated_at: "2026-11-29T16:07:53.293Z"
 status: "active"
 ---
 
@@ -23,3 +23,9 @@ For the purposes of this subchapter—
 ## Source Credit
 
 *(Nov. 4, 1939, ch. 2, § 16, [54 Stat. 12](https://www.govinfo.gov/link/statute/54/12); Proc. No. 2695, July 4, 1946, 11 F.R. 7517, [60 Stat. 1352](https://www.govinfo.gov/link/statute/60/1352).)*
+
+## Notes
+
+Editorial Notes
+References in Text For definition of Canal Zone, referred to in subsec. (a), see section 3602(b) of this title.
+Codification Words “(including the Philippine Islands)” omitted from definition of “United States” in subsec. (a) pursuant to the authority of Proc. No. 2695, which granted independence to the Philippines under the provisions of section 1394 of this title, and which is set out as a note under section 1394.

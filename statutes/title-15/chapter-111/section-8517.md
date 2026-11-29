@@ -3,15 +3,15 @@ title: "Section 8517 - Observing System Simulation Experiments"
 usc_title: 15
 usc_section: "8517"
 chapter: 111
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 8517"
-generated_at: "2026-11-23T21:25:40.085Z"
+generated_at: "2026-11-29T16:07:38.547Z"
 status: "active"
 ---
 
 # § 8517. Observing System Simulation Experiments
 
-- **(a)** In support of the requirements of section 8516 of this title , the Assistant Administrator for Oceanic and Atmospheric Research shall undertake Observing System Simulation Experiments, or such other quantitative assessments as the Assistant Administrator considers appropriate, to quantitatively assess the relative value and benefits of observing capabilities and systems. Technical and scientific Observing System Simulation Experiment evaluations—
+- **(a)** In general In support of the requirements of section 8516 of this title, the Assistant Administrator for Oceanic and Atmospheric Research shall undertake Observing System Simulation Experiments, or such other quantitative assessments as the Assistant Administrator considers appropriate, to quantitatively assess the relative value and benefits of observing capabilities and systems. Technical and scientific Observing System Simulation Experiment evaluations—
   - **(1)** may include assessments of the impact of observing capabilities on—
     - **(A)** global weather prediction;
     - **(B)** hurricane track and intensity forecasting;
@@ -19,18 +19,22 @@ status: "active"
     - **(D)** prediction of mid-latitude severe local storm outbreaks; and
     - **(E)** prediction of storms that have the potential to cause extreme precipitation and flooding lasting from 6 hours to 1 week; and
   - **(2)** shall be conducted in cooperation with other appropriate entities within the National Oceanic and Atmospheric Administration, other Federal agencies, the United States weather industry, and academic partners to ensure the technical and scientific merit of results from Observing System Simulation Experiments or other appropriate quantitative assessment methodologies.
-- **(b)** Observing System Simulation Experiments shall quantitatively—
+- **(b)** Requirements Observing System Simulation Experiments shall quantitatively—
   - **(1)** determine the potential impact of proposed space-based, suborbital, and in situ observing systems on analyses and forecasts, including potential impacts on extreme weather events across all parts of the Nation;
   - **(2)** evaluate and compare observing system design options; and
   - **(3)** assess the relative capabilities and costs of various observing systems and combinations of observing systems in providing data necessary to protect life and property.
-- **(c)** Observing System Simulation Experiments—
+- **(c)** Implementation Observing System Simulation Experiments—
   - **(1)** shall be conducted prior to the acquisition of major Government-owned or Government-leased operational observing systems, including polar-orbiting and geostationary satellite systems, with a lifecycle cost of more than $500,000,000; and
   - **(2)** shall be conducted prior to the purchase of any major new commercially provided data with a lifecycle cost of more than $500,000,000.
-- **(d)**
-  - **(1)** Not later than 30 days after April 18, 2017 , the Assistant Administrator for Oceanic and Atmospheric Research shall complete an Observing System Simulation Experiment to assess the value of data from Global Navigation Satellite System Radio Occultation.
-  - **(2)** Not later than 120 days after April 18, 2017 , the Assistant Administrator for Oceanic and Atmospheric Research shall complete an Observing System Simulation Experiment to assess the value of data from a geostationary hyperspectral sounder global constellation.
-- **(e)** Upon completion of all Observing System Simulation Experiments, the Assistant Administrator shall make available to the public the results an assessment 1 1 So in original. of related private and public sector weather data sourcing options, including their availability, affordability, and cost-effectiveness. Such assessments shall be developed in accordance with section 50503 of title 51 .
+- **(d)** Priority Observing System Simulation Experiments
+  - **(1)** Global Navigation Satellite System Radio Occultation Not later than 30 days after April 18, 2017, the Assistant Administrator for Oceanic and Atmospheric Research shall complete an Observing System Simulation Experiment to assess the value of data from Global Navigation Satellite System Radio Occultation.
+  - **(2)** Geostationary hyperspectral sounder global constellation Not later than 120 days after April 18, 2017, the Assistant Administrator for Oceanic and Atmospheric Research shall complete an Observing System Simulation Experiment to assess the value of data from a geostationary hyperspectral sounder global constellation.
+- **(e)** Results Upon completion of all Observing System Simulation Experiments, the Assistant Administrator shall make available to the public the results an assessment 1 1 So in original. of related private and public sector weather data sourcing options, including their availability, affordability, and cost-effectiveness. Such assessments shall be developed in accordance with section 50503 of title 51.
 
 ## Source Credit
 
 *([Pub. L. 115–25, title I, § 107](https://www.govinfo.gov/link/plaw/115/public/25), Apr. 18, 2017, [131 Stat. 96](https://www.govinfo.gov/link/statute/131/96).)*
+
+## Notes
+
+1 So in original.

@@ -3,9 +3,9 @@ title: "Section 148 - Appropriations for supplies; transfer to Indian Service su
 usc_title: 25
 usc_section: "148"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 148"
-generated_at: "2026-11-23T21:25:54.538Z"
+generated_at: "2026-11-29T16:07:50.092Z"
 status: "active"
 ---
 

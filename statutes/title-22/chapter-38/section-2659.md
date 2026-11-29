@@ -3,9 +3,9 @@ title: "Section 2659 - State statutes to be procured"
 usc_title: 22
 usc_section: "2659"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2659"
-generated_at: "2026-11-23T21:25:58.522Z"
+generated_at: "2026-11-29T16:07:53.616Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary of State shall procure from time to time such of the statutes of t
 ## Source Credit
 
 *(R.S. § 206.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 206 derived from act Sept. 23, 1789, No. 3, 1 Stat. 97. Section was formerly classified to section 161 of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 6, 1966, 80 Stat. 378.
+Executive Documents
+Abolition of Functions Section 161 of former Title 5, Executive Departments and Government Officers and Employees [now this section], under which the Secretary of State was required to procure, from time to time, such of the statutes of the several States as might not be in his office, was affected by Reorg. Plan No. 20 of 1950, 2(a), eff. May 24, 1950, 15 F.R. 3178, 64 Stat. 1272, set out in Appendix to Title 5, Government Organization and Employees, which abolished such prescribed duty. Such section 2(a) further provided, however, that such abolition should not limit the authority of the Secretary of State to procure copies of such State statutes as may be needed in the performance of his functions.

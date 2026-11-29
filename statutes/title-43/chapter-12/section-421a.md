@@ -3,9 +3,9 @@ title: "Section 421a - Construction of distribution and drainage systems by irri
 usc_title: 43
 usc_section: "421a"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 421a"
-generated_at: "2026-11-23T21:26:19.777Z"
+generated_at: "2026-11-29T16:08:13.686Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Distribution and drainage systems authorized to be constructed under the Federal
 ## Source Credit
 
 *(July 4, 1955, ch. 271, § 1, [69 Stat. 244](https://www.govinfo.gov/link/statute/69/244); [Pub. L. 92–487](https://www.govinfo.gov/link/plaw/92/public/487), Oct. 13, 1972, [86 Stat. 804](https://www.govinfo.gov/link/statute/86/804).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1972—Pub. L. 92–487 substituted provisions relating to construction of distribution and drainage systems, for provisions relating to construction of irrigation systems, and inserted provisions setting forth the type of drainage systems subject to coverage of sections 421a to 421h of this title.

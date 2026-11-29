@@ -3,9 +3,9 @@ title: "Section 351 - Ship radio stations and operations"
 usc_title: 47
 usc_section: "351"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 351"
-generated_at: "2026-11-23T21:26:36.009Z"
+generated_at: "2026-11-29T16:08:27.653Z"
 status: "active"
 ---
 
@@ -21,3 +21,12 @@ status: "active"
 ## Source Credit
 
 *(June 19, 1934, ch. 652, title III, § 351, as added May 20, 1937, ch. 229, § 10(b), [50 Stat. 192](https://www.govinfo.gov/link/statute/50/192); amended Aug. 13, 1954, ch. 729, § 1(a), [68 Stat. 704](https://www.govinfo.gov/link/statute/68/704); [Pub. L. 89–121, § 2](https://www.govinfo.gov/link/plaw/89/public/121), Aug. 13, 1965, [79 Stat. 512](https://www.govinfo.gov/link/statute/79/512).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsec. (a)(1), was in the original “this Act”, meaning act June 19, 1934, ch. 652, 48 Stat. 1064, known as the Communications Act of 1934, which is classified principally to this chapter. For complete classification of this Act to the Code, see section 609 of this title and Tables.
+Amendments 1965—Subsec. (a). Pub. L. 89–121 substituted “radio station” for “radio installation”, broadened coverage so as to extend to vessels over 300 tons rather than 500 tons, required passenger ships irrespective of size and cargo ships over 1600 tons to be equipped with a radio telegraph station and cargo ships over 300 tons, unless equipped with a radiotelegraph station, to be equipped with a radiotelephone station, and eliminated provisions which empowered the Commission to defer the application of the provisions of paragraphs (1) and (2) of this subsection for periods not beyond Jan. 1, 1955, and Nov. 19, 1954, respectively. 1954—Subsec. (a)(1). Act Aug. 13, 1954, broadened coverage so as to extend to vessels over 500 tons rather than 1,600 tons. Subsec. (a)(2). Act Aug. 13, 1954, broadened coverage so as to extend to any United States flag vessel of 1,600 gross tons or over rather than any passenger vessel of 5,000 gross tons or over.
+Statutory Notes and Related Subsidiaries
+Effective Date Section 16 of act May 20, 1937, provided that: “This Act [enacting this part, amending sections 151, 153, 154, 303, 321, 322, 329, 402, 504, and 602 of this title, and repealing sections 484 to 487 of former Title 46, Shipping] shall take effect upon approval [May 20, 1937] provided that the Commission may defer the application of all or any part of sections 351 to 355 [sections 351 to 355 of this title], inclusive, for a period not to exceed six months after approval, in regard to any ship or classes of ships of the United States which are not subject to the provisions of the safety convention, if it is found impracticable to obtain the necessary equipment or make the required installations.”
+Joint Studies of Need for Safety Devices on Certain Cargo Ships; Report Act Aug. 3, 1956, ch. 913, 70 Stat. 967, authorized the Federal Communications Commission, the United States Coast Guard, and the Federal Maritime Administration, acting jointly, to make a full and complete study and investigation with respect to the need for installing automatic radiotelegraph call selectors on cargo ships of the United States carrying less than two radio operators, and other such safety devices, and the feasibility thereof, and required a report to the Congress not later than Mar. 1, 1957.

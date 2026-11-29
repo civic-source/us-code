@@ -3,9 +3,9 @@ title: "Section 2005 - Obligations"
 usc_title: 39
 usc_section: "2005"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "39 U.S.C. § 2005"
-generated_at: "2026-11-23T21:26:12.775Z"
+generated_at: "2026-11-29T16:08:08.122Z"
 status: "active"
 ---
 
@@ -32,13 +32,24 @@ status: "active"
   - **(6)** may be redeemable before maturity in such manner, at such times, and at such redemption premiums;
   - **(7)** may be entitled to such relative priorities of claim on the assets of the Postal Service with respect to principal and interest payments; and
   - **(8)** shall be subject to such other terms and conditions;
+
+  as the Postal Service determines.
+
 - **(d)** Obligations issued by the Postal Service under this section shall—
   - **(1)** be negotiable or nonnegotiable and bearer or registered instruments, as specified therein and in any indenture or covenant relating thereto;
   - **(2)** contain a recital that they are issued under this section, and such recital shall be conclusive evidence of the regularity of the issuance and sale of such obligations and of their validity;
   - **(3)** be lawful investments and may be accepted as security for all fiduciary, trust, and public funds, the investment or deposit of which shall be under the authority or control of any officer or agency of the Government of the United States, and the Secretary of the Treasury or any other officer or agency having authority over or control of any such fiduciary, trust, or public funds, may at any time sell any of the obligations of the Postal Service acquired under this section;
   - **(4)** be exempt both as to principal and interest from all taxation now or hereafter imposed by any State or local taxing authority except estate, inheritance, and gift taxes; and
-  - **(5)** not be obligations of, nor shall payment of the principal thereof or interest thereon be guaranteed by, the Government of the United States, except as provided in section 2006(c) of this title .
+  - **(5)** not be obligations of, nor shall payment of the principal thereof or interest thereon be guaranteed by, the Government of the United States, except as provided in section 2006(c) of this title.
 
 ## Source Credit
 
 *([Pub. L. 91–375](https://www.govinfo.gov/link/plaw/91/public/375), Aug. 12, 1970, [84 Stat. 740](https://www.govinfo.gov/link/statute/84/740); [Pub. L. 101–227, § 3(a)](https://www.govinfo.gov/link/plaw/101/public/227), Dec. 12, 1989, [103 Stat. 1944](https://www.govinfo.gov/link/statute/103/1944); [Pub. L. 109–435, title V, § 502](https://www.govinfo.gov/link/plaw/109/public/435), Dec. 20, 2006, [120 Stat. 3233](https://www.govinfo.gov/link/statute/120/3233).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2006—Subsec. (a)(1). Pub. L. 109–435, § 502(c)(2), substituted “obligations issued by the Postal Service which may be” for “any such obligations” in second sentence. Pub. L. 109–435, § 502(b), substituted third sentence for former third sentence which read: “In any one fiscal year the net increase in the amount of obligations outstanding issued for the purpose of capital improvements shall not exceed $2,000,000,000, and the net increase in the amount of obligations outstanding issued for the purpose of defraying operating expenses of the Postal Service shall not exceed $1,000,000,000.” Pub. L. 109–435, § 502(a), substituted “title, other than any of the purposes for which the corresponding authority is available to the Postal Service under section 2011” for “title” in first sentence. Subsec. (a)(3). Pub. L. 109–435, § 502(c)(1), added par. (3). Subsec. (b). Pub. L. 109–435, § 502(d), substituted “obligations issued by the Postal Service under this section,” for “such obligations,”, designated existing provisions as par. (1), and added par. (2). 1989—Subsec. (a). Pub. L. 101–227 designated existing provisions as par. (1), substituted “the maximum amount then allowable under paragraph (2) of this subsection” for “$10,000,000,000”, “$2,000,000,000” for “$1,500,000,000”, and “$1,000,000,000” for “$500,000,000” and added par. (2).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1989 Amendment Pub. L. 101–227, § 3(b), Dec. 12, 1989, 103 Stat. 1944, provided that: “(1) Subject to the provisions of paragraph (2), the amendments made by subsection (a) [amending this section] shall take effect on October 1, 1990. “(2) Notwithstanding any other provision of this section, the amendments made by subsection (a) shall not take effect, if no law to provide for reconciliation pursuant to section 5 of the concurrent resolution on the budget for the fiscal year 1990 is enacted before October 1, 1990.” [Omnibus Budget Reconciliation Act of 1989, Pub. L. 101–239, Dec. 19, 1989, 103 Stat. 2106, was enacted Dec. 19, 1989.]
+Effective Date Section effective July 1, 1971, pursuant to Resolution No. 71–9 of the Board of Governors. See section 15(a) of Pub. L. 91–375, set out as a note preceding section 101 of this title.

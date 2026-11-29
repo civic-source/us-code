@@ -3,9 +3,9 @@ title: "Section 283l - Construction of regional centers for research on primates
 usc_title: 42
 usc_section: "283l"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 283l"
-generated_at: "2026-11-23T21:26:30.464Z"
+generated_at: "2026-11-29T16:08:21.295Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ status: "active"
 ## Source Credit
 
 *(July 1, 1944, ch. 373, title IV, § 404J, formerly § 481B, as added [Pub. L. 103–43, title XV, § 1503](https://www.govinfo.gov/link/plaw/103/public/43), June 10, 1993, [107 Stat. 178](https://www.govinfo.gov/link/statute/107/178); amended [Pub. L. 105–392, title IV, § 411](https://www.govinfo.gov/link/plaw/105/public/392), Nov. 13, 1998, [112 Stat. 3590](https://www.govinfo.gov/link/statute/112/3590); [Pub. L. 106–505, title III, § 304](https://www.govinfo.gov/link/plaw/106/public/505), Nov. 13, 2000, [114 Stat. 2335](https://www.govinfo.gov/link/statute/114/2335); [Pub. L. 109–482, title I, § 103(b)(41)](https://www.govinfo.gov/link/plaw/109/public/482), Jan. 15, 2007, [120 Stat. 3688](https://www.govinfo.gov/link/statute/120/3688); renumbered § 404J and amended [Pub. L. 112–74, div. F, title II, § 221(b)(2)](https://www.govinfo.gov/link/plaw/112/public/74), Dec. 23, 2011, [125 Stat. 1088](https://www.govinfo.gov/link/statute/125/1088).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 287a–3 of this title.
+Amendments 2011—Subsec. (a). Pub. L. 112–74, § 221(b)(2)(B), substituted “by the Director of NIH, acting through the Office of the Director of NIH,” for “by the National Center for Research Resources” and “283k” for “287a–2”. 2007—Subsec. (a). Pub. L. 109–482, which directed the substitution of “to carry out section 287a–2” for “under section 287a–2(h)”, was executed by making substitution for “under section 287a–2(i)”, to reflect the probable intent of Congress. 2000—Subsec. (a). Pub. L. 106–505, which directed the amendment of subsec. (a) by substituting “2000 through 2002, reserve from the amounts appropriated under section 287a–2(i) of this title such sums as necessary” for “ ‘1994’ and all that follows through ‘$5,000,000’ ”, was executed by making the substitution for “1994 through 1996, reserve from the amounts appropriated under section 287a–2(h) of this title up to $2,500,000”, to reflect the probable intent of Congress and the amendment by Pub. L. 105–392. See 1998 Amendment note below. 1998—Subsec. (a). Pub. L. 105–392, in first sentence, substituted “may” for “shall” and “up to $2,500,000” for “$5,000,000”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2007 Amendment Amendment by Pub. L. 109–482 applicable only with respect to amounts appropriated for fiscal year 2007 or subsequent fiscal years, see section 109 of Pub. L. 109–482, set out as a note under section 281 of this title.

@@ -3,9 +3,9 @@ title: "Section 3100 - Purposes"
 usc_title: 38
 usc_section: "3100"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 3100"
-generated_at: "2026-11-23T21:26:16.722Z"
+generated_at: "2026-11-29T16:08:10.890Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The purposes of this chapter are to provide for all services and assistance nece
 ## Source Credit
 
 *(Added [Pub. L. 96–466, title I, § 101(a)](https://www.govinfo.gov/link/plaw/96/public/466), Oct. 17, 1980, [94 Stat. 2172](https://www.govinfo.gov/link/statute/94/2172), § 1500; renumbered § 3100, [Pub. L. 102–83, § 5(a)](https://www.govinfo.gov/link/plaw/102/public/83), Aug. 6, 1991, [105 Stat. 406](https://www.govinfo.gov/link/statute/105/406).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1991—Pub. L. 102–83 renumbered section 1500 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 96–466, title VIII, § 802(a)(1)–(5), Oct. 17, 1980, 94 Stat. 2217, provided that: “(a) (1) Except as provided in paragraph (2), the amendments made by subsections (a) and (b) of section 101 [enacting this chapter] shall become effective on April 1, 1981. “(2) The provisions of sections 1508, 1512, 1516, 1518, 1519, 1520, and 1521 [now 3108, 3112, 3116, 3118, 3119, 3120, and 3121] of title 38, United States Code, as added by section 101(a), shall become effective on October 1, 1980. “(3) Notwithstanding paragraph (2), the provisions of chapter 31 of title 38, United States Code, as in effect on the day before the date of the enactment of this Act [Oct. 17, 1980] (other than section 1504, relating to subsistence allowances, and section 1507, relating to loans [former sections 1504 and 1507 of this title, respectively]), shall continue in effect until March 31, 1981. “(4) Effective on October 1, 1980, sections 1504 and 1507 [former sections 1504 and 1507 of this title] are repealed. During the period beginning on October 1, 1980, and ending on March 31, 1981, the provisions of sections 1508 and 1512 [now 3108 and 3112] of title 38, United States Code, as added by section 101(a), shall apply to veterans pursuing a program of vocational rehabilitation training under chapter 31 of such title in the same manner as sections 1504 and 1507 of such title, respectively, applied to veterans pursuing a program of vocational rehabilitation training under such chapter on September 30, 1980. “(5) Subsection (c) of section 101 [enacting provisions set out as a note under section 3108 of this title] shall become effective on October 1, 1980. Subsection (d) of such section [enacting provisions set out as a note under section 3107 of this title] shall become effective on the date of the enactment of this Act [Oct. 17, 1980].”

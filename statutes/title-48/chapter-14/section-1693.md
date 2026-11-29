@@ -3,9 +3,9 @@ title: "Section 1693 - Audit of government; access to books, records, etc."
 usc_title: 48
 usc_section: "1693"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1693"
-generated_at: "2026-11-23T21:26:38.021Z"
+generated_at: "2026-11-29T16:08:26.229Z"
 status: "active"
 ---
 

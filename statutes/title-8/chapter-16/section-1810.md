@@ -3,26 +3,26 @@ title: "Section 1810 - Fee relating to renewal or extension of employment author
 usc_title: 8
 usc_section: "1810"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 1810"
-generated_at: "2026-11-23T21:25:25.220Z"
+generated_at: "2026-11-29T16:07:23.503Z"
 status: "active"
 ---
 
 # § 1810. Fee relating to renewal or extension of employment authorization for asylum applicants
 
-- **(a)** In addition to any other fee authorized by law, the Secretary of Homeland Security shall require the payment of a fee of not less than $275 by any alien who has applied for asylum for each renewal or extension of employment authorization based on such application.
-- **(b)** Each initial employment authorization, or renewal or extension of such authorization, shall terminate—
+- **(a)** In general In addition to any other fee authorized by law, the Secretary of Homeland Security shall require the payment of a fee of not less than $275 by any alien who has applied for asylum for each renewal or extension of employment authorization based on such application.
+- **(b)** Termination Each initial employment authorization, or renewal or extension of such authorization, shall terminate—
   - **(1)** immediately following the denial of an asylum application by an asylum officer, unless the case is referred to an immigration judge;
   - **(2)** on the date that is 30 days after the date on which an immigration judge denies an asylum application, unless the alien makes a timely appeal to the Board of Immigration Appeals; or
   - **(3)** immediately following the denial by the Board of Immigration Appeals of an appeal of a denial of an asylum application.
-- **(c)** During each fiscal year—
+- **(c)** Disposition of fees relating to renewal and extension of employment authorization for asylum applicants During each fiscal year—
   - **(1)** 25 percent of the fees collected pursuant to this section—
     - **(A)** shall be credited to U.S. Citizenship and Immigration Services;
-    - **(B)** shall be deposited into the Immigration Examinations Fee Account established under section 1356(m) of this title ; and
+    - **(B)** shall be deposited into the Immigration Examinations Fee Account established under section 1356(m) of this title; and
     - **(C)** may be retained and expended by U.S. Citizenship and Immigration Services without further appropriation; and
   - **(2)** any amounts collected pursuant to this section that are not credited to U.S. Citizenship and Immigration Services pursuant to subparagraph (A) shall be deposited into the general fund of the Treasury.
-- **(d)** Fees required to be paid under this section shall not be waived or reduced.
+- **(d)** No fee waiver Fees required to be paid under this section shall not be waived or reduced.
 
 ## Source Credit
 

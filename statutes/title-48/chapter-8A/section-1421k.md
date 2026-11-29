@@ -3,9 +3,9 @@ title: "Section 1421k - Designation of naval or military reservations; closed po
 usc_title: 48
 usc_section: "1421k"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1421k"
-generated_at: "2026-11-23T21:26:37.995Z"
+generated_at: "2026-11-29T16:08:26.201Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Nothing contained in this chapter shall be construed as limiting the authority o
 ## Source Credit
 
 *(Aug. 1, 1950, ch. 512, § 33, [64 Stat. 393](https://www.govinfo.gov/link/statute/64/393).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Submerged Lands, Conveyance to Territory Conveyance of submerged lands to the government of Guam, see section 1701 et seq. of this title.

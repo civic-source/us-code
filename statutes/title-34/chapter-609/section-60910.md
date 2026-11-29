@@ -3,15 +3,15 @@ title: "Section 60910 - Applicability"
 usc_title: 34
 usc_section: "60910"
 chapter: 609
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 60910"
-generated_at: "2026-11-23T21:26:09.866Z"
+generated_at: "2026-11-29T16:08:05.800Z"
 status: "active"
 ---
 
 # § 60910. Applicability
 
-This chapter applies in the case of any cold case murder occurring on or after January 1, 1970 .
+This chapter applies in the case of any cold case murder occurring on or after January 1, 1970.
 
 
 ## Source Credit

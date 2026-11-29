@@ -3,21 +3,31 @@ title: "Section 1607 - Rules of construction"
 usc_title: 2
 usc_section: "1607"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 1607"
-generated_at: "2026-11-23T21:25:21.238Z"
+generated_at: "2026-11-29T16:07:19.837Z"
 status: "active"
 ---
 
 # § 1607. Rules of construction
 
-- **(a)** Nothing in this chapter shall be construed to prohibit or interfere with—
+- **(a)** Constitutional rights Nothing in this chapter shall be construed to prohibit or interfere with—
   - **(1)** the right to petition the Government for the redress of grievances;
   - **(2)** the right to express a personal opinion; or
   - **(3)** the right of association,
-- **(b)** Nothing in this chapter shall be construed to prohibit, or to authorize any court to prohibit, lobbying activities or lobbying contacts by any person or entity, regardless of whether such person or entity is in compliance with the requirements of this chapter.
-- **(c)** Nothing in this chapter shall be construed to grant general audit or investigative authority to the Secretary of the Senate or the Clerk of the House of Representatives.
+
+  protected by the first amendment to the Constitution.
+
+- **(b)** Prohibition of activities Nothing in this chapter shall be construed to prohibit, or to authorize any court to prohibit, lobbying activities or lobbying contacts by any person or entity, regardless of whether such person or entity is in compliance with the requirements of this chapter.
+- **(c)** Audit and investigations Nothing in this chapter shall be construed to grant general audit or investigative authority to the Secretary of the Senate or the Clerk of the House of Representatives.
 
 ## Source Credit
 
 *([Pub. L. 104–65, § 8](https://www.govinfo.gov/link/plaw/104/public/65), Dec. 19, 1995, [109 Stat. 699](https://www.govinfo.gov/link/statute/109/699).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act” meaning Pub. L. 104–65, Dec. 19, 1995, 109 Stat. 691, known as the Lobbying Disclosure Act of 1995. For complete classification of this Act to the Code, see Short Title note set out under section 1601 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1996, see section 24 of Pub. L. 104–65, set out as a note under section 1601 of this title.

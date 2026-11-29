@@ -3,9 +3,9 @@ title: "Section 604 - Solicitation from persons on relief"
 usc_title: 18
 usc_section: "604"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 604"
-generated_at: "2026-11-23T21:25:43.974Z"
+generated_at: "2026-11-29T16:07:41.101Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever solicits or receives or is in any manner concerned in soliciting or rece
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 722](https://www.govinfo.gov/link/statute/62/722); [Pub. L. 103–322, title XXXIII, § 330016(1)(H)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., §§ 61d, 61g (Aug. 2, 1939, 11:50 a.m., E.S.T., ch. 410, §§ 5, 8, 53 Stat. 1148). This section consolidates sections 61d and 61g of title 18, U.S.C., 1940 ed. Minor changes were made in phraseology.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $1,000”.

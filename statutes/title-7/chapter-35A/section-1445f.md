@@ -3,9 +3,9 @@ title: "Section 1445f - International Emergency Food Reserve"
 usc_title: 7
 usc_section: "1445f"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1445f"
-generated_at: "2026-11-23T21:25:28.080Z"
+generated_at: "2026-11-29T16:07:26.171Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The President is encouraged to enter into negotiations with other nations to dev
 ## Source Credit
 
 *(Oct. 31, 1949, ch. 792, title I, § 111, as added [Pub. L. 95–113, title XI, § 1102](https://www.govinfo.gov/link/plaw/95/public/113), Sept. 29, 1977, [91 Stat. 953](https://www.govinfo.gov/link/statute/91/953).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1977, see section 1901 of Pub. L. 95–113, set out as an Effective Date of 1977 Amendment note under section 1307 of this title.

@@ -3,9 +3,9 @@ title: "Section 131 - Wyoming"
 usc_title: 28
 usc_section: "131"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 131"
-generated_at: "2026-11-23T21:26:01.013Z"
+generated_at: "2026-11-29T16:07:57.559Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Wyoming and those portions of Yellowstone National Park situated in Montana and 
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 895](https://www.govinfo.gov/link/statute/62/895); [Pub. L. 98–353, title II, § 203(a)](https://www.govinfo.gov/link/plaw/98/public/353), July 10, 1984, [98 Stat. 350](https://www.govinfo.gov/link/statute/98/350).)*
+
+## Notes
+
+Historical and Revision Notes Based on section 27 of title 16, U.S.C., 1940 ed., Conservation, and title 28, U.S.C., 1940 ed., § 196 (May 7, 1894, ch. 72, § 5, 28 Stat. 74; Mar. 3, 1911, ch. 231, §§ 115, 291, 36 Stat. 1130, 1167; June 5, 1924, ch. 260, 43 Stat. 388; June 28, 1938, ch. 778, § 1, 52 Stat. 1213). Section consolidates section 196 of title 28, U.S.C., 1940 ed., with a portion of section 27 of title 16, U.S.C., 1940 ed., with necessary changes in arrangement and phraseology. Reference to parts of Yellowstone National Park in Montana and Idaho is derived from said section 27. Other provisions of said section are incorporated in sections 631 and 632 of this title. A provision of section 196 of title 28, U.S.C., 1940 ed., for furnishing rooms and accommodations at Casper was omitted as obsolete, upon advice of the Director of the Administrative Office of the United States Courts that Federal accommodations are now available there. Provisions of section 196 of title 28, U.S.C., 1940 ed., for appointment of deputies and maintenance of offices by the clerk and marshal were omitted as covered by sections 541 [see 561], 542 [see 561], and 751 of this title.
+Editorial Notes
+Amendments 1984—Pub. L. 98–353 provided for holding court at Jackson.

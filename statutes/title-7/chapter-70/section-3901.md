@@ -3,9 +3,9 @@ title: "Section 3901 - Congressional findings"
 usc_title: 7
 usc_section: "3901"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 3901"
-generated_at: "2026-11-23T21:25:28.340Z"
+generated_at: "2026-11-29T16:07:26.488Z"
 status: "active"
 ---
 
@@ -23,3 +23,8 @@ Congress finds that—
 ## Source Credit
 
 *([Pub. L. 96–469, § 2](https://www.govinfo.gov/link/plaw/96/public/469), Oct. 17, 1980, [94 Stat. 2235](https://www.govinfo.gov/link/statute/94/2235).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 96–469, § 1, Oct. 17, 1980, 94 Stat. 2235, provided: “That this Act [enacting this chapter] may be cited as the ‘Animal Cancer Research Act’.”

@@ -3,20 +3,20 @@ title: "Section 4914 - Development of low-noise-emission products"
 usc_title: 42
 usc_section: "4914"
 chapter: 65
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4914"
-generated_at: "2026-11-23T21:26:32.700Z"
+generated_at: "2026-11-29T16:08:23.166Z"
 status: "active"
 ---
 
 # § 4914. Development of low-noise-emission products
 
-- **(a)** For the purpose of this section:
+- **(a)** Definitions For the purpose of this section:
   - **(1)** The term “Committee” means the Low-Noise-Emission Product Advisory Committee.
   - **(2)** The term “Federal Government” includes the legislative, executive, and judicial branches of the Government of the United States, and the government of the District of Columbia.
   - **(3)** The term “low-noise-emission product” means any product which emits noise in amounts significantly below the levels specified in noise emission standards under regulations applicable under section 4905 of this title at the time of procurement to that type of product.
   - **(4)** The term “retail price” means (A) the maximum statutory price applicable to any type of product; or (B) in any case where there is no applicable maximum statutory price, the most recent procurement price paid for any type of product.
-- **(b)**
+- **(b)** Certification of products; Low-Noise-Emission Product Advisory Committee
   - **(1)** The Administrator shall determine which products qualify as low-noise-emission products in accordance with the provisions of this section.
   - **(2)** The Administrator shall certify any product—
     - **(A)** for which a certification application has been filed in accordance with paragraph (5)(A) of this subsection;
@@ -32,15 +32,23 @@ status: "active"
     - **(E)** The Administrator shall receive and evaluate written comments and documents from interested persons in support of, or in opposition to, certification of the class or model of product under consideration.
     - **(F)** Within ninety days after the receipt of a properly filed certification application the Administrator shall determine whether such product is a low-noise-emission product for purposes of this section. If the Administrator determines that such product is a low-noise-emission product, then within one hundred and eighty days of such determination the Administrator shall reach a decision as to whether such product is a suitable substitute for any class or classes of products presently being purchased by the Federal Government for use by its agencies.
     - **(G)** Immediately upon making any determination or decision under subparagraph (F), the Administrator shall publish in the Federal Register notice of such determination or decision, including reasons therefor.
-- **(c)**
+- **(c)** Federal procurement of low-noise-emission products
   - **(1)** Certified low-noise-emission products shall be acquired by purchase or lease by the Federal Government for use by the Federal Government in lieu of other products if the Administrator of General Services determines that such certified products have procurement costs which are no more than 125 per centum of the retail price of the least expensive type of product for which they are certified substitutes.
   - **(2)** Data relied upon by the Administrator in determining that a product is a certified low-noise-emission product shall be incorporated in any contract for the procurement of such product.
-- **(d)** The procuring agency shall be required to purchase available certified low-noise-emission products which are eligible for purchase to the extent they are available before purchasing any other products for which any low-noise-emission product is a certified substitute. In making purchasing selections between competing eligible certified low-noise-emission products, the procuring agency shall give priority to any class or model which does not require extensive periodic maintenance to retain its low-noise-emission qualities or which does not involve operating costs significantly in excess of those products for which it is a certified substitute.
-- **(e)** For the purpose of procuring certified low-noise-emission products any statutory price limitations shall be waived.
-- **(f)** The Administrator shall, from time to time as he deems appropriate, test the emissions of noise from certified low-noise-emission products purchased by the Federal Government. If at any time he finds that the noise-emission levels exceed the levels on which certification under this section was based, the Administrator shall give the supplier of such product written notice of this finding, issue public notice of it, and give the supplier an opportunity to make necessary repairs, adjustments, or replacements. If no such repairs, adjustments, or replacements are made within a period to be set by the Administrator, he may order the supplier to show cause why the product involved should be eligible for recertification.
-- **(g)** There are authorized to be appropriated for paying additional amounts for products pursuant to, and for carrying out the provisions of, this section, $1,000,000 for the fiscal year ending June 30, 1973 , and $2,000,000 for each of the two succeeding fiscal years, $2,200,000 for the fiscal year ending June 30, 1976 , $550,000 for the transition period of July 1, 1976 , through September 30, 1976 , and $2,420,000 for the fiscal year ending September 30, 1977 .
-- **(h)** The Administrator shall promulgate the procedures required to implement this section within one hundred and eighty days after October 27, 1972 .
+- **(d)** Product selection The procuring agency shall be required to purchase available certified low-noise-emission products which are eligible for purchase to the extent they are available before purchasing any other products for which any low-noise-emission product is a certified substitute. In making purchasing selections between competing eligible certified low-noise-emission products, the procuring agency shall give priority to any class or model which does not require extensive periodic maintenance to retain its low-noise-emission qualities or which does not involve operating costs significantly in excess of those products for which it is a certified substitute.
+- **(e)** Waiver of statutory price limitations For the purpose of procuring certified low-noise-emission products any statutory price limitations shall be waived.
+- **(f)** Tests of noise emissions from products purchased by Federal Government The Administrator shall, from time to time as he deems appropriate, test the emissions of noise from certified low-noise-emission products purchased by the Federal Government. If at any time he finds that the noise-emission levels exceed the levels on which certification under this section was based, the Administrator shall give the supplier of such product written notice of this finding, issue public notice of it, and give the supplier an opportunity to make necessary repairs, adjustments, or replacements. If no such repairs, adjustments, or replacements are made within a period to be set by the Administrator, he may order the supplier to show cause why the product involved should be eligible for recertification.
+- **(g)** Authorization of appropriations There are authorized to be appropriated for paying additional amounts for products pursuant to, and for carrying out the provisions of, this section, $1,000,000 for the fiscal year ending June 30, 1973, and $2,000,000 for each of the two succeeding fiscal years, $2,200,000 for the fiscal year ending June 30, 1976, $550,000 for the transition period of July 1, 1976, through September 30, 1976, and $2,420,000 for the fiscal year ending September 30, 1977.
+- **(h)** Promulgation of procedures The Administrator shall promulgate the procedures required to implement this section within one hundred and eighty days after October 27, 1972.
 
 ## Source Credit
 
 *([Pub. L. 92–574, § 15](https://www.govinfo.gov/link/plaw/92/public/574), Oct. 27, 1972, [86 Stat. 1245](https://www.govinfo.gov/link/statute/86/1245); [Pub. L. 94–301, § 1](https://www.govinfo.gov/link/plaw/94/public/301), May 31, 1976, [90 Stat. 590](https://www.govinfo.gov/link/statute/90/590); [Pub. L. 100–418, title V, § 5115(c)](https://www.govinfo.gov/link/plaw/100/public/418), Aug. 23, 1988, [102 Stat. 1433](https://www.govinfo.gov/link/statute/102/1433).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1988—Subsec. (b)(3). Pub. L. 100–418 substituted “National Institute of Standards and Technology” for “National Bureau of Standards”. 1976—Subsec. (g). Pub. L. 94–301 inserted authorization of appropriations for fiscal year ending June 30, 1976, the transition period, and fiscal year ending September 30, 1977.
+Statutory Notes and Related Subsidiaries
+Termination of Advisory Committees Advisory committees in existence on Jan. 5, 1973, to terminate not later than the expiration of the 2-year period following Jan. 5, 1973, unless, in the case of a committee established by the President or an officer of the Federal Government, such committee is renewed by appropriate action prior to the expiration of such 2-year period, or in the case of a committee established by the Congress, its duration is otherwise provided by law. A committee established after Jan. 5, 1973, to terminate not later than the expiration of the 2-year period beginning on the date of its establishment unless in the case of a committee established by the President or an officer of the Federal Government, such committee is renewed by appropriate action prior to the end of such period, or in the case of a committee established by the Congress, its duration is otherwise provided by law. See section 1013 of Title 5, Government Organization and Employees.
+References in Other Laws to GS–16, 17, or 18 Pay Rates References in laws to the rates of pay for GS–16, 17, or 18, or to maximum rates of pay under the General Schedule, to be considered references to rates payable under specified sections of Title 5, Government Organization and Employees, see section 529 [title I, § 101(c)(1)] of Pub. L. 101–509, set out in a note under section 5376 of Title 5.

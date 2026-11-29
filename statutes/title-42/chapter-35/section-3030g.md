@@ -3,17 +3,26 @@ title: "Section 3030g - Criteria"
 usc_title: 42
 usc_section: "3030g"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3030g"
-generated_at: "2026-11-23T21:26:32.499Z"
+generated_at: "2026-11-29T16:08:22.992Z"
 status: "active"
 ---
 
 # § 3030g. Criteria
 
-The Assistant Secretary, in consultation with recognized experts in the fields of nutrition science, dietetics, meal planning and food service management, and aging, shall develop minimum criteria of efficiency and quality for the furnishing of home delivered meal services for projects described in section 3030f of this title .
+The Assistant Secretary, in consultation with recognized experts in the fields of nutrition science, dietetics, meal planning and food service management, and aging, shall develop minimum criteria of efficiency and quality for the furnishing of home delivered meal services for projects described in section 3030f of this title.
 
 
 ## Source Credit
 
 *([Pub. L. 89–73, title III, § 337](https://www.govinfo.gov/link/plaw/89/public/73), as added [Pub. L. 95–478, title I, § 103(b)](https://www.govinfo.gov/link/plaw/95/public/478), Oct. 18, 1978, [92 Stat. 1536](https://www.govinfo.gov/link/statute/92/1536); amended [Pub. L. 97–115, § 10(e)](https://www.govinfo.gov/link/plaw/97/public/115), Dec. 29, 1981, [95 Stat. 1601](https://www.govinfo.gov/link/statute/95/1601); [Pub. L. 100–175, title I, § 182(n)](https://www.govinfo.gov/link/plaw/100/public/175), Nov. 29, 1987, [101 Stat. 967](https://www.govinfo.gov/link/statute/101/967); [Pub. L. 102–375, title III, § 315](https://www.govinfo.gov/link/plaw/102/public/375), Sept. 30, 1992, [106 Stat. 1239](https://www.govinfo.gov/link/statute/106/1239); [Pub. L. 103–171, § 3(a)(13)](https://www.govinfo.gov/link/plaw/103/public/171), Dec. 2, 1993, [107 Stat. 1990](https://www.govinfo.gov/link/statute/107/1990); [Pub. L. 109–365, title III, § 315](https://www.govinfo.gov/link/plaw/109/public/365), Oct. 17, 2006, [120 Stat. 2548](https://www.govinfo.gov/link/statute/120/2548).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2006—Pub. L. 109–365 amended section generally. Prior to amendment, text read as follows: “The Assistant Secretary, in consultation with organizations of and for the aged, blind, and disabled, and with representatives from the American Dietetic Association, the Dietary Managers Association, the National Association of Area Agencies on Aging, the National Association of Nutrition and Aging Services Programs, the National Association of Meals Programs, Incorporated, and any other appropriate group, shall develop minimum criteria of efficiency and quality for the furnishing of home delivered meal services for projects described in section 3030f of this title. The criteria required by this section shall take into account the ability of established home delivered meals programs to continue such services without major alteration in the furnishing of such services.” 1993—Pub. L. 103–171 substituted “Assistant Secretary” for “Commissioner”. 1992—Pub. L. 102–375 inserted “the Dietary Managers Association,” after “Dietetic Association,”. 1987—Pub. L. 100–175 substituted “National Association of Area Agencies” for “Association of Area Agencies”. 1981—Pub. L. 97–115 substituted “National Association of Nutrition and Aging Services Programs” for “National Association of Title VII Project Directors”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1987 Amendment Amendment by Pub. L. 100–175 effective Oct. 1, 1987, except not applicable with respect to any area plan submitted under section 3026(a) of this title or any State plan submitted under section 3027(a) of this title and approved for any fiscal year beginning before Nov. 29, 1987, see section 701(a), (b) of Pub. L. 100–175, set out as a note under section 3001 of this title.
+Effective Date Section effective at close of Sept. 30, 1978, see section 504 of Pub. L. 95–478, set out as an Effective Date of 1978 Amendment note under section 3001 of this title.
+Home-Delivered Nutrition Services Waiver Pub. L. 116–260, div. N, title VII, § 732(b), Dec. 27, 2020, 134 Stat. 2105, provided that: “For purposes of determining eligibility for the delivery of nutrition services under section 337 of the Older Americans Act of 1965 (42 U.S.C. 3030g), with funds received by a State under the Older Americans Act of 1965 (42 U.S.C. 2001 [3001] et seq.) for fiscal [year] 2021, the State shall treat an older individual who is unable to obtain nutrition because the individual is practicing social distancing due to the public health emergency in the same manner as the State treats an older individual who is homebound by reason of illness.”

@@ -3,17 +3,17 @@ title: "Section 17386 - Federal matching fund for smart grid investment costs"
 usc_title: 42
 usc_section: "17386"
 chapter: 152
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 17386"
-generated_at: "2026-11-23T21:26:33.793Z"
+generated_at: "2026-11-29T16:08:24.064Z"
 status: "active"
 ---
 
 # § 17386. Federal matching fund for smart grid investment costs
 
-- **(a)** The Secretary shall establish a Smart Grid Investment Matching Grant Program to provide grants of up to one-half (50 percent) of qualifying Smart Grid investments.
-- **(b)** Qualifying Smart Grid investments may include any of the following made on or after November 15, 2021 :
-  - **(1)** In the case of appliances covered for purposes of establishing energy conservation standards under part B of title III of the Energy Policy and Conservation Act of 1975 ( 42 U.S.C. 6291 et seq.), the documented expenditures incurred by a manufacturer of such appliances associated with purchasing or designing, creating the ability to manufacture, and manufacturing and installing for one calendar year, internal devices that allow the appliance to engage in Smart Grid functions.
+- **(a)** Matching fund The Secretary shall establish a Smart Grid Investment Matching Grant Program to provide grants of up to one-half (50 percent) of qualifying Smart Grid investments.
+- **(b)** Qualifying investments Qualifying Smart Grid investments may include any of the following made on or after November 15, 2021:
+  - **(1)** In the case of appliances covered for purposes of establishing energy conservation standards under part B of title III of the Energy Policy and Conservation Act of 1975 (42 U.S.C. 6291 et seq.), the documented expenditures incurred by a manufacturer of such appliances associated with purchasing or designing, creating the ability to manufacture, and manufacturing and installing for one calendar year, internal devices that allow the appliance to engage in Smart Grid functions.
   - **(2)** In the case of specialized electricity-using equipment, including motors and drivers, installed in industrial or commercial applications, the documented expenditures incurred by its owner or its manufacturer of installing devices or modifying that equipment to engage in Smart Grid functions.
   - **(3)** In the case of transmission and distribution equipment fitted with monitoring and communications devices to enable smart grid functions, the documented expenditures incurred by the electric utility to purchase and install such monitoring and communications devices.
   - **(4)** In the case of metering devices, sensors, control devices, and other devices integrated with and attached to an electric utility system or retail distributor or marketer of electricity that are capable of engaging in Smart Grid functions, the documented expenditures incurred by the electric utility, distributor, or marketer and its customers to purchase and install such devices.
@@ -27,7 +27,7 @@ status: "active"
   - **(12)** In the case of advanced transmission technologies such as dynamic line rating, flow control devices, advanced conductors, network topology optimization, or other hardware, software, and associated protocols applied to existing transmission facilities that increase the operational transfer capacity of a transmission network, the documented expenditures to purchase and install those advanced transmission technologies.
   - **(13)** In the case of extreme weather or natural disasters, the ability to redirect or shut off power to minimize blackouts and avoid further damage.
   - **(14)** The documented expenditures related to purchasing and implementing Smart Grid functions in such other cases as the Secretary shall identify.
-- **(c)** Qualifying Smart Grid investments do not include any of the following:
+- **(c)** Investments not included Qualifying Smart Grid investments do not include any of the following:
   - **(1)** Investments or expenditures for Smart Grid technologies, devices, or equipment that utilize specific tax credits or deductions under the Internal Revenue Code, as amended.
   - **(2)** Expenditures for electricity generation, transmission, or distribution infrastructure or equipment not directly related to enabling Smart Grid functions.
   - **(3)** After the final date for State consideration of the Smart Grid Information Standard under section 2621(d)(17) 1 1 See References in Text note below. of title 16, an investment that is not in compliance with such standard.
@@ -37,7 +37,7 @@ status: "active"
   - **(7)** Expenditures for travel, lodging, meals or other personal costs.
   - **(8)** Ongoing or routine operation, billing, customer relations, security, and maintenance expenditures.
   - **(9)** Such other expenditures that the Secretary determines not to be Qualifying Smart Grid Investments by reason of the lack of the ability to perform Smart Grid functions or lack of direct relationship to Smart Grid functions.
-- **(d)** The term “smart grid functions” means any of the following:
+- **(d)** Smart grid functions The term “smart grid functions” means any of the following:
   - **(1)** The ability to develop, store, send and receive digital information concerning electricity use, costs, prices, time of use, nature of use, storage, or other information relevant to device, grid, or utility operations, to or from or by means of the electric utility system, through one or a combination of devices and technologies.
   - **(2)** The ability to develop, store, send and receive digital information concerning electricity use, costs, prices, time of use, nature of use, storage, or other information relevant to device, grid, or utility operations to or from a computer or other control device.
   - **(3)** The ability to measure or monitor electricity use as a function of time of day, power quality characteristics such as voltage level, current, cycles per second, or source or type of generation and to store, synthesize or report that information by digital means.
@@ -54,16 +54,26 @@ status: "active"
   - **(14)** The ability to facilitate the integration of renewable energy resources, electric vehicle charging infrastructure, and vehicle-to-grid technologies.
   - **(15)** The ability to reliably meet increased demand from electric vehicles and the electrification of appliances and other sectors.
   - **(16)** Such other functions as the Secretary may identify as being necessary or useful to the operation of a Smart Grid.
-- **(e)**
-  - **(1)** The Secretary shall, within 60 days after February 17, 2009 , by means of a notice of intent and subsequent solicitation of grant proposals—
+- **(e)** Procedures and rules
+  - **(1)** The Secretary shall, within 60 days after February 17, 2009, by means of a notice of intent and subsequent solicitation of grant proposals—
     - **(A)** establish procedures by which applicants can obtain grants of not more than one-half of their documented costs;
     - **(B)** require as a condition of receiving funding under this subsection that demonstration projects utilize open protocols and standards (including Internet-based protocols and standards) if available and appropriate;
     - **(C)** establish procedures to ensure that there is no duplication or multiple payment for the same investment or costs, that the grant goes to the party making the actual expenditures for the qualifying Smart Grid investments, and that the grants made have a significant effect in encouraging and facilitating the development of a smart grid;
     - **(D)** establish procedures to ensure there will be public records of grants made, recipients, and qualifying Smart Grid investments which have received grants; and
     - **(E)** establish procedures to provide advance payment of moneys up to the full amount of the grant award.
   - **(2)** The Secretary shall have discretion and exercise reasonable judgment to deny grants for investments that do not qualify.
-- **(f)** There are authorized to be appropriated to the Secretary such sums as are necessary for the administration of this section and the grants to be made pursuant to this section for fiscal years 2008 through 2012.
+- **(f)** Authorization of appropriations There are authorized to be appropriated to the Secretary such sums as are necessary for the administration of this section and the grants to be made pursuant to this section for fiscal years 2008 through 2012.
 
 ## Source Credit
 
-*([Pub. L. 110–140, title XIII, § 1306](https://www.govinfo.gov/link/plaw/110/public/140), Dec. 19, 2007, [121 Stat. 1789](https://www.govinfo.gov/link/statute/121/1789); [Pub. L. 111–5, div. A, title IV, § 405(5)](https://www.govinfo.gov/link/plaw/111/public/5) –(8), Feb. 17, 2009, [123 Stat. 144](https://www.govinfo.gov/link/statute/123/144); [Pub. L. 117–58, div. D, title I, § 40107(a)](https://www.govinfo.gov/link/plaw/117/public/58), Nov. 15, 2021, [135 Stat. 940](https://www.govinfo.gov/link/statute/135/940).)*
+*([Pub. L. 110–140, title XIII, § 1306](https://www.govinfo.gov/link/plaw/110/public/140), Dec. 19, 2007, [121 Stat. 1789](https://www.govinfo.gov/link/statute/121/1789); [Pub. L. 111–5, div. A, title IV, § 405(5)](https://www.govinfo.gov/link/plaw/111/public/5)–(8), Feb. 17, 2009, [123 Stat. 144](https://www.govinfo.gov/link/statute/123/144); [Pub. L. 117–58, div. D, title I, § 40107(a)](https://www.govinfo.gov/link/plaw/117/public/58), Nov. 15, 2021, [135 Stat. 940](https://www.govinfo.gov/link/statute/135/940).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text The Energy Policy and Conservation Act, referred to in subsec. (b)(1), is Pub. L. 94–163, Dec. 22, 1975, 89 Stat. 871. Part B of title III of the Act is classified generally to part A (§ 6291 et seq.) of subchapter III of chapter 77 of this title. For complete classification of this Act to the Code, see Short Title note set out under section 6201 of this title and Tables. Section 2621(d)(17) of title 16, referred to in subsec. (c)(3), was redesignated section 2621(d)(19) by Pub. L. 111–5, div. A, title IV, § 408(a), Feb. 17, 2009, 123 Stat. 146.
+Amendments 2021—Subsec. (b). Pub. L. 117–58, § 40107(a)(1)(A), substituted “November 15, 2021” for “December 19, 2007” in introductory provisions. Subsec. (b)(9) to (14). Pub. L. 117–58, § 40107(a)(1)(B), (C), added pars. (9) to (13) and redesignated former par. (9) as (14). Subsec. (d)(9) to (16). Pub. L. 117–58, § 40107(a)(2), added pars. (9) to (15) and redesignated former par. (9) as (16). 2009—Subsec. (a). Pub. L. 111–5, § 405(5), substituted “grants of up to one-half (50 percent)” for “reimbursement of one-fifth (20 percent)”. Subsec. (b)(9). Pub. L. 111–5, § 405(6), struck out last sentence which read as follows: “In making such grants, the Secretary shall seek to reward innovation and early adaptation, even if success is not complete, rather than deployment of proven and commercially viable technologies.” Subsec. (c)(1). Pub. L. 111–5, § 405(7), substituted “utilize” for “are eligible for”. Subsec. (e). Pub. L. 111–5, § 405(8), amended subsec. (e) generally. Prior to amendment, text related to establishment of procedures by which applicants who have made qualifying Smart Grid investments can seek and obtain reimbursement of one-fifth of documented expenditures.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the date that is 1 day after Dec. 19, 2007, see section 1601 of Pub. L. 110–140, set out as a note under section 1824 of Title 2, The Congress.
+Wage Rate Requirements For provisions relating to rates of wages to be paid to laborers and mechanics on projects for construction, alteration, or repair work funded under div. D or an amendment by div. D of Pub. L. 117–58, including authority of Secretary of Labor, see section 18851 of this title.

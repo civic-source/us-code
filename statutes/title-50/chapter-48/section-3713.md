@@ -3,16 +3,16 @@ title: "Section 3713 - Authority for urgent threat reduction activities under De
 usc_title: 50
 usc_section: "3713"
 chapter: 48
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3713"
-generated_at: "2026-11-23T21:26:39.066Z"
+generated_at: "2026-11-29T16:08:29.024Z"
 status: "active"
 ---
 
 # § 3713. Authority for urgent threat reduction activities under Department of Defense Cooperative Threat Reduction Program
 
-- **(a)** Subject to subsections (b) and (c), not more than 15 percent of the total amount of Cooperative Threat Reduction funds for any fiscal year may be obligated or expended, notwithstanding any other provision of law, for covered activities.
-- **(b)** With respect to an area not covered by subsection (c), the Secretary of Defense may obligate or expend funds pursuant to subsection (a) for covered activities if—
+- **(a)** Limitation on use of funds for urgent threat reduction activities Subject to subsections (b) and (c), not more than 15 percent of the total amount of Cooperative Threat Reduction funds for any fiscal year may be obligated or expended, notwithstanding any other provision of law, for covered activities.
+- **(b)** Secretary of Defense determination and notice for urgent threat reduction activities in governed areas With respect to an area not covered by subsection (c), the Secretary of Defense may obligate or expend funds pursuant to subsection (a) for covered activities if—
   - **(1)** the Secretary determines, in writing, that—
     - **(A)** a threat arising in such area from the proliferation of chemical, nuclear, or biological weapons or weapons-related materials, technologies, or expertise must be addressed urgently;
     - **(B)** certain provisions of law would unnecessarily impede the ability of the Secretary to carry out such covered activities to address such threat; and
@@ -23,7 +23,7 @@ status: "active"
     - **(B)** a description of the covered activities to be carried out using such funds;
     - **(C)** the expected time frame for such activities; and
     - **(D)** the expected cost of such activities.
-- **(c)** With respect to an ungoverned area or an area that is not controlled by an effective governmental authority, as determined by the Secretary of State, the President may obligate or expend funds pursuant to subsection (a) for covered activities if—
+- **(c)** Presidential determination and notice for urgent threat reduction activities in ungoverned areas With respect to an ungoverned area or an area that is not controlled by an effective governmental authority, as determined by the Secretary of State, the President may obligate or expend funds pursuant to subsection (a) for covered activities if—
   - **(1)** the President determines, in writing, that—
     - **(A)** a threat arising in such an area from the proliferation of chemical, nuclear, or biological weapons or weapons-related materials, technologies, or expertise must be addressed urgently; and
     - **(B)** it is necessary to obligate or expend such funds to carry out such covered activities to address such threat; and
@@ -32,8 +32,13 @@ status: "active"
     - **(B)** a description of the covered activities to be carried out using such funds;
     - **(C)** the expected time frame for such activities; and
     - **(D)** the expected cost of such activities.
-- **(d)** In this section, the term “covered activity” means an activity under the Program to address a threat arising from the proliferation of chemical, nuclear, or biological weapons or weapons-related materials, technologies, or expertise.
+- **(d)** Covered activity defined In this section, the term “covered activity” means an activity under the Program to address a threat arising from the proliferation of chemical, nuclear, or biological weapons or weapons-related materials, technologies, or expertise.
 
 ## Source Credit
 
 *([Pub. L. 113–291, div. A, title XIII, § 1323](https://www.govinfo.gov/link/plaw/113/public/291), Dec. 19, 2014, [128 Stat. 3598](https://www.govinfo.gov/link/statute/128/3598); [Pub. L. 114–328, div. A, title XIII, § 1302(b)(3)](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2566](https://www.govinfo.gov/link/statute/130/2566).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2016—Subsec. (b)(3). Pub. L. 114–328 substituted “not later than seven days before the date on which” for “at the time at which” in introductory provisions.

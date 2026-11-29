@@ -3,15 +3,15 @@ title: "Section 2229a - Annual report on prepositioned materiel and equipment"
 usc_title: 10
 usc_section: "2229a"
 chapter: 131
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2229a"
-generated_at: "2026-11-23T21:25:32.586Z"
+generated_at: "2026-11-29T16:07:31.018Z"
 status: "active"
 ---
 
 # § 2229a. Annual report on prepositioned materiel and equipment
 
-- **(a)** Not later than the date of the submission of the President’s budget request for a fiscal year under section 1105 of title 31 , the Secretary of Defense shall submit to the congressional defense committees a report on the status of the materiel in the prepositioned stocks as of the end of the fiscal year preceding the fiscal year during which the report is submitted. Each report shall be unclassified and may contain a classified annex. Each report shall include the following information:
+- **(a)** Annual Report Required.— Not later than the date of the submission of the President’s budget request for a fiscal year under section 1105 of title 31, the Secretary of Defense shall submit to the congressional defense committees a report on the status of the materiel in the prepositioned stocks as of the end of the fiscal year preceding the fiscal year during which the report is submitted. Each report shall be unclassified and may contain a classified annex. Each report shall include the following information:
   - **(1)** The level of fill for major end items of equipment and spare parts in each prepositioned set as of the end of the fiscal year covered by the report.
   - **(2)** The material condition of equipment in the prepositioned stocks as of the end of such fiscal year, grouped by category or major end item.
   - **(3)** A list of major end items of equipment drawn from the prepositioned stocks during such fiscal year and a description of how that equipment was used and whether it was returned to the stocks after being used.
@@ -24,15 +24,18 @@ status: "active"
   - **(10)** The status of efforts to develop a joint strategy, integrate service requirements, and eliminate redundancies.
   - **(11)** The operational planning assumptions used in the formulation of prepositioned stock levels and composition.
   - **(12)** A list of any strategic plans affected by changes to the levels, composition, or locations of the prepositioned stocks and a description of any action taken to mitigate any risk that such changes may create.
-- **(b)**
+- **(b)** Comptroller General Review.—
   - **(1)** The Comptroller General shall review each report submitted under subsection (a) and, as the Comptroller General determines appropriate, submit to the congressional defense committees any additional information that the Comptroller General determines will further inform such committees on issues relating to the status of the materiel in the prepositioned stocks.
   - **(2)** The Secretary of Defense shall ensure the full cooperation of the Department of Defense with the Comptroller General for purposes of the conduct of the review required by this subsection, both before and after each report is submitted under subsection (a). The Secretary shall conduct periodic briefings for the Comptroller General on the information covered by each report required under subsection (a) and provide to the Comptroller General access to the data and preliminary results to be used by the Secretary in preparing each such report before the Secretary submits the report to enable the Comptroller General to conduct each review required under paragraph (1) in a timely manner.
-  - **(3)** The requirement to conduct a review under this subsection shall terminate on September 30, 2015 .
-
-Annual Report Required
-
-Comptroller General Review
+  - **(3)** The requirement to conduct a review under this subsection shall terminate on September 30, 2015.
 
 ## Source Credit
 
 *(Added [Pub. L. 110–181, div. A, title III, § 352(a)](https://www.govinfo.gov/link/plaw/110/public/181), Jan. 28, 2008, [122 Stat. 71](https://www.govinfo.gov/link/statute/122/71); amended [Pub. L. 112–81, div. A, title III, § 341(b)](https://www.govinfo.gov/link/plaw/112/public/81), Dec. 31, 2011, [125 Stat. 1369](https://www.govinfo.gov/link/statute/125/1369); [Pub. L. 112–239, div. A, title III, § 343](https://www.govinfo.gov/link/plaw/112/public/239), Jan. 2, 2013, [126 Stat. 1700](https://www.govinfo.gov/link/statute/126/1700); [Pub. L. 114–92, div. A, title III, § 331](https://www.govinfo.gov/link/plaw/114/public/92), Nov. 25, 2015, [129 Stat. 791](https://www.govinfo.gov/link/statute/129/791).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2015—Subsec. (a)(8). Pub. L. 114–92 amended par. (8) generally. Prior to amendment, par. (8) read as follows: “A list of any equipment used in support of Operation Iraqi Freedom, Operation New Dawn, or Operation Enduring Freedom slated for retrograde and subsequent inclusion in the prepositioned stocks.” 2013—Subsec. (b)(1). Pub. L. 112–239 substituted “The” for “By not later than 120 days after the date on which a report is submitted under subsection (a), the” and “each report submitted under subsection (a)” for “the report”. 2011—Subsec. (a)(7) to (12). Pub. L. 112–81 added pars. (7) to (12).
+Statutory Notes and Related Subsidiaries
+Termination of Reporting Requirements For termination, effective Dec. 31, 2021, of provisions of this section requiring submittal of annual report to Congress, see section 1061 of Pub. L. 114–328, set out as a note under section 111 of this title.

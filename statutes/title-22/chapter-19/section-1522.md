@@ -1,13 +1,19 @@
 ---
-title: "Section 1522 - Repealed. Oct. 10, 1951, ch. 479 , title V, § 503(b)(1), as added June 20, 1952, ch. 449, § 7(c) , 66 Stat. 144"
+title: "Section 1522 - Repealed. Oct. 10, 1951, ch. 479, title V, § 503(b)(1), as added June 20, 1952, ch. 449, § 7(c), 66 Stat. 144"
 usc_title: 22
 usc_section: "1522"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1522"
-generated_at: "2026-11-23T21:25:58.402Z"
+generated_at: "2026-11-29T16:07:53.330Z"
 status: "repealed"
 ---
 
-# §§ 1520 to 1522. Repealed. Oct. 10, 1951, ch. 479 , title V, § 503(b)(1), as added June 20, 1952, ch. 449, § 7(c) , 66 Stat. 144
+# §§ 1520 to 1522. Repealed. Oct. 10, 1951, ch. 479, title V, § 503(b)(1), as added June 20, 1952, ch. 449, § 7(c), 66 Stat. 144
 
+
+## Notes
+
+Section 1520, act Apr. 3, 1948, ch. 169, title I, § 122, 62 Stat. 155, related to termination of program. See section 2367 of this title.
+Section 1521, act Apr. 3, 1941, ch. 169, title I, § 123, 62 Stat. 156, related to reports to Congress. See section 2394 of this title.
+Section 1522, act Apr. 3, 1948, ch. 169, title I, § 124, 62 Stat. 156, provided for a Joint Congressional Committee, its composition, vacancies, chairman, functions, committee hearings, attendance of witnesses, cost of stenographic services, penalties, employment of personnel, appropriations and disbursements.

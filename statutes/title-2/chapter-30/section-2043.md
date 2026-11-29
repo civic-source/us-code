@@ -3,9 +3,9 @@ title: "Section 2043 - Authorization and direction to effectuate purposes of sec
 usc_title: 2
 usc_section: "2043"
 chapter: 30
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 2043"
-generated_at: "2026-11-23T21:25:21.273Z"
+generated_at: "2026-11-29T16:07:19.871Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Architect of the Capitol is authorized and directed to carry into effect for
 ## Source Credit
 
 *([Pub. L. 87–82, § 3](https://www.govinfo.gov/link/plaw/87/public/82), July 6, 1961, [75 Stat. 199](https://www.govinfo.gov/link/statute/75/199).)*
+
+## Notes
+
+Editorial Notes
+References in Text Herein, referred to in text, means Pub. L. 87–82, July 6, 1961, 75 Stat. 199, which enacted sections 2042 to 2047 of this title. For complete classification of this Act to the Code, see Tables.
+Codification Section was classified to section 174j–3 of former Title 40, prior to the enactment of Title 40, Public Buildings, Property, and Works, by Pub. L. 107–217, § 1, Aug. 21, 2002, 116 Stat. 1062.

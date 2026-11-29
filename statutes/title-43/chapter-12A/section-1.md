@@ -3,9 +3,9 @@ title: "Section 1 - Availability of Colorado River Development Fund for investig
 usc_title: 43
 usc_section: "1"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 1"
-generated_at: "2026-11-23T21:26:19.797Z"
+generated_at: "2026-11-29T16:08:13.716Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The availability of appropriations from the Colorado River Development Fund for 
 ## Source Credit
 
 *(June 1, 1948, ch. 364, § 2, [62 Stat. 285](https://www.govinfo.gov/link/statute/62/285).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of the Boulder Canyon Project Adjustment Act which comprises this subchapter.

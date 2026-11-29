@@ -3,17 +3,17 @@ title: "Section 2433 - Representatives"
 usc_title: 16
 usc_section: "2433"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 2433"
-generated_at: "2026-11-23T21:25:51.948Z"
+generated_at: "2026-11-29T16:07:47.327Z"
 status: "active"
 ---
 
 # § 2433. Representatives
 
-- **(a)** The Secretary of State, with the concurrence of the Secretary of Commerce and the Director of the National Science Foundation, shall appoint an officer or employee of the United States as the United States representative to the Commission.
-- **(b)** The Secretary of Commerce and the Director of the National Science Foundation, with the concurrence of the Secretary of State, shall designate the United States representative to the Scientific Committee.
-- **(c)** The United States representatives to the Commission and the Scientific Committee shall receive no additional compensation by reason of their services as such representatives.
+- **(a)** Representative to the Commission The Secretary of State, with the concurrence of the Secretary of Commerce and the Director of the National Science Foundation, shall appoint an officer or employee of the United States as the United States representative to the Commission.
+- **(b)** Representative to the Scientific Committee The Secretary of Commerce and the Director of the National Science Foundation, with the concurrence of the Secretary of State, shall designate the United States representative to the Scientific Committee.
+- **(c)** Compensation The United States representatives to the Commission and the Scientific Committee shall receive no additional compensation by reason of their services as such representatives.
 
 ## Source Credit
 

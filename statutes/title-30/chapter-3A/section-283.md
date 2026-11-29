@@ -3,9 +3,9 @@ title: "Section 283 - Lands containing valuable deposits not covered by permits 
 usc_title: 30
 usc_section: "283"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 283"
-generated_at: "2026-11-23T21:26:00.379Z"
+generated_at: "2026-11-29T16:07:55.808Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Lands known to contain valuable deposits enumerated in this subchapter and not c
 ## Source Credit
 
 *(Feb. 7, 1927, ch. 66, § 3, [44 Stat. 1057](https://www.govinfo.gov/link/statute/44/1057); June 3, 1948, ch. 379, § 9, [62 Stat. 292](https://www.govinfo.gov/link/statute/62/292).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of act Feb. 25, 1920, ch. 85, 41 Stat. 437, known as the Mineral Leasing Act, which comprises this chapter.
+Amendments 1948—Act June 3, 1948, increased renewal term from ten to twenty years, provided for reasonable adjustment of terms, provided minimum conditions, and permitted suspension of operations under certain conditions.

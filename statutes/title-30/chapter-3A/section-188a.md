@@ -3,9 +3,9 @@ title: "Section 188a - Surrender of leases"
 usc_title: 30
 usc_section: "188a"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 188a"
-generated_at: "2026-11-23T21:26:00.370Z"
+generated_at: "2026-11-29T16:07:55.793Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary of the Interior is authorized to accept the surrender of any lease
 ## Source Credit
 
 *(Nov. 28, 1943, ch. 329, [57 Stat. 593](https://www.govinfo.gov/link/statute/57/593); 1946 Reorg. Plan No. 3, § 403, eff. July 16, 1946, 11 F.R. 7876, [60 Stat. 1100](https://www.govinfo.gov/link/statute/60/1100).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of act Feb. 25, 1920, ch. 85, 41 Stat. 437, known as the Mineral Leasing Act, which comprises this chapter.
+Executive Documents
+Transfer of Functions “Bureau of Land Management” substituted in text for “General Land Office” on authority of Reorg. Plan No. 3 of 1946, § 403, set out in the Appendix to Title 5, Government Organization and Employees.

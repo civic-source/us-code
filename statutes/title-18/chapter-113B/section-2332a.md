@@ -3,15 +3,15 @@ title: "Section 2332a - Use of weapons of mass destruction"
 usc_title: 18
 usc_section: "2332a"
 chapter: 113
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 2332a"
-generated_at: "2026-11-23T21:25:44.144Z"
+generated_at: "2026-11-29T16:07:41.263Z"
 status: "active"
 ---
 
 # § 2332a. Use of weapons of mass destruction
 
-- **(a)** A person who, without lawful authority, uses, threatens, or attempts or conspires to use, a weapon of mass destruction—
+- **(a)** Offense Against a National of the United States or Within the United States.— A person who, without lawful authority, uses, threatens, or attempts or conspires to use, a weapon of mass destruction—
   - **(1)** against a national of the United States while such national is outside of the United States;
   - **(2)** against any person or property within the United States, and
     - **(A)** the mail or any facility of interstate or foreign commerce is used in furtherance of the offense;
@@ -20,26 +20,24 @@ status: "active"
     - **(D)** the offense, or the results of the offense, affect interstate or foreign commerce, or, in the case of a threat, attempt, or conspiracy, would have affected interstate or foreign commerce;
   - **(3)** against any property that is owned, leased or used by the United States or by any department or agency of the United States, whether the property is within or outside of the United States; or
   - **(4)** against any property within the United States that is owned, leased, or used by a foreign government,
-- **(b)** Any national of the United States who, without lawful authority, uses, or threatens, attempts, or conspires to use, a weapon of mass destruction outside of the United States shall be imprisoned for any term of years or for life, and if death results, shall be punished by death, or by imprisonment for any term of years or for life.
-- **(c)** For purposes of this section—
-  - **(1)** the term “national of the United States” has the meaning given in section 101(a)(22) of the Immigration and Nationality Act ( 8 U.S.C. 1101(a)(22) );
+
+  shall be imprisoned for any term of years or for life, and if death results, shall be punished by death or imprisoned for any term of years or for life.
+
+- **(b)** Offense by National of the United States Outside of the United States.— Any national of the United States who, without lawful authority, uses, or threatens, attempts, or conspires to use, a weapon of mass destruction outside of the United States shall be imprisoned for any term of years or for life, and if death results, shall be punished by death, or by imprisonment for any term of years or for life.
+- **(c)** Definitions.— For purposes of this section—
+  - **(1)** the term “national of the United States” has the meaning given in section 101(a)(22) of the Immigration and Nationality Act (8 U.S.C. 1101(a)(22));
   - **(2)** the term “weapon of mass destruction” means—
-    - **(A)** any destructive device as defined in section 921 of this title ;
+    - **(A)** any destructive device as defined in section 921 of this title;
     - **(B)** any weapon that is designed or intended to cause death or serious bodily injury through the release, dissemination, or impact of toxic or poisonous chemicals, or their precursors;
-    - **(C)** any weapon involving a biological agent, toxin, or vector (as those terms are defined in section 178 of this title ); or
+    - **(C)** any weapon involving a biological agent, toxin, or vector (as those terms are defined in section 178 of this title); or
     - **(D)** any weapon that is designed to release radiation or radioactivity at a level dangerous to human life; and
   - **(3)** the term “property” includes all real and personal property.
-
-Offense Against a National of the United States or Within the United States
-
-Offense by National of the United States Outside of the United States
-
-Definitions
-
-Against a National of the United States or Within the United States
-
-Offense
 
 ## Source Credit
 
 *(Added [Pub. L. 103–322, title VI, § 60023(a)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 1980](https://www.govinfo.gov/link/statute/108/1980); amended [Pub. L. 104–132, title V, § 511(c)](https://www.govinfo.gov/link/plaw/104/public/132), title VII, § 725, Apr. 24, 1996, [110 Stat. 1284](https://www.govinfo.gov/link/statute/110/1284), 1300; [Pub. L. 104–294, title VI, § 605(m)](https://www.govinfo.gov/link/plaw/104/public/294), Oct. 11, 1996, [110 Stat. 3510](https://www.govinfo.gov/link/statute/110/3510); [Pub. L. 105–277, div. I, title II, § 201(b)(1)](https://www.govinfo.gov/link/plaw/105/public/277), Oct. 21, 1998, [112 Stat. 2681–871](https://www.govinfo.gov/link/statute/112/2681); [Pub. L. 107–188, title II, § 231(d)](https://www.govinfo.gov/link/plaw/107/public/188), June 12, 2002, [116 Stat. 661](https://www.govinfo.gov/link/statute/116/661); [Pub. L. 108–458, title VI, § 6802(a)](https://www.govinfo.gov/link/plaw/108/public/458), (b), Dec. 17, 2004, [118 Stat. 3766](https://www.govinfo.gov/link/statute/118/3766), 3767.)*
+
+## Notes
+
+Editorial Notes
+Amendments 2004—Pub. L. 108–458, § 6802(b)(1), struck out “certain” before “weapons” in section catchline. Subsec. (a). Pub. L. 108–458, § 6802(b)(2), struck out “(other than a chemical weapon as that term is defined in section 229F)” after “mass destruction” in introductory provisions. Subsec. (a)(2). Pub. L. 108–458, § 6802(a)(1), amended par. (2) generally. Prior to amendment, par. (2) read as follows: “against any person within the United States, and the results of such use affect interstate or foreign commerce or, in the case of a threat, attempt, or conspiracy, would have affected interstate or foreign commerce; or”. Subsec. (a)(4). Pub. L. 108–458, § 6802(a)(2), (3), added par. (4). Subsec. (b). Pub. L. 108–458, § 6802(b)(3), struck out “(other than a chemical weapon (as that term is defined in section 229F))” after “mass destruction”. Subsec. (c)(3). Pub. L. 108–458, § 6802(a)(4)–(6), added par. (3). 2002—Subsec. (a). Pub. L. 107–188, § 231(d)(1), substituted “section 229F)—” for “section 229F), including any biological agent, toxin, or vector (as those terms are defined in section 178)—” in introductory provisions. Subsec. (c)(2)(C). Pub. L. 107–188, § 231(d)(2), substituted “a biological agent, toxin, or vector (as those terms are defined in section 178 of this title)” for “a disease organism”. 1998—Pub. L. 105–277, § 201(b)(1)(A), inserted “certain” before “weapons” in section catchline. Subsec. (a). Pub. L. 105–277, § 201(b)(1)(B), inserted “(other than a chemical weapon as that term is defined in section 229F)” after “weapon of mass destruction” in introductory provisions. Subsec. (b). Pub. L. 105–277, § 201(b)(1)(C), inserted “(other than a chemical weapon (as that term is defined in section 229F))” after “weapon of mass destruction”. 1996—Subsec. (a). Pub. L. 104–132, §§ 511(c), 725(1)(A), (B), in heading, inserted “Against a National of the United States or Within the United States” after “Offense”, and in introductory provisions, substituted “, without lawful authority, uses, threatens, or attempts” for “uses, or attempts” and inserted “, including any biological agent, toxin, or vector (as those terms are defined in section 178)” after “mass destruction”. Subsec. (a)(2). Pub. L. 104–132, § 725(1)(C), inserted before semicolon at end “, and the results of such use affect interstate or foreign commerce or, in the case of a threat, attempt, or conspiracy, would have affected interstate or foreign commerce”. Subsec. (b). Pub. L. 104–132, § 725(4), added subsec. (b). Former subsec. (b) redesignated (c). Subsec. (b)(2)(B). Pub. L. 104–132, § 725(2), as amended by Pub. L. 104–294, § 605(m), added subpar. (B) and struck out former subpar. (B) which read as follows: “poison gas;”. Subsec. (c). Pub. L. 104–132, § 725(3), redesignated subsec. (b) as (c).

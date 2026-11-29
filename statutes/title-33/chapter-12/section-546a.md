@@ -3,9 +3,9 @@ title: "Section 546a - Information as to configuration of shore line"
 usc_title: 33
 usc_section: "546a"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 546a"
-generated_at: "2026-11-23T21:26:11.314Z"
+generated_at: "2026-11-29T16:08:06.536Z"
 status: "active"
 ---
 

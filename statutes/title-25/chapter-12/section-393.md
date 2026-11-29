@@ -3,17 +3,22 @@ title: "Section 393 - Leases of restricted allotments"
 usc_title: 25
 usc_section: "393"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 393"
-generated_at: "2026-11-23T21:25:54.571Z"
+generated_at: "2026-11-29T16:07:50.123Z"
 status: "active"
 ---
 
 # § 393. Leases of restricted allotments
 
-The restricted allotment of any Indian may be leased for farming and grazing purposes by the allottee or his heirs, subject only to the approval of the superintendent or other officer in charge of the reservation where the land is located, under such rules and regulations as the Secretary of the Interior may prescribe: Provided , That this provision shall not apply to the Five Civilized Tribes.
+The restricted allotment of any Indian may be leased for farming and grazing purposes by the allottee or his heirs, subject only to the approval of the superintendent or other officer in charge of the reservation where the land is located, under such rules and regulations as the Secretary of the Interior may prescribe: Provided, That this provision shall not apply to the Five Civilized Tribes.
 
 
 ## Source Credit
 
 *(Mar. 3, 1921, ch. 119, [41 Stat. 1232](https://www.govinfo.gov/link/statute/41/1232).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out in the Appendix to Title 5, Government Organization and Employees.

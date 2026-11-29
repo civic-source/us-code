@@ -3,9 +3,9 @@ title: "Section 2347 - Petitions to review; proceedings"
 usc_title: 28
 usc_section: "2347"
 chapter: 158
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 2347"
-generated_at: "2026-11-23T21:26:01.125Z"
+generated_at: "2026-11-29T16:07:57.769Z"
 status: "active"
 ---
 
@@ -20,10 +20,13 @@ status: "active"
   - **(1)** the additional evidence is material; and
   - **(2)** there were reasonable grounds for failure to adduce the evidence before the agency;
 
+  the court may order the additional evidence and any counterevidence the opposite party desires to offer to be taken by the agency. The agency may modify its findings of fact, or make new findings, by reason of the additional evidence so taken, and may modify or set aside its order, and shall file in the court the additional evidence, the modified findings or new findings, and the modified order or the order setting aside the original order.
+
+
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 1037 . | Dec. 29, 1950, ch. 1189, § 7 , 64 Stat. 1130 . |
-|  |  | Aug. 28, 1958 , Pub. L. 85–791, § 31(b) , 72 Stat. 951 . |
+|  | 5 U.S.C. 1037. | Dec. 29, 1950, ch. 1189, § 7, 64 Stat. 1130. |
+|  |  | Aug. 28, 1958, Pub. L. 85–791, § 31(b), 72 Stat. 951. |
 
 
 Historical and Revision Notes
@@ -43,3 +46,9 @@ Pub. L. 85–791, § 31(b)
 ## Source Credit
 
 *(Added [Pub. L. 89–554, § 4(e)](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 623](https://www.govinfo.gov/link/statute/80/623).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 1037. Dec. 29, 1950, ch. 1189, § 7, 64 Stat. 1130. Aug. 28, 1958, Pub. L. 85–791, § 31(b), 72 Stat. 951. The headnotes of the subsections are omitted as unnecessary and to conform to the style of title 28. In subsection (a), the words “the petition” following “on a motion to dismiss” are omitted as unnecessary. The word “are” is substituted for “shall be”. The words “in fact” following “when the agency has” are omitted as unnecessary. In subsection (b)(3), the words “United States” preceding “district court” are omitted as unnecessary because the term “district court” as used in title 28 means a United States district court. See section 451 of title 28, United States Code. The words “or any petitioner” are omitted as unnecessary in view of the definition of “petitioner” in section 2341 of this title. In the last sentence, the word “is” is substituted for “shall be”. In subsection (c), the words “applies” and “shows” are substituted for “shall apply” and “shall show”, respectively.
+Editorial Notes
+References in Text The Federal Rules of Civil Procedure, referred to in subsec. (b)(3), are set out in the Appendix to this title.

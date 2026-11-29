@@ -3,28 +3,36 @@ title: "Section 5413 - Agricultural assistance"
 usc_title: 22
 usc_section: "5413"
 chapter: 63
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 5413"
-generated_at: "2026-11-23T21:25:58.660Z"
+generated_at: "2026-11-29T16:07:53.809Z"
 status: "active"
 ---
 
 # § 5413. Agricultural assistance
 
-- **(a)**
-  - **(1)** A principal component of the SEED Program shall be the provision by the United States of food and other agricultural commodities and products to alleviate crucial shortages that may be created in an East European country by the transition from state-directed controls to a free market economy.
-  - **(2)** In order to ensure the necessary quantity and diversity of agricultural assistance for that purpose, the United States shall take all appropriate steps to encourage parallel efforts by the European Community and other agricultural surplus countries.
-  - **(3)** In participating in such multilateral agricultural assistance, the United States shall seek to strike a balance wherein agricultural commodities and products are supplied in such quantities as will be effective in overcoming severe shortages and dampening inflation but without impeding the development of incentives for private agricultural production and marketing in the recipient country.
-- **(b)** Pursuant to section 5411(b)(3) of this title , the United States Government—
+- **(a)** Agricultural assistance strategy
+  - **(1)** United States assistance A principal component of the SEED Program shall be the provision by the United States of food and other agricultural commodities and products to alleviate crucial shortages that may be created in an East European country by the transition from state-directed controls to a free market economy.
+  - **(2)** Assistance from other countries In order to ensure the necessary quantity and diversity of agricultural assistance for that purpose, the United States shall take all appropriate steps to encourage parallel efforts by the European Community and other agricultural surplus countries.
+  - **(3)** Avoiding disincentives to private agricultural production and marketing In participating in such multilateral agricultural assistance, the United States shall seek to strike a balance wherein agricultural commodities and products are supplied in such quantities as will be effective in overcoming severe shortages and dampening inflation but without impeding the development of incentives for private agricultural production and marketing in the recipient country.
+- **(b)** Agricultural assistance for Poland Pursuant to section 5411(b)(3) of this title, the United States Government—
   - **(1)** shall make available to Poland, in coordination with the European Community, United States agricultural assistance—
     - **(A)** to alleviate immediate food shortages (such assistance to be specifically targeted toward elements of the Polish population most vulnerable to hunger and malnutrition, in particular the infirm, the elderly, and children), and
     - **(B)** to facilitate the transition from state-directed controls to a free market economy, while avoiding disincentives to domestic agricultural production and reform; and
   - **(2)** in order to ensure the necessary quantity and diversity of such agricultural assistance, shall take all appropriate steps to encourage parallel efforts by the European Community and other agricultural surplus countries.
-- **(c)** In carrying out subsection (b) of this section, the level of assistance for Poland for fiscal year 1990 under section 1431(b) of title 7 , the Food for Peace Act ( 7 U.S.C. 1691 and following), and section 1736 o of title 7 should not be less than $125,000,000. Such assistance—
+- **(c)** FY 1990 minimum level of agricultural assistance for Poland In carrying out subsection (b) of this section, the level of assistance for Poland for fiscal year 1990 under section 1431(b) of title 7, the Food for Peace Act (7 U.S.C. 1691 and following), and section 1736o of title 7 should not be less than $125,000,000. Such assistance—
   - **(1)** to the maximum extent practicable, shall be provided through nongovernmental organizations; and
   - **(2)** shall emphasize feed grains.
-- **(d)** Subsection (c) should not be construed to authorize or require any budgetary obligations or outlays that are inconsistent with House Concurrent Resolution 106 of the 101st Congress (setting forth the congressional budget for the United States Government for fiscal year 1990).
+- **(d)** Consistency with budget requirements Subsection (c) should not be construed to authorize or require any budgetary obligations or outlays that are inconsistent with House Concurrent Resolution 106 of the 101st Congress (setting forth the congressional budget for the United States Government for fiscal year 1990).
 
 ## Source Credit
 
 *([Pub. L. 101–179, title I, § 103](https://www.govinfo.gov/link/plaw/101/public/179), Nov. 28, 1989, [103 Stat. 1303](https://www.govinfo.gov/link/statute/103/1303); [Pub. L. 110–246, title III, § 3001(b)(1)(A)](https://www.govinfo.gov/link/plaw/110/public/246), (2)(U), June 18, 2008, [122 Stat. 1820](https://www.govinfo.gov/link/statute/122/1820), 1821.)*
+
+## Notes
+
+Editorial Notes
+References in Text The Food for Peace Act, referred to in subsec. (c), is act July 10, 1954, ch. 469, 68 Stat. 454, which is classified generally to chapter 41 (§ 1691 et seq.) of Title 7, Agriculture. For complete classification of this Act to the Code, see Short Title note set out under section 1691 of Title 7 and Tables. House Concurrent Resolution 106 of the 101st Congress, referred to in subsec. (d), is H. Con. Res. 106, May 18, 1989, 103 Stat. 2450, which is not classified to the Code.
+Amendments 2008—Subsec. (c). Pub. L. 110–246 substituted “Food for Peace Act” for “Agricultural Trade Development and Assistance Act of 1954” in introductory provisions.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2008 Amendment Amendment by Pub. L. 110–246 effective May 22, 2008, see section 4(b) of Pub. L. 110–246, set out as an Effective Date note under section 8701 of Title 7, Agriculture.

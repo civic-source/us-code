@@ -3,18 +3,18 @@ title: "Section 3344a - Training to promote sensible classification"
 usc_title: 50
 usc_section: "3344a"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3344a"
-generated_at: "2026-11-23T21:26:39.039Z"
+generated_at: "2026-11-29T16:08:28.983Z"
 status: "active"
 ---
 
 # § 3344a. Training to promote sensible classification
 
-- **(a)** In this section:
-  - **(1)** The term “over-classification” means classification at a level that exceeds the minimum level of classification that is sufficient to protect the national security of the United States.
-  - **(2)** The term “sensible classification” means classification at a level that is the minimum level of classification that is sufficient to protect the national security of the United States.
-- **(b)** Each head of an agency with classification authority shall conduct training for employees of the agency with classification authority to hold employees accountable for over-classification and to promote sensible classification.
+- **(a)** Definitions In this section:
+  - **(1)** Over-classification The term “over-classification” means classification at a level that exceeds the minimum level of classification that is sufficient to protect the national security of the United States.
+  - **(2)** Sensible classification The term “sensible classification” means classification at a level that is the minimum level of classification that is sufficient to protect the national security of the United States.
+- **(b)** Training required Each head of an agency with classification authority shall conduct training for employees of the agency with classification authority to hold employees accountable for over-classification and to promote sensible classification.
 
 ## Source Credit
 

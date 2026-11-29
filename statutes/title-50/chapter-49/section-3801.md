@@ -3,9 +3,9 @@ title: "Section 3801 - Short title; Congressional declaration of policy"
 usc_title: 50
 usc_section: "3801"
 chapter: 49
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3801"
-generated_at: "2026-11-23T21:26:39.067Z"
+generated_at: "2026-11-29T16:08:29.026Z"
 status: "active"
 ---
 
@@ -21,3 +21,16 @@ status: "active"
 ## Source Credit
 
 *(June 24, 1948, ch. 625, title I, § 1, [62 Stat. 604](https://www.govinfo.gov/link/statute/62/604); June 19, 1951, ch. 144, title I, § 1(a), [65 Stat. 75](https://www.govinfo.gov/link/statute/65/75); [Pub. L. 90–40, § 1(1)](https://www.govinfo.gov/link/plaw/90/public/40), June 30, 1967, [81 Stat. 100](https://www.govinfo.gov/link/statute/81/100); [Pub. L. 92–129, title I, § 101(a)(1)](https://www.govinfo.gov/link/plaw/92/public/129), Sept. 28, 1971, [85 Stat. 348](https://www.govinfo.gov/link/statute/85/348); [Pub. L. 96–107, title VIII, § 812](https://www.govinfo.gov/link/plaw/96/public/107), Nov. 9, 1979, [93 Stat. 816](https://www.govinfo.gov/link/statute/93/816).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Military Selective Service Act, referred to in subsec. (a), is act June 24, 1948, ch. 625, 62 Stat. 604. Act was comprised of titles I and II, prior to repeal of title II by act Aug. 10, 1956, ch. 1041, § 53, 70A Stat. 641. Title I of the Act is classified principally to this chapter. Title II of the Act was classified to the Articles of War set out in former Title 10, Army and Air Force, to sections 61, 61a, 62a, 65, and 652a of former Title 10, and to section 180 of former Title 14, Coast Guard, prior to repeal. For complete classification of this Act to the Code, see Tables. The National Defense Act of 1916, referred to in subsec. (d), is act June 3, 1916, ch. 134, 39 Stat. 166, which was classified generally throughout former Title 10, Army and Air Force, prior to repeal by act Aug. 10, 1956, ch. 1041, § 53, 70A Stat. 641, and reenactment as parts of Title 10, Armed Forces, and Title 32, National Guard. This chapter, referred to in subsec. (d), was in the original “this title”, meaning title I of act June 24, 1948, ch. 625, 62 Stat. 604, which is classified principally to this chapter. For complete classification of title I to the Code, see Tables.
+Codification Section was formerly classified to section 451 of the former Appendix to this title prior to editorial reclassification and renumbering as this section.
+Amendments 1979—Subsec. (f). Pub. L. 96–107 added subsec. (f). 1971—Subsec. (a). Pub. L. 92–129 substituted “Military Selective Service Act” for “Military Selective Service Act of 1967”. 1967—Subsec. (a). Pub. L. 90–40 substituted “Military Selective Service Act of 1967” for “Universal Military Training and Service Act”. 1951—Subsec. (a). Act June 19, 1951, substituted “Universal Military Training and Service Act” for “Selective Service Act of 1948”.
+Statutory Notes and Related Subsidiaries
+Short Title of 1969 Amendment Pub. L. 91–124, § 1, Nov. 26, 1969, 83 Stat. 220, provided: “That this Act [see Tables for classification] may be cited as the ‘Selective Service Amendment Act of 1969’.”
+Short Title of 1955 Amendment Act June 30, 1955, ch. 250, § 1, 69 Stat. 223, provided: “That this Act [see Tables for classification] may be cited as the ‘1955 Amendments to the Universal Military Training and Service Act’.”
+Short Title of 1951 Amendment Act June 19, 1951, ch. 144, title I, § 7, 65 Stat. 89, provided that: “This title [see Tables for classification] may be cited as the ‘1951 Amendments to the Universal Military Training and Service Act’.”
+Short Title of 1950 Amendment Act Sept. 9, 1950, ch. 939, 64 Stat. 826, which amended section 3803 of this title, is popularly known as the “Doctors Draft Act”. Act June 30, 1950, ch. 445, § 4, 64 Stat. 319, provided that: “This Act [see Tables for classification] may be cited as the ‘Selective Service Extension Act of 1950’.”
+Separability Act June 19, 1951, ch. 144, title I, § 5, 65 Stat. 88, provided that: “If any provisions of this Act [see Tables for classification] or the application thereof to any person or circumstances is held invalid, the validity of the remainder of the Act and of the application of such provision to other persons and circumstances shall not be affected thereby.”

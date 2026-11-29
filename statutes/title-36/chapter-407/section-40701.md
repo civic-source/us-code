@@ -3,26 +3,22 @@ title: "Section 40701 - Organization"
 usc_title: 36
 usc_section: "40701"
 chapter: 407
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 40701"
-generated_at: "2026-11-23T21:26:13.568Z"
+generated_at: "2026-11-29T16:08:09.349Z"
 status: "active"
 ---
 
 # § 40701. Organization
 
-- **(a)** Corporation for the Promotion of Rifle Practice and Firearms Safety (in this chapter, the “corporation”) is a federally chartered corporation.
-- **(b)** The corporation is a private corporation, not a department, agency, or instrumentality of the United States Government. An officer or employee of the corporation is not an officer or employee of the Government.
+- **(a)** Federal Charter.— Corporation for the Promotion of Rifle Practice and Firearms Safety (in this chapter, the “corporation”) is a federally chartered corporation.
+- **(b)** Non-Governmental Status.— The corporation is a private corporation, not a department, agency, or instrumentality of the United States Government. An officer or employee of the corporation is not an officer or employee of the Government.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 40701(a) | 36:5501(a) (less “private, nonprofit”). | Feb. 10, 1996 , Pub. L. 104–106, title XVI, § 1611(a) (less “nonprofit”), (b)(1), 110 Stat. 515 , 516. |
+| 40701(a) | 36:5501(a) (less “private, nonprofit”). | Feb. 10, 1996, Pub. L. 104–106, title XVI, § 1611(a) (less “nonprofit”), (b)(1), 110 Stat. 515, 516. |
 | 40701(b) | 36:5501(a) (related to private), (b)(1). |  |
 
-
-Federal Charter
-
-Non-Governmental Status
 
 Historical and Revision Notes
 
@@ -36,10 +32,12 @@ Pub. L. 104–106, title XVI, § 1611(a)
 
 40701(b)
 
-Continuation of Eligibility
-
-Regulations
-
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1335](https://www.govinfo.gov/link/statute/112/1335).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 40701(a) 36:5501(a) (less “private, nonprofit”). Feb. 10, 1996, Pub. L. 104–106, title XVI, § 1611(a) (less “nonprofit”), (b)(1), 110 Stat. 515, 516. 40701(b) 36:5501(a) (related to private), (b)(1). Subsection (a) is substituted for the source provision for consistency in the revised title. In subsection (b), the words “is not” are substituted for “shall not be considered to be” for clarity and to eliminate unnecessary words.
+Statutory Notes and Related Subsidiaries
+Continuation of Eligibility for Certain Civil Service Benefits for Former Federal Employees of Civilian Marksmanship Program Pub. L. 104–106, div. A, title XVI, § 1622, Feb. 10, 1996, 110 Stat. 521 [former 36 U.S.C. 5522], provided that: “(a) Continuation of Eligibility.— Notwithstanding any other provision of law, a Federal employee who is employed by the Department of Defense to support the Civilian Marksmanship Program as of the day before the date of the transfer of the Program to the Corporation and is offered employment by the Corporation as part of the transition described in section 1612(d) [former 36 U.S.C. 5502(d)] may, if the employee becomes employed by the Corporation, continue to be eligible during continuous employment with the Corporation for the Federal health, retirement, and similar benefits (including life insurance) for which the employee would have been eligible had the employee continued to be employed by the Department of Defense. The employer’s contribution for such benefits shall be paid by the Corporation. “(b) Regulations.— The Director of the Office of Personnel Management shall prescribe regulations to carry out subsection (a).”

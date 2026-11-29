@@ -3,9 +3,9 @@ title: "Section 2261 - Cease and desist proceedings"
 usc_title: 12
 usc_section: "2261"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 2261"
-generated_at: "2026-11-23T21:25:37.070Z"
+generated_at: "2026-11-29T16:07:35.836Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 92–181, title V, § 5](https://www.govinfo.gov/link/plaw/92/public/181).25, as added [Pub. L. 99–205, title II, § 204](https://www.govinfo.gov/link/plaw/99/public/205), Dec. 23, 1985, [99 Stat. 1694](https://www.govinfo.gov/link/statute/99/1694).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 5.25 of Pub. L. 92–181 was renumbered section 5.24 and is classified to section 2259 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective thirty days after Dec. 23, 1985, see section 401 of Pub. L. 99–205, set out as an Effective Date of 1985 Amendment note under section 2001 of this title.

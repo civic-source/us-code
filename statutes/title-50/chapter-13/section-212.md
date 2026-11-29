@@ -3,9 +3,9 @@ title: "Section 212 - Confiscation of property employed to aid insurrection"
 usc_title: 50
 usc_section: "212"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 212"
-generated_at: "2026-11-23T21:26:38.901Z"
+generated_at: "2026-11-29T16:08:28.733Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Whenever during any insurrection against the Government of the United States, af
 ## Source Credit
 
 *(R.S. § 5308.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 5308 derived from act Aug. 6, 1861, ch. 60, § 1, 12 Stat. 319.

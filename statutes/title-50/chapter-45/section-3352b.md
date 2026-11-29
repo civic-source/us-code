@@ -3,15 +3,15 @@ title: "Section 3352b - Improving the process for security clearances"
 usc_title: 50
 usc_section: "3352b"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3352b"
-generated_at: "2026-11-23T21:26:39.041Z"
+generated_at: "2026-11-29T16:08:28.986Z"
 status: "active"
 ---
 
 # § 3352b. Improving the process for security clearances
 
-- **(a)** Not later than 180 days after December 20, 2019 , the Security Executive Agent, in coordination with the members of the Council, shall submit to the appropriate congressional committees and make available to appropriate industry partners a report that includes the following:
+- **(a)** Reviews Not later than 180 days after December 20, 2019, the Security Executive Agent, in coordination with the members of the Council, shall submit to the appropriate congressional committees and make available to appropriate industry partners a report that includes the following:
   - **(1)** A review of whether the information requested on the Questionnaire for National Security Positions (Standard Form 86) and by the Federal Investigative Standards prescribed by the Suitability and Credentialing Executive Agent and the Security Executive Agent appropriately supports the adjudicative guidelines under Security Executive Agent Directive 4 (known as the “National Security Adjudicative Guidelines”). Such review shall include identification of whether any such information currently collected is unnecessary to support the adjudicative guidelines.
   - **(2)** An assessment of whether such Questionnaire, Standards, and guidelines should be revised to account for the prospect of a holder of a security clearance becoming an insider threat.
   - **(3)** Recommendations to improve the background investigation process by—
@@ -20,7 +20,7 @@ status: "active"
     - **(C)** using secure and reliable digitization of information obtained during the clearance process;
     - **(D)** building the capacity of the background investigation workforce; and
     - **(E)** replacing periodic reinvestigations with continuous vetting techniques in all appropriate circumstances.
-- **(b)** Not later than 180 days after December 20, 2019 , the Security Executive Agent shall, in coordination with the members of the Council, establish the following:
+- **(b)** Policy, strategy, and implementation Not later than 180 days after December 20, 2019, the Security Executive Agent shall, in coordination with the members of the Council, establish the following:
   - **(1)** A policy and implementation plan for the issuance of interim security clearances.
   - **(2)** A policy and implementation plan to ensure contractors are treated consistently in the security clearance process across agencies and departments of the United States as compared to employees of such agencies and departments. Such policy shall address—
     - **(A)** prioritization of processing security clearances based on the mission the contractors will be performing;
@@ -44,10 +44,12 @@ status: "active"
   - **(5)** A policy for the use of certain background information on individuals collected by the private sector for background investigation purposes.
   - **(6)** Uniform standards for agency continuous vetting programs to ensure quality and reciprocity in accepting enrollment in a continuous vetting program as a substitute for a periodic investigation for continued access to classified information.
 
-Definition of Security Executive Agent
-
-Policy Required
-
 ## Source Credit
 
 *([Pub. L. 116–92, div. E, title LXVI, § 6603](https://www.govinfo.gov/link/plaw/116/public/92), Dec. 20, 2019, [133 Stat. 2211](https://www.govinfo.gov/link/statute/133/2211).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Improving Visibility Into the Security Clearance Process Pub. L. 116–92, div. E, title LIV, § 5401, Dec. 20, 2019, 133 Stat. 2142, provided that: “(a) Definition of Security Executive Agent.— In this section, the term ‘Security Executive Agent’ means the officer serving as the Security Executive Agent pursuant to section 803 of the National Security Act of 1947 [50 U.S.C. 3162a], as added by section 6605. “(b) Policy Required.— Not later than 90 days after the date of the enactment of this Act [Dec. 20, 2019], the Security Executive Agent shall issue a policy that requires the head of each Federal agency to create, not later than December 31, 2023, an electronic portal that can be used by human resources personnel and applicants for security clearances to view information about the status of an application for a security clearance and the average time required for each phase of the security clearance process.”
+Definitions For definitions of “Security Executive Agent”, “Council”, “appropriate congressional committees”, “appropriate industry partners”, “Suitability and Credentialing Executive Agent”, “continuous vetting”, and “reciprocity”, referred to in text, see section 3352 of this title.

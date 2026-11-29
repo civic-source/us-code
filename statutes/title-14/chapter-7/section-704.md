@@ -3,9 +3,9 @@ title: "Section 704 - Department of the Army and Department of the Air Force"
 usc_title: 14
 usc_section: "704"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 704"
-generated_at: "2026-11-23T21:25:35.380Z"
+generated_at: "2026-11-29T16:07:33.889Z"
 status: "active"
 ---
 
@@ -18,3 +18,10 @@ status: "active"
 ## Source Credit
 
 *(Aug. 4, 1949, ch. 393, [63 Stat. 506](https://www.govinfo.gov/link/statute/63/506), § 144; [Pub. L. 94–546, § 1(10)](https://www.govinfo.gov/link/plaw/94/public/546), Oct. 18, 1976, [90 Stat. 2519](https://www.govinfo.gov/link/statute/90/2519); [Pub. L. 98–557, § 15(a)(3)(D)](https://www.govinfo.gov/link/plaw/98/public/557), Oct. 30, 1984, [98 Stat. 2865](https://www.govinfo.gov/link/statute/98/2865); [Pub. L. 115–232, div. C, title XXXV, § 3533(c)(1)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 2321](https://www.govinfo.gov/link/statute/132/2321); renumbered § 704, [Pub. L. 115–282, title I, § 106(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4203](https://www.govinfo.gov/link/statute/132/4203).)*
+
+## Notes
+
+Historical and Revision Notes Subsection (a) is based on title 14, U.S.C., 1946 ed., § 28 (Aug. 29, 1916, ch. 417, 39 Stat. 601). Section has been enlarged to include the Air Force as well as the Army, and to include all schools maintained by the Army or Air Force, rather than aviation schools only. Reimbursement is made optional depending upon agreement of the Secretaries. Subsection (b) is based on title 14, U.S.C., 1946 ed., § 31 (Mar. 6, 1920, ch. 94, § 1, 41 Stat. 506). Subsection (c) is based on title 14, U.S.C., 1946 ed., § 31a (Mar. 3, 1909, ch. 252, 35 Stat. 751; Apr. 15, 1937, ch. 101, 50 Stat. 65). Changes were made in phraseology. 81st Congress, House Report No. 557.
+Editorial Notes
+Prior Provisions A prior section 704 was renumbered section 3704 of this title.
+Amendments 2018—Pub. L. 115–282 renumbered section 144 of this title as this section. Subsec. (b). Pub. L. 115–232 substituted “enlisted members” for “enlisted men” in two places. 1984—Subsec. (a). Pub. L. 98–557 substituted “members” for “officers and enlisted men” in two places. 1976—Subsec. (a). Pub. L. 94–546, § 1(10)(a), substituted “at the request of the Secretary” for “at the request of the Secretary of the Treasury”. Subsec. (c). Pub. L. 94–546, § 1(10)(b), substituted “Secretary of the Army” for “Chief of Ordnance”.

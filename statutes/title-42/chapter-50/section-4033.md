@@ -3,16 +3,16 @@ title: "Section 4033 - Designation of Flood Insurance Advocate"
 usc_title: 42
 usc_section: "4033"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4033"
-generated_at: "2026-11-23T21:26:32.624Z"
+generated_at: "2026-11-29T16:08:23.095Z"
 status: "active"
 ---
 
 # § 4033. Designation of Flood Insurance Advocate
 
-- **(a)** The Administrator shall designate a Flood Insurance Advocate to advocate for the fair treatment of policy holders under the National Flood Insurance Program and property owners in the mapping of flood hazards, the identification of risks from flood, and the implementation of measures to minimize the risk of flood.
-- **(b)** The duties and responsibilities of the Flood Insurance Advocate designated under subsection (a) shall be to—
+- **(a)** In general The Administrator shall designate a Flood Insurance Advocate to advocate for the fair treatment of policy holders under the National Flood Insurance Program and property owners in the mapping of flood hazards, the identification of risks from flood, and the implementation of measures to minimize the risk of flood.
+- **(b)** Duties and responsibilities The duties and responsibilities of the Flood Insurance Advocate designated under subsection (a) shall be to—
   - **(1)** educate property owners and policyholders under the National Flood Insurance Program on—
     - **(A)** individual flood risks;
     - **(B)** flood mitigation;
@@ -27,3 +27,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 113–89, § 24](https://www.govinfo.gov/link/plaw/113/public/89), Mar. 21, 2014, [128 Stat. 1030](https://www.govinfo.gov/link/statute/128/1030).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in subsec. (b)(1)(E), is Pub. L. 113–89, Mar. 21, 2014, 128 Stat. 1020, known as the Homeowner Flood Insurance Affordability Act of 2014. For complete classification of this Act to the Code, see Short Title of 2014 Amendment note set out under section 4001 of this title and Tables.
+Codification Section was enacted as part of the Homeowner Flood Insurance Affordability Act of 2014, and not as part of the National Flood Insurance Act of 1968 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Definitions For definitions of terms used in this section, see section 4005 of this title.

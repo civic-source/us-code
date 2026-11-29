@@ -3,9 +3,9 @@ title: "Section 4334 - Insurance of property"
 usc_title: 50
 usc_section: "4334"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 4334"
-generated_at: "2026-11-23T21:26:39.099Z"
+generated_at: "2026-11-29T16:08:29.074Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Alien Property Custodian may procure insurance in such amounts, and from suc
 ## Source Credit
 
 *(Oct. 6, 1917, ch. 106, § 37, as added Dec. 18, 1941, ch. 593, title III, § 305, as added Aug. 8, 1946, ch. 878, § 1, [60 Stat. 930](https://www.govinfo.gov/link/statute/60/930).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 37 of the former Appendix to this title prior to editorial reclassification and renumbering as this section. Prior to classification as section 37, section was formerly classified to section 620 of the former Appendix to this title.
+Executive Documents
+Transfer of Functions Functions vested by law in Alien Property Custodian and Office of Alien Property Custodian transferred to Attorney General by Reorg. Plan No. 1 of 1947, § 101, eff. July 1, 1947, 12 F.R. 4534, 61 Stat. 951, set out in the Appendix to Title 5, Government Organization and Employees.

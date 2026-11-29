@@ -3,15 +3,15 @@ title: "Section 7142 - Use"
 usc_title: 16
 usc_section: "7142"
 chapter: 90
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 7142"
-generated_at: "2026-11-23T21:25:52.064Z"
+generated_at: "2026-11-29T16:07:47.491Z"
 status: "active"
 ---
 
 # § 7142. Use
 
-- **(a)** A participating county, including any applicable agencies of the participating county, shall use county funds, in accordance with this subchapter, only—
+- **(a)** Authorized uses A participating county, including any applicable agencies of the participating county, shall use county funds, in accordance with this subchapter, only—
   - **(1)** to carry out activities under the Firewise Communities program to provide to homeowners in fire-sensitive ecosystems education on, and assistance with implementing, techniques in home siting, home construction, and home landscaping that can increase the protection of people and property from wildfires;
   - **(2)** to reimburse the participating county for search and rescue and other emergency services, including firefighting and law enforcement patrols, that are—
     - **(A)** performed on Federal land after the date on which the use was approved under subsection (b); and
@@ -21,10 +21,18 @@ status: "active"
   - **(5)** to provide or expand access to—
     - **(A)** broadband telecommunications services at local schools; or
     - **(B)** the technology and connectivity necessary for students to use a digital learning tool at or outside of a local school campus.
-- **(b)** A participating county shall use county funds for a use described in subsection (a) only after a 45-day public comment period, at the beginning of which the participating county shall—
+- **(b)** Proposals A participating county shall use county funds for a use described in subsection (a) only after a 45-day public comment period, at the beginning of which the participating county shall—
   - **(1)** publish in any publications of local record a proposal that describes the proposed use of the county funds; and
   - **(2)** submit the proposal to any resource advisory committee established under section 7125 of this title for the participating county.
 
 ## Source Credit
 
 *([Pub. L. 106–393, title III, § 302](https://www.govinfo.gov/link/plaw/106/public/393), as added [Pub. L. 110–343, div. C, title VI, § 601(a)](https://www.govinfo.gov/link/plaw/110/public/343), Oct. 3, 2008, [122 Stat. 3909](https://www.govinfo.gov/link/statute/122/3909); amended [Pub. L. 112–141, div. F, title I, § 100101(a)(9)](https://www.govinfo.gov/link/plaw/112/public/141), July 6, 2012, [126 Stat. 906](https://www.govinfo.gov/link/statute/126/906); [Pub. L. 115–141, div. O, title IV, § 402](https://www.govinfo.gov/link/plaw/115/public/141), Mar. 23, 2018, [132 Stat. 1079](https://www.govinfo.gov/link/statute/132/1079); [Pub. L. 117–58, div. D, title XII, § 41202(e)](https://www.govinfo.gov/link/plaw/117/public/58), Nov. 15, 2021, [135 Stat. 1134](https://www.govinfo.gov/link/statute/135/1134).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 302 of Pub. L. 106–393 was set out in a note under section 500 of this title prior to repeal by Pub. L. 110–343, div. C, title VI, § 601(a), Oct. 3, 2008, 122 Stat. 3893.
+Amendments 2021—Subsec. (a)(5). Pub. L. 117–58 added par. (5). 2018—Subsec. (a)(2). Pub. L. 115–141, § 402(1), inserted “and law enforcement patrols” after “including firefighting” in introductory provisions and struck out “and” at end of subpar. (B). Subsec. (a)(3). Pub. L. 115–141, § 402(4), added par. (3). Former par. (3) redesignated (4). Pub. L. 115–141, § 402(2), inserted “and carry out” after “develop”. Subsec. (a)(4). Pub. L. 115–141, § 402(3), redesignated par. (3) as (4). 2012—Subsec. (a)(2)(A). Pub. L. 112–141 inserted “and” at end.
+Statutory Notes and Related Subsidiaries
+Wage Rate Requirements For provisions relating to rates of wages to be paid to laborers and mechanics on projects for construction, alteration, or repair work funded under div. D or an amendment by div. D of Pub. L. 117–58, including authority of Secretary of Labor, see section 18851 of Title 42, The Public Health and Welfare.

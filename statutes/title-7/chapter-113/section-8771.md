@@ -1,13 +1,17 @@
 ---
-title: "Section 8771 - Repealed. Pub. L. 113–79, title I, § 1421 , Feb. 7, 2014 , 128 Stat. 694"
+title: "Section 8771 - Repealed. Pub. L. 113–79, title I, § 1421, Feb. 7, 2014, 128 Stat. 694"
 usc_title: 7
 usc_section: "8771"
 chapter: 113
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 8771"
-generated_at: "2026-11-23T21:25:28.483Z"
+generated_at: "2026-11-29T16:07:26.678Z"
 status: "repealed"
 ---
 
-# § 8771. Repealed. Pub. L. 113–79, title I, § 1421 , Feb. 7, 2014 , 128 Stat. 694
+# § 8771. Repealed. Pub. L. 113–79, title I, § 1421, Feb. 7, 2014, 128 Stat. 694
 
+
+## Notes
+
+Section, Pub. L. 110–234, title I, § 1501, May 22, 2008, 122 Stat. 990; Pub. L. 110–246, § 4(a), title I, § 1501, June 18, 2008, 122 Stat. 1664, 1718, related to the dairy product price support program.

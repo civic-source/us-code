@@ -3,9 +3,9 @@ title: "Section 10154 - Review of applications"
 usc_title: 34
 usc_section: "10154"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 10154"
-generated_at: "2026-11-23T21:26:09.622Z"
+generated_at: "2026-11-29T16:08:05.587Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Attorney General shall not finally disapprove any application (or any amendm
 ## Source Credit
 
 *([Pub. L. 90–351, title I, § 503](https://www.govinfo.gov/link/plaw/90/public/351), as added [Pub. L. 109–162, title XI, § 1111(a)(2)(C)](https://www.govinfo.gov/link/plaw/109/public/162), Jan. 5, 2006, [119 Stat. 3097](https://www.govinfo.gov/link/statute/119/3097).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 3753 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Prior Provisions A prior section 503 of title I of Pub. L. 90–351, as added Pub. L. 100–690, title VI, § 6091(a), Nov. 18, 1988, 102 Stat. 4331; amended Pub. L. 101–649, title V, § 507(a), Nov. 29, 1990, 104 Stat. 5050; Pub. L. 102–232, title III, § 306(a)(6), Dec. 12, 1991, 105 Stat. 1751; Pub. L. 103–322, title XXI, § 210302(b), Sept. 13, 1994, 108 Stat. 2065; Pub. L. 106–546, § 8(a), Dec. 19, 2000, 114 Stat. 2734; Pub. L. 106–561, § 2(b), Dec. 21, 2000, 114 Stat. 2787; Pub. L. 107–273, div. B, title V, § 5001(a), Nov. 2, 2002, 116 Stat. 1813, related to State applications, prior to repeal by Pub. L. 109–162, title XI, § 1111(a)(1), (d), Jan. 5, 2006, 119 Stat. 3094, 3102, applicable with respect to the first fiscal year beginning after Jan. 5, 2006, and each fiscal year thereafter. See section 10153 of this title. Another prior section 503 of title I of Pub. L. 90–351, formerly § 603, as added Pub. L. 96–157, § 2, Dec. 27, 1979, 93 Stat. 1196; renumbered § 503 and amended Pub. L. 98–473, title II, § 608(a), Oct. 12, 1984, 98 Stat. 2086, related to procedure for establishing discretionary programs, prior to repeal by Pub. L. 100–690, title VI, § 6091(a), Nov. 18, 1988, 102 Stat. 4328. Another prior section 503 of title I of Pub. L. 90–351, as added Pub. L. 96–157, § 2, Dec. 27, 1979, 93 Stat. 1192, prescribed procedure for designating national priority programs, including periodic and joint designations by Director of Office of Justice Assistance, Research, and Statistics and Administrator of Law Enforcement Assistance Administration and requests to outside agencies for suggestions, prior to repeal by Pub. L. 98–473, title II, § 607, Oct. 12, 1984, 98 Stat. 2086. Another prior section 503 of Pub. L. 90–351, title I, June 19, 1968, 82 Stat. 205; Pub. L. 93–83, § 2, Aug. 6, 1973, 87 Stat. 211, required specific Congressional authorization to transfer functions, powers, and duties of Law Enforcement Assistance Administration within the Department of Justice, prior to the general amendment of title I of Pub. L. 90–351 by Pub. L. 96–157.
+Statutory Notes and Related Subsidiaries
+Effective Date Section applicable with respect to the first fiscal year beginning after Jan. 5, 2006, and each fiscal year thereafter, see section 1111(d) of Pub. L. 109–162, set out as an Effective Date of 2006 Amendment note under section 10151 of this title.

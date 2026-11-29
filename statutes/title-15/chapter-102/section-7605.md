@@ -3,9 +3,9 @@ title: "Section 7605 - Content of advertisements and other representations"
 usc_title: 15
 usc_section: "7605"
 chapter: 102
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 7605"
-generated_at: "2026-11-23T21:25:40.064Z"
+generated_at: "2026-11-29T16:07:38.531Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any person that engages in the manufacture, processing, assembly, sale, offering
 ## Source Credit
 
 *([Pub. L. 108–164, § 6](https://www.govinfo.gov/link/plaw/108/public/164), Dec. 6, 2003, [117 Stat. 2026](https://www.govinfo.gov/link/statute/117/2026).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 60 days after Dec. 6, 2003, see section 12 of Pub. L. 108–164, set out as a note under section 7601 of this title.

@@ -3,9 +3,9 @@ title: "Section 198 - Purchase by receiver of property of bank; request to Compt
 usc_title: 12
 usc_section: "198"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 198"
-generated_at: "2026-11-23T21:25:36.773Z"
+generated_at: "2026-11-29T16:07:35.412Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Whenever the receiver of any national bank duly appointed by the Comptroller of 
 ## Source Credit
 
 *(Mar. 29, 1886, ch. 28, § 1, [24 Stat. 8](https://www.govinfo.gov/link/statute/24/8).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Application to District of Columbia Provisions of this section were made applicable to banks, etc., in the District of Columbia by act Mar. 4, 1933, ch. 274, § 4, 47 Stat. 1567.
+Executive Documents
+Exception as to Transfer of Functions Functions vested by any provision of law in Comptroller of the Currency, referred to in this section, not included in transfer of functions to Secretary of the Treasury, see note set out under section 1 of this title.

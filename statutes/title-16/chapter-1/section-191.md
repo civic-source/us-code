@@ -3,9 +3,9 @@ title: "Section 191 - Establishment; boundaries; reclamation project"
 usc_title: 16
 usc_section: "191"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 191"
-generated_at: "2026-11-23T21:25:51.387Z"
+generated_at: "2026-11-29T16:07:46.583Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ The tract of land in the State of Colorado particularly described by and include
 ## Source Credit
 
 *(Jan. 26, 1915, ch. 19, § 1, [38 Stat. 798](https://www.govinfo.gov/link/statute/38/798).)*
+
+## Notes
+
+Editorial Notes
+Codification A statement in this section as originally enacted that the tract described was then a part of certain counties in Colorado has been omitted as historically obsolete.
+Statutory Notes and Related Subsidiaries
+Additions to Rocky Mountain National Park The following provisions authorized the addition of lands to Rocky Mountain National Park: Pub. L. 116–302, Jan. 5, 2021, 134 Stat. 4912. Pub. L. 116–301, Jan. 5, 2021, 134 Stat. 4910. Pub. L. 109–93, Oct. 26, 2005, 119 Stat. 2104. Pub. L. 104–158, § 2(b)(1), July 9, 1996, 110 Stat. 1406.
+Executive Documents
+Change of Name The Reclamation Service, established in July 1902, changed to the Bureau of Reclamation on June 20, 1923, then to the Water and Power Resources Service on Nov. 6, 1979, and then back to the Bureau of Reclamation on May 18, 1981. See 155 Dep’t of the Interior, Departmental Manual 1.1 (2008 repl.); Sec’y Hubert Work, Dep’t of the Interior, Order (June 20, 1923); Sec’y Cecil D. Andrus, Dep’t of the Interior, Secretarial Order 3042, §§ 1, 4 (Nov. 6, 1979); Sec’y James G. Watt, Dep’t of the Interior, Secretarial Order 3064, §§ 3, 5 (May 18, 1981).

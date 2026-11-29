@@ -3,9 +3,9 @@ title: "Section 76 - Retaliation against restriction of importations in time of 
 usc_title: 15
 usc_section: "76"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 76"
-generated_at: "2026-11-23T21:25:39.500Z"
+generated_at: "2026-11-29T16:07:37.821Z"
 status: "active"
 ---
 

@@ -3,20 +3,20 @@ title: "Section 20981 - Periodic studies of election administration issues"
 usc_title: 52
 usc_section: "20981"
 chapter: 209
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "52 U.S.C. § 20981"
-generated_at: "2026-11-23T21:26:42.332Z"
+generated_at: "2026-11-29T16:08:32.824Z"
 status: "active"
 ---
 
 # § 20981. Periodic studies of election administration issues
 
-- **(a)** On such periodic basis as the Commission may determine, the Commission shall conduct and make available to the public studies regarding the election administration issues described in subsection (b), with the goal of promoting methods of voting and administering elections which—
+- **(a)** In general On such periodic basis as the Commission may determine, the Commission shall conduct and make available to the public studies regarding the election administration issues described in subsection (b), with the goal of promoting methods of voting and administering elections which—
   - **(1)** will be the most convenient, accessible, and easy to use for voters, including members of the uniformed services and overseas voters, individuals with disabilities, including the blind and visually impaired, and voters with limited proficiency in the English language;
   - **(2)** will yield the most accurate, secure, and expeditious system for voting and tabulating election results;
   - **(3)** will be nondiscriminatory and afford each registered and eligible voter an equal opportunity to vote and to have that vote counted; and
   - **(4)** will be efficient and cost-effective for use.
-- **(b)** For purposes of subsection (a), the election administration issues described in this subsection are as follows:
+- **(b)** Election administration issues described For purposes of subsection (a), the election administration issues described in this subsection are as follows:
   - **(1)** Methods and mechanisms of election technology and voting systems used in voting and counting votes in elections for Federal office, including the over-vote and under-vote notification capabilities of such technology and systems.
   - **(2)** Ballot designs for elections for Federal office.
   - **(3)** Methods of voter registration, maintaining secure and accurate lists of registered voters (including the establishment of a centralized, interactive, statewide voter registration list linked to relevant agencies and all polling sites), and ensuring that registered voters appear on the voter registration list at the appropriate polling site.
@@ -46,8 +46,15 @@ status: "active"
   - **(17)** The best methods for establishing voting system performance benchmarks, expressed as a percentage of residual vote in the Federal contest at the top of the ballot.
   - **(18)** Broadcasting practices that may result in the broadcast of false information concerning the location or time of operation of a polling place.
   - **(19)** Such other matters as the Commission determines are appropriate.
-- **(c)** The Commission shall submit to the President and to the Committee on House Administration of the House of Representatives and the Committee on Rules and Administration of the Senate a report on each study conducted under subsection (a) together with such recommendations for administrative and legislative action as the Commission determines is appropriate.
+- **(c)** Reports The Commission shall submit to the President and to the Committee on House Administration of the House of Representatives and the Committee on Rules and Administration of the Senate a report on each study conducted under subsection (a) together with such recommendations for administrative and legislative action as the Commission determines is appropriate.
 
 ## Source Credit
 
 *([Pub. L. 107–252, title II, § 241](https://www.govinfo.gov/link/plaw/107/public/252), Oct. 29, 2002, [116 Stat. 1686](https://www.govinfo.gov/link/statute/116/1686).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 15381 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Statutory Notes and Related Subsidiaries
+Election Data Collection Grants Pub. L. 110–161, div. D, title V, § 501, Dec. 26, 2007, 121 Stat. 1997, required the Election Assistance Commission to establish an election data collection grant program.

@@ -3,9 +3,9 @@ title: "Section 2085 - Authorization of appropriations"
 usc_title: 22
 usc_section: "2085"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2085"
-generated_at: "2026-11-23T21:25:58.422Z"
+generated_at: "2026-11-29T16:07:53.373Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 89–355, § 5](https://www.govinfo.gov/link/plaw/89/public/355), Feb. 19, 1966, [80 Stat. 7](https://www.govinfo.gov/link/statute/80/7).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 2(b) of this Act, referred to in subsec. (a), means section 2(b) of Pub. L. 89–355, which was set out as a note under section 2082 of this title.

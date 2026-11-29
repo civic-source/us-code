@@ -3,9 +3,9 @@ title: "Section 1390 - Separability"
 usc_title: 7
 usc_section: "1390"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1390"
-generated_at: "2026-11-23T21:25:28.059Z"
+generated_at: "2026-11-29T16:07:26.147Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ If any provision of this chapter, or the application thereof to any person or ci
 ## Source Credit
 
 *(Feb. 16, 1938, ch. 30, title III, § 390, [52 Stat. 69](https://www.govinfo.gov/link/statute/52/69).)*
+
+## Notes
+
+Editorial Notes
+References in Text Chapter 3B [§ 590a et seq.] of title 16, referred to in text, was in the original a reference to the Soil Conservation and Domestic Allotment Act.

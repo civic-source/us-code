@@ -3,11 +3,16 @@ title: "Section 1457 - Omitted"
 usc_title: 15
 usc_section: "1457"
 chapter: 39
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1457"
-generated_at: "2026-11-23T21:25:39.822Z"
+generated_at: "2026-11-29T16:07:38.237Z"
 status: "omitted"
 ---
 
 # § 1457. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 89–755, § 8, Nov. 3, 1966, 80 Stat. 1300; Pub. L. 93–608, § 3(2), Jan. 2, 1975, 88 Stat. 1972; Pub. L. 97–375, title II, §§ 202(d), 206(b), Dec. 21, 1982, 96 Stat. 1822, 1823, which required officers and agencies required or authorized by this chapter to promulgate regulations, to transmit an annual report to Congress describing activities carried out for the administration and enforcement of this chapter, terminated, effective May 15, 2000, pursuant to section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance. See, also, pages 54, 92, and 172 of House Document No. 103–7.

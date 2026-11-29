@@ -3,18 +3,18 @@ title: "Section 4514a - Study and reports on guarantee fees"
 usc_title: 12
 usc_section: "4514a"
 chapter: 46
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 4514a"
-generated_at: "2026-11-23T21:25:37.182Z"
+generated_at: "2026-11-29T16:07:35.928Z"
 status: "active"
 ---
 
 # § 4514a. Study and reports on guarantee fees
 
-- **(a)** The Director shall conduct an ongoing study of fees charged by enterprises for guaranteeing a mortgage.
-- **(b)** The Director shall, by regulation or order, establish procedures for the collection of data from enterprises for purposes of this subsection, 1 1 So in original. Probably should be “section”. including the format and the process for collection of such data.
-- **(c)** The Director shall annually submit a report to Congress on the results of the study conducted under subsection (a), based on the aggregated data collected under subsection (a) for the subject year, regarding the amount of such fees and the criteria used by the enterprises to determine such fees.
-- **(d)** The reports required under subsection (c) shall identify and analyze—
+- **(a)** Ongoing study of fees The Director shall conduct an ongoing study of fees charged by enterprises for guaranteeing a mortgage.
+- **(b)** Collection of data The Director shall, by regulation or order, establish procedures for the collection of data from enterprises for purposes of this subsection,1 1 So in original. Probably should be “section”. including the format and the process for collection of such data.
+- **(c)** Reports to Congress The Director shall annually submit a report to Congress on the results of the study conducted under subsection (a), based on the aggregated data collected under subsection (a) for the subject year, regarding the amount of such fees and the criteria used by the enterprises to determine such fees.
+- **(d)** Contents of reports The reports required under subsection (c) shall identify and analyze—
   - **(1)** the factors considered in determining the amount of the guarantee fees charged;
   - **(2)** the total revenue earned by the enterprises from guarantee fees;
   - **(3)** the total costs incurred by the enterprises for providing guarantees;
@@ -22,8 +22,16 @@ status: "active"
   - **(5)** an analysis of any increase or decrease in guarantee fees from the preceding year;
   - **(6)** a breakdown of the revenue and costs associated with providing guarantees, based on product type and risk classifications; and
   - **(7)** a breakdown of guarantee fees charged based on asset size of the originator and the number of loans sold or transferred to an enterprise.
-- **(e)** Nothing in this section may be construed to require or authorize the Director to publicly disclose information that is confidential or proprietary.
+- **(e)** Protection of information Nothing in this section may be construed to require or authorize the Director to publicly disclose information that is confidential or proprietary.
 
 ## Source Credit
 
 *([Pub. L. 110–289, div. A, title VI, § 1601](https://www.govinfo.gov/link/plaw/110/public/289), July 30, 2008, [122 Stat. 2824](https://www.govinfo.gov/link/statute/122/2824).)*
+
+## Notes
+
+1 So in original. Probably should be “section”.
+Editorial Notes
+Codification Section was enacted as part of the Federal Housing Finance Regulatory Reform Act of 2008, and also as part of the Housing and Economic Recovery Act of 2008, and not as part of the Federal Housing Enterprises Financial Safety and Soundness Act of 1992 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Definitions For definitions of terms used in this section, see section 1002(b) of Pub. L. 110–289, set out as a note under section 4511 of this title.

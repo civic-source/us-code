@@ -3,9 +3,9 @@ title: "Section 2038 - Appointment of Army, Navy, or Air Force officer as Assist
 usc_title: 42
 usc_section: "2038"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2038"
-generated_at: "2026-11-23T21:26:32.325Z"
+generated_at: "2026-11-29T16:08:22.859Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Notwithstanding the provisions of any other law, the officer of the Army, Navy, 
 ## Source Credit
 
 *(Aug. 1, 1946, ch. 724, title I, § 28, as added Aug. 30, 1954, ch. 1073, § 1, [68 Stat. 926](https://www.govinfo.gov/link/statute/68/926); amended [Pub. L. 88–426, title III, § 306(f)(8)](https://www.govinfo.gov/link/plaw/88/public/426), Aug. 14, 1964, [78 Stat. 430](https://www.govinfo.gov/link/statute/78/430); [Pub. L. 88–448, title IV, § 401(f)](https://www.govinfo.gov/link/plaw/88/public/448), Aug. 19, 1964, [78 Stat. 490](https://www.govinfo.gov/link/statute/78/490); [Pub. L. 90–190, § 6](https://www.govinfo.gov/link/plaw/90/public/190), Dec. 14, 1967, [81 Stat. 577](https://www.govinfo.gov/link/statute/81/577); renumbered title I, [Pub. L. 102–486, title IX, § 902(a)(8)](https://www.govinfo.gov/link/plaw/102/public/486), Oct. 24, 1992, [106 Stat. 2944](https://www.govinfo.gov/link/statute/106/2944); [Pub. L. 107–107, div. A, title X, § 1048(i)(11)](https://www.govinfo.gov/link/plaw/107/public/107), Dec. 28, 2001, [115 Stat. 1230](https://www.govinfo.gov/link/statute/115/1230).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to this section were contained in section 1802(d) of this title, prior to the general amendment and renumbering of act Aug. 1, 1946, by act Aug. 30, 1954.
+Amendments 2001—Pub. L. 107–107 struck out “, subject to section 201 of the Dual Compensation Act” before period at end. 1967—Pub. L. 90–190 substituted “the officer of the Army, Navy, or Air Force serving” for “any active officer of the Army, Navy, or Air Force may serve” and “Assistant General Manager for Military Application” for “Director of the Division of Military Application” wherever appearing, provided for reimbursement by the Commission to the service of the Assistant General Manager for the pay and allowances received by him from his service while he is serving as Assistant General Manager, and struck out references to sections 2211 and 2213 of former title 5. 1964—Pub. L. 88–448 substituted provisions permitting a retired officer serving as Chairman of the Military Liaison Committee to receive the compensation fixed for such Chairman and his retired pay, subject to section 3102 of former title 5, for provisions which permitted a retired officer serving as Chairman to receive in addition to his retired pay, an amount equal to the difference between his retired pay and the compensation prescribed for the Chairman. Pub. L. 88–426 substituted “and the compensation established for this position pursuant to section 2211 or 2213 of title 5” for “and the compensation prescribed in section 2035 of this title”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1964 Amendments Amendment by Pub. L. 88–448 effective on first day of first month which begins later than the ninetieth day following Aug. 19, 1964, see section 403 of Pub. L. 88–448. Amendment by Pub. L. 88–426 effective on first day of first pay period which begins on or after July 1, 1964, except to the extent provided in section 501(c) of Pub. L. 88–426, see section 501 of Pub. L. 88–426, title V, Aug. 14, 1964, 78 Stat. 435.

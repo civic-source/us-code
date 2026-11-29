@@ -3,9 +3,9 @@ title: "Section 2283 - Eligible projects"
 usc_title: 22
 usc_section: "2283"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2283"
-generated_at: "2026-11-23T21:25:58.453Z"
+generated_at: "2026-11-29T16:07:53.445Z"
 status: "active"
 ---
 
@@ -28,3 +28,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 87–195](https://www.govinfo.gov/link/plaw/87/public/195), pt. I, § 463 [473], as added [Pub. L. 101–240, title VII, § 711](https://www.govinfo.gov/link/plaw/101/public/240), Dec. 19, 1989, [103 Stat. 2522](https://www.govinfo.gov/link/statute/103/2522).)*
+
+## Notes
+
+Editorial Notes
+Codification Another section 463 of Pub. L. 87–195 is classified to section 2273 of this title.

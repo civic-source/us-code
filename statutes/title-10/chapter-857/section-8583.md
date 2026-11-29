@@ -3,9 +3,9 @@ title: "Section 8583 - Annuity premium to be paid by monthly installments; gover
 usc_title: 10
 usc_section: "8583"
 chapter: 857
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8583"
-generated_at: "2026-11-23T21:25:32.929Z"
+generated_at: "2026-11-29T16:07:31.685Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Each civilian member shall make a monthly allotment in an amount equal to 10 per
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 7083 | 34 U.S.C. 1073a . | Jan. 16, 1936, ch. 3, § 2 , 49 Stat. 1092 . |
+| 7083 | 34 U.S.C. 1073a. | Jan. 16, 1936, ch. 3, § 2, 49 Stat. 1092. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,12 @@ Jan. 16, 1936, ch. 3, § 2
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 439, § 7083; [Pub. L. 89–718, § 39](https://www.govinfo.gov/link/plaw/89/public/718), Nov. 2, 1966, [80 Stat. 1120](https://www.govinfo.gov/link/statute/80/1120); renumbered § 8583, [Pub. L. 115–232, div. A, title VIII, § 807(c)(1)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1836](https://www.govinfo.gov/link/statute/132/1836).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 7083 34 U.S.C. 1073a. Jan. 16, 1936, ch. 3, § 2, 49 Stat. 1092. The words “Chief, Field Branch, Bureau of Supplies and Accounts” are substituted for the words “Navy Allotment Office, Navy Department, Washington, District of Columbia”, to designate the agency through which allotments are now made.
+Editorial Notes
+Prior Provisions A prior section 8583 was renumbered section 9233 of this title.
+Amendments 2018—Pub. L. 115–232 renumbered section 7083 of this title as this section. 1966—Pub. L. 89–718 removed requirement that the 10 percent monthly allotment be made through the Chief, Field Branch, Bureau of Supplies and Accounts.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

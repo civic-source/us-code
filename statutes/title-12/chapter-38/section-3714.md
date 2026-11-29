@@ -3,9 +3,9 @@ title: "Section 3714 - Record of foreclosure and sale"
 usc_title: 12
 usc_section: "3714"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 3714"
-generated_at: "2026-11-23T21:25:37.148Z"
+generated_at: "2026-11-29T16:07:35.898Z"
 status: "active"
 ---
 
@@ -15,7 +15,7 @@ status: "active"
   - **(1)** that the mortgage was held by the Secretary;
   - **(2)** the particulars of the foreclosure commissioner’s service of notice of default and foreclosure sale in accordance with sections 3708 and 3710 of this title;
   - **(3)** that the foreclosure was conducted in accordance with the provisions of this chapter and with the terms of the notice of default and foreclosure sale;
-  - **(4)** a correct statement of the costs of foreclosure, calculated in accordance with section 3711 of this title ; and
+  - **(4)** a correct statement of the costs of foreclosure, calculated in accordance with section 3711 of this title; and
   - **(5)** the name of the successful bidder and the amount of the successful bid.
 - **(b)** The deed executed by the foreclosure commissioner, the foreclosure commissioner’s affidavit and any other instruments submitted for recordation in relation to the foreclosure of the security property under this chapter shall be accepted for recordation by the registrar of deeds or other appropriate official of the county or counties in which the security property is located upon tendering of payment of the usual recording fees for such instruments.
 

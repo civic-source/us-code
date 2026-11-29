@@ -3,25 +3,21 @@ title: "Section 30302 - Quality assurance personnel"
 usc_title: 51
 usc_section: "30302"
 chapter: 303
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "51 U.S.C. § 30302"
-generated_at: "2026-11-23T21:26:42.534Z"
+generated_at: "2026-11-29T16:08:33.339Z"
 status: "active"
 ---
 
 # § 30302. Quality assurance personnel
 
-- **(a)** A person providing articles to the Administration under a contract entered into after December 9, 1991 , may not exclude Administration quality assurance personnel from work sites except as provided in a contract provision that has been submitted to Congress as provided in subsection (b).
-- **(b)** The Administration shall not enter into any contract which permits the exclusion of Administration quality assurance personnel from work sites unless the Administrator has submitted a copy of the provision permitting such exclusion to Congress at least 60 days before entering into the contract.
+- **(a)** Exclusion of Administration Personnel.— A person providing articles to the Administration under a contract entered into after December 9, 1991, may not exclude Administration quality assurance personnel from work sites except as provided in a contract provision that has been submitted to Congress as provided in subsection (b).
+- **(b)** Contract Provisions.— The Administration shall not enter into any contract which permits the exclusion of Administration quality assurance personnel from work sites unless the Administrator has submitted a copy of the provision permitting such exclusion to Congress at least 60 days before entering into the contract.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 30302 | 42 U.S.C. 2459e . | Pub. L. 102–195, § 19 , Dec. 9, 1991 , 105 Stat. 1615 . |
+| 30302 | 42 U.S.C. 2459e. | Pub. L. 102–195, § 19, Dec. 9, 1991, 105 Stat. 1615. |
 
-
-Exclusion of Administration Personnel
-
-Contract Provisions
 
 Historical and Revision Notes
 
@@ -38,3 +34,7 @@ Dec. 9, 1991
 ## Source Credit
 
 *([Pub. L. 111–314, § 3](https://www.govinfo.gov/link/plaw/111/public/314), Dec. 18, 2010, [124 Stat. 3363](https://www.govinfo.gov/link/statute/124/3363).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 30302 42 U.S.C. 2459e. Pub. L. 102–195, § 19, Dec. 9, 1991, 105 Stat. 1615. In subsection (a), the date “December 9, 1991” is substituted for “the date of enactment of this Act” to reflect the date of enactment of the National Aeronautics and Space Administration Authorization Act, Fiscal Year 1992 (Public Law 102–195, 105 Stat. 1605). In subsection (a), the words “that has been submitted to Congress as provided” are substituted for “described” for clarity.

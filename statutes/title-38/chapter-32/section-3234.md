@@ -3,15 +3,15 @@ title: "Section 3234 - Tutorial assistance"
 usc_title: 38
 usc_section: "3234"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 3234"
-generated_at: "2026-11-23T21:26:16.733Z"
+generated_at: "2026-11-29T16:08:10.902Z"
 status: "active"
 ---
 
 # § 3234. Tutorial assistance
 
-- **(a)** An individual entitled to benefits under this chapter shall also be entitled to the benefits provided an eligible veteran under section 3492 of this title , subject to the conditions applicable to an eligible veteran under such section. Any amount paid to an individual under this section shall be in addition to the amount of other benefits paid under this chapter.
+- **(a)** An individual entitled to benefits under this chapter shall also be entitled to the benefits provided an eligible veteran under section 3492 of this title, subject to the conditions applicable to an eligible veteran under such section. Any amount paid to an individual under this section shall be in addition to the amount of other benefits paid under this chapter.
 - **(b)** An individual’s period of entitlement to educational assistance under this chapter shall be charged only with respect to the amount of educational assistance paid to the individual under this section in excess of $600.
 - **(c)** An individual’s period of entitlement to educational assistance under this chapter shall be charged at the rate of one month for each amount of assistance paid to the individual under this section in excess of $600 that is equal to the amount of monthly educational assistance the individual is otherwise eligible to receive for full-time pursuit of an institutional course under this chapter.
 - **(d)** Payments of benefits under this section shall be made—
@@ -21,3 +21,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 100–689, title I, § 107(b)(1)](https://www.govinfo.gov/link/plaw/100/public/689), Nov. 18, 1988, [102 Stat. 4168](https://www.govinfo.gov/link/statute/102/4168), § 1634; amended [Pub. L. 101–237, title IV, § 423(b)(1)(B)](https://www.govinfo.gov/link/plaw/101/public/237), Dec. 18, 1989, [103 Stat. 2092](https://www.govinfo.gov/link/statute/103/2092); renumbered § 3234 and amended [Pub. L. 102–83, § 5(a)](https://www.govinfo.gov/link/plaw/102/public/83), (c)(1), Aug. 6, 1991, [105 Stat. 406](https://www.govinfo.gov/link/statute/105/406).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1991—Pub. L. 102–83, § 5(a), renumbered section 1634 of this title as this section. Subsec. (a). Pub. L. 102–83, § 5(c)(1), substituted “3492” for “1692”. 1989—Subsec. (d)(1). Pub. L. 101–237 substituted “Department of Veterans Affairs” for “Veterans’ Administration”.

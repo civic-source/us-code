@@ -3,9 +3,9 @@ title: "Section 1451 - Congressional declaration of policy"
 usc_title: 15
 usc_section: "1451"
 chapter: 39
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1451"
-generated_at: "2026-11-23T21:25:39.820Z"
+generated_at: "2026-11-29T16:07:38.236Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Informed consumers are essential to the fair and efficient functioning of a free
 ## Source Credit
 
 *([Pub. L. 89–755, § 2](https://www.govinfo.gov/link/plaw/89/public/755), Nov. 3, 1966, [80 Stat. 1296](https://www.govinfo.gov/link/statute/80/1296).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 89–755, § 13, Nov. 3, 1966, 80 Stat. 1302, provided that: “This Act [enacting this chapter] shall take effect on July 1, 1967: Provided, That the Secretary (with respect to any consumer commodity which is a food, drug, device, or cosmetic, as those terms are defined by the Federal Food, Drug, and Cosmetic Act) [section 301 et seq. of Title 21, Food and Drugs], and the Commission (with respect to any other consumer commodity) may by regulation postpone, for an additional twelve-month period, the effective date of this Act [this chapter] with respect to any class or type of consumer commodity on the basis of a finding that such a postponement would be in the public interest.”
+Short Title Pub. L. 89–755, § 1, Nov. 3, 1966, 80 Stat. 1296, provided: “That this Act [enacting this chapter] may be cited as the ‘Fair Packaging and Labeling Act’.”

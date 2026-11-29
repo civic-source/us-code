@@ -3,9 +3,9 @@ title: "Section 4403 - Requirements relating to availability of major system int
 usc_title: 10
 usc_section: "4403"
 chapter: 327
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 4403"
-generated_at: "2026-11-23T21:25:32.776Z"
+generated_at: "2026-11-29T16:07:31.415Z"
 status: "active"
 ---
 
@@ -13,13 +13,22 @@ status: "active"
 
 The Secretary of each military department shall—
 
-  - **(1)** coordinate with the other military departments, the defense agencies, defense and other private sector entities, national standards-setting organizations, and, when appropriate, with elements of the intelligence community with respect to the specification, identification, development, and maintenance of major system interfaces and standards for use in major system platforms, where practicable;
-  - **(2)** ensure major system interfaces are adequately designated and defined to achieve a modular open system approach and are delivered with supporting documentation necessary to enable the integration of components or modules provided by a third party into the modular system;
-  - **(3)** ensure that sufficient systems engineering and development expertise and resources are available to support the use of a modular open system approach in requirements development and acquisition program planning;
-  - **(4)** ensure that necessary planning, programming, and budgeting resources are provided to specify, identify, develop, and sustain the modular open system approach, associated major system interfaces, systems integration, and any additional program activities necessary to sustain innovation and interoperability;
-  - **(5)** ensure that adequate training in the use of a modular open system approach is provided to members of the requirements and acquisition workforce; and
-  - **(6)** issue guidance to implement the requirements of this section.
+- **(1)** coordinate with the other military departments, the defense agencies, defense and other private sector entities, national standards-setting organizations, and, when appropriate, with elements of the intelligence community with respect to the specification, identification, development, and maintenance of major system interfaces and standards for use in major system platforms, where practicable;
+- **(2)** ensure major system interfaces are adequately designated and defined to achieve a modular open system approach and are delivered with supporting documentation necessary to enable the integration of components or modules provided by a third party into the modular system;
+- **(3)** ensure that sufficient systems engineering and development expertise and resources are available to support the use of a modular open system approach in requirements development and acquisition program planning;
+- **(4)** ensure that necessary planning, programming, and budgeting resources are provided to specify, identify, develop, and sustain the modular open system approach, associated major system interfaces, systems integration, and any additional program activities necessary to sustain innovation and interoperability;
+- **(5)** ensure that adequate training in the use of a modular open system approach is provided to members of the requirements and acquisition workforce; and
+- **(6)** issue guidance to implement the requirements of this section.
 
 ## Source Credit
 
 *(Added [Pub. L. 114–328, div. A, title VIII, § 805(a)(1)](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2255](https://www.govinfo.gov/link/statute/130/2255), § 2446c; amended [Pub. L. 116–92, div. A, title VIII, § 840(b)](https://www.govinfo.gov/link/plaw/116/public/92), Dec. 20, 2019, [133 Stat. 1499](https://www.govinfo.gov/link/statute/133/1499); renumbered § 4403, [Pub. L. 116–283, div. A, title XVIII, § 1851(b)(1)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 4272](https://www.govinfo.gov/link/statute/134/4272); [Pub. L. 119–60, div. A, title XVIII, § 1832(b)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1253](https://www.govinfo.gov/link/statute/139/1253).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Prior sections 4411 to 4414 were renumbered sections 7481 to 7484 of this title, respectively. A prior section 4415, added Pub. L. 100–180, div. A, title III, § 319(a)(1), Dec. 4, 1987, 101 Stat. 1077; amended Pub. L. 100–526, title I, § 106(c), Oct. 24, 1988, 102 Stat. 2625, related to United States Army School of the Americas, prior to repeal by Pub. L. 106–398, § 1 [[div. A], title IX, § 911(b)], Oct. 30, 2000, 114 Stat. 1654, 1654A-228. Prior sections 4416 and 4417 were renumbered sections 7486 and 7487 of this title, respectively.
+Amendments 2025—Par. (2). Pub. L. 119–60 amended par. (2) generally. Prior to amendment, par. (2) read as follows: “ensure that major system interfaces incorporate commercial standards and other widely supported consensus-based standards that are validated, published, and maintained by recognized standards organizations to the maximum extent practicable;”. 2021—Pub. L. 116–283 renumbered section 2446c of this title as this section. 2019—Par. (6). Pub. L. 116–92 added par. (6).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2021 Amendment Amendment by Pub. L. 116–283 effective Jan. 1, 2022, with additional provisions for delayed implementation and applicability of existing law, see section 1801(d) of Pub. L. 116–283, set out as a note preceding section 3001 of this title.
+Effective Date Section effective Jan. 1, 2017, see section 805(a)(4) of Pub. L. 114–328, set out as a note under section 4401 of this title.

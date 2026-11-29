@@ -3,9 +3,9 @@ title: "Section 8350 - Retirement counseling"
 usc_title: 5
 usc_section: "8350"
 chapter: 83
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8350"
-generated_at: "2026-11-23T21:25:23.408Z"
+generated_at: "2026-11-29T16:07:21.557Z"
 status: "active"
 ---
 
@@ -18,12 +18,14 @@ status: "active"
   - **(2)** The Director shall conduct a training session under the training program at least once every 3 months.
   - **(3)** Once each year, each retirement counselor of an agency shall successfully complete a training session conducted under the training program.
 
-In General
-
-Report on Financial Literacy Efforts
-
-Strategy
-
 ## Source Credit
 
 *(Added [Pub. L. 99–335, title II, § 205(a)](https://www.govinfo.gov/link/plaw/99/public/335), June 6, 1986, [100 Stat. 592](https://www.govinfo.gov/link/statute/100/592); amended [Pub. L. 99–556, title II, § 202](https://www.govinfo.gov/link/plaw/99/public/556), Oct. 27, 1986, [100 Stat. 3135](https://www.govinfo.gov/link/statute/100/3135).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1986—Subsec. (c)(1). Pub. L. 99–556 substituted “subsection (b)” for “subsection (b)(1)”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective June 6, 1986, see section 702(b)(3) of Pub. L. 99–335, set out as a note under section 8401 of this title.
+Enhancing Financial Literacy Pub. L. 108–469, § 2, Dec. 21, 2004, 118 Stat. 3892, provided that: “(a) In General.— The Federal Retirement Thrift Investment Board (in this section referred to as the ‘Board’) shall periodically evaluate whether the tools available to participants provide the information needed to understand, evaluate, and compare financial products, services, and opportunities offered through the Thrift Savings Plan. The Board shall use these evaluations to improve its existing education program for Thrift Savings Plan participants. “(b) Report on Financial Literacy Efforts.— The Board shall annually report to the Committee on Governmental Affairs [now Committee on Homeland Security and Governmental Affairs] of the Senate and the Committee on Government Reform [now Committee on Oversight and Government Reform] of the House of Representatives on its Thrift Savings Plan education efforts on behalf of plan participants. “(c) Strategy.— As part of the retirement training offered by Office of Personnel Management under section 8350 of title 5, United States Code, the Office, in consultation with the Board, shall— “(1) not later than 6 months after the date of enactment of this Act [Dec. 21, 2004], develop and implement a retirement financial literacy and education strategy for Federal employees that— “(A) shall educate Federal employees on the need for retirement savings and investment; and “(B) provide information related to how Federal employees can receive additional information on how to plan for retirement and calculate what their retirement investment should be in order to meet their retirement goals; and “(2) submit a report to the Committee on Governmental Affairs [now Committee on Homeland Security and Governmental Affairs] of the Senate and the Committee on Government Reform [now Committee on Oversight and Government Reform] of the House of Representatives on the strategy described under paragraph (1).”

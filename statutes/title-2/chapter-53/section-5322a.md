@@ -3,23 +3,30 @@ title: "Section 5322a - Allowance for compensation of interns in member offices"
 usc_title: 2
 usc_section: "5322a"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 5322a"
-generated_at: "2026-11-23T21:25:21.327Z"
+generated_at: "2026-11-29T16:07:19.924Z"
 status: "active"
 ---
 
 # § 5322a. Allowance for compensation of interns in member offices
 
-- **(a)** There is established for the House of Representatives an allowance which shall be available for the compensation of interns who serve in the offices of Members of the House of Representatives.
-- **(b)** An office of a Member of the House of Representatives may not use more than $20,000 of the allowance under this section during any calendar year.
-- **(c)** Section 5321(b) of this title shall apply with respect to an intern who is compensated under the allowance under this section in the same manner as such section applies with respect to an intern who is compensated under the Members’ Representational Allowance.
-- **(d)** Nothing in this section may be construed to affect the use of the Members’ Representational Allowance for the compensation of interns, as provided under section 5321 of this title .
-- **(e)** In this section—
-  - **(1)** the term “intern” has the meaning given such term in section 5321(c)(2) of this title ; and
+- **(a)** Establishment of allowance There is established for the House of Representatives an allowance which shall be available for the compensation of interns who serve in the offices of Members of the House of Representatives.
+- **(b)** Cap on amount available per office An office of a Member of the House of Representatives may not use more than $20,000 of the allowance under this section during any calendar year.
+- **(c)** Benefit exclusion Section 5321(b) of this title shall apply with respect to an intern who is compensated under the allowance under this section in the same manner as such section applies with respect to an intern who is compensated under the Members’ Representational Allowance.
+- **(d)** No effect on payment of interns under Members’ Representational Allowance Nothing in this section may be construed to affect the use of the Members’ Representational Allowance for the compensation of interns, as provided under section 5321 of this title.
+- **(e)** Definitions In this section—
+  - **(1)** the term “intern” has the meaning given such term in section 5321(c)(2) of this title; and
   - **(2)** the term “Member of the House of Representatives” means a Representative in, or a Delegate or Resident Commissioner to, the Congress.
-- **(f)** There are authorized to be appropriated to carry out this section $8,800,000 for fiscal year 2019, and such sums as may be necessary for fiscal year 2020 and each succeeding fiscal year.
+- **(f)** Authorization of appropriations There are authorized to be appropriated to carry out this section $8,800,000 for fiscal year 2019, and such sums as may be necessary for fiscal year 2020 and each succeeding fiscal year.
 
 ## Source Credit
 
 *([Pub. L. 115–244, div. B, title I, § 120](https://www.govinfo.gov/link/plaw/115/public/244), Sept. 21, 2018, [132 Stat. 2931](https://www.govinfo.gov/link/statute/132/2931); [Pub. L. 116–94, div. E, title I, § 112(a)](https://www.govinfo.gov/link/plaw/116/public/94), Dec. 20, 2019, [133 Stat. 2759](https://www.govinfo.gov/link/statute/133/2759).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2019—Subsec. (f). Pub. L. 116–94 substituted “, and such sums as may be necessary for fiscal year 2020 and each succeeding fiscal year.” for period at end.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2019 Amendment Pub. L. 116–94, div. E, title I, § 112(c), Dec. 20, 2019, 133 Stat. 2759, provided that: “The amendments made by this section [amending this section and section 5507 of this title] shall take effect as if included in the enactment of section 120 of the Legislative Branch Appropriations Act, 2019 (2 U.S.C. 5322a).”

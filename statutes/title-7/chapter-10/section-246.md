@@ -3,9 +3,9 @@ title: "Section 246 - Maintenance of records"
 usc_title: 7
 usc_section: "246"
 chapter: 10
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 246"
-generated_at: "2026-11-23T21:25:27.938Z"
+generated_at: "2026-11-29T16:07:26.022Z"
 status: "active"
 ---
 
@@ -13,10 +13,15 @@ status: "active"
 
 To facilitate the administration of this chapter, the following persons shall maintain such records and make such reports, as the Secretary may by regulation require:
 
-  - **(1)** A warehouse operator that is licensed under this chapter.
-  - **(2)** A person operating a system for the electronic recording and transfer of receipts and other documents that are authorized under this chapter.
-  - **(3)** Any other person engaged in the issuance of electronic receipts or the transfer of documents under this chapter.
+- **(1)** A warehouse operator that is licensed under this chapter.
+- **(2)** A person operating a system for the electronic recording and transfer of receipts and other documents that are authorized under this chapter.
+- **(3)** Any other person engaged in the issuance of electronic receipts or the transfer of documents under this chapter.
 
 ## Source Credit
 
 *(Aug. 11, 1916, ch. 313, pt. C, § 7, as added [Pub. L. 106–472, title II, § 201](https://www.govinfo.gov/link/plaw/106/public/472), Nov. 9, 2000, [114 Stat. 2065](https://www.govinfo.gov/link/statute/114/2065).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 246, acts Aug. 11, 1916, ch. 313, pt. C, § 25, 39 Stat. 490; Mar. 2, 1931, ch. 366, § 8, 46 Stat. 1465, related to suspension and revocation of license, prior to the general amendment of this chapter by Pub. L. 106–472. See section 252 of this title. A prior section 7 of act Aug. 11, 1916, ch. 313, pt. C, was classified to section 249 of this title, prior to the general amendment of this chapter by Pub. L. 106–472.

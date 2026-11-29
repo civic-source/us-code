@@ -3,17 +3,15 @@ title: "Section 284c - Congressional authorization needed for certain actions"
 usc_title: 22
 usc_section: "284c"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 284c"
-generated_at: "2026-11-23T21:25:58.356Z"
+generated_at: "2026-11-29T16:07:53.239Z"
 status: "active"
 ---
 
 # § 284c. Congressional authorization needed for certain actions
 
-- **(a)** subscribe to additional funds under article III, section 1, of the articles;
-- **(b)** accept any amendment under article IX of the articles; or
-- **(c)** make a loan or provide other financing to the Association.
+Unless Congress by law authorizes such action, neither the President nor any person or agency shall, on behalf of the United States, (a) subscribe to additional funds under article III, section 1, of the articles; (b) accept any amendment under article IX of the articles; or (c) make a loan or provide other financing to the Association.
 
 
 ## Source Credit

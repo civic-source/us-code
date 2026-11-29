@@ -3,16 +3,16 @@ title: "Section 50503 - Blue Alert Coordinator; guidelines"
 usc_title: 34
 usc_section: "50503"
 chapter: 505
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 50503"
-generated_at: "2026-11-23T21:26:09.854Z"
+generated_at: "2026-11-29T16:08:05.792Z"
 status: "active"
 ---
 
 # § 50503. Blue Alert Coordinator; guidelines
 
-- **(a)** The Attorney General shall assign an existing officer of the Department of Justice to act as the national coordinator of the Blue Alert communications network.
-- **(b)** The Coordinator shall—
+- **(a)** Coordination within Department of Justice The Attorney General shall assign an existing officer of the Department of Justice to act as the national coordinator of the Blue Alert communications network.
+- **(b)** Duties of the Coordinator The Coordinator shall—
   - **(1)** provide assistance to States and units of local government that are using Blue Alert plans;
   - **(2)** establish voluntary guidelines for States and units of local government to use in developing Blue Alert plans that will promote compatible and integrated Blue Alert plans throughout the United States, including—
     - **(A)** a list of the resources necessary to establish a Blue Alert plan;
@@ -31,7 +31,7 @@ status: "active"
       - **(iii)** the suspect involved has not been apprehended; and
       - **(iv)** there is sufficient descriptive information of the suspect involved and any relevant vehicle and tag numbers;
     - **(F)** guidelines—
-      - **(i)** that information should be provided to the National Crime Information Center database operated by the Federal Bureau of Investigation under section 534 of title 28 , and any relevant crime information repository of the State involved, relating to—
+      - **(i)** that information should be provided to the National Crime Information Center database operated by the Federal Bureau of Investigation under section 534 of title 28, and any relevant crime information repository of the State involved, relating to—
         - **(I)** a law enforcement officer who is seriously injured or killed in the line of duty; or
         - **(II)** an imminent and credible threat to cause the serious injury or death of a law enforcement officer;
       - **(ii)** that a Blue Alert should, to the maximum extent practicable (as determined by the Coordinator in consultation with law enforcement agencies of States and units of local governments), be limited to the geographic areas most likely to facilitate the apprehension of the suspect involved or which the suspect could reasonably reach, which should not be limited to State lines;
@@ -61,18 +61,18 @@ status: "active"
       - **(ii)** a law enforcement officer is missing in connection with the officer’s official duties; and
       - **(iii)** an imminent and credible threat to kill or seriously injure a law enforcement officer is received; and
     - **(B)** which of the procedures and practices are effective and that do not require the expenditure of additional resources to implement.
-- **(c)**
-  - **(1)** The guidelines established under subsection (b)(2), protocols developed under subsection (b)(3), and other programs established under subsection (b), shall not be mandatory.
-  - **(2)** The guidelines established under subsection (b)(2) shall, to the maximum extent practicable (as determined by the Coordinator in consultation with law enforcement agencies of States and units of local government), provide that appropriate information relating to a Blue Alert is disseminated to the appropriate officials of law enforcement agencies, public health agencies, and other agencies.
-  - **(3)** The guidelines established under subsection (b) shall—
+- **(c)** Limitations
+  - **(1)** Voluntary participation The guidelines established under subsection (b)(2), protocols developed under subsection (b)(3), and other programs established under subsection (b), shall not be mandatory.
+  - **(2)** Dissemination of information The guidelines established under subsection (b)(2) shall, to the maximum extent practicable (as determined by the Coordinator in consultation with law enforcement agencies of States and units of local government), provide that appropriate information relating to a Blue Alert is disseminated to the appropriate officials of law enforcement agencies, public health agencies, and other agencies.
+  - **(3)** Privacy and civil liberties protections The guidelines established under subsection (b) shall—
     - **(A)** provide mechanisms that ensure that Blue Alerts comply with all applicable Federal, State, and local privacy laws and regulations; and
     - **(B)** include standards that specifically provide for the protection of the civil liberties, including the privacy, of law enforcement officers who are seriously injured or killed in the line of duty, is missing in connection with the officer’s official duties, or who are threatened with death or serious injury, and the families of the officers.
-- **(d)** The Coordinator shall cooperate with the Secretary of Homeland Security, the Secretary of Transportation, the Chairman of the Federal Communications Commission, and appropriate offices of the Department of Justice in carrying out activities under this chapter.
-- **(e)** The Coordinator may not—
+- **(d)** Cooperation with other agencies The Coordinator shall cooperate with the Secretary of Homeland Security, the Secretary of Transportation, the Chairman of the Federal Communications Commission, and appropriate offices of the Department of Justice in carrying out activities under this chapter.
+- **(e)** Restrictions on Coordinator The Coordinator may not—
   - **(1)** perform any official travel for the sole purpose of carrying out the duties of the Coordinator;
   - **(2)** lobby any officer of a State regarding the funding or implementation of a Blue Alert plan; or
   - **(3)** host a conference focused solely on the Blue Alert program that requires the expenditure of Federal funds.
-- **(f)** Not later than 1 year after May 19, 2015 , and annually thereafter, the Coordinator shall submit to Congress a report on the activities of the Coordinator and the effectiveness and status of the Blue Alert plans that are in effect or being developed.
+- **(f)** Reports Not later than 1 year after May 19, 2015, and annually thereafter, the Coordinator shall submit to Congress a report on the activities of the Coordinator and the effectiveness and status of the Blue Alert plans that are in effect or being developed.
 
 (aa) the death or serious injury of the law enforcement officer; or
 
@@ -81,3 +81,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 114–12, § 4](https://www.govinfo.gov/link/plaw/114/public/12), May 19, 2015, [129 Stat. 193](https://www.govinfo.gov/link/statute/129/193).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 14165b of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

@@ -3,9 +3,9 @@ title: "Section 3105 - Powers and duties of Secretary"
 usc_title: 42
 usc_section: "3105"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3105"
-generated_at: "2026-11-23T21:26:32.530Z"
+generated_at: "2026-11-29T16:08:23.016Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 89–117, title VII, § 705](https://www.govinfo.gov/link/plaw/89/public/117), Aug. 10, 1965, [79 Stat. 492](https://www.govinfo.gov/link/statute/79/492); [Pub. L. 90–19, § 22(b)](https://www.govinfo.gov/link/plaw/90/public/19), May 25, 1967, [81 Stat. 26](https://www.govinfo.gov/link/statute/81/26).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 1749a of title 12, referred to in subsec. (a), was repealed by Pub. L. 99–498, title VII, § 702, Oct. 17, 1986, 100 Stat. 1545.
+Codification In subsec. (b), “section 3324(a) and (b) of title 31” substituted for “section 3648 of the Revised Statutes [31 U.S.C. 529]” on authority of Pub. L. 97–258, § 4(b), Sept. 13, 1982, 96 Stat. 1067, the first section of which enacted Title 31, Money and Finance.
+Amendments 1967—Pub. L. 90–19 substituted “Secretary” for “Administrator” wherever appearing.

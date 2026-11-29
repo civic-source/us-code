@@ -3,22 +3,28 @@ title: "Section 3353 - International military education and training cooperation
 usc_title: 22
 usc_section: "3353"
 chapter: 48
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 3353"
-generated_at: "2026-11-23T21:25:58.583Z"
+generated_at: "2026-11-29T16:07:53.703Z"
 status: "active"
 ---
 
 # § 3353. International military education and training cooperation with Taiwan
 
-- **(a)** The Secretary of State and the Secretary of Defense shall establish or expand a comprehensive training program with Taiwan designed to—
+- **(a)** In general The Secretary of State and the Secretary of Defense shall establish or expand a comprehensive training program with Taiwan designed to—
   - **(1)** enhance interoperability and capabilities for joint operations between the United States and Taiwan;
   - **(2)** enhance rapport and deepen partnership between the militaries of the United States and Taiwan, and foster understanding of the United States among individuals in Taiwan;
   - **(3)** improve Taiwan’s defense capabilities; and
   - **(4)** train future leaders of Taiwan, promote professional military education, civilian control of the military, and protection of human rights.
-- **(b)** The training program required by subsection (a) should prioritize relevant and realistic training, including as necessary joint United States-Taiwan contingency tabletop exercises, war games, full-scale military exercises, and an enduring rotational United States military presence that assists Taiwan in maintaining force readiness and utilizing United States defense articles and services transferred from the United States to Taiwan.
-- **(c)** The Secretary of State is authorized to provide training and education to relevant entities in Taiwan through the International Military Education and Training program authorized under chapter 5 of part II of the Foreign Assistance Act of 1961 ( 22 U.S.C. 2347 et seq). 1 1 So in original. Probably should be “seq.).”
+- **(b)** Elements The training program required by subsection (a) should prioritize relevant and realistic training, including as necessary joint United States-Taiwan contingency tabletop exercises, war games, full-scale military exercises, and an enduring rotational United States military presence that assists Taiwan in maintaining force readiness and utilizing United States defense articles and services transferred from the United States to Taiwan.
+- **(c)** Authorization of participation of Taiwan in the International Military Education and Training program The Secretary of State is authorized to provide training and education to relevant entities in Taiwan through the International Military Education and Training program authorized under chapter 5 of part II of the Foreign Assistance Act of 1961 (22 U.S.C. 2347 et seq).1 1 So in original. Probably should be “seq.).”
 
 ## Source Credit
 
 *([Pub. L. 117–263, div. E, title LV, § 5504](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 3298](https://www.govinfo.gov/link/statute/136/3298).)*
+
+## Notes
+
+1 So in original. Probably should be “seq.).”
+Editorial Notes
+References in Text The Foreign Assistance Act of 1961, referred to in subsec. (c), is Pub. L. 87–195, Sept. 4, 1961, 75 Stat. 424. Chapter 5 of part II of the Act is classified generally to part V (§ 2347 et seq.) of subchapter II of chapter 32 of this title. For complete classification of this Act to the Code, see Short Title note set out under section 2151 of this title and Tables.

@@ -3,20 +3,20 @@ title: "Section 24910 - Rail cooperative research program"
 usc_title: 49
 usc_section: "24910"
 chapter: 249
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 24910"
-generated_at: "2026-11-23T21:26:40.749Z"
+generated_at: "2026-11-29T16:08:31.008Z"
 status: "active"
 ---
 
 # § 24910. Rail cooperative research program
 
-- **(a)** The Secretary shall establish and carry out a rail cooperative research program. The program shall—
+- **(a)** In General.— The Secretary shall establish and carry out a rail cooperative research program. The program shall—
   - **(1)** address, among other matters, intercity rail passenger and freight rail services, including existing rail passenger and freight technologies and speeds, incrementally enhanced rail systems and infrastructure, and new high-speed wheel-on-rail systems;
   - **(2)** address ways to expand the transportation of international trade traffic by rail, enhance the efficiency of intermodal interchange at ports and other intermodal terminals, and increase capacity and availability of rail service for seasonal freight needs;
   - **(3)** consider research on the interconnectedness of commuter rail, passenger rail, freight rail, and other rail networks; and
   - **(4)** give consideration to regional concerns regarding rail passenger and freight transportation, including meeting research needs common to designated high-speed corridors, long-distance rail services, and regional intercity rail corridors, projects, and entities.
-- **(b)** The program to be carried out under this section shall include research designed—
+- **(b)** Content.— The program to be carried out under this section shall include research designed—
   - **(1)** to identify the unique aspects and attributes of rail passenger and freight service;
   - **(2)** to develop more accurate models for evaluating the impact of rail passenger and freight service, including the effects on highway and airport and airway congestion, environmental quality, and energy consumption;
   - **(3)** to develop a better understanding of modal choice as it affects rail passenger and freight transportation, including development of better models to predict utilization;
@@ -31,32 +31,23 @@ status: "active"
   - **(12)** to review rail crossing safety improvements, including improvements using new safety technology;
   - **(13)** to review and develop technology designed to reduce train horn noise and its effect on communities, including broadband horn technology; and
   - **(14)** to improve overall safety of intercity passenger and freight rail operations.
-- **(c)**
-  - **(1)** In consultation with the heads of appropriate Federal departments and agencies, the Secretary shall establish an advisory board to recommend research, technology, and technology transfer activities related to rail passenger and freight transportation.
-  - **(2)** The advisory board shall include—
+- **(c)** Advisory Board.—
+  - **(1)** Establishment.— In consultation with the heads of appropriate Federal departments and agencies, the Secretary shall establish an advisory board to recommend research, technology, and technology transfer activities related to rail passenger and freight transportation.
+  - **(2)** Membership.— The advisory board shall include—
     - **(A)** representatives of State transportation agencies;
     - **(B)** transportation and environmental economists, scientists, and engineers; and
     - **(C)** representatives of Amtrak, the Alaska Railroad, freight railroads, transit operating agencies, intercity rail passenger agencies, railway labor organizations, and environmental organizations.
-  - **(3)** The advisory board established under this subsection ceases to exist effective January 1, 2019 .
-- **(d)** The Secretary may make grants to, and enter into cooperative agreements with, the National Academy of Sciences to carry out such activities relating to the research, technology, and technology transfer activities described in subsection (b) as the Secretary deems appropriate.
-- **(e)** There are authorized to be appropriated to the Secretary of Transportation $5,000,000 for each of fiscal years 2010 through 2013 for carrying out this section.
-
-In General
-
-Content
-
-Advisory Board.—
-
-Establishment
-
-Membership
-
-Sunset
-
-National Academy of Sciences
-
-Authorization of Appropriations
+  - **(3)** Sunset.— The advisory board established under this subsection ceases to exist effective January 1, 2019.
+- **(d)** National Academy of Sciences.— The Secretary may make grants to, and enter into cooperative agreements with, the National Academy of Sciences to carry out such activities relating to the research, technology, and technology transfer activities described in subsection (b) as the Secretary deems appropriate.
+- **(e)** Authorization of Appropriations.— There are authorized to be appropriated to the Secretary of Transportation $5,000,000 for each of fiscal years 2010 through 2013 for carrying out this section.
 
 ## Source Credit
 
-*(Added [Pub. L. 110–432, div. B, title III, § 306(a)](https://www.govinfo.gov/link/plaw/110/public/432), Oct. 16, 2008, [122 Stat. 4952](https://www.govinfo.gov/link/statute/122/4952); amended [Pub. L. 114–94, div. A, title XI, § 11316](https://www.govinfo.gov/link/plaw/114/public/94) (o), Dec. 4, 2015, [129 Stat. 1679](https://www.govinfo.gov/link/statute/129/1679); [Pub. L. 115–420, § 6(b)](https://www.govinfo.gov/link/plaw/115/public/420), Jan. 3, 2019, [132 Stat. 5445](https://www.govinfo.gov/link/statute/132/5445).)*
+*(Added [Pub. L. 110–432, div. B, title III, § 306(a)](https://www.govinfo.gov/link/plaw/110/public/432), Oct. 16, 2008, [122 Stat. 4952](https://www.govinfo.gov/link/statute/122/4952); amended [Pub. L. 114–94, div. A, title XI, § 11316](https://www.govinfo.gov/link/plaw/114/public/94)(o), Dec. 4, 2015, [129 Stat. 1679](https://www.govinfo.gov/link/statute/129/1679); [Pub. L. 115–420, § 6(b)](https://www.govinfo.gov/link/plaw/115/public/420), Jan. 3, 2019, [132 Stat. 5445](https://www.govinfo.gov/link/statute/132/5445).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2019—Subsec. (c)(3). Pub. L. 115–420 added par. (3). 2015—Subsec. (b)(14). Pub. L. 114–94 added par. (14).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2015 Amendment Amendment by Pub. L. 114–94 effective Oct. 1, 2015, see section 1003 of Pub. L. 114–94, set out as a note under section 5313 of Title 5, Government Organization and Employees.

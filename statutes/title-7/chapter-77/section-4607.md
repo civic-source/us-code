@@ -3,15 +3,15 @@ title: "Section 4607 - Permissive terms and provisions"
 usc_title: 7
 usc_section: "4607"
 chapter: 77
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 4607"
-generated_at: "2026-11-23T21:25:28.350Z"
+generated_at: "2026-11-29T16:07:26.502Z"
 status: "active"
 ---
 
 # § 4607. Permissive terms and provisions
 
-- **(a)** On the recommendation of the Honey Board, and with the approval of the Secretary, an order issued pursuant to this chapter may contain one or more of the following provisions:
+- **(a)** In general On the recommendation of the Honey Board, and with the approval of the Secretary, an order issued pursuant to this chapter may contain one or more of the following provisions:
   - **(1)** Providing authority to exempt from the provisions of the order honey used for exporting and providing authority for the Honey Board to require satisfactory safeguards against improper use of such exemption.
   - **(2)** Providing that in a State with an existing marketing order with respect to honey, the objectives of which the Secretary determines are comparable to the program established under this chapter, there shall be paid to the Honey Board as provided in section 4608 of this title that portion of the national assessment which is above the State assessment, if any, actually paid on such honey.
   - **(3)** Providing for authority to designate different handler payment and reporting schedules to recognize differences in marketing practices and procedures.
@@ -20,21 +20,26 @@ status: "active"
   - **(6)** Providing for the authority to use funds collected under this chapter with the approval of the Secretary for the development and expansion of honey and honey product sales in foreign markets.
   - **(7)** Providing for terms and conditions incidental to, and not inconsistent with, the terms and conditions specified in this chapter and necessary to effectuate the other provisions of such an order.
   - **(8)** If approved in a referendum conducted under this chapter, providing authority for the development of programs and related rules and regulations that will, with the approval of the Secretary, establish minimum purity standards for honey and honey products that are designed to maintain a positive and wholesome marketing image for honey and honey products.
-- **(b)**
-  - **(1)** Any program, rule, or regulation under subsection (a)(8) may provide for the inspection, by the Secretary, of honey and honey products being sold for domestic consumption in, or for export from, the United States.
-  - **(2)** The Honey Board may develop and recommend to the Secretary a system for monitoring the purity of honey and honey products being sold for domestic consumption in, or for export from, the United States, including a system for identifying adulterated honey.
-  - **(3)** The Secretary may coordinate, to the maximum extent practicable, with the head of any other Federal agency that has authority to ensure compliance with labeling or other requirements relating to the purity of honey and honey products concerning an enforcement action against any person that does not comply with a rule or regulation issued by any other Federal agency concerning the labeling or purity requirements of honey and honey products.
-  - **(4)** The Secretary may issue such rules and regulations as are necessary to carry out this subsection.
-- **(c)**
-  - **(1)** In addition to or independent of any program, rule, or regulation under subsection (b), the Honey Board, with the approval of the Secretary, may establish and carry out a voluntary quality assurance program concerning purity standards for honey and honey products.
-  - **(2)** The program may include—
+- **(b)** Inspection and monitoring system
+  - **(1)** Inspection Any program, rule, or regulation under subsection (a)(8) may provide for the inspection, by the Secretary, of honey and honey products being sold for domestic consumption in, or for export from, the United States.
+  - **(2)** Monitoring system The Honey Board may develop and recommend to the Secretary a system for monitoring the purity of honey and honey products being sold for domestic consumption in, or for export from, the United States, including a system for identifying adulterated honey.
+  - **(3)** Coordination with other Federal agencies The Secretary may coordinate, to the maximum extent practicable, with the head of any other Federal agency that has authority to ensure compliance with labeling or other requirements relating to the purity of honey and honey products concerning an enforcement action against any person that does not comply with a rule or regulation issued by any other Federal agency concerning the labeling or purity requirements of honey and honey products.
+  - **(4)** Authority to issue regulations The Secretary may issue such rules and regulations as are necessary to carry out this subsection.
+- **(c)** Voluntary quality assurance program
+  - **(1)** In general In addition to or independent of any program, rule, or regulation under subsection (b), the Honey Board, with the approval of the Secretary, may establish and carry out a voluntary quality assurance program concerning purity standards for honey and honey products.
+  - **(2)** Components The program may include—
     - **(A)** the establishment of an official Honey Board seal of approval to be displayed on honey and honey products of producers, handlers, and importers that participate in the voluntary program and are found to meet such standards of purity as are established under the program;
     - **(B)** actions to encourage producers, handlers, and importers to participate in the program;
     - **(C)** actions to encourage consumers to purchase honey and honey products bearing the official seal of approval; and
     - **(D)** periodic inspections by the Secretary, or other parties approved by the Secretary, of honey and honey products of producers, handlers, and importers that participate in the voluntary program.
-  - **(3)** To be eligible to display the official seal of approval established under paragraph (2)(A) on a honey or honey product, a producer, handler, or importer shall participate in the voluntary program under this subsection.
-- **(d)** Notwithstanding any other provision of this chapter, the Secretary shall have the authority to approve or disapprove the establishment of minimum purity standards, the inspection and monitoring system under subsection (b), and the voluntary quality assurance program under subsection (c).
+  - **(3)** Display of seal of approval To be eligible to display the official seal of approval established under paragraph (2)(A) on a honey or honey product, a producer, handler, or importer shall participate in the voluntary program under this subsection.
+- **(d)** Authority of Secretary Notwithstanding any other provision of this chapter, the Secretary shall have the authority to approve or disapprove the establishment of minimum purity standards, the inspection and monitoring system under subsection (b), and the voluntary quality assurance program under subsection (c).
 
 ## Source Credit
 
 *([Pub. L. 98–590, § 8](https://www.govinfo.gov/link/plaw/98/public/590), Oct. 30, 1984, [98 Stat. 3119](https://www.govinfo.gov/link/statute/98/3119); [Pub. L. 105–185, title VI, § 605(g)](https://www.govinfo.gov/link/plaw/105/public/185), June 23, 1998, [112 Stat. 596](https://www.govinfo.gov/link/statute/112/596).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1998—Pub. L. 105–185 designated existing provisions as subsec. (a), inserted heading, and added par. (8) and subsecs. (b) to (d).

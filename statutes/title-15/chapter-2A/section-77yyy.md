@@ -3,9 +3,9 @@ title: "Section 77yyy - Penalties"
 usc_title: 15
 usc_section: "77yyy"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 77yyy"
-generated_at: "2026-11-23T21:25:39.517Z"
+generated_at: "2026-11-29T16:07:37.866Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Any person who willfully violates any provision of this subchapter or any rule, 
 ## Source Credit
 
 *(May 27, 1933, ch. 38, title III, § 325, as added Aug. 3, 1939, ch. 411, [53 Stat. 1177](https://www.govinfo.gov/link/statute/53/1177); amended [Pub. L. 94–29, § 27(d)](https://www.govinfo.gov/link/plaw/94/public/29), June 4, 1975, [89 Stat. 163](https://www.govinfo.gov/link/statute/89/163).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1975—Pub. L. 94–29 substituted “$10,000” for “$5,000”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1975 Amendment Amendment by Pub. L. 94–29 effective June 4, 1975, see section 31(a) of Pub. L. 94–29, set out as a note under section 78b of this title.

@@ -3,20 +3,20 @@ title: "Section 308 - Federal recognition of officers: temporary recognition"
 usc_title: 32
 usc_section: "308"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "32 U.S.C. § 308"
-generated_at: "2026-11-23T21:26:08.286Z"
+generated_at: "2026-11-29T16:08:04.085Z"
 status: "active"
 ---
 
 # § 308. Federal recognition of officers: temporary recognition
 
-- **(a)** The Secretary of the Army may authorize the extension of temporary Federal recognition as an officer of the Army National Guard to any person who has passed the examination prescribed in section 307(b) of this title , pending his appointment as a reserve officer of the Army. The Secretary of the Air Force may do likewise for a person who has passed that examination pending his appointment as a reserve officer of the Air Force. Temporary recognition so extended may be withdrawn at any time. If not sooner withdrawn or replaced by permanent recognition upon appointment as a reserve officer in the same grade, it terminates one year after its effective date.
+- **(a)** The Secretary of the Army may authorize the extension of temporary Federal recognition as an officer of the Army National Guard to any person who has passed the examination prescribed in section 307(b) of this title, pending his appointment as a reserve officer of the Army. The Secretary of the Air Force may do likewise for a person who has passed that examination pending his appointment as a reserve officer of the Air Force. Temporary recognition so extended may be withdrawn at any time. If not sooner withdrawn or replaced by permanent recognition upon appointment as a reserve officer in the same grade, it terminates one year after its effective date.
 - **(b)** To be eligible for temporary Federal recognition under subsection (a), a person must take an oath that during the period of temporary recognition he will perform his Federal duties as if he had been appointed as a reserve officer of the Army or the Air Force, as the case may be.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 308(a) 308(b) | 50:1114 (less 2d and 3d sentences). 50:1114 (3d sentence). | July 9, 1952, ch. 608, § 704 (less 2d sentence), 66 Stat. 502 . |
+| 308(a) 308(b) | 50:1114 (less 2d and 3d sentences). 50:1114 (3d sentence). | July 9, 1952, ch. 608, § 704 (less 2d sentence), 66 Stat. 502. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,9 @@ July 9, 1952, ch. 608, § 704
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 603; [Pub. L. 110–181, div. A, title V, § 514](https://www.govinfo.gov/link/plaw/110/public/181), Jan. 28, 2008, [122 Stat. 99](https://www.govinfo.gov/link/statute/122/99).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 308(a) 308(b) 50:1114 (less 2d and 3d sentences). 50:1114 (3d sentence). July 9, 1952, ch. 608, § 704 (less 2d sentence), 66 Stat. 502. In subsection (a), the words “by regulations” are omitted, since the Secretary has inherent authority to issue regulations appropriate to exercising his statutory functions. The words “as an officer of the Army National Guard to any person” are substituted for the words “to any officer of the National Guard or Air National Guard”. The second sentence is inserted for clarity. The words “successfully”, “final determination of his eligibility for, and”, “in the grade concerned”, and “automatically” are omitted as surplusage. 50:1114 (proviso of last sentence) is omitted as surplusage. In subsection (b), the words “To be eligible for temporary Federal recognition under subsection (a), a person” are substituted for the words “However, a temporary extension of Federal recognition shall be granted only when the officer”. The words “the period of temporary recognition” are substituted for the words “such recognition”. The words “and obligations required of him” and “in the same grade” are omitted as surplusage.
+Editorial Notes
+Amendments 2008—Subsec. (a). Pub. L. 110–181 substituted “one year” for “six months” in last sentence.

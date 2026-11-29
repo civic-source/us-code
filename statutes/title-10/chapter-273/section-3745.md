@@ -3,16 +3,16 @@ title: "Section 3745 - Required regulations"
 usc_title: 10
 usc_section: "3745"
 chapter: 273
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 3745"
-generated_at: "2026-11-23T21:25:32.738Z"
+generated_at: "2026-11-29T16:07:31.334Z"
 status: "active"
 ---
 
 # § 3745. Required regulations
 
-- **(a)** The Federal Acquisition Regulation shall contain provisions on the allowability of contractor costs. Such provisions shall define in detail and in specific terms those costs which are unallowable, in whole or in part, under covered contracts.
-- **(b)** The regulations shall, at a minimum, clarify the cost principles applicable to contractor costs of the following:
+- **(a)** In General.— The Federal Acquisition Regulation shall contain provisions on the allowability of contractor costs. Such provisions shall define in detail and in specific terms those costs which are unallowable, in whole or in part, under covered contracts.
+- **(b)** Specific Items.— The regulations shall, at a minimum, clarify the cost principles applicable to contractor costs of the following:
   - **(1)** Air shows.
   - **(2)** Membership in civic, community, and professional organizations.
   - **(3)** Recruitment.
@@ -30,25 +30,23 @@ status: "active"
   - **(15)** Company-furnished automobiles.
   - **(16)** Advertising.
   - **(17)** Conventions.
-- **(c)**
-  - **(1)** The Federal Acquisition Regulation shall require that a contracting officer not resolve any questioned costs until he has obtained—
+- **(c)** Additional Requirements.—
+  - **(1)** When questioned costs may be resolved.— The Federal Acquisition Regulation shall require that a contracting officer not resolve any questioned costs until he has obtained—
     - **(A)** adequate documentation with respect to such costs; and
     - **(B)** the opinion of the contract auditor on the allowability of such costs.
-  - **(2)** The Federal Acquisition Regulation shall provide that, to the maximum extent practicable, the contract auditor be present at any negotiation or meeting with the contractor regarding a determination of the allowability of indirect costs of the contractor.
-  - **(3)** The Federal Acquisition Regulation shall require that all categories of costs designated in the report of the contract auditor as questioned with respect to a proposal for settlement be resolved in such a manner that the amount of the individual questioned costs that are paid will be reflected in the settlement.
-
-In General
-
-Specific Items
-
-Additional Requirements.—
-
-When questioned costs may be resolved
-
-Presence of contract auditor
-
-Settlement to reflect amount of individual questioned costs
+  - **(2)** Presence of contract auditor.— The Federal Acquisition Regulation shall provide that, to the maximum extent practicable, the contract auditor be present at any negotiation or meeting with the contractor regarding a determination of the allowability of indirect costs of the contractor.
+  - **(3)** Settlement to reflect amount of individual questioned costs.— The Federal Acquisition Regulation shall require that all categories of costs designated in the report of the contract auditor as questioned with respect to a proposal for settlement be resolved in such a manner that the amount of the individual questioned costs that are paid will be reflected in the settlement.
 
 ## Source Credit
 
 *(Added and amended [Pub. L. 116–283, div. A, title XVIII, § 1832(a)](https://www.govinfo.gov/link/plaw/116/public/283), (e), Jan. 1, 2021, [134 Stat. 4218](https://www.govinfo.gov/link/statute/134/4218), 4221.)*
+
+## Notes
+
+Editorial Notes
+Codification The text of subsec. (f) of section 2324 of this title, which was transferred to this section and amended by Pub. L. 116–283, § 1832(e), was based on Pub. L. 99–145, title IX, § 911(a)(1), Nov. 8, 1985, 99 Stat. 683; Pub. L. 100–456, div. A, title VIII, § 826(a), Sept. 29, 1988, 102 Stat. 1952; Pub. L. 100–463, title VIII, § 8105(a), Oct. 1, 1988, 102 Stat. 2270–36; Pub. L. 100–526, title I, § 106(a)(2), Oct. 24, 1988, 102 Stat. 2625; Pub. L. 102–484, div. A, title X, § 1052(26)(A), Oct. 23, 1992, 106 Stat. 2500; Pub. L. 103–355, title II, § 2101(a)(6), (c), Oct. 13, 1994, 108 Stat. 3307, 3308, as amended by Pub. L. 104–106, div. D, title XLIII, § 4321(a)(5), Feb. 10, 1996, 110 Stat. 671. Another section 1832(e) of Pub. L. 116–283 amended section 3746 of this title.
+Prior Provisions A prior section 3745 was renumbered section 7275 of this title.
+Amendments 2021—Pub. L. 116–283, § 1832(e)(1)(A), transferred subsec. (f) of section 2324 of this title to this section and struck out subsec. (f) designation and heading “Required Regulations” at beginning. Subsec. (a). Pub. L. 116–283, § 1832(e)(1)(B), (2), redesignated first two sentences of par. (1) of section 2324(f) of this title as subsec. (a) of this section and inserted heading. Third sentence designated subsec. (b). Subsec. (b). Pub. L. 116–283, § 1832(e)(1)(C), (3), designated third sentence of subsec. (a) as subsec. (b), inserted heading, and redesignated subpars. (A) to (Q) as pars. (1) to (17), respectively. Subsec. (c). Pub. L. 116–283, § 1832(e)(1)(D), (E), (4), redesignated pars. (2) to (4) of section 2324(f) of this title collectively as subsec. (c) of this section and individually as pars. (1) to (3), respectively, thereof, inserted subsec. and par. headings, and realigned margins.
+Statutory Notes and Related Subsidiaries
+Effective Date Section and amendment by Pub. L. 116–283 effective Jan. 1, 2022, with additional provisions for delayed implementation and applicability of existing law, see section 1801(d) of Pub. L. 116–283, set out as an Effective Date of 2021 Amendment note preceding section 3001 of this title.
+Regulations For requirement to prescribe and periodically review regulations required by this section (formerly subsec. (f) of section 2324 of this title), see section 911(b) of Pub. L. 99–145, set out as a note under section 3744 of this title.

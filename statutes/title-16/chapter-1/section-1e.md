@@ -1,13 +1,17 @@
 ---
-title: "Section 1e - Repealed. Pub. L. 113–287, § 7 , Dec. 19, 2014 , 128 Stat. 3272"
+title: "Section 1e - Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
 usc_title: 16
 usc_section: "1e"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1e"
-generated_at: "2026-11-23T21:25:51.362Z"
+generated_at: "2026-11-29T16:07:46.551Z"
 status: "repealed"
 ---
 
-# § 1e. Repealed. Pub. L. 113–287, § 7 , Dec. 19, 2014 , 128 Stat. 3272
+# § 1e. Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272
 
+
+## Notes
+
+Section, Pub. L. 98–473, title I, § 101(c) [title I, § 100], Oct. 12, 1984, 98 Stat. 1837, 1844; Pub. L. 89–671, § 14(c), as added Pub. L. 107–219, § 1(a)(3), Aug. 21, 2002, 116 Stat. 1330, related to National Capital region arts and cultural affairs; grant program. See section 102302 of Title 54, National Park Service and Related Programs.

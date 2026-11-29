@@ -3,33 +3,25 @@ title: "Section 17904 - Implementation powers and limitations"
 usc_title: 40
 usc_section: "17904"
 chapter: 179
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 17904"
-generated_at: "2026-11-23T21:26:14.989Z"
+generated_at: "2026-11-29T16:08:08.660Z"
 status: "active"
 ---
 
 # § 17904. Implementation powers and limitations
 
-- **(a)** This chapter does not require or authorize a federal agency to construct a new electric generating facility or related facility, to modify an existing facility, or to employ reserve or standby equipment to accommodate the needs of a non-federal person for electric energy.
-- **(b)** Revenue received by a federal agency pursuant to section 17902 of this title from the sale of electric energy generated from a facility of that agency is available to the agency without fiscal year limitation to purchase fuel and for operation, maintenance, and other costs associated with that facility.
-- **(c)** The authority under this chapter shall be exercised for those periods and pursuant to terms and conditions that the head of the federal agency concerned decides are necessary consistent with—
+- **(a)** Accommodation of Needs for Electric Energy.— This chapter does not require or authorize a federal agency to construct a new electric generating facility or related facility, to modify an existing facility, or to employ reserve or standby equipment to accommodate the needs of a non-federal person for electric energy.
+- **(b)** Availability of Revenue From Sales.— Revenue received by a federal agency pursuant to section 17902 of this title from the sale of electric energy generated from a facility of that agency is available to the agency without fiscal year limitation to purchase fuel and for operation, maintenance, and other costs associated with that facility.
+- **(c)** Exercise of Authorities.— The authority under this chapter shall be exercised for those periods and pursuant to terms and conditions that the head of the federal agency concerned decides are necessary consistent with—
   - **(1)** this chapter; and
   - **(2)** responsibilities of the head of the federal agency under other law.
-- **(d)** A contract or other agreement executed under this chapter shall be negotiated and executed by the head of the federal agency selling or purchasing electric energy under this chapter.
+- **(d)** Negotiation and Execution of Contracts and Other Agreements.— A contract or other agreement executed under this chapter shall be negotiated and executed by the head of the federal agency selling or purchasing electric energy under this chapter.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 17904 | 40:795c. | Pub. L. 96–571, § 5 , Dec. 22, 1980 , 94 Stat. 3342 . |
+| 17904 | 40:795c. | Pub. L. 96–571, § 5, Dec. 22, 1980, 94 Stat. 3342. |
 
-
-Accommodation of Needs for Electric Energy
-
-Availability of Revenue From Sales
-
-Exercise of Authorities
-
-Negotiation and Execution of Contracts and Other Agreements
 
 Historical and Revision Notes
 
@@ -44,3 +36,7 @@ Dec. 22, 1980
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1290](https://www.govinfo.gov/link/statute/116/1290).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 17904 40:795c. Pub. L. 96–571, § 5, Dec. 22, 1980, 94 Stat. 3342. In subsection (a), the words “federal agency” are substituted for “department, agency, or instrumentality of the United States Government” because of the definition of “federal agency” in section 17901 of this title. In subsection (d), the words “notwithstanding any other provision of law” are omitted as unnecessary.

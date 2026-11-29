@@ -3,9 +3,9 @@ title: "Section 3165 - District plans—generally"
 usc_title: 18
 usc_section: "3165"
 chapter: 208
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3165"
-generated_at: "2026-11-23T21:25:44.184Z"
+generated_at: "2026-11-29T16:07:41.319Z"
 status: "active"
 ---
 
@@ -16,11 +16,19 @@ status: "active"
 - **(c)** The plans prepared by each district court shall be submitted for approval to a reviewing panel consisting of the members of the judicial council of the circuit and either the chief judge of the district court whose plan is being reviewed or such other active judge of that court as the chief judge of that district court may designate. If approved by the reviewing panel, the plan shall be forwarded to the Administrative Office of the United States Courts, which office shall report annually on the operation of such plans to the Judicial Conference of the United States.
 - **(d)** The district court may modify the plan at any time with the approval of the reviewing panel. It shall modify the plan when directed to do so by the reviewing panel or the Judicial Conference of the United States. Modifications shall be reported to the Administrative Office of the United States Courts.
 - **(e)**
-  - **(1)** Prior to the expiration of the twelve-calendar-month period following July 1, 1975 , each United States district court shall prepare and submit a plan in accordance with subsections (a) through (d) above to govern the trial or other disposition of offenses within the jurisdiction of such court during the second and third twelve-calendar-month periods following the effective date of subsection 3161(b) and subsection 3161(c).
-  - **(2)** Prior to the expiration of the thirty-six calendar month period following July 1, 1975 , each United States district court shall prepare and submit a plan in accordance with subsections (a) through (d) above to govern the trial or other disposition of offenses within the jurisdiction of such court during the fourth and fifth twelve-calendar-month periods following the effective date of subsection 3161(b) and subsection 3161(c).
-  - **(3)** Not later than June 30, 1980 , each United States district court with respect to which implementation has not been ordered under section 3174(c) shall prepare and submit a plan in accordance with subsections (a) through (d) to govern the trial or other disposition of offenses within the jurisdiction of such court during the sixth and subsequent twelve-calendar-month periods following the effective date of subsection 3161(b) and subsection 3161(c) in effect prior to the date of enactment of this paragraph.
+  - **(1)** Prior to the expiration of the twelve-calendar-month period following July 1, 1975, each United States district court shall prepare and submit a plan in accordance with subsections (a) through (d) above to govern the trial or other disposition of offenses within the jurisdiction of such court during the second and third twelve-calendar-month periods following the effective date of subsection 3161(b) and subsection 3161(c).
+  - **(2)** Prior to the expiration of the thirty-six calendar month period following July 1, 1975, each United States district court shall prepare and submit a plan in accordance with subsections (a) through (d) above to govern the trial or other disposition of offenses within the jurisdiction of such court during the fourth and fifth twelve-calendar-month periods following the effective date of subsection 3161(b) and subsection 3161(c).
+  - **(3)** Not later than June 30, 1980, each United States district court with respect to which implementation has not been ordered under section 3174(c) shall prepare and submit a plan in accordance with subsections (a) through (d) to govern the trial or other disposition of offenses within the jurisdiction of such court during the sixth and subsequent twelve-calendar-month periods following the effective date of subsection 3161(b) and subsection 3161(c) in effect prior to the date of enactment of this paragraph.
 - **(f)** Plans adopted pursuant to this section shall, upon adoption, and recommendations of the district planning group shall, upon completion, become public documents.
 
 ## Source Credit
 
 *(Added [Pub. L. 93–619, title I, § 101](https://www.govinfo.gov/link/plaw/93/public/619), Jan. 3, 1975, [88 Stat. 2081](https://www.govinfo.gov/link/statute/88/2081); amended [Pub. L. 96–43, § 8](https://www.govinfo.gov/link/plaw/96/public/43), Aug. 2, 1979, [93 Stat. 329](https://www.govinfo.gov/link/statute/93/329); [Pub. L. 101–647, title XXXV, § 3577](https://www.govinfo.gov/link/plaw/101/public/647), Nov. 29, 1990, [104 Stat. 4929](https://www.govinfo.gov/link/statute/104/4929); [Pub. L. 101–650, title III, § 321](https://www.govinfo.gov/link/plaw/101/public/650), Dec. 1, 1990, [104 Stat. 5117](https://www.govinfo.gov/link/statute/104/5117).)*
+
+## Notes
+
+Editorial Notes
+References in Text For the effective date of subsection 3161(b) and subsection 3161(c) in effect prior to the date of enactment of this paragraph, referred to in subsec. (e), see section 3163(a) and (b) of this title. The date of enactment of par. (3) of subsec. (e) of this section is the date of enactment of Pub. L. 96–43, which was approved Aug. 2, 1979. Subsecs. (a) and (b) of section 3163 of this title were not amended by Pub. L. 96–43.
+Amendments 1990—Subsec. (e)(2). Pub. L. 101–647 substituted “twelve-calendar-month” for “twelve-calendar month”. 1979—Subsec. (e)(2). Pub. L. 96–43, § 8(1), substituted “fifth twelve-calendar” for “subsequent twelve-calendar”. Subsec. (e)(3). Pub. L. 96–43, § 8(2), added par. (3).
+Statutory Notes and Related Subsidiaries
+Change of Name “United States magistrate judges” substituted for “United States magistrates” in subsec. (a) pursuant to section 321 of Pub. L. 101–650, set out as a note under section 631 of Title 28, Judiciary and Judicial Procedure.

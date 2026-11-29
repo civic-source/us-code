@@ -3,9 +3,9 @@ title: "Section 1307 - Public building construction"
 usc_title: 31
 usc_section: "1307"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 1307"
-generated_at: "2026-11-23T21:26:10.546Z"
+generated_at: "2026-11-29T16:08:04.910Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Amounts appropriated to construct public buildings remain available until comple
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1307 | 31:682. | June 23, 1874, ch. 476, § 1 , 18 Stat. 275 . |
+| 1307 | 31:682. | June 23, 1874, ch. 476, § 1, 18 Stat. 275. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ June 23, 1874, ch. 476, § 1
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 918](https://www.govinfo.gov/link/statute/96/918).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 1307 31:682. June 23, 1874, ch. 476, § 1, 18 Stat. 275. The words before the proviso in the Act of June 23, 1874 (ch. 476, 18 Stat. 275), are omitted as obsolete.

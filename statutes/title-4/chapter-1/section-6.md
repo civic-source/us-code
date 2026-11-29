@@ -3,9 +3,9 @@ title: "Section 6 - Time and occasions for display"
 usc_title: 4
 usc_section: "6"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "4 U.S.C. § 6"
-generated_at: "2026-11-23T21:25:19.969Z"
+generated_at: "2026-11-29T16:07:18.935Z"
 status: "active"
 ---
 
@@ -21,7 +21,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 6 | 36:174. | June 22, 1942, ch. 435, § 2 , 56 Stat. 378 ; Dec. 22, 1942, ch. 806, § 2 , 56 Stat. 1074 ; July 7, 1976 , Pub. L. 94–344 , (2)–(5), 90 Stat. 810 . |
+| 6 | 36:174. | June 22, 1942, ch. 435, § 2, 56 Stat. 378; Dec. 22, 1942, ch. 806, § 2, 56 Stat. 1074; July 7, 1976, Pub. L. 94–344, (2)–(5), 90 Stat. 810. |
 
 
 Historical and Revision Notes
@@ -45,3 +45,9 @@ Pub. L. 94–344
 ## Source Credit
 
 *(Added [Pub. L. 105–225, § 2(a)](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1494](https://www.govinfo.gov/link/statute/112/1494); amended [Pub. L. 106–80, § 1](https://www.govinfo.gov/link/plaw/106/public/80), Oct. 25, 1999, [113 Stat. 1285](https://www.govinfo.gov/link/statute/113/1285); [Pub. L. 110–239, § 1](https://www.govinfo.gov/link/plaw/110/public/239), June 3, 2008, [122 Stat. 1559](https://www.govinfo.gov/link/statute/122/1559); [Pub. L. 111–41, § 2](https://www.govinfo.gov/link/plaw/111/public/41), July 27, 2009, [123 Stat. 1962](https://www.govinfo.gov/link/statute/123/1962); [Pub. L. 115–15, § 2](https://www.govinfo.gov/link/plaw/115/public/15), Mar. 28, 2017, [131 Stat. 79](https://www.govinfo.gov/link/statute/131/79).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 6 36:174. June 22, 1942, ch. 435, § 2, 56 Stat. 378; Dec. 22, 1942, ch. 806, § 2, 56 Stat. 1074; July 7, 1976, Pub. L. 94–344, (2)–(5), 90 Stat. 810. In subsection (d), the words “Veterans Day” are substituted for “Armistice Day” because of the Act of June 1, 1954 (ch. 250, 68 Stat. 168).
+Editorial Notes
+Amendments 2017—Subsec. (d). Pub. L. 115–15 inserted “National Vietnam War Veterans Day, March 29;” after “third Monday in February;”. 2009—Subsec. (d). Pub. L. 111–41 inserted “National Korean War Veterans Armistice Day, July 27;” after “July 4;”. 2008—Subsec. (d). Pub. L. 110–239 inserted “Father’s Day, third Sunday in June;” after “Flag Day, June 14;”. 1999—Subsec. (d). Pub. L. 106–80 inserted “Martin Luther King Jr.’s birthday, third Monday in January;” after “January 20;”.

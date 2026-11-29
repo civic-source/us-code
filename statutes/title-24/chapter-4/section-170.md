@@ -1,13 +1,19 @@
 ---
-title: "Section 170 - Repealed. Pub. L. 98–621, § 10(a) , Nov. 8, 1984 , 98 Stat. 3379"
+title: "Section 170 - Repealed. Pub. L. 98–621, § 10(a), Nov. 8, 1984, 98 Stat. 3379"
 usc_title: 24
 usc_section: "170"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "24 U.S.C. § 170"
-generated_at: "2026-11-23T21:25:53.407Z"
+generated_at: "2026-11-29T16:07:48.803Z"
 status: "repealed"
 ---
 
-# § 170. Repealed. Pub. L. 98–621, § 10(a) , Nov. 8, 1984 , 98 Stat. 3379
+# § 170. Repealed. Pub. L. 98–621, § 10(a), Nov. 8, 1984, 98 Stat. 3379
 
+
+## Notes
+
+Section, R.S. § 4858; July 1, 1916, ch. 209, 39 Stat. 309; 1940 Reorg. Plan No. IV, § 11(a), eff. June 30, 1940, 5 F.R. 2422, 54 Stat. 1236; 1953 Reorg. Plan No. 1, § 5, eff. Apr. 11, 1953, 18 F.R. 2053, 67 Stat. 631; Oct. 17, 1979, Pub. L. 96–88, title V, § 509(b), 93 Stat. 695, related to disbursement of appropriations for support of Saint Elizabeths Hospital.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Oct. 1, 1987, see section 12(b) of Pub. L. 98–621, set out as an Effective Date note under section 225 of this title.

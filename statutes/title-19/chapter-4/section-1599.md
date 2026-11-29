@@ -3,9 +3,9 @@ title: "Section 1599 - Officers not to be interested in vessels or cargo"
 usc_title: 19
 usc_section: "1599"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1599"
-generated_at: "2026-11-23T21:25:42.731Z"
+generated_at: "2026-11-29T16:07:42.409Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ No person employed under the authority of the United States, in the collection o
 ## Source Credit
 
 *(June 17, 1930, ch. 497, title IV, § 599, [46 Stat. 753](https://www.govinfo.gov/link/statute/46/753); [Pub. L. 95–410, title II, § 212](https://www.govinfo.gov/link/plaw/95/public/410), Oct. 3, 1978, [92 Stat. 904](https://www.govinfo.gov/link/statute/92/904).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Identical provisions were contained in R.S. § 2638, which was superseded by act Sept. 21, 1922, ch. 356, title IV, § 599, 42 Stat. 984, and repealed by section 642 thereof. Section 599 of the 1922 act was superseded by section 599 of act June 17, 1930, comprising this section, and repealed by section 651(a)(1) of the 1930 act.
+Amendments 1978—Pub. L. 95–410 excepted from the interest prohibition ownership of a yacht or other pleasure boat.

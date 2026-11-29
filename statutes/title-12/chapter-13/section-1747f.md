@@ -3,9 +3,9 @@ title: "Section 1747f - Payment of claims; assignment of benefits by investors"
 usc_title: 12
 usc_section: "1747f"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1747f"
-generated_at: "2026-11-23T21:25:36.925Z"
+generated_at: "2026-11-29T16:07:35.656Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ If in any operating year the net income of a project insured under this subchapt
 ## Source Credit
 
 *(June 27, 1934, ch. 847, title VII, § 707, as added Aug. 10, 1948, ch. 832, title IV, § 401, [62 Stat. 1278](https://www.govinfo.gov/link/statute/62/1278); amended Apr. 20, 1950, ch. 94, title I, § 122, [64 Stat. 59](https://www.govinfo.gov/link/statute/64/59); Sept. 1, 1951, ch. 378, title VI, § 609(b), [65 Stat. 316](https://www.govinfo.gov/link/statute/65/316); [Pub. L. 89–117, title XI, § 1108(s)](https://www.govinfo.gov/link/plaw/89/public/117), Aug. 10, 1965, [79 Stat. 506](https://www.govinfo.gov/link/statute/79/506); [Pub. L. 90–19, § 1(a)(3)](https://www.govinfo.gov/link/plaw/90/public/19), May 25, 1967, [81 Stat. 17](https://www.govinfo.gov/link/statute/81/17).)*
+
+## Notes
+
+Editorial Notes
+References in Text The General Insurance Fund, referred to in text, was established by section 1735c of this title.
+Amendments 1967—Pub. L. 90–19 substituted “Secretary” for “Commissioner” wherever appearing. 1965—Pub. L. 89–117 substituted “General Insurance Fund” for “Housing Investment Insurance Fund”. 1951—Act Sept. 1, 1951, inserted second sentence. 1950—Act Apr. 20, 1950, substituted “Commissioner” for “Administrator” wherever appearing.

@@ -3,9 +3,9 @@ title: "Section 11705 - Limitation on actions by and against rail carriers"
 usc_title: 49
 usc_section: "11705"
 chapter: 117
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 11705"
-generated_at: "2026-11-23T21:26:40.680Z"
+generated_at: "2026-11-29T16:08:30.895Z"
 status: "active"
 ---
 
@@ -19,9 +19,16 @@ status: "active"
 - **(f)** This section applies to transportation for the United States Government. The time limitations under this section are extended, as related to transportation for or on behalf of the United States Government, for 3 years from the date of—
   - **(1)** payment of the rate for the transportation or service involved;
   - **(2)** subsequent refund for overpayment of that rate; or
-  - **(3)** deduction made under section 3726 of title 31 , whichever is later.
+  - **(3)** deduction made under section 3726 of title 31, whichever is later.
 - **(g)** A claim related to a shipment of property accrues under this section on delivery or tender of delivery by the rail carrier.
 
 ## Source Credit
 
 *(Added [Pub. L. 104–88, title I, § 102(a)](https://www.govinfo.gov/link/plaw/104/public/88), Dec. 29, 1995, [109 Stat. 847](https://www.govinfo.gov/link/statute/109/847).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 11706 of this title prior to the general amendment of this subtitle by Pub. L. 104–88, § 102(a). A prior section 11705, Pub. L. 95–473, Oct. 17, 1978, 92 Stat. 1451; Pub. L. 99–521, § 12(b), Oct. 22, 1986, 100 Stat. 2998, related to rights and remedies of persons injured by certain carriers, prior to the general amendment of this subtitle by Pub. L. 104–88, § 102(a). See sections 11704, 14704, and 15904 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1996, except as otherwise provided in Pub. L. 104–88, see section 2 of Pub. L. 104–88, set out as a note under section 1301 of this title.

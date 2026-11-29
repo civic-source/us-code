@@ -3,22 +3,22 @@ title: "Section 8142 - Peace Corps volunteers"
 usc_title: 5
 usc_section: "8142"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8142"
-generated_at: "2026-11-23T21:25:23.358Z"
+generated_at: "2026-11-29T16:07:21.492Z"
 status: "active"
 ---
 
 # § 8142. Peace Corps volunteers
 
 - **(a)** For the purpose of this section, “volunteer” means—
-  - **(1)** a volunteer enrolled in the Peace Corps under section 2504 of title 22 ;
-  - **(2)** a volunteer leader enrolled in the Peace Corps under section 2505 of title 22 ; and
+  - **(1)** a volunteer enrolled in the Peace Corps under section 2504 of title 22;
+  - **(2)** a volunteer leader enrolled in the Peace Corps under section 2505 of title 22; and
   - **(3)** an applicant for enrollment as a volunteer or volunteer leader during a period of training under section 2507(a) of title 22 before enrollment.
 - **(b)** Subject to the provisions of this section, this subchapter applies to a volunteer, except that entitlement to disability compensation payments does not commence until the day after the date of termination of his service as a volunteer.
 - **(c)** For the purpose of this subchapter—
   - **(1)** a volunteer is deemed receiving monthly pay at the minimum rate for GS–7;
-  - **(2)** a volunteer leader referred to by section 2505 of title 22 , or a volunteer with one or more minor children as defined in section 2504 of title 22 , is deemed receiving monthly pay at the minimum rate for GS–11;
+  - **(2)** a volunteer leader referred to by section 2505 of title 22, or a volunteer with one or more minor children as defined in section 2504 of title 22, is deemed receiving monthly pay at the minimum rate for GS–11;
   - **(3)** an injury suffered by a volunteer when he is outside the several States and the District of Columbia is deemed proximately caused by his employment, unless the injury or disease is—
     - **(A)** caused by willful misconduct of the volunteer;
     - **(B)** caused by the volunteer’s intention to bring about the injury or death of himself or of another; or
@@ -34,7 +34,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 22 U.S.C. 2504(d) . | Sept. 22, 1961 , Pub. L. 87–293, § 5(d) , 75 Stat. 613 . |
+|  | 22 U.S.C. 2504(d). | Sept. 22, 1961, Pub. L. 87–293, § 5(d), 75 Stat. 613. |
 
 
 Historical and Revision Notes
@@ -49,8 +49,15 @@ Pub. L. 87–293, § 5(d)
 
 75 Stat. 613
 
-Act
-
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 552](https://www.govinfo.gov/link/statute/80/552); [Pub. L. 90–83, § 1(64)](https://www.govinfo.gov/link/plaw/90/public/83), Sept. 11, 1967, [81 Stat. 212](https://www.govinfo.gov/link/statute/81/212); [Pub. L. 93–416, § 23(b)](https://www.govinfo.gov/link/plaw/93/public/416), Sept. 7, 1974, [88 Stat. 1150](https://www.govinfo.gov/link/statute/88/1150); [Pub. L. 115–256, title I, § 102](https://www.govinfo.gov/link/plaw/115/public/256), Oct. 9, 2018, [132 Stat. 3652](https://www.govinfo.gov/link/statute/132/3652).)*
+
+## Notes
+
+Historical and Revision Notes 1966 Act Derivation U.S. Code Revised Statutes and Statutes at Large 22 U.S.C. 2504(d). Sept. 22, 1961, Pub. L. 87–293, § 5(d), 75 Stat. 613. Subsection (a) is based on sections 2504(a), 2505, and 2507(a) of title 22. In subsection (b), the words “Subject to the provisions of this section” are added for clarity and to conform to the style of sections 8140 and 8141. The words “of the United States Government” are omitted as unnecessary in view of the definition of “employee” in section 8101(1). In subsection (c), the words “outside the several States, territories and possessions of the United States, and the District of Columbia” are substituted for “abroad” on authority of section 2522(a), (b) of title 22. References to “the general schedule established by the Classification Act of 1949, as amended” are omitted as unnecessary. Subsection (c)(4) is added on authority of section 2522(e) of title 22. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+1967 Act Section 8142 of title 5 was derived from section 2504(d) of title 22. This amendment reflects changes, effected by the act of Sept. 13, 1966, Public Law 89–572, section 4, 80 Stat. 765, in the definitions applicable to section 2504(d) by virtue of section 2522(a), (b) of title 22.
+Editorial Notes
+Amendments 2018—Subsec. (d). Pub. L. 115–256 added subsec. (d). 1974—Subsec. (c)(2). Pub. L. 93–416 inserted provision relating to a volunteer with one or more minor children.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1974 Amendment Amendment by Pub. L. 93–416 effective on Sept. 7, 1974, and applicable to any injury or death occurring on or after such effective date, see section 23(a) of Pub. L. 93–416, set out as a note under section 8101 of this title.

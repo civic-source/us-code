@@ -3,9 +3,9 @@ title: "Section 3127 - Credit to officers, employees, and agents for stolen Trea
 usc_title: 31
 usc_section: "3127"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 3127"
-generated_at: "2026-11-23T21:26:10.567Z"
+generated_at: "2026-11-29T16:08:04.942Z"
 status: "active"
 ---
 
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 947](https://www.govinfo.gov/link/statute/96/947).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 3127 31:740. R.S. § 3707. The word “employee” is added for consistency with other titles of the United States Code. The words “of the United States Government” are added for clarity and consistency. The word “duly” is omitted as surplus. The words “issued by authority of law” are omitted as unnecessary. The words “which has subsequently thereto” are omitted as unnecessary. The words “is satisfied” are substituted for “upon full and satisfactory proof” to eliminate unnecessary words.

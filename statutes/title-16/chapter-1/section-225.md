@@ -3,17 +3,23 @@ title: "Section 225 - Laws applicable; easements and rights-of-way"
 usc_title: 16
 usc_section: "225"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 225"
-generated_at: "2026-11-23T21:25:51.394Z"
+generated_at: "2026-11-29T16:07:46.589Z"
 status: "active"
 ---
 
 # § 225. Laws applicable; easements and rights-of-way
 
-Whenever consistent with the primary purposes of Grand Canyon National Park, the Act of February fifteenth, nineteen hundred and one, 1 1 See References in Text note below. applicable to the locations of rights of way in certain national parks and the national forests for irrigation and other purposes, and subsequent Acts shall be and remain applicable to the lands included within the park. The Secretary of the Interior may, in his discretion and upon such conditions as he may deem proper, grant easements or rights of way for railroads upon or across the park.
+Whenever consistent with the primary purposes of Grand Canyon National Park, the Act of February fifteenth, nineteen hundred and one,1 1 See References in Text note below. applicable to the locations of rights of way in certain national parks and the national forests for irrigation and other purposes, and subsequent Acts shall be and remain applicable to the lands included within the park. The Secretary of the Interior may, in his discretion and upon such conditions as he may deem proper, grant easements or rights of way for railroads upon or across the park.
 
 
 ## Source Credit
 
 *(Feb. 26, 1919, ch. 44, § 5, [40 Stat. 1178](https://www.govinfo.gov/link/statute/40/1178).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text The Act of February fifteenth, nineteen hundred and one, referred to in text, is act Feb. 15, 1901, ch. 372, 31 Stat. 790, which is classified to section 959 of Title 43, Public Lands. The Act, insofar as it related to National Park System units, was repealed and restated as section 100902(a) of Title 54, National Park Service and Related Programs, by Pub. L. 113–287, §§ 3, 7, Dec. 19, 2014, 128 Stat. 3094, 3272.

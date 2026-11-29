@@ -3,17 +3,24 @@ title: "Section 6039J - Information reporting with respect to Commodity Credit C
 usc_title: 26
 usc_section: "6039J"
 chapter: 61
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 6039J"
-generated_at: "2026-11-23T21:26:06.768Z"
+generated_at: "2026-11-29T16:08:02.337Z"
 status: "active"
 ---
 
 # § 6039J. Information reporting with respect to Commodity Credit Corporation transactions
 
-- **(a)** The Commodity Credit Corporation, through the Secretary of Agriculture, shall make a return, according to the forms and regulations prescribed by the Secretary of the Treasury, setting forth any market gain realized by a taxpayer during the taxable year in relation to the repayment of a loan issued by the Commodity Credit Corporation, without regard to the manner in which such loan was repaid.
-- **(b)** The Secretary of Agriculture shall furnish to each person whose name is required to be set forth in a return required under subsection (a) a written statement showing the amount of market gain reported in such return.
+- **(a)** Requirement of reporting The Commodity Credit Corporation, through the Secretary of Agriculture, shall make a return, according to the forms and regulations prescribed by the Secretary of the Treasury, setting forth any market gain realized by a taxpayer during the taxable year in relation to the repayment of a loan issued by the Commodity Credit Corporation, without regard to the manner in which such loan was repaid.
+- **(b)** Statements to be furnished to persons with respect to whom information is required The Secretary of Agriculture shall furnish to each person whose name is required to be set forth in a return required under subsection (a) a written statement showing the amount of market gain reported in such return.
 
 ## Source Credit
 
 *(Added [Pub. L. 110–234, title XV, § 15353(a)](https://www.govinfo.gov/link/plaw/110/public/234), May 22, 2008, [122 Stat. 1526](https://www.govinfo.gov/link/statute/122/1526), and [Pub. L. 110–246, § 4(a)](https://www.govinfo.gov/link/plaw/110/public/246), title XV, § 15353(a), June 18, 2008, [122 Stat. 1664](https://www.govinfo.gov/link/statute/122/1664), 2288.)*
+
+## Notes
+
+Editorial Notes
+Codification Pub. L. 110–234 and Pub. L. 110–246 enacted identical sections. Pub. L. 110–234 was repealed by section 4(a) of Pub. L. 110–246.
+Statutory Notes and Related Subsidiaries
+Effective Date Enactment of this section and repeal of Pub. L. 110–234 by Pub. L. 110–246 effective May 22, 2008, the date of enactment of Pub. L. 110–234, except as otherwise provided, see section 4 of Pub. L. 110–246, set out as a note under section 8701 of Title 7, Agriculture. Pub. L. 110–234, title XV, § 15353(c), May 22, 2008, 122 Stat. 1527, and Pub. L. 110–246, § 4(a), title XV, § 15353(c), June 18, 2008, 122 Stat. 1664, 2289, provided that: “The amendments made by this section [enacting this section] shall apply to loans repaid on or after January 1, 2007.” [Pub. L. 110–234 and Pub. L. 110–246 enacted identical provisions. Pub. L. 110–234 was repealed by section 4(a) of Pub. L. 110–246, set out as a note under section 8701 of Title 7, Agriculture.]

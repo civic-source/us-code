@@ -3,15 +3,15 @@ title: "Section 1327 - Authorization of appropriations"
 usc_title: 30
 usc_section: "1327"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 1327"
-generated_at: "2026-11-23T21:26:00.435Z"
+generated_at: "2026-11-29T16:07:55.879Z"
 status: "active"
 ---
 
 # § 1327. Authorization of appropriations
 
-There are authorized to be appropriated $11,000,000 for the fiscal year ending September 30, 1979 , and for each of the five succeeding fiscal years. For payments for the initial awarding of fellowships awarded under this subchapter, there are authorized to be appropriated for the fiscal year ending September 30, 1979 , and for each of the five succeeding fiscal years, such sums as may be necessary in order that fellowships already awarded might be completed.
+There are authorized to be appropriated $11,000,000 for the fiscal year ending September 30, 1979, and for each of the five succeeding fiscal years. For payments for the initial awarding of fellowships awarded under this subchapter, there are authorized to be appropriated for the fiscal year ending September 30, 1979, and for each of the five succeeding fiscal years, such sums as may be necessary in order that fellowships already awarded might be completed.
 
 
 ## Source Credit

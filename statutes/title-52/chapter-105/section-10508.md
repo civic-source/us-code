@@ -3,9 +3,9 @@ title: "Section 10508 - Voting assistance for blind, disabled or illiterate pers
 usc_title: 52
 usc_section: "10508"
 chapter: 105
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "52 U.S.C. § 10508"
-generated_at: "2026-11-23T21:26:42.323Z"
+generated_at: "2026-11-29T16:08:32.806Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Any voter who requires assistance to vote by reason of blindness, disability, or
 ## Source Credit
 
 *([Pub. L. 89–110, title II, § 208](https://www.govinfo.gov/link/plaw/89/public/110), as added [Pub. L. 97–205, § 5](https://www.govinfo.gov/link/plaw/97/public/205), June 29, 1982, [96 Stat. 135](https://www.govinfo.gov/link/statute/96/135).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 1973aa–6 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 97–205, § 5, June 29, 1982, 96 Stat. 134, provided that this section is effective Jan. 1, 1984.

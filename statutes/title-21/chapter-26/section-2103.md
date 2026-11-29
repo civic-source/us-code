@@ -3,9 +3,9 @@ title: "Section 2103 - Ensuring efficient and effective communications during a 
 usc_title: 21
 usc_section: "2103"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 2103"
-generated_at: "2026-11-23T21:25:56.297Z"
+generated_at: "2026-11-29T16:07:51.419Z"
 status: "active"
 ---
 
@@ -13,9 +13,9 @@ status: "active"
 
 The Secretary shall, during an ongoing recall of human or pet food regulated by the Secretary—
 
-  - **(1)** work with companies, relevant professional associations, and other organizations to collect and aggregate information pertaining to the recall;
-  - **(2)** use existing networks of communication, including electronic forms of information dissemination, to enhance the quality and speed of communication with the public; and
-  - **(3)** post information regarding recalled human and pet foods on the Internet Web site of the Food and Drug Administration in a single location, which shall include a searchable database of recalled human foods and a searchable database of recalled pet foods, that is easily accessed and understood by the public.
+- **(1)** work with companies, relevant professional associations, and other organizations to collect and aggregate information pertaining to the recall;
+- **(2)** use existing networks of communication, including electronic forms of information dissemination, to enhance the quality and speed of communication with the public; and
+- **(3)** post information regarding recalled human and pet foods on the Internet Web site of the Food and Drug Administration in a single location, which shall include a searchable database of recalled human foods and a searchable database of recalled pet foods, that is easily accessed and understood by the public.
 
 ## Source Credit
 

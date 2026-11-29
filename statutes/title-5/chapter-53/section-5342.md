@@ -3,9 +3,9 @@ title: "Section 5342 - Definitions; application"
 usc_title: 5
 usc_section: "5342"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 5342"
-generated_at: "2026-11-23T21:25:23.245Z"
+generated_at: "2026-11-29T16:07:21.340Z"
 status: "active"
 ---
 
@@ -19,7 +19,7 @@ status: "active"
     - **(D)** the Atomic Energy Commission;
     - **(E)** the Central Intelligence Agency;
     - **(F)** the National Security Agency, Department of Defense;
-    - **(G)** the Bureau of Engraving and Printing, except for the purposes of section 5349 of this title ;
+    - **(G)** the Bureau of Engraving and Printing, except for the purposes of section 5349 of this title;
     - **(H)** the Government Accountability Office; or 1 1 So in original. The word “or” probably should not appear.
     - **(J)** 2 2 So in original. Subsec. (a)(1) does not contain a subpar. (I). the Defense Intelligence Agency, Department of Defense; or
     - **(K)** the National Geospatial-Intelligence Agency, Department of Defense;
@@ -33,9 +33,25 @@ status: "active"
   - **(2)** This subchapter does not apply to employees and positions described by section 5102(c) of this title other than by—
     - **(A)** paragraph (7) of that section to the extent that such paragraph (7) applies to employees and positions other than employees and positions of the Bureau of Engraving and Printing; and
     - **(B)** paragraph (14) of that section.
-  - **(3)** This subchapter, except section 5348, does not apply to officers and members of crews of vessels excepted from chapter 51 of this title by section 5102(c)(8) of this title .
+  - **(3)** This subchapter, except section 5348, does not apply to officers and members of crews of vessels excepted from chapter 51 of this title by section 5102(c)(8) of this title.
 - **(c)** Each prevailing rate employee employed within any of the several States or the District of Columbia shall be a United States citizen or a bona fide resident of one of the several States or the District of Columbia unless the Secretary of Labor certifies that no United States citizen or bona fide resident of one of the several States or the District of Columbia is available to fill the particular position.
 
 ## Source Credit
 
 *(Added [Pub. L. 92–392, § 1(a)](https://www.govinfo.gov/link/plaw/92/public/392), Aug. 19, 1972, [86 Stat. 564](https://www.govinfo.gov/link/statute/86/564); amended [Pub. L. 96–70, title III, § 3302(e)(1)](https://www.govinfo.gov/link/plaw/96/public/70), Sept. 27, 1979, [93 Stat. 498](https://www.govinfo.gov/link/statute/93/498); [Pub. L. 96–191, § 8(d)](https://www.govinfo.gov/link/plaw/96/public/191), Feb. 15, 1980, [94 Stat. 33](https://www.govinfo.gov/link/statute/94/33); [Pub. L. 97–468, title VI, § 615(b)(1)(D)](https://www.govinfo.gov/link/plaw/97/public/468), Jan. 14, 1983, [96 Stat. 2578](https://www.govinfo.gov/link/statute/96/2578); [Pub. L. 98–618, title V, § 502(b)](https://www.govinfo.gov/link/plaw/98/public/618), Nov. 8, 1984, [98 Stat. 3303](https://www.govinfo.gov/link/statute/98/3303); [Pub. L. 102–54, § 13(b)(1)](https://www.govinfo.gov/link/plaw/102/public/54), June 13, 1991, [105 Stat. 274](https://www.govinfo.gov/link/statute/105/274); [Pub. L. 103–359, title V, § 501(h)](https://www.govinfo.gov/link/plaw/103/public/359), Oct. 14, 1994, [108 Stat. 3429](https://www.govinfo.gov/link/statute/108/3429); [Pub. L. 104–201, div. A, title XI, § 1122(a)(1)](https://www.govinfo.gov/link/plaw/104/public/201), div. C, title XXXV, § 3548(a)(3)(A), Sept. 23, 1996, [110 Stat. 2687](https://www.govinfo.gov/link/statute/110/2687), 2868; [Pub. L. 108–271, § 8(b)](https://www.govinfo.gov/link/plaw/108/public/271), July 7, 2004, [118 Stat. 814](https://www.govinfo.gov/link/statute/118/814); [Pub. L. 110–417](https://www.govinfo.gov/link/plaw/110/public/417), [div. A], title IX, § 931(a)(1), Oct. 14, 2008, [122 Stat. 4575](https://www.govinfo.gov/link/statute/122/4575).)*
+
+## Notes
+
+1 So in original. The word “or” probably should not appear.
+2 So in original. Subsec. (a)(1) does not contain a subpar. (I).
+Editorial Notes
+Prior Provisions A prior section 5342, Pub. L. 89–554, Sept. 6, 1966, 80 Stat. 471, provided for crews of vessels. Provisions similar to those comprising subsec. (b) of this section were contained in Pub. L. 89–554, Sept. 6, 1966, 80 Stat. 471 (formerly classified to section 5342 of this title) prior to the general amendment of this subchapter by section 1(a) of Pub. L. 92–392.
+Amendments 2008—Subsec. (a)(1)(K). Pub. L. 110–417 substituted “National Geospatial-Intelligence Agency” for “National Imagery and Mapping Agency”. 2004—Subsec. (a)(1)(H). Pub. L. 108–271 substituted “Government Accountability Office” for “General Accounting Office”. 1996—Subsec. (a)(1). Pub. L. 104–201, § 3548(a)(3)(A), which directed amendment of subsec. (a)(1) by striking subpar. (G) and redesignating subpars. (H), (I), (J), (K), and (L) as (G), (H), (I), (J), and (K), respectively, was executed by striking subpar. (F), relating to the Panama Canal Commission, and redesignating subpars. (G), (H), (I), (K), and (L) as (F), (G), (H), (J), and (K), respectively, to reflect the probable intent of Congress, because subsec. (a)(1) does not contain a subpar. (J) and the amendments were included in a series of conforming amendments relating to the Panama Canal. Subsec. (a)(1)(L). Pub. L. 104–201, § 1122(a)(1), substituted “National Imagery and Mapping Agency” for “Central Imagery Office”. 1994—Subsec. (a)(1)(J) to (L). Pub. L. 103–359 directed the amendment of subpar. (J) by striking out “or” at end which could not be executed because par. (1) does not contain a subpar. (J), added “or” at end of subpar. (K), and added subpar. (L). 1991—Subsec. (a)(2)(C). Pub. L. 102–54 substituted “Department of Veterans Affairs” for “Veterans’ Administration”. 1984—Subsec. (a)(1)(I) to (K). Pub. L. 98–618 struck out “or” at end of subpar. (I), inserted “or” at end of subpar. (J), and added subpar. (K). 1983—Subsec. (a)(1)(C) to (J). Pub. L. 97–468, eff. Jan. 5, 1985, struck out subpar. (C) which excluded the Alaska Railroad and redesignated subpars. (D) to (J) as (C) to (I), respectively. See Effective Date of 1983 Amendment note below. 1980—Subsec. (a)(1)(J). Pub. L. 96–191 added subpar. (J). 1979—Subsec. (a)(1)(G). Pub. L. 96–70 substituted “Commission” for “Company”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1996 Amendment Amendment by section 1122(a)(1) of Pub. L. 104–201 effective Oct. 1, 1996, see section 1124 of Pub. L. 104–201, set out as a note under section 193 of Title 10, Armed Forces.
+Effective Date of 1983 Amendment Amendment by Pub. L. 97–468 effective on date of transfer of Alaska Railroad to the State [Jan. 5, 1985], pursuant to section 1203 of Title 45, Railroads, see section 615(b) of Pub. L. 97–468.
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–191 effective Oct. 1, 1980, see section 10(a) of Pub. L. 96–191.
+Effective Date of 1979 Amendment Amendment by Pub. L. 96–70 effective Oct. 1, 1979, see section 3304 of Pub. L. 96–70, set out as an Effective Date note under section 3601 of Title 22, Foreign Relations and Intercourse.
+Effective Date Section effective on first day of first applicable pay period beginning on or after 90th day after Aug. 19, 1972, except that in the case of employees referred to in subsec. (a)(2)(B) and (C) section effective on first day of first applicable pay period beginning on or after 180th day after Aug. 19, 1972, or on such earlier date (not earlier than 90th day after Aug. 19, 1972) as Civil Service Commission may prescribe, see section 15(a) of Pub. L. 92–392, set out as a note under section 5341 of this title.
+Abolition of Atomic Energy Commission Atomic Energy Commission abolished and functions transferred by sections 5814 and 5841 of Title 42, The Public Health and Welfare. See, also, Transfer of Functions notes set out under those sections.
+Dissolution of Virgin Islands Corporation Virgin Islands Corporation established to have succession until June 30, 1969, unless sooner dissolved by Act of Congress, by act June 30, 1949, ch. 285, 63 Stat. 350, as amended (48 U.S.C. 1407 et seq.). Corporation terminated its program June 30, 1965, and dissolved July 1, 1966. Act June 30, 1949, was repealed by Pub. L. 97–357, title III, § 308(e), Oct. 19, 1982, 96 Stat. 1710.

@@ -3,9 +3,9 @@ title: "Section 2230 - Surplus and excess Federal equipment"
 usc_title: 15
 usc_section: "2230"
 chapter: 49
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 2230"
-generated_at: "2026-11-23T21:25:39.924Z"
+generated_at: "2026-11-29T16:07:38.365Z"
 status: "active"
 ---
 

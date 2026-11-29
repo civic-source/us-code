@@ -3,9 +3,9 @@ title: "Section 24 - Big Tarkio River, Missouri"
 usc_title: 33
 usc_section: "24"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 24"
-generated_at: "2026-11-23T21:26:11.280Z"
+generated_at: "2026-11-29T16:08:06.491Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Big Tarkio River, in the counties of Holt and Atchison, in the State of Miss
 ## Source Credit
 
 *(Feb. 15, 1910, ch. 33, §§ 1, 2, [36 Stat. 194](https://www.govinfo.gov/link/statute/36/194).)*
+
+## Notes
+
+Editorial Notes
+Codification The first sentence hereof is section 1 and the last sentence section 2 of act Feb. 15, 1910, entitled “An Act to declare Big Tarkio River, in Holt and Atchison counties, Missouri, nonnavigable”.

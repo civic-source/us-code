@@ -3,9 +3,9 @@ title: "Section 1783 - Subpoena of person in foreign country"
 usc_title: 28
 usc_section: "1783"
 chapter: 117
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1783"
-generated_at: "2026-11-23T21:26:01.105Z"
+generated_at: "2026-11-29T16:07:57.730Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 949](https://www.govinfo.gov/link/statute/62/949); [Pub. L. 88–619, § 10(a)](https://www.govinfo.gov/link/plaw/88/public/619), Oct. 3, 1964, [78 Stat. 997](https://www.govinfo.gov/link/statute/78/997).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., §§ 711, 712, and 713 (July 3, 1926, ch. 762, §§ 1–3, 44 Stat. 835). Word “resident” was substituted for “or domiciled therein.” (See reviser’s note under section 1391 of this title.) Words “or any assistant or district attorney acting under him,” after “Attorney General” in section 712 of title 28, U.S.C., 1940 ed., were omitted, since, in any event, the approval of the Attorney General would be required. (See section 507 of this title.) Changes were made in phraseology.
+Editorial Notes
+References in Text The Federal Rules of Civil Procedure, referred to in subsec. (b), are set out in the Appendix to this title.
+Amendments 1964—Pub. L. 88–619 amended section generally, and among other changes, authorized a United States court to issue a subpoena to require the appearance of a witness before it or a person or body designated by it, and the production of documents or other tangible evidence, when necessary in the interest of justice, and in other than criminal actions or proceedings, if the court finds, in addition, that its not possible to obtain admissible evidence in any other manner, and provided that the procedure relating to the subpoena shall be in accordance with the Federal Rules of Civil Procedure, and struck out provisions which authorized the issuance of a subpoena when a personally notified individual failed to appear to testify pursuant to letter rogatory, or failed to answer any question he would have to answer in any examination before the court or if such person was beyond United States jurisdiction and the testimony was desired by the Attorney General in a criminal proceeding, provided that the subpoena issue to any United States consul, that the consul make personal service of the subpoena and of any order, rule, judgment or decree, that he make return of the subpoena and tender expenses to the witness, and substituted “person” for “witness” in section catchline.

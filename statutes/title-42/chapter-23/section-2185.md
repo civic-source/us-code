@@ -3,9 +3,9 @@ title: "Section 2185 - Prior art"
 usc_title: 42
 usc_section: "2185"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2185"
-generated_at: "2026-11-23T21:26:32.364Z"
+generated_at: "2026-11-29T16:08:22.888Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In connection with applications for patents covered by this subchapter, the fact
 ## Source Credit
 
 *(Aug. 1, 1946, ch. 724, title I, § 155, as added Aug. 30, 1954, ch. 1073, § 1, [68 Stat. 947](https://www.govinfo.gov/link/statute/68/947); renumbered title I, [Pub. L. 102–486, title IX, § 902(a)(8)](https://www.govinfo.gov/link/plaw/102/public/486), Oct. 24, 1992, [106 Stat. 2944](https://www.govinfo.gov/link/statute/106/2944).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Atomic Energy Commission abolished and functions transferred by sections 5814 and 5841 of this title. See, also, notes set out under those sections.

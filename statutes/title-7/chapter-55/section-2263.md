@@ -3,9 +3,9 @@ title: "Section 2263 - Transfer of funds"
 usc_title: 7
 usc_section: "2263"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2263"
-generated_at: "2026-11-23T21:25:28.289Z"
+generated_at: "2026-11-29T16:07:26.416Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Subject to limitations applicable with respect to each appropriation concerned, 
 ## Source Credit
 
 *([Pub. L. 89–106, § 8](https://www.govinfo.gov/link/plaw/89/public/106), Aug. 4, 1965, [79 Stat. 432](https://www.govinfo.gov/link/statute/79/432).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 579 of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 6, 1966, 80 Stat. 378.

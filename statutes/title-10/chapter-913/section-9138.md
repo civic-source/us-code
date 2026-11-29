@@ -3,9 +3,9 @@ title: "Section 9138 - Regular Air Force and Space Force: reenlistment after ser
 usc_title: 10
 usc_section: "9138"
 chapter: 913
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 9138"
-generated_at: "2026-11-23T21:25:32.980Z"
+generated_at: "2026-11-29T16:07:31.768Z"
 status: "active"
 ---
 
@@ -22,7 +22,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 8258 | 10:631a (less last proviso). | July 14, 1939, ch. 267, § 1 (less last proviso); restated May 29, 1954, ch. 249, § 19(b) (less last proviso), 68 Stat. 166 . |
+| 8258 | 10:631a (less last proviso). | July 14, 1939, ch. 267, § 1 (less last proviso); restated May 29, 1954, ch. 249, § 19(b) (less last proviso), 68 Stat. 166. |
 
 
 Historical and Revision Notes
@@ -38,3 +38,12 @@ May 29, 1954, ch. 249, § 19(b)
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 505, § 8258; [Pub. L. 85–603, § 1(3)](https://www.govinfo.gov/link/plaw/85/public/603), Aug. 8, 1958, [72 Stat. 526](https://www.govinfo.gov/link/statute/72/526); [Pub. L. 102–484, div. A, title V, § 520(b)](https://www.govinfo.gov/link/plaw/102/public/484), Oct. 23, 1992, [106 Stat. 2409](https://www.govinfo.gov/link/statute/106/2409); [Pub. L. 110–181, div. A, title V, § 506(b)](https://www.govinfo.gov/link/plaw/110/public/181), Jan. 28, 2008, [122 Stat. 96](https://www.govinfo.gov/link/statute/122/96); renumbered § 9138, [Pub. L. 115–232, div. A, title VIII, § 806(b)(2)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1832](https://www.govinfo.gov/link/statute/132/1832); renumbered § 9132 and amended [Pub. L. 116–283, div. A, title IX, § 923(c)(2)(A)](https://www.govinfo.gov/link/plaw/116/public/283), (B), Jan. 1, 2021, [134 Stat. 3810](https://www.govinfo.gov/link/statute/134/3810); renumbered § 9138, [Pub. L. 117–81, div. A, title X, § 1081(a)(34)](https://www.govinfo.gov/link/plaw/117/public/81), Dec. 27, 2021, [135 Stat. 1921](https://www.govinfo.gov/link/statute/135/1921); [Pub. L. 118–31, div. A, title XVII, § 1721(a)(2)](https://www.govinfo.gov/link/plaw/118/public/31), Dec. 22, 2023, [137 Stat. 665](https://www.govinfo.gov/link/statute/137/665).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 8258 10:631a (less last proviso). July 14, 1939, ch. 267, § 1 (less last proviso); restated May 29, 1954, ch. 249, § 19(b) (less last proviso), 68 Stat. 166. The words “former” and “as an enlisted member” are inserted for clarity. The words “credit for service” are substituted for the words “of service”. The words “in his grade” are substituted for the words “in the appropriate enlisted grade”. The words “he applies” are substituted for the words “application * * * shall be made”. The words “Hereafter” and “while on active duty” are omitted as surplusage.
+Editorial Notes
+Amendments 2023—Pub. L. 118–31, § 1721(a)(2)(B), struck out “Regular” before “Space Force:” in section catchline. Subsec. (a). Pub. L. 118–31, § 1721(a)(2)(A), struck out “Regular” before “Space Force” in two places. 2021—Pub. L. 117–81 renumbered section 9132 of this title relating to Regular Air Force and Regular Space Force: reenlistment after service as an officer as this section. Pub. L. 116–283, § 923(c)(2)(B), which directed the amendment of “such section 9132” by substituting “9132” for “9138” as the section designation and “Regular Air Force and Regular Space Force: reenlistment after service as an officer” for “Regular Air Force: reenlistment after service as an officer” as the section catchline, was executed to this section to reflect the probable intent of Congress. Subsec. (a). Pub. L. 116–283, § 923(c)(2)(A), inserted “or the Regular Space Force” after “Regular Air Force” in two places and “or the Space Force” after “officer of the Air Force” in two places. 2018—Pub. L. 115–232 renumbered section 8258 of this title as this section. 2008—Subsec. (a). Pub. L. 110–181, § 506(b)(1), substituted “duty as an officer of the Air Force” for “duty as a reserve officer of the Air Force” and “an appointment” for “a temporary appointment”. Subsec. (b)(1). Pub. L. 110–181, § 506(b)(2)(A), substituted “an officer” for “a Reserve officer” in introductory provisions. Subsec. (b)(2). Pub. L. 110–181, § 506(b)(2)(B), substituted “the commission” for “the Reserve commission”. 1992—Pub. L. 102–484 designated existing provisions as subsec. (a), added subsec. (b), and struck out at end of subsec. (a) “However, if his service as an officer terminated by a general discharge, he may, under regulations to be prescribed by the Secretary of the Air Force, be so reenlisted.” 1958—Pub. L. 85–603 limited entitlement to be reenlisted in enlisted grade to those officers whose service terminated by an honorable discharge and those relieved from active duty for a purpose other than to await appellate review of a sentence that includes dismissal or dishonorable discharge, and provided that persons whose service terminated by a general discharge, may, under regulations to be prescribed by the Secretary of the Air Force, be so reenlisted.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Effective Date of 1992 Amendment Amendment by Pub. L. 102–484 applicable to persons discharged or released from active duty as commissioned officers in the Air Force Reserve after Oct. 23, 1992, see section 520(c) of Pub. L. 102–484, set out as a note under section 3258 of this title.

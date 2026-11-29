@@ -3,9 +3,9 @@ title: "Section 10317 - Loss of lien and right to wages"
 usc_title: 46
 usc_section: "10317"
 chapter: 103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 10317"
-generated_at: "2026-11-23T21:26:37.112Z"
+generated_at: "2026-11-29T16:08:27.011Z"
 status: "active"
 ---
 
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 568](https://www.govinfo.gov/link/statute/97/568).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 10317 46:600 Section 10317 prohibits a master or seaman from entering into an agreement which forfeits his or her lien on the vessel or other remedy for recovery of wages, and renders such agreements void.

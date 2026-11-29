@@ -3,9 +3,9 @@ title: "Section 7513 - Finality of determinations"
 usc_title: 7
 usc_section: "7513"
 chapter: 102
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 7513"
-generated_at: "2026-11-23T21:25:28.435Z"
+generated_at: "2026-11-29T16:07:26.614Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Determinations made by the Secretary of Agriculture under this chapter and the f
 ## Source Credit
 
 *([Pub. L. 98–8, title II, § 211](https://www.govinfo.gov/link/plaw/98/public/8), as added [Pub. L. 98–92, § 2(10)](https://www.govinfo.gov/link/plaw/98/public/92), Sept. 2, 1983, [97 Stat. 612](https://www.govinfo.gov/link/statute/97/612).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 98–92, § 2, Sept. 2, 1983, 97 Stat. 608, provided in part that this section is effective Oct. 1, 1983.

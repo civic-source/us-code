@@ -1,13 +1,17 @@
 ---
-title: "Section 4576 - Repealed. Pub. L. 97–35, title IX, § 962(b) , Aug. 13, 1981 , 95 Stat. 593"
+title: "Section 4576 - Repealed. Pub. L. 97–35, title IX, § 962(b), Aug. 13, 1981, 95 Stat. 593"
 usc_title: 42
 usc_section: "4576"
 chapter: 60
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4576"
-generated_at: "2026-11-23T21:26:32.676Z"
+generated_at: "2026-11-29T16:08:23.143Z"
 status: "repealed"
 ---
 
-# § 4576. Repealed. Pub. L. 97–35, title IX, § 962(b) , Aug. 13, 1981 , 95 Stat. 593
+# § 4576. Repealed. Pub. L. 97–35, title IX, § 962(b), Aug. 13, 1981, 95 Stat. 593
 
+
+## Notes
+
+Section, Pub. L. 91–616, title III, § 310, formerly § 304, as added Pub. L. 93–282, title I, § 107, May 14, 1974, 88 Stat. 127; amended Pub. L. 94–273, § 2(26), Apr. 21, 1976, 90 Stat. 376; renumbered and amended Pub. L. 94–371, § 4(a), (b), (c)(1), (2), (d), July 26, 1976, 90 Stat. 1035, 1036; Pub. L. 96–180, § 10, Jan. 2, 1980, 93 Stat. 1304, related to special grants for implementation of Uniform Alcoholism and Intoxication Treatment Act.

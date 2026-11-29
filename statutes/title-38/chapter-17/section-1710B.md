@@ -3,9 +3,9 @@ title: "Section 1710B - Extended care services"
 usc_title: 38
 usc_section: "1710B"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 1710B"
-generated_at: "2026-11-23T21:26:16.630Z"
+generated_at: "2026-11-29T16:08:10.766Z"
 status: "active"
 ---
 
@@ -13,18 +13,18 @@ status: "active"
 
 - **(a)** The Secretary (subject to section 1710(a)(4) of this title and subsection (c) of this section) shall operate and maintain a program to provide extended care services to eligible veterans in accordance with this section. Such services shall include the following:
   - **(1)** Geriatric evaluation.
-  - **(2)** Nursing home care (A) in facilities operated by the Secretary, and (B) in community-based facilities through contracts under section 1720 of this title .
-  - **(3)** Domiciliary services under section 1710(b) of this title .
-  - **(4)** Adult day health care under section 1720(f) of this title .
+  - **(2)** Nursing home care (A) in facilities operated by the Secretary, and (B) in community-based facilities through contracts under section 1720 of this title.
+  - **(3)** Domiciliary services under section 1710(b) of this title.
+  - **(4)** Adult day health care under section 1720(f) of this title.
   - **(5)** Such other noninstitutional alternatives to nursing home care as the Secretary may furnish as medical services under section 1701(10) 1 1 See References in Text note below. of this title.
-  - **(6)** Respite care under section 1720B of this title .
+  - **(6)** Respite care under section 1720B of this title.
 - **(b)** The Secretary shall ensure that the staffing and level of extended care services provided by the Secretary nationally in facilities of the Department during any fiscal year is not less than the staffing and level of such services provided nationally in facilities of the Department during fiscal year 1998.
 - **(c)**
   - **(1)** Except as provided in paragraph (2), the Secretary may not furnish extended care services for a non-service-connected disability other than in the case of a veteran who has a compensable service-connected disability unless the veteran agrees to pay to the United States a copayment (determined in accordance with subsection (d)) for any period of such services in a year after the first 21 days of such services provided that veteran in that year.
   - **(2)** Paragraph (1) shall not apply—
-    - **(A)** to a veteran whose annual income (determined under section 1503 of this title ) is less than the amount in effect under section 1521(b) of this title ;
+    - **(A)** to a veteran whose annual income (determined under section 1503 of this title) is less than the amount in effect under section 1521(b) of this title;
     - **(B)** to a veteran being furnished hospice care under this section;
-    - **(C)** with respect to an episode of extended care services that a veteran is being furnished by the Department on November 30, 1999 ; or
+    - **(C)** with respect to an episode of extended care services that a veteran is being furnished by the Department on November 30, 1999; or
     - **(D)** to a veteran who was awarded the medal of honor under section 7271, 8291, or 9271 of title 10 or section 491 1 of title 14.
 - **(d)**
   - **(1)** A veteran who is furnished extended care services under this chapter and who is required under subsection (c) to pay an amount to the United States in order to be furnished such services shall be liable to the United States for that amount.
@@ -36,122 +36,21 @@ status: "active"
   - **(1)** There is established in the Treasury of the United States a revolving fund known as the Department of Veterans Affairs Extended Care Fund (hereinafter in this section referred to as the “fund”). Amounts in the fund shall be available, without fiscal year limitation and without further appropriation, exclusively for the purpose of providing extended care services under subsection (a).
   - **(2)** All amounts received by the Department under this section shall be deposited in or credited to the fund.
 
-Contingent Effectiveness
-
-Annual Update
-
-Telephone or Telehealth Renewals
-
-No Suspension or Disenrollment
-
-Waiver of Paperwork Requirement
-
-Waiver of Other Requirements
-
-Transfer of Certain Veterans to the Program
-
-Period Specified
-
-Covered Provider Defined
-
-In General
-
-Duration of Pilot Program
-
-Caregiver Assistance Services
-
-Authorization of Appropriations
-
-Allocation of Funds to Facilities
-
-Report
-
-Pilot Programs
-
-Locations of Pilot Programs
-
-Scope of Services Under Pilot Programs
-
-Program Requirements
-
-Design of Pilot Programs
-
-In-Kind Assistance
-
-Limitation
-
-Duration of Programs
-
-Report
-
-Establishment
-
-Program Locations.—
-
-Veterans integrated service networks
-
-Facilities.—
-
-In general
-
-Selection criteria
-
-Program Participants
-
-Provision of Assisted Living Services.—
-
-Agreements
-
-Standards
-
-Inspection
-
-Payment to certain facilities.—
-
-State homes
-
-Community assisted living facilities
-
-Continuity of Care
-
-Determination of Quality
-
-Annual Report
-
-Final Report
-
-Inspector General Report.—
-
-In general
-
-Elements
-
-Plan required
-
-Termination.—
-
-In general
-
-Extension
-
-Definitions
-
-Program Authority
-
-Locations of Pilot Program
-
-Scope of Program
-
-Eligible Veterans
-
-Report
-
-Duration
-
-Definition
-
-Standards
-
 ## Source Credit
 
 *(Added [Pub. L. 106–117, title I, § 101(c)(1)](https://www.govinfo.gov/link/plaw/106/public/117), Nov. 30, 1999, [113 Stat. 1548](https://www.govinfo.gov/link/statute/113/1548); amended [Pub. L. 107–14, § 8(a)(2)](https://www.govinfo.gov/link/plaw/107/public/14), (16), June 5, 2001, [115 Stat. 34](https://www.govinfo.gov/link/statute/115/34), 35; [Pub. L. 107–103, title V, § 509(b)](https://www.govinfo.gov/link/plaw/107/public/103), Dec. 27, 2001, [115 Stat. 997](https://www.govinfo.gov/link/statute/115/997); [Pub. L. 108–422, title II, § 204](https://www.govinfo.gov/link/plaw/108/public/422), Nov. 30, 2004, [118 Stat. 2382](https://www.govinfo.gov/link/statute/118/2382); [Pub. L. 114–315, title VI, § 603(c)](https://www.govinfo.gov/link/plaw/114/public/315), Dec. 16, 2016, [130 Stat. 1570](https://www.govinfo.gov/link/statute/130/1570); [Pub. L. 115–232, div. A, title VIII, § 809(n)(1)(C)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1843](https://www.govinfo.gov/link/statute/132/1843).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 1701(10) of this title, referred to in subsec. (a)(5), was repealed by Pub. L. 110–387, title VIII, § 801(1), Oct. 10, 2008, 122 Stat. 4140. Section 491 of title 14, referred to in subsec. (c)(2)(D), was redesignated section 2732 of title 14 by Pub. L. 115–282, title I, § 116(b), Dec. 4, 2018, 132 Stat. 4226, and references to section 491 of title 14 deemed to refer to such redesignated section, see section 123(b)(1) of Pub. L. 115–282, set out as a References to Redesignated Sections of Title 14 note preceding section 101 of Title 14, Coast Guard.
+Amendments 2018—Subsec. (c)(2)(D). Pub. L. 115–232 substituted “section 7271, 8291, or 9271 of title 10” for “section 3741, 6241, or 8741 of title 10”. 2016—Subsec. (c)(2)(D). Pub. L. 114–315 added subpar. (D). 2004—Subsec. (c)(2)(B), (C). Pub. L. 108–422 added subpar. (B) and redesignated former subpar. (B) as (C). 2001—Subsec. (c)(2)(B). Pub. L. 107–103 inserted “on” before “November 30, 1999”. Pub. L. 107–14, § 8(a)(2), substituted “November 30, 1999” for “on the date of the enactment of the Veterans Millennium Health Care and Benefits Act”. Subsec. (e)(1). Pub. L. 107–14, § 8(a)(16), substituted “hereinafter” for “hereafter”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of Title 10, Armed Forces.
+Effective Date of 2004 Amendment Pub. L. 108–422, title IV, § 411(f), (g), Nov. 30, 2004, 118 Stat. 2390, provided that: “(f) Contingent Effectiveness.— Subsection (d) [enacting provisions set out as a note under section 8118 of this title] and the amendments made by subsection (c) [repealing section 8116 of this title] shall take effect at the end of the 30-day period beginning on the date on which the Secretary of Veterans Affairs certifies to Congress that the Secretary is in compliance with subsection (b) of section 1710B of title 38, United States Code. “(g) Annual Update.— Following a certification under subsection (f), the Secretary shall submit to Congress an annual update on that certification.”
+Effective Date Pub. L. 106–117, title I, § 101(h), Nov. 30, 1999, 113 Stat. 1550, provided that: “(1) Except as provided in paragraph (2), the amendments made by this section [enacting this section and section 1710A of this title and amending sections 1701, 1710, 1720, 1720B and 1741 of this title] shall take effect on the date of the enactment of this Act [Nov. 30, 1999]. “(2) Subsection (c) of section 1710B of title 38, United States Code (as added by subsection (b)), shall take effect on the effective date of regulations prescribed by the Secretary of Veterans Affairs under subsections (c) and (d) of such section. The Secretary shall publish the effective date of such regulations in the Federal Register. “(3) The provisions of section 1710(f) of title 38, United States Code, shall not apply to any day of nursing home care on or after the effective date of regulations under paragraph (2).”
+Modifications to Veteran Directed Care Program of Department of Veterans Affairs Pub. L. 116–136, div. B, title X, § 20006, Mar. 27, 2020, 134 Stat. 587, as amended by Pub. L. 116–315, title III, § 3001, Jan. 5, 2021, 134 Stat. 4990, provided that: “(a) Telephone or Telehealth Renewals.— For the Veteran Directed Care program of the Department of Veterans Affairs (in this section referred to as the ‘Program’), during the period specified in subsection (f), the Secretary of Veterans Affairs shall— “(1) waive the requirement that a covered provider process new enrollments and six-month renewals for the Program via an in-person or home visit; and “(2) allow new enrollments and sixth-month renewals for the Program to be conducted via telephone or telehealth modality. “(b) No Suspension or Disenrollment.— During the period specified in subsection (f), the Secretary shall not suspend or dis-enroll a veteran or caregiver of a veteran from the Program unless— “(1) requested to do so by the veteran or a representative of the veteran; or “(2) a mutual decision is made between the veteran and a health care provider of the veteran to suspend or dis-enroll the veteran or caregiver from the Program. “(c) Waiver of Paperwork Requirement.— During the period specified in subsection (f), the Secretary may waive the requirement for signed, mailed paperwork to confirm the enrollment or renewal of a veteran in the Program and may allow verbal consent of the veteran via telephone or telehealth modality to suffice for purposes of such enrollment or renewal. “(d) Waiver of Other Requirements.— During the period specified in subsection (f), the Secretary shall waive— “(1) any penalty for late paperwork relating to the Program; and “(2) any requirement to stop payments for veterans or caregivers of veterans under the Program if they are out of State for more than 14 days. “(e) Transfer of Certain Veterans to the Program.— During the period specified in subsection (f), the Secretary shall allow a veteran residing in an area covered by the Program to be transferred to the Program for the duration of such period if— “(1) the veteran had been receiving extended care services paid for by the Department, such as adult day services or homemaker or home health aide services, immediately preceding such period; and “(2) those services are no longer available due to a public health emergency. “(f) Period Specified.— The period specified in this subsection is the period beginning on the date on which a public health emergency was first declared and ending on the date that is 60 days after the date on which a public health emergency is no longer in effect. “(g) Covered Provider Defined.— In this section, the term ‘covered provider’ means a provider participating in the Program, including— “(1) an Aging and Disability Resource Center, an area agency on aging, or a State agency (as those terms are defined in section 102 of the Older Americans Act of 1965 (42 U.S.C. 3002)); or “(2) a center for independent living (as defined in section 702 of the Rehabilitation Act of 1973 (29 U.S.C. 796a)).” [For definition of “public health emergency” as used in section 20006 of Pub. L. 116–136, set out above, see section 20003 of Pub. L. 116–136, set out as a note under section 303 of this title.]
+Pilot Program on Improvement of Caregiver Assistance Services Pub. L. 109–461, title II, § 214, Dec. 22, 2006, 120 Stat. 3423, as amended by Pub. L. 110–387, § 809, Oct. 10, 2008, 122 Stat. 4142, provided that: “(a) In General.— Commencing not later than 120 days after the date of the enactment of this Act [Dec. 22, 2006], the Secretary of Veterans Affairs shall carry out a pilot program to assess the feasibility and advisability of various mechanisms to expand and improve caregiver assistance services. “(b) Duration of Pilot Program.— The pilot program required by subsection (a) shall be carried out during the three-year period beginning on the date of the commencement of the pilot program. “(c) Caregiver Assistance Services.— For purposes of this section, the term ‘caregiver assistance services’ means services of the Department of Veterans Affairs that assist caregivers of veterans. Such services including the following: “(1) Adult-day health care services. “(2) Coordination of services needed by veterans, including services for readjustment and rehabilitation. “(3) Transportation services. “(4) Caregiver support services, including education, training, and certification of family members in caregiver activities. “(5) Home care services. “(6) Respite care. “(7) Hospice services. “(8) Any modalities of non-institutional long-term care. “(d) Authorization of Appropriations.— There are authorized to be appropriated to the Department of Veterans Affairs $5,000,000 for each of fiscal years 2007 through 2009 to carry out the pilot program authorized by this section. “(e) Allocation of Funds to Facilities.— The Secretary shall allocate funds appropriated pursuant to the authorization of appropriations in subsection (d) to individual medical facilities of the Department in such amounts as the Secretary determines appropriate, based upon proposals submitted by such facilities for the use of such funds for improvements to the support of the provision of caregiver assistance services. Special consideration should be given to rural facilities, including those without a long-term care facility of the Department. “(f) Report.— Not later than one year after the date of the enactment of this Act [Dec. 22, 2006], the Secretary shall submit to the Committee on Veterans’ Affairs of the Senate and the Committee on Veterans’ Affairs of the House of Representatives a report on the implementation of this section. The report shall include— “(1) a description and assessment of the activities carried out under the pilot program; “(2) information on the allocation of funds to facilities of the Department under subsection (e); and “(3) a description of the improvements made with funds so allocated to the support of the provision of caregiver assistance services.”
+Pilot Programs Relating to Long-Term Care Pub. L. 106–117, title I, § 102, Nov. 30, 1999, 113 Stat. 1551, as amended by Pub. L. 108–422, title II, § 203, Nov. 30, 2004, 118 Stat. 2382, provided that: “(a) Pilot Programs.— The Secretary [of Veterans Affairs] shall carry out three pilot programs for the purpose of determining the effectiveness of different models of all-inclusive care-delivery in reducing the use of hospital and nursing home care by frail, elderly veterans. “(b) Locations of Pilot Programs.— In selecting locations in which the pilot programs will be carried out, the Secretary may not select more than one location in any given health care region of the Veterans Health Administration. “(c) Scope of Services Under Pilot Programs.— Each of the pilot programs under this section shall be designed to provide participating veterans with integrated, comprehensive services which include the following: “(1) Adult-day health care services on an eight-hour per day, five-day per week basis. “(2) Medical services (including primary care, preventive services, and nursing home care, as needed). “(3) Coordination of needed services. “(4) Transportation services. “(5) Home care services. “(6) Respite care. “(d) Program Requirements.— In carrying out the pilot programs under this section, the Secretary shall— “(1) employ the use of interdisciplinary care-management teams to provide the required array of services; “(2) determine the appropriate number of patients to be enrolled in each program and the criteria for enrollment; and “(3) ensure that funding for each program is based on the complex care category under the resource allocation system (known as the Veterans Equitable Resource Allocation system) established pursuant to section 429 of Public Law 104–204 (110 Stat. 2929). “(e) Design of Pilot Programs.— To the maximum extent feasible, the Secretary shall use the following three models in designing the three pilot programs under this section: “(1) Under one of the pilot programs, the Secretary shall provide services directly through facilities and personnel of the Department [of Veterans Affairs]. “(2) Under one of the pilot programs, the Secretary shall provide services through a combination of— “(A) services provided under contract with appropriate public and private entities; and “(B) services provided through facilities and personnel of the Department. “(3) Under one of the pilot programs, the Secretary shall arrange for the provision of services through a combination of— “(A) services provided through cooperative arrangements with appropriate public and private entities; and “(B) services provided through facilities and personnel of the Department. “(f) In-Kind Assistance.— In providing for the furnishing of services under a contract in carrying out the pilot program described in subsection (e)(2), the Secretary may, subject to reimbursement, provide in-kind assistance (through the services of Department employees and the sharing of other Department resources) to a facility furnishing care to veterans. Such reimbursement may be made by reduction in the charges to the Secretary under such contract. “(g) Limitation.— In providing for the furnishing of services in carrying out a pilot program described in subsection (e)(2) or (e)(3), the Secretary shall make payment for services only to the extent that payment for such services is not otherwise covered (notwithstanding any provision of title XVIII or XIX of the Social Security Act [42 U.S.C. 1395 et seq., 1396 et seq.]) by another government or nongovernment entity or program. “(h) Duration of Programs.— (1) The authority of the Secretary to provide services under a pilot program under this section shall cease on the date that is three years after the date of the commencement of that pilot program. “(2) In the case of a veteran who is participating in a pilot program under this section as of the end of the three-year period applicable to that pilot program under paragraph (1), the Secretary may continue to provide to that veteran any of the services that could be provided under the pilot program. The authority to provide services to any veteran under the preceding sentence applies during the period beginning on the date specified in paragraph (1) with respect to that pilot program and ending on December 31, 2005. “(i) Report.— (1) Not later than nine months after the completion of all of the pilot programs under this section, the Secretary shall submit to the Committees on Veterans’ Affairs of the Senate and the House of Representatives a report on those programs. “(2) The report shall include the following: “(A) A description of the implementation and operation of each such program. “(B) An analysis comparing use of institutional care and use of other services among enrollees in each of the pilot programs with the experience of comparable patients who are not enrolled in one of the pilot programs. “(C) An assessment of the satisfaction of participating veterans with each of those programs. “(D) An assessment of the health status of participating veterans in each of those programs and of the ability of those veterans to function independently. “(E) An analysis of the costs and benefits under each of those programs.”
+Pilot Programs Relating to Assisted Living Pub. L. 118–210, title I, § 127, Jan. 2, 2025, 138 Stat. 2734, provided that: “(a) Establishment.— Beginning not later than two years after the date of the enactment of this Act [Jan. 2, 2025], the Secretary of Veterans Affairs shall carry out a pilot program to assess— “(1) the effectiveness of providing assisted living services to eligible veterans, at the election of such veterans; and “(2) the satisfaction with the pilot program of veterans participating in such pilot program. “(b) Program Locations.— “(1) Veterans integrated service networks.— The Secretary shall select two Veterans Integrated Service Networks of the Department of Veterans Affairs at which to carry out the pilot program under subsection (a). “(2) Facilities.— “(A) In general.— Within the Veterans Integrated Service Networks selected under paragraph (1), the Secretary shall select facilities at which to carry out the pilot program under subsection (a)(1). “(B) Selection criteria.— In selecting facilities under subparagraph (A) at which to carry out the pilot program under subsection (a)(1), the Secretary shall ensure that— “(i) the locations of such facilities are in geographically diverse areas; “(ii) not fewer than one such facility serves veterans in rural or highly rural areas (as determined through the use of the Rural-Urban Commuting Areas coding system of the Department of Agriculture); “(iii) not fewer than one such facility is located in each Veterans Integrated Service Network selected under paragraph (1); and “(iv) not fewer than one such facility is a State home. “(c) Program Participants.— Not more than 60 eligible veterans may participate in the pilot program under subsection (a)(1) in each Veterans Integrated Service Network selected under subsection (b)(1). “(d) Provision of Assisted Living Services.— “(1) Agreements.— In carrying out the pilot program under subsection (a)(1), the Secretary may enter into agreements for the provision of assisted living services on behalf of eligible veterans with— “(A) a provider participating under a State plan or waiver under title XIX of the Social Security Act (42 U.S.C. 1396 et seq.); or “(B) a State home recognized and certified under subpart B of part 51 of title 38, Code of Federal Regulations, or successor regulations. “(2) Standards.— The Secretary may not place, transfer, or admit a veteran to any facility for assisted living services under the pilot program under subsection (a)(1) unless the Secretary determines that— “(A) the facility meets the standards for community residential care established under sections 17.61 through 17.72 of title 38, Code of Federal Regulations, or successor regulations, and any additional standards of care as the Secretary may specify; or “(B) in the case of a facility that is a State home, the State home meets such standards of care as the Secretary may specify. “(3) Inspection.— The Secretary shall inspect facilities at which veterans are placed under the pilot program under subsection (a)(1)— “(A) with respect to a facility that is a State home, not less frequently than annually and in the same manner as the Secretary conducts inspection of State homes under section 1742 of title 38, United States Code; and “(B) with respect to any other facility, not less frequently than annually and in the same manner as the Secretary conducts inspection of facilities under section 1730 of such title. “(4) Payment to certain facilities.— “(A) State homes.— In the case of a facility participating in the pilot program under subsection (a)(1) that is a State home, the Secretary shall pay to the State home a per diem for each veteran participating in the pilot program at a rate agreed to by the Secretary and the State home. “(B) Community assisted living facilities.— In the case of a facility participating in the pilot program under subsection (a)(1) that is a community assisted living facility, the Secretary shall— “(i) pay to the facility an amount that is less than the average rate paid by the Department for placement in a community nursing home in the same Veterans Integrated Service Network; and “(ii) re-evaluate payment rates annually to account for current economic conditions and current costs of assisted living services. “(e) Continuity of Care.— Upon the termination of the pilot program under subsection (a)(1), the Secretary shall— “(1) provide to all veterans participating in the pilot program at the time of such termination the option to continue to receive assisted living services at the site they were assigned to under the pilot program, at the expense of the Department; and “(2) for such veterans who do not opt to continue to receive such services— “(A) ensure such veterans do not experience lapses in care; and “(B) provide such veterans with information on, and furnish such veterans with, other extended care services based on their preferences and best medical interest. “(f) Determination of Quality.— The Secretary shall determine a method for assessment of quality of care provided to veterans participating in the pilot program under subsection (a)(1) and shall communicate that method to providers of services under the pilot program. “(g) Annual Report.— Not later than one year after the initiation of the pilot program under subsection (a)(1), and annually thereafter for the duration of such pilot program, the Secretary shall submit to the Committees on Veterans’ Affairs of the House of Representatives and the Senate a report on the pilot program that includes— “(1) an identification of Veterans Integrated Services Networks and facilities of the Department participating in the pilot program and assisted living facilities and State homes at which veterans are placed under the pilot program; “(2) the number of participants in the pilot program, disaggregated by facility; “(3) general demographic information of participants in the pilot program, including average age, sex, and race or ethnicity; “(4) disability status of participants in the pilot program; “(5) an identification of any barriers or challenges to furnishing care to veterans under the pilot program, conducting oversight of the pilot program, or any other barriers or challenges; “(6) the cost of care at each assisted living facility and State home participating in the pilot program, including an analysis of any cost savings by the Department when comparing that cost to the cost of nursing home care; “(7) aggregated feedback from participants in the pilot program, including from veteran resident surveys and interviews; and “(8) such other matters the Secretary considers appropriate. “(h) Final Report.— Not later than one year after the pilot program terminates under subsection (j), the Secretary shall submit to the Committees on Veterans’ Affairs of the House of Representatives and the Senate a report on the pilot program that— “(1) includes the matters required under paragraphs (1) through (8) of subsection (g); “(2) includes recommendations on whether the model studied in the pilot program should be continued or adopted throughout the Department; and “(3) indicates whether the Secretary requests action by Congress to make the pilot program permanent. “(i) Inspector General Report.— “(1) In general.— Not later than three years after the initiation of the pilot program under subsection (a)(1), the Inspector General of the Department of Veterans Affairs shall submit to the Secretary of Veterans Affairs and the Committees on Veterans’ Affairs of House of Representatives and the Senate a report on the pilot program. “(2) Elements.— The report required by paragraph (1) shall include an assessment of— “(A) the quality of care provided to veterans at facilities participating in the pilot program, measured pursuant to the method determined under subsection (f); “(B) the oversight of such facilities, as conducted by the Department, the Centers for Medicare & Medicaid Services, State agencies, and other relevant entities; and “(C) such other matters as the Inspector General considers appropriate. “(3) Plan required.— Not later than 90 days after the submission of the report under paragraph (1), the Secretary shall submit to the Committees on Veterans’ Affairs of the House of Representatives and the Senate a plan to address the deficiencies identified in the report, if any. “(j) Termination.— “(1) In general.— Subject to paragraph (2), the pilot program under subsection (a)(1) shall terminate on September 30, 2028. “(2) Extension.— The Secretary may extend the duration of the pilot program for an additional two-year period if the Secretary, based on the results of the reports submitted under subsection (g), determines such an extension is appropriate. “(k) Definitions.— In this section: “(1) The term ‘assisted living services’ means services of a facility in providing room, board, and personal care for and supervision of residents for their health, safety, and welfare. “(2) The term ‘eligible veteran’ means a veteran who is— “(A) receiving nursing home care paid for by the Department of Veterans Affairs, eligible to receive such care pursuant to section 1710A of title 38, United States Code, or requires a higher level of care than the domiciliary care provided by the Department of Veterans Affairs, but does not meet the requirements for nursing home level care provided by the Department pursuant to such section; and “(B) eligible for assisted living services, as determined by the Secretary or meets such additional criteria for eligibility for the pilot program under subsection (a)(1) as the Secretary may establish. “(3) The term ‘State home’ has the meaning given that term in section 101 of title 38, United States Code.” Pub. L. 106–117, title I, § 103, Nov. 30, 1999, 113 Stat. 1552, as amended by Pub. L. 108–170, title I, § 107, Dec. 6, 2003, 117 Stat. 2046, provided that: “(a) Program Authority.— The Secretary [of Veterans Affairs] may carry out a pilot program for the purpose of determining the feasibility and practicability of enabling eligible veterans to secure needed assisted living services as an alternative to nursing home care. “(b) Locations of Pilot Program.— (1) The pilot program shall be carried out in a designated health care region of the Department [of Veterans Affairs] selected by the Secretary for purposes of this section. “(2) (A) In addition to the health care region of the Department selected for the pilot program under paragraph (1), the Secretary may also carry out the pilot program in not more than one additional designated health care region of the Department selected by the Secretary for purposes of this section. “(B) Notwithstanding subsection (f), the authority of the Secretary to provide services under the pilot program in a health care region of the Department selected under subparagraph (A) shall cease on the date that is three years after the commencement of the provision of services under the pilot program in the health care region. “(c) Scope of Program.— In carrying out the pilot program, the Secretary may enter into contracts with appropriate facilities for the provision for a period of up to six months of assisted living services on behalf of eligible veterans in the region where the program is carried out. “(d) Eligible Veterans.— A veteran is an eligible veteran for purposes of this section if the veteran— “(1) is eligible for placement assistance by the Secretary under section 1730(a) of title 38, United States Code; “(2) is unable to manage routine activities of daily living without supervision and assistance; and “(3) could reasonably be expected to receive ongoing services after the end of the contract period under another government program or through other means. “(e) Report.— (1) Not later than 90 days before the end of the pilot program under this section, the Secretary shall submit to the Committees on Veterans’ Affairs of the Senate and the House of Representatives a report on the program. “(2) The report under paragraph (1) shall include the following: “(A) A description of the implementation and operation of the program. “(B) An analysis comparing use of institutional care among participants in the program with the experience of comparable patients who are not enrolled in the program. “(C) A comparison of assisted living services provided by the Department through the pilot program with domiciliary care provided by the Department. “(D) The Secretary’s recommendations, if any, regarding an extension of the program. “(f) Duration.— The authority of the Secretary to provide services under the pilot program shall cease on the date that is three years after the date of the commencement of the pilot program. “(g) Definition.— For purposes of this section, the term ‘assisted living services’ means services in a facility that provides room and board and personal care for and supervision of residents as necessary for the health, safety, and welfare of residents. “(h) Standards.— The Secretary may not enter into a contract with a facility under this section unless the facility meets the standards established in regulations prescribed under section 1730 of title 38, United States Code.”

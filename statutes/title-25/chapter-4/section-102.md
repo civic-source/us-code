@@ -3,9 +3,9 @@ title: "Section 102 - Payment of costs for furnishing coal for Indian Service"
 usc_title: 25
 usc_section: "102"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 102"
-generated_at: "2026-11-23T21:25:54.536Z"
+generated_at: "2026-11-29T16:07:50.089Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The cost of inspection, storage, transportation, and so forth, of coal for the I
 ## Source Credit
 
 *(Feb. 14, 1920, ch. 75, § 1, [41 Stat. 412](https://www.govinfo.gov/link/statute/41/412).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Functions of Archivist transferred to Administrator of General Services by section 104(a) of act June 30, 1949, ch. 288, title I, 63 Stat. 381. See text of, and Historical and Revision Notes under, section 2102 of Title 44, Public Printing and Documents. Transfer of functions effective July 1, 1949, see section 605, formerly § 505, of act June 30, 1949, ch. 288, 63 Stat. 403; renumbered Sept. 5, 1950, ch. 849, § 6(a), (b), 64 Stat. 583.
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out in the Appendix to Title 5, Government Organization and Employees.
